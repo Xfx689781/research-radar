@@ -1,7 +1,63 @@
 {
  "slug": "stars-sun",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.29889",
+   "title": "Not all Ba-rich stars are binaries: The many origins of barium enhancement in GALAH DR3",
+   "url": "https://arxiv.org/abs/2612.29889",
+   "authors": [
+    "Alexandra Masegian",
+    "Melissa K. Ness",
+    "Amanda I. Karakas",
+    "Zara Osborn",
+    "Sven Buder"
+   ],
+   "label": "arXiv:2612.29889v1",
+   "primary_category": "astro-ph.SR",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "Using GALAH DR3 spectra, the authors compare 105,685 barium-rich stars with matched barium-normal control stars across [Ba/Fe] and evolutionary state, finding that mass transfer from binary companions, radiative levitation, and chromospheric activity each dominate different barium-enhancement ranges.",
+    "plain": "Some stars have more barium in their outer layers than typical stars of their kind, and astronomers usually blame a companion star that once dumped barium-rich material onto them. This paper treats barium enhancement as a smooth scale rather than a yes-or-no category, and sorts stars from a large survey by how strongly they are enriched. The authors find that at high barium levels the companion explanation fits, while at intermediate levels the extra barium looks more like a measurement artifact caused by stellar activity.",
+    "why": "If active stars can mimic barium enrichment, some samples of supposedly binary-enriched stars may be contaminated, which matters for studies that use these stars to trace binary history and chemical enrichment. The text does not show how broadly this applies beyond GALAH DR3, so the wider impact remains to be tested.",
+    "background": "- Barium (Ba) is a heavy element made mainly by the slow neutron-capture (s-process) in old, bloated AGB stars.\n- [Ba/Fe] is a logarithmic abundance ratio relative to the Sun, so 0.1 means about 26% more barium relative to iron than the Sun, and 0.6 means about four times more.\n- Main sequence (MS) stars are ordinary hydrogen-burning stars like the Sun; red giant branch (RGB) stars are older, cooler, expanded stars.\n- Mass transfer: a companion that was an AGB star can deposit barium-rich material onto its partner, which then looks enriched.\n- Radiative levitation: in hot stars, light pushes certain elements outward, changing surface abundances without any companion.\n- Chromospheric activity: magnetic activity in fast-rotating stars, which can affect spectral measurements and is linked to lithium enhancement.\n- GALAH DR3 is a large spectroscopic survey of stars in the Milky Way.\n- Doppelganger matching: each enriched star is paired with a similar non-enriched star to control for other differences.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Barium (Ba) is primarily produced by the s-process in asymptotic giant branch (AGB) stars, yet some main sequence (MS) and red giant branch (RGB) stars are anomalously Ba-enhanced. Their enrichment is usually attributed to mass transfer from an AGB companion, but other mechanisms, such as radiative levitation, also contribute. Large spectroscopic surveys now enable population studies of Ba-rich stars, but samples are usually defined with fixed abundance thresholds, obscuring how contributions of each mechanism vary with [Ba/Fe]. We instead treat Ba enhancement as a continuum. From GALAH DR3, we select 105,685 Ba-rich stars ([Ba/Fe] $> 0.1$) and match each to a set of Ba-normal doppelgangers ($-0.5 <$ [Ba/Fe] $< 0.1$) with similar data quality, stellar parameters, metallicity, and $\\alpha$-abundances. We then compare the binarity, rotation, abundances, and UV--optical colors of the two populations as a function of [Ba/Fe] and evolutionary state. Above [Ba/Fe] $\\approx 0.6$, RGB and cool MS Ba-rich stars show a binary excess and coherent neutron-capture enhancement, as expected from mass transfer. Hot MS Ba-rich stars rotate more slowly and are depleted in O, Ca, and Sc, consistent with radiative levitation. At $0.3 \\lesssim$ [Ba/Fe] $\\lesssim 0.6$, RGB and cool MS Ba-rich stars show no binary excess and little neutron-capture enhancement beyond Ba and Y. Instead, they exhibit an excess of fast rotators, enhanced Li, and bluer UV--optical colors, which are most consistent with spurious Ba enhancement from chromospheric activity. Active stars may therefore be a major, underappreciated contaminant at intermediate [Ba/Fe].",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30391",
+   "title": "First Field Brown Dwarf Binary Discovered with Euclid: Euclid J1807+66AB, a Wide L/T Transition Binary",
+   "url": "https://arxiv.org/abs/2612.30391",
+   "authors": [
+    "S. Mu\\~noz Torres",
+    "C. Dominguez-Tagle",
+    "E. L. Mart\\'in",
+    "V. J. S. B\\'ejar",
+    "M. \\v{Z}erjal",
+    "N. Lodieu",
+    "N. Vitas",
+    "N. Sedighi",
+    "S. Tsilia",
+    "K. Barkaoui",
+    "Jerry J. -Y. Zhang"
+   ],
+   "label": "arXiv:2612.30391v1",
+   "primary_category": "astro-ph.SR",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "Identifies a wide, resolved field binary of two ultracool brown dwarfs (spectral types L6 and T3) in Euclid early-release images, with derived distance, separation, masses and a common age from evolutionary models.",
+    "plain": "Brown dwarfs are \"failed stars\" too small to fuse hydrogen like the Sun. This paper reports a pair of them that sit far apart in the sky and travel together, found in images from the Euclid space telescope and checked with ground-based spectra from the GTC telescope in the Canary Islands. The authors estimate the pair is about 119 parsecs away, roughly 63 astronomical units apart, with each object having a mass near 6% of the Sun's.",
+    "why": "Wide pairs like this are rare among brown dwarfs that drift freely in the field, and most known substellar pairs are tightly bound. Because such pairs constrain how these objects form and cool, the finding may help test formation theories, though the text itself does not go beyond saying it provides such constraints.",
+    "background": "- Brown dwarf: an object between the largest planets and the smallest stars, too light to sustain steady hydrogen fusion.\n- Spectral types (L, T): classes that sort cool brown dwarfs by temperature and colour; L is warmer than T.\n- Binary: two objects orbiting each other; \"wide\" means they are far apart, so they are only loosely bound.\n- Field: objects not in a known young cluster or moving group, so their ages are not known in advance.\n- Parallax and distance: the apparent shift of an object against background stars as Earth orbits the Sun gives its distance; a parsec is about 3.26 light-years.\n- Astronomical unit (AU): the Earth–Sun distance, used to measure separations within the system.\n- Evolutionary models: theoretical cooling and mass tracks used to infer mass and age from brightness and temperature.\n- Coeval: formed at the same time.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Wide, resolved brown dwarf binaries are exceptionally rare in the field, as the vast majority of substellar binaries are tightly bound. We present the identification and characterization of Euclid DR1 J180744.182+664252.80 and Euclid DR1 J180744.191+664253.34 (hereafter Euclid J1807+66AB for the pair), a wide ultracool binary resolved in Euclid Quick Data Release 1 (Q1) and Data Release 1 (DR1) images of the Euclid Deep Fields. Using Euclid slitless spectra and follow-up spectroscopy from the Gran Telescopio Canarias (GTC), we classify the system by matching the blended spectra to synthetic binary templates built from the SpeX Prism Library standards, which yields spectral types of L6$_{-2}^{+1}$ and T3$_{-5}^{+1}$ for the primary and secondary, respectively. The Euclid astrometry gives a parallax of $8.4\\pm2.0$ mas, corresponding to a distance of $119 \\pm 28$pc, and an angular separation of $0.527\\pm0.002$ arcsec, equivalent to a projected separation of $63\\pm15$ AU. Physical parameters derived with evolutionary models yield masses of $0.062^{+0.008}_{-0.015}\\,M_\\odot$ and $0.059^{+0.010}_{-0.015}\\,M_\\odot$ and a common age of $1.9^{+2.0}_{-1.0}$ Gyr, consistent with a coeval pair. Euclid J1807+66AB is one of the very few wide binaries found in the field and the most distant identified to date. Its detection demonstrates the power of Euclid's spatial resolution to uncover binary systems that provide key constraints on substellar formation and evolution scenarios.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.31177",
    "title": "Multi-modal Ensemble Machine Learning Frameworks for High-Energy Solar Energetic Particle Event Classification",
@@ -18,12 +74,12 @@
    "primary_category": "astro-ph.SR",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper extends an end-to-end ensemble machine learning pipeline to classify ~100 MeV solar energetic particle events using tabular, time-series, and polygon data, reporting that the ensemble outperforms the best single-modality model (mean accuracy 86.48% vs 83.71%; mean TSS 0.73 vs 0.67).",
-    "plain": "Bursts of very fast charged particles from the Sun can damage satellites, astronauts, and communication systems, and forecasting them is hard. This study trained several computer models on different kinds of solar data and then combined them into one ensemble, which made predictions more accurate than any single model alone. The authors also report that tuning the steps of the pipeline mattered for the results.",
-    "why": "Better forecasts of high-energy particle events would give operators more warning to protect spacecraft and crews, which is the practical stake here. The text reports measured gains on its own test setup, but it does not say how the results compare with operational forecasting tools, so the practical impact remains uncertain.",
+    "ai": true,
     "background": "- Solar energetic particle (SEP) event: a burst of high-energy particles accelerated by the Sun, often after solar flares or coronal mass ejections.\n- ~100 MeV: the energy threshold used to define the high-energy events studied here.\n- Space weather: changes in the near-Earth environment driven by the Sun that can affect technology and people in space.\n- Machine learning classification: training a model on past labeled examples to sort new cases into categories (here, event or no event).\n- Ensemble model: a combination of several models whose predictions are merged to improve overall performance.\n- Multi-modal data: information of different types, such as tables of numbers, time series, and spatial shapes (polygons).\n- Accuracy: fraction of predictions that are correct.\n- TSS (True Skill Statistic): a score for rare-event forecasting that balances detecting events against false alarms; ranges from -1 to 1, with 1 being perfect.\n- The text is an abstract only; details of the data, models, and optimization methods are not provided.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper extends an end-to-end ensemble machine learning pipeline to classify ~100 MeV solar energetic particle events using tabular, time-series, and polygon data, reporting that the ensemble outperforms the best single-modality model (mean accuracy 86.48% vs 83.71%; mean TSS 0.73 vs 0.67).",
+    "plain": "Bursts of very fast charged particles from the Sun can damage satellites, astronauts, and communication systems, and forecasting them is hard. This study trained several computer models on different kinds of solar data and then combined them into one ensemble, which made predictions more accurate than any single model alone. The authors also report that tuning the steps of the pipeline mattered for the results.",
+    "why": "Better forecasts of high-energy particle events would give operators more warning to protect spacecraft and crews, which is the practical stake here. The text reports measured gains on its own test setup, but it does not say how the results compare with operational forecasting tools, so the practical impact remains uncertain."
    },
    "abstract": "High-energy solar energetic particle (SEP) events pose substantial risks to space exploration infrastructure. Accurately predicting SEP events remains a challenge in space weather forecasting. In this work, we extended an end-to-end ensemble machine learning framework to predict approximately 100 MeV SEP events, using several optimization methods to improve the model's predictive performance. In our framework, we used a multi-modal data approach, including tabular, time series, and polygon data. Using these datasets, we conducted a comprehensive study across individual models and the final ensemble model. The best ensemble model achieved a mean accuracy of 86.48% and a mean TSS of 0.73, while the best model using a single data modality achieved a mean accuracy of 83.71% and a mean TSS of 0.67. This study provides a comparison of classification models based on distinct solar data modalities to demonstrate how utilizing end-to-end ensemble machine learning frameworks leads to measurable improvements in the accuracy of detecting solar energetic particle events. These findings show the importance of optimization in end-to-end ensemble learning pipelines and reinforce the value of multi-modal data integration for advancing space weather prediction.",
    "source": "arxiv"
@@ -40,12 +96,12 @@
    "primary_category": "astro-ph.SR",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "Using solar Rossby-mode helioseismology and magnetohydrodynamic eigenvalue modelling, the paper argues that a kilogauss toroidal field spread through the bulk of the convection zone at solar maximum fits the data better than fields confined to the tachocline or to the near-surface layers.",
-    "plain": "The Sun's magnetism comes from a dynamo, but scientists do not yet know which layer of its interior hosts it. This paper uses slow wave-like ripples in the Sun's interior, called Rossby modes, which shift in frequency during the solar cycle. After removing the shifts explained by changing rotation, the leftover shifts are read as signs of a buried magnetic field. The authors compare several simple dynamo models against these signals and surface magnetic measurements.",
-    "why": "The question of where the solar dynamo operates is a long-standing open problem in solar physics. The text suggests that the favoured picture of a dynamo confined to the tachocline (a thin shear layer near the base of the convection zone) is challenged by these observations, but the claim rests on the authors' specific models and data, so it should be read as a result to be tested by others rather than settled.",
+    "ai": true,
     "background": "- The Sun's magnetic field is produced by a dynamo: moving, electrically conducting plasma regenerating magnetic field.\n- The convection zone is the outer ~30% of the Sun's interior, where heat is carried by churning gas.\n- The tachocline is a thin layer at the base of the convection zone where rotation changes sharply; it is a leading candidate site for the dynamo.\n- Helioseismology infers interior structure and flows from oscillations of the Sun's surface, similar to how seismologists use earthquakes.\n- Acoustic (p-mode) oscillations are the main tool for measuring interior rotation; Rossby modes are slower waves whose frequencies are sensitive to magnetic fields.\n- A kilogauss is a field strength roughly a thousand times that of a typical fridge magnet.\n- Toroidal field means magnetic field lines wrapped around the rotation axis, like a belt.\n- Solar maximum is the peak of the roughly 11-year activity cycle.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using solar Rossby-mode helioseismology and magnetohydrodynamic eigenvalue modelling, the paper argues that a kilogauss toroidal field spread through the bulk of the convection zone at solar maximum fits the data better than fields confined to the tachocline or to the near-surface layers.",
+    "plain": "The Sun's magnetism comes from a dynamo, but scientists do not yet know which layer of its interior hosts it. This paper uses slow wave-like ripples in the Sun's interior, called Rossby modes, which shift in frequency during the solar cycle. After removing the shifts explained by changing rotation, the leftover shifts are read as signs of a buried magnetic field. The authors compare several simple dynamo models against these signals and surface magnetic measurements.",
+    "why": "The question of where the solar dynamo operates is a long-standing open problem in solar physics. The text suggests that the favoured picture of a dynamo confined to the tachocline (a thin shear layer near the base of the convection zone) is challenged by these observations, but the claim rests on the authors' specific models and data, so it should be read as a result to be tested by others rather than settled."
    },
    "abstract": "The Sun's global magnetic field is generated by a dynamo, but a fundamental question remains unanswered: where in the solar interior does the dynamo operate? We use global Rossby modes and their solar-cycle variations to detect and constrain the Sun's internal magnetic field during solar activity maximum. After accounting for the variation in internal rotation measured by acoustic-mode helioseismology, we interpret the residual Rossby-mode frequency shifts as due to the effect of a buried toroidal magnetic field. Using a magnetohydrodynamic eigenvalue solver, we test several simplified dynamo models against observations. We find that a kilogauss toroidal magnetic field distributed throughout the bulk of the convection zone at solar maximum is consistent with both Rossby-mode and surface magnetic-field observations. The observations disfavour toroidal fields confined to the tachocline, below 0.75 Rsun, or confined to the near-surface layers, above 0.95 Rsun.",
    "source": "arxiv"
@@ -919,77 +975,6 @@
     "why": "It offers a new way to use the faint glow of a white dwarf to test how binaries lose orbital energy, a question that affects predictions for gravitational-wave sources. The text says the results show which magnetic braking models fit and which do not, and it suggests UV spectroscopy and better white dwarf atmosphere models as next steps; how far these conclusions generalise beyond AM CVn systems is not addressed in the text."
    },
    "abstract": "AM CVn binaries are ultracompact systems with orbital periods $P_{\\rm orb} \\lesssim 70$ min, where a white dwarf accretes from a He-rich semidegenerate donor. At short orbital periods ($P_{\\rm orb} \\lesssim 20$ min), rapid accretion reheats the accretor. As the system widens and the mass transfer rate decreases, the accretor follows standard white dwarf cooling at longer orbital periods ($P_{\\rm orb} \\gtrsim 30$ min). The accretor cooling luminosity then acts as a powerful probe into the orbital evolution of the binary. Recent observations show that the accretor appears brighter (younger) at long orbital periods, compared to models where orbital angular momentum loss is solely set by gravitational wave emission. We show that additional angular momentum loss, which we ascribe to magnetic braking of the donor, can better reproduce observations of accretor luminosity. We test and constrain various proposed magnetic braking formalisms, for the white dwarf, helium star, and evolved cataclysmic variable (CV) channels for AM CVn formation. None of the magnetic braking formalisms in their original form can reproduce the observations, but the widely popular magnetic braking proposed by Rappaport et al. 1983 boosted by a factor $\\approx 5$, or the saturated magnetic braking proposed by Matt et al. 2015 boosted by a factor of $\\approx 150$, yields satisfactory results. We also find that the CARB formalism, recently applied to the evolved CV channel, is strongly in tension with observations of accretor luminosity. Our models motivate UV spectroscopy observations, and dedicated WD atmosphere models for AM CVn accretors.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27031",
-   "title": "Precise Radii of Visual Binaries with Dynamical Masses: $ξ$ Bootis $\\&$ 70 Ophiuchi",
-   "url": "https://arxiv.org/abs/2611.27031v1",
-   "authors": [
-    "Becky E. Flores",
-    "Russel J. White",
-    "Gail Schaefer",
-    "Mark R. Giovinazzi",
-    "Simone Lilavois",
-    "Ryan Purviance",
-    "Henry Dennen",
-    "Daniella Bardalez Gagliuffi",
-    "Caleb K. Harada",
-    "Brian D. Mason",
-    "Rachel A. Matson",
-    "Isabelle Baraffe",
-    "Chi Thanh Nguyen",
-    "Greg Feiden",
-    "John D. Monnier",
-    "Stefan Kraus",
-    "Narsireddy Anugu",
-    "Claire L. Davies",
-    "Tyler Gardner",
-    "Mayra Gutierrez",
-    "Noura Ibrahim",
-    "Cyprien Lanthermann",
-    "Norman Vargas",
-    "Olli Majoinen"
-   ],
-   "label": "arXiv:2611.27031v1",
-   "primary_category": "astro-ph.SR",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- Binary star: two stars orbiting a common centre; a \"visual\" binary can be seen as two separate points in a telescope.\n- Dynamical mass: mass found from the orbit using Newton's gravity, which is among the most direct mass measurements.\n- Interferometry (CHARA Array): combining light from several telescopes to resolve the apparent angular size of a star.\n- Angular diameter plus parallax (Gaia DR3 distance) gives the physical radius; bolometric flux plus radius gives effective temperature.\n- Stellar evolutionary models (Lyon, Dartmouth, PARSEC, MIST): computer predictions of how a star's radius, temperature and brightness change with mass and age.\n- Radius inflation: stars appearing larger than models predict, often linked to magnetic activity in close binaries.\n- Eclipsing binary: a pair whose stars pass in front of each other, letting their sizes be measured from light curves.\n- Coeval: formed at the same time.",
-    "difficulty": "research-level",
-    "one_liner": "Interferometric angular diameters, combined with dynamical masses and Gaia parallaxes, give radii and temperatures to about 2% for the two wide binaries ξ Bootis and 70 Ophiuchi, which are compared against four stellar evolution models and a set of short-period eclipsing binaries.",
-    "plain": "The paper studies two pairs of nearby Sun-like stars that orbit each other widely, so each star can be measured on its own. The authors used a telescope array to measure how large each star looks in the sky, then worked out their true sizes and surface temperatures. They found that these stars match four standard computer models of how stars age, while a separate group of close, tightly orbiting star pairs appears larger and often cooler than the models predict.",
-    "why": "Stellar models underpin much of astronomy, from ages of planets' host stars to exoplanet sizes, so checking them against stars with well-measured masses and sizes matters. The result suggests that tight binary orbits, rather than a star's age or mass alone, may be linked to the extra size seen in some stars; the text does not establish why this happens."
-   },
-   "abstract": "A new orbital solution for $ξ$ Bootis (GJ 566 AB, P=152 yrs) and the recently revised orbital solution for 70 Ophiuchi (GJ 702 AB, P=88 yrs) yield component masses precise to 0.4\\%. Their relatively wide separations ($>0.4^{\\prime\\prime}$) allow the components to be studied independently, making them ideal for testing the predictions of stellar evolutionary models. We use the six-telescope near-infrared MIRC-X and MYSTIC beam combiners at the CHARA Array to measure the angular diameters of all 4 stars. Combined with precise Gaia DR3 parallax values and bolometric fluxes, these interferometric measurements translate to stellar radii that are precise to $<2.4\\%$ and effective temperatures precise to $<1.7\\%$. We compare the measured radii and temperatures to four stellar evolutionary models (Lyon, Dartmouth, PARSEC, MIST). Over the mass range $0.67 - 0.91$ M$_\\odot$, all models reproduce the observed properties within a few standard deviations, with no systematic offsets. The pairs are coeval and consistent with independent age estimates, further validating model predictions. With physical separations greater than 20 au, these pairs show no evidence of radius inflation, despite being spectroscopically classified as chromospherically active, and in the case of $ξ$ Bootis, probable members of the adolescent age ($\\sim 0.4$ Gyr) Ursa Majoris Moving Group. In contrast, a set of 21 short-period ($P\\lesssim$ 10 days) eclipsing binary stars with similar dynamical masses and metallicities are larger and often cooler than these same model predictions. Within this mass range, radius inflation appears to be associated with short-period binary star systems.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27071",
-   "title": "Ultraviolet Observations of Solar Active Phenomena",
-   "url": "https://arxiv.org/abs/2611.27071v1",
-   "authors": [
-    "P. F. Chen",
-    "G. Del Zanna",
-    "L. Feng",
-    "J. H. Guo",
-    "Y. J. Hou",
-    "H. Tian",
-    "D. Tripathi"
-   ],
-   "label": "arXiv:2611.27071v1",
-   "primary_category": "astro-ph.SR",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- Ultraviolet (UV) light is invisible to the eye and is used to see the Sun's hot, thin outer layers.\n- Chromosphere is the thin layer just above the Sun's visible surface; the corona is the much hotter outer atmosphere.\n- Magnetic reconnection is when twisted magnetic field lines snap and reconnect, releasing energy as jets or flares.\n- Coronal waves and dimmings (regions that temporarily look darker after an eruption) are used to infer the hidden magnetic field and the mass ejected.\n- Elemental fractionation means the amounts of elements in the corona differ from those in the lower atmosphere, especially elements with low first ionization potential (the energy needed to strip their first electron).\n- Type III radio bursts are fast radio emissions linked to electron beams travelling outward through the solar atmosphere.",
-    "difficulty": "research-level",
-    "one_liner": "This is a review-style overview of ultraviolet and extreme ultraviolet observations of solar activity, covering jets, flares, eruptions with their waves and dimmings, and elemental fractionation in the corona.",
-    "plain": "The paper surveys what ultraviolet telescopes have shown about the Sun's outer atmosphere, from the chromosphere up through the corona. It covers bursts such as jets, flares, and large eruptions that throw magnetized plasma into space. The text is a short summary and does not report specific new measurements or numbers.",
-    "why": "Solar activity is the closest case we can study in detail, and the authors suggest these results may help interpret activity on other stars that cannot be imaged directly. That link is stated as a belief in the text, not demonstrated here, so it should be read as a stated expectation rather than a proven result."
-   },
-   "abstract": "Ultraviolet observations of the Sun have revolutionized our understanding of the structure and dynamics of the solar atmosphere. From the chromosphere all the way to the corona, there are ubiquitous jets due to magnetic reconnection and associated with type III radio bursts. Sporadic flares occur in the corona, representing an inevitable breakup of magnetic energy accumulation as new magnetic flux continues to pump into the solar atmosphere, which is further shuffled by solar surface motions. Once large-scale eruptions occur, magnetized plasmas are expelled out into the interplanetary space, leaving globally propagating waves and the following dimmings. The waves can be utilized to diagnose the coronal magnetic field which cannot be measured directly, and the dimmings can be used to estimate the ejected mass of eruptions and magnetic connectivity. Extreme ultraviolet spectroscopic observations provide information on the fractionation of different chemical elements, in particular those elements with low first ionization potential. Thanks to the high spatial resolution of solar observations, all these results are believed to shed light on our understanding of the activity on other stars which cannot be imaged.",
    "source": "arxiv"
   }
  ]

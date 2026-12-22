@@ -1,7 +1,52 @@
 {
  "slug": "statistics-theory",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.30812",
+   "title": "Ridge regularization for spherical functional autoregressions",
+   "url": "https://arxiv.org/abs/2612.30812",
+   "authors": [
+    "Claudio Durastanti",
+    "Anna Vidotto"
+   ],
+   "label": "arXiv:2612.30812v1",
+   "primary_category": "math.ST",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "Ridge-regularized estimation for spherical functional autoregressive models, with Stein-Malliavin Gaussian approximations, a minimax-optimal Hilbert-Schmidt rate under spectral truncation, an Assouad-type lower bound under independence across harmonic degrees, and an empirical-Bayes penalty selector explored only numerically.",
+    "plain": "The paper studies how to estimate the rule that links one random curve-valued observation on a sphere to the next, when the data are noisy and the number of observations is limited. The authors add a penalty (a \"ridge\") that shrinks the estimate, and they show that with a suitable penalty and truncation the estimate converges at the best possible rate. They also prove that the estimate is approximately Gaussian (bell-curve shaped) for large samples, and they suggest, with numerical checks only, a way to choose the penalty from the data.",
+    "why": "Shrinkage-based estimators for functional data on curved domains are a specialised but active topic, and the paper combines quantitative probability bounds with optimal-rate theory. The adaptive penalty choice is only supported by numerical experiments, so its practical reliability is not established by the text.",
+    "background": "- Functional autoregression: a model where the next observation is a linear function-valued operator applied to the current one, plus noise.\n- Spherical harmonics: a basis of smooth patterns on a sphere, indexed by a \"degree\"; isotropy here means the noise behaves the same in all directions within each degree.\n- Ridge regularization: adding a penalty that shrinks estimates toward zero to reduce variance, at the cost of some bias.\n- Minimax rate: the best worst-case error rate any estimator can achieve over a class of problems; an Assouad-type bound is a standard technique for proving such lower bounds.\n- Gaussian approximation in Wasserstein distance: quantifying how close a statistic's distribution is to a normal distribution.\n- Stein-Malliavin calculus: advanced probability tools used to derive those quantitative normal approximations.\n- Hilbert-Schmidt norm: a standard way to measure the size of a linear operator's error.\n- Empirical Bayes: choosing a prior's settings from the data itself, here via the marginal likelihood.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study ridge-regularized estimation for spherical functional autoregressive (SPHAR) models with Gaussian isotropic innovations within each harmonic degree; independence across degrees is required only for the joint results (functional central limit theorems and lower bound). Exploiting the harmonic diagonalization induced by isotropy, we introduce an estimator with degree-dependent penalty and establish, via Stein--Malliavin calculus, quantitative Gaussian approximations in Wasserstein distance for the normalized ridge score and, under explicit remainder and bias conditions, asymptotic normality of the estimator. We also prove a central limit theorem for finitely many weighted linear functionals of the truncated operator estimator, including pointwise evaluation of the reconstructed kernel, on a scale depending on the ratio between sample size and truncation level. With spectral truncation and a suitable ridge scaling, the estimator attains the minimax-optimal Hilbert--Schmidt rate over Sobolev-type operator classes, and, under independence across degrees, an Assouad-type lower bound shows that the rate cannot be improved. The ridge estimator is the posterior mean under a conjugate Gaussian prior for the conditional likelihood, which gives a marginal-likelihood criterion for data-driven selection of the penalty; its adaptivity is explored numerically only. Numerical experiments illustrate the rates and the Gaussian approximations, the bias--variance trade-off in the penalty, the empirical-Bayes selector, and the role of Gaussianity within each degree.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.31174",
+   "title": "H-likelihood Inference For the Latent Space Model",
+   "url": "https://arxiv.org/abs/2612.31174",
+   "authors": [
+    "Lucas Prates",
+    "Catherine Matias",
+    "Florencia Leonardi"
+   ],
+   "label": "arXiv:2612.31174v1",
+   "primary_category": "stat.ME",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper develops h-likelihood (joint estimation of parameters and latent variables) for a class of latent space models of covariate-rich random graphs, proves asymptotic results for an analog of the random intercept model, builds confidence intervals, and proposes a sparse-graph modification.",
+    "plain": "The paper is about networks, such as citations between papers or interactions between tree species, where each node has a hidden position that helps explain which pairs are linked. The authors offer a way to estimate both the model settings and these hidden positions at the same time. They report theoretical large-sample results for one special case, simulation checks for other cases, and applications to a citation network and a tree species interaction network.",
+    "why": "Latent space models are widely used to describe networks, so a method that estimates hidden positions jointly with parameters, with confidence intervals, could be useful to people analysing such data. The text does not show how it compares with other widely used methods beyond a brief comparison with the Latentnet package on synthetic data, so its wider practical standing is unclear.",
+    "background": "- A random graph is a set of nodes (things) with edges (links) between some pairs; covariates are extra measured attributes of nodes or pairs.\n- A latent space model assumes each node has an unobserved position in some space, and nodes closer together are more likely to be linked.\n- Likelihood is a measure of how well a set of parameter values explains the data; maximum likelihood picks the values that explain it best.\n- H-likelihood extends this to also treat unobserved (random) quantities, such as node positions, as part of the estimation.\n- Asymptotic results describe how estimates behave as the network gets larger; confidence intervals give a range of plausible values for a parameter.\n- Log-odds ratio: a common way to express how much an effect changes the odds of a link.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study h-likelihood inference to jointly estimate parameters and latent variables for a class of generalizations of the latent space model when observing a random graph with covariates. The class accounts for different similarity functions in the latent space and distributions for the response. We discuss asymptotic results for the maximum h-likelihood estimators, establishing they hold for an analog of the random intercept model for graphs, and exploring their adequacy through simulation studies for other models from the class. We construct asymptotic confidence intervals and further show they can be efficiently computed when using the Euclidean norm as similarity measure in the latent space. Moreover, we propose a modification of the model that generates sparse graphs while preserving the log-odds ratio interpretation. An R package is available and comparisons are made with Latentnet on synthetic datasets. We apply our method to analyze real networks of different types and structures: a binary citation network and a tree species interaction network with discrete weighted edges.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.30107",
    "title": "When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation",
@@ -13,12 +58,12 @@
    "primary_category": "stat.ML",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper derives matching minimax rates for selecting among K candidate models by Expected Shortfall when models are evaluated on shared inputs versus independent samples, under heavy-tailed loss assumptions.",
-    "plain": "The paper asks how many test cases are needed to pick the best of several models when the models are judged by their average loss in the worst-case tail, and when losses can be very large and rare. It compares two setups: every model is scored on the same inputs, or each model is scored on its own separate inputs. The authors report that shared inputs allow a faster selection rate, while independent inputs stay slower even when the reference distribution is known.",
-    "why": "Choosing models by their rare, large losses matters in areas like risk management and medical claims, and the result suggests a concrete design choice (coordinating inputs across models) that can reduce evaluation cost. The text reports experiments on medical claims, language model benchmarks and option hedges, but I have only the abstract, so the strength of those empirical gains is not something I can verify here.",
+    "ai": true,
     "background": "- Expected Shortfall (ES): the average loss over the worst fixed fraction of cases, a common tail-risk measure.\n- Simple regret: how much worse the chosen model is than the best one, here measured in ES.\n- Minimax rate: the best guaranteed error rate achievable over a whole class of problems, matched by an upper and lower bound.\n- Heavy tails: losses that can occasionally be very large, so averages converge slowly.\n- Moment bounds (p-th moment, L^r norm): limits on how extreme the losses and their differences can be.\n- Synchronized vs. independent evaluation: scoring all models on the same inputs versus on separate inputs.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper derives matching minimax rates for selecting among K candidate models by Expected Shortfall when models are evaluated on shared inputs versus independent samples, under heavy-tailed loss assumptions.",
+    "plain": "The paper asks how many test cases are needed to pick the best of several models when the models are judged by their average loss in the worst-case tail, and when losses can be very large and rare. It compares two setups: every model is scored on the same inputs, or each model is scored on its own separate inputs. The authors report that shared inputs allow a faster selection rate, while independent inputs stay slower even when the reference distribution is known.",
+    "why": "Choosing models by their rare, large losses matters in areas like risk management and medical claims, and the result suggests a concrete design choice (coordinating inputs across models) that can reduce evaluation cost. The text reports experiments on medical claims, language model benchmarks and option hedges, but I have only the abstract, so the strength of those empirical gains is not something I can verify here."
    },
    "abstract": "Selecting among models with similar performance can require many evaluations, especially when rare large losses affect their ranking. We study how evaluating models on common inputs changes the optimal rate of selection by Expected Shortfall (ES), the average loss over a fixed upper-tail fraction, and what remains achievable from independent evaluations. For $K$ candidates and one reference, we characterize model selection under synchronized evaluation on common inputs and independent evaluation, using the same marginal loss distributions and $n$ observations per model. The reference loss has a bounded $p$th moment, with $1<p<2$, while differences between candidate and reference losses on the same input have uniformly bounded $L^r$ norms, with $2\\le r\\le\\infty$. Over this class with fixed moment bounds, we establish matching minimax rates for expected simple regret, defined as the expected ES gap between the selected candidate and the best candidate. The rates are $\\sqrt{\\log K/n}$ under synchronized evaluation and $(\\log K/n)^{\\gamma(p,r)}$ under independent evaluation, where $\\gamma(p,r)=p(1-1/r)/(p+2-2p/r)<1/2$. The slower minimax rate under independent sampling persists with bounded loss differences, even when the reference distribution and all population quantiles at the ES level are known. In controlled experiments, we compare how many evaluations are needed to select the best model with the same accuracy. As models become closer in tail risk, this number grows faster with independent samples than with shared inputs. On held-out medical claims, synchronization raises correct-selection probability from $0.144$ to $0.831$ at equal cost. We also find gains on language model benchmarks and in selecting SPX option hedges. These results guide evaluation design: coordinating inputs across models can reduce the budget needed to achieve a given expected ES gap from the best candidate.",
    "source": "arxiv"
@@ -34,12 +79,12 @@
    "primary_category": "math.ST",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper derives sharp non-asymptotic minimax bounds, including matching high-probability lower bounds, for estimating conditional distributions on a finite alphabet under Kullback–Leibler loss, with adaptive bounds in the sparse regime.",
-    "plain": "The paper studies how well one can learn the probability of an outcome given some other observed variable, when the variables take values from a finite set of labels. Accuracy is measured by the Kullback–Leibler divergence, a standard way of scoring how far a estimated probability distribution is from the true one. The authors show that the best achievable accuracy, in the high-probability sense, is governed by the number of possible joint outcomes, and they extend this to cases where much of that joint space is rarely seen.",
-    "why": "Conditional distribution estimation underlies many statistical and machine learning tasks, so knowing the exact best-possible error rates is useful for judging methods. The text does not say how the results are used in practice, so their wider impact is unclear from this summary alone.",
+    "ai": true,
     "background": "- Probability distribution over a finite set of outcomes (an \"alphabet\"), and a joint versus conditional distribution (the probability of Y given X).\n- Kullback–Leibler (KL) divergence: a non-symmetric measure of how much one distribution differs from another, used as the loss function.\n- Minimax analysis: finding the best worst-case error any estimator can achieve, with matching upper bounds (achievable by a method) and lower bounds (unavoidable for any method).\n- High-probability versus expected-risk guarantees: bounds that hold with high probability versus bounds on average error.\n- Non-asymptotic: bounds valid for a finite sample size, not just as the sample size grows large.\n- Sparsity: most joint outcomes are rarely or never observed.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper derives sharp non-asymptotic minimax bounds, including matching high-probability lower bounds, for estimating conditional distributions on a finite alphabet under Kullback–Leibler loss, with adaptive bounds in the sparse regime.",
+    "plain": "The paper studies how well one can learn the probability of an outcome given some other observed variable, when the variables take values from a finite set of labels. Accuracy is measured by the Kullback–Leibler divergence, a standard way of scoring how far a estimated probability distribution is from the true one. The authors show that the best achievable accuracy, in the high-probability sense, is governed by the number of possible joint outcomes, and they extend this to cases where much of that joint space is rarely seen.",
+    "why": "Conditional distribution estimation underlies many statistical and machine learning tasks, so knowing the exact best-possible error rates is useful for judging methods. The text does not say how the results are used in practice, so their wider impact is unclear from this summary alone."
    },
    "abstract": "We study the problem of estimating conditional distributions on a finite alphabet under the Kullback--Leibler loss and derive sharp non-asymptotic guarantees. Given independent observations drawn from an unknown joint distribution, we aim to characterize the minimax behavior of the conditional Kullback--Leibler risk. We first show that upper bounds can be obtained via a reduction from conditional to joint distribution estimation. The main contribution of this work is the derivation of matching minimax lower bounds in probability which shows that high-probability guarantees for conditional distribution estimation are governed by the size of the joint alphabet. We further study the sparse regime where only a small fraction of the joint alphabet is observed. By transferring high-probability and expected-risk guarantees from joint distribution estimation via the same reduction principle, we obtain adaptive bounds depending on two effective sparsity parameters. Together, these results yield a complete minimax characterization in probability under the KL loss.",
    "source": "arxiv"

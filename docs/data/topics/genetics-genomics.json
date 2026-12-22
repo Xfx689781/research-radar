@@ -1,7 +1,58 @@
 {
  "slug": "genetics-genomics",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.17.773841",
+   "title": "A catalog of genetic variation in the MHC region obtained by whole-genome sequencing of public datasets",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.773841v1",
+   "authors": [
+    "Andrade, H. S.",
+    "Silva, N. S. B.",
+    "Marostica, A. S.",
+    "Neyra, J. E. M.",
+    "Vince, N.",
+    "Meyer, D.",
+    "Castelli, E. C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.17.773841 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "A resource paper that reprocesses whole-genome sequencing data from 5,352 people to release phased SNP and InDel variants across 3.45 Mb of the MHC, with HLA allele calls up to 4-field resolution for 16 genes, on GRCh38 coordinates.",
+    "plain": "The MHC is a dense stretch of human chromosome 6 that carries genes for immune recognition, and its HLA genes are famously hard to read accurately from sequencing data. The authors reanalysed genome sequences from about 5,000 people in public datasets and the Brazilian SABE cohort, producing a catalog of genetic variants, HLA gene types, and long stretches of inherited DNA (haplotypes) in this region. They report that comparisons with other HLA typing methods and long-read sequencing supported the accuracy of their calls, and they illustrate uses by looking at links between HLA diversity, population history, and ancestry.",
+    "why": "Because HLA genes matter for transplantation, infection, and autoimmune disease, a shared, phased, genome-coordinate resource could make it easier to include this region in genome-wide studies and to build HLA imputation tools. The text does not show direct disease findings, so its impact on clinical work is a possibility rather than a demonstrated result.",
+    "background": "- MHC (major histocompatibility complex): a densely packed region of chromosome 6 containing immune genes, including the HLA genes.\n- HLA alleles: variant forms of immune genes; \"4-field resolution\" is a naming scheme that specifies the allele at the finest protein-level detail.\n- SNPs and InDels: single-letter DNA changes and short insertions or deletions.\n- Phasing: working out which variants sit on the same chromosome copy, giving haplotypes.\n- Haplotype: a set of variants inherited together along one chromosome.\n- GRCh38: the standard human reference genome build that coordinates refer to.\n- Imputation: predicting unmeasured variants from known nearby ones, often used in genetic association studies.\n- Long-read sequencing: a sequencing method that reads longer DNA fragments, used here as an independent check.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Understanding the genetic architecture and evolutionary history of the MHC region requires investigating HLA alleles within their broader genomic context. However, most available genomic resources do not integrate high-resolution HLA allele calls with phased genetic variation across the MHC. Here, we generated a genomic resource that combines genetic variants, high-resolution HLA alleles calls, and extended MHC haplotypes across diverse human populations. To do so, we analyzed whole-genome sequencing data from 5,352 individuals from the 1000 Genomes Project, the Human Genome Diversity Project, and the Brazilian SABE cohort using a computational pipeline that first remapped reads with hla-mapper to minimize alignment bias, followed by variant calling, read-aware and probabilistic haplotype phasing, and HLA allele reconstruction. The resulting dataset comprises phased SNPs and InDels spanning 3.45 Mb of the MHC, along with allele calls at up to 4-field resolution for 16 classical and non-classical HLA and non-HLA genes within the MHC. All genetic variants are presented using the same coordinates as the GRCh38 reference genome, enabling the integration of MHC variation into genome-wide analyses. Comparisons with independent HLA typing and long-read sequencing datasets supported the accuracy of HLA allele calls and extended MHC haplotypes. We demonstrate the potential of this resource by exploring the relationships between HLA diversity, demographic history, genetic ancestry, and extended haplotype structure. By integrating multiple levels of variation within a common genomic framework, this resource opens new opportunities to investigate MHC diversity and evolution, develop HLA imputation strategies, and interpret disease associations across diverse populations.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.17.774927",
+   "title": "Population Structure, Hybridization, and Repeatable Patterns of Exceptional Hybrid Ancestry Across North American Alloberberis Lineages",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774927v1",
+   "authors": [
+    "Ellis, B.",
+    "Zalmat, A.",
+    "Mottet, A.",
+    "Martin, N."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.17.774927 v1",
+   "primary_category": "genetics",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "A population genomic and morphometric study of four nominal Alloberberis species that uses chloroplast ancestry and Bayesian genomic cline analysis to test how well taxonomy, genetic structure, and leaf-shape variation align, and to characterize hybridization directionality and repeatable locus-specific ancestry patterns across two hybrid zones.",
+    "plain": "Plant species are often named by looking at their appearance, but their genes do not always follow those names, especially where related species interbreed. This paper looks at four named Alloberberis plant groups in North America, comparing their genes, their physical shape, and their mixing at two places where they hybridize. The authors report that genetics and appearance only partly match the existing names, that some genetic groups had not been recognized before, and that certain gene regions behave similarly in both hybrid zones.",
+    "why": "The work bears on a basic question in evolution: whether genetic differences that build up before two groups mix predictably shape which parts of their genomes are passed on in hybrids. The text suggests some consequences of hybridization may repeat across different settings, which could matter for how species boundaries are drawn, though the abstract alone does not show how broadly this holds beyond this genus.",
+    "background": "- Hybridization: when two related groups interbreed and produce offspring with mixed ancestry.\n- Chloroplast: the energy-producing structure in plant cells; it carries its own DNA, usually inherited only from the mother plant, so it reveals maternal ancestry.\n- Genomic cline: a way of plotting, along the genome, how the share of ancestry from each parent changes; loci that depart from the genome-wide average are said to show \"exceptional ancestry.\"\n- Morphometrics: measuring the shape and size of organisms to compare them quantitatively.\n- Nominal taxonomy: the species names currently assigned, which may not match genetic groupings.\n- Bayesian analysis: a statistical method that estimates parameters while weighing prior assumptions and data uncertainty.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "[bullet] Understanding how genomic and phenotypic divergence accumulates and persists in the face of gene flow is fundamental to explaining the generation and maintenance of biodiversity. This study examines concordance between genetic and phenotypic variation, the extent and directionality of hybridization, and the relationship between parental divergence and locus-specific ancestry across four nominal species within the recently redefined genus Alloberberis. [bullet] Population genomic and morphometric analyses were integrated to evaluate concordance among nominal taxonomy, genetic structure, and phenotypic variation. Chloroplast ancestry and Bayesian genomic cline analyses characterize the directionality of hybridization and locus-specific departures from genome-wide ancestry expectations. [bullet] Genetic and phenotypic variation only partially aligned with nominal taxonomy, revealing previously unrecognized genetic lineages and an intraspecific hybrid zone within A. trifoliolata. The two hybrid zones exhibited contrasting hybrid class compositions and asymmetries in cytoplasmic and nuclear ancestry. Highly differentiated parental loci disproportionately exhibited exceptional ancestry in both hybrid zones, and homologous loci exhibited exceptional ancestry in both zones more frequently than expected by chance. [bullet] These findings suggest that genomic divergence accumulated prior to hybridization influences subsequent patterns of locus-specific ancestry and that some genomic consequences of hybridization are evolutionarily repeatable despite distinct demographic, geographic, and evolutionary contexts.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.17.774975",
    "title": "A scalable Bayesian structural equation modeling framework for joint gene regulatory network reconstruction and eQTL mapping",
@@ -15,12 +66,12 @@
    "primary_category": "genomics",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "A Bayesian structural equation modeling method, implemented in the GRN.jl software, jointly infers gene regulatory networks and maps eQTLs (genetic variants that influence gene expression) at scale, benchmarked against ssemQr.",
-    "plain": "Genes control one another, and DNA variants can change how strongly each gene is switched on. This paper presents a statistical method and software tool, GRN.jl, that tries to map both of these relationships at the same time. In simulations and on real data, the authors report it reconstructed gene-to-gene links better than the comparison method, ssemQr, and was competitive for finding DNA variants, while running roughly 14 times faster in median time.",
-    "why": "Understanding how DNA variation leads to differences in traits could help find genes that are targets for drugs or for breeding decisions in animals and plants. The text reports that the method is faster and more conservative than a standard association approach on real data, but it is a single study and the text does not show how it performs on other datasets.",
+    "ai": true,
     "background": "- Gene regulatory network: a map of which genes influence which other genes.\n- eQTL (expression quantitative trait locus): a DNA variant linked to how much a gene is expressed.\n- Genome-wide association study (GWAS-style approach): a standard method that scans the genome for variants linked to a trait, here applied to gene expression.\n- Structural equation model: a statistical framework that describes networks of cause-and-effect relationships among measured variables.\n- Bayesian method: an approach that combines prior assumptions with data to estimate uncertainty in results.\n- Simulation benchmark: testing a method on artificial data where the true answer is known.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A Bayesian structural equation modeling method, implemented in the GRN.jl software, jointly infers gene regulatory networks and maps eQTLs (genetic variants that influence gene expression) at scale, benchmarked against ssemQr.",
+    "plain": "Genes control one another, and DNA variants can change how strongly each gene is switched on. This paper presents a statistical method and software tool, GRN.jl, that tries to map both of these relationships at the same time. In simulations and on real data, the authors report it reconstructed gene-to-gene links better than the comparison method, ssemQr, and was competitive for finding DNA variants, while running roughly 14 times faster in median time.",
+    "why": "Understanding how DNA variation leads to differences in traits could help find genes that are targets for drugs or for breeding decisions in animals and plants. The text reports that the method is faster and more conservative than a standard association approach on real data, but it is a single study and the text does not show how it performs on other datasets."
    },
    "abstract": "A detailed understanding of how genetic variation at the DNA level translates into phenotypic variations at complex traits may help identifying novel genes that are targets for drug development in human medicine, or are targets for selection decisions in animals and plants. Network inference methods arise naturally to reveal complex relationships among the genes gene regulatory networks, as well as between genes and DNA segments. In this study, using simulations and real data, we propose a Bayesian graphical method based on structural equation models, and introduce the associated software tool, GRN.jl, for simultaneous gene regulatory network inference and eQTL mapping at scale. We compared the accuracy and time use with those for the state-of-the-art alternative, ssemQr, and found that GRN.jl was better at reconstructing the gene regulatory network for gene-gene effects, and competitive for finding eQTL. Meanwhile, the median computation times of GRN.jl relative to those of ssemQr was approximately 14-fold. We also showed using real data that GRN.jl finds eQTL similar to the classical genome-wide association approach for gene expressions, while being more conservative, which may mean more reliable results.",
    "source": "biorxiv"
@@ -44,12 +95,12 @@
    "primary_category": "genetics",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "This paper proposes a workflow that uses one consistent representation of population structure across three landscape genomic methods (LFMM, pRDA, gradient forest) to find climate-associated loci in 25 local chicken breeds genotyped at 45,212 SNPs.",
-    "plain": "Scientists often want to know which parts of an animal's genetic code help it cope with its local climate. In local breeds, though, animals are closely related within each breed and each breed lives in a small area, which can make the search misleading. This study tested ways to account for that family-like structure in 455 chickens from 25 local breeds, and used the approach to flag 66 candidate genes supported by at least two of three methods.",
-    "why": "Local breeds are often adapted to harsh or specific environments, so better tools for linking genes to climate could help in breeding for resilience. The text does not show how well the candidate genes hold up in independent data, so the findings should be read as candidates rather than confirmed adaptations.",
+    "ai": true,
     "background": "- Landscape genomics: linking genetic variation across individuals to the environments where they live (here, climate).\n- SNP (single nucleotide polymorphism): a single-letter difference in DNA at a specific position; 45,212 were measured here.\n- Population structure: genetic differences arising from ancestry and breeding history, which can mimic or hide real environmental links.\n- Local breed: a traditional, regionally restricted livestock breed with limited geographic spread.\n- PCA (principal component analysis): a way to summarize major patterns of variation in genetic data.\n- Ancestry coefficients and latent factors: ways of describing how much each animal's genome comes from different underlying groups.\n- LFMM, pRDA, gradient forest: three statistical methods that test for links between genetic variation and environment.\n- Variance partitioning: splitting how much variation is explained by structure, climate, or both.\n- Candidate genes: genes flagged by statistics as possibly relevant, not yet proven to cause an effect.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This paper proposes a workflow that uses one consistent representation of population structure across three landscape genomic methods (LFMM, pRDA, gradient forest) to find climate-associated loci in 25 local chicken breeds genotyped at 45,212 SNPs.",
+    "plain": "Scientists often want to know which parts of an animal's genetic code help it cope with its local climate. In local breeds, though, animals are closely related within each breed and each breed lives in a small area, which can make the search misleading. This study tested ways to account for that family-like structure in 455 chickens from 25 local breeds, and used the approach to flag 66 candidate genes supported by at least two of three methods.",
+    "why": "Local breeds are often adapted to harsh or specific environments, so better tools for linking genes to climate could help in breeding for resilience. The text does not show how well the candidate genes hold up in independent data, so the findings should be read as candidates rather than confirmed adaptations."
    },
    "abstract": "Landscape genomics aims to identify genomic loci associated with environmental conditions. However, its application to local breeds remains challenging because their strong population structure and restricted geographical distributions can impact genotype-environment associations, complicating the identification of candidate adaptive loci. In this study, we address these methodological challenges using a dataset of 455 individuals from 25 local chicken breeds genotyped for 45,212 SNPs. Comparison with three representations of population structure, based on PCA, ancestry coefficients and latent factors, revealed that latent factors captured similar patterns of population structure, while exhibiting weaker correlations with climatic variables. Using population-based permutation to assess model significance and variance partitioning to disentangle the contributions of population structure and climate to genomic variation, we identified an appropriate level of population structure to account for in landscape genomic models. We further implemented a workflow in which the same representation of population structure was used across three landscape genomic approaches: latent factor mixed models (LFMM), partial redundancy analysis (pRDA) and gradient forest (GF), allowing for appropriate comparisons among methods. Using the proposed framework, we identified 66 candidate genes supported by at least two of the three landscape genomic approaches, including several genes involved in energy metabolism, calcium signaling and neurotransmitter release, highlighting biological processes potentially relevant to climatic adaptation. Overall, the proposed workflow provides a methodological framework for improving the robustness of genotype-environmental associations in genetically differentiated populations with restricted geographical distribution, facilitating the investigation of the genetic basis of climatic adaptation in local breeds.",
    "source": "biorxiv"
@@ -1635,67 +1686,6 @@
     "why": "Mapping these DNA tags precisely over time helps show how cell identity changes are wired to gene activity, which matters for developmental biology and for reading epigenetic data. The text reports correlations between modification changes and expression, so it does not by itself show that the tag changes cause the expression changes."
    },
    "abstract": "5-methylcytosine (5mC) and 5-hydroxymethylcytosine (5hmC) are genome-wide epigenetic modifications involved in chromatin organization and transcriptional regulation. Although Enzymatic Methyl-seq (EM-seq) can enable the combined profiling of 5mC and 5hmC, Enzymatic 5hmC-seq (E5hmC-seq) can provide selective profiling of 5hmC at single-base resolution. In this context, we systematically validated E5hmC-seq using diverse genomic DNA samples. Next, we integrated E5hmC-seq with EM-seq to distinguish between 5mC and 5hmC landscapes during neuronal differentiation of mouse embryonic stem cells. First, we observed dynamic remodeling of both modifications throughout differentiation, with pronounced changes during the transition from embryoid bodies (EBs) to neural progenitor cells (NPCs), characterized by a global decrease in 5hmC accompanied by an increase in 5mC. Subsequently, differentially hydroxymethylated regions (DhMRs) exhibiting 5hmC depletion frequently showed a concurrent increase in 5mC, whereas regions gaining 5hmC displayed an opposing trend, reflecting the genome-wide relationship. Mapping these modifications to transcriptional profiles revealed an association between cytosine modification dynamics and gene expression, where transcriptional downregulation correlated with 5hmC depletion with concomitant 5mC enrichment. In summary, combined mapping of EM-seq and E5hmC-seq can decipher the dynamic interplay between 5mC and 5hmC at single-base resolution and provide insights into the relationships among cytosine modification dynamics, genomic context and transcriptional regulation during differentiation.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.19.766859",
-   "title": "Intragenic redistribution of RNA polymerase II licenses epigenetic silencing",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.766859v1",
-   "authors": [
-    "Song, X.",
-    "Liu, Y.",
-    "Yuan, L.",
-    "Hu, Y.",
-    "Li, J.",
-    "Zhong, Y.",
-    "Huo, H.",
-    "Huang, Y.",
-    "Zhang, Z.",
-    "Liang, Z.",
-    "Zhu, T.",
-    "Chen, C.",
-    "Li, C."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.19.766859 v1",
-   "primary_category": "genetics",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- Gene transcription: a polymerase enzyme reads DNA to make RNA; its tail (CTD) carries chemical marks such as Ser2 phosphorylation that change along the gene.\n- Chromatin: DNA wrapped around proteins; chemical tags (methyl groups) on these proteins help switch genes on or off.\n- H3K4me1: a methyl tag on histone H3 associated with active genes; a demethylase removes it.\n- Epigenetic silencing: a stable, heritable switching-off of a gene without changing its DNA sequence.\n- Terminators and gene body: the gene's 3' end where transcription ends, and the body between start and end.\n- The paper's system is a plant (FLD is the Arabidopsis-type demethylase), so findings are from that model.",
-    "difficulty": "research-level",
-    "one_liner": "In plants, elongating RNA polymerase II phosphorylated at Ser2 recruits and spatially positions the FLD-LD H3K4me1 demethylase complex near gene ends, and its redistribution into gene bodies during transcription perturbation or silencing cues triggers H3K4me1 erasure and gene silencing via an FLD-LD-RNAPII bridge.",
-    "plain": "Cells sometimes switch a gene off for good, a process called epigenetic silencing, and this paper asks how a gene that is currently being read out gets set up for that switch. The authors report that the molecular machine copying the gene (RNA polymerase II, in a form marked at Ser2) acts as a signal: it holds a demethylase complex (FLD-LD) near the end of the gene, away from the chemical tags it removes, and when the machine's marker shifts into the gene body, the complex moves there, removes a activating chemical mark (H3K4me1), and the gene goes quiet. Experiments described in the text link this to a physical bridge between the complex and the machine, which is needed for silencing.",
-    "why": "It offers a mechanistic answer to how active transcription can lead to stable silencing rather than only reinforcing activity, which is a question relevant to development and stress responses. The text reports this in a plant model, so how far it generalises to other organisms is not something the text establishes."
-   },
-   "abstract": "Co-transcriptional chromatin regulation is widely recognized as a mechanism that reinforces active gene expression, yet transcriptionally active genes must also be able to transition into stable epigenetic silencing during developmental transitions and environmental responses. Whether and how ongoing transcription is coupled to the initiation of epigenetic silencing remains unclear. Here we show that elongating RNA polymerase II phosphorylated at Ser2 (RNAPII-Ser2P) functions as an instructive signal for epigenetic silencing initiation. At actively transcribed genes, RNAPII-Ser2P positions and spatially constrains the FLD-LD H3K4me1 demethylase complex near transcription termination regions, separating the complex from its gene-body H3K4me1 substrate. We found that both chemical perturbation of transcription and physiological silencing cues induce a redistribution of RNAPII-Ser2P into the gene body, accompanied by FLD relocalization and subsequent gene-body H3K4me1 erasure. FLD disengages from chromatin upon gene silencing, indicating that active transcription is required for its continued chromatin association. We further show that LD tethers FLD to RNAPII through an N-terminal HOX domain that binds the C-terminal region of FLD and an adjacent TFIIS domain that contacts the RNAPII CTD in a Ser2P-sensitive manner. This FLD-LD-RNAPII bridge is essential to promote H3K4me1 erasure and gene silencing. Together, these findings reveal a mechanism by which active transcription licenses the initiation of epigenetic silencing.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.16.767202",
-   "title": "The genetic architecture of lipoprotein(a): simplicity, complexity, and mutability",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.16.767202v1",
-   "authors": [
-    "Mukamel, R. E.",
-    "Rubinacci, S.",
-    "Kamitaki, N.",
-    "Handsaker, R. E.",
-    "Hujoel, M. L. A.",
-    "Tang, D.",
-    "McCarroll, S. A.",
-    "Loh, P.-R."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.16.767202 v1",
-   "primary_category": "genetics",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- Lipoprotein(a), or Lp(a): a cholesterol-carrying particle in the blood; high levels are linked to heart disease.\n- LPA gene: the gene that mostly determines Lp(a) levels, with over 80% of variation attributed to it.\n- KIV-2 repeat: a segment of LPA that repeats a varying number of times; its length differs between people and is hard to measure with standard sequencing.\n- Genotyping: reading a person's genetic variants from their DNA.\n- Polygenic: influenced by many genes, each with a small effect.\n- Cis-epistasis: interactions between variants on the same chromosome copy that affect the trait together.\n- Whole-genome sequencing and biobanks (UK Biobank, All of Us): large databases of sequenced genomes linked to health data.\n- Mutation dynamics: how often the repeat length changes over generations; the text reports changes roughly every 500 generations.",
-    "difficulty": "research-level",
-    "one_liner": "A genome-wide study that computationally genotypes the size-variable KIV-2 repeat in LPA across UK Biobank and All of Us, modeling how repeat length and protein-altering variants shape lipoprotein(a) levels, estimating the repeat's mutation rate, and finding over 300 loci associated with LPA-adjusted Lp(a).",
-    "plain": "Lipoprotein(a) is a blood fat particle that raises the risk of heart and blood-vessel disease, and its level is mostly set by genes. The hard part is a repetitive stretch of the LPA gene that is difficult to measure, so researchers developed new computer methods to read it from whole-genome sequences of large population studies. They then used these methods to build a model that predicts Lp(a) levels across people of many ancestries and to show that many other genetic regions also contribute.",
-    "why": "Lp(a) is a known, hard-to-treat cardiovascular risk factor, so a more accurate genetic picture could inform risk prediction and future drug targets, though the text does not itself address clinical use. The finding that a mostly single-gene trait also has a large polygenic component may matter for how complex traits are studied more generally."
-   },
-   "abstract": "High levels of lipoprotein(a) (Lp(a)) increase risk of cardiovascular diseases. Lp(a) concentration is primarily determined (>80%) by genetic variation at LPA, particularly by its large, size-polymorphic kringle IV-2 (KIV-2) repeat. However, because variation of the KIV-2 repeat is difficult to measure, the precise ways that genetic variants at LPA and other loci determine Lp(a) levels have been unclear, especially in individuals of non-European ancestry. Here, we developed new computational techniques to accurately genotype KIV-2 variation in whole-genome-sequenced population cohorts. Applying these methods to UK Biobank (n=490,414) and All of Us (n=245,394) provided insights into the genetic determinants of Lp(a) and the mutational dynamics of the KIV-2 repeat, which we found expands or contracts intra-allelically once every [~]500 generations. Variation in Lp(a) levels among people of all genetic ancestries was accurately predicted by a single, transferable genetic model capturing cis-epistatic effects of KIV-2 length and protein-altering polymorphisms in LPA. Controlling for predicted effects of LPA alleles revealed an additional, highly polygenic contribution to Lp(a) variation: LPA-adjusted Lp(a) levels associated with genetic variation at over 300 loci (P<5x10-8), much like other blood lipids. These results elucidate the genetic architecture and mutational origins of Lp(a) variation, showing how detailed characterization of a largely monogenic trait can provide surprising insights for complex trait genetics.",
    "source": "biorxiv"
   }
  ]

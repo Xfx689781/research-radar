@@ -1,7 +1,51 @@
 {
  "slug": "numerical-analysis",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.30121",
+   "title": "A second-order decoupled finite element method for Navier-Stokes with optimal fully discrete error estimates for both velocity and pressure",
+   "url": "https://arxiv.org/abs/2612.30121",
+   "authors": [
+    "Shipeng Mao",
+    "Ruijie Xi",
+    "Mingyang Zhang"
+   ],
+   "label": "arXiv:2612.30121v1",
+   "primary_category": "math.NA",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "A linear, second-order (BDF2) artificial compressibility scheme with inf-sup stable C^0 finite elements is shown to be unconditionally energy stable and to achieve optimal fully discrete error rates for both velocity and pressure of the incompressible Navier-Stokes equations, after a prepared-initial-data startup.",
+    "plain": "Computer simulations of fluid flow, such as water or air moving through a pipe, must track both how fast the fluid moves and the pressure pushing it. A long-standing question is whether a fast, simple way to step these simulations forward in time can be both stable and accurate for the pressure as well as the velocity. This paper answers yes: the authors identify why pressure accuracy can break down (a fast pressure wave that is set off by mismatched starting conditions) and design a starting procedure that avoids it.",
+    "why": "Pressure is often the hardest quantity to get accurate in simplified flow solvers, so a provably optimal, cheap, linear scheme would matter for engineering and scientific simulation. The text is a mathematical analysis with numerical experiments only; its practical impact on real codes is not assessed here.",
+    "background": "- Navier-Stokes equations: the standard mathematical model of incompressible fluid flow (velocity plus pressure).\n- Incompressibility and the pressure: pressure acts as a constraint keeping the fluid's volume unchanged, which makes it hard to compute directly.\n- Artificial compressibility: a trick that replaces the constraint with a small-parameter pressure equation so the problem can be solved step by step.\n- Finite element method: splitting a domain into small pieces and approximating the solution on them; C^0 means continuous across pieces.\n- Inf-sup stability: a compatibility condition between velocity and pressure spaces needed for a reliable pressure solution.\n- BDF2: a second-order time-stepping formula that uses the two previous time levels.\n- Error order: how quickly the approximation error shrinks as the mesh or time step gets finer.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Since the 1960s, velocity-pressure decoupled methods have been extensively studied for the incompressible Navier-Stokes equations. However, it is still unclear whether a second-order, linear, decoupled scheme using standard $C^0$ finite elements can be unconditionally stable while admitting optimal fully discrete error estimates for both velocity and pressure. We give an affirmative answer by proposing a BDF2 artificial compressibility (AC) scheme with inf-sup stable finite elements. We first show via a formal two-scale asymptotic analysis how an initial pressure-derivative mismatch can trigger a fast acoustic layer and cause pressure order reduction in AC methods. By prescribing prepared initial data for the continuous AC system with parameter $\\varepsilon>0$, we eliminate this mismatch and prove that its solution approximates the Navier-Stokes solution to $O(\\varepsilon)$ uniformly in time for both velocity and pressure, improving the classical $O(\\sqrt{\\varepsilon})$ pressure estimate. Guided by this insight, we develop a new initialization procedure to construct discrete prepared initial data. The resulting scheme is unconditionally energy stable and, after startup, requires only one linear velocity solve and one pressure update per time step. We further prove that the fully discrete scheme achieves optimal convergence rates in time and space for both velocity and pressure, uniformly over all time levels without any CFL-type restriction. A key ingredient in the proof is a special comparison velocity that suppresses the continuity residual and absorbs the BDF2 truncation error in the velocity derivative. This allows us to bound the discrete time derivative of the velocity error to second order and recover the optimal pressure estimate via the discrete inf-sup condition. Numerical experiments confirm these optimal rates and demonstrate the effectiveness and stability of the method.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29700",
+   "title": "Hamiltonian space-time finite element discretisations of the Kadomtsev-Petviashvili equation",
+   "url": "https://arxiv.org/abs/2612.29700",
+   "authors": [
+    "James Jackaman"
+   ],
+   "label": "arXiv:2612.29700v1",
+   "primary_category": "math.NA",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "A space-time finite element scheme for the Kadomtsev-Petviashvili equation that exactly conserves a discrete Hamiltonian, with proven local existence and uniqueness for small time steps under an odd-degrees-of-freedom condition and numerical convergence tests.",
+    "plain": "This paper is about computing solutions to a classic wave equation, the Kadomtsev-Petviashvili (KP) equation, which describes long waves in shallow water and similar media. The authors build a numerical method that keeps a key energy-like quantity (the Hamiltonian) exactly constant in the computer approximation, just as the true physics does. They report that the method converges as the grids are refined and reproduces the known growth of a wave-pattern instability.",
+    "why": "Structure-preserving methods that respect conserved quantities can give more trustworthy long-time simulations of wave systems. The text says this is, to the authors' knowledge, the first finite element method for this equation with exact discrete Hamiltonian conservation, but its wider impact is not assessed here.",
+    "background": "- Hamiltonian: a quantity (often energy) that stays constant over time in the exact physics of a system.\n- Finite element method: a way of approximating a solution by piecewise polynomial pieces on a mesh.\n- Space-time tensor product: treating time and space together as one discretised domain, rather than stepping in time separately.\n- Doubly periodic domain: a space that wraps around in two directions, like a torus, which avoids boundary effects.\n- Line soliton: a stable, localised wave pattern shaped like a line; its transverse instability means small sideways perturbations grow over time.\n- Convergence: the approximation approaches the true solution as the mesh and time step are refined.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We propose, to the best of our knowledge, the first finite element discretisation of the Kadomtsev-Petviashvili equation to exactly conserve a consistent discrete Hamiltonian functional. Our space-time tensor product scheme is of arbitrarily high order over doubly periodic spatial domains. We prove existence and local uniqueness of solutions for small time steps, subject to the number of degrees of freedom in the first spatial dimension being odd. We go on to summarise extensive numerical experiments showing that our scheme converges in time and space, and captures the transverse instability of line solitons with the correct growth rate.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.29640",
    "title": "An Asymptotic Preserving IMEX Finite Element Method for the Barotropic Euler Equations at All Mach Numbers",
@@ -15,12 +59,12 @@
    "primary_category": "math.NA",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "A high-order IMEX finite element scheme for the barotropic compressible Euler equations, combining an invariant-domain-preserving explicit predictor (with bounded sound speed) and an implicit elliptic pressure-potential corrector, that is asymptotic preserving and reduces to a pressure correction method for incompressible Euler in the zero Mach limit.",
-    "plain": "Fluid simulations often become very slow or inaccurate when flows move at very different speeds, from fast sound waves to slow, nearly incompressible motion. This paper proposes a computer method that handles both regimes at once: it treats the fast sound waves implicitly and the rest explicitly, and it is designed so that its time step is not limited by the speed of sound. The authors test it on a vortex, two shock-tube-type problems, and a sound pulse crossing a known swirling flow.",
-    "why": "Schemes that work uniformly from compressible to nearly incompressible flow are a known difficulty in computational fluid dynamics, and the text claims its CFL condition stays bounded uniformly in the Mach number. Whether it performs well beyond the four listed test cases is not shown in the given text.",
+    "ai": true,
     "background": "- Euler equations: the standard equations for inviscid (no friction) gas or fluid flow, here in barotropic form where pressure depends only on density.\n- Mach number: ratio of flow speed to sound speed; near zero the flow is effectively incompressible.\n- Asymptotic preserving: a scheme that keeps the correct limiting behaviour as a parameter (here Mach number) goes to zero, without needing to resolve that tiny scale.\n- IMEX Runge–Kutta: a time-stepping method that treats some terms explicitly (cheap, step-size limited) and others implicitly (stable but requires solving equations).\n- CFL condition: the limit on time step size relative to the fastest wave speed in the simulation.\n- Invariant domain preserving: a property guaranteeing physically meaningful values (positive density and pressure) are maintained.\n- Finite elements: a method of approximating solutions with piecewise polynomial functions on a mesh; discontinuous elements for density and momentum, continuous Q1 elements for the pressure potential.\n- Predictor-corrector and pressure correction: a two-step approach where a provisional update is adjusted to satisfy a pressure constraint, as in incompressible flow solvers.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A high-order IMEX finite element scheme for the barotropic compressible Euler equations, combining an invariant-domain-preserving explicit predictor (with bounded sound speed) and an implicit elliptic pressure-potential corrector, that is asymptotic preserving and reduces to a pressure correction method for incompressible Euler in the zero Mach limit.",
+    "plain": "Fluid simulations often become very slow or inaccurate when flows move at very different speeds, from fast sound waves to slow, nearly incompressible motion. This paper proposes a computer method that handles both regimes at once: it treats the fast sound waves implicitly and the rest explicitly, and it is designed so that its time step is not limited by the speed of sound. The authors test it on a vortex, two shock-tube-type problems, and a sound pulse crossing a known swirling flow.",
+    "why": "Schemes that work uniformly from compressible to nearly incompressible flow are a known difficulty in computational fluid dynamics, and the text claims its CFL condition stays bounded uniformly in the Mach number. Whether it performs well beyond the four listed test cases is not shown in the given text."
    },
    "abstract": "An asymptotic preserving finite element method for the barotropic compressible Euler equations at all Mach numbers is developed. The method is a predictor-corrector scheme embedded into IMEX Runge--Kutta schemes. The explicit predictor is an invariant domain preserving convex limiting scheme that solves the Euler equations with a restricted pressure of bounded sound speed. The implicit corrector treats the acoustic part by solving a linear elliptic problem for a pressure potential. Density and momentum are approximated with discontinuous and the potential with continuous $\\mathbb{Q}^1$ finite elements. The method is high-order accurate in time, its CFL condition is determined by the wave speeds of the restricted system, which are bounded uniformly in the Mach number, and in the zero Mach number limit it reduces to a pressure correction method for the incompressible Euler equations. The method is tested on an isentropic vortex, two Riemann problems, and an acoustic pulse crossing a Gresho vortex.",
    "source": "arxiv"
@@ -36,12 +80,12 @@
    "primary_category": "math.NA",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper builds an aggregated mixed finite element method (Raviart-Thomas flux, discontinuous pressure, discontinuous Galerkin coupling) for the mixed Poisson problem on grids whose coarse cells are unions of fine triangles with polyline edges, and proves unisolvence, inf-sup stability and a priori error estimates under geometric admissibility conditions.",
-    "plain": "This paper is about solving a standard equation that describes steady flow or diffusion, such as groundwater or heat moving through a material, on a computational mesh. The mesh is built by grouping many small triangles into larger coarse cells whose edges are bent polylines rather than straight lines. The authors design a numerical method that works on these grouped cells, and the text reports that they prove the method is mathematically sound and check its predicted accuracy with numerical tests.",
-    "why": "Aggregated grids let a solver use a coarse, simpler structure while keeping the detail of a fine mesh, which can matter for large simulations. The text does not discuss specific applications or compare against other methods, so its practical benefit is not established here.",
+    "ai": true,
     "background": "- Poisson problem: a basic partial differential equation for steady diffusion or potential flow.\n- Mixed formulation: solving for both the flux (flow rate) and the pressure (or potential) together.\n- Finite element method: approximating a solution with simple piecewise polynomials on a mesh of small cells.\n- Raviart-Thomas (RT) elements: a standard way to represent flux so that its normal component is continuous across cell edges.\n- Discontinuous Galerkin (DG): a method that lets the pressure jump across cell edges and couples neighbors through edge terms.\n- Inf-sup stability: a mathematical condition ensuring the flux and pressure approximations are compatible and the discrete problem is well posed.\n- Unisolvence: the property that the chosen degrees of freedom uniquely determine the local polynomial field.\n- A priori error estimate: a bound on how far the computed solution is from the true one, predicted before computing.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper builds an aggregated mixed finite element method (Raviart-Thomas flux, discontinuous pressure, discontinuous Galerkin coupling) for the mixed Poisson problem on grids whose coarse cells are unions of fine triangles with polyline edges, and proves unisolvence, inf-sup stability and a priori error estimates under geometric admissibility conditions.",
+    "plain": "This paper is about solving a standard equation that describes steady flow or diffusion, such as groundwater or heat moving through a material, on a computational mesh. The mesh is built by grouping many small triangles into larger coarse cells whose edges are bent polylines rather than straight lines. The authors design a numerical method that works on these grouped cells, and the text reports that they prove the method is mathematically sound and check its predicted accuracy with numerical tests.",
+    "why": "Aggregated grids let a solver use a coarse, simpler structure while keeping the detail of a fine mesh, which can matter for large simulations. The text does not discuss specific applications or compare against other methods, so its practical benefit is not established here."
    },
    "abstract": "In this paper, we develop an aggregated mixed finite element method for the mixed Poisson problem on grids composed of polygonal aggregates of fine triangles. Each aggregate corresponds to a logical coarse triangle and has three polyline edges. The flux is approximated by a Raviart-Thomas polynomial field on each aggregate, with normal flux moments defined directly on the polyline edge of the aggregate, whereas the pressure is approximated by discontinuous polynomials. We employ a discontinuous Galerkin discretization on the aggregated grid. The novelty of the method is the use of higher order local reconstruction operators to define averages across the polyline edges, which extends the classical RT/DG discretization to aggregated grids with polyline edges. Under suitable geometric admissibility conditions, we prove the uniform unisolvence of the local flux degrees of freedom, and establish the inf-sup stability of the flux-pressure pair. We further derive a priori error estimates and provide numerical verification of the predicted convergence rates.",
    "source": "arxiv"

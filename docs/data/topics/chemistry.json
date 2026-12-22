@@ -1,7 +1,64 @@
 {
  "slug": "chemistry",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.30921",
+   "title": "Probing van der Waals interactions with halo state spectroscopy",
+   "url": "https://arxiv.org/abs/2612.30921",
+   "authors": [
+    "Julie Veschambre",
+    "Alexandre Journeaux",
+    "Maxime Lecomte",
+    "Alice Belmon",
+    "Jean Dalibard",
+    "Raphael Lopes",
+    "Charbel Karam",
+    "Maxence Lepers",
+    "Olivier Dulieu"
+   ],
+   "label": "arXiv:2612.30921v1",
+   "primary_category": "cond-mat.quant-gas",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "Bound-state spectroscopy of a weakly bound, open-channel-dominated halo state in ¹⁶²Dy₂ at 0–30 G is used to test the anisotropic van der Waals interaction in coupled-channel calculations and to constrain the background scattering length's field dependence.",
+    "plain": "Magnetic dysprosium atoms are used to build ultracold gases whose behavior depends on how the atoms push and pull on each other, but that push-and-pull is not yet known precisely. The authors measured the energy of a very loosely bound pair of these atoms, a \"halo\" state, as the magnetic field was varied from 0 to 30 gauss. Their calculations suggest that a small version of the atoms' weak long-range attraction, matching recent atomic-structure predictions, is enough to match the measured energies across the whole field range.",
+    "why": "Lanthanide atoms are central to studies of dipolar quantum gases, and the strength of their van der Waals interaction is currently uncertain by more than an order of magnitude, so a measurement that pins it down is useful for that field. The finding that the background scattering length rises with magnetic field is a constraint that theory models of these collisions must satisfy.",
+    "background": "- Ultracold atoms: gases cooled to temperatures near absolute zero, where quantum effects dominate.\n- Dipolar quantum gases: gases whose atoms carry magnetic moments, so they interact anisotropically (direction-dependent).\n- Lanthanide atoms (here dysprosium): heavy atoms with many electrons and strong magnetic moments, making their collisions complex.\n- van der Waals interaction: a weak, long-range attraction between neutral atoms, here with direction dependence (anisotropy).\n- Bound and halo states: molecular states of two atoms; a halo state is very loosely bound, extending far from the pair's center.\n- Coupled channels: a calculation method tracking several internal spin configurations of colliding atoms at once.\n- Scattering length: a single number summarizing how atoms collide at low energy; a Feshbach-type loss resonance is where atom loss peaks at a particular field.\n- Gauss (G): a unit of magnetic field strength.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Magnetic lanthanide atoms are central to the study of dipolar quantum gases, yet their two-body interaction still lacks a quantitative microscopic description. Their collisions involve many strongly coupled molecular channels, and the strength of the anisotropic van der Waals interaction that couples them is uncertain by more than one order of magnitude. Using bound-state spectroscopy of $^{162}$Dy$_2$ at magnetic fields between 0 and 30 G, we identify an open-channel-dominated halo state. This state, whose magnetic moment differs from that of the free atom pair by only $0.5\\,\\%$, reaches threshold near 22 G, where it produces a broad loss resonance. Our coupled-channel calculations show that a small anisotropy, consistent with recent atomic-structure predictions, is sufficient to reproduce its binding energy over the full field range. The field dependence of the energy of this state further implies that the computed background scattering length is not constant but increases with magnetic field, in line with previously reported values.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.31292",
+   "title": "A comprehensive benchmark for water with foundation machine learned interatomic potentials",
+   "url": "https://arxiv.org/abs/2612.31292",
+   "authors": [
+    "Scott Kaiser (University of Chicago)",
+    "Yuxing Peng (NVIDIA Corporation)",
+    "Franco Pellegrini (NVIDIA Corporation)",
+    "Aidan Lindsay (University of Chicago)",
+    "Kuntal Ghosh (University of Chicago)",
+    "Christopher Knight (Argonne National Laboratory)",
+    "Emine Kucukbenli (NVIDIA Corporation)",
+    "Gregory A. Voth (University of Chicago)"
+   ],
+   "label": "arXiv:2612.31292v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "A benchmark of several frontier foundation machine-learned interatomic potentials for liquid water, comparing thermodynamics, liquid structure, transport, orientational correlations, and many-body decomposition of cluster energies against experiment, classical water models, and coupled-cluster reference energies.",
+    "plain": "Researchers tested a set of large, general-purpose machine-learning models that are meant to simulate molecules and materials, using liquid water as a demanding test. They checked whether the models reproduce measured properties of water and reference quantum-chemistry energies. The authors report that agreement with experiment varies a lot from one property to another, and that some models make water too dense with weaker tetrahedral order.",
+    "why": "Water is central to chemistry, biology and materials, so a model that is right for water may be more trustworthy elsewhere; the paper's point that good cluster energies or single bulk properties can hide compensating errors is a useful caution for evaluating such models. The text does not say how widely these findings generalize beyond the models tested.",
+    "background": "- Interatomic potential: a function that gives the energy of a set of atoms from their positions, used to run molecular simulations without solving quantum mechanics at every step.\n- Machine-learned potential: such a function fitted to reference quantum-chemistry calculations; \"foundation\" models are trained broadly to transfer across many systems.\n- Liquid water structure: the arrangement of neighbouring molecules, including hydrogen-bond networks and tetrahedral order.\n- Many-body interactions: effects involving three or more molecules at once; decomposing energies by body order separates pairwise from multi-molecule contributions.\n- Coupled-cluster theory: a highly accurate, expensive quantum-chemistry method used here as a reference.\n- Density and transport (e.g. diffusion): standard measured properties used to check simulated liquids against experiment.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Foundation machine learned interatomic potentials (FMLIPs) may provide for transferable and accurate simulations of complex chemical systems where polarization, charge transfer, and bond rearrangements can be important. Their ability to faithfully reproduce the competing many-body interactions that govern liquid water is crucial for their application to condensed phase aqueous simulation, and a test of FMLIP capability in its own right. We benchmark here a number of frontier FMLIPs against experiment, established water potentials, and coupled-cluster energies, while examining thermodynamics, liquid structure, transport, and collective orientational correlations. Agreement with experiment varies substantially across observables: several models predict overly dense liquids with reduced tetrahedral order, and agreement in individual properties does not ensure an accurate overall description. Many-body decomposition of water cluster interaction energies reveals both inheritance of electronic structure reference biases and energy cancellation between body orders as contributions to condensed phase errors. Together, the results show that accurate total cluster energies or isolated bulk observables can conceal deficiencies in the underlying interactions and collective organization of liquid water. Assessing these quantities together provides a stringent test of whether apparently successful predictions reflect transferable molecular physics or compensating errors.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.30509",
    "title": "Agentic quantum chemistry for predicting ultrafast molecular observables",
@@ -20,12 +77,12 @@
    "primary_category": "physics.chem-ph",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper presents AUQChem, a reusable set of \"skill\" instructions that guides an AI agent, under human supervision, to chain quantum chemistry codes, molecular dynamics and measurement models into predictions of ultrafast experimental observables.",
-    "plain": "Ultrafast experiments watch molecules change on femtosecond timescales, and predicting what those experiments will see is a demanding test of theory. This paper describes an AI agent that, guided by a structured set of reusable instructions and overseen by a researcher, runs several specialized simulation programs on computer clusters and converts the results into predicted experimental signals. The authors report that it was tested on four challenges, reproducing some features of molecular fragmentation and electronic coherence and producing predictions for photoemission, X-ray spectroscopy and charge transfer in solution.",
-    "why": "The main claim is about workflow: making advanced simulation methods easier to share and adapt could make it quicker for theorists and experimentalists to work together. The text gives only the abstract, so it does not show how accurate the predictions are or how far the approach generalizes beyond the four cases.",
+    "ai": true,
     "background": "- Ultrafast experiments: measurements on molecules over femtoseconds (quadrillionths of a second), often using lasers or X-ray pulses.\n- Quantum chemistry codes: software that computes molecular electronic structure from quantum mechanics.\n- Molecular dynamics: simulating how atoms move over time.\n- Observables: the measurable quantities an experiment records, such as photoelectron spectra.\n- Photoemission: knocking electrons out of a molecule with light and measuring their energies.\n- Nonlinear X-ray spectroscopy: probing molecules with intense X-ray pulses and measuring the non-proportional response.\n- AI agent with \"skills\": a language-model system that follows stored procedural instructions to run tools and software.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper presents AUQChem, a reusable set of \"skill\" instructions that guides an AI agent, under human supervision, to chain quantum chemistry codes, molecular dynamics and measurement models into predictions of ultrafast experimental observables.",
+    "plain": "Ultrafast experiments watch molecules change on femtosecond timescales, and predicting what those experiments will see is a demanding test of theory. This paper describes an AI agent that, guided by a structured set of reusable instructions and overseen by a researcher, runs several specialized simulation programs on computer clusters and converts the results into predicted experimental signals. The authors report that it was tested on four challenges, reproducing some features of molecular fragmentation and electronic coherence and producing predictions for photoemission, X-ray spectroscopy and charge transfer in solution.",
+    "why": "The main claim is about workflow: making advanced simulation methods easier to share and adapt could make it quicker for theorists and experimentalists to work together. The text gives only the abstract, so it does not show how accurate the predictions are or how far the approach generalizes beyond the four cases."
    },
    "abstract": "Predicting the outcome of an ultrafast molecular experiment provides one of the most stringent benchmarks for modern quantum mechanical models. Such predictions often require combining electronic-structure calculations, molecular dynamics and a theoretical description of the measurement. Here we introduce Agentic Ultrafast Quantum Chemistry (AUQChem), a reusable skill tree that we developed to guide an artificial intelligence agent in predicting ultrafast experimental observables. Under researcher supervision, the agent uses these skills to combine specialized quantum chemistry programs, execute calculations on high-performance computing clusters and translate the results into predicted experimental signals. Across four challenges, the agent connected specialized simulation programs, implemented missing theoretical components and tested the resulting observables against independent calculations and experimental measurements. The workflows recovered features of molecular fragmentation and electronic coherence and generated predictions for photoemission, nonlinear X-ray spectroscopy and ultrafast charge transfer in solution. By making advanced computational methods easier to share and adapt, this approach could accelerate the exchange between theory and experiment and guide the design of new ultrafast molecular experiments.",
    "source": "arxiv"
@@ -60,12 +117,12 @@
    "primary_category": "physics.chem-ph",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "Time-resolved x-ray absorption and photoelectron measurements at an x-ray free-electron laser, combined with ab initio molecular dynamics and multireference calculations, track competing isomerization pathways of the acetonitrile cation and find x-ray absorption more sensitive to structure than photoelectron spectroscopy.",
-    "plain": "When light hits a molecule, its atoms can rearrange into different shapes, or isomers, within femtoseconds (quadrillionths of a second), which is too fast to see directly. This study took snapshots of that rearrangement in acetonitrile ions using ultrafast x-ray pulses. The authors report signs of a hydrogen atom moving to a new position, a brief triangular arrangement of atoms, and indirect evidence that the carbon and nitrogen swapped places.",
-    "why": "The text suggests that x-ray absorption can tell apart rearrangement pathways that look identical to other probes, which may make it a useful tool for studying fast chemical change in charged molecules. Wider applicability beyond this one molecule is not established in the text.",
+    "ai": true,
     "background": "- Isomers: molecules with the same atoms arranged in different structures.\n- Femtosecond: one quadrillionth of a second, the timescale of bond motions.\n- X-ray free-electron laser: a very bright, extremely short x-ray pulse source used to take time-resolved snapshots.\n- X-ray absorption spectroscopy: measures how strongly a molecule absorbs x-rays at element-specific energies, revealing local atomic environments.\n- Photoelectron spectroscopy: measures electrons knocked out of a molecule by light, probing its electronic structure.\n- Ab initio molecular dynamics and multireference calculations: computer simulations of atomic motion and electronic structure, used here to interpret the measured spectra.\n- Cation: a molecule that has lost an electron and carries a positive charge.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Time-resolved x-ray absorption and photoelectron measurements at an x-ray free-electron laser, combined with ab initio molecular dynamics and multireference calculations, track competing isomerization pathways of the acetonitrile cation and find x-ray absorption more sensitive to structure than photoelectron spectroscopy.",
+    "plain": "When light hits a molecule, its atoms can rearrange into different shapes, or isomers, within femtoseconds (quadrillionths of a second), which is too fast to see directly. This study took snapshots of that rearrangement in acetonitrile ions using ultrafast x-ray pulses. The authors report signs of a hydrogen atom moving to a new position, a brief triangular arrangement of atoms, and indirect evidence that the carbon and nitrogen swapped places.",
+    "why": "The text suggests that x-ray absorption can tell apart rearrangement pathways that look identical to other probes, which may make it a useful tool for studying fast chemical change in charged molecules. Wider applicability beyond this one molecule is not established in the text."
    },
    "abstract": "Photoinduced ultrafast structural rearrangements in molecular systems remain difficult to observe because transient isomers often evolve on femtosecond timescales with identical spectral signatures. Here, we combine time-resolved x-ray absorption and photoelectron spectroscopy using an x-ray free-electron laser with ab initio molecular dynamics and multireference electronic structure calculations to follow the isomerization dynamics of the acetonitrile cation directly. The measurements resolve signatures of the complex rearrangement pathways of acetonitrile, including single-hydrogen migration and a transient triangular structure within the first few hundred femtoseconds, as well as implicit evidence of a structure where the carbon and nitrogen have swapped positions. Comparison with theory enables the assignment of the observed spectral features to specific isomers. This work demonstrates the unique ability of element-specific x-ray absorption, which was found to provide substantially greater sensitivity to molecular structure than x-ray photoelectron spectroscopy for distinguishing competing isomerization pathways. These results establish time-resolved x-ray absorption spectroscopy as a powerful probe of ultrafast structural dynamics in molecular cations.",
    "source": "arxiv"

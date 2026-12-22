@@ -1,7 +1,49 @@
 {
  "slug": "complex-analysis",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.29689",
+   "title": "Semigroup reparametrizations of a class of weighted integral operators",
+   "url": "https://arxiv.org/abs/2612.29689",
+   "authors": [
+    "Epameinondas A. Diamantopoulos"
+   ],
+   "label": "arXiv:2612.29689v1",
+   "primary_category": "math.FA",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper studies integral operators (Cesàro, its adjoint, and the reduced and full Hilbert matrix operators) written as averages of Möbius-map weighted composition operators, asks when those maps can be reparametrized as a semigroup, and classifies the operators with this property on bounded holomorphic functions.",
+    "plain": "The paper looks at a family of operators that act on functions of a complex variable, such as the Cesàro operator and the Hilbert matrix operator. Each one can be built by averaging simpler transformations that move points around using Möbius maps (fractional linear maps of the complex plane). The authors determine exactly when these transformations can be rearranged into a semigroup, a family indexed so that combining two of them gives another member of the family. They find that three of the four named operators allow this and the Hilbert matrix operator does not, and they list all operators on bounded holomorphic functions with this property.",
+    "why": "The work gives a precise criterion, a common-factor condition on the numerator and denominator of the inducing map, that separates which operators admit a semigroup structure and which do not. It is a classification result within operator theory on spaces of analytic functions; the text does not say what wider applications it may have.",
+    "background": "- Holomorphic function: a function of a complex variable that is differentiable in the complex sense; bounded ones stay within a fixed size.\n- Integral operator: a rule that turns a function into a new function by averaging it against a kernel.\n- Möbius map: a fractional linear map z ↦ (az+b)/(cz+d) of the complex plane.\n- Weighted composition operator: first move the input function by a map, then multiply by a weight function.\n- Semigroup: a family of maps closed under composition and including the identity, here a one-parameter family of such operators.\n- Cesàro operator and Hilbert matrix: classical averaging operators whose adjoints (dual operators) and reduced versions are also studied.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study a class of integral operators that includes the Ces\\`aro operator, its adjoint, the reduced Hilbert matrix operator and the Hilbert matrix operator. The operators that we consider can be represented as averages of weighted composition operators induced by M\\\"obius maps. We show that these maps can be reparametrized as a semigroup if and only if their family contains the identity; for the weighted composition operators, up to constant factors, the numerator and denominator of the inducing map in this representation must in addition have no nonconstant common factor. So the Hilbert matrix operator admits no such reparametrization, whereas the other three operators do. We classify all operators with this property on the space of bounded holomorphic functions, and we write each of them as an average, with an explicit density, of a group of weighted composition operators. Three families arise: averages over the real line of the group of the reduced Hilbert matrix operator; resolvents, up to constant factors, of explicit weighted composition semigroups, among them the Ces\\`aro operator; and averages over affine maps, among them the adjoint of the Ces\\`aro operator.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30537",
+   "title": "The First Homology Groupoid",
+   "url": "https://arxiv.org/abs/2612.30537",
+   "authors": [
+    "Nikita Nikolaev"
+   ],
+   "label": "arXiv:2612.30537v1",
+   "primary_category": "math.AT",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper constructs a first homology groupoid of a topological space, showing its isotropy groups are the first homology group and, for path-connected spaces, it is the abelianised fundamental groupoid, with Lie groupoid structure and a classification of differentiable additive functions for manifolds.",
+    "plain": "The paper builds a mathematical object that packages the loops in a space, and their differences, into one structure, using only the abelian (order-independent) part of how loops combine. For connected spaces this matches a known object, and for smooth or complex manifolds it becomes a well-behaved geometric structure. The authors then describe exactly which \"additive\" measurements on paths come from integrating a closed one-form, plus a leftover part that vanishes on all paths.",
+    "why": "The text gives only the abstract, so its wider importance is hard to judge from here. It may matter to researchers in topology, differential geometry and complex analysis who study how loops and integrals on a space relate, including the Stein-space and holomorphic results.",
+    "background": "- Topological space: a set with a notion of nearness, without distances.\n- Fundamental groupoid: the structure of paths between points, considered up to continuous deformation.\n- Homology group (first): a measure of the independent loops in a space, ignoring the order in which they are traversed.\n- Groupoid: like a group, but composition is only defined for some pairs of arrows; isotropy group means the arrows from a point back to itself.\n- Lie groupoid: a groupoid that is also a smooth geometric space.\n- Closed one-form: a differential expression whose integral around every loop is zero locally; it is the smooth analogue of a conservation rule.\n- Stein space: a type of complex space with nice analytic properties, often used in complex geometry.\n- Universal abelian cover: a covering space that unwraps loops as far as possible while keeping them commutative.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We construct and study the first homology groupoid of a topological space. Its isotropy group at every point is canonically the first homology group of the entire space. For path-connected spaces, the first homology groupoid is canonically the abelianisation of the fundamental groupoid. For locally path-connected Hausdorff spaces, we give a necessary and sufficient condition for the existence of a natural covering topology on this groupoid. With this topology, the source fibre at every point is a disjoint union of copies of the universal abelian cover of the corresponding connected component. For differentiable manifolds in the $\\mathrm{C}^\\infty$, real analytic, or holomorphic category, the first homology groupoid is a Hausdorff Lie groupoid in the same category. We classify all differentiable additive functions on this groupoid. Every such function admits a unique decomposition into the integral of a closed one-form and a locally constant additive function which vanishes on all path classes. In particular, on a connected manifold, every differentiable additive function arises by integration of a unique closed one-form. We also extend the construction to $\\mathrm{C}^k$-manifolds and reduced complex analytic spaces. We prove that the first homology groupoid of a reduced Stein space is itself Stein. For Stein manifolds, we determine precisely when two arrows can be distinguished by integration of closed holomorphic one-forms.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.30510",
    "title": "A Four-Point Characterization of Holomorphic Functions",
@@ -13,12 +55,12 @@
    "primary_category": "math.CV",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper gives a four-point-type characterization of holomorphic (complex-differentiable) functions on a plane domain, using difference quotients to the vertices of an acute triangle whose orthocenter is the base point, under pointwise asymptotic agreement as the triangle shrinks.",
-    "plain": "The paper asks when a complex-valued function of a complex variable is \"holomorphic,\" meaning smooth in the complex-analysis sense. It shows that this can be checked by looking at how the function changes along the corners of small triangles built around each point, without assuming that the usual derivative exists. The authors prove this under the stated conditions and also derive a related characterization using only vertex values at two successive scales.</plain>\n<parameter name=\"why\">The result weakens the hypotheses usually needed to recognize holomorphic functions, since no individual difference quotient is assumed to have a limit. The text does not say what applications or further connections it may have, so its wider significance is unclear from this abstract alone.",
-    "why": "",
+    "ai": true,
     "background": "- Holomorphic function: a complex function that is complex-differentiable at every point of an open region (plane domain).\n- Difference quotient: (f(z) - f(a)) / (z - a), the average rate of change between two points.\n- Orthocenter: the point where the three altitudes of a triangle meet; here it is the base point a itself.\n- Barycentric coordinates: weights that express a point as a weighted average of a triangle's vertices.\n- Distributional sense of the equation ∂̄f = 0 (the Cauchy–Riemann condition, in a weak form): a generalized way of saying the function is holomorphic.\n- Asymptotic agreement / O and o notation: \"O(t)\" means bounded by a constant times t; \"o(t)\" means smaller than any constant times t as t goes to 0.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives a four-point-type characterization of holomorphic (complex-differentiable) functions on a plane domain, using difference quotients to the vertices of an acute triangle whose orthocenter is the base point, under pointwise asymptotic agreement as the triangle shrinks.",
+    "plain": "The paper asks when a complex-valued function of a complex variable is \"holomorphic,\" meaning smooth in the complex-analysis sense. It shows that this can be checked by looking at how the function changes along the corners of small triangles built around each point, without assuming that the usual derivative exists. The authors prove this under the stated conditions and also derive a related characterization using only vertex values at two successive scales.</plain>\n<parameter name=\"why\">The result weakens the hypotheses usually needed to recognize holomorphic functions, since no individual difference quotient is assumed to have a limit. The text does not say what applications or further connections it may have, so its wider significance is unclear from this abstract alone.",
+    "why": ""
    },
    "abstract": "We prove that a continuous function $f$ on a plane domain is holomorphic if, at each point $a$, the three complex difference quotients from $a$ to the vertices of an acute triangle with orthocenter $a$ agree asymptotically as the triangle contracts about $a$. No individual quotient is assumed to have a finite limit. The triangle may depend on $a$, and the convergence is pointwise. More generally, holomorphy follows from $L_t f(a)=O_a(t)$ and $B_t f(a)=o_a(t)$ as $t\\to 0$, where the operators are weighted sums of increments determined by the barycentric coordinates of the orthocenter. The proof combines geometric cancellation identities, a local oscillation estimate and a blow-up argument to obtain local holomorphic affine approximation with error $O(r)$ on disks of radius $r$. This estimate leads to $\\bar\\partial f=0$ in the sense of distributions. We also obtain a characterization using only vertex values at two successive scales.",
    "source": "arxiv"
@@ -35,12 +77,12 @@
    "primary_category": "math.CV",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper shows that a specific algebraic surface K inside the tridisk (the unit polydisk in C^3) has the complete norm-preserving extension property and satisfies a complete Ando-type inequality for commuting triples of strict contractions.",
-    "plain": "The paper studies a curved surface inside a three-dimensional region of complex numbers, defined by one equation. It shows that any bounded matrix-valued function defined on that surface can be extended to the whole region without its largest size growing. It also proves a related inequality for certain triples of matrices that satisfy the surface's equation.",
-    "why": "Results of this kind concern when functions on a small set can be extended to a larger one without losing control of their size, a recurring theme in function theory and operator theory. The text does not say how far the results reach beyond this specific surface, so any wider connections are uncertain.",
+    "ai": true,
     "background": "- Holomorphic function: a function of complex variables that is differentiable in the complex sense.\n- Tridisk: the set of triples of complex numbers each with absolute value less than 1 (a three-dimensional analogue of the unit disk).\n- Supremum norm: the largest absolute value a function takes on a set, used as its \"size.\"\n- Extension property: whether a function defined on a subset can be extended to the full region with the same or no larger maximum size.\n- Matrix-valued function: a function whose outputs are matrices rather than single numbers; \"complete\" means the property holds for all matrix sizes.\n- Commuting strict contractions: matrices (or operators) that can be multiplied in either order and whose size is strictly less than 1.\n- Ando inequality: a classical bound relating the size of a polynomial evaluated at commuting contractions to its size on a special set; here an analogue is proved for the surface K.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that a specific algebraic surface K inside the tridisk (the unit polydisk in C^3) has the complete norm-preserving extension property and satisfies a complete Ando-type inequality for commuting triples of strict contractions.",
+    "plain": "The paper studies a curved surface inside a three-dimensional region of complex numbers, defined by one equation. It shows that any bounded matrix-valued function defined on that surface can be extended to the whole region without its largest size growing. It also proves a related inequality for certain triples of matrices that satisfy the surface's equation.",
+    "why": "Results of this kind concern when functions on a small set can be extended to a larger one without losing control of their size, a recurring theme in function theory and operator theory. The text does not say how far the results reach beyond this specific surface, so any wider connections are uncertain."
    },
    "abstract": "Let $\\mathcal K$ be the surface in the tridisk defined by $x+y+z=xy+yz+zx$. We prove that $\\K$ has the complete norm-preserving extension property: every bounded matrix-valued holomorphic function on $\\mathcal K$ extends to the tridisk without increasing its supremum norm. We also prove an analogue of the complete Ando inequality: if a commuting triple of strict contractions $T$ satisfies the equation defining $\\mathcal K$, then for every matrix-valued polynomial $Q$ we have $\\| Q(T)\\| \\le \\| Q \\|_{\\mathcal K}$.",
    "source": "arxiv"

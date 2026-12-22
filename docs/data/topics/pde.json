@@ -1,7 +1,50 @@
 {
  "slug": "pde",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.30085",
+   "title": "Method of semi-discretization for solving fractional differential equation with deviated argument",
+   "url": "https://arxiv.org/abs/2612.30085",
+   "authors": [
+    "Rajib Haloi",
+    "Monuj Gogoi"
+   ],
+   "label": "arXiv:2612.30085v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "Proves existence and uniqueness of a strong solution to an initial value problem for a fractional differential equation with a deviated (shifted) argument in a Banach space with a uniformly convex dual, using a semi-discretization method.",
+    "plain": "This paper studies a type of equation that describes how a system changes over time, where the rate of change depends on memory of the past (a \"fractional\" derivative) and on a value taken at a shifted time point (a \"deviated argument\"). The authors use a method that first approximates the problem by discretizing it in time only, and they show that such an equation has one and only one well-behaved solution. They also give an example to illustrate that the results apply.",
+    "why": "The abstract reports a theoretical existence and uniqueness result, with one example; it does not report numerical performance or applications. Such results give a mathematical basis for models with memory and time delays, but the abstract alone does not show any specific application link.",
+    "background": "- Differential equation: a rule relating a quantity to its rate of change over time.\n- Fractional derivative: a generalized derivative that carries memory of the entire past, not just the recent past.\n- Deviated (delayed or advanced) argument: the equation uses the state at a shifted time, such as t minus a fixed amount.\n- Banach space: a complete space of functions or vectors where size (norm) is defined; used to set the problem in a general setting.\n- Uniformly convex dual: a geometric condition on the space's dual space that helps guarantee good solution behavior.\n- Semi-discretization: approximating only the time variable with a grid while keeping the space variable continuous.\n- Strong solution: a solution that satisfies the equation in a fairly regular sense, not just in a weak or averaged sense.\n- Existence and uniqueness: showing a solution exists and that only one solution exists.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this manuscript, we study an initial value problem for a fractional differential equation with deviating argument in a Banach space equipped with a uniformly convex dual. Using semi-discretization method, we prove the existence and uniqueness of a strong solution to the problem. An example is provided to demonstrate the applicability of the theoretical results.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29592",
+   "title": "Classification of pure multi-bubble solutions for the radial energy critical wave equation in dimensions four and five",
+   "url": "https://arxiv.org/abs/2612.29592",
+   "authors": [
+    "Chencheng Zhang"
+   ],
+   "label": "arXiv:2612.29592v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper proves that no pure K-bubble radial solutions (K ≥ 2) exist for the focusing energy-critical wave equation in dimensions four and five, so the only such solutions are the one-bubble W and the two special solutions W±, up to scaling, time translation and sign change.",
+    "plain": "The paper studies a wave equation, a rule describing how a vibrating field spreads and focuses over time, in the special \"energy-critical\" setting. Some solutions look like one or more separate \"bubbles\" that shrink or grow in size and then settle into a standard shape. The authors show that in four and five space dimensions, apart from the known single-bubble solutions and two special ones, no solutions made of several bubbles can exist.",
+    "why": "This completes a classification in dimensions four and five and, together with earlier results in dimensions three and six, the authors say it singles out dimension six as the critical dimension where radial pure multi-bubble solutions with at least two bubbles can exist. The text does not say how far this extends to other settings.",
+    "background": "- Wave equation: a PDE describing waves in space and time; \"focusing\" means the nonlinearity tends to concentrate energy.\n- Energy-critical: the scaling of the equation matches the energy norm exactly, which makes bubble solutions possible.\n- Bubble: a solution that concentrates into a small, rescaled copy of a standard profile W as time goes on.\n- Pure multi-bubble: a solution made of K such bubbles with no radiation (dispersive) part.\n- Radial: the solution depends only on distance from the origin.\n- Modulation analysis: a technique that tracks scaling and position parameters of the solution over time to control the error terms.\n- Stable/unstable components: parts of the solution that decay or grow away from the bubble profile.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We consider the focusing energy critical wave equation in dimensions $N=4,5$ for radial initial data. We prove the nonexistence of pure $K$-bubble solutions for any $K\\geq 2$ and any choice of signs. Combined with the classification of pure one-bubble solutions, this implies that, up to scaling, time translation and change of sign, the only nonzero radial pure multi-bubble solutions in the forward time direction are $\\vec W$ and the two special solutions $\\vec W^\\pm$. In view of the known results in dimension three and dimension six, this identifies $N=6$ as the critical dimension for the existence of radial pure multi-bubble solutions with at least two bubbles. Our proof relies on the modulation analysis developed by Jendrej and Lawrie . One of the key new ingredient of our proof is the introduction of an additional modulation parameter to control the stable component for the $K$th bubble, using the stable manifold constructed by Jendrej. In dimension four, we bound the total length of successive time intervals by an induction argument involving weighted interaction and spectral terms. In dimension five, we use a weighted sum of modulation parameters and refined estimate for the unstable component of the $K$th bubble to improve the time integral estimates.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.29919",
    "title": "Non-even $L^p$ Christoffel-Minkowski problem for $1<p<k+1$",
@@ -16,12 +59,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper proves solvability of the non-even L^p Christoffel-Minkowski problem for the k-th L^p surface area measure when 1<p<k+1, using degree theory and an approximation argument, and obtains a weak solution to an associated fully nonlinear PDE involving the k-th elementary symmetric function.",
-    "plain": "The paper asks when a given way of spreading \"surface weight\" over the directions around a convex shape can be produced by an actual convex body. This is a geometric inverse problem: start from a prescribed measure and find a shape that generates it. The authors show that, under a structural convexity condition and for a range of exponents p, solutions exist even when the prescribed measure is not symmetric under reflection through the origin.",
-    "why": "The problem was described as unsolved in the non-even case, so removing the evenness assumption addresses a known gap in the L^p Minkowski-type theory. The link to fully nonlinear PDEs suggests relevance to the analysis of such equations, though the text does not spell out wider applications, so the broader significance is uncertain.",
+    "ai": true,
     "background": "- Convex body: a solid shape with no dents, described by its support function (how far its flat supporting planes sit from the origin in each direction).\n- Surface area measure: a way of assigning weight to directions on the sphere according to how the boundary of a convex body spreads over them. The k-th version generalizes ordinary surface area.\n- L^p version: a family of measures indexed by p, generalizing the classical case (p = 1).\n- Even vs. non-even: \"even\" means symmetric under x to -x; the non-even case is harder because the usual tools assume this symmetry.\n- Christoffel-Minkowski problem: asks which prescribed measures on the sphere are the surface area measure of some convex body.\n- Elementary symmetric function: a standard polynomial in eigenvalues; the fully nonlinear PDE is built from it.\n- Degree theory: a topological counting tool that guarantees a solution exists for certain nonlinear equations.\n- Weak solution: a solution in a generalized sense, not necessarily twice differentiable.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves solvability of the non-even L^p Christoffel-Minkowski problem for the k-th L^p surface area measure when 1<p<k+1, using degree theory and an approximation argument, and obtains a weak solution to an associated fully nonlinear PDE involving the k-th elementary symmetric function.",
+    "plain": "The paper asks when a given way of spreading \"surface weight\" over the directions around a convex shape can be produced by an actual convex body. This is a geometric inverse problem: start from a prescribed measure and find a shape that generates it. The authors show that, under a structural convexity condition and for a range of exponents p, solutions exist even when the prescribed measure is not symmetric under reflection through the origin.",
+    "why": "The problem was described as unsolved in the non-even case, so removing the evenness assumption addresses a known gap in the L^p Minkowski-type theory. The link to fully nonlinear PDEs suggests relevance to the analysis of such equations, though the text does not spell out wider applications, so the broader significance is uncertain."
    },
    "abstract": "This paper studies the unsolved non-even $L^p$ Christoffel--Minkowski problem associated with the $k$-th $L^p$ surface area measure for $1<p<k+1$. We first obtain smooth solutions to certain dual Christoffel--Minkowski type problems by degree theory. We then use an approximation argument to establish the solvability of this problem under a structural convexity condition for $1<p<k+1$, where the prescribed measure is not assumed to be even. Our approach yields a weak solution to a fully nonlinear partial differential equation associated with the $k$-th elementary symmetric function. Moreover, a structural condition satisfied by the densities of uniformly controlled convex bodies for sufficiently large $p$ is derived as well.",
    "source": "arxiv"
@@ -38,12 +81,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper proves comparison principles, existence and uniqueness, and discount-independent Lipschitz estimates for nonlocal, possibly degenerate viscous Hamilton-Jacobi equations with space-dependent jump measures defined on abstract measurable spaces, on the torus and, under an extra condition on large jumps, on the whole space.",
-    "plain": "This is a mathematical study of a type of equation that describes optimal control problems where a process can both drift smoothly and make sudden jumps, with the jump rules varying from place to place. The authors work with very general descriptions of the jump measures, including ones with infinite total mass. They prove that solutions exist, are unique under the stated conditions, and stay Lipschitz (have bounded slope) in a way that does not blow up as a discount parameter changes.",
-    "why": "Results of this kind give the basic well-posedness and regularity theory needed before studying the equations further, such as their long-time behaviour or their use in control and games. The text does not indicate specific applications beyond these general settings, so the wider reach is uncertain.",
+    "ai": true,
     "background": "- Hamilton-Jacobi equation: a nonlinear PDE whose solution is often a value function, the best achievable cost in a control problem.\n- Viscous (second-order) term: a diffusion or random-noise term that smooths solutions.\n- Degenerate: the diffusion may vanish in some directions or places.\n- Superlinear coercivity: the Hamiltonian grows faster than linearly in the gradient, which keeps solutions controlled.\n- Nonlocal integro-differential operator (Lévy-Itô type): models jumps, where the value at a point depends on values elsewhere through an integral against a jump measure.\n- Comparison principle: if one function is a sub-solution and another a super-solution, the ordering holds, which gives uniqueness.\n- Discount factor: a penalty that weights future costs less; the Lipschitz bounds are uniform in it.\n- Lipschitz estimate: a bound on how fast the solution can change from point to point.\n- Torus vs whole space: periodic domain versus unbounded space.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves comparison principles, existence and uniqueness, and discount-independent Lipschitz estimates for nonlocal, possibly degenerate viscous Hamilton-Jacobi equations with space-dependent jump measures defined on abstract measurable spaces, on the torus and, under an extra condition on large jumps, on the whole space.",
+    "plain": "This is a mathematical study of a type of equation that describes optimal control problems where a process can both drift smoothly and make sudden jumps, with the jump rules varying from place to place. The authors work with very general descriptions of the jump measures, including ones with infinite total mass. They prove that solutions exist, are unique under the stated conditions, and stay Lipschitz (have bounded slope) in a way that does not blow up as a discount parameter changes.",
+    "why": "Results of this kind give the basic well-posedness and regularity theory needed before studying the equations further, such as their long-time behaviour or their use in control and games. The text does not indicate specific applications beyond these general settings, so the wider reach is uncertain."
    },
    "abstract": "We study a class of nonlocal, possibly degenerate second-order Hamilton-Jacobi equations, with a Hamiltonian which is superlinearly coercive in the gradient variable and an integro-differential operator of L\\'evy-It\\^o type, in which both the jump function and the measures depend on the space variable, and the measures are defined on an abstract measurable space. The assumptions on the nonlocal term are formulated in integral form and allow for measures with infinite mass. When the equation is posed on the $d$-dimensional torus, we establish a comparison principle, existence and uniqueness of solutions in the discounted case, and Lipschitz estimates which are independent of the discount factor. Under an additional condition on the measure of the set of large jumps, the comparison principle, the existence and uniqueness result and the Lipschitz regularity of bounded uniformly continuous solutions are extended to equations posed in the whole space.",
    "source": "arxiv"

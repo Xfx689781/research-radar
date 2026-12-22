@@ -1,7 +1,52 @@
 {
  "slug": "theory-of-computation",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.30992",
+   "title": "Better Approximation algorithms for the Unit-supply Generalized Bin Covering Problem",
+   "url": "https://arxiv.org/abs/2612.30992",
+   "authors": [
+    "Guochuan Zhang",
+    "Yifan Zhao"
+   ],
+   "label": "arXiv:2612.30992v1",
+   "primary_category": "cs.DS",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "This paper gives a (1/2 - ε)-approximation for the unit-supply generalized bin covering problem, improving the previous best ratio of 1/5, and an asymptotic PTAS with additive loss O(ε^-3) times the maximum bin profit.",
+    "plain": "The problem asks how to pack items into a limited set of bins, each bin type available only once, so that the total profit from bins that get filled to their required capacity is as large as possible. The authors give a practical method that is guaranteed to reach about half of the best possible profit (up to any small constant loss chosen in advance), up from a previously known guarantee of one fifth. They also describe a scheme that gets arbitrarily close to optimal for large inputs, with an error term that is small relative to the largest single bin profit.",
+    "why": "The gap between the old guarantee of 1/5 and the new 1/2 is substantial, and the paper states that the new ratio nearly matches a known lower bound on what is achievable unless P = NP, so the result is close to the limit of what a polynomial-time method can guarantee. The text does not discuss applications, so its practical reach is unclear from this abstract alone.",
+    "background": "- Approximation algorithm: a fast procedure that is guaranteed to find a solution within a stated fraction of the best possible value, rather than the exact optimum.\n- Bin covering: items are placed into bins, and a bin only counts if its total item size reaches a threshold (its capacity); the aim is to cover as many (or as valuable) bins as possible.\n- Generalized version: each bin type has its own capacity and profit, rather than all bins being identical.\n- Unit supply: each bin type can be used at most once, unlike the unbounded-supply version where bin types can be reused.\n- P ≠ NP: a widely believed assumption that some problems cannot be solved exactly by fast algorithms; inapproximability bounds rely on it.\n- PTAS (polynomial-time approximation scheme): a family of algorithms that can get within any chosen accuracy of optimal, with running time polynomial in input size for each fixed accuracy.\n- Additive loss: an error measured as a fixed amount subtracted from the optimum, here scaled by the largest bin profit.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We study the Unit-supply Generalized Bin Covering Problem. Given a set of bin types and a set of items, each bin has a capacity and a profit, and each item has a size. The goal is to assign each item to at most one bin to maximize the total profit of the bins whose capacities are covered by their assigned items. Unit supply means that each bin type is available only once, in contrast to the unbounded-supply model. The best known approximation ratio is $1/5$. In this paper, we give a $(1/2-\\epsilon)$-approximation algorithm for any constant $\\epsilon>0$, almost matching the $(1/2+\\epsilon)$ inapproximability bound assuming $P \\neq NP$. We also present an asymptotic $PTAS$ whose additive loss is $O(\\epsilon^{-3})$ times the maximum bin profit.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.31112",
+   "title": "The Query Complexity of Point Placement on the Line",
+   "url": "https://arxiv.org/abs/2612.31112",
+   "authors": [
+    "Nikhil S. Mande",
+    "Joe Morris",
+    "Anish Mukherjee"
+   ],
+   "label": "arXiv:2612.31112v1",
+   "primary_category": "cs.CG",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "This paper settles the nonadaptive query complexity of point placement on the line (exactly ⌈3(n-1)/2⌉ distance queries) and improves the best known bounds for adaptive deterministic algorithms, giving an 11n/9+O(1) upper bound and a (9n-4)/8 lower bound.",
+    "plain": "The problem asks how many distance measurements you must make to recover the exact layout of n unlabeled-in-position points on a line, where you only know distances between pairs and can't tell left from right or shift the whole picture. The authors show that for the case where all pairs are chosen in advance, exactly ⌈3(n-1)/2⌉ measurements are both needed and enough, closing a gap that had stood for about twenty years. For cases where each measurement can depend on earlier answers, they narrow the known range to between roughly 9n/8 and 11n/9 measurements.",
+    "why": "It resolves a specific open question posed by Damaschke in 2003 with matching upper and lower bounds, including constants. The lower bound also rules out n+o(n) deterministic queries even with unlimited rounds, which is a structural statement about how much information distance queries can give. The text does not discuss applications beyond this combinatorial setting, so broader relevance is unclear.",
+    "background": "- Point placement: recovering positions of points from measured pairwise distances, up to translation and reflection.\n- Query complexity: the minimum number of questions (here, distance measurements) needed in the worst case to solve a problem.\n- Nonadaptive vs adaptive: nonadaptive means all questions are fixed in advance; adaptive means later questions can use earlier answers. Rounds count how many batches of parallel questions are used.\n- Deterministic algorithm: one that always makes the same choices given the same answers, with no randomness.\n- Big-O and additive constants: notation for bounds up to a fixed offset or lower-order term; \"closing the gap including additive constants\" means the exact count is pinned down.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In the point placement problem on the line, an algorithm must reconstruct $n$ distinct labeled points, up to translation and reflection, by querying pairwise distances. Damaschke [Discrete Applied Mathematics, 2003] asked how many queries suffice when all pairs must be chosen in advance. For over two decades, his lower bound of $4n/3$ and upper bound of $8n/5$ remained the best known up to additive constants. We close the gap completely (including additive constants) by improving both the upper and the lower bound: for every $n\\geq 3$, $\\lceil 3(n-1)/2\\rceil$ queries are necessary and sufficient. We also show that every nonadaptive query set that just identifies the two extreme labels suffices to reconstruct the entire placement. For fully adaptive deterministic algorithms, we improve the state-of-the-art upper bound from $5n/4+O(\\sqrt{n})$, due to Chin, Leung, Sung, and Yiu [WABI'07], to $11n/9+O(1)$. We also prove that every such adaptive deterministic algorithm requires at least $\\lceil(9n-4)/8\\rceil$ queries in the worst case. This is the first lower bound to rule out $n+o(n)$ deterministic queries even with an unrestricted number of rounds.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.31242",
    "title": "A near-linear $(1+\\epsilon)$-approximation for MVC in Congest",
@@ -13,12 +58,12 @@
    "primary_category": "cs.DS",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "A deterministic (1+ε)-approximation for minimum vertex cover in the CONGEST model running in O(n log(n)/ε) rounds, beating the near-quadratic lower bound that applies to exact solutions and making the bound strictly below 2 achievable with near-linear rounds.",
-    "plain": "The paper studies how a network of computers can cooperate to find a small set of nodes that touches every connection in the network, where each computer only talks to its direct neighbours. The authors give a method that gets within a factor of (1+ε) of the best possible size, and it finishes in a number of communication rounds that grows roughly linearly with the number of nodes. Earlier work showed that finding the exact answer needs close to quadratically many rounds, and fast methods were only known for a cruder factor-of-2 answer.",
-    "why": "It shows that a noticeably better approximation is possible much faster than previously thought, which narrows the gap between what distributed algorithms can and cannot do. The text does not say how practical the method is or what other problems it might transfer to.",
+    "ai": true,
     "background": "- Vertex cover: a set of nodes such that every edge in the network has at least one endpoint in the set; the goal is to make it as small as possible.\n- Approximation factor: an answer guaranteed to be within a multiplicative factor of the optimum; (1+ε) means within a small chosen margin ε above optimal.\n- CONGEST model: a synchronous distributed setting where each node exchanges small messages with its neighbours per round; the cost is measured in rounds.\n- Round complexity: how many communication rounds an algorithm needs, as a function of network size n.\n- Lower bound Ω̃(n²): a result that no algorithm can do much better than near-quadratic rounds for exact solutions.\n- Deterministic: the algorithm uses no random choices, so its behaviour is fixed for a given input.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A deterministic (1+ε)-approximation for minimum vertex cover in the CONGEST model running in O(n log(n)/ε) rounds, beating the near-quadratic lower bound that applies to exact solutions and making the bound strictly below 2 achievable with near-linear rounds.",
+    "plain": "The paper studies how a network of computers can cooperate to find a small set of nodes that touches every connection in the network, where each computer only talks to its direct neighbours. The authors give a method that gets within a factor of (1+ε) of the best possible size, and it finishes in a number of communication rounds that grows roughly linearly with the number of nodes. Earlier work showed that finding the exact answer needs close to quadratically many rounds, and fast methods were only known for a cruder factor-of-2 answer.",
+    "why": "It shows that a noticeably better approximation is possible much faster than previously thought, which narrows the gap between what distributed algorithms can and cannot do. The text does not say how practical the method is or what other problems it might transfer to."
    },
    "abstract": "Finding a minimum vertex cover in the distributed Congest model requires $\\tilde{\\Omega}(n^2)$ rounds [Abboud, Censor-Hillel, Khoury and Paz, TALG 2021]. Fast algorithms are known for a $2$-approximation. For constant approximation factors strictly below $2$, it was unclear whether a near-quadratic number of rounds is necessary. We give a deterministic $(1+\\varepsilon)$-approximation algorithm for minimum vertex cover in Congest that runs in $O(n\\log(n)/\\varepsilon)$ rounds, going below a near-quadratic complexity for any constant approximation factor strictly between $1$ and $2$.",
    "source": "arxiv"
@@ -35,12 +80,12 @@
    "primary_category": "cs.CC",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper proposes the pw-ETH, a hypothesis that 3-SAT needs roughly 2^pw time (pw = pathwidth), and shows it is equivalent to XNLP not being contained in FPT, so lower bounds for many parameterized problems follow from it.",
-    "plain": "Computer scientists often prove that certain problems cannot be solved faster than some time bound, but those proofs rest on unproven assumptions. This paper proposes a new assumption, tied to how hard a problem is when its input is arranged as a long chain, and argues it is the right one for a common style of step-by-step computation. The authors show that this assumption is equivalent to a statement about a complexity class called XNLP, and that many known lower bounds in parameterized complexity can be rephrased in terms of it.",
-    "why": "The text argues that after a recent claimed falsification of the Exponential Time Hypothesis, it is useful to rest lower bounds on assumptions that are more defensible and to organize them into tiers of confidence. The claimed link to XNLP and the W-hierarchy is the main technical point, but the text gives no independent assessment of how well the pw-ETH will hold up, so its ultimate standing is uncertain.",
+    "ai": true,
     "background": "- Exponential Time Hypothesis (ETH): the working belief that 3-SAT (a standard Boolean satisfiability problem) cannot be solved in subexponential time, i.e. time 2^(o(n)) for n variables.\n- Parameterized complexity: studies problems where a secondary number (the \"parameter\") is small, and asks how running time depends on it.\n- FPT (fixed-parameter tractable): problems solvable in time f(k)·poly(n) for a parameter k.\n- W-hierarchy and W[SAT]: a family of parameterized hardness classes; a collapse to FPT would be a major surprise.\n- Pathwidth: a measure of how \"path-like\" a graph's structure is; dynamic programming along a path decomposition is governed by it.\n- XNLP: a parameterized analogue of nondeterministic logspace computation, used as a framework for lower bounds.\n- Lower bound: a proven limit saying a problem cannot be solved faster than a given time, under an assumption.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes the pw-ETH, a hypothesis that 3-SAT needs roughly 2^pw time (pw = pathwidth), and shows it is equivalent to XNLP not being contained in FPT, so lower bounds for many parameterized problems follow from it.",
+    "plain": "Computer scientists often prove that certain problems cannot be solved faster than some time bound, but those proofs rest on unproven assumptions. This paper proposes a new assumption, tied to how hard a problem is when its input is arranged as a long chain, and argues it is the right one for a common style of step-by-step computation. The authors show that this assumption is equivalent to a statement about a complexity class called XNLP, and that many known lower bounds in parameterized complexity can be rephrased in terms of it.",
+    "why": "The text argues that after a recent claimed falsification of the Exponential Time Hypothesis, it is useful to rest lower bounds on assumptions that are more defensible and to organize them into tiers of confidence. The claimed link to XNLP and the W-hierarchy is the main technical point, but the text gives no independent assessment of how well the pw-ETH will hold up, so its ultimate standing is uncertain."
    },
    "abstract": "The recently claimed falsification of the Exponential Time Hypothesis (ETH) has been particularly devastating for parameterized complexity. Taking this lesson to heart, we posit that it is important to not only verify which lower bounds can be recovered from surviving hypotheses, but also to focus on a program that will classify lower bounds into equivalence classes of increasing solidity. In this vein, we put forward as a building block the pw-ETH, which is the hypothesis that 3-SAT cannot be solved in time $2^{o(pw)} n^{O(1)}$. Our thesis is that this is the \"correct\" hypothesis for lower bounds involving dynamic programming over a linear structure. This intuition closely links the pw-ETH to the class XNLP. More strongly, we show that the pw-ETH is equivalent to the hypothesis that XNLP is not contained in FPT. We therefore establish that in order to falsify the pw-ETH one would need to collapse W[SAT], and with it all the W-hierarchy, to FPT. By reusing previous reductions from the XNLP literature and previous work on the strong variant of the pw-ETH, we show that lower bounds for numerous fundamental problems in parameterized complexity are in fact equivalent to the pw-ETH.",
    "source": "arxiv"

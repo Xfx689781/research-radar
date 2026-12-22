@@ -1,7 +1,88 @@
 {
  "slug": "mental-health",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.19.26370977",
+   "title": "The Rise in Depression During Medical Internship is Not Explained by Fatigue and is Closely Linked to Anxiety",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.19.26370977v1",
+   "authors": [
+    "Nguyen, T.",
+    "Ivoska, S.",
+    "Bae, S.",
+    "Wen, S.",
+    "Katta, A.",
+    "Parra, M.",
+    "St Clair, N."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.19.26370977 v1",
+   "primary_category": "psychiatry and clinical psychology",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "Longitudinal Intern Health Study data (up to 26,316 interns, 92,630 surveys, 2007–2023) tracking PHQ-9 depression and GAD-7 anxiety screens across the first residency year, testing whether the rise in depressive symptoms is explained by fatigue and whether early anxiety predicts later depression.",
+    "plain": "Starting residency is a demanding first year of hospital training for newly graduated doctors, and many of them develop depression. This study followed large groups of interns through their first year using repeated questionnaires. It found that the share screening positive for depression rose from about 4.8% before internship to about 18% at month 3 and about 20% at month 6, then leveled off. The rise stayed about the same even when questions about tiredness and sleep were removed, and interns who screened positive for anxiety at month 3 were more likely to screen positive for depression later in the year.",
+    "why": "Depression among medical trainees is common, and this work points to a specific early window (the first three months) and to anxiety as a possible early warning sign, which could help decide when and how to offer support. The text does not show whether support based on these signals would actually reduce depression, so that remains an open question.",
+    "background": "- Medical internship is the first year of hospital training after medical school, often with long hours and heavy workloads.\n- PHQ-9 is a standard 9-item questionnaire for depression; a score of 10 or more is used as a screening cutoff for a positive result.\n- GAD-7 is a standard 7-item questionnaire for anxiety; a score of 10 or more is used as a screening cutoff here.\n- A screen is not a diagnosis; it flags people who may need a closer clinical assessment.\n- Correlation (r = 0.73) describes how closely two scores move together; it does not show one causes the other.\n- \"Adjusted odds\" means the likelihood after statistically accounting for other factors; the text does not list those factors.\n- Excluding tiredness and sleep items tests whether the depression rise is just physical exhaustion being counted as depression.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Despite how common depression is among medical interns, there is still a lack of understanding of how individual depressive symptoms evolve during training or identifying early indicators that precede elevated risk. To help bridge this gap, we analyzed longitudinal survey data from the Intern Health Study (up to 26,316 interns across 92,630 surveys from 2007 to 2023) to characterize the direction of depressive and anxiety symptoms across the first year of residency. Positive depression screening rates (PHQ-9 [&ge;] 10) nearly quadrupled from 4.8% before internship to 18.4% at month 3, which peaked at 20.5% at month 6 before leveling off through month 12. Importantly, this trend remained virtually unchanged after excluding tiredness and sleep variables from the PHQ-9 (20.3% at month 6), suggesting that the increase is not explained by physical exhaustion alone. Additionally, depression and anxiety scores correlated strongly at month 6 (r = 0.73), and interns who screened positive for anxiety at month 3 (GAD-7 [&ge;] 10) had nearly twice the adjusted odds of subsequently screening positive for depression later in the year (49.3% vs. 19.9%). By identifying this early three-month escalation window and the prospective link with anxiety, these findings potentially contribute to constructing a framework for, when, and how targeted mental health support can best reach at-risk interns.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.19.26370502",
+   "title": "Mapping the role of GAD65-antibodies in temporal lobe epilepsy surgery: a systematic review and multicenter Italian cohort",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.19.26370502v1",
+   "authors": [
+    "Di Giacomo, R.",
+    "Burini, A.",
+    "Lanzante, M.",
+    "Barba, C.",
+    "Ferri, L.",
+    "Martinoni, M.",
+    "Pelliccia, V.",
+    "Andreetta, F.",
+    "Battaglia, G.",
+    "Biancheri, D.",
+    "Bruschi, G.",
+    "Callipo, F.",
+    "Castana, L.",
+    "Cereda, G.",
+    "de Curtis, M.",
+    "Del Sole, A.",
+    "Di Vito, L.",
+    "Didato, G.",
+    "Doccini, V.",
+    "Doniselli, F.",
+    "Ferrario, R.",
+    "Giordano, F.",
+    "Giovannelli, G.",
+    "Guerrini, R.",
+    "Maccanti, G.",
+    "Madeira, R. M.",
+    "Parente, A.",
+    "Pasini, E.",
+    "Pastori, C.",
+    "Rizzi, M.",
+    "Sartori, I.",
+    "Savoldi, A. P.",
+    "Tassi, L.",
+    "Deleo, F."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.19.26370502 v1",
+   "primary_category": "neurology",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "A systematic review of 84 published surgically treated GAD65-antibody-associated temporal lobe epilepsy cases, plus a 9-patient Italian multicenter cohort, reports poor seizure freedom after resective surgery and low pre-operative antibody detection, and argues for routine GAD65 antibody screening.",
+    "plain": "Some people with a hard-to-control form of epilepsy that starts in the temporal lobe (one side of the brain, near the ears) carry antibodies from their immune system that target an enzyme in nerve cells called GAD65. This study pooled published cases and a small group of Italian patients who had brain surgery for this epilepsy. Most did not become seizure-free after surgery, and the antibodies were often not spotted before the operation.",
+    "why": "Surgery is one of the main options for drug-resistant epilepsy, so knowing how well it works in a specific immune-linked subgroup matters for patient counseling and testing. The authors suggest routine antibody screening, but the evidence rests on small, retrospective data, so this is a hypothesis to test rather than settled practice.",
+    "background": "- Temporal lobe epilepsy (TLE): seizures starting in the temporal lobe; drug-resistant cases are sometimes treated by surgically removing the affected tissue (resective surgery).\n- Seizure outcome scales: Engel I and ILAE 1-2 are standard grades for \"seizure-free or nearly so\" after surgery.\n- GAD65 antibodies: immune proteins aimed at glutamic acid decarboxylase 65, an enzyme involved in making the calming chemical GABA; they can be linked to autoimmune epilepsy and related conditions such as stiff-person syndrome and cerebellar ataxia.\n- Hippocampal sclerosis (HS) type 3: a pattern of scarring in the hippocampus seen on tissue examination.\n- Systematic review and PRISMA/PROSPERO: a structured literature search and a registered protocol, which reduce selection bias.\n- Retrospective cohort: patients identified from past records, so results can be affected by missing data.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Background: Resective surgery outcomes in GAD65 antibody-associated temporal lobe epilepsy (GAD-TLE) remain poorly defined due to sparse single-center data. Methods: We conducted a PRISMA-compliant systematic review (PROSPERO: CRD420261401883) of surgically treated GAD-TLE patients and assembled a multicenter cohort through the Epilepsy Surgery Commission of the Italian League Against Epilepsy (LICE). Data were then analyzed separately. Results: We collected 84 patients from the systematic review and 9 from LICE survey; 89% and 90% of the patients were females, respectively. In the systematic review, post-surgical favorable seizure outcome (Engel I/ILAE 1-2) was 15% with median seizure onset 22 years, median age at surgery 29 years, median follow-up 37 months. Associated autoimmune diseases were reported in 61% of patients with available data. GAD65-Ab positivity was known pre-operatively in 26% of patients. Hippocampal Sclerosis (HS) type 3 was overrepresented (12% of histopathology) and tissue inflammation was described in 50% of patients with histological data. In the LICE cohort (median seizure onset 29 years, median age at surgery 36 years, follow-up 58 months), positive seizure outcome was reached in 44% of patients. Autoimmune comorbidity occurred in 56% of patients. GAD-Ab positivity was known pre-operatively in 33% of patients. HS type 3 represented 22% of histopathology and tissue inflammation was described only in 1 patient (11%). Cerebellar-ataxia and stiff-person syndrome have been reported in 8/84 patients of the systematic review and 2/9 patients of the LICE group. Besides GAD65-Ab positivity, neither cohort demonstrated other significant clinical, serological, or radiological predictors of surgical outcome. Conclusions: Epilepsy surgery in GAD-TLE yields unsatisfactory seizure-freedom rates in both the literature and a retrospective Italian cohort compared to TLE patients at large. These results and low pre-operative antibody recognition reinforce the need for routine serological screening for GAD65-Ab especially in women with nonlesional TLE, onset in young adulthood and autoimmune comorbidities.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.21.26370904",
    "title": "Understanding Social Intentions in Parkinson's Disease: Evidence from Eye Tracking",
@@ -20,12 +101,12 @@
    "primary_category": "neurology",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "A small eye-tracking study comparing 14 people with Parkinson's disease and 14 healthy controls on how they judge whether a speaker means a remark literally, and how they look at faces during short social video clips.",
-    "plain": "People with Parkinson's disease had more trouble than healthy adults deciding whether a speaker meant what they said, especially for literal negative remarks and teasing. They also looked at faces less and at the rest of the scene more while watching short videos of conversations, though this looking pattern did not explain which answers they got right.",
-    "why": "It suggests that understanding social meaning in Parkinson's may involve more than simply not looking at faces, which matters for how these difficulties are understood and possibly assessed. The sample is very small (14 per group), so the findings are preliminary and would need replication in larger studies.",
+    "ai": true,
     "background": "- Parkinson's disease is a neurological condition best known for movement problems, but it can also affect thinking, mood and communication.\n- Speaker intention: what a person really means, which can differ from the literal words (for example sarcasm or teasing).\n- Eye tracking: a method that records where and how long a person looks, and how their gaze moves (fixations, saccades, switches between people).\n- Mixed-effects models: statistical models that account for repeated measurements from the same people and the same videos.\n- The study used a database of 96 short videos and measured cognition with a brief language-based screening test and depression with a questionnaire for older adults.\n- Key finding: attention to faces was reduced in the PD group, but within the group, moment-to-moment gaze was not linked to accuracy.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A small eye-tracking study comparing 14 people with Parkinson's disease and 14 healthy controls on how they judge whether a speaker means a remark literally, and how they look at faces during short social video clips.",
+    "plain": "People with Parkinson's disease had more trouble than healthy adults deciding whether a speaker meant what they said, especially for literal negative remarks and teasing. They also looked at faces less and at the rest of the scene more while watching short videos of conversations, though this looking pattern did not explain which answers they got right.",
+    "why": "It suggests that understanding social meaning in Parkinson's may involve more than simply not looking at faces, which matters for how these difficulties are understood and possibly assessed. The sample is very small (14 per group), so the findings are preliminary and would need replication in larger studies."
    },
    "abstract": "Objective: Parkinson's disease (PD) can affect ability to interpret speaker's communicative intentions, but it remains unclear whether these difficulties are associated with differences in visual attention to social cues. We examined speaker intention interpretation and visual attention during social interactions in individuals with PD and investigated how these measures relate to cognitive functioning. Method: Fourteen individuals with PD and 14 healthy controls viewed 96 videos from the Relational Inference in Social Communication database. The videos depicted literal positive, literal negative, sarcastic, and teasing remarks, and participants judged whether each remark was meant literally while we recorded their eye movements. Participants also completed the Cognitive Linguistic Quick Test and the Geriatric Depression Scale. Data were analyzed with mixed-effects models. We also examined whether eye-movement behavior was associated with accuracy at the trial level. Results: Participants with PD were less accurate than controls for literal negative and teasing remarks. They made fewer fixations to faces, spent less viewing time on faces and more on other parts of the scene, oriented to speakers' faces more slowly, and switched gaze between speakers less often. Saccade per second and amplitude did not differ between groups. None of the eye- movement measures were significantly associated with accuracy at the trial level, and these associations did not differ significantly between groups. In the PD group, accuracy correlated with attention, memory, visuospatial, and composite cognitive scores, and the group difference in accuracy remained after controlling for cognition and depressive symptoms. Conclusions: Individuals with PD showed difficulties interpreting specific speaker intentions and attended less to faces during dynamic social interactions, despite no significant group differences in overall saccade rate or amplitude. Differences in visual attention were not associated with accuracy at the trial level, suggesting that reduced attention to faces alone may not explain the comprehension difficulties observed in PD. These difficulties may also be related to how individuals with PD integrate and interpret social cues.",
    "source": "medrxiv"
@@ -51,12 +132,12 @@
    "primary_category": "neurology",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "In ten people with Lennox-Gastaut syndrome, chronic bilateral thalamocortical recordings show circadian and multi-day cycles synchronizing epileptic activity and seizure timing across the network, with some cycle measures linked to neurostimulation response.",
-    "plain": "Seizures are often thought to strike at random, but this study asks whether they follow repeating rhythms over the day and over several days. Using brain recordings from implanted stimulation devices in ten people with a hard-to-treat childhood epilepsy, the authors found that daily and multi-day cycles lined up epileptic activity across the cortex and thalamus (a deep brain relay structure) on both sides of the brain. Seizures tended to cluster during the rising phase of the multi-day cycles, and the strength of these rhythms was related to how much seizures decreased with stimulation.",
-    "why": "If seizure timing follows predictable network-wide cycles, these rhythms could help forecast high-risk days and guide treatment timing. The text reports these links, but the sample is only ten people and the claim that the cycles are clinically relevant biomarkers needs confirmation in larger studies.",
+    "ai": true,
     "background": "- Epilepsy: a condition with recurring seizures caused by abnormal bursts of electrical activity in the brain.\n- Lennox-Gastaut syndrome: a severe, drug-resistant childhood epilepsy often involving networks spread across the brain rather than one focal spot.\n- Thalamocortical network: connections between the thalamus (a deep relay hub) and the cortex (the brain's outer layer); seizures in such networks can involve both.\n- Circadian cycle: a roughly 24-hour rhythm. Multidien cycle: a rhythm lasting several days to weeks.\n- Corpus callosotomy: surgery cutting the bundle linking the two hemispheres, used to limit seizure spread.\n- Neurostimulation: delivering electrical pulses to the brain to reduce seizures.\n- Biomarker: a measurable signal that indicates a disease state or predicts its course.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In ten people with Lennox-Gastaut syndrome, chronic bilateral thalamocortical recordings show circadian and multi-day cycles synchronizing epileptic activity and seizure timing across the network, with some cycle measures linked to neurostimulation response.",
+    "plain": "Seizures are often thought to strike at random, but this study asks whether they follow repeating rhythms over the day and over several days. Using brain recordings from implanted stimulation devices in ten people with a hard-to-treat childhood epilepsy, the authors found that daily and multi-day cycles lined up epileptic activity across the cortex and thalamus (a deep brain relay structure) on both sides of the brain. Seizures tended to cluster during the rising phase of the multi-day cycles, and the strength of these rhythms was related to how much seizures decreased with stimulation.",
+    "why": "If seizure timing follows predictable network-wide cycles, these rhythms could help forecast high-risk days and guide treatment timing. The text reports these links, but the sample is only ten people and the claim that the cycles are clinically relevant biomarkers needs confirmation in larger studies."
    },
    "abstract": "Seizures in epilepsy canonically occur at random, but recent studies involving focal epilepsy have revealed that cycles of epileptiform brain activity organize seizure timing. However, whether these cycles are local properties of seizure foci or distributed, network-level phenomena is unknown. To address this, we leveraged a unique dataset of chronic, intracranial, bilateral thalamocortical recordings from an implanted neurostimulation device in ten individuals with Lennox-Gastaut syndrome, a secondary network epilepsy. Circadian and multidien (multi-day) cycles synchronized epileptic discharges across cortex and thalamus in both hemispheres, and synchrony was reduced in the setting of interhemispheric disconnection by corpus callosotomy. Seizures occurred preferentially on rising phases of multidien cycles, and thalamic cycles reliably forecasted days with highest seizure frequency in a subset of individuals. The relative strength of circadian and multidien cycles predicted seizure reduction with neurostimulation. Thus, seizure cycles are coordinated across bilateral thalamocortical networks and represent clinically relevant disease biomarkers.",
    "source": "medrxiv"
@@ -1874,84 +1955,6 @@
     "why": "If a blood-flow problem in the brain contributes to restless legs, that would add a possible vascular cause to a condition usually treated as neurological or iron-related. The effect is small, though, and the study is observational, so it only suggests a link and cannot show that narrowed arteries cause the condition. The authors themselves call for prospective studies."
    },
    "abstract": "Background: Restless legs syndrome (RLS) is a common neurological disorder with established links to atherosclerotic disease and secondary causes such as ischemic stroke. Hypothesizing that internal carotid artery stenosis (CAS) could induce secondary RLS through chronic hypoperfusion or microemboli to dopaminergic subcortical structures, even without overt stroke, we investigated the association between bilateral CAS and RLS. Methods: A retrospective propensity score-matched case-control study was conducted using the TriNetX Global Health Research Network. Cases (n=58,382) had bilateral CAS/occlusion (ICD-10-CM I65.23); controls (n=58,382) had atherosclerosis without CAS. Patients were excluded for prior stroke/TIA, iron deficiency, antipsychotic use, and other secondary RLS causes. Cases and controls were 1:1 matched on age, race/ethnicity, chronic kidney disease, peripheral neuropathy, peripheral artery disease, Parkinson's disease, and SSRI use. The outcome was RLS diagnosis (G25.81), assessed via conditional logistic regression. Results: RLS was diagnosed in 1,154 (1.977%) patients with bilateral CAS/occlusion versus 1,060 (1.816%) controls, yielding an absolute risk difference of 0.161% (95% CI 0.005-0.317%; p=0.0437). The adjusted odds ratio was 1.09 (95% CI 1.002-1.186), indicating a modest but significant association. Conclusion: Severe bilateral CAS/occlusion is associated with a small but statistically significant increase in RLS risk, independently of overt cerebrovascular events and known confounders. These findings support a potential vascular contribution to RLS pathogenesis, possibly through subclinical hypoperfusion affecting basal ganglia dopaminergic pathways. Prospective studies are needed to explore causality, dose-dependency, and the impact of carotid revascularization.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.19.26368410",
-   "title": "Microstructure predicts cognition following deep brain stimulation in Parkinson's disease",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.19.26368410v1",
-   "authors": [
-    "Chen, L.",
-    "Witt, L.",
-    "Calvano, A.",
-    "Bopp, M. H. A.",
-    "Nimsky, C.",
-    "Dafsari, H. S.",
-    "Timmermann, L.",
-    "Pedrosa, D. J.",
-    "Belke, M.",
-    "Loehrer, P. A."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.19.26368410 v1",
-   "primary_category": "neurology",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- Parkinson's disease: a progressive neurological disorder affecting movement, with growing non-motor symptoms including cognition.\n- Deep brain stimulation (DBS): surgically implanted electrodes that send electrical pulses into a deep brain target; here the subthalamic nucleus (STN).\n- Cognitive decline: worsening of thinking skills such as attention, memory and planning.\n- Diffusion MRI: an MRI technique that measures how water molecules move in brain tissue, reflecting tissue structure.\n- NODDI-DTI: two diffusion-MRI models; they estimate fibre organisation and tissue density/complexity in more detail than standard imaging.\n- Brain networks: groups of regions that work together, here frontoparietal/attentional, default mode/limbic, and ventral associative/visual.\n- Voxel-wise analysis: comparing brain imaging values at every small 3D point across the brain.\n- Open-label: patients and clinicians knew the treatment given; no control group blinding is implied.",
-    "difficulty": "research-level",
-    "one_liner": "A prospective open-label study of 40 Parkinson's patients using NODDI-DTI diffusion MRI finds that preoperative white-matter and grey-matter microstructure within three large-scale brain networks is associated with greater cognitive decline six months after subthalamic nucleus deep brain stimulation.",
-    "plain": "Deep brain stimulation is an implanted electrode treatment that eases movement and other symptoms in advanced Parkinson's disease, but about 15 to 20 percent of patients have thinking abilities worsen afterward. Researchers scanned 40 patients' brains with a special MRI method before surgery and again tested their thinking six months later. They found that poorer tissue quality in several brain networks before surgery was linked to bigger declines in cognition.",
-    "why": "If brain scans taken before surgery can flag who is at risk of thinking decline, clinicians could counsel patients more individually and monitor them more closely. The text suggests the findings point to both existing disease damage and the stimulation itself as contributors, but the study's size and open-label design mean the predictive value still needs confirmation in other groups."
-   },
-   "abstract": "Deep brain stimulation of the subthalamic nucleus (STN-DBS) effectively treats motor and non-motor symptoms in advanced Parkinson's disease (PD). However, 15-20 % of patients experience postoperative cognitive decline and identifying preoperative markers remains an unmet clinical need. In this prospective open-label study, we employed NODDI-DTI to investigate whether cerebral microstructure predicts cognitive outcomes following STN-DBS. Forty PD patients underwent diffusion MRI and neuropsychological assessments at preoperative baseline and 6-month follow-up. A whole-brain voxel-wise analysis related microstructural metrics to postoperative cognitive change. Compromised microstructure within three large-scale networks - the frontoparietal/attentional, default mode/limbic, and ventral associative/visual networks - was associated with greater postoperative cognitive decline. These findings suggest that both disease-related network degeneration and stimulation acting on compromised circuits may contribute to postoperative cognitive decline. In conclusion, preoperative evaluation of microstructural integrity may help identify patients at risk for postoperative cognitive decline, supporting individualised counselling and targeted behavioural monitoring after STN-DBS.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.18.26368420",
-   "title": "Plasma neurodegeneration biomarkers and clinical progression in early sporadic Parkinson's disease",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.18.26368420v1",
-   "authors": [
-    "Tropea, T. F.",
-    "Coughlin, D. G.",
-    "Brooker, S. M.",
-    "Chatterjee, K.",
-    "Johnson, N. S.",
-    "Marshall, M.",
-    "Nair, A.",
-    "Flores, J. E.",
-    "Lafontant, D.-E.",
-    "Coffey, C. S.",
-    "Kirmess, K. M.",
-    "West, T.",
-    "Verghese, P. B.",
-    "Russ, K. A.",
-    "Morris, A.",
-    "Lu, M.",
-    "Iaccarino, L.",
-    "Aldea-Stevenson, P.",
-    "Flitter, M.",
-    "Beck, R.",
-    "Hutten, S.",
-    "Chahine, L. M.",
-    "Weintraub, D.",
-    "Foroud, T.",
-    "Simuni, T.",
-    "Marek, K.",
-    "Merchant, K.",
-    "The Parkinson's Precision Medicine Initiative,"
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.18.26368420 v1",
-   "primary_category": "neurology",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- Parkinson's disease: a progressive brain disorder affecting movement, with cognitive and balance problems over time.\n- Alpha-synuclein seed amplification assay (aSyn-SAA): a lab test on spinal fluid that detects misfolded alpha-synuclein protein, used here to confirm the disease biology.\n- Sporadic: not caused by a known inherited gene change.\n- Plasma biomarkers: molecules measured in a blood sample that reflect activity or damage in tissues such as the brain.\n- P-tau217: a form of tau protein linked to brain changes, often studied in Alzheimer's disease.\n- NfL (neurofilament light chain): a protein released when nerve fibres are damaged.\n- GFAP: a protein from support cells (astrocytes) in the brain, rising with injury or inflammation.\n- Amyloid-beta (Aβ40, Aβ42): proteins that can accumulate in the brain; measured only in the Parkinson's group.\n- PPMI (Parkinson's Precision Medicine Initiative): a large longitudinal study that collects detailed clinical and biological data.\n- Tertiles: dividing participants into three equal-sized groups by biomarker level.\n- Hazard: the instantaneous risk of an event occurring over time, used in time-to-event models.",
-    "difficulty": "research-level",
-    "one_liner": "In early sporadic Parkinson's disease with confirmed alpha-synuclein seeding in CSF, baseline plasma P-tau217, NfL and GFAP levels were associated with later cognitive and balance decline in PPMI participants compared with healthy controls.",
-    "plain": "This study looks at simple blood tests that measure signs of nerve-cell damage in people with early Parkinson's disease, compared with healthy people. Researchers measured several proteins in blood samples taken at the start of the study and then tracked participants' thinking and balance for up to 11 years. They found that higher levels of three of these markers were linked to worse later outcomes in the Parkinson's group, though the blood levels themselves did not differ between the two groups.",
-    "why": "If blood markers can flag which early patients are likely to decline, they could help design clinical trials and guide care, but the text is an association study and does not show that the markers cause or can reliably predict decline for individuals. Its relevance to treatment decisions remains to be tested."
-   },
-   "abstract": "Objectives: Plasma neurodegeneration biomarkers offer an opportunity to characterize Parkinson's disease (PD) biology. The objective of this study was to investigate such biomarkers in deeply-phenotyped participants in Parkinson's Precision Medicine Initiative (PPMI). Methods: Baseline plasma samples from early (<2 years since diagnosis) sporadic PD participants with a positive CSF alpha-synuclein seed amplification assay (aSyn-SAA) and healthy controls (HC) with a negative aSyn-SAA test were utilized. Plasma P-tau217 (Roche Diagnostics), neurofilament light chain (NfL, Quanterix), glial fibrillary acidic protein (GFAP, Quanterix), and (PD only) amyloid-beta (A{beta}) levels (40 and 42, C2N Diagnostics) were measured. Clinical features at baseline and over up to 11 years were compared across biomarker tertiles in models controlling for age, sex, and baseline outcome variable. Results: The cohort was 97 HC and 523 PD and participants. Median [IQR] biomarker values (pg/mL) for HC and PD were P-tau217: 0.14 [0.06 -0.75], 0.15 [0.06 -0.90]; NfL: 10.6 [3.13 -49.85], 12.26 [3.77-62.67]; GFAP: 66.56 [19.75 -403.48], 87.19 [14.55 -531.82]; and in PD A{beta}40: 391.32 [209.95 -538.38]; A{beta}42: 42.74[27.75 -68.55]. No biomarkers differed between HC and PD. In PD, biomarkers were associated with age. In PD only, higher baseline levels of P-tau217 and NfL were associated with greater hazards of a worse cognitive and balance outcome. P-tau217, NfL, and GFAP levels were associated with change in cognitive score over time. Interpretation: Plasma P-tau217, NfL and GFAP levels in early, sporadic PD with confirmed synucleinopathy predict future cognitive and functional impairment, and these findings can inform clinical research design and clinical care.",
    "source": "medrxiv"
   }
  ]

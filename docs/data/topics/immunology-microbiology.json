@@ -1,7 +1,63 @@
 {
  "slug": "immunology-microbiology",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.18.775118",
+   "title": "Contrasting microbiome histories reveal distinct microbiome and host epigenetic development in the wood mouse",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775118v1",
+   "authors": [
+    "Wolf, S. E.",
+    "Bancroft, R. E.",
+    "Richards, J.",
+    "Little, T. J.",
+    "Pedersen, A. B.",
+    "Sweeny, A. R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.775118 v1",
+   "primary_category": "microbiology",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "In two related wood mouse colonies with different microbial histories, gut microbiome development and DNA methylation (epigenetic) patterns diverged over time, while average epigenetic-ageing rates stayed similar, with adult gut community composition linked to epigenetic age acceleration.",
+    "plain": "Researchers asked whether the gut bacteria a animal carries from its early life shape how its body ages. They compared two colonies of wood mice: one kept with wild-type gut bacteria, and one whose bacteria had been replaced by those of lab mice after birth. They tracked the gut microbes, chemical marks on DNA, and estimated \"epigenetic age\" in 45 mice at weaning and at 11 months.",
+    "why": "It explores whether an animal's microbial past leaves lasting traces on its host's ageing, a question relevant to how microbes and ageing may be linked. The text reports associations only, so it does not show that the bacteria cause the differences in ageing.",
+    "background": "- Gut microbiome: the community of bacteria and other microbes living in the gut.\n- DNA methylation: small chemical tags on DNA that can switch genes on or off without changing the genetic code; these are part of the \"epigenome\".\n- Epigenetic clock / epigenetic ageing: an estimate of biological age based on patterns of DNA methylation, which can differ from chronological age.\n- Epigenetic age acceleration: when the estimated biological age is higher than expected for chronological age.\n- Shannon diversity and phylogenetic diversity: measures of how varied a microbial community is, the latter also accounting for how related the species are.\n- Bray-Curtis gradient: a way of summarising how different communities are from each other, used here to order mice by microbial composition.\n- Caesarean rederivation: delivering animals by caesarean section to remove their native microbes, then rearing them with other microbes.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A microbiome's past may shape not only how it develops, but also how its host ages. We investigated this possibility in two closely related colonies of wood mice (Apodemus sylvaticus) with contrasting microbial histories: Wild-like mice that retain wild-associated gut communities in captivity, whereas Lab-like mice which were established through caesarean rederivation and fostering by conventional laboratory mice (Mus musculus domesticus). We assessed gut microbiomes, DNA methylation (DNAm), and epigenetic ageing at weaning and older adults (11 months) in 45 mice. Despite increasing overlap in their core microbiomes, the colonies maintained distinct community compositions. Shannon diversity increased in Wild-like mice, and phylogenetic diversity increased in both colonies over time. Although average epigenetic-ageing rates were comparable, Wild-like mice showed nearly twice the variability in individual ageing slopes and 14% greater genome-wide CpG methylation change, biased towards methylation gains. Mean methylation and methylation entropy also followed different developmental trajectories across colonies. Longitudinal microbiome changes were not significantly associated with methylation reorganization. However, adult microbial composition along one Bray-Curtis gradient was associated with epigenetic age acceleration, accounting for initial epigenetic age. Together, these findings suggest that contrasting microbial histories are associated with distinct patterns of microbial development and host epigenetic variation, without necessarily altering average epigenetic-ageing rates. Whether specific microbial functions contribute to these differences remains a key question for future research.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.18.775162",
+   "title": "Oxygen concentration alters host-pathogen dynamics during Salmonella infection of intestinal epithelial cells",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775162v1",
+   "authors": [
+    "Haenel, M.",
+    "Sey, A. A.",
+    "Meurer, M.",
+    "Lipinski, S.",
+    "Kuennemann, K.",
+    "Schwermann, N.",
+    "Hensel, M.",
+    "Lochner, M.",
+    "von Koeckritz-Blickwede, M.",
+    "Grassl, G."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.775162 v1",
+   "primary_category": "microbiology",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "In human colonic epithelial cells infected with Salmonella Typhimurium, lowering oxygen from atmospheric levels changed bacterial invasion, intracellular survival, host nitrogen-radical production, HIF-1 signalling, and bacterial cell division.",
+    "plain": "The gut lining sits in a steep oxygen gradient, but most lab infection experiments are run in ordinary air, which has far more oxygen than the gut does. This study grew a human intestinal cell line under normal air, low oxygen (1%), and no oxygen (0%) and then infected the cells with Salmonella. Low oxygen made the bacteria better at getting into cells, but it made them worse at surviving and multiplying inside.",
+    "why": "The results suggest that standard lab oxygen levels may give a misleading picture of how Salmonella infects the gut, which matters for how infection studies are designed. The text does not establish how these lab findings translate to infection in a living person.",
+    "background": "- Salmonella Typhimurium is a bacterium that causes intestinal infection, and it enters and lives inside gut lining cells.\n- Oxygen levels vary across the intestine; the lining is low in oxygen compared with air, which is about 21% oxygen.\n- Cell culture experiments usually run at atmospheric oxygen, which may not match conditions inside the body.\n- HIF-1 is a cell protein that switches on responses to low oxygen; cobalt chloride (CoCl2) is a chemical used to mimic low-oxygen signalling.\n- Reactive nitrogen species (RNS) are chemically reactive molecules that host cells produce to kill microbes.\n- Filamentation means bacteria grow into long, undivided threads, a sign that cell division is disrupted.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The intestinal epithelium resides within a steep oxygen gradient, yet standard in vitro infection models typically utilize atmospheric oxygen levels that fail to replicate this physiological environment. To address this discrepancy, we investigated how oxygen tension influences Salmonella Typhimurium (STm) infection dynamics using human colonic HT29-MTX-E12 cells under normoxia (~21% O2), hypoxia (1% O2), and anoxia (0% O2). We found that low oxygen concentration significantly enhanced STm invasiveness. In contrast, intracellular bacterial survival and replication were markedly impaired under oxygen limitation, associated with elevated host production of reactive nitrogen species (RNS). Infection induced HIF-1 stabilization, nuclear translocation and activity independent of oxygen levels; however, chemical stabilization of HIF-1 with CoCl2 significantly reduced intracellular bacterial loads, pointing towards an involvement of HIF-1 in bactericidal response in a context dependent manner. Furthermore, oxygen availability dictated intracellular STm morphology; while bacteria formed long filaments under normoxia, this filamentation was absent under oxygen limitation, indicating oxygen-dependent regulation of cell division. These findings underscore the critical impact of oxygen tension on bacterial virulence and host defense, highlighting the necessity of employing physiologically relevant oxygen conditions to accurately recapitulate host-pathogen interactions in vitro.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.14.773957",
    "title": "Siglecs in the Porcine Oviduct and Sialylated Ligands on Sperm: Roles in the Formation of an Immune-Quiescent Sperm Reservoir",
@@ -21,12 +77,12 @@
    "primary_category": "immunology",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "In pig oviduct epithelial spheroids, native sperm sialic-acid coatings kept the local immune response quiet, while altering sperm sialylation (either removing or adding sialic acids) triggered inflammatory gene expression, pointing to a Siglec-mediated checkpoint.",
-    "plain": "After mating, sperm must survive inside the female reproductive tract without being attacked by the immune system. This study looked at whether sugar molecules on the surface of pig sperm help calm the immune cells lining the oviduct, the tube where sperm are stored. The authors found that normal sperm sugar coatings kept the tissue calm, but sperm with too few or too many of these sugars set off an inflammatory response.",
-    "why": "Understanding how sperm avoid immune clearance in the oviduct may matter for fertility and for why some sperm are lost, though the text does not show any direct clinical application. The proposed sperm-sugar and oviduct-receptor interaction is a model supported by in vitro experiments, so its broader role in living animals remains to be tested.",
+    "ai": true,
     "background": "- Sperm carry a sugar-rich outer layer (the glycocalyx); sialic acids are the terminal sugars on it.\n- Siglecs are immune-cell-type receptors that bind sialic acids; those with inhibitory motifs usually dampen immune activity.\n- Lectins are proteins that bind specific sugars, used here to map sialic acid types.\n- Mass spectrometry identifies molecules by their mass; here it helped characterize sialic acids.\n- Oviduct epithelial spheroids are small 3D clusters of lining cells grown in the lab as a stand-in for the tissue.\n- Inflammatory markers measured include IL1B, CXCL8 and TNF, signaling molecules that recruit and activate immune cells.\n- Hypo-sialylation means too few sialic acids; hyper-sialylation means too many.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In pig oviduct epithelial spheroids, native sperm sialic-acid coatings kept the local immune response quiet, while altering sperm sialylation (either removing or adding sialic acids) triggered inflammatory gene expression, pointing to a Siglec-mediated checkpoint.",
+    "plain": "After mating, sperm must survive inside the female reproductive tract without being attacked by the immune system. This study looked at whether sugar molecules on the surface of pig sperm help calm the immune cells lining the oviduct, the tube where sperm are stored. The authors found that normal sperm sugar coatings kept the tissue calm, but sperm with too few or too many of these sugars set off an inflammatory response.",
+    "why": "Understanding how sperm avoid immune clearance in the oviduct may matter for fertility and for why some sperm are lost, though the text does not show any direct clinical application. The proposed sperm-sugar and oviduct-receptor interaction is a model supported by in vitro experiments, so its broader role in living animals remains to be tested."
    },
    "abstract": "Following insemination, seminal fluid and sperm trigger a uterine immune response that facilitates sperm clearance. Conversely, sperm transit and storage within the oviduct activate greatly reduced phagocytic or inflammatory responses in the absence of disease. The oviduct thus maintains a distinct immunological microenvironment that fosters sperm survival while preserving the capacity to mount a defense against pathogens, although the mechanisms underlying this sperm-selective immune response remain poorly understood. This study investigates whether sialylated glycoconjugates on the porcine sperm glycocalyx modulate oviductal immunity through interactions with sialic acid-binding immunoglobulin-type lectins (Siglecs). We identified eight Siglecs expressed in the lower oviduct, including five possessing immunoreceptor tyrosine-based inhibitory motifs (Siglecs-2, -3, -5, -10, and -11). Mass spectrometry and lectin profiling revealed that sperm possess 2,3- and 2,6-linked sialic acids, with 2,3-linked sialic acids predominating, localized primarily to the acrosomal region of the sperm head. Using primary three-dimensional oviduct epithelial cell spheroids that recapitulate oviduct physiology in vitro, we evaluated whether sperm surface sialic acid content modulated the immune response of oviduct cells. While native sperm sialoglycans maintained relative immune quiescence, both hypo- and hyper-sialylation of the sperm surface disrupted this homeostatic balance, triggering an inflammatory response characterized by the upregulation of IL1B, CXCL8, and TNF. These findings indicate that the oviductal immune microenvironment is highly sensitive to the composition of the sperm glycocalyx, highlighting a model in which sperm sialoglycan-oviductal Siglec axis functions as an immune-regulatory checkpoint during sperm reservoir formation.",
    "source": "biorxiv"
@@ -53,12 +109,12 @@
    "primary_category": "microbiology",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "In a cross-sectional cohort of 150 adolescents, random-forest classifiers built on oral (saliva-derived) microbiome profiles and blood metabolites were evaluated for separating elevated from normal blood pressure, with modest discrimination (AUC about 0.63 to 0.70) and no gain from combining the two.",
-    "plain": "Researchers asked whether the mix of bacteria in teenagers' mouths can help signal whether their blood pressure is raised. They tested 150 adolescents aged 11 to 21, using saliva samples and blood chemistry, and found that mouth bacteria predicted blood pressure status somewhat better than blood chemistry did, though the accuracy was only moderate.",
-    "why": "Saliva sampling is far less invasive than blood or gut sampling, so if oral bacteria carry a usable signal of blood pressure, it could support simple screening in young people. The text does not show whether this holds beyond this cohort, and the results are modest, so this is an early association-style finding rather than a test ready for use.",
+    "ai": true,
     "background": "- Microbiome: the community of bacteria living in a body site, here the mouth, profiled by identifying which species are present.\n- Blood pressure elevation: a component of metabolic syndrome, a cluster of risk factors for heart and metabolic disease.\n- Classifier: a statistical model trained to predict a category (here, blood pressure status) from input data.\n- Random forest: a method that combines many decision trees; \"regularized\" means it is constrained to reduce overfitting.\n- Cross-validation: testing a model on data it was not trained on, here in five rotating splits, to estimate real-world performance.\n- AUC (area under the curve): a 0.5 score means chance and 1.0 means perfect separation; values near 0.7 are modest.\n- Alpha and beta diversity: within-sample variety of species versus differences in community makeup between samples.\n- PERMANOVA R2: the share of variation in community makeup explained by group membership; 0.036 is a small effect.\n- Porphyromonas catoniae: a bacterial species that ranked highest among the features the model used.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In a cross-sectional cohort of 150 adolescents, random-forest classifiers built on oral (saliva-derived) microbiome profiles and blood metabolites were evaluated for separating elevated from normal blood pressure, with modest discrimination (AUC about 0.63 to 0.70) and no gain from combining the two.",
+    "plain": "Researchers asked whether the mix of bacteria in teenagers' mouths can help signal whether their blood pressure is raised. They tested 150 adolescents aged 11 to 21, using saliva samples and blood chemistry, and found that mouth bacteria predicted blood pressure status somewhat better than blood chemistry did, though the accuracy was only moderate.",
+    "why": "Saliva sampling is far less invasive than blood or gut sampling, so if oral bacteria carry a usable signal of blood pressure, it could support simple screening in young people. The text does not show whether this holds beyond this cohort, and the results are modest, so this is an early association-style finding rather than a test ready for use."
    },
    "abstract": "Background: The human microbiome is associated with metabolic syndrome, of which elevated blood pressure is a key component. Although the relationship between the gut microbiome and hypertension has been extensively studied, the role of the oral microbiome remains less explored. Oral microbiome sampling offers a minimally invasive approach for research and testing. This study evaluates the ability of oral microbiome profiles to classify blood pressure status in adolescents. Methods: In a cross-sectional cohort of 150 adolescents aged 11-21 years (median age 16 years), oral microbiome profiles (417 species) and 323 blood metabolites were analyzed. Three regularized random-forest classifiers, oral microbiome, blood metabolites, and combined, each including age, sex, body mass index and diabetes status as covariates, were evaluated by stratified five-fold cross-validation with all preprocessing performed inside training folds. Performance was estimated from pooled out-of-fold predictions in metabolomics-eligible participants. Alpha and beta diversity were assessed in all 150 participants. Results: The oral microbiome classifier had the highest observed area under the curve (AUC 0.696, 95% CI 0.586-0.784), compared with 0.629 (95% CI 0.522-0.729) for the blood-metabolite comparator; combining both modalities did not improve discrimination (0.674, 0.564-0.768). Shannon diversity did not differ between groups (p = 0.092), whereas Bray-Curtis community composition did, with a small effect (PERMANOVA R2 = 0.036, p = 0.001). Porphyromonas catoniae ranked highest among microbial features. Conclusions: Saliva-derived microbial profiles classified blood pressure status above chance in adolescents and had a higher observed AUC than blood metabolites in this cohort.",
    "source": "biorxiv"
@@ -1935,57 +1991,6 @@
     "why": "It offers a possible clue to the long-unexplained function of the human vault, a large cell structure, and suggests a general way bacteria may repair RNA damage caused by rivals. The text does not show how far these findings extend beyond the bacteria tested, so the link to human vaults remains a hypothesis that the authors themselves propose."
    },
    "abstract": "Bacteria use sophisticated mechanisms to defend themselves against antibiotics and bacteriophages, yet how they combat toxins deployed during interbacterial competition remains poorly understood. Bacteria use type VI secretion, bacteriocins, and contact dependent inhibition systems to deliver antibacterial toxins that inhibit growth by antagonizing essential processes. Here, we discover that Pseudomonas aeruginosa uses homologs of the eukaryotic major vault protein and a tRNA-like noncoding RNA to defend against RNA-damaging ribotoxins. Using an engineered pyocin delivery system, we showed that P. aeruginosa sensed ribotoxin damage and activated transcription of an RNA repair operon, which included band7, a homolog of the major vault protein. Genetic analyses demonstrated that band7-expressing bacteria were significantly more protected against growth inhibition by a ribotoxin that cleaved the anticodon loop of specific tRNA. Band7 was necessary but not sufficient, and defense also required a non-coding band7 RNA (bRNA). bRNA was cleaved by the ribotoxin, suggesting a mechanism for specificity and defense. Bioinformatic analyses revealed that band7 and candidate bRNA are widely distributed within RNA repair systems across diverse bacteria. Our data suggest that bacteria use structures related to the eukaryotic vault complex to respond to RNA damage thereby providing a hypothesis for the function of the enigmatic human vault.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.19.767496",
-   "title": "Emergence of mobile fosA3-blaCTX-M-65 with mcr-1.1 and tet(X4) on conjugative plasmids in avian pathogenic Escherichia coli from industrial poultry in Pakistan",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767496v1",
-   "authors": [
-    "Umair, M.",
-    "Fatima, F.",
-    "Mathias, J.",
-    "Iannetelli, T.",
-    "Mohsin, M.",
-    "Farlow, A.",
-    "Walsh, T. R."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.19.767496 v1",
-   "primary_category": "microbiology",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- E. coli is a common gut bacterium; avian pathogenic strains cause disease in poultry.\n- Plasmids are circular, extra DNA molecules that can be copied and transferred between bacteria, carrying resistance genes.\n- Conjugative plasmids can transfer themselves to other bacteria by direct contact.\n- Resistance genes named here: fosA3 (fosfomycin), blaCTX-M-65 (cephalosporins such as cefotaxime), mcr-1.1 (colistin), tet(X4) (tigecycline and related tetracyclines).\n- Colistin, tigecycline and fosfomycin are considered last-line or critically important drugs for human medicine.\n- Hybrid assembly combines short- and long-read sequencing to reconstruct complete plasmids.\n- Sequence type (ST93) is a label for a bacterial lineage; IncHI2A, IncI2, IncFIA/IncFIC are plasmid families.",
-    "difficulty": "research-level",
-    "one_liner": "Genomic study of three multidrug-resistant avian pathogenic E. coli from Pakistani broiler chickens, reporting fosA3, blaCTX-M-65, mcr-1.1 and tet(X4) co-located on conjugative plasmids (IncHI2A, IncI2, IncFIA/IncFIC).",
-    "plain": "Bacteria that cause disease in chickens were found carrying genes that resist several antibiotics, including last-resort drugs. The genes sit on small, mobile pieces of DNA called plasmids that can pass between bacteria. The authors sequenced the full genomes of three isolates from healthy broilers in Punjab, Pakistan, and mapped where each gene sits.",
-    "why": "Plasmids that carry resistance to several last-line drug classes are a concern because they can spread resistance between bacteria, including those that affect people. The paper is a small genomic case report, so it shows the combination exists in these isolates rather than how widely it has spread."
-   },
-   "abstract": "The emergence of plasmid-mediated resistance to critically important antimicrobials poses a growing threat to global health. Here we report the first genomic evidence of plasmid-mediated fosA3 and blaCTX-M-65 coexisting with mcr-1.1 and tet(X4) in multidrug-resistant Escherichia coli from clinically healthy broiler chickens in Pakistan. Among 1,677 high-quality genomes collected through antimicrobial resistance surveillance in Punjab, Pakistan, three isolates recovered between 2022 and 2024 harboured all four resistance determinants. Hybrid genome assemblies showed that fosA3 and blaCTX-M-65 were co-located on IncHI2A plasmids, whereas mcr-1.1 and tet(X4) were carried on separate IncI2 and IncFIA/IncFIC plasmids, all predicted to be conjugative; in one isolate the tet(X4) contig did not circularise. The isolates belonged to sequence type 93 and exhibited resistance to fosfomycin, colistin, tigecycline and cefotaxime. Comparative genomic analysis revealed highly conserved IncHI2A plasmid backbones, with an additional integron-associated resistance region in the 2024 isolates, suggesting acquisition of accessory resistance determinants. Resistance to three last-line antimicrobial classes and a canonical virulence profile now coexist on conjugative plasmids in poultry E. coli, a combination that favours co-selection and argues for plasmid-resolved surveillance in poultry production.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.19.767844",
-   "title": "An Infected Cryopreserved Precision-Cut Lung Slice Model for Drug Susceptibility Testing in Pneumocystis murina Pneumonia",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767844v1",
-   "authors": [
-    "Pellegrino, M. R.",
-    "McLean, J. L.",
-    "Kottom, T.",
-    "Limper, A."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.19.767844 v1",
-   "primary_category": "microbiology",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- Precision-cut lung slices (PCLS): very thin slices of lung tissue kept alive in culture, preserving the lung's structure and cell mix outside the body.\n- Pneumocystis murina: a fungus that infects mouse lungs and is used as a model for Pneumocystis pneumonia in people.\n- Dexamethasone: a steroid used here to suppress the mice's immune systems so the infection establishes.\n- Cryopreservation: freezing tissue in liquid nitrogen (about -196 °C) to store it long-term.\n- Viability and qPCR: viability measures how many cells are still alive; qPCR measures how much of a specific gene's RNA is present. Here, mtSSU rRNA signals fungal load and Pdpn and Sftpc are markers for lung lining cells.\n- Pentamidine: an existing anti-Pneumocystis drug used as the test treatment.",
-    "difficulty": "research-level",
-    "one_liner": "The authors describe a cryopreserved mouse precision-cut lung slice model, prepared from animals with established Pneumocystis murina pneumonia, and show that pentamidine reduces fungal rRNA in thawed infected slices.",
-    "plain": "Pneumocystis is a fungus that causes serious pneumonia in people with weakened immune systems, and studying it usually requires live animals. This paper describes thin slices of mouse lung that were already infected in the animal, frozen for 12 days, thawed, and kept alive in the lab for testing. When the researchers treated the thawed infected slices with the drug pentamidine, the fungal genetic material dropped significantly.",
-    "why": "A frozen, ready-to-use lung tissue model could allow more flexible and scalable testing of anti-fungal drugs and infection biology without repeated animal work. The text reports only one drug and a single readout, so its usefulness for other pathogens or drugs is not yet shown."
-   },
-   "abstract": "Precision-cut lung slices (PCLS) preserve native three-dimensional lung architecture and cellular complexity, providing a valuable ex vivo platform for studying pulmonary host-pathogen interactions. However, existing PCLS infection models typically introduce microorganisms into previously uninfected tissue, while fresh PCLS prepared from infected lungs have limited experimental flexibility and scalability. To our knowledge, cryopreserved PCLS generated from lungs with an established in vivo pulmonary infection have not been described. Herein, we evaluated cryopreserved PCLS from mice with established Pneumocystis murina pneumonia (PCP) as an ex vivo platform for infection and therapeutic studies. PCLS were prepared from dexamethasone-immunosuppressed mice with established PCP, rested for 24 h, cryopreserved in a novel freezing medium for 12 days in liquid nitrogen, rapidly thawed, recovered for 24 h, and treated with pentamidine for 72 h. Viability was assessed in uninfected and PCP-infected PCLS before and after cryopreservation. Although post-thaw viability decreased in both groups, substantial viability was still retained, allowing further experimentation. qPCR showed that cryopreservation did not alter expression of the type I and type II alveolar epithelial markers podoplanin (Pdpn) and surfactant protein C (Sftpc) in either group. Importantly, pentamidine significantly reduced Pneumocystis mitochondrial small subunit (mtSSU) rRNA levels in thawed PCP-infected PCLS, demonstrating suitability for anti-Pneumocystis drug testing. These findings establish the first cryopreserved ex vivo PCP model using infected mouse PCLS, preserving endogenous fungal burden and infection-associated host responses while enabling flexible, scalable studies of Pneumocystis biology, host-pathogen interactions, therapeutic efficacy, and potentially other pulmonary infections.",
    "source": "biorxiv"
   }
  ]

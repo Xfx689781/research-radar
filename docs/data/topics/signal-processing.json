@@ -1,7 +1,55 @@
 {
  "slug": "signal-processing",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.30090",
+   "title": "An Open Event-Frame Dataset for Free-Space and Underwater Optical Communications",
+   "url": "https://arxiv.org/abs/2612.30090",
+   "authors": [
+    "Da Huang",
+    "Yapeng Xie",
+    "Chengwei Fang",
+    "Akram Al-Hourani",
+    "Ke Wang"
+   ],
+   "label": "arXiv:2612.30090v1",
+   "primary_category": "eess.SP",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "A hybrid event-frame dataset of 50 on-off keying optical communication recordings across nine bit rates, several distances and lighting conditions, collected in free-space and underwater channels with event-based cameras.",
+    "plain": "This paper releases a collection of recordings in which light is switched on and off to send digital data, and a special camera picks up the signal. The recordings were made through air and through water, at different speeds, distances, and under different room lighting and light sources. The aim is to give researchers a shared set of examples for studying how these cameras behave in such links.",
+    "why": "Optical camera communication uses ordinary or specialised cameras to receive data sent by light, which could matter for underwater links where radio performs poorly. The text does not report any results or performance comparisons, so its practical impact is uncertain beyond providing data for others to use.",
+    "background": "- On-off keying (OOK): sending data as rapid light on/off pulses, like a simple blinking code.\n- Bit rate: how many on/off bits are sent per second.\n- Event-based camera: a sensor that reports only pixels whose brightness changes, instead of taking full frames at fixed intervals.\n- Frame camera: a conventional camera that records complete images at regular intervals.\n- Optical camera communication (OCC): using a camera as the receiver for light-based data.\n- Free-space vs underwater channel: the path the light travels through, either air or water.\n- Dataset: a published collection of recordings for others to analyse and model.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "This work presents a hybrid event-frame optical communication dataset comprising 50 on-off keying (OOK) recordings across nine bit rates, varying transmission distances, and diverse ambient lighting conditions. The recordings were collected in both free-space and underwater optical channels using different light sources to enhance dataset diversity. The dataset enables the analysis and modeling of event-based camera characteristics across various optical camera communication (OCC) scenarios.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29656",
+   "title": "Physics-Guided Neural Surrogates for Tree-Canopy Electromagnetic Responses in Sub-6 GHz Wireless Ray Tracing",
+   "url": "https://arxiv.org/abs/2612.29656",
+   "authors": [
+    "Saif Ur Rahman",
+    "Rafid Umayer Murshed",
+    "Elahe Soltanaghai"
+   ],
+   "label": "arXiv:2612.29656v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "FoliaRT is a neural-network surrogate, trained on a tractable multiple-scattering electromagnetic model, that predicts how tree canopies transmit, absorb, and scatter sub-6 GHz radio waves so it can be plugged into standard site-specific ray tracers such as SionnaRT.",
+    "plain": "Radio signals from cell towers or drones lose strength and bounce around when they pass through trees, and common prediction software handles foliage too crudely. This paper builds a fast learned model of tree canopies that is trained on detailed physics simulations and can be dropped into existing coverage-prediction tools. The authors report that it runs in milliseconds and, on one set of real drone measurements, cut the median received-power prediction error from 4.2 dB to 2.0 dB.",
+    "why": "Vegetation is a common source of error in wireless coverage planning, so a faster and more physically grounded canopy model could matter for network planning and drone communications. The reported gains come from the authors' own evaluation on one AERPAW measurement dataset, so how well they generalize to other forests and sites is not shown in the text.",
+    "background": "- Ray tracing: simulating radio waves as straight-line paths that reflect, diffract and scatter off objects in a 3D map of a site.\n- Sub-6 GHz: lower-frequency radio bands (below 6 GHz) used by cellular and Wi-Fi networks.\n- Full-wave electromagnetic simulation: very accurate but slow numerical solution of Maxwell's equations; too costly for whole city-scale scenes.\n- Scattering vs. attenuation: attenuation is simple loss of signal strength; scattering is signal being redirected in other directions, which simple models often ignore.\n- Surrogate model: a fast learned approximation trained on outputs of slower physics simulations.\n- Decibel (dB): a logarithmic unit of signal power; a lower error in dB means a closer prediction.\n- ITU-R vegetation model: a standard empirical model from the International Telecommunication Union for loss through foliage.\n- AERPAW: a US research testbed for aerial (UAV) wireless experiments.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Accurately modeling radio propagation through vegetation is essential for wireless coverage prediction and network planning. However, conventional ray tracers often rely on simplified foliage representations that primarily account for attenuation, overlooking the directional scattering caused by electromagnetic interactions within tree canopies. Detailed electromagnetic simulations can capture these interactions but are computationally prohibitive for large-scale wireless scenes. We present FoliaRT, a reusable neural canopy representation that enables efficient, physics-informed vegetation modeling in site-specific ray tracing. FoliaRT first develops a tractable multiple-scattering model to generate electromagnetic responses across diverse canopy structures and incident wave conditions. Using these responses, we train a morphology-conditioned neural model, the learned canopy portal, that predicts transmission, absorption, and directional scattering without requiring detailed foliage reconstruction. Unlike scene-specific neural wireless models, FoliaRT can be integrated into different 3D environments through conventional ray-tracing frameworks such as SionnaRT. We evaluate FoliaRT against full-wave electromagnetic simulations, held-out canopy states, and real-world wireless measurements. FoliaRT computes a canopy response in a few milliseconds, up to 35,000 times faster than our electromagnetic scattering model. In an end-to-end evaluation using real-world AERPAW UAV measurements, FoliaRT reduces median received-power prediction error by 53%, from 4.2 dB with conventional ITU-R vegetation modeling to 2.0 dB.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.29757",
    "title": "Massive-Scale Covariance Estimation for Array Processing",
@@ -16,12 +64,12 @@
    "primary_category": "eess.SP",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper proposes a covariance-matrix estimator for very large sensor arrays of arbitrary geometry that exploits a known linear subspace for the covariance kernel, estimated from O(M) lags using P = O(√M) elements, and extends it to broadband signals via a space-time kernel.",
-    "plain": "Sensor arrays, such as groups of antennas or microphones, record signals that are summarized in a table of how each pair of sensors relates, called a covariance matrix. For very large arrays this table is expensive to estimate, and the authors show it can be recovered from far fewer sensors than one might expect, because many entries repeat in a predictable pattern. The method works for irregularly placed sensors and keeps the estimated table mathematically valid.",
-    "why": "Estimating this table well is a basic step in locating signal sources and in beamforming, so a method that scales to massive arrays and to irregular layouts could matter for radar, wireless and acoustic systems. The text does not report experimental results or comparisons, so its practical gains are not established here.",
+    "ai": true,
     "background": "- A sensor array is a set of sensors whose recordings are combined to locate or filter signals.\n- A covariance matrix records how signals at each pair of sensors co-vary; it is the central object in many array methods.\n- The \"lag\" between two sensors is their spatial separation; entries sharing the same lag are often assumed to be equal or related.\n- A \"kernel\" here is a function of lag that generates all matrix entries; restricting it to a known subspace reduces the unknowns to estimate.\n- Positive semidefinite means the estimated matrix is mathematically valid (for example, it has no negative power in any direction), which matters for downstream processing.\n- Uncorrelated sources is the standard modeling assumption that the signals being located are statistically independent of each other.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes a covariance-matrix estimator for very large sensor arrays of arbitrary geometry that exploits a known linear subspace for the covariance kernel, estimated from O(M) lags using P = O(√M) elements, and extends it to broadband signals via a space-time kernel.",
+    "plain": "Sensor arrays, such as groups of antennas or microphones, record signals that are summarized in a table of how each pair of sensors relates, called a covariance matrix. For very large arrays this table is expensive to estimate, and the authors show it can be recovered from far fewer sensors than one might expect, because many entries repeat in a predictable pattern. The method works for irregularly placed sensors and keeps the estimated table mathematically valid.",
+    "why": "Estimating this table well is a basic step in locating signal sources and in beamforming, so a method that scales to massive arrays and to irregular layouts could matter for radar, wireless and acoustic systems. The text does not report experimental results or comparisons, so its practical gains are not established here."
    },
    "abstract": "We develop a framework for estimating the covariance matrix for massive-scale sensor arrays. Under the standard assumption that the sources are uncorrelated, we exploit the fact that every entry of the covariance matrix is a sample of an underlying covariance kernel at a location that depends only on the lags between array elements. This kernel lies in a known linear subspace that, for most array geometries, can be estimated from the $O(M)$ lags generated by $P = O(\\sqrt{M})$ array elements. Our proposed method does not rely on uniform spacing or repeated lags, so it applies to arbitrary array geometries (nonuniform, conformal, planar, etc.), and its estimate is positive semidefinite by construction. We extend this approach to broadband scenarios through a space--time kernel.",
    "source": "arxiv"
@@ -44,12 +92,12 @@
    "primary_category": "eess.SP",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "A three-step calibration scheme estimates angle-of-arrival and angle-of-departure offsets caused by installation errors in an intelligent reflecting surface, using a small number of received-power measurements and phase offsets applied to the surface's control elements.",
-    "plain": "Intelligent reflecting surfaces are panels that bounce wireless signals toward a receiver by adjusting many small passive elements. If the panel is installed slightly wrong, its beam points off target and signal quality drops. This paper proposes a way to measure the installation error from a handful of signal-strength readings and correct it electronically, without physically readjusting the panel.",
-    "why": "Imperfect installation is a practical obstacle to deploying these surfaces in future 6G and 5G-Advanced networks, so a cheaper calibration routine could matter for real deployments. The text reports simulation results only, and it does not show tests on hardware, so its practical value is not yet established.",
+    "ai": true,
     "background": "- Wireless beams: signals are focused by controlling phase (timing offsets) across many antenna elements.\n- Intelligent reflecting surface (IRS): a flat panel of passive elements that reflects signals in a chosen direction.\n- Angle of arrival and angle of departure: the directions from which a signal reaches the panel and the direction in which it leaves it.\n- Installation error: a physical misplacement or tilt of the panel that shifts these angles.\n- Received power: the signal strength measured at the receiver, used here as the calibration measurement.\n- Sinc curve fitting: fitting a standard mathematical curve shape to the measured data to locate its peak more precisely than the grid of test points allows.\n- Millimeter-wave: high-frequency radio bands used in 5G and 6G.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A three-step calibration scheme estimates angle-of-arrival and angle-of-departure offsets caused by installation errors in an intelligent reflecting surface, using a small number of received-power measurements and phase offsets applied to the surface's control elements.",
+    "plain": "Intelligent reflecting surfaces are panels that bounce wireless signals toward a receiver by adjusting many small passive elements. If the panel is installed slightly wrong, its beam points off target and signal quality drops. This paper proposes a way to measure the installation error from a handful of signal-strength readings and correct it electronically, without physically readjusting the panel.",
+    "why": "Imperfect installation is a practical obstacle to deploying these surfaces in future 6G and 5G-Advanced networks, so a cheaper calibration routine could matter for real deployments. The text reports simulation results only, and it does not show tests on hardware, so its practical value is not yet established."
    },
    "abstract": "Intelligent reflecting surfaces (IRSs) have emerged as a promising technology to enhance wireless communications in 5G-Advanced and 6G systems by dynamically shaping the propagation environment using controllable passive elements. However, the practical deployment of IRS-assisted systems faces significant challenges, particularly due to physical installation errors. These errors cause severe beam misalignment, which degrades beamforming accuracy and overall communication quality. To address this issue, we develop a phase calibration approach that compensates for the beam misalignment by estimating the installation error and applying appropriate phase offsets to the IRS control elements, without requiring mechanical readjustments. To overcome the high scanning overhead and the inability of existing methods to separate individual error components, we propose a measurement-efficient three-step calibration scheme that estimates the angle of arrival and angle of departure offsets using only a small number of received power measurements. Specifically, by integrating off-grid phase extraction based on Sinc curve fitting with an angular error decoupling process via a system of equations, the proposed method accurately isolates the system-wide angular errors from sparse measurement data. Simulation results demonstrate that the proposed scheme significantly restores the received power. Furthermore, compared to a baseline grid-based exhaustive search, our method reduces the required number of measurements. These results demonstrate the practical applicability of the proposed calibration scheme for IRS-assisted millimeter-wave networks under installation errors.",
    "source": "arxiv"
@@ -832,53 +880,6 @@
     "why": "Reusing communication signals for sensing could reduce the need for dedicated radar hardware in future wireless networks, so real measurements of achievable accuracy are useful. The text reports only static targets and one hardware setup, so how well these results carry over to moving targets or other environments is not shown here."
    },
    "abstract": "Integrated sensing and communication (ISAC) enables wireless systems to reuse communication signals for environmental sensing, potentially reducing the need for dedicated sensing resources. However, the achievable localization accuracy of communication-centric waveforms under practical hardware constraints remains an important challenge. In this paper, we experimentally investigate near-field target localization using OFDM pilot signals in a distributed communication system. We consider both coherent and noncoherent localization approaches, exploiting multistatic propagation delays and time-difference-of-arrival (TDOA) information extracted from pilot-based channel estimates. A hardware setup comprising two transmitters and four receivers was developed and configured to operate at 3.4 GHz with 198 MHz occupied bandwidth to evaluate localization performance under realistic propagation and synchronization conditions. Experimental results across 16 static target positions demonstrate mean localization errors of 19.8 cm and 18.8 cm for coherent backprojection and noncoherent delay-TDOA fusion, respectively. Furthermore, we investigate the impact of occupied bandwidth on localization accuracy of the two proposed algorithms. These findings provide experimental insights into the capabilities and practical limitations of OFDM pilot-based sensing, supporting resource-efficient localization in future ISAC systems.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27185",
-   "title": "Hybrid-Field Interference Suppression for Low-Complexity Uplink Channel Estimation",
-   "url": "https://arxiv.org/abs/2611.27185v1",
-   "authors": [
-    "Zihan Zhou",
-    "Li Chen",
-    "Ang Chen",
-    "Weidong Wang",
-    "Changsheng You",
-    "Yunfei Chen"
-   ],
-   "label": "arXiv:2611.27185v1",
-   "primary_category": "eess.SP",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- Uplink channel estimation: measuring how a device's radio signal travels to a base station, needed to decode data.\n- Far-field vs. near-field: far-field assumes signals arrive as parallel waves (depends only on direction); near-field, typical of very large antenna arrays, also depends on distance to the source.\n- Intra-site vs. inter-site interference: unwanted signals from the same cell site versus from neighboring sites.\n- Sparse reconstruction / dictionary: representing a signal as a few terms chosen from a large table of candidate directions and distances; orthogonal matching pursuit (OMP) is a standard greedy search through that table.\n- Cramér–Rao bound: a theoretical lower limit on the error any unbiased estimator can achieve.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes a low-complexity method (PIN-OMP) that estimates and nulls strong near-field intra-site and far-field inter-site interference before reconstructing the desired uplink channel, and bounds the achievable channel reconstruction error with a conditional hybrid Cramér–Rao bound.",
-    "plain": "Wireless base stations receive signals from phones and devices, and a nearby interferer plus a distant one can corrupt the measurement of the channel a device is actually using. This paper describes a way to first estimate the pattern of the strongest interference, cancel it out, and then recover the wanted channel, without the heavy computation of searching over every possible position. The text reports that the approach is effective in numerical simulations, but the abstract alone does not give the size of the gains.",
-    "why": "Future large antenna arrays will create near-field conditions where the old far-field models break down, so cleaner channel estimates at lower computational cost matter for practical systems. Whether the method holds up in realistic deployments is not shown in the provided text."
-   },
-   "abstract": "Uplink channel estimation can be severely degraded by hybrid-field interference, where strong near-field intra-site interference is coupled with far-field inter-site interference. Although a joint near-/far-field dictionary can capture this interference structure, it requires dense angle--distance matching that may incur high complexity and performance degradation. To address these challenges, this paper proposes a hybrid-field interference suppression framework for uplink channel estimation. First, we formulate a hybrid-field interference model and analyze its sparse reconstruction. Then, to avoid exhaustive near-field dictionary matching, we propose a low-complexity interference-parameter estimation method based on the angle--domain diffusion pattern of the dominant interference. Using the estimated parameters, the proposed parametric interference-nulling orthogonal matching pursuit (PIN-OMP) algorithm suppresses the dominant interference components and reconstructs the desired uplink channel from the interference-suppressed observation. Furthermore, a physical critical-distance bound is derived to characterize the feasible distance-inversion region, and a conditional hybrid Cram'er--Rao bound (HCRB) is established to quantify the desired channel reconstruction limit under a reconstructed interference basis. Finally, numerical results are provided to demonstrate the effectiveness of the proposed scheme.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27022",
-   "title": "On Pareto-Optimal Estimation-Information Limits-Achieving Distributions for Integrated Sensing and Communications",
-   "url": "https://arxiv.org/abs/2611.27022v1",
-   "authors": [
-    "Zi-Jie Wang"
-   ],
-   "label": "arXiv:2611.27022v1",
-   "primary_category": "eess.SP",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- ISAC: one transmitted waveform serves both data delivery and radar-like sensing.\n- Achievable rate: the amount of data per second that can be reliably sent, a standard information-theory measure.\n- Cramér-Rao bound (CRB): a lower limit on the error of any unbiased estimate; here it measures sensing accuracy.\n- Pareto boundary: the set of designs where you cannot improve one goal (sensing or communication) without worsening the other.\n- Input distribution: the statistical pattern of signal values and power the transmitter uses.\n- Power constraints: general average power, a maximum amplitude cap, or constant modulus (fixed signal magnitude).\n- Gaussian and Gamma distributions: common probability patterns; the communication-optimal case under general power follows a Gamma pattern of power.",
-    "difficulty": "research-level",
-    "one_liner": "The paper characterizes the optimal input waveform distributions along the full communication-rate versus Miller-Chang-type CRB sensing-distortion Pareto boundary for ISAC under general power, maximum amplitude, and constant modulus constraints, and gives numerical algorithms for the general-power and maximum-amplitude cases.",
-    "plain": "Integrated sensing and communications (ISAC) is about using one radio signal to both send data and detect objects in the environment. This paper studies the best possible trade-off between how well the signal can carry data and how accurately it can measure its surroundings, and what kind of signal power pattern achieves each trade-off. The authors find that the best sensing signals keep a fixed power level, while the best communication signals use a varied spread of power levels.",
-    "why": "The work gives a theoretical answer to a design question for future wireless systems that must both communicate and sense, and it links sensing and communication through a shared notion of waveform uncertainty. The text does not report practical system tests, so its direct impact on real deployments is unclear."
-   },
-   "abstract": "ISAC systems enable simultaneous data transmission and environmental sensing using a common waveform. Characterizing their fundamental estimation-information performance limits is of core interest in information theory. In this paper, the achievable data rate for communications and the Miller-Chang-type CRB on sensing distortion are adopted as ISAC performance metrics, both of which are functionals of the ISAC waveform distribution. Our aim is to characterize the optimal input distributions across the entire CRB-rate Pareto boundary, corresponding to different sensing-communication tradeoff preferences. Three types of power constraint on input waveform are considered, namely, i) general power (GP), ii) maximum amplitude (MA), and iii) constant modulus (CM) constraints. Under these constraints, Pareto-optimal input distributions are shown to exhibit a common structural property: the directional component is uniformly distributed over the complex unit sphere; the power distribution is discrete (excluding the communication-optimal point under GP, where it follows a Gamma distribution induced by Gaussian inputs). We further investigate and characterize their Pareto-optimal sensing-communication preference dependent support structures. Finally, numerical algorithms are developed under GP and MA to trace their Pareto boundaries and determine corresponding optimal power distributions based on their respective support characteristics. From both analytical and numerical results, we conclude sensing prefers deterministic power while communication benefits from a richer distribution of power levels, thereby revealing the sensing-communication waveform uncertainty tradeoff in the fundamental power domain.",
    "source": "arxiv"
   }
  ]

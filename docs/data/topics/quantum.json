@@ -1,7 +1,55 @@
 {
  "slug": "quantum",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.30517",
+   "title": "Learning an adaptive strategy for stabilizer measurements in quantum error-correcting codes",
+   "url": "https://arxiv.org/abs/2612.30517",
+   "authors": [
+    "Xiaotian Nie",
+    "Yuqing Wang",
+    "Tao Zhang",
+    "Linghui Chen"
+   ],
+   "label": "arXiv:2612.30517v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "A reinforcement-learning policy chooses adaptively when and which stabilizers to measure in surface-code memories, and a spatiotemporal graph neural network (STGNN-D) with dual temporal attention serves both the policy and the decoder.",
+    "plain": "Quantum computers store information in fragile bits that need constant checking, and each check is itself a noisy operation. This paper trains a learning system to decide adaptively when and where to run these checks, based on the history of results it has already seen. In simulations of a standard error-correcting layout, the learned policy ran only 17% of the checks while cutting the average logical error probability by about 30% compared with optimized fixed-schedule checking and the best simple rule-based baseline.",
+    "why": "Most quantum error-correction schemes measure on a fixed schedule, so treating the measurement timing itself as something to learn is a new angle, and it reports lower error at lower measurement cost. The results come from simulation only, so how well they carry over to real hardware is not established by this text.",
+    "background": "- Qubits: the basic units of quantum computers; they are easily disturbed by noise.\n- Logical error: an error that corrupts the protected (encoded) information after correction.\n- Stabilizer measurement: a parity check on neighboring qubits that reveals errors without reading out the stored data directly.\n- Surface code: a widely studied layout of qubits for error correction.\n- Syndrome and decoder: the pattern of check results is fed to a decoder that infers which errors occurred.\n- Reinforcement learning: a training method where a policy learns actions by trial, guided by a reward.\n- Graph neural network: a neural network that operates on data arranged as nodes and connections, here the qubit layout over time.\n- Circuit-level simulation: modeling noise in each individual gate and measurement, not just abstract qubit errors.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Quantum error correction relies on repeated stabilizer measurements to detect errors, yet those measurement circuits are themselves noisy. Measuring too frequently adds gate and readout errors, while waiting too long allows idle errors to accumulate unobserved and leaves too little syndrome information for reliable decoding. Here we train a reinforcement-learning policy that adaptively chooses when and where to measure stabilizers based on the observed measurement history. Since adaptive schedules produce sparse, irregular records, we design STGNN-D, a spatiotemporal graph neural network with dual temporal attention that separates the background timeline from actual measurements, jointly serving both the policy and the decoder. In circuit-level simulations of rotated surface-code memories, the learned policy measures only 17% of stabilizers while reducing the storage-averaged logical error probability by about 30% relative to optimized periodic extraction and the best heuristic baseline. Two distinct measurement patterns emerge from reinforcement learning: sparse inspection of quiet stabilizers and dense follow-up after recent local events. These results establish adaptive measurement selection as a trainable component of quantum error correction that improves logical protection at low measurement overhead.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29668",
+   "title": "Characterizing quantum metrological resources and dissipation-induced enhancement in quadratic Lindbladians",
+   "url": "https://arxiv.org/abs/2612.29668",
+   "authors": [
+    "Koray Aydo\\u{g}an",
+    "Fiona J. Burnell",
+    "Kade Head-Marsden",
+    "Anthony W. Schlimgen"
+   ],
+   "label": "arXiv:2612.29668v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper proposes decompositions of the quantum Fisher information (a measure of how precisely a parameter can be estimated) to identify which physical mechanisms enhance sensitivity in steady states of dissipative, quadratic (Gaussian) superconducting Lindbladian systems, including near critical points, boundary modes, and dissipation-altered symmetry.",
+    "plain": "This work is about using a system's interaction with its environment, usually seen as a nuisance, to make measurements more precise. The authors split a standard precision measure into parts so they can see which physical effects are responsible for any boost in sensitivity. They report that dissipation can open up sensing channels from energy bands that lie away from the Fermi level, which are unavailable in the ground state of the system without dissipation.",
+    "why": "Sensing that works under realistic environmental noise matters for quantum devices, and the paper offers a way to tell apart the sources of enhancement rather than just reporting that a gain exists. The text does not give numerical gains or experimental demonstrations, so the practical payoff remains to be shown.",
+    "background": "- Quantum Fisher information (QFI): a standard figure of merit that sets the best possible precision for estimating a parameter.\n- Lindbladian: the equation of motion for an open quantum system that exchanges energy or information with an environment.\n- Gaussian (quadratic) systems: systems whose Hamiltonians are quadratic in creation and annihilation operators, so they are mathematically tractable.\n- Steady state: the long-time state the system settles into under dissipation.\n- Non-Hermitian Hamiltonian: an effective description of short-time dynamics that drops certain loss-related terms.\n- Fermi level and band crossings: energy-band concepts from solid-state physics; the Fermi level marks the highest occupied energy in the ground state.\n- Boundary modes: states localized at the edges of a system, often tied to topological features.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Recent advances in dissipative quantum sensing have demonstrated that environmentally-driven dynamics can enhance metrological performance. Most existing approaches rely on the short-time transient dynamics of Gaussian systems, described by effective non-Hermitian Hamiltonians, which approximate the underlying dynamics for short times. Although emerging theoretical sensing protocols can offer enhanced scaling of the total quantum Fisher information (QFI), fully leveraging this enhancement can face practical challenges. Here, we introduce decompositions of the QFI that can distinguish between physical mechanisms of sensitivity enhancement in steady states of Lindbladian superconducting Gaussian systems. The decomposition allows for the study of the QFI near critical points, when boundary modes are present, and when dissipation alters the symmetry of the system. We uncover enhanced sensing protocols leveraging dissipation, where environmental interactions can activate channels due to band crossings away from the Fermi level, which are inaccessible in the Hamiltonian ground state. Our findings provide practical guidance for designing quantum sensing protocols that are robust to environmental conditions in both steady-state and transient measurements.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.29617",
    "title": "Jet tagging with a single qubit",
@@ -15,12 +63,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "A quantum circuit that classifies jets from high-energy collisions (top quark vs. QCD background, and quark vs. gluon) using a single qubit, with each constituent's kinematics encoded as qubit rotations.",
-    "plain": "When particles collide at very high energy, they spray out showers of particles called jets, and physicists need to work out what kind of particle started each shower. This paper proposes doing that sorting with a quantum circuit that uses just one quantum bit, rather than the many bits that similar quantum methods normally need. The authors report that this approach beats earlier quantum jet classifiers on two tasks and, for top quark identification, beats two published classical deep-learning classifiers while using about 10,000 times fewer trainable parameters.",
-    "why": "Current quantum hardware has few qubits, so fitting a whole jet into a register limits what quantum methods can use; a one-qubit encoding sidesteps that limit. Whether the reported gains hold up on real hardware and against stronger classical baselines is not established by this text alone.",
+    "ai": true,
     "background": "- Jet: a spray of particles produced when a high-energy quark or gluon (or top quark) is created in a collider.\n- Jet tagging: classifying which particle type started a jet; a standard machine-learning task in collider physics.\n- Qubit: the basic unit of quantum information; a quantum circuit applies rotations to qubits and measures the result.\n- Quantum machine learning: using quantum circuits as adjustable models trained on data.\n- Trainable parameters: the adjustable numbers a model learns; fewer means a simpler model.\n- Register width: how many qubits a device can use at once, which is currently small.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A quantum circuit that classifies jets from high-energy collisions (top quark vs. QCD background, and quark vs. gluon) using a single qubit, with each constituent's kinematics encoded as qubit rotations.",
+    "plain": "When particles collide at very high energy, they spray out showers of particles called jets, and physicists need to work out what kind of particle started each shower. This paper proposes doing that sorting with a quantum circuit that uses just one quantum bit, rather than the many bits that similar quantum methods normally need. The authors report that this approach beats earlier quantum jet classifiers on two tasks and, for top quark identification, beats two published classical deep-learning classifiers while using about 10,000 times fewer trainable parameters.",
+    "why": "Current quantum hardware has few qubits, so fitting a whole jet into a register limits what quantum methods can use; a one-qubit encoding sidesteps that limit. Whether the reported gains hold up on real hardware and against stronger classical baselines is not established by this text alone."
    },
    "abstract": "In high-energy collider experiments, jet tagging identifies the type of particle that initiated a jet. Recent advances in quantum hardware have motivated the exploration of quantum machine learning for jet tagging, in which a jet is typically encoded into a register of multiple qubits. We present a quantum circuit that performs jet tagging using a single qubit. The kinematics of each jet constituent are encoded as rotations of the qubit, allowing the circuit to use all constituents without being limited by the register width of present quantum devices. We demonstrate that our approach outperforms existing quantum machine learning jet taggers in both top quark tagging and quark--gluon tagging. In top quark tagging, our approach also exceeds the published performance of two classical deep-learning jet taggers while using $10^4$ times fewer trainable parameters, making it, to our knowledge, the first quantum jet tagger to exceed the published benchmark performance of classical deep-learning taggers.",
    "source": "arxiv"
@@ -172,12 +220,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper reports multi-round quantum error correction with three code families (surface, color, concatenated) on a linear-chain exchange-only silicon spin-qubit processor whose native swap operation reconfigures connectivity, along with leakage mitigation and stability experiments.",
-    "plain": "Quantum computers store information in very fragile physical bits, so they must spread each logical bit across many physical ones and keep checking for errors. This paper tests that approach on a small silicon chip, where the qubits are tiny electron spins arranged in a line. The authors ran several error-checking schemes and report that repeated checks kept logical errors below one per million rounds in their repetition-code tests, while also finding rare, localized errors their model did not predict.",
-    "why": "The question is whether silicon qubits, which can be made with chip-manufacturing methods, can run the specific multi-qubit interactions that error-correcting codes need when wiring pushes the layout toward a one-dimensional line. The work shows these codes can run on such a device, though the text describes it as progress toward understanding system-level performance rather than a finished solution.",
+    "ai": true,
     "background": "- Qubit: a quantum bit, here an electron spin trapped in a silicon device.\n- Quantum error correction: encoding one logical bit redundantly across many physical qubits and repeatedly measuring \"syndromes\" that reveal errors without reading the stored information.\n- Surface, color, concatenated codes: different error-correcting code families with different connectivity demands.\n- Repetition code: a simple code that protects against one kind of error by copying information; used here as a test case.\n- Exchange-only spin qubits: qubits controlled by tuning electron-spin interactions between neighbors, with a \"swap\" operation that exchanges neighboring qubit states and so changes which qubits interact.\n- Leakage: a qubit escaping its intended two-level state into another state; converting it to a detectable \"erasure\" makes it easier to correct.\n- Syndrome extraction round: one cycle of error-checking measurements.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper reports multi-round quantum error correction with three code families (surface, color, concatenated) on a linear-chain exchange-only silicon spin-qubit processor whose native swap operation reconfigures connectivity, along with leakage mitigation and stability experiments.",
+    "plain": "Quantum computers store information in very fragile physical bits, so they must spread each logical bit across many physical ones and keep checking for errors. This paper tests that approach on a small silicon chip, where the qubits are tiny electron spins arranged in a line. The authors ran several error-checking schemes and report that repeated checks kept logical errors below one per million rounds in their repetition-code tests, while also finding rare, localized errors their model did not predict.",
+    "why": "The question is whether silicon qubits, which can be made with chip-manufacturing methods, can run the specific multi-qubit interactions that error-correcting codes need when wiring pushes the layout toward a one-dimensional line. The work shows these codes can run on such a device, though the text describes it as progress toward understanding system-level performance rather than a finished solution."
    },
    "abstract": "Quantum computers are expected to solve problems intractable for conventional machines, but their information is fragile. Quantum error-correcting codes address this fragility by encoding information redundantly across many physical qubits and repeatedly checking for errors with multi-qubit measurements that leave the encoded information intact. This requires both many qubits and the ability to realize the specific interactions each code demands. Cryogenically controlled silicon spin qubits can be manufactured and integrated at scale, but their dense wiring requirements steer system designs toward quasi-one-dimensional arrays, raising concerns about whether the requisite interactions are achievable. Here we demonstrate multi-round quantum error correction with three distinct codes (surface, color, and concatenated) on an exchange-only silicon processor whose native swap operation dynamically reconfigures connectivity. We additionally show that leakage can be effectively mitigated and, once detected, converted into more easily corrected erasure errors. We use repetition codes to suppress logical errors to fewer than one per million rounds of syndrome extraction, consistent with an error model parameterized with local characterization data. Finally, complementary stability experiments reveal rare, spatially localized but time-correlated errors that the model does not capture. These results demonstrate that manufacturable silicon arrays can support flexible, repeated error correction, and represent continued progress toward understanding their system-level performance.",
    "source": "arxiv"

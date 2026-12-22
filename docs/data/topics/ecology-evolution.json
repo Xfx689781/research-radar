@@ -1,7 +1,81 @@
 {
  "slug": "ecology-evolution",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.16.774605",
+   "title": "Animal Migration in the Big Data era: can migratory behaviour be identified by automated routines?",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774605v1",
+   "authors": [
+    "Cagnacci, F.",
+    "Ossi, F.",
+    "Vanderlocht, C.",
+    "Hachem, F.",
+    "Franke, F.",
+    "Zehner, C.",
+    "Passoni, G.",
+    "Bonnot, N.",
+    "Heurich, M.",
+    "Licoppe, A.",
+    "Mumme, S.",
+    "Nahlik, A.",
+    "Said, S.",
+    "Signer, J.",
+    "Sprem, N.",
+    "Sunde, P.",
+    "Tari, T.",
+    "Arnold, J.",
+    "Balkenhol, N.",
+    "Fattebert, J.",
+    "Fischer, C.",
+    "Hewison, M.",
+    "Janremo, A.",
+    "Marchand, P.",
+    "Morellet, N.",
+    "Mysterud, A.",
+    "Pedrotti, L.",
+    "Pellerin, M.",
+    "Sandfort, R.",
+    "Damiani, M.",
+    "Focardi, S.",
+    "Peters, W."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.16.774605 v1",
+   "primary_category": "ecology",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "This paper compares three automated routines (NSD, MigrO/Stop@, and Segmentation) against expert visual classifications of 260 annual red deer movement trajectories, assessing accuracy, precision, and consistency in separating migration, residency, and dispersal.",
+    "plain": "Scientists track animals with GPS collars and need software to sort each animal's yearly movement into staying put, long-distance seasonal travel (migration), or wandering off to settle elsewhere (dispersal). This study tested three such automated tools on 260 red deer trajectories from 21 European populations, checking them against expert judgement. Two of the three tools agreed well with the reference experts, while the third (NSD) performed poorly.",
+    "why": "Automated classification is increasingly used to process large tracking datasets, so knowing where these tools go wrong matters for conclusions about how climate change may affect animal movement. The authors' point that migration is a continuum rather than a simple yes/no category is a broader caution for anyone relying on automated labels.",
+    "background": "- Migration: regular, long-distance seasonal movement between areas; residency: staying in one home range; dispersal: a one-way move to a new area, often by young animals.\n- Partial migration: only some individuals in a population migrate.\n- GPS trajectories: sequences of location fixes over time for each animal.\n- Net Squared Displacement (NSD): a method that tracks how far an animal ends up from its starting point over time.\n- Segmentation and clustering: algorithms that split a trajectory into stretches or group similar movement patterns.\n- Inter-rater reliability (kappa): a score from 0 to 1 for how much two raters agree beyond chance; higher means better agreement.\n- Accuracy here means agreement with the expert reference; precision means agreement among raters or methods.\n- Ground truth: the reference classification, here taken from informed experts.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Background: Migration is a movement behaviour adopted by several species to cope with environmental spatio-temporal heterogeneity that has a critical role in ecosystemic dynamics. Climate and global change are shifting this heterogeneity, so understanding how animal migration can be affected in turn requires the analysis of large scale multi-population and multi-species datasets. Automated routines are customarily applied to this aim, but their application comes with challenges. In particular, there is increasing awareness on the risk of misclassifications due to the complexity of migratory behaviour. Here, we propose to treat these routines as typical measuring exercises and we quantify the accuracy, precision and consistency for three of them in the discrimination among migration, residency, and dispersal behaviour for a large partial migratory ungulate. Methods: We classified the movement tactic of 260 annual trajectories from 21 European red deer (Cervus elaphus) populations using the Net Squared Displacement ('NSD') modelling, a spatio-temporal clustering algorithm ('MigrO/Stop@'), and a segmentation procedure ('Segmentation'). For reference, we asked two groups of experts of animal movement to perform a visual individual assessment of the trajectories, one group with a minimal knowledge of the study system (uninformed experts), the other sharing a definition of migration and more complete information on animal trajectories (informed experts, considered as ground truth). We performed an inter-rater reliability (IRR) analysis to assess the precision and accuracy of classification of movement tactics by the experts and the automatic routines. Lastly, we assessed the consistency of classification across movement behaviours using a multiple correspondence analysis. Results: The precision in the classification among informed experts was high ({kappa}=0.77), while among uninformed experts it was relatively low ({kappa}=0.34) and sensitive to outliers. The accuracy of classifications by uninformed experts with respect to the informed ones was good ({kappa}=0.65). 'MigrO/Stop@' and 'Segmentation' had a good precision among them (=0.64), and good accuracy with respect to the ground truth ({kappa}MigrO/Stop@=0.71, {kappa}Segmentation=0.68). On the contrary, 'NSD' had low accuracy ({kappa}=0.28) and it lowered the precision across the three routines drastically ({kappa}=0.29). The Correspondence Analysis evidenced that, in general, residency, migration and dispersal were well discriminated from each other by all methods, with the exception of dispersal for 'NSD'. Conclusion: We have shown that at least some automated methods could classify movement behaviour with good precision and accuracy. The classification inconsistencies should not be overlooked, as they may be rooted both in routine implementation and assumptions, and in inherent complexity of movement. Migration cannot be limited to dichotomic descriptions, rather it belongs to a continuum of behaviours. Despite some formal and conceptual attempts, an automated classification index based on this continuum is not customarily applied and would be needed. Alternatively, a combination of methods with human supervision should avoid most obvious misclassifications. In view of AI-based routines becoming more common, it is important to keep a strong link between classification methods and ecology.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.17.774873",
+   "title": "Deformed algebra for non-additive species interactions: a step-by-step theory, from functional responses to chaos, tested on Gause's Paramecium experiments",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774873v1",
+   "authors": [
+    "Mundim, K. C.",
+    "Mundim, B. P."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.17.774873 v1",
+   "primary_category": "ecology",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "A paper proposing a one-parameter \"deformed\" sum that lets the combined effect of several competitors or predators be super-additive or sub-additive, then testing the resulting competition, predator-prey, food-chain and functional-response models against simulations and experimental data, including Gause's Paramecium experiments.",
+    "plain": "Ecological models usually assume that when several competitors or predators act on one population, their effects simply add up. This paper replaces that assumption with a rule controlled by one number, which can make the combined effect larger or smaller than the sum of its parts. The authors work out the consequences for population sizes and dynamics, then check the idea against leaf-litter, feeding and classic Paramecium data.",
+    "why": "If interactions are often non-additive, many standard population models may misjudge abundances and dynamics, so the question matters for ecology. The text reports that the fitted deformation parameter changed sign across food-supply levels in the Paramecium data, but the broader significance for ecology is not established by the abstract alone.",
+    "background": "- Lotka-Volterra models: standard equations describing how species populations grow and compete or prey on one another.\n- Additivity: the assumption that combined effects of several sources equal the sum of the individual effects.\n- Deformed sum: the paper's rule x + y + d*x*y; d > 0 gives extra combined effect, d < 0 less, and d = 0 gives ordinary addition.\n- Functional response: how the rate at which a predator eats prey changes with prey density (e.g., Holling type II, Ivlev).\n- Bifurcations and chaos: qualitative changes in dynamics as a parameter varies, such as a stable cycle appearing (Hopf) or irregular behaviour (chaos); Floquet multipliers and Lyapunov exponents are standard tools for diagnosing these.\n- AIC: a model-comparison score where lower values indicate a better fit after penalising complexity.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Population models usually treat the effects of multiple competitors or predators on a focal population as additive. We relax this assumption with the deformed sum x (+)d y = x + y + d*x*y, whose single dimensionless parameter d describes super-additive (d > 0) or sub-additive (d < 0) aggregation of positive effects and recovers ordinary addition at d = 0. We first develop the theory step by step. The same rule yields a non-additive Lotka-Volterra competition model for two or more species; a survival function, S_d(x) = (1 + d*x)^(-1/d), that converts deformed sums of predation pressures into products of survival probabilities and, for d > 0, describes gamma-distributed attack rates; and a family of functional responses that contains the capped type I, Ivlev and Holling type II responses at d = -1, 0 and 1 and approaches a logarithmic form as d -> infinity. In two-species competition the deformation leaves the mutual-invasibility conditions unchanged but alters isoclines, equilibrium densities, local stability and transients. Using numerical continuation, Floquet multipliers and Lyapunov exponents, we show that d shifts the enrichment-induced Hopf bifurcation of a predator-prey model. In the Hastings-Powell food chain it produces a Hopf bifurcation at d = 0.060, a period-doubling bubble over 0.41 < d < 0.61, a fold of cycles at d = 0.665 and chaos for d of about 0.69 and above; in four-species competition, sub-additive interactions suppress chaos through a reverse period-doubling cascade that accumulates near d = -0.035. We then confront the framework with data at three levels of organisation. In 486 leaf-litter mixtures, departures from additivity were small and constant rather than product-scaled. In five functional-response experiments, the logarithmic limit outperformed both Ivlev and Holling type II for Gammarus pulex, whereas two sigmoidal responses lay outside the family. In four of Gause's experiments with Paramecium aurelia and P. caudatum, the deformed model improved the fit in two (Delta AIC = -5.4 and -18.8), the experiments jointly rejected additivity (p < 0.001), and d changed sign between low (d = -0.72) and high (d = 2.46) food supply. Non-additivity is therefore a measurable, context-dependent property of interactions that shapes both abundances and dynamics. A documented Python package supports reuse of the methods.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.14.774044",
    "title": "Structural phylogenies of aminoacyl-tRNA synthetases illuminate their ancestral properties",
@@ -14,12 +88,12 @@
    "primary_category": "evolutionary biology",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "Uses 3Di structural alphabet characters rather than amino acids to align and build maximum-likelihood phylogenies of both classes of aminoacyl-tRNA synthetases, then proposes plausible roots for each tree.",
-    "plain": "Aminoacyl-tRNA synthetases are ancient enzymes that attach the right amino acid to its matching transfer RNA, which is how the genetic code gets read. The authors tried to draw their family tree and find its starting point, but sequence similarity between these enzymes is so low that older methods gave unreliable results. Instead of comparing amino acid letters, they compared the 3D shapes of the proteins, encoded as a structural alphabet, and reported trees with stronger support.",
-    "why": "Knowing where this enzyme family began and how it diversified bears on how the genetic code itself evolved. The text presents the rooting as plausible rather than settled, and its link to early code history is explicitly speculative.",
+    "ai": true,
     "background": "- Aminoacyl-tRNA synthetases (aaRS): enzymes that pair each amino acid with its matching tRNA, the adaptor molecule for protein building.\n- Two classes (I and II): structurally distinct families of these enzymes.\n- Paralogs: genes that arose by duplication within one genome and diverged, so they are related but not orthologs.\n- Phylogeny and rooting: a family tree of relationships, and the choice of its ancestral starting point.\n- Maximum likelihood: a statistical method that finds the tree best explaining the data under a model of evolution.\n- 3Di: a structural alphabet that describes each residue's local 3D environment with a small set of letters.\n- Ribozyme: RNA that catalyzes chemical reactions; the text suggests early ribozyme versions of these enzymes existed before protein ones.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Uses 3Di structural alphabet characters rather than amino acids to align and build maximum-likelihood phylogenies of both classes of aminoacyl-tRNA synthetases, then proposes plausible roots for each tree.",
+    "plain": "Aminoacyl-tRNA synthetases are ancient enzymes that attach the right amino acid to its matching transfer RNA, which is how the genetic code gets read. The authors tried to draw their family tree and find its starting point, but sequence similarity between these enzymes is so low that older methods gave unreliable results. Instead of comparing amino acid letters, they compared the 3D shapes of the proteins, encoded as a structural alphabet, and reported trees with stronger support.",
+    "why": "Knowing where this enzyme family began and how it diversified bears on how the genetic code itself evolved. The text presents the rooting as plausible rather than settled, and its link to early code history is explicitly speculative."
    },
    "abstract": "Aminoacyl-tRNA synthetases (aaRS) are essential enzymes that define the genetic code. Resolving and rooting their phylogenetic relationships would clarify our understanding of the evolution of the code. aaRS phylogenetics has been hindered to date by very low sequence conservation, resulting in ambiguous alignments and conflicting topologies with low statistical support and very long branches between paralogs. Additionally, the genetic code may not have been complete during early aaRS evolution, potentially violating the assumptions of most phylogenetic models. Here, we sidestepped these barriers by using 3Di structural characters instead of amino acids for alignment and phylogenetic analysis of both classes of aaRS proteins. This approach enabled us to rapidly and accurately align the catalytic domains of both aaRS classes without elaborate or subjective alignment procedures. Inference of maximum likelihood phylogenies using the 3Di alignments yielded phylogenies that resolved most relationships with strong support and moderate branch lengths. By incorporating biophysical considerations that imply intrinsic polarity for some functional and structural characters, we provide plausible root(s) for both aaRS phylogenies. We speculate that the first protein aaRSs may have evolved at a time when ribozyme aaRSs defined a primordial genetic code that lacked aliphatic, uncharged amino acids, which were added when the first protein aaRSs evolved.",
    "source": "biorxiv"
@@ -61,12 +135,12 @@
    "primary_category": "ecology",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "This paper shows how environmental DNA (eDNA) survey data from four marine case studies can be converted into standardized GOOS BioEco Essential Ocean Variables and linked to Essential Biodiversity Variables and EU marine policy indicators.",
-    "plain": "Scientists want to monitor ocean life more cheaply and consistently, and water samples can reveal which species are present by reading the DNA they shed. This paper takes DNA results from coastal sites in the English Channel, the Mediterranean, the Norwegian Arctic coast, and a whale and dolphin survey off Portugal, and formats them into standard data products that fit existing ocean monitoring and European policy frameworks. The authors report that the method picked up seasonal plankton changes, harmful algae, fish diversity shifts, protected whales and dolphins, invasive species, and threatened fish, and that a targeted test quantified European anchovy DNA as a rough proxy for fish abundance.",
-    "why": "It addresses a practical gap: eDNA is widely studied, but its data are rarely formatted to feed official monitoring and policy reporting in Europe. Its relevance depends on whether agencies adopt these standardized products; the text does not show that adoption or assess how well the DNA signals match direct counts of abundance.",
+    "ai": true,
     "background": "- Essential Ocean Variables (EOVs): agreed core measurements that ocean observing programs track over time.\n- Essential Biodiversity Variables (EBVs): a broader set of standard biodiversity measures used to compare monitoring across regions.\n- Environmental DNA (eDNA): genetic material left by organisms in water, sampled and sequenced to detect species without catching them.\n- Metabarcoding: sequencing a standard DNA region from many species at once, then matching it to a reference database.\n- Droplet digital PCR (ddPCR): a precise method that counts copies of one specific DNA target in a sample.\n- Darwin Core: a shared vocabulary for labeling biodiversity data so different datasets can be combined.\n- EU frameworks: the Marine Strategy Framework Directive, Water Framework Directive, and Habitats Directive set environmental targets for European waters; OSPAR is the North-East Atlantic marine convention.\n- IUCN Red List: the international inventory of species threatened with extinction.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This paper shows how environmental DNA (eDNA) survey data from four marine case studies can be converted into standardized GOOS BioEco Essential Ocean Variables and linked to Essential Biodiversity Variables and EU marine policy indicators.",
+    "plain": "Scientists want to monitor ocean life more cheaply and consistently, and water samples can reveal which species are present by reading the DNA they shed. This paper takes DNA results from coastal sites in the English Channel, the Mediterranean, the Norwegian Arctic coast, and a whale and dolphin survey off Portugal, and formats them into standard data products that fit existing ocean monitoring and European policy frameworks. The authors report that the method picked up seasonal plankton changes, harmful algae, fish diversity shifts, protected whales and dolphins, invasive species, and threatened fish, and that a targeted test quantified European anchovy DNA as a rough proxy for fish abundance.",
+    "why": "It addresses a practical gap: eDNA is widely studied, but its data are rarely formatted to feed official monitoring and policy reporting in Europe. Its relevance depends on whether agencies adopt these standardized products; the text does not show that adoption or assess how well the DNA signals match direct counts of abundance."
    },
    "abstract": "Environmental DNA (eDNA)-based approaches can provide scalable, standardized tools for marine biodiversity monitoring, yet their integration into established observing and policy frameworks remains limited. Here, we demonstrate how eDNA datasets can be transformed into standardized observational products aligned with Global Ocean Observing System Biology and Ecosystems Essential Ocean Variables (GOOS BioEco EOVs), and examine their potential contributions to Essential Biodiversity Variables (EBVs) and policy-relevant indicators under the EU Marine Strategy Framework Directive (MSFD), Water Framework Directive (WFD), and EU Habitats Directive. Using four case studies - three coastal time-series spanning the Western English Channel, Mediterranean Sea, and Arctic Norwegian coast, and a cetacean survey from the Portuguese Atlantic coast - we generated multi-taxa eDNA-based BioEco EOVs covering phytoplankton, potentially harmful algae, fish, marine mammals, and invasive species, standardized using Darwin Core terms. These EOVs serve as standardized building blocks for EBVs, linking raw eDNA observations to policy-relevant biological indicators. Across case studies, eDNA metabarcoding captured seasonal phytoplankton dynamics and potentially harmful algal taxa relevant to eutrophication assessments. It also revealed temporal variation in fish diversity and community composition and detected cetacean species protected under the Habitats Directive. Targeted droplet digital PCR (ddPCR) assays quantified European anchovy eDNA, a molecular proxy for fish abundance, supporting regional indicator frameworks. Finally, eDNA data detected OSPAR-listed invasive species and multiple IUCN Red List fish species, demonstrating potential value in data-deficient areas. Altogether, these results demonstrate that eDNA-based EOVs offer a practical, harmonized pathway toward more comprehensive and efficient marine biodiversity monitoring aligned with European and international policy frameworks.",
    "source": "biorxiv"
@@ -1522,53 +1596,6 @@
     "why": "It suggests that the ecological effects of evolution cannot be judged from one environment alone, which matters for predicting how resistance spreads through microbial communities. The text does not indicate applications beyond this experimental system, so the wider significance is uncertain."
    },
    "abstract": "Rapid evolution in one species can restructure ecological communities, but how its effects vary across environmental conditions remains poorly understood. Here we mapped the consequences of antibiotic resistance evolution in Aeromonas caviae across 64 combinations of resource availability and antibiotic stress in three- and 16-species bacterial communities. Resistance evolution changed where community-state boundaries were located, with boundaries lost or gained depending on resource availability. The same evolutionary change increased diversity in some environments but decreased it in others. Species success was partly explained by growth traits at zero or low antibiotic concentrations and by intrinsic resistance at inhibitory concentrations. Resistance evolution reversed dominance between the two dominant species and changed which traits mattered. It also altered other species' responses below inhibitory concentrations, mostly between closely related species. Our findings show that the consequences of evolution depend on environmental context but can be partly explained by species traits.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.19.767819",
-   "title": "Phenotypic plasticity reshapes the evolution of species coexistence",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767819v1",
-   "authors": [
-    "Venugopal, V.",
-    "Baruah, G.",
-    "Wittmann, M. J."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.19.767819 v1",
-   "primary_category": "ecology",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- Competing species can coexist if they differ in their niches (how they use resources) more than they differ in overall fitness (competitive strength).\n- Modern coexistence theory (MCT) is the standard framework that splits coexistence into these two components.\n- Phenotypic plasticity means one genotype changes its traits in response to its environment within its own lifetime, unlike evolution, which changes trait frequencies across generations.\n- \"Divergent\" plasticity means the two species shift their traits in different directions under competition; \"convergent\" means they shift toward each other.\n- Invasion growth rate: a rare species' per-capita growth when it is scarce; positive values mean it can recover and persist.\n- Resource breadth: how many or how varied the resources available are, here treated as a key environmental setting.",
-    "difficulty": "research-level",
-    "one_liner": "A theoretical framework that adds competition-induced phenotypic plasticity and evolution to modern coexistence theory for two competing species, examining how resource breadth changes whether niche and fitness differences evolve toward coexistence.",
-    "plain": "This paper asks whether two species competing for the same resources can keep living together, and how quick, individual-level changes in behaviour or traits (plasticity) interact with slower evolutionary change. The authors build a mathematical model of two competing species and vary how many kinds of resources are available. They report that plasticity can help or hurt coexistence depending on whether the species' responses move apart or together and on how broad the environment is.",
-    "why": "Coexistence of competitors is a central question in ecology, and the paper argues that short-term plastic responses should be included alongside long-term evolution when predicting it. The text is a model-based study with no empirical data shown in the abstract, so its relevance to real populations is untested here."
-   },
-   "abstract": "Modern coexistence theory (MCT) has been the mainstay of recent research on coexistence of competing species. Competition not only drives evolutionary changes in traits that affect coexistence, but also induces rapid plastic changes. However, a generalised framework that integrates plasticity and evolution into MCT is lacking. We formulate such a framework for a system of two competing species and analyse how breadth of available resources modulates the effect of competition-induced plasticity on the evolution of coexistence components (niche and fitness difference). We find that, in broad environments, divergent plasticity accelerates evolution towards positive invasion growth rates for both species, facilitating coexistence, whereas convergent plasticity hinders this process. Surprisingly, in narrower environments, divergent plasticity can hinder coexistence, leading to exclusion, whereas convergent plasticity can facilitate coexistence. Our results show that plasticity reshapes the eco-evolutionary trajectories to coexistence, highlighting the importance of integrating short-term plastic responses with long-term evolutionary dynamics.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.19.767859",
-   "title": "The genetic basis of adaptation to continuous environmental gradients informs predictions about climate change responses",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767859v1",
-   "authors": [
-    "Denney, D. A.",
-    "Josephs, E.",
-    "DeMarche, M.",
-    "Anderson, J. T."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.19.767859 v1",
-   "primary_category": "evolutionary biology",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- Local adaptation: populations evolve traits that suit their own environment, so a variant that helps at one site may hurt at another.\n- SNP (single nucleotide polymorphism): a single-letter difference in DNA sequence used as a genetic marker.\n- GWAS (genome-wide association study): scans the genome for variants that track with a measured trait.\n- GEA (genome-environment association): scans the genome for variants that track with environmental factors such as temperature.\n- Demographic models: mathematical models of birth, death and survival rates, here used to summarise climate niche parameters from field data.\n- Conditional neutrality: a variant helps in some environments and has no effect in others.\n- Genetic trade-off: a variant helps in one environment but costs fitness in another.\n- Evolutionary rescue and assisted migration: a population adapts fast enough to survive, or humans move individuals to better-suited locations.\n- Fitness: the number of surviving offspring or the chance of surviving and reproducing.",
-    "difficulty": "research-level",
-    "one_liner": "A genome-wide study in the wildflower Boechera stricta combines field-experiment demographic models with genome-environment associations to map the genetic basis of climate adaptation and to project how populations may fare under warmer, drier conditions.",
-    "plain": "Plants that grow along a climate gradient, such as from low to high elevation, carry genetic variants suited to their local conditions. The authors asked which parts of the genome drive this local adaptation and how well those variants would cope with the hotter, drier climates expected later this century. They combined multi-year field experiments on the wildflower Boechera stricta with genome scans and found a few hundred candidate variants, along with signs that the species may struggle under projected climate change.",
-    "why": "Predicting whether wild populations can keep pace with climate change depends on knowing which genetic variants matter and how they affect survival and reproduction. The paper links field-measured fitness to specific genome regions and suggests that some variants might help through evolutionary rescue or assisted migration, though the practical reach of these predictions for other species is not established in the text."
-   },
-   "abstract": "A central goal of evolutionary genetics is to determine how environmental pressures maintain adaptive genetic variation, and evaluate how this variation is encoded in the genome. We leveraged two powerful approaches to identify genomic regions associated with climatic adaptation, test the genetic basis of climatic adaptation, and predict genomic responses to novel climates: genome-wide association studies (GWAS) of climate niche parameters derived from demographic models and genome-environment associations (GEA) of climatic factors with 2,737,409 loci. The GWAS found 319 unique single nucleotide polymorphisms (SNPs) associated with climate niche parameters derived from demographic models using multi-year manipulative field experiments with Boechera stricta. The GEA detected 154 unique SNPs linked to climatic variation, with only one SNP found in both approaches. Local adaptation via adult survival arose primarily through conditional neutrality, as local alleles outperformed foreign alleles at only one end of the climatic gradient, rather than genetic trade-offs. Candidate genes near these loci were implicated in stress responses. Contrary to expectations, increasing temperatures and accelerating snowmelt timings did not augment the absolute fitness of low elevation genotypes. We found non-linear fitness functions for seedling recruitment at multiple SNPs detected via GWAS, with both conditional neutrality and genetic trade-offs evident in different portions of the climatic gradient. Local maladaptation arose exclusively in GEA SNPs. Our analyses revealed that the hot and dry conditions projected under climate change may rapidly exceed the tolerance of this species. However, we identified 47 SNPs at which evolutionary rescue or assisted migration could ameliorate the reduction in fitness under climate change.",
    "source": "biorxiv"
   }
  ]

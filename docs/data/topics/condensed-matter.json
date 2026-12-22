@@ -1,7 +1,52 @@
 {
  "slug": "condensed-matter",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.29506",
+   "title": "Codimension-one defects from Abelian condensation in 3+1D $\\mathbb Z_2$ gauge theory",
+   "url": "https://arxiv.org/abs/2612.29506",
+   "authors": [
+    "Dan Sehayek",
+    "Yabo Li",
+    "Nathanan Tantivasadakarn"
+   ],
+   "label": "arXiv:2612.29506v1",
+   "primary_category": "cond-mat.str-el",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper classifies a class of non-invertible codimension-1 condensation defects in the 3+1D Z_2 gauge theory that host deconfined Abelian excitations, derives their fusion rules with elementary electric and magnetic condensation defects, and gives a K-matrix Chern-Simons algorithm for computing those fusion rules.",
+    "plain": "The paper studies special interfaces, or walls, inside a three-dimensional topological phase of matter, the Z_2 gauge theory. On these walls, particle-like excitations of the material are allowed to \"condense\" (gather into a collective state), and the walls can behave in non-invertible ways, meaning they cannot simply be undone. The authors work out how these walls combine with each other and provide a general computational recipe, based on a K-matrix Chern-Simons description of the 2+1D layer living on the wall.",
+    "why": "Fusion rules tell you what happens when two such walls are brought together, which is a basic piece of the structure of these phases. The paper also notes a connection to exfoliation in foliated fracton orders, a family of exotic 3D phases, though the text does not go into how strong that connection is.",
+    "background": "- Topological phase / gauge theory: a low-energy phase of matter whose features depend on global structure, not local details; Z_2 gauge theory is a simple example.\n- Anyons: excitations in 2+1D layers with exchange statistics beyond bosons and fermions.\n- Condensation: a set of excitations forming a collective, low-energy state on a surface or wall.\n- Codimension-1 defect: a wall or interface one dimension lower than the 3D space it sits in.\n- Non-invertible defect: a wall with no inverse, so applying it cannot be undone by another wall.\n- Fusion rules: rules describing the result of placing two defects together.\n- K-matrix Chern-Simons theory: a standard effective field theory for 2+1D topological layers.\n- Fracton order: exotic 3D phases whose excitations have restricted mobility; foliated fracton orders are layered versions.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Condensation defects in topological phases describe submanifolds along which anyons condense and may be non-invertible. While the classification and fusion rules of codimension-1 topological defects in 2+1d finite group gauge theories are known, the corresponding results in 3+1d gauge theories is much less tractable, since they may host arbitrary 2+1d topological orders. In this paper, we analyze the class of non-invertible codimension-1 defects of the 3+1d $\\mathbb{Z}_2$ gauge theory that can host deconfined Abelian excitations. We derive their fusion rules with the elementary electric- and magnetic-condensation defects and provide a general algorithm for computing their fusion rules using their $K$-matrix Chern-Simons field theory description, which computes any possibly decoupled 2+1d topological quantum field theory (TQFT). We also point out their relation to exfoliation in foliated fracton orders.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29945",
+   "title": "Observation of Critical Entanglement in Non-Hermitian Topological Phases",
+   "url": "https://arxiv.org/abs/2612.29945",
+   "authors": [
+    "Jia-Hui Zhang",
+    "Jianning Han"
+   ],
+   "label": "arXiv:2612.29945v1",
+   "primary_category": "cond-mat.mes-hall",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "Experimental topolectrical-circuit study showing that non-Hermitian point-gap phases with winding numbers 1/2 and 3/2 keep the logarithmic entanglement scaling of Hermitian critical states, with only the W=3/2 phase hosting a pair of midgap entanglement modes.",
+    "plain": "The paper asks whether two signatures of critical, phase-transition-like systems, logarithmic entanglement and topological entanglement features, still appear when a system is made \"non-Hermitian\" (a kind of gain-and-loss or one-way coupling that changes its energy spectrum). The authors built electrical circuits that mimic a nonreciprocal chain of coupled sites, measured how voltages evolved over time, and rebuilt the energy spectra and entanglement properties from those measurements. They report that the two point-gap phases keep logarithmic entanglement scaling, unlike the area-law behavior of ordinary line-gap phases, and that only the W=3/2 phase has a pair of midgap entanglement modes.",
+    "why": "It tests whether ideas from quantum criticality and topology carry over to non-Hermitian systems, which are studied for sensing and wave control, and it does so with a measurable classical circuit. The text does not show how far the results generalize beyond this specific lattice model, so the broader significance remains to be judged.",
+    "background": "- Entanglement entropy: a measure of how strongly parts of a system are correlated; it scales logarithmically at critical points and is roughly constant (area law) in gapped phases.\n- Hermitian vs non-Hermitian: ordinary quantum/physical systems have real energies; non-Hermitian models include gain, loss, or one-way coupling and can have complex energies.\n- Point gap vs line gap: a line gap is a gap along a real energy line; a point gap is a gap around a point in the complex energy plane.\n- Winding number: an integer or half-integer count of how a quantity wraps around as momentum varies, labeling topological phases.\n- Midgap modes: states localized near the edges with energies inside the gap.\n- Topolectrical circuits: electrical circuits whose voltage dynamics mirror the behavior of a tight-binding lattice model.\n- SSH model: a simple one-dimensional chain model of topological phases, here extended with nonreciprocal and long-range hoppings.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Topologically distinct Hermitian critical states can share the same logarithmic scaling of entanglement entropy yet exhibit different entanglement spectra. A fundamental question is whether these signatures of criticality and topology survive the opening of a point gap induced by non-Hermiticity. Here, we experimentally demonstrate that critical entanglement extends beyond Hermitian phase boundaries into non-Hermitian point-gap phases. Using topolectrical circuits, we realize a nonreciprocal Su--Schrieffer--Heeger lattice with tunable long-range hoppings. By reconstructing the time-evolution operator from measured voltage dynamics, we resolve the complex energy spectra and biorthogonal entanglement properties. We find that the point-gap phases with winding numbers $W=1/2$ and $3/2$ both retain the logarithmic entanglement scaling characteristic of Hermitian critical states, in sharp contrast to the area-law behavior of line-gap phases. Despite their shared logarithmic scaling, only the $W=3/2$ phase hosts a pair of midgap entanglement modes, mirroring the topological distinction between their Hermitian critical counterparts. Our findings open new avenues for exploring critical entanglement at the intersection of topology, criticality, and non-Hermiticity.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.29923",
    "title": "Hall Effects by Parametric Driving",
@@ -14,12 +59,12 @@
    "primary_category": "cond-mat.mes-hall",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "Theoretical paper predicting that slowly varying (parametric) driving of a crystal's Hamiltonian induces Hall conductivity beyond the instantaneous anomalous Hall effect, with cycle-averaged contributions given by parameter-space line integrals that flip sign with drive handedness, and a special role for the mixed-space quantum metric's Christoffel symbols under instantaneous time-reversal symmetry.",
-    "plain": "This paper is a theory study of how shaking or periodically modulating a material's internal settings can produce a sideways (Hall) electrical current response. The authors find three extra contributions beyond the usual instantaneous effect, and show that their cycle-averaged size depends on the path traced in the space of parameters, and changes sign if the drive is run in the opposite rotational direction. They illustrate this with model calculations for drives by axial phonons (lattice vibrations) and by spin precession.",
-    "why": "It offers a way to tune or switch the direction of a Hall response using a time-periodic drive, with the sign set by the drive's handedness. The text does not establish experimental feasibility or magnitudes, so its practical reach is unclear from this abstract alone.",
+    "ai": true,
     "background": "- Hall effect: a current deflected sideways by a magnetic-like response; the anomalous Hall effect occurs without an external magnetic field.\n- Hamiltonian: the function describing a system's energy and dynamics; a parametric drive periodically changes its parameters.\n- Berry curvature and quantum metric: geometric quantities defined over the space of system parameters that govern transport and how states change.\n- Semiclassical wave-packet theory: describes electrons as localized packets moving under band geometry.\n- Boltzmann transport with relaxation-time approximation: a standard simplified model of how carriers scatter and conduct current.\n- Time-reversal symmetry: invariance under reversing time; it restricts which Hall responses are allowed.\n- Christoffel symbols: correction terms describing how geometric quantities change across parameter space.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Theoretical paper predicting that slowly varying (parametric) driving of a crystal's Hamiltonian induces Hall conductivity beyond the instantaneous anomalous Hall effect, with cycle-averaged contributions given by parameter-space line integrals that flip sign with drive handedness, and a special role for the mixed-space quantum metric's Christoffel symbols under instantaneous time-reversal symmetry.",
+    "plain": "This paper is a theory study of how shaking or periodically modulating a material's internal settings can produce a sideways (Hall) electrical current response. The authors find three extra contributions beyond the usual instantaneous effect, and show that their cycle-averaged size depends on the path traced in the space of parameters, and changes sign if the drive is run in the opposite rotational direction. They illustrate this with model calculations for drives by axial phonons (lattice vibrations) and by spin precession.",
+    "why": "It offers a way to tune or switch the direction of a Hall response using a time-periodic drive, with the sign set by the drive's handedness. The text does not establish experimental feasibility or magnitudes, so its practical reach is unclear from this abstract alone."
    },
    "abstract": "We theoretically predict Hall effects induced by a slow parametric drive of the system Hamiltonian. Using the semiclassical wave-packet theory and the Boltzmann transport theory in the relaxation-time approximation, we find three drive-induced contributions to the Hall conductivity in addition to the instantaneous anomalous Hall effect. Their cycle averages are given by line integrals in parameter space and reverse their sign when the handedness of the parametric driving is reversed. In systems with instantaneous time-reversal symmetry, only the contribution from the Christoffel symbols of the mixed-space quantum metric can survive. We demonstrate these features through model calculations for systems driven by axial phonons and spin precession.",
    "source": "arxiv"
@@ -36,12 +81,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper shows that three proposed entanglement-based markers of mixed-state topological order (topological entanglement of formation, co(QCMI), and topological squashed entanglement) all vanish for a class of 2D systems with strong self-anomalous fermionic one-form symmetries, including the fermion-decohered toric code, even though these systems are provably long-range entangled.",
-    "plain": "Topological order is a kind of hidden, long-range entanglement pattern in quantum materials, and it is well understood for pure ground states. This paper looks at mixed states, which are what you get when a quantum system is disturbed by noise, and asks whether the existing measures for such states can detect that order. The authors find that three proposed measures report zero for a class of noisy 2D systems that are known to be long-range entangled, so these measures miss the order.",
-    "why": "It matters because it suggests that current tools for diagnosing topological order in noisy or open quantum systems are not sufficient, which motivates looking for new entanglement diagnostics. The text does not say how these results would be applied in experiments or in quantum computing hardware.",
+    "ai": true,
     "background": "- Entanglement: quantum correlations shared between parts of a system; von Neumann entropy is a standard way to measure how much.\n- Topological order: a phase of matter whose key features are global and robust to local disturbances, not captured by a local order parameter.\n- Long-range entanglement (LRE): entanglement that cannot be removed by local operations alone; topological entanglement entropy is a standard marker for it in pure ground states.\n- Mixed state: a state with noise or classical uncertainty, typically arising when a system interacts with an environment.\n- Toric code: a standard model of 2D topological order; the fermion-decohered version is a noisy variant studied in recent work.\n- One-form symmetry and anomaly: symmetry structures that constrain which phases are possible; 'self-anomalous' is a specialized condition in the paper.\n- Optimization problem in the marker definitions: the measures are defined as minima over many possible decompositions, which makes them hard to compute.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that three proposed entanglement-based markers of mixed-state topological order (topological entanglement of formation, co(QCMI), and topological squashed entanglement) all vanish for a class of 2D systems with strong self-anomalous fermionic one-form symmetries, including the fermion-decohered toric code, even though these systems are provably long-range entangled.",
+    "plain": "Topological order is a kind of hidden, long-range entanglement pattern in quantum materials, and it is well understood for pure ground states. This paper looks at mixed states, which are what you get when a quantum system is disturbed by noise, and asks whether the existing measures for such states can detect that order. The authors find that three proposed measures report zero for a class of noisy 2D systems that are known to be long-range entangled, so these measures miss the order.",
+    "why": "It matters because it suggests that current tools for diagnosing topological order in noisy or open quantum systems are not sufficient, which motivates looking for new entanglement diagnostics. The text does not say how these results would be applied in experiments or in quantum computing hardware."
    },
    "abstract": "Topological entanglement entropy (TEE) is an example of a topological entanglement marker: A combination of subsystem von Neumann entropies constructed to capture an aspect of long-range entanglement (LRE), and to vanish when it is absent. TEE captures the LRE of many ground state topological phases, but it does not reliably diagnose LRE for mixed states. To this end, topological entanglement of formation, the so-called co(QCMI), and topological squashed entanglement are three markers proposed to quantify mixed-state topological order; however, an optimization problem in their definitions makes their calculation a formidable task. Here, we show that all three of these measures are zero for a class of provably LRE mixed-state topological orders, specifically 2D systems with strong self-anomalous (fermionic) one-form symmetries, including the recently introduced fermion-decohered toric code. These results highlight that previously proposed topological entanglement markers fail to diagnose an intrinsically-mixed topological phase, opening the door for exploring new entanglement diagnostics.",
    "source": "arxiv"

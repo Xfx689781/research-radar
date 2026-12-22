@@ -1,7 +1,58 @@
 {
  "slug": "computer-vision",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.30847",
+   "title": "SphereSplint: Fuse the Signal, Not the Noise, for $360^\\circ$ Panorama Generation",
+   "url": "https://arxiv.org/abs/2612.30847",
+   "authors": [
+    "Mathis Koroglu",
+    "Hugo Caselles-Dupr\\'e",
+    "Matthieu Cord"
+   ],
+   "label": "arXiv:2612.30847v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "SphereSplint is a training-free method for generating 360° panoramas from a frozen diffusion model by fusing clean estimates of overlapping perspective views with a shared white-noise field, a derived memory term, and a learned linear latent resampler.",
+    "plain": "The paper addresses how to make a wide 360-degree panoramic image (or video) with an existing image generator that was only trained on ordinary flat pictures. Existing approaches cut the sphere into overlapping flat views and blend them at each generation step, but the blending adds the wrong amount of noise and gradually blurs the picture. The authors change what gets blended: only the model's clean estimates are merged, each view gets its own proper noise drawn from one shared source, and a small trained component replaces plain interpolation.",
+    "why": "Seamless panoramas are useful for virtual environments and immersive media, so better consistency across views matters for that work. The text reports that on 20 prompt sets with FLUX.1 and FLUX.2 the method agrees better with the prompts than the compared methods, and that it extends to panoramic video with Wan 2.2; the evaluation details are not in the provided text, so the size of the improvement is unclear.",
+    "background": "- Diffusion models generate images by starting from random noise and removing it step by step.\n- A 360° panorama covers the full sphere of viewing directions; it is often produced by stitching several overlapping flat (perspective) views.\n- \"Training-free\" means the existing model is reused without retraining it.\n- A latent is the compressed representation that the autoencoder maps images into and out of.\n- Interpolation here means mixing neighbouring values to blend overlapping regions.\n- The memory term carries part of the mismatch between the signal and the clean estimate forward to the next denoising step.\n- Benchmarks such as SphereDiff and prompt-agreement scores are used to compare methods.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Training-free methods generate $360^\\circ$ panoramas with a frozen diffusion model: they denoise overlapping perspective views of the sphere and fuse them at every step. Two operations of this loop damage what the model receives: averaging views whose noises differ leaves less noise than the model expects, and interpolating latents blurs them a little more at every step. SphereSplint keeps the diffusion model and its autoencoder frozen and splits its state on the sphere into a signal and a noise: only the clean estimates of the views are fused, and every view draws its noise from one shared white field, so that each view receives exactly white noise and overlapping pixels share the noise of their common area. A memory term, which we derive, carries a part of the gap between the signal of each view and its clean estimate to the next step, as a step of the model's own sampler does. Plain interpolation is replaced by a linear resampler of latents, the only trained part, trained once per autoencoder without the diffusion model. On the 20 prompt sets of SphereDiff, with FLUX.1 and FLUX.2, SphereSplint agrees better with the prompts than SphereDiff, LF-MD and DynamicScaler, and with Wan 2.2 it generates panoramic videos.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30972",
+   "title": "ReFactor: Reflection-Augmented Agentic Video Generation",
+   "url": "https://arxiv.org/abs/2612.30972",
+   "authors": [
+    "Hohei Chan",
+    "Mingxuan Zhu",
+    "Shiyuan Liu",
+    "Xin Wu",
+    "Jiexin Wang",
+    "Yi Cai",
+    "Junying Chen",
+    "Mengchen Zhao"
+   ],
+   "label": "arXiv:2612.30972v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "ReFactor is a multi-turn agentic framework for narrative video generation that trains an LLM-style agent, via reflection-augmented supervised fine-tuning and an RL method with a reflection-anchored process reward, to inspect intermediate artifacts, diagnose failures, and repair them during tool-call sequences.",
+    "plain": "Making a story video often takes many steps with different tools, and a plan made at the start can go wrong when an intermediate result looks bad. This paper proposes an AI agent that pauses to check what it has generated, works out what went wrong, and fixes it before continuing. The authors train it on about 21,000 example sequences that include self-checks and repairs, then use reinforcement learning to teach it when checking is worth doing.",
+    "why": "The reported result is an 18.9% relative gain in narrative completion over the strongest baseline on StoryEval, and the agent reflects less on easy prompts and more on hard ones. The text does not show how well these gains hold beyond this benchmark, so its practical reach is unclear; the idea of learning when to self-check may also apply to other multi-step tool-using agents.",
+    "background": "- Agentic system: an AI model that chooses actions (here, calling video-generation tools) over several steps rather than producing one output.\n- Tool call: a request the agent makes to a specialized program, such as an image or video generator.\n- Markov decision process: a standard way to model step-by-step decisions where each choice depends on the current state.\n- Supervised fine-tuning (SFT): training a model on example input-output pairs, here including corrected trajectories.\n- Reinforcement learning (RL): training by rewarding good action sequences; a process reward scores intermediate steps, not just the final result.\n- Reflection: the agent inspecting its own outputs and deciding whether and how to correct them.\n- Relative improvement: the percentage gain over a baseline score, not an absolute score change.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Narrative video generation requires coordinating multiple tools and adapting subsequent operations to intermediate outputs. Existing approaches typically rely on fixed pipelines or one-shot plans, which often fail when generated outputs deviate from expectations and lack mechanisms for autonomous recovery. We propose ReFactor, a multi-turn agentic framework that formulates narrative video generation as a Markov decision process: At each step, the agent selects a tool call conditioned on the narrative prompt, execution history, and generated artifacts to maximize narrative completeness. Since video generation requires multiple sequential tool calls without informative feedback, the ability to reflection becomes crucial for agents to inspect generated artifacts, diagnose failures, and guide corrective actions. To enhance the agent's reflection ability, we construct 21K reflection-augmented trajectories grounded in actual tool executions and enriched with evaluator-accepted repair demonstrations for SFT. We further develop an agentic RL approach that introduces a reflection-anchored process reward to measure the relative quality improvements from intermediate repairs. This provides denser supervision for learning when and how to reflect across tasks of varying difficulties. On StoryEval, ReFactor achieves an 18.9\\% relative improvement in narrative completion over the strongest baseline. Beyond this gain, RL makes the policy learn selective reflection, cutting reflection frequency on easy prompts from 0.32 to 0.13 while raising it on hard prompts from 0.46 to 0.61 relative to the SFT policy, with scorer-defined repair success improving in both groups.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.30523",
    "title": "VideoAHE: Annotation-Free Harness Evolution for Multi-Task Video Understanding",
@@ -17,12 +68,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "VideoAHE is a framework that uses a coding agent to evolve the surrounding \"harness\" (the scaffolding around a multimodal LLM) for video question answering, temporal grounding, and retrieval, using only unannotated videos and a two-stage exploration-then-validated-evolution loop.",
-    "plain": "Video AI systems are built from a large language model plus a surrounding set of tools and instructions, called a harness, and the harness strongly affects how well the system understands videos. This paper proposes VideoAHE, which automatically improves that harness using raw videos without human-written labels: it generates its own checkable tasks from the videos, tests how each change affects performance, and keeps a change only if it passes newly generated validation tasks. The authors report that the improved harnesses beat their starting versions on several outside benchmarks they never used during the improvement process, under the same token budget.",
-    "why": "Most work on video AI focuses on the model itself, so automating improvement of the surrounding scaffolding is a less-explored direction. The paper's stated goal is gains that generalize beyond the dataset used for tuning, which is the central concern of this line of work; how far the gains carry over would need checking in the full paper.",
+    "ai": true,
     "background": "- Multimodal large language model (MLLM): a language model that can read images or video frames as well as text.\n- Harness: the code, prompts, and tool settings wrapped around a model that decide how it processes inputs.\n- Coding agent: an AI that writes and edits code, here used to propose changes to the harness.\n- Temporal grounding: finding the time segment in a video that matches a described event.\n- Retrieval: finding the video or clip that matches a query.\n- Annotation-free: no human-labeled answers are used; the system creates its own tasks from raw footage.\n- Token budget: a cap on how much text/input the system may process, kept equal across comparisons for fairness.\n- Overfitting: tuning so closely to one dataset that gains do not transfer to others.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "VideoAHE is a framework that uses a coding agent to evolve the surrounding \"harness\" (the scaffolding around a multimodal LLM) for video question answering, temporal grounding, and retrieval, using only unannotated videos and a two-stage exploration-then-validated-evolution loop.",
+    "plain": "Video AI systems are built from a large language model plus a surrounding set of tools and instructions, called a harness, and the harness strongly affects how well the system understands videos. This paper proposes VideoAHE, which automatically improves that harness using raw videos without human-written labels: it generates its own checkable tasks from the videos, tests how each change affects performance, and keeps a change only if it passes newly generated validation tasks. The authors report that the improved harnesses beat their starting versions on several outside benchmarks they never used during the improvement process, under the same token budget.",
+    "why": "Most work on video AI focuses on the model itself, so automating improvement of the surrounding scaffolding is a less-explored direction. The paper's stated goal is gains that generalize beyond the dataset used for tuning, which is the central concern of this line of work; how far the gains carry over would need checking in the full paper."
    },
    "abstract": "The performance of multimodal large language model (MLLM) systems on video understanding depends on both the model and its harness. Recent work employs a coding agent to iteratively propose, evaluate, and retain harness variants. However, current methods face three limitations: overfitting to a single pre-selected dataset, yielding dataset-specific rather than generalizable gains; lacking prior knowledge to navigate vast search spaces and open-world exploration; and retaining revisions whenever repairs outnumber regressions, regardless of actual capability gains. To address these issues, we propose VideoAHE, a framework that evolves video harnesses directly from unannotated videos. For video question answering, temporal grounding, and retrieval, it automatically generates and verifies evidence-grounded tasks from raw videos. Evolution then proceeds in two stages: an exploration stage actively interacts with the open world, examining the impact of individual component modifications before committing to an evolution direction, and an evolution stage retains a revision only if it passes newly generated validation tasks. Across all three tasks, the evolved harnesses consistently outperform their seeds on multiple external benchmarks never used during evolution, under a cumulative input-token budget matched to the seeds. These results demonstrate the effectiveness and generalizability of VideoAHE for harness evolution.",
    "source": "arxiv"
@@ -44,12 +95,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper proposes a multi-scale 1D token representation for images, organized as a spatial pyramid, together with a context model that generates coarse global tokens causally and predicts finer regional levels in parallel, for autoregressive image generation.",
-    "plain": "Image generators often build a picture one small piece at a time, which is slow. This paper organizes the compressed pieces of an image at several zoom levels, from a rough overall summary down to local regions, and generates the rough summary first. The finer levels are then filled in together rather than one token at a time.",
-    "why": "The reported result is a gFID of 1.21 on ImageNet at 256x256 using 19 sequential decoding steps, which the text presents as a strong result with fewer sequential steps than token-by-token prediction. The text does not compare this against other methods in detail, so its standing relative to the field is unclear from this passage alone.",
+    "ai": true,
     "background": "- Autoregressive generation: producing output one piece at a time, each piece conditioned on earlier ones (the same idea behind text language models, applied to images).\n- Tokenizer: a model that compresses an image into a short sequence of discrete codes (tokens) and can decode them back into pixels.\n- Spatial pyramid: a stack of representations at decreasing resolution, from coarse to fine.\n- Parallel prediction: predicting many tokens at once rather than in sequence, which reduces the number of sequential steps.\n- gFID (generation Fréchet Inception Distance): a score for image quality and diversity where lower is better.\n- Classifier-free guidance: a sampling trick that steers generated images toward a condition, such as a class label, at some cost to diversity.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes a multi-scale 1D token representation for images, organized as a spatial pyramid, together with a context model that generates coarse global tokens causally and predicts finer regional levels in parallel, for autoregressive image generation.",
+    "plain": "Image generators often build a picture one small piece at a time, which is slow. This paper organizes the compressed pieces of an image at several zoom levels, from a rough overall summary down to local regions, and generates the rough summary first. The finer levels are then filled in together rather than one token at a time.",
+    "why": "The reported result is a gFID of 1.21 on ImageNet at 256x256 using 19 sequential decoding steps, which the text presents as a strong result with fewer sequential steps than token-by-token prediction. The text does not compare this against other methods in detail, so its standing relative to the field is unclear from this passage alone."
    },
    "abstract": "Autoregressive image generation relies on two coupled components: visual token representation and token distribution modeling. Many existing tokenizers preserve spatial correspondence through single-scale grids or aggregate global information with flat sequences, leaving the organization of tokens across spatial granularities largely unexplored. Although end-to-end training aligns representation learning with generation objectives, it does not by itself determine how hierarchical visual information should be organized for conditional prediction. We introduce a spatial-pyramid 1D visual representation that organizes global tokens and regional tokens at multiple spatial granularities within a single 1D sequence. The corresponding context model generates global tokens causally and predicts each regional level in parallel, conditioned on all coarser groups, yielding a global-to-local factorization. This factorization retains all latent tokens while reducing sequential decoding depth compared with token-wise prediction. We jointly optimize the tokenizer and context model so that the learned representation adapts to the proposed factorization. With distribution-alignment post-training and classifier-free guidance, our large model achieves a gFID of 1.21 on ImageNet at $256\\times256$ resolution using 19 sequential decoding steps.",
    "source": "arxiv"

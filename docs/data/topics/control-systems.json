@@ -1,7 +1,57 @@
 {
  "slug": "control-systems",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.30072",
+   "title": "Sparsity-Promoting Redistributive Battery Cell Balancing via Model Predictive Control",
+   "url": "https://arxiv.org/abs/2612.30072",
+   "authors": [
+    "Khoa V. H. Vu",
+    "Luke Nuculaj",
+    "Nghia Van Vo",
+    "Wanqun Yang",
+    "Tran T. A. Nghia",
+    "Jun Chen"
+   ],
+   "label": "arXiv:2612.30072v1",
+   "primary_category": "eess.SY",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper adds an l1-regularized, sparsity-promoting term to a minimum-time model predictive control scheme for redistributive state-of-charge balancing in cell-to-stack battery topologies, and analyzes exact finite-time balancing, a relaxed balancing constraint, and convergence and time bounds.",
+    "plain": "Battery packs are made of many cells whose charge levels drift apart, and balancing circuits move charge between cells to even them out. This paper designs a controller that plans these transfers so that fewer transfer links are switched on at once, while still bringing the cells into balance. The authors prove the method reaches exact balance in finite time in the basic case, and describe a relaxed version that trades a small allowed leftover imbalance for more flexibility.",
+    "why": "Balancing with fewer active links could reduce switching and losses in battery management, which matters for large packs such as those in electric vehicles and grid storage. The text does not report experiments or hardware results, so practical benefit is not established here.",
+    "background": "- State of charge (SOC): how full a battery cell is, similar to a fuel gauge.\n- Cell balancing: moving charge between cells so they all reach similar SOC.\n- Redistributive balancing: charge is passed between cells directly, rather than dissipated as heat.\n- Cell-to-stack topology: cells exchange charge through links to a shared stack-level structure.\n- Model predictive control (MPC): at each step, the controller optimizes a plan over a short future horizon and applies the first step, then repeats.\n- l1 regularization: a penalty on the sum of absolute values that pushes many commands to exactly zero, giving a sparse (few-active-links) solution.\n- Finite-time convergence: reaching the goal in a bounded number of steps rather than only approaching it asymptotically.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper develops sparsity-promoting model predictive control (MPC) for redistributive battery cell state-of-charge (SOC) balancing. Starting from a conventional minimum-time formulation, we introduce an $\\ell_1$-regularized objective to promote balancing commands with fewer active links. We show that the exact regularized MPC still achieves exact balancing in finite time. For the cell-to-stack topology considered here, the maximum number of simultaneously inactive links under exact balancing equals the largest number of cells sharing the same capacity-weighted SOC deviation from the balanced state. If these deviations are pairwise distinct, at most one link can be inactive. To overcome this restriction, we introduce a relaxed balancing constraint that enlarges the feasible set while maintaining a prescribed bound on the residual SOC imbalance. The relaxed formulation yields a strictly smaller optimal regularized objective at every nonbalanced state with positive relaxation tolerance. We further show that persistent relaxation prevents exact finite-time balancing, while for homogeneous battery packs, vanishing tolerances guarantee convergence of the imbalance to zero. We derive two upper bounds on the time and MPC iterations required to achieve prescribed balancing accuracy: an explicit bound for geometrically decaying tolerances and a recursively computable bound for general vanishing tolerance sequences. Complementary lower bounds are also established.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29486",
+   "title": "Power Grid Representation for Large Language Models: A Case Study on Voltage Control",
+   "url": "https://arxiv.org/abs/2612.29486",
+   "authors": [
+    "Juliane Meyer zu K\\\"ocker",
+    "Jonas Augustin",
+    "Rico Schrage",
+    "Astrid Nie{\\ss}e"
+   ],
+   "label": "arXiv:2612.29486v1",
+   "primary_category": "eess.SY",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper studies how different ways of encoding power grid measurements and topology affect how well large language models can solve a voltage control task, benchmarked against a conventional optimal power flow solver across two grid sizes, seven representations, and two models.",
+    "plain": "Electric grids must keep voltages within safe limits, and standard optimization software can be rigid when something unexpected happens. This paper asks whether large language models, which reason over text, can help with that task if the grid's readings and layout are written out in different formats. The authors tested seven ways of presenting the data and found that the format and the choice of model both noticeably change the answer quality and how long it takes; using JSON (a structured, labeled data format) consistently beat plain text.",
+    "why": "It tests whether language models can act as a practical aid for grid operators, a question that is still open. Its practical value depends on how reliable and fast such models are compared with conventional solvers, which the summary alone does not establish.",
+    "background": "- Voltage control: adjusting equipment so voltage stays within safe ranges across an electric network.\n- Optimal power flow (OPF): a standard optimization calculation that finds the cheapest or safest settings for a grid; used here as the baseline.\n- Topology: how the grid's components (buses, lines, transformers) are connected.\n- Large language model (LLM): an AI system trained on text that generates answers from written prompts.\n- Data representation: the way grid numbers and connections are written into the prompt, such as plain text or JSON.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Power system operation requires handling complex physical constraints and responding to unexpected events, where optimization-based tools may not always provide practical guidance. Large language models (LLMs) offer a new way to reason about such situations using natural-language descriptions of system states. In this paper, we explore different ways to represent power grid data (measurements and topology) as a basis for solving an operational task, here voltage control, using LLMs. We compare the results with a baseline solution obtained with a conventional optimal power flow solver. In our study, we include two differently sized power grids, seven data representation choices, and two large language models. Our experiments indicate that both representation format and model selection significantly affect solution quality and runtime. In particular, using JSON as the grids' structural representation consistently outperforms plain text.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.30239",
    "title": "Gaussian Process-based Robust Model Predictive Control with Uncertainty-aware Safe Exploration",
@@ -13,12 +63,12 @@
    "primary_category": "eess.SY",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "Proposes a Gaussian-process-based robust model predictive controller that explores safely by accounting for epistemic (model-knowledge) uncertainty and uses an information-gain-ratio term in its objective to trade off exploration against exploitation.",
-    "plain": "This paper is about teaching a controller to steer a system, such as a machine or vehicle, while it is still learning how that system behaves. The controller learns a statistical model of the uncertain parts of the system and plans its moves over a short horizon while keeping within safety limits. The text says the authors add an uncertainty-aware way to explore, balancing trying new actions to learn against using what is already known.",
-    "why": "Safe learning during control matters wherever a system must not break its limits while it improves its own model. The text provides only the abstract-level description, with no experimental results, so its practical strength cannot be judged from it.</why>\n<parameter name=\"background\">- Model predictive control (MPC): at each step, the controller plans a short sequence of future actions that optimizes a goal under constraints, then applies only the first action.\n- Gaussian process (GP) regression: a method that predicts a value along with a measure of how confident the prediction is.\n- Epistemic uncertainty: uncertainty that comes from lacking data or knowledge, which can shrink as more data is collected.\n- Exploration vs. exploitation: exploration means trying actions to learn more; exploitation means using current knowledge to perform well.\n- Information gain: how much a new measurement is expected to reduce uncertainty; the \"ratio\" version is used here to weigh this against performance.\n- Constraint satisfaction: keeping the system within required limits, such as safe ranges of state or input.</background>\n<parameter name=\"difficulty\">research-level",
+    "ai": true,
     "background": "",
     "difficulty": "",
-    "ai": true
+    "one_liner": "Proposes a Gaussian-process-based robust model predictive controller that explores safely by accounting for epistemic (model-knowledge) uncertainty and uses an information-gain-ratio term in its objective to trade off exploration against exploitation.",
+    "plain": "This paper is about teaching a controller to steer a system, such as a machine or vehicle, while it is still learning how that system behaves. The controller learns a statistical model of the uncertain parts of the system and plans its moves over a short horizon while keeping within safety limits. The text says the authors add an uncertainty-aware way to explore, balancing trying new actions to learn against using what is already known.",
+    "why": "Safe learning during control matters wherever a system must not break its limits while it improves its own model. The text provides only the abstract-level description, with no experimental results, so its practical strength cannot be judged from it.</why>\n<parameter name=\"background\">- Model predictive control (MPC): at each step, the controller plans a short sequence of future actions that optimizes a goal under constraints, then applies only the first action.\n- Gaussian process (GP) regression: a method that predicts a value along with a measure of how confident the prediction is.\n- Epistemic uncertainty: uncertainty that comes from lacking data or knowledge, which can shrink as more data is collected.\n- Exploration vs. exploitation: exploration means trying actions to learn more; exploitation means using current knowledge to perform well.\n- Information gain: how much a new measurement is expected to reduce uncertainty; the \"ratio\" version is used here to weigh this against performance.\n- Constraint satisfaction: keeping the system within required limits, such as safe ranges of state or input.</background>\n<parameter name=\"difficulty\">research-level"
    },
    "abstract": "Gaussian process (GP) regression has shown it effectiveness in learning uncertainties of the dynamical system. Its combination with Model Predictive Control (MPC) achieves constrained optimal control under model probabilistic uncertainty. This paper develops epistemic uncertainty-aware safe exploration in GP-MPC framework to achieve constraint satisfactions. We use information-gain-ratio in the objective function design that balances between exploration and exploitation.",
    "source": "arxiv"
@@ -37,12 +87,12 @@
    "primary_category": "eess.SY",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper develops a machine-learning ensemble to forecast two-hour-ahead imbalance prices using per-minute system updates, and uses those forecasts in a model predictive control strategy for a price-taking battery doing implicit balancing.",
-    "plain": "Electricity grids must keep supply and demand matched, and market players who are responsible for their own balance can sometimes profit by deliberately deviating from their planned power schedule when the grid's imbalance price makes that worthwhile. This paper studies a battery that does this, using live grid updates published every minute rather than only every quarter hour. The authors report that the per-minute approach earned 8.6% more gross balancing profit than quarter-hourly control, reaching 63.7% of the best possible result with perfect foresight.",
-    "why": "As more European countries move to single imbalance price systems, the text argues that publishing balancing information in real time can make this kind of market activity more useful, and that it also helps system operators by offsetting system imbalance. The text does not establish how general these results are beyond the modelled battery and market setup.",
+    "ai": true,
     "background": "- Balance responsible party: a market participant that must nominate a planned power schedule and pay for deviations from it.\n- Single imbalance price: one price applied to all deviations in a bidding zone, which can make deliberately deviating profitable.\n- Implicit balancing: using such deviations to profit while also helping the grid balance.\n- Settlement period: the trading interval, here a quarter hour.\n- Model predictive control: a strategy that repeatedly forecasts ahead and re-optimises decisions as new data arrives.\n- Perfect foresight benchmark: the upper bound achieved if future prices were known exactly.\n- Mean absolute error: the average size of forecast errors, lower is better.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper develops a machine-learning ensemble to forecast two-hour-ahead imbalance prices using per-minute system updates, and uses those forecasts in a model predictive control strategy for a price-taking battery doing implicit balancing.",
+    "plain": "Electricity grids must keep supply and demand matched, and market players who are responsible for their own balance can sometimes profit by deliberately deviating from their planned power schedule when the grid's imbalance price makes that worthwhile. This paper studies a battery that does this, using live grid updates published every minute rather than only every quarter hour. The authors report that the per-minute approach earned 8.6% more gross balancing profit than quarter-hourly control, reaching 63.7% of the best possible result with perfect foresight.",
+    "why": "As more European countries move to single imbalance price systems, the text argues that publishing balancing information in real time can make this kind of market activity more useful, and that it also helps system operators by offsetting system imbalance. The text does not establish how general these results are beyond the modelled battery and market setup."
    },
    "abstract": "In bidding zones with a single imbalance price system, balance responsible parties may deviate from their nominated volumes to obtain a profitable out-of-balance position, which is commonly referred to as implicit balancing. To support such decisions within a settlement period, transmission system operators may publish live system updates. Focusing on the integration of per-minute system information, we first develop a machine learning ensemble to forecast imbalance prices with a horizon of two hours. Real-time information improves the forecast mean absolute error by 40% on average in the first quarter hour of the horizon. Then, we use these predictions in a model predictive control strategy of a price-taking battery. Compared to quarter-hourly control, the per-minute approach improves the gross balancing profit with 8.6%, achieving 63.7% of the perfect foresight benchmark. The proposed control strategy mitigates the system imbalance with 83.4% of its actions, proving the value of implicit balancing to system operators. As more European countries adopt single imbalance price systems, this work provides valuable insights into the benefits of publishing balancing information in real-time.",
    "source": "arxiv"
@@ -798,50 +848,6 @@
     "why": "Reducing how often a vehicle must compute and send control updates can save computing and communication resources, which matters for battery-powered or networked machines. The text does not report experiments or hardware results, so its practical payoff is not yet shown."
    },
    "abstract": "This paper introduces an event-triggered source seeking control (ET-SSC) strategy for autonomous vehicles modeled as nonholonomic unicycles. The key feature of the proposed design is the separation between the continuous probing motion required for gradient extraction and the event-triggered update of the source-seeking correction. This separation enables aperiodic computation and transmission of the correction while the periodic probing signals remain continuously active. The triggering mechanism acts on a low-pass-filtered gradient estimate, obtained by high-pass (washout) filtering, demodulation, and low-pass filtering of the measured signal, and combines a relative and an absolute threshold. Stability is proved with a time-periodic Lyapunov function constructed along the exponentially stable periodic solution of the filtered closed loop, establishing practical exponential convergence of the vehicle to a neighborhood of the unknown source. The guaranteed minimum dwell time is strictly positive and independent of the probing frequency, which excludes Zeno behavior. Unlike available Lie-bracket analyses of the forward-velocity design, the proposed averaging-based analysis accommodates anisotropic quadratic source fields with distinct spatial curvatures. The resulting ET-SSC framework therefore provides a resource-aware implementation in which the source-seeking correction is updated aperiodically while the information-generating probing motion remains continuous.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27091",
-   "title": "Mode Recommendation and Dynamic Routing Guidance for Improved Trip Quality in Mixed Traffic Networks",
-   "url": "https://arxiv.org/abs/2611.27091v1",
-   "authors": [
-    "Jin Zhang",
-    "Andreas A. Malikopoulos",
-    "Ting Bai"
-   ],
-   "label": "arXiv:2611.27091v1",
-   "primary_category": "eess.SY",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- Dynamic routing guidance: real-time advice to drivers about which road to take, updated as traffic changes.\n- Mixed traffic network: a road system shared by several vehicle types, here private cars, autonomous vehicles (self-driving cars offered as a service), and buses.\n- Trip index (DTX): a single score combining travel time, money cost, and convenience so that different modes can be compared on one scale.\n- Mode recommendation: suggesting which travel option a person should take; here, autonomous vehicles or buses are offered to travelers who have no private car, while capacity is kept for travelers with known demand.\n- Simulation: testing the method on a computer model of traffic rather than on real travelers, so results depend on the model's assumptions.",
-    "difficulty": "intermediate",
-    "one_liner": "The paper proposes a joint mode-recommendation and dynamic routing-guidance framework for mixed urban traffic (private cars, autonomous vehicles, buses), built around a dynamic trip-quality index (DTX), and evaluates it in a simulation of 1,500 travelers on a real Shanghai road network.",
-    "plain": "Cities offer several ways to get around, such as driving your own car, riding a self-driving car, or taking a bus, but navigation advice usually fixes the mode and only suggests routes. This paper builds a system that also suggests which mode a traveler should use, scoring each option by travel time, cost, and convenience. In a computer simulation of 1,500 travelers on a real Shanghai road network, the authors report that this combined approach raised the average trip score by 13.01% over route guidance alone and by 19.68% over fixed modes with pre-planned routes.",
-    "why": "It treats choice of travel mode and choice of route as one problem rather than two, which matters as self-driving cars and buses share roads with private cars. The gains are simulation results only, so they show what the method can do under the modeled assumptions rather than how travelers would respond in practice."
-   },
-   "abstract": "Urban mixed traffic networks provide diverse mobility options, yet conventional routing guidance with fixed travel modes leaves the benefits of coordinating travel modes and route planning largely unexploited. This paper proposes an integrated mode recommendation and dynamic routing guidance framework for urban mixed traffic networks comprising private vehicles, autonomous vehicles, and buses. We formulate a dynamic trip index (DTX) that incorporates mode-specific travel time, monetary cost, and convenience, enabling consistent evaluation of trip quality across travel modes. Using this measure, we develop a mode recommendation method that selects feasible autonomous vehicle or bus services based on predicted DTX for travelers without private vehicles, while preserving service capacity for travelers with known demand. We integrate this method with dynamic routing guidance for private and autonomous vehicles to improve the average trip quality of all travelers. Simulation studies involving $1{,}500$ travelers on a real-world road network in Shanghai, China, show that the proposed framework increases the mean realized DTX by $13.01\\%$ compared with dynamic routing guidance alone and by $19.68\\%$ compared with fixed travel modes with preplanned routes, highlighting the value of mode flexibility in improving trip quality beyond route adaptation.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27169",
-   "title": "Which Data-Center Load Models Can Be Trusted? An Evidence-Graded Review of Dynamic Modeling and Validation for Large Computational Loads",
-   "url": "https://arxiv.org/abs/2611.27169v1",
-   "authors": [
-    "Dileep Cheerla"
-   ],
-   "label": "arXiv:2611.27169v1",
-   "primary_category": "eess.SY",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "intermediate",
-    "one_liner": "An evidence-graded review of 160 documents finds that dynamic models of large data-center loads are rarely validated against measured disturbances on unseen events, and proposes context-of-use gates, release labels, and a minimum validation protocol.",
-    "plain": "Grid operators now ask for computer models of big data centers, and new rules assume those models can predict how the facilities behave when the power grid is disturbed. This review checks whether the evidence supports that assumption. The authors found very little: the one standard model they could test failed with default settings, and refitting it to single events was never checked on a different event.",
-    "why": "Data centers draw very large and fast-changing amounts of power, so how their models are trusted affects grid stability and the rules that govern connections. The paper is a careful critique of evidence rather than a new model, so its main value is in showing where validation is missing and what would count as adequate.</background>\n<parameter name=\"background\">Ride-through: a load's ability to stay connected during a brief voltage dip instead of dropping off. Dynamic model: a mathematical simulation of how equipment responds over time to grid changes. Phasor model: a simplified grid-simulation approach that tracks slow-changing voltage and current averages rather than the full waveform. Calibration vs. validation: calibration fits model settings to one dataset; validation tests the frozen model against a separate, independent measurement. Held-out event: a disturbance not used in fitting. Context-of-use: the specific question a model is meant to answer."
-   },
-   "abstract": "Grid operators now require dynamic models of data centers and other large computational loads, and new ride-through rules assume that these models predict how facilities respond to disturbances. This review asks what evidence supports that assumption. We coded 160 documents, screened from 1,424 de-duplicated database and seed records plus 65 added documents, by the strongest reference object each presents, from grid-side records to simulation only. Across 19 field-evidence entries, 15 requirement documents from three continents and nine model classes, we find two comparisons of a standard library model with measured data-center events: with default parameters the model failed both, and refitting it to each event separately reduced the error but was never tested on an unseen event. Among the sources reviewed, we found no successful held-out validation of a frozen, facility-specific data-center model against an independent measured disturbance, and 25 of the 33 model-phenomenon combinations with any evidence involve no electrical measurement. The features that distinguish the new rules (memory of repeated dips, recovery within 0.5-3 s, proportional power reduction during the sag, overvoltage response) are those current phasor models cannot represent or have never been tested against. In the operator procedures examined, simulations and model-to-model benchmarks are accepted as evidence of model fidelity, unlike the measured validation required of generators, and proposed mitigations have mostly been evaluated on unvalidated facility models. We propose context-of-use gates that separate calibration from validation, release labels for model claims, a minimum validation protocol with acceptance criteria, and a research agenda.",
    "source": "arxiv"
   }
  ]

@@ -1,7 +1,49 @@
 {
  "slug": "algebraic-geometry",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.31087",
+   "title": "On some non-basic moduli spaces of $p$-adic Shtukas",
+   "url": "https://arxiv.org/abs/2612.31087",
+   "authors": [
+    "Junwei Wu"
+   ],
+   "label": "arXiv:2612.31087v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper studies non-basic Newton strata in the B_dR-affine Grassmannian of p-adic Shtukas under a Hodge-Newton decomposability condition, showing they are parabolic inductions and using this to prove a Shtuka analogue of Boyer's trick that removes a minuscule hypothesis from two earlier theorems.</one_liner>\n<parameter name=\"plain\">This is a specialist paper about a family of geometric spaces that classify certain objects built from p-adic numbers (number systems that extend the rationals in a different way from the usual real numbers). The authors look at one slice of these spaces, sorted by a \"stratum\" label, and show that under a particular structural condition the slice can be built from a smaller known piece in a standard way. They use this to drop a technical restriction (called \"minuscule\") from two previously published theorems.</plain>\n<why>The text presents this as a technical extension: it removes an extra assumption from two existing results, which makes those results more general. The text does not say how far the results reach beyond these cases, so any wider significance is unclear from the abstract alone.</why>\n<background>- p-adic numbers: an alternative way of completing the rational numbers, used widely in number theory.\n- Affine Grassmannian: a geometric space parametrizing lattices or modifications of a fixed structure, central to modern arithmetic geometry.\n- Shtukas (p-adic Shtukas): geometric objects over function-field-like settings, used to study Langlands-type correspondences.\n- Newton stratum: a partition of a moduli space by a discrete invariant (\"Newton polygon\") that measures how a structure behaves p-adically.\n- Basic vs non-basic: \"basic\" strata are the generic-type, simplest pieces; non-basic ones are the more special, lower-dimensional pieces.\n- Hodge-Newton decomposable: a combinatorial condition that lets the problem split into smaller pieces.\n- Parabolic induction: a standard construction that builds representations or spaces for a group from those of a smaller subgroup (Levi factor).\n- Minuscule condition: a restriction on the weights of the cocharacter involved, which simplifies many arguments.</background>\n<difficulty>research-level</difficulty>\n</invoke>",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "For $[b], [b'] \\in B(G)$, we study the non-empty Newton stratum $\\Gr_{G,\\le \\mu,b}^{[b']}$ in the $\\Bpdr$-affine Grassmannian under the Hodge-Newton decomposable condition. We show that this non-basic Newton stratum $\\Gr_{G,\\le \\mu,b}^{[b']}$ is a parabolic induction. From this, we can show a Shtuka analogue of Boyer's trick. As an application, we remove the minuscule condition in \\cite[Theorem 1.1]{Ham} and \\cite[Theorem 4.13]{HI}.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30907",
+   "title": "Tangent Structures in $C^\\infty$-Algebraic Geometry",
+   "url": "https://arxiv.org/abs/2612.30907",
+   "authors": [
+    "Ivan Reid"
+   ],
+   "label": "arXiv:2612.30907v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper shows that the category of C^∞-rings, its opposite, and affine C^∞-schemes carry tangent category structures, representable by R[ε] and Spec R[ε], and compares the resulting tangent bundles with the usual manifold tangent bundle and the Moerdijk–Reyes tangent locus.",
+    "plain": "The paper studies a generalized version of \"smooth geometry,\" where spaces are described by the smooth functions on them rather than by points alone. It asks whether these generalized spaces can carry a notion of tangent directions, the way ordinary smooth manifolds do. The authors show that they can, and they check how this notion matches the familiar tangent bundle of a manifold. They also work out tangent structures for some spaces that are not manifolds.",
+    "why": "Tangent structures give a formal, axiomatic way to talk about derivatives and tangent bundles in settings beyond ordinary manifolds, which may matter for differential geometry and for the foundations of smooth spaces. The text does not say what further applications this will have, so the wider significance is unclear from the abstract alone.",
+    "background": "- Smooth manifold: a space that locally looks like flat Euclidean space, where smooth functions and derivatives make sense.\n- Tangent bundle: the collection of all tangent vectors to a space, attached to each point.\n- Category: a collection of objects and structure-preserving maps between them; a category-theory framework studies such collections abstractly.\n- Tangent category: an axiomatic category-theory setting that encodes a tangent bundle functor and its properties.\n- Ring of functions: C^∞-rings are algebraic objects abstracting rings of smooth real-valued functions; affine C^∞-schemes are the corresponding geometric spaces.\n- Dual numbers R[ε]: the ring of a + bε with ε² = 0, used to model first-order infinitesimals (tangent vectors).\n- Representable: the tangent functor is given by maps out of a fixed \"infinitesimal\" object.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We show that the category of $C^\\infty$-rings, the opposite of the category of $C^\\infty$-rings, and the category of affine $C^\\infty$-schemes are tangent categories. The tangent structures on the latter two categories are representable, with infinitesimal objects $\\mathbb{R}[\\epsilon]$ and $\\mathrm{Spec}\\,\\mathbb{R}[\\epsilon]$ respectively. We also compare the resulting tangent bundle functors to the manifold tangent bundle and the tangent locus of Moerdijk and Reyes, and compute some examples of spaces that are not manifolds.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.31323",
    "title": "Rationality of Verra fourfolds via Fano fourfolds of type K3-29",
@@ -15,12 +57,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper proves, for a large class of Verra fourfolds, the analogue of Kuznetsov's conjecture: such a fourfold is rational if and only if its Kuznetsov component is equivalent to the derived category of an untwisted K3 surface.",
-    "plain": "The paper is about a family of geometric shapes called Verra fourfolds, which are four-dimensional objects defined by polynomial equations. The central question is when such a shape is \"rational\", meaning it can be described by coordinates in a clean, explicit way. The text reports a proof that, for a large class of these shapes, rationality is equivalent to a condition on a related algebraic object, namely its Kuznetsov component being equivalent to the derived category of a K3 surface (a special kind of two-dimensional shape).",
-    "why": "This settles a case of a conjectured link between the rationality of a geometric object and a simpler structure attached to it, for a large class of examples. The title suggests the method uses Fano fourfolds of type K3-29 as an intermediate tool, but the text given does not say more about how the link is established or how broad \"large class\" is.",
+    "ai": true,
     "background": "- Fourfold: a geometric object of complex dimension four, defined by polynomial equations.\n- Rational variety: one that can be parametrized by rational functions, i.e. described explicitly and birationally by coordinates.\n- Fano variety: a geometric object whose curvature-like invariant is positive in a suitable sense; these are the usual building blocks studied here.\n- K3 surface: a special, well-studied class of two-dimensional complex surfaces.\n- Derived category: a large algebraic bookkeeping structure that encodes the geometry of a variety; two varieties with equivalent derived categories share deep structure.\n- Kuznetsov component: a piece of a Fano variety's derived category that is often a \"rest\" after removing simple, known pieces; it carries much of the interesting information.\n- Conjecture: a precise claim believed to be true but not yet proved in general.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves, for a large class of Verra fourfolds, the analogue of Kuznetsov's conjecture: such a fourfold is rational if and only if its Kuznetsov component is equivalent to the derived category of an untwisted K3 surface.",
+    "plain": "The paper is about a family of geometric shapes called Verra fourfolds, which are four-dimensional objects defined by polynomial equations. The central question is when such a shape is \"rational\", meaning it can be described by coordinates in a clean, explicit way. The text reports a proof that, for a large class of these shapes, rationality is equivalent to a condition on a related algebraic object, namely its Kuznetsov component being equivalent to the derived category of a K3 surface (a special kind of two-dimensional shape).",
+    "why": "This settles a case of a conjectured link between the rationality of a geometric object and a simpler structure attached to it, for a large class of examples. The title suggests the method uses Fano fourfolds of type K3-29 as an intermediate tool, but the text given does not say more about how the link is established or how broad \"large class\" is."
    },
    "abstract": "For a large class of Verra fourfolds, we prove the analogue of Kuznetsov's conjecture: a Verra fourfold is rational if and only if its Kuznetsov component is equivalent to the derived category of an untwisted K3 surface.",
    "source": "arxiv"
@@ -37,12 +79,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper proves that normal compact Kähler varieties with canonical singularities and nef canonical divisor admit algebraic approximations, and constructs a 13-dimensional compact Kähler variety with log canonical singularities and trivial canonical bundle that admits none.",
-    "plain": "The paper studies shapes described by smooth-looking geometric equations that may or may not be secretly algebraic, meaning defined by polynomial equations. It shows that a certain well-behaved class of these shapes can always be approximated by genuinely algebraic ones. It also gives an example in thirteen dimensions of a shape in a slightly broader class where no such approximation exists.",
-    "why": "The result sets a boundary: the approximation property holds for the canonical-singularity case but fails for a broader class with log canonical singularities. The text does not say more about wider consequences, so the significance beyond this classification question is unclear from the abstract alone.",
+    "ai": true,
     "background": "- Compact Kähler variety: a complex geometric shape that is closed and has a Kähler metric, a special kind of curvature-compatible structure.\n- Algebraic variety: a shape defined by polynomial equations; algebraic ones are a strict subclass of Kähler ones.\n- Algebraic approximation: whether a Kähler shape can be deformed, in a controlled way, into an algebraic one.\n- Canonical divisor and canonical bundle: objects built from the shape's structure that encode its intrinsic \"twisting\"; \"nef\" means it is nonnegative on curves.\n- Singularities: points where the shape fails to be smooth; \"canonical\" and \"log canonical\" are mild types of singularity.\n- Minimal model theory: the classification program in which such varieties are studied.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves that normal compact Kähler varieties with canonical singularities and nef canonical divisor admit algebraic approximations, and constructs a 13-dimensional compact Kähler variety with log canonical singularities and trivial canonical bundle that admits none.",
+    "plain": "The paper studies shapes described by smooth-looking geometric equations that may or may not be secretly algebraic, meaning defined by polynomial equations. It shows that a certain well-behaved class of these shapes can always be approximated by genuinely algebraic ones. It also gives an example in thirteen dimensions of a shape in a slightly broader class where no such approximation exists.",
+    "why": "The result sets a boundary: the approximation property holds for the canonical-singularity case but fails for a broader class with log canonical singularities. The text does not say more about wider consequences, so the significance beyond this classification question is unclear from the abstract alone."
    },
    "abstract": "We show that if $X$ is a normal compact K\\\"ahler variety with canonical singularities and nef canonical divisor, then $X$ admits an algebraic approximation. We also show the existence of a thirteen-dimensional compact K\\\"ahler variety with log canonical singularities and trivial canonical bundle which has no algebraic approximation.",
    "source": "arxiv"

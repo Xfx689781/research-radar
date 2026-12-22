@@ -1,7 +1,83 @@
 {
  "slug": "materials-science",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.29599",
+   "title": "Cryogenic subthreshold spectroscopy of defect states in monolayer MoS2 transistors",
+   "url": "https://arxiv.org/abs/2612.29599",
+   "authors": [
+    "Anna Bethke",
+    "Jing Xie",
+    "Umberto Celano",
+    "Seth Tongay",
+    "Ivan Sanchez Esqueda"
+   ],
+   "label": "arXiv:2612.29599v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper introduces cryogenic subthreshold spectroscopy, an electrical method that maps the energy distribution of defect states inside working monolayer MoS2 transistors at temperatures down to 7 K.",
+    "plain": "Tiny imperfections in very thin semiconductor layers can limit how well transistors switch, but they are hard to measure directly. The authors cool single-layer molybdenum disulfide transistors from room temperature down to 7 kelvin and track how the current turns on and off. From this they build an energy map of the flaws, referenced to the edge of the material's conduction band, and estimate their density at about 6 × 10^12 per square centimetre at 7 K.",
+    "why": "Defects are a major obstacle to using two-dimensional materials in future small electronics, so a device-level way to measure them could help engineers diagnose and reduce them. The text supports the method's internal consistency with a transport model, but it does not show how broadly the approach applies beyond these devices.",
+    "background": "- A transistor is an electrical switch; its \"subthreshold\" region is where it is partly off, and the subthreshold swing measures how sharply it switches.\n- Monolayer MoS2 is a single atomic layer of a semiconductor, a candidate for very small transistors.\n- Defects are unwanted atomic imperfections that create allowed energy levels inside the material's band gap, which can trap or release electrons and degrade performance.\n- The conduction-band edge is the lowest energy at which electrons can move freely in the material; defect energies are measured relative to it.\n- Cooling reduces thermal energy blurring, so energy levels can be resolved more finely; \"band tail\" states are disorder-induced levels that extend toward the band edge.\n- Cryogenic means extremely low temperature; 7 K is about −266 °C.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Defect critically limit two-dimensional transistors, yet their energetic distribution near the band edge remains difficult to resolve electrically. Here we introduce cryogenic subthreshold spectroscopy as an in situ, device-level approach to probe defect states directly within functional monolayer MoS$_2$ transistors with scaled gate dielectrics and nanoscale channel geometries. Measurements from 300 to 7 K reveal subthreshold swing saturation and reproducible spectral features that emerge only at cryogenic temperatures. A self-consistent electrostatic transport model shows that disorder-induced band tail states extend the Fermi level range accessible through measurable current, while thermal- window narrowing at low temperature provides increased energy resolution. Combining these effects enables measured subthreshold characteristics to be mapped onto an energy-resolved defect-state spectrum referenced to the MoS$_2$ conduction-band edge. At 7 K, distinct defect features are resolved with an integrated electrically active defect density of approximately $6 \\times 10^{12}\\text{ cm}^{-2}$. Our results establish cryogenic subthreshold spectroscopy as an electrical approach for resolving the defect landscape governing scaled two-dimensional transistors.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29713",
+   "title": "Dynamics of topological spin textures in disordered FeGe thin films",
+   "url": "https://arxiv.org/abs/2612.29713",
+   "authors": [
+    "Chaman Gupta (Department of Materials Science",
+    "Engineering",
+    "University of Washington",
+    "Seattle",
+    "USA)",
+    "Joss Ayres-Sims (Department of Physics",
+    "University of Washington",
+    "Seattle",
+    "USA)",
+    "Rebeca M. Gurrola (Center for Integrated Nanotechnologies",
+    "Sandia National Laboratories",
+    "Albuquerque",
+    "USA)",
+    "Hanjong Paik (School of Electrical",
+    "Computer Engineering",
+    "University of Oklahoma",
+    "Norman",
+    "USA)",
+    "Yongqiang Wang (Center for Integrated Nanotechnologies",
+    "Los Alamos National Laboratory",
+    "Los Alamos",
+    "USA)",
+    "Tzu-Ming Lu (Center for Integrated Nanotechnologies",
+    "Sandia National Laboratories",
+    "Albuquerque",
+    "USA)",
+    "Serena Eley (Department of Electrical",
+    "Computer Engineering",
+    "University of Washington",
+    "Seattle",
+    "USA)"
+   ],
+   "label": "arXiv:2612.29713v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "Neon-ion irradiation is used to vary defect density in FeGe thin films, and the depinning current density of skyrmions is extracted from topological Hall measurements and compared against micromagnetic simulations and a rigid-skyrmion creep model.",
+    "plain": "Skyrmions are tiny, stable swirls of magnetism that could carry information in future electronics. This study deliberately adds different amounts of tiny damage to a thin iron-germanium film, then measures how hard the swirls must be pushed before they start to move. The team found the threshold rises with more damage and falls as the temperature rises, consistent with heat helping the swirls escape from defects.",
+    "why": "Understanding how defects hold back or scatter skyrmions is needed before skyrmions can be reliably steered in spintronic devices. The text reports that a simple model reproduces the measured threshold force only within a factor of two, so it is a useful step rather than a complete answer.",
+    "background": "- Skyrmion: a nanoscale, particle-like whirl of magnetic orientation that can be moved by electric current.\n- Topological Hall resistivity: an electrical signal that appears when skyrmions are present; here it is used to detect their motion.\n- Depinning current density: the minimum current needed to unstick skyrmions from defects so they move.\n- Creep: slow, heat-assisted movement below the depinning threshold.\n- Exchange interaction, magnetization, Dzyaloshinskii-Moriya interaction (DMI): magnetic couplings that set skyrmion size and stability; the paper finds which weakened coupling pins versus scatters skyrmions.\n- Micromagnetic simulation: a computer model of magnetic materials at the nanoscale.\n- Ion irradiation: bombarding a material with ions to create controlled atomic-scale defects.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Material disorder influences the formation and dynamics of topological spin textures. This influence is particularly interesting for skyrmions, where defects can have strikingly different consequences, including promoting or suppressing skyrmion formation, stabilizing competing chiral textures, and pinning or scattering them. Predicting how defect type and density affect skyrmion behavior remains an outstanding challenge, particularly given thermal effects. Thermal energy competes with disorder-induced energy barriers, causing thermally activated motion (creep) below the depinning current density. Here, we tune the defect density of FeGe films by neon-ion irradiation, extract the depinning current density from the topological Hall resistivity, and perform micromagnetic simulations to determine how defect-induced changes in magnetic interactions control skyrmion dynamics. This current density rises with defect density and decreases with temperature between 120 and 160 K, consistent with creep. Micromagnetic simulations show that defects weakening the exchange or the magnetization pin skyrmions, whereas those weakening the Dzyaloshinskii-Moriya interaction scatter them. Finally, a rigid-skyrmion model incorporating the simulated pinning energies, thermal activation, and collective motion reproduces the measured depinning force within a factor of two. These results shed light on how defects influence skyrmion motion, advancing efforts to engineer skyrmion transport in spintronic devices.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.29738",
    "title": "Imperfections by Design: The DMX Database of Defect Physics & Chemistry in Monolayer 2D Materials",
@@ -17,12 +93,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The DMX database catalogs roughly 600 defect configurations (vacancies, antisites, interstitials, adatoms, dopants) in about 60 monolayer MX2 hosts, using DFT, hybrid-functional spin-resolved electronic structure, and spin-orbit coupled calculations to map defect stability, electronic character, magnetic anisotropy, and charge redistribution.",
-    "plain": "Two-dimensional materials are crystals only one atom layer thick, and tiny flaws in their atomic arrangement can change how they conduct electricity or respond to magnets. This paper presents a large, organized collection of computer-simulated flaws across about 60 such materials, including types of flaws that earlier collections mostly left out. The authors report that many trends match simple chemical intuition, but the spread of results within each flaw type is wide and depends strongly on the host material and its structure.",
-    "why": "Flaws often decide whether a material is useful for electronics, sensors, or magnetic devices, so a systematic reference that shows when simple rules hold and when they fail could guide materials choices. The text presents it mainly as a testbed for predictive models; its practical impact is not demonstrated in the text itself.",
+    "ai": true,
     "background": "- Monolayer 2D materials: crystals one atom layer thick, such as transition-metal dichalcogenides (MX2, a metal atom sandwiched between two chalcogen atoms like sulfur or selenium).\n- Point defects: missing atoms (vacancies), swapped atoms (antisites), extra atoms squeezed between lattice sites (interstitials), atoms sitting on the surface (adatoms), and foreign atoms substituted in the lattice (dopants).\n- Density-functional theory (DFT): a quantum-mechanical computer method for estimating atomic structure and energy from first principles.\n- Hybrid functionals and spin-orbit coupling: more refined calculation settings used for accurate band gaps, electron spin, and magnetic anisotropy (the preferred direction of a magnet's orientation).\n- Chemical potential: a measure of how readily atoms are exchanged with their environment, which controls which defects are stable.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The DMX database catalogs roughly 600 defect configurations (vacancies, antisites, interstitials, adatoms, dopants) in about 60 monolayer MX2 hosts, using DFT, hybrid-functional spin-resolved electronic structure, and spin-orbit coupled calculations to map defect stability, electronic character, magnetic anisotropy, and charge redistribution.",
+    "plain": "Two-dimensional materials are crystals only one atom layer thick, and tiny flaws in their atomic arrangement can change how they conduct electricity or respond to magnets. This paper presents a large, organized collection of computer-simulated flaws across about 60 such materials, including types of flaws that earlier collections mostly left out. The authors report that many trends match simple chemical intuition, but the spread of results within each flaw type is wide and depends strongly on the host material and its structure.",
+    "why": "Flaws often decide whether a material is useful for electronics, sensors, or magnetic devices, so a systematic reference that shows when simple rules hold and when they fail could guide materials choices. The text presents it mainly as a testbed for predictive models; its practical impact is not demonstrated in the text itself."
    },
    "abstract": "Atomic defects in two-dimensional materials can create new functionality or degrade performance in conventional applications. These changes depend on the host chemistry, local coordination, and defect configuration, an interplay that only a dataset spanning these variables systematically can capture. We therefore present the Defects in MX2 (DMX) database, comprising roughly 600 defective configurations derived from approximately 60 semiconducting, metallic, and half-metallic monolayer hosts. In addition to intrinsic defects (vacancies, antisites, interstitials), it includes extrinsic defects (adatoms, dopants), which existing defect databases largely omit. DMX combines semilocal density-functional theory (DFT) for structure, energetics, and chemical bonding; hybrid-functional spin-resolved electronic structure; and spin-orbit coupled DFT for magnetic anisotropy. DMX yields chemical-potential-dependent defect stability, defect-induced changes in electronic character and magnetic anisotropy, and distinct charge-redistribution responses describing chemical bonding. Many trends follow from physical and chemical intuition. Yet, broad distributions within each defect class reveal strong dependence on host chemistry and phase. DMX therefore maps where intuition holds and where it does not, providing both mechanistic insight and a quantitative testbed for predictive models.",
    "source": "arxiv"
@@ -41,12 +117,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "DefectNet is a charge-aware machine-learned interatomic potential, fine-tuned from the TECE foundation model on a DFT library of chalcogenide semiconductor structures with defects in multiple charge states, used to approximate DFT defect energetics and to screen candidate defects in CdSeTe and CdZnTe alloys.",
-    "plain": "Solar-cell materials contain tiny flaws in their atomic lattice, and these flaws can carry electric charge and affect how well the material converts light. Computing these flaws accurately with quantum-level simulations is slow, so the authors trained a fast machine-learning model on thousands of such simulations to predict how the flawed structures settle and what energy they have. The paper reports that the model reproduces the reference calculations within stated errors and can screen many candidate flaws before more costly checks.",
-    "why": "Faster screening of charged defects could reduce the number of expensive calculations needed to choose dopants and processing conditions for chalcogenide solar absorbers. The text reports accuracy against one reference method (PBEsol GGA) only, so its practical value for experiments is not shown here.",
+    "ai": true,
     "background": "- Point defect: a missing, swapped, or extra atom in a crystal lattice.\n- Charge state: a defect can gain or lose electrons, and each state has its own energy and stable shape.\n- Charge transition level: the energy at which a defect changes charge state; it governs doping and recombination of carriers.\n- DFT (density functional theory): a quantum-mechanical simulation method that is accurate but computationally costly.\n- Machine-learned interatomic potential: a trained model that estimates atomic forces and energies much faster than DFT.\n- Foundation model: a large model pre-trained on broad data and then fine-tuned for a narrower task.\n- Chalcogenides: compounds containing sulfur, selenium, or tellurium, used in thin-film solar cells such as CdTe.\n- RMSE (root-mean-square error): a typical size of prediction error, in the same units (here eV, an energy unit).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "DefectNet is a charge-aware machine-learned interatomic potential, fine-tuned from the TECE foundation model on a DFT library of chalcogenide semiconductor structures with defects in multiple charge states, used to approximate DFT defect energetics and to screen candidate defects in CdSeTe and CdZnTe alloys.",
+    "plain": "Solar-cell materials contain tiny flaws in their atomic lattice, and these flaws can carry electric charge and affect how well the material converts light. Computing these flaws accurately with quantum-level simulations is slow, so the authors trained a fast machine-learning model on thousands of such simulations to predict how the flawed structures settle and what energy they have. The paper reports that the model reproduces the reference calculations within stated errors and can screen many candidate flaws before more costly checks.",
+    "why": "Faster screening of charged defects could reduce the number of expensive calculations needed to choose dopants and processing conditions for chalcogenide solar absorbers. The text reports accuracy against one reference method (PBEsol GGA) only, so its practical value for experiments is not shown here."
    },
    "abstract": "Charged point defects control doping and carrier recombination in chalcogenide solar absorbers, but density functional theory (DFT) calculations of their many charge states and configurations are expensive. Here, we present DefectNet, a charge-aware machine-learned interatomic potential fine-tuned from the TECE foundation model on a DFT library of 7,184 bulk structures of II-VI, I-III-VI$_2$, and I$_2$-II-IV-VI$_4$ chalcogenide semiconductors, and a total of 15,853 defect charge states. One set of weights takes the total charge through a charge embedding and a charge-equilibration head, and the level of theory through six output heads. Starting from rattled structures, DefectNet relaxations reproduce the defect formation energies and charge transition levels of the PBEsol generalized gradient approximation (GGA) with root-mean-square errors of 0.34 eV and 0.22 eV and vacancy migration energy barriers with an error of 0.08 eV. The same model yields configuration-coordinate diagrams and charge-resolved phonons of a Bi defect complex in CdSe$_{0.06}$Te$_{0.94}$ and screens 76 defect types involving 101,580 relaxations across CdSe$_x$Te$_{1-x}$ and Cd$_{1-y}$Zn$_y$Te alloys. DefectNet could be used to reduce the number of DFT calculations by screening all candidate defects first, followed by targeted DFT and targeted experiments on the dopants, alloy compositions, and annealing conditions that it selects.",
    "source": "arxiv"
@@ -899,36 +975,6 @@
     "why": "Models of radiation hardening are usually fitted to defects visible in electron microscopes, so they may overstate how strong those visible defects are if invisible clusters contribute. The paper argues that earlier fitted strength values are inflated for this reason, which could matter for predicting the lifetime of reactor steels; the link to real materials is inferred from simulations and has not been tested here."
    },
    "abstract": "Fe-Cr alloys harden at irradiation doses where transmission electron microscopy (TEM) shows no defects, implicating defects too small to be resolved. Their obstacle strength is unknown, so hardening models ignore them and fit measured hardening to visible defects alone. Here, molecular dynamics drives an edge dislocation through relaxed 1-3 nm vacancy and mixed Fe-Cr interstitial clusters in Fe-3Cr, Fe-5Cr and Fe-10Cr at 300 K. Vacancy clusters relax into platelets whose strength rises with size to about 350 MPa at 2.9 nm, following strong-obstacle scaling independently of Cr content, and always survive dislocation passage. Interstitial clusters relax into $\\frac{1}{2}\\langle 111 \\rangle$, mixed or $\\langle 100 \\rangle$ loops. They are mostly weaker than platelets of the same size, their strength varies up to fivefold with the local Cr arrangement, and most are absorbed. Only $\\langle 100 \\rangle$ loops in Fe-5Cr and Fe-10Cr often survive. During pinning, Cr collects at the junction between these loops and the dislocation; atom tracking for one loop shows that more than half comes from the loop itself. Surviving loops are not stronger than absorbed ones: strength and survival are thus distinct. Computed dispersed-barrier strengths ($\\alpha \\approx$ 0.02-0.25) are upper bounds that lie below the $\\alpha$ values obtained in earlier studies by fitting hardening to TEM-visible loops. These earlier values are therefore inflated by TEM-invisible defects. Wherever small vacancy clusters form, they are more effective obstacles than interstitial clusters of the same size. These defect-specific strengths and fates provide a physical basis for models of low-dose hardening.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27072",
-   "title": "Growth and anisotropic directional dependent transport properties of Altermagnetic CrSb",
-   "url": "https://arxiv.org/abs/2611.27072v1",
-   "authors": [
-    "Resham Babu Regmi",
-    "Hari Bhandari",
-    "Sk Jamaluddin",
-    "Abhijeet Nayak",
-    "Ashok Chaudhary",
-    "Mohamed El Gazzah",
-    "Alex T. Sheardy",
-    "Maksym Zhukovskyi",
-    "Allen G. Oliver",
-    "Nirmal J. Ghimire"
-   ],
-   "label": "arXiv:2611.27072v1",
-   "primary_category": "cond-mat.mtrl-sci",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- Antiferromagnet: a material whose neighboring magnetic moments point in opposite directions, so it has little net magnetism.\n- Altermagnet: a newer class of antiferromagnet whose electron spin splitting depends on the direction of motion, which can be exploited in spintronics.\n- Spintronics: electronics that use the spin of electrons as well as their charge.\n- Single crystal grown by flux or vapor transport: a method of growing a large, well-ordered crystal from a molten metal bath (flux) or from a gas that deposits solid material.\n- Magnetoresistance: the change in a material's electrical resistance when a magnetic field is applied.\n- Hall effect: a sideways voltage produced when current flows through a material in a magnetic field; its sign reveals the type of charge carriers.\n- Residual resistivity ratio: a rough gauge of crystal purity and defect level; higher values usually mean fewer defects.",
-    "difficulty": "intermediate",
-    "one_liner": "A comparison of CrSb altermagnet single crystals grown by Sb-self flux, Bi flux, and chemical vapor transport, examining structure, magnetization, and anisotropic magnetotransport across growth routes.",
-    "plain": "The paper looks at a metal called CrSb, which is magnetically ordered in a special way that may be useful for future electronics. The authors grew crystals of it using three different recipes and then compared their shapes, magnetic behavior, and how electricity flows through them in different directions. They found the crystals behave broadly alike, but the Bi-flux crystals scatter electric carriers more strongly and show much weaker magnetoresistance.",
-    "why": "Crystal growth method can change the measured electrical properties of a material, so this comparison helps researchers pick suitable samples for spintronics work, which aims to use electron spin in devices. The text does not report device results, so its link to practical applications is only a suggestion."
-   },
-   "abstract": "CrSb is a metallic altermagnet exhibiting large momentum-dependent spin splitting and antifer- romagnetic ordering well above room temperature. Although its electronic and magnetotransport properties have attracted considerable attention, a systematic comparison of crystals prepared us- ing different growth methods remains limited. Here we investigate the structural, magnetic, and anisotropic transport properties of CrSb single crystals grown by Sb(self)-flux, Bi flux, and chem- ical vapor transport (CVT). Each of these growth reveals distinct crystal morphologies. Magne- tization measurements exhibit broadly consistent antiferromagnetic responses, with an additional low-temperature contribution observed in Bi-flux-grown crystals. All samples display metallic resis- tivity and positive, nonsaturating magnetoresistance up to 9 T. Sb-flux- and CVT-grown crystals exhibit comparable residual resistivity ratios and magnetoresistance, whereas Bi-flux-grown crys- tals show enhanced residual resistivity and a substantially reduced magnetoresistance, consistent with stronger carrier scattering. Hall measurements reveal a pronounced dependence on the field- current configuration, including nonlinear field dependence and opposite Hall polarities for different crystallographic orientations. These results establish the reproducibility of anisotropic magneto- transport across distinct growth routes while highlighting the sensitivity of carrier scattering to crystal-growth conditions. Our findings provide a comparative framework for selecting CrSb single crystals for orientation-dependent transport and spintronic investigations.",
    "source": "arxiv"
   }
  ]

@@ -1,7 +1,29 @@
 {
  "slug": "cancer-biology",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.11.773388",
+   "title": "Systematic dependency mapping identifies novel gene dependencies and clinically tractable targets in small cell lung cancer",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773388v1",
+   "authors": [
+    "Goel, A.",
+    "Augert, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.11.773388 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "A computational mining of two large CRISPR-Cas9 knockout datasets (Broad and Sanger) catalogs gene dependencies across small cell lung cancer (SCLC) lines, including pan-SCLC, neuroendocrine-shared, subtype- and genotype-specific ones, and proposes candidate targets with existing clinical-grade inhibitors that still require functional validation.",
+    "plain": "Small cell lung cancer is an aggressive lung tumor with poor survival and few targeted drugs. The researchers used existing large databases, which record what happens when each gene is switched off in thousands of cancer cell lines, to find which genes SCLC cells depend on to survive. They report groups of such dependencies, such as cell-division, metabolism and mitochondrial pathways, and several candidate targets, but these are predictions that the authors say still need lab and animal testing.",
+    "why": "Worth attention because SCLC has few treatment options and its main driver genes are hard to drug directly, so a map of vulnerabilities could suggest new drug targets. The text does not show that any candidate works in patients; the authors explicitly say validation is still needed.",
+    "background": "- SCLC: a fast-growing lung cancer of neuroendocrine cells (hormone-like nerve-related cells); about 15% of lung cancers.\n- Gene dependency: a gene a cancer cell needs to survive; found by switching the gene off (here with CRISPR-Cas9, a gene-editing tool) and seeing whether the cells die.\n- Synthetic lethality: two genes where losing both kills a cell but losing one does not; a loss in one gene (e.g., RB1) can make a partner gene a drug target.\n- Transcriptional subtypes: SCLC groups defined by which master switch genes (transcription factors) are active.\n- Mitochondrial translation and oxidative phosphorylation: the cell's energy-making machinery.\n- Transfer learning: a method that reuses patterns learned in one dataset to make predictions in a related one.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Small cell lung cancer (SCLC) is a devastating neuroendocrine tumor of the lung that accounts for approximately 15% of all lung malignancies. Due to its highly proliferative nature, early and widespread metastatic potential and recalcitrant features, the 5-year overall survival for patients diagnosed with extensive stage SCLC (ES-SCLC) remains below 10%. The addition of immunotherapies to mainstay frontline platinum-based chemotherapy has improved overall survival, with 10-15% of patients exhibiting durable long-term benefits. Recently, DLL3-directed bispecific T cell engagers have extended survival in the maintenance and relapsed setting. Despite these important clinical advances, effective therapeutic treatments still lack for the majority of patients diagnosed with SCLC. Unlike lung adenocarcinoma (LUAD) which harbors actionable oncogenic mutations such as EGFR and KRAS, SCLC is a tumor type that is driven by biallelic loss of the tumor suppressor genes RB1 and TP53, mutations in genes that encode for epigenetic regulators (ERs), NOTCH receptors, cell cycle regulators and amplification and/or overexpression of both oncogenic and lineage specific transcription factors (TFs), none of which are currently targetable with clinical grade inhibitors. While functional genomic and drug screens have yielded novel therapeutic targets, genome-wide efforts have profiled a modest number of SCLC models. Thus, to date, no comprehensive cataloging of gene dependencies for pan-SCLC, genotype and/or transcriptional subtypes has been performed. Here, by mining two of the largest CRISPR-Cas9 screen and analytical datasets spanning thousands of cancer cell lines (Broad and Sanger institutes), we identify known and uncover novel lineage specific, genetic and transcriptional subset gene dependencies and therapeutic targets. The SCLC dependencies can be categorized into several modules: the SCF-SKP2 and neddylation axis, E2F-driven DNA replication, de novo purine and folate metabolism, the mevalonate pathway, and a pronounced and graded requirement for mitochondrial translation and oxidative phosphorylation. Conversely, SCLC is uncoupled from receptor tyrosine kinase, PI3K-AKT-mTOR and adhesion signaling to a degree not seen in other lineages. To identify SCLC-specific vulnerabilities, we further compared SCLC with neuroblastoma and with other neuroendocrine carcinomas. These analyses revealed core set of dependencies shared across neuroendocrine tumors regardless of the cell of origin, for example ASCL1, FDPS and SDHC, and dependencies restricted to SCLC, among them SKP2, E2F3, MAT2A and IPPK. Analysis at the level of individual models shows that the mitochondrial requirement is present across all transcriptional subtypes but more pronounced in POU2F3+ SCLC cell lines and that MYC-family (MYC, MYCL, MYCN) amplification defines a selective requirement for HOPS-complex endolysosomal trafficking. Finally, a covariate-shift transfer-learning framework for synthetic lethal interactions (SLIs) prediction independently recovered CCNE2, SKP2 and E2F3 as partners of RB1 loss, converging on the same displaced cell-cycle requirement, and nominated DNAJC19 as synthetic lethal with low expression of its paralog DNAJC15. Collectively these analyses provide a cross-validated catalog of pan-SCLC, neuroendocrine-shared, subtype and genotype selective dependencies and nominate several targets with existing clinical grade inhibitors. Functional validation in cell based and preclinical models coupled with mechanistic studies will determine the viable nature of such targets, reveal novel biology and pave the way for novel therapeutic strategies.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.18.775126",
    "title": "Longitudinal cytogenetic and genomic profiling in newly diagnosed myelodysplastic syndrome",
@@ -27,12 +49,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "A longitudinal study of 76 patients with myelodysplastic syndrome (MDS) that tracks serial cytogenetic and targeted sequencing changes over up to 14 years, linking the pattern of clonal evolution to transformation into secondary acute myeloid leukemia (sAML).",
-    "plain": "Myelodysplastic syndrome is a blood disorder that can turn into acute leukemia. This study followed 76 patients over many years, repeatedly checking their chromosomes and a panel of 57 cancer-related genes to see how their blood cell changes built up over time. The authors found that gaining new genetic changes during follow-up, rather than having many changes at the start, was linked to a higher chance of developing leukemia.",
-    "why": "Current risk scoring for MDS relies mainly on genetic features present at diagnosis, so tracking how those features change over time could, if confirmed, give a more useful picture of who is likely to progress. The authors themselves say the approach warrants prospective (forward-looking, planned) testing, and the study is small, so its value for clinical decisions is not yet established.",
+    "ai": true,
     "background": "- Myelodysplastic syndrome (MDS): a group of disorders in which bone marrow produces faulty blood cells; it can progress to acute myeloid leukemia.\n- Secondary AML (sAML): leukemia that develops after an earlier blood disorder.\n- Mutation: a change in a gene's DNA sequence; targeted sequencing reads a chosen set of genes.\n- Cytogenetics: examining chromosomes under a microscope or by karyotype to spot large-scale changes such as missing or extra chromosome pieces.\n- Clonal evolution: over time, a population of cells acquires new changes, and some subgroups grow.\n- IPSS-R: a standard scoring system that sorts MDS patients into risk groups.\n- TP53 and DNMT3A: specific genes whose mutations are known to be relevant in blood cancers.\n- Complex karyotype: a chromosome abnormality pattern with multiple changes, generally linked to worse outcomes.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A longitudinal study of 76 patients with myelodysplastic syndrome (MDS) that tracks serial cytogenetic and targeted sequencing changes over up to 14 years, linking the pattern of clonal evolution to transformation into secondary acute myeloid leukemia (sAML).",
+    "plain": "Myelodysplastic syndrome is a blood disorder that can turn into acute leukemia. This study followed 76 patients over many years, repeatedly checking their chromosomes and a panel of 57 cancer-related genes to see how their blood cell changes built up over time. The authors found that gaining new genetic changes during follow-up, rather than having many changes at the start, was linked to a higher chance of developing leukemia.",
+    "why": "Current risk scoring for MDS relies mainly on genetic features present at diagnosis, so tracking how those features change over time could, if confirmed, give a more useful picture of who is likely to progress. The authors themselves say the approach warrants prospective (forward-looking, planned) testing, and the study is small, so its value for clinical decisions is not yet established."
    },
    "abstract": "Risk stratification in myelodysplastic syndromes (MDS) is heavily reliant on genomic features at diagnosis. However, the evolution of mutations and cytogenetic profiles and their correlation with leukemic transformation remain poorly understood. We longitudinally profiled 76 patients with MDS using serial cytogenetics and targeted sequencing of 57 myeloid genes, comprising 316 mutational and 387 cytogenetic events over up to 14 years of follow-up. Acquisition of new mutations during follow-up, but not baseline mutational burden, was associated with transformation to secondary acute myeloid leukemia (sAML; 69% vs 32%, p=0.004). Integration of mutational and cytogenetic changes defined four evolutionary trajectories: parallel (37%), mutation-only (30%), cytogenetic-only (13%), and stable (20%), with corresponding sAML rates of 71%, 61%, 50%, and 20%, respectively (p=0.011). Baseline DNMT3A mutations were associated with a stable evolutionary trajectory (p=0.047), with 50% of mutated patients showing minimal somatic or karyotypic evolution. In contrast, TP53 mutant patients were not enriched for any specific evolutionary trajectory despite significant associations with complex karyotype, high-risk IPSS-R, and shorter overall survival. Longitudinal acquisition of genomic alterations, rather than baseline mutational burden or individual mutation status, was associated with leukemic transformation in MDS. Integrating serial mutational and cytogenetic profiling may provide a more informative assessment of disease evolution and warrants prospective evaluation.",
    "source": "biorxiv"
@@ -53,12 +75,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "In mouse breast (E0771) and colon (MC38) tumor models, knocking out the ATP-gated ion channel P2X7R on tumor cells reduced PS externalization, tumor growth and metastasis, and shifted tumor macrophages toward an M1-like state, with effects depending on host GM-CSF signaling.",
-    "plain": "Cancer cells can flip a fat molecule called phosphatidylserine (PS) from the inner to the outer surface of their membrane, which helps them hide from the immune system. This study links that flip, in breast cancer cells, to a receptor that responds to high levels of ATP, a molecule released from stressed cells. Blocking this receptor in tumor cells slowed tumor growth in mice and changed how immune cells called macrophages behaved.",
-    "why": "It suggests a possible route for cancer treatment: targeting tumor-cell P2X7R or its downstream steps could reduce immune suppression in the tumor. The text does not show whether this would work in humans, and the effects were shown only in mouse models and in a small set of cell lines.",
+    "ai": true,
     "background": "- Phosphatidylserine (PS): a fat molecule normally kept on the inner side of a cell membrane; when it appears on the outside, immune cells can read it as a signal to leave the cell alone.\n- Scramblase: a protein that moves lipids between the two layers of a membrane.\n- P2X7R (P2X7 receptor): an ion channel on cell surfaces that opens when it binds extracellular ATP, a molecule that signals danger when released from cells.\n- Macrophages: immune cells that can be pro-inflammatory (M1-like, attacking) or pro-tumor (M2-like, suppressive).\n- Knockout (KO): a mouse or cell line where a gene has been deleted so its function can be tested.\n- GM-CSF: a signaling protein that helps drive immune cell development; here its absence in the host changed the outcome.\n- Mouse tumor models: tumors grown in lab mice, which do not guarantee the same behavior in people.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In mouse breast (E0771) and colon (MC38) tumor models, knocking out the ATP-gated ion channel P2X7R on tumor cells reduced PS externalization, tumor growth and metastasis, and shifted tumor macrophages toward an M1-like state, with effects depending on host GM-CSF signaling.",
+    "plain": "Cancer cells can flip a fat molecule called phosphatidylserine (PS) from the inner to the outer surface of their membrane, which helps them hide from the immune system. This study links that flip, in breast cancer cells, to a receptor that responds to high levels of ATP, a molecule released from stressed cells. Blocking this receptor in tumor cells slowed tumor growth in mice and changed how immune cells called macrophages behaved.",
+    "why": "It suggests a possible route for cancer treatment: targeting tumor-cell P2X7R or its downstream steps could reduce immune suppression in the tumor. The text does not show whether this would work in humans, and the effects were shown only in mouse models and in a small set of cell lines."
    },
    "abstract": "Phosphatidylserine (PS), an anionic phospholipid typically restricted to the inner leaflet of the plasma membrane, becomes externalized on cancer cells in the tumor microenvironment (TME), promoting immune evasion and tumor progression. Previous studies investigating scramblases TMEM16F and Xkr8 on tumor cells implicated both Ca2+- and caspase-mediated mechanisms in tumor PS externalization and immunosuppression. Purinergic receptor P2X7 (P2X7R), a non-selective ion channel activated by extracellular ATP, can externalize PS via scramblase Xk. Here, we show that E0771 breast cancer cells externalize PS in the presence of high-concentration extracellular ATP. Knockout (KO) of P2X7R in E0771 cells diminished ATP-mediated PS externalization, while TMEM16F KO did not, suggesting the ATP/P2X7R/Xk mechanism is Ca2+-mediated PS externalization-independent. P2X7R KO EO771 and MC38 tumors exhibited reduced growth and metastasis in C57BL/6J mice. This was also seen when EO771 tumors were treated with the P2X7R antagonist AZD9056. Immunodeficient NOD/SCID and Rag1 KO mice showed reduced tumor growth with EO771 P2X7R KO. Strikingly, the tumor-suppressive effect of P2X7R KO was reversed in GM-CSF KO mice, whereby P2X7R KO tumors grew larger than EO771 WT, suggesting that the contribution of tumor cell P2X7R to tumor progression is dependent on host immune context. Single-cell RNA sequencing and flow cytometry on EO771 tumors revealed an M1-like macrophage polarization in P2X7R KO tumors. Moreover, GM-CSF KO mice showed enhanced M2-like macrophage polarization in EO771 P2X7R KO tumors. Together, these results reveal a novel tumor-promoting mechanism where the ATP/P2X7R/Xk pathway externalizes PS on tumor cells and polarizes macrophages towards an immunosuppressive M2-like phenotype.",
    "source": "biorxiv"
@@ -1895,96 +1917,6 @@
     "why": ""
    },
    "abstract": "Modeling cancer initiation, progression, and metastasis has greatly impacted our understanding of fundamental cell and molecular mechanisms driving disease and has led to breakthrough treatments that greatly improve patient outcomes. Understanding the earliest stages of tumor formation is particularly important for uncovering the root causes of oncogenic transformation and tumor evolution. It has been historically difficult to model the cellular dynamics that drive the earliest stages of tumor evolution, largely due to difficulties in culturing and manipulating normal primary cells in 3-dimensional environments, triggering oncogenesis, and observing the resulting effects. Recent advances in 3D organoid culture provide a promising avenue to address these challenges. In this study, we have developed a Kras based organoid model of early tumorigenesis. In our model, oncogenic transformation was triggered by Cre-mediated expression of oncogenic KRASG12D in otherwise healthy murine-derived mammary epithelial organoids. While normal organoids displayed controlled organoid growth and morphogenesis, induction of KRASG12D caused neoplastic organoid growth that occurred with the absence of lumen formation. Gene expression analysis revealed up regulation of several KRAS effectors, and a broad repertoire of genes associated with tumor development and human breast cancer. Induction of oncogenic Kras in our model resulted in heterotypic organoids that possessed KRASG12D + cells growing alongside KRASG12D- cells. In this context, amplification of KRASG12D + cells occurred at the expense of KRASG12D- cells. Finally we observed that neoplastic growth of KRASG12D expressing organoids was associated with a suppression of apoptosis. We believe that our organoid model provides a platform that is suitable to examine the earliest stages of tumor development and can be expanded to study several questions related to cancer biology, prevention studies, therapeutic development, and beyond.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.18.767567",
-   "title": "The tumor suppressor role of the KRAS proto-oncogene in metastatic pancreatic cancer.",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767567v1",
-   "authors": [
-    "Zhang, L.",
-    "Gurreri, E.",
-    "Tang, H.",
-    "Bania, A.",
-    "Ibrahim, M. J.",
-    "Rinaldi, R.",
-    "Pandey, A.",
-    "Cecchetto, L.",
-    "Granato, E.",
-    "Khan, H.",
-    "Hoang, A.",
-    "Catania, D.",
-    "Carlino, C.",
-    "Marszaleck, J. R.",
-    "Shi, C.",
-    "Sgambato, A.",
-    "Tortora, G.",
-    "Carugo, A.",
-    "Viale, A.",
-    "Cittaro, D.",
-    "Sioletic, S.",
-    "Wood, L.",
-    "Klimstra, D. S.",
-    "Basturk, O.",
-    "Pant, S.",
-    "Javle, M.",
-    "Msaouel, P.",
-    "Gao, J.",
-    "Akdemir, K. C.",
-    "Wang, L.",
-    "Van Loo, P.",
-    "Citron, F.",
-    "Heffernan, T.",
-    "Iacobuzio-Donahue, C. A.",
-    "Kopetz, S.",
-    "Perelli, L.",
-    "Genovese, G."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.18.767567 v1",
-   "primary_category": "cancer biology",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- KRAS is a gene that normally helps control cell growth; mutated versions drive many cancers, and pancreatic cancer is among the most affected.\n- A \"proto-oncogene\" is a normal gene that can become cancer-promoting; a \"tumor suppressor\" normally holds cancer back.\n- Loss of heterozygosity (LOH) means a cell loses one of its two copies of a gene, here the normal KRAS copy.\n- Interferons are signaling proteins that alert the immune system; CD8+ T cells are immune cells that kill tumor cells.\n- Genetically engineered mouse models, lineage tracing (following cells' descendants over time), single-cell RNA sequencing, and orthotopic transplants (implanting cancer cells into the same organ in mice) are the main tools used.\n- TBK1 and IRF are signaling molecules in the interferon pathway.",
-    "difficulty": "research-level",
-    "one_liner": "In a mouse model of pancreatic ductal adenocarcinoma, loss of the wild-type Kras allele during tumor progression is linked to metastasis, poorer survival, reduced interferon signaling and CD8+ T cell infiltration, and tumors lacking the wild-type allele form only in immune-competent hosts when the wild-type allele is absent, suggesting wild-type KRAS acts as a tumor suppressor.",
-    "plain": "Most cancers with a KRAS mutation keep one normal copy and one mutated copy of the gene. As tumors spread, they often lose the normal copy, leaving only the mutant one. This study tracked that loss in mice and in patient samples, and found that tumors missing the normal copy spread more, were harder for the immune system to attack, and lost a key immune-alarm signal called the interferon response.",
-    "why": "It challenges the common view that KRAS works only as a cancer-driving oncogene, suggesting the normal copy may restrain tumors by helping immune cells find them. If confirmed, loss of the normal copy could serve as a marker of how aggressive a tumor is or of whether immune-based treatments might work, but the text alone does not show clinical implications."
-   },
-   "abstract": "KRAS is the most frequently mutated proto-oncogene in human cancers. Progression to advanced disease is frequently associated with allelic imbalance of the KRAS locus with gain of the mutant allele and loss of the wild-type allele through clonal and sub-clonal loss of heterozygosity (LOH). While a large body of literature has focused on the effects of allelic imbalance on oncogene addiction through gain of the mutant allele, the role of the wild-type KRAS proto-oncogene in malignant progression has not been fully elucidated. To capture this phenomenon, we developed a first-in-class somatic mosaic and lineage tracing genetically engineered mouse model (smGMLT) of pancreatic ductal adenocarcinoma allowing for real time in vivo tracing of Kras-LOH. Longitudinal characterization of the smGMLT demonstrated the presence of a strong evolutionary bottleneck towards the selective loss of the wild-type allele at metastatic sites. Cross species analysis leveraging research autopsies and surgical specimens revealed that KRAS-LOH is associated with metastatic dissemination and shorter overall survival. Transcriptomic analysis through single-cell RNA sequencing uncovered a conserved phenomenon whereby KRAS-LOH is paralleled by an immune evasive phenotype through loss of the tumor-cell interferon response and reduced CD8+ T cell infiltration. In line with this evidence, orthotopic transplants of isogenic tumor populations differing for the Kras allelic status demonstrated that only cancer cells with Kras-LOH are are able to form tumors in immune competent animals. Restoration of the wild-type allele abrogates tumorigenesis in KrasLOH transplants in immunocompetent through activation of the TBK1-IRF axis. Altogether, these studies demonstrate that the KRAS proto-oncogene is a functional tumor suppressor in pancreatic cancer exerting its function through interferon-mediated, cell-extrinsic modulation of the tumor immune microenvironment.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.18.767479",
-   "title": "Spatial organization of a SPINK1-associated tumor-stromal ecosystem links metabolic remodeling to immune restriction in bladder cancer",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767479v1",
-   "authors": [
-    "Yu, Q.",
-    "Wu, Y.",
-    "Han, X.",
-    "Lu, Y.",
-    "Li, H.",
-    "Jiang, Y. D. D.",
-    "Zhou, J.",
-    "Li, Y.",
-    "Huang, H.",
-    "Chen, W.",
-    "Li, X.",
-    "Ye, F.",
-    "Zheng, L."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.18.767479 v1",
-   "primary_category": "cancer biology",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- Bladder cancer (BLCA): a cancer of the bladder lining.\n- Tumor microenvironment: the non-cancer cells and tissue around a tumor, such as fibroblasts (supporting connective-tissue cells) that can be reprogrammed by cancer.\n- Spatial transcriptomics: a method that measures which genes are active at specific locations in a tissue slice, so neighborhoods can be identified.\n- SPINK1: a secreted protein found at high levels in some tumor cells here; the paper tests it in mice.\n- Metabolic reactions: chemical conversions cells use for energy and building materials; lactate and glutamine are nutrients or byproducts that cells exchange.\n- Reductive carboxylation and fatty acid synthesis: pathways by which cells build fats from glutamine-derived molecules.\n- T cells and exhaustion: immune cells that lose effectiveness after prolonged exposure to tumors; CD8 T cells are cytotoxic killers.\n- PD-1 blockade: an immunotherapy that releases a brake on T cells.\n- Note: several links (metabolic circuit, ammonia handling, chemokine signaling) are predicted or associative in the abstract, not directly shown.",
-    "difficulty": "research-level",
-    "one_liner": "A spatial transcriptomics-based study identifying a SPINK1-high tumor epithelial and TPM2-high cancer-associated fibroblast niche in bladder cancer, linking proposed lactate-glutamine metabolic exchange to T-cell restriction and PD-1 blockade response in mice.",
-    "plain": "The paper looks at how bladder cancer cells and the supporting tissue around them (fibroblasts) work together in specific neighborhoods of a tumor, and how that teamwork may help the tumor avoid the immune system. The authors mapped these neighborhoods using spatial gene-activity data and computer-predicted metabolic flows, then tested the gene SPINK1 in mice. In those mice, removing Spink1 slowed tumor growth, brought in more killer T cells, and improved response to PD-1 immunotherapy.",
-    "why": "Bladder cancer immunotherapy does not work for everyone, so a candidate target that could be combined with PD-1 blockade is of interest. The metabolic and spatial links are mostly inferred from computer predictions and correlations, so they remain hypotheses that need direct experimental confirmation."
-   },
-   "abstract": "Spatially organized tumor-stromal interactions contribute to metabolic remodeling and immune suppression in bladder cancer (BLCA). Using spatial transcriptional programs to define single-cell states, we identified a niche comprising SPINK1-high epithelial cells (E2) and TPM2-high cancer-associated fibroblasts (CAFs) (C1). SPINK1 promoted tumor growth and myofibroblastic CAF programs, with EGFR and TGF-{beta} signaling implicated in tumor-CAF communication. Inferred metabolic reactions and spatial metabolite distributions supported a candidate circuit linking tumor-derived lactate to CAF oxidative metabolism and glutamine provision, followed by tumor glutamine utilization for reductive carboxylation and fatty acid synthesis. SPINK1 perturbation altered extracellular glutamine and lactate concentrations. Predicted chemokine interactions implicated C2/C3 CAFs in T cell recruitment, whereas the E2-C1 niche exhibited checkpoint and exhaustion-associated features. RHCG-positive tumor regions contained higher proportions of TOXCXCR4 cells among CD3 T cells, suggesting a possible association between ammonia handling and T cell dysfunction. In vivo, Spink1 loss attenuated tumor progression, increased cytotoxic CD8 T-cell infiltration, and enhanced tumor control during PD-1 blockade. These findings identify a spatially organized tumor-stromal niche associated with metabolic cooperation and immune restriction, supporting SPINK1 as a candidate therapeutic target in combination with immunotherapy.",
    "source": "biorxiv"
   }
  ]

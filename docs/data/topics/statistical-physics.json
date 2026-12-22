@@ -1,7 +1,54 @@
 {
  "slug": "statistical-physics",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.29845",
+   "title": "Geometric and topological quantum criticality in the diluted Haldane model",
+   "url": "https://arxiv.org/abs/2612.29845",
+   "authors": [
+    "W. S. Oliveira",
+    "Marcus V. de S. Ferraz",
+    "Caio Lewenkopf",
+    "Sebasti\\~ao dos A. Sousa-Junior"
+   ],
+   "label": "arXiv:2612.29845v1",
+   "primary_category": "cond-mat.dis-nn",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "A numerical study of the site-diluted Haldane Chern insulator that maps how random site removal, electron localization, and local and global topology interact, and finds the global topological transition coincides with the quantum percolation threshold while locally topological clusters percolate at a higher occupation.",
+    "plain": "This paper looks at a model of a two-dimensional material that conducts electricity along its edges but not its interior, where atoms are randomly missing. The authors ask whether the usual \"percolation\" picture of a known quantum transition still holds when the disorder comes from missing atoms rather than from a magnetic field. They report that the global topology change happens at the same occupation level where electrons stop spreading out, but regions that look locally topological only connect across the sample at a higher occupation.",
+    "why": "It tests whether a well-known quantum Hall criticality picture carries over to materials without Landau levels, which matters for understanding topological materials with real atomic-scale disorder. The text reports numerical estimates only, so how far the result generalizes beyond this model and parameter choice is not established here.",
+    "background": "- Chern insulator: a material with no net magnetic field whose electrons still carry a quantized topological invariant (the Chern number), giving conducting edges.\n- Haldane model: a standard lattice model of such a Chern insulator, with next-to-nearest-neighbour hopping and a mass term (here the Semenoff mass).\n- Site dilution: randomly removing atoms (sites) from the lattice; the occupation probability p is the fraction kept.\n- Percolation: the study of when connected clusters first span a whole system; the threshold is a critical occupation.\n- Localization: whether electron states are confined to small regions; the level-spacing ratio is a numerical diagnostic for this.\n- Critical exponent (nu): describes how a correlation length diverges near a transition; nu = 4/3 is the classical 2D percolation value.\n- Local Chern marker and spectral localizer: real-space tools that assign topology to individual sites and detect where the local gap closes.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We investigate the interplay between geometric percolation, electronic localization, and topology in the site-diluted Haldane model, addressing whether the percolation picture of the integer quantum Hall transition extends to Chern insulators with atomic-scale geometric disorder. Combining localization diagnostics with global and local real-space topological markers, we map the phase diagram as a function of site occupation probability $p$ and Semenoff mass $\\Delta$. The quantum percolation threshold $p_q$ at $E=0$ coincides within numerical accuracy with the global topological transition boundary. Finite-size scaling of the level-spacing ratio yields a localization-length exponent $\\nu^{p_q} =2.52(8)$, consistent with integer quantum Hall criticality. Real-space analysis reveals interpenetrating trivial and topological domains separated by interfaces where the spectral-localizer gap closes. Remarkably, sites characterized by a nearly quantized local Chern marker form spanning clusters only at a larger occupation probability, $p_c^{\\mathrm{top}} > p_q$. For $\\Delta/t_1 = 0.4$ and next-to-nearest hopping $t_2/t_1=0.2$, we obtain $p_q=0.81(1)$ and $p_c^{\\mathrm{top}}=0.897(8)$, with a geometric correlation-length exponent $\\nu^{\\mathrm{top}} =1.36(4)$, matching two-dimensional classical percolation ($\\nu^{p_c} = 4/3$). Our results distinguish the geometric connectivity of locally topological regions from the quantum criticality governing the global topological phase transition, revealing how classical percolation and quantum Hall criticality emerge at distinct occupation probabilities in a Chern insulator without Landau quantization.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30030",
+   "title": "Asymptotic Decoupling of Thermodynamics and Quantum Theory in Quantum Thermodynamics",
+   "url": "https://arxiv.org/abs/2612.30030",
+   "authors": [
+    "Tatsuya Yamanouchi",
+    "Fuga Ishii",
+    "Naoto Shiraishi"
+   ],
+   "label": "arXiv:2612.30030v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper gives a necessary and sufficient condition for asymptotic (many-copy, i.i.d.) conversion between arbitrary quantum states under thermal operations, showing the optimal rate is the minimum of a free-energy rate and a quantum-coherence rate.",
+    "plain": "The paper asks when one tiny quantum system can be turned into another under the rules that apply to heat and energy exchange with a bath. Working with many identical copies at once, the authors find the best achievable conversion rate. They report that it is set by the smaller of two limits: one from free energy (a thermodynamic quantity) and one from quantum coherence (a purely quantum property).",
+    "why": "It gives a simple, unified answer to how thermodynamic and quantum constraints combine in microscopic systems, which matters for quantum thermodynamics and resource theories. The abstract does not show how far the result extends beyond the i.i.d. setting, so its wider significance is uncertain.",
+    "background": "- Second law of thermodynamics: limits on which transformations between equilibrium states are possible, often phrased via free energy.\n- Free energy: the portion of a system's energy usable for work, relative to a heat bath at a given temperature.\n- Thermal operations: the allowed processes when a small system interacts with a heat bath and energy is conserved.\n- Quantum coherence: a quantum feature in which a system's state is a superposition across energy levels; it is a resource in quantum theory.\n- Asymptotic conversion / i.i.d. setting: converting many independent identical copies of a state, and asking for the rate per copy as the number of copies grows large.\n- Resource theory: a framework that treats a property (here, coherence or free energy) as a resource whose conversion is constrained.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The second law of thermodynamics provides a universal characterization of transformations between macroscopic equilibrium states. Understanding how this law is modified in microscopic quantum systems is a central problem in quantum thermodynamics. Microscopic state conversion is known to be subject to both thermodynamic and genuinely quantum constraints. However, it has remained unclear how these constraints jointly determine state convertibility under thermal operations. Here, we establish a necessary and sufficient condition for asymptotic conversion between arbitrary quantum states under thermal operations in the independent and identically distributed setting. Specifically, we prove that the optimal conversion rate is the minimum of two rates: one determined by free energy and the other by quantum coherence. The role of quantum effects in asymptotic state conversion is thus entirely captured by the coherence constraint, with no additional restrictions arising from its interplay with the thermodynamic constraint. This strikingly simple characterization provides a unified understanding of how a familiar thermodynamic concept and an intrinsically quantum property together shape the thermodynamics of microscopic systems.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.31234",
    "title": "Postselection in Thermal Correlations: The Sign of Spin Influence in the Ising Model at Fixed Temperature",
@@ -13,12 +60,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper shows that deciding whether two spins in a zero-field Ising model are more likely to agree or disagree is complete for the postselected complexity class Promise-PostBPP, with a computational phase transition at the tree uniqueness threshold on cubic graphs.",
-    "plain": "The paper asks a simple question about a model of magnets: if you fix two particles on a grid of tiny magnets at a given temperature, are they more likely to point the same way or opposite ways? It shows that answering this sign question is as hard as a specific complexity class that allows \"postselection,\" meaning conditioning on rare events. It also finds a sharp change in difficulty as temperature varies, tied to a known threshold in the model.",
-    "why": "The result links a physical question about thermal correlations to the theory of what classical and quantum computers can efficiently do. If the text's claims hold, efficient sampling from these models would imply collapses in complexity theory (PostBPP = BPP), which is why the authors treat the sampling hardness as a notable consequence; the broader significance is still something specialists would need to judge.",
+    "ai": true,
     "background": "- Ising model: a grid of spins (each pointing up or down) where neighbouring spins prefer to agree or disagree, with strength set by a coupling and temperature.\n- Inverse temperature beta: higher beta means colder, so spins are more strongly ordered.\n- Spin influence / correlation: how much fixing one spin shifts the chance that another spin matches it.\n- Gibbs sampling: drawing a random configuration from the model's thermal distribution.\n- Tree uniqueness threshold: the temperature above which the model's infinite tree-shaped version has a single equilibrium state; beta_c = (1/2) log 3 for cubic trees here.\n- Complexity classes: BPP (efficient randomized computation), BQP (efficient quantum computation), and PostBPP (randomized computation allowed to condition on events, which is believed to be far stronger).\n- Promise problem: a question where inputs are guaranteed to lie away from a borderline case, with a fixed gap.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that deciding whether two spins in a zero-field Ising model are more likely to agree or disagree is complete for the postselected complexity class Promise-PostBPP, with a computational phase transition at the tree uniqueness threshold on cubic graphs.",
+    "plain": "The paper asks a simple question about a model of magnets: if you fix two particles on a grid of tiny magnets at a given temperature, are they more likely to point the same way or opposite ways? It shows that answering this sign question is as hard as a specific complexity class that allows \"postselection,\" meaning conditioning on rare events. It also finds a sharp change in difficulty as temperature varies, tied to a known threshold in the model.",
+    "why": "The result links a physical question about thermal correlations to the theory of what classical and quantum computers can efficiently do. If the text's claims hold, efficient sampling from these models would imply collapses in complexity theory (PostBPP = BPP), which is why the authors treat the sampling hardness as a notable consequence; the broader significance is still something specialists would need to judge."
    },
    "abstract": "We study the complexity of determining the sign of spin influence in the zero-field Ising model (equivalently, whether two specified spins are more likely to agree or to disagree). We establish completeness results for postselected classical computation and a computational phase transition coinciding with the tree uniqueness threshold. (i) At inverse temperature $\\beta=1$, the problem is Promise-PostBPP-complete for every fixed promise gap on graphs of bounded degree with couplings $J_e\\in\\{-1,+1\\}$. (ii) Completeness holds even on regular graphs of fixed degree with $J_e=-1$ on every edge and influence of magnitude at least $0.98$. (iii) On cubic graphs with $J_e=-1$, we establish a computational phase transition that coincides with the Gibbs uniqueness transition on the infinite cubic tree. For $\\beta\\le\\beta_c=\\frac{1}{2}\\log 3$, a deterministic polynomial-time algorithm determines the sign of a single influence for every fixed promise gap. For each $\\beta>\\beta_c$, the problem is Promise-PostBPP-complete for some fixed gap under randomized reductions. Our reduction encodes postselection on a possibly exponentially rare event in an unconditional two-spin correlation. In (ii), one Gibbs sample suffices even with total variation error $0.1$. Efficient classical sampling would thus imply $\\mathsf{PostBPP}=\\mathsf{BPP}$, and efficient quantum sampling would imply $\\mathsf{PostBPP}\\subseteq\\mathsf{BQP}$.",
    "source": "arxiv"
@@ -35,12 +82,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "In an unbalanced open Dicke model near a dissipative first-order phase transition, shaping the quantum fluctuations of the initial state (including cavity squeezing) lets the system reach its stationary phase populations quickly, avoiding slow metastable switching, with a parity-based scaling argument for a quantum advantage in photon number.",
-    "plain": "The paper studies a model of many atoms coupled to a light cavity that is constantly losing energy. Near a sudden switch between two steady states, the system can get stuck in one state for a long time before flipping. The authors show that by choosing how the starting quantum jitter (fluctuations) is shaped, the system can settle into its final mix of states quickly, without changing how often it flips.",
-    "why": "It suggests that the starting conditions, not only the average starting point, can decide how fast a system settles, which connects to the Mpemba effect (where starting farther away can mean arriving sooner). The text reports these results within one model; how far they carry to other systems is not addressed in the given text.",
+    "ai": true,
     "background": "- Dissipative phase transition: a change between steady states in a system that constantly exchanges energy with its surroundings (here, light leaking from a cavity).\n- Metastable phase: a state that is locally stable but can eventually flip to another state through rare fluctuations.\n- Dicke model: a standard model of many atoms collectively coupled to one light mode.\n- Unstable plane and basins: the starting points that lead to each final state; here they form alternating regions around the fully inverted configuration.\n- Mpemba effect: a system starting farther from equilibrium relaxes faster than one starting closer.\n- Squeezing: reducing quantum noise in one variable at the cost of increasing it in another.\n- Parity symmetry: a mirror-like symmetry that makes responses to displacements of one kind vanish at linear order.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In an unbalanced open Dicke model near a dissipative first-order phase transition, shaping the quantum fluctuations of the initial state (including cavity squeezing) lets the system reach its stationary phase populations quickly, avoiding slow metastable switching, with a parity-based scaling argument for a quantum advantage in photon number.",
+    "plain": "The paper studies a model of many atoms coupled to a light cavity that is constantly losing energy. Near a sudden switch between two steady states, the system can get stuck in one state for a long time before flipping. The authors show that by choosing how the starting quantum jitter (fluctuations) is shaped, the system can settle into its final mix of states quickly, without changing how often it flips.",
+    "why": "It suggests that the starting conditions, not only the average starting point, can decide how fast a system settles, which connects to the Mpemba effect (where starting farther away can mean arriving sooner). The text reports these results within one model; how far they carry to other systems is not addressed in the given text."
    },
    "abstract": "Near first-order dissipative phase transitions, rare switching between metastable phases can severely slow relaxation. We show that shaping initial quantum fluctuations can make these phases form directly with their stationary populations, bypassing slow relaxation without changing the switching rates. In the unbalanced open Dicke model, the basins of competing phases alternate in the two-dimensional unstable plane of the fully inverted configuration. This geometry makes phase selection sensitive to the shape of the fluctuations without shifting the mean initial configuration. At a tuned counter-rotating coupling, the inverted preparation relaxes on the fast time scale, whereas the initially closer atomic ground-state preparation remains limited by slow switching, realizing a strong Mpemba effect. Squeezing the initial cavity vacuum also eliminates slow relaxation at fixed system parameters. Parity symmetry suppresses the response linear in coherent displacements, giving rise to a quantum advantage: at fixed atomic inversion, the minimum initial photon number required for a small correction of the slow-mode amplitude scales quadratically with the correction for quantum states but linearly for classical states.",
    "source": "arxiv"

@@ -1,7 +1,49 @@
 {
  "slug": "algebra",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.30113",
+   "title": "Matrix representations of crossed products and applications to twisted skew group codes",
+   "url": "https://arxiv.org/abs/2612.30113",
+   "authors": [
+    "N. Snanou"
+   ],
+   "label": "arXiv:2612.30113v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper studies the matrix of right multiplication in crossed products of finite groups over a field, relating its determinant to Hamming isometries and reduced norms, and describes certain such crossed products as matrix rings for cyclic-product and split metacyclic group actions on finite fields, with implications for twisted skew group code dimensions.",
+    "plain": "This is a pure-mathematics paper about a way of building algebraic structures from a finite group acting on a field, and about the error-correcting codes that can be built from them. The authors show that a certain number attached to these structures, the determinant of a matrix, does not change under transformations that preserve Hamming distance (the count of positions where two codewords differ). For some specific group actions they identify the structures as grids of matrices and work out which code dimensions are possible.",
+    "why": "Codes built from such algebras are a line of work in coding theory, and tying a code's behaviour to a known algebraic invariant may help in classifying them. The text gives only the abstract, so I cannot say how far the results extend beyond the stated special cases.",
+    "background": "- Finite group: a set of symmetries with finitely many elements, combined by composition.\n- Field: a number system where addition, subtraction, multiplication and division work (e.g. rational numbers, or finite fields with a fixed number of elements).\n- Crossed product: an algebra built from a field and a group acting on it, combining both structures.\n- Matrix ring over a centre: the set of grids of numbers of fixed size whose entries come from a base set of elements that commute with everything (the centre).\n- Determinant: a single number computed from a square grid of numbers, which indicates whether the grid is invertible.\n- Hamming isometry: a rearrangement or relabelling of code positions that preserves the number of differing positions between codewords.\n- Reduced norm: a generalised determinant-like invariant for algebras.\n- Linear code: a subspace of vectors over a field, used to detect and correct transmission errors; its dimension measures how many messages it can carry.\n- Cyclic, direct product and metacyclic groups: standard families of finite groups built from cyclic (repeating) groups.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this work, we study the matrix of right multiplication in a crossed product of a finite group over a field and its relation to twisted skew group codes. We prove that its determinant is invariant under Hamming isometries and coincides with the reduced norm when the action is faithful. For certain actions of direct products of two cyclic groups and of split metacyclic groups on finite fields, we describe the corresponding crossed products as matrix rings over their centres and determine the possible code dimensions.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29496",
+   "title": "Classification of locally sharply doubly transitive transformation groups in dimension three",
+   "url": "https://arxiv.org/abs/2612.29496",
+   "authors": [
+    "Andrei A. Simonov"
+   ],
+   "label": "arXiv:2612.29496v1",
+   "primary_category": "math.GR",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper classifies local, real-analytic, locally transitive actions on three-dimensional manifolds in which some ordered pair of points has a local-diffeomorphism orbit map at the identity (equivalently, conjugate isotropy subalgebras are complementary), giving seven nonsolvable and nineteen solvable families.",
+    "plain": "This is a mathematical classification: it sorts a particular kind of symmetry action of small local groups on 3-dimensional spaces into families. The authors state that every such action falls into exactly one of 26 families (seven nonsolvable, nineteen solvable), and that fifteen of these families have a translation subgroup in suitable coordinates. They also give explicit formulas and find all the \"regular\" pairs of points in each family.",
+    "why": "A complete list with explicit formulas settles which symmetric three-dimensional geometries of this type exist, which is useful as a reference for specialists in transformation groups and homogeneous geometry. The text does not discuss applications beyond this field, so any wider connection is unclear from the abstract alone.",
+    "background": "- Lie group: a continuous group of symmetries, such as rotations or translations, that also has smooth structure.\n- Local Lie group: a group only defined near its identity element, not globally.\n- Transitive action: the group can move any point of the space to any other point (locally here).\n- Orbit map and isotropy subalgebra: the orbit map sends group elements to the points they move a base point to; the isotropy subalgebra is the part of the Lie algebra that fixes a point.\n- Complementary subalgebras: two subspaces of the Lie algebra that together span it with no overlap, which is the stated equivalent condition.\n- Solvable vs. nonsolvable: a rough split of groups by how tangled their internal structure is.\n- Real analytic: smooth in a strong sense where functions equal their Taylor series.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We classify effective, locally transitive real analytic actions of local Lie groups on connected three-dimensional manifolds for which the orbit map of some ordered pair of points is a local diffeomorphism at the identity. Equivalently, two conjugate isotropy subalgebras are complementary in the Lie algebra of the group. Up to local equivalence, every such action belongs to exactly one of seven nonsolvable and nineteen solvable families. We give explicit transformations and determine all regular pairs in each family. Exactly fifteen families admit a subgroup of translations in suitable local coordinates.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.30381",
    "title": "Normal subgroups and hyperfocal subalgebras at odd primes",
@@ -15,12 +57,12 @@
    "primary_category": "math.GR",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "For odd primes, the paper shows that the grading of a source algebra given by a hyperfocal subalgebra of a p-block is induced by cosets of a normal subgroup N in H = NP with N ∩ P = Q, and gives a realization criterion for arbitrary primes via p-residual and lift realizations over complete discrete valuation rings.",
-    "plain": "This paper studies the internal structure of certain blocks of finite groups, which are building blocks used to split up the representation theory of a finite group modulo a prime. The authors show that, for odd primes, a particular piece of structure (a grading of a source algebra coming from the hyperfocal subalgebra) can be explained by the cosets of a normal subgroup inside a related finite group. They also give a criterion for when this kind of realization exists at any prime, phrased in terms of lifting from a field of characteristic p to a suitable discrete valuation ring.",
-    "why": "The text states a structural classification result for p-blocks, which connects finite group theory with modular representation theory. The abstract alone does not show how widely the result will be used, so its wider impact is uncertain.",
+    "ai": true,
     "background": "- Finite group: a group with finitely many elements.\n- Prime p and p-block: a block is an indecomposable piece of the group algebra over a field of characteristic p; a defect group is its Sylow-type \"size\" subgroup P.\n- Fusion system: a record of how subgroups of P are related inside the group.\n- Hyperfocal subgroup: a canonical subgroup Q of P determined by the fusion system; P/Q is the quotient measuring what remains.\n- Source algebra and grading: a finer algebra attached to the block, graded by the quotient P/Q.\n- Normal subgroup: a subgroup invariant under conjugation, allowing a quotient group.\n- Lifting to a complete discrete valuation ring: moving a construction from a field of characteristic p to a ring like the p-adic integers that retains more information.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "For odd primes, the paper shows that the grading of a source algebra given by a hyperfocal subalgebra of a p-block is induced by cosets of a normal subgroup N in H = NP with N ∩ P = Q, and gives a realization criterion for arbitrary primes via p-residual and lift realizations over complete discrete valuation rings.",
+    "plain": "This paper studies the internal structure of certain blocks of finite groups, which are building blocks used to split up the representation theory of a finite group modulo a prime. The authors show that, for odd primes, a particular piece of structure (a grading of a source algebra coming from the hyperfocal subalgebra) can be explained by the cosets of a normal subgroup inside a related finite group. They also give a criterion for when this kind of realization exists at any prime, phrased in terms of lifting from a field of characteristic p to a suitable discrete valuation ring.",
+    "why": "The text states a structural classification result for p-blocks, which connects finite group theory with modular representation theory. The abstract alone does not show how widely the result will be used, so its wider impact is uncertain."
    },
    "abstract": "Let \\(P\\) be a defect group of a \\(p\\)-block of a finite group and \\(Q\\) the hyperfocal subgroup of its fusion system. For odd \\(p\\), we show that the \\(P/Q\\)-grading of a source algebra defined by any hyperfocal subalgebra is induced, up to \\(P\\)-interior algebra isomorphism, by the cosets of a normal subgroup \\(N\\) in a finite group \\(H=NP\\) with \\(N\\cap P=Q\\). For arbitrary primes, we give a realization criterion in terms of the \\(p\\)-residual and lift realizations from an algebraically closed field of characteristic \\(p\\) to any complete discrete valuation ring with that residue field.",
    "source": "arxiv"
@@ -37,12 +79,12 @@
    "primary_category": "math.RA",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "Classifies and computes anti-derivations, local anti-derivations, and 2-local anti-derivations on totally graded complex filiform Lie algebras of maximum length and their solvable extensions, using Bernik's classification.",
-    "plain": "This paper studies a family of algebraic structures called Lie algebras, which describe continuous symmetries, and a related kind of map called an anti-derivation, which measures how a product fails to obey the ordinary product rule. The authors work through the known classification of these algebras and count the dimensions of the spaces of such maps for each family. They also check which \"local\" versions of these maps exist and construct some non-standard 2-local examples.",
-    "why": "The work is a detailed, case-by-case mathematical computation, so its main value is for specialists in algebra who study derivations and related maps on Lie algebras. The text does not say how these results might be applied outside pure algebra, so any wider connection is unclear from the abstract alone.",
+    "ai": true,
     "background": "- Lie algebra: a vector space with a bracket operation [x,y] that is antisymmetric and satisfies the Jacobi identity; it models infinitesimal symmetries.\n- Filiform / nilpotent: a Lie algebra whose bracket repeatedly shrinks toward zero, with a chain of nearly full-length nested brackets.\n- Graded: the algebra splits into pieces indexed by integers, and the bracket respects this splitting.\n- Derivation: a linear map D satisfying the ordinary product rule D[x,y] = [Dx,y] + [x,Dy].\n- Anti-derivation: a linear map that satisfies a sign-altered version of the product rule.\n- Local and 2-local maps: maps that behave like anti-derivations on each element after a choice of a smaller set (for local), or on each pair of elements (for 2-local), without being globally one.\n- Solvable extension: adding extra generators to a nilpotent algebra to obtain a related, solvable algebra.\n- Dimension of a space of maps: the number of independent parameters needed to describe all such maps.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Classifies and computes anti-derivations, local anti-derivations, and 2-local anti-derivations on totally graded complex filiform Lie algebras of maximum length and their solvable extensions, using Bernik's classification.",
+    "plain": "This paper studies a family of algebraic structures called Lie algebras, which describe continuous symmetries, and a related kind of map called an anti-derivation, which measures how a product fails to obey the ordinary product rule. The authors work through the known classification of these algebras and count the dimensions of the spaces of such maps for each family. They also check which \"local\" versions of these maps exist and construct some non-standard 2-local examples.",
+    "why": "The work is a detailed, case-by-case mathematical computation, so its main value is for specialists in algebra who study derivations and related maps on Lie algebras. The text does not say how these results might be applied outside pure algebra, so any wider connection is unclear from the abstract alone."
    },
    "abstract": "We study anti-derivations, local anti-derivations, and 2-local anti-derivations of $n$-dimensional totally graded complex filiform Lie algebras of maximum length and their solvable extensions. Using Bernik's classification, we describe anti-derivations for the six infinite series and five one-parameter families, including low-dimensional and exceptional parameter cases. The dimensions of the anti-derivation spaces are $6$ for $\\mathfrak{m}_0(3)$, $2n-1$ for $\\mathfrak{m}_0(n)$ ($n\\geq4$), $8$ for $\\mathfrak{m}_2(5)$ and $\\mathfrak{m}_2(6)$, $n+1$ for $\\mathfrak{m}_2(n)$ ($n\\geq7$), $8$ for $W^+(n)$ ($n\\geq12$), $4k$ for $\\mathfrak{m}_{0,1}(2k+1)$, and $2k+3$ for $\\mathfrak{m}_{0,2}(2k+2)$ and $\\mathfrak{m}_{0,3}(2k+3)$. For $\\mathfrak{g}_{k,\\alpha}$ the dimension is generically $8$ and increases at exceptional parameters. We also describe anti-derivations of the solvable extensions; for rank-one extensions the corresponding spaces are generically three-dimensional. We investigate local anti-derivations through explicit matrix representations and establish the existence of proper local anti-derivations on the nilpotent algebras and generic codimension-one solvable extensions, whereas every local anti-derivation of $\\mathfrak{s}_{n,2}$ is an anti-derivation. We examine the Lie algebra structure of the spaces of local anti-derivations under the commutator bracket and related graded structures. Finally, we construct homogeneous non-additive 2-local anti-derivations on every nilpotent algebra in the classification and show that every 2-local anti-derivation of the solvable extensions under consideration is an anti-derivation outside the identified exceptional parameter values.",
    "source": "arxiv"

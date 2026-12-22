@@ -1,7 +1,88 @@
 {
  "slug": "galaxies",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.30353",
+   "title": "The dual role of early environments: Physical mechanisms of enhancing and suppressing star formation in low-mass galaxies at cosmic noon",
+   "url": "https://arxiv.org/abs/2612.30353",
+   "authors": [
+    "Hayate Hagiwara",
+    "Tadayuki Kodama",
+    "Hidenobu Yajima",
+    "Kazuki Daikuhara"
+   ],
+   "label": "arXiv:2612.30353v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "Using the IllustrisTNG simulation at redshift z=2, this paper examines how local environment density affects starbursts and quenching in low-mass galaxies (10^8–10^9 solar masses) and identifies gas infall, ram-pressure compression and stripping as candidate mechanisms.",
+    "plain": "Astronomers want to know whether the neighbourhood a small galaxy sits in changes how fast it forms stars, in the period about 10 billion years ago when the universe was most active. Because such faint galaxies are hard to observe in detail, this study ran a computer simulation of the universe and sorted its small galaxies by mass, star-formation rate and surrounding density. The authors report that both bursts of star formation and shutdowns of star formation become more common in denser surroundings.",
+    "why": "It offers physical explanations for environmental effects that observations alone struggle to confirm, which may help interpret future deep surveys of early galaxies. The authors describe it as the first theoretical clues on this topic; its weight depends on how well the simulation matches real galaxies, which the summary does not detail.",
+    "background": "- Galaxies: huge systems of stars, gas and dust; the low-mass ones studied here have about 10^8 to 10^9 times the Sun's mass in stars.\n- Cosmic noon: a period roughly 10 billion years ago (redshift z about 2) when star formation across the universe peaked.\n- Redshift: a measure of how far back in time, and how stretched by cosmic expansion, light from an object is.\n- Star formation modes: \"starburst\" galaxies form stars unusually fast, \"normal\" star-forming galaxies at a steady rate, and \"quenched\" galaxies have almost stopped forming stars.\n- Ram pressure: the push a galaxy's gas feels when moving through hot gas around a cluster or dense region, which can compress or strip it away.\n- Gas infall: fresh gas falling into a galaxy, which can fuel star formation.\n- Mergers: collisions between galaxies that can trigger bursts of star formation.\n- IllustrisTNG: a large cosmological simulation that models galaxy formation on a computer.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Low-mass galaxies are optimal tracers to probe environmental impacts on galaxy evolution. However, wide and deep observational studies at $z\\sim 2$ are still limited due to their faintness thus physical interpretations are still lacking and hard to verify from observations alone. Therefore, we analyze the IllustrisTNG simulation to verify environmental effects on star formation activity at $z=2$, and identify the physical mechanisms behind them. We classify galaxies based on stellar mass, star formation activities and environment using the same indicators in the observational studies. We find a clear trend that the number ratios of both starburst and quenching galaxies to normal star-forming galaxies significantly increase towards higher-density environment. For low-mass ($10^8 < M_*/\\mathrm{M_\\odot} < 10^{9}$) starbursts, primary environmental drivers are efficient gas infall and temporary gas compression induced by ram pressure, whereas merger-driven starbursts are less important as they decline in dense environment. Furthermore, ram pressure stripping is also responsible for low-mass galaxy quenching in high-density environment. We provide the first theoretical clues to early environmental effects at cosmic noon in comparison with observations.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30053",
+   "title": "An Ultra Infrared-Luminous, Optically-Extended Galactic Ring Candidate at $z=4.05$",
+   "url": "https://arxiv.org/abs/2612.30053",
+   "authors": [
+    "Olivia R. Cooper",
+    "Naadiyah Jagga",
+    "Ian McConachie",
+    "Katherine A. Suess",
+    "Adam Muzzin",
+    "Danilo Marchesini",
+    "Luke Robbins",
+    "Stacey Alberts",
+    "Yoshihisa Asada",
+    "Leindert Boogaard",
+    "Lais Borbolato",
+    "Gabriel Brammer",
+    "Aidan Cloonan",
+    "Sam E. Cutler",
+    "Anna de Graaff",
+    "Ben Forrest",
+    "Rashmi Gottumukkala",
+    "Jenny E. Greene",
+    "Michaela Hirschmann",
+    "Ivo Labb\\'e",
+    "Joel Leja",
+    "Nicholas S. Martis",
+    "Jed McKinney",
+    "Tim B. Miller",
+    "Ikki Mitsuhashi",
+    "Katherine Myers",
+    "Themiya Nanayakkara",
+    "Richard Pan",
+    "Alexandra Pope",
+    "Anna Sajina",
+    "Ghassan T. E. Sarrouh",
+    "David J. Setton",
+    "Monu Sharma",
+    "Mauro Stefanon",
+    "Edgar Vidal",
+    "Katherine E. Whitaker",
+    "Chris J. Willott"
+   ],
+   "label": "arXiv:2612.30053v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "A multiwavelength imaging and NIRSpec spectroscopy study of RUBIES-166691, a dusty submillimeter galaxy at z=4.05 that shows a clumpy ring-like structure and is tentatively interpreted as a collisional ring.",
+    "plain": "This paper looks at one very bright, dust-hidden galaxy as it appeared about 1.5 billion years after the Big Bang. The authors combined images at many wavelengths with infrared spectra to map where its stars and new star formation sit. They found it is very massive, that most of its mass is in the centre, but that nearly half of its star formation happens in an outer ring.</plain>\n<parameter name=\"why>Early galaxies that are heavily obscured by dust are hard to study, and this one is unusually extended and ring-shaped for its era. If the ring was formed by a collision, it would be among the earliest and highest-redshift examples, though the authors say the kinematic evidence is only tentative.",
+    "why": "",
+    "background": "- Redshift z=4.05 means the light was emitted when the universe was about 1.5 billion years old.\n- Submillimeter galaxy (SMG): a very dusty, star-forming galaxy seen mainly at long infrared/submillimeter wavelengths.\n- NIRSpec: an infrared spectrograph on the James Webb Space Telescope, used here to measure light spectra.\n- Stellar mass and star formation history: how much mass is in stars and how the star-making rate changed over time; the paper says the total stellar mass is uncertain.\n- Baryonic conversion efficiency: the fraction of available gas and matter that has turned into stars (~20% here, per the paper).\n- Galactic ring types: a resonance ring is shaped by internal forces such as a bar; a collisional ring forms when a galaxy is struck by a companion.\n- Kinematics: how gas and stars move, used to test the formation scenario.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Most of the stars in the Universe formed behind dust, yet the assembly pathways of their dust-obscured galaxy hosts remain largely unconstrained, especially in the first few billion years. Here, we present analysis of multiwavelength imaging and NIRSpec spectra for RUBIES-166691, a known submillimeter galaxy (SMG) at $z=4.0497$ in the UDS field. RUBIES-166691 is among the most massive galaxies observed at its epoch ($\\gtrsim10^{11}$ M$_{\\rm \\odot}$), with an inferred baryonic conversion efficiency of ~20%. Despite the rich data available, large uncertainties in total stellar mass remain, driven by a lack of robust constraints on the star formation history. The galaxy is one of the most optically-extended high-redshift SMGs known, and has a distinct clumpy ring-like structure, evident from both morphological and spatially resolved spectrophotometric modeling. Through this resolved analysis, we find that while most of its mass is centrally concentrated, nearly half of its star formation is hosted in the outer ring. The galaxy's structure may indicate either resonance processes (generating spiral arms or a bar-driven ring), or a geometrically-specific merger (generating a collisional ring). We explore these possibilities and find tentative kinematic evidence supporting the collisional ring scenario. In either case, this is among the first evidence for galactic rings driving early SMG assembly, and if confirmed kinematically, RUBIES-166691 represents the highest redshift collisional ring observed to-date.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.31334",
    "title": "The Milky Way circular velocity curve traced by classical Cepheids in Gaia DR4",
@@ -13,12 +94,12 @@
    "primary_category": "astro-ph.GA",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "Using 1893 classical Cepheid variable stars with mid-infrared distances and Gaia DR4 astrometry and radial velocities, this paper fits a Shu distribution function to map the Milky Way's circular velocity curve out to about 22 kpc and tests whether it falls off in the outer disc.",
-    "plain": "The question is how fast the Milky Way's stars and gas circle the galactic centre at its outer edge, which indirectly tells us how much unseen mass the galaxy contains. The author used about 1900 pulsating stars called Cepheids, whose distances were estimated from mid-infrared brightness, together with precise motion data from the Gaia space telescope. The result is a speed that rises between about 10.5 and 13 kpc, then drops between 13 and 19 kpc, while the Cepheids show little sign of the steep decline seen in some earlier giant-star studies.",
-    "why": "Recent giant-star measurements suggested a steep fall in rotation speed beyond 19 kpc, which would bear on the mass of the galaxy's dark matter halo. This paper offers an independent check with a different type of tracer, but the text reports precision limited by the small number of stars beyond 20 kpc, so the outer slope is not firmly settled.",
+    "ai": true,
     "background": "- Circular velocity curve: how fast material orbits the galactic centre at each radius; a steep drop suggests less mass further out.\n- kpc (kiloparsec): about 3,260 light-years; the Sun sits roughly 8 kpc from the galactic centre.\n- Keplerian decline: the falloff in orbital speed expected when most mass lies inside the orbit, as in planetary orbits.\n- Classical Cepheids: young, bright pulsating stars whose pulsation period tracks their true brightness, so they serve as distance markers.\n- Gaia: an ESA space telescope measuring positions and motions of stars; DR4 is its fourth data release.\n- Shu distribution function: a mathematical model of how stars are distributed in velocity within a rotating disc.\n- Priors: outside values (such as GRAVITY's measurement of the Sun's distance from the Sgr A* black hole) used to constrain the fit.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using 1893 classical Cepheid variable stars with mid-infrared distances and Gaia DR4 astrometry and radial velocities, this paper fits a Shu distribution function to map the Milky Way's circular velocity curve out to about 22 kpc and tests whether it falls off in the outer disc.",
+    "plain": "The question is how fast the Milky Way's stars and gas circle the galactic centre at its outer edge, which indirectly tells us how much unseen mass the galaxy contains. The author used about 1900 pulsating stars called Cepheids, whose distances were estimated from mid-infrared brightness, together with precise motion data from the Gaia space telescope. The result is a speed that rises between about 10.5 and 13 kpc, then drops between 13 and 19 kpc, while the Cepheids show little sign of the steep decline seen in some earlier giant-star studies.",
+    "why": "Recent giant-star measurements suggested a steep fall in rotation speed beyond 19 kpc, which would bear on the mass of the galaxy's dark matter halo. This paper offers an independent check with a different type of tracer, but the text reports precision limited by the small number of stars beyond 20 kpc, so the outer slope is not firmly settled."
    },
    "abstract": "Recent measurements of the Milky Way rotation curve from giant stars suggest a steep decline beyond 19 kpc, with important implications for the mass of the Galactic halo. I aim to measure the circular velocity curve of the Milky Way out to the largest Galactocentric radii accessible with classical Cepheids in Gaia DR4 and to determine how rapidly the circular speed falls in the outer disc. I combine mid-infrared distances with Gaia DR4 astrometry and line-of-sight velocities for 1893 classical Cepheids. I fit their in-plane velocities with a Shu distribution function, allowing for local variations in the circular speed while fitting the Solar position and motion. I use backward orbit integrations to model the response to a rotating bar and spiral arms. With the GRAVITY and Sgr A* priors, I obtain a local circular speed of $230.8^{+1.2}_{-1.0}\\,\\mathrm{km\\,s^{-1}}$. The circular speed rises by $8.0\\pm1.1\\,\\mathrm{km\\,s^{-1}}$ between 10.5 and 13 kpc and falls by $14.6^{+2.8}_{-2.9}\\,\\mathrm{km\\,s^{-1}}$ between 13 and 19 kpc. Both features persist when I relax the Solar priors or include the bar and spiral arms. At 22 kpc the reference axisymmetric model yields $v_{\\mathrm{c}}=222.5^{+4.8}_{-5.1}\\,\\mathrm{km\\,s^{-1}}$. The Cepheids favour a relatively high circular speed in the outer disc and show little evidence for the onset of a Keplerian decline near 19 kpc. The small number of stars beyond 20 kpc limits the precision with which I can measure the slope there.",
    "source": "arxiv"
@@ -36,12 +117,12 @@
    "primary_category": "astro-ph.GA",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "High-resolution N-body simulations of 28 cosmologically motivated dry major galaxy mergers, with and without supermassive black hole binaries, quantify how much central stellar mass the binaries eject and how well observable core properties trace it.",
-    "plain": "Massive elliptical galaxies often have a dim, flattened centre, which may be the footprint of two giant black holes orbiting each other and flinging stars outward. This study runs computer simulations of galaxy mergers, some with black hole pairs and some without, to estimate how many stars the pair removes. It finds that the stars ejected are roughly proportional to the black hole pair's mass, but that the usual way of measuring a missing-light deficit often overestimates this and tracks it only loosely.",
-    "why": "Estimating how much stellar mass black hole binaries eject is needed to read the history of black hole mergers from galaxy cores, so a more reliable observable estimator could make such cores more useful as evidence. The text is a simulation study and does not show direct observations, so its applicability to real galaxies rests on the modelling assumptions.",
+    "ai": true,
     "background": "- Elliptical galaxies: old, round-to-oval galaxies made mostly of stars, often formed by mergers of smaller galaxies.\n- Supermassive black hole (SMBH) binary: two very massive black holes, one at the centre of each merging galaxy, orbiting each other.\n- Core / stellar depletion: a central region with fewer stars than a simple extrapolated profile predicts, thought to be carved out by a black hole binary ejecting stars.\n- Sérsic profile: a standard mathematical curve describing how starlight falls off with distance from a galaxy's centre; \"mass deficit\" is the shortfall relative to this curve.\n- N-body simulation: a computer model that tracks many gravitating particles (stars, dark matter, black holes) over time.\n- Eccentricity (orbital): how elongated a merger orbit is; more radial means more head-on.\n- Influence radius: the distance within which the black hole pair's gravity dominates the surrounding stars' motion.\n- Anisotropy, prolateness, velocity dispersion: measures of how stars move and how the galaxy's shape is elongated.\n- R^2: a fit score between 0 and 1; higher means the estimator explains more of the variation.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "High-resolution N-body simulations of 28 cosmologically motivated dry major galaxy mergers, with and without supermassive black hole binaries, quantify how much central stellar mass the binaries eject and how well observable core properties trace it.",
+    "plain": "Massive elliptical galaxies often have a dim, flattened centre, which may be the footprint of two giant black holes orbiting each other and flinging stars outward. This study runs computer simulations of galaxy mergers, some with black hole pairs and some without, to estimate how many stars the pair removes. It finds that the stars ejected are roughly proportional to the black hole pair's mass, but that the usual way of measuring a missing-light deficit often overestimates this and tracks it only loosely.",
+    "why": "Estimating how much stellar mass black hole binaries eject is needed to read the history of black hole mergers from galaxy cores, so a more reliable observable estimator could make such cores more useful as evidence. The text is a simulation study and does not show direct observations, so its applicability to real galaxies rests on the modelling assumptions."
    },
    "abstract": "Stellar cores in massive elliptical galaxies may record the action of supermassive black hole (SMBH) binaries, but reconstructing how much stellar mass these binaries eject remains challenging: the original density profile is unknown, and the galaxy merger itself redistributes stars. We investigate this ambiguity using high-resolution $N$-body simulations of 28 cosmologically motivated, low-redshift dry major mergers, with progenitor structures and orbits drawn from IllustrisTNG. Matched simulations with and without SMBHs isolate the binaries' contribution to central stellar depletion. The initial encounter eccentricity governs the remnants' global structure: more radial mergers produce more prolate, more slowly rotating and more radially anisotropic galaxies, with flatter central profiles. SMBH binaries leave the global structure largely unchanged, but enlarge cores and make the centre less prolate and tangentially anisotropic. Because the progenitors already have shallow central profiles, core flattening alone is a poor diagnostic of binary scouring. Core radii ($R_{\\rm b} \\simeq 0.2$-$2$ kpc) scale nearly linearly with the binary influence radius as $R_{\\rm b} \\propto r_{\\rm inf}^{1.09\\pm0.14}$, and increase with binary mass as $R_{\\rm b} \\propto M_{\\rm bin}^{0.66\\pm0.19}$. The inferred ejected mass ($0.25$-$1.7\\,M_{\\rm bin}$) increases approximately linearly with binary mass and rises with encounter eccentricity. Conventional S\\'ersic-based mass deficits can substantially overestimate this mass and correlate only weakly with it ($R^2=0.38$). Combining the mass deficit with stellar velocity dispersion, effective radius and inner density slope improves the fit to $R^2=0.75$, providing an observationally accessible estimator of stellar ejection and a firmer basis for interpreting the signatures of SMBH binaries in galaxy cores.",
    "source": "arxiv"
@@ -1058,67 +1139,6 @@
     "why": "If the disc keeps a lasting, age-dated record of one passing satellite, stellar ages and motions could be used to date past encounters and estimate the mass of the visitor. The authors say the mass-from-jump inversion is only good to about a factor of 1.5, so the link to the real satellite is approximate."
    },
    "abstract": "Several independent lines of evidence point to an early encounter between the Milky Way and the Sagittarius dwarf galaxy $5$-$7$ Gyr ago. We present four controlled $N$-body+hydro simulations, one of an isolated host galaxy and three of a single interaction between a Milky-Way-like host and a Sagittarius-like satellite on an unbound polar orbit. Relative to the fiducial satellite (with total mass $0.7\\times10^{11}$ M$_\\odot$), one run increases the satellite's mass by a factor of $1.5$ and another its crossing speed by a factor of $1.4$, giving pericentric speeds of $466$-$634$ km s$^{-1}$ at pericentric radii of $R\\simeq15$-$18$ kpc. Comparing the present-day, phase-space structure in radial bins by age of newly-formed thin-disc stars across the runs, we find that stars that existed at the time of the passage are thickened by up to $\\sim37$ per cent in mass-enclosed height and heated by up to $\\sim5$ km s$^{-1}$ in vertical velocity dispersion relative to the control, while stars formed after the passage are unaffected. The heating signature is also evident when comparing the age-vertical velocity dispersion relation against a heating relation with a power law of $0.38$, obtained by fitting the isolated host. A single, disc crossing from an early interaction thus suffices to leave lasting, datable fossils in the age-resolved vertical structure of a galactic disc. The fiducial run's dispersion jump of $\\sim4$ km s$^{-1}$ matches best with that observed in the outer low-$\\alpha$ disc of the Milky Way (Das et al. 2024), corresponding to a perturber mass of $0.7\\times10^{11}$ M$_\\odot$, with a velocity of $466$ km s$^{-1}$ at a pericentric radius of $16.7$ kpc, though the inversion from jump amplitude to perturber mass is good only to a factor of $\\sim1.5$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27051",
-   "title": "Disentangling Disk and Broad-Line Region Continuum Emission in a Sample of Active Galactic Nuclei",
-   "url": "https://arxiv.org/abs/2611.27051v1",
-   "authors": [
-    "Manqi Fu",
-    "Shuying Zhou",
-    "Hengxiao Guo",
-    "Zhi-Xiang Zhang",
-    "Marcin Marculewicz",
-    "Mouyuan Sun"
-   ],
-   "label": "arXiv:2611.27051v1",
-   "primary_category": "astro-ph.HE",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- Active galactic nucleus (AGN): a galaxy core with a supermassive black hole accreting gas, very bright in its centre.\n- Accretion disk: a hot, flat disk of gas spiralling into the black hole; it emits mostly blue/ultraviolet light.\n- Broad-line region (BLR): a cloud of fast-moving gas near the black hole that produces broad emission lines in spectra.\n- Diffuse continuum (DC): smooth light emitted by that gas, which adds to the disk light and shows features (jumps) at specific wavelengths.\n- Balmer and Paschen jumps: sudden steps in brightness at fixed wavelengths set by atomic hydrogen energy levels; they act as fingerprints of the gas glow.\n- Reverberation mapping: measuring time delays between brightness changes in different colours to infer the size of emitting regions.\n- Spectral decomposition: splitting a measured spectrum into separate known components (disk, gas glow, emission lines).\n- Cloudy: a widely used computer code that simulates radiation from gas; LOC (locally optimally-emitting clouds) is a model of the cloud population.",
-    "difficulty": "research-level",
-    "one_liner": "Using source-specific Cloudy/LOC diffuse-continuum templates fitted to HST/STIS and VLT/X-shooter spectra of 31 AGNs, this paper quantifies the Balmer- and Paschen-jump diffuse continuum fraction from the broad-line region and tests how template choice biases the inferred disk-plus-DC decomposition.",
-    "plain": "Bright galaxy cores (active galactic nuclei, powered by material falling onto a central black hole) emit light that varies over time, and astronomers track how these changes arrive across colours. This study looks at the light in 31 such cores and asks how much of the smooth glow comes from hot gas near the black hole rather than from the accretion disk itself. The authors build a model of that gas glow for each object and fit it to the spectra, finding that on average about a third of the light just below the Balmer jump (a sharp step in the spectrum near 3625 Å) comes from this gas.",
-    "why": "Earlier timing measurements suggested the disk is larger than simple models predict, and the gas glow may explain part of that mismatch and an extra blue excess. The paper also shows that a poorly chosen template can bias the inferred fraction, so the result matters for how future studies separate the disk from the gas. The link to the timing puzzle is suggested by the text rather than fully demonstrated here."
-   },
-   "abstract": "Recent continuum reverberation-mapping measurements of active galactic nuclei (AGNs) indicate that the inter-band time lags are significantly larger than those predicted by the light travel times across the standard thin model. In addition, the observed $u$-band excess suggests the presence of diffuse continuum (DC) radiation originating in the broad-line region (BLR). Spectroscopically, the Balmer and Paschen jumps in DC emission are unique indicators to quantify the contributions of the BLR to the observed continuum. Here, we study the DC contributions of 31 AGNs, whose spectra are obtained with the Space Telescope Imaging Spectrograph (STIS) on the Hubble Space Telescope (HST) and with X-shooter on the Very Large Telescope (VLT). In each spectrum, at least one of the Balmer and Paschen jumps is covered. For each object, we performed radiative transfer calculations using Cloudy within the Locally Optimally-emitting Clouds (LOC) model to construct source-specific DC spectral templates. We quantified the DC contribution by incorporating these templates as continuum components in spectral decomposition. The average ratio of the DC to total (i.e., disk+DC) continua is ~33% just below the Balmer jump (~3625 Å). The Balmer jump provides a stronger constraint on the DC component than the Paschen jump. Simulations based on mock spectra further demonstrate that an unsuitable template can introduce systematic, wavelength-dependent biases to the inferred DC fraction. Our results underscore the importance of employing appropriate DC templates in the spectral decomposition to infer the substantial DC contribution. Upcoming time-resolved spectra will enable more detailed modelling and tighter constraints on the disk and BLR.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26961",
-   "title": "High-precision proper motions toward the Galactic bulge Baade's window from a decade of DECam observations",
-   "url": "https://arxiv.org/abs/2611.26961v1",
-   "authors": [
-    "C. Salvo-Guajardo",
-    "A. Calamida",
-    "C. I. Johnson",
-    "M. Dall'Ora",
-    "M. Zoccali",
-    "A. Luna",
-    "M. Gholami",
-    "J. Olivares Carvajal",
-    "T. M. Brown",
-    "A. Saha",
-    "M. Catelan",
-    "N. Rodríguez-Segovia",
-    "Á. Valenzuela Navarro",
-    "M. Gennaro",
-    "R. Contreras Ramos"
-   ],
-   "label": "arXiv:2611.26961v1",
-   "primary_category": "astro-ph.GA",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- Proper motion: the yearly apparent drift of a star across the sky, measured in milliarcseconds per year.\n- Galactic bulge: the dense central region of the Milky Way, where dust and crowding make observations hard.\n- Baade's window: a relatively clear, low-dust line of sight toward the bulge often used for study.\n- DECam: a large digital camera on a telescope in Chile, built from many CCD chips (detectors).\n- Gaia DR3: a European space-telescope catalogue of positions and motions used here as the reference frame.\n- Velocity dispersion: the spread of stellar motions, a measure of how randomly stars move.\n- Color-magnitude diagram: a plot of star brightness against colour, used to infer stellar ages.\n- Main-sequence turnoff: the point on that plot where stars begin leaving the main stable phase; its position indicates age.\n- Foreground contamination: nearby disk stars along the same line of sight that are not part of the bulge.",
-    "difficulty": "research-level",
-    "one_liner": "A pilot study measuring proper motions (apparent sky drift over time) of stars in one DECam detector field toward Baade's window in the Galactic bulge, using about 10 years of r-band data tied to the Gaia DR3 frame, with velocity dispersions and a color-magnitude diagram of the bulge population.",
-    "plain": "Astronomers wanted to track how stars in the center of our Milky Way move across the sky, which can reveal how that region formed. They combined three sets of images taken over roughly ten years with the DECam camera, corrected for the camera's distortions, and measured the slow drift of about 48,000 stars in one camera chip's worth of sky. The stars' motions and their brightness-colour pattern were then used to separate bulge stars from nearby foreground stars.",
-    "why": "The measurements are said to match Gaia DR3 and HST studies while reaching about 1.5 magnitudes deeper than Gaia, which matters for studying faint bulge stars in crowded fields. The authors also note that the LSST camera uses the same CCD technology, so the calibration approach may help future Rubin Observatory work; the text does not show how far this method generalises beyond this single field."
-   },
-   "abstract": "A complete characterization of the Galactic bulge stellar populations could offer important clues on the formation and evolution of our Galaxy. However, most bulge fields are hampered by high stellar crowding, strong interstellar extinction, and by heavy contamination from foreground disk stars. We aim to derive proper motions (PMs) towards the Baade's window by using DECam observations, extending kinematic studies of the Galactic bulge below the turn-off to a much larger field of view. We combined three datasets observed with DECam in the $r$-band spanning a ${\\sim}$ 10-year baseline. As a pilot study, we only analyzed the field covered by a single detector. We developed an astrometric calibration pipeline that corrects for the DECam tree-ring pattern and residual distortions, tying all positions to the Gaia DR3 reference frame, and used them to derive PMs. We isolated the bulge population through a strict cut in $μ_{\\ell^\\ast}$, refined with a Gaia DR3 parallax selection. We measured PMs for $48\\,239$ stars in the pilot field, with a median uncertainty of $0.65$ mas yr$^{-1}$ at $r_0<18$ mag. Our PMs agree closely with Gaia DR3, and reaches ${\\sim}1.5$ magnitudes deeper than Gaia and a comparable depth to VIRAC2 in terms of relative completeness. We found velocity dispersions along Galactic longitude and latitude of $σ_{μ_{\\ell^\\ast}}=2.76\\pm0.03$ mas yr$^{-1}$ and $σ_{μ_b}=2.49\\pm0.02$ mas yr$^{-1}$ for the Galactic bulge, consistent with HST studies. We estimated a foreground contamination of ${\\sim}14\\%$ before any kinematic selection. The cleaned color-magnitude diagram reaches below the main-sequence turnoff, and shows no evidence for a large population younger than ${\\sim}4$-$5$ Gyr in this field. Moreover, since the LSST camera shares the same CCD technology as DECam, this work offers a valuable precursor for crowded-field astrometry in the Rubin era.",
    "source": "arxiv"
   }
  ]

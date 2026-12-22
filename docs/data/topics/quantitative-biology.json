@@ -1,7 +1,58 @@
 {
  "slug": "quantitative-biology",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.30351",
+   "title": "A self-consistent multispecies generalisation of the Richards and Gompertz models",
+   "url": "https://arxiv.org/abs/2612.30351",
+   "authors": [
+    "C. P. Stickels",
+    "C. P. Chong",
+    "P. M. De Silva",
+    "C. E. Overton",
+    "K. Pattni",
+    "K. S. Baker",
+    "K. J. Sharkey"
+   ],
+   "label": "arXiv:2612.30351v1",
+   "primary_category": "q-bio.PE",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper derives a multispecies extension of the Richards growth law, using a self-consistency constraint on interacting-species models, and shows the Gompertz law as a limiting case, tested on two competing E. coli strains.",
+    "plain": "Population models describe how groups of organisms grow and compete for resources. This paper argues that a basic consistency requirement limits which multi-species growth models are valid, and uses that requirement to build a competition model from two classic single-species growth curves, the Richards and Gompertz laws. The authors report that the model describes and predicts the growth of two E. coli strains grown together in the same culture.",
+    "why": "Many ecology models are assumed to be general, but the paper claims a self-consistency condition restricts them, which matters for how such models are built. The authors suggest the model may be more precise than the widely used Lotka-Volterra competition equations, though the text gives only a brief statement of this and I cannot judge the size of the improvement from the abstract alone.",
+    "background": "- Growth laws: equations describing how a population rises toward a maximum size (carrying capacity) over time.\n- Richards law: a flexible S-shaped growth curve with an extra shape parameter; Gompertz law: a special, asymmetric S-shaped curve that can be recovered as a limiting case.\n- Lotka-Volterra equations: the standard simple model of species competing or predating on each other.\n- Self-consistency condition: a requirement that the model stays logically coherent when extended to several species, here treated as restricting the allowed equations.\n- E. coli strains grown together serve as a lab test system for competition between species.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "It has often been assumed that mathematical models of interacting species can be very general. However, a relatively under-appreciated self-consistency condition must be satisfied which significantly constrains the possible ecological dynamics. Here, we apply this condition to construct the only feasible multispecies generalisation of the Richards growth law and also to obtain a multispecies generalisation of the classic Gompertz growth law as a limiting case. We illustrate our model's effectiveness in describing and predicting the observed dynamics of two strains of Escherichia coli growing simultaneously. We expect that this Richards/Gompertz competition model will be valuable when greater precision than Lotka-Volterra is required.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29490",
+   "title": "Prevalence of rhythmic brain oscillations in EEG dynamics",
+   "url": "https://arxiv.org/abs/2612.29490",
+   "authors": [
+    "Max Potratzki",
+    "Manuel Adams",
+    "Timo Br\\\"ohl",
+    "Klaus Lehnertz"
+   ],
+   "label": "arXiv:2612.29490v1",
+   "primary_category": "q-bio.NC",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "Using a recently proposed metric called circulance on multi-day EEG recordings from nine subjects, the paper estimates how often periodic or quasiperiodic (rhythmic) oscillations occur across brain sites over extended periods.",
+    "plain": "Brain recordings from EEG caps are often studied for their rhythmic waves, but most of the signal may be irregular rather than rhythmic. This paper asks how often rhythmic activity actually appears, using continuous recordings lasting days from nine people, some with and some without nervous system disorders. The authors report that sustained rhythmic activity shows up mainly over bilateral temporo-parieto-occipital regions (the sides of the head behind the ears and toward the back), but only in a few percent of the recording time.",
+    "why": "It challenges the common assumption that brain rhythms are the main feature of EEG, which matters for how EEG findings linked to health conditions are interpreted. The text does not show how the result generalizes beyond these nine subjects, so its broader significance is uncertain.",
+    "background": "- EEG (electroencephalography): recording electrical activity of the brain through electrodes on the scalp.\n- Oscillation: a signal that repeats at a regular rhythm, such as a wave cycling at a set frequency.\n- Quasiperiodic: nearly repeating, with a rhythm that drifts or is not perfectly fixed.\n- Non-oscillatory activity: irregular signal without a stable repeating rhythm.\n- Circulance: a metric from the authors' earlier work that places a time series on a scale from perfectly periodic to fully random.\n- Time series: a sequence of measurements taken over time.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Oscillatory brain dynamics has been studied extensively for a century using electroencephalography, and spatial and temporal characteristics of oscillations have been linked to a variety of physiological and pathophysiological conditions. The underlying recordings are either ongoing electroencephalograms (EEGs) usually of short duration (seconds to minutes) or are obtained during perturbation experiments such as evoked or event-related activities. With modern acquisition systems that allow continuous recordings over days to weeks and beyond, there is an increasing research focus into non-oscillatory brain dynamics, which possibly constitutes the major part of EEG recordings. We aim at adding to the current discussion about the relevance of oscillatory and non-oscillatory brain dynamics and investigated the frequency with which periodic or quasiperiodic oscillatory brain dynamics occurs at which brain site over extended periods of time. To this end, we use our recently proposed metric circulance that sensitively and robustly positions time series along a continuous spectrum from periodicity to randomness. Investigating multi-day EEG recordings from nine subjects with and without disorders of the central nervous system, we observe sustained oscillatory brain dynamics predominantly over bilateral temporo-parieto-occipital brain regions, however, with an overall frequency of only a few percent. The sparseness of sustained periodic or quasiperiodic brain dynamics calls for reconsidering its claimed relevance.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.29944",
    "title": "MeCoGen: Mechanistically Conditioned Generative Forecasting of Single-Cell Dynamics",
@@ -15,12 +66,12 @@
    "primary_category": "q-bio.GN",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "MeCoGen forecasts future single-cell gene expression profiles during iPSC differentiation and reprogramming by conditioning a generative model (discrete diffusion for gene occurrence, conditional flow matching for expression magnitude) on the future state predicted by a stochastic mechanistic regulatory model.",
-    "plain": "Cells change their gene activity over time as they develop or are reprogrammed, but researchers can only measure snapshots of different cells at each time, not the same cells over time. This paper proposes predicting what a population of cells will look like later by first using a simple model of key regulatory genes to estimate the future biological state, then using that estimate to guide a generative AI model that produces realistic gene-activity profiles. The authors report that this approach beats recent forecasting baselines on three time-series datasets, and that the mechanistic guidance helps most for predictions far into the future.",
-    "why": "Predicting how cell populations will change over long time spans could help study development and reprogramming without running every experiment. The text supports the claim of better benchmark performance and ablation evidence, but says nothing about wet-lab validation or clinical use, so its practical reach is uncertain.",
+    "ai": true,
     "background": "- Single-cell RNA sequencing: measures which genes are active in thousands of individual cells, but destroys each cell, so data are unpaired snapshots.\n- Gene expression: how strongly a gene is switched on; many entries are zero (sparse).\n- iPSC differentiation: turning induced pluripotent stem cells into specialized cell types; reprogramming means forcing cells into a different identity.\n- Regulatory network: genes that switch each other on or off; a mechanistic model describes these interactions with explicit equations.\n- Generative models: AI that learns a data distribution and samples new examples. Diffusion models add and remove noise step by step; flow matching learns smooth transport between distributions.\n- Conditioning: supplying extra information (here, a predicted future state) to steer what the generator produces.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "MeCoGen forecasts future single-cell gene expression profiles during iPSC differentiation and reprogramming by conditioning a generative model (discrete diffusion for gene occurrence, conditional flow matching for expression magnitude) on the future state predicted by a stochastic mechanistic regulatory model.",
+    "plain": "Cells change their gene activity over time as they develop or are reprogrammed, but researchers can only measure snapshots of different cells at each time, not the same cells over time. This paper proposes predicting what a population of cells will look like later by first using a simple model of key regulatory genes to estimate the future biological state, then using that estimate to guide a generative AI model that produces realistic gene-activity profiles. The authors report that this approach beats recent forecasting baselines on three time-series datasets, and that the mechanistic guidance helps most for predictions far into the future.",
+    "why": "Predicting how cell populations will change over long time spans could help study development and reprogramming without running every experiment. The text supports the claim of better benchmark performance and ablation evidence, but says nothing about wet-lab validation or clinical use, so its practical reach is uncertain."
    },
    "abstract": "Forecasting single-cell populations beyond the observed time horizon is challenging because cellular states and regulatory programs can transition into unseen regimes, particularly during iPSC differentiation, while observations are limited to heterogeneous, unpaired population snapshots. We identify a fundamental conditioning bottleneck: although modern generative models can represent complex transcriptional distributions, they require reliable future biological conditions for accurate long-horizon forecasting. To address this challenge, we introduce MeCoGen (Mechanistically Conditioned Generation), a mechanistic-data-driven hybrid framework for single-cell forecasting. MeCoGen uses a stochastic mechanistic model informed by core regulatory genes and interactions to predict a biologically structured future state capturing regulatory dynamics and developmental progression. This state conditions a generative model that synthesizes future high-dimensional transcriptomic profiles. To capture the sparse and stochastic nature of single-cell expression, the generator separately learns gene occurrence and expression magnitude using discrete diffusion and conditional flow matching, respectively. We evaluate MeCoGen on three temporal single-cell systems spanning differentiation and cellular reprogramming. MeCoGen consistently outperforms recent temporal forecasting baselines, while controlled conditioning experiments demonstrate that mechanistically predicted future states substantially improve long-horizon predictions over purely data-driven extrapolation. Ablation studies further demonstrate the importance of biologically grounded regulatory interactions and state-dependent developmental dynamics, as well as the complementary roles of occurrence and positive-expression magnitude modeling in preserving distributional and gene-wise fidelity.",
    "source": "arxiv"
@@ -40,12 +91,12 @@
    "primary_category": "q-bio.GN",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "A benchmark of eight computational methods that predict unmeasured genes in imaging-based spatial transcriptomics from single-cell reference data, scored on correlation, cell clustering, highly variable gene recovery, and pathway-level signal across five paired datasets.",
-    "plain": "Scientists can measure gene activity across a slice of tissue, but targeted imaging tools only track a few hundred to a few thousand genes. This paper tests eight software tools that try to guess the expression of the other genes by borrowing patterns from separate single-cell reference data. The authors found that no single tool wins everywhere, and that a tool with good overall accuracy can still miss the tissue's cell layout or the signals of biological pathways.",
-    "why": "Researchers choosing a tool for predicting genes in tissue maps need to know that good average accuracy does not guarantee biologically useful output, which bears on how such predictions are used in biology and medicine. The absolute accuracy reported is modest (best correlation about 0.17 to 0.40), so the results are a caution rather than a finished solution.",
+    "ai": true,
     "background": "- Spatial transcriptomics: measuring which genes are active in each location of a tissue section.\n- Imaging-based platforms (e.g., Xenium, STARmap, seqFISH) measure a fixed, predefined panel of genes; sequencing-based ones (e.g., Visium) cover the whole transcriptome.\n- Single-cell RNA sequencing (scRNA-seq): a reference that measures gene activity in individual cells, used to transfer information to spatial data.\n- Gene imputation: predicting expression of genes that were not measured.\n- Metrics: Pearson and Spearman correlation (how well predicted values track true values), MAPE (average percentage error), Adjusted Rand Index (agreement of cell groupings, 1 is perfect).\n- Cross-validation: holding out parts of the data to test predictions on unseen genes.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A benchmark of eight computational methods that predict unmeasured genes in imaging-based spatial transcriptomics from single-cell reference data, scored on correlation, cell clustering, highly variable gene recovery, and pathway-level signal across five paired datasets.",
+    "plain": "Scientists can measure gene activity across a slice of tissue, but targeted imaging tools only track a few hundred to a few thousand genes. This paper tests eight software tools that try to guess the expression of the other genes by borrowing patterns from separate single-cell reference data. The authors found that no single tool wins everywhere, and that a tool with good overall accuracy can still miss the tissue's cell layout or the signals of biological pathways.",
+    "why": "Researchers choosing a tool for predicting genes in tissue maps need to know that good average accuracy does not guarantee biologically useful output, which bears on how such predictions are used in biology and medicine. The absolute accuracy reported is modest (best correlation about 0.17 to 0.40), so the results are a caution rather than a finished solution."
    },
    "abstract": "Spatial transcriptomics (ST) maintains tissue architecture while also allowing spatially resolved gene expression profiling. Although sequencing-based ST platforms like Visium allow transcriptome-wide profiling, targeted imaging-based platforms, for example Xenium, usually measure a predefined panel consisting of a few hundred to a few thousand genes. Numerous computational methods have been proposed to predict unmeasured genes using single-cell RNA sequencing (scRNA-seq) reference data. However, their ability to recover biologically meaningful expression remains insufficiently characterized. We benchmark eight methods (gimVI, SpaGE, Tangram, stDiff, SpaIM, SpaGene, VISTA, and CASPER) on five paired ST-scRNA-seq datasets spanning mouse brain, human lung, colitis, and breast cancer, using five-fold gene-wise cross-validation. In addition to Pearson correlation coefficient (PCC), Spearman rank correlation coefficient (SRCC), and Mean Absolute Percentage Error (MAPE), we evaluate cell clustering, highly variable gene recovery, and pathway-level gene-wise SRCC. No single method performs best across all datasets or evaluation metrics. SpaGE, Tangram, SpaIM and CASPER achieve the highest correlations, although absolute accuracy is modest, with the best PCC ranging from 0.173 (STARmap, Tangram) to 0.403 (breast cancer, SpaGE). SpaIM and CASPER achieve the highest PCC on seqFISH and UC1_NI, respectively. VISTA best preserves cellular organization on the colitis (UC1_NI) and breast cancer datasets (Adjusted Rand Index 0.703 and 0.672, respectively), yet its pathway-level SRCC on STARmap remains below 0.09, whereas Tangram achieves 0.156-0.195. Our findings indicate that strong aggregate reconstruction does not ensure preservation of cellular structure or pathway-level signal. Therefore, method selection should be guided by the downstream biological question.",
    "source": "arxiv"
@@ -803,55 +854,6 @@
     "why": "Epileptiform discharges and spreading depolarization are serious events in conditions such as seizures and stroke, and the model offers a testable account of how local astrocyte damage could spread into wider dysfunction. As a purely simulation study, its predictions depend on the chosen model parameters and would need experimental checking before any clinical relevance can be claimed."
    },
    "abstract": "Pathological transitions in nervous tissue, including epileptiform discharges and cortical spreading depolarization, depend on the interplay between cellular and interstitial mechanisms. We develop a biophysically detailed two-dimensional model of the neurogliovascular unit (NGVU) integrating neuronal populations in the Hodgkin-Huxley formalism, astrocyte-regulated extracellular potassium dynamics, extracellular neurotransmitter spillover, and noradrenergic neuromodulation. Numerical simulations show that inhibitory interneurons enter depolarization block (DB) at significantly lower extracellular potassium concentrations and stimulation intensities than pyramidal neurons. Early loss of inhibition shifts the local excitation-inhibition balance and triggers network hyperexcitability. In the spatially extended network, exceeding a critical stimulation threshold induces a transition from heterogeneous but spatially uniform firing to network fragmentation into stable active microclusters with self-sustained high-frequency firing. Pyramidal neurons with lower excitatory synaptic input receive less recurrent excitation, which protects them from DB. By continuously releasing potassium ions and glutamate into the extracellular space, pyramidal neurons drive strong depolarization in more densely connected neighbors and push them into deep DB. Simulations of localized astrocytic dysfunction predict a spatial limit for potassium clearance defects. Small damaged cores are fully compensated by diffusion and uptake by surrounding healthy astrocyte units. However, above a critical damage size, activity-dependent potassium buildup and firing positive feedback disrupt homeostasis in surrounding units, promoting persistent depolarized centers with self-sustained, spatially segregated pathological activity.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26926",
-   "title": "Topology-only Local Network Alignment, Part 2. DijSLA: Stochastic Greedy Extension for Cross-Species GO Annotation Prediction",
-   "url": "https://arxiv.org/abs/2611.26926v1",
-   "authors": [
-    "Yiran Jin",
-    "Tingyin Ding",
-    "Utsav Jain",
-    "Grady Jaron Yu",
-    "Burwin Liu",
-    "Wayne B. Hayes"
-   ],
-   "label": "arXiv:2611.26926v1",
-   "primary_category": "q-bio.MN",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- Protein-protein interaction (PPI) network: a graph where proteins are nodes and physical or functional interactions are edges.\n- Network alignment: finding a mapping between nodes of two networks so that matched nodes have similar neighborhoods; local alignment finds small matched regions rather than one whole-network mapping.\n- Seed-and-extend: start from a small trusted match, then grow it outward one step at a time.\n- Dijkstra-style expansion: a greedy search that always adds the best-scoring next candidate, here made stochastic.\n- Gene Ontology (GO) annotations: standardized labels describing protein function; predictions are checked against later annotations.\n- Precision: the fraction of predicted annotations that turn out to be correct.\n- Sequence-based methods: function prediction using amino acid sequence similarity, the usual baseline.",
-    "difficulty": "research-level",
-    "one_liner": "DijSLA is a topology-only local network alignment algorithm that seeds and greedily extends matches between protein-protein interaction networks of different species, using randomized Dijkstra-style expansion and a network-alignment-frequency robustness score to predict Gene Ontology annotations.",
-    "plain": "Proteins inside cells work through their interaction partners, and the same kinds of interaction patterns tend to appear across species. This paper asks whether comparing only the shape of protein interaction maps, without using protein sequences, can reveal which proteins share a function. The authors build a method that grows small matched regions between two species' networks, adds randomness to sample many possible matches, and keeps the matches that recur often.",
-    "why": "The text reports that predictions from this topology-only local method reach precision comparable to or better than the best sequence-based methods, and that it yields more validated predictions than existing local aligners while using less CPU time and memory. Its relevance to wider protein function prediction is plausible but the text does not test beyond the April 2010 to April 2020 GO comparison described."
-   },
-   "abstract": "Sequence similarity has long been a strong signal for protein function prediction, whereas the predictive value of network topology has been difficult to verify. Since a protein's function is largely defined by its interaction partners, and since similar interactions are expected across species, aligning protein-protein interaction (PPI) networks by topology alone should uncover functionally related proteins. Topology-only global network alignment has recently produced high-quality functional predictions, but it has yet to be shown that local regions of topological similarity can do the same. We introduce DijSLA (Dijkstra-inspired Stochastic Local Alignment), the first local network alignment algorithm designed from the ground up to use only topology. We adopt a seed-and-extend strategy: starting from seed pairs of proteins with similar network topology, we expand the alignment in a Dijkstra-inspired manner, following edges out of the aligned set to node pairs with near-maximal similarity. Rather than expanding deterministically, we inject randomness so that we can sample many high-quality alignments, in which node pairs with robust topological similarity \"rise above\" the noise and reveal functional similarity. Using networks and GO annotations from April 2010, we predict annotations validated against those from April 2020. With Network Alignment Frequency (NAF), a robustness measure that correlates with prediction precision, we make predictions with precision on par with or better than the best sequence-based methods and broadly similar to that of global topological alignment. Compared with existing local aligners, DijSLA produces larger, topologically high-quality alignments, which yield dramatically more predictions with higher validation rates, while using less CPU time and far less memory. Code is available at https://github.com/waynebhayes/BLANT/tree/master/CDijkstra.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26949",
-   "title": "Serial Dependence Emerges from Optimizing Vision for Noise Robustness",
-   "url": "https://arxiv.org/abs/2611.26949v1",
-   "authors": [
-    "Hiroshi Higashi",
-    "Keigo Sugihara",
-    "Yuichi Tanaka"
-   ],
-   "label": "arXiv:2611.26949v1",
-   "primary_category": "q-bio.NC",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- Serial dependence: the tendency of current perception to be biased toward recent stimuli.\n- Autoencoder: a neural network that compresses an input and then tries to rebuild it; here it rebuilds clean video from noisy video.\n- Recurrent memory (ConvGRU): a component that carries information from earlier video frames forward to later ones.\n- Gaussian noise: random, bell-curve-distributed static added to each pixel.\n- Gabor patch: a striped image patch often used to test orientation perception.\n- Response autocorrelation: a measurement artifact where a participant's answer on one trial depends on their previous answer, which can distort the apparent pattern across delays.",
-    "difficulty": "intermediate",
-    "one_liner": "Recurrent autoencoders trained only to denoise natural video develop serial dependence (perceptual bias toward recently seen orientations and locations) that quantitatively resembles human orientation judgments, including on an independent public dataset.",
-    "plain": "People's perception of what they see now is pulled toward what they saw a moment ago; researchers have debated why the brain does this. The authors trained small neural networks with a memory to clean up noisy video, with no goal about past perception, and found the networks that used memory cleaned up noise better, especially when the noise was stronger. Those same networks then showed a pull toward recent orientations and locations that matched human-like patterns in their timing.",
-    "why": "It offers a normative explanation: a bias that looks like a quirk may follow from the goal of handling noisy input well, which links behaviour to a computational objective. Whether this explains the human brain, rather than just matching some data, is not settled by this text alone."
-   },
-   "abstract": "Human visual perception is dynamically shaped by the recent past, a phenomenon known as serial dependence. Mechanistic models show that a residual memory trace can generate this dependency, yet its functional purpose (why the visual system should carry information forward in time at all) remains debated. We tested the hypothesis that serial dependence emerges as a normative consequence of optimizing vision for robustness against sensory noise. We trained recurrent autoencoders (a CNN encoder, a ConvGRU memory module, and a CNN decoder) to reconstruct natural videos corrupted by Gaussian noise, with no objective referring to perceptual history. Models that used their temporal memory achieved lower reconstruction error than memory-free counterparts, and this advantage widened as training noise increased, indicating that integrating past context is an adaptive denoising strategy. Probing the trained models with Gabor and dot sequences, we found that memory gave rise to serial dependence spontaneously: an attractive bias toward previous orientations and a spatial \"continuity field\" toward recently seen locations, both strengthening with training noise. Across temporal delays, the model's serial dependence was strongest for the immediately preceding stimulus and decayed monotonically. This profile quantitatively matched human orientation judgments, including an independent public dataset, once a known response-autocorrelation confound was controlled: an apparent non-monotonicity in one dataset reflected this measurement artifact rather than a genuine model-human mismatch. These findings suggest that serial dependence need not be an idiosyncratic quirk but can arise as a byproduct of optimizing for noise robustness, offering a normative account of perceptual history-dependence that complements existing mechanistic explanations and links behavior to an underlying computational objective.",
    "source": "arxiv"
   }
  ]

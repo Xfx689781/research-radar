@@ -1,7 +1,59 @@
 {
  "slug": "theoretical-physics",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.29761",
+   "title": "A Concept for the LILA Observatory GW Detector",
+   "url": "https://arxiv.org/abs/2612.29761",
+   "authors": [
+    "Volker Quetschke",
+    "Teviet Creighton",
+    "Philippe Lognonn\\'e",
+    "Mark P. Panning",
+    "Brett N. Shapiro",
+    "Phoenix M. Harris",
+    "James Trippe",
+    "Anjali B. Yelikar",
+    "Karan Jani"
+   ],
+   "label": "arXiv:2612.29761v1",
+   "primary_category": "astro-ph.IM",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "A conceptual design paper for LILA, a proposed lunar gravitational-wave observatory with 40-km arms, combining lunar ground-motion sensing with a suspended laser interferometer to cover millihertz to kilohertz strain sensitivity.",
+    "plain": "The paper proposes building a gravitational-wave detector on the Moon, using its very quiet ground and weaker gravity. The authors describe a design with two laser measurement systems sharing the same space, one tracking how the Moon itself rings when waves pass and one directly measuring the tiny stretching of space. They report that, under projected but plausible noise limits, the concept should be sensitive enough to study astrophysical sources across this frequency range.",
+    "why": "Gravitational waves from sources such as merging black holes are currently seen mostly by Earth-based detectors, which are limited by ground vibration and noise at low frequencies. A lunar detector would open a different frequency band, so the concept may matter for future astronomy, though the text is a concept and reach estimate rather than a built or tested instrument.",
+    "background": "- Gravitational waves are ripples in spacetime produced by accelerating massive objects, such as colliding black holes.\n- Strain is the fractional change in length caused by a passing wave; detectors aim to measure extremely small strains.\n- A laser interferometer splits a laser beam along two long arms and compares the returning light to detect tiny changes in arm length.\n- Frequency band matters: millihertz waves come from sources like binary stars or massive black hole mergers, while kilohertz waves come from smaller, faster systems.\n- Seismic noise is ground vibration that masks signals; the Moon has much less of it than Earth.\n- Corner frequency is the point below which an isolated suspended mirror's motion is no longer suppressed; lower gravity can help lower it.\n- The paper's sensitivity claims depend on assumed noise levels that are projected, not measured.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "This paper presents a concept and astrophysical reach for the Lunar Interferometer Laser Antenna (LILA) Observatory gravitational wave (GW) detector. Applying projected, but plausible noise limitations, we present a strain sensitivity to detect astrophysical gravitational waves in the frequency range from millihertz to kilohertz. The LILA Observatory is an interferometric gravitational wave detector with 40-km-long arms that combines two different, but related methods to measure gravitational waves. It uses two interferometric systems sharing the same space envelope. First, to measure the ground motions of the Moon that, when excited by GWs, are making the Moon a resonant amplifier at low frequencies and secondly a seismically isolated, suspended interferometer that directly measures the strain induced by GWs. The detector concept leverages the quiet seismic environment of the Moon and the lower gravity to reduce the corner frequencies of suspended optics. We show that this LILA Observatory concept achieves the GW sensitivity required to study astrophysical sources throughout this range.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30600",
+   "title": "Primordial Black Holes from Subdominant Phase Transitions during Inflation",
+   "url": "https://arxiv.org/abs/2612.30600",
+   "authors": [
+    "Jose A. R. Cembranos",
+    "Jes\\'{u}s Luque",
+    "Javier Rubio"
+   ],
+   "label": "arXiv:2612.30600v1",
+   "primary_category": "astro-ph.CO",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper proposes that first-order phase transitions during inflation, even when subdominant in energy, can seed primordial black holes via variations in bubble conversion time, with masses depending exponentially on nucleation time, and that such black holes could contribute significantly to dark matter.",
+    "plain": "The paper looks at whether bubbles of a new energy state forming during the rapid early expansion of the universe could leave behind small dense pockets that collapse into black holes. The authors report that the bubbles can shift the inflating field's path in ways that create lumps, and that Monte Carlo simulations (random sampling) produce both strongly lopsided and nearly round candidates. They suggest these black holes could make up a significant share of dark matter.",
+    "why": "If primordial black holes formed this way, they could be a candidate for some or all of dark matter, and the mechanism differs from the usual radiation-era scenario in that mass depends on timing rather than energy scale. The text does not show how robust the dark matter estimate is, so its strength should be judged from the full paper.",
+    "background": "- Inflation: a brief period of extremely fast expansion in the early universe, driven by a field (the inflaton) rolling slowly down an energy landscape.\n- Primordial black holes: black holes that could have formed in the early universe from density fluctuations, not from collapsed stars.\n- First-order phase transition: a change of state that happens through bubbles of the new state nucleating and expanding, like water boiling.\n- Subdominant: the transition's energy is a small fraction of the total energy of the universe at that time.\n- Curvature perturbations: small local variations in how space is curved or how much matter-energy is packed in, which can collapse into black holes if large enough.\n- Dark matter: unseen matter that makes up most of the mass of galaxies, detected through its gravity.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "First-order phase transitions during inflation can seed primordial black holes even when their energy is subdominant: variations in conversion time alter the inflaton trajectory, generating curvature gradients enhanced by slow roll and bubble expansion. Unlike in the radiation era, black hole masses depend exponentially on nucleation time rather than on the transition energy scale. Monte Carlo realizations reveal strongly aspherical candidates and nearly spherical perturbations from isolated bubbles passing calibrated collapse thresholds. Their contribution to dark matter could be significant.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.31154",
    "title": "Regularizing black hole quasinormal modes from their boundary conditions",
@@ -18,12 +70,12 @@
    "primary_category": "gr-qc",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper shows that one choice of coordinates (gauge and tetrad) can make all black hole quasinormal mode functions well behaved at the horizon and at infinity, and uses this to build hyperboloidal gauges for thirteen black holes, including closed-form slices for Kerr–de Sitter.",
-    "plain": "When a black hole is disturbed, it vibrates and settles down by emitting a set of characteristic \"ringing\" patterns called quasinormal modes, which gravitational-wave tests use. The mathematical functions describing these patterns blow up at the black hole's edge and at infinity unless the coordinates used to describe them are chosen carefully. The paper argues that finding one coordinate choice that keeps every such pattern well behaved turns into a counting problem, and it applies this to find suitable coordinates for thirteen black holes.",
-    "why": "Well-behaved coordinates make numerical simulations of black hole ringdown easier to set up and may help when testing gravity theories beyond general relativity. The text only says the method applies when modified-gravity corrections shift the horizon properties, so its reach beyond that case is unclear from this summary alone.",
+    "ai": true,
     "background": "- Black hole ringdown: after a merger, a black hole settles by emitting damped oscillations (quasinormal modes), whose frequencies and decay rates are measured in gravitational-wave data.\n- Gauge: a choice of coordinates or labeling of spacetime points; different gauges describe the same physics but can make equations behave differently.\n- Tetrad: a local set of reference directions attached to each point in spacetime, used to write equations in a frame.\n- Horizon and infinity: the boundaries of the region of interest, where mode functions must stay finite for the calculation to make sense.\n- Hyperboloidal slicing: a way of slicing spacetime with surfaces that reach the horizon and future null infinity, often used in numerical relativity.\n- Kerr and Kerr–de Sitter: rotating black hole solutions, the latter including a positive cosmological constant.\n- Modified gravity: theories that alter Einstein's general relativity, tested by comparing black hole ringdown predictions.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that one choice of coordinates (gauge and tetrad) can make all black hole quasinormal mode functions well behaved at the horizon and at infinity, and uses this to build hyperboloidal gauges for thirteen black holes, including closed-form slices for Kerr–de Sitter.",
+    "plain": "When a black hole is disturbed, it vibrates and settles down by emitting a set of characteristic \"ringing\" patterns called quasinormal modes, which gravitational-wave tests use. The mathematical functions describing these patterns blow up at the black hole's edge and at infinity unless the coordinates used to describe them are chosen carefully. The paper argues that finding one coordinate choice that keeps every such pattern well behaved turns into a counting problem, and it applies this to find suitable coordinates for thirteen black holes.",
+    "why": "Well-behaved coordinates make numerical simulations of black hole ringdown easier to set up and may help when testing gravity theories beyond general relativity. The text only says the method applies when modified-gravity corrections shift the horizon properties, so its reach beyond that case is unclear from this summary alone."
    },
    "abstract": "Perturbed black holes ring down with quasinormal modes, which are key to tests of gravity. Yet the mode functions blow up at the horizon and infinity unless the gauge and tetrad are chosen with care. We show that demanding one gauge and tetrad that regularize every mode reduces this to counting, and use it to find hyperboloidal gauges for thirteen black holes, two for the first time, with closed-form, well-behaved slices for Kerr--de~Sitter. The results give ready-made gauges for simulations and apply to modified gravity when corrections only shift the horizon properties.",
    "source": "arxiv"
@@ -41,12 +93,12 @@
    "primary_category": "gr-qc",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "Analyzes photon spheres, shadows, circular geodesics, and eikonal quasinormal modes of a non-extremal dyon-like dilatonic black hole in a 4D model with n>1 scalar fields and two U(1) vector fields coupled through exponential terms.",
-    "plain": "This paper studies a theoretical type of black hole that carries both electric and magnetic charge and is linked to extra scalar fields (called dilaton fields) that change how gravity behaves. The authors work out the solution and examine where light and orbiting particles can circle the black hole, as well as the dark outline (shadow) it would cast. They also look at how such a black hole would ring after being disturbed, and extend the setup to a case with infinitely many scalar fields.",
-    "why": "Shadows and photon orbits are the observable features that telescopes such as the Event Horizon Telescope could in principle compare with theory, so such calculations give a way to test model families against observations. The text does not give comparisons with observational data, so any link to real observations is only prospective.",
+    "ai": true,
     "background": "- Black hole: a region where gravity is so strong that nothing, including light, escapes.\n- Dyon: a black hole carrying both electric and magnetic charge.\n- Dilaton / scalar field: an extra field beyond standard gravity that can modify black hole properties.\n- Photon sphere: the radius at which light can orbit the black hole unstably; its edge sets the apparent shadow.\n- Shadow and critical impact parameter: the size of the dark disk seen by a distant observer, set by the closest approach of light that does not fall in.\n- Circular geodesic: the path a free particle or light ray follows while orbiting.\n- Quasinormal modes: the characteristic \"ringing\" frequencies a black hole emits after a disturbance; the eikonal approximation is a high-frequency simplification.\n- Parameter a (0 < a < 2): a dimensionless number built from the coupling constants of the model.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Analyzes photon spheres, shadows, circular geodesics, and eikonal quasinormal modes of a non-extremal dyon-like dilatonic black hole in a 4D model with n>1 scalar fields and two U(1) vector fields coupled through exponential terms.",
+    "plain": "This paper studies a theoretical type of black hole that carries both electric and magnetic charge and is linked to extra scalar fields (called dilaton fields) that change how gravity behaves. The authors work out the solution and examine where light and orbiting particles can circle the black hole, as well as the dark outline (shadow) it would cast. They also look at how such a black hole would ring after being disturbed, and extend the setup to a case with infinitely many scalar fields.",
+    "why": "Shadows and photon orbits are the observable features that telescopes such as the Event Horizon Telescope could in principle compare with theory, so such calculations give a way to test model families against observations. The text does not give comparisons with observational data, so any link to real observations is only prospective."
    },
    "abstract": "We present a non-extreme dyonic-like dilatonic charged black hole solution in a 4D gravitational model featuring $n > 1$ scalar and two Abelian vector fields, coupled via exponential terms involving two dilatonic coupling vectors. The solution is characterized by a dimensionless parameter $a$ ($0 < a < 2$), a function of these coupling vectors. The paper analyzes null and timelike circular geodesics, crucial for astrophysics, and eikonal approximation quasinormal modes of test fields. We report the black hole shadow angle and critical impact parameter, and consider a generalization to $n = +\\infty$.",
    "source": "arxiv"

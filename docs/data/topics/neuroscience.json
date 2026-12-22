@@ -1,7 +1,71 @@
 {
  "slug": "neuroscience",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.17.775030",
+   "title": "Diffusion MRI Signatures in Subdivisions of the Cingulum Across the AD Risk Continuum",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.775030v1",
+   "authors": [
+    "Mezzano, S.",
+    "Roberts, R. P.",
+    "Dell'Acqua, F.",
+    "Le Comte, A.",
+    "Tahara-Eckl, L.",
+    "Heyman, C.",
+    "Ilse, C.",
+    "Yates, S.",
+    "Woods, K.",
+    "Markwick, A.",
+    "Gray, V.",
+    "Dawson, A.",
+    "Kirk, I. J.",
+    "Melzer, T. R.",
+    "Le Heron, C. J.",
+    "Brickell, K. L.",
+    "Dalrymple-Alford, J. C.",
+    "Anderson, T. J.",
+    "Cutfield, N. J.",
+    "Tippett, L. J.",
+    "Morgan, C. A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.17.775030 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "Cohort study of diffusion MRI metrics (mean diffusivity, mean kurtosis, and hindrance-modulated orientational anisotropy) in three segmented subdivisions of the cingulum white matter bundle across control, subjective cognitive decline, amnestic MCI and Alzheimer's dementia groups in the New Zealand Dementia Prevention Research Clinics.",
+    "plain": "This study looks at a long bundle of nerve fibres deep in the brain that links regions involved in memory and navigation, and asks whether its separate parts show early signs of Alzheimer's disease. The researchers scanned 348 people across four clinical groups, from unimpaired controls to people with dementia, and measured how water moves through three sections of the bundle. The parahippocampal section showed group differences on all three measures, and its kurtosis (a measure of how non-uniform the tissue is) rose and then fell across the groups, peaking in people with subjective cognitive decline.",
+    "why": "Finding a sensitive, early marker of change in specific brain pathways could help in detecting disease before major symptoms appear. The authors suggest the raised kurtosis in subjective cognitive decline may reflect an early glial (support-cell) response, but the text itself says this needs longitudinal and biomarker testing, so it remains a hypothesis.",
+    "background": "- Diffusion MRI infers tissue microstructure from how water molecules move through brain tissue.\n- The cingulum is a white matter bundle (bundles of myelinated nerve fibres) linking frontal, parietal and medial temporal regions.\n- Mean diffusivity reflects overall water movement; mean kurtosis reflects how far water movement departs from simple, unrestricted diffusion.\n- Subjective cognitive decline: a person reports memory or thinking worries without measurable impairment on tests.\n- Amnestic mild cognitive impairment: measurable memory problems that do not yet meet the threshold for dementia.\n- Linear mixed-effects models: statistical models that account for repeated or grouped measurements.\n- Cross-sectional design: data were collected at one time point, so changes over time were not observed.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The cingulum is a major white matter bundle linking frontal, parietal and medial temporal cortices, supporting memory, executive function and spatial navigation. It is consistently reported as a white matter structure affected early in neurodegenerative diseases, including Alzheimer's disease. Yet the cingulum is not uniform: fibres join and leave along its length, suggesting varied connections and functions. Examining its subgenual, retrosplenial and parahippocampal subdivisions separately and reconstructed from each participant's own tractogram, may therefore offer sensitivity to early disease-related change and specificity to individual cognitive functions. We analysed diffusion MRI data from 348 participants in four clinically derived subgroups attending the New Zealand Dementia Prevention Research Clinics: cognitively unimpaired controls (n = 63), subjective cognitive decline (n = 87), amnestic mild cognitive impairment (n = 157) and Alzheimer's disease dementia (n = 41). Subdivisions were segmented from a cohort-level tractogram with streamlines projected back to each participant's native space. Mean diffusivity, mean kurtosis and hindrance-modulated orientational anisotropy were extracted and compared across subdivisions and groups with linear mixed-effects models, and correlated with cognition, adjusting for age, sex and education. All three metrics differed between subdivisions (all P < 0.001). Between group differences in the parahippocampal cingulum were evident for all three microstructural metrics; the subgenual cingulum differed between groups for mean diffusivity only, and the retrosplenial cingulum did not differ between groups. Parahippocampal mean diffusivity was highest in Alzheimer's disease dementia; however, mean kurtosis followed an inverted-U pattern that peaked in subjective cognitive decline. Parahippocampal diffusion metrics were most strongly associated with episodic memory. Raised kurtosis in subjective cognitive decline may reflect an early glial response preceding neurodegeneration, which warrants longitudinal and biomarker validation.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.18.775151",
+   "title": "One rule to wire them all: head direction rings and grid tori",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775151v1",
+   "authors": [
+    "Barry, C.",
+    "de Cothi, W.",
+    "Shipley, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.775151 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "A computational model shows that spontaneous wave patterns in a developing sheet of neurons, combined with Hebbian learning, can wire up a ring attractor (head direction) or a toroidal attractor (grid cells), with the wave shape set by the cells' operating point on their input-output curve.",
+    "plain": "Brain cells that track head direction and position in space seem to be wired up early in life, before an animal explores. This paper asks what simple developmental rule could build both of these wiring layouts. The authors simulated a sheet of model neurons whose random background activity turns into travelling waves, and found that the shape of those waves depends on how the cells respond to input: bands give a ring-like wiring, and hexagonal lattices give a donut-like (torus) wiring.",
+    "why": "It offers a single, testable developmental explanation for two well-known spatial circuits, and it makes a specific prediction about how their phase is laid out across brain tissue. The text says published mouse entorhinal recordings favour that prediction, but the full strength of that support depends on data the summary does not show.",
+    "background": "- Attractor: a network whose activity settles into a stable pattern; a continuous attractor can hold any position along a smooth shape such as a ring or torus.\n- Head direction cells: neurons that fire according to which way an animal is facing; their population activity forms a ring.\n- Grid cells: neurons in the entorhinal cortex that fire in a hexagonal grid across space; their population activity forms a torus.\n- Hebbian plasticity: the rule that connections strengthen between cells that fire together (\"cells that fire together wire together\").\n- Input-output curve: how strongly a neuron fires for a given input; the \"firing threshold\" is the input level where firing starts.\n- Spontaneous waves: activity that arises without external input, seen in young developing brains.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Head direction cells and grid cells are held to be the clearest examples of continuous attractors in the mammalian brain, a ring and a torus of population activity. Hallmarks of these attractors appear in young animals before they explore, suggesting that both are established during development rather than learned from the environment. Yet the developmental rules that configure these attractors are unknown. We modelled a developing sheet of neurons in which interactions between cells organise unstructured spontaneous activity into periodic waves that propagate across the sheet, while Hebbian plasticity learns from them. The waves took one of two forms, set by how the cells responded to input. Where cells operated in the linear range of their input-output curve, the waves formed bands; where they operated near firing threshold, so that an increase in input raised their firing more than an equal decrease lowered it, they formed a hexagonal lattice. Hebbian learning from propagating bands produced recurrent connectivity that supported a ring attractor, and learning from an obliquely propagating lattice produced a toroidal attractor. More complex patterns did not persist, and a periodic pattern in two dimensions repeats along at most two independent directions, so a torus is the most complex attractor that such a sheet can produce. This framework predicts that attractor phase is distributed topographically across the adult tissue, repeating periodically; published recordings from mouse entorhinal cortex favour such a map. Thus, a single developmental rule is sufficient to configure both of these continuous attractors, each inheriting its shape from a pattern set chiefly by the operating point of the cells.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.16.774703",
    "title": "A cortical basis for ultrasonic call-and-response in gerbils",
@@ -18,12 +82,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "In Mongolian gerbils, playback of specific ultrasonic vocalizations elicits consistent, individual- and family-specific ultrasonic replies during approach, and auditory cortex inactivation abolishes these replies, with population activity decoding both call identity and behavior.",
-    "plain": "Animals often answer each other's calls, as in a back-and-forth exchange. This study played recorded high-pitched (ultrasonic) gerbil calls to Mongolian gerbils and found that they reliably called back while moving toward the speaker. Temporarily switching off the auditory cortex, the brain region that processes sound, stopped these replies, which points to that region being needed for the response.</plain>\n<parameter name=\"why\">The work links hearing a social call to producing a reply, a question that is hard to study in humans and other vocal species. It may help explain how sensory processing is converted into coordinated vocal responses, though the text alone does not show how far the findings extend beyond gerbils.</why>\n<parameter name=\"background\">- Ultrasonic vocalizations: calls above the range of human hearing, used by many rodents for social contact.\n- Auditory cortex (AC): the part of the brain that processes sound.\n- Muscimol infusion: a drug that temporarily silences a brain area, used to test whether that area is needed for a behavior.\n- Playback experiment: recorded sounds are played to animals to see how they respond.\n- Contact calls: calls used to keep group members in touch, often carrying identity information.\n- Antiphonal: responding in turn, like a call and reply.\n- Wireless recordings: electrodes that record neural activity while the animal moves freely.\n- Decoding: using patterns of neural activity to predict which stimulus or behavior occurred.</background>\n<parameter name=\"difficulty\">intermediate",
-    "why": "",
+    "ai": true,
     "background": "",
     "difficulty": "",
-    "ai": true
+    "one_liner": "In Mongolian gerbils, playback of specific ultrasonic vocalizations elicits consistent, individual- and family-specific ultrasonic replies during approach, and auditory cortex inactivation abolishes these replies, with population activity decoding both call identity and behavior.",
+    "plain": "Animals often answer each other's calls, as in a back-and-forth exchange. This study played recorded high-pitched (ultrasonic) gerbil calls to Mongolian gerbils and found that they reliably called back while moving toward the speaker. Temporarily switching off the auditory cortex, the brain region that processes sound, stopped these replies, which points to that region being needed for the response.</plain>\n<parameter name=\"why\">The work links hearing a social call to producing a reply, a question that is hard to study in humans and other vocal species. It may help explain how sensory processing is converted into coordinated vocal responses, though the text alone does not show how far the findings extend beyond gerbils.</why>\n<parameter name=\"background\">- Ultrasonic vocalizations: calls above the range of human hearing, used by many rodents for social contact.\n- Auditory cortex (AC): the part of the brain that processes sound.\n- Muscimol infusion: a drug that temporarily silences a brain area, used to test whether that area is needed for a behavior.\n- Playback experiment: recorded sounds are played to animals to see how they respond.\n- Contact calls: calls used to keep group members in touch, often carrying identity information.\n- Antiphonal: responding in turn, like a call and reply.\n- Wireless recordings: electrodes that record neural activity while the animal moves freely.\n- Decoding: using patterns of neural activity to predict which stimulus or behavior occurred.</background>\n<parameter name=\"difficulty\">intermediate",
+    "why": ""
    },
    "abstract": "Social communication requires coordination between sensory and motor systems. In humans and other vocal species, this coordination enables turn-taking and other vocalization-evoked behaviors, but the mechanisms that link vocal perception to vocal responses remain uncertain. Here, we demonstrate that Mongolian gerbils produce a coordinated set of social-vocal behaviors in response to playback of specific vocalizations. Animals rapidly and robustly emitted ultrasonic vocal responses while approaching the source of vocalizations. The vocal responses were consistent across many trials and widespread across individuals. Furthermore, they displayed individual- and family-specific spectrotemporal acoustic features, akin to contact calls in other species. Bilateral inactivation of the auditory cortex (AC) with muscimol infusion abolished vocal responses, demonstrating a causal link to sensory processing. Wireless recordings from AC during call-and-response behavior showed that vocalization identity and behavioral responses could each be decoded from neural population activity. Together, our findings identify a novel model for ultrasonic auditory communication, establish that AC is necessary for encoding socially instructive vocalizations, and may contribute to the transformation into coordinated antiphonal responses.",
    "source": "biorxiv"
@@ -49,12 +113,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "A mesh multi-electrode array (MEA) that lets cerebral organoids be cultured under agitation while their electrical activity is recorded longitudinally over several weeks, reportedly preserving 3D architecture, synapses, and viability.",
-    "plain": "Lab-grown mini-brains (cerebral organoids) are usually tested by briefly placing them on a flat electrode plate, which cannot track them over time. This paper describes growing the organoids on a mesh electrode device instead, so their electrical signals can be recorded again and again over several weeks. The authors report that this setup keeps the tissue's three-dimensional structure and connections intact while reducing metabolic stress and cell death.",
-    "why": "Being able to follow the same organoid's electrical activity over weeks could help test slow-acting drugs and model long-term diseases. The text is only an abstract, so the strength of the evidence and the specific results cannot be judged from it alone.",
+    "ai": true,
     "background": "- Cerebral organoids: small 3D clusters of brain-like tissue grown from stem cells in the lab.\n- Multi-electrode array (MEA): a plate with many tiny electrodes that picks up electrical signals from nerve cells.\n- Planar vs. mesh MEA: planar is a flat surface; a mesh is a porous, 3D-compatible electrode layer the tissue can sit on.\n- Longitudinal recording: repeated measurements of the same sample over time.\n- Agitation: gentle shaking used to keep organoids supplied with oxygen and nutrients and to preserve their shape.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A mesh multi-electrode array (MEA) that lets cerebral organoids be cultured under agitation while their electrical activity is recorded longitudinally over several weeks, reportedly preserving 3D architecture, synapses, and viability.",
+    "plain": "Lab-grown mini-brains (cerebral organoids) are usually tested by briefly placing them on a flat electrode plate, which cannot track them over time. This paper describes growing the organoids on a mesh electrode device instead, so their electrical signals can be recorded again and again over several weeks. The authors report that this setup keeps the tissue's three-dimensional structure and connections intact while reducing metabolic stress and cell death.",
+    "why": "Being able to follow the same organoid's electrical activity over weeks could help test slow-acting drugs and model long-term diseases. The text is only an abstract, so the strength of the evidence and the specific results cannot be judged from it alone."
    },
    "abstract": "Neuronal network connectivity depends heavily on the 3D architecture of brain tissue models such as cerebral organoids. To preserve this architecture, organoids are often cultured with constant agitation. Assessing the neuroelectrophysiological properties of cerebral organoids has conventionally required short-term stationary recordings on multi-electrode arrays (MEAs) embedded in a planar surface. Such planar MEA studies are limited for longitudinal assessment of brain organoids because they lack technology that preserves the 3D architecture of neural cells. Here, we report that culturing organoids on a mesh MEA enables extended longitudinal recording over several weeks by conserving the neural architecture and synapses of the organoids, while also minimizing metabolic stress and cell death. Longitudinal recording with a mesh MEA will enable investigation of therapeutics with slow kinetics and organoid models of chronic diseases.",
    "source": "biorxiv"
@@ -1605,58 +1669,6 @@
     "why": "This matters for anyone who uses viral tools to map brain circuits, because labeled cells far from the injection site could be mistaken for directly connected cells. The text suggests that the effect may come from spread beyond the starter cells, but the mechanism is not established here."
    },
    "abstract": "Adeno-associated virus vectors (AAVs) have broad utility in neuroscience. A variety of features, such as titer, capsid, enhancers and promoters, coding and non-coding elements, can be utilized to pursue diverse experimental ends. The net effects of titer and capsid have been used experimentally to pursue retrograde and anterograde studies, such as through the monosynaptic spread of high-titer AAV1. The literature on AAV8 is conflicting, with evidence for and against its long-range action outside of the infected starter population. Using the mouse corticopontocerebellar tract, we report that AAV8, when used at high titers, can be associated with long range recombination outside of the starter population. This phenomenon depended upon the viral titer and was influenced by the presence of other experimental injections. Surprisingly, separate injections of high-titer AAV8 recombinase and recombinase-reporter AAV8s gave rise to recombination across long distances in populations not known to be monosynaptically connected. Given the possibility of long range and emergent effects, we suggest that investigators empirically determine titer, capsid, and injection designs that reduce false positives and/or indirect effects.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.19.767959",
-   "title": "When spike sorting matters: single-neuron identity in the quantification of neural circuits",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767959v1",
-   "authors": [
-    "Suarez-Barrera, D.",
-    "Encinas-Rodriguez, N.",
-    "Diaz, H.",
-    "Zainos, A.",
-    "Bayones, L.",
-    "Rossi-Pool, R."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.19.767959 v1",
-   "primary_category": "neuroscience",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- Spike sorting: separating the electrical spikes recorded on one electrode into the individual neurons that produced them.\n- Multiunit activity: the combined spike signal from many neurons, without separating them.\n- Population trajectories: paths traced through a high-dimensional space by the activity of many neurons over time, often reduced to a few dimensions.\n- Intrinsic timescale: how quickly a neuron's activity fluctuations decay over time.\n- Neurometric threshold: the smallest stimulus difference an ensemble of neural responses can reliably detect.\n- UMAP and HDBSCAN: computational tools for grouping spike waveforms into clusters.\n- Decoding: predicting what a subject is doing or perceiving from recorded brain activity.",
-    "difficulty": "research-level",
-    "one_liner": "Compares nonlinear (UMAP/HDBSCAN) spike sorting, linear sorting, and unsorted multiunit threshold crossings from the same monkey recordings in somatosensory and premotor cortex, asking which analyses need single-neuron identity.",
-    "plain": "Brain recordings pick up electrical spikes from many nearby nerve cells mixed together, and researchers must decide whether to separate them into individual neurons or just use the combined signal. Using previously published data from four monkeys, the authors built three versions of the same spikes and compared them. They found that the combined signal is good enough for analyses of the shared overall pattern of activity, such as decoding, but separating individual neurons was needed for measures like timing, variability and how neurons individually encode information.",
-    "why": ""
-   },
-   "abstract": "Multiunit threshold crossings support high-performance brain-computer interfaces and preserve the low-dimensional trajectories that summarize population dynamics, raising the question of when spike sorting is still necessary. Using previously published recordings from four rhesus monkeys, we analyzed areas 3b and 1 of primary somatosensory cortex and ventral premotor cortex during a bimodal detection task, and ventral premotor cortex during an interval comparison task. From the same spikes, we built three representations: putative single units obtained with nonlinear sorting (UMAP and HDBSCAN), intermingled units obtained with linear sorting, and unsorted multiunit activity. Nonlinear sorting resolved up to three times more units than multiunit activity. In area 1, mixing discarded the periodicity information carried by phase-locked neurons, lengthened intrinsic timescales by about 40%, increased trial-to-trial variability, and raised neurometric detection thresholds by 33%. In premotor cortex, mixing reduced the task-related information recovered from the population and hid significant dimensions of its dynamics. After geometric alignment, the overall shape of population trajectories was nearly identical across representations, but distances between population states were distorted, and the approximately linear representation of interval duration saturated for longer intervals. Multiunit activity is therefore sufficient for analyses that rely on the dominant, shared structure of population activity, such as decoding, whereas analyses of single-neuron coding, variability, timescales, dimensionality, and parametric representations often require spike sorting.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.19.767269",
-   "title": "Motor learning engages intrinsic plasticity in the human cortex",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767269v1",
-   "authors": [
-    "Clennell, B.",
-    "Luo, B.",
-    "Lam, K. T.",
-    "Hu, Y.",
-    "Peterchev, A. V.",
-    "Hannah, R."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.19.767269 v1",
-   "primary_category": "neuroscience",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- Synaptic strength: how strongly one neuron influences another; the usual explanation for learning.\n- Intrinsic excitability/plasticity: how readily a neuron itself turns incoming signals into firing; changes here are seen in animals.\n- Transcranial magnetic stimulation (TMS): a coil over the scalp that briefly stimulates the brain; the motor-evoked potential (MEP) is the muscle twitch it produces and is mainly a measure of synaptic excitability.\n- Controllable-pulse TMS: a TMS variant that shapes the pulse, allowing indirect estimates of neuron-level properties.\n- Motor cortex representation: the brain area controlling a given muscle; the trained muscle was compared with an untrained one as a control.\n- Axon model: a computer simulation of a nerve fibre, used here to check whether small membrane changes could explain the measurements.",
-    "difficulty": "research-level",
-    "one_liner": "Using controllable-pulse TMS to estimate two biophysical indices of intrinsic excitability in human motor cortex, the paper reports training-related increases specific to the trained muscle's representation, with larger intrinsic changes linked to faster learning independent of synaptic-type MEP changes.",
-    "plain": "Learning is usually explained by changes in how strongly brain cells connect to each other. In animals, though, learning also changes how easily individual neurons fire, and this study asks whether that happens in people. The researchers measured two indirect indices of how easily motor-cortex neurons fire, before and after motor training, using magnetic stimulation of the scalp.",
-    "why": "If confirmed, this would suggest that a second, cell-level mechanism (intrinsic plasticity) contributes to human motor learning alongside connection-strength changes, which matters for how we understand skill learning and recovery. The text does not show follow-up work or clinical applications, so these links remain speculative."
-   },
-   "abstract": "Learning is commonly explained by changes in synaptic strength. In animals, however, learning also engages intrinsic plasticity -- changes in how readily neurons convert synaptic input into firing. Its contribution to human learning has been unclear, because conventional non-invasive measures of cortical excitability primarily reflect synaptic strength. Here we used controllable-pulse transcranial magnetic stimulation to estimate two biophysical indices of intrinsic excitability in human motor cortex, before and after motor training. Training produced signatures of increased intrinsic excitability, selectively in the cortical representation of the trained muscle, but not an untrained muscle. Individuals showing larger intrinsic excitability changes learned faster, independently of changes in motor-evoked potential amplitude, an index of synaptic excitability that increased following training but did not predict learning rate. An axon model reproduced the measured changes through small shifts in membrane excitability. These findings provide evidence that intrinsic plasticity is expressed in the intact human brain, and that it represents a behaviourally relevant component of learning-related cortical adaptation.",
    "source": "biorxiv"
   }
  ]

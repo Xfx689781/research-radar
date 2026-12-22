@@ -1,7 +1,61 @@
 {
  "slug": "cell-molecular-biology",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.14.773918",
+   "title": "Maternal RNA dynamics and energy-store changes during early embryogenesis in the kissing bug Rhodnius prolixus",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773918v1",
+   "authors": [
+    "Berni, M.",
+    "Coelho, V.",
+    "de Brito, T. F.",
+    "de Carvalho, S. S.",
+    "Pane, A.",
+    "Araujo, H.",
+    "Ramos, I.",
+    "Logullo, C.",
+    "Nunes-da-Fonseca, R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.14.773918 v1",
+   "primary_category": "developmental biology",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "RNA-seq, RT-qPCR and energy-store measurements of the first 12 hours of Rhodnius prolixus (kissing bug) embryogenesis, integrated with a published 12-48 h transcriptome, to map maternal RNA clearance and zygotic gene onset and test for a Zelda/TAGteam promoter signature.",
+    "plain": "Early animal embryos first run on molecules the mother packed into the egg, and later switch on their own genes. This paper studies that switch in the kissing bug, which carries Chagas disease, by comparing unfertilized eggs with embryos from the first 6 and 12 hours after being laid. The authors found that early changes mostly involved RNAs already present in the egg, that key developmental genes such as twist and even-skipped were still undetectable at 12 hours, and that stored glycogen fell while fats rose.",
+    "why": "Most of what is known about this maternal-to-embryo handover comes from fruit flies, which develop very quickly. Showing how the timing and the promoter signals differ in a distantly related insect helps test whether the fly-based picture generalizes; the paper's own data are limited (only one retained 0-6 h library for some measures), so the conclusions are provisional.",
+    "background": "- Maternal-to-zygotic transition (MZT): the stage when the embryo stops relying on mother-supplied RNA and proteins and starts expressing its own genes.\n- Transcript / RNA-seq: sequencing of RNA molecules to measure which genes are active and how much; TPM is a standard abundance unit.\n- RT-qPCR: a targeted method to measure specific RNAs more precisely.\n- Zelda / TAGteam: a transcription factor in fruit flies that binds a short DNA motif in promoters of early genes; used here as a reference signature.\n- Promoter: the DNA region just before a gene that controls when it is switched on.\n- 3' UTR and introns: non-coding parts of a gene's RNA and DNA; their lengths are associated with RNA stability and expression control.\n- Blastoderm: the early embryo stage of a layer of cells forming around the yolk.\n- Oxidative phosphorylation: the cell's main energy-producing chemical pathway.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The maternal-to-zygotic transition (MZT) couples maternal RNA remodeling with the onset of embryonic gene expression, but its timing outside rapidly developing dipterans is poorly resolved. We compared unfertilized eggs of the Chagas disease vector Rhodnius prolixus with embryos at 0-6 h and 6-12 h after oviposition using RNA-seq, RT-qPCR and energy-store measurements, and integrated a published 12-48 h transcriptome series. Abundance-change ranking identified 602 and 524 changed genes across the two intervals. Most early increases (76%) involved transcripts already present in unfertilized eggs, only ten genes rose from <1 to [&ge;]5 TPM by 0-6 h, and zygotic markers such as twist and even-skipped remained undetectable for 12 h. Glycogen decreased and triglycerides increased without coordinated changes in enzyme transcripts, whereas oxidative-phosphorylation transcript abundance dipped in the single retained 0-6 h library. In the published series, 350 candidate genes, including twist, hairy and caudal, increased in abundance from 12 to 48 h. Including public unfertilized and 0 h samples in the early reference reduced the set to 132. The 350 candidates had shorter 3'UTRs and modestly fewer introns in the representative transcript, and their tested proximal promoters showed no Zelda/TAGteam enrichment despite abundant maternal zelda transcripts. Thus, early R. prolixus development is dominated by remodeling of maternal RNAs and energy stores, whereas developmental-regulator transcripts increase from around blastoderm formation, without enrichment of the canonical dipteran promoter signature.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.17.774878",
+   "title": "Non-Muscle Myosin 2 is required for INF2-actin mediated regulation of ER-Mitochondrial contacts and mitochondrial division",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774878v1",
+   "authors": [
+    "Ghosh, A.",
+    "Tabori, B.",
+    "Zavala, M. R.",
+    "Beach, J.",
+    "Chakrabarti, R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.17.774878 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "Shows that non-muscle myosin 2A, a contractile motor protein, is needed to turn INF2-nucleated actin filaments into a linker that tethers endoplasmic reticulum to mitochondria, supporting calcium transfer, Drp1 recruitment and mitochondrial division.",
+    "plain": "Cells constantly split their mitochondria, the small power-producing structures inside them, and the membrane network called the endoplasmic reticulum (ER) helps mark where that splitting happens by touching the mitochondria. This paper looks at how filaments of the cell's internal scaffolding, built with help from the INF2 protein, are made to pull the two structures together. The authors report that a motor protein called non-muscle myosin 2A is needed for this, that blocking or removing it reduces ER-mitochondria contacts, and that adding a artificial linker restored calcium transfer, Drp1 recruitment and mitochondrial division in cells lacking the motor.",
+    "why": "Mitochondrial division and ER contact sites are linked to normal cell energy use and calcium signalling, so the mechanism may matter for understanding how these processes are controlled. The text does not establish any disease connection, so its wider relevance is uncertain.",
+    "background": "- Mitochondria are organelles that make cellular energy and divide in a regulated way.\n- The endoplasmic reticulum (ER) is a membrane network that physically touches mitochondria at contact sites, which allows calcium to pass between them.\n- Actin filaments are protein threads forming the cell's internal scaffold; INF2 is a protein that builds them on these membranes.\n- Myosin motor proteins pull on actin filaments to generate contraction; non-muscle myosin 2A is the version found in ordinary cells.\n- Drp1 is a protein that gathers at mitochondria and pinches them apart.\n- Spire1 is another actin-related protein; the paper reports it affects Drp1 recruitment but not the actin polarity needed for myosin activity.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "INF2-mediated actin filaments play an imperative role in mitochondrial division promoting ER-Mitochondrial contact, ER to Mitochondrial calcium transport and Drp1 recruitment. The precise mechanism of how the linear actin filaments transform into a contractile linker to promote ER-Mitochondrial contact remains elusive. In the present study we demonstrate that non-muscle Myosin 2A is required to transform INF2-mediated actin filaments from steric spacers to linkers promoting ER-Mitochondrial contact. Chemical inhibition and genetic depletion of non-muscle Myosin 2A significantly decreases ER-Mitochondrial contacts. Agonist stimulated INF2-dependent actin filaments significantly disrupt ER-Mitochondrial contacts in the absence of non-muscle Myosin 2A. Moreover, our work shows that in addition to incorporation into the actin meshwork, non-muscle Myosin 2A is recruited close to mitochondria and physically interacts with molecules at outer mitochondrial membrane. Generation of actin polarity for non-muscle myosin activity is independent of Spire1 and solely dependent on INF2. Spire1 depletion regulates mitochondrial division through regulation of Drp1 recruitment. Finally, expressing constitutive linkers to promote ER-Mitochondrial contacts completely restored ER-Mitochondrial calcium transfer, Drp1 recruitment and mitochondrial division in non-muscle Myosin 2A depleted cells",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.13.773719",
    "title": "Single nucleus RNA sequencing distinguishes early cell types and expression patterns in the fetal cattle horn bud",
@@ -23,12 +77,12 @@
    "primary_category": "developmental biology",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "Single-nucleus RNA sequencing of a 70-day fetal cattle horn bud maps early cell types and gene expression, including RXFP2 and bone-related genes, against previously reported horn genes.",
-    "plain": "Horns on cattle and related animals are a welfare and safety concern, and farmers often remove them physically. This study looked at a very young cattle horn bud, the tissue that first forms the horn before birth, to see which cell types it contains and which genes are active in them. The team found strong activity of RXFP2, a gene often linked to horns, along with genes tied to bone formation, but the bud did not show higher-than-average activity of the genes previously linked to horns.",
-    "why": "Most horn research has looked after birth, so this early fetal snapshot adds context on when horn tissue first differentiates. It may help explain how candidate horn genes act, which could eventually inform genetic ways to prevent horn growth, though the text does not establish that link.",
+    "ai": true,
     "background": "- Bovids: the animal family that includes cattle, goats and antelopes.\n- Horn bud: the early tissue on the skull from which the horn develops before birth.\n- Single-nucleus RNA sequencing: a method that reads which genes are switched on in individual cell nuclei, showing what cell types are present and how active their genes are.\n- Gene expression: how strongly a gene is turned on in a cell.\n- RXFP2: a gene previously associated with horn formation in some studies.\n- Fetal stage: here, day 70 after conception, an early point in development.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "Single-nucleus RNA sequencing of a 70-day fetal cattle horn bud maps early cell types and gene expression, including RXFP2 and bone-related genes, against previously reported horn genes.",
+    "plain": "Horns on cattle and related animals are a welfare and safety concern, and farmers often remove them physically. This study looked at a very young cattle horn bud, the tissue that first forms the horn before birth, to see which cell types it contains and which genes are active in them. The team found strong activity of RXFP2, a gene often linked to horns, along with genes tied to bone formation, but the bud did not show higher-than-average activity of the genes previously linked to horns.",
+    "why": "Most horn research has looked after birth, so this early fetal snapshot adds context on when horn tissue first differentiates. It may help explain how candidate horn genes act, which could eventually inform genetic ways to prevent horn growth, though the text does not establish that link."
    },
    "abstract": "The genetic mechanisms of horn formation in bovids, the family of even-toed hoofed mammals including cattle, goats, and antelopes, are still unknown. Horns are dangerous to farmworkers and other animals, and they are often removed by physical means that may cause animal welfare concerns, necessitating the development of better genetic controls for preventing horn growth. Much research focuses on postnatal horn formation, rather than the crucial fetal developmental stages when horns initially differentiate from other cranial tissues. We performed single-nucleus RNA sequencing on a fetal cattle horn bud at 70 days post conception to identify cell types and expression patterns of early horn development. We found extensive expression of RXFP2, a gene often linked to horn formation, in horn bud nuclei, as well as genes related to bone formation; however, the horn bud at this stage did not tend to express greater-than-average proportions of genes linked to horn formation in previous research. This research provides important context for early stages of horn development through nucleus-level gene expression, allowing greater understanding of how putative horn genes may influence horn formation.",
    "source": "biorxiv"
@@ -58,12 +112,12 @@
    "primary_category": "cell biology",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "In a mouse model, inducible depletion of muscle satellite cells (Pax7Cre/+:Rosa26DTA/+) prolonged muscle atrophy after unilateral ACL injury, with bulk and single-nucleus transcriptomic changes during recovery.",
-    "plain": "Tearing the anterior cruciate ligament (a knee ligament) causes the thigh muscles to shrink and stay smaller for a long time. People with this injury also tend to have fewer satellite cells, the muscle's resident stem-like repair cells. The researchers removed these cells in mice and tracked muscle size and gene activity during recovery, to see whether losing the cells causes the shrinkage or just goes along with it.",
-    "why": "It tests whether satellite cells play a direct role in restoring muscle size after joint injury, rather than only being a marker of it, which could matter for rehabilitation after ligament injuries. The text does not show whether these findings carry over to humans, and the mechanism is still only suggested by gene-expression patterns.",
+    "ai": true,
     "background": "- Anterior cruciate ligament (ACL): a major knee ligament; injuries often lead to lasting thigh muscle loss (atrophy).\n- Satellite cells: quiescent stem-like cells sitting next to muscle fibres; they normally activate to repair or add nuclei to muscle fibres.\n- Myonuclei: the nuclei inside muscle fibres; satellite-cell-derived myonuclei are those added from these cells.\n- Pax7Cre/Rosa26DTA: a genetic mouse system that switches on a toxin to kill Pax7-expressing satellite cells on demand.\n- Bulk vs single-nucleus RNA sequencing: measuring average gene activity in a tissue sample versus in individual nuclei, which separates cell types.\n- Trajectory inference: a computational method that orders cells along a suggested path of change; results are predictions, not direct observations.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In a mouse model, inducible depletion of muscle satellite cells (Pax7Cre/+:Rosa26DTA/+) prolonged muscle atrophy after unilateral ACL injury, with bulk and single-nucleus transcriptomic changes during recovery.",
+    "plain": "Tearing the anterior cruciate ligament (a knee ligament) causes the thigh muscles to shrink and stay smaller for a long time. People with this injury also tend to have fewer satellite cells, the muscle's resident stem-like repair cells. The researchers removed these cells in mice and tracked muscle size and gene activity during recovery, to see whether losing the cells causes the shrinkage or just goes along with it.",
+    "why": "It tests whether satellite cells play a direct role in restoring muscle size after joint injury, rather than only being a marker of it, which could matter for rehabilitation after ligament injuries. The text does not show whether these findings carry over to humans, and the mechanism is still only suggested by gene-expression patterns."
    },
    "abstract": "Anterior cruciate ligament (ACL) injury triggers profound and persistent muscle atrophy. Clinical reports identify a concomitant reduction in the pool of satellite cells (SCs). To determine whether the loss of SCs is causative or correlative to muscle atrophy, mice with inducible SC depletion (Pax7Cre/+:Rosa26DTA/+) underwent unilateral ACL injury. We quantified SC abundance, SC-derived myonuclei, atrophy, and gene expression at bulk tissue and single nucleus resolution during a time-course of recovery. We found SC depletion prolongs atrophy after injury and disrupts the expression of genes involved with myofibril assembly, sarcoplasmic reticulum function, and ion transport when compared to SC replete mice despite minimal evidence for SC-derived myonuclear accrual. Trajectory inference suggests SCs may adopt a terminal transcriptional state to support neuromuscular junction myonuclei. These results support a regulatory role for satellite cells in the recovery of muscle size after injury.",
    "source": "biorxiv"
@@ -1758,63 +1812,6 @@
     "why": "Optic nerve injury has few treatments that protect the nerve cells and restore signalling at the same time, so a graft-based approach is of interest. The text is measured about its limits: the benefits were incomplete compared with uninjured mice, and the behavioural light-dark test is non-specific, so the work is an early preclinical signal rather than evidence of a therapy."
    },
    "abstract": "Traumatic optic nerve injury interrupts retinal ganglion cell output and can produce permanent visual disability, yet a therapeutic strategy that couples retinal protection with recovery of visual-pathway activity remains unavailable. Here, we evaluated human retinal organoid transplantation at the site of optic nerve crush in C57 mice. Human retinal organoids derived from embryonic stem cells were used at day 30 and showed retinal-lineage immunoreactivity together with spontaneous microelectrode-array activity. Across post-surgical days 7, 14, and 28, transplantation was associated with preservation of optic-disc appearance and ganglion cell layer thickness. The structural benefit became statistically distinguishable from the crush group at day 28 and remained incomplete relative to the uninjured or sham group. Serial RBPMS and TUJ1 immunostaining further supported attenuation of retinal ganglion cell body and neurite loss, while IBA1 staining indicated an altered microglial response. Full-field electroretinographic b-wave responses showed no detectable between-group differences, arguing against a major outer-retinal effect. In contrast, flash visual evoked potential P2 amplitude was higher in transplanted than in crush-only mice at all measured time points, consistent with improved visual-pathway responsiveness. Transplant recipients also showed enhanced optomotor responses across tested spatial-frequency and contrast conditions. Light-dark behavior shifted toward greater dark-compartment occupancy and activity, although this assay remains non-specific for visual recovery. Together, these findings support a model in which hROs transplantation at an optic nerve injury site promotes multi-level functional preservation after optic nerve crush. Definitive evidence for donor-derived circuit reconstruction will require graft tracing, synaptic validation, and prespecified electrophysiologic analyses.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.18.767631",
-   "title": "Endogenous activation of multiple stress-response pathways during meiosis promotes gamete fitness",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767631v1",
-   "authors": [
-    "Bishop, A. L.",
-    "Spiri, S.",
-    "Yalcin, D.",
-    "Brar, G.",
-    "Unal, E."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.18.767631 v1",
-   "primary_category": "molecular biology",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- Transcription factors: proteins that switch genes on or off; they are the control switches this paper studies.\n- Meiosis: the cell division that produces haploid gametes (sperm, egg, or yeast spores) from diploid cells.\n- Gametogenesis: the full process of making gametes, including meiosis and the packaging of gametes.\n- Stress-response pathways: built-in cellular systems that respond to heat, oxidative damage and similar threats.\n- Antioxidant genes (TSA1, AHP1): genes whose products help neutralize reactive oxygen molecules that can damage cells.\n- Gamete fitness: how well a gamete survives and can contribute to the next generation; the text measures this only indirectly through yeast experiments.\n- Budding yeast: a single-celled fungus widely used as a model organism in cell biology.",
-    "difficulty": "research-level",
-    "one_liner": "In budding yeast, four stress-responsive transcription factors (Hsf1, Skn7, Msn2 and Msn4) are active during gametogenesis without any added stress, and depleting Msn2, Msn4 and Skn7 together lowers gamete fitness, with the antioxidant genes TSA1 and AHP1 identified as key targets.",
-    "plain": "When yeast cells make sex cells (gametes), they halve their chromosomes and reshape themselves in a major developmental process called meiosis. This paper asks whether the cell's built-in stress-defense switches also help that process succeed. The authors found that several of these switches turn on during meiosis even without any outside stress, and that turning off three of them at once makes the resulting gametes less fit. Two antioxidant genes, TSA1 and AHP1, appear to be the important downstream helpers.",
-    "why": "It suggests that the machinery cells use to cope with environmental damage is also part of normal development, not only an emergency response. This may matter for understanding how gametes stay healthy, though the text does not show how broadly the idea applies beyond yeast."
-   },
-   "abstract": "Gametogenesis, the process of meiosis coupled to gamete formation, transforms diploid progenitor cells into haploid gametes through extensive cellular remodeling and rewiring of gene expression. Several stress-responsive transcription factors (TFs) are upregulated during gametogenesis, but whether the cellular mechanisms that handle environmental stress also support the success of this developmental process is largely unexplored. Here, we show that four stress-responsive TFs, Hsf1, Skn7, and the paralogs Msn2 and Msn4, are endogenously active during budding yeast gametogenesis in the absence of external stress and drive distinct gene expression programs. Simultaneous meiotic depletion of Msn2, Msn4, and Skn7 compromise the fitness of the resulting gametes. We identified just two TF-dependent targets, the antioxidant genes TSA1 and AHP1, as important for gamete fitness, directly connecting TF activity to the protection of meiotic progeny. Our results demonstrate that the activation of canonical stress-response regulators is built into the meiotic program and suggest that such pathways can be repurposed during development to safeguard cellular health.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.19.767433",
-   "title": "Centimeter-sized Human Vitreous Organoids from Pluripotent Stem Cells",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767433v1",
-   "authors": [
-    "Zhang, X.",
-    "Jin, K.",
-    "Lin, X.",
-    "Zeng, F.",
-    "He, H.-L.",
-    "Du, M.",
-    "Zhao, D.",
-    "Zhang, Y.",
-    "Wang, W.",
-    "Liu, P.",
-    "Bi, C.",
-    "Jin, Z.-B."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.19.767433 v1",
-   "primary_category": "developmental biology",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- The vitreous is the transparent gel that fills the large chamber behind the lens of the eye.\n- Organoids are small, three-dimensional tissue cultures grown from stem cells that mimic parts of an organ.\n- Pluripotent stem cells can develop into many cell types; here they are human cells made to form eye-like tissue.\n- Fibroblasts are connective-tissue cells that make structural proteins and scaffolding.\n- TGF-beta is a signaling protein that directs cell growth and specialization.\n- Transthyretin (TTR) is a protein that, when mutated, can misfold and build up as amyloid deposits; vitreous amyloidosis is a clouding of the vitreous caused by such deposits.\n- Mouse development data were used as a comparison, per the text.",
-    "difficulty": "research-level",
-    "one_liner": "The authors identify a fibroblast-rich \"growth edge\" in human and mouse vitreous development and use TGF-beta signaling to differentiate human pluripotent stem cells into centimeter-scale vitreous-like organoids that model a TTR-linked vitreous amyloidosis.",
-    "plain": "The vitreous is the clear, jelly-like filling of the eye that lets light reach the retina and helps keep the eye's pressure and shape stable. Scientists have not yet been able to rebuild it in the lab or repair it in the body. Here, the authors grew stem-cell-derived clumps of tissue that they call vitreous organoids, reaching about a centimeter in size, and report that they looked and behaved in ways similar to human vitreous.",
-    "why": "A lab model of the vitreous could help study how this tissue forms and how it fails, and may eventually inform repair strategies for eye diseases. The text reports that the organoids carried a disease-linked gene mutation and reproduced features of a patient condition, but whether this translates to treatment is not shown in the text, so its clinical reach remains uncertain."
-   },
-   "abstract": "The vitreous, the largest intraocular tissue, provides a transparent light path and maintains the intraocular homeostasis. The reconstitution of the vitreous in vitro or in vivo remains an unsolved biomedical challenge. Here, we discovered a common feature, the \"growth edge\", constituted primarily of fibroblasts and their secreted proteins in human and mouse vitreous development. By leveraging the transforming growth factor beta signaling, we then generated centimeter-scale vitreous-like organoids (VOs) through stepwise differentiation from human pluripotent stem cells (hPSCs). The VOs exhibited striking similarity to human vitreous in terms of physical transparency, vitreoretinal interface, molecular composition, biological profiles and regenerative transplantability. Lines of evidence supported that fibroblasts are the key cell hub for vitreous development. Finally, VOs with a transthyretin (TTR) mutation recapitulated the vitreous phenotypes of human patients with vitreous amyloidosis. Together, vitreous organoid technology opens avenues for future studies of human vitreous development, disease modeling, and regenerative therapeutics for a broad spectrum of human vitreoretinal diseases.",
    "source": "biorxiv"
   }
  ]

@@ -1,7 +1,67 @@
 {
  "slug": "bioengineering",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.18.775121",
+   "title": "De novo designed protein binders for programmable control of biomolecular condensates",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775121v1",
+   "authors": [
+    "Vu, D.-D.",
+    "Amhaz, S.",
+    "Lavagna, E.",
+    "Rakotomalala-lo, E.",
+    "Aera, V.",
+    "Plamont, M.-A.",
+    "Barducci, A.",
+    "Gueroui, Z.",
+    "Bonomi, M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.775121 v1",
+   "primary_category": "bioengineering",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "Computationally designed protein binders that target the interaction module of a phase-separating scaffold can be recruited into synthetic condensates in mammalian cells, where they tune condensate assembly and composition in a concentration- and affinity-dependent way.",
+    "plain": "Cells sometimes gather proteins into droplet-like clusters without a membrane, called condensates. This paper uses AI-guided protein design to create small binding proteins that grab onto the building blocks of synthetic condensates in human cell culture. The authors report that these binders can be pulled into the droplets and, at higher amounts, stop them from forming, and that attaching an RNA-binding piece lets them pull RNA into the droplets.",
+    "why": "It offers a genetically encodable way to control condensate formation and contents without redesigning the scaffold protein itself, which may matter for studying or steering cellular organization. The text reports the screening, single-cell and simulation work but gives no broader validation, so its wider significance is still uncertain.",
+    "background": "- Biomolecular condensates: droplet-like protein or RNA clusters that form inside cells without a membrane.\n- Phase separation: the physical process by which such droplets form, driven by many weak, repeated interactions.\n- Scaffold: the protein whose repeated interaction sites hold a condensate together.\n- Binder: a protein engineered to attach tightly to a specific target site.\n- De novo design: building proteins from scratch with computer tools rather than modifying natural ones.\n- Affinity maturation: computational or lab steps that tighten a binder's grip on its target.\n- Coarse-grained simulation: a simplified computer model that represents groups of atoms as single beads to study large assemblies.\n- Client: a molecule that enters a condensate without driving its formation.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Controlling the molecular interactions that drive biomolecular condensation offers opportunities to manipulate cellular organization. Here, we demonstrate how de novo designed protein binders can regulate the assembly and composition of synthetic biomolecular condensates in mammalian cells. Using AI-guided protein design and in silico affinity maturation, we generated binders targeting the interaction module of the phase-separating scaffold and experimentally screened 60 candidates. Designed binders were recruited to condensates and suppressed their formation in a concentration- and affinity-dependent manner. Single-cell analysis revealed a transition from client-like recruitment at low binder concentrations to inhibition of condensate formation at higher concentrations. Ultra coarse-grained simulations showed how binders enrich within condensates and disrupt the multivalent network by competing for scaffold interaction sites. Furthermore, coupling designed binders to an RNA-binding domain enabled selective RNA recruitment to condensates. Our work establishes genetically encodable molecular regulators for programming condensate assembly and composition without redesigning the underlying scaffold.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.11.773199",
+   "title": "Comparison of conditionally important genes for aerobic and anaerobic growth of Shewanella oneidensis MR-1",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773199v1",
+   "authors": [
+    "Felgate, H.",
+    "Sims, L.",
+    "Dawson, R. A.",
+    "Bastkowski, S.",
+    "Clarke, T.",
+    "Yasir, M.",
+    "Hill, C.",
+    "Turner, A. K.",
+    "Charles, I. G.",
+    "Lloyd, J. R.",
+    "Webber, M. A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.11.773199 v1",
+   "primary_category": "bioengineering",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "A TraDIS-Xpress transposon mutant screen of Shewanella oneidensis MR-1 grown aerobically versus anaerobically (fumarate-reducing) identifies a shared core of 291 essential genes plus condition-specific sets, highlighting hemN and hemF as conditionally essential coproporphyrinogen III oxidases.",
+    "plain": "Researchers wanted to know which genes the bacterium Shewanella oneidensis needs to survive with and without oxygen. They built two large pools of mutant bacteria, each with random gene disruptions, and grew one pool in oxygen and one without, then checked which disrupted genes were lost. They found 291 genes needed in both conditions, and many others needed only in one, including two versions of an enzyme step that each matter only in one oxygen setting.",
+    "why": "The work gives a map of how this electron-transferring microbe, which is studied for bioremediation and bioelectrical uses, adapts to oxygen. It also shows that the growth conditions used to prepare a mutant library change which genes appear important, which matters for interpreting similar experiments. The text does not say how these findings will be applied beyond this organism.",
+    "background": "- Shewanella oneidensis MR-1: a bacterium that can move electrons to metal compounds outside its cells.\n- Transposon mutant library: a large pool of cells, each with one random gene knocked out, used to test which genes are needed for growth.\n- TraDIS-Xpress: a sequencing method that counts how many mutants survive, so missing counts flag essential genes.\n- Essential gene: a gene whose disruption prevents growth under the conditions tested.\n- Aerobic vs anaerobic: growth with oxygen vs without it; fumarate is used as an alternative electron acceptor in the anaerobic condition.\n- Coproporphyrinogen III oxidase: an enzyme in the pathway that makes heme-related compounds; hemN works without oxygen and hemF needs oxygen.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Shewanella oneidensis is of great interest for biotechnological research due to its metabolic versatility and extracellular electron transfer capabilities that can be harnessed for bioremediation, metal biorecovery and bioelectrical applications. To help develop new tools to dissect the physiology of this model organism, we describe the generation and interrogation of two TraDIS-Xpress libraries (dense transposon mutant libraries with outward-facing promoters included in the transposon), one prepared under aerobic conditions and one under anaerobic, fumarate reducing conditions. This analysis identified a core set of 291 genes predicted to be essential in both conditions, with a further 52 genes predicted as uniquely essential in the aerobic library and 65 uniquely essential to the anaerobically produced library. Many pathways were involved in aerobic and anaerobic metabolism by S. oneidensis MR-1 for which the conditional importance of the requisite genes changed in each library according to the subsequent growth conditions. This conditional essentiality was typified by two coproporphyrinogen III oxidases, hemN (oxygen-independent) and hemF (oxygen-dependent), which were essential under anaerobic and aerobic library conditions and non-essential under the opposing conditions. Additionally, we observed that each mutant library was better adapted to its original preparation condition and there was a fitness cost when grown in the opposing condition. As well as informing how Shewanella survives in the presence and absence of oxygen this work also shows how appropriate library preparation conditions are essential to correctly interpreting the relative importance of genes during transposon mutagenesis experiments.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.17.774826",
    "title": "Programmable Color and Optical Function in Engineered Living Materials",
@@ -17,12 +77,12 @@
    "primary_category": "synthetic biology",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "MOSAIC is a platform in which engineered E. coli co-produce structural protein fibers and fluorescent proteins, yielding living materials with 30 programmable colors, energy transfer, multicolor light emission, and QR-code-readable biosensing.",
-    "plain": "Most manufactured objects get their color from added dyes or paints, which can be costly for the environment. This paper describes a way to make a living material whose color comes from the material's own cells: bacteria are genetically programmed to build the material's protein fibers and, at the same time, make glowing proteins that tint it. By mixing strains of bacteria in set ratios, the authors report producing 30 distinct colors.",
-    "why": "It shows that color can be set by genetic instructions rather than added chemicals, and the text reports extra optical functions such as light transfer between glowing molecules and smartphone-readable sensing. Possible uses are sensors and self-coloring materials, but the text does not establish any practical application beyond the lab demonstrations.",
+    "ai": true,
     "background": "- Engineered Living Materials (ELMs): materials made partly of living microbes that are programmed to grow or assemble structures.\n- Engineered E. coli: a common lab bacterium given custom genes by researchers.\n- Fluorescent proteins: proteins that absorb light of one color and re-emit another; they are genetically encoded, so cells can make them.\n- Energy transfer between fluorophores: one glowing molecule passes its absorbed energy to a neighbor, which shifts the color seen.\n- Bioluminescence: light produced by living chemistry, as in fireflies or some bacteria.\n- Co-culture: growing two or more strains together; mixing ratios changes the overall output.\n- QR code biosensing: a sensor whose response is encoded as a QR-code pattern that a phone camera can read.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "MOSAIC is a platform in which engineered E. coli co-produce structural protein fibers and fluorescent proteins, yielding living materials with 30 programmable colors, energy transfer, multicolor light emission, and QR-code-readable biosensing.",
+    "plain": "Most manufactured objects get their color from added dyes or paints, which can be costly for the environment. This paper describes a way to make a living material whose color comes from the material's own cells: bacteria are genetically programmed to build the material's protein fibers and, at the same time, make glowing proteins that tint it. By mixing strains of bacteria in set ratios, the authors report producing 30 distinct colors.",
+    "why": "It shows that color can be set by genetic instructions rather than added chemicals, and the text reports extra optical functions such as light transfer between glowing molecules and smartphone-readable sensing. Possible uses are sensors and self-coloring materials, but the text does not establish any practical application beyond the lab demonstrations."
    },
    "abstract": "Nearly every manufactured object is colored, yet almost none produces its own color. Instead, color is introduced through dyes, pigments, or coatings, often at substantial environmental cost. Living organisms work differently, generating optical properties from genetically encoded molecules assembled as they grow. Engineered Living Materials (ELMs) could, in principle, do the same, but existing approaches have limited color diversity, lack direct genetic coupling between material assembly and coloration, and primarily rely on optical absorption or scattering. This work introduces MOSAIC (Multicolor Optics and Structure Assembled In Cells), a platform in which a genetic program in Escherichia coli co-produces the protein fibers that build the material and the fluorescent proteins that color it. Through single and fused fluorescent proteins, combined with strain co-cultures at defined ratios, MOSAIC generates 30 distinct colors. Beyond coloration, these materials support energy transfer between fluorophores, autonomous multicolor light emission when combined with bioluminescent bacteria, and analyte-responsive, smartphone-readable QR-code-based biosensing. Together, these capabilities establish color as a programmable property of ELMs, creating opportunities to integrate optical functions with other genetically encoded material properties.",
    "source": "biorxiv"
@@ -40,12 +100,12 @@
    "primary_category": "synthetic biology",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper tests whether short miRNA396 target sequences added to developmental regulator gene cassettes can tune their expression to improve plant regeneration without causing developmental defects in Nicotiana benthamiana and citrus.",
-    "plain": "Getting new genes into plants often depends on coaxing cells to regrow into whole shoots, and the helper genes that help with this can cause malformed growth if they stay switched on all the time. The authors report a way to keep those helper genes in check by adding short sequence tags that the plant's own small RNA machinery recognizes and uses to lower the gene's activity. In their tests, this reduced the unwanted defects while increasing the number of regenerated shoots in tobacco-relative and citrus plants.",
-    "why": "Regeneration is a known bottleneck in plant transformation, so a control method that needs only small sequence changes, rather than re-optimizing promoters for each species, could be useful for crop engineering. The text is a short abstract, so details of the results and how broadly the approach works are not visible here.",
+    "ai": true,
     "background": "- Plant transformation: inserting new genetic material into plant cells, then regrowing them into whole plants.\n- Regeneration bottleneck: many plant species and varieties regenerate poorly, limiting how many engineered plants can be produced.\n- Developmental regulator genes: genes that steer growth and cell fate; they can boost regeneration but cause defects when always on.\n- Promoters: DNA switches that control how strongly and where a gene is expressed; existing fixes (inducible or tissue-specific promoters, recombinase excision) must be tuned for each species.\n- microRNA (miRNA): short RNA molecules that bind matching sequences in messenger RNA and reduce its activity; miRNA396 is one such plant molecule.\n- Nicotiana benthamiana: a tobacco relative widely used as a lab model; citrus is a fruit tree crop.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "The paper tests whether short miRNA396 target sequences added to developmental regulator gene cassettes can tune their expression to improve plant regeneration without causing developmental defects in Nicotiana benthamiana and citrus.",
+    "plain": "Getting new genes into plants often depends on coaxing cells to regrow into whole shoots, and the helper genes that help with this can cause malformed growth if they stay switched on all the time. The authors report a way to keep those helper genes in check by adding short sequence tags that the plant's own small RNA machinery recognizes and uses to lower the gene's activity. In their tests, this reduced the unwanted defects while increasing the number of regenerated shoots in tobacco-relative and citrus plants.",
+    "why": "Regeneration is a known bottleneck in plant transformation, so a control method that needs only small sequence changes, rather than re-optimizing promoters for each species, could be useful for crop engineering. The text is a short abstract, so details of the results and how broadly the approach works are not visible here."
    },
    "abstract": "Plant transformation remains heavily bottlenecked by tissue regeneration inefficiencies. While the use of developmental regulatory gene cassettes has been shown to improve regeneration, when constitutively expressed they can cause developmental defects. Existing remedies such as the use of inducible or tissue-specific promoters, or recombinase-mediated excision are effective but must be optimized in every new species. To resolve this problem, cassettes with encoded miRNA396 target sequences leverage the native transcript regulation machinery for expression control. This system for controlled developmental gene expression successfully suppressed phenotypic defects while boosting regenerated shoot production in both Nicotiana benthamiana and citrus. By only requiring short recognition sequence changes, these encoded miRNA targets thus present a more adaptable method to control expression of developmental regulatory genes.",
    "source": "biorxiv"
@@ -1632,55 +1692,6 @@
     "why": "Separating what a cell looks like from what it is doing inside is a central problem in studying cell variation, and this workflow tries to connect the two in the same cells. The text does not report how broadly the approach has been tested, so its wider usefulness remains to be seen."
    },
    "abstract": "Integrated single-cell analysis linking time-resolved cellular phenotypic dynamics with gene expression is essential for understanding cellular heterogeneity but remains technically challenging. Here, we report a dual photoresponsive hydrogel that combines a photoactivatable cell-trapping material with a photodegradable hydrogel, enabling light-directed single-cell capture, time-resolved imaging, and the on-demand release of selected cells for downstream gene expression analysis. This approach allows cells to be arrayed at a high density with uniform spacing, facilitating high-throughput monitoring of morphological dynamics. Cells exhibiting phenotypes of interest can be precisely retrieved by localized hydrogel degradation induced by secondary light irradiation and subsequently subjected to single-cell gene expression analysis. Using this workflow in combination with high-throughput real-time image processing technology, we directly link dynamic morphological features to gene expression and demonstrated the ability of the workflow to examine transcriptional alterations associated with invasive cancer cell behavior.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.19.767880",
-   "title": "Mass Transfer Formulations Shape Oxygen Transport and Tissue Oxygenation in Microvascular Networks",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767880v1",
-   "authors": [
-    "Stievano, G.",
-    "Campbell-Pitt, D.",
-    "Barra, G.",
-    "Koch, T.",
-    "Schmid, F."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.19.767880 v1",
-   "primary_category": "bioengineering",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- Microvascular network: the web of very small blood vessels (capillaries and nearby vessels) that delivers oxygen to tissue.\n- Hematocrit: the fraction of blood volume made up of red blood cells; low hematocrit means fewer red cells carrying oxygen.\n- Partial pressure of oxygen (PO2): a measure of how much oxygen is available, in mmHg; low values indicate hypoxia.\n- Mass transfer coefficient: a parameter describing how quickly oxygen passes between compartments (red cells, plasma, tissue).\n- Single-flux vs double-flux: whether oxygen exchange goes only through plasma to tissue, or also directly from red cells to tissue.\n- Sensitivity analysis: testing how much results change when an input assumption is varied.",
-    "difficulty": "research-level",
-    "one_liner": "A computational study comparing how different mass transfer coefficient formulations for oxygen exchange between red blood cells, plasma and tissue, including a direct red-cell-to-tissue flux, change predicted tissue oxygenation in realistic cerebral microvascular networks.",
-    "plain": "Brain tissue needs a steady supply of oxygen, which travels through tiny blood vessels and leaks out into surrounding tissue. This paper builds a computer model of oxygen moving through a realistic network of these small vessels, checks it against in vivo measurements, and tests how the choice of equations for oxygen exchange changes the answer. The authors found that the exchange assumptions matter most when red blood cells are sparse and in the smallest vessels, where they shift predicted low-oxygen tissue areas and local oxygen levels.",
-    "why": "Predictions of how much oxygen reaches brain tissue depend on these modelling choices, so the results suggest that model assumptions can change conclusions about hypoxia (too little oxygen). The text does not describe applications beyond model evaluation, so its practical impact is uncertain."
-   },
-   "abstract": "Continuous oxygen delivery is essential for cerebral tissue function, yet its local supply characteristics remain incompletely understood. Quantifying oxygen transport in microvascular networks (MVNs) requires a physiologically consistent description of oxygen exchange between vascular compartments via mass transfer coefficients (MTCs). We investigate how different MTC formulations influence oxygen availability and hypoxic burden in realistic MVNs, and whether they produce relevant local differences in tissue oxygenation. A multicompartment oxygen transport model describing exchange between red blood cells (RBCs), plasma, and tissue in realistic MVNs was developed and evaluated against in vivo measurements. Three RBC-plasma MTC formulations were compared: constant, hematocrit-dependent, and hematocrit- and saturation-dependent. Additionally, a double-flux formulation incorporating a direct RBC-to-tissue flux was compared with standard single-flux formulations. Global tissue oxygen distributions were comparable across RBC-plasma MTC formulations, but hematocrit- and saturation-dependent MTC formulations predicted larger hypoxic tissue fractions. The largest differences occurred under low hematocrit, with local plasma oxygen partial pressure PO2 differing by {approx}6 mmHg along representative vascular paths. Introducing the direct RBC-tissue exchange reduced tissue PO2 at low hematocrit and enhanced it at high hematocrit, with the largest differences observed in small vessels. Sensitivity analysis revealed that RBC oxygen diffusivity can alter the double-flux effect magnitude. MTC assumptions substantially influence predicted oxygen availability and hypoxic burden, particularly under low-hematocrit conditions and in small vessels, underlining the need for their accurate definition. The proposed model provides a basis for evaluating these effects, improving the interpretation of oxygen transport predictions in realistic MVNs.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.19.767909",
-   "title": "Affibody-conjugated hyaluronic acid hydrogels within collagen sponges enhance dose-dependent BMP-2-mediated bone formation and repair of critically sized femoral defects",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767909v1",
-   "authors": [
-    "Pacheco, Y. C.",
-    "Huang, A. J.",
-    "Willett, N. J.",
-    "Hettiaratchi, M. H."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.19.767909 v1",
-   "primary_category": "bioengineering",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- BMP-2 (bone morphogenetic protein-2): a signaling protein that tells cells to form bone.\n- Collagen sponge: a clinically used porous scaffold that carries BMP-2 but releases it quickly (\"burst release\").\n- Ectopic bone formation: bone growing where it is not wanted, such as soft tissue.\n- Hydrogel: a water-swollen network of polymer chains; crosslinking density controls how tightly the network is linked and how stiff it is.\n- Hyaluronic acid: a natural sugar polymer abundant in connective tissue.\n- Affibody: a small engineered protein that binds a specific target, here BMP-2.\n- Critically sized defect: a bone gap too large to heal on its own, used as a demanding test model.",
-    "difficulty": "research-level",
-    "one_liner": "A hydrazone-crosslinked, maleimide-functionalized hyaluronic acid hydrogel carrying BMP-2-binding affibodies, formed inside clinical collagen sponges, is tested for controlled BMP-2 retention and bone regeneration in ectopic and critically sized femoral defect models.",
-    "plain": "Doctors often use a protein called BMP-2 to help bones heal, but the collagen sponge that carries it tends to release it all at once, which can cause swelling and bone growth in the wrong places. This paper describes a new carrier made by growing a gel of hyaluronic acid (a natural sugar-based material found in the body) inside the collagen sponge, with small protein binders that hold BMP-2 in place. The authors report that the composite handled better in surgery, kept more BMP-2 than the sponge alone, and increased bone formation in animal tests.",
-    "why": "Controlling how long a bone-healing protein stays where it is put could reduce side effects of current treatments, and the design lets binding density be tuned separately from gel stiffness. The text reports animal results only, so whether this helps patients remains open."
-   },
-   "abstract": "Bone morphogenetic protein-2 (BMP-2) is a potent osteoinductive growth factor; however, its burst release from clinical collagen sponge carriers can cause inflammation and ectopic bone formation. Alternative delivery vehicles slow BMP-2 protein release through increased crosslinking density, which stiffens the polymer network and can restrict cell infiltration required for bone formation. Here, we introduce a BMP-2 delivery system in which a hyaluronic acid (HA) hydrogel containing BMP-2-specific affibodies is formed within clinically used collagen sponges to retain BMP-2 through protein-material affinity interactions rather than physical entrapment. We developed a maleimide functionalized, hydrazone crosslinked HA hydrogel such that affibody conjugation is chemically orthogonal to network formation, allowing affibody density to be varied independently of crosslinking density. Forming this hydrogel within a collagen sponge produced composite scaffolds with improved surgical handling and BMP-2 retention. Moreover, in vitro, composite scaffolds exhibited minimal swelling while retaining more BMP-2 than the collagen sponge alone. In vivo, composite scaffolds conjugated with BMP-2-specific affibodies improved ectopic mineralization in a BMP-2 dose-dependent manner. In a critically sized femoral defect, composite scaffolds with and without affibodies significantly increased bone volume relative to the collagen sponge. Thus, this composite scaffold effectively integrates the clinically used collagen sponge with a tunable HA hydrogel and BMP-2-specific affibodies to improve BMP-2-mediated bone regeneration and expand the use of naturally derived biomaterials for bone healing.",
    "source": "biorxiv"
   }
  ]

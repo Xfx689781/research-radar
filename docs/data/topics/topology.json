@@ -1,7 +1,51 @@
 {
  "slug": "topology",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.30495",
+   "title": "Homology inference via the Flood complex with random landmarks",
+   "url": "https://arxiv.org/abs/2612.30495",
+   "authors": [
+    "Francesco Conti",
+    "Eloy Mosig Garc\\'ia",
+    "Nicola Quercioli"
+   ],
+   "label": "arXiv:2612.30495v1",
+   "primary_category": "math.AT",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper analyzes the Flood complex built on randomly chosen landmarks from a point cloud, giving conditions for covering, persistent homology bounds in each degree, and a counterexample to a conjecture of Graf et al. in intermediate degrees for D≥3.",
+    "plain": "Researchers often need the overall shape of a large cloud of data points, such as a set of samples from a curved surface, but computing that shape directly is expensive. This paper studies a shortcut: pick a small random subset of the points as \"landmarks,\" build a simplified shape from them (the Flood complex), and ask how faithfully it reflects the shape of the full cloud. The authors give bounds on how many landmarks are needed and what the shortcut can and cannot guarantee.",
+    "why": "It gives theoretical guarantees for a practical method for estimating the holes and loops in large datasets, and it shows that one conjectured bound fails in some intermediate dimensions. The text does not say how these results compare with practical applications or other methods, so the wider significance is unclear from this summary alone.",
+    "background": "- Point cloud: a finite set of data points in space.\n- Topology and homology: a way to count holes and loops of different dimensions in a shape (Betti numbers count them).\n- Persistent homology: tracks which holes appear and disappear as you grow a scale parameter around the points.\n- Delaunay complex: a standard way to turn points into a simplicial shape (triangles, tetrahedra, and their higher analogues) based on nearest-neighbour regions.\n- Flood complex: a filtered version of the Delaunay complex of landmarks, where scale values depend on all the points, not just the landmarks.\n- Covering radius: the largest distance from any data point to its nearest landmark.\n- Positive reach: a condition on a smooth-like set that prevents it from folding back too sharply on itself.\n- Conjecture and counterexample: a proposed general claim and a specific case showing it is false.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The Flood complex, introduced by Graf et al. for computing the persistent homology of large point clouds, is a filtration of the Delaunay complex of a small set of landmarks, with filtration values that depend on the entire point cloud. We study its guarantees when the landmarks are drawn at random from the data. The probability that random landmarks cover the point cloud at a given scale is governed by the minimal mass of a ball of that scale, which leads to bounds on the number of landmarks needed. Once the landmarks cover the point cloud, the persistent Betti numbers of the Flood complex are bounded below by those of the point cloud in every degree, and above in degrees $0$ and $D-1$. When the data sample a set of positive reach, the homology of this set appears at a scale quadratic in the covering radius. Finally, we construct an open set of counterexamples to a conjecture of Graf et al., showing that our upper bounds cannot hold in intermediate degrees for dimension $D\\ge 3$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.27636",
+   "title": "Structure data of $S^1$-fibred nilBott manifolds",
+   "url": "https://arxiv.org/abs/2612.27636",
+   "authors": [
+    "Mayumi Nakayama"
+   ],
+   "label": "arXiv:2612.27636v1",
+   "primary_category": "math.GT",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper determines the holonomy group of S^1-fibred nilBott manifolds, showing it is an elementary abelian 2-group acting by signs on an adapted Lie algebra basis, and characterizes the realizable structure data (constants and signs) to compute Betti numbers.",
+    "plain": "This paper studies a family of smooth, closed geometric shapes (manifolds) built by stacking circle bundles over one another. The authors identify a finite symmetry pattern, the \"holonomy,\" that describes how these shapes twist, and they give the conditions that the numerical data describing them must satisfy. They also state when such data can actually be realized by a manifold, and note that this data can be used to compute Betti numbers, which count independent holes of each dimension.</plain>\n<parameter name=\"why\">The result gives a concrete, checkable way to pin down these manifolds by finite data, which matters for classifying them. The text does not indicate wider applications beyond this classification and the Betti number computation.</including>\n<parameter name=\"background\">[\"Manifold: a smooth space that locally looks like ordinary Euclidean space, such as a sphere or torus.\", \"Fibration / fibred manifold: a space built by attaching a fibre (here a circle, S^1) to every point of a base space.\", \"Nilmanifold and infra-nilmanifold: quotients of nilpotent Lie groups (groups built from repeated commutators), possibly further quotiented by a finite group.\", \"Fundamental group: a algebraic invariant recording the loops in a space; here it classifies these manifolds.\", \"Holonomy group: the group of symmetries describing how the geometry twists when you go around loops.\", \"Lie algebra and structure constants: the linear-algebra data encoding how the group multiplies infinitesimally.\", \"Betti numbers: integers counting independent holes in each dimension of a space.\"]",
+    "why": "",
+    "background": "",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "$S^1$-fibred nilBott manifolds are known to be diffeomorphic to infra-nilmanifolds, and hence to be classified by their fundamental groups. In this paper we determine the holonomy group of an $S^1$-fibred nilBott manifold. We show that the holonomy group is an elementary abelian $2$-group $(\\mathbb{Z}/2)^s$ with $0\\le s\\le n-1$, where $n=\\dim M$, and that it acts diagonally, by $\\pm1$, on a basis of the Lie algebra adapted to the tower of fibrations. We also give the conditions that the structure constants satisfy with respect to this basis. Together, the holonomy signs and the structure constants form the structure data of the manifold. Conversely, we show that a pair of structure constants and signs satisfying these conditions is realized by an $S^1$-fibred nilBott manifold if and only if the structure constants become rational after a suitable change of basis. Finally, we explain how these results can be used to compute the Betti numbers.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.31211",
    "title": "Topology of spatiotemporal trajectories",
@@ -17,12 +61,12 @@
    "primary_category": "math.AT",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper extends persistent homology to a 3-parameter setting, using sparse spatiotemporal persistence landscapes built from minimal presentations and Gröbner bases, and extends it to forest clouds for branching trajectories.",
-    "plain": "Persistent homology is a method that describes the shape of a data set at many scales, usually for static snapshots of space. This paper adds time as a third dimension, so the method can describe how the shape of moving things changes over time. The authors test it on synthetic examples, on simulated swarm data for parameter inference, and on cell-tracking data from a worm embryo.",
-    "why": "Many natural systems change shape over time, and static methods can miss that. The text reports that the fingerprint separates subtle temporal behaviors that static methods miss and improves prediction on simulated swarms versus single-parameter persistent homology. Its relevance to biology or other fields beyond these examples is not established by the text.",
+    "ai": true,
     "background": "- Persistent homology: a topological data analysis tool that tracks holes and loops in data as the observation scale changes.\n- Persistence landscapes: a way of turning persistence information into functions that machine learning methods can use.\n- Multiparameter persistence: an extension that tracks features across two or more scales at once, here space, time and a third parameter.\n- Gröbner bases and minimal presentations: algebraic tools used here to compress the representation.\n- Agent-based model: a simulation where many individual agents follow simple rules, such as a swarm.\n- Forest clouds: a structure the authors use to handle branching trajectories.\n- C. elegans: a small worm whose early embryo is often used as a model of development.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper extends persistent homology to a 3-parameter setting, using sparse spatiotemporal persistence landscapes built from minimal presentations and Gröbner bases, and extends it to forest clouds for branching trajectories.",
+    "plain": "Persistent homology is a method that describes the shape of a data set at many scales, usually for static snapshots of space. This paper adds time as a third dimension, so the method can describe how the shape of moving things changes over time. The authors test it on synthetic examples, on simulated swarm data for parameter inference, and on cell-tracking data from a worm embryo.",
+    "why": "Many natural systems change shape over time, and static methods can miss that. The text reports that the fingerprint separates subtle temporal behaviors that static methods miss and improves prediction on simulated swarms versus single-parameter persistent homology. Its relevance to biology or other fields beyond these examples is not established by the text."
    },
    "abstract": "Persistent homology (PH) is a tool in topological data analysis which describes the shape of data sets at multiple scales. While PH has been hugely successful, its applications have typically focused on static spatial behavior of natural systems. For real world applicability, it is often essential for data analytic tools to capture, simultaneously, dynamic and spatial behavior. Here we leverage recent theoretical developments in computational algebra and topology to implement a 3-parameter extension to PH that provides a comprehensive fingerprint of spatiotemporal data sets. We develop a sparse representation of spatiotemporal persistence landscapes based on minimal presentations and Gr\\\"obner bases, and extend the framework to forest clouds to accommodate branching trajectories. We illustrate this fingerprint on a range of synthetic examples, showing that it distinguishes subtle temporal behaviors that remain invisible to static methods. We then show how the fingerprint can be used in a machine learning context, to infer parameters of simulated swarm data from an agent-based model, improving predictive performance compared to single-parameter PH. Finally, we demonstrate its utility on real-world data by capturing the emergence of a sphere-like void in cell-tracking data of C. elegans embryogenesis.",
    "source": "arxiv"
@@ -38,12 +82,12 @@
    "primary_category": "math.GT",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper classifies which satellite knots in S^3 have a Seifert fibred 0-surgery, showing they are exactly connected sums of two torus knots T_{a,b} # T_{c,d} with ab + cd = 0, and that prime satellite knots never do.",
-    "plain": "The paper studies knots, which are closed loops tangled in three-dimensional space. For a knot, one can cut it out of space and glue the edges back in a twisted way, producing a new 3D shape; when that shape splits into circles nested in a neat, regular pattern (a \"Seifert fibred\" shape), the knot is said to have that property. The authors determine exactly which tangled knots of a certain complicated type (satellite knots) give this neat pattern, and find that the only candidates are pairs of simpler torus knots whose numerical labels satisfy a specific equation.",
-    "why": "The result gives a complete answer to a classification question for one class of knots, and it rules out an entire class (prime satellite knots) at once. The text does not indicate wider applications, so its broader significance beyond knot theory is unclear from this abstract alone.",
+    "ai": true,
     "background": "- Knot: a closed loop embedded in three-dimensional space, considered up to bending and stretching without cutting.\n- Torus knot T_{a,b}: a knot that winds around the surface of a doughnut (torus) in a regular way, labelled by two integers a and b.\n- Connected sum (#): a way of joining two knots into one knot by splicing them together.\n- Satellite knot: a knot built by wrapping a pattern knot around a companion knot inside a solid torus; \"prime\" means it cannot be split further as a connected sum.\n- Surgery on a knot: cutting out a tubular neighbourhood of the knot and regluing a solid torus with a chosen twist; the \"0-surgery\" is one specific such choice.\n- Seifert fibred: a 3D manifold that decomposes into circles fibring nicely over a surface, a highly structured shape.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper classifies which satellite knots in S^3 have a Seifert fibred 0-surgery, showing they are exactly connected sums of two torus knots T_{a,b} # T_{c,d} with ab + cd = 0, and that prime satellite knots never do.",
+    "plain": "The paper studies knots, which are closed loops tangled in three-dimensional space. For a knot, one can cut it out of space and glue the edges back in a twisted way, producing a new 3D shape; when that shape splits into circles nested in a neat, regular pattern (a \"Seifert fibred\" shape), the knot is said to have that property. The authors determine exactly which tangled knots of a certain complicated type (satellite knots) give this neat pattern, and find that the only candidates are pairs of simpler torus knots whose numerical labels satisfy a specific equation.",
+    "why": "The result gives a complete answer to a classification question for one class of knots, and it rules out an entire class (prime satellite knots) at once. The text does not indicate wider applications, so its broader significance beyond knot theory is unclear from this abstract alone."
    },
    "abstract": "We determine which satellite knots in $S^3$ admit a Seifert fibred $0$-surgery. We show that these are exactly the connected sums $T_{a,b} \\# T_{c,d}$ of two torus knots with $ab + cd = 0$, a family that contains the generalized square knots $T_{a,b} \\# T_{-a,b}$. In particular, the $0$-surgery along a prime satellite knot is never Seifert fibred.",
    "source": "arxiv"

@@ -1,7 +1,57 @@
 {
  "slug": "ml-theory",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.31098",
+   "title": "Fast INR Training by NTK Preconditioning without the NTK",
+   "url": "https://arxiv.org/abs/2612.31098",
+   "authors": [
+    "Ido Nitzan Hidekel",
+    "Dan Raviv"
+   ],
+   "label": "arXiv:2612.31098v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "Fourier-shell damping (FSD), a cheap gradient preconditioner that balances learning speed across signal frequencies for implicit neural representations by working in the Fourier basis, avoiding per-step NTK eigendecomposition.",
+    "plain": "Neural networks that represent images or video as continuous functions tend to learn coarse patterns quickly and fine details slowly. This paper proposes a way to speed up training by adjusting the update step per frequency band, using the known frequencies of the image grid instead of an expensive matrix calculation at every step. Reported results on image fitting say the method matches the final quality of a tuned Adam optimizer in under half the time, and it can be added to existing state-of-the-art models.",
+    "why": "Slow learning of fine detail is a practical bottleneck for representing high-resolution signals, and the paper offers a much cheaper alternative to existing spectral preconditioners, with its cost claims measured at specific resolutions. The text does not establish how well the gains carry over beyond the reported image, panorama and video experiments.",
+    "background": "- Implicit neural representation (INR): a neural network that takes coordinates (e.g., pixel positions) and outputs a value such as color, so the whole image is stored in the network's weights.\n- Spectral bias: the tendency of gradient-based training to fit low-frequency (smooth) patterns before high-frequency (sharp) detail.\n- Neural tangent kernel (NTK): a matrix describing how training on one data point affects predictions at others; its eigenvalues indicate how fast each direction is learned.\n- Preconditioning: rescaling gradient updates so that slow directions get larger steps, speeding convergence.\n- Fourier transform / frequency basis: a way of decomposing a signal into sine-wave components of different frequencies; FFT is the fast algorithm for this.\n- Jacobian-vector product: a forward-mode derivative computation that gives directional sensitivity without full backpropagation.\n- Adam: a standard adaptive gradient optimizer used as the baseline.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Implicit neural representations (INRs) learn fine detail slowly. Gradient training favors the large-eigenvalue directions of the network's neural tangent kernel (NTK), which typically correspond to low frequencies, so high frequencies are learned last, a phenomenon called spectral bias. Preconditioning the gradients can balance the NTK spectrum and speed up convergence, but current methods build and eigendecompose a sampled kernel at every step, which is expensive and grows quickly with resolution. To avoid this cost, we present Fourier-shell damping (FSD). Spectral bias concerns how fast each signal frequency is learned, and for INRs the frequencies are known in advance from the domain. FSD therefore needs no NTK eigenvectors. It measures only the network's NTK rate in each frequency band, with backward passes or, in its forward-mode variant FSD-J, with Jacobian-vector products, and balances convergence in the frequency basis with two FFTs, leaving the network unchanged. In image fitting, FSD-J reaches tuned Adam's final quality in under half the time on every architecture, up to 8x faster, and beats the baseline, Inductive Gradient Adjustment (IGA), on all of them for at most 10% extra cost per step. FSD is a cheap add-on to state-of-the-art INRs such as FINER and FR-INR, at least halves the training time of panoramas and video, and at 6.3 megapixels one FSD step costs a sixth of an IGA step. Code will be released.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29711",
+   "title": "ACS-Boot: Efficient Randomized Smoothing for Robustness Certification on Resource-Constrained Edge Devices",
+   "url": "https://arxiv.org/abs/2612.29711",
+   "authors": [
+    "Miao Lin",
+    "Junrui Zhang",
+    "Jian Li",
+    "Feng Yu",
+    "Lusi Li",
+    "Chunsheng Xin",
+    "Hongyi Wu",
+    "Rui Ning"
+   ],
+   "label": "arXiv:2612.29711v1",
+   "primary_category": "cs.CR",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper proposes ACS-Boot, a bootstrap-based confidence interval that replaces the Clopper-Pearson interval in randomized smoothing certification, reducing the Monte Carlo sample count needed for comparable l2 robustness guarantees on MNIST, CIFAR-10, ImageNet, and edge devices.",
+    "plain": "Some AI models can be fooled by tiny, deliberately crafted changes to their input, such as a few altered pixels. Randomized smoothing is a method that gives a mathematically provable guarantee that a model's answer will not flip within a certain size of change, but it needs many random test runs, which is slow on small devices. The authors propose a different statistical interval, called ACS-Boot, that gets a comparable guarantee with far fewer runs.",
+    "why": "Certified robustness is usually too expensive for phones and small boards, so a cheaper certification step could matter for deploying safer models on-device. The text reports up to 20 times fewer samples and 20 to 24 times faster inference on benchmarks, and about 10 times fewer samples on a Raspberry Pi and Google Pixel phones; these are the authors' reported results and I have not checked them against the full paper.",
+    "background": "- Adversarial attack: a small, deliberate change to an input that makes a model give a wrong answer.\n- Certified robustness: a provable guarantee that no change within a set size can alter the prediction.\n- Randomized smoothing: classify many noisy copies of an input and take the majority vote; the vote statistics yield a guaranteed safe radius.\n- Monte Carlo sampling: estimating a quantity by repeated random trials; more trials give a more precise estimate but cost more time.\n- Confidence interval: a range that likely contains the true probability; the Clopper-Pearson interval is the conventional, conservative choice here, and ACS-Boot is a tighter alternative.\n- Bootstrap: a resampling technique for estimating uncertainty from data.\n- l2 perturbation: a change measured by overall Euclidean size across all input values.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Randomized smoothing (RS) is a widely adopted certified defense offering provable robustness against adversarial attacks. Its plug-and-play nature, which requires only black-box access to the model, makes it well suited for protecting compressed and compiled models deployed on on-device platforms. However, its computational expense due to extensive Monte Carlo (MC) sampling limits practical deployment on resource-constrained platforms. We address this limitation by introducing the Agresti-Coull Style Studentized Bootstrap (ACS-Boot) interval, a computationally efficient alternative to the conventional Clopper-Pearson interval used in RS. ACS-Boot significantly reduces the sample complexity required to achieve comparable robustness guarantees, enabling certification at substantially lower cost. Experiments on MNIST, CIFAR-10, and ImageNet demonstrate that ACS-Boot maintains robust certification accuracy while cutting sample numbers by up to 20 times, achieving inference speed-ups of 20-24 times. Notably, under equal sampling budgets, ACS-Boot certifies up to 34\\% larger $\\ell_2$ perturbations, especially in low-sample regimes. We also provide theoretical insights into how the certified radius scales with sample size. Moreover, we validate ACS-Boot on edge and mobile devices, including Raspberry Pi and Google Pixel smartphones, achieving comparable certification accuracy with 10 times fewer samples and up to 10-fold faster inference, highlighting its real-world deployability.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.30058",
    "title": "Reflected Fenchel-Young Conformal Calibration for Decision-Aware Contextual Robust Optimization",
@@ -15,12 +65,12 @@
    "primary_category": "stat.ML",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper proposes reflected Fenchel-Young conformal scores to calibrate regret for contextual robust optimization with linear objective uncertainty, avoiding the self-recovering decision problem of naive regret calibration and reporting a master-pricing algorithm with optimality certificates.",
-    "plain": "When a model predicts future costs or returns and a planner must pick a decision under that uncertainty, a common tool draws a safety margin around the predictions. Standard margins can grow because of prediction errors that would not change the best decision at all, making the plan overly cautious. This paper instead measures how much a chosen decision loses compared with the best one in hindsight, and shows that the naive version of this idea has a flaw: it simply returns the original decision. The authors' fix, a 'reflected' scoring rule, is reported to give a decomposition of the loss and finite-sample coverage guarantees, with experiments on portfolio and solar-grid allocation.",
-    "why": "It targets a concrete source of excess conservatism in data-driven planning, where uncertainty sets are often larger than needed. It connects conformal prediction (distribution-free calibration) with decision-focused learning and robust optimization; the text itself does not say how broadly the method would transfer beyond the reported experiments.",
+    "ai": true,
     "background": "- Conformal prediction: a way to build prediction sets with finite-sample coverage guarantees using held-out calibration data.\n- Robust optimization: choosing a decision that performs well against the worst case within an uncertainty set.\n- Contextual optimization: uncertainty is predicted from side information (features) before a decision is made.\n- Regret: the extra cost of a chosen decision relative to the best decision in hindsight.\n- Fenchel-Young loss: a convex-analysis-based loss that measures how suboptimal a decision is under a predicted objective.\n- Linear objective uncertainty: the cost is a linear function of an uncertain vector.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes reflected Fenchel-Young conformal scores to calibrate regret for contextual robust optimization with linear objective uncertainty, avoiding the self-recovering decision problem of naive regret calibration and reporting a master-pricing algorithm with optimality certificates.",
+    "plain": "When a model predicts future costs or returns and a planner must pick a decision under that uncertainty, a common tool draws a safety margin around the predictions. Standard margins can grow because of prediction errors that would not change the best decision at all, making the plan overly cautious. This paper instead measures how much a chosen decision loses compared with the best one in hindsight, and shows that the naive version of this idea has a flaw: it simply returns the original decision. The authors' fix, a 'reflected' scoring rule, is reported to give a decomposition of the loss and finite-sample coverage guarantees, with experiments on portfolio and solar-grid allocation.",
+    "why": "It targets a concrete source of excess conservatism in data-driven planning, where uncertainty sets are often larger than needed. It connects conformal prediction (distribution-free calibration) with decision-focused learning and robust optimization; the text itself does not say how broadly the method would transfer beyond the reported experiments."
    },
    "abstract": "Conformal prediction is commonly used to construct uncertainty sets for contextual robust optimization. However, residual-based calibration can enlarge these sets in response to prediction errors that do not affect the optimal decision, inducing unnecessary conservatism. This motivates calibrating the regret of the nominal decision directly. However, we show that, under regularity conditions, minimizing worst-case regret over the resulting regret set uniquely recovers the nominal decision, so robust optimization leaves the decision unchanged. We address this limitation using reflected Fenchel-Young (FY) conformal scores for convex optimization with linear objective uncertainty. The score provides a richer characterization of decision performance, admitting an exact decomposition into nominal regret, the suboptimality of the hindsight optimizer under the prediction, and a reflected stability gap. Split conformal calibration gives finite-sample marginal guarantees. We further characterize when the calibrated set improves worst-case regret and develop a master--pricing algorithm with optimality certificates. Experiments confirm the predicted self-centering phenomenon and show that reflected FY refinement improves decision quality over residual-based robust baselines in portfolio and real-data solar-grid allocation problems.",
    "source": "arxiv"
@@ -36,12 +86,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "A sample-complexity analysis of learning human pose from millimeter-wave radar under occlusion and speckle, giving minimax and Bayes rates for how distribution shift propagates through a conditional prior, with exact Bayes computations on real poses and checks on two public mmWave datasets.",
-    "plain": "The paper studies how a radar system that estimates a person's body pose can go wrong when the people it sees change but the sensor does not. Some body parts are hidden by the pose itself, so the estimator has to fill them in from what it learned earlier, and that borrowed guess can carry errors into the new setting. The authors give theoretical rates for how much extra unlabelled data or signal strength is needed to control this error.",
-    "why": "Radar pose sensing is used where cameras are unsuitable, and the paper ties the cost of distribution shift to concrete quantities such as target data size and signal-to-noise ratio. The text reports agreement between exact Bayes computations and trained networks on public datasets, but I cannot judge from the text alone how broadly these results carry beyond the Gaussian setting it analyses.",
+    "ai": true,
     "background": "- Minimax risk: the worst-case error an estimator can guarantee over a class of possible problems.\n- Bayes risk: the best achievable average error when a prior over the unknowns is known.\n- Sample complexity: how much data is needed to reach a target accuracy.\n- Conditional prior: the expected distribution of hidden body parts given the visible ones.\n- Millimeter-wave radar: radio waves at very short wavelengths used to sense objects and people.\n- Speckle and scintillation: random interference fluctuations in the reflected signal.\n- Occlusion and self-masking: parts of the body blocked from the sensor by the body's own pose.\n- Signal-to-noise ratio (dB): a logarithmic measure of signal strength relative to noise; 3 dB roughly doubles power.\n- Lower-tail exponent: a measure of how often the signal falls to very weak levels.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A sample-complexity analysis of learning human pose from millimeter-wave radar under occlusion and speckle, giving minimax and Bayes rates for how distribution shift propagates through a conditional prior, with exact Bayes computations on real poses and checks on two public mmWave datasets.",
+    "plain": "The paper studies how a radar system that estimates a person's body pose can go wrong when the people it sees change but the sensor does not. Some body parts are hidden by the pose itself, so the estimator has to fill them in from what it learned earlier, and that borrowed guess can carry errors into the new setting. The authors give theoretical rates for how much extra unlabelled data or signal strength is needed to control this error.",
+    "why": "Radar pose sensing is used where cameras are unsuitable, and the paper ties the cost of distribution shift to concrete quantities such as target data size and signal-to-noise ratio. The text reports agreement between exact Bayes computations and trained networks on public datasets, but I cannot judge from the text alone how broadly these results carry beyond the Gaussian setting it analyses."
    },
    "abstract": "Millimeter-wave radar senses human pose through information that is heterogeneous across body parts, intermittent across frames, and erased by the pose itself through occlusion. An estimator trained on such data borrows the parts that it cannot measure from the training prior, and when the population changes while the sensor does not, the change reaches these parts through two channels: the shrinkage bias of the visible parts, propagated through the conditional prior, and a change of the conditional prior itself. For Gaussian priors, the propagated bias is unavoidable in the minimax sense without target data, and its minimax regret is the product of a propagation factor of order ({\\sigma}2)\\b{eta}J , where \\b{eta}J < 2 is the lower-tail exponent of the information and {\\sigma}2 the noise level, and an estimation factor of order 1/N in the number of unlabelled target observations; halving it costs either twice the target data or 3.01/\\b{eta}J dB of signal-to-noise ratio. Under self-masking erasure, a further component, the price of self-masking, depends on neither. The same information profile sets the Bayes risk, which decays as {\\sigma}2 min(\\b{eta},mT,1) in terms of the lower tails of the pose-dependent gain and of the scintillation over T looks. Exact Bayes computations on real poses reproduce these rates, and on two public mmWave datasets trained networks apply the source conditional prior to their own visible estimates, with an excess risk that grows with the noise level at a rate comparable to that of the risk.",
    "source": "arxiv"

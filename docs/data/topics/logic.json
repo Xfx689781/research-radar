@@ -1,7 +1,50 @@
 {
  "slug": "logic",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.30458",
+   "title": "Resolution of Yates's Problem: minimal degrees without strong minimal covers",
+   "url": "https://arxiv.org/abs/2612.30458",
+   "authors": [
+    "Keshav Srinivasan"
+   ],
+   "label": "arXiv:2612.30458v1",
+   "primary_category": "math.LO",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper answers Yates's Problem negatively by constructing a hyperimmune-free minimal Turing degree with the cupping property, so it has no strong minimal cover, and gives a Lean formalization of the proof.",
+    "plain": "This is about a long-standing question in computability theory, the study of what can and cannot be computed. The question, known as Yates's Problem, asks whether every \"minimal\" level of computational difficulty has a matching \"strong minimal cover\" one step above it. The authors show the answer is no, by building a specific example, and they also state that the full proof has been checked by computer in the Lean proof assistant.",
+    "why": "Yates's Problem is described in the text as one of the oldest open problems in its area, so settling it is a notable result within computability theory. The machine-checked Lean formalization, which the text says uses no extra axioms, is a further point of interest for anyone interested in verified mathematics; the text does not discuss wider applications.",
+    "background": "- Turing degree: a measure of how hard a set of numbers is to compute, where two sets are equivalent if each computes the other.\n- Minimal degree: a nonzero difficulty level with nothing strictly between it and zero.\n- Cover and strong minimal cover: a higher level b covers a if nothing lies strictly between them; a strong minimal cover is a special, stronger version of this.\n- Cupping property: a level can be \"cupped\" up to a higher target by combining it with some other level.\n- Hyperimmune-free: a technical restriction on how fast a set can grow relative to computable functions.\n- Perfect tree and paths: a branching structure of infinite sequences; each infinite path encodes a set.\n- Lean: a proof assistant, a program that checks mathematical proofs mechanically.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Yates's Problem, one of the oldest open problems in computability theory, asks whether every minimal Turing degree has a strong minimal cover. We answer Yates's Problem negatively, by constructing a hyperimmune-free minimal Turing degree $\\mathbf{a}$ with the cupping property. In particular, $\\mathbf{a}$ has no strong minimal cover. The construction produces a set $A$ of degree $\\mathbf{a}$ and an $A$-computable perfect tree on which the paths comparable with $A$ are precisely the paths of degree $\\mathbf{a}$. Any two distinct paths together compute $A$. The main step is to arrange that a new truth-table choice of directions codes $A$ along the resulting path, while preserving the ability to diagonalize on the other paths. For any prescribed $\\mathbf{d}\\geq\\mathbf{0}''$ we can arrange $\\mathbf{a}''=\\mathbf{a}\\vee\\mathbf{0}''=\\mathbf{d}$. We give an end-to-end formalization of this proof in Lean with no extra axioms.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.31200",
+   "title": "A characterization of quantum logics admitting simultaneous extensions of states",
+   "url": "https://arxiv.org/abs/2612.31200",
+   "authors": [
+    "Dominika Bure\\v{s}ov\\'a",
+    "Jan \\v{S}evic"
+   ],
+   "label": "arXiv:2612.31200v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper shows that, for an orthomodular poset (quantum logic), every well-conditioned pair of states on two Boolean subalgebras extends simultaneously to a state on the whole logic exactly when the logic is 0–1 distinguishing, settling a conjecture from the authors' earlier work.",
+    "plain": "The paper studies when two partial \"probability\" assignments, each defined on a different piece of a quantum-style logic, can be combined into one assignment on the whole logic. It gives an exact condition: this is always possible (for pairs that are compatible in a stated sense) precisely when the logic can tell any two non-nested statements apart using some state. The authors prove this in full, extending earlier results that only covered logics with enough two-valued states.",
+    "why": "Extending states is a basic question about what quantum probabilities can be consistently assembled from partial information, so a clean iff characterization is of interest to researchers in quantum logic and foundations. The text also says the finite case reduces to a classical result from graph theory (Gale's supply–demand theorem), and it gives a new proof of a classical Boolean measure result; beyond that, the text does not say what further applications are expected.",
+    "background": "- Quantum logic (orthomodular poset): a generalization of classical logic in which not every pair of propositions is compatible, as in quantum mechanics.\n- Boolean subalgebra: a piece of the logic that behaves like ordinary classical logic.\n- State: an assignment of probabilities to the propositions of the logic, respecting its structure.\n- Extension: a state on the whole logic that agrees with a given state on a smaller piece.\n- Well-conditioned pair: the two partial states do not contradict each other on any proposition comparable across the two pieces.\n- Two-valued (set-representable) states: states that give only 0 or 1, the classical case.\n- Gale's supply–demand theorem / Hall's condition: a classical combinatorial result on when a bipartite graph can be matched or supplied, used here as a tool.\n- Compactness: a limiting argument that extends a finite-case result to infinite logics.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $L$ be a quantum logic (an orthomodular poset), let $A$ and $B$ be Boolean subalgebras of $L$, and let $s_1$ and $s_2$ be states on $A$ and $B$, respectively. A state $s$ on $L$ extending both $s_1$ and $s_2$ can only exist if the pair $s_1,s_2$ is \\emph{well conditioned}, i.e.\\ $s_1(a)\\le s_2(b)$ whenever $a\\in A$, $b\\in B$ and $a\\le b$. We prove that every well-conditioned pair of states admits a simultaneous extension over $L$ if and only if $L$ is \\emph{$0$--$1$ distinguishing}, that is, for any $u,v\\in L$ with $u\\not\\le v$ there is a state $s$ on $L$ with $s(u)=1$ and $s(v)=0$. This settles a conjecture from our earlier work, where the sufficiency was established only for logics with a rich supply of two-valued states (equivalently, for set-representable logics). The proof reduces the finite case to Gale's supply--demand theorem for bipartite graphs, in which Hall's condition turns out to be exactly the well-conditioning, and passes to the general case by compactness of the state space. As a by-product we obtain a new proof of the classical Boolean result on simultaneous extensions of finitely additive measures.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.30913",
    "title": "The Parametricity Axiom",
@@ -13,12 +56,12 @@
    "primary_category": "cs.LO",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper proposes adding a single general parametricity axiom to dependent type theories and proof assistants, arguing it yields parametricity results (such as automatic naturality and correct impredicative encodings) via elementary internal reasoning, with models in toposes and related categories.",
-    "plain": "Programming languages and logics often use \"polymorphic\" functions, which work the same way no matter what type they are applied to. This paper proposes handling the key property of such functions, called parametricity, by adding one general rule (an axiom) to the underlying logical system, rather than building it in piece by piece. The author reports that this single rule lets many such results be derived inside the system with ordinary reasoning.",
-    "why": "It offers a single, reusable assumption in place of separate machinery for parametricity, and the text says it holds in several kinds of mathematical models. Its wider significance is not clear from the summary alone, so readers should check the full paper for how far the claims extend.",
+    "ai": true,
     "background": "- Type theory: a formal system in which every expression has a type, used in logic and proof assistants.\n- Parametric polymorphism: functions that are uniform across types, e.g. a function that works the same on lists of numbers and lists of strings.\n- Parametricity: the consequence that such uniform functions respect relations between types, often giving \"free theorems\" about them.\n- Naturality: a consistency condition saying a family of maps commutes with other maps in a category.\n- Impredicative encoding: representing data types by quantifying over all types, a common technique in proof assistants.\n- Topos and presheaf category: categories with rich internal logic, used as models of type theories.\n- Universe (U): the type whose elements are small types.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes adding a single general parametricity axiom to dependent type theories and proof assistants, arguing it yields parametricity results (such as automatic naturality and correct impredicative encodings) via elementary internal reasoning, with models in toposes and related categories.",
+    "plain": "Programming languages and logics often use \"polymorphic\" functions, which work the same way no matter what type they are applied to. This paper proposes handling the key property of such functions, called parametricity, by adding one general rule (an axiom) to the underlying logical system, rather than building it in piece by piece. The author reports that this single rule lets many such results be derived inside the system with ordinary reasoning.",
+    "why": "It offers a single, reusable assumption in place of separate machinery for parametricity, and the text says it holds in several kinds of mathematical models. Its wider significance is not clear from the summary alone, so readers should check the full paper for how far the claims extend."
    },
    "abstract": "A new approach to parametric polymorphism is proposed: postulating a single general-purpose parametricity axiom, which may be directly assumed in many dependent type theories and proof assistants. The parametricity axiom implies special properties of the category of sets; this enables the derivation of parametricity results inside the theory using elementary reasoning. These properties hold for a wide range of categories and imply results such as automatic naturality of transformations, correctness of impredicative encodings, and higher coherence properties for wild categories. The parametricity axiom has many models, including toposes, internal presheaf categories, $(\\infty,1)$-Grothendieck toposes, cubical assemblies, and internal presheaves of assemblies. The axiom states: for all small types $A : \\mathcal{U}$ and certain large types $L$ including $\\mathcal{U}$, all functions $L \\to A$ are constant.",
    "source": "arxiv"
@@ -36,12 +79,12 @@
    "primary_category": "math.LO",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper studies b_κ-scale sets in higher descriptive set theory (κ = κ^{<κ} uncountable), showing that consistently one such set can be a κ-union of κ-compact spaces, and that these sets are productively κ-Hurewicz.",
-    "plain": "This is about a family of unusual point sets in a generalized version of the real-number line, where the \"size\" of sets is measured by an uncountable infinity rather than the usual countable one. The question is how these sets fit into classes defined by covering properties, meaning whether every cover from a collection of open sets can be shrunk to a manageable subcover. The authors show that, under a large cardinal assumption (a strong kind of infinity used as a consistency hypothesis), one such set can behave in a way that the classical versions do not.",
-    "why": "It shows that a separation known in the classical countable setting (σ-compact versus Hurewicz sets) can fail in the generalized setting, which tells us which classical facts depend on countability. The text does not say what broader applications it has, so its wider significance is unclear from the abstract alone.",
+    "ai": true,
     "background": "- Baire space: the set of infinite sequences of natural numbers, with a topology; here generalized to sequences indexed by an uncountable cardinal κ.\n- Covering properties: σ-compact means a countable union of compact sets; Hurewicz is a weaker-looking but related property about covers being reducible in a structured way.\n- Scale sets (b-scales): sets built from a cofinal family of functions that grow at a controlled rate; they are classical examples separating these covering properties.\n- κ-compact, κ-union, κ-Hurewicz: the analogues of compactness and countable union when countable is replaced by κ.\n- Consistency results and large cardinals: the paper shows a statement is consistent with standard set theory (ZFC), assuming a large cardinal axiom.\n- Cardinal arithmetic condition κ = κ^{<κ}: a standard hypothesis making the higher Baire space behave well.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper studies b_κ-scale sets in higher descriptive set theory (κ = κ^{<κ} uncountable), showing that consistently one such set can be a κ-union of κ-compact spaces, and that these sets are productively κ-Hurewicz.",
+    "plain": "This is about a family of unusual point sets in a generalized version of the real-number line, where the \"size\" of sets is measured by an uncountable infinity rather than the usual countable one. The question is how these sets fit into classes defined by covering properties, meaning whether every cover from a collection of open sets can be shrunk to a manageable subcover. The authors show that, under a large cardinal assumption (a strong kind of infinity used as a consistency hypothesis), one such set can behave in a way that the classical versions do not.",
+    "why": "It shows that a separation known in the classical countable setting (σ-compact versus Hurewicz sets) can fail in the generalized setting, which tells us which classical facts depend on countability. The text does not say what broader applications it has, so its wider significance is unclear from the abstract alone."
    },
    "abstract": "We study properties of $\\mathfrak{b}$-scale sets in the setting of higher descriptive set theory of an uncountable cardinal $\\kappa = \\kappa^{<\\kappa}$. Such sets are classical examples of spaces separating the combinatorial covering properties of $\\sigma$-compactness and the Hurewicz property. Our main contribution is showing that, consistently, this is no longer the case in the generalized setting: we show that under a suitable large cardinal assumption, it is consistent that there exists a $\\mathfrak{b}_\\kappa$-scale set that is a $\\kappa$-union of $\\kappa$-compact spaces. In the process, we show that every $\\mathfrak{b}_\\kappa$-scale set is productively Hurewicz, as well as all of its $\\alpha$-th powers being $\\kappa$-Hurewicz for every $\\alpha < \\kappa$.",
    "source": "arxiv"

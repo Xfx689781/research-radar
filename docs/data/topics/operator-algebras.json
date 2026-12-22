@@ -1,7 +1,51 @@
 {
  "slug": "operator-algebras",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.30796",
+   "title": "Canonical $K$-theory comparisons for twisted $L^p$ groupoid algebras",
+   "url": "https://arxiv.org/abs/2612.30796",
+   "authors": [
+    "Yeong Chyuan Chung"
+   ],
+   "label": "arXiv:2612.30796v1",
+   "primary_category": "math.OA",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "For locally trivial circle-twisted étale groupoids that are amenable or admit a suitable negative-type function, the canonical maps from the I-norm twisted convolution algebra to its full and reduced L^p operator algebras are shown to be K-theory isomorphisms for all p in [1, ∞], with log-convexity and continuity of the norm profiles in 1/p established in general.",
+    "plain": "This paper is about a family of mathematical objects called groupoid algebras, which are built from symmetry-like structures and then turned into collections of operators (maps acting on spaces) using a parameter p. The authors ask whether the natural ways of completing these algebras give the same answer when measured by a standard topological invariant, called K-theory, for every choice of p. Under the stated assumptions they show that they do, and they also prove general smoothness-type properties of the norms as p varies.",
+    "why": "The result says that a key invariant does not depend on which operator completion is used, which matters for applications to group and coarse geometry such as Haagerup groups and Roe algebras. The text does not indicate how far these consequences extend beyond the listed applications, so the wider significance is uncertain from the abstract alone.",
+    "background": "- Étale groupoid: a set of symmetries or transformations with a local, topological structure; groups are a special case.\n- Circle twist: a way of attaching a circle-valued phase to the structure, which twists the algebra.\n- L^p operator algebra: a version of the algebra of bounded operators where the size of elements is measured with the p-norm; p = 2 gives the familiar C*-algebra case, and p = ∞ is the usual C*-setting.\n- Full and reduced completions: two standard ways of completing an algebra to a norm-closed one, which coincide in the amenable case.\n- K-theory: an algebraic invariant that records counts of projections or vector bundles up to stability; isomorphisms in K-theory mean the invariants agree.\n- Equivariant KK-theory: a bivariant homology theory for operator algebras with symmetry, used as the main tool.\n- Haagerup property / coarse embeddability: geometric conditions on groups or metric spaces, related to embedding into Hilbert space.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $G$ be a locally compact Hausdorff \\'etale groupoid which is amenable or admits a continuous locally proper function of negative type. For every locally trivial circle twist over $G$, we show that the canonical maps from the $I$-norm completion of the twisted convolution algebra to its full and then to its reduced $L^p$-operator algebra induce isomorphisms in $K$-theory for all $p\\in[1,\\infty]$. The same holds for simultaneous completions over arbitrary nonempty sets of exponents. In the amenable case, the full and reduced norms coincide. We do not require second countability. The proof uses equivariant $KK$-theory and auxiliary completions with $C^*$-algebra coefficients. Independently of the amenability and negative-type hypotheses, we establish logarithmic convexity and continuity of the full and reduced norm profiles as functions of $1/p$. Applications include discrete Haagerup groups, uniform Roe algebras of uniformly discrete bounded-geometry metric spaces coarsely embeddable into Hilbert space, and $K$-theoretic invariance under homotopies of twists.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30680",
+   "title": "The C*-functor reflects actor isomorphisms",
+   "url": "https://arxiv.org/abs/2612.30680",
+   "authors": [
+    "Ralf Meyer",
+    "Sven Raum",
+    "Jonathan Taylor"
+   ],
+   "label": "arXiv:2612.30680v1",
+   "primary_category": "math.OA",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper shows that an actor between étale groupoids (with locally compact Hausdorff unit spaces) gives an isomorphism of their maximal C*-algebras exactly when the actor comes from an isomorphism of the groupoids, using a new theory of restriction maps and a localisation formula for the maximal C*-norm on full subgroupoids.",
+    "plain": "This is a research result about structures called groupoids, which encode symmetries and local rules, and about the algebras of operators built from them. The authors ask when a suitable kind of map between two such groupoids (\"an actor\") produces an isomorphism, meaning a faithful two-way match, between their associated operator algebras. They prove that this happens precisely when the map itself comes from a genuine isomorphism of the groupoids.",
+    "why": "The result tells us that the maximal C*-algebra of an étale groupoid retains enough information to recover the groupoid's structure up to isomorphism in this setting. The text does not say more about wider applications, so the scope beyond this classification question is unclear from the abstract alone.",
+    "background": "- Groupoid: a collection of arrows between points that can be composed and inverted, generalising groups and equivalence relations.\n- Étale groupoid: a groupoid whose structure is locally like a space, with a topology where the arrows are local homeomorphisms.\n- Unit space: the set of points that the groupoid's identity arrows sit over; here assumed locally compact and Hausdorff (well-behaved as a topological space).\n- C*-algebra: a algebra of bounded operators on a Hilbert space, closed under taking adjoints and norm limits; the maximal version is the largest such completion.\n- Actor: a structure-preserving map between groupoids in the sense used by the authors; the abstract does not define it further.\n- Full subgroupoid: a subgroupoid that contains all arrows over its unit-space points, so restriction does not lose local information.\n- Isomorphism: a bijective structure-preserving map with structure-preserving inverse.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove that an actor between \\'etale groupoids with locally compact Hausdorff unit spaces induces an isomorphism of the maximal C*-algebras if and only if the actor arises from an isomorphism of the groupoids. Our major conceptual contribution making this result possible is the development of a theory for restriction maps between the maximal C*-algebras of an \\'etale groupoid and its full \\'etale subgroupoids. The main technical achievement establishes a localisation formula for the maximal C*-norm under restrictions to full subgroupoids.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.30990",
    "title": "Approximate unitary equivalence of normal states",
@@ -16,12 +60,12 @@
    "primary_category": "math.OA",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper strengthens the Connes–Størmer theorem for normal states on type III$_1$ factors, showing approximate equivalence in order (and hence in relative entropy and fidelity) modulo inner automorphisms, with applications to a commutant formula for relative entropy and to entanglement embezzlement.",
-    "plain": "The paper is about comparing two ways of describing the same quantum state in a very infinite-dimensional setting (von Neumann algebras). A classical result says that any two such states can be made close in norm by applying a symmetry transformation. The authors prove a stronger form: the states can be made close in a finer, order-based sense, and this also gives closeness in relative entropy and fidelity, which are standard measures of how distinguishable two quantum states are.",
-    "why": "The result sharpens a known theorem and the authors report that these different notions of approximate equivalence coincide for any pair of normal states of any von Neumann algebra. They also say it yields a new formula for relative entropy and a statement that approximate embezzlement of entanglement can be turned into exact embezzlement with high success probability. The broader significance for quantum information is not assessed in the text, so I cannot say how far these applications reach.",
+    "ai": true,
     "background": "- Von Neumann algebras: the operator-algebra framework that generalises quantum observables to infinite-dimensional systems.\n- Factors of type III$_1$: a class of such algebras with no finite trace; they arise in quantum field theory and are the setting of the Connes–Størmer theorem.\n- Normal states: the quantum analogue of probability distributions compatible with limits; faithful means they assign positive weight to every nonzero positive element.\n- Inner automorphisms: symmetry transformations implemented by a unitary (a reversible change of basis) inside the algebra.\n- Approximate equivalence in order: a notion comparing states through their positive operator ordering, stronger than norm closeness.\n- Relative entropy and fidelity: standard measures of distinguishability between quantum states.\n- Modular operator and commutant: tools from Tomita–Takesaki theory used to define entropy-type quantities.\n- Entanglement embezzlement: a protocol where a shared entangled resource is borrowed and returned with a tiny disturbance.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper strengthens the Connes–Størmer theorem for normal states on type III$_1$ factors, showing approximate equivalence in order (and hence in relative entropy and fidelity) modulo inner automorphisms, with applications to a commutant formula for relative entropy and to entanglement embezzlement.",
+    "plain": "The paper is about comparing two ways of describing the same quantum state in a very infinite-dimensional setting (von Neumann algebras). A classical result says that any two such states can be made close in norm by applying a symmetry transformation. The authors prove a stronger form: the states can be made close in a finer, order-based sense, and this also gives closeness in relative entropy and fidelity, which are standard measures of how distinguishable two quantum states are.",
+    "why": "The result sharpens a known theorem and the authors report that these different notions of approximate equivalence coincide for any pair of normal states of any von Neumann algebra. They also say it yields a new formula for relative entropy and a statement that approximate embezzlement of entanglement can be turned into exact embezzlement with high success probability. The broader significance for quantum information is not assessed in the text, so I cannot say how far these applications reach."
    },
    "abstract": "A classical theorem by Connes and Stormer shows that, for every pair of normal states $\\varphi,\\psi$ of a factor $M$ of type III$_1$, $\\varphi$ is approximately equal to $\\psi$ in norm modulo inner automorphisms. We prove here a stronger result. Assuming for simplicity that $\\varphi$ and $\\psi$ are faithful, $\\varphi$ and $\\psi$ are approximately equal in order modulo inner automorphisms. This implies that $\\varphi$ and $\\psi$ are also approximately equal in relative entropy, and in fidelity, modulo inner automorphisms. Indeed, all these notions of approximate equivalence coincide for every pair of normal states of an arbitrary von Neumann algebra. Among various applications, we provide a new commutant supremum formula for the relative entropy where the modular operator, but not the relative modular operator, appears. Moreover, we show that if embezzlement of entanglement is possible up to vanishing norm error, then it is also possible exactly with arbitrarily high success probability.",
    "source": "arxiv"
@@ -37,12 +81,12 @@
    "primary_category": "math.OA",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper introduces standard Borel parametrizations of categories and uses them to show that C*-algebraic functors, including the maximal tensor product and Cuntz's functor q, and the Kasparov product in the quasihomomorphism picture are Borel, giving a new proof that the UCT class of separable C*-algebras is analytic.",
-    "plain": "This paper is about how to measure the complexity of families of mathematical objects called C*-algebras, which are algebras of operators used to model quantum systems. The authors set up a way to treat the whole collection of such algebras as a space that can be studied with tools from descriptive set theory, which asks how definable or well-behaved a set is. They then show that several standard ways of combining these algebras behave nicely in that framework, and that a key operation in the field, the Kasparov product, does too.",
-    "why": "The result gives a new proof that the class of separable C*-algebras satisfying the UCT (a technical regularity condition) is analytic, a notion from descriptive set theory. It connects operator algebra classification and K-theory with set-theoretic tools, though the text does not say how far the framework will reach beyond these results.",
+    "ai": true,
     "background": "- C*-algebra: a collection of bounded operators on a Hilbert space closed under addition, multiplication, scalar multiples and adjoints; the \"separable\" ones have a countable dense subset.\n- Functor: a rule that assigns to each algebra another algebra (and to maps between them, maps between the results) in a consistent way.\n- Category: a collection of objects together with the structure-preserving maps between them.\n- Standard Borel space: a set with a measurable structure that is essentially the same as the real line for measure-theoretic purposes; Borel maps are those that respect this structure.\n- Descriptive set theory: the study of how definable (Borel, analytic) sets and maps are, in terms of their complexity.\n- K-theory and Kasparov (KK) theory: algebraic invariants of C*-algebras; the Kasparov product is the main composition operation in KK-theory. The UCT (Universal Coefficient Theorem) is a condition relating KK-theory to K-theory.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper introduces standard Borel parametrizations of categories and uses them to show that C*-algebraic functors, including the maximal tensor product and Cuntz's functor q, and the Kasparov product in the quasihomomorphism picture are Borel, giving a new proof that the UCT class of separable C*-algebras is analytic.",
+    "plain": "This paper is about how to measure the complexity of families of mathematical objects called C*-algebras, which are algebras of operators used to model quantum systems. The authors set up a way to treat the whole collection of such algebras as a space that can be studied with tools from descriptive set theory, which asks how definable or well-behaved a set is. They then show that several standard ways of combining these algebras behave nicely in that framework, and that a key operation in the field, the Kasparov product, does too.",
+    "why": "The result gives a new proof that the class of separable C*-algebras satisfying the UCT (a technical regularity condition) is analytic, a notion from descriptive set theory. It connects operator algebra classification and K-theory with set-theoretic tools, though the text does not say how far the framework will reach beyond these results."
    },
    "abstract": "We introduce a notion of a standard Borel parametrization of a category. We construct a standard Borel parametrization of the category of separable C*-algebras through the use of quotients of a universal C*-algebra. We prove that certain functors on the category of separable C*-algebras are Borel, including the maximal tensor product and the functor q introduced by Cuntz. Lastly, we construct a standard Borel parametrization of the Kasparov category, and in particular, prove that the Kasparov product is Borel in the quasihomomorphism picture. This provides a new proof that the class of separable C*-algebras satisfying the UCT is analytic.",
    "source": "arxiv"

@@ -1,7 +1,59 @@
 {
  "slug": "large-language-models",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.30707",
+   "title": "EvoLog: Tracking Knowledge Evolution with Logs for Retrieval-Augmented Generation",
+   "url": "https://arxiv.org/abs/2612.30707",
+   "authors": [
+    "Yuan Ren",
+    "Gang Zhou",
+    "Nan Yang",
+    "Feifei Li",
+    "Mingxue Liao",
+    "Pin Lv"
+   ],
+   "label": "arXiv:2612.30707v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "EvoLog proposes a log-driven retrieval-augmented generation framework that records state transitions of knowledge in an evolution log so retrievers can exclude outdated evidence in dynamic corpora, reporting an F1 gain of 22.43 points over Matched Vanilla on HoH.",
+    "plain": "Many AI systems answer questions by first looking up documents in a store, but those documents change over time, so the system can pull up facts that are no longer true and give wrong answers. This paper proposes EvoLog, which keeps the original documents and also a running log that records how each new update relates to older information and whether that older information is now invalid. The authors report that this improves answer quality when outdated evidence, deleted sources, or restored sources are present, and that it can update incrementally without rebuilding the whole index.",
+    "why": "Keeping AI answers current as source material changes is a practical problem for any system that relies on search over a knowledge base. The approach of tracking validity explicitly, rather than relying on the language model to sort out stale evidence, may matter for such systems, though the text alone does not show how broadly it generalizes.",
+    "background": "- Retrieval-augmented generation (RAG): a language model first searches a document collection and then writes an answer using the documents it found.\n- Retriever: the search component that selects which documents to hand to the model.\n- Corpus evolution: the document collection changes over time through additions, edits, or deletions.\n- Index rebuilding: recomputing the search index from scratch after changes, which is costly; incremental updates avoid this.\n- F1 score: a standard accuracy measure for answer overlap, on a 0–100 scale here.\n- Matched Vanilla: a baseline configuration named in the text; its exact setup is not described in the abstract.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Corpus evolution in retrieval-augmented generation (RAG) systems causes retrievers to return facts that have since changed or become outdated, leading generation models to produce incorrect answers. Existing methods typically address this issue indirectly through index rebuilding, append-only updates, or heuristic downweighting, without explicitly modeling the state transitions in knowledge validity triggered by corpus updates. We argue that outdated knowledge is fundamentally a state-tracking problem. Linking each update to the corresponding existing knowledge and explicitly recording its state transitions in an evolution log allows the retriever to directly identify and exclude invalid information. This reduces reliance on the generation model to distinguish invalid evidence after retrieval. Based on this insight, we propose EvoLog, a log-driven RAG framework for dynamic knowledge bases. EvoLog preserves original documents as direct evidence for retrieval and generation, while evolution logs model the relationships between them as they evolve. It organizes query-specific views of original evidence together with logged evolution information, incorporating knowledge evolution into both retrieval and generation. Experiments on multiple dynamic RAG benchmarks show that EvoLog improves answer quality under outdated-evidence interference and source deletion and restoration, with an F1 gain of 22.43 points over Matched Vanilla on HoH. In addition, EvoLog supports efficient incremental updates by avoiding full index rebuilding.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30125",
+   "title": "Delegated-Authority Underuse in Large Language Models",
+   "url": "https://arxiv.org/abs/2612.30125",
+   "authors": [
+    "Tiantian Liu",
+    "Jue Wang",
+    "Ningming Nie",
+    "Meng Wan",
+    "Zhiqiang Liang",
+    "Yangang Wang"
+   ],
+   "label": "arXiv:2612.30125v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper defines \"delegated-authority underuse,\" where LLMs fail to use final decision power explicitly handed to them, introduces a benchmark (DelegatedAuthorityBench) across five LLMs, and reports that a prompt-based controller (DARC) reduced the error rate from 74.0% to 4.2% on multiple-choice cases.",
+    "plain": "When a user tells an AI chatbot that it has the final say on a task, it sometimes hands the decision back anyway and asks for approval. The authors measured how often five widely used language models do this, finding a 74.0% error rate on multiple-choice cases where the model was supposed to decide. A short extra instruction added to the prompt cut that error rate to 4.2% on the same cases.</plain>\n<parameter name=\"why\">This matters for anyone relying on AI tools to act autonomously, since a model that won't take the decision it was given adds friction and defeats the purpose of delegation. The text does not say how well the fix generalizes beyond these test cases, so its broader reach is unclear.</plain>\n<parameter name=\"background\">- A large language model (LLM) is an AI system trained on large amounts of text to generate and respond in natural language.\n- \"Delegation\" here means a user explicitly granting the model authority to make a final decision.\n- An error rate is the share of cases where the model did the wrong thing; 74.0% means it failed in roughly three out of four cases.\n- A benchmark is a standardized test set used to compare systems.\n- A prompt is the instruction text given to the model; DARC is a short addition to that text.\n- The paper's experiments span three languages, per the abstract.",
+    "why": "",
+    "background": "",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Suppose you ask a large language model (LLM) to revise a welcome email and give it the final say on the wording. The model gives you a draft and asks for your approval, handing the final decision back to you. We call this failure to exercise explicitly delegated final decision authority delegated-authority underuse (DAU). We introduce DelegatedAuthorityBench to study this behavior in five widely used LLMs. In our experiments, we found a baseline error rate of 74.0% across all three languages on multiple-choice cases where the models held final approval. This result shows that DAU was common in some settings. To address this behavior, we propose the Delegated Authority Response Controller (DARC). With a brief addition to the prompt, DARC lowered the error rate to 4.2% on the same cases.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.30044",
    "title": "How Well Can LLMs Translate Emergency Warnings? An Evaluation of Translation Quality Using Human Error Annotations",
@@ -32,12 +84,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper evaluates LLM translations of emergency warnings (CrisisText samples) using MQM human error annotations and meta-evaluates LLM-based translation metrics against those human judgments.",
-    "plain": "When disasters happen, official warnings often need to be translated quickly so people who speak other languages can act on them. This paper tests how well large language models (AI chatbots and similar systems) translate such warnings. Human annotators marked the errors in the translations, and the researchers checked whether AI tools that grade translation quality agree with those human marks.",
-    "why": "Mistranslating a safety message could have real consequences, so the question of how reliable AI translation is in emergencies matters. The text is a short abstract, so it is unclear how large the study was or which languages and error types were covered; the findings are presented as preliminary signals rather than settled conclusions.",
+    "ai": true,
     "background": "- Large language models (LLMs): AI systems trained on large amounts of text that can translate and write.\n- Machine translation (MT): automatic translation between languages.\n- MQM (Multidimensional Quality Metrics): a framework where human reviewers label each translation error by type and severity.\n- LLM-as-a-judge: using an LLM to score another translation's quality instead of a human.\n- Meta-evaluation: checking how well an evaluation method agrees with human judgments.\n- Correlation: a statistical measure of how closely two sets of scores move together; \"moderate\" means agreement is present but far from perfect.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "The paper evaluates LLM translations of emergency warnings (CrisisText samples) using MQM human error annotations and meta-evaluates LLM-based translation metrics against those human judgments.",
+    "plain": "When disasters happen, official warnings often need to be translated quickly so people who speak other languages can act on them. This paper tests how well large language models (AI chatbots and similar systems) translate such warnings. Human annotators marked the errors in the translations, and the researchers checked whether AI tools that grade translation quality agree with those human marks.",
+    "why": "Mistranslating a safety message could have real consequences, so the question of how reliable AI translation is in emergencies matters. The text is a short abstract, so it is unclear how large the study was or which languages and error types were covered; the findings are presented as preliminary signals rather than settled conclusions."
    },
    "abstract": "LLMs' capabilities for emergency warning translation and their evaluation remain understudied. We annotate translations of CrisiText dataset samples using MQM, identify common error categories, and meta-evaluate LLM-based metrics. We show that despite their high-quality translations, LLMs still struggle with emergency-critical information. We also show that while LLM-as-a-judge correlates best with humans, the correlation remains moderate for judging individual translations. Our work highlights opportunities to improve LLM-based machine translation of emergency warnings.",
    "source": "arxiv"
@@ -60,12 +112,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper studies how to adapt large language models to French defense-sector text, combining continued pre-training and instruction fine-tuning while measuring domain knowledge, instruction following, and adaptation cost.",
-    "plain": "General-purpose AI chatbots often know little about specialized fields and specialized languages. This work, started for an evaluation challenge run by AMIAD, tries to teach language models French defense-related material without making them worse at following instructions. The authors report that instruction tuning alone is a strong baseline, and that extra pre-training on domain text adds factual knowledge but can hurt answer quality unless followed by varied instruction tuning.",
-    "why": "It offers a practical, measured look at a trade-off many organizations face when adapting AI to a specialized field and language. The text also suggests that stronger general base models are not automatically easier to adapt, though the scope of the experiments is not described in detail here.",
+    "ai": true,
     "background": "- Large language model (LLM): an AI system trained on large amounts of text to generate and understand language.\n- Domain adaptation: further training a model on specialized material so it handles a particular field better.\n- Continued pre-training: extra training on raw domain text, before any question-and-answer tuning.\n- Instruction fine-tuning: training on example tasks and prompts so the model learns to follow requests.\n- Catastrophic forgetting: when new training erodes abilities the model already had.\n- Language adaptation: tailoring a model to a language other than the one it was mostly trained on (here, French).",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "The paper studies how to adapt large language models to French defense-sector text, combining continued pre-training and instruction fine-tuning while measuring domain knowledge, instruction following, and adaptation cost.",
+    "plain": "General-purpose AI chatbots often know little about specialized fields and specialized languages. This work, started for an evaluation challenge run by AMIAD, tries to teach language models French defense-related material without making them worse at following instructions. The authors report that instruction tuning alone is a strong baseline, and that extra pre-training on domain text adds factual knowledge but can hurt answer quality unless followed by varied instruction tuning.",
+    "why": "It offers a practical, measured look at a trade-off many organizations face when adapting AI to a specialized field and language. The text also suggests that stronger general base models are not automatically easier to adapt, though the scope of the experiments is not described in detail here."
    },
    "abstract": "Adapting language models to domains is essential for real-world applications while preserving general language capabilities. In this work, initiated in the context of the EvalLLM2025 challenge organized by AMIAD, we address the double challenge of domain and language adaptation by adapting large language models for the French defense sector. We frame this setting as a practical trade-off between domain knowledge acquisition, preservation of instruction-following abilities, and adaptation cost. Our approach combines high-quality adaptation data, a multi-faceted evaluation protocol, and a straightforward pipeline mixing continued pre-training with instruction fine-tuning. Experiments show that instruction fine-tuning alone is a strong baseline, while continued pre-training can improve factual domain knowledge but may degrade generation quality and instruction following unless followed by sufficiently diverse instruction tuning. Contrastive experiments further suggest that stronger general-purpose base models are not necessarily easier to adapt. The models and releasable controlled datasets are available at https://huggingface.co/collections/Orange/french-defense-lms.",
    "source": "arxiv"

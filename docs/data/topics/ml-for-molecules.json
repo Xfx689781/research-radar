@@ -1,7 +1,52 @@
 {
  "slug": "ml-for-molecules",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.29459",
+   "title": "Deep machine learning interatomic potential for vanadium oxide",
+   "url": "https://arxiv.org/abs/2612.29459",
+   "authors": [
+    "Jemal Yimer Damte",
+    "Hassan Ataalite",
+    "Jiri Houska"
+   ],
+   "label": "arXiv:2612.29459v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "A deep-learning interatomic potential for vanadium dioxide and related vanadium oxides, trained on DFT+U reference data across several polymorphs, stoichiometries, defects, surfaces and finite temperatures, validated mainly on the R and M1 phases.",
+    "plain": "Vanadium dioxide is a material that changes how it reflects light when heated, which makes it useful for smart windows and similar devices. This paper builds a fast computer model that predicts how the atoms in this material pull on each other, so simulations can run far more cheaply than full quantum calculations. The authors report that the model reproduces energies, forces, lattice sizes, thermal expansion, atomic spacing patterns and stiffness for the key phases, with the stiffness values reported as about 141 GPa for the R phase and 130 GPa for the M1 phase.</plain>\n<parameter name=\"why\">A validated, cheaper model of this kind lets researchers simulate larger systems and longer times for a technologically relevant material than direct quantum calculations allow. The text does not show how well it performs on properties beyond those tested, or in real device conditions, so its wider usefulness is untested here.",
+    "why": "",
+    "background": "- Interatomic potential: a mathematical rule giving the energy and forces between atoms from their positions; it replaces slow quantum calculations in simulations.\n- Machine-learning potential: such a rule fitted to many reference quantum calculations, here using a deep neural network.\n- Density functional theory (DFT): a standard quantum-mechanical method for computing material energies; DFT+U adds a correction for strongly interacting electrons such as vanadium 3d states.\n- Polymorphs: the same chemical composition arranged in different crystal structures (for example R and M1 phases of VO2).\n- Thermochromic: changes optical properties with temperature; VO2 switches its reflectivity near room-to-warm temperatures.\n- Concurrent learning: iteratively adding new simulated configurations to the training set where the model is uncertain.\n- RMSE (root-mean-square error): a typical size of prediction error; meV/atom and eV/Å are energy and force units.\n- Young's modulus: a measure of material stiffness.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Vanadium dioxide is a technologically important thermochromic material with many applications. A deep machine learning interatomic potential was developed for VO2 using density functional theory reference data spanning its thermochromic polymorphs VO2 (R) and VO2 (M1), non-thermochromic polymorphs VO2 (A) and VO2 (B), other stoichiometries including V2O3, V3O5, V3O7 and V2O5, scaled bulk cells, vacancy-containing configurations, low-index surfaces, and finite-temperature environments. The reference calculations employed DFT+U with the effective Hubbard U parameter applied to V 3d states, while the configurational space was progressively expanded through concurrent learning over 300-1200 K. For example, independent phase- and temperature-resolved tests yielded energy RMSE values of 2.70-4.93 meV/atom and force RMSE values of 0.144-0.233 eV/Angstrom for VO2 (R) and (M1), as well as reasonably reproduced lattice parameters, linear thermal expansion coefficients and partial radial distribution functions. Stress-strain simulations performed along all three Cartesian directions yielded Young's moduli of approximately 141 GPa for VO2 (R) and 130 GPa for VO2 (M1). Overall, the developed potential provides an accurate and computationally efficient description of the energetic, structural, thermal, and mechanical behavior of the principal VO2 phases, while calculations for additional VO2 polymorphs and VOx stoichiometries provide broader structural assessments beyond the primary R/M1 validation set.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30008",
+   "title": "Scalable Wannier Hamiltonian learning with long-range electrostatics for dynamically disordered materials",
+   "url": "https://arxiv.org/abs/2612.30008",
+   "authors": [
+    "Haobo Wang",
+    "Fan Zheng"
+   ],
+   "label": "arXiv:2612.30008v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "A scalable machine-learning framework that predicts electronic Hamiltonians (the matrices describing electron energies and couplings) for dynamically disordered MAPbI3 supercells of over one million atoms, using a graph neural network with long-range electrostatics and a Wannier-basis model.",
+    "plain": "Researchers studied how the electrons in a lead-halide perovskite solar-absorber material behave when its atoms are constantly jiggling at room temperature. They built a method that pairs a machine-learned model of atomic motion with a machine-learned model of electron behaviour, so very large simulations become feasible. The text reports that including long-range electrical forces was important for getting the electronic structure right, and that the approach was used to estimate band gaps and optical absorption at finite temperature.",
+    "why": "Perovskite materials are of interest for solar cells, and their properties depend on disordered atomic motion that small simulations miss, so a scalable route could help link structure to optical behaviour. The text does not compare against experiment or other methods in the summary given, so the practical impact is not yet established.",
+    "background": "- Electronic Hamiltonian: a matrix that encodes the energies and interactions of electrons in a material; solving it gives band structure.\n- Wannier functions: localized, atom-like orbitals used as a compact basis for describing electrons in solids.\n- Machine-learned interatomic potential: a trained model that predicts the forces between atoms much faster than quantum calculations, enabling long molecular dynamics runs.\n- Graph neural network: a neural network that operates on atoms as nodes and their neighbourhoods as edges.\n- Long-range electrostatics: the Coulomb (charge) interactions that extend beyond nearest neighbours and matter in ionic, polar materials.\n- Band gap and optical absorption: the energy needed to excite electrons, and which light wavelengths a material absorbs.\n- Spin-orbit coupling: a relativistic effect that shifts electron energy levels, important for heavy elements like lead and iodine.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Machine-learned electronic Hamiltonians enable large-scale electronic-structure simulations, but achieving both accuracy and scalability in dynamically disordered bulk materials remains challenging. Here, we develop a scalable computational framework using methylammonium lead iodide (MAPbI$_3$) as an example. By combining a Wannier Hamiltonian model with a machine-learned interatomic potential, this framework enables molecular dynamics simulations and Hamiltonian prediction for systems exceeding one million atoms. We design a graph neural network that integrates local atomic environments and long-range electrostatics, achieving accurate Hamiltonian predictions across supercells of different sizes and shapes. Our results demonstrate that long-range electrostatic interactions are critical for accurately predicting the electronic structure of dynamically disordered materials such as MAPbI$_3$ supercells. We further calculate electronic band gaps and optical absorption spectra at a finite temperature with spin-orbit coupling. It illustrates the potential of our approach to investigating structure-property relationships in dynamically disordered materials.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.30432",
    "title": "Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration",
@@ -19,12 +64,12 @@
    "primary_category": "physics.chem-ph",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper couples the GRACE machine-learning interatomic potential with the ACKS2 charge-equilibration scheme so that learned potentials can capture charge transfer and electrode-driven electronic response in electrified metal-water and ion-water systems.",
-    "plain": "Simulating materials that sit at an electrode, like a battery or a metal surface under voltage, needs both realistic atomic motion and how electrical charge shifts between atoms. This work builds a fast machine-learned model that includes that charge behavior and tests it on water between two copper electrodes and on iron ions dissolved in water. The authors report that the model separates metal-like from insulator-like response and reproduces expected water behavior at the electrodes.",
-    "why": "Electrochemistry is central to batteries, corrosion, and catalysis, and simulations that are both accurate and long enough to match experiments are hard to run. The text suggests the approach could make such long simulations feasible, but the reported tests are limited to the two systems named, so broader use is not yet shown.",
+    "ai": true,
     "background": "- Interatomic potential: a formula, here learned from quantum calculations, that gives the forces between atoms so molecular dynamics can run much faster than direct quantum calculations.\n- Density functional theory (DFT): a standard quantum-mechanical method for computing electron distributions and energies.\n- Charge equilibration: a fast method that assigns charges to atoms so that electrons redistribute in response to their environment and any applied voltage.\n- Electrochemical potential: the energy a charged particle has, reflecting an applied voltage or electrode state.\n- Molecular dynamics: simulating how atoms move over time using forces.\n- Oxidation state: the nominal charge of an ion, such as Fe2+ or Fe3+.\n- Reorganization energy: the energy cost of rearranging surrounding molecules when an electron transfers, relevant to reaction rates.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper couples the GRACE machine-learning interatomic potential with the ACKS2 charge-equilibration scheme so that learned potentials can capture charge transfer and electrode-driven electronic response in electrified metal-water and ion-water systems.",
+    "plain": "Simulating materials that sit at an electrode, like a battery or a metal surface under voltage, needs both realistic atomic motion and how electrical charge shifts between atoms. This work builds a fast machine-learned model that includes that charge behavior and tests it on water between two copper electrodes and on iron ions dissolved in water. The authors report that the model separates metal-like from insulator-like response and reproduces expected water behavior at the electrodes.",
+    "why": "Electrochemistry is central to batteries, corrosion, and catalysis, and simulations that are both accurate and long enough to match experiments are hard to run. The text suggests the approach could make such long simulations feasible, but the reported tests are limited to the two systems named, so broader use is not yet shown."
    },
    "abstract": "Simulating electrified systems on the required length and time scales to match experimental observations is a central challenge in atomistic modeling. Machine learning potentials are in principle able to reach these time scales; however, they typically fail to include the required physics in the form of charge transfer, long-range interactions, and different electrochemical potentials. In this work, we connect the graph atomic cluster expansion (GRACE) machine learning interatomic potential scheme with atom-condensed Kohn--Sham density functional theory approximated to second order (ACKS2), an advanced charge equilibration scheme. We train the model on density functional theory (DFT) calculations with fixed atom-centered external potentials, which can probe the electronic response of both metals and insulators. We show that the model is able to appropriately differentiate between metallic and dielectric response. Finally, we apply this model to two systems, electrified copper--water interfaces and solvated iron ions in water. In molecular dynamics simulations of a water film between two copper electrodes held at a fixed voltage, the model reproduces the characteristic response of the water in contact with the electrodes, which turns its hydrogen atoms toward the negative electrode and chemisorbs on the positive one. Moreover, since the model takes oxidation states as input, it provides separate diabatic potential energy surfaces for $\\mathrm{Fe}^{2+}$ and $\\mathrm{Fe}^{3+}$, which allows us to calculate the reorganization energy of the $\\mathrm{Fe}^{2+}$/$\\mathrm{Fe}^{3+}$ self-exchange reaction.",
    "source": "arxiv"
@@ -45,12 +90,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "QuadCoMS is a four-branch contrastive learning model that aligns molecular structures and MS/MS spectra in a shared 512-dimensional space, evaluated for metabolite identification on the MassSpecGym formula-constrained retrieval benchmark.",
-    "plain": "Scientists often measure small molecules (metabolites) from natural or clinical samples with a mass spectrometer, which breaks each molecule into fragments, but many different candidate structures can fit the same fragments. This paper presents QuadCoMS, an AI model that learns to match each fragment pattern to the right molecular structure from a list of candidates. On a standard benchmark, it reports correct answers in the top 1 for 25.9% of test cases, top 5 for 53.8%, and top 20 for 78.4%.",
-    "why": "Identifying unknown molecules is a bottleneck in drug discovery, biomarker work and metabolism studies, so better matching tools could help. The text reports gains over prior retrieval methods, but the scope is a benchmark and the claimed uses for generating new molecules are described as potential rather than demonstrated.",
+    "ai": true,
     "background": "- Tandem mass spectrometry (MS/MS): a method that fragments molecules and records the masses of the pieces, producing a \"spectrum.\"\n- Metabolite: a small molecule produced or used by living things.\n- Molecular formula vs. structure: the same atom counts can be arranged in many isomers (different structures with the same formula).\n- Contrastive learning: training a model to place matching pairs (spectrum and molecule) close together and mismatched pairs far apart in a shared numerical space.\n- Embedding: a list of numbers (here 512) that represents an item so that similar items have similar numbers.\n- Retrieval benchmark / Recall@k: the share of test cases where the correct answer appears among the top k ranked candidates.\n- Modality gap: the systematic offset between spectrum embeddings and molecule embeddings even when they are matched.\n- Procrustes alignment: a rotation/scaling step that lines up two sets of points.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "QuadCoMS is a four-branch contrastive learning model that aligns molecular structures and MS/MS spectra in a shared 512-dimensional space, evaluated for metabolite identification on the MassSpecGym formula-constrained retrieval benchmark.",
+    "plain": "Scientists often measure small molecules (metabolites) from natural or clinical samples with a mass spectrometer, which breaks each molecule into fragments, but many different candidate structures can fit the same fragments. This paper presents QuadCoMS, an AI model that learns to match each fragment pattern to the right molecular structure from a list of candidates. On a standard benchmark, it reports correct answers in the top 1 for 25.9% of test cases, top 5 for 53.8%, and top 20 for 78.4%.",
+    "why": "Identifying unknown molecules is a bottleneck in drug discovery, biomarker work and metabolism studies, so better matching tools could help. The text reports gains over prior retrieval methods, but the scope is a benchmark and the claimed uses for generating new molecules are described as potential rather than demonstrated."
    },
    "abstract": "Assigning chemical structures to metabolites measured by tandem mass spectrometry (MS/MS) is essential for drug discovery from natural samples, clinical biomarker identification, and the mapping of biochemical pathways. However, structure annotation remains difficult because a single molecular formula can correspond to hundreds of isomeric candidates, and fragmentation spectra provide only a partial view of the underlying molecule. Here we introduce QuadCoMS, a four-branch contrastive learning framework that aligns molecular and spectral representations within a shared 512-dimensional embedding space. Thanks to the joint alignment of four complementary representations and an inference-time asymmetric fusion mechanism, QuadCoMS outperforms prior retrieval methods on the standardized MassSpecGym formula-constrained benchmark, achieving Recall@1 of 25.9%, Recall@5 of 53.8%, and Recall@20 of 78.4% on the held-out test split. Furthermore, encoding spectra via a data-driven peak vocabulary rather than precursor-dependent subformulae eliminates the need for prior chemical formula annotations. Systematic analysis of the 512-dimensional latent space demonstrates that the cross-modal modality gap is a structured geometric displacement that collapses under deterministic Procrustes alignment. To illustrate the potential of the model, we show that QuadCoMS reliably recovers the correct isomer among up to 256 formula-matched candidates and outline how its continuous spectral embeddings provide a direct conditioning signal for de novo generative molecular graph models beyond fixed-database retrieval.",
    "source": "arxiv"
@@ -860,87 +905,6 @@
     "why": "Screening studies that rank candidate thermoelectric materials depend on these heat-conduction estimates, so a known, systematic bias matters for which compounds get picked. The method is validated on withheld chemistries, but the text does not establish how well it transfers beyond this compound class."
    },
    "abstract": "High-throughput searches for half-Heusler thermoelectrics increasingly rely on lattice thermal conductivity ($\\kappa_L$) from first-principles calculations, or from machine-learning models trained on them. These calculations describe an ideal single crystal, whereas measurements are made on polycrystalline samples, in which grain boundaries and defects scatter heat as well. The resulting gap between calculated and measured $\\kappa_L$ has been noted for individual compounds but not, to our knowledge, quantified across a materials class, so the values used for screening carry an unknown, systematic bias. Here we quantify and correct this bias for cubic half-Heusler compounds with 18 valence electrons. Using a curated literature corpus that keeps calculated and measured values apart, we show that calculations overestimate measured $\\kappa_L$ in most bonding families, and that the excess shrinks with temperature. Scattering by defects, added to the intrinsic scattering between lattice vibrations, would give such a trend, but the data do not single out one cause. A simple transfer function with this temperature dependence removes the median offset, and refitting its magnitude within a bonding family lowers the median error further, though not consistently compound by compound. Combined with a machine-learning model that predicts the calculated value from crystal structure, and tested on chemistries withheld from all fitting, the method predicts measured $\\kappa_L$ in this class about as closely as independent laboratories agree with one another, and provides testable predictions for compounds not yet measured.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27015",
-   "title": "Ruby: State-of-the-Art Potency Prediction across Discovery Regimes Using Learned Structural Representations",
-   "url": "https://arxiv.org/abs/2611.27015v1",
-   "authors": [
-    "Michael Atkin",
-    "Dominique Beaini",
-    "Jules Berman",
-    "Rebecca Boiarsky",
-    "Jamin Chen",
-    "Alejandro Dobles",
-    "Sergey Edunov",
-    "Evan Feinberg",
-    "Nate Gruver",
-    "Will Harvey",
-    "Deidre Johns",
-    "Nina Jovic",
-    "Steven Kearnes",
-    "Allison Keys",
-    "Rohit Kundu",
-    "Ken Leidal",
-    "Gerald Lelais",
-    "Michael V. Levine",
-    "Indrawan McAlpine",
-    "Gabriel Monteiro da Silva",
-    "Igor Morozov",
-    "Pranav Murugan",
-    "Adi Nagle",
-    "Frank Pickard",
-    "Wesley Qian",
-    "Gianluca Scarpellini",
-    "Ansh Sharma",
-    "Richard Strong Bowen",
-    "Wojtek Swiderski",
-    "Laura Tapias",
-    "Carl Tilbury",
-    "Cyr Vetcher",
-    "Han Wang",
-    "William Wang",
-    "David Charles Williams",
-    "Drausin Wulsin",
-    "Han Yoon"
-   ],
-   "label": "arXiv:2611.27015v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- Potency: how strongly a molecule binds its target, often reported as an affinity value.\n- Design-make-test-analyze cycle: the iterative loop in which chemists design, synthesize, test, and review compounds.\n- Hit identification vs. lead optimization: early screening for any active molecule versus refining a promising one.\n- Enrichment: how well a method puts truly active molecules at the top of a ranked list.\n- Foundation model: a large model trained on broad data and then reused for specific tasks; here, Pearl provides the structural features.\n- Binding pose: the 3D position a molecule takes inside its target protein; Ruby does not require this for each compound.\n- Zero-shot prediction: predicting on new assays without any training on that assay's data; recalibration uses earlier measurements from the same assay.\n- Correlation: a measure of how closely predicted and measured values track each other.",
-    "difficulty": "research-level",
-    "one_liner": "Ruby is a binding-affinity (potency) predictor that reuses intermediate features from the structural foundation model Pearl, avoids needing an explicit docked pose per compound, and is evaluated across hit-identification and lead-optimization regimes, alongside a new audited public potency dataset (GenesisPotency-2026).",
-    "plain": "Drug discovery teams test many candidate molecules and need to guess which ones will bind a disease target most strongly before spending money on lab work. This paper presents Ruby, a computer model for making that guess, and reports that it ranked candidates best among the methods the authors compared on several public tests and on eight assays from the authors' own ongoing programs. The authors also released a public training dataset with information on where each data point came from.",
-    "why": "Better potency prediction could reduce the number of compounds that must be synthesized and tested, which matters for the cost of early drug discovery. The results are the authors' own reported benchmarks, and the text does not show independent replication, so how well they carry over to other projects is still open."
-   },
-   "abstract": "Small-molecule drug discovery proceeds through repeated design-make-test-analyze cycles. The goal is often to maximize potency while keeping other properties within the ranges required for a viable therapeutic candidate. Compound prioritization places different demands on computational methods as drug discovery progresses from hit identification through hit-to-lead and lead optimization, with changing computational budgets and increasing amounts of on-target experimental data. We introduce Ruby, a Robust Universal Binding affinitY predictor that uses intermediate representations from the structural foundation model Pearl without requiring an explicit binding pose for every compound. Ruby is trained on proprietary data plus GenesisPotency-2026, an audited public-source potency training dataset released for academic and commercial use under a CC BY-SA 4.0 license with row-level provenance and audit annotations. Ruby achieves the highest aggregate early enrichment across seven public hit-identification targets among evaluated methods, with adjustable inference effort trading off enrichment and computational cost over more than two orders of magnitude. Ruby achieves the highest average correlations across four public benchmarks: OpenFE, CASP16, FEP+ 4, and OpenBind. Ruby significantly outperforms other methods in zero-shot prediction across eight biochemical and cellular assays from five ongoing Genesis-Incyte programs, widening its performance advantage relative to the public benchmarks. Ruby continues to improve more than other methods when all are given the opportunity to recalibrate using earlier assay measurements. Together, these contributions provide an annotated training resource for the field and a state-of-the-art potency predictor for broad screening, prioritization within related chemical series, and assay-specific prediction as experimental measurements accumulate.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27188",
-   "title": "Generating grain boundary structures at a specified energy with a symmetry-constrained diffusion model",
-   "url": "https://arxiv.org/abs/2611.27188v1",
-   "authors": [
-    "Kazuya Miyamoto",
-    "Ibuki Okuda",
-    "Izumi Takahara",
-    "Teruyasu Mizoguchi"
-   ],
-   "label": "arXiv:2611.27188v1",
-   "primary_category": "cond-mat.mtrl-sci",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- Polycrystalline materials are made of grains; grain boundaries are the interfaces where grains with different orientations meet.\n- Diffusion models are AI generators that start from noise and refine it step by step into a structure; MatterGen is an existing crystal generator.\n- Periodic cells are small repeating simulation boxes; this setup places two boundaries in one box, so they must be equivalent for the energy to describe a single boundary.\n- Symmetry projection means forcing one part of the structure to be a mirror or rotated copy of another at each generation step.\n- Machine-learning interatomic potentials are fast learned models that estimate atomic energies in place of expensive quantum calculations.\n- Σ5(210)[001] names one specific tilt boundary geometry in a cubic crystal; J/m² is energy per unit area.",
-    "difficulty": "research-level",
-    "one_liner": "A symmetry-constrained diffusion model, built on MatterGen, generates periodic cells whose two grain boundaries are symmetry-equivalent, conditioned on machine-learning-potential GB energy, and is tested on the Σ5(210)[001] tilt boundary in Al.",
-    "plain": "Metal crystals are made of many grains, and the seams between them, called grain boundaries, strongly affect how the metal behaves. This paper describes an AI model that proposes atomic arrangements for such a seam, aiming for a chosen energy level. The model was built so that the two seams in its simulation box are mirror-related copies, which makes the energy a clean property of one seam.",
-    "why": "Making the boundary structure itself a design target could help engineers tailor metal properties, and the authors report generated structures that differ from the training examples. The text reports results for one boundary type in aluminum only, and the study does not show that the approach works for other materials or that the new structures are real metastable states, so its wider significance is still unclear."
-   },
-   "abstract": "Grain boundaries (GBs) govern many properties of polycrystalline materials, and inverse design would make the GB structure itself a design variable. Crystal generative models such as MatterGen operate on periodic cells, which contain two GBs. The cell energy defines a single GB only when the two are equivalent, but existing models do not enforce this equivalence. Building on MatterGen, we developed a symmetry-constrained diffusion model in which the two GBs are related by a symmetry operation: atoms near one GB are generated, and those near the other are reconstructed through a symmetry projection applied at every denoising step. We applied it to the $Σ5(210)[001]$ symmetric tilt GB in Al, conditioning generation on the GB energy from a machine-learning interatomic potential (MLIP). All 350 generated structures kept a geometrically equivalent GB pair after relaxation. Given a target GB energy, the model generated structures at that energy: for the three in-range targets with many nearby training structures, 44% to 70% fell within $\\pm 0.1$ J/m$^2$ of the target. Tracking weakened at higher energies and failed outside the training range. Of the 91 near-target structures, 90 matched no training structure under the adopted geometric criterion, indicating that the model can propose configurations near the target energy that are distinct from the training structures, a capability that could help identify unknown metastable GB structures observed in experiments. Building GB-pair equivalence into generation thus makes GB properties well-defined design targets, enabling inverse design of GB structures.",
    "source": "arxiv"
   }
  ]

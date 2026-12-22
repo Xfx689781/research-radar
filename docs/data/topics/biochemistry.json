@@ -1,7 +1,76 @@
 {
  "slug": "biochemistry",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.18.775102",
+   "title": "MRN and the BRCA1-WRN-exonuclease axis remove DNA-PK from DNA ends to promote homologous recombination",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775102v1",
+   "authors": [
+    "Ceppi, I.",
+    "Barwacz, S. A.",
+    "Cazorla, R.",
+    "Pillaire, M.-J.",
+    "Sathyanarayana, P.",
+    "Hormeno, S.",
+    "Karazi, J.",
+    "Zahid, S.",
+    "Jayachandran, A.",
+    "Thakur, R.",
+    "Aicart-Ramos, C.",
+    "Rivera-Calzada, A.",
+    "Modesti, M.",
+    "Charbonnier, J.-B.",
+    "Ropars, V.",
+    "Loparo, J.",
+    "Calsou, P.",
+    "Britton, S.",
+    "Moreno-Herrero, F.",
+    "Guerois, R.",
+    "Liu, Y.",
+    "Cejka, P."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.775102 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "Reconstitutes a pathway in which the MRN-CtIP incision licenses BRCA1-stimulated WRN 3'-5' exonuclease to strip DNA-PK/KU from double-strand break ends, enabling homologous recombination, with single-molecule and cellular support.",
+    "plain": "When both strands of a DNA molecule break, the cell must repair them, and one route (homologous recombination) needs the broken ends to be cleared of a protein complex called DNA-PK that otherwise sends them down a quicker, error-prone repair path. This paper rebuilds that clearing step in a test tube and checks it in cells. The authors report that an enzyme called WRN, which cuts DNA, removes DNA-PK from broken ends after another enzyme complex has made the first cut, and that BRCA1 boosts this.</plain>\n<parameter name=\"why\">It explains how the cell switches a break from one repair route to the other, which matters for cancer biology and for understanding Werner syndrome, a premature-aging disorder linked to WRN. The text reports that Werner-associated mutations in the WRN exonuclease domain impair DNA-PK removal, which may connect the two, though the text does not establish a disease mechanism directly.</why>\n<parameter name=\"background\">- DNA double-strand break: both strands of the DNA helix are cut; it is dangerous and must be repaired.\n- Two repair routes: non-homologous end-joining (NHEJ) rejoins ends quickly, often imperfectly; homologous recombination (HR) uses an identical copy as a template and is more accurate but needs the ends trimmed back (resection).\n- DNA-PK and KU: protein complexes that bind break ends and favour NHEJ; they must be removed before HR can start.\n- MRN/CtIP, BRCA1: proteins that make the initial cut and promote HR.\n- WRN: a helicase/exonuclease enzyme; its exonuclease activity chews DNA from one end. Mutations cause Werner syndrome.\n- Single-molecule biochemistry: watching individual molecules to measure how long a protein stays bound.\n- MiDAS (mitotic DNA synthesis): DNA copying during cell division at replication-associated breaks.",
+    "why": "",
+    "background": "",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "DNA double-strand breaks (DSBs) are repaired either by non-homologous end-joining (NHEJ) or resection-driven homologous recombination (HR). To facilitate access to DSB ends for the resection machinery, the NHEJ factor DNA-PK must be removed from DSB ends, although how this is achieved is not fully understood. Here, we reconstitute a pathway that removes DNA-PK from DNA ends and promotes HR. Our data reveal that the WRN 3'-5' exonuclease efficiently removes DNA-PK from DSBs following MRN-CtIP-mediated incision, and that this activity is stimulated by BRCA1 and depends on the interaction between WRN and KU. Single-molecule biochemistry confirms that WRN shortens the lifetime of KU-DNA complexes. Furthermore, cellular analyses show that WRN promotes KU removal from replication-associated DSBs, and WRN-KU interactions are required for HR-mediated mitotic DNA synthesis (MiDAS). We show that Werner syndrome-associated mutations in the WRN exonuclease domain impair DNA-PK displacement from DNA ends. We therefore propose a model in which MRN-CtIP incision licenses WRN exonuclease, stimulated by BRCA1, to remove DNA-PK from DSBs to initiate HR. WRN helicase then acts later in long-range resection5,6. Together, our data provide insights into how BRCA1 channels NHEJ intermediates towards HR, and how WRN dysfunction may contribute to genome instability and premature aging.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.14.773933",
+   "title": "Acid chloride-based proximity labeling maps dynamic protein neighborhoods",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773933v1",
+   "authors": [
+    "Momirov, J.",
+    "Pani, S.",
+    "Qiu, T.",
+    "Aphicho, K.",
+    "Chan, R. S. T.",
+    "McClure, R. A.",
+    "Dickinson, B."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.14.773933 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "BAP-ID, a proximity labeling method in which a targeted bacterial esterase unmasks a short-lived acid chloride that tags nearby proteins within seconds to minutes, is used to map compartment and receptor neighborhoods in living cells.",
+    "plain": "Cells are crowded, and the groups of proteins that sit near a given protein change quickly, but the usual ways of mapping them are slow or damaging to the cell. This paper describes a tagging method that uses an engineered bacterial enzyme to switch on a reactive chemical near a chosen spot, which then attaches to nearby proteins within minutes. The authors report that it separated the protein contents of compartments such as the nucleolus and tracked the neighbors of two growth-factor receptors, HER2 and EGFR, including after stimulation.",
+    "why": "Mapping protein neighborhoods quickly and without radicals or light could help study signaling events that last only minutes, such as responses to growth factors in cancer cells. The text reports specific accuracy figures for compartment assignment, but it does not show how the method performs across other systems, so its broader value is still to be tested.",
+    "background": "- Proximity labeling: a method that tags proteins lying close to a chosen \"bait\" protein, so they can later be identified by mass spectrometry (a tool that weighs and identifies protein fragments).\n- Acid chloride: a highly reactive chemical group that attaches to other molecules; here it is generated only where the enzyme is present.\n- Esterase: an enzyme that cuts ester bonds, used here to remove a protective mask and release the reactive group.\n- Nucleolus: a membraneless region inside the cell nucleus where ribosome parts are made.\n- HER2 and EGFR: cell-surface receptor proteins that relay growth signals and are important in some cancers.\n- Extracellular vesicles: small bubbles of membrane released by cells that carry proteins and other material.\n- Oxidative stress: damage caused by reactive oxygen molecules, which some earlier labeling methods generate.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Protein function depends on local neighborhoods that are transient, crowded and destroyed by the cell disruption often required to analyze them. Existing proximity labeling methods either act too slowly to capture minute-scale dynamics or impose oxidative or photochemical stress. Here we introduce BAP-ID (Bioorthogonal Acylating agents for Proximity labeling and IDentification), which pairs a targetable bacterial esterase (BS2) with a masked acid chloride probe. Local enzymatic unmasking generates a short-lived acid chloride that acylates solvent-exposed nucleophiles on nearby proteins within seconds to minutes, without radicals, oxidants or illumination. Genetically encoded, compartment-targeted BS2 resolved the proteomes of intracellular compartments, including the membraneless nucleolus, assigning >97% of nuclear-enriched and 83-89% of nucleolar-enriched proteins correctly. Fusing BS2 to high-affinity binders directed labeling to endogenous HER2 and EGFR without modifying the target cell, resolving their surface neighborhoods and remodeling within minutes of growth factor stimulation or stress response. This revealed stimulus-specific GTPase regulators and surface-exposed histone H1-0 on HER2-positive extracellular vesicles.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.16.774490",
    "title": "Design of site coupling in a synthetic multi-protein complex through allosteric priming",
@@ -16,12 +85,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper designs a three-component protein-protein interaction system in which an allosteric communication module with two separate binding sites couples binding of two designed ligands, using allosteric priming to control the conformational ensemble.",
-    "plain": "Many natural proteins are switched on or off when a small molecule binds at a site far from where they actually grab their partner. The authors built a synthetic protein system where a designed protein has two separate docking sites, and binding one designed ligand makes the second ligand bind more readily. The text reports that the second ligand then slows how quickly the first one falls off, which stabilizes the three-part complex.",
-    "why": "Designed proteins usually do only one job, so a way to engineer this kind of regulated, multi-step behaviour could matter for biotechnology and biomedicine. The abstract does not describe applications or test results beyond the system itself, so its practical reach is uncertain.",
+    "ai": true,
     "background": "- Allostery: a molecule binding at one site on a protein changes the shape or behaviour of a different site.\n- Conformational ensemble: the mix of shapes a protein flexibly adopts; some shapes bind a partner and some do not.\n- Allosteric priming (as used here): mutations away from the binding site push the protein toward non-binding shapes, and a designed effector molecule pushes it back.\n- Ternary complex: an assembly of three molecules bound together.\n- Dissociation rate: how quickly a bound partner comes off; a lower rate means a tighter, longer-lasting bond.\n- Only the abstract is provided; no experimental details, measurements, or figures are included.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper designs a three-component protein-protein interaction system in which an allosteric communication module with two separate binding sites couples binding of two designed ligands, using allosteric priming to control the conformational ensemble.",
+    "plain": "Many natural proteins are switched on or off when a small molecule binds at a site far from where they actually grab their partner. The authors built a synthetic protein system where a designed protein has two separate docking sites, and binding one designed ligand makes the second ligand bind more readily. The text reports that the second ligand then slows how quickly the first one falls off, which stabilizes the three-part complex.",
+    "why": "Designed proteins usually do only one job, so a way to engineer this kind of regulated, multi-step behaviour could matter for biotechnology and biomedicine. The abstract does not describe applications or test results beyond the system itself, so its practical reach is uncertain."
    },
    "abstract": "Protein function is often regulated allosterically through effector molecules, giving rise to the complex non-linear behaviour observed in living systems. Designed proteins, however, typically perform a single function and lack the intricate regulation seen in natural systems. The ability to design such regulation would be useful for many biotechnological and biomedical applications. Here we build an allosterically regulated three-component protein-protein interaction system using allosteric priming, an approach in which mutations outside the binding site shift the conformational ensemble towards binding-incompetent states, a shift that a designed effector reverses. In this system, an allosteric communication module (ACM) contains two non-overlapping binding sites that are coupled through engagement with two designed ligands. Binding of ligand 1 to the ACM allosterically promotes engagement of ligand 2. Ligand 2, once bound, allosterically stabilizes the ternary complex by decreasing the rate of dissociation of ligand 1 from the ACM. This framework should enable the design of more complex protein systems.",
    "source": "biorxiv"
@@ -44,12 +113,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper reports that the biotin ligase TurboID can label nearby proteins through an alternative amide-transfer (transamidation) pathway that does not require the biotin carboxylic acid used in the canonical biotinoyl-5'-AMP route.",
-    "plain": "Scientists use TurboID, an enzyme that tags proteins with biotin (a small tag that can be pulled out and detected), to map which proteins sit close to a target inside a cell. This paper reports that the enzyme can also work with modified versions of biotin that lack the chemical group the enzyme was thought to need. The authors suggest it breaks a chemical bond in these molecules and passes part of the tag onto neighboring proteins, and they support this with a fluorescent reporter that lights up when that bond is cut.",
-    "why": "Proximity labeling tools like TurboID are widely used, so if the enzyme has a second way of working, that could affect how experimental results are interpreted and how new labeling methods are designed. The text does not show how broad or consequential this side activity is in living cells, so its practical impact is still uncertain.",
+    "ai": true,
     "background": "- Proximity labeling: an enzyme tags proteins that are physically near it, and the tagged proteins are then captured and identified by mass spectrometry (a method that identifies molecules by their mass).\n- Biotin: a small vitamin-like molecule that binds very tightly to streptavidin, which is why biotin tags are easy to pull out and detect.\n- TurboID: an engineered biotin ligase (an enzyme that attaches biotin to other molecules) used for fast labeling in cells.\n- Canonical mechanism: the textbook route in which ATP energy turns biotin into an intermediate (biotinoyl-5'-AMP) that then attaches to lysine amino acids on nearby proteins.\n- Transamidation: swapping one amide group (a carbon-nitrogen linkage common in proteins and drugs) for another, here used to describe transferring a biotin-derived piece onto a protein.\n- Fluorescent reporter: a molecule that glows when a specific bond is broken, used here as independent evidence of the activity.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper reports that the biotin ligase TurboID can label nearby proteins through an alternative amide-transfer (transamidation) pathway that does not require the biotin carboxylic acid used in the canonical biotinoyl-5'-AMP route.",
+    "plain": "Scientists use TurboID, an enzyme that tags proteins with biotin (a small tag that can be pulled out and detected), to map which proteins sit close to a target inside a cell. This paper reports that the enzyme can also work with modified versions of biotin that lack the chemical group the enzyme was thought to need. The authors suggest it breaks a chemical bond in these molecules and passes part of the tag onto neighboring proteins, and they support this with a fluorescent reporter that lights up when that bond is cut.",
+    "why": "Proximity labeling tools like TurboID are widely used, so if the enzyme has a second way of working, that could affect how experimental results are interpreted and how new labeling methods are designed. The text does not show how broad or consequential this side activity is in living cells, so its practical impact is still uncertain."
    },
    "abstract": "TurboID is a widely used proximity labeling enzyme thought to label nearby proteins through ATP-dependent formation of biotinoyl-5'-AMP and subsequent biotinylation of proximal lysine residues. Here, we uncover a previously unrecognized catalytic activity of TurboID that operates independently of this canonical mechanism. While evaluating modified biotin substrates for alternative peptide enrichment and mass spectrometry workflows, we found that TurboID can utilize substrates lacking the biotin carboxylic acid required for biotinoyl-5'-AMP formation. Instead, our data supports an alternative transamidation-based labeling pathway involving amide bond cleavage and transfer of biotin-derived moieties to proximal proteins. This activity was independently validated using a fluorescent reporter that undergoes signal release upon amide bond processing. Together, these findings reveal unexpected catalytic promiscuity in TurboID, broaden the mechanistic framework of proximity labeling, and provide a foundation for developing new labeling and proteomic detection strategies.",
    "source": "biorxiv"
@@ -1540,56 +1609,6 @@
     "why": "Cardenolides have been studied in plants for a long time, but how insects make them was not known, so this identifies a missing step. The finding that insects and plants use different enzyme families to reach a shared intermediate is of interest to researchers in natural product chemistry and drug-related biosynthesis, though the text does not show direct medical applications."
    },
    "abstract": "Cardenolides are naturally occurring steroidal derivatives that function as chemical defense compounds. These natural products are also widely used in medicine, as exemplified by the use of digitoxin in treating cardiac disease. Although cardenolides are most widely known as plant-derived natural products, these compounds are also produced in certain beetle species. However, while the biosynthesis of cardenolides has been well-studied in plants, it is not known how insects produce these compounds. Here we report the identification of a cardenolide biosynthetic enzyme from the leaf beetle Chrysolina coerulans. This cytochrome P450, CcCYP9Z273, catalyzes an array of steroid oxidations, including the conversion of pregnenolone into caraumbellogenin through C14-hydroxylation. Gene silencing suggests that CcCYP9Z273 is essential for beetle cardenolide formation and isotope tracing experiments support caraumbellogenin as an on-pathway biosynthetic intermediate. Mutagenesis of CcCYP9Z273 identifies an active-site residue that controls the enzyme product selectivity between C14- and C15-hydroxylation. These findings establish an early step in beetle cardenolide biosynthesis and highlight how distinct enzyme families have been recruited in insects and plants to generate a shared intermediate in the biosynthesis of these important metabolites.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.19.767849",
-   "title": "A recombinant expression system for the Variant Surface Glycoproteins enables structural elucidation of challenging classes of trypanosome proteins",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767849v1",
-   "authors": [
-    "van Straaten, M.",
-    "Zeelen, J. P.",
-    "Degen, K.",
-    "Blesch, J.",
-    "Stebbins, C. E."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.19.767849 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- Trypanosomes are parasites that cause sleeping sickness (T. brucei) and related animal diseases (e.g., T. vivax).\n- Antigenic variation: the parasite changes its surface coat so antibodies made against earlier versions no longer work.\n- VSGs (Variant Surface Glycoproteins) form the dense surface coat; there are thousands of variants.\n- VRPs are VSG-related proteins, which are less well understood.\n- Recombinant expression means producing a protein in a host cell line that is not the original organism.\n- Crystal structure: a three-dimensional atomic map of a protein, obtained by X-ray diffraction of protein crystals.\n- Post-translational modifications: chemical additions (such as sugars) made to proteins after they are assembled, which affect their shape and function.\n- Class A VSGs form dimers (pairs); Class B VSGs form trimers (triplets).",
-    "difficulty": "research-level",
-    "one_liner": "The authors show that suspension HEK293 cells can produce trypanosome Variant Surface Glycoproteins (VSGs), validate the system with VSG2 and VSG3 crystal structures, and use it to solve structures of a T. brucei VRP (VSG1619) and a T. vivax VSG (F9WSW0).",
-    "plain": "The African sleeping-sickness parasite survives in its host by constantly swapping the protein coat on its surface, so the immune system keeps chasing an outdated version. Many of these coat proteins are hard to make in the parasite itself, which has slowed the study of them. This paper reports using human kidney-derived HEK293 cells, grown in liquid culture, as a factory to produce these proteins, and then determining their three-dimensional shapes.</plain>\n<parameter name=\"why\">Knowing the shapes of these coat proteins helps explain how the parasite hides from immune attack, which is central to understanding the disease. The text suggests the approach could extend to more distant trypanosome species, but the practical reach beyond the proteins studied here is not shown.",
-    "why": ""
-   },
-   "abstract": "The African Trypanosome (Trypanosoma brucei) persists in the mammalian host by periodically altering its surface coat with antigenically distinct versions of the Variant Surface Glycoprotein (VSG). This process is called antigenic variation and produces repeated cycles of immune clearance and parasite VSG switching, leading to high morbidity and mortality in the absence of chemotherapeutic intervention. Elucidating how variant VSGs evade immune clearance is thus central to understanding trypanosomiasis. Progress in studying the large repertoire of thousands of VSG proteins has been hindered by the challenge of producing these coat proteins. Here we report the use of suspension HEK293 cells for this purpose, a system with robust yields that preserves many key elements of VSG structure and post-translational modifications, verified by expressing, purifying, and determining the crystal structures of the well-characterized proteins VSG2 and VSG3. We then applied this heterologous expression system to the production of several VSGs that had failed to express natively in T. brucei, including truncated VSG-Related Proteins (VRPs) from T. brucei and VSGs from T. vivax. This allowed for the determination of the structures of the T. brucei VRP VSG1619 as well as the VSG F9WSW0 from Trypanosoma vivax (T. vivax). The structure of VSG1619 shows similarities to the upper-lobe structures of B-class VSGs, but the monomers do not assemble into either the typical A-class dimer or B-class trimer in solution or in the crystals. The structure of T. vivax F9WSW0 is notable as a divergent member of the Class-A group that was developed from structures of T. brucei VSGs, with a canonical dimer but differences in fold, disulfide placement, and N-linked glycosylation. The described expression system provides additional insight into the family of VRPs and opens the door to general progress with the VSGs of more divergent trypanosome species through recombinant protein production.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.19.767904",
-   "title": "ppGpp regulates NAD-RNA decapping by Escherichia coli NudC and RppH",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767904v1",
-   "authors": [
-    "Singh, Y.",
-    "Li, L.",
-    "George, R. A.",
-    "Zhang, Y.",
-    "Bird, J. G."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.19.767904 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- RNA messages are copies of genes; their lifespan in a cell controls how much protein is made.\n- A \"5' cap\" is a chemical group on the start of an RNA; NAD+ (a common metabolic cofactor) can serve as one in bacteria.\n- \"Decapping\" means removing that cap, which typically marks the RNA for breakdown.\n- Nudix hydrolases are enzymes that cut chemical bonds in molecules bearing nucleotide-like groups; RppH and NudC are two E. coli members.\n- ppGpp is an \"alarmone,\" a signal molecule bacteria produce during stress such as starvation.\n- Competitive inhibition means a molecule blocks the enzyme's active site, competing with the normal target.\n- Crystal structures are atomic-resolution 3D models of proteins bound to ligands.",
-    "difficulty": "research-level",
-    "one_liner": "In E. coli, the Nudix hydrolase RppH is shown to remove NAD+ caps from RNA, and the alarmone ppGpp is shown to inhibit NAD-RNA decapping by both RppH and NudC, with crystal structures of NudC bound to NADH and ppGpp.",
-    "plain": "Cells attach small molecules to the front end of some RNA messages, and this \"cap\" affects how long the RNA survives. This paper reports that a bacterial enzyme called RppH can strip off the NAD+ cap, in addition to its known job on other RNA ends. It also finds that ppGpp, a small signaling molecule that bacteria make under stress, slows this stripping by two enzymes, and the authors show structures suggesting ppGpp blocks NudC's active site.",
-    "why": "It suggests a link between RNA stability and the stress-signaling molecule ppGpp, which may help explain how bacteria adjust gene expression when under stress. The text does not show what this means for cell survival or for other organisms, so the wider significance is uncertain."
-   },
-   "abstract": "The regulatory landscape of RNA includes diverse non-canonical 5' cap structures, including Nicotinamide Adenine Dinucleotide (NAD+). In E. coli, the NAD cap and its cognate decapping enzyme NudC have provided important insight into NAD+-capped RNA stability; however, broader regulatory control of NAD-capped RNA degradation has remained unclear. Here, we demonstrate that the E. coli Nudix hydrolase RppH, known to act on 5' triphosphorylated RNA, also functions as an NAD+-decapping enzyme. RppH removes NAD caps from both linear and structured (hairpin) RNA substrates, revealing a previously unrecognized role in NAD+-RNA metabolism. These findings suggest that RppH may function alongside NudC to regulate the stability of NAD-capped transcripts. We further establish a direct relationship between NAD-RNA turnover and the alarmone ppGpp. Quantitative inhibition assays demonstrate that ppGpp inhibits decapping of NAD+-RNA by both NudC and RppH and indicate coordinated regulation of NAD-RNA decay during stress conditions. To provide a structural basis for these observations, we determined crystal structures of NudC bound to NADH and ppGpp. These structures reveal that ppGpp occupies the NudC active site, supporting a competitive inhibition mechanism. Together, our findings identify RppH as a novel NAD+-decapping enzyme and establish ppGpp as a regulator of NAD-RNA decay pathways, linking RNA capping and metabolic stress signaling.",
    "source": "biorxiv"
   }
  ]

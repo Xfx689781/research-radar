@@ -1,7 +1,54 @@
 {
  "slug": "audio-speech",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.30650",
+   "title": "Latency Controllable Speech Enhancement",
+   "url": "https://arxiv.org/abs/2612.30650",
+   "authors": [
+    "Hiroshi Sato",
+    "Takafumi Moriya",
+    "Tsubasa Ochiai",
+    "Marc Delcroix"
+   ],
+   "label": "arXiv:2612.30650v1",
+   "primary_category": "eess.AS",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "A causal speech enhancement model is extended with Latency Control Adapters and trained with intra-batch multi-latency training, so one model can run in seven lookahead (latency) modes while keeping inference MACs constant and cutting stored parameters by 76%.",
+    "plain": "Devices that clean up speech in real time face a trade-off: waiting longer to see upcoming sound gives cleaner audio but adds delay, and hearing aids need very little delay while phone calls can tolerate more. Usually a separate model must be built for each delay budget. This paper proposes one model with small adapter modules that let it switch how far ahead it looks, and reports that a single such model covers seven delay settings.</plain>\n<parameter name=\"why\">The text reports that one model beats separate per-latency models on enhancement quality while storing far fewer parameters, which matters for memory-limited devices such as hearing aids. The text does not say how it performs on real hardware or against other methods, so its wider significance is unclear from this summary alone.</plain>\n<parameter name=\"background\">- Speech enhancement: removing noise and interference from recorded or streamed speech.\n- Streaming / causal model: processes audio as it arrives, using only past sound and a limited window of near-future sound.\n- Latency and lookahead: the delay added by waiting for future audio; more lookahead usually means better quality but more delay.\n- MACs (multiply-accumulate operations): a rough measure of computing work per inference step.\n- Adapters: small add-on modules that adjust a large trained network without retraining all of it.\n- Multi-latency training: training one model on several latency settings at once so it works across them.",
+    "why": "",
+    "background": "",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Streaming speech enhancement must meet latency budgets ranging from a few milliseconds (for hearing devices) to hundreds of milliseconds (for telephony/offline applications). Since latency-quality is a trade-off, an enhancer should exploit as much lookahead as the budget allows; yet most neural models are trained for a single fixed lookahead, so multiple budgets usually require multiple full models. We propose a latency-controllable speech enhancement framework consisting of a causal enhancement model augmented with Latency Control Adapters (LCAs) that allow switching the model's latency by changing how much future context it can exploit. With intra-batch multi-latency training, one LCA model supports seven latency modes; it surpasses per-latency models in enhancement quality, maintains constant inference MACs, and reduces stored parameters by 76 %.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30933",
+   "title": "Musical Concepts in the Latent Space of Symbolic Music LLMs",
+   "url": "https://arxiv.org/abs/2612.30933",
+   "authors": [
+    "Federico Simonetta",
+    "J. J. Morgado-Vega",
+    "Esteban \\maketitle"
+   ],
+   "label": "arXiv:2612.30933v1",
+   "primary_category": "cs.SD",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper tests whether embeddings from pretrained symbolic-music models (ARIA, CLaMP3) contain linear directions for musical properties such as chronology, valence, arousal, and pitch, using an anchor-based one-dimensional projection and compares them with handcrafted musif descriptors.",
+    "plain": "Music AI models turn a piece of written music (MIDI notes) into a list of numbers, and this paper asks whether those numbers line up with musical qualities like how old a piece is, how happy or energetic it sounds, or how high its pitch is. The authors pick a few labeled examples to define a single line through that number space and then read off where other pieces fall along it. On their test sets, the model-based numbers did better than traditional hand-computed music features for several of these qualities, though the evaluation is limited to the datasets and settings described.",
+    "why": "It suggests that large pretrained music models organize musical meaning in a way that can be read out with very little labeled data, which is useful for music analysis and retrieval. Its wider significance depends on how well these results hold on other datasets and tasks, which the summary does not show.",
+    "background": "- Embedding: a list of numbers a model produces to represent an input (here, a MIDI file).\n- Symbolic music: music stored as notes, pitches, and timings (like MIDI), not audio.\n- Pretrained model: a model trained on large data before being applied to a new task; ARIA and CLaMP3 are such music models.\n- Handcrafted descriptors: features computed by hand-designed rules (musif, jSymbolic, music21).\n- Linear readout / projection: a simple straight-line score taken from the embedding space.\n- Spearman correlation: a score of how well two rankings agree, from -1 to 1; higher means better rank recovery.\n- Valence and arousal: psychology terms for how positive and how energetic a piece sounds.\n- Anchors: the small set of labeled examples used to define the axis.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Pretrained symbolic-music models output embedding spaces whose geometry may reflect musically meaningful dimensions. We test this idea with an anchor-based projection method that builds a one-dimensional axis from a small set of labeled examples and predicts target values from positions along that axis. We compare handcrafted symbolic descriptors extracted with musif (which includes jSymbolic and music21 features) against global MIDI embeddings from the pretrained ARIA and CLaMP3 models. We evaluate four continuous axes: composition chronology, valence, arousal, and pitch. Model selection uses a grid search over anchor-selection rules, anchor cardinality, representation-space transformations, and projection variants, with validation based on Spearman correlation. On music LLM embeddings, our method improves rank recovery on most settings while typically selecting simpler pipelines and smaller anchor sets. On ASAP chronology, embeddings reach Spearman 0.93 versus 0.72 for handcrafted descriptors. On VG-MIDI, embeddings improve valence to 0.76 compared with 0.50 and arousal to 0.76 compared with 0.60. On the controlled synthetic pitch set, where duration and velocity vary, the pitch ordering is recovered almost perfectly (Spearman 0.96). In other words, the embedding space already contains directions that 2 to 28 samples can expose with a simple linear readout. Across representations, both ARIA and CLaMP3 C2 embeddings outperform musif traditional features for predicting arousal/valence and music composition year. The source code is available at: https://github.com/LaudareProject/music_llm_understanding.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.29967",
    "title": "PromptDub: Multimodal Director Prompts for Expressive Dubbing Resynthesis",
@@ -14,12 +61,12 @@
    "primary_category": "eess.AS",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "PromptDub proposes a multimodal \"dubbing director\" that turns video, audio, and script into editable natural-language style prompts for an LLM-based TTS model, and adds a DTW-based metric for frame-level emotional coherence in synthesized speech.",
-    "plain": "Dubbing a film means recording new speech that matches the emotion and delivery of the original actor. This paper asks whether a text-to-speech system can do this better if it is given written directions, similar to what a human dubbing director would say, built from the video, the original voice, and the script. The authors report that their pipeline scored slightly higher on overall emotion similarity (0.90 vs. 0.87) and was preferred in 91% of human listening comparisons on the MELD-ST benchmark.",
-    "why": "Emotional expressiveness is a known gap in automatic dubbing and speech synthesis, and using video and audio context to write editable prompts is a practical way to steer it. The text gives only benchmark results from the authors, so how well this holds up on other data or in real production is not shown here.",
+    "ai": true,
     "background": "- Text-to-speech (TTS): software that generates spoken audio from text.\n- Dubbing resynthesis: re-generating speech in a new voice or language while keeping the original emotion and timing.\n- Vision-language model and audio-language model: AI models that interpret images/video and sound, respectively, and describe them in words.\n- LLM (large language model): a text-generating AI used here to combine the descriptions into director-style instructions.\n- ABX test: a listening test where people pick which of two samples matches a reference better; here it is used to compare emotion and prosody (rhythm, pitch, stress).\n- DTW (dynamic time warping): a way to compare two sequences that may be stretched differently in time, here applied to emotion over time in speech.\n- MELD-ST: a benchmark dataset of emotional speech clips from TV dialogue.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "PromptDub proposes a multimodal \"dubbing director\" that turns video, audio, and script into editable natural-language style prompts for an LLM-based TTS model, and adds a DTW-based metric for frame-level emotional coherence in synthesized speech.",
+    "plain": "Dubbing a film means recording new speech that matches the emotion and delivery of the original actor. This paper asks whether a text-to-speech system can do this better if it is given written directions, similar to what a human dubbing director would say, built from the video, the original voice, and the script. The authors report that their pipeline scored slightly higher on overall emotion similarity (0.90 vs. 0.87) and was preferred in 91% of human listening comparisons on the MELD-ST benchmark.",
+    "why": "Emotional expressiveness is a known gap in automatic dubbing and speech synthesis, and using video and audio context to write editable prompts is a practical way to steer it. The text gives only benchmark results from the authors, so how well this holds up on other data or in real production is not shown here."
    },
    "abstract": "Expressive dubbing resynthesis requires speech that mirrors the emotional arc and delivery style of the original performance. Many expressive TTS systems use static emotion labels, text-only prompts, or utterance-level style cues that overlook the visual and acoustic context human dubbing artists naturally use. We introduce PromptDub, a multimodal dubbing-director pipeline that converts video, audio, and script into concise, human editable natural language directions for an LLM based TTS model. A vision language model captures scene dynamics and character affect; an audio language model extracts vocal delivery cues; and an LLM fuses both into structured director prompts encoding global affect and within-utterance emotional progression. We also introduce a DTW-based emotion trajectory metric for evaluating frame-level temporal emotional coherence in synthesized speech. On the MELD-ST benchmark, PromptDub improves global emotion similarity to 0.90 (vs. 0.87), reduces emotion-trajectory DTW distance by up to 54%, and is preferred in 91% of human ABX judgments for emotion and prosody alignment over strong expressive TTS baselines, without introducing a new acoustic or vocoder backbone.",
    "source": "arxiv"
@@ -37,12 +84,12 @@
    "primary_category": "eess.AS",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "RAESep studies how the choice of audio representation affects language-queried target sound extraction, and proposes a constrained representation autoencoder with auxiliary semantic objectives paired with a flow-matching separator.",
-    "plain": "The paper is about pulling one specific sound out of a mixed recording, where the sound is described by a text phrase such as \"a dog barking.\" The authors found that compact representations learned by self-supervised models work better for this than standard spectrogram-style representations, even though those learned representations reconstruct the original audio less accurately. They then built a new audio encoder trained with extra goals (matching pretrained audio features, aligning with text captions, and extracting a target sound) and reported that the combined system outperforms the baseline and several existing methods on five datasets.",
-    "why": "Text-queried sound separation could make audio editing and hearing aids more controllable, and the paper's main point is that the representation, not only the separator network, matters. The text gives results only on five datasets as reported in the abstract, so how well this generalizes to real-world conditions is not established here.",
+    "ai": true,
     "background": "- Target sound extraction: isolating one sound from a mixture of several sounds.\n- Language query: the target is named in a text description rather than given as an example clip.\n- Audio representation: a numerical encoding of sound, such as a magnitude spectrogram (a time-frequency energy map) or a learned embedding.\n- Self-supervised model: a network trained on unlabeled audio to learn useful features.\n- Autoencoder: a network that compresses input into a compact code and reconstructs it; reconstruction error measures how faithfully it does so.\n- Flow matching: a generative training method that learns to transform noise into a target signal.\n- Frame rate: how many feature vectors per second the encoding uses (here 12.5 Hz, a low rate).",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "RAESep studies how the choice of audio representation affects language-queried target sound extraction, and proposes a constrained representation autoencoder with auxiliary semantic objectives paired with a flow-matching separator.",
+    "plain": "The paper is about pulling one specific sound out of a mixed recording, where the sound is described by a text phrase such as \"a dog barking.\" The authors found that compact representations learned by self-supervised models work better for this than standard spectrogram-style representations, even though those learned representations reconstruct the original audio less accurately. They then built a new audio encoder trained with extra goals (matching pretrained audio features, aligning with text captions, and extracting a target sound) and reported that the combined system outperforms the baseline and several existing methods on five datasets.",
+    "why": "Text-queried sound separation could make audio editing and hearing aids more controllable, and the paper's main point is that the representation, not only the separator network, matters. The text gives results only on five datasets as reported in the abstract, so how well this generalizes to real-world conditions is not established here."
    },
    "abstract": "Language-queried target sound extraction aims to recover the sound specified by a natural language query from an audio mixture. Most prior work has focused on separator design, leaving the role of audio representations less explored. We find that, under the same separator architecture, three representative self-supervised audio representations consistently outperform magnitude spectra in extraction despite higher reconstruction errors. To understand this discrepancy, we examine how well these representations capture sound events, align with natural language descriptions, and support target extraction with a lightweight separator. These findings motivate RAESep, which combines a constrained representation autoencoder (C-RAE) with a flow-matching separator. We train the C-RAE by augmenting reconstruction with three auxiliary objectives: audio feature distillation, caption alignment, and auxiliary target extraction. The resulting C-RAE encodes 32~kHz audio at a low frame rate of 12.5~Hz while preserving rich semantic cues for extraction. Together with the separator, RAESep substantially outperforms the purely acoustic autoencoder baseline and several existing methods across five datasets. Audio examples are available at https://aisaka0v0.github.io/RAESep_demo/.",
    "source": "arxiv"
@@ -844,33 +891,6 @@
     "why": "Reliable detection of synthetic voices matters for fraud prevention, platform safety, and verifying media. The text, however, is a promotional-style summary without the detailed methods, error rates, or independent verification needed to judge how strong the claims are."
    },
    "abstract": "Voice cloning now needs only seconds of audio, and detectors tuned to one dataset often fail when the generator, channel, or language changes. We introduce ARCAS 290M, Neural Defend's foundation model for detecting AI-generated audio. A single frozen production model, with no benchmark-specific fine-tuning, generalizes across text-to-speech, voice-conversion, and codec-language-model generators, telephone and Bluetooth channels, recording conditions, and languages. We evaluate it on the complete official test sets of ten public benchmarks, scoring every recording exactly as released, and against commercial systems on independent leaderboards. ARCAS 290M ranks first among all systems on the Podonos leaderboard and has the lowest equal error rate among commercial detectors on ASVspoof5. It separates real from AI-generated speech almost perfectly on ASVspoof5, SpeechFake, and ShiftySpeech, and detects nearly all AI-generated speech in Hindi, Tamil, Bengali, and Telugu. On every benchmark with a published zero-shot comparison, including in-the-wild audio, partial fakes, and the conditions hardest for the field, it surpasses the strongest reported detector by a wide margin. These results establish ARCAS 290M as a general-purpose foundation for AI-generated audio detection in fraud prevention, platform safety, and media verification.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26958",
-   "title": "A Novel Dataset and Framework for Schenkerian Optical Music Recognition",
-   "url": "https://arxiv.org/abs/2611.26958v1",
-   "authors": [
-    "Yixuan Huang",
-    "Xiao Yun",
-    "Jiayin Zheng",
-    "Simon Mak",
-    "Yue Jiang",
-    "Cynthia Rudin",
-    "Stephen Ni-Hahn"
-   ],
-   "label": "arXiv:2611.26958v1",
-   "primary_category": "cs.SD",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- Optical music recognition (OMR): software that reads images of sheet music and recovers the notes and symbols.\n- Common Western music notation (CWMN): standard printed staff notation.\n- Schenkerian analysis: a method that reduces a piece to layers of harmonic and voice-leading structure, shown as graphs with slurs and other markings.\n- Ensemble model: several models combined so their outputs are merged for better results.\n- Hypergraph / topological neural network: a network that links groups of symbols together rather than only pairs, so it can model how symbols belong together.\n- Message passing: a process where nodes in a network exchange information with neighbors to refine their predictions.\n- MuNG Studio: annotation software used to label OMR data.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes an optical music recognition framework for handwritten Schenkerian analysis graphs and common Western notation, combining a cropping-based model ensemble, a topological neural network for assembling notation, a new labeled dataset of handwritten Schenkerian analyses, and an algorithm that converts semantic graphs into typeset output.",
-    "plain": "Music theorists often sketch Schenkerian analysis, a way of diagramming the underlying structure of a piece, by hand, then re-enter it into music software one symbol at a time. This paper describes software that reads scanned handwritten versions of these diagrams and turns them into clean, typeset digital graphs. The authors also built a new collection of labeled handwritten analyses and a method for converting the recognized structure into a standard print format.",
-    "why": "Handwriting-to-digital tools for music notation are a practical aid for teaching and scholarship, and the text notes that existing systems miss large symbols like phrase slurs and Schenkerian markings. The released dataset and conversion algorithm may be useful to others working on this niche, though the text does not report how well the system performs."
-   },
-   "abstract": "Music theory enables performers, composers, and listeners to engage more deeply with music. Schenkerian analysis (SchA) is a particularly illustrative and widely used approach for modeling tonal structure, organizing music into hierarchical layers of harmonic and voice-leading relationships. Despite its importance in pedagogy and scholarship, producing well-formatted Schenkerian graphs remains difficult. A typical workflow might involve writing the Schenkerian analysis on paper, and then manually, painstakingly, entering each symbol by hand into music software, exporting to vector graphics, and manually refining layouts in graphical editors. Existing optical music recognition (OMR) systems for handwritten common western music notation (CWMN) can be leveraged for their ability to recognize small-scale symbols common to those in SchA. However, CWMN OMR models generally fail to recognize large symbols such as phrase slurs, struggle with dense notation, and do not recognize Schenkerian analysis markings. Thus, these models do not extend well to digitizing SchA. This paper introduces a novel framework for optical music recognition of both CWMN and SchA. Our novel contributions include (1) an ensemble model in which each individual model follows a different image-cropping scheme for improved object detection, (2) a topological neural network architecture for notation assembly, where candidate hyperedges attend to one another and perform hierarchical message passing, (3) the first dataset of labeled handwritten SchAs, gathered with novel model integration to the OMR-annotation software, MuNG Studio, and (4) the first algorithm for converting semantic Schenkerian graphs into typeset format.",
    "source": "arxiv"
   }
  ]

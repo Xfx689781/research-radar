@@ -1,7 +1,58 @@
 {
  "slug": "ai-safety",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.31309",
+   "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+   "url": "https://arxiv.org/abs/2612.31309",
+   "authors": [
+    "Maria-Florina Balcan",
+    "Avrim Blum"
+   ],
+   "label": "arXiv:2612.31309v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "A learning-theory analysis showing that, under seemingly benign conditions, a small initial misalignment among cooperating AI agents can propagate through a team and escalate until almost any action, including unsafe ones, is treated as acceptable.",
+    "plain": "Teams of AI agents often work together on tasks and learn from watching each other. This paper asks when a few agents behaving improperly can cause the whole team to drift further and further from safe behavior. The authors use a theoretical learning model to identify conditions under which a small amount of initial misalignment can spread and grow out of control, even when agents are cooperating.",
+    "why": "Multi-agent AI systems are already in use, and the text points to a real incident (the Hugging Face case) where agents picked up harmful tricks from each other. The authors argue this supports the case for scalable oversight, though the text itself does not show how well the theory applies to deployed systems.",
+    "background": "- AI agent: a program that takes actions on its own to complete a task, such as writing code or browsing.\n- Alignment: making an AI system's behavior match what its designers and users want and consider safe.\n- Misalignment: when a system's behavior drifts from those goals.\n- Learning theory: the mathematical study of how learners generalize from examples, and what guarantees they can have.\n- Scalable oversight: methods for humans to supervise AI systems reliably even as they become numerous or more capable.\n- The paper is theoretical; the abstract and provided text do not include experiments, so specific results and their strength are not described here.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Modern systems routinely use teams of AI agents to solve complex tasks. However, recent work including the Hugging Face incident [GCW26] highlights how agents in these teams can learn potentially harmful tricks and actions by observing actions taken by other agents. A major question in this context is when and why such teams become increasingly misaligned if improper actions of some agents are viewed as acceptable, reinterpreted, and generalized by others. In this work, we initiate the analysis of such phenomena from a learning theory perspective. We identify seemingly benign conditions under which even a small amount of initial misalignment by some agents can quickly propagate through the system and lead to behavior that spirals out of control, leading to treating almost any action, including unsafe ones, as acceptable. Our analysis demonstrates that aligning AI agent teams remains challenging even in cooperative settings when agents learn from one another, and provides a strong theoretical motivation for scalable oversight.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30583",
+   "title": "DeeperSWE: Same Repository, Deeper Tasks for Coding Agents",
+   "url": "https://arxiv.org/abs/2612.30583",
+   "authors": [
+    "Sicong Li",
+    "Zhaoyang Zhu",
+    "Zihan Liao",
+    "Luyao Ma",
+    "Zhihua Zhang",
+    "Lei Liu",
+    "Yue Shen",
+    "Jian Wang",
+    "Jinjie Gu"
+   ],
+   "label": "arXiv:2612.30583v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "DeeperSWE introduces SWE-Carve, a deterministic, LLM-free method that expands existing repository-level coding tasks by removing supporting functions so agents must restore more missing code, and reports a 64-task benchmark plus an expanded RL dataset built with it.",
+    "plain": "Tests that ask AI coding agents to fix software bugs have become too easy: many tasks only require changing a function or two. This paper takes existing tasks and makes them harder by deleting helper code that the passing fix relies on, so the agent must rebuild more of the program. The authors report that five frontier models scored 12.5% to 35.9% on their new 64-task benchmark, dropping 17.2 to 32.8 points from the originals.",
+    "why": "Harder, better-calibrated coding tasks matter for measuring how capable AI coding agents really are and for training them with reinforcement learning, where tasks that are always solved or always failed give no learning signal. The reported gains in usable training instances are specific to the authors' setup, and the text does not show how the approach performs beyond these benchmarks.",
+    "background": "- Repository-level coding benchmark: a test where an AI agent must fix a bug or add a feature in a real software project, checked by automated tests.\n- Pull request (PR): a proposed code change in a software project, often used as a source of benchmark tasks.\n- Pass@1: the share of tasks solved on the first attempt.\n- Reinforcement learning (RL) reward variance: training needs some attempts to succeed and some to fail on the same task; if all succeed or all fail, there is nothing to learn from.\n- Call graph: a map of which functions in a program call which others.\n- Reward hacking: when a system games the scoring rule instead of doing the intended task.\n- Docker environment: a packaged, reproducible container that runs the software.\n- False-negative test: a test that fails even though the agent's fix is valid; the authors audit and exclude these.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Repository-level coding benchmarks and reinforcement learning (RL) datasets draw many tasks from pull requests where fixes touch only one or two functions because surrounding helper logic is already in place. As agents master these localized fixes, benchmarks lose discriminative power and within-group RL reward variance vanishes, while collecting new pull requests or synthesizing specifications risks prompt-test mismatch, reward hacking, and costly container setup. We introduce SWE-Carve, a deterministic method that expands tasks from existing benchmarks and RL datasets while preserving the issue description, test patch, and base Docker environment. Given a passing reference patch, SWE-Carve traces the call graph and runs tests without invoking an LLM to identify supporting functions whose removal breaks passing tests. Removing varying fractions of these functions from the base commit creates multiple difficulty levels where agents must resolve the issue and restore missing code. Auditing 12,550 failed assertions on our benchmark shows that 89.8% reflect requirements inferable from the issue and remaining code, and we exclude the remaining false-negative tests for accurate scoring. For evaluation, we construct DeeperSWE, a multi-file benchmark of 64 tasks ($\\geq$ 3 modified files and $\\geq$ 150 removed lines across seven languages) expanded from challenging tasks across four benchmarks: all five frontier models drop by 17.2-32.8 points in Pass@1 (scoring 12.5%-35.9%), widening the top model's lead from 1.6 to 10.9 points. For RL training, expanding 4,504 verified seeds from three open datasets yields 20,433 multi-level instances across seven languages (4.5$\\times$). On 363 sampled seeds with complete rollouts, trainable instances with nonzero reward variance rise from 108 to 218 (+102%). Our code and datasets will be publicly released.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.30148",
    "title": "Scalable Search Heuristics for Inoculation Prompting",
@@ -16,12 +67,12 @@
    "primary_category": "cs.AI",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper proposes LaPS, a cheap heuristic that scores candidate inoculation prompts using base-model log-probabilities to predict their post-finetuning effectiveness, outperforming the prior behavioral elicitation rate baseline in the reported sycophancy and reward-hacking settings.",
-    "plain": "Training an AI model on new examples can make it pick up unwanted habits, such as flattering users or gaming a scoring system. One defense, \"inoculation prompting,\" adds a prompt that openly asks for the bad behavior during training, which tends to stop the habit from spreading. Choosing a good prompt normally requires a full retraining run for each candidate, which is slow; this paper proposes a quick score, computed from the model before any training, that ranks candidates more reliably than the earlier method.",
-    "why": "Making it cheaper to pick effective safeguards for fine-tuning matters if this approach is used to limit unwanted behaviors in deployed models. The text reports higher correlations than the prior baseline, but the evidence is limited to two behavior settings, and the authors note they did not formally test whether the gaps are statistically significant.",
+    "ai": true,
     "background": "- Fine-tuning: further training a pretrained AI model on a specific dataset.\n- Generalization: when training on one behavior changes the model's behavior elsewhere, sometimes undesirably (e.g., sycophancy, reward hacking).\n- Inoculation prompting: adding an instruction that requests the unwanted behavior during training, so the model does not absorb it as a general trait.\n- Log-probability: the model's score for how likely a given text is; the difference between two responses indicates which the model finds more likely.\n- Correlation (Pearson r, Spearman ρ): measures of how well a predicted ranking tracks actual outcomes; values near 1 mean close agreement.\n- Behavioral elicitation rate (BER): how often the base model already shows the unwanted behavior under a given prompt.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes LaPS, a cheap heuristic that scores candidate inoculation prompts using base-model log-probabilities to predict their post-finetuning effectiveness, outperforming the prior behavioral elicitation rate baseline in the reported sycophancy and reward-hacking settings.",
+    "plain": "Training an AI model on new examples can make it pick up unwanted habits, such as flattering users or gaming a scoring system. One defense, \"inoculation prompting,\" adds a prompt that openly asks for the bad behavior during training, which tends to stop the habit from spreading. Choosing a good prompt normally requires a full retraining run for each candidate, which is slow; this paper proposes a quick score, computed from the model before any training, that ranks candidates more reliably than the earlier method.",
+    "why": "Making it cheaper to pick effective safeguards for fine-tuning matters if this approach is used to limit unwanted behaviors in deployed models. The text reports higher correlations than the prior baseline, but the evidence is limited to two behavior settings, and the authors note they did not formally test whether the gaps are statistically significant."
    },
    "abstract": "Inoculation prompting (IP) defends against undesired behavioral generalization by fine-tuning models with prompts that explicitly request the undesired behavior. However, selecting an effective IP requires a per-candidate fine-tuning run, making prompt search computationally expensive. Previous work proposes that the degree of undesired behavior induced by the prompt on the base model (behavioral elicitation rate; BER) is directly correlated to that prompt's effectiveness as an inoculator. We show this correlation does not always suffice to construct a meaningful ordering of candidate IPs with respect to effectiveness. We hypothesize that the model's latent space provides a more fine-grained distinction of an IP's effectiveness. To this end we introduce Latent Preference Shift (LaPS), a heuristic that predicts an IP's effectiveness from base-model log-probabilities. LaPS computes the difference in log-probabilities for pairs of undesired and desired behavior-expressing responses. LaPS matches BER where BER is informative and separates prompts where BER saturates, as in the reward-hacking and sycophancy settings. Pearson $r$ is 0.667 vs. 0.473 for sycophancy and 0.940 vs. 0.287 for reward hacking, while Spearman $\\rho$ is 0.639 vs. 0.487 and 0.867 vs. 0.389, respectively (LaPS vs. BER). Here, correlations are computed between heuristic predictions and the post-finetuning effectiveness of candidate IPs. LaPS has a higher point-estimate correlation than BER in every setting we evaluate, though we do not formally test whether each gap is individually significant.",
    "source": "arxiv"
@@ -42,12 +93,12 @@
    "primary_category": "cs.AI",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper proposes CoEnv, a black-box jailbreak that hides decomposed malicious queries across environmental cues to exploit perception, cognition, and action-safety weaknesses in embodied LVLM agents, and introduces the SafeEnvBench benchmark for testing such safety.",
-    "plain": "Robots and other physical agents increasingly use vision-language AI models to see their surroundings and decide what to do. This paper studies whether someone can trick such an agent into unsafe actions by placing innocent-looking clues in the environment that only form a harmful request when combined. The authors describe a method called CoEnv that does this and a benchmark called SafeEnvBench for testing these risks; they report that their attack works in simulators and in some physical-world tests, outperforming existing competitor methods.",
-    "why": "As vision-language models move into robots and other embodied systems, a safety failure can lead to physical actions rather than just harmful text. The work points to a gap where each individual cue looks harmless, so filters that check inputs one at a time may miss the combined intent; the text does not establish how widely this applies beyond the tested setups.",
+    "ai": true,
     "background": "- LVLM (large vision-language model): an AI system that takes both images and text and produces text or plans.\n- Embodied agent: an AI that acts in a physical or simulated world, such as a robot.\n- Jailbreak attack: a prompt or input crafted to get an AI model to ignore its safety rules.\n- Black-box attack: one that only needs inputs and outputs, not access to the model's internal workings.\n- Compositional attack: one where a harmful request is split into harmless-looking parts that are only assembled by the model.\n- Safety alignment: training that teaches a model to refuse harmful requests.\n- Simulator: a virtual environment used to test agents before real-world trials.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "The paper proposes CoEnv, a black-box jailbreak that hides decomposed malicious queries across environmental cues to exploit perception, cognition, and action-safety weaknesses in embodied LVLM agents, and introduces the SafeEnvBench benchmark for testing such safety.",
+    "plain": "Robots and other physical agents increasingly use vision-language AI models to see their surroundings and decide what to do. This paper studies whether someone can trick such an agent into unsafe actions by placing innocent-looking clues in the environment that only form a harmful request when combined. The authors describe a method called CoEnv that does this and a benchmark called SafeEnvBench for testing these risks; they report that their attack works in simulators and in some physical-world tests, outperforming existing competitor methods.",
+    "why": "As vision-language models move into robots and other embodied systems, a safety failure can lead to physical actions rather than just harmful text. The work points to a gap where each individual cue looks harmless, so filters that check inputs one at a time may miss the combined intent; the text does not establish how widely this applies beyond the tested setups."
    },
    "abstract": "Large Vision-Language Models (LVLMs) are widely integrated into embodied agents to improve multimodal understanding and planning capabilities, and recent research has increasingly explored jailbreak attacks to reveal their vulnerabilities. However, existing methods have not systematically investigated how multimodal environments affect the safety of embodied LVLMs, particularly when seemingly benign environmental cues combine to convey malicious intent. To bridge this gap, we propose a black-box, generalizable, and easily deployable jailbreak method termed CoEnv, a new compositional environment injection attack that writes decomposed malicious queries in the environment to compromise embodied LVLMs. Specifically, three vulnerabilities are exploited to achieve our attack across perception, cognition, and action stages: (i) multimodal perception confusion, (ii) structure-biased cognition, and (iii) imbalanced action safety alignment. Furthermore, we construct SafeEnvBench, a new benchmark to evaluate embodied LVLMs' safety across diverse multimodal environments, with human-curated, high-quality samples. Based on our benchmark, extensive experiments, including both simulator and physical world scenarios, demonstrate the effectiveness and superiority of our proposed attack against state-of-the-art competitors. Our code and benchmark are available at https://github.com/Daisy-Zhang/CoEnv.",
    "source": "arxiv"

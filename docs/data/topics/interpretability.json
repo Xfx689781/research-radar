@@ -1,7 +1,54 @@
 {
  "slug": "interpretability",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.29857",
+   "title": "An Efficient Fairness Analysis and Optimization-Aware Heat Stress Risk Forecasting System Using RSDML and EST-SATRON",
+   "url": "https://arxiv.org/abs/2612.29857",
+   "authors": [
+    "Riddhi Tikoo"
+   ],
+   "label": "arXiv:2612.29857v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper proposes a heat stress risk forecasting pipeline that combines graph-based feature extraction, fuzzy risk labelling, an echo-state-style reservoir network, fairness analysis across demographic groups, and SHAP-like explainability, reporting an MSE of 0.02107.",
+    "plain": "The paper is about predicting when people are at risk of heat stress, a condition where the body cannot keep its temperature under control in intense heat. The authors build a multi-stage system that groups people by demographics (such as age, athletic status, BMI and fitness), labels risk levels, forecasts risk, and checks whether accuracy differs between groups. They report a lower prediction error (MSE 0.02107) than existing models, according to the text.",
+    "why": "Heat stress risk tools can be less accurate for some groups, such as children or people with different body types, which could lead to unfair warnings; the paper explicitly targets this fairness gap. The text does not show how the reported error compares to the baselines or whether results hold on other datasets, so its practical value is not yet established.",
+    "background": "- Heat stress: the body struggles to cool itself in hot conditions, which can be dangerous.\n- Forecasting/prediction model: a method that estimates future outcomes from past data.\n- Mean squared error (MSE): an average of squared prediction errors; lower means closer predictions.\n- Fairness analysis: checking whether a model performs equally well across groups such as age or fitness level.\n- Fuzzy rules: logic that handles degrees of truth (e.g., \"somewhat high risk\") rather than strict yes/no categories.\n- Graph and attention methods: techniques that model relationships between features and weigh which inputs matter most.\n- Explainability: methods that show which inputs drove a model's prediction.\n- Reservoir/echo state networks: a type of neural network with a fixed, randomly connected hidden layer that is trained only at the output.\n- Cross-validation: testing a model on several splits of data to check it generalizes.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A physiological condition that occurs when the body can't efficiently regulate its temperature under excessive heat exposure is Heat stress; thus, its early prediction is essential. Yet, existing works didn't investigate whether the model's performance differed among children and adults, athletes and non-athletes, or individuals with varying BMI and fitness levels, causing biased risk predictions. Thus, this paper proposes a fairness analysis and optimization-aware Heat Stress Risk Forecasting (HSRF) system using Reinforcement State Diversity Maximization Learning (RSDML) and Echo State Temporal-Self-Attention Transfer-based Reservoir Optimized Network (EST-SATRON). Firstly, the heat stress data is collected, followed by pre-processing and feature extraction. Next, an OILGAT-based feature-interaction graph is constructed. Afterward, from the constructed graph, the graph attributes are extracted. Next, the extracted features from pre-processed data and the graph are provided as input to both hidden dynamic analysis using HSMEMM and demographic group formation using FCM. Subsequently, by using WSM, a PVI is computed from the grouped demographic data, followed by heat stress risk labelling using Fuzzy Rule (FR). Next, concerning the grouped demographic data, analyzed hidden dynamics outcomes, the computed PVI, and labelled data, the HSRF is performed using EST-SATRON, followed by explainability using SHADCP. Also, fairness analysis and optimization using RSDML is done appropriately. Lastly, cross-validation and testing are performed to evaluate model generalization and performance on unseen data. Thus, the proposed model forecasts heat stress risks with a lower MSE of 0.02107, surpassing existing models.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30845",
+   "title": "The Cluster Count Conundrum: A Systematic Benchmark and Best Practices Guide for Determining the Number of Clusters",
+   "url": "https://arxiv.org/abs/2612.30845",
+   "authors": [
+    "Collin Leiber",
+    "Anri Patron",
+    "Suhas Thejaswi",
+    "Iiro Kumpulainen",
+    "Heikki Mannila",
+    "Kai Puolam\\\"aki"
+   ],
+   "label": "arXiv:2612.30845v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "A benchmark and practical guide comparing post-hoc methods and automatic algorithms for estimating the number of clusters k on synthetic data with systematically varied properties plus real-world datasets.",
+    "plain": "Many grouping methods require the user to say in advance how many groups the data contains, but that number is often unknown. This paper compares the two main ways researchers handle this: picking the best number from several candidate groupings after the fact, or using algorithms that decide the number on their own. The authors tested many approaches on a wide range of synthetic datasets and some real ones, and found that no single method wins everywhere.",
+    "why": "Choosing the number of clusters affects almost any unsupervised analysis, so a systematic comparison with practical guidance is useful to practitioners. The text does not indicate how the findings bear on interpretability research specifically, beyond the mention that interpretability constraints can influence the right choice of k.",
+    "background": "- Clustering: an unsupervised method that sorts unlabeled data points into groups by similarity.\n- k: the number of clusters, usually set by the user before the algorithm runs.\n- Post-hoc selection: running clustering several times with different k, then scoring the results to pick one.\n- Automatic clustering: algorithms that infer the number of clusters during the run itself.\n- Synthetic benchmark: artificially generated datasets where the true structure is known, with properties like shape or overlap varied on purpose.\n- Summary is based only on the title and abstract-style text provided; specific methods, scores and dataset details are not given.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "A central challenge in unsupervised clustering lies in the heavy dependence of algorithmic performance on hyperparameter configurations. Without external guidance, navigating this parameter selection is non-trivial. Arguably the most crucial choice is the number of clusters $k$, which must be known a priori for many algorithms. Although the optimal $k$ can depend on task-specific factors such as interpretability constraints, it often must be inferred from unlabeled data alone. Solutions to this problem follow two strategies: post-hoc methods that select $k$ from a set of candidate clustering results, and automatic clustering algorithms that determine the number of clusters internally during execution. Existing reviews and benchmarks have focused primarily on post-hoc methods, often evaluating them only on datasets of limited complexity, such as two-dimensional synthetic data. This paper reviews both strategies and evaluates them using an extensive synthetic benchmark that systematically varies essential data-generating factors, complemented by diverse real-world datasets. Our findings demonstrate that no method is universally superior across all data characteristics and that distinct approaches exhibit complementary strengths and weaknesses. Consequently, our analysis provides practical guidance for selecting the most effective $k$-estimation technique, considering specific data properties.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.31107",
    "title": "SAE-Locked LoRA: Edit-Specific Sparse-Feature Gradient Routing for Low-Interference Knowledge Editing",
@@ -14,12 +61,12 @@
    "primary_category": "cs.AI",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "SAE-Locked LoRA routes edit-loss gradients through a fixed, small set of sparse-autoencoder latent features chosen per edit, with preservation gradients computed on an unmasked pass, to reduce side effects of knowledge edits in language models.",
-    "plain": "Language models sometimes contain facts that need correcting, but a fix often changes unrelated behavior too. This paper proposes a way to confine a small fix to a limited set of internal features, selected for each edit, so that other behavior is disturbed less. On the CounterFact benchmark, the authors report that it keeps edit success close to standard LoRA while showing much better preservation of unrelated behavior and less drift in output distributions.",
-    "why": "Edits that stay local to the requested change are a central concern for safely updating deployed models, and the paper reports results on sequential edits where its method holds up far better than MEMIT and vanilla LoRA. The reported gains come from a single set of benchmarks and the paper itself says the routing mechanism's architectural scope is limited, so the broader significance is not yet established.",
+    "ai": true,
     "background": "- Knowledge editing: changing a specific fact in a trained model without retraining it from scratch.\n- LoRA (low-rank adapter): a small add-on set of trainable weights used to fine-tune a large model cheaply.\n- Sparse autoencoder (SAE): a tool that re-expresses a model's internal activations as a larger set of mostly-zero \"features,\" often intended to be more interpretable.\n- Locality and drift: how much unrelated behavior is preserved after an edit, and how much the model's output distribution shifts (KL divergence).\n- CounterFact, MEMIT, ReCoE: benchmarks and a baseline editing method used to measure edit success and side effects.\n- Gradient routing: restricting which internal features a training signal is allowed to update.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "SAE-Locked LoRA routes edit-loss gradients through a fixed, small set of sparse-autoencoder latent features chosen per edit, with preservation gradients computed on an unmasked pass, to reduce side effects of knowledge edits in language models.",
+    "plain": "Language models sometimes contain facts that need correcting, but a fix often changes unrelated behavior too. This paper proposes a way to confine a small fix to a limited set of internal features, selected for each edit, so that other behavior is disturbed less. On the CounterFact benchmark, the authors report that it keeps edit success close to standard LoRA while showing much better preservation of unrelated behavior and less drift in output distributions.",
+    "why": "Edits that stay local to the requested change are a central concern for safely updating deployed models, and the paper reports results on sequential edits where its method holds up far better than MEMIT and vanilla LoRA. The reported gains come from a single set of benchmarks and the paper itself says the routing mechanism's architectural scope is limited, so the broader significance is not yet established."
    },
    "abstract": "Knowledge edits should change a requested behavior without perturbing unrelated behavior, yet a low-rank adapter can alter broad internal directions despite updating few parameters. We introduce SAE-Locked LoRA, which uses a frozen sparse autoencoder as an edit-specific coordinate system for LoRA optimization. Normalized edit-loss gradients select the smallest bounded latent set covering a target attribution mass; only the edit gradient is routed through this fixed set, while preservation gradients use a separate unmasked pass. On CounterFact, the method retains comparable success to vanilla LoRA (99.6 versus 99.8), improves locality (89.5 versus 63.7), and reduces KL drift (0.16 versus 0.65). Under an objective-matched comparison it gains 7.5 locality points over PCA (95% CI [6.7, 8.3]). It reaches 49.8 exact match and 28.5 micro correct_flip on matched ReCoE and retains 91.8% success after 100 sequential edits, versus 18.2% for MEMIT and 8.4% for vanilla LoRA. Cross-backbone and bypass-path tests support the routing mechanism while delimiting its architectural scope.",
    "source": "arxiv"
@@ -38,12 +85,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper argues that two prior explanations of why LLM safety refusals are fragile (a single residual-stream direction or few attention heads, and a narrow basin in weight space) are one mechanism: a small set of attention heads, called the gate, routes a harm signal to refusal, and it is causally necessary, unlike heads ranked by feature attribution.",
-    "plain": "AI chatbots usually refuse harmful requests, but that refusal can be broken fairly easily. This paper looks inside the models and finds that the weak point is not the part that notices harm or the part that writes the refusal, but a small group of internal components that pass the \"this is harmful\" signal along. The authors report that training these components to depend less on the signal narrows the fragility, at the cost of refusing more harmless requests.",
-    "why": "It offers a single account of two findings that previously seemed unrelated, and it suggests that ranking components by how much they contribute may point to the wrong ones. Whether this generalizes beyond the three model families tested is not established by the text.",
+    "ai": true,
     "background": "- Language models process text through stacked layers; \"attention heads\" are sub-units that decide which earlier tokens to draw information from.\n- The \"residual stream\" is the running internal representation passed between layers.\n- \"Weight space\" is the set of all adjustable numbers in a model; a \"basin\" is a region where the model behaves well, and fine-tuning is extra training on new data.\n- \"Causal\" testing means changing or removing a component and checking whether behavior changes, as opposed to only measuring how much it correlates with an outcome.\n- \"Feature attribution\" scores how much a component pushes the output in a direction, which the paper says can differ from whether the output depends on it.\n- \"Over-refusal\" means refusing harmless requests.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper argues that two prior explanations of why LLM safety refusals are fragile (a single residual-stream direction or few attention heads, and a narrow basin in weight space) are one mechanism: a small set of attention heads, called the gate, routes a harm signal to refusal, and it is causally necessary, unlike heads ranked by feature attribution.",
+    "plain": "AI chatbots usually refuse harmful requests, but that refusal can be broken fairly easily. This paper looks inside the models and finds that the weak point is not the part that notices harm or the part that writes the refusal, but a small group of internal components that pass the \"this is harmful\" signal along. The authors report that training these components to depend less on the signal narrows the fragility, at the cost of refusing more harmless requests.",
+    "why": "It offers a single account of two findings that previously seemed unrelated, and it suggests that ranking components by how much they contribute may point to the wrong ones. Whether this generalizes beyond the three model families tested is not established by the text."
    },
    "abstract": "Aligned language models refuse harmful requests most of the time, yet that refusal is remarkably fragile. Two lines of research explain the fragility in ways that do not fit together: one localizes safety in a single residual-stream direction or a few attention heads, the other confines it to a narrow basin in weight space that fine-tuning drifts out of. We show that they describe different components of one mechanism. We decompose safety into detection of harm, routing of that signal through attention, and emission of a refusal. Detection and action are stable under weight perturbation. What breaks is the routing: a small, non-redundant set of attention heads, which we call the gate, on which safety depends causally. Causal tests show that the gate reads a harm-specific signal at the chat-template tokens after the user's message and relays it to the layers that decide to refuse. Direct feature attribution, a common way to rank heads, misranks this set in all three model families we test. Its top head is never causally necessary, because attribution scores how much a head writes toward refusal rather than whether the output depends on it. The bottleneck also explains the basin geometry that prior work observes without a cause: safety is narrow along the gate heads' weights because small perturbations there sever the link between two otherwise stable representations. If fragility comes from depending on a few heads, training the model to stop depending on them should remove that narrow direction. Noise-injected fine-tuning on the gate removes the dependence and widens the basin along that direction, at a cost in over-refusal. The same training on the top-attribution head leaves both unchanged, because that head is redundant.",
    "source": "arxiv"

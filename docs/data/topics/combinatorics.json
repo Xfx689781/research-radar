@@ -1,7 +1,56 @@
 {
  "slug": "combinatorics",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.30944",
+   "title": "Oddomorphing a Vortex: A Proof of the Weak Roberson Conjecture",
+   "url": "https://arxiv.org/abs/2612.30944",
+   "authors": [
+    "Arnar Kristj\\'ansson",
+    "Benjamin Moore",
+    "Daniel Neuen",
+    "David E. Roberson",
+    "Tim Seppelt",
+    "Ben Young"
+   ],
+   "label": "arXiv:2612.30944v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper proves Roberson's conjecture (in the form the authors call the weak version) that homomorphism indistinguishability over every proper minor-closed graph class is strictly coarser than graph isomorphism, using oddomorphisms and the Robertson–Seymour graph minor structure theory.",
+    "plain": "The paper concerns a way of testing whether two networks (graphs) are the same by counting how many structure-preserving maps each one admits from a family of small test graphs. Roberson conjectured that, for families of graphs that exclude some fixed shape as a minor (a kind of forbidden substructure), these counts can fail to tell two non-identical graphs apart. The paper reports a proof of this conjecture, using a tool called oddomorphisms together with the deep structure theory of graph minors.",
+    "why": "The result settles a central open question in the theory of homomorphism indistinguishability, which links graph isomorphism to quantum isomorphism and logical equivalence. Its exact reach beyond the statement in the abstract is something a specialist would need to check in the full paper; the summary here is based only on the abstract.",
+    "background": "- Graph: vertices joined by edges, used to model networks or structures.\n- Graph isomorphism: two graphs are the same up to relabelling of vertices.\n- Homomorphism: a map between graphs that sends edges to edges; counting these is a way to compare graphs.\n- Homomorphism indistinguishability: two graphs give identical counts for every test graph in a chosen family.\n- Lovász (1967): counts over all graphs determine a graph up to isomorphism.\n- Minor: a graph obtained from another by deleting, contracting edges, or removing vertices. A minor-closed class excludes some fixed graph as a minor.\n- Robertson–Seymour theory: a large body of structure results for graphs excluding a minor.\n- Oddomorphism: a tool from Roberson's work, a variant of homomorphism used to build indistinguishable pairs (details not in the text provided).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Two graphs $G$ and $H$ are homomorphism indistinguishable over a graph class $\\mathcal{F}$ if $G$ and $H$ admit the same number of homomorphisms from every graph $F \\in \\mathcal{F}$. A classical result by Lov\\'asz (1967) shows that two graphs $G$ and $H$ are isomorphic if and only if they are homomorphism indistinguishable over all graphs. More recently, characterisations of quantum isomorphism and logical equivalences as homomorphism indistinguishability relations over natural graph classes have motivated building a theory of homomorphism indistinguishability. A cornerstone of this theory is a conjecture of Roberson asserting that homomorphism indistinguishability over every proper minor-closed graph class is a relation strictly coarser than graph isomorphism. We prove this conjecture using Roberson's oddomorphisms and the graph minor structure theory of Robertson--Seymour.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29991",
+   "title": "The $k$-metric dimension of joins and lexicographic products of graphs",
+   "url": "https://arxiv.org/abs/2612.29991",
+   "authors": [
+    "Murad ul Islam Khan",
+    "Sakander Hayat",
+    "Ghulam Haidar"
+   ],
+   "label": "arXiv:2612.29991v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper determines the k-metric dimension of joins and lexicographic products of graphs for every k, via tables of least adjacency-generator sizes computed along the modular decomposition, and tests a conjecture of Estrada-Moreno, Ramírez-Cruz and Rodríguez-Velázquez on joins with a single vertex.",
+    "plain": "The paper studies how few \"landmark\" vertices are needed in a network so that every pair of vertices can be told apart, with the twist that each pair must be distinguished at least k times. It gives exact formulas for two ways of combining graphs (joins and lexicographic products), and reports that its method computed 315 exact values on random graphs with up to 6400 vertices in under 45 seconds. The same values were hard for two general-purpose integer programming solvers at 800 vertices, where one ran out of memory and the other proved only 15 of 35 values.",
+    "why": "Metric dimension problems come up in network localisation and in designing robust location schemes, so exact results for structured graph combinations are useful. The text also reports that a conjecture about joins holds for k up to three and fails for larger k, and gives how far the adjacency dimension can grow after joining a vertex; I cannot judge from the text how these results connect to applications beyond combinatorics.",
+    "background": "- Graph: vertices joined by edges; a \"join\" connects every vertex of one graph to every vertex of another, and a \"lexicographic product\" substitutes a copy of one graph into each vertex of another.\n- Metric dimension: the smallest set of landmark vertices whose distances to each vertex give unique codes.\n- k-metric dimension: the same idea, but every pair of vertices must be distinguished by at least k landmarks.\n- Modular decomposition: a way of breaking a graph into nested blocks of vertices that behave alike with respect to outside vertices.\n- Integer programming solver: general software for exact optimisation, used here as a benchmark.\n- Modular width: a measure of how simple a graph's modular decomposition is.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The $k$-metric dimension of a connected graph is the least number of vertices distinguishing every two vertices at least $k$ times. We determine it for joins and lexicographic products over connected base graphs of order at least two, for every $k$ and arbitrary, possibly trivial or disconnected, factors. Each factor enters through a table of least sizes of adjacency generators with prescribed domination of the factor and its complement, computable along the modular decomposition. On random graphs with up to 6400 vertices of modular width at most six, for $k$ at most three, our algorithm computed all 315 finite values exactly within 45 seconds, whereas at 800 vertices two integer programming solvers, under the same time and memory limits, proved fewer than half of them (HiGHS ran out of memory on all graphs of that size; CP-SAT proved 15 of the 35 values). A conjecture of Estrada-Moreno, Ram\\'{\\i}rez-Cruz and Rodr\\'{\\i}guez-Vel\\'azquez on joins with a single vertex holds for $k$ at most three and fails for every larger $k$, where, for graphs whose join with a vertex has a $k$-adjacency generator, we determine up to constant factors how far the $k$-adjacency dimension of the join can exceed that of the graph.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.29970",
    "title": "The middle-level graphs are the only finite regular partial cubes with girth 6",
@@ -15,12 +64,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper proves that all convex cycles in finite regular partial cubes of girth 6 are 6-cycles, which implies the middle-level graphs are the only such graphs, strengthening a conjecture of Marc on vertex-transitive partial cubes.",
-    "plain": "The paper is about a family of networks called partial cubes, which can be drawn inside a hypercube (a many-dimensional cube) without distorting distances. It studies the shortest loops in these networks, and shows that when every point has the same number of neighbours and the shortest loop has length six, the only networks that fit are the specific ones called middle-level graphs. This settles a question raised by an earlier author for a somewhat larger class of networks.",
-    "why": "It gives a complete classification in a special case, strengthening a published conjecture by replacing the assumption of vertex-transitivity with the weaker assumption of regularity. Its wider connections are not discussed in the text, so I am unsure how far the method extends.",
+    "ai": true,
     "background": "- Graph: a set of points (vertices) joined by lines (edges).\n- Regular graph: every vertex has the same number of neighbours.\n- Girth: the length of the shortest cycle (closed loop) in a graph.\n- Hypercube: the n-dimensional analogue of a cube, with vertices given by binary strings.\n- Partial cube: a graph that embeds isometrically in a hypercube, so graph distances match distances in the cube.\n- Convex cycle: a cycle whose vertices are closed under shortest paths in the graph.\n- Vertex-transitive: every vertex looks the same from the graph's structure.\n- Middle-level graph: a graph built from the subsets of a set that lie in the two middle layers.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves that all convex cycles in finite regular partial cubes of girth 6 are 6-cycles, which implies the middle-level graphs are the only such graphs, strengthening a conjecture of Marc on vertex-transitive partial cubes.",
+    "plain": "The paper is about a family of networks called partial cubes, which can be drawn inside a hypercube (a many-dimensional cube) without distorting distances. It studies the shortest loops in these networks, and shows that when every point has the same number of neighbours and the shortest loop has length six, the only networks that fit are the specific ones called middle-level graphs. This settles a question raised by an earlier author for a somewhat larger class of networks.",
+    "why": "It gives a complete classification in a special case, strengthening a published conjecture by replacing the assumption of vertex-transitivity with the weaker assumption of regularity. Its wider connections are not discussed in the text, so I am unsure how far the method extends."
    },
    "abstract": "Partial cubes are graphs that admit an isometric embedding into a hypercube, and their convex cycle structure plays a crucial role in characterizing their properties. Marc conjectured (T. Marc, J. Graph Theory 86 (2017), 406--421) that the middle-level graphs are the only finite vertex-transitive partial cubes with girth \\(6\\). In this paper, by proving that all convex cycles of finite regular partial cubes with girth \\(6\\) are \\(6\\)-cycles, we establish a stronger regularity result: the middle-level graphs are the only finite regular partial cubes with girth \\(6\\).",
    "source": "arxiv"
@@ -37,12 +86,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper gives a sharp edge-count condition, in terms of graph order and minimum degree, that guarantees a connected graph has k completely independent spanning trees, proved via Araki's CIST-partition characterization.",
-    "plain": "The paper is about networks drawn as dots joined by lines, and whether such a network contains several spanning trees (sub-networks that reach every node without loops) that share no connecting lines and no branch points except the starting node. It shows that if a network with enough nodes has at least a certain number of lines and no node with too few connections, then it is guaranteed to contain the required number of such trees. The threshold it gives cannot be lowered.",
-    "why": "Spanning-tree packings matter for designing networks that stay connected and can route information along disjoint paths even when parts fail. The paper is a mathematical result that narrows down when this structure is guaranteed; the text does not claim any application beyond this.",
+    "ai": true,
     "background": "- Graph: a set of vertices (nodes) joined by edges (lines).\n- Spanning tree: a subgraph that connects all vertices with no cycles.\n- Completely independent spanning trees: several spanning trees that share no edges and in which every non-root vertex is internal in at most one tree.\n- k-connected: removing fewer than k vertices cannot disconnect the graph.\n- Minimum degree: the smallest number of edges meeting any single vertex.\n- Binomial coefficient (n-2 choose 2): the number of ways to pick 2 items from n-2; here it counts edges in a nearly complete graph.\n- Sharp: the edge bound cannot be lowered in general.\n- Araki's theorem: a connected graph has k such trees exactly when it has a k CIST-partition (a vertex partition with a particular structure).\n- Known background: Péterfalvi showed that some k-connected graphs have no two such trees, which motivates finding extra conditions.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives a sharp edge-count condition, in terms of graph order and minimum degree, that guarantees a connected graph has k completely independent spanning trees, proved via Araki's CIST-partition characterization.",
+    "plain": "The paper is about networks drawn as dots joined by lines, and whether such a network contains several spanning trees (sub-networks that reach every node without loops) that share no connecting lines and no branch points except the starting node. It shows that if a network with enough nodes has at least a certain number of lines and no node with too few connections, then it is guaranteed to contain the required number of such trees. The threshold it gives cannot be lowered.",
+    "why": "Spanning-tree packings matter for designing networks that stay connected and can route information along disjoint paths even when parts fail. The paper is a mathematical result that narrows down when this structure is guaranteed; the text does not claim any application beyond this."
    },
    "abstract": "P\\'eterfalvi [Discrete Math. 312 (2012) 808-810] showed that, for every integer $k\\ge2$, there exists a $k$-connected graph that does not contain two completely independent spanning trees. This result motivates further research to find structural conditions that guarantee the existence of completely independent spanning trees. Araki [J. Graph Theory 77 (2014) 171-179] proved that a connected graph contains $k$ completely independent spanning trees if and only if it has a $k$ CIST-partition. In this paper, using Araki's theorem, we prove that a connected graph $G$ of order $n\\ge10k+1$ with minimum degree $\\delta(G)\\ge k$ contains $k$ completely independent spanning trees if $e(G)\\ge\\binom{n-2}{2}+2k$, where $k\\ge2$ is an integer. The bound on $e(G)$ is sharp.",
    "source": "arxiv"

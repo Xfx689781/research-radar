@@ -1,7 +1,52 @@
 {
  "slug": "dynamical-systems",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.30203",
+   "title": "Nilpotent polynomial Radon averages and pointwise ergodic theorems",
+   "url": "https://arxiv.org/abs/2612.30203",
+   "authors": [
+    "Alexandru D. Ionescu",
+    "\\'Akos Magyar",
+    "Mariusz Mirek",
+    "Tomasz Z. Szarek"
+   ],
+   "label": "arXiv:2612.30203v1",
+   "primary_category": "math.DS",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper announces a pointwise convergence theorem for linear ergodic Radon averages along polynomial sequences, as studied by Bergelson and Leibman, for measure-preserving actions of arbitrary nilpotent groups.",
+    "plain": "The paper concerns averages taken along polynomial-shaped jumps through a system that preserves volume, such as repeatedly applying a fixed rule to points in a space. It announces a result that these averages settle down for almost every starting point, and that this holds for a broad class of symmetry groups called nilpotent groups. The text is a short announcement, so the full argument is not given here.",
+    "why": "Pointwise convergence results of this kind tell us when long-run averages along a structured sequence exist for individual points, not just on average. The text does not say more about applications, so any wider connections should be checked in the full paper.",
+    "background": "- Ergodic theory: the study of long-run average behaviour of systems that preserve a measure (a way of assigning size or probability).\n- Pointwise convergence: averages converge for almost every starting point, not only in an averaged sense.\n- Polynomial sequences: sequences such as n, n^2, n^3 used as the times at which the system is sampled.\n- Nilpotent groups: groups built from layers of commutators that eventually become trivial; they generalise abelian (commutative) groups.\n- Radon averages: averages with respect to a general weighting of the group, as opposed to a simple uniform count.\n- Measure-preserving actions: a group acting on a space so that the size of sets is unchanged.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We announce a pointwise convergence theorem for the linear ergodic Radon averages along polynomial sequences considered by Bergelson and Leibman, valid for measure-preserving actions of arbitrary nilpotent groups.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.31311",
+   "title": "When damping destabilizes in space: volume preservation and homoclinic chaos in traveling beam profiles",
+   "url": "https://arxiv.org/abs/2612.31311",
+   "authors": [
+    "Pawe{\\l} Olejnik"
+   ],
+   "label": "arXiv:2612.31311v1",
+   "primary_category": "nlin.CD",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "A computer-assisted study of a damped Euler-Bernoulli beam on a softening foundation under a travelling harmonic load, showing that damping can destabilize spatial profiles and generating homoclinic chaos in the traveling shapes via transverse homoclinic orbits and horseshoes.",
+    "plain": "The paper looks at a beam, like a railway track on soft soil, that is pushed by a load moving along it at steady speed. Viewed from the moving load, the shape of the beam is a steady pattern in space, and the authors find that friction-like damping, which normally removes energy over time, can make these spatial patterns grow instead. Using computer-assisted proofs, they establish that certain chaotic-looking shape families exist at a nominal carbon-nanotube composite beam and at a moderately damped reference case.",
+    "why": "It shows that the usual intuition that damping only stabilizes can fail when the viewpoint shifts from time to space, which matters for designing railways, gun tubes and floating structures. The text does not indicate direct applications beyond these mechanical settings, so wider connections are uncertain.",
+    "background": "- Damping: resistance (like viscous friction) that drains energy from a vibrating system over time.\n- Euler-Bernoulli beam: a standard thin-beam model for bending.\n- Softening foundation: a support whose stiffness decreases with deflection, so the beam can settle into different states.\n- Traveling load and moving frame: looking at the system from a point moving with the load turns the problem into a steady profile in space, where \"time\" becomes position.\n- Phase-space volume preservation and reversibility: tools from dynamical systems describing how the flow in the state space behaves.\n- Heteroclinic and homoclinic orbits: trajectories connecting different equilibria or returning to the same one; transverse homoclinic orbits can produce horseshoes, a standard source of chaos.\n- Computer-assisted proof: a rigorous proof that uses numerical computation with error bounds.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Viscous resistance dissipates energy in time, yet it destabilizes spatial modes of a beam profile that travels with a distributed harmonic load. We study this inverse effect for an Euler-Bernoulli beam on a softening foundation, a mechanical model shared by railway tracks on soft soil, gun tubes, launcher rails, floating ice and composite beams. In the frame moving with the load, damping breaks the spatial reversibility of the profile equation while preserving phase-space volume, so the same resistance that removes energy in time creates spatial growth. Transport between the two periodically loaded foundation states opens and closes through heteroclinic tangencies, which organize a speed-load-damping map covering both weakly and moderately damped structures. Computer-assisted proofs establish transverse homoclinic profiles at positive damping, for a nominal carbon-nanotube composite beam and for a moderately damped reference point; the resulting horseshoes give homoclinic chaos of the traveling shapes. Complete profiles locked to the same load are coded by sequences of localized defects and waits, and appear as defect trains, aperiodic defect sequences, sensitivity to the entry state and exponential growth of distinguishable shapes. Damping bounds this spatial chaos: it persists up to the fold of the homoclinic family, just below the damping at which front transport opens.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.30108",
    "title": "The r-neutralized entropy formula for endomorphisms",
@@ -13,12 +58,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper proves an r-neutralized entropy formula for C^2 endomorphisms, first for invariant measures of expanding maps and then for hyperbolic invariant measures of general non-degenerate endomorphisms, extending a Dong–Qiao result from diffeomorphisms to the non-invertible case.",
-    "plain": "The paper studies smooth maps that may fold or fail to be reversible, and how randomness (entropy) and local geometry (pointwise dimension) of measures that these maps preserve relate to each other. The authors show that, for almost every point, a modified local entropy equals the ordinary local metric entropy plus r times the pointwise dimension. They first do this for expanding maps and then extend it to a broader class of hyperbolic maps.",
-    "why": "It extends an existing entropy identity from invertible systems (diffeomorphisms) to non-invertible ones, where many standard tools are harder to use. The text does not state specific applications, so its wider connections are unclear from this abstract alone.",
+    "ai": true,
     "background": "- Endomorphism: a smooth map of a space to itself that need not be invertible (points can merge).\n- Diffeomorphism: a smooth map with a smooth inverse; the invertible case the earlier result covered.\n- Invariant measure: a way of distributing mass over the space that the map leaves unchanged.\n- Metric entropy: a measure of how fast the map mixes up or creates information about orbits.\n- Pointwise dimension: a local measure of how the mass of a measure scales around a typical point.\n- Hyperbolic: the map stretches in some directions and contracts in others.\n- Bowen balls: small sets defined by staying close to a point under iterates of the map.\n- Local product structure: the idea that the space locally looks like a product of stable and unstable pieces.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proves an r-neutralized entropy formula for C^2 endomorphisms, first for invariant measures of expanding maps and then for hyperbolic invariant measures of general non-degenerate endomorphisms, extending a Dong–Qiao result from diffeomorphisms to the non-invertible case.",
+    "plain": "The paper studies smooth maps that may fold or fail to be reversible, and how randomness (entropy) and local geometry (pointwise dimension) of measures that these maps preserve relate to each other. The authors show that, for almost every point, a modified local entropy equals the ordinary local metric entropy plus r times the pointwise dimension. They first do this for expanding maps and then extend it to a broader class of hyperbolic maps.",
+    "why": "It extends an existing entropy identity from invertible systems (diffeomorphisms) to non-invertible ones, where many standard tools are harder to use. The text does not state specific applications, so its wider connections are unclear from this abstract alone."
    },
    "abstract": "In this paper, we establish the $r$-neutralized entropy formulas for $C^{2}$ endomorphisms. In the first part, we prove the formula for invariant measures of expanding endomorphisms. In the second part, we extend the result to hyperbolic invariant measures of general non-degenerate endomorphisms by proving a subexponential local product structure with respect to $r$-neutralized Bowen balls. More precisely, we show that the $r$-neutralized local entropy coincides almost everywhere with the sum of the local metric entropy and $r$ times the pointwise dimension. Our results extend the $r$-neutralized entropy formula for diffeomorphisms established by Dong and Qiao to the non-invertible setting.",
    "source": "arxiv"
@@ -35,12 +80,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper relates intermediate dimensions to intermediate topological entropies for Lipschitz or locally expanding maps on compact metric spaces, uses known intermediate-dimension examples to produce intermediate entropy examples, and proves continuity inequalities bounding intermediate entropies at one parameter by those at a smaller parameter plus the classical topological entropy.",
-    "plain": "The paper studies a family of \"in-between\" complexity measures for systems that evolve under repeated maps, such as chaotic dynamics on a shape. Two ideas are linked: a dimension-type measure of how much a set of points fills space, and an entropy-type measure of how fast the system generates distinguishable behaviour. The authors use known examples from the dimension setting to build new examples on the entropy side, and they prove inequalities showing how these measures change as the in-between parameter changes.",
-    "why": "Intermediate dimensions were introduced to interpolate between Hausdorff and box dimension, and the paper carries this interpolation over to dynamical entropy, giving nontrivial examples where the entropy is neither trivial nor fully determined by the classical value. The text does not show applications beyond this theoretical framework, so its wider significance is uncertain.",
+    "ai": true,
     "background": "- Topological entropy: a classical measure of how quickly a map on a space creates complexity or distinguishable orbits over time.\n- Compact metric space: a bounded, closed collection of points with a notion of distance.\n- Lipschitz and locally expanding maps: maps whose stretching or distortion of distances is controlled, a standard setting for chaotic dynamics.\n- Hausdorff and box dimensions: standard ways of measuring the fractal size of a set; intermediate dimensions interpolate between them via a parameter theta in (0,1].\n- Intermediate topological entropy: the entropy analogue of intermediate dimensions, parameterised in the same way.\n- Continuity inequalities: bounds showing how a quantity can change when its parameter changes.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper relates intermediate dimensions to intermediate topological entropies for Lipschitz or locally expanding maps on compact metric spaces, uses known intermediate-dimension examples to produce intermediate entropy examples, and proves continuity inequalities bounding intermediate entropies at one parameter by those at a smaller parameter plus the classical topological entropy.",
+    "plain": "The paper studies a family of \"in-between\" complexity measures for systems that evolve under repeated maps, such as chaotic dynamics on a shape. Two ideas are linked: a dimension-type measure of how much a set of points fills space, and an entropy-type measure of how fast the system generates distinguishable behaviour. The authors use known examples from the dimension setting to build new examples on the entropy side, and they prove inequalities showing how these measures change as the in-between parameter changes.",
+    "why": "Intermediate dimensions were introduced to interpolate between Hausdorff and box dimension, and the paper carries this interpolation over to dynamical entropy, giving nontrivial examples where the entropy is neither trivial nor fully determined by the classical value. The text does not show applications beyond this theoretical framework, so its wider significance is uncertain."
    },
    "abstract": "This paper investigates the relations between intermediate dimensions and intermediate topological entropies for dynamical systems generated by Lipschitz or locally expanding maps on compact metric spaces. Based on these relations, we use known examples of intermediate dimensions from Falconer et al. (Math Z 296:813-830, 2020) to obtain nontrivial examples of intermediate topological entropy. Furthermore, we establish continuity inequalities for intermediate topological entropies, analogous to the corresponding inequalities for intermediate dimensions, showing that for $0 < \\theta < \\phi \\le 1$, $\\underline{h}_\\phi(f,Z) \\le \\frac{\\theta}{\\phi}\\underline{h}_\\theta(f,Z)+(1-\\frac{\\theta}{\\phi})h_{\\mathrm{top}}(f)$ and $\\overline{h}_\\phi(f,Z) \\le \\frac{\\theta}{\\phi}\\overline{h}_\\theta(f,Z)+(1-\\frac{\\theta}{\\phi})h_{\\mathrm{top}}(f)$, where $h_{\\mathrm{top}}(f)$ denotes the classical topological entropy of $f$ on $X$.",
    "source": "arxiv"

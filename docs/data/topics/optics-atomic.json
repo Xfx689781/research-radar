@@ -1,7 +1,62 @@
 {
  "slug": "optics-atomic",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.29730",
+   "title": "Remote kilometer-scale filament-induced breakdown spectroscopy (FIBS)",
+   "url": "https://arxiv.org/abs/2612.29730",
+   "authors": [
+    "Manh S. Le",
+    "Patrick J. Skrodzki",
+    "Andrew DeRusha",
+    "Nicholas Sitaras",
+    "Adrian King",
+    "Jack Hitchens",
+    "Xianglei Mao",
+    "Jose Chirinos",
+    "Vassilia Zorba",
+    "Sivanandan Harilal",
+    "Maksim Y. Livshits"
+   ],
+   "label": "arXiv:2612.29730v1",
+   "primary_category": "physics.optics",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper reports remote filament-induced breakdown spectroscopy (FIBS) on metal targets at distances over 200 m and 500 m, plus filament-induced ablation of a zirconium target at 900 m, using intense ultrashort laser pulses that self-guide through air.",
+    "plain": "Laser-based chemical analysis can tell what elements a surface is made of by zapping it and reading the light it gives off, but usually only from close range. This work pushes that method out to hundreds of meters by using very short, intense laser pulses that travel through air as a thin, self-guided channel called a filament. The authors report analyzing lead, brass and stainless steel at distances over 200 m, lead at more than 500 m, and removing material from a zirconium target at 900 m.",
+    "why": "Long-range, standoff elemental analysis could matter for field sensing of materials at places people cannot safely approach. The text presents the distances as records and suggests kilometer-scale ranges may be possible, but it does not give detection limits, accuracy, or how far the measurements were repeatable, so the practical reach remains unclear.",
+    "background": "- Laser-induced breakdown spectroscopy (LIBS): a laser pulse vaporizes a tiny spot, and the colored light from the hot plume reveals which elements are present.\n- Ultrashort pulses: laser flashes lasting femtoseconds (quadrillionths of a second), very intense for their energy.\n- Filamentation: intense pulses in air can self-focus and form a narrow, long-lasting channel of high intensity, which lets energy reach a distant target.\n- Standoff distance: how far away the instrument can sit from the target.\n- Ablation: removing material from a surface with a laser.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Laser-induced breakdown spectroscopy (LIBS) is a versatile tool for real-time elemental surface analysis even at a distance. Extending the range of this technique would dramatically expand the utility of LIBS especially as a fieldable capability. Here, we demonstrate, for the first time, remote FIBS on lead targets at a new record distance greater than 500 m on lead, brass and stainless steel targets over 200 m by leveraging nonlinear propagation of intense, ultrashort-pulsed lasers in air called filamentation. We also report filament-induced ablation of a zirconium target at a record distance of 900 m, indicating ranges up to a kilometer are within reach with current capabilities.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30054",
+   "title": "Energy- and Momentum-Resolved Single-Shot Yield Fluctuations in Bright-Squeezed-Vacuum-Driven Atomic Strong-Field Ionization",
+   "url": "https://arxiv.org/abs/2612.30054",
+   "authors": [
+    "Haodong Liu",
+    "Xiaoxiao Long",
+    "Peizeng Li",
+    "Yunquan Liu"
+   ],
+   "label": "arXiv:2612.30054v1",
+   "primary_category": "physics.atom-ph",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "Shot-resolved coincidence measurements of xenon strong-field ionization driven by bright squeezed vacuum, reconstructing single-pulse ionization-yield fluctuations in electron energy and momentum space and comparing them with coherent-field cutoff scaling.",
+    "plain": "The paper asks what happens when atoms are ripped apart by intense light whose number of photons changes randomly from pulse to pulse, a kind of quantum light rather than the steady laser beams normally used. The authors recorded, for each light pulse, both its intensity and the electrons it released from xenon atoms, and estimated how much the number of ionizations fluctuates. They report that electrons with higher energy and momentum come mostly from the rare, brightest pulses.",
+    "why": "It shows how fluctuations in quantum light carry through to atomic electron emission, which could serve as a test for theories that go beyond the classical-field picture. The text does not give a broader application, so the wider significance is uncertain.",
+    "background": "- Strong-field ionization: an atom loses an electron when the light field is so intense that it can no longer be treated as a small perturbation.\n- Bright squeezed vacuum (BSV): an intense beam of quantum light whose photon number fluctuates strongly from pulse to pulse, unlike a classical laser.\n- Coincidence measurement: recording the light and the detected electron from the same pulse, so each shot can be analyzed on its own.\n- ADK model: a standard analytic formula (Ammosov-Delone-Krainov) for ionization probability in strong fields, used here as a calibration reference.\n- Cutoff scaling: the maximum electron energy expected as a function of laser intensity, a hallmark of classical strong-field behavior.\n- Yield distribution: how often a given number of ionizations occurs across many pulses.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Strong-field ionization provides a fundamental route for probing nonlinear electron dynamics on ultrafast time scales, but it has been explored almost exclusively with classical coherent driving fields. Intense quantum light sources, particularly bright squeezed vacuum (BSV), now make it possible to ask how macroscopic photon-number fluctuations affect nonperturbative electron emission. Here we address this question by performing shot-resolved BSV-photoelectron coincidence measurements in strong-field ionization of xenon atoms, with simultaneous access to the single-shot driving intensity and the energy- and momentum-resolved photoelectron response. By calibrating the intensity-dependent ionization probability with a pulse-integrated ADK response, we reconstruct the single-pulse ionization-yield distribution and quantify its fluctuations in electron momentum space. We find that intensity-conditioned BSV-driven spectra recover coherent-field-like cutoff scaling, while the reconstructed yield fluctuations increase toward higher electron energies and momenta, showing that high-energy electrons preferentially sample rare high-intensity BSV shots. Beyond ensemble-averaged spectra or photoelectron-number statistics, this approach resolves the momentum- and energy-dependent transfer of quantum-light fluctuations into atomic ionization yields. These results establish yield fluctuations as observables for strong-field quantum optics and benchmarks for theories beyond the classical-field approximation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.30176",
    "title": "Non-degenerate Subluminal Raman Laser Based Ring Laser Gyroscope",
@@ -19,12 +74,12 @@
    "primary_category": "physics.optics",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper proposes and demonstrates a non-degenerate ring laser gyroscope built from two counter-propagating subluminal Raman lasers in separate rubidium vapor cells, aiming to remove the lock-in effect without mechanical dithering.",
-    "plain": "A ring laser gyroscope measures rotation by comparing two laser beams that travel around a loop in opposite directions. At low rotation rates the beams can lock together, which blurs the smallest rotation the device can detect, and the usual fix is to shake the device, which adds noise. This paper reports a version that avoids the shaking by setting the two beams' frequencies a full cavity-mode spacing apart, using light amplification from rubidium vapor.",
-    "why": "The text argues that the approach could give better sensitivity than helium-neon based gyroscopes, because the output power can be larger and the minimum detectable rotation scales with the inverse square root of power. Whether this holds in practice is not established by the text alone, which gives only the framing and expectations, not measured sensitivity figures.",
+    "ai": true,
     "background": "- A ring laser gyroscope (RLG) is an optical loop where two beams circulate in opposite directions; a rotation shifts their frequencies relative to each other.\n- Lock-in effect: backscattering couples the two beams at low rotation rates, so they lock and the signal vanishes below a threshold called the minimum measurable rotation rate (MMRR).\n- Dithering: mechanically oscillating the gyroscope to escape lock-in; it adds noise and complexity.\n- Free spectral range: the frequency spacing between the cavity's resonant modes.\n- Raman laser: a laser whose gain comes from stimulated Raman scattering, here in rubidium vapor; \"subluminal\" refers to the light pulse group velocity being slowed by the medium's dispersion.\n- Schawlow-Townes linewidth: the fundamental limit on a laser's frequency noise, which the text says is reduced in this design.\n- The text is a short abstract-level summary; it gives no quantitative results.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes and demonstrates a non-degenerate ring laser gyroscope built from two counter-propagating subluminal Raman lasers in separate rubidium vapor cells, aiming to remove the lock-in effect without mechanical dithering.",
+    "plain": "A ring laser gyroscope measures rotation by comparing two laser beams that travel around a loop in opposite directions. At low rotation rates the beams can lock together, which blurs the smallest rotation the device can detect, and the usual fix is to shake the device, which adds noise. This paper reports a version that avoids the shaking by setting the two beams' frequencies a full cavity-mode spacing apart, using light amplification from rubidium vapor.",
+    "why": "The text argues that the approach could give better sensitivity than helium-neon based gyroscopes, because the output power can be larger and the minimum detectable rotation scales with the inverse square root of power. Whether this holds in practice is not established by the text alone, which gives only the framing and expectations, not measured sensitivity figures."
    },
    "abstract": "A ring laser gyroscope (RLG) experiences the lock-in effect due to backscattering, which limits the minimum measurable rotation rate (MMRR). Techniques employed to overcome this effect, such as dithering, can introduce unwarranted noise and adds to complexity of the device. Here, we demonstrate a non-degenerate RLG in which the frequencies of the two counter-propagating subluminal Raman lasers differ by a free-spectral-range of the cavity which is large enough to suppress the lock-in effect. This is made possible by making use of Raman gain in two separate Rb vapor cells. Unidirectionality of Raman gain makes it possible for the two lasers to operate independently without cross-talk, and the narrow width of the gain spectrum eliminates multimode lasing. For the Raman laser based RLG, the suppression of the scale-factor due to the positive dispersion is countered by the corresponding reduction in the Schawlow-Townes linewidth. Compared to a typical RLG based on HeNe lasers, the output power of this Raman laser RLG can be much larger. Since the MMRR is proportional to the inverse of the square-root of the output power, the Raman laser based RLG is expected to be more sensitive than the HeNe laser based RLG, with the added advantage of eliminating the need for dithering to avoid the lock-in effect.",
    "source": "arxiv"
@@ -49,12 +104,12 @@
    "primary_category": "physics.optics",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper uses superradiant and subradiant coupling between coupled optical microresonators to tune the pump mode's resonance frequency and effective coupling rate, demonstrating parametric oscillation, chaotic microcombs and Kerr soliton microcombs on a silicon nitride chip.",
-    "plain": "Tiny glass-like light loops on a chip can turn one color of laser light into many new colors, but the efficiency drops as the process changes. This work couples several of these loops together so that their collective behavior can be adjusted on the fly, keeping the input light well matched to the loop. The authors report that this approach reaches nearly full depletion of the pump light and high conversion efficiency in several nonlinear regimes.",
-    "why": "Efficient, reconfigurable frequency-comb sources on chips could matter for communications, precision timing and spectroscopy, but the text alone does not show how widely the approach would transfer beyond the demonstrated silicon nitride platform. The reported figures (over 300 mW output and above 70% efficiency for soliton microcombs) are the paper's own claims and would need checking against the full article.",
+    "ai": true,
     "background": "- Optical microresonator: a micron-scale ring or disk that traps light circulating many times, enhancing light-matter interaction.\n- Pump light: the input laser that drives nonlinear effects in the resonator.\n- Nonlinear optics: effects where light changes the material's response, creating new colors (frequencies).\n- Optical parametric oscillation: a process that converts pump light into two new output wavelengths.\n- Frequency comb (microcomb): a spectrum of many evenly spaced colors generated in a resonator.\n- Dissipative Kerr soliton: a stable, pulse-like circulating light state that produces a clean comb.\n- Superradiance / subradiance: collective effects where coupled resonators share light so that one mode becomes more or less strongly coupled to the outside, analogous to coupled atoms emitting faster or slower.\n- Silicon nitride: a common material for low-loss photonic chips.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper uses superradiant and subradiant coupling between coupled optical microresonators to tune the pump mode's resonance frequency and effective coupling rate, demonstrating parametric oscillation, chaotic microcombs and Kerr soliton microcombs on a silicon nitride chip.",
+    "plain": "Tiny glass-like light loops on a chip can turn one color of laser light into many new colors, but the efficiency drops as the process changes. This work couples several of these loops together so that their collective behavior can be adjusted on the fly, keeping the input light well matched to the loop. The authors report that this approach reaches nearly full depletion of the pump light and high conversion efficiency in several nonlinear regimes.",
+    "why": "Efficient, reconfigurable frequency-comb sources on chips could matter for communications, precision timing and spectroscopy, but the text alone does not show how widely the approach would transfer beyond the demonstrated silicon nitride platform. The reported figures (over 300 mW output and above 70% efficiency for soliton microcombs) are the paper's own claims and would need checking against the full article."
    },
    "abstract": "Optical microresonators strongly enhance light-matter interactions and underpin diverse nonlinear photonic applications, yet maintaining optimal pump loading as nonlinear dynamics evolve remains challenging. Here, we harness superradiance and subradiance in coupled microresonators to programmably tailor both the resonance frequency and effective coupling rate of the pump mode. On a silicon nitride platform, this approach enables optical parametric oscillation, chaotic microcomb generation, and dissipative Kerr soliton formation, all with nearly complete pump depletion and high conversion efficiencies. Dynamic coupling optimization yields ultrabroadband soliton microcombs with output powers exceeding 300 mW and conversion efficiencies above 70%. These findings establish superradiance and subradiance as a general mechanism for reconfigurable, high-efficiency nonlinear photonics in microresonators.",
    "source": "arxiv"

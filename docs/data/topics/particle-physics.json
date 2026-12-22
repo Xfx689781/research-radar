@@ -1,7 +1,55 @@
 {
  "slug": "particle-physics",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.31300",
+   "title": "Equilibration of self-interacting neutrinos",
+   "url": "https://arxiv.org/abs/2612.31300",
+   "authors": [
+    "Vincenzo Cirigliano",
+    "Duff Neill",
+    "Nikoli Ralph",
+    "Yukari Yamauchi"
+   ],
+   "label": "arXiv:2612.31300v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "A numerical study of about ten neutrinos interacting through the full low-energy Standard Model Hamiltonian in a periodic box, examining approach to equilibrium in momentum and flavor occupations, fluctuations, and consistency with a non-Abelian eigenstate thermalization hypothesis.",
+    "plain": "Neutrinos are nearly massless, weakly interacting particles, and this paper asks whether a small simulated group of them, interacting with each other, settles into a steady, thermal-like state. The authors simulate about ten neutrinos in a small box with repeating edges and track how their momenta and flavor types spread out over time. They report that the system approximately equilibrates and that the final state matches suitable thermal descriptions.",
+    "why": "Neutrinos matter in supernovae and the early universe, and large astrophysical simulations usually have to approximate their behavior. The authors suggest that the equilibrium properties and fluctuations seen in small systems might be extrapolated to larger ones, which could connect microscopic quantum calculations to those simulations, though the text does not show that extrapolation has been carried out.",
+    "background": "- Neutrino flavors: neutrinos come in three types (electron, muon, tau) that can convert into one another.\n- Equilibration: a system left alone drifts toward a state where its overall statistics no longer change.\n- Thermal ensemble: a standard statistical description of a system at a given temperature.\n- Eigenstate thermalization hypothesis: the idea that individual quantum energy states of a complex system already look thermal, so a few observables predict equilibrium; the paper tests a non-Abelian version of this.\n- Periodic boundary conditions: a simulation box whose edges wrap around, mimicking an infinite system.\n- Occupation number: how many particles sit in a given momentum or flavor state.\n- Standard Model Hamiltonian: the energy rules governing particle interactions, here restricted to low energies.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We show that closed systems of $O(10)$ neutrinos self-interacting with the full low-energy Standard Model Hamiltonian exhibit approximate equilibration at the level of both momentum and flavor occupation numbers. Using plane waves in a box with periodic boundary conditions, we study both the approach to equilibrium and the nature of the equilibrium state. We investigate how the time-scale of equilibration and the size of fluctuations around equilibrium depend on different choices of initial states. We find that self-interacting neutrinos satisfy the non-Abelian eigenstate thermalization hypothesis and the equilibrium state is well-predicted by appropriate thermal ensembles. These results on the equilibrium state and the fluctuations may be extrapolated to larger systems and thus have the potential to bridge the gap between the microscopic quantum many-body approach for neutrinos and large-scale astrophysical simulations.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.31132",
+   "title": "Big Bang Nucleosynthesis Constraints on Pseudo-Dirac Neutrinos",
+   "url": "https://arxiv.org/abs/2612.31132",
+   "authors": [
+    "Chee Sheng Fong",
+    "Stefano Gariazzo",
+    "Jaume Moncho",
+    "Yago Porto"
+   ],
+   "label": "arXiv:2612.31132v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper uses Big Bang nucleosynthesis (early-universe light-element formation) to constrain pseudo-Dirac neutrinos, where active neutrinos nearly maximally mix with sterile partners, finding that mass splittings of the third pair above about 10^-8 eV^2 are disfavoured by primordial helium-4 abundances, with an extrapolated optimistic sensitivity near 3x10^-11 eV^2.",
+    "plain": "Neutrinos are tiny, nearly massless particles, and this paper asks whether they could come in pairs that are almost identical but differ by a very small extra mass difference. If so, in the hot early universe some ordinary neutrinos would convert into their partners, changing how many neutrinos were around and how fast the universe expanded. The authors check these changes against measured amounts of helium-4 and deuterium that formed in the first few minutes after the Big Bang, and report that large splittings clash with the helium measurements.",
+    "why": "Neutrino mass is an open question in particle physics, and early-universe element abundances offer an indirect way to test mass-splitting values that laboratory experiments have not yet measured. The result is a set of limits under specific assumptions (maximal mixing, one splitting at a time), and the smallest splittings rely on an extrapolation the authors themselves flag as optimistic, so it is not a settled answer.",
+    "background": "- Neutrinos: nearly massless particles that come in three types (flavours); their mass is not yet fully known.\n- Dirac vs Majorana mass: a Dirac neutrino needs a partner particle (a right-handed neutrino) to have mass; pseudo-Dirac neutrinos are pairs of such states with almost identical masses.\n- Mass splitting (delta m^2, in eV^2): the difference in squared masses between the two states in a pair; smaller values mean the pair is more nearly degenerate.\n- Mixing: quantum states of neutrinos are blends of mass states; \"maximal\" mixing means an equal blend.\n- Big Bang nucleosynthesis: the formation of light nuclei such as helium-4 and deuterium in the first few minutes after the Big Bang; their measured abundances constrain the early universe.\n- Effective neutrino number and expansion rate: how many light particles existed then and how quickly the universe expanded, both of which shift element yields.\n- Sigma (σ): a measure of how many standard deviations a prediction lies from a measurement.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "The nature of neutrino mass is a major open problem and its discovery is crucial in guiding us towards the next Standard Model (SM) of particle physics. In this work, we focus on the possibility that neutrinos are pseudo-Dirac, i.e. the SM neutrinos mix almost maximally with right-handed neutrinos to form pseudo-Dirac pairs, with new mass squared splitting not yet measured in experiments. In the early Universe, this can lead to population of the right-handed neutrinos and depletion of the SM neutrinos. Big Bang Nucleosynthesis (BBN) can be affected mainly through the depletion of the electron neutrino number density and a change of cosmic expansion rate. We show that the former effect dominates in the low-splitting regime and, under the assumption of maximal mixing and one nonzero pseudo-Dirac (PD) mass splitting at a time, our direct numerical calculations indicate that mass splittings of the third pair of mass eigenstates $|\\delta m^2_3| \\gtrsim 10^{-8}$ eV$^2$ are strongly disfavoured by primordial helium-4 ($^4$He) abundance measurements. In particular, for $|\\delta m^2_3| = 10^{-8}$ eV$^2$, the predicted $^4$He abundance differs from the PDG and LBT determinations by 2.8$\\sigma$ and 5.9$\\sigma$, respectively, while deuterium shows a discrepancy of only 0.76$\\sigma$, mainly due to its larger theoretical uncertainty. Due to numerical challenges in carrying out the full calculation for smaller mass splitting, we extrapolate the electron neutrino phase space distribution under the assumption of flavor equilibration, obtaining an optimistic sensitivity of $|\\delta m^2_3| \\sim 3\\times 10^{-11}$ eV$^2$ from primordial $^4$He abundance measurements.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.31329",
    "title": "Searching for Ultralight Dark Matter with Pulsar Timing Correlations as a Smoking Gun",
@@ -22,12 +70,12 @@
    "primary_category": "astro-ph.CO",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "A first dedicated search for auto- and cross-correlations in pulsar timing data induced by ultralight axion-like dark matter, using the third data release of the Parkes Pulsar Timing Array, with mock-data validation and limits on the dark matter fraction at low masses.",
-    "plain": "Some theories say dark matter, the invisible material that makes up most of the matter in the universe, could be an extremely light particle-like wave filling our galaxy. This paper looks for a telltale pattern of that wave in precise timing measurements of radio pulsars, the spinning stars whose pulses arrive very regularly. The authors found no sign of this pattern in the Parkes data, and their limits begin to rule out this kind of dark matter as the whole of the local dark matter for light masses.",
-    "why": "If ultralight dark matter exists, it would leave a specific correlated signature across many pulsars, which the authors suggest can help separate a real signal from timing noise. The text reports only a null result with limits, so its value depends on how the method performs in further data, which the text does not assess.",
+    "ai": true,
     "background": "- Dark matter: unseen matter inferred from its gravitational effects; its nature is unknown.\n- Ultralight axion-like dark matter: a hypothetical, extremely light particle that behaves like a coherent wave over large regions.\n- Pulsar: a rapidly spinning neutron star that emits regular radio pulses, usable as a very precise clock.\n- Pulsar timing array: a network of many pulsars timed over years to detect tiny shared fluctuations in arrival times.\n- Auto- and cross-correlations: statistical comparisons of a pulsar's timing with itself and with other pulsars, looking for shared patterns across the sky.\n- Mock analysis: testing the method on simulated data with known answers before applying it to real data.\n- Credibility level (95%): a Bayesian statement that the limits exclude the tested models at that confidence.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A first dedicated search for auto- and cross-correlations in pulsar timing data induced by ultralight axion-like dark matter, using the third data release of the Parkes Pulsar Timing Array, with mock-data validation and limits on the dark matter fraction at low masses.",
+    "plain": "Some theories say dark matter, the invisible material that makes up most of the matter in the universe, could be an extremely light particle-like wave filling our galaxy. This paper looks for a telltale pattern of that wave in precise timing measurements of radio pulsars, the spinning stars whose pulses arrive very regularly. The authors found no sign of this pattern in the Parkes data, and their limits begin to rule out this kind of dark matter as the whole of the local dark matter for light masses.",
+    "why": "If ultralight dark matter exists, it would leave a specific correlated signature across many pulsars, which the authors suggest can help separate a real signal from timing noise. The text reports only a null result with limits, so its value depends on how the method performs in further data, which the text does not assess."
    },
    "abstract": "We present the first dedicated search for pulsar auto- and cross-correlations induced by ultralight axion-like dark matter (ALDM) in timing, using the third data release of the Parkes Pulsar Timing Array (PTA) program. Pulsar correlations capture the spatial and temporal coherence of the macroscopic ALDM wave field, offering a powerful diagnostic to separate genuine signals from noise. We validate our new methodology with mock analysis. For the Parkes data, we find no evidence of ALDM correlations and establish limits which begin to exclude ALDM as the entirety of the local dark matter at 95% credibility for the low mass regime.",
    "source": "arxiv"
@@ -45,12 +93,12 @@
    "primary_category": "astro-ph.HE",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "A search of 17 years of Fermi-LAT gamma-ray data for line-like and box-like spectral features from dark matter annihilation or decay in the Milky Way halo, reporting no significant signal and setting limits on cross sections and decay lifetimes.",
-    "plain": "Dark matter is thought to make up most of the matter in the universe, but it has never been seen directly. This paper looks for a faint, sharp signature it might leave in gamma rays, the most energetic form of light, coming from the Milky Way's halo. The authors analyzed 17 years of data from the Fermi Large Area Telescope and found no significant signal, so the result is a set of upper limits on how strongly dark matter could produce such gamma rays.",
-    "why": "Finding nothing still narrows the range of viable dark matter models. The authors claim the strongest Fermi-LAT limits to date on monochromatic gamma-ray lines, up to two orders of magnitude better below 10 GeV, and the first Fermi-LAT limits on box-like features; the text does not show how these compare with results from other instruments.",
+    "ai": true,
     "background": "- Dark matter: unseen matter that holds galaxies together; a leading idea is that its particles annihilate or decay into ordinary particles, including gamma rays.\n- Gamma rays: very high-energy light; the Fermi Large Area Telescope is a satellite that maps them across the sky.\n- Spectral feature: a bump or edge in the energy distribution of detected gamma rays. A \"line\" is a very narrow peak at one energy; a \"box\" is a flat-topped plateau between two energies.\n- Thermal-relic cross section: the annihilation rate expected if dark matter was produced in the early universe in the amount observed; a standard benchmark (about 3×10⁻²⁶ cm³/s in the usual convention).\n- Upper limit: a statement that a signal, if present, must be weaker than a given value.\n- Energy dispersion: the blurring of measured energies by the detector, which must be modeled to interpret weak peaks.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A search of 17 years of Fermi-LAT gamma-ray data for line-like and box-like spectral features from dark matter annihilation or decay in the Milky Way halo, reporting no significant signal and setting limits on cross sections and decay lifetimes.",
+    "plain": "Dark matter is thought to make up most of the matter in the universe, but it has never been seen directly. This paper looks for a faint, sharp signature it might leave in gamma rays, the most energetic form of light, coming from the Milky Way's halo. The authors analyzed 17 years of data from the Fermi Large Area Telescope and found no significant signal, so the result is a set of upper limits on how strongly dark matter could produce such gamma rays.",
+    "why": "Finding nothing still narrows the range of viable dark matter models. The authors claim the strongest Fermi-LAT limits to date on monochromatic gamma-ray lines, up to two orders of magnitude better below 10 GeV, and the first Fermi-LAT limits on box-like features; the text does not show how these compare with results from other instruments."
    },
    "abstract": "We search for dark matter gamma-ray line-like and box-like spectral features in the Milky Way halo using 17 years of Fermi-LAT data in the energy range 1 GeV--1 TeV. Our likelihood analysis combines improved background modeling, control-region constraints on systematic uncertainties, and a detailed treatment of energy dispersion, substantially enhancing sensitivity to weak spectral features. No significant signal is found. We obtain the strongest Fermi-LAT constraints to date on dark matter annihilation or decay into monochromatic gamma rays, improving previous limits by up to two orders of magnitude below 10 GeV. We constrain annihilation cross sections down to $10^{-31}$ cm$^{3}$/s, well below the canonical thermal-relic value over a broad mass range, and dark matter decay lifetimes up to $10^{30}$ s. We also derive the first Fermi-LAT constraints on box-like features from the Milky Way halo, probing annihilation cross sections below the thermal-relic benchmark.",
    "source": "arxiv"

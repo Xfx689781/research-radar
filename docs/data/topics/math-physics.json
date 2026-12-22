@@ -1,7 +1,54 @@
 {
  "slug": "math-physics",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.31189",
+   "title": "Integrable structures from holomorphic Chern-Simons",
+   "url": "https://arxiv.org/abs/2612.31189",
+   "authors": [
+    "Dimitrios Chatzis",
+    "Ryan A. Cullinan",
+    "Jake Stedman",
+    "Daniel C. Thompson"
+   ],
+   "label": "arXiv:2612.31189v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "A covariant phase space analysis of four-dimensional integrable field theories descending from holomorphic Chern-Simons theory on twistor space, establishing their symplectic and Poisson structures, Cauchy transport operators, and a higher-dimensional RTT-type relation.",
+    "plain": "This paper studies a family of four-dimensional physics models that are \"integrable,\" meaning they have hidden mathematical structure that allows exact solutions. The authors start from a six-dimensional parent theory (holomorphic Chern-Simons theory on twistor space) and work out the Hamiltonian bookkeeping that governs how these models evolve. They construct new objects, called Cauchy transport operators, that play the role that transport operators play in two-dimensional integrable systems, and they check the results on two example models.",
+    "why": "The work extends ideas that are well understood in two dimensions to four dimensions, which is a step toward a general framework for integrability beyond 2D. The abstract reports that the two-dimensional Maillet bracket and transport operators are recovered under dimensional reduction, which links the new results to known theory; the wider significance beyond this link is not stated in the text.",
+    "background": "- Integrable systems: models with enough conserved quantities to be solved exactly.\n- Chern-Simons theory: a gauge theory whose action is a topological-type term; holomorphic versions live on complex spaces.\n- Twistor space: a complex geometry (six real dimensions here) from which four-dimensional spacetime fields can be encoded.\n- Covariant phase space: a systematic way to define energy, momentum and symplectic structure for field theories.\n- Poisson/Maillet bracket: the algebraic rule for how conserved quantities or currents fail to commute, which encodes integrability.\n- Transport operator / Born series: solutions of linear differential equations written as an iterated perturbation series.\n- RTT relations: algebraic relations from quantum integrable systems that define how monodromy matrices multiply.\n- Examples: Wess-Zumino-Witten and Leznov-Mukhtarov-Parkes models.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We investigate the Hamiltonian structures underlying integrability in a class of four-dimensional field theories that can be obtained from holomorphic Chern-Simons theory on twistor space. We use covariant phase space methods to establish the symplectic structure at the level of both the six-dimensional parent theory and its descendants. Using this, we derive the Hamiltonians associated with diffeomorphisms, and identify the semi-local symmetries of the four-dimensional theories as improper gauge transformations in six dimensions. We exhibit a Takiff current algebra which yields a four-dimensional analogue of the Maillet bracket. By analogy with transport operators in two-dimensional integrable theories, we construct fundamental solutions of the spatial auxiliary linear problem. Exploiting its Dolbeault structure, we define these solutions, which we call Cauchy transport operators, by their Born series. We establish the Poisson algebra of these operators in full generality. We further specialise to the case of ``overlapping'' operators and, via a point-splitting procedure, formally resolve their end-point coincident limit, yielding a higher-dimensional analogue of RTT relations. Under dimensional reduction, the Lax bracket becomes the two-dimensional Maillet bracket, and the Cauchy transport operator reduces to the usual transport operator. We illustrate our constructions by considering the four-dimensional Wess-Zumino-Witten and Leznov-Mukhtarov-Parkes models, showing agreement with direct calculations in these examples.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30681",
+   "title": "Invertibility of the dipole-cross section transform for asymptotically large massless dipole states",
+   "url": "https://arxiv.org/abs/2612.30681",
+   "authors": [
+    "Henri H\\\"{a}nninen",
+    "Joonas Ilmavirta",
+    "Antti Kykk\\\"{a}nen"
+   ],
+   "label": "arXiv:2612.30681v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper proves that a two-parameter family of integral transforms, used to reconstruct the proton's dipole amplitude from electron-proton scattering data, is injective (uniquely invertible), using Laplace transform properties and Bessel function asymptotics.",
+    "plain": "Physicists want to infer the internal structure of a proton from how electrons scatter off it. The measurements are linked to the unknown structure by a mathematical \"transform,\" and this paper shows that the transform can be undone without ambiguity, so each set of measurements corresponds to only one underlying structure. The proof relies on classic tools from analysis rather than on new experimental data.",
+    "why": "Reliable reconstruction of the proton's dipole amplitude matters for searching for gluon saturation, a predicted regime of dense gluons inside protons, which the future Electron-Ion Collider aims to probe. The text presents this as a step toward more general and more rigorous inference methods; its practical impact beyond that is not described.",
+    "background": "- Proton: a particle made of quarks and gluons; its internal structure is studied by scattering electrons off it.\n- Dipole amplitude: a function describing how a small quark-antiquark pair interacts with the proton; it is not measured directly.\n- Integral transform: a rule that maps one function to another by weighted averaging; inverting it recovers the original function.\n- Injectivity: the property that different inputs always give different outputs, so the original can be recovered uniquely.\n- Laplace transform and Bessel functions: standard tools from analysis; Bessel functions are special functions that often appear in problems with circular or radial symmetry.\n- Gluon saturation: a hypothesized limit where gluon density inside protons becomes so high that growth slows down.\n- Electron-Ion Collider: a planned US particle accelerator facility for studying nuclear and proton structure.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove the injectivity of a two-parameter family of integral transforms arising from the problem of reconstructing the dipole amplitude of the proton from electron--proton scattering measurements. The proof is based on properties of the Laplace transform and asymptotics of Bessel functions. This is a step towards introducing qualitatively more general techniques as well as mathematical precision and rigor to the methods of inference in the search for gluon saturation effects in the future Electron--Ion Collider.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.30424",
    "title": "This Week's Finds in Mathematical Physics (151-200)",
@@ -13,12 +60,12 @@
    "primary_category": "math-ph",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "A compiled volume of John Baez's expository column \"This Week's Finds in Mathematical Physics\" (issues 151-200, mid-2000 to end-2003), covering Dynkin diagrams, Frobenius algebras, M-theory, Jordan algebras and octonions, and elliptic curves, among other topics.",
-    "plain": "This is a collection of 50 short newsletter-style essays by a mathematical physicist, written between June 2000 and December 2003. Each essay picks a mathematical idea or a physics theory and explains it in an accessible way. The text given here is only the table of contents and an editing note, so it does not show the arguments of the individual issues.",
-    "why": "It offers a guided tour of connections between pure mathematics and physics, such as algebra and string/M-theory, aimed at readers who want an overview rather than new results. The text does not say more about its specific impact or claims.",
+    "ai": true,
     "background": "- Dynkin diagrams: pictures that classify symmetry structures (Lie algebras).\n- Flag varieties: geometric spaces made of nested sequences of subspaces.\n- Frobenius algebras: algebraic structures with a special pairing, used in topology and physics.\n- Young diagrams: box diagrams that label symmetries of permutations and tensors.\n- M-theory and 11-dimensional supergravity: a proposed unified framework for string theory and its underlying field theory.\n- Octonions and Jordan algebras: number-like systems beyond ordinary real and complex numbers.\n- Elliptic curves and modular forms: objects in number theory with deep links to physics.\n- Classifying spaces and Eilenberg-Mac Lane spaces: topological tools for organizing families of spaces.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A compiled volume of John Baez's expository column \"This Week's Finds in Mathematical Physics\" (issues 151-200, mid-2000 to end-2003), covering Dynkin diagrams, Frobenius algebras, M-theory, Jordan algebras and octonions, and elliptic curves, among other topics.",
+    "plain": "This is a collection of 50 short newsletter-style essays by a mathematical physicist, written between June 2000 and December 2003. Each essay picks a mathematical idea or a physics theory and explains it in an accessible way. The text given here is only the table of contents and an editing note, so it does not show the arguments of the individual issues.",
+    "why": "It offers a guided tour of connections between pure mathematics and physics, such as algebra and string/M-theory, aimed at readers who want an overview rather than new results. The text does not say more about its specific impact or claims."
    },
    "abstract": "These are the fourth 50 issues of This Week's Finds of Mathematical Physics, from June 26, 2000 to December 31, 2003. These issues discuss Dynkin diagrams and flag varieties, Frobenius algebras and ambidextrous adjunctions, Young diagrams, 11-dimensional supergravity and M-theory, Jordan algebras and the octonions, elliptic curves and modular forms, classifying spaces and Eilenberg-Mac Lane spaces, and other topics in mathematics and physics. They were typeset in 2020 by Tim Hosgood. If you see typos or other problems please report them.",
    "source": "arxiv"
@@ -36,12 +83,12 @@
    "primary_category": "math-ph",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper proposes a geometric, homotopy-continuation algorithm for computing signed Stokes constants between saddle points of multidimensional exponential integrals with polynomial or rational exponents, avoiding asymptotic series expansions.",
-    "plain": "Some integrals that appear in optics, quantum mechanics and quantum field theory are dominated by special \"saddle\" points, and numbers called Stokes constants decide which of those points actually matter and when they switch on or off. Computing these numbers has usually meant calculating long asymptotic series to high order, which is expensive. The paper describes a simpler geometric method: start from a reference integral whose answer is known, smoothly deform it into the integral of interest, and update the constants whenever higher-order Stokes effects occur.",
-    "why": "Stokes constants are the bookkeeping that says which contributions to an integral survive, so a cheaper way to get them could make asymptotic analysis of such integrals more practical. The text does not report benchmark results or test cases, so how well the method performs in practice cannot be judged from this summary alone.",
+    "ai": true,
     "background": "- Oscillatory integral: an integral of e^(i k f(x)), where a large parameter k makes the integrand oscillate rapidly.\n- Saddle point: a point where the gradient of f vanishes; such points dominate the large-k behaviour.\n- Asymptotic expansion: an approximation for large k, usually an infinite series that is accurate only to a point.\n- Stokes constant: an integer-like coefficient describing how one saddle point's contribution is tied to another's, and whether it is present.\n- Stokes phenomenon: the sudden switching on or off of a contribution as a parameter crosses a boundary.\n- Homotopy continuation: deforming one problem smoothly into another by varying a parameter.\n- Borel–Padé and hyperasymptotic methods: standard existing techniques that need high-order series, which this paper aims to avoid.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes a geometric, homotopy-continuation algorithm for computing signed Stokes constants between saddle points of multidimensional exponential integrals with polynomial or rational exponents, avoiding asymptotic series expansions.",
+    "plain": "Some integrals that appear in optics, quantum mechanics and quantum field theory are dominated by special \"saddle\" points, and numbers called Stokes constants decide which of those points actually matter and when they switch on or off. Computing these numbers has usually meant calculating long asymptotic series to high order, which is expensive. The paper describes a simpler geometric method: start from a reference integral whose answer is known, smoothly deform it into the integral of interest, and update the constants whenever higher-order Stokes effects occur.",
+    "why": "Stokes constants are the bookkeeping that says which contributions to an integral survive, so a cheaper way to get them could make asymptotic analysis of such integrals more practical. The text does not report benchmark results or test cases, so how well the method performs in practice cannot be judged from this summary alone."
    },
    "abstract": "Multidimensional integrals with integrands of the form $e^{i k f(x)}$ are ubiquitously found in optics, quantum mechanics and quantum field theory. The contributions from saddle points of $f$ to the asymptotic representations of these integrals are characterised by so-called adjacency relations and Stokes constants. As we smoothly deform the integral with $k$ (or other parameters), the Stokes constants govern when saddle points turn on and off. Moreover, when integrating over the entire real plane $\\mathbb{R}^n$, the Stokes constants determine which saddle points are relevant, and so contribute to the asymptotic representation of the integral, and which are irrelevant, and so do not. However, finding the Stokes constants is generally computationally expensive, as the Borel--Pad\\'e or hyperasymptotic methods require the evaluation of asymptotic series to high orders. In this paper, we propose a simple geometric algorithm to evaluate the Stokes constants between the saddle points of multidimensional exponential integrals with polynomial and rational exponents, without using the asymptotic expansions. Starting from a reference integral, we deform it into the integral of interest by homotopy continuation, and update the signed Stokes constants at the occurrence of higher-order Stokes phenomena.",
    "source": "arxiv"

@@ -1,7 +1,54 @@
 {
  "slug": "information-theory",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.30037",
+   "title": "Generalized Hamming Weights of Several Families of Punctured Binary Linear Codes",
+   "url": "https://arxiv.org/abs/2612.30037",
+   "authors": [
+    "Wenwen Chen",
+    "Wei Lu",
+    "Xiaoqiang Wang",
+    "Dabin Zheng"
+   ],
+   "label": "arXiv:2612.30037v1",
+   "primary_category": "cs.IT",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper determines complete generalized Hamming weight hierarchies for several families of punctured binary linear codes (trace-one sets, cyclotomic classes, relative trace functions, and quadratic extensions of first-order Reed–Muller codes), using a sufficient criterion that combines subcode support with affine-geometry properties of generator matrix columns.",
+    "plain": "The paper studies a family of error-correcting codes, the mathematical recipes used to protect digital data from noise. For several such codes that were already known in terms of their basic properties, it works out a finer set of numbers, called generalized Hamming weights, that describe how much information is spread across groups of codewords. The authors give a general test that settles these numbers for several families, and for some cases only partial results are obtained.",
+    "why": "Generalized Hamming weights measure how well a code can protect information when it is used by several users or in secret-sharing and cryptographic settings, so exact values are useful to specialists. The text does not show a wider practical impact beyond these coding-theory and cryptography applications, so its broader significance is unclear from the summary alone.",
+    "background": "- Linear binary code: a set of binary strings (sequences of 0s and 1s) closed under adding them bit by bit, used for error correction.\n- Hamming weight: the number of 1s in a codeword.\n- Generalized Hamming weights: for each k, the smallest possible size of the set of positions covered by a k-dimensional subcode; together they form the \"weight hierarchy\".\n- Puncturing: deleting some coordinate positions from every codeword, which changes the code's parameters.\n- Trace function, cyclotomic class, and Reed–Muller code: standard algebraic objects from finite fields used to define the codes and the sets of positions kept.\n- Weight distribution: how many codewords have each Hamming weight.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Generalized Hamming weights are important parameters of linear codes and have applications in information theory and cryptography. The parameters and weight distributions of several families of punctured binary linear codes with trace-one sets or cyclotomic classes as position sets have been determined in the literature. However, their generalized Hamming weights were not investigated in the original study. In this paper, we establish a sufficient criterion for determining the complete weight hierarchy of a binary linear code by combining the support properties of subcodes with the affine geometry of generator matrix columns. Applying this criterion, we determine the complete weight hierarchy of a general family of binary defining-set codes. By establishing permutation equivalences between two families of punctured binary linear codes and particular members of this family, we obtain their complete weight hierarchies. Combining quadratic form techniques with the proposed criterion, we further determine the complete weight hierarchies of punctured codes arising from relative trace functions and quadratic extensions of first-order Reed--Muller codes. Finally, for punctured codes with cyclotomic classes as position sets, we determine the complete weight hierarchy in the nontrivial case where the underlying function is constant on the position set, and the first two generalized Hamming weights when the function takes three distinct values.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30826",
+   "title": "Full characterization of empirical coordination in the finite-blocklength regime\\iffull---Extended version",
+   "url": "https://arxiv.org/abs/2612.30826",
+   "authors": [
+    "Olivier Massicot",
+    "Giulia Cervia",
+    "Ma\\\"el Le Treust"
+   ],
+   "label": "arXiv:2612.30826v1",
+   "primary_category": "cs.IT",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper gives a second-order (finite-blocklength) expansion of the minimum rate needed for empirical coordination between a sender and receiver, where the correction term is a quantile of a maximum of Gaussian variables and so is generally non-Gaussian.",
+    "plain": "The paper studies how two parties, one who observes a sequence of data and one who must choose actions, can end up producing action sequences that statistically match a target pattern while communicating only a limited amount of information. It works out a more precise estimate of the minimum communication rate needed when messages are finite in length, rather than only in the long-run limit. The authors find that the correction to that estimate is not a simple bell-curve (Gaussian) shape but a quantile of a maximum of Gaussian variables.",
+    "why": "It refines a central question in information theory about coordination under communication limits, and the authors say the converse arguments recover known Gaussian approximations for classical lossless and lossy compression. Whether the proof techniques extend to other source coding problems is suggested by the authors but not shown in this text.",
+    "background": "- Empirical coordination: the receiver's actions, paired with the sender's source data, should have a joint statistical pattern close to a target distribution.\n- Communication rate: the number of bits per symbol needed to send information.\n- Finite blocklength: the message length is finite, so results are approximations that improve with length.\n- Second-order expansion: a refined estimate that adds a correction term beyond the leading-order limit, scaled by the square root of the blocklength.\n- Gaussian approximation: approximating fluctuations by a normal (bell-curve) distribution; here the correction departs from this in general.\n- Lossless and lossy compression: classical problems about encoding data with zero or tolerated distortion in minimal bits.\n- Typicality: sequences whose empirical statistics match the expected distribution.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Empirical coordination studies how agents coordinate their actions under communication constraints. We derive a second-order expansion of the minimum communication rate required for a receiver to produce, with a prescribed probability, an action sequence jointly typical with a source sequence observed by a sender, with respect to a target distribution. The second-order term is governed by a quantile of a maximum of Gaussian variables and is therefore generally non-Gaussian. Although empirical coordination is distinct from classical lossless and lossy compression, our expansion takes a form that generalizes their known Gaussian approximations. Moreover, our converse arguments recover the converse parts of these classical expansions. These connections suggest that the proof techniques developed here may apply to more general source coding problems.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.31349",
    "title": "An exponential gap in fixed-block estimates of quantum capacity",
@@ -13,12 +60,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "For a qubit erasure channel with a partial-measurement leak, the paper shows that single-use and fixed-block coherent-information estimates stay positive yet exponentially far below the quantum capacity as the erasure probability nears one half from below.",
-    "plain": "The paper asks how well we can estimate how fast a noisy quantum communication line can send quantum information. It studies a simple model where a line sometimes loses the signal, and a partial measurement leaks information to the environment whenever the signal gets through. The authors find that short test runs can correctly show exactly where the line stops working, yet badly underestimate how fast it works just above that point.",
-    "why": "It shows that a fixed, finite block of channel uses can be a very poor guide to a channel's true capacity, even when it correctly detects that capacity is positive. This matters for anyone who relies on short-block calculations to judge quantum communication hardware. The text does not say how far the result extends beyond this specific family of channels.",
+    "ai": true,
     "background": "- A quantum channel is a noisy link that carries quantum states (such as qubits), not just classical bits.\n- Quantum capacity is the highest rate at which such a link can send quantum information reliably.\n- Coherent information is a quantity whose optimized value gives a lower bound on that capacity; it is computed over one or more uses of the channel.\n- A \"block\" means sending several uses of the channel together; a fixed block length means a set number of uses.\n- An erasure channel sometimes replaces a qubit with a flag saying it was lost; the erasure probability is the chance of that happening.\n- The \"threshold\" here is the erasure probability (one half) above which capacity is zero.\n- Exponentially small means shrinking like a constant raised to a power of the inverse distance, so it becomes tiny very fast.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "For a qubit erasure channel with a partial-measurement leak, the paper shows that single-use and fixed-block coherent-information estimates stay positive yet exponentially far below the quantum capacity as the erasure probability nears one half from below.",
+    "plain": "The paper asks how well we can estimate how fast a noisy quantum communication line can send quantum information. It studies a simple model where a line sometimes loses the signal, and a partial measurement leaks information to the environment whenever the signal gets through. The authors find that short test runs can correctly show exactly where the line stops working, yet badly underestimate how fast it works just above that point.",
+    "why": "It shows that a fixed, finite block of channel uses can be a very poor guide to a channel's true capacity, even when it correctly detects that capacity is positive. This matters for anyone who relies on short-block calculations to judge quantum communication hardware. The text does not say how far the result extends beyond this specific family of channels."
    },
    "abstract": "The quantum capacity of a noisy channel is the largest rate at which it can reliably transmit quantum states. Computing this rate generally requires optimizing the coherent information over blocks of channel uses. In some families no fixed block length suffices even to detect positive capacity. Here we show that a single use can locate the transmission threshold exactly while giving an exponentially poor estimate of the rate. We consider a qubit erasure channel in which a partial measurement leaks information to the environment whenever the qubit survives. As the erasure probability approaches one half from below, the capacity vanishes quadratically in the distance to threshold. At every fixed block length the maximum coherent information per use stays positive but vanishes exponentially in the inverse distance. For one member of this family, even the optimal two-use input gives less than $10^{-14}$ of capacity. A mixture of the vacuum and a single excitation spread over 1,805 sites gives more than 85 per cent. Removing coherence between the sites preserves all one-site states but makes the coherent information negative.",
    "source": "arxiv"
@@ -34,12 +81,12 @@
    "primary_category": "cs.IT",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper gives leading-order asymptotics of the Shannon, collision (Rényi order 2) and min-entropy (Rényi order ∞) of hard random geometric graphs on the m-dimensional unit torus, across all connection-radius regimes down to r_n = o(1).",
-    "plain": "The paper studies a random network: n points are scattered at random on a wrap-around square (or higher-dimensional analogue), and two points are linked when they are close. It measures how much randomness or \"uncertainty\" is in the resulting graph, using three standard entropy measures. The main finding is that the Shannon entropy behaves one way, while the two Rényi entropies show a sharp change at the point where the expected number of neighbours per point crosses one (n r_n^m = 1).",
-    "why": "The sharp shift in the Rényi entropies at n r_n^m = 1 shows that different entropy measures can disagree about the same random graph, which matters for anyone using entropy to quantify structure in networks. The text does not discuss applications, so any wider connection is unclear from it.",
+    "ai": true,
     "background": "- Entropy: a measure of how much uncertainty or information a random object carries; higher means less predictable.\n- Shannon entropy: the average uncertainty of the graph's distribution, in bits.\n- Rényi entropies: a family of entropy measures indexed by an order; order 2 (collision entropy) and order ∞ (min-entropy) weight the most likely outcomes more heavily.\n- Random geometric graph: vertices are random points in space, with edges between nearby points. \"Hard\" means an edge exists exactly when the distance is below the radius.\n- Torus: a square (or cube) whose opposite edges are glued together, so there is no boundary effect.\n- ℓ∞ distance: the largest coordinate difference between two points.\n- Asymptotics: how quantities grow as n becomes large; \"order n\" versus \"order n log n\" describes the growth rate.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper gives leading-order asymptotics of the Shannon, collision (Rényi order 2) and min-entropy (Rényi order ∞) of hard random geometric graphs on the m-dimensional unit torus, across all connection-radius regimes down to r_n = o(1).",
+    "plain": "The paper studies a random network: n points are scattered at random on a wrap-around square (or higher-dimensional analogue), and two points are linked when they are close. It measures how much randomness or \"uncertainty\" is in the resulting graph, using three standard entropy measures. The main finding is that the Shannon entropy behaves one way, while the two Rényi entropies show a sharp change at the point where the expected number of neighbours per point crosses one (n r_n^m = 1).",
+    "why": "The sharp shift in the Rényi entropies at n r_n^m = 1 shows that different entropy measures can disagree about the same random graph, which matters for anyone using entropy to quantify structure in networks. The text does not discuss applications, so any wider connection is unclear from it."
    },
    "abstract": "We study three entropies of a hard random geometric graph: the Shannon entropy, the collision entropy (R\\'enyi entropy of order $2$), and the min-entropy (R\\'enyi entropy of order $\\infty$). In this model, $n$ vertices are placed independently and uniformly on the $m$-dimensional unit torus $\\T^m$, and two vertices are adjacent if their $\\ell_\\infty$ distance is at most a connection radius $r_n$. We determine the leading-order asymptotics of all three entropies in every regime, from a fixed radius down to a vanishing radius $r_n=o(1)$. The leading-order behavior depends on the order of magnitude of $r_n$, and the three entropies exhibit markedly different behavior. In particular, unlike the Shannon entropy, the R\\'enyi entropies undergo a phase transition at $nr_n^m=1$: they are of order $n$ when $nr_n^m\\to\\lambda\\in(0,1)$ and of order $n\\log_2 n$ when $nr_n^m\\to\\lambda>1$. In the critical regime $nr_n^m\\to1$, their order lies strictly between $n$ and $n\\log_2 n$ and depends on the rate of convergence of $nr_n^m$ to $1$.",
    "source": "arxiv"

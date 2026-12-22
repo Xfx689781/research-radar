@@ -1,7 +1,51 @@
 {
  "slug": "harmonic-analysis",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.29729",
+   "title": "Weak Banach Mazur Distance estimates of finite dimensional Banach spaces",
+   "url": "https://arxiv.org/abs/2612.29729",
+   "authors": [
+    "Emmanouil Stavrakakis"
+   ],
+   "label": "arXiv:2612.29729v1",
+   "primary_category": "math.FA",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper improves the known upper bound on the \"weak\" Banach–Mazur distance between any two n-dimensional Banach spaces from O(n^{13/14}) to O(n^{5/6}) (up to log factors), and sharpens a trichotomy theorem on embeddings of ℓ∞^m and ℓ2^m into a space X and its dual X*.",
+    "plain": "The paper is about how different two finite-dimensional normed spaces (shapes of unit balls in n dimensions) can be from one another, measured by a distance-like number called the Banach–Mazur distance. The \"weak\" version, used here, is a relaxed way of comparing them. The author shows that any two spaces of dimension n are within a weak distance of roughly n^{5/6} (ignoring logarithmic factors), a better bound than the earlier n^{13/14} due to Rudelson.",
+    "why": "Upper bounds on how far apart all n-dimensional spaces can be are a central quantitative question in local Banach space theory, so a improved exponent is a concrete technical step forward. The text does not say what further consequences it has, so its wider significance is uncertain.",
+    "background": "- Banach space: a complete normed vector space; in finite dimension n it is essentially a convex, symmetric \"unit ball\" in R^n.\n- Banach–Mazur distance: a number measuring how far two n-dimensional spaces are from being linearly isomorphic; it is always at least 1 and at most n in the classical case.\n- \"Weak\" Banach–Mazur distance: a variant of this distance, defined in the source paper's framework, that is smaller in general than the classical one.\n- Dual space X*: the space of all linear functionals on X, with its own norm.\n- ℓ∞^m and ℓ2^m: the m-dimensional spaces with the maximum norm and the Euclidean norm, respectively.\n- Embedding: placing one space inside another, preserving the norm up to a constant factor.\n- Big-O notation with \"up to logarithmic factors\": the bound holds ignoring slowly growing log terms.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In this note, we prove that all Banach spaces $X,Y$ of dimension $n$ have weak Banach Mazur distance at most $O(n^{5/6})$ up to logarithmic factors. This result improves the previous best known bound, which was of order $O(n^{13/14})$ up to logarithmic factors, due to M.Rudelson. We also prove a trichotomy theorem on embeddings of the classical spaces $\\ell _{\\infty}^m$ and $\\ell _2^m$ into $X$ and its dual space $X^*$, for any Banach space $X$ of dimension $n$, which improves a previous theorem of the same flavour.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.29793",
+   "title": "Exact Constants in the Weighted Bohnenblust--Hille Inequality",
+   "url": "https://arxiv.org/abs/2612.29793",
+   "authors": [
+    "Daniel N\\'u\\~nez-Alarc\\'on",
+    "Daniel M. Pellegrino",
+    "Eduardo V. Teixeira"
+   ],
+   "label": "arXiv:2612.29793v1",
+   "primary_category": "math.FA",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper determines the sharp (optimal) constant in the weighted polynomial Bohnenblust–Hille inequality of Carando, Defant and Sevilla-Peris for degrees m ≥ 20, identifies the extremizers, extends to asymptotic constants for other weights, and refines Kulikov's coefficient inequality for homogeneous polynomials.",
+    "plain": "The paper studies a known inequality that bounds how large a polynomial's coefficients can be relative to the polynomial's overall size, in a setting with many variables. It pins down the best possible constant in that bound for polynomials of degree at least 20, and says the only cases where the bound is tight are scalar multiples of simple single-variable powers. The authors also prove a sharpened version of a related coefficient inequality by Kulikov, which they use in the degree-20 case.",
+    "why": "Sharp constants show exactly how much room an inequality leaves, and identifying extremizers tells you which objects make it tight. The text does not say what wider applications this has, so its connections beyond the stated inequalities are unclear from this text alone.",
+    "background": "- Polynomials in several complex variables, and homogeneous polynomials (all terms have the same total degree).\n- Coefficients: the numbers multiplying each monomial term.\n- Bohnenblust–Hille inequality: a classical bound relating a polynomial's coefficients to its sup-norm on the unit polydisk; \"weighted\" versions change the weights in that bound.\n- Sharp constant: the smallest (or best) constant that still makes the inequality true; an extremizer is an object where equality holds.\n- Asymptotic/\"for large m\": results that hold only once the degree is big enough.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We settle the sharp-constant problem for the weighted polynomial Bohnenblust--Hille inequality of Carando, Defant and Sevilla-Peris in degrees $m\\ge20$. The best constant is $(m+1)^{-1/2}$, and the nonzero extremizers are precisely the scalar multiples of coordinate powers. We also prove that, for every fixed $\\beta>0$, the optimal constant in the analogous inequality is $(m+1)^{-\\beta}$ for all sufficiently large $m$. Of independent interest is a refinement of Kulikov's coefficient inequality [Geom. Funct. Anal. \\textbf{32} (2022), 938--949] for homogeneous polynomials, with a coefficient weight depending explicitly on the number of unit exponents. The refinement is used in the proof in degree $20$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.30098",
    "title": "Sharp $L^p$ Bounds for Planar Singular Integrals under the Grafakos--Stefanov Condition",
@@ -16,12 +60,12 @@
    "primary_category": "math.CA",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper determines, for each smoothness order 1+α, the exact range of L^p exponents on which the Grafakos–Stefanov condition forces boundedness of planar homogeneous convolution singular integrals, with sharpness shown by a single real even kernel bounded below.",
-    "plain": "The paper studies a kind of averaging operator, called a singular integral, that acts on functions in the plane and asks for which measurement exponents p it stays well behaved. A known smoothness condition on the kernel (the Grafakos–Stefanov condition) is taken as given, and the authors identify the exact range of p where it guarantees this. They report that the range is sharp: outside it, a specific example fails in a restricted weak sense.",
-    "why": "Sharp exponent ranges tell us exactly where a sufficient condition works, which is useful for harmonic analysis specialists. The text does not indicate links to applications beyond this area, so any wider connection is uncertain.",
+    "ai": true,
     "background": "- Singular integral: a convolution operator whose kernel is homogeneous and has a singularity at the origin; it is a standard tool for smoothing and transforming functions.\n- L^p boundedness: the operator maps functions whose p-th power is integrable to functions of the same kind, with a bound on the size of the output.\n- Exponent interval: the set of p for which boundedness holds; \"sharp\" means the endpoints cannot be extended.\n- Grafakos–Stefanov condition of order 1+α: a smoothness requirement on the kernel's angular part, parameterized by α.\n- Restricted weak type: a weaker size estimate used to show failure at excluded exponents.\n- Fourier series and angular decomposition: standard tools for splitting the kernel into pieces at different angular scales.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper determines, for each smoothness order 1+α, the exact range of L^p exponents on which the Grafakos–Stefanov condition forces boundedness of planar homogeneous convolution singular integrals, with sharpness shown by a single real even kernel bounded below.",
+    "plain": "The paper studies a kind of averaging operator, called a singular integral, that acts on functions in the plane and asks for which measurement exponents p it stays well behaved. A known smoothness condition on the kernel (the Grafakos–Stefanov condition) is taken as given, and the authors identify the exact range of p where it guarantees this. They report that the range is sharp: outside it, a specific example fails in a restricted weak sense.",
+    "why": "Sharp exponent ranges tell us exactly where a sufficient condition works, which is useful for harmonic analysis specialists. The text does not indicate links to applications beyond this area, so any wider connection is uncertain."
    },
    "abstract": "We determine the exponents $p$ for which the Grafakos-Stefanov condition of order $1+\\alpha$ guarantees $L^p$ boundedness of homogeneous convolution singular integrals in the plane. The upper endpoint is $2(1+\\alpha)/(1-\\alpha)$ for $0<\\alpha<1/3$ and $3(1+\\alpha)$ for $\\alpha>1/3$. In both cases the interval includes this endpoint and its conjugate. At $\\alpha=1/3$ the interval is $(4/3,4)$. For each $\\alpha$ a single real even kernel bounded from below gives failure of restricted weak type at every excluded exponent. We prove the positive estimates by combining one-sided Fourier series with summation over angular scales. A lattice construction accounts for the exceptional behavior at $\\alpha=1/3$.",
    "source": "arxiv"
@@ -37,12 +81,12 @@
    "primary_category": "math.CA",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper shows that in dimension one the known sharp-looking exponent 1/3 for the periodic Schrödinger maximal estimate can be beaten for exponents p below 6, by refining an earlier graph-theoretic and number-theoretic counting method to count joint neighbours of triples of vertices.",
-    "plain": "The paper studies how well a wave-type evolution on a periodic space (a circle-like setting, with the \"Schrödinger\" equation describing how a quantum-style wave spreads) can be controlled when you take its maximum over time. It is about a numerical exponent that governs this control. The authors find that in one dimension this exponent, previously thought to be fixed at 1/3 in the relevant range, can be improved for certain values of p below 6, unlike in higher dimensions where the earlier answer was shown to be sharp.",
-    "why": "The contrast with higher dimensions, where the exponent is already known to be sharp, makes dimension one a special case worth noting. The text does not say what broader consequences this has, so any wider significance is unclear from the text alone.",
+    "ai": true,
     "background": "- Maximal function estimate: a bound on how large the supremum over time of a solution can be, measured in an L^p norm (p is a summability exponent).\n- Periodic Schrödinger operator: the Schrödinger equation posed on a torus (a space that wraps around), where solutions are built from discrete frequencies.\n- Exponent d/(d+2) and 1/3: critical numbers in the estimate; the paper concerns when they can be improved in dimension one.\n- Sharpness: an exponent is sharp if no larger value can hold in the stated range.\n- Counting method: the argument bounds the number of solutions to integer equations by counting joint neighbours in a graph, using elementary number theory.\n- L^4 exponent 5/16: a related earlier number mentioned as being improved by similar techniques.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper shows that in dimension one the known sharp-looking exponent 1/3 for the periodic Schrödinger maximal estimate can be beaten for exponents p below 6, by refining an earlier graph-theoretic and number-theoretic counting method to count joint neighbours of triples of vertices.",
+    "plain": "The paper studies how well a wave-type evolution on a periodic space (a circle-like setting, with the \"Schrödinger\" equation describing how a quantum-style wave spreads) can be controlled when you take its maximum over time. It is about a numerical exponent that governs this control. The authors find that in one dimension this exponent, previously thought to be fixed at 1/3 in the relevant range, can be improved for certain values of p below 6, unlike in higher dimensions where the earlier answer was shown to be sharp.",
+    "why": "The contrast with higher dimensions, where the exponent is already known to be sharp, makes dimension one a special case worth noting. The text does not say what broader consequences this has, so any wider significance is unclear from the text alone."
    },
    "abstract": "We identify a striking phenomenon in the hierarchy of periodic Schr\\\"odinger operators. It has been recently proved that for $d\\ge2$ the exponent $d/(d+2)$ in the periodic Schr\\\"odinger maximal estimate is sharp throughout the range $1\\le p\\le 2(d+2)/d$. We prove that in dimension one the corresponding exponent $1/3$ can be improved as soon as $p<6$. The argument refines our earlier method that relies on graph theory and elementary number theory. In particular, we flesh out the suggestion we made there to pass from pairs to triples of vertices when counting joint neighbors. We have obtained a few further improvements on the $L^4$ exponent $5/16$ along the same lines. For the sake of clarity we give here a simple argument that breaks the $1/3$ barrier.",
    "source": "arxiv"

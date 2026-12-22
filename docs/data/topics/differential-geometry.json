@@ -1,7 +1,54 @@
 {
  "slug": "differential-geometry",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.31341",
+   "title": "Scalar curvature rigidity for compact symmetric spaces",
+   "url": "https://arxiv.org/abs/2612.31341",
+   "authors": [
+    "Simone Cecchini",
+    "Samuel Lockman",
+    "Thomas Tony",
+    "Rudolf Zeidler"
+   ],
+   "label": "arXiv:2612.31341v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper proves that compact Riemannian symmetric spaces are area-extremal for scalar curvature, and area-rigid in dimensions three and up when their Ricci curvature is positive.",
+    "plain": "The paper studies a family of smooth, curved shapes called compact symmetric spaces, which are highly regular geometric objects. It asks how much surface area such a shape must have, given a lower bound on how strongly it curves overall, and whether the regular shape is the only one that achieves that minimum. The authors show that these spaces are extremal in this sense, and that in dimensions three and higher, with positive Ricci curvature, they are also rigid, meaning no other shape does as well.",
+    "why": "Results of this type connect geometry to the question of which curved spaces are forced to be exactly the standard model, a theme that runs through scalar curvature research. The text alone does not show how far the methods extend beyond these spaces, so the wider significance is unclear from this summary.",
+    "background": "- Riemannian manifold: a smooth space in which distances and angles are measured locally, like a curved surface generalized to any dimension.\n- Scalar curvature: a single number at each point summarizing how the space bends locally.\n- Ricci curvature: a more detailed curvature measure; \"positive\" means curvature is bent in a consistent way in every direction.\n- Symmetric space: a space that looks the same around every point, such as a sphere or projective space, with a high degree of built-in symmetry.\n- Area-extremal / area-rigid: a shape is area-extremal if it has the least possible area under a curvature constraint; it is area-rigid if it is the only shape achieving that minimum (up to the usual equivalences).\n- Compact: closed and bounded, with no edges or ends.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We prove that compact Riemannian symmetric spaces are area-extremal for scalar curvature and, in dimensions at least three, area-rigid if their Ricci curvature is positive.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30282",
+   "title": "Complete minimal hypersurfaces with constant scalar curvature in $H^4(-1)$",
+   "url": "https://arxiv.org/abs/2612.30282",
+   "authors": [
+    "Qing-Ming Cheng",
+    "Fengjiang Li",
+    "Guoxin Wei"
+   ],
+   "label": "arXiv:2612.30282v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper classifies complete minimal 3-dimensional hypersurfaces with constant scalar curvature in the 4-dimensional hyperbolic space H^4(-1), showing each one is totally the hyperbolic 3-space H^3(-1) itself.",
+    "plain": "The paper studies smooth, boundaryless three-dimensional surfaces sitting inside a four-dimensional curved space of constant negative curvature, chosen so that they are \"minimal\" (locally area-minimizing in a bending sense) and have constant scalar curvature (a measure of how much the surface bends overall that does not change from point to point). The authors prove that any such surface is isometric to the three-dimensional hyperbolic space, so the only examples are the trivial ones of that type. This gives a complete list of such surfaces.",
+    "why": "Classification results like this settle a question completely rather than giving partial examples, which is useful for the geometry of minimal submanifolds. The text does not say how the result connects to wider problems, so its broader significance is unclear from this abstract alone.",
+    "background": "- Hyperbolic space H^n(-1): a space of constant negative curvature, the standard model of non-Euclidean geometry.\n- Hypersurface: a surface one dimension lower than the space it lives in (here a 3-dimensional surface inside a 4-dimensional space).\n- Minimal hypersurface: one whose mean curvature is zero, meaning it is a critical point of area, like a soap film with no pressure difference.\n- Scalar curvature: a single number summarizing the bending of the surface at each point; constant means it is the same everywhere.\n- Complete: the surface has no missing edges or points that can be reached in finite distance.\n- Isometric: the two spaces are identical as measured geometries, distances included.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $X:M^3\\to H^4(-1)$ be a 3-dimensional complete minimal hypersurface with constant scalar curvature n $H^4(-1)$. In this paper, we prove that $X:M^3\\to H^4(-1)$ is isometric to the hyperbolic space $H^3(-1)$, which gives a complete classification of complete minimal hypersurfaces with constant scalar curvature in $H^4(-1)$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.30976",
    "title": "Presenting a simple proof of the KLS theorem via the moment map",
@@ -13,12 +60,12 @@
    "primary_category": "math.FA",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "A short proof of the KLS theorem (a log-concave isoperimetric-type bound) via the moment map method, obtained by applying Bochner-type identities and L^2 estimates to symmetric matrix fields rather than vector fields so that the Stein kernel contribution can be isolated direction by direction.",
-    "plain": "This paper gives a shorter proof of the KLS theorem, a known result about how evenly spread out certain convex shapes of probability are. The author reports that the argument was found with the help of an AI chatbot (named ChatGPT-6.3 in the text) after being prompted. The key idea is to work with grids of numbers (symmetric matrix fields) instead of single arrows, which lets each direction be handled separately.",
-    "why": "Simplifying the proof of an established result can make it easier to check and to extend, and the method may be of interest to people working on geometric inequalities and concentration of measure. The text does not show further applications, so the wider impact is unclear.",
+    "ai": true,
     "background": "- KLS theorem: a conjecture-turned-result (Kannan, Lovász, Simonovits type) bounding the spectral gap or Cheeger-type constant for log-concave probability distributions, which says roughly that such distributions cannot have sharp bottlenecks.\n- Moment map method: a technique that transports a measure to a canonical form and controls it using a gradient/transport map.\n- Stein kernel: a matrix-valued object built from a density that measures how far the distribution is from a Gaussian.\n- Bochner identities: integration-by-parts formulas relating the Laplacian of a function to its gradient and curvature-like terms.\n- L^2 arguments: bounds using squared-integrable norms of functions or fields.\n- Symmetric matrix field: a rule assigning a symmetric grid of numbers to each point in space.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A short proof of the KLS theorem (a log-concave isoperimetric-type bound) via the moment map method, obtained by applying Bochner-type identities and L^2 estimates to symmetric matrix fields rather than vector fields so that the Stein kernel contribution can be isolated direction by direction.",
+    "plain": "This paper gives a shorter proof of the KLS theorem, a known result about how evenly spread out certain convex shapes of probability are. The author reports that the argument was found with the help of an AI chatbot (named ChatGPT-6.3 in the text) after being prompted. The key idea is to work with grids of numbers (symmetric matrix fields) instead of single arrows, which lets each direction be handled separately.",
+    "why": "Simplifying the proof of an established result can make it easier to check and to extend, and the method may be of interest to people working on geometric inequalities and concentration of measure. The text does not show further applications, so the wider impact is unclear."
    },
    "abstract": "We present a short proof of the KLS Theorem using the moment map method, found by ChatGPT-6.3 after being prompted by the author. The proof only involves Bochner identities and $L^2$ arguments. The main idea is that in order to isolate the contribution of the Stein kernel separately in every direction, one has to apply the usual technique to symmetric matrix fields instead of just vector fields.",
    "source": "arxiv"
@@ -35,12 +82,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "A self-contained expository tour linking classical and quantum Fisher information, the quantum geometric tensor for pure states (real part as quantum metric, imaginary part tied to Berry curvature), and the Fubini–Study metric with Kähler geometry.",
-    "plain": "This is a tutorial-style paper about the geometry behind quantum information. It starts from the classical idea of how much information a measurement carries about an unknown parameter, extends that idea to quantum measurements, and then describes how families of quantum states can be treated as points on a curved space. The spin-one-half particle in a magnetic field is used as a worked example.",
-    "why": "The text presents itself as a unified, self-contained account connecting measurement precision and state distinguishability with the geometric structures used in quantum physics. Its value is mainly pedagogical; the text does not claim new results, so its significance for research is unclear from the excerpt alone.",
+    "ai": true,
     "background": "- Fisher information: a measure of how sensitively a measurement outcome depends on an unknown parameter.\n- Cramér–Rao bound: a lower limit on how precisely a parameter can be estimated from data.\n- Quantum state: a mathematical description of a physical system; a pure state is one with no classical uncertainty mixed in.\n- Metric (in geometry): a rule for measuring distances and angles on a space of states.\n- Berry curvature: a geometric quantity describing a phase acquired by a quantum state as its parameters are varied around a loop.\n- Kähler geometry and Fubini–Study metric: a special complex-geometric structure on the space of pure quantum states.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A self-contained expository tour linking classical and quantum Fisher information, the quantum geometric tensor for pure states (real part as quantum metric, imaginary part tied to Berry curvature), and the Fubini–Study metric with Kähler geometry.",
+    "plain": "This is a tutorial-style paper about the geometry behind quantum information. It starts from the classical idea of how much information a measurement carries about an unknown parameter, extends that idea to quantum measurements, and then describes how families of quantum states can be treated as points on a curved space. The spin-one-half particle in a magnetic field is used as a worked example.",
+    "why": "The text presents itself as a unified, self-contained account connecting measurement precision and state distinguishability with the geometric structures used in quantum physics. Its value is mainly pedagogical; the text does not claim new results, so its significance for research is unclear from the excerpt alone."
    },
    "abstract": "This paper offers a quick introduction to the geometry underlying quantum information. We begin with the classical Fisher information matrix and its role in parameter estimation, then explain how quantum measurements lead to the quantum Fisher information and the quantum Cram\\'er--Rao bound. We next study the quantum geometric tensor for families of pure states, showing how its real part defines the quantum metric while its imaginary part is related to the Berry curvature. These ideas are illustrated by a spin-\\(\\tfrac12\\) particle in a magnetic field. Finally, we discuss the relation between the quantum geometric tensor, the Fubini--Study metric, and K\\\"ahler geometry. Our aim is to provide a self-contained account that connects the mathematical structures of quantum information geometry with their physical meaning in measurement and state distinguishability.",
    "source": "arxiv"

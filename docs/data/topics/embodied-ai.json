@@ -1,7 +1,62 @@
 {
  "slug": "embodied-ai",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.30082",
+   "title": "RoLT: Robot Learning with Text",
+   "url": "https://arxiv.org/abs/2612.30082",
+   "authors": [
+    "Zhipeng Cai",
+    "Shugao Ma",
+    "Xitong Yang",
+    "Beibei Liu",
+    "Sizhe An",
+    "Robert Wang",
+    "Jakob Julian Engel"
+   ],
+   "label": "arXiv:2612.30082v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "RoLT is a text-output robot learning method that trains a standard vision-language model to emit compressed action sequences (via Ramer-Douglas-Peucker simplification) from two consecutive visual frames, reporting success rates on LIBERO, RoboTwin 2.0 and RoboCasa-GR1 and control rates of 15-20 Hz.",
+    "plain": "Robots are often controlled by specialised models that add extra parts on top of general AI models that read images and text. This paper asks whether a plain text-based model can do the job, and proposes RoLT, which has the model write out robot actions as text. The authors report that it reaches high success rates on three robot test suites and that it keeps the robot moving without pauses.",
+    "why": "If a standard vision-language model trained the usual way can match or beat specialised robot models, that could make robot learning simpler and easier to combine with the large-scale training used for language models. The text gives only benchmark results from the authors, so how well this holds on real robots or new tasks is not shown here.",
+    "background": "- Vision-language model (VLM): an AI model that takes images and text and produces text.\n- Vision-language-action model (VLA): a VLM extended with extra parts or training losses so it outputs robot motions.\n- Benchmarks named: LIBERO, RoboTwin 2.0 and RoboCasa-GR1 are simulated robot task suites.\n- Ramer-Douglas-Peucker: a classic method for simplifying a curve by keeping only its key points; here it is used to keep a sparse set of actions.\n- Time-step input: the robot's observation at one moment; using two frames gives some sense of motion.\n- Control rate (Hz): how many decisions per second the robot makes.\n- Robot idle time: pauses while the model is thinking; the paper's \"plan-while-execute\" aims to remove these.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Language models achieve impressive general intelligence leveraging universal text supervisions and large scale training. However, direct robot learning with text is still considered sub-optimal. State-of-the-art (SOTA) relies on vision language action models (VLAs) with extra architectures/losses not compatible with standard vision language model (VLM) training. This work rethinks the necessity of VLAs and proposes RoLT, a surprisingly simple and strong method for robot learning with text. We reveal two bottlenecks for text-based approaches: 1) Model task-irrelevant details with text hurts performance. 2) Consume single time-step inputs is sub-optimal. RoLT solves them by: 1) Predicting sparse Ramer-Douglas-Peucker actions. 2) Using 2 time-step visual inputs. With standard VLM training, RoLT achieves 99.1%, 88.9% and 61.0% success rates on LIBERO, RoboTwin 2.0 and RoboCasa-GR1, outperforming SOTA VLAs with similar or more training budgets. Leveraging standard LLM acceleration techniques and a simple plan-while-execute strategy, RoLT fully removes robot idle time, achieving max control rates (15-20 Hz) on all three benchmarks.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30832",
+   "title": "Res-JEPA: Residual Prediction for Latent World Modeling",
+   "url": "https://arxiv.org/abs/2612.30832",
+   "authors": [
+    "Dongao Cai",
+    "Bohan Hou",
+    "Jiahua Dong",
+    "Jiuning Gu",
+    "Xianjing Han",
+    "Na Zheng",
+    "Jianfei Yang",
+    "Xuemeng Song"
+   ],
+   "label": "arXiv:2612.30832v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "Res-JEPA is a latent world model for visual goal-conditioned planning that keeps the current scene representation and predicts only action-conditioned latent residuals, supported by two grounding losses (dual-residual action grounding and vision-driven dual-level physical grounding).",
+    "plain": "Robots often need to imagine what will happen if they take a certain sequence of actions before they move. This paper proposes a way for the model to focus on what changes rather than re-predicting the whole scene each time. The authors report an average success rate of 92.20% across four visual planning benchmarks, and 95.40% on a 3D object manipulation task (OGBench-Cube), which they say is 16.13 points above the Delta-JEPA baseline.",
+    "why": "Predicting only the changes caused by actions is a sensible way to make planning models more focused, and the reported gains are concrete. However, the summary gives only the abstract-level numbers, so how broadly the gains hold beyond these benchmarks is unclear from this text alone.",
+    "background": "- World model: a learned model that predicts what the future will look like given an action.\n- Latent representation: a compressed numerical summary of an image, used instead of raw pixels.\n- JEPA (Joint-Embedding Predictive Architecture): a family of models that predict future embeddings rather than pixels.\n- Residual: the difference between the current state and the next state; here, the action-caused change.\n- Goal-conditioned planning: choosing actions so the robot's view moves toward a target image.\n- Success rate: fraction of test tasks the robot completes.\n- Benchmarks: standard task suites used to compare methods (OGBench is one such suite).",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Latent world models enable visual goal-conditioned planning by predicting future latent representations conditioned on candidate action sequences. Existing latent world models typically predict complete future latent representations entangling persistent scene content with action-induced changes and making it less direct to focus on the changes that determine task progress. To address this limitation, we propose Res-JEPA, a latent world model built on residual latent dynamics modeling, which retains the current representation and explicitly predicts action-conditioned latent residuals. To enhance action-related residual representation learning, we introduce Dual-Residual Action Grounding and Vision-Driven Dual-Level Physical Grounding. The former recovers executed actions from both observed latent differences and predicted latent residuals, while the latter jointly supervises observed latent representations and predicted residuals with vision-derived physical states and their changes, respectively. Across four visual goal-conditioned planning benchmarks, Res-JEPA achieves an average success rate of 92.20%, with particularly strong gains in 3D object manipulation: 95.40% success on OGBench-Cube, exceeding Delta-JEPA by 16.13 percentage points.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.29612",
    "title": "Action-coordinate world models for precise control from offline data",
@@ -15,12 +70,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper introduces action-coordinates, latent spaces where actions act linearly and the target sits at the origin, and a world model architecture built on them for precise placement tasks learned from offline, visually observed data.",
-    "plain": "The paper looks at robots or agents that must put objects in exact positions, where the object positions are never directly seen and a hidden context both shifts objects and warps how movements play out. The authors propose a way to encode the world so that each action simply nudges the state in a straight-line fashion and the goal sits at a fixed reference point, which makes planning easier. They report that their models outperform planner-based and gradient-based world models on challenging high-fidelity, visual benchmarks, and that the experiments are consistent with their theory.",
-    "why": "Many world models are good at predicting what they see but poor at guiding precise control, and this work targets that gap by moving the structure into the representation rather than the planner. Its relevance beyond the stated benchmarks is not established by the text, so the broader impact is uncertain.",
+    "ai": true,
     "background": "- World model: a learned model that predicts how the environment will change in response to actions, used to plan.\n- Offline data: a fixed set of previously recorded interactions, with no new experiments during learning.\n- Latent representation: a compressed internal encoding of raw observations such as images.\n- Planner vs. gradient-based planning: planners search over candidate action sequences; gradient-based methods optimize actions by following derivatives through the model.\n- Closed-form policy: a decision rule given by an explicit formula rather than computed by search or training.\n- Linear action effect: in the encoding, each action adds a fixed shift, so effects combine by simple addition.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper introduces action-coordinates, latent spaces where actions act linearly and the target sits at the origin, and a world model architecture built on them for precise placement tasks learned from offline, visually observed data.",
+    "plain": "The paper looks at robots or agents that must put objects in exact positions, where the object positions are never directly seen and a hidden context both shifts objects and warps how movements play out. The authors propose a way to encode the world so that each action simply nudges the state in a straight-line fashion and the goal sits at a fixed reference point, which makes planning easier. They report that their models outperform planner-based and gradient-based world models on challenging high-fidelity, visual benchmarks, and that the experiments are consistent with their theory.",
+    "why": "Many world models are good at predicting what they see but poor at guiding precise control, and this work targets that gap by moving the structure into the representation rather than the planner. Its relevance beyond the stated benchmarks is not established by the text, so the broader impact is uncertain."
    },
    "abstract": "World models are trained to predict and then used to plan. Where the task demands precision, the two objectives come apart: a model that fits its observations can still leave the planner without a route to the target. We study tasks in which objects have to be placed precisely to maximize a signal, although their positions are never observed directly and a context both displaces them and distorts every movement. For them, we introduce action-coordinates, latent representations in which actions act linearly and the target sits at the origin, and build a world model architecture on top of them that moves structure from the planner into the representation. Our theory gives conditions under which action-coordinates exist, the structure they impose, and when they can be learned from high-dimensional observations, together with a closed-form policy and conditions under which it is optimal. On challenging benchmarks of high-fidelity, visually observed tasks, action-coordinate world models outperform planner-based and gradient-based world models and confirm the assumptions of our theory.",
    "source": "arxiv"
@@ -40,12 +95,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "A goal-conditioned policy for a 22-DoF five-finger hand that learns joint action and object-motion dynamics to reorient objects in-hand (about x, y, and z axes, including palm-down) using only proprioceptive sensing.",
-    "plain": "The paper looks at how a robot hand can turn an object in its grip without relying on cameras or touch sensors to know where the object is. The authors built a model that predicts how the object will rotate and how the fingers will move, and uses only the hand's own joint readings to keep adjusting. Tests on a Sharpa robot hand, in simulation and on real hardware, reportedly covered several objects and rotation directions.",
-    "why": "Vision-based pose tracking can fail under poor lighting, occlusion, or symmetric objects, so a method that works from the hand's own sensing could be more robust. The idea of predictive world modeling for manipulation may connect to broader work on learning robot control from dynamics, though the text alone does not show how far it generalizes.",
+    "ai": true,
     "background": "- In-hand reorientation: rotating an object within the fingers, rather than setting it down or regrasping it.\n- Proprioception: the robot's sense of its own body, such as joint angles and motor readings, as opposed to vision or touch.\n- Degrees of freedom (DoF): independent joints or motions a mechanism can move; 22 DoF is a highly articulated hand.\n- World model: a learned model that predicts how the environment will change in response to actions.\n- Goal-conditioned policy: a single control policy that takes a target rotation as input and acts toward it.\n- Sim-to-real: training in a physics simulator and then transferring the behavior to a physical robot.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A goal-conditioned policy for a 22-DoF five-finger hand that learns joint action and object-motion dynamics to reorient objects in-hand (about x, y, and z axes, including palm-down) using only proprioceptive sensing.",
+    "plain": "The paper looks at how a robot hand can turn an object in its grip without relying on cameras or touch sensors to know where the object is. The authors built a model that predicts how the object will rotate and how the fingers will move, and uses only the hand's own joint readings to keep adjusting. Tests on a Sharpa robot hand, in simulation and on real hardware, reportedly covered several objects and rotation directions.",
+    "why": "Vision-based pose tracking can fail under poor lighting, occlusion, or symmetric objects, so a method that works from the hand's own sensing could be more robust. The idea of predictive world modeling for manipulation may connect to broader work on learning robot control from dynamics, though the text alone does not show how far it generalizes."
    },
    "abstract": "Dexterous in-hand reorientation requires coordinated manipulation under complex hand-object interactions and accurate estimation of object orientation. Reorientation about different commanded rotation axes further increases the complexity of dexterous manipulation. Meanwhile, obtaining reliable object poses remains challenging in real-world scenarios. Vision-based pose estimation approaches are vulnerable to variations in illumination, object occlusions, and ambiguities caused by highly symmetric objects, limiting their robustness for dexterous manipulation. To address these challenges, we propose a Proprioceptive World Action Model (PWAM), which learns the interaction dynamics between robot actions and object motions and estimates object orientation from proprioceptive observations without external visual or tactile sensing. By coupling action generation with predictive modeling of object rotation and hand-joint motion, PWAM enables closed-loop reorientation using only proprioceptive information, allowing challenging palm-down reorientation to be learned with a relatively simple training framework. Furthermore, a single goal-conditioned policy performs reorientation about all three commanded rotation axes ($x$, $y$, and $z$), without requiring axis-specific policies or additional hierarchical control structures. Experiments on a 22-DoF, five-finger Sharpa hand demonstrate effective reorientation across diverse objects and commanded rotation axes in both simulation and real-world settings. The proposed approach demonstrates adaptation to unseen objects and varying interaction conditions, highlighting the potential of predictive world modeling for proprioceptive dexterous manipulation.",
    "source": "arxiv"

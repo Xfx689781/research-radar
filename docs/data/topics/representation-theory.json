@@ -1,7 +1,50 @@
 {
  "slug": "representation-theory",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.30192",
+   "title": "Hesselink strata and closure orders in exceptional groups and Lie algebras",
+   "url": "https://arxiv.org/abs/2612.30192",
+   "authors": [
+    "Alexander Premet",
+    "Adam R. Thomas"
+   ],
+   "label": "arXiv:2612.30192v1",
+   "primary_category": "math.RT",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper shows that Hesselink strata of the nullcone for split reductive group schemes over Z acting on admissible modules keep the same closure ordering after base change to any algebraically closed field, and identifies them with Mizuno–Spaltenstein pieces when each stratum over C is a single orbit.",
+    "plain": "The paper studies symmetry groups acting on spaces of vectors, and the set of vectors that get squashed to zero by the group's action (the \"nullcone\"). It divides this set into pieces called Hesselink strata and asks how these pieces fit together, in particular which pieces lie in the closure of which. The authors show that this picture of how the pieces fit together does not change when the underlying field of numbers is changed to any algebraically closed field, starting from the complex numbers.",
+    "why": "The result gives a way to transfer knowledge about how these pieces fit together from the complex numbers to other fields, which matters for working with exceptional groups and Lie algebras in positive characteristic. The text does not say more about wider applications, so the broader connections are unclear from this abstract alone.",
+    "background": "- Algebraic group: a group of symmetries described by polynomial equations, such as matrix groups.\n- Representation (module): a way the group acts on a vector space.\n- Nullcone: the set of vectors whose orbit under the group closes up on zero, i.e. those the action drives to zero.\n- Hesselink strata: a partition of the nullcone into pieces indexed by data from the group action.\n- Closure ordering: which pieces lie in the closure (limit points) of other pieces.\n- Base change: viewing the same integer-defined object over a different field, here an algebraically closed one.\n- Reductive group scheme over Z: a symmetry group defined over the integers, split so it has a standard form.\n- Mizuno–Spaltenstein pieces: a classical decomposition of nilpotent elements of Lie algebras into finitely many pieces.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $G_\\mathbb{Z}$ be a split reductive group scheme over $\\mathbb{Z}$, let $V_\\mathbb{Z}$ be an admissible $G_\\mathbb{Z}$-module, and write $G_\\Bbbk$ and $V_\\Bbbk$ for their base changes to an algebraically closed field $\\Bbbk$. We show that the Hesselink strata of the nullcone $\\mathcal{N}(V_\\Bbbk)$ have the same closure ordering as those of $\\mathcal{N}(V_\\mathbb{C})$, and that they are the Mizuno--Spaltenstein pieces of $\\mathcal{N}(V_\\Bbbk)$ when each stratum of $\\mathcal{N}(V_\\mathbb{C})$ is a single orbit.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30309",
+   "title": "Rationality and higher Zhu algebras of $L(\\frac{1}{2},0)$ in characteristic $7$",
+   "url": "https://arxiv.org/abs/2612.30309",
+   "authors": [
+    "Haihua Huang"
+   ],
+   "label": "arXiv:2612.30309v1",
+   "primary_category": "math.QA",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "Over the field with 7 elements, the paper shows that the simple Virasoro vacuum vertex operator algebra at central charge 1/2 is rational and determines its two versions of higher Zhu algebras, which differ from each other only by square-zero off-diagonal blocks for n ≥ 7.",
+    "plain": "This paper studies a specific algebraic structure, the simple vacuum part of the Virasoro algebra at central charge 1/2, but over a finite field with seven elements rather than the usual complex numbers. The authors show it is \"rational\" (it has only finitely many building-block representations, so it is well behaved) and compute two related algebras that encode its representations. They find these two versions agree in low orders and differ only by a small, nilpotent (square-zero) piece from order 7 onward.",
+    "why": "The text is a technical result in a specialised area, so its importance is mainly for researchers in vertex operator algebras and modular representation theory. It may matter for understanding how well-known rational structures behave when the characteristic of the field is positive, but the text does not say more than that.",
+    "background": "- Vertex operator algebra (VOA): an algebraic structure from conformal field theory, used to model symmetries of physical systems in two dimensions.\n- Virasoro algebra and central charge: the symmetry algebra of conformal transformations; the central charge is a fixed parameter labelling it (here 1/2).\n- Simple graded quotient: the version of the algebra with no nontrivial ideals, graded by an integer \"degree\".\n- Rational: having only finitely many irreducible representations, all of which are well behaved.\n- Zhu algebras: finite-dimensional algebras attached to a VOA that classify its representations; higher Zhu algebras A_n refine this using degree up to n.\n- Characteristic 7: working over the integers modulo 7, where arithmetic wraps around, which changes many classical facts.\n- Square-zero kernel: a piece whose square is zero, i.e. a small nilpotent correction.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Let $k=\\mathbb F_7$ and let $V=L(\\frac12,0)_k$ be the simple graded quotient of the Virasoro vacuum vertex operator algebra of central charge $\\frac12$. We prove that $V$ is rational and determine two versions of its higher Zhu algebras. For each nonnegative integer $n$, $\\widetilde A_n(V)$ is a direct product of endomorphism algebras, one for each nonzero homogeneous subspace in relative degrees $0$ through $n$ of the two irreducible admissible modules. For $n<7$, the natural map from $A_n(V)$ to $\\widetilde A_n(V)$ is an isomorphism. For $n\\geq7$, its kernel consists of the off-diagonal blocks and has square zero. Each such block consists of linear maps between two distinct homogeneous subspaces of the same irreducible module. Their degrees are congruent modulo $7$. The main step is to prove that the module induced from the top level of highest weight $4$ is irreducible. We use level-one representations of affine $G_2$ and vertex operators on root lattices to bound the relative degrees that can occur at a given Cartan weight.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.30873",
    "title": "Tensor ideal approximation theory in tensor extriangulated categories",
@@ -15,12 +58,12 @@
    "primary_category": "math.CT",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper builds a theory of tensor ideals of morphisms and approximation tools (precovers, special precovers, complete tensor ideal cotorsion pairs) inside tensor extriangulated categories, and shows Salce's Lemma and Christensen's Lemma carry over to that setting.",
-    "plain": "This is abstract algebra work on a general framework for mathematical objects that can be combined by a \"product\" and that carry a notion of short exact sequences. The authors study special collections of maps between such objects, called tensor ideals, and ways of approximating objects from one side by simpler ones. The text reports that these approximation properties survive when you combine objects with an arbitrary third object, and that two classical lemmas from the theory of cotorsion pairs still hold in this framework.",
-    "why": "Approximation theory with cotorsion pairs is a standard tool in homological algebra and representation theory, so extending it to tensor-compatible settings may help organize results across module categories and triangulated-type categories. The abstract does not describe specific applications, so the broader reach is uncertain from the text alone.",
+    "ai": true,
     "background": "- Category: a collection of objects and structure-preserving maps (morphisms) between them.\n- Extriangulated category: a generalization of triangulated and exact categories that keeps a notion of short exact sequences.\n- Tensor product (in this setting): a way of combining two objects, with the usual compatibility rules.\n- Tensor ideal: a class of morphisms closed under composition with maps and under tensoring with other objects.\n- Precover / special precover: a map from a test object into a chosen class that every object in a related class factors through, used to approximate objects.\n- Cotorsion pair: a pair of classes of objects that are mutual orthogonals, a basic tool for approximations.\n- Salce's Lemma and Christensen's Lemma: classical results on when cotorsion pairs and approximations behave well.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper builds a theory of tensor ideals of morphisms and approximation tools (precovers, special precovers, complete tensor ideal cotorsion pairs) inside tensor extriangulated categories, and shows Salce's Lemma and Christensen's Lemma carry over to that setting.",
+    "plain": "This is abstract algebra work on a general framework for mathematical objects that can be combined by a \"product\" and that carry a notion of short exact sequences. The authors study special collections of maps between such objects, called tensor ideals, and ways of approximating objects from one side by simpler ones. The text reports that these approximation properties survive when you combine objects with an arbitrary third object, and that two classical lemmas from the theory of cotorsion pairs still hold in this framework.",
+    "why": "Approximation theory with cotorsion pairs is a standard tool in homological algebra and representation theory, so extending it to tensor-compatible settings may help organize results across module categories and triangulated-type categories. The abstract does not describe specific applications, so the broader reach is uncertain from the text alone."
    },
    "abstract": "In this paper, we develop tensor ideal approximation theory in tensor extriangulated categories. We introduce tensor ideals of morphisms and investigate their basic properties, and establish that precovers and special precovers are preserved under tensoring with arbitrary objects. Furthermore, we introduce complete tensor ideal cotorsion pairs and prove that Salce's Lemma and Christensen's Lemma hold in a tensor extriangulated category.",
    "source": "arxiv"
@@ -37,12 +80,12 @@
    "primary_category": "math.RT",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "Classifies irreducible integrable modules with finite-dimensional weight spaces and trivial central action for nullity-2 extended affine Lie algebras of type A coordinated by irrational quantum tori.",
-    "plain": "This paper studies a family of infinite-dimensional symmetry structures in algebra, called extended affine Lie algebras, built on a particular kind of noncommutative coordinate system called an irrational quantum torus. The authors work out a complete list of the simplest \"building block\" representations that these symmetries can act on, under certain finiteness and integrability conditions. The abstract states the scope of the classification but the summary text gives no further detail on the method or final form of the list.",
-    "why": "Classifying representations tells us which concrete ways an abstract symmetry algebra can act, which is a central goal of representation theory. The text does not say how this result extends beyond this specific class of algebras, so its wider connections are unclear from the summary alone.",
+    "ai": true,
     "background": "- Lie algebra: an algebraic structure describing continuous symmetries, here with infinitely many generators.\n- Representation (module): a way of letting the algebra act on a vector space by linear maps.\n- Irreducible: cannot be broken into smaller invariant pieces by the action.\n- Integrable with finite-dimensional weight spaces: a tameness condition; the action splits into finite-dimensional eigen-pieces and behaves well under the algebra's \"Cartan\" part.\n- Central action trivial: a central element (one commuting with everything) acts as zero, which reduces the problem to a simpler quotient.\n- Nullity 2: the algebra has a specific two-parameter extra structure (a measure of how many extra \"loop\" directions it has).\n- Quantum torus: a noncommutative analogue of a coordinate ring of a torus, where variables commute only up to a factor q; irrational means q is not a root of unity.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Classifies irreducible integrable modules with finite-dimensional weight spaces and trivial central action for nullity-2 extended affine Lie algebras of type A coordinated by irrational quantum tori.",
+    "plain": "This paper studies a family of infinite-dimensional symmetry structures in algebra, called extended affine Lie algebras, built on a particular kind of noncommutative coordinate system called an irrational quantum torus. The authors work out a complete list of the simplest \"building block\" representations that these symmetries can act on, under certain finiteness and integrability conditions. The abstract states the scope of the classification but the summary text gives no further detail on the method or final form of the list.",
+    "why": "Classifying representations tells us which concrete ways an abstract symmetry algebra can act, which is a central goal of representation theory. The text does not say how this result extends beyond this specific class of algebras, so its wider connections are unclear from the summary alone."
    },
    "abstract": "In this paper, we classify irreducible integrable modules with finite-dimensional weight spaces and trivial central action for nullity $2$ extended affine Lie algebras of type $A$ coordinated by irrational quantum tori.",
    "source": "arxiv"

@@ -1,7 +1,53 @@
 {
  "slug": "statistical-methods",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.30842",
+   "title": "Self-inhibiting Bernoulli trials: when does dependence increase information?",
+   "url": "https://arxiv.org/abs/2612.30842",
+   "authors": [
+    "Lars Sickert Karam",
+    "Rui M. Castro",
+    "Fengnan Gao"
+   ],
+   "label": "arXiv:2612.30842v1",
+   "primary_category": "math.ST",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper studies Bernoulli trials where each success multiplies the odds of success in later trials by a fixed factor gamma in (0,1], showing that for known gamma the MLE of p is efficient and that for weak inhibition its asymptotic variance can fall below the independent-trial value (\"superinformation\").",
+    "plain": "This paper looks at a sequence of yes/no trials, like coin tosses, where each \"yes\" makes later \"yes\" outcomes somewhat less likely. The authors ask how well one can estimate the underlying chance of \"yes\" from such data. They find that, under a mild form of this inhibition, the estimate can be more precise than it would be if the trials were fully independent.",
+    "why": "It challenges the common assumption that independent observations are always the most informative, which matters for anyone designing experiments or sampling schemes. The text does not indicate specific applications, so any wider connections are unclear from this description alone.",
+    "background": "- Bernoulli trial: a single yes/no outcome with a fixed chance p of \"yes\", like a coin toss.\n- Odds: the ratio of the chance of yes to the chance of no; multiplying odds by gamma weakens (or, at gamma=1, leaves unchanged) the chance of repeating a success.\n- Maximum likelihood estimator (MLE): the value of p that makes the observed data most probable.\n- Consistent, asymptotically normal, efficient: with lots of data, the estimate converges to the truth, has a bell-curve error distribution, and is as precise as theory allows.\n- Asymptotic variance: a measure of how spread out the estimation error is for large samples; smaller means more precise.\n- Fisher information: a measure of how much data tells you about a parameter; higher means more informative.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Independent trials are conventionally regarded as being maximally informative. We study a simple model in which this fails: Bernoulli trials in which each outcome inhibits the same outcome in later trials, multiplying its odds by a fixed $\\gamma \\in (0,1]$, where $\\gamma = 1$ corresponds to independence. For known $\\gamma$, the maximum likelihood estimator of the success probability $p$ is consistent, asymptotically normal and efficient. For any $p \\neq 1/2$, its asymptotic variance is less than under independence for weak inhibition, i.e. once $\\gamma<1$ exceeds an explicit threshold, a phenomenon we call superinformation. The asymptotic variance decreases further as $\\gamma \\uparrow 1$, appearing paradoxical since $\\gamma=1$ is the independent case. The explanation for this lies in a delicate trade-off. A trial is most informative about its log-odds when it is a fair coin toss, so independent trials pay a penalty for the distance of $p$ from $1/2$. Inhibition removes this penalty by centring the conditional success probabilities at $1/2$, at the price of fluctuations. Superinformation occurs precisely when the stationary variance of these fluctuations is less than the removed penalty.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30004",
+   "title": "From Distances to Hazards: Cox Regression with Metric-Space Covariates",
+   "url": "https://arxiv.org/abs/2612.30004",
+   "authors": [
+    "Renwen Luo",
+    "Chuoxin Ma",
+    "Jianxin Pan"
+   ],
+   "label": "arXiv:2612.30004v1",
+   "primary_category": "stat.ME",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "A Cox proportional hazards regression model for right-censored survival data whose covariates live in a general metric space, using a contrast of squared distances in place of an inner product, with consistency and asymptotic results for the baseline, conditional cumulative hazard and conditional survival estimators.",
+    "plain": "This paper extends a standard method for predicting how long people survive, the Cox model, so that the patient information it uses can be objects like shapes, networks or microbiome profiles rather than plain numbers. Instead of needing a straight-line coordinate system, the model compares how far each patient's data is from a chosen reference object. In simulations the authors' survival predictions had lower prediction error than two common nearest-neighbor and kernel alternatives, and in a gut microbiome study of liver disease patients the fitted reference object was a mix of bacterial species linked to higher 90-day mortality.",
+    "why": "Many modern datasets have complex, non-numeric covariates, and a survival model that works directly with distances could let researchers use them without forcing them into a Euclidean form. The paper's simulations and microbiome example are the main evidence offered; the wider usefulness of the approach in practice is not established by the text.",
+    "background": "- Survival analysis: studying time until an event (here, death), where some subjects are \"right-censored\" (their follow-up ends before the event is seen).\n- Hazard function: the instantaneous risk of the event at a given time.\n- Cox proportional hazards model: a standard regression linking covariates to hazard, with an unspecified baseline risk.\n- Partial likelihood: a way to estimate Cox coefficients without modeling the baseline risk.\n- Metric space: any set where a distance between two elements is defined; no coordinates or straight-line geometry are assumed.\n- Consistency: estimates converge to the true value as sample size grows.\n- Nearest-neighbor and kernel estimators: common nonparametric ways to estimate survival from similar subjects.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We propose a Cox proportional hazards model for right-censored data with covariates in general metric spaces. The model relates covariates to the hazard function through a contrast of squared distances that extends the Euclidean inner product to general metric spaces. It requires neither geodesics nor a Euclidean embedding. The regression parameter lies in the same metric space as the covariate. Among covariate values at the same distance from a given anchor, those closer to the regression parameter correspond to higher hazards. We therefore call this parameter the high-risk reference object. We give conditions under which the regression parameter is identifiable and its maximum partial likelihood estimator is consistent. We also develop asymptotic theory for estimators of the cumulative baseline hazard, the conditional cumulative hazard and the conditional survival function. In simulations, the proposed survival estimator has smaller mean integrated squared prediction error than nearest-neighbor and kernel survival estimators. In our analysis of gut microbiome data from patients with liver disease, the estimated high-risk reference object is a combination of species associated with elevated 90-day mortality.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.31061",
    "title": "Hamiltonian Monte Carlo for Bayesian Inference on Privatized Data",
@@ -15,12 +61,12 @@
    "primary_category": "stat.CO",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper proposes sampling the augmented posterior for Bayesian inference on differentially privatized data with Hamiltonian Monte Carlo (in Stan) instead of data-augmentation Gibbs samplers, and uses non-centered parameterizations to reduce funnel geometry.",
-    "plain": "When data are released with privacy noise added, statisticians who want to fit a model to the hidden original data often use a sampling method that alternately guesses the hidden data and the model settings. This paper argues that this method mixes poorly as the noise grows, and proposes instead a different sampler (Hamiltonian Monte Carlo, run in the Stan software) that treats the privacy noise as one more likelihood term. It compares the two approaches on three simulation studies.",
-    "why": "Privacy-protected data releases are increasingly common, so reliable ways to fit models to them matter for users of such data. The text supports the claim that parameterization choice affects sampler performance, but the reported comparisons are only simulation studies, so the practical reach beyond those settings is not established by this text alone.",
+    "ai": true,
     "background": "- Bayesian inference: updating beliefs about model parameters using data, yielding a posterior distribution.\n- Differential privacy: adding calibrated random noise to data or outputs so individuals cannot be identified; the \"privatized data\" are the noisy release.\n- Data augmentation / Gibbs sampling: an MCMC method that alternates drawing hidden variables and parameters from their conditional distributions.\n- MCMC: a family of methods for drawing samples from a complicated probability distribution; \"mixing\" means how quickly the samples explore it.\n- Hamiltonian Monte Carlo (HMC): an MCMC method that uses gradient information to make larger, guided moves; Stan is a software package implementing it.\n- Centered vs. non-centered parameterization: two ways of writing the same hierarchical model; one can be much easier to sample. A \"funnel\" is a hard-to-sample shape that forces small step sizes.\n- Objective perturbation: a privacy technique that adds noise to the objective function of a learning method, here applied to logistic regression.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper proposes sampling the augmented posterior for Bayesian inference on differentially privatized data with Hamiltonian Monte Carlo (in Stan) instead of data-augmentation Gibbs samplers, and uses non-centered parameterizations to reduce funnel geometry.",
+    "plain": "When data are released with privacy noise added, statisticians who want to fit a model to the hidden original data often use a sampling method that alternately guesses the hidden data and the model settings. This paper argues that this method mixes poorly as the noise grows, and proposes instead a different sampler (Hamiltonian Monte Carlo, run in the Stan software) that treats the privacy noise as one more likelihood term. It compares the two approaches on three simulation studies.",
+    "why": "Privacy-protected data releases are increasingly common, so reliable ways to fit models to them matter for users of such data. The text supports the claim that parameterization choice affects sampler performance, but the reported comparisons are only simulation studies, so the practical reach beyond those settings is not established by this text alone."
    },
    "abstract": "Bayesian inference from privatized data is commonly carried out by data-augmentation Markov chain Monte Carlo (MCMC), which imputes the confidential data and alternates conditional Gibbs updates of the latent data and model parameters. We show that the difficulty of this target depends on how privacy noise interacts with the parameterization. As the noise grows, the release constrains the latent data less, and the augmented posterior inherits the strong parameter-data dependence of the underlying hierarchical model, causing alternating updates to mix poorly. We propose sampling the augmented posterior jointly with Hamiltonian Monte Carlo (HMC), implemented directly in Stan with the privacy mechanism entering as a likelihood term. In centered coordinates, this can result in a posterior funnel geometry that constrains the HMC step size. We show that non-centered parameterizations, which Gibbs samplers cannot exploit without losing conjugacy, remove much of this geometry. We compare HMC and Gibbs samplers in three simulation studies in a Gaussian location-scale model, hierarchical linear regression, and logistic regression via objective perturbation.",
    "source": "arxiv"
@@ -36,12 +82,12 @@
    "primary_category": "eess.SY",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "The paper extends the deep splitting method to the coupled Fokker--Planck systems that arise when filtering a regime-switching diffusion, using a dual Feynman--Kac representation, a per-regime log-density network, importance sampling for regime probabilities, and a mass-conservation error indicator, and applies the scheme to power-system state estimation under hidden line outages.</one_liner>\n<parameter name=\"plain\">The paper tackles the problem of tracking a system whose hidden operating mode can switch, such as a power grid whose lines occasionally fail, using only noisy measurements. Between measurements, the probability description of the system is governed by several linked equations, one per mode, that usually cannot be solved in closed form. The authors adapt a neural-network approach to solve these equations step by step and apply it to a power-grid example with phasor measurements.",
-    "plain": "",
-    "why": "Estimating the state of a grid when its topology is unknown is a practical problem for grid operators, so the application is concrete. The text claims error bounds and a reference-free error indicator, but the abstract alone does not show how tight these are or how the method performs against alternatives, so its value should be judged from the full paper.",
+    "ai": true,
     "background": "- Diffusion: a random process that evolves continuously, like a particle jiggling under noise.\n- Hidden Markov chain / regime switching: the system jumps between discrete modes (here, which power lines are out) that cannot be observed directly.\n- Filtering: estimating the current hidden state from noisy, intermittent observations.\n- Fokker--Planck equation: a PDE describing how the probability distribution of a random process evolves over time.\n- Feynman--Kac formula: a way to write the solution of such a PDE as an average over random paths.\n- Deep splitting: a neural-network method that learns the solution of the PDE one time step at a time.\n- Importance sampling: reweighting random samples to estimate probabilities under a target distribution.\n- Kinetic Monte Carlo: a simulation method for random event sequences, here modeling line failures in a cascade.\n- Phasor measurements: synchronized voltage and current readings from grid sensors.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The paper extends the deep splitting method to the coupled Fokker--Planck systems that arise when filtering a regime-switching diffusion, using a dual Feynman--Kac representation, a per-regime log-density network, importance sampling for regime probabilities, and a mass-conservation error indicator, and applies the scheme to power-system state estimation under hidden line outages.</one_liner>\n<parameter name=\"plain\">The paper tackles the problem of tracking a system whose hidden operating mode can switch, such as a power grid whose lines occasionally fail, using only noisy measurements. Between measurements, the probability description of the system is governed by several linked equations, one per mode, that usually cannot be solved in closed form. The authors adapt a neural-network approach to solve these equations step by step and apply it to a power-grid example with phasor measurements.",
+    "plain": "",
+    "why": "Estimating the state of a grid when its topology is unknown is a practical problem for grid operators, so the application is concrete. The text claims error bounds and a reference-free error indicator, but the abstract alone does not show how tight these are or how the method performs against alternatives, so its value should be judged from the full paper."
    },
    "abstract": "Filtering a diffusion that is modulated by a hidden finite-state Markov chain and observed discretely in noise requires, between observations, the solution of a system of coupled Fokker--Planck equations, one per regime. The system has no closed form once the drift is nonlinear or the switching intensities depend on the state. This paper extends the deep splitting method to that system. The system is rewritten as a single Feynman--Kac expectation over a dual hybrid process whose chain has the transposed intensities, and the expectation is learned one time step at a time by a network with one log-density head per regime. The observation update requires no training, and the regime probabilities are obtained by importance sampling. Both phases of the recursion are shown to be non-expansive in the relative error of the densities, and the conservation of mass yields an error indicator that requires no reference solution. The scheme is specified for the state estimation of a power system whose topology is a hidden chain over line-outage states, with the stochastic structure-preserving swing dynamics and the line-failure rates of a kinetic Monte Carlo cascade model, and with phasor measurements.",
    "source": "arxiv"

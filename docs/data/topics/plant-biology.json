@@ -1,7 +1,65 @@
 {
  "slug": "plant-biology",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.12.772323",
+   "title": "Spatial transcriptomics and hormone reporter imaging characterize adventitious root primordia in poplar",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.772323v1",
+   "authors": [
+    "Zhang, R.",
+    "Lu, X.",
+    "Chen, X.",
+    "Liu, J.",
+    "Minner, A.",
+    "Freeman, N. A.",
+    "Singh, A.",
+    "Petla, B. P.",
+    "Subramanian, S.",
+    "Mukhtar, S. M.",
+    "Liang, H."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.12.772323 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "Two-photon imaging of auxin and cytokinin reporters plus Stereo-seq spatial transcriptomics of two poplar stem sections maps hormone-response scores, gene expression and cell-cycle signatures within developing adventitious root primordia, with a fluridone rooting assay as a separate check.",
+    "plain": "Poplar trees, like many woody plants, can grow new roots from stem tissue, and this is how cuttings are propagated. The authors looked inside the small clusters of cells that form these new roots to see where plant hormones were active and which genes were switched on or off. They used colour-tagged hormone sensors and a method that maps gene activity to exact locations in a tissue slice.",
+    "why": "Understanding how hormone signals are arranged inside a forming root could help explain why some poplar cuttings root well and others do not, which matters for tree propagation. The paper mainly identifies candidate genes for later functional tests; the text does not show that these genes control rooting.",
+    "background": "- Adventitious roots: roots that form from stem or other non-root tissue, not from the normal root system.\n- Primordium: an early clump of dividing cells that will become an organ, here a root.\n- Auxin and cytokinin: plant hormones that steer root formation; their balance matters for when and where roots appear.\n- Reporter signal: a fluorescent marker that lights up where a hormone is acting.\n- Two-photon imaging: a microscope technique that images deep inside living or thick tissue with fluorescence.\n- Stereo-seq: a spatial method that measures gene activity at many fixed points across a tissue section.\n- Pseudotime: an estimated ordering of cells along a developmental path, not a clock time.\n- Fluridone: a chemical that blocks abscisic acid production; here it reduced rooting relative to water controls.\n- Cambial zone: the thin layer of dividing cells under the bark that wood and new tissue come from.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Adventitious rooting enables vegetative propagation of poplar, yet how hormone responses and gene expression are organized within developing root primordia remains unclear. We used two-photon imaging to localize auxin and cytokinin reporter signals in Populus x euramericana 'Ogy'. In separate material, we used Stereo-seq to profile two stem sections, one at primordium formation and one at root emergence. The reporter signals partially overlapped in an imaged primordium, with the cytokinin-responsive signal extending farther toward its margin. Hormone-response scores varied within primordia, and cytokinin-response scores were below the section mean across most of the primordium at the formation stage. In both sections, 299 genes had higher expression and 254 had lower expression in primordia than in the remaining stem tissue. Loci annotated as SCARECROW, HCT and RSS3-like also met enrichment criteria in both sections when the cambial zone alone served as the reference. In each section, a larger proportion of bins showed S-like or G2/M-like transcriptional evidence inside the primordium than outside it. Among the auxin, cytokinin and abscisic acid response scores, the cytokinin score showed the strongest positive correlation with primordium pseudotime in each section. Pseudotime was also strongly associated with detection depth. In a separate assay, fluridone reduced rooting by an average of 19.22 percentage points relative to water controls across four repeats. These findings identify spatial differences in hormone responses and prioritize genes for functional studies of adventitious rooting in poplar.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.12.773536",
+   "title": "PCTE-Bench provides an experimental reference for evaluating plant cell-type annotations.",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773536v1",
+   "authors": [
+    "Yawar, K. A.",
+    "Yang, X.",
+    "Martin, S.",
+    "Li, M.",
+    "Abraham, P. E.",
+    "Weston, D. J.",
+    "Tuskan, G. A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.12.773536 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "PCTE-Bench is a versioned reference of 4,077 wet-lab evidence records (1,418 genes, 979 open-access papers) used to test plant root single-cell cell-type annotations against experiments rather than against the atlases themselves.",
+    "plain": "Scientists who study plant single-cell atlases must label which cell type each cell is, and these labels are often checked only against the same atlas that produced them, which can be circular. This paper builds an independent reference by collecting decades of lab experiments, scattered across thousands of papers, that show where specific genes are active in plant tissue. The authors use this reference to score 192 cell-type annotations from 12 root datasets.",
+    "why": "Checking cell labels against independent experimental evidence gives a less circular way to judge whether computational annotation tools are biologically right. The authors suggest this may help build predictive cell models and cell biodesign, but the text does not show that link in practice.",
+    "background": "- Single-cell atlas: a dataset measuring gene activity in thousands of individual cells, from which cells are grouped and named by type.\n- Annotation: assigning a cell-type name to each cell cluster, either by hand, by marker genes, or by automated tools.\n- Circularity: judging a method by agreement with the same data it was trained on, which overstates accuracy.\n- In-situ hybridization: a lab method that shows where a gene's RNA sits within tissue.\n- Promoter-reporter fusion: a gene's control region linked to a visible marker, showing where the gene is switched on.\n- Plant Ontology term: a standard controlled label for plant anatomy or cell types.\n- Arabidopsis: a small flowering plant widely used as a model organism in plant biology.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Interpreting a plant single-cell gene expression atlas requires assigning cell-type identities to its cells. Computational annotation methods are often evaluated by comparing their predicted cell-type labels with existing annotations from the same atlases used to develop or train them. Reusing these atlases for evaluation can introduce circularity, inflating apparent accuracy without establishing whether the predicted identities are biologically correct. Decades of wet-lab experiments, including RNA in-situ hybridization, promoter-reporter fusions, protein fusions, and immunolocalization, provide an independent reference, but these results are dispersed across thousands of papers. To address this issue, we developed PCTE-Bench, a versioned reference of 4,077 experimental evidence records covering 1,418 genes from 979 open-access papers. Each record links the observation to a genome identifier, one or more Plant Ontology terms, and the source paper. We used PCTE-Bench to evaluate 192 annotations of 12 root single-cell or single-nucleus datasets. Across six Arabidopsis datasets, pretrained plant annotators, classical label transfer, marker-based annotation, and published cell-type labels showed similar agreement with the reference. Agreement was higher for known cell-type marker genes than for other genes (mean agreement scores of 0.81 vs. 0.55 on a 0-1 rank scale, where 0.5 is expected by chance), and for in-situ hybridization evidence than for promoter-reporter evidence. PCTE-Bench provides a framework for evaluating cell-type annotations against independent experimental evidence, complementing benchmarks based on existing atlas labels. These comparisons may inform the development of predictive cellular models and cell biodesign.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.14.773940",
    "title": "SUNN-mediated signaling modulates shoot carbon-nitrogen balance and symbiotic nitrogen fixation in Medicago truncatula",
@@ -18,12 +76,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "In the legume Medicago truncatula, the SUNN receptor kinase, known for controlling nodule number, also shapes shoot carbon-nitrogen signaling, with transcription factors MtNAC1 and MtNAC47 identified as downstream regulators.",
-    "plain": "Legume plants like alfalfa and clover partner with soil bacteria that pull nitrogen from the air and store it in root bumps called nodules. A plant gene called SUNN helps limit how many nodules form, and this study asks whether SUNN also affects how the leaves balance carbon and nitrogen. The authors compared mutant and normal plants at two carbon dioxide levels and used gene-activity mapping to find candidate control genes that act downstream of SUNN.",
-    "why": "It extends the view of nodule control beyond the root, suggesting the same signaling system also influences leaf processes such as photosynthesis, which matters for how crops balance growth and nitrogen use. The text does not show how far these findings reach beyond this one model plant, so their wider significance is uncertain.",
+    "ai": true,
     "background": "- Legumes form root nodules where bacteria (rhizobia) convert atmospheric nitrogen into a usable form for the plant.\n- Autoregulation of nodulation is a feedback loop: the plant's shoot sends signals back to the root to limit nodule numbers when nitrogen is sufficient.\n- SUNN is a receptor kinase, a protein on the cell surface that relays signals into the cell; the sunn-1 mutant has extra nodules but reduced growth.\n- Carbon-nitrogen balance means how a plant splits its resources between making sugars by photosynthesis and building nitrogen-containing compounds.\n- Co-expression networks group genes whose activity levels rise and fall together; gene regulatory networks estimate which transcription factors (proteins that switch genes on or off) control which targets.\n- DAP-seq and transient overexpression in leaves are lab methods used to test predicted gene-control links.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In the legume Medicago truncatula, the SUNN receptor kinase, known for controlling nodule number, also shapes shoot carbon-nitrogen signaling, with transcription factors MtNAC1 and MtNAC47 identified as downstream regulators.",
+    "plain": "Legume plants like alfalfa and clover partner with soil bacteria that pull nitrogen from the air and store it in root bumps called nodules. A plant gene called SUNN helps limit how many nodules form, and this study asks whether SUNN also affects how the leaves balance carbon and nitrogen. The authors compared mutant and normal plants at two carbon dioxide levels and used gene-activity mapping to find candidate control genes that act downstream of SUNN.",
+    "why": "It extends the view of nodule control beyond the root, suggesting the same signaling system also influences leaf processes such as photosynthesis, which matters for how crops balance growth and nitrogen use. The text does not show how far these findings reach beyond this one model plant, so their wider significance is uncertain."
    },
    "abstract": "Legumes form symbiotic relationships with nitrogen-fixing rhizobia, allowing them to acquire atmospheric nitrogen through root nodules. Autoregulation of nodulation is a systemic signaling pathway that enables legumes to regulate nodule development in response to nitrogen availability, balancing symbiosis with plant growth. In the model legume, Medicago truncatula, the receptor-like kinase SUNN plays a central role in this pathway by perceiving root-derived peptide signals and regulating shoot-derived signals back to root to regulate nodule development. Despite having more nodules, sunn-1 mutants showed reduced biomass and nitrogen response plasticity, raising the question of how the SUNN receptor kinase is involved in integrating carbon and nitrogen signaling. By comparing nitrogen responses of Medicago plants at two different CO2 levels, we observe reduced biomass of sunn-1 mutants under sufficient nitrogen and elevated CO2 compared to wild type. Weighted co-expression network analysis revealed that loss of SUNN disrupts leaf nitrogen-responsive transcriptional pathways, including photosynthesis, nitrogen metabolism, and post-translational regulation. By constructing gene regulatory networks, we identified several transcription factors, including MtNAC1 and MtNAC47, as downstream regulators of SUNN-dependent, nitrogen-responsive gene expression. Predicted regulatory relationships with target genes were validated using DNA affinity purification sequencing and transient overexpression of the transcription factors in Medicago leaves. Together, these results suggest that SUNN-mediated autoregulation not only controls nodule development in the root, but is also important for shoot carbon-nitrogen signaling in Medicago truncatula.",
    "source": "biorxiv"
@@ -43,12 +101,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "Untargeted UHPLC-HRMS/MS metabolomics of Arabidopsis primary leaf veins after wounding, using iAMOPLS multivariate temporal decomposition and molecular networking, reveals wound-responsive lipid remodelling extending well beyond the transient JA-Ile peak.",
-    "plain": "When a plant leaf is damaged, a defence signal travels through its veins to distant tissue, where a hormone-like molecule (JA-Ile) is made. This study looked at the chemistry inside the veins of the model plant Arabidopsis after wounding, measuring many small molecules, especially fats (lipids), over time. It found that many lipids changed in the veins, and some of these changes lasted at least 90 minutes, much longer than the brief JA-Ile peak at 10 minutes.",
-    "why": "It suggests the vein's lipid response to damage is far broader than the handful of molecules directly tied to JA-Ile production, including some lipid types not previously linked to wound responses. The text does not establish what these lipid changes do functionally, so their role in defence remains open.",
+    "ai": true,
     "background": "- Plants respond to wounding by sending signals through the vascular system (veins) to distant leaves.\n- JA-Ile (jasmonoyl-isoleucine) is a lipid-derived hormone-like molecule that switches on defence genes.\n- Lipids are fats and fat-like molecules; some form membrane layers (bilayers) and others, non-bilayer lipids, have different shapes.\n- Metabolomics measures many small molecules at once; UHPLC-HRMS/MS is a mass-spectrometry method that separates and identifies them.\n- Multivariate analysis combines many measurements to find patterns; \"temporal trajectories\" are patterns that evolve over time.\n- Molecular networking groups related molecules by their fragmentation patterns to help identify them.\n- Oxygenated lipids carry extra oxygen atoms; the paper reports decreases in these in veins, unlike earlier reports from damaged leaves.",
     "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Untargeted UHPLC-HRMS/MS metabolomics of Arabidopsis primary leaf veins after wounding, using iAMOPLS multivariate temporal decomposition and molecular networking, reveals wound-responsive lipid remodelling extending well beyond the transient JA-Ile peak.",
+    "plain": "When a plant leaf is damaged, a defence signal travels through its veins to distant tissue, where a hormone-like molecule (JA-Ile) is made. This study looked at the chemistry inside the veins of the model plant Arabidopsis after wounding, measuring many small molecules, especially fats (lipids), over time. It found that many lipids changed in the veins, and some of these changes lasted at least 90 minutes, much longer than the brief JA-Ile peak at 10 minutes.",
+    "why": "It suggests the vein's lipid response to damage is far broader than the handful of molecules directly tied to JA-Ile production, including some lipid types not previously linked to wound responses. The text does not establish what these lipid changes do functionally, so their role in defence remains open."
    },
    "abstract": "1. Signals generated in wounded leaves propagate through the plant vasculature to activate the distal synthesis of jasmonoyl-isoleucine (JA-Ile), a potent, lipid-derived inducer of plant defence responses. 2. To obtain an unbiased and untargeted overview of metabolite changes in the primary veins of Arabidopsis thaliana upon wounding, UHPLC-HRMS/MS metabolomics was employed with a particular focus on apolar to semi-polar constituents, including lipids. The resulting data were analysed using iAMOPLS-based multivariate decomposition of temporal effects, feature-based molecular networking, and MS/MS-based metabolite annotation. 3. Joint analysis of positive- and negative-ionisation datasets highlighted three major wound-responsive temporal trajectories from predictive component scores (tps). These accounted for 13.5%, 7.0%, and 4.2% of the total metabolomic variability, respectively. Tp1 and tp2 revealed lipid remodelling processes some of which persisted for at least 90 min after wounding, extending well beyond the transient JA-Ile peak observed at 10 min. 4. The extent of lipid remodelling in veins distal to wounds far exceeded the narrow range of molecules known to be associated with JA-Ile synthesis. Unlike previous reports concerning damaged leaves, we found evidence for decreases in oxygenated lipid species in the vasculature. Among the molecules responding to wounding were numerous non-bilayer lipids and other lipids including glucuronosyldiacylglycerols, some of which have not been associated previously with wound responses.",
    "source": "biorxiv"
@@ -1573,54 +1631,6 @@
     "why": "The study suggests that a general growth hormone could change how big different parts of a pattern are, which may help explain how flower patterns vary between species over evolutionary time. The summary provided is limited to the abstract, so the strength of the evidence and the specific experiments cannot be judged from it."
    },
    "abstract": "Colourful motifs on the surface of flower petals fulfill important ecological functions, mediating pollination and providing protection against environmental stressors. These patterns form when epidermis cells in different subdomains of the petal acquire contrasting chemical and structural features. While some of the enzymes and transcription factors involved in specifying the production of different pigments, cell shapes and textures have been identified, the signalling events and upstream processes that divide the petal surface in distinct regions are not yet understood. Plant hormones play key roles in orchestrating all aspects of plant development but whether and how they contribute to the establishment of petal patterns remain to be tested. Here, we investigate the roles of auxin during bullseye pattern development in Hibiscus trionum. We found that auxin does not initiate bullseye boundary formation during the pre-patterning phase. Instead, auxin signalling is essential for regulating cell behaviour in the distal region and preserving the bullseye proportions established in young petal primordia. Therefore, auxin could act as a pattern modifier over evolutionary timescales, shifting bullseye dimensions by modulating the relative growth of different petal regions.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.16.767051",
-   "title": "Candidate gene mining of a fragmented Tipularia discolor Pursh (Nutt.) genome assembly reveals genes putatively associated with specialized metabolite production.",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.16.767051v1",
-   "authors": [
-    "Watkinson, J. I."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.16.767051 v1",
-   "primary_category": "plant biology",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- Genome: the full set of an organism's DNA; sequencing it is often done by stitching short reads into longer pieces called contigs.\n- Fragmented assembly: a genome reconstruction broken into many unlinked pieces, so whole genes or their arrangement may be missing.\n- K-mer analysis: a counting method that estimates genome size from repeated short DNA strings, without assembling the full genome.\n- Repetitive sequences: DNA that appears many times over, which makes assembly harder.\n- Specialized (secondary) metabolites: plant chemicals not needed for basic growth, such as those in flavors, defenses or medicines.\n- Phenylpropanoids and bibenzyls: a chemical family and a subclass produced by plant enzymes like chalcone synthase (CHS) and bibenzyl synthase (BBS).\n- Phylogeny: a family tree built from sequence similarity; \"clustered with\" means the genes are closely related in that tree.\n- Homolog: a gene in one species that descends from a similar gene in another.",
-    "difficulty": "research-level",
-    "one_liner": "A fragmented draft genome of the North American terrestrial orchid Tipularia discolor, mined with a candidate-gene pipeline, yields 68 contigs for sugar, terpenoid and phenylpropanoid genes, including two bibenzyl synthase homologs that cluster with known orchid bibenzyl synthases.",
-    "plain": "Orchids are a huge plant family, but only a tiny fraction of their species have had their genetic blueprint (genome) sequenced, and nearly all of those come from Asia. This study tried to sequence the genome of a North American orchid, Tipularia discolor. The genome came out broken into many pieces, so it is not complete, but the researchers could still search the pieces for specific genes and found 68 fragments linked to sugar, plant-chemical and pigment-type pathways.",
-    "why": "Two candidate genes resemble enzymes that make bibenzyls, a distinct class of plant chemicals, which suggests this orchid can make them too, as some related orchids do. The fragmented assembly is a foundation for later lab testing of these genes and for a better genome, but the text does not show any practical application yet."
-   },
-   "abstract": "Orchids are a large and diverse group of plants with unique adaptations that have enabled the utilization of many different environmental habitats across almost all continents. These adaptations are mediated by an as-yet-underexplored genetic resource. Nearly all sequenced orchid genomes are of Asian origin and represent less than 0.1% of all orchid species, limiting the ability to explore and mine the gene space of this complex plant family. Greater representation of orchids in genome databases could provide important insights into the genes responsible for adaptive phenotypes, which could be useful for targeted crop improvement and in orchid conservation efforts. To begin to expand the palette of orchid genomes, an effort was undertaken to sequence the genome of a North American terrestrial orchid, Tipularia discolor. K-mer analysis estimated a haploid genome size of approximately 1.7 Gb, with a high proportion of repetitive sequences. Although a complete genome was not obtained, the implementation of a conservative gene mining approach and the generation of a candidate gene mining pipeline led to the identification of 68 consensus contig objects containing whole or partial genes related to sucrose, trehalose, terpenoid, and phenylpropanoid metabolism. Of note, two bibenzyl synthase homologs were identified with high confidence and clustered with characterized orchid bibenzyl synthases in a CHS/BBS phylogeny, indicating that T. discolor, like its Asian and South American relatives, has the capacity to produce this distinct class of phenylpropanoids. Thus, despite substantial fragmentation, the T. discolor assembly contains sufficient gene space representation for targeted candidate gene discovery. This works lays the foundation for functional characterization of selected candidates and development of a more complete genome assembly for comparative genomic studies.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.18.767369",
-   "title": "Resistance-Breaking Root-knot Nematode Isolates Across California Tomato Fields Show Virulence Differences on Rotation Crops and Genomic Polymorphisms",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767369v1",
-   "authors": [
-    "Blundell, A. C.",
-    "Latina, R.",
-    "Dai, D.",
-    "Lazicki, P.",
-    "Aegerter, B.",
-    "Williamson, V. M.",
-    "Siddique, S."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.18.767369 v1",
-   "primary_category": "plant biology",
-   "date": "2026-11-21",
-   "summary": {
-    "ai": true,
-    "background": "- Root-knot nematodes are tiny roundworms that infect plant roots and cause galls, reducing crop yield.\n- Mi-1 is a plant resistance gene bred into most processing tomatoes to block these worms.\n- \"Resistance-breaking\" means a worm population can reproduce on Mi-1 tomatoes despite the gene.\n- Crop rotation means planting non-host or poor-host crops between tomato seasons to lower worm numbers.\n- M. incognita is one of the most common root-knot nematode species.\n- SNP (single-nucleotide polymorphism) analysis compares small DNA differences between samples to estimate how related they are.\n- Greenhouse assays test reproduction under controlled conditions, which may not match field results.",
-    "difficulty": "intermediate",
-    "one_liner": "Survey of root-knot nematode isolates from 14 California processing tomato fields, testing species identity, SNP-based genetic diversity, and reproduction of wild-type and Mi-1 resistance-breaking M. incognita on rotation crops in greenhouse assays.",
-    "plain": "Microscopic worms that live in plant roots, called root-knot nematodes, are a major problem for tomato growers. Tomato varieties carry a resistance gene, Mi-1, that normally keeps them in check, but some worm populations have adapted to overcome it. This study sampled 14 California tomato fields, identified the worm species, and tested how well each population reproduced on crops that farmers might rotate into the field.",
-    "why": "Resistance that fails under heavy use is a recurring problem in farming, and this work suggests that rotation choices may need to be tailored to each field's worm population rather than applied as one general rule. The text does not describe effects on yields or on field-scale outcomes, so the practical impact is not established here."
-   },
-   "abstract": "Root-knot nematodes (RKNs) are a major concern for tomato growers worldwide. Management relies heavily on the plant resistance gene Mi-1, which has been bred into most processing tomato cultivars. However, repeated use of Mi-1 has placed strong selection pressure on nematode populations, promoting the emergence of resistance-breaking isolates. Despite the growing impact of resistance-breaking RKNs, their frequency, distribution, and species identity across California remain poorly understood. In this study, we isolated RKN isolates from processing tomato fields at 14 sites across California, identified them to species, and evaluated their reproduction on current rotation crops to determine whether crop rotation could suppress these populations. All 14 sites yielded resistance-breaking populations, and most isolates were M. incognita. A SNP-based principal component analysis revealed substantial genetic diversity among several isolates, suggesting that resistance-breaking emerged independently in multiple fields rather than all spreading from a single population. In greenhouse assays, alfalfa displayed the lowest reproduction of both wild-type and resistance-breaking M. incognita, whereas reproduction on other rotation crops varied by isolate. Together, these results show that rotation decisions should be guided by local RKN population identity and host compatibility rather than generalized strategies across fields.",
    "source": "biorxiv"
   }
  ]

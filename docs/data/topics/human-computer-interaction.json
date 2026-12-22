@@ -1,7 +1,54 @@
 {
  "slug": "human-computer-interaction",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "papers": [
+  {
+   "uid": "arxiv:2612.30751",
+   "title": "An Analysis of National AI Strategies in Africa",
+   "url": "https://arxiv.org/abs/2612.30751",
+   "authors": [
+    "Faidat Abdullahi",
+    "Ayantola Alayande",
+    "Fola Adeleke"
+   ],
+   "label": "arXiv:2612.30751v1",
+   "primary_category": "cs.CY",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "A document-based analysis of publicly available national AI strategies across Africa, using LDA topic modelling and qualitative thematic analysis to identify shared priorities, implementation gaps, and recommendations.",
+    "plain": "This paper looks at the national plans that African governments have written for artificial intelligence. Roughly 16 countries have published one so far, and the authors read them with a computer method that finds recurring topics, then checked the themes by hand. They found five shared priorities, with infrastructure such as data and digital networks the most common, and they point to weak implementation readiness, skills shortages and a large informal economy as reasons progress has been limited.",
+    "why": "Many national AI strategies are published without concrete delivery plans, so a systematic look at how they differ is useful for policymakers and for anyone tracking AI governance outside the US, Europe and China. The text does not say how the recommendations were tested or adopted, so their practical impact is unknown.",
+    "background": "- A national AI strategy is a government policy document describing goals for developing and using AI.\n- Topic modelling (LDA, Latent Dirichlet Allocation) is a computer method that groups words that tend to appear together into topics across many documents.\n- Thematic analysis is a manual method of coding text for recurring ideas and reading them in context.\n- \"Implementation readiness\" means whether a government has the plans, institutions and resources to carry out what it has promised.\n- SMEs are small and medium-sized enterprises.\n- The paper is from human-computer interaction, but its subject is policy documents rather than user interfaces; the text does not describe any user study.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Across Africa, there is a significant wave of Artificial Intelligence (AI) governance activity. Countries are presenting their visions for how AI should be developed and deployed, and how it would contribute to their economic growth and development. About 16 countries have published national strategies, while several others are in the process of active development. However, there are significant variations in the substance behind these policy commitments. Some strategies have detailed implementation plans, institutional arrangements and measurable targets; others articulate aspirations without identifying implementation mechanisms. This paper analyses publicly available national AI strategies across the African continent, employing LDA topic modelling and qualitative thematic analysis. Findings show five shared thematic priorities across the strategies: data and digital infrastructure, economic development, research and innovation, governance and ethics, and human capital and education, with data and digital infrastructure emerging as the dominant priority, a reflection of the current stage of AI development in many African countries, wherein governments position their policies to attract AI infrastructure investment to accelerate catch-up with the rest of the world and encourage adoption for critical economic activities. Poor implementation readiness and structural conditions, including AI skills shortages, high economic informality, and foundational infrastructure deficits, account for limited progress in the strategies' goals. The paper outlines five key recommendations: publishing detailed implementation plans alongside strategy releases, auditing national AI infrastructure capacity, establishing delivery channels for greater SME adoption of AI, developing binding safeguards for high-impact AI systems over and above strategies, and AI skilling programmes.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.30558",
+   "title": "When What to Model Is Unclear: Developing Social Simulations for Wicked Policy Problems",
+   "url": "https://arxiv.org/abs/2612.30558",
+   "authors": [
+    "Yuxuan Li",
+    "Kyzyl Monteiro",
+    "Sauvik Das",
+    "Hirokazu Shirado"
+   ],
+   "label": "arXiv:2612.30558v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "A 28-month collaboration with emergency preparedness professionals shows how social simulations for wicked policy problems can be built iteratively (\"recursive modeling\"), with LLM agents helping enact emerging context while incomplete specifications raise grounding needs.",
+    "plain": "The paper looks at computer simulations of people and groups used to think through rare, high-stakes emergencies that are hard to watch happen in real life. The researchers worked with emergency preparedness staff for about two and a half years, building early simulation versions, testing them, and revising them. They found that the early versions made hidden assumptions visible, which helped reveal what local details mattered and where more evidence was needed.",
+    "why": "Policy problems like emergency response often involve situations that cannot be easily observed or tested, so simulations are a tempting tool, and this paper offers a field-based account of how to build them when the right details are not yet known. It may be of interest to people working on policy modeling, human-centered design of simulation tools, and the use of large language models as simulated actors, though the text does not evaluate how well the resulting simulations perform.",
+    "background": "- Social simulation: a computer model in which many artificial \"agents\" (stand-ins for people or groups) follow rules and interact, so researchers can see what might happen.\n- Wicked problem: a complex, ill-defined policy issue with no clear right answer, where the problem itself keeps shifting as people learn more.\n- Contextualization: adjusting a general model to a specific real place, group, and situation.\n- LLM agent: an agent whose behavior is driven by a large language model (an AI system that generates text).\n- Grounding: tying a model's assumptions to real evidence or expert knowledge.\n- Recursive modeling (as used here): repeatedly building, inspecting, and revising a model, where each revision uncovers new things the model depends on.\n- Human-computer interaction (HCI): the field studying how people work with computing systems, often through field studies with practitioners.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Social simulations can help policy practitioners reason about wicked problems involving rare, high-stakes situations difficult to observe directly. Yet informing a concrete setting requires representing consequential context, which may not be fully known in advance. We study how contextualized social simulations can be developed through a 28-month collaboration with emergency preparedness professionals. Our analysis shows provisional simulations made assumptions and behaviors inspectable, helping practitioners identify consequential context and grounding needs; successive revisions exposed further dependencies. We characterize this pattern of iterative development as recursive modeling. Context expanded beyond agent characteristics to social relationships, physical conditions, institutional procedures, and historical knowledge. LLM agents supported this process by making emerging context easier to enact, while behavior under incomplete specifications increased grounding needs. Our findings highlight how recursive modeling can support the development of contextualized social simulations when what should be modeled is not fully known in advance.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.30762",
    "title": "Garbage In, Generated Insight Out? Why LLM-Based Visualization Needs Data Management",
@@ -14,12 +61,12 @@
    "primary_category": "cs.HC",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "A position paper arguing that as LLM coding agents make generic visualization applications easier to generate, the research bottleneck moves to persistent data management (quality, semantics, provenance, governance) and reusable visualization building blocks.",
-    "plain": "The paper asks whether AI coding assistants make it less important for visualization researchers to build full, reusable visualization software. Its authors argue that the hard part does not go away: AI-generated dashboards and charts still depend on data that must be accurate, well described, traceable to its source, and used under the right rules. They propose keeping the data and reusable visualization parts sustainable, while the interfaces built on top are generated for each use case as needed.",
-    "why": "It addresses how AI tools may change the way visualization research reaches practical users, a question that matters for how research software is funded and maintained. The text is a position argument with guidelines rather than an empirical study, so its claims are proposals to be tested rather than established findings.",
+    "ai": true,
     "background": "- Visualization research: building charts, dashboards and tools that help people see patterns in data.\n- Large language models (LLMs) and coding agents: AI systems that can write software and interfaces from instructions.\n- Data management: practices for storing, describing, tracking and controlling access to data over time.\n- Provenance: a record of where data came from and what was done to it.\n- Semantics: the stated meaning of data fields, so both people and machines interpret them the same way.\n- Governance: rules about who may use data and for what purpose.\n- Sustainable research software: keeping tools usable and maintained after the original project ends.",
     "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "A position paper arguing that as LLM coding agents make generic visualization applications easier to generate, the research bottleneck moves to persistent data management (quality, semantics, provenance, governance) and reusable visualization building blocks.",
+    "plain": "The paper asks whether AI coding assistants make it less important for visualization researchers to build full, reusable visualization software. Its authors argue that the hard part does not go away: AI-generated dashboards and charts still depend on data that must be accurate, well described, traceable to its source, and used under the right rules. They propose keeping the data and reusable visualization parts sustainable, while the interfaces built on top are generated for each use case as needed.",
+    "why": "It addresses how AI tools may change the way visualization research reaches practical users, a question that matters for how research software is funded and maintained. The text is a position argument with guidelines rather than an empirical study, so its claims are proposals to be tested rather than established findings."
    },
    "abstract": "Large language models (LLMs) and AI-assisted software development challenge a long-standing assumption in visualization research: that transferring a visualization technique into practice requires researchers to build and maintain complete visualization applications. Modern coding agents can increasingly generate interfaces, connect software libraries, transform data, and compose use-case-specific visualization workflows on demand. This raises the provocative possibility that generic visualization applications may become less important research artifacts. We argue that this development does not eliminate the gap between visualization research and practical application, but shifts its bottleneck. Generated visualization systems still depend on data whose quality, structure, semantics, transformations, provenance, and usage constraints must be represented and managed correctly. While graphical interfaces may increasingly become generated and disposable, the underlying data infrastructure cannot. Building on established data management principles and examples from the VIS literature, we identify the data management requirements of AI-assisted visualization and derive guidelines for designing visualization components that are reusable by both humans and AI systems. We propose a shift from sustainable visualization applications toward sustainable data and visualization infrastructure: persistent data, semantics, provenance, governance, and reusable visualization building blocks combined with dynamically generated, use-case-specific application layers.",
    "source": "arxiv"
@@ -47,12 +94,12 @@
    "primary_category": "cs.HC",
    "date": "2026-12-21",
    "summary": {
-    "one_liner": "A two-session CHI-style workshop proposal that treats educators as the primary evaluators of generative AI tools in education, aiming to map educator-centred evaluation criteria, low-burden evaluation methods, and design concepts for evaluable GenAI and classroom environments.",
-    "plain": "Teachers are increasingly asked to decide whether and how AI text and content generators should be used in their work, but they get little practical help doing that judging, and existing guidance is mostly broad principles. This workshop proposal argues that educators' situated, on-the-ground judgment should be central to evaluating AI in education. Two 90-minute sessions would bring together researchers, practitioners, administrators and teachers to discuss what educators should check and how to make checking feasible, starting from candidate criteria such as workflow fit, epistemic viability, contextual robustness and agency.",
-    "why": "Schools and universities are adopting generative AI quickly, so who judges its fit with teaching practice matters for responsible use. The text is a workshop plan rather than a study, so it reports no findings; its outputs would be a proposed map of criteria, methods and design concepts that remain to be produced.",
+    "ai": true,
     "background": "- Generative AI (GenAI): software, such as large language models, that produces text, images or other content from prompts.\n- Human-computer interaction (HCI): the field studying how people design and use computing systems.\n- Workshop: a structured meeting at a research conference where participants discuss a topic rather than present new results.\n- Evaluation burden: the time and effort needed to test whether a tool works well in one's own setting.\n- Workflow fit: how well a tool matches existing routines of work.\n- Epistemic viability: whether a tool's outputs can be trusted as sound knowledge in a given domain.\n- Agency: the degree to which people keep control over their own decisions.",
     "difficulty": "introductory",
-    "ai": true
+    "one_liner": "A two-session CHI-style workshop proposal that treats educators as the primary evaluators of generative AI tools in education, aiming to map educator-centred evaluation criteria, low-burden evaluation methods, and design concepts for evaluable GenAI and classroom environments.",
+    "plain": "Teachers are increasingly asked to decide whether and how AI text and content generators should be used in their work, but they get little practical help doing that judging, and existing guidance is mostly broad principles. This workshop proposal argues that educators' situated, on-the-ground judgment should be central to evaluating AI in education. Two 90-minute sessions would bring together researchers, practitioners, administrators and teachers to discuss what educators should check and how to make checking feasible, starting from candidate criteria such as workflow fit, epistemic viability, contextual robustness and agency.",
+    "why": "Schools and universities are adopting generative AI quickly, so who judges its fit with teaching practice matters for responsible use. The text is a workshop plan rather than a study, so it reports no findings; its outputs would be a proposed map of criteria, methods and design concepts that remain to be produced."
    },
    "abstract": "Generative AI (GenAI) is entering educators' work, and educators are increasingly expected to judge whether and how it should be used. However, educators are rarely supported in this evaluator role: existing guidance remains at the level of high-level principles, current evaluation practice centers on GenAI outputs, and the burden of evaluation falls on educators with little time. This workshop positions educators as evaluators whose situated judgment is central to responsible AI in education. Across two 90-minute sessions, we will bring together HCI researchers, learning scientists, EdTech practitioners, administrators, and educators to explore two questions: what and how educators should evaluate, starting from candidate criteria such as workflow fit, epistemic viability, contextual robustness, and agency; and how GenAI and educators' environments can be designed to make evaluation possible. The workshop will produce a map of educator-centered evaluation criteria, low-burden evaluation methods, and design concepts for evaluable GenAI and environments.",
    "source": "arxiv"
