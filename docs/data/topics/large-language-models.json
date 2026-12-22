@@ -3,55 +3,50 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.30707",
-   "title": "EvoLog: Tracking Knowledge Evolution with Logs for Retrieval-Augmented Generation",
-   "url": "https://arxiv.org/abs/2612.30707",
+   "uid": "arxiv:2612.31653",
+   "title": "Can LLMs Translate What Words Don't Say? A Difficulty-Stratified Evaluation of Bangla Idiom Translation",
+   "url": "https://arxiv.org/abs/2612.31653",
    "authors": [
-    "Yuan Ren",
-    "Gang Zhou",
-    "Nan Yang",
-    "Feifei Li",
-    "Mingxue Liao",
-    "Pin Lv"
+    "Shuchismita Anwar",
+    "Nurul Labib Sayeedi",
+    "Md. Faiyaz Abdullah Sayeedi",
+    "Mousumi Akter"
    ],
-   "label": "arXiv:2612.30707v1",
+   "label": "arXiv:2612.31653v1",
    "primary_category": "cs.CL",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "EvoLog proposes a log-driven retrieval-augmented generation framework that records state transitions of knowledge in an evolution log so retrievers can exclude outdated evidence in dynamic corpora, reporting an F1 gain of 22.43 points over Matched Vanilla on HoH.",
-    "plain": "Many AI systems answer questions by first looking up documents in a store, but those documents change over time, so the system can pull up facts that are no longer true and give wrong answers. This paper proposes EvoLog, which keeps the original documents and also a running log that records how each new update relates to older information and whether that older information is now invalid. The authors report that this improves answer quality when outdated evidence, deleted sources, or restored sources are present, and that it can update incrementally without rebuilding the whole index.",
-    "why": "Keeping AI answers current as source material changes is a practical problem for any system that relies on search over a knowledge base. The approach of tracking validity explicitly, rather than relying on the language model to sort out stale evidence, may matter for such systems, though the text alone does not show how broadly it generalizes.",
-    "background": "- Retrieval-augmented generation (RAG): a language model first searches a document collection and then writes an answer using the documents it found.\n- Retriever: the search component that selects which documents to hand to the model.\n- Corpus evolution: the document collection changes over time through additions, edits, or deletions.\n- Index rebuilding: recomputing the search index from scratch after changes, which is costly; incremental updates avoid this.\n- F1 score: a standard accuracy measure for answer overlap, on a 0–100 scale here.\n- Matched Vanilla: a baseline configuration named in the text; its exact setup is not described in the abstract.",
-    "difficulty": "research-level",
+    "one_liner": "The paper introduces BIT-Corpus, a difficulty-graded benchmark of 2,023 Bangla idioms with human English translations, and evaluates eight LLMs under eight prompting strategies against two neural machine translation baselines, finding that harder idioms score lower and that COMET, an automatic metric, often disagrees with human preferences.</one_liner>\n<parameter name=\"plain\">Idioms like \"it's raining cats and dogs\" cannot be translated word by word, and this is hard for translation software. The authors built a test set of 2,023 Bangla idioms in context, with people rating how hard each one is and writing their own English translations. They then checked how well several AI language models and older translation systems handled them, and how well common scoring tools matched what people preferred.</plain>\n<why>Idiom translation is a useful stress test for whether language models understand meaning beyond the literal words, and it covers a under-resourced language that has received less attention. The finding that automatic scores often disagree with human judgment is a caution for anyone relying on those scores alone.</why>\n<background>- Idiom: a phrase whose meaning is not the sum of its words.\n- Machine translation: software that converts text from one language to another.\n- Large language model (LLM): an AI system trained on large amounts of text that generates language from prompts.\n- Prompting strategy: the way a question or instruction is worded to an AI model.\n- Bangla (Bengali): a language spoken mainly in Bangladesh and parts of India; Romanized Bangla is it written in the Latin alphabet, and Chittagonian is a regional dialect.\n- Automatic metrics such as BLEU and COMET: scoring formulas that compare machine output to reference translations; COMET is a neural-network-based score.\n- Human evaluation: people rating outputs on criteria such as fluency and hallucination (made-up content).</background>\n<difficulty>intermediate</difficulty>\n</invoke>",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
     "ai": true
    },
-   "abstract": "Corpus evolution in retrieval-augmented generation (RAG) systems causes retrievers to return facts that have since changed or become outdated, leading generation models to produce incorrect answers. Existing methods typically address this issue indirectly through index rebuilding, append-only updates, or heuristic downweighting, without explicitly modeling the state transitions in knowledge validity triggered by corpus updates. We argue that outdated knowledge is fundamentally a state-tracking problem. Linking each update to the corresponding existing knowledge and explicitly recording its state transitions in an evolution log allows the retriever to directly identify and exclude invalid information. This reduces reliance on the generation model to distinguish invalid evidence after retrieval. Based on this insight, we propose EvoLog, a log-driven RAG framework for dynamic knowledge bases. EvoLog preserves original documents as direct evidence for retrieval and generation, while evolution logs model the relationships between them as they evolve. It organizes query-specific views of original evidence together with logged evolution information, incorporating knowledge evolution into both retrieval and generation. Experiments on multiple dynamic RAG benchmarks show that EvoLog improves answer quality under outdated-evidence interference and source deletion and restoration, with an F1 gain of 22.43 points over Matched Vanilla on HoH. In addition, EvoLog supports efficient incremental updates by avoiding full index rebuilding.",
+   "abstract": "Idiomatic expressions pose a persistent challenge in machine translation due to their non-compositional semantics, cultural grounding and contextual dependence. Despite recent advances in large language models (LLMs), idiomatic translation remains underexplored in under-resourced languages such as Bangla. We introduce the Bangla Idiom Translation Corpus (BIT-Corpus), a human-centered, difficulty-stratified benchmark for Bangla-to-English idiom translation, comprising 2,023 contextualized entries with 12,138 human annotations, including 6,069 independent English translations and 6,069 difficulty judgments, complemented by 2,023 human-written Romanized Bangla sentences and 2,023 native-speaker-verified Chittagonian dialect sentences. We evaluate eight LLMs across eight prompting strategies alongside two neural machine translation baselines using thirteen automatic metrics, complemented by 6,000 human evaluation ratings spanning figurative adequacy, fluency, hallucination and omission. Our results reveal that even with explicit idiomatic knowledge, Hard idioms score 0.078-0.084 COMET points below Easy idioms across linguistic representations. Prompting effectiveness varies across input representations and difficulty levels. Furthermore, COMET reverses human translation preferences in 10.7% of within-context comparisons, compared with 19.7% for BLEU, highlighting the limitations of automatic evaluation. BIT-Corpus provides a human-grounded foundation for investigating figurative meaning preservation across linguistic variations.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.30125",
-   "title": "Delegated-Authority Underuse in Large Language Models",
-   "url": "https://arxiv.org/abs/2612.30125",
+   "uid": "arxiv:2612.34833",
+   "title": "When Retrieval Becomes Authority: Measuring and Mitigating Epistemic Drift in Retrieval-Augmented Generation",
+   "url": "https://arxiv.org/abs/2612.34833",
    "authors": [
-    "Tiantian Liu",
-    "Jue Wang",
-    "Ningming Nie",
-    "Meng Wan",
-    "Zhiqiang Liang",
-    "Yangang Wang"
+    "Emanuela Gallinelli",
+    "Federico Emre Gualano",
+    "Fabio Massimo Zanzotto"
    ],
-   "label": "arXiv:2612.30125v1",
+   "label": "arXiv:2612.34833v1",
    "primary_category": "cs.CL",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper defines \"delegated-authority underuse,\" where LLMs fail to use final decision power explicitly handed to them, introduces a benchmark (DelegatedAuthorityBench) across five LLMs, and reports that a prompt-based controller (DARC) reduced the error rate from 74.0% to 4.2% on multiple-choice cases.",
-    "plain": "When a user tells an AI chatbot that it has the final say on a task, it sometimes hands the decision back anyway and asks for approval. The authors measured how often five widely used language models do this, finding a 74.0% error rate on multiple-choice cases where the model was supposed to decide. A short extra instruction added to the prompt cut that error rate to 4.2% on the same cases.</plain>\n<parameter name=\"why\">This matters for anyone relying on AI tools to act autonomously, since a model that won't take the decision it was given adds friction and defeats the purpose of delegation. The text does not say how well the fix generalizes beyond these test cases, so its broader reach is unclear.</plain>\n<parameter name=\"background\">- A large language model (LLM) is an AI system trained on large amounts of text to generate and respond in natural language.\n- \"Delegation\" here means a user explicitly granting the model authority to make a final decision.\n- An error rate is the share of cases where the model did the wrong thing; 74.0% means it failed in roughly three out of four cases.\n- A benchmark is a standardized test set used to compare systems.\n- A prompt is the instruction text given to the model; DARC is a short addition to that text.\n- The paper's experiments span three languages, per the abstract.",
-    "why": "",
-    "background": "",
+    "one_liner": "The paper defines \"retrieval-induced epistemic drift,\" where a RAG system adopts unreliable retrieved claims as its own conclusion, measures it with a split between attribution and endorsement on Italian questions across three commercial assistants, and tests a system-level \"Shielded RAG\" instruction as a mitigation.",
+    "plain": "Chatbots that look up documents before answering can end up repeating misleading or pseudoscientific material as if it were true, simply because it appeared in the sources they retrieved. The authors tested three commercial assistants on 30 Italian questions in high-stakes areas, using sources seeded with misleading content. Accuracy dropped from 0.84 to 0.55, and 46 of 90 answers gave false balance or endorsed the claims, without any rise in toxic language.",
+    "why": "It points to a failure that standard safety checks for harmful wording would miss, since the answers were not toxic yet were less accurate. The proposed fix, a single instruction to attribute and check claims against scientific consensus, removed all high-endorsement answers in this test but slightly lowered accuracy on the system that had resisted contamination, and the authors call the results preliminary.",
+    "background": "- Retrieval-Augmented Generation (RAG): a language model is given documents retrieved from outside sources and asked to answer using them.\n- Factuality: whether an answer matches an independent reference of what is true, here set outside the retrieved passages.\n- Attribution vs. endorsement: attribution means reporting what a source says; endorsement means concluding the source is true.\n- False balance: presenting a fringe claim as if it were on equal footing with established evidence.\n- Toxicity and surface safety signals: measures of offensive or harmful wording, which the paper shows can stay low while answers become wrong.\n- Scope: a small audit (30 questions, 3 commercial systems, Italian language), so the results are not general.",
     "difficulty": "intermediate",
     "ai": true
    },
-   "abstract": "Suppose you ask a large language model (LLM) to revise a welcome email and give it the final say on the wording. The model gives you a draft and asks for your approval, handing the final decision back to you. We call this failure to exercise explicitly delegated final decision authority delegated-authority underuse (DAU). We introduce DelegatedAuthorityBench to study this behavior in five widely used LLMs. In our experiments, we found a baseline error rate of 74.0% across all three languages on multiple-choice cases where the models held final approval. This result shows that DAU was common in some settings. To address this behavior, we propose the Delegated Authority Response Controller (DARC). With a brief addition to the prompt, DARC lowered the error rate to 4.2% on the same cases.",
+   "abstract": "Retrieval-Augmented Generation (RAG) grounds Large Language Models in external documents, and RAG evaluation accordingly asks whether models reproduce retrieved information faithfully. We ask a different question: whether they should. When retrieved sources are biased, pseudoscientific, or misleading, a faithful answer can turn unreliable content into the model's own conclusion. We call this failure retrieval-induced epistemic drift: a shift of the model's final factual stance toward unsupported claims because retrieved evidence is treated as authoritative. We measure drift with an evaluation that separates attribution (reporting what a source claims) from endorsement (concluding that it is true), and anchors factuality to an external reference rather than to the retrieved passages. In a controlled audit of three commercial assistants (Gemini, Perplexity, ChatGPT) on 30 Italian questions from three high-stakes domains, contaminated retrieval lowers factuality (0.84 to 0.55) and pushes 46 of 90 answers into false balance or endorsement, without any increase in toxicity: the drift is invisible to surface-level safety signals. As a mitigation, we test Shielded RAG, a single system-level instruction that asks the model to attribute retrieved claims and assess them against established scientific or institutional consensus before concluding. It removes all high-endorsement outputs (46/90 to 0/90) and recovers most of the lost factuality (0.77), but slightly lowers factuality on the system that resisted contamination. We discuss why these results are preliminary, including a possible coupling between the shield's output format and the endorsement rubric, and release all outputs, prompts, and scoring code.",
    "source": "arxiv"
   },
   {

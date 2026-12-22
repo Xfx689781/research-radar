@@ -3,46 +3,46 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.30085",
-   "title": "Method of semi-discretization for solving fractional differential equation with deviated argument",
-   "url": "https://arxiv.org/abs/2612.30085",
+   "uid": "arxiv:2612.31848",
+   "title": "Around the Conjecture of Lewin and Rota-Nodari",
+   "url": "https://arxiv.org/abs/2612.31848",
    "authors": [
-    "Rajib Haloi",
-    "Monuj Gogoi"
+    "Hichem Hajaiej"
    ],
-   "label": "arXiv:2612.30085v1",
+   "label": "arXiv:2612.31848v1",
    "primary_category": "math.AP",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Proves existence and uniqueness of a strong solution to an initial value problem for a fractional differential equation with a deviated (shifted) argument in a Banach space with a uniformly convex dual, using a semi-discretization method.",
-    "plain": "This paper studies a type of equation that describes how a system changes over time, where the rate of change depends on memory of the past (a \"fractional\" derivative) and on a value taken at a shifted time point (a \"deviated argument\"). The authors use a method that first approximates the problem by discretizing it in time only, and they show that such an equation has one and only one well-behaved solution. They also give an example to illustrate that the results apply.",
-    "why": "The abstract reports a theoretical existence and uniqueness result, with one example; it does not report numerical performance or applications. Such results give a mathematical basis for models with memory and time delays, but the abstract alone does not show any specific application link.",
-    "background": "- Differential equation: a rule relating a quantity to its rate of change over time.\n- Fractional derivative: a generalized derivative that carries memory of the entire past, not just the recent past.\n- Deviated (delayed or advanced) argument: the equation uses the state at a shifted time, such as t minus a fixed amount.\n- Banach space: a complete space of functions or vectors where size (norm) is defined; used to set the problem in a general setting.\n- Uniformly convex dual: a geometric condition on the space's dual space that helps guarantee good solution behavior.\n- Semi-discretization: approximating only the time variable with a grid while keeping the space variable continuous.\n- Strong solution: a solution that satisfies the equation in a fairly regular sense, not just in a weak or averaged sense.\n- Existence and uniqueness: showing a solution exists and that only one solution exists.",
+    "one_liner": "The paper studies conjectures by Lewin and Rota-Nodari on the mass curve of positive standing waves for the double-power nonlinear Schrödinger equation, proving some parts and disproving one.",
+    "plain": "This paper looks at a mathematical equation that describes waves which keep their shape while moving or oscillating, specifically a version with two nonlinear power terms. It examines two guesses, made by Lewin and by Rota-Nodari, about how the total \"mass\" of these waves changes as their parameters change. The authors confirm some parts of the guesses and show that one part is false.",
+    "why": "Conjectures about how a conserved quantity depends on a parameter help pin down which standing-wave solutions exist and how they behave. The text gives only the abstract, so its wider significance beyond this equation family is not stated.",
+    "background": "- Nonlinear Schrödinger equation: a model for waves in physics such as optics, plasmas and Bose–Einstein condensates.\n- Standing wave: a solution whose profile keeps its shape, changing only in phase over time.\n- Positive standing wave: a standing wave that is everywhere positive.\n- Mass: the total squared size of the wave, integrated over space; it is conserved by the flow.\n- Mass curve: how this mass depends on the frequency or parameter of the wave.\n- Conjecture: an unproven mathematical claim that experts believe may be true.\n- Double-power nonlinearity: the equation's nonlinear term has two different power-law terms.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "In this manuscript, we study an initial value problem for a fractional differential equation with deviating argument in a Banach space equipped with a uniformly convex dual. Using semi-discretization method, we prove the existence and uniqueness of a strong solution to the problem. An example is provided to demonstrate the applicability of the theoretical results.",
+   "abstract": "We investigate the conjectures of Lewin and Rota concerning the mass curve of positive standing waves for the double-power nonlinear Schrodinger equation. We provide positive answers to some parts and a negative answer.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.29592",
-   "title": "Classification of pure multi-bubble solutions for the radial energy critical wave equation in dimensions four and five",
-   "url": "https://arxiv.org/abs/2612.29592",
+   "uid": "arxiv:2612.33369",
+   "title": "Liouville theorems for the fractional $m$-Laplacian with product gradient terms",
+   "url": "https://arxiv.org/abs/2612.33369",
    "authors": [
-    "Chencheng Zhang"
+    "Da Liu",
+    "Shujun Shi"
    ],
-   "label": "arXiv:2612.29592v1",
+   "label": "arXiv:2612.33369v1",
    "primary_category": "math.AP",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper proves that no pure K-bubble radial solutions (K ≥ 2) exist for the focusing energy-critical wave equation in dimensions four and five, so the only such solutions are the one-bubble W and the two special solutions W±, up to scaling, time translation and sign change.",
-    "plain": "The paper studies a wave equation, a rule describing how a vibrating field spreads and focuses over time, in the special \"energy-critical\" setting. Some solutions look like one or more separate \"bubbles\" that shrink or grow in size and then settle into a standard shape. The authors show that in four and five space dimensions, apart from the known single-bubble solutions and two special ones, no solutions made of several bubbles can exist.",
-    "why": "This completes a classification in dimensions four and five and, together with earlier results in dimensions three and six, the authors say it singles out dimension six as the critical dimension where radial pure multi-bubble solutions with at least two bubbles can exist. The text does not say how far this extends to other settings.",
-    "background": "- Wave equation: a PDE describing waves in space and time; \"focusing\" means the nonlinearity tends to concentrate energy.\n- Energy-critical: the scaling of the equation matches the energy norm exactly, which makes bubble solutions possible.\n- Bubble: a solution that concentrates into a small, rescaled copy of a standard profile W as time goes on.\n- Pure multi-bubble: a solution made of K such bubbles with no radiation (dispersive) part.\n- Radial: the solution depends only on distance from the origin.\n- Modulation analysis: a technique that tracks scaling and position parameters of the solution over time to control the error terms.\n- Stable/unstable components: parts of the solution that decay or grow away from the bubble profile.",
-    "difficulty": "research-level",
+    "one_liner": "The paper proves Liouville-type rigidity (positive viscosity solutions must be constant under a tail integrability condition) for the fractional m-Laplacian equation with a power-of-u times gradient-power right-hand side, and gives sharp existence and infimum criteria for nonconstant supersolutions.",
+    "plain": "The paper studies a type of nonlinear equation that describes a function on all of n-dimensional space, where the function's value at each point depends on its values far away (the \"fractional\" part) and on how steeply it changes. The authors show that, under a mild condition that the function's far-field tails are controlled, any positive solution must be constant. They also work out exactly when non-constant positive solutions of a closely related inequality can exist.",
+    "why": "Liouville theorems say that a equation on the whole space has no interesting bounded or positive solutions, which is a basic tool for understanding blow-up and singularities in nonlinear PDEs. The sharp existence criteria, including the special case where the exponents match, show precisely where this rigidity fails; the text does not indicate applications beyond this theoretical setting.",
+    "background": "- Partial differential equation (PDE): an equation relating a function to its rates of change in space.\n- Whole-space problem: the equation is posed on all of R^n with no boundary.\n- Fractional Laplacian (-Δ)^s: a nonlocal operator where values far away matter; s between 0 and 1 sets the strength.\n- m-Laplacian: a nonlinear generalization of the Laplacian, with exponent m > 1.\n- Viscosity solution: a weak notion of solution that works for nonsmooth or nonlinear equations.\n- Liouville theorem: a result that bounded or positive solutions on the whole space must be trivial (here, constant).\n- Supersolution: a function that satisfies the equation as an inequality on one side.\n- Tail integrability: a condition that the function does not grow too fast at infinity so the nonlocal operator makes sense.</background>\n<parameter name=\"difficulty\">research-level",
+    "difficulty": "",
     "ai": true
    },
-   "abstract": "We consider the focusing energy critical wave equation in dimensions $N=4,5$ for radial initial data. We prove the nonexistence of pure $K$-bubble solutions for any $K\\geq 2$ and any choice of signs. Combined with the classification of pure one-bubble solutions, this implies that, up to scaling, time translation and change of sign, the only nonzero radial pure multi-bubble solutions in the forward time direction are $\\vec W$ and the two special solutions $\\vec W^\\pm$. In view of the known results in dimension three and dimension six, this identifies $N=6$ as the critical dimension for the existence of radial pure multi-bubble solutions with at least two bubbles. Our proof relies on the modulation analysis developed by Jendrej and Lawrie . One of the key new ingredient of our proof is the introduction of an additional modulation parameter to control the stable component for the $K$th bubble, using the stable manifold constructed by Jendrej. In dimension four, we bound the total length of successive time intervals by an induction argument involving weighted interaction and spectral terms. In dimension five, we use a weighted sum of modulation parameters and refined estimate for the unstable component of the $K$th bubble to improve the time integral estimates.",
+   "abstract": "Let $n\\ge2$, $m>1$, $0<s<1$, $p\\in\\mathbb R$ and $q>0$. We prove that every positive continuous viscosity solution of \\begin{equation} (-\\Delta_m)^s u=u^p|Du|^q\\qquad\\text{in }\\mathbb R^n \\end{equation} is constant under the natural tail integrability assumption. If $u^p$ is replaced by a positive continuous function $f(u)$, the same conclusion holds for bounded positive viscosity solutions. Under a one-sided growth condition on $f$, it extends to all positive viscosity solutions satisfying the same tail integrability assumption. For each $M>0$, we establish sharp criteria for the existence of nonconstant positive viscosity supersolutions of $(-\\Delta_m)^s u=Mu^p|Du|^q$ and classify the admissible infima of such supersolutions. When $q=sm=m-1<n$ and the prescribed infimum is positive, the sharp upper bound on $M$ is attained if and only if $p<0$.",
    "source": "arxiv"
   },
   {

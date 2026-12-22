@@ -3,60 +3,49 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.30921",
-   "title": "Probing van der Waals interactions with halo state spectroscopy",
-   "url": "https://arxiv.org/abs/2612.30921",
+   "uid": "arxiv:2612.31646",
+   "title": "Linear response theory for open-shell systems with multiconfigurational short-range density functional theory",
+   "url": "https://arxiv.org/abs/2612.31646",
    "authors": [
-    "Julie Veschambre",
-    "Alexandre Journeaux",
-    "Maxime Lecomte",
-    "Alice Belmon",
-    "Jean Dalibard",
-    "Raphael Lopes",
-    "Charbel Karam",
-    "Maxence Lepers",
-    "Olivier Dulieu"
+    "Frederik Kamper J{\\o}rgensen",
+    "Hans J{\\o}rgen Aagaard Jensen",
+    "Erik Donovan Hedeg{\\aa}rd"
    ],
-   "label": "arXiv:2612.30921v1",
-   "primary_category": "cond-mat.quant-gas",
-   "date": "2026-12-22",
-   "summary": {
-    "one_liner": "Bound-state spectroscopy of a weakly bound, open-channel-dominated halo state in ¹⁶²Dy₂ at 0–30 G is used to test the anisotropic van der Waals interaction in coupled-channel calculations and to constrain the background scattering length's field dependence.",
-    "plain": "Magnetic dysprosium atoms are used to build ultracold gases whose behavior depends on how the atoms push and pull on each other, but that push-and-pull is not yet known precisely. The authors measured the energy of a very loosely bound pair of these atoms, a \"halo\" state, as the magnetic field was varied from 0 to 30 gauss. Their calculations suggest that a small version of the atoms' weak long-range attraction, matching recent atomic-structure predictions, is enough to match the measured energies across the whole field range.",
-    "why": "Lanthanide atoms are central to studies of dipolar quantum gases, and the strength of their van der Waals interaction is currently uncertain by more than an order of magnitude, so a measurement that pins it down is useful for that field. The finding that the background scattering length rises with magnetic field is a constraint that theory models of these collisions must satisfy.",
-    "background": "- Ultracold atoms: gases cooled to temperatures near absolute zero, where quantum effects dominate.\n- Dipolar quantum gases: gases whose atoms carry magnetic moments, so they interact anisotropically (direction-dependent).\n- Lanthanide atoms (here dysprosium): heavy atoms with many electrons and strong magnetic moments, making their collisions complex.\n- van der Waals interaction: a weak, long-range attraction between neutral atoms, here with direction dependence (anisotropy).\n- Bound and halo states: molecular states of two atoms; a halo state is very loosely bound, extending far from the pair's center.\n- Coupled channels: a calculation method tracking several internal spin configurations of colliding atoms at once.\n- Scattering length: a single number summarizing how atoms collide at low energy; a Feshbach-type loss resonance is where atom loss peaks at a particular field.\n- Gauss (G): a unit of magnetic field strength.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Magnetic lanthanide atoms are central to the study of dipolar quantum gases, yet their two-body interaction still lacks a quantitative microscopic description. Their collisions involve many strongly coupled molecular channels, and the strength of the anisotropic van der Waals interaction that couples them is uncertain by more than one order of magnitude. Using bound-state spectroscopy of $^{162}$Dy$_2$ at magnetic fields between 0 and 30 G, we identify an open-channel-dominated halo state. This state, whose magnetic moment differs from that of the free atom pair by only $0.5\\,\\%$, reaches threshold near 22 G, where it produces a broad loss resonance. Our coupled-channel calculations show that a small anisotropy, consistent with recent atomic-structure predictions, is sufficient to reproduce its binding energy over the full field range. The field dependence of the energy of this state further implies that the computed background scattering length is not constant but increases with magnetic field, in line with previously reported values.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.31292",
-   "title": "A comprehensive benchmark for water with foundation machine learned interatomic potentials",
-   "url": "https://arxiv.org/abs/2612.31292",
-   "authors": [
-    "Scott Kaiser (University of Chicago)",
-    "Yuxing Peng (NVIDIA Corporation)",
-    "Franco Pellegrini (NVIDIA Corporation)",
-    "Aidan Lindsay (University of Chicago)",
-    "Kuntal Ghosh (University of Chicago)",
-    "Christopher Knight (Argonne National Laboratory)",
-    "Emine Kucukbenli (NVIDIA Corporation)",
-    "Gregory A. Voth (University of Chicago)"
-   ],
-   "label": "arXiv:2612.31292v1",
+   "label": "arXiv:2612.31646v1",
    "primary_category": "physics.chem-ph",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A benchmark of several frontier foundation machine-learned interatomic potentials for liquid water, comparing thermodynamics, liquid structure, transport, orientational correlations, and many-body decomposition of cluster energies against experiment, classical water models, and coupled-cluster reference energies.",
-    "plain": "Researchers tested a set of large, general-purpose machine-learning models that are meant to simulate molecules and materials, using liquid water as a demanding test. They checked whether the models reproduce measured properties of water and reference quantum-chemistry energies. The authors report that agreement with experiment varies a lot from one property to another, and that some models make water too dense with weaker tetrahedral order.",
-    "why": "Water is central to chemistry, biology and materials, so a model that is right for water may be more trustworthy elsewhere; the paper's point that good cluster energies or single bulk properties can hide compensating errors is a useful caution for evaluating such models. The text does not say how widely these findings generalize beyond the models tested.",
-    "background": "- Interatomic potential: a function that gives the energy of a set of atoms from their positions, used to run molecular simulations without solving quantum mechanics at every step.\n- Machine-learned potential: such a function fitted to reference quantum-chemistry calculations; \"foundation\" models are trained broadly to transfer across many systems.\n- Liquid water structure: the arrangement of neighbouring molecules, including hydrogen-bond networks and tetrahedral order.\n- Many-body interactions: effects involving three or more molecules at once; decomposing energies by body order separates pairwise from multi-molecule contributions.\n- Coupled-cluster theory: a highly accurate, expensive quantum-chemistry method used here as a reference.\n- Density and transport (e.g. diffusion): standard measured properties used to check simulated liquids against experiment.",
+    "one_liner": "The paper derives and implements singlet linear response for open-shell reference wave functions within hybrid multiconfigurational short-range density functional theory (MC-srDFT), and applies it to the UV-vis spectrum of hexaaqua nickel(II).",
+    "plain": "Computer models of molecules are used to predict how they absorb light, which gives their colour and spectrum. This paper extends one such modelling approach so it can handle molecules whose electrons are arranged in a way that simpler methods struggle with. The authors test it on a nickel ion surrounded by six water molecules, where the standard method gives a qualitatively wrong spectrum and the new approach gives the correct one.",
+    "why": "Predicting light absorption for metal complexes is useful for designing colourful or light-responsive materials and catalysts, so a method that fixes a known failure case is of practical interest. The text only reports this one example, so how broadly the improvement holds is not shown here.",
+    "background": "- Quantum chemistry models describe electrons in molecules; the UV-vis spectrum records which wavelengths of light a molecule absorbs.\n- \"Linear response\" is a standard way to calculate how a molecule's electrons react to light, giving its excitation energies.\n- \"Open-shell\" means the molecule has unpaired electrons, which makes single-arrangement descriptions unreliable.\n- \"Singlet\" refers to a spin state in which all electron spins are paired overall.\n- Kohn-Sham DFT (density functional theory) is the common, efficient approach; MC-srDFT combines it with a multi-arrangement wave function treatment for the tricky electrons.\n- Hexaaqua nickel(II) is a nickel ion bonded to six water molecules, a typical test case for transition-metal chemistry.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Foundation machine learned interatomic potentials (FMLIPs) may provide for transferable and accurate simulations of complex chemical systems where polarization, charge transfer, and bond rearrangements can be important. Their ability to faithfully reproduce the competing many-body interactions that govern liquid water is crucial for their application to condensed phase aqueous simulation, and a test of FMLIP capability in its own right. We benchmark here a number of frontier FMLIPs against experiment, established water potentials, and coupled-cluster energies, while examining thermodynamics, liquid structure, transport, and collective orientational correlations. Agreement with experiment varies substantially across observables: several models predict overly dense liquids with reduced tetrahedral order, and agreement in individual properties does not ensure an accurate overall description. Many-body decomposition of water cluster interaction energies reveals both inheritance of electronic structure reference biases and energy cancellation between body orders as contributions to condensed phase errors. Together, the results show that accurate total cluster energies or isolated bulk observables can conceal deficiencies in the underlying interactions and collective organization of liquid water. Assessing these quantities together provides a stringent test of whether apparently successful predictions reflect transferable molecular physics or compensating errors.",
+   "abstract": "This paper presents the derivation and implementation of singlet linear response for open-shell reference wave functions within the hybrid multiconfigurational short-range density functional theory (MC-srDFT) model. This new development allows for determining singlet response properties for systems that are often challenging for methods utilizing single-determinant wave function parameterizations. We demonstrate how MC-srDFT can obtain the correct UV-vis spectra for a seemingly simple hexaaqua nickel(II) ion, [Ni(H2O)6]2+. In regular KS-DFT, however, the obtained spectrum is qualitatively wrong, which is corrected by the MC-srDFT method.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.34559",
+   "title": "Quantum-Aware Fifth-Generation High-Dimensional Neural Network Potentials",
+   "url": "https://arxiv.org/abs/2612.34559",
+   "authors": [
+    "Alexander L. M. Knoll",
+    "Maite B\\\"ohm",
+    "J\\\"org Behler"
+   ],
+   "label": "arXiv:2612.34559v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper introduces a \"fifth-generation\" high-dimensional neural network potential whose structural descriptors explicitly encode electronic-structure information, enabling machine learning potentials to capture electronic-state-dependent energy surfaces and to be used in grand-canonical (constant-potential) simulations.",
+    "plain": "Computer models that predict how atoms push and pull on each other, learned from quantum calculations, usually ignore the details of how electrons are arranged. This paper proposes a new version of such a model that keeps explicit information about the electrons, so it can handle systems where that detail matters. The authors report that the method works on a set of hard test systems and can act like a \"computational potentiostat\" that holds an electrical potential fixed during a simulation.",
+    "why": "Many chemical processes, such as reactions at electrodes, depend on electron behaviour, so a model that accounts for it could widen the range of simulations that are practical at large scale. The text gives only the abstract, so the size of the gain and how broadly it applies cannot be judged from it.",
+    "background": "- Machine learning potential (MLP): a model trained on quantum-mechanical calculations that predicts atomic energies and forces much faster than doing the quantum calculation directly.\n- High-dimensional neural network potential (HDNNP): an MLP design where each atom's energy comes from a neural network applied to a description (descriptor) of its surroundings.\n- \"Generations\" of MLPs: successive families of models that add more physics, such as long-range electrostatics or charge transfer.\n- Descriptor: numerical fingerprint of a local atomic environment used as model input.\n- Grand-canonical ensemble: a simulation setup where the number of particles (or, here, electrons) can fluctuate, typically at a fixed electrode potential rather than fixed charge.\n- Potential energy surface: how the energy of a set of atoms changes with their positions; it sets how atoms move.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Machine learning potentials (MLPs) promise to transfer the accuracy of quantum mechanics to large-scale atomistic simulations. To reach this goal, they need to capture the underlying physics of the system. Consequently, several MLP generations have been proposed to extend their scope to increasingly complex systems by incorporating additional physical principles. Still, the available methods are not applicable if the potential energy surface depends on the details of the electronic structure, which is not considered in current MLPs. Here, we overcome this limitation by introducing a quantum-aware fifth-generation high-dimensional neural network potential (5G-HDNNP) based on descriptors which carry explicit information about the electronic structure, making them physically interpretable. The performance of the method, which is implemented as a modular Python library facilitating a combination with many types of MLPs, is illustrated for a series of challenging benchmark systems. 5G-HDNNPs can be used as a computational potentiostat extending simulations to the grand-canonical ensemble.",
    "source": "arxiv"
   },
   {

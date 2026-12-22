@@ -3,50 +3,60 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.30650",
-   "title": "Latency Controllable Speech Enhancement",
-   "url": "https://arxiv.org/abs/2612.30650",
+   "uid": "arxiv:2612.33049",
+   "title": "MUUNE: Towards Fine-Grained Full-Song Music Retrieval with Multimodal Large Language Models",
+   "url": "https://arxiv.org/abs/2612.33049",
    "authors": [
-    "Hiroshi Sato",
-    "Takafumi Moriya",
-    "Tsubasa Ochiai",
-    "Marc Delcroix"
+    "Zhancheng Guo (Central Conservatory of Music",
+    "Tsinghua University)",
+    "Congren Dai (Central Conservatory of Music",
+    "Tsinghua University)",
+    "Shangda Wu (Central Conservatory of Music",
+    "Tsinghua University)",
+    "Jianhuai Hu (Central Conservatory of Music",
+    "Tsinghua University)",
+    "Jiafeng Liu (Central Conservatory of Music)",
+    "Danni Zhao (Central Conservatory of Music)",
+    "Xiaobing Li (Central Conservatory of Music)",
+    "Feng Yu (Central Conservatory of Music)",
+    "Maosong Sun (Tsinghua University)"
    ],
-   "label": "arXiv:2612.30650v1",
-   "primary_category": "eess.AS",
-   "date": "2026-12-22",
-   "summary": {
-    "one_liner": "A causal speech enhancement model is extended with Latency Control Adapters and trained with intra-batch multi-latency training, so one model can run in seven lookahead (latency) modes while keeping inference MACs constant and cutting stored parameters by 76%.",
-    "plain": "Devices that clean up speech in real time face a trade-off: waiting longer to see upcoming sound gives cleaner audio but adds delay, and hearing aids need very little delay while phone calls can tolerate more. Usually a separate model must be built for each delay budget. This paper proposes one model with small adapter modules that let it switch how far ahead it looks, and reports that a single such model covers seven delay settings.</plain>\n<parameter name=\"why\">The text reports that one model beats separate per-latency models on enhancement quality while storing far fewer parameters, which matters for memory-limited devices such as hearing aids. The text does not say how it performs on real hardware or against other methods, so its wider significance is unclear from this summary alone.</plain>\n<parameter name=\"background\">- Speech enhancement: removing noise and interference from recorded or streamed speech.\n- Streaming / causal model: processes audio as it arrives, using only past sound and a limited window of near-future sound.\n- Latency and lookahead: the delay added by waiting for future audio; more lookahead usually means better quality but more delay.\n- MACs (multiply-accumulate operations): a rough measure of computing work per inference step.\n- Adapters: small add-on modules that adjust a large trained network without retraining all of it.\n- Multi-latency training: training one model on several latency settings at once so it works across them.",
-    "why": "",
-    "background": "",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Streaming speech enhancement must meet latency budgets ranging from a few milliseconds (for hearing devices) to hundreds of milliseconds (for telephony/offline applications). Since latency-quality is a trade-off, an enhancer should exploit as much lookahead as the budget allows; yet most neural models are trained for a single fixed lookahead, so multiple budgets usually require multiple full models. We propose a latency-controllable speech enhancement framework consisting of a causal enhancement model augmented with Latency Control Adapters (LCAs) that allow switching the model's latency by changing how much future context it can exploit. With intra-batch multi-latency training, one LCA model supports seven latency modes; it surpasses per-latency models in enhancement quality, maintains constant inference MACs, and reduces stored parameters by 76 %.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.30933",
-   "title": "Musical Concepts in the Latent Space of Symbolic Music LLMs",
-   "url": "https://arxiv.org/abs/2612.30933",
-   "authors": [
-    "Federico Simonetta",
-    "J. J. Morgado-Vega",
-    "Esteban \\maketitle"
-   ],
-   "label": "arXiv:2612.30933v1",
+   "label": "arXiv:2612.33049v1",
    "primary_category": "cs.SD",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper tests whether embeddings from pretrained symbolic-music models (ARIA, CLaMP3) contain linear directions for musical properties such as chronology, valence, arousal, and pitch, using an anchor-based one-dimensional projection and compares them with handcrafted musif descriptors.",
-    "plain": "Music AI models turn a piece of written music (MIDI notes) into a list of numbers, and this paper asks whether those numbers line up with musical qualities like how old a piece is, how happy or energetic it sounds, or how high its pitch is. The authors pick a few labeled examples to define a single line through that number space and then read off where other pieces fall along it. On their test sets, the model-based numbers did better than traditional hand-computed music features for several of these qualities, though the evaluation is limited to the datasets and settings described.",
-    "why": "It suggests that large pretrained music models organize musical meaning in a way that can be read out with very little labeled data, which is useful for music analysis and retrieval. Its wider significance depends on how well these results hold on other datasets and tasks, which the summary does not show.",
-    "background": "- Embedding: a list of numbers a model produces to represent an input (here, a MIDI file).\n- Symbolic music: music stored as notes, pitches, and timings (like MIDI), not audio.\n- Pretrained model: a model trained on large data before being applied to a new task; ARIA and CLaMP3 are such music models.\n- Handcrafted descriptors: features computed by hand-designed rules (musif, jSymbolic, music21).\n- Linear readout / projection: a simple straight-line score taken from the embedding space.\n- Spearman correlation: a score of how well two rankings agree, from -1 to 1; higher means better rank recovery.\n- Valence and arousal: psychology terms for how positive and how energetic a piece sounds.\n- Anchors: the small set of labeled examples used to define the axis.",
-    "difficulty": "intermediate",
+    "one_liner": "MUUNE adapts a pretrained audio language model into a music reasoner that learns shared music-text embeddings for fine-grained retrieval over full songs (inputs up to 300 seconds), using LLM-generated structured metadata for supervision and counterfactual evaluation.",
+    "plain": "The paper addresses how to search for a full song using detailed everyday descriptions, such as its style, instruments, or vocals, rather than just short clips. The authors build a system that turns music and text into comparable representations, trains it with richer descriptions generated from music metadata, and tests it on seven retrieval tasks. Their reported results show it beating the baselines it was compared against, and longer audio (300 seconds instead of 30) helped.",
+    "why": "Searching by full-song detail and complex queries is a practical problem for music libraries and streaming services, so the approach is worth watching. The paper reports its gains on its own benchmarks; how well they carry over to other datasets or real users is not shown in the text.",
+    "background": "Music retrieval: finding songs that match a text query. Contrastive learning: training two encoders (audio and text) so matching pairs land close together in a shared vector space. Multimodal large language model (MLLM): a language model that also takes audio or images as input. Audio language model: a model pretrained to reason about sound. Recall@10 (R@10): the share of queries whose correct item appears in the top 10 results. Counterfactual evaluation: testing whether the model notices when one attribute of a song is changed in the query.",
+    "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Pretrained symbolic-music models output embedding spaces whose geometry may reflect musically meaningful dimensions. We test this idea with an anchor-based projection method that builds a one-dimensional axis from a small set of labeled examples and predicts target values from positions along that axis. We compare handcrafted symbolic descriptors extracted with musif (which includes jSymbolic and music21 features) against global MIDI embeddings from the pretrained ARIA and CLaMP3 models. We evaluate four continuous axes: composition chronology, valence, arousal, and pitch. Model selection uses a grid search over anchor-selection rules, anchor cardinality, representation-space transformations, and projection variants, with validation based on Spearman correlation. On music LLM embeddings, our method improves rank recovery on most settings while typically selecting simpler pipelines and smaller anchor sets. On ASAP chronology, embeddings reach Spearman 0.93 versus 0.72 for handcrafted descriptors. On VG-MIDI, embeddings improve valence to 0.76 compared with 0.50 and arousal to 0.76 compared with 0.60. On the controlled synthetic pitch set, where duration and velocity vary, the pitch ordering is recovered almost perfectly (Spearman 0.96). In other words, the embedding space already contains directions that 2 to 28 samples can expose with a simple linear readout. Across representations, both ARIA and CLaMP3 C2 embeddings outperform musif traditional features for predicting arousal/valence and music composition year. The source code is available at: https://github.com/LaudareProject/music_llm_understanding.",
+   "abstract": "Music retrieval requires correspondence between complete songs and diverse linguistic expressions, together with recognition of multiple levels of musical attributes, including style, instrumentation, vocals and music theory. Existing methods make substantial progress in short-clip alignment, but preserving full-song detail, understanding complex queries and constructing high-quality supervision remain key challenges. We present MUUNE (MUsic UNderstanding Embedding), which combines music-text data construction, music knowledge adaptation and unified representation learning with a multimodal large language model (MLLM). Audio language models and music information retrieval tools provide structured metadata for multi-view retrieval supervision and atomic counterfactual evaluation. MUUNE adapts a pretrained audio language model into a Music Reasoner and learns shared music-text representations supporting inputs of up to 300 seconds. MUUNE-EH with Music-Meta-of-Thought (MMOT) exceeds all compared baselines on all seven primary retrieval tasks, reaching 44.48% mean R@10 and 93.93% mean counterfactual accuracy, exceeding CLaMP3 by 23.30 and 15.37 percentage points, respectively. Relative to MuQ-MuLan adapted with the same contrastive data, the gains are 16.09 and 7.70 percentage points. Controlled ablations show that music knowledge adaptation and an independent embedding head improve retrieval. With the model and queries fixed, extending audio from 30 to 300 seconds improves the retrieval mean by 10.95 points. The benefit of explicit music analysis depends on the representation design.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.33701",
+   "title": "RAFT-Edit: Relative-Attribute Rectified Flow for Static Speaker Trait Editing",
+   "url": "https://arxiv.org/abs/2612.33701",
+   "authors": [
+    "Waris Quamer",
+    "Mu-Ruei Tseng",
+    "Ghady Nasrallah",
+    "Ricardo Gutierrez-Osuna"
+   ],
+   "label": "arXiv:2612.33701v1",
+   "primary_category": "eess.AS",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "RAFT-Edit uses a rectified-flow model to edit single static speaker traits (such as perceived age, gender, pitch, or voice quality) in a normalized speaker-embedding space, training on real source-target pairs guided by weakly supervised relative attribute rankers, and evaluates trait control alongside speaker linkability (fixed-ASV EER) and ASR intelligibility.",
+    "plain": "Speech carries clues about a person beyond what they say, such as how old or male or female they sound, their pitch, and their voice quality. Privacy tools often hide a speaker by swapping out one overall identity code, which gives little say over which traits change. This paper proposes a tool that edits only the voice's identity code so that chosen traits shift while others stay put, and reports that requested changes show up in the synthesized speech and that single-trait edits can make the edited voice harder to match to the original speaker while speech remains recognizable by a speech recognizer.",
+    "why": "It offers finer control over privacy-related voice changes, letting researchers study how each trait affects both re-identification risk and intelligibility. The text does not show how well it performs against other anonymization methods or in real-world privacy settings, so its practical reach is uncertain.",
+    "background": "- Speaker embedding: a fixed-length numeric vector that summarizes a voice's identity.\n- Speaker anonymization: altering speech so the speaker cannot be recognized, while keeping the words understandable.\n- Rectified flow: a generative modeling method that learns a smooth path transforming one set of points into another; here it moves embeddings from a source voice toward a target trait.\n- Relative attribute ranker: a model that judges whether one voice sounds more or less of a trait (e.g., older) than another, trained with weak labels rather than exact measurements.\n- EER (equal error rate): the error rate at which an automatic speaker verification system confuses same and different speakers; higher EER here means the edited voice is harder to link to the original.\n- ASR intelligibility: how well an automatic speech recognizer can transcribe the output, used as a proxy for whether words remain clear.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Speech reveals not only linguistic content and speaker identity, but also static traits such as age presentation, gender presentation, pitch, and voice quality, which can support profiling or unwanted inference. Although speaker anonymization aims to reduce such risks, most systems modify the speaker representation as a single identity variable, offering limited control over which traits are changed, preserved, or traded off against utility. To address this problem, we propose RAFT-Edit, a rectified-flow editor for controllable static-trait manipulation in normalized speaker-embedding space. Because paired recordings with controlled single-trait changes are unavailable, RAFT-Edit learns from real source-target transport pairs in embedding space using weakly supervised relative attribute rankers. By editing only the speaker embedding during resynthesis, RAFT-Edit provides a controllable tool for privacy-aware speech synthesis and studying how individual static-trait changes affect linkability and intelligibility in edited speech. Experiments show that requested trait changes are reflected consistently in synthesized speech and that, under a fixed-ASV evaluation with original enrollment and edited trials, single-axis trait edits can increase original-edited EER while preserving ASR intelligibility.",
    "source": "arxiv"
   },
   {

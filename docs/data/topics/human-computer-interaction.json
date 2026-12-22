@@ -3,50 +3,55 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.30751",
-   "title": "An Analysis of National AI Strategies in Africa",
-   "url": "https://arxiv.org/abs/2612.30751",
+   "uid": "arxiv:2612.31594",
+   "title": "How addictive are Short-form Videos? Simulating Users to Study Addiction Risk And Identify Addictive Content at Scale",
+   "url": "https://arxiv.org/abs/2612.31594",
    "authors": [
-    "Faidat Abdullahi",
-    "Ayantola Alayande",
-    "Fola Adeleke"
+    "Denis Savytski",
+    "Stefan Shakeri",
+    "Alexandr Volkov",
+    "Justin Vaziri",
+    "Zhe Zhao"
    ],
-   "label": "arXiv:2612.30751v1",
-   "primary_category": "cs.CY",
-   "date": "2026-12-22",
-   "summary": {
-    "one_liner": "A document-based analysis of publicly available national AI strategies across Africa, using LDA topic modelling and qualitative thematic analysis to identify shared priorities, implementation gaps, and recommendations.",
-    "plain": "This paper looks at the national plans that African governments have written for artificial intelligence. Roughly 16 countries have published one so far, and the authors read them with a computer method that finds recurring topics, then checked the themes by hand. They found five shared priorities, with infrastructure such as data and digital networks the most common, and they point to weak implementation readiness, skills shortages and a large informal economy as reasons progress has been limited.",
-    "why": "Many national AI strategies are published without concrete delivery plans, so a systematic look at how they differ is useful for policymakers and for anyone tracking AI governance outside the US, Europe and China. The text does not say how the recommendations were tested or adopted, so their practical impact is unknown.",
-    "background": "- A national AI strategy is a government policy document describing goals for developing and using AI.\n- Topic modelling (LDA, Latent Dirichlet Allocation) is a computer method that groups words that tend to appear together into topics across many documents.\n- Thematic analysis is a manual method of coding text for recurring ideas and reading them in context.\n- \"Implementation readiness\" means whether a government has the plans, institutions and resources to carry out what it has promised.\n- SMEs are small and medium-sized enterprises.\n- The paper is from human-computer interaction, but its subject is policy documents rather than user interfaces; the text does not describe any user study.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "Across Africa, there is a significant wave of Artificial Intelligence (AI) governance activity. Countries are presenting their visions for how AI should be developed and deployed, and how it would contribute to their economic growth and development. About 16 countries have published national strategies, while several others are in the process of active development. However, there are significant variations in the substance behind these policy commitments. Some strategies have detailed implementation plans, institutional arrangements and measurable targets; others articulate aspirations without identifying implementation mechanisms. This paper analyses publicly available national AI strategies across the African continent, employing LDA topic modelling and qualitative thematic analysis. Findings show five shared thematic priorities across the strategies: data and digital infrastructure, economic development, research and innovation, governance and ethics, and human capital and education, with data and digital infrastructure emerging as the dominant priority, a reflection of the current stage of AI development in many African countries, wherein governments position their policies to attract AI infrastructure investment to accelerate catch-up with the rest of the world and encourage adoption for critical economic activities. Poor implementation readiness and structural conditions, including AI skills shortages, high economic informality, and foundational infrastructure deficits, account for limited progress in the strategies' goals. The paper outlines five key recommendations: publishing detailed implementation plans alongside strategy releases, auditing national AI infrastructure capacity, establishing delivery channels for greater SME adoption of AI, developing binding safeguards for high-impact AI systems over and above strategies, and AI skilling programmes.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.30558",
-   "title": "When What to Model Is Unclear: Developing Social Simulations for Wicked Policy Problems",
-   "url": "https://arxiv.org/abs/2612.30558",
-   "authors": [
-    "Yuxuan Li",
-    "Kyzyl Monteiro",
-    "Sauvik Das",
-    "Hirokazu Shirado"
-   ],
-   "label": "arXiv:2612.30558v1",
+   "label": "arXiv:2612.31594v1",
    "primary_category": "cs.HC",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A 28-month collaboration with emergency preparedness professionals shows how social simulations for wicked policy problems can be built iteratively (\"recursive modeling\"), with LLM agents helping enact emerging context while incomplete specifications raise grounding needs.",
-    "plain": "The paper looks at computer simulations of people and groups used to think through rare, high-stakes emergencies that are hard to watch happen in real life. The researchers worked with emergency preparedness staff for about two and a half years, building early simulation versions, testing them, and revising them. They found that the early versions made hidden assumptions visible, which helped reveal what local details mattered and where more evidence was needed.",
-    "why": "Policy problems like emergency response often involve situations that cannot be easily observed or tested, so simulations are a tempting tool, and this paper offers a field-based account of how to build them when the right details are not yet known. It may be of interest to people working on policy modeling, human-centered design of simulation tools, and the use of large language models as simulated actors, though the text does not evaluate how well the resulting simulations perform.",
-    "background": "- Social simulation: a computer model in which many artificial \"agents\" (stand-ins for people or groups) follow rules and interact, so researchers can see what might happen.\n- Wicked problem: a complex, ill-defined policy issue with no clear right answer, where the problem itself keeps shifting as people learn more.\n- Contextualization: adjusting a general model to a specific real place, group, and situation.\n- LLM agent: an agent whose behavior is driven by a large language model (an AI system that generates text).\n- Grounding: tying a model's assumptions to real evidence or expert knowledge.\n- Recursive modeling (as used here): repeatedly building, inspecting, and revising a model, where each revision uncovers new things the model depends on.\n- Human-computer interaction (HCI): the field studying how people work with computing systems, often through field studies with practitioners.",
+    "one_liner": "The paper uses LLM-based simulated social media users to administer a validated short-video addiction scale at scale and to build an automatic method that flags addiction-related features in individual short videos.",
+    "plain": "Researchers wanted to know how addictive short videos, such as TikTok clips, are, but studying real people is slow and hard to scale. They built AI \"agents\" that imitate short-form and long-form video users, checked that the agents' answers looked like real users' answers, and gave 5,000 of them a standard addiction questionnaire. They report that the short-form video users showed noticeably higher addiction-related tendencies, and they also used the agents to find videos with more addiction-related features.",
+    "why": "Short-video apps are used for long daily stretches, so a way to study addiction across many people and at the level of individual videos could inform research on problematic phone use and platform design. The text does not describe how well the agent approach holds up beyond its own validation, so its broader reliability is unclear.",
+    "background": "- Short-form video: brief vertical clips (e.g., TikTok, Reels, Shorts) shown in an endless scrolling feed.\n- LLM (large language model): an AI system trained on large amounts of text that can generate human-like responses.\n- Social media agent: an LLM-driven simulated user that is given a persona and responds to content as a person might.\n- Validated psychological instrument: a questionnaire previously tested to measure a trait reliably; here, the Short Video Addiction Scale (SVAS).\n- Content-level vs. user-level: user-level asks who is addicted; content-level asks which videos carry addiction-related features.\n- The paper's claims rest on simulated responses checked against real user responses, so they are not direct measurements of real people's behavior.",
     "difficulty": "intermediate",
     "ai": true
    },
-   "abstract": "Social simulations can help policy practitioners reason about wicked problems involving rare, high-stakes situations difficult to observe directly. Yet informing a concrete setting requires representing consequential context, which may not be fully known in advance. We study how contextualized social simulations can be developed through a 28-month collaboration with emergency preparedness professionals. Our analysis shows provisional simulations made assumptions and behaviors inspectable, helping practitioners identify consequential context and grounding needs; successive revisions exposed further dependencies. We characterize this pattern of iterative development as recursive modeling. Context expanded beyond agent characteristics to social relationships, physical conditions, institutional procedures, and historical knowledge. LLM agents supported this process by making emerging context easier to enact, while behavior under incomplete specifications increased grounding needs. Our findings highlight how recursive modeling can support the development of contextualized social simulations when what should be modeled is not fully known in advance.",
+   "abstract": "The average TikTok user spends 107 minutes daily on the platform, with heavy users exceeding 4 hours. Despite this high level of consumption, our understanding of short-form video addiction is limited. Current research focuses predominantly on direct user studies, which are difficult to scale across populations and do not focus on content-level addiction. In this paper, we bridge these gaps by deploying social media agents at scale, building on recent advances in LLMs' ability to mimic human responses. In particular, we construct social media agents that simulate short- and long-form video users and validate that their generated outputs are indistinguishable from real user responses to social media content. To examine users' addiction tendencies at scale, we adapt and administer the Short Video Addiction Scale (SVAS), a validated psychological instrument, to 5,000 social media agents representing short- and long-form video users, and find substantially higher addiction-related tendencies among short-form video users. Furthermore, we examine addiction at the content level and use social media agents to develop a reliable, automatic method for identifying short-form videos with more addiction-related features. Together, these results provide a scalable framework for studying problematic short-form video use from both the user and content perspectives.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.34785",
+   "title": "ClarifyVA: Uncertainty-Aware Proactive Clarification for Human-LLM Agent Collaborative Visual Analytics",
+   "url": "https://arxiv.org/abs/2612.34785",
+   "authors": [
+    "Yuheng Zhao",
+    "Xinhang Xie",
+    "Yicheng Gao",
+    "Tongyu Wu",
+    "Jielin Feng",
+    "Yu Zhang",
+    "Siming Chen"
+   ],
+   "label": "arXiv:2612.34785v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "ClarifyVA is a decision-theoretic framework that lets an LLM agent for visual analytics decide, before executing, whether and which clarifying questions to ask when a user's query is ambiguous, evaluated via a technical test, case studies, and a user study.",
+    "plain": "AI assistants that turn a plain-language data question into charts and analysis can produce neat-looking results that answer the wrong question, and fixing that afterward is costly. This paper proposes ClarifyVA, which estimates how unsure the assistant is about what the user really wants, asks a question only when the answer is likely to matter enough to be worth interrupting the user, and updates its plan as the user replies. The authors report better accuracy and clarity on controlled tasks, useful support in open-ended expert analysis, and higher perceived alignment and trust with lower workload in a user study.",
+    "why": "As LLM agents take on more of the analysis work, deciding when to stop and ask is a practical design problem that affects both efficiency and trust. The approach ties uncertainty estimation and interaction cost into one decision rule, which may be relevant beyond visual analytics to other agentic tools, though the text alone does not show how well it generalizes.",
+    "background": "- LLM agent: an AI system that carries out multi-step tasks, such as writing and running data-analysis code, rather than only answering one question.\n- Visual analytics: using interactive charts and computation to explore and understand data.\n- Latent intent: what the user actually means or wants, which is not fully stated in their query.\n- Belief distribution: a set of probabilities over several possible interpretations or plans, showing how unsure the system is.\n- Expected value of clarification: a rough estimate of how much a question would improve the outcome, weighed against the cost of interrupting the user.\n- Decision-theoretic: choosing actions by weighing likely outcomes and costs numerically.\n- Workload and trust: user-study measures of mental effort and confidence in the system.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Large language model (LLM) agents increasingly support visual analytics by generating data processing, statistical analysis, and visualization workflows from natural-language queries. However, ambiguous queries can produce plausible workflows that misalign with users' latent intent, requiring costly post-hoc correction. Preventing such misalignment requires agents to identify consequential ambiguity before execution while avoiding unnecessary interruptions. We introduce ClarifyVA, an uncertainty-aware proactive clarification framework for agentic visual analytics that uses a decision-theoretic method for determining what and whether to clarify. ClarifyVA approximates uncertainty about users' latent analytical intent through a belief distribution over generated candidate plans and identifies key divergent decision dimensions among plans. It selects clarification questions by balancing their expected value of clarification against interaction cost to decide whether and what to clarify. User responses will update the plan belief across multi-turn collaboration, progressively constraining the agent's execution. We implement ClarifyVA as an interactive prototype and evaluate it through a technical evaluation, case studies, and a user study. ClarifyVA improved outcome accuracy and clarification quality on controlled tasks, supported open-ended expert analysis, and increased perceived alignment and trust while reducing workload. These results demonstrate that proactive clarification can support more reliable and efficient human-LLM agent visual analytics.",
    "source": "arxiv"
   },
   {

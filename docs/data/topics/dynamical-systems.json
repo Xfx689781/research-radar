@@ -3,48 +3,47 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.30203",
-   "title": "Nilpotent polynomial Radon averages and pointwise ergodic theorems",
-   "url": "https://arxiv.org/abs/2612.30203",
+   "uid": "arxiv:2612.34990",
+   "title": "Sinai billiards and the Lorentz gas in dimension three",
+   "url": "https://arxiv.org/abs/2612.34990",
    "authors": [
-    "Alexandru D. Ionescu",
-    "\\'Akos Magyar",
-    "Mariusz Mirek",
-    "Tomasz Z. Szarek"
+    "Giovanni Canestrari",
+    "Shuang Chen",
+    "Carlangelo Liverani"
    ],
-   "label": "arXiv:2612.30203v1",
+   "label": "arXiv:2612.34990v1",
    "primary_category": "math.DS",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper announces a pointwise convergence theorem for linear ergodic Radon averages along polynomial sequences, as studied by Bergelson and Leibman, for measure-preserving actions of arbitrary nilpotent groups.",
-    "plain": "The paper concerns averages taken along polynomial-shaped jumps through a system that preserves volume, such as repeatedly applying a fixed rule to points in a space. It announces a result that these averages settle down for almost every starting point, and that this holds for a broad class of symmetry groups called nilpotent groups. The text is a short announcement, so the full argument is not given here.",
-    "why": "Pointwise convergence results of this kind tell us when long-run averages along a structured sequence exist for individual points, not just on average. The text does not say more about applications, so any wider connections should be checked in the full paper.",
-    "background": "- Ergodic theory: the study of long-run average behaviour of systems that preserve a measure (a way of assigning size or probability).\n- Pointwise convergence: averages converge for almost every starting point, not only in an averaged sense.\n- Polynomial sequences: sequences such as n, n^2, n^3 used as the times at which the system is sampled.\n- Nilpotent groups: groups built from layers of commutators that eventually become trivial; they generalise abelian (commutative) groups.\n- Radon averages: averages with respect to a general weighting of the group, as opposed to a simple uniform count.\n- Measure-preserving actions: a group acting on a space so that the size of sets is unchanged.",
+    "one_liner": "The paper proves exponential mixing for the billiard map of 3D Sinai billiards with finite horizon and spherical scatterers, and uses this to obtain a central limit theorem for the finite-horizon Lorentz gas, via a one-step expansion for a new boundary functional that accounts for the anisotropy of standard pairs.",
+    "plain": "The paper studies a idealized model of a ball bouncing around a table with round obstacles in three dimensions, where the obstacles are spaced so that no straight path escapes forever. The authors show that the bouncing dynamics forget their starting conditions at an exponential rate, which is a strong form of randomness-like behaviour. They use this to prove that, over long times, the cumulative motion of a particle in a random-looking array of scatterers follows a bell-curve (normal) distribution.",
+    "why": "Results like this put the statistical behaviour of these models on rigorous footing, which matters for the foundations of statistical mechanics and diffusion in gases. The text does not claim wider implications, and the reach beyond this model class is not stated.",
+    "background": "- Billiard: a point particle moving in straight lines and bouncing elastically off fixed walls or obstacles.\n- Sinai billiard: a billiard with convex (here spherical) obstacles, which produces chaotic motion.\n- Finite horizon: obstacles are arranged so that no infinitely long free flight exists.\n- Lorentz gas: a model of a particle diffusing among fixed scatterers, used to study diffusion.\n- Mixing (exponential): the system's state decorrelates quickly over time, so distant-in-time observations become nearly independent.\n- Central limit theorem (CLT): sums of such weakly dependent quantities approach a normal (bell-curve) distribution.\n- Billiard map: the discrete map recording successive collision positions and angles.\n- Standard pairs: a technical tool describing families of nearby trajectories used to measure how the dynamics spread out.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We announce a pointwise convergence theorem for the linear ergodic Radon averages along polynomial sequences considered by Bergelson and Leibman, valid for measure-preserving actions of arbitrary nilpotent groups.",
+   "abstract": "We show that the billiard map of Sinai billiards with finite horizon and spherical scatterers in 3D is exponentially mixing. This allows us to establish a CLT for the Lorentz gas with finite horizon. Our methods are based on a one-step expansion for a new boundary functional which takes into account the anisotropy of standard pairs and do not require any assumption on the complexity.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.31311",
-   "title": "When damping destabilizes in space: volume preservation and homoclinic chaos in traveling beam profiles",
-   "url": "https://arxiv.org/abs/2612.31311",
+   "uid": "arxiv:2612.31983",
+   "title": "Ivrii's Conjecture for 3-periodic multidimensional outer billiards",
+   "url": "https://arxiv.org/abs/2612.31983",
    "authors": [
-    "Pawe{\\l} Olejnik"
+    "Anastasiia Sharipova"
    ],
-   "label": "arXiv:2612.31311v1",
-   "primary_category": "nlin.CD",
+   "label": "arXiv:2612.31983v1",
+   "primary_category": "math.DS",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A computer-assisted study of a damped Euler-Bernoulli beam on a softening foundation under a travelling harmonic load, showing that damping can destabilize spatial profiles and generating homoclinic chaos in the traveling shapes via transverse homoclinic orbits and horseshoes.",
-    "plain": "The paper looks at a beam, like a railway track on soft soil, that is pushed by a load moving along it at steady speed. Viewed from the moving load, the shape of the beam is a steady pattern in space, and the authors find that friction-like damping, which normally removes energy over time, can make these spatial patterns grow instead. Using computer-assisted proofs, they establish that certain chaotic-looking shape families exist at a nominal carbon-nanotube composite beam and at a moderately damped reference case.",
-    "why": "It shows that the usual intuition that damping only stabilizes can fail when the viewpoint shifts from time to space, which matters for designing railways, gun tubes and floating structures. The text does not indicate direct applications beyond these mechanical settings, so wider connections are uncertain.",
-    "background": "- Damping: resistance (like viscous friction) that drains energy from a vibrating system over time.\n- Euler-Bernoulli beam: a standard thin-beam model for bending.\n- Softening foundation: a support whose stiffness decreases with deflection, so the beam can settle into different states.\n- Traveling load and moving frame: looking at the system from a point moving with the load turns the problem into a steady profile in space, where \"time\" becomes position.\n- Phase-space volume preservation and reversibility: tools from dynamical systems describing how the flow in the state space behaves.\n- Heteroclinic and homoclinic orbits: trajectories connecting different equilibria or returning to the same one; transverse homoclinic orbits can produce horseshoes, a standard source of chaos.\n- Computer-assisted proof: a rigorous proof that uses numerical computation with error bounds.",
+    "one_liner": "The paper proves the 3-periodic case of Ivrii's conjecture for multidimensional outer (symplectic) billiards in any even dimension, showing each boundary point lies on at most one 3-periodic trajectory, via a purely geometric argument that also gives a new proof in the planar case.",
+    "plain": "This paper studies a mathematical game played with a convex shape: you draw a point outside the shape, reflect it around the shape's boundary, and ask when the motion repeats after a fixed number of steps. The authors prove a specific conjecture (due to Ivrii) for the simplest repeating pattern, the one that closes after three steps, in any even number of dimensions. They also show that no boundary point can belong to more than one such three-step loop, and they do this using geometry alone.",
+    "why": "The text gives only the abstract, so its wider importance is unclear from it. It is a targeted result on a known conjecture, and the claim that the proof is new even for the planar (two-dimensional) case is the main point of interest for specialists in billiard dynamics.",
+    "background": "- Billiards: a point moves by repeated reflection off a boundary curve; here it is an \"outer\" version, where the point is reflected around a convex shape from outside.\n- Periodic trajectory: a path that returns to its starting point and repeats; a \"3-periodic\" one closes after three reflections.\n- Symplectic geometry: the mathematical structure of phase space that the outer billiard map preserves; \"even dimension\" is needed for it.\n- Ivrii's conjecture: a claim about how periodic trajectories are distributed or limited on the boundary, originally posed for billiards.\n- Dimension: the statement is for shapes in higher-dimensional spaces, not only the plane.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Viscous resistance dissipates energy in time, yet it destabilizes spatial modes of a beam profile that travels with a distributed harmonic load. We study this inverse effect for an Euler-Bernoulli beam on a softening foundation, a mechanical model shared by railway tracks on soft soil, gun tubes, launcher rails, floating ice and composite beams. In the frame moving with the load, damping breaks the spatial reversibility of the profile equation while preserving phase-space volume, so the same resistance that removes energy in time creates spatial growth. Transport between the two periodically loaded foundation states opens and closes through heteroclinic tangencies, which organize a speed-load-damping map covering both weakly and moderately damped structures. Computer-assisted proofs establish transverse homoclinic profiles at positive damping, for a nominal carbon-nanotube composite beam and for a moderately damped reference point; the resulting horseshoes give homoclinic chaos of the traveling shapes. Complete profiles locked to the same load are coded by sequences of localized defects and waits, and appear as defect trains, aperiodic defect sequences, sensitivity to the entry state and exponential growth of distinguishable shapes. Damping bounds this spatial chaos: it persists up to the fold of the homoclinic family, just below the damping at which front transport opens.",
+   "abstract": "We give a proof for 3-periodic Ivrii's conjecture for outer (symplectic) billiards in any even dimension. Moreover, we prove an even stronger statement that any boundary point belongs at most to one 3-periodic trajectory. The proof is purely geometric, and it is also a new proof for the planar case.",
    "source": "arxiv"
   },
   {

@@ -3,48 +3,63 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.29506",
-   "title": "Codimension-one defects from Abelian condensation in 3+1D $\\mathbb Z_2$ gauge theory",
-   "url": "https://arxiv.org/abs/2612.29506",
+   "uid": "arxiv:2612.33840",
+   "title": "A TWA solver of open quantum many-body dynamics beyond Lindblad paradigm",
+   "url": "https://arxiv.org/abs/2612.33840",
    "authors": [
-    "Dan Sehayek",
-    "Yabo Li",
-    "Nathanan Tantivasadakarn"
+    "Juan E. Ardila-Garc\\'ia",
+    "Hossein Hosseinabadi",
+    "Michael F. O'Keeffe",
+    "Herbert Vinck-Posada",
+    "Martino Stefanini",
+    "Jamir Marino"
    ],
-   "label": "arXiv:2612.29506v1",
-   "primary_category": "cond-mat.str-el",
+   "label": "arXiv:2612.33840v1",
+   "primary_category": "quant-ph",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper classifies a class of non-invertible codimension-1 condensation defects in the 3+1D Z_2 gauge theory that host deconfined Abelian excitations, derives their fusion rules with elementary electric and magnetic condensation defects, and gives a K-matrix Chern-Simons algorithm for computing those fusion rules.",
-    "plain": "The paper studies special interfaces, or walls, inside a three-dimensional topological phase of matter, the Z_2 gauge theory. On these walls, particle-like excitations of the material are allowed to \"condense\" (gather into a collective state), and the walls can behave in non-invertible ways, meaning they cannot simply be undone. The authors work out how these walls combine with each other and provide a general computational recipe, based on a K-matrix Chern-Simons description of the 2+1D layer living on the wall.",
-    "why": "Fusion rules tell you what happens when two such walls are brought together, which is a basic piece of the structure of these phases. The paper also notes a connection to exfoliation in foliated fracton orders, a family of exotic 3D phases, though the text does not go into how strong that connection is.",
-    "background": "- Topological phase / gauge theory: a low-energy phase of matter whose features depend on global structure, not local details; Z_2 gauge theory is a simple example.\n- Anyons: excitations in 2+1D layers with exchange statistics beyond bosons and fermions.\n- Condensation: a set of excitations forming a collective, low-energy state on a surface or wall.\n- Codimension-1 defect: a wall or interface one dimension lower than the 3D space it sits in.\n- Non-invertible defect: a wall with no inverse, so applying it cannot be undone by another wall.\n- Fusion rules: rules describing the result of placing two defects together.\n- K-matrix Chern-Simons theory: a standard effective field theory for 2+1D topological layers.\n- Fracton order: exotic 3D phases whose excitations have restricted mobility; foliated fracton orders are layered versions.",
+    "one_liner": "The paper extends the truncated Wigner approximation, a phase-space sampling method, to open many-body quantum systems coupled to non-Markovian (memory-carrying) environments, using a generalized Langevin equation with memory integrals and correlated noise.",
+    "plain": "Quantum systems that exchange energy with their surroundings are often modeled as if the surroundings forget instantly, which is the standard Lindblad assumption. This paper presents a computational method that instead accounts for environments that remember their past, and simulates many interacting particles or modes with it. The authors test it on several cases and report agreement with exact solutions where those exist, in regimes where the standard approach fails.",
+    "why": "Many experimental platforms, such as trapped ions, cavity and waveguide quantum electrodynamics setups, and reservoir engineering, may not fit the no-memory assumption, so a scalable method for these cases could be useful. The text reports benchmarks against exact solutions, but its wider significance for those platforms is not established from the abstract alone.",
+    "background": "- Open quantum system: a quantum system interacting with an environment that causes loss, noise, or decoherence.\n- Lindblad master equation: the standard simplified model that assumes the environment has no memory (Markovian).\n- Non-Markovian: the environment retains memory of past states, so its effect depends on history.\n- Truncated Wigner approximation: a method that represents quantum states by classical-like random trajectories in phase space, then averages over them.\n- Generalized Langevin equation: a classical-style equation of motion with memory terms and random noise.\n- Criticality: the regime near a phase transition where fluctuations become large and slow.\n- Monte Carlo sampling and GPU parallelization: running many independent random trajectories at once on graphics processors.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Condensation defects in topological phases describe submanifolds along which anyons condense and may be non-invertible. While the classification and fusion rules of codimension-1 topological defects in 2+1d finite group gauge theories are known, the corresponding results in 3+1d gauge theories is much less tractable, since they may host arbitrary 2+1d topological orders. In this paper, we analyze the class of non-invertible codimension-1 defects of the 3+1d $\\mathbb{Z}_2$ gauge theory that can host deconfined Abelian excitations. We derive their fusion rules with the elementary electric- and magnetic-condensation defects and provide a general algorithm for computing their fusion rules using their $K$-matrix Chern-Simons field theory description, which computes any possibly decoupled 2+1d topological quantum field theory (TQFT). We also point out their relation to exfoliation in foliated fracton orders.",
+   "abstract": "The Lindblad master equation has been a cornerstone of open quantum dynamics for decades. Yet, recent advances have revealed a growing number of platforms where its underlying assumptions break down. In this work, we extend the truncated Wigner approximation to systems coupled to non-Markovian environments, based on a generalized Langevin equation with memory integrals and correlated noise. The computational cost grows only polynomially with the number of system degrees of freedom, while the independent evolution of trajectories enables efficient parallelization on GPUs, providing a scalable approach to non-Markovian open quantum many-body dynamics. We apply the method to a number of case studies, ranging from open systems close to criticality and/or driven by time-dependent fields, to the combined effect of Markovian and non-Markovian dissipation in strongly coupled light-matter systems. We benchmark its predictions against exact solutions when available, finding agreement over a wide range of parameters where the conventional Lindblad description breaks down. Our method thus offers a versatile, scalable route to open quantum many-body dynamics beyond the Lindblad framework, with potential applications to trapped ions, multimode cavity QED, waveguide QED, and reservoir engineering beyond the Markovian limit.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.29945",
-   "title": "Observation of Critical Entanglement in Non-Hermitian Topological Phases",
-   "url": "https://arxiv.org/abs/2612.29945",
+   "uid": "arxiv:2612.32012",
+   "title": "Giant anomalous Hall effect and topological Hall effect above room-temperature in the quasi-kagome Weyl ferromagnet Fe$_2$Ge",
+   "url": "https://arxiv.org/abs/2612.32012",
    "authors": [
-    "Jia-Hui Zhang",
-    "Jianning Han"
+    "Peixin Ma",
+    "Liangliang Huang",
+    "Yong Zhang",
+    "Qi-Xun Wen",
+    "Yonglong Xue",
+    "Minghui Gao",
+    "Haipeng Zhu",
+    "Yujie Qiu",
+    "Feng Tang",
+    "Jian Zhou",
+    "Shu-Hua Yao",
+    "Yang-Yang Lv",
+    "Y. B. Chen",
+    "Yan-Feng Chen"
    ],
-   "label": "arXiv:2612.29945v1",
-   "primary_category": "cond-mat.mes-hall",
+   "label": "arXiv:2612.32012v1",
+   "primary_category": "cond-mat.str-el",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Experimental topolectrical-circuit study showing that non-Hermitian point-gap phases with winding numbers 1/2 and 3/2 keep the logarithmic entanglement scaling of Hermitian critical states, with only the W=3/2 phase hosting a pair of midgap entanglement modes.",
-    "plain": "The paper asks whether two signatures of critical, phase-transition-like systems, logarithmic entanglement and topological entanglement features, still appear when a system is made \"non-Hermitian\" (a kind of gain-and-loss or one-way coupling that changes its energy spectrum). The authors built electrical circuits that mimic a nonreciprocal chain of coupled sites, measured how voltages evolved over time, and rebuilt the energy spectra and entanglement properties from those measurements. They report that the two point-gap phases keep logarithmic entanglement scaling, unlike the area-law behavior of ordinary line-gap phases, and that only the W=3/2 phase has a pair of midgap entanglement modes.",
-    "why": "It tests whether ideas from quantum criticality and topology carry over to non-Hermitian systems, which are studied for sensing and wave control, and it does so with a measurable classical circuit. The text does not show how far the results generalize beyond this specific lattice model, so the broader significance remains to be judged.",
-    "background": "- Entanglement entropy: a measure of how strongly parts of a system are correlated; it scales logarithmically at critical points and is roughly constant (area law) in gapped phases.\n- Hermitian vs non-Hermitian: ordinary quantum/physical systems have real energies; non-Hermitian models include gain, loss, or one-way coupling and can have complex energies.\n- Point gap vs line gap: a line gap is a gap along a real energy line; a point gap is a gap around a point in the complex energy plane.\n- Winding number: an integer or half-integer count of how a quantity wraps around as momentum varies, labeling topological phases.\n- Midgap modes: states localized near the edges with energies inside the gap.\n- Topolectrical circuits: electrical circuits whose voltage dynamics mirror the behavior of a tight-binding lattice model.\n- SSH model: a simple one-dimensional chain model of topological phases, here extended with nonreciprocal and long-range hoppings.",
+    "one_liner": "Transport and first-principles study of Fe2Ge, a quasi-kagome-lattice Weyl ferromagnet, reporting giant anomalous Hall conductivity and a topological Hall effect persisting above room temperature.",
+    "plain": "This paper studies a metal crystal made of iron and germanium whose iron atoms sit in a pattern resembling a kagome (woven, corner-sharing triangle) lattice. The authors measured how electric current bends sideways in a magnetic field, a effect called the Hall effect, and found two magnetic-related signals that stay strong up to and above room temperature. They attribute the main signal to quantum-geometric effects in the electronic structure and the second to a twisted, non-flat arrangement of magnetic spins.",
+    "why": "Materials that keep such magnetic-electronic effects at room temperature are of interest for possible spintronic devices, which use electron spin rather than just charge. The text reports the measured values, but it does not show any device, and the connection to applications is stated only as a hope.",
+    "background": "- Hall effect: a sideways voltage or current deflection when charges move through a conductor in a magnetic field; in magnets, an \"anomalous\" part appears even without an applied field.\n- Anomalous Hall conductivity: a measure of the strength of this sideways effect, here reported as 501.56 per ohm-cm at 320 K.\n- Topological Hall effect: an extra Hall signal from a swirling, non-coplanar spin pattern in real space, which acts like a magnetic knot or texture.\n- Berry curvature: a geometric property of electron wavefunctions in momentum space that can produce Hall-like signals.\n- Kagome lattice: a 2D pattern of corner-sharing triangles, often linked to unusual electronic behavior; here it is only \"quasi\" (approximate).\n- Weyl ferromagnet / nodal lines: magnets whose electronic bands cross at special points or lines, which can concentrate Berry curvature.\n- Scalar spin chirality: a measure of how three neighboring spins are arranged in a handed, twisted way.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Topologically distinct Hermitian critical states can share the same logarithmic scaling of entanglement entropy yet exhibit different entanglement spectra. A fundamental question is whether these signatures of criticality and topology survive the opening of a point gap induced by non-Hermiticity. Here, we experimentally demonstrate that critical entanglement extends beyond Hermitian phase boundaries into non-Hermitian point-gap phases. Using topolectrical circuits, we realize a nonreciprocal Su--Schrieffer--Heeger lattice with tunable long-range hoppings. By reconstructing the time-evolution operator from measured voltage dynamics, we resolve the complex energy spectra and biorthogonal entanglement properties. We find that the point-gap phases with winding numbers $W=1/2$ and $3/2$ both retain the logarithmic entanglement scaling characteristic of Hermitian critical states, in sharp contrast to the area-law behavior of line-gap phases. Despite their shared logarithmic scaling, only the $W=3/2$ phase hosts a pair of midgap entanglement modes, mirroring the topological distinction between their Hermitian critical counterparts. Our findings open new avenues for exploring critical entanglement at the intersection of topology, criticality, and non-Hermiticity.",
+   "abstract": "Recently, magnets with kagome lattice have garnered significant attention due to intriguing magnetic and electronic properties, and potential device applications. Here, we report crystal growth and transport properties of Fe$_2$Ge crystals, in which Fe atoms form a quasi-kagome lattice within the $ab$-plane. Remarkably, Fe$_2$Ge simultaneously exhibits giant anomalous Hall effect (AHE) and topological Hall effect (THE) over a wide temperature range up to above room temperature. The anomalous Hall conductivity reaches 501.56 $\\Omega^{-1}\\cdot cm^{-1}$ at 320 K, which exceeds that of most kagome magnetic materials above room-temperature. Additionally, the topological Hall resistivity in Fe$_2 $Ge gradually increases with rising temperature, reaching 0.34 $\\mu\\Omega$ cm ($-$0.7 T) at 320 K. Scaling analyses combined with first-principles calculations reveal that the giant AHE is predominantly contributed by the intrinsic Berry curvature associated with nodal-line features in momentum space within canted ferromagnetic state. Anisotropic magneto-transport, magnetic measurements and structural analysis suggest that the THE arises from the field-induced noncoplanar spin texture with nonzero scalar spin chirality in real space. These findings highlight a promising platform for elucidating the synergistic effects of Berry phases in both momentum and real spaces, and further provide clue to develop novel material candidates for topological spintronic devices working at room temperatures.",
    "source": "arxiv"
   },
   {

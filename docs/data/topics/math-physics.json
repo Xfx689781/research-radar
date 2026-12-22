@@ -3,50 +3,45 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.31189",
-   "title": "Integrable structures from holomorphic Chern-Simons",
-   "url": "https://arxiv.org/abs/2612.31189",
+   "uid": "arxiv:2612.32587",
+   "title": "Integrable and superintegrable systems in two dimensions",
+   "url": "https://arxiv.org/abs/2612.32587",
    "authors": [
-    "Dimitrios Chatzis",
-    "Ryan A. Cullinan",
-    "Jake Stedman",
-    "Daniel C. Thompson"
+    "A. G. Nikitin"
    ],
-   "label": "arXiv:2612.31189v1",
-   "primary_category": "hep-th",
+   "label": "arXiv:2612.32587v1",
+   "primary_category": "nlin.SI",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A covariant phase space analysis of four-dimensional integrable field theories descending from holomorphic Chern-Simons theory on twistor space, establishing their symplectic and Poisson structures, Cauchy transport operators, and a higher-dimensional RTT-type relation.",
-    "plain": "This paper studies a family of four-dimensional physics models that are \"integrable,\" meaning they have hidden mathematical structure that allows exact solutions. The authors start from a six-dimensional parent theory (holomorphic Chern-Simons theory on twistor space) and work out the Hamiltonian bookkeeping that governs how these models evolve. They construct new objects, called Cauchy transport operators, that play the role that transport operators play in two-dimensional integrable systems, and they check the results on two example models.",
-    "why": "The work extends ideas that are well understood in two dimensions to four dimensions, which is a step toward a general framework for integrability beyond 2D. The abstract reports that the two-dimensional Maillet bracket and transport operators are recovered under dimensional reduction, which links the new results to known theory; the wider significance beyond this link is not stated in the text.",
-    "background": "- Integrable systems: models with enough conserved quantities to be solved exactly.\n- Chern-Simons theory: a gauge theory whose action is a topological-type term; holomorphic versions live on complex spaces.\n- Twistor space: a complex geometry (six real dimensions here) from which four-dimensional spacetime fields can be encoded.\n- Covariant phase space: a systematic way to define energy, momentum and symplectic structure for field theories.\n- Poisson/Maillet bracket: the algebraic rule for how conserved quantities or currents fail to commute, which encodes integrability.\n- Transport operator / Born series: solutions of linear differential equations written as an iterated perturbation series.\n- RTT relations: algebraic relations from quantum integrable systems that define how monodromy matrices multiply.\n- Examples: Wess-Zumino-Witten and Leznov-Mukhtarov-Parkes models.",
+    "one_liner": "The paper gives a complete classification of two-dimensional classical systems with second-order integrability, shows these are integrable but not superintegrable, and constructs polynomial integrals of motion for Post-Winternitz systems with k=2 and k=4.",
+    "plain": "The paper looks at mathematical models of motion in a flat, two-dimensional space, asking when such a system has enough conserved quantities to be solved exactly. It reports a full list of the two-dimensional systems that have second-order integrals of motion, and finds that these are integrable but not superintegrable, meaning they have the conserved quantities needed for solvability but not extra ones beyond that. It also builds specific conserved quantities for two families of systems (Post-Winternitz systems with k=2 and k=4).",
+    "why": "The text is a short abstract, so its scope is clear but the details are not. It belongs to the study of exactly solvable systems, a topic with links to classical mechanics and quantum models, but the abstract alone does not show what wider applications follow.",
+    "background": "- Classical mechanics: a system's motion is described by equations, and a \"conserved quantity\" (integral of motion) stays constant along any trajectory, such as energy.\n- Integrability: a system with enough independent conserved quantities can be solved exactly; \"second order\" refers to the degree of the conserved quantities (quadratic in momenta).\n- Superintegrability: having more conserved quantities than the minimum needed to be integrable.\n- Post-Winternitz systems: a family of nonstandard models with a parameter k, here k=2 and k=4.\n- Polynomial integrals: conserved quantities written as polynomials in position and momentum.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We investigate the Hamiltonian structures underlying integrability in a class of four-dimensional field theories that can be obtained from holomorphic Chern-Simons theory on twistor space. We use covariant phase space methods to establish the symplectic structure at the level of both the six-dimensional parent theory and its descendants. Using this, we derive the Hamiltonians associated with diffeomorphisms, and identify the semi-local symmetries of the four-dimensional theories as improper gauge transformations in six dimensions. We exhibit a Takiff current algebra which yields a four-dimensional analogue of the Maillet bracket. By analogy with transport operators in two-dimensional integrable theories, we construct fundamental solutions of the spatial auxiliary linear problem. Exploiting its Dolbeault structure, we define these solutions, which we call Cauchy transport operators, by their Born series. We establish the Poisson algebra of these operators in full generality. We further specialise to the case of ``overlapping'' operators and, via a point-splitting procedure, formally resolve their end-point coincident limit, yielding a higher-dimensional analogue of RTT relations. Under dimensional reduction, the Lax bracket becomes the two-dimensional Maillet bracket, and the Cauchy transport operator reduces to the usual transport operator. We illustrate our constructions by considering the four-dimensional Wess-Zumino-Witten and Leznov-Mukhtarov-Parkes models, showing agreement with direct calculations in these examples.",
+   "abstract": "The complete classification of the 2d systems with second order integrability is presented. These systems are integrable but not superintegrable. Polynomial integrals of motion for Post-Winternitz systems with $k=2$ and $k=4$ are constructed.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.30681",
-   "title": "Invertibility of the dipole-cross section transform for asymptotically large massless dipole states",
-   "url": "https://arxiv.org/abs/2612.30681",
+   "uid": "arxiv:2612.35032",
+   "title": "Symplectic leaves of Coulomb branches",
+   "url": "https://arxiv.org/abs/2612.35032",
    "authors": [
-    "Henri H\\\"{a}nninen",
-    "Joonas Ilmavirta",
-    "Antti Kykk\\\"{a}nen"
+    "Ben Webster"
    ],
-   "label": "arXiv:2612.30681v1",
-   "primary_category": "hep-ph",
+   "label": "arXiv:2612.35032v1",
+   "primary_category": "math.AG",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper proves that a two-parameter family of integral transforms, used to reconstruct the proton's dipole amplitude from electron-proton scattering data, is injective (uniquely invertible), using Laplace transform properties and Bessel function asymptotics.",
-    "plain": "Physicists want to infer the internal structure of a proton from how electrons scatter off it. The measurements are linked to the unknown structure by a mathematical \"transform,\" and this paper shows that the transform can be undone without ambiguity, so each set of measurements corresponds to only one underlying structure. The proof relies on classic tools from analysis rather than on new experimental data.",
-    "why": "Reliable reconstruction of the proton's dipole amplitude matters for searching for gluon saturation, a predicted regime of dense gluons inside protons, which the future Electron-Ion Collider aims to probe. The text presents this as a step toward more general and more rigorous inference methods; its practical impact beyond that is not described.",
-    "background": "- Proton: a particle made of quarks and gluons; its internal structure is studied by scattering electrons off it.\n- Dipole amplitude: a function describing how a small quark-antiquark pair interacts with the proton; it is not measured directly.\n- Integral transform: a rule that maps one function to another by weighted averaging; inverting it recovers the original function.\n- Injectivity: the property that different inputs always give different outputs, so the original can be recovered uniquely.\n- Laplace transform and Bessel functions: standard tools from analysis; Bessel functions are special functions that often appear in problems with circular or radial symmetry.\n- Gluon saturation: a hypothesized limit where gluon density inside protons becomes so high that growth slows down.\n- Electron-Ion Collider: a planned US particle accelerator facility for studying nuclear and proton structure.",
+    "one_liner": "The paper classifies the symplectic leaves of rational Coulomb branches of 3d N=4 gauge theories by reducing them to zero-dimensional leaves of smaller Coulomb branches, and applies this to quiver gauge theories including affine type A.",
+    "plain": "The paper studies a family of geometric spaces that come from certain physics theories (three-dimensional gauge theories) and that carry a symplectic structure, which means they split into pieces called symplectic leaves. The authors show that sorting these pieces for a particular class of these spaces can be reduced to a simpler problem on smaller spaces of the same kind. They then apply this to quiver theories, a standard family of such models, and report preliminary links to pieces of a related family of spaces called Higgs branches.",
+    "why": "Classifying the leaves organizes the internal structure of these spaces, which matters for the representation-theory and geometry work that Coulomb branches connect to. The text reports only preliminary results on the Higgs branch link, so how far that connection extends is not established here.",
+    "background": "- Symplectic variety: a space with a closed, nondegenerate 2-form, the kind of structure that appears in classical mechanics; such spaces can be stratified into symplectic leaves.\n- Symplectic leaf: a maximal smooth piece of a singular symplectic space on which the symplectic structure is well behaved.\n- 3d N=4 gauge theory: a supersymmetric physics model in three dimensions; it has two geometric spaces, a Coulomb branch and a Higgs branch.\n- Coulomb branch (Braverman-Finkelberg-Nakajima): a space built from a gauge theory's data, defined via a geometric construction.\n- Rational Coulomb branch: a subclass where the construction behaves especially nicely.\n- Quiver gauge theory: a model built from a directed graph of vector spaces and maps; affine type A refers to a particular cyclic graph shape.\n- Transverse slice: a small cross-section of a space taken perpendicular to a leaf, which captures the local singularity there.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We prove the injectivity of a two-parameter family of integral transforms arising from the problem of reconstructing the dipole amplitude of the proton from electron--proton scattering measurements. The proof is based on properties of the Laplace transform and asymptotics of Bessel functions. This is a step towards introducing qualitatively more general techniques as well as mathematical precision and rigor to the methods of inference in the search for gluon saturation effects in the future Electron--Ion Collider.",
+   "abstract": "Coulomb branches of 3-dimensional $\\mathcal{N}=4$ gauge theories, as defined by Braverman-Finkelberg-Nakajima, are symplectic singularities, and so have finitely many symplectic leaves. Using a local description of these varieties, we reduce the classification of the symplectic leaves of rational Coulomb branches to that of the zero-dimensional leaves of certain smaller Coulomb branches, and identify their transverse slices with slices in these smaller Coulomb branches. We apply this to quiver gauge theories, including those of affine type A, and give preliminary results relating these slices to leaves of Higgs branches.",
    "source": "arxiv"
   },
   {

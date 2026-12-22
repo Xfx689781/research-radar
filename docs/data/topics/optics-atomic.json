@@ -3,58 +3,57 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.29730",
-   "title": "Remote kilometer-scale filament-induced breakdown spectroscopy (FIBS)",
-   "url": "https://arxiv.org/abs/2612.29730",
+   "uid": "arxiv:2612.34000",
+   "title": "Spectroscopy of an inner-shell clock transition in ytterbium-171 with 27 Hz accuracy",
+   "url": "https://arxiv.org/abs/2612.34000",
    "authors": [
-    "Manh S. Le",
-    "Patrick J. Skrodzki",
-    "Andrew DeRusha",
-    "Nicholas Sitaras",
-    "Adrian King",
-    "Jack Hitchens",
-    "Xianglei Mao",
-    "Jose Chirinos",
-    "Vassilia Zorba",
-    "Sivanandan Harilal",
-    "Maksim Y. Livshits"
+    "Akio Kawasaki",
+    "Shintaro Nagase",
+    "Takumi Kobayashi",
+    "Akiko Nishiyama",
+    "Takehiko Tanabe",
+    "Masami Yasuda"
    ],
-   "label": "arXiv:2612.29730v1",
-   "primary_category": "physics.optics",
-   "date": "2026-12-22",
-   "summary": {
-    "one_liner": "The paper reports remote filament-induced breakdown spectroscopy (FIBS) on metal targets at distances over 200 m and 500 m, plus filament-induced ablation of a zirconium target at 900 m, using intense ultrashort laser pulses that self-guide through air.",
-    "plain": "Laser-based chemical analysis can tell what elements a surface is made of by zapping it and reading the light it gives off, but usually only from close range. This work pushes that method out to hundreds of meters by using very short, intense laser pulses that travel through air as a thin, self-guided channel called a filament. The authors report analyzing lead, brass and stainless steel at distances over 200 m, lead at more than 500 m, and removing material from a zirconium target at 900 m.",
-    "why": "Long-range, standoff elemental analysis could matter for field sensing of materials at places people cannot safely approach. The text presents the distances as records and suggests kilometer-scale ranges may be possible, but it does not give detection limits, accuracy, or how far the measurements were repeatable, so the practical reach remains unclear.",
-    "background": "- Laser-induced breakdown spectroscopy (LIBS): a laser pulse vaporizes a tiny spot, and the colored light from the hot plume reveals which elements are present.\n- Ultrashort pulses: laser flashes lasting femtoseconds (quadrillionths of a second), very intense for their energy.\n- Filamentation: intense pulses in air can self-focus and form a narrow, long-lasting channel of high intensity, which lets energy reach a distant target.\n- Standoff distance: how far away the instrument can sit from the target.\n- Ablation: removing material from a surface with a laser.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Laser-induced breakdown spectroscopy (LIBS) is a versatile tool for real-time elemental surface analysis even at a distance. Extending the range of this technique would dramatically expand the utility of LIBS especially as a fieldable capability. Here, we demonstrate, for the first time, remote FIBS on lead targets at a new record distance greater than 500 m on lead, brass and stainless steel targets over 200 m by leveraging nonlinear propagation of intense, ultrashort-pulsed lasers in air called filamentation. We also report filament-induced ablation of a zirconium target at a record distance of 900 m, indicating ranges up to a kilometer are within reach with current capabilities.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.30054",
-   "title": "Energy- and Momentum-Resolved Single-Shot Yield Fluctuations in Bright-Squeezed-Vacuum-Driven Atomic Strong-Field Ionization",
-   "url": "https://arxiv.org/abs/2612.30054",
-   "authors": [
-    "Haodong Liu",
-    "Xiaoxiao Long",
-    "Peizeng Li",
-    "Yunquan Liu"
-   ],
-   "label": "arXiv:2612.30054v1",
+   "label": "arXiv:2612.34000v1",
    "primary_category": "physics.atom-ph",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Shot-resolved coincidence measurements of xenon strong-field ionization driven by bright squeezed vacuum, reconstructing single-pulse ionization-yield fluctuations in electron energy and momentum space and comparing them with coherent-field cutoff scaling.",
-    "plain": "The paper asks what happens when atoms are ripped apart by intense light whose number of photons changes randomly from pulse to pulse, a kind of quantum light rather than the steady laser beams normally used. The authors recorded, for each light pulse, both its intensity and the electrons it released from xenon atoms, and estimated how much the number of ionizations fluctuates. They report that electrons with higher energy and momentum come mostly from the rare, brightest pulses.",
-    "why": "It shows how fluctuations in quantum light carry through to atomic electron emission, which could serve as a test for theories that go beyond the classical-field picture. The text does not give a broader application, so the wider significance is uncertain.",
-    "background": "- Strong-field ionization: an atom loses an electron when the light field is so intense that it can no longer be treated as a small perturbation.\n- Bright squeezed vacuum (BSV): an intense beam of quantum light whose photon number fluctuates strongly from pulse to pulse, unlike a classical laser.\n- Coincidence measurement: recording the light and the detected electron from the same pulse, so each shot can be analyzed on its own.\n- ADK model: a standard analytic formula (Ammosov-Delone-Krainov) for ionization probability in strong fields, used here as a calibration reference.\n- Cutoff scaling: the maximum electron energy expected as a function of laser intensity, a hallmark of classical strong-field behavior.\n- Yield distribution: how often a given number of ionizations occurs across many pulses.",
+    "one_liner": "Laser spectroscopy of an inner-shell 4f-to-5d clock transition in trapped 171Yb atoms at 431 nm, giving a magic-frequency measurement and an absolute frequency referenced to a strontium-87 optical lattice clock.",
+    "plain": "Atomic clocks keep time by locking a laser to a very sharp frequency that an atom absorbs. This paper measures such a frequency in ytterbium atoms, using a light beam of about 431 nm that excites an electron buried in an inner shell. The authors report the frequency to a precision of roughly 27 hertz, compared against a strontium clock.",
+    "why": "Very precise atomic frequencies can be used to test whether fundamental constants, such as the fine structure constant, change over time, and the text says the improved accuracy is aimed at such searches. The text does not go further than that, so the wider significance is not established here.",
+    "background": "- Optical atomic clock: a laser locked to a narrow atomic transition; frequency here is around 695 THz.\n- Optical lattice: a standing wave of laser light that traps atoms in a grid so they can be probed without much motion.\n- Magic frequency: a trap-light wavelength at which the trap does not shift the clock transition, reducing a common error.\n- Hyperfine level (F=3/2): a sub-level set by the coupling of the nucleus spin to the electron spin.\n- Inner-shell transition: the excited electron sits in an f orbital deep in the atom rather than the outer shell.\n- Stat/syst uncertainty: random measurement error versus systematic (repeatable, biased) error.\n- Fine structure constant: a dimensionless number describing the strength of electromagnetic interaction.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Strong-field ionization provides a fundamental route for probing nonlinear electron dynamics on ultrafast time scales, but it has been explored almost exclusively with classical coherent driving fields. Intense quantum light sources, particularly bright squeezed vacuum (BSV), now make it possible to ask how macroscopic photon-number fluctuations affect nonperturbative electron emission. Here we address this question by performing shot-resolved BSV-photoelectron coincidence measurements in strong-field ionization of xenon atoms, with simultaneous access to the single-shot driving intensity and the energy- and momentum-resolved photoelectron response. By calibrating the intensity-dependent ionization probability with a pulse-integrated ADK response, we reconstruct the single-pulse ionization-yield distribution and quantify its fluctuations in electron momentum space. We find that intensity-conditioned BSV-driven spectra recover coherent-field-like cutoff scaling, while the reconstructed yield fluctuations increase toward higher electron energies and momenta, showing that high-energy electrons preferentially sample rare high-intensity BSV shots. Beyond ensemble-averaged spectra or photoelectron-number statistics, this approach resolves the momentum- and energy-dependent transfer of quantum-light fluctuations into atomic ionization yields. These results establish yield fluctuations as observables for strong-field quantum optics and benchmarks for theories beyond the classical-field approximation.",
+   "abstract": "Precision spectroscopy is applied to various fundamental physics searches. One of the transitions useful for such applications is the $4f^{14}6s^{2}~^1S_0- 4f^{13}5d6s^{2}(J=2)$ transition at 431 nm in neutral ytterbium (Yb), where an inner-shell electron in an $f$ orbital is excited. Precision spectroscopy of the $4f^{14}6s^{2}~^1S_0- 4f^{13}5d6s^{2}(J=2)$ transition in $^{171}$Yb atoms trapped in a one-dimensional optical lattice is performed. A magic frequency for this transition to the $m_F=\\pm1/2$ states in the $F=3/2$ hyperfine level is measured to be 375 968.53(60) GHz. The absolute frequency for the $F=3/2$ hyperfine level is determined to be $695~171~054~857~056.9\\pm 7.2({\\rm stat}) \\pm 25.6({\\rm syst})$ Hz by measuring its frequency ratio to a strontium-87 optical lattice clock. Even more accurate spectroscopy allows a search for variation of the fine structure constant and some other fundamental physics searches.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.31551",
+   "title": "Two-Photon Rovibrational Absorption Spectroscopy in Water Vapor",
+   "url": "https://arxiv.org/abs/2612.31551",
+   "authors": [
+    "Arth\\'emise Altman",
+    "Frank M. J. Cozijn",
+    "Alexandr S. Bogomolov",
+    "Matthieu G\\'en\\'evriez",
+    "Roland T\\'obi\\'as",
+    "Attila G. Cs\\'asz\\'ar",
+    "Wim Ubachs",
+    "Cl\\'ement Lauzin"
+   ],
+   "label": "arXiv:2612.31551v1",
+   "primary_category": "physics.atom-ph",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "Doppler-free, intracavity NICE-OHMS measurements of two-photon rovibrational absorption lines of H2(16)O near 1.39 µm, with few-kHz accuracy, compared against single-photon Lamb-dip data and calculations of intermediate-state detuning effects, and used to update water-vapor transition networks at 13,800-14,800 cm⁻¹.</one_liner>\n<parameter name=\"plain\">This work studies how water vapor absorbs light when two photons are absorbed together rather than one at a time. The researchers used a very sensitive laser-based method inside an optical cavity to measure these absorption lines with high precision. They found that the results match calculations well when the intermediate energy state is far from resonance, but absorption is noticeably stronger when that intermediate state sits within the Doppler-broadened band of a single-photon transition.",
+    "plain": "",
+    "why": "Water vapor's spectral lines are used as reference data in fields such as atmospheric and climate science and precision spectroscopy, so more accurate line positions and strengths matter for those databases. The text reports that the new data correct and refine existing transition networks, but it does not show the practical impact on any specific application.",
+    "background": "- Water vapor (H2O) absorbs infrared light at specific frequencies, producing a fingerprint of lines called a spectrum.\n- Rovibrational transitions: changes in a molecule's vibration and rotation energy, which set where lines appear.\n- Two-photon absorption: a molecule absorbs two photons together, and the combined energy matches a transition; this is weaker than single-photon absorption and usually hard to see.\n- Intermediate state: a temporary energy level passed through during two-photon absorption; its distance (detuning) from a real one-photon resonance strongly affects the strength.\n- Doppler broadening: gas molecules moving at different speeds shift the light frequency they see, blurring lines; Doppler-free methods remove this blur.\n- NICE-OHMS and Lamb dips: sensitive laser techniques using an optical cavity and modulation; Lamb dips are narrow features from single-photon measurements used for comparison.\n- Spectroscopic network: a set of linked, highly accurate transition energies that check each other.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Using the wavelength-modulated NICE-OHMS detection technique, Doppler-free measurements of intracavity two-photon absorption resonances of H$_2{}^{16}$O, resulting in a few kHz accuracy, are reported in the wavelength range near 1.39 $\\mu$m. Pressure- and power-induced line broadening and shifts are investigated and compared to results from single-photon Lamb dip measurements. Two-photon line strengths are quantitatively assessed and compared to predictive calculations, where the detuning of a near-resonant intermediate quantum state is the decisive parameter. Good agreement is found for the non-resonant intermediates. Strong additional signal enhancement is observed in cases where the intermediate-state detuning lies within the Doppler profile of the corresponding one-photon transition. Precision measurements of parity-conserving two-photon transitions contribute to refining the ultrahigh-accuracy spectroscopic network of H$_2{}^{16}$O. The small set of newly determined, highly accurate data serves to update and correct transitions in the wavenumber range of 13 800-14 800 cm$^{-1}$, forming part of prevailing spectroscopic networks of H$_2{}^{16}$O.",
    "source": "arxiv"
   },
   {

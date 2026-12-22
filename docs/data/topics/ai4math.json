@@ -3,50 +3,53 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.29533",
-   "title": "Split Safety for Tabular Data Handling: An Algebra and a Completeness Theorem",
-   "url": "https://arxiv.org/abs/2612.29533",
+   "uid": "arxiv:2612.34760",
+   "title": "Formal Theorem Proving with Lean World Models",
+   "url": "https://arxiv.org/abs/2612.34760",
    "authors": [
-    "Paulo Giovani de Faria Zeferino",
-    "Filipe Alves Neto Verri",
-    "Marcos Gon\\c{c}alves Quiles"
+    "Lazar Milikic",
+    "Etienne Bamas",
+    "Vladyslav Shashkov",
+    "Rares-Darius Buhai",
+    "Radu Vintan",
+    "Ola Svensson",
+    "Emmanuel Abbe",
+    "Viktor Kun\\v{c}ak"
    ],
-   "label": "arXiv:2612.29533v1",
-   "primary_category": "cs.LO",
+   "label": "arXiv:2612.34760v1",
+   "primary_category": "cs.AI",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper defines a small algebra of operations on key-indexed multisets of rows, formalizes \"split invariance\" (an operation must commute with splitting a table into disjoint pieces and recombining them), and proves a completeness theorem characterizing the key-local split-invariant operations as strict fiber maps, all verified in Lean 4 with Mathlib.",
-    "plain": "The paper studies how to write data-processing steps on tables so that they cannot depend on how the data was originally divided up, such as into training and test sets. The authors give a formal algebra of table operations, define a safety property for them, and prove that the operations with this property are exactly a specific class (strict fiber maps, which include row-wise mapping and per-group aggregation). They also say every result was checked by a computer proof assistant.",
-    "why": "Accidental leakage between training and test data is a common source of misleading machine learning results, so a machine-checkable rule for it is of practical interest. The text does not show how these results would be used in real data pipelines, so the practical reach is unclear from the abstract alone.",
-    "background": "- A table here is modeled as groups of rows indexed by a key, with each group a multiset (a bag allowing repeats).\n- \"Split invariance\": an operation gives the same result whether applied to the whole table or to pieces that are processed separately and then combined.\n- \"Data leakage\": information from test data influencing training, which inflates measured performance.\n- \"Monoid\": a set with an associative combining operation and an identity element; here, combining tables.\n- \"Homomorphism\": a map that respects the combining operation.\n- \"Fiber map\": a map applied within each key group, without mixing groups.\n- Lean 4 and Mathlib: a proof assistant and its mathematical library, used to check proofs by computer.",
+    "one_liner": "The paper trains Qwen3 4B and 8B provers to predict Lean goal states and error messages alongside proof steps, then uses GRPO reinforcement learning, reporting gains over a standard prover on miniF2F and ProofNet.",
+    "plain": "Automatic theorem provers write mathematical proofs in the Lean proof-checking language, and Lean then tells them whether each proof works. Usually a model writes the whole proof before Lean checks it, so it cannot react to mistakes along the way. This paper trains a model to also predict what Lean will report at each step, including error messages, and to use that prediction to fix a failed proof within the same answer.",
+    "why": "Reported results show the 8B model scoring higher than a standard prover on two benchmarks, and it can flag many of its own failed proofs before Lean checks them. Whether this holds on harder problems or other systems is not shown in the text, so the value is best read as a tested idea rather than a settled improvement.",
+    "background": "- Formal theorem proving: proofs written in a language (here Lean) that a computer checks step by step, so a proof is either accepted or rejected.\n- Goal state: the statement still left to prove at a given point in a Lean proof.\n- miniF2F and ProofNet: standard benchmark sets of formal math problems (competition-style and undergraduate-style).\n- pass@32: the share of problems solved when the model gets 32 attempts.\n- Supervised fine-tuning (SFT) and GRPO: training by showing correct examples, then reinforcement learning that rewards successful proofs.\n- Distilled reasoning: informal reasoning copied from a larger, more expensive language model as a teacher.\n- Open-loop vs. closed-loop: generating everything without feedback versus adjusting based on observed results.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We propose a small algebra of operations on indexed tables and formalize a property of central importance for statistical data handling, split invariance: the requirement that an operation commute with the recombination of disjoint pieces of a table. Split invariance is what prevents an operation from depending on the usually unknown way a dataset was sampled, and so it is a sufficient, machine-checkable guard against data leakage between training and test data. We model a table as a key-indexed family of multisets of rows; this makes recombination a commutative monoid and lets every result be stated without side conditions on order. We further introduce split safety, a refinement of split invariance that is closed under composition, which is useful for reasoning about data pipelines. We also classify each operation of the algebra as split invariant, as a union homomorphism, and as split safe, isolating the exact operations that mark each boundary. We show that aggregation is split invariant but not a homomorphism, and dropping a key component is a homomorphism but not split safe. Our main result is a completeness theorem: the key-preserving, key-local split-invariant operations are exactly the strict fiber maps, of which row-wise mapping and whole-group aggregation are the two basic instances; the characterization extends to key-changing operations. We also prove that the reshape and key-move operation pairs are true inverses on cleanly characterized domains. Every result in this paper has been formally verified in Lean 4 using Mathlib.",
+   "abstract": "Most recent neural provers write a whole formal proof before Lean checks it, so they run open-loop: without intermediate observations, a wrong assumption about the proof state can derail the attempt. Many also use informal reasoning distilled from larger, more expensive models before writing Lean proofs. We propose to train a \\emph{Lean world model}, where the prover predicts Lean's goal states and error messages alongside its proof steps, learning explicit \\emph{Lean-level reasoning} from Lean's feedback rather than from a large LLM teacher. Because it predicts errors, it can repair a proof within the same response, using the failed attempt and its predicted diagnosis. We train 4B and 8B Qwen3 models by supervised fine-tuning on feedback-annotated proofs followed by reinforcement learning (GRPO), and compare them with a standard prover trained through the same stages on targets without Lean annotations. After GRPO, the 8B world-model prover reaches $75.54\\%$ mean pass@32 on miniF2F and $16.35\\%$ on ProofNet, against $70.36\\%$ and $13.93\\%$ for the standard prover. Without informal reasoning, the world-model prover nearly matches the standard prover with distilled reasoning on miniF2F and leads it on ProofNet. As a bonus, the world-model prover can spot many of its own mistakes before Lean checks its proofs. It flags $70.6\\%$ of attempts that Lean rejects on miniF2F ($98.5\\%$ precision) and $58.7\\%$ on ProofNet ($100\\%$ precision). We release the data and models on Hugging Face and the code on GitHub.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.30693",
-   "title": "Learning Dynamics for Feedback-Aware Recursive Self-Improvement",
-   "url": "https://arxiv.org/abs/2612.30693",
+   "uid": "arxiv:2612.32439",
+   "title": "Compositional RTL Verification with Theorem Proving and Model Checking",
+   "url": "https://arxiv.org/abs/2612.32439",
    "authors": [
-    "Xinrui Chen",
-    "Feihu Che",
-    "Ou Wu",
-    "Yi Du"
+    "Yu Zeng",
+    "Todd Swanson"
    ],
-   "label": "arXiv:2612.30693v1",
-   "primary_category": "cs.LG",
+   "label": "arXiv:2612.32439v1",
+   "primary_category": "cs.LO",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "PRELUDE uses learning dynamics along a shared reference training path to decide which candidate update to continue in a parameter-level recursive self-improvement loop for math-reasoning language models, with ranking-reversal proofs, error bounds for an explicit softmax self-training family, and reported gains over Iterative RFT and GRPO baselines at matched compute.",
-    "plain": "The paper studies a language model that trains itself: it writes math solutions, keeps the correct ones, and learns from them, and then the improved model writes the next round's practice material. The authors address how to pick which training updates are worth continuing when the compute budget is limited, since checking every option fully wastes effort and quick checks can miss how the model and its material affect each other. Their method, PRELUDE, estimates future performance by following one shared reference training path and continues at most one alternative.",
-    "why": "Self-improving training loops are an active area for making AI systems better at math without extra human-labelled data, so a more efficient way to choose updates could matter there. The text reports gains on seven math benchmarks against two baselines at matched compute, but it does not show how the method compares with other selection schemes beyond these baselines, so its broader significance is unclear.",
-    "background": "- Recursive self-improvement (RSI): a model generates training data, learns from verified-correct outputs, and repeats, so each new version creates the next round's training signal.\n- Rejection-sampling fine-tuning (RFT) and GRPO: two training methods that learn from correct model-generated solutions; GRPO is a reinforcement-learning style method comparing groups of sampled answers.\n- Learning dynamics: how a model's performance changes step by step during training, used here to forecast results without running every candidate fully.\n- Softmax: a standard function that turns scores into probabilities; the paper's theory uses a simplified self-training model built on it.\n- Ranking reversal: when the order of candidate options changes once the full effects are considered, so a quick check picks the wrong one.\n- Cumulative accuracy gain (sum of Δ): total improvement in benchmark accuracy summed across rounds or benchmarks, as defined by the paper.",
+    "one_liner": "A flow in which an LLM agent writes a Lean specification, a design-faithful model and a proof, then generates SystemVerilog assertions that a commercial model checker proves on the RTL, with a machine-checked bridge theorem linking them to a block-level completeness guarantee.",
+    "plain": "Chip designers use short checkable rules, called assertions, to confirm that a circuit behaves correctly, but it is hard to know whether a set of rules is complete. This paper describes a method where an AI agent writes a formal specification and a model of a chip block, a theorem prover checks that the model meets the specification, and the rules generated from that model are then checked against the real circuit design. The authors report that on one 14-module data-routing block from a production tensor engine, the generated rule set covered 65% of functional registers versus 53% for the hand-written suite, and caught 92% of injected faults versus 89%.",
+    "why": "Judging whether verification is complete is a standard sign-off problem in chip design, and this paper offers a way to prove completeness rather than estimate it. The results come from a single block, and the text does not say how the approach would scale to larger designs, so its broader significance is uncertain.",
+    "background": "- SystemVerilog Assertions (SVAs): short logic rules that a hardware design must always satisfy, checked by tools.\n- Model checking: automatically exploring all reachable states of a circuit to prove a rule holds or find a counterexample.\n- RTL (register-transfer level): the hardware description language code that defines a chip's logic.\n- Lean: an interactive theorem prover in which mathematical statements and proofs are checked by a computer.\n- Formal coverage and mutation testing: standard ways to measure how much of a design is verified and how many deliberately injected bugs the checks catch.\n- Bridge theorem: a machine-checked statement that passing the generated rules implies the chip meets the specification.\n- Tensor engine: a hardware accelerator for the matrix and tensor operations used in AI workloads.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Language models can improve by repeatedly generating and learning from verified solutions. In this parameter-level recursive self-improvement (RSI) loop, each updated learner generates the next round's supervision. Budgeted update selection must account for feedback between learners and their material: immediate or shared material evaluation can miss it, while exhaustive evaluation duplicates training. We introduce PRELUDE, which uses learning dynamics to propagate learner and material effects along one shared reference continuation, predict future performance, and continue at most one alternative. We prove first-order ranking reversals with entirely correct solutions and derive error bounds certifying optimal selection in an explicit softmax self-training family. A cost criterion characterizes savings over exhaustive evaluation. At matched total compute budgets across seven mathematical reasoning benchmarks on Qwen3-4B-Base and OLMo-3-7B-Base, PRELUDE-RFT improves cumulative accuracy gain ($\\sum\\Delta$) over Iterative RFT by $28.37$ and $21.98$ percentage points, while PRELUDE-GRPO improves $\\sum\\Delta$ over GRPO by $34.99$ and $31.28$ percentage points.",
+   "abstract": "LLMs now write SystemVerilog Assertions (SVAs) quickly and in large numbers, which makes an old sign-off question harder: are the assertions complete? Teams answer it only indirectly, with formal coverage, mutation scores and bug hunts. We present AssertALL, a flow in which an LLM agent does the heavy work and a theorem prover keeps it honest, so that completeness is proved rather than argued. The agent writes, in Lean, a functional specification of the block, a design-faithful model that follows the RTL, and a proof that the model meets the specification. A design-independent generator turns the proved model into per-clock SVAs, which a commercial model checker proves on the RTL. A machine-checked bridge theorem states that if every generated SVA holds, the RTL's port behaviour is allowed by the specification, so the many small model-checking results compose into one block-level guarantee. We applied the flow to a 14-module data-routing block of a production tensor engine, using Claude Code with Claude Opus 5.5; one engineer reviewed only the specification and the signal map. Measured with standard sign-off metrics against the block's mature hand-written suite (482 assertions), the generated suite (182 assertions) puts 65% of the functional registers into its formal core (hand-written: 53%). It detects 92% of functional mutation faults (89%). It catches every historical RTL bug in our experiments except one. The work also uncovered new specification, testbench and RTL issues.",
    "source": "arxiv"
   },
   {

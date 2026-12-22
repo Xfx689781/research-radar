@@ -3,6 +3,41 @@
  "updated": "2026-12-22",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.19.775418",
+   "title": "Stability, biodistribution, pharmacokinetic and pharmacodynamic properties of pain-relieving peptide mambalgin-1 and a stabilized variant",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775418v1",
+   "authors": [
+    "Tonali, N.",
+    "Salinas, M.",
+    "Keck, M.",
+    "Baron, A.",
+    "Mourier, G.",
+    "Kessler, P.",
+    "Diochot, S.",
+    "Alloui, A.",
+    "Barbe, P.",
+    "Vetel, J.",
+    "Karoui, R.",
+    "de Souza, M.",
+    "Shpak, P.",
+    "Servent, D.",
+    "Lingueglia, E."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.19.775418 v1",
+   "primary_category": "pharmacology and toxicology",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "Study of the stability, blood kinetics, tissue distribution, analgesic activity and short-term rat toxicity of the snake-venom peptide mambalgin-1 and a chemically stabilized analog (Mamb1-Stab) that blocks acid-sensing ion channels.",
+    "plain": "Mambalgin-1 is a small peptide from snake venom that relieves pain in rodents without acting on opioid receptors. The natural peptide breaks down quickly in blood serum, so this work made a modified version that lasts much longer, and tested how it moves through the body, how well it relieves pain in mice, and whether it is tolerated in rats. The modified version worked about as well as the original against the target channels and in two mouse pain models, and it was well tolerated at a dose about 50 times the active one.",
+    "why": "A pain reliever that does not rely on opioids and is not expected to reach the brain or spinal cord could matter for pain conditions where opioids are a problem, but the text only reports work in rodents and short-term rat dosing, so any relevance to human pain is still untested. The stability and distribution findings are the practical contribution for anyone developing peptide drugs.",
+    "background": "- Peptide: a short chain of amino acids, here a small toxin-derived molecule.\n- Acid-sensing ion channels (ASICs): proteins in nerve cells that open when tissue becomes acidic, such as during inflammation, and help signal pain.\n- Opioid-independent: works through a different route than morphine-like drugs.\n- Serum stability: how long a molecule survives in blood before enzymes break it down.\n- Modifications used: C-terminal amidation (capping the end of the chain) and swapping one amino acid for its mirror-image form (D-alanine), both of which make enzymes less likely to cut the peptide.\n- IC50: the concentration needed to block half of a target's activity; similar values mean similar potency.\n- Pharmacokinetics and biodistribution: how a drug is absorbed, cleared and where it accumulates in the body, tracked here with radioactive labels.\n- Pain models: inflammatory pain and chronic nerve-injury pain (CCI, chronic constriction injury) in mice.\n- Non-GLP toxicity study: an exploratory safety test in rats that does not follow formal regulatory good-laboratory-practice standards.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Mambalgins (Mamb) are snake three-finger toxins acting as pain-relieving peptides in rodents mostly through an opioid-independent pathway involving the specific inhibition of a set of Acid-Sensing Ion Channels (ASICs) widely expressed throughout the pain pathways (ASIC1a- and ASIC1b-containing channels). We investigate here the properties of the Mamb1 isoform and an analog. Mamb1 was quickly degraded in the serum (almost undetectable after 4h) under the combined effect of carboxypeptidases and trypsin-like activities. We produced a stabilized analog (Mamb1-Stab) incorporating two modifications, a C-terminal amidation and substitution of Asn29 with D-alanine, displaying no detectable degradation in human serum after up to 48h. Mamb1-Stab and Mamb1 inhibit ASICs with almost similar IC50 values. PK and biodistribution analysis of radiolabeled forms showed that Mamb1-Stab exhibited higher early circulating radioactivity than Mamb1 up to 10 min after i.v. administration, and that following exit from the blood compartment 20 min after injection, more radioactivity is found associated with various organs but none in brain and spinal cord. The Mamb1-Stab analog retains the analgesic potency of Mamb1 in two mouse pain models (inflammatory and neuropathic), with a longer lasting effect in the CCI model of neuropathic pain. In a non-GLP toxicity study in rats, Mamb1-Stab is well tolerated when administered i.v. daily for 7 consecutive days at approximately 50 fold the pharmacologically active dose. Together, the Mamb1-Stab serum stability, its early blood kinetics, its biodistribution, its GOF in a chronic pain model, and its lack of apparent toxicity make this peptide analog of Mamb1 of interest in pathophysiological situations involving ASICs.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.11.772815",
    "title": "AI-agent-assisted discovery of first-in-class covalent inhibitors of Menin-MLL interaction with GPU-accelerated SCARdock",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.772815v1",

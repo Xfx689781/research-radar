@@ -3,52 +3,55 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.29901",
-   "title": "Fast Reward Evaluation in Reinforcement Learning via Simulation Optimization",
-   "url": "https://arxiv.org/abs/2612.29901",
+   "uid": "arxiv:2612.32753",
+   "title": "Trusting What Agents Do, Not What They Score: Behavior-based Audit in Offline RL",
+   "url": "https://arxiv.org/abs/2612.32753",
    "authors": [
-    "Haosheng Chen",
-    "Junkai Zhao",
-    "Yun Hua",
-    "Xiangfeng Wang",
-    "Jun Luo"
+    "Dayong Ye",
+    "Tianqing Zhu",
+    "Ruiding Huang",
+    "Congcong Zhu",
+    "Chi Liu",
+    "Hui Sun"
    ],
-   "label": "arXiv:2612.29901v1",
-   "primary_category": "cs.AI",
-   "date": "2026-12-22",
-   "summary": {
-    "one_liner": "The paper recasts reward-function selection in reinforcement learning as a simulation optimization problem and adapts Optimal Computing Budget Allocation to decide how to spend limited training compute across candidate rewards.",
-    "plain": "When teaching an AI agent by reward, people often must try several candidate scoring rules, and each usually requires a full separate training run to see how well it works. This paper treats that choice as a budget problem: instead of fully training every candidate, it decides step by step where to spend the next bit of training effort. The authors report that this makes evaluating candidates cheaper and helps them pick good rewards more reliably under the same compute budget.",
-    "why": "Choosing the reward is a practical bottleneck in training agents and language models, so cutting its cost could matter for that work. The text supports claims only on sparse-reward control, automatic reward generation, and LLM reasoning tasks; how well the approach transfers beyond those settings is not shown here.",
-    "background": "- Reinforcement learning: an agent learns by trying actions and getting rewards (scores) for outcomes.\n- Reward function: the rule that turns outcomes into scores; it defines what the agent is pushed to learn.\n- Policy: the agent's strategy for choosing actions.\n- Simulation optimization: a field of operations research about picking the best option among several noisy, costly simulations under a limited budget.\n- Optimal Computing Budget Allocation (OCBA): a known method that decides how many simulation runs to give each option so the best one is identified with confidence.\n- Sparse reward: feedback that arrives rarely, making learning harder.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Reinforcement learning (RL) plays an increasingly critical role in modern artificial intelligence, including decision-making tasks and large language model (LLM) training. In RL, the reward function determines what behavior the policy is optimized to learn. In practice, different candidate rewards can lead to substantially different policy performance, making \\emph{reward evaluation} crucial for selecting rewards that effectively guide policy optimization. However, evaluating candidate rewards often requires training a separate policy for each candidate, resulting in substantial computational cost and making reward evaluation a major bottleneck. To address this challenge, we reframe reward evaluation as a \\emph{simulation optimization} problem in operations research, which studies efficient selection under limited budgets. Under this formulation, reward evaluation is cast as a sequential budget allocation problem. We then propose \\emph{Fast Reward Evaluation} by adapting Optimal Computing Budget Allocation (OCBA), a representative simulation optimization method, to guide the allocation of training budget across candidate reward functions. Empirical results on sparse-reward RL, automatic reward generation, and LLM reasoning tasks demonstrate that evaluation efficiency is significantly improved, and that high-quality reward functions are more reliably identified under the same computational budget.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.29461",
-   "title": "Reinforcement Learning for Adaptive Dispatch Timing and Order Consolidation in Drone Delivery Fleets",
-   "url": "https://arxiv.org/abs/2612.29461",
-   "authors": [
-    "Ibrahim Althamary",
-    "Yunes Alqudsi",
-    "Talal Alkharobi",
-    "Gamil Ahmed"
-   ],
-   "label": "arXiv:2612.29461v1",
+   "label": "arXiv:2612.32753v1",
    "primary_category": "cs.LG",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A reinforcement learning study of when a simulated drone fleet should wait or dispatch to consolidate orders, compared against batching and tuned rule baselines, with ablations and a rolling OR-Tools benchmark.",
-    "plain": "The paper looks at a delivery-drone problem: should a drone leave right away with one order, or wait a little so it can carry several orders on one trip? The authors trained a learning policy in a simulation of four drones serving three districts of Dammam, Saudi Arabia, and scored it on energy, delivery time, lateness, and unfinished orders. The learned policy had lower combined cost than 5-minute batching and two tuned rules across the tested order rates, but it used more energy per order than a simple threshold rule at the lower rate and did not beat a rolling optimization benchmark on cost.",
-    "why": "Delivery drones have to trade speed against efficiency, and this work shows a concrete way to learn that trade-off under simulated conditions with a realistic energy model. Its results are limited to one simulated city, a small fleet, and one cost definition, so they show what the method does in this setup rather than how it would perform in real operations.",
-    "background": "- Reinforcement learning: a method where a policy is improved by trial and error against a reward or cost signal.\n- Semi-Markov decision process: a decision model where actions take variable amounts of time, and decisions happen at events (such as new orders arriving).\n- Partially observed: the decision-maker does not see everything, such as future orders.\n- Order batching: holding orders for a fixed period (here 5 minutes) and sending them together.\n- Ablation: removing one feature of the method to see how much it matters.\n- Paired episodes and Bonferroni adjustment: comparing methods on the same simulated scenarios and correcting statistical tests for multiple comparisons.\n- OR-Tools: a widely used optimization software library for routing problems.\n- Wh (watt-hour): a unit of energy.",
+    "one_liner": "The paper shows that reward-score-based auditing of offline RL datasets can be evaded by altering a small set of high-reward transitions, and proposes a behavior-based auditor that compares trajectory-level behavioral embeddings across four benchmarks and seven algorithms.",
+    "plain": "Companies often build AI decision-making systems from expensive recorded datasets of past actions and outcomes. This paper asks how an owner can check whether a suspect model was trained on their protected dataset. The authors show that the usual check, which looks at reward scores, can be fooled by changing only a small number of high-reward records, and the trained model still performs about as well. They then propose a check that compares how the trained agent behaves over whole sequences of actions instead of scores.",
+    "why": "Dataset ownership and provenance matter as recorded data becomes valuable and training models on it becomes easier to hide. The text reports results across several benchmarks and algorithms, but the broader practical impact beyond these experiments is not established by the text.",
+    "background": "- Offline reinforcement learning: training an agent from a fixed log of past experience (state, action, reward records) without new interaction with the environment.\n- Dataset auditing: testing whether a model was trained on a particular protected dataset, often by checking for statistical traces.\n- Reward score-based signals: auditing that relies on how rewards in the data relate to the model's behavior.\n- Adversarial attack here means deliberately editing the data to defeat the audit while keeping the data useful for training.\n- Behavioral embedding: a compact numerical summary of a whole sequence of states and actions.\n- Generative model-based methods: newer offline RL algorithms that learn to produce action sequences with generative models.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Immediate dispatch can shorten delivery times but limit opportunities to consolidate orders. We model dispatch as a partially observed, event-driven semi-Markov decision process. For each available drone, a hierarchical attention policy chooses whether to wait or dispatch and then selects a wait duration or a feasible trip. A safeguard disables waiting if a trip is feasible and either the backlog is large or deadline slack is low. During training, we replay all allowed actions at each sampled decision using identical future orders. We simulated 4 DJI Matrice 600 Pro drones in three districts of Dammam, Saudi Arabia. We calibrated the energy model to two published hover durations and derived 8 weather classes from airport observations. Episode cost combines energy use, delivery time, lateness, and unfinished orders. Across 300 paired test episodes per arrival rate and 5 training seeds, mean cost was 0.026 to 0.125 lower for the learned policy than for 5-minute batching and two tuned rules. All nine comparisons favored the learned policy under the Bonferroni-adjusted decision rule. All methods delivered every order in the core tests. At 0.5 orders/min, the learned policy used 5.2 Wh more per order than the threshold rule but reduced mean delivery time by 4.4 min. Removing the option to wait increased cost most at this rate. At 1.5 orders/min, we detected no cost difference when we removed that option. Rolling OR-Tools used less energy per order than the learned policy but had a higher mean episode cost at each core rate.",
+   "abstract": "Offline reinforcement learning (offline RL) enables agents to learn effective decision-making policies from pre-collected RL datasets without interacting with the environment. As these datasets are costly to create and valuable in practice, auditing whether a suspect model was trained using a protected dataset has become an important problem. Existing auditing approaches primarily rely on reward score-based signals. However, we show that such auditing methods can be easily circumvented without significantly degrading the learned policy performance. In this work, we present the first systematic study of adversarial attacks against offline RL dataset auditing and introduce a strategic attack that modifies only a small fraction of high-reward transition tuples while preserving dataset utility. To conquer this attack, we propose a novel behavior-based auditing method that compares trajectory-level behavioral embeddings rather than reward distributions. Our method captures long-term state-action dependencies that are robust to the proposed attack and serve as reliable signatures of dataset usage. We evaluate both the proposed attack and our auditing method across four widely used offline RL benchmarks and seven offline RL algorithms, including modern generative model-based methods. The results show that our attack can severely compromise existing reward score-based auditing methods, while our behavior-based auditor remains robust and achieves consistently high verification accuracy.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.34804",
+   "title": "ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education",
+   "url": "https://arxiv.org/abs/2612.34804",
+   "authors": [
+    "Hyojun Ahn",
+    "Emily Jimin Roh",
+    "Hyowoon Seo",
+    "Buru Chang",
+    "Soyi Jung",
+    "Joongheon Kim"
+   ],
+   "label": "arXiv:2612.34804v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "ORACLE trains an offline reinforcement-learning controller for an agentic retrieval-augmented generation tutor and uses a Lyapunov-queue update to adjust its cost weight at deployment so that average per-query serving cost stays near an operator-set budget.",
+    "plain": "The paper looks at AI tutoring systems that look up information before answering, and how to keep their average running cost under a target the operator sets. The authors train a decision-making policy from a classroom tutor's past logs of about 1,500 undergraduates, without live trial-and-error. A feedback rule that raises or lowers a cost penalty based on how far recent queries overspend keeps five-seed average held-out cost under budgets from 500 to 1,300 units, where a version without that rule overran some budgets by about 9%.",
+    "why": "Operators of deployed AI tutors need predictable spending, and the text reports that the feedback update held budgets across a later-term, student-disjoint split where a fixed penalty did not. The work is tested on one tutoring setting and one judge model, so its reach beyond that is unclear from the text alone.",
+    "background": "- Retrieval-augmented generation (RAG): an AI answers by first searching a document store and then writing a response.\n- Agentic: the AI decides step by step whether to search, how much, and when to answer.\n- Offline reinforcement learning: learning a decision policy from logged past data instead of live interaction.\n- Implicit Q-learning: a specific offline RL method for estimating how good each action is.\n- Lagrangian cost weight: a penalty multiplier that trades off answer reward against spending.\n- Lyapunov queue: a running backlog of overspending that drives the penalty up when a budget is exceeded and down when it is not.\n- Held-out and student-disjoint split: test data the training never saw, including students absent from training.\n- GPT-4o judge: a large language model used to score answer quality as the reward signal.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Operators of agentic retrieval-augmented generation (RAG) tutors need to set an average serving-cost target per query, yet reinforcement-learning controllers for agentic RAG take no such target. We introduce ORACLE (Offline RL for Agentic RAG with Cost-aware Lyapunov control in Education), which updates a Lagrangian cost weight from overrun across queries at deployment through a Lyapunov queue. Trained offline with implicit Q-learning on a classroom tutor's logs from roughly 1,500 undergraduates, one checkpoint per seed keeps the five-seed mean held-out cost below five budgets from 500 to 1,300 units. Without the update, a matched weight-conditioned policy with a multiplier calibrated on training queries overruns 600 and 700 by 9% on a later-term, student-disjoint split, and a safety margin chosen on one shift overruns another, while the update holds both budgets. Tighter budgets are overrun where the logs rarely answer early; adding early answers lowers the lowest cost from 398 to 314 units. At 700 ORACLE needs 40% less measured serving time than the strongest cost-blind baseline, with audited completeness 1.3 points lower and 6.7 lower at 450. At 600 and 700 the GPT-4o judge used as its reward scores it 0.18 above a per-budget cost-tuned Search-R1 at lower cost.",
    "source": "arxiv"
   },
   {

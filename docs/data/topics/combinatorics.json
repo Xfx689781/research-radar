@@ -3,52 +3,48 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.30944",
-   "title": "Oddomorphing a Vortex: A Proof of the Weak Roberson Conjecture",
-   "url": "https://arxiv.org/abs/2612.30944",
+   "uid": "arxiv:2612.35498",
+   "title": "On subgraph thresholds in random Cayley sum graphs",
+   "url": "https://arxiv.org/abs/2612.35498",
    "authors": [
-    "Arnar Kristj\\'ansson",
-    "Benjamin Moore",
-    "Daniel Neuen",
-    "David E. Roberson",
-    "Tim Seppelt",
-    "Ben Young"
+    "Felix Joos",
+    "John Larkin",
+    "Let\\'icia Mattos"
    ],
-   "label": "arXiv:2612.30944v1",
+   "label": "arXiv:2612.35498v1",
    "primary_category": "math.CO",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper proves Roberson's conjecture (in the form the authors call the weak version) that homomorphism indistinguishability over every proper minor-closed graph class is strictly coarser than graph isomorphism, using oddomorphisms and the Robertson–Seymour graph minor structure theory.",
-    "plain": "The paper concerns a way of testing whether two networks (graphs) are the same by counting how many structure-preserving maps each one admits from a family of small test graphs. Roberson conjectured that, for families of graphs that exclude some fixed shape as a minor (a kind of forbidden substructure), these counts can fail to tell two non-identical graphs apart. The paper reports a proof of this conjecture, using a tool called oddomorphisms together with the deep structure theory of graph minors.",
-    "why": "The result settles a central open question in the theory of homomorphism indistinguishability, which links graph isomorphism to quantum isomorphism and logical equivalence. Its exact reach beyond the statement in the abstract is something a specialist would need to check in the full paper; the summary here is based only on the abstract.",
-    "background": "- Graph: vertices joined by edges, used to model networks or structures.\n- Graph isomorphism: two graphs are the same up to relabelling of vertices.\n- Homomorphism: a map between graphs that sends edges to edges; counting these is a way to compare graphs.\n- Homomorphism indistinguishability: two graphs give identical counts for every test graph in a chosen family.\n- Lovász (1967): counts over all graphs determine a graph up to isomorphism.\n- Minor: a graph obtained from another by deleting, contracting edges, or removing vertices. A minor-closed class excludes some fixed graph as a minor.\n- Robertson–Seymour theory: a large body of structure results for graphs excluding a minor.\n- Oddomorphism: a tool from Roberson's work, a variant of homomorphism used to build indistinguishable pairs (details not in the text provided).",
+    "one_liner": "The paper studies subgraph thresholds in random Cayley sum graphs over prime cyclic groups, showing they match binomial random graphs for cliques and cycles but differ for complete bipartite graphs K_{s,t}, using a linear-algebra rank method.",
+    "plain": "The paper asks how well a random graph built from a random set of numbers behaves like a standard random graph, a question Ben Green raised in 2005. A graph is built on the integers modulo a prime, joining two points when their sum lands in a randomly chosen set. The authors find that for small cliques and for cycles, the point where such subgraphs first appear matches the usual random graph, while for complete bipartite graphs the point differs.",
+    "why": "It addresses a specific open question about how far a structured random model can imitate the standard random graph, which is a central object in combinatorics. The authors say the bipartite difference is surprising, and the linear-algebra counting method may be useful beyond this setting; the text does not say more about wider impact.",
+    "background": "- A graph is a set of points (vertices) joined by edges.\n- A random graph G(n,p): each pair of vertices is joined independently with probability p.\n- A subgraph threshold: the edge probability p at which a fixed small pattern (clique K_k, cycle C_l, or complete bipartite K_{s,t}) typically first appears.\n- Cayley sum graph over Z_n (integers mod a prime n): vertices are residues, and x and y are joined when x+y lies in a fixed set S.\n- Sumset: the set of all sums x+y with x, y in given sets; rank of a matrix over a field is the number of independent rows, used here to bound how many sum collisions can occur.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Two graphs $G$ and $H$ are homomorphism indistinguishable over a graph class $\\mathcal{F}$ if $G$ and $H$ admit the same number of homomorphisms from every graph $F \\in \\mathcal{F}$. A classical result by Lov\\'asz (1967) shows that two graphs $G$ and $H$ are isomorphic if and only if they are homomorphism indistinguishable over all graphs. More recently, characterisations of quantum isomorphism and logical equivalences as homomorphism indistinguishability relations over natural graph classes have motivated building a theory of homomorphism indistinguishability. A cornerstone of this theory is a conjecture of Roberson asserting that homomorphism indistinguishability over every proper minor-closed graph class is a relation strictly coarser than graph isomorphism. We prove this conjecture using Roberson's oddomorphisms and the graph minor structure theory of Robertson--Seymour.",
+   "abstract": "For $n \\geq 3$ prime and $S \\subseteq \\mathbb{Z}_n$, the Cayley sum graph $\\Gamma_S$ has vertex set $\\mathbb{Z}_n$, with two distinct vertices $x,y$ adjacent if and only if $x+y \\in S$. In 2005, Green asked the following question: to what extent does choosing a $p$-random subset $S \\subseteq \\mathbb{Z}_n$ and forming $\\Gamma_S$ simulate the selection of a binomial random graph on $n$ vertices? Motivated by this problem, we show that in the random Cayley sum graph $\\Gamma_p$, the thresholds for containing $K_k$ and $C_\\ell$ coincide with those in $G_{n,p}$ for all $3 \\le k = o(\\log n)$ and $5 \\le \\ell \\le n/15$. For cycles, this follows from a deterministic statement: if $n$ is sufficiently large, then $\\Gamma_S$ contains $C_\\ell$ for every such $\\ell$ and every 4-set $S$. In contrast, and perhaps surprisingly, the thresholds differ for $K_{s,t}$ whenever $2 \\le s \\le t \\le e^{O(s)}$ and $st =o(\\log n)$. Inspired by the work of Green, our main tool is a linear-algebraic method for counting sets and pairs of sets with small restricted sumsets, based on rank bounds for matrices which encode sumset collisions.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.29991",
-   "title": "The $k$-metric dimension of joins and lexicographic products of graphs",
-   "url": "https://arxiv.org/abs/2612.29991",
+   "uid": "arxiv:2612.32990",
+   "title": "Sharp bounds on the strong clique number of graphs with excluded minors",
+   "url": "https://arxiv.org/abs/2612.32990",
    "authors": [
-    "Murad ul Islam Khan",
-    "Sakander Hayat",
-    "Ghulam Haidar"
+    "Jian Lu",
+    "Xiang-Feng Pan"
    ],
-   "label": "arXiv:2612.29991v1",
+   "label": "arXiv:2612.32990v1",
    "primary_category": "math.CO",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper determines the k-metric dimension of joins and lexicographic products of graphs for every k, via tables of least adjacency-generator sizes computed along the modular decomposition, and tests a conjecture of Estrada-Moreno, Ramírez-Cruz and Rodríguez-Velázquez on joins with a single vertex.",
-    "plain": "The paper studies how few \"landmark\" vertices are needed in a network so that every pair of vertices can be told apart, with the twist that each pair must be distinguished at least k times. It gives exact formulas for two ways of combining graphs (joins and lexicographic products), and reports that its method computed 315 exact values on random graphs with up to 6400 vertices in under 45 seconds. The same values were hard for two general-purpose integer programming solvers at 800 vertices, where one ran out of memory and the other proved only 15 of 35 values.",
-    "why": "Metric dimension problems come up in network localisation and in designing robust location schemes, so exact results for structured graph combinations are useful. The text also reports that a conjecture about joins holds for k up to three and fails for larger k, and gives how far the adjacency dimension can grow after joining a vertex; I cannot judge from the text how these results connect to applications beyond combinatorics.",
-    "background": "- Graph: vertices joined by edges; a \"join\" connects every vertex of one graph to every vertex of another, and a \"lexicographic product\" substitutes a copy of one graph into each vertex of another.\n- Metric dimension: the smallest set of landmark vertices whose distances to each vertex give unique codes.\n- k-metric dimension: the same idea, but every pair of vertices must be distinguished by at least k landmarks.\n- Modular decomposition: a way of breaking a graph into nested blocks of vertices that behave alike with respect to outside vertices.\n- Integer programming solver: general software for exact optimisation, used here as a benchmark.\n- Modular width: a measure of how simple a graph's modular decomposition is.",
+    "one_liner": "The paper shows that a known upper bound on the strong clique number of K_k-minor-free graphs with maximum degree Δ is attained for k ≥ 5 and large Δ, and gives a sharp bound with an explicit constant for K_{s,t}-minor-free graphs, with consequences for strong chromatic index of weakly chordal graphs.",
+    "plain": "The paper studies how large a \"strong clique\" can be in a network (a graph of nodes joined by links) that avoids certain fixed small patterns, called excluded minors, and where no node has more than Δ links. Earlier work gave an upper limit and an example that came close; this paper shows that the example is actually as large as possible in the stated cases, and pins down the exact limit for another family of forbidden patterns. The results also carry over to a measure of how many colours are needed to schedule links so that conflicting links get different colours.",
+    "why": "Sharp bounds close the gap between a proven upper limit and a matching construction, so the question is settled rather than left open. The link to scheduling (strong chromatic index) gives it practical relevance in combinatorial optimisation, though the text does not describe applications beyond this.",
+    "background": "- Graph: nodes connected by edges (links).\n- Maximum degree Δ: the largest number of edges meeting at any single node.\n- Clique: a set of items that are all mutually connected; here a \"strong clique\" is a set of edges where any two are either touching or joined by a further edge.\n- Minor: a smaller graph obtained by deleting, shrinking edges, or removing nodes; a K_k-minor-free graph contains no K_k in that sense. Excluding minors means forbidding those small structures.\n- Strong chromatic index: the fewest colours needed to colour edges so that edges in a strong clique (or nearby conflicting edges) get different colours.\n- Weakly chordal graph: a graph with no long induced holes or antiholes of a certain kind.\n- Sharp bound: an upper limit that cannot be improved, shown by a matching example.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "The $k$-metric dimension of a connected graph is the least number of vertices distinguishing every two vertices at least $k$ times. We determine it for joins and lexicographic products over connected base graphs of order at least two, for every $k$ and arbitrary, possibly trivial or disconnected, factors. Each factor enters through a table of least sizes of adjacency generators with prescribed domination of the factor and its complement, computable along the modular decomposition. On random graphs with up to 6400 vertices of modular width at most six, for $k$ at most three, our algorithm computed all 315 finite values exactly within 45 seconds, whereas at 800 vertices two integer programming solvers, under the same time and memory limits, proved fewer than half of them (HiGHS ran out of memory on all graphs of that size; CP-SAT proved 15 of the 35 values). A conjecture of Estrada-Moreno, Ram\\'{\\i}rez-Cruz and Rodr\\'{\\i}guez-Vel\\'azquez on joins with a single vertex holds for $k$ at most three and fails for every larger $k$, where, for graphs whose join with a vertex has a $k$-adjacency generator, we determine up to constant factors how far the $k$-adjacency dimension of the join can exceed that of the graph.",
+   "abstract": "A strong clique in a graph is a set of edges such that any two share an endpoint or have endpoints joined by an edge. Cames van Batenburg et~al.\\ (\\emph{J. Graph Theory}, 2022) proved that every \\(K_k\\)-minor-free simple graph of maximum degree \\(\\Delta\\) has strong clique number at most \\((k-1)(\\Delta+1)\\) and constructed examples with strong clique number \\((k-1)\\Delta-(k-2)\\). We show that their construction is extremal for \\(k\\ge5\\) and sufficiently large \\(\\Delta\\). In addition, for \\(K_{s,t}\\)-minor-free simple graphs with \\(2\\le s\\le t\\) and sufficiently large \\(\\Delta\\), we prove a sharp upper bound of the form \\((s+t-1)\\Delta-c_{s,t}\\) on the strong clique number and determine \\(c_{s,t}\\) explicitly. These results yield sharp bounds on the strong chromatic index of weakly chordal graphs with the same excluded minors.",
    "source": "arxiv"
   },
   {

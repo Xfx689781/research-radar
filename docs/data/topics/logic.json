@@ -3,46 +3,46 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.30458",
-   "title": "Resolution of Yates's Problem: minimal degrees without strong minimal covers",
-   "url": "https://arxiv.org/abs/2612.30458",
+   "uid": "arxiv:2612.32970",
+   "title": "Modal Logics for Covering Systems in Rough Set Theory",
+   "url": "https://arxiv.org/abs/2612.32970",
    "authors": [
-    "Keshav Srinivasan"
+    "Md. Aquil Khan"
    ],
-   "label": "arXiv:2612.30458v1",
+   "label": "arXiv:2612.32970v1",
    "primary_category": "math.LO",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper answers Yates's Problem negatively by constructing a hyperimmune-free minimal Turing degree with the cupping property, so it has no strong minimal cover, and gives a Lean formalization of the proof.",
-    "plain": "This is about a long-standing question in computability theory, the study of what can and cannot be computed. The question, known as Yates's Problem, asks whether every \"minimal\" level of computational difficulty has a matching \"strong minimal cover\" one step above it. The authors show the answer is no, by building a specific example, and they also state that the full proof has been checked by computer in the Lean proof assistant.",
-    "why": "Yates's Problem is described in the text as one of the oldest open problems in its area, so settling it is a notable result within computability theory. The machine-checked Lean formalization, which the text says uses no extra axioms, is a further point of interest for anyone interested in verified mathematics; the text does not discuss wider applications.",
-    "background": "- Turing degree: a measure of how hard a set of numbers is to compute, where two sets are equivalent if each computes the other.\n- Minimal degree: a nonzero difficulty level with nothing strictly between it and zero.\n- Cover and strong minimal cover: a higher level b covers a if nothing lies strictly between them; a strong minimal cover is a special, stronger version of this.\n- Cupping property: a level can be \"cupped\" up to a higher target by combining it with some other level.\n- Hyperimmune-free: a technical restriction on how fast a set can grow relative to computable functions.\n- Perfect tree and paths: a branching structure of infinite sequences; each infinite path encodes a set.\n- Lean: a proof assistant, a program that checks mathematical proofs mechanically.",
+    "one_liner": "The paper gives sound and strongly complete Hilbert-style axiomatizations, with finite-model property and decidability, for five modal logics that model covering systems from rough set theory, using bounded morphisms and Kripke-style semantics.",
+    "plain": "The paper studies formal logics for reasoning about \"covering\" systems, a way of grouping items into overlapping sets that is used in rough set theory, a branch of mathematics for handling vague or incomplete information. The authors write down rule sets (axioms) for five such logics and prove that these rules capture exactly what is true under the intended meaning. They also show that each logic can be checked by a finite procedure.",
+    "why": "The work extends the toolkit of modal logic to nonnormal cases, which are systems that do not satisfy the standard closure rules, and shows how relational models and bounded morphisms can handle them. Its direct significance lies mainly for researchers in logic and rough set theory; the text does not claim wider applications.",
+    "background": "- Modal logic: logic of \"necessarily\" and \"possibly,\" read over a set of possible worlds.\n- Kripke models: worlds plus an accessibility relation that gives meaning to modal statements.\n- Rough set theory: approximating sets using indistinguishability; covering systems generalize partitions into overlapping blocks.\n- Hilbert-style deductive system: a set of axioms and inference rules from which theorems are derived.\n- Soundness and strong completeness: the rules prove exactly the valid formulas, including from premise sets.\n- Finite-model property and decidability: any non-theorem has a small counterexample model, so a mechanical check exists.\n- Normal vs. nonnormal modal logics: nonnormal ones drop some standard closure properties; the paper relates them to normal systems KTB, S4, KDB, and S5.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Yates's Problem, one of the oldest open problems in computability theory, asks whether every minimal Turing degree has a strong minimal cover. We answer Yates's Problem negatively, by constructing a hyperimmune-free minimal Turing degree $\\mathbf{a}$ with the cupping property. In particular, $\\mathbf{a}$ has no strong minimal cover. The construction produces a set $A$ of degree $\\mathbf{a}$ and an $A$-computable perfect tree on which the paths comparable with $A$ are precisely the paths of degree $\\mathbf{a}$. Any two distinct paths together compute $A$. The main step is to arrange that a new truth-table choice of directions codes $A$ along the resulting path, while preserving the ability to diagonalize on the other paths. For any prescribed $\\mathbf{d}\\geq\\mathbf{0}''$ we can arrange $\\mathbf{a}''=\\mathbf{a}\\vee\\mathbf{0}''=\\mathbf{d}$. We give an end-to-end formalization of this proof in Lean with no extra axioms.",
+   "abstract": "We investigate modal logics for five covering systems in rough set theory, comprising two dual and three nondual systems. We obtain sound and strongly complete Hilbert-style deductive systems using bounded morphic representations, auxiliary Kripke models, and canonical covering constructions. Three of these systems use finitely many axiom schemes, while the other two use infinite families of schemes. Four logics admit alternative deductive characterizations via translations into the normal modal systems KTB, S4, and KDB. We also give an equivalent axiomatization of one logic using theoremhood in $\\mathrm{S5}$. All five logics have the finite-model property and are decidable. The results illustrate how relational representations and bounded morphisms can be employed in the study of nonnormal modal logics.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.31200",
-   "title": "A characterization of quantum logics admitting simultaneous extensions of states",
-   "url": "https://arxiv.org/abs/2612.31200",
+   "uid": "arxiv:2612.35402",
+   "title": "The existence of Michael spaces is independent of ZFC",
+   "url": "https://arxiv.org/abs/2612.35402",
    "authors": [
-    "Dominika Bure\\v{s}ov\\'a",
-    "Jan \\v{S}evic"
+    "Gabriel Fernandes",
+    "Renan Maneli Mezabarba"
    ],
-   "label": "arXiv:2612.31200v1",
-   "primary_category": "quant-ph",
+   "label": "arXiv:2612.35402v1",
+   "primary_category": "math.GN",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper shows that, for an orthomodular poset (quantum logic), every well-conditioned pair of states on two Boolean subalgebras extends simultaneously to a state on the whole logic exactly when the logic is 0–1 distinguishing, settling a conjecture from the authors' earlier work.",
-    "plain": "The paper studies when two partial \"probability\" assignments, each defined on a different piece of a quantum-style logic, can be combined into one assignment on the whole logic. It gives an exact condition: this is always possible (for pairs that are compatible in a stated sense) precisely when the logic can tell any two non-nested statements apart using some state. The authors prove this in full, extending earlier results that only covered logics with enough two-valued states.",
-    "why": "Extending states is a basic question about what quantum probabilities can be consistently assembled from partial information, so a clean iff characterization is of interest to researchers in quantum logic and foundations. The text also says the finite case reduces to a classical result from graph theory (Gale's supply–demand theorem), and it gives a new proof of a classical Boolean measure result; beyond that, the text does not say what further applications are expected.",
-    "background": "- Quantum logic (orthomodular poset): a generalization of classical logic in which not every pair of propositions is compatible, as in quantum mechanics.\n- Boolean subalgebra: a piece of the logic that behaves like ordinary classical logic.\n- State: an assignment of probabilities to the propositions of the logic, respecting its structure.\n- Extension: a state on the whole logic that agrees with a given state on a smaller piece.\n- Well-conditioned pair: the two partial states do not contradict each other on any proposition comparable across the two pieces.\n- Two-valued (set-representable) states: states that give only 0 or 1, the classical case.\n- Gale's supply–demand theorem / Hall's condition: a classical combinatorial result on when a bipartite graph can be matched or supplied, used here as a tool.\n- Compactness: a limiting argument that extends a finite-case result to infinite logics.",
+    "one_liner": "The paper shows, via a consistency result using countable support iterations of proper forcings with the Laver property, that the existence of a Michael space (a topological space whose product with the irrationals is not normal) is independent of ZFC, settling Michael's problem.",
+    "plain": "This paper is about a long-open question in topology: whether a certain kind of space, called a Michael space, exists. The authors show the answer cannot be settled by the standard axioms of set theory alone, so it depends on which additional assumptions one adopts. They do this by building a specific mathematical model of the set-theoretic universe in which the irrationals behave in a particular way.",
+    "why": "Settling a named problem that had stayed open is a notable result on its own, and it shows that some questions about basic topological spaces go beyond what the usual axioms can decide. The text does not say what wider consequences the result has, so beyond that point I am not sure.",
+    "background": "- Topology: a space is a set with a notion of nearness; \"Lindelöf\" and \"Menger\" are covering properties (every open cover has a countable or suitably small subcover).\n- The irrationals: real numbers that are not fractions, with their usual topology.\n- Product of spaces: pairing each point of one space with each point of another.\n- ZFC: the standard axioms of set theory; \"independent of ZFC\" means neither the statement nor its negation can be proved from them.\n- CH (continuum hypothesis): the claim that there is no set size strictly between the countable and the real numbers.\n- Forcing: a technique for building new models of set theory by adding objects to an existing one; \"proper\" and \"Laver property\" are technical constraints that keep the construction controlled.\n- Cardinal invariants (b, d, c): measures of the size of the real line in terms of growth and covering behavior of functions.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Let $L$ be a quantum logic (an orthomodular poset), let $A$ and $B$ be Boolean subalgebras of $L$, and let $s_1$ and $s_2$ be states on $A$ and $B$, respectively. A state $s$ on $L$ extending both $s_1$ and $s_2$ can only exist if the pair $s_1,s_2$ is \\emph{well conditioned}, i.e.\\ $s_1(a)\\le s_2(b)$ whenever $a\\in A$, $b\\in B$ and $a\\le b$. We prove that every well-conditioned pair of states admits a simultaneous extension over $L$ if and only if $L$ is \\emph{$0$--$1$ distinguishing}, that is, for any $u,v\\in L$ with $u\\not\\le v$ there is a state $s$ on $L$ with $s(u)=1$ and $s(v)=0$. This settles a conjecture from our earlier work, where the sufficiency was established only for logics with a rich supply of two-valued states (equivalently, for set-representable logics). The proof reduces the finite case to Gale's supply--demand theorem for bipartite graphs, in which Hall's condition turns out to be exactly the well-conditioning, and passes to the general case by compactness of the state space. As a by-product we obtain a new proof of the classical Boolean result on simultaneous extensions of finitely additive measures.",
+   "abstract": "We prove that the existence of a Michael space is independent of $\\mathsf{ZFC}$, settling Michael's problem. Starting from $\\mathsf{CH}$, we construct a cardinal-preserving forcing extension in which $\\mathfrak{b}=\\mathfrak{d}=\\mathfrak{c}=\\aleph_2$ and the product of any Lindel\\\"of space with the irrationals is Lindel\\\"of. In particular, the irrationals are productively Lindel\\\"of but not Menger. We use a countable support iteration of two proper forcings with the Laver property. From a putative counterexample we extract a sequence of reals and consider an initial segment in an intermediate model. The choice of forcing depends on whether one real in that model bounds each term of this initial segment on infinitely many prescribed finite intervals.",
    "source": "arxiv"
   },
   {

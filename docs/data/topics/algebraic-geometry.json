@@ -3,45 +3,45 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.31087",
-   "title": "On some non-basic moduli spaces of $p$-adic Shtukas",
-   "url": "https://arxiv.org/abs/2612.31087",
+   "uid": "arxiv:2612.33188",
+   "title": "Moduli spaces of semistable sheaves on primitive symplectic surfaces",
+   "url": "https://arxiv.org/abs/2612.33188",
    "authors": [
-    "Junwei Wu"
+    "Filippo Papallo"
    ],
-   "label": "arXiv:2612.31087v1",
+   "label": "arXiv:2612.33188v1",
    "primary_category": "math.AG",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper studies non-basic Newton strata in the B_dR-affine Grassmannian of p-adic Shtukas under a Hodge-Newton decomposability condition, showing they are parabolic inductions and using this to prove a Shtuka analogue of Boyer's trick that removes a minuscule hypothesis from two earlier theorems.</one_liner>\n<parameter name=\"plain\">This is a specialist paper about a family of geometric spaces that classify certain objects built from p-adic numbers (number systems that extend the rationals in a different way from the usual real numbers). The authors look at one slice of these spaces, sorted by a \"stratum\" label, and show that under a particular structural condition the slice can be built from a smaller known piece in a standard way. They use this to drop a technical restriction (called \"minuscule\") from two previously published theorems.</plain>\n<why>The text presents this as a technical extension: it removes an extra assumption from two existing results, which makes those results more general. The text does not say how far the results reach beyond these cases, so any wider significance is unclear from the abstract alone.</why>\n<background>- p-adic numbers: an alternative way of completing the rational numbers, used widely in number theory.\n- Affine Grassmannian: a geometric space parametrizing lattices or modifications of a fixed structure, central to modern arithmetic geometry.\n- Shtukas (p-adic Shtukas): geometric objects over function-field-like settings, used to study Langlands-type correspondences.\n- Newton stratum: a partition of a moduli space by a discrete invariant (\"Newton polygon\") that measures how a structure behaves p-adically.\n- Basic vs non-basic: \"basic\" strata are the generic-type, simplest pieces; non-basic ones are the more special, lower-dimensional pieces.\n- Hodge-Newton decomposable: a combinatorial condition that lets the problem split into smaller pieces.\n- Parabolic induction: a standard construction that builds representations or spaces for a group from those of a smaller subgroup (Levi factor).\n- Minuscule condition: a restriction on the weights of the cocharacter involved, which simplifies many arguments.</background>\n<difficulty>research-level</difficulty>\n</invoke>",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": true
-   },
-   "abstract": "For $[b], [b'] \\in B(G)$, we study the non-empty Newton stratum $\\Gr_{G,\\le \\mu,b}^{[b']}$ in the $\\Bpdr$-affine Grassmannian under the Hodge-Newton decomposable condition. We show that this non-basic Newton stratum $\\Gr_{G,\\le \\mu,b}^{[b']}$ is a parabolic induction. From this, we can show a Shtuka analogue of Boyer's trick. As an application, we remove the minuscule condition in \\cite[Theorem 1.1]{Ham} and \\cite[Theorem 4.13]{HI}.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.30907",
-   "title": "Tangent Structures in $C^\\infty$-Algebraic Geometry",
-   "url": "https://arxiv.org/abs/2612.30907",
-   "authors": [
-    "Ivan Reid"
-   ],
-   "label": "arXiv:2612.30907v1",
-   "primary_category": "math.DG",
-   "date": "2026-12-22",
-   "summary": {
-    "one_liner": "The paper shows that the category of C^∞-rings, its opposite, and affine C^∞-schemes carry tangent category structures, representable by R[ε] and Spec R[ε], and compares the resulting tangent bundles with the usual manifold tangent bundle and the Moerdijk–Reyes tangent locus.",
-    "plain": "The paper studies a generalized version of \"smooth geometry,\" where spaces are described by the smooth functions on them rather than by points alone. It asks whether these generalized spaces can carry a notion of tangent directions, the way ordinary smooth manifolds do. The authors show that they can, and they check how this notion matches the familiar tangent bundle of a manifold. They also work out tangent structures for some spaces that are not manifolds.",
-    "why": "Tangent structures give a formal, axiomatic way to talk about derivatives and tangent bundles in settings beyond ordinary manifolds, which may matter for differential geometry and for the foundations of smooth spaces. The text does not say what further applications this will have, so the wider significance is unclear from the abstract alone.",
-    "background": "- Smooth manifold: a space that locally looks like flat Euclidean space, where smooth functions and derivatives make sense.\n- Tangent bundle: the collection of all tangent vectors to a space, attached to each point.\n- Category: a collection of objects and structure-preserving maps between them; a category-theory framework studies such collections abstractly.\n- Tangent category: an axiomatic category-theory setting that encodes a tangent bundle functor and its properties.\n- Ring of functions: C^∞-rings are algebraic objects abstracting rings of smooth real-valued functions; affine C^∞-schemes are the corresponding geometric spaces.\n- Dual numbers R[ε]: the ring of a + bε with ε² = 0, used to model first-order infinitesimals (tangent vectors).\n- Representable: the tangent functor is given by maps out of a fixed \"infinitesimal\" object.",
+    "one_liner": "The paper shows that, under numerical conditions, moduli spaces of Gieseker semistable sheaves on a projective primitive symplectic surface (a K3 surface with configurations of (-2)-curves contracted) have normalisations that are primitive symplectic varieties, proved by comparing them with moduli spaces of twisted semistable perverse coherent sheaves on the minimal resolution K3 surface.",
+    "plain": "The paper studies families of geometric objects, called sheaves, that are built on a special kind of surface: a smooth-ish surface obtained from a K3 surface by squeezing certain patterns of curves down to points. These families form spaces that can be described as \"moduli spaces.\" The authors show that, when certain counting conditions hold, the cleaned-up versions of these spaces have the same kind of structure as hyperkähler manifolds, which are a central type of shape in geometry, even though they are singular.",
+    "why": "Hyperkähler-type spaces are a major object of study in algebraic and complex geometry, and extending their theory to singular versions is a natural step in understanding them. The method works by relating the singular spaces to smooth ones on the resolving K3 surface, which is a useful bridge; the wider consequences for the field are not stated in the text, so I cannot say more about them.",
+    "background": "- K3 surface: a special smooth complex surface with trivial canonical bundle, the basic building block here.\n- (-2)-curves: smooth rational curves with self-intersection -2 on a surface; contracting them produces singularities.\n- Primitive symplectic variety (PSV): a singular analogue of a hyperkähler manifold, which is a compact space with a nondegenerate holomorphic 2-form.\n- Sheaf: a algebraic object generalising a vector bundle; moduli space: a space parametrising such objects up to isomorphism.\n- Gieseker semistability: a stability condition that selects well-behaved sheaves, giving a compact moduli space.\n- Minimal resolution: a smooth surface mapping onto the singular one, replacing singular points with curves.\n- Perverse coherent sheaves: a generalisation of sheaves that allows the comparison across the resolution.\n- K3^[n]-type: the deformation type of Hilbert schemes of n points on a K3 surface, a standard model for hyperkähler manifolds.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We show that the category of $C^\\infty$-rings, the opposite of the category of $C^\\infty$-rings, and the category of affine $C^\\infty$-schemes are tangent categories. The tangent structures on the latter two categories are representable, with infinitesimal objects $\\mathbb{R}[\\epsilon]$ and $\\mathrm{Spec}\\,\\mathbb{R}[\\epsilon]$ respectively. We also compare the resulting tangent bundle functors to the manifold tangent bundle and the tangent locus of Moerdijk and Reyes, and compute some examples of spaces that are not manifolds.",
+   "abstract": "A primitive symplectic surface is a compact surface $\\Sigma$ obtained from a K3 surface $S$ by contracting finitely many configurations of $(-2)$-curves. In this paper, we study moduli spaces of Gieseker semistable sheaves on a projective such $\\Sigma$ and show that, under suitable numerical conditions, their normalisations are primitive symplectic varieties (PSVs), i.e. the singular analogues of hyperk\\\"ahler manifolds. The main idea of the proof is to compare various moduli spaces via the minimal resolution $\\pi : S\\to\\Sigma$: indeed, each such normalisation is the contraction of a moduli space of twisted semistable perverse coherent sheaves on $S$, which is a hyperk\\\"ahler manifold of $\\mathrm{K3}^{[n]}$-type.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.32434",
+   "title": "Linear Optimization Degrees of Varieties",
+   "url": "https://arxiv.org/abs/2612.32434",
+   "authors": [
+    "Madeleine Goertz"
+   ],
+   "label": "arXiv:2612.32434v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper determines the algebraic degree of linear optimization over linear sections of real algebraic varieties, bounds it by polar degrees of the projective closure, and gives an exact formula for sectional LO degrees of Segre-Veronese varieties.",
+    "plain": "The paper studies how many complex solutions are generally needed to find the best point on a shape defined by polynomial equations when we only look at a flat slice of it and optimize a linear function. It shows that this count is bounded above by a related quantity called the polar degree, and that the gap between the two can be large for a family of shapes called Segre-Veronese varieties. For those shapes the authors give an exact formula.",
+    "why": "The text links the counting results to the algebraic complexity of computing the Wasserstein distance to independence models in statistics, which gives a concrete application. The stated bounds are new results from the paper, but the text does not say how large the practical impact is.",
+    "background": "- Algebraic variety: the solution set of polynomial equations, a geometric shape.\n- Linear section: the intersection of such a shape with a flat subspace (a linear slice).\n- Linear optimization (LO) degree: a count of the critical points of a linear function on the shape, measuring how hard the optimization is algebraically.\n- Polar degrees: standard geometric invariants of a projective variety used as upper bounds.\n- Segre-Veronese varieties: a standard family of algebraic varieties built from products of projective spaces and polynomial powers.\n- Wasserstein distance: a way to measure how far apart two probability distributions are; independence models are statistical models where variables are unrelated.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We determine the algebraic degree of linear optimization over linear sections of a real algebraic variety. These degrees are bounded above by the polar degrees of the projective closure. The gap can be large, as shown by our analysis for Segre-Veronese varieties. We derive an exact formula for the sectional LO degrees of arbitrary Segre-Veronese varieties. This yields new bounds for the algebraic complexity of computing the Wasserstein distance to independence models in statistics.",
    "source": "arxiv"
   },
   {

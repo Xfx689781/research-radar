@@ -3,54 +3,50 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.30351",
-   "title": "A self-consistent multispecies generalisation of the Richards and Gompertz models",
-   "url": "https://arxiv.org/abs/2612.30351",
+   "uid": "arxiv:2612.33516",
+   "title": "Teaching Large Language Models Spatial Intercellular Regulatory Relationships",
+   "url": "https://arxiv.org/abs/2612.33516",
    "authors": [
-    "C. P. Stickels",
-    "C. P. Chong",
-    "P. M. De Silva",
-    "C. E. Overton",
-    "K. Pattni",
-    "K. S. Baker",
-    "K. J. Sharkey"
+    "Xiao Xiao",
+    "Shiyang Zhang",
+    "Sizhuang He",
+    "Jiashu He",
+    "Marissa Mao"
    ],
-   "label": "arXiv:2612.30351v1",
-   "primary_category": "q-bio.PE",
+   "label": "arXiv:2612.33516v1",
+   "primary_category": "q-bio.GN",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper derives a multispecies extension of the Richards growth law, using a self-consistency constraint on interacting-species models, and shows the Gompertz law as a limiting case, tested on two competing E. coli strains.",
-    "plain": "Population models describe how groups of organisms grow and compete for resources. This paper argues that a basic consistency requirement limits which multi-species growth models are valid, and uses that requirement to build a competition model from two classic single-species growth curves, the Richards and Gompertz laws. The authors report that the model describes and predicts the growth of two E. coli strains grown together in the same culture.",
-    "why": "Many ecology models are assumed to be general, but the paper claims a self-consistency condition restricts them, which matters for how such models are built. The authors suggest the model may be more precise than the widely used Lotka-Volterra competition equations, though the text gives only a brief statement of this and I cannot judge the size of the improvement from the abstract alone.",
-    "background": "- Growth laws: equations describing how a population rises toward a maximum size (carrying capacity) over time.\n- Richards law: a flexible S-shaped growth curve with an extra shape parameter; Gompertz law: a special, asymmetric S-shaped curve that can be recovered as a limiting case.\n- Lotka-Volterra equations: the standard simple model of species competing or predating on each other.\n- Self-consistency condition: a requirement that the model stays logically coherent when extended to several species, here treated as restricting the allowed equations.\n- E. coli strains grown together serve as a lab test system for competition between species.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "It has often been assumed that mathematical models of interacting species can be very general. However, a relatively under-appreciated self-consistency condition must be satisfied which significantly constrains the possible ecological dynamics. Here, we apply this condition to construct the only feasible multispecies generalisation of the Richards growth law and also to obtain a multispecies generalisation of the classic Gompertz growth law as a limiting case. We illustrate our model's effectiveness in describing and predicting the observed dynamics of two strains of Escherichia coli growing simultaneously. We expect that this Richards/Gompertz competition model will be valuable when greater precision than Lotka-Volterra is required.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.29490",
-   "title": "Prevalence of rhythmic brain oscillations in EEG dynamics",
-   "url": "https://arxiv.org/abs/2612.29490",
-   "authors": [
-    "Max Potratzki",
-    "Manuel Adams",
-    "Timo Br\\\"ohl",
-    "Klaus Lehnertz"
-   ],
-   "label": "arXiv:2612.29490v1",
-   "primary_category": "q-bio.NC",
-   "date": "2026-12-22",
-   "summary": {
-    "one_liner": "Using a recently proposed metric called circulance on multi-day EEG recordings from nine subjects, the paper estimates how often periodic or quasiperiodic (rhythmic) oscillations occur across brain sites over extended periods.",
-    "plain": "Brain recordings from EEG caps are often studied for their rhythmic waves, but most of the signal may be irregular rather than rhythmic. This paper asks how often rhythmic activity actually appears, using continuous recordings lasting days from nine people, some with and some without nervous system disorders. The authors report that sustained rhythmic activity shows up mainly over bilateral temporo-parieto-occipital regions (the sides of the head behind the ears and toward the back), but only in a few percent of the recording time.",
-    "why": "It challenges the common assumption that brain rhythms are the main feature of EEG, which matters for how EEG findings linked to health conditions are interpreted. The text does not show how the result generalizes beyond these nine subjects, so its broader significance is uncertain.",
-    "background": "- EEG (electroencephalography): recording electrical activity of the brain through electrodes on the scalp.\n- Oscillation: a signal that repeats at a regular rhythm, such as a wave cycling at a set frequency.\n- Quasiperiodic: nearly repeating, with a rhythm that drifts or is not perfectly fixed.\n- Non-oscillatory activity: irregular signal without a stable repeating rhythm.\n- Circulance: a metric from the authors' earlier work that places a time series on a scale from perfectly periodic to fully random.\n- Time series: a sequence of measurements taken over time.",
+    "one_liner": "CS2 is a large language model, post-trained on imaging-based spatial transcriptomics data from 412 human tissue sections, that predicts whether a target gene is up- or downregulated in a cell based on the gene expression, location, and cell type of its neighbors, and is evaluated zero-shot on unseen organs, genes, and cell types.",
+    "plain": "Cells in a tissue are shaped by their neighbors, and this paper asks whether a language model can learn those neighbor-to-cell influences from tissue maps. The authors turn each cell's surroundings into a set of text sentences describing nearby cells, then train the model to say whether a gene in a cell is turned up or down compared with normal for that cell type. On held-out data from organs, genes, and cell types the model had not seen, it made these predictions without further tuning, according to the text.",
+    "why": "If the approach holds up, it could offer a general tool for studying how a cell's neighborhood affects its gene activity across tissues, which matters for understanding development and disease. The text does not report accuracy figures or comparisons with existing methods in the excerpt, so the strength of the gains is unclear from this summary alone.",
+    "background": "- Spatial transcriptomics: a method that measures which genes are active in each cell while keeping track of where the cell sits in the tissue.\n- Imaging-based spatial transcriptomics: a version that reads gene activity using microscope imaging, yielding very large numbers of cells.\n- Gene expression: how strongly a gene is switched on in a cell, often used as a readout of cell state.\n- Niche: the local neighborhood of nearby cells that can influence a given cell.\n- Large language model (LLM): a neural network trained on text that here is adapted (\"post-trained\") to read and answer questions about cell data written as sentences.\n- Zero-shot: making predictions on new data without any additional training on that data.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Oscillatory brain dynamics has been studied extensively for a century using electroencephalography, and spatial and temporal characteristics of oscillations have been linked to a variety of physiological and pathophysiological conditions. The underlying recordings are either ongoing electroencephalograms (EEGs) usually of short duration (seconds to minutes) or are obtained during perturbation experiments such as evoked or event-related activities. With modern acquisition systems that allow continuous recordings over days to weeks and beyond, there is an increasing research focus into non-oscillatory brain dynamics, which possibly constitutes the major part of EEG recordings. We aim at adding to the current discussion about the relevance of oscillatory and non-oscillatory brain dynamics and investigated the frequency with which periodic or quasiperiodic oscillatory brain dynamics occurs at which brain site over extended periods of time. To this end, we use our recently proposed metric circulance that sensitively and robustly positions time series along a continuous spectrum from periodicity to randomness. Investigating multi-day EEG recordings from nine subjects with and without disorders of the central nervous system, we observe sustained oscillatory brain dynamics predominantly over bilateral temporo-parieto-occipital brain regions, however, with an overall frequency of only a few percent. The sparseness of sustained periodic or quasiperiodic brain dynamics calls for reconsidering its claimed relevance.",
+   "abstract": "Cells within multicellular tissues reside in spatially organized microenvironments, where intercellular interactions shape gene expression and cellular functions. Deciphering cell state-niche relationships is therefore fundamental to understanding the regulatory networks governing tissue development, homeostasis, and disease. However, existing methods typically require dataset-specific training and are architecturally constrained in their ability to generalize to unseen cell types and genes, leaving the transferability of these relationships across gene panels, cell types, and tissues largely unexplored. Here, we introduce CS2 (Cell Sentence Spatial), a spatially post-trained large language model for learning and predicting intercellular regulatory relationships. CS2 represents a cell's niche as a collection of sentences, each encoding a neighboring cell's gene expression profile, spatial location, and cell type, and predicts whether a target gene is up- or downregulated relative to its cell-type-specific expression baseline. We assembled human imaging-based spatial transcriptomics datasets comprising 11.5 million cells across 412 tissue sections and three imaging technologies. Post-training combined 898.7 million direct question--answer pairs with 423.8 million pairwise comparisons and processed $7.6 \\times 10^{10}$ tokens. Through zero-shot evaluation on held-out datasets spanning unseen organs, genes, and cell types across all three imaging technologies, we demonstrate that CS2 predicts niche-associated gene expression changes without fine-tuning. Together, CS2 establishes a generalizable framework for learning spatial intercellular regulatory relationships using LLMs and demonstrates the transferability of cell state-niche relationships across diverse human tissues and spatial transcriptomics datasets.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.34476",
+   "title": "Stability and instability conditions for asymptotically linear stochastic reaction networks with bounded nonlinearity",
+   "url": "https://arxiv.org/abs/2612.34476",
+   "authors": [
+    "Daniele Cappelletti",
+    "Aidan Howells"
+   ],
+   "label": "arXiv:2612.34476v1",
+   "primary_category": "q-bio.MN",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper gives explicit linear sufficient conditions, built from Foster-Lyapunov functions, for positive recurrence or transience of stochastic reaction networks where some species are bounded and others unbounded, together with a linear-programming algorithm to check them on large biochemical model repositories.",
+    "plain": "The paper studies whether a randomly fluctuating model of chemical reactions settles into a stable pattern (returns repeatedly to a typical range) or drifts off without limit. Some chemical species in such models have bounded amounts and others can grow without bound, and the authors work out simple linear checks that decide between these two outcomes. They also turn these checks into an algorithm and run it on large collections of real biochemical models.</plain>\n<parameter name=\"why\">Knowing whether a cell-scale chemical system stays stable or runs away matters for biochemical modelling, and a checkable condition applied to real model collections makes the result practically useful. The text does not show how the conditions compare with earlier methods or what the scale of the test results was, so its wider impact is unclear from this abstract alone.</plain>\n<parameter name=\"background\">- Stochastic reaction network: a model where molecules react at random times, with counts of each species changing in whole units.\n- Positive recurrence: the process keeps returning to a bounded region and has a stable long-run distribution.\n- Transience: the process tends to escape to infinity and does not settle.\n- Foster-Lyapunov function: an auxiliary \"energy-like\" function whose average drift is negative in the stable case; its existence certifies recurrence.\n- Bounded vs unbounded species: bounded species have limited counts; unbounded ones can grow large.\n- Asymptotically linear drift: for large counts, the average change in an unbounded species behaves like a linear function of its count.\n- Linear programming: an optimisation method for checking linear inequality constraints.",
+    "why": "",
+    "background": "",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Certifying positive recurrence or transience for stochastic models of chemical reaction networks has been an active area of research in the last decades, with impact on biochemical applications. In biochemistry, often the chemical species can be classified as either bounded or unbounded. In this setting, we explicitly construct Foster-Lyapunov functions for positive recurrence and transience under sufficient linear conditions. More specifically, we require that reactions that do not have an asymptotically linear contribution to the drift of unbounded species satisfy another explicit constraint. Lastly, we design an algorithm to check our conditions via linear programming techniques and apply it to large repositories of real-world biochemical models.",
    "source": "arxiv"
   },
   {

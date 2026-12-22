@@ -3,48 +3,48 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.30992",
-   "title": "Better Approximation algorithms for the Unit-supply Generalized Bin Covering Problem",
-   "url": "https://arxiv.org/abs/2612.30992",
+   "uid": "arxiv:2612.31706",
+   "title": "Finding the Sink Takes More Time: An Almost Cubic Lower Bound for Finding the Sink of a USO",
+   "url": "https://arxiv.org/abs/2612.31706",
    "authors": [
-    "Guochuan Zhang",
-    "Yifan Zhao"
+    "Eleni Batziou",
+    "John Fearnley",
+    "Alexandros Hollender",
+    "Rahul Savani"
    ],
-   "label": "arXiv:2612.30992v1",
+   "label": "arXiv:2612.31706v1",
    "primary_category": "cs.DS",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "This paper gives a (1/2 - ε)-approximation for the unit-supply generalized bin covering problem, improving the previous best ratio of 1/5, and an asymptotic PTAS with additive loss O(ε^-3) times the maximum bin profit.",
-    "plain": "The problem asks how to pack items into a limited set of bins, each bin type available only once, so that the total profit from bins that get filled to their required capacity is as large as possible. The authors give a practical method that is guaranteed to reach about half of the best possible profit (up to any small constant loss chosen in advance), up from a previously known guarantee of one fifth. They also describe a scheme that gets arbitrarily close to optimal for large inputs, with an error term that is small relative to the largest single bin profit.",
-    "why": "The gap between the old guarantee of 1/5 and the new 1/2 is substantial, and the paper states that the new ratio nearly matches a known lower bound on what is achievable unless P = NP, so the result is close to the limit of what a polynomial-time method can guarantee. The text does not discuss applications, so its practical reach is unclear from this abstract alone.",
-    "background": "- Approximation algorithm: a fast procedure that is guaranteed to find a solution within a stated fraction of the best possible value, rather than the exact optimum.\n- Bin covering: items are placed into bins, and a bin only counts if its total item size reaches a threshold (its capacity); the aim is to cover as many (or as valuable) bins as possible.\n- Generalized version: each bin type has its own capacity and profit, rather than all bins being identical.\n- Unit supply: each bin type can be used at most once, unlike the unbounded-supply version where bin types can be reused.\n- P ≠ NP: a widely believed assumption that some problems cannot be solved exactly by fast algorithms; inapproximability bounds rely on it.\n- PTAS (polynomial-time approximation scheme): a family of algorithms that can get within any chosen accuracy of optimal, with running time polynomial in input size for each fixed accuracy.\n- Additive loss: an error measured as a fixed amount subtracted from the optimum, here scaled by the largest bin profit.",
+    "one_liner": "This paper proves improved worst-case query lower bounds for finding the sink of a unique sink orientation (USO) of a d-dimensional cube: Ω(d^3/log d) for deterministic algorithms and Ω(d^2/log d) for randomized ones, up from Ω(d^2/log d) and Ω(d).",
+    "plain": "This paper is about a puzzle-like search problem on the corners of a multi-dimensional cube, where each edge is arrowed and a hidden \"sink\" corner must be found by asking about individual arrows. The authors show that any method, whether it is deterministic or uses random guesses, needs many more questions in the worst case than earlier results required. The text describes these as lower bounds, meaning proofs that no algorithm can do better than a given number of queries.",
+    "why": "Unique sink orientations are a model that links to linear programming and the question of how fast simplex-style methods can run, so tighter limits on query-based search matter for that area. The text does not state any connection to practical applications, and I am not sure how much these bounds would change the wider picture.",
+    "background": "- A cube of dimension d has 2^d corners, each connected to d neighbours along its edges.\n- A unique sink orientation assigns a direction to every edge so that exactly one corner (the sink) has all edges pointing into it, and every other face has its own local sink.\n- A \"query\" asks for the direction of one edge or the orientation at one corner; algorithms are judged by how many queries they need.\n- Deterministic algorithms always follow the same steps; randomized algorithms may flip coins, and their lower bounds are usually weaker.\n- Big-Omega notation: a lower bound saying the number of queries grows at least as fast as the given expression as d increases, up to constant factors.\n- Context: this sits in query complexity, which studies how much information must be gathered to solve a problem.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We study the Unit-supply Generalized Bin Covering Problem. Given a set of bin types and a set of items, each bin has a capacity and a profit, and each item has a size. The goal is to assign each item to at most one bin to maximize the total profit of the bins whose capacities are covered by their assigned items. Unit supply means that each bin type is available only once, in contrast to the unbounded-supply model. The best known approximation ratio is $1/5$. In this paper, we give a $(1/2-\\epsilon)$-approximation algorithm for any constant $\\epsilon>0$, almost matching the $(1/2+\\epsilon)$ inapproximability bound assuming $P \\neq NP$. We also present an asymptotic $PTAS$ whose additive loss is $O(\\epsilon^{-3})$ times the maximum bin profit.",
+   "abstract": "We provide new query lower bounds for the Unique Sink Orientation (USO) problem. Prior work has shown that deterministic algorithms for the problem require $\\Omega(d^2/\\log d)$ queries in the worst case, while randomized algorithms require $\\Omega(d)$ queries. We improve both bounds: we show that deterministic algorithms require $\\Omega(d^3/\\log d)$ queries and randomized algorithms require $\\Omega(d^2/\\log d)$ queries.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.31112",
-   "title": "The Query Complexity of Point Placement on the Line",
-   "url": "https://arxiv.org/abs/2612.31112",
+   "uid": "arxiv:2612.33245",
+   "title": "An FPT $2$-approximation algorithm for clique-width",
+   "url": "https://arxiv.org/abs/2612.33245",
    "authors": [
-    "Nikhil S. Mande",
-    "Joe Morris",
-    "Anish Mukherjee"
+    "O-joung Kwon"
    ],
-   "label": "arXiv:2612.31112v1",
-   "primary_category": "cs.CG",
+   "label": "arXiv:2612.33245v1",
+   "primary_category": "cs.DS",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "This paper settles the nonadaptive query complexity of point placement on the line (exactly ⌈3(n-1)/2⌉ distance queries) and improves the best known bounds for adaptive deterministic algorithms, giving an 11n/9+O(1) upper bound and a (9n-4)/8 lower bound.",
-    "plain": "The problem asks how many distance measurements you must make to recover the exact layout of n unlabeled-in-position points on a line, where you only know distances between pairs and can't tell left from right or shift the whole picture. The authors show that for the case where all pairs are chosen in advance, exactly ⌈3(n-1)/2⌉ measurements are both needed and enough, closing a gap that had stood for about twenty years. For cases where each measurement can depend on earlier answers, they narrow the known range to between roughly 9n/8 and 11n/9 measurements.",
-    "why": "It resolves a specific open question posed by Damaschke in 2003 with matching upper and lower bounds, including constants. The lower bound also rules out n+o(n) deterministic queries even with unlimited rounds, which is a structural statement about how much information distance queries can give. The text does not discuss applications beyond this combinatorial setting, so broader relevance is unclear.",
-    "background": "- Point placement: recovering positions of points from measured pairwise distances, up to translation and reflection.\n- Query complexity: the minimum number of questions (here, distance measurements) needed in the worst case to solve a problem.\n- Nonadaptive vs adaptive: nonadaptive means all questions are fixed in advance; adaptive means later questions can use earlier answers. Rounds count how many batches of parallel questions are used.\n- Deterministic algorithm: one that always makes the same choices given the same answers, with no randomness.\n- Big-O and additive constants: notation for bounds up to a fixed offset or lower-order term; \"closing the gap including additive constants\" means the exact count is pinned down.",
+    "one_liner": "The paper gives a fixed-parameter algorithm that, for a graph of clique-width at most k, produces a clique-expression using at most 2k labels (or reports that the clique-width exceeds k), obtained by exactly solving module-width in fixed-parameter time.",
+    "plain": "The paper is about a way of measuring how \"complicated\" a network of nodes and links is, called clique-width, and about computing a recipe that builds the network using a limited number of labels. The authors present a method that, given a graph and a number k, either says the graph is more complicated than k or builds a recipe using at most 2k labels. The running time depends on k in a way that is exponential but only in k, not in the size of the graph, which is what \"fixed-parameter\" means here.",
+    "why": "Clique-width is hard to compute exactly, and earlier fixed-parameter methods gave approximations with a bound of 2^(k+1) minus 1 labels, which grows very fast with k. The text presents this as the first fixed-parameter constant-factor approximation, so it narrows that gap; its practical significance beyond theory is not stated in the text.",
+    "background": "- Graph: a set of vertices (nodes) joined by edges (links).\n- Clique-width: a number measuring how a graph can be built by repeatedly creating vertices with labels, joining all pairs of differently labelled vertices, and relabelling; fewer labels means a simpler structure.\n- Clique-expression: the explicit step-by-step recipe for building a graph that uses those labels.\n- Approximation algorithm: a method that returns an answer guaranteed to be within a fixed factor of the optimum, here at most twice the minimum number of labels.\n- Fixed-parameter tractable (FPT): solvable in time f(k) times a polynomial in the graph size, so the exponential cost is confined to the parameter k.\n- Rank-width and module-width: related graph measures; module-width is the tool used to obtain the result.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "In the point placement problem on the line, an algorithm must reconstruct $n$ distinct labeled points, up to translation and reflection, by querying pairwise distances. Damaschke [Discrete Applied Mathematics, 2003] asked how many queries suffice when all pairs must be chosen in advance. For over two decades, his lower bound of $4n/3$ and upper bound of $8n/5$ remained the best known up to additive constants. We close the gap completely (including additive constants) by improving both the upper and the lower bound: for every $n\\geq 3$, $\\lceil 3(n-1)/2\\rceil$ queries are necessary and sufficient. We also show that every nonadaptive query set that just identifies the two extreme labels suffices to reconstruct the entire placement. For fully adaptive deterministic algorithms, we improve the state-of-the-art upper bound from $5n/4+O(\\sqrt{n})$, due to Chin, Leung, Sung, and Yiu [WABI'07], to $11n/9+O(1)$. We also prove that every such adaptive deterministic algorithm requires at least $\\lceil(9n-4)/8\\rceil$ queries in the worst case. This is the first lower bound to rule out $n+o(n)$ deterministic queries even with an unrestricted number of rounds.",
+   "abstract": "We present an algorithm that, given an $n$-vertex graph $G$ and an integer $k>0$, runs in time $2^{O(k^{10})}n^2$ and either correctly reports that the clique-width of $G$ is larger than $k$ or constructs a clique-expression for $G$ with at most $2k$ labels. This is the first fixed-parameter algorithm to approximate clique-width within a constant factor. The previous best bound, obtained via rank-width, was $2^{k+1}-1$ labels. We obtain this approximation by giving an exact fixed-parameter algorithm for module-width.",
    "source": "arxiv"
   },
   {

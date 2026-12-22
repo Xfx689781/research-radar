@@ -3,51 +3,50 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.30517",
-   "title": "Learning an adaptive strategy for stabilizer measurements in quantum error-correcting codes",
-   "url": "https://arxiv.org/abs/2612.30517",
+   "uid": "arxiv:2612.34378",
+   "title": "No-go theorems for optimal quantum error correction with unknown noise",
+   "url": "https://arxiv.org/abs/2612.34378",
    "authors": [
-    "Xiaotian Nie",
-    "Yuqing Wang",
-    "Tao Zhang",
-    "Linghui Chen"
+    "Caisheng Cheng",
+    "Chenxu Li"
    ],
-   "label": "arXiv:2612.30517v1",
+   "label": "arXiv:2612.34378v1",
    "primary_category": "quant-ph",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A reinforcement-learning policy chooses adaptively when and which stabilizers to measure in surface-code memories, and a spatiotemporal graph neural network (STGNN-D) with dual temporal attention serves both the policy and the decoder.",
-    "plain": "Quantum computers store information in fragile bits that need constant checking, and each check is itself a noisy operation. This paper trains a learning system to decide adaptively when and where to run these checks, based on the history of results it has already seen. In simulations of a standard error-correcting layout, the learned policy ran only 17% of the checks while cutting the average logical error probability by about 30% compared with optimized fixed-schedule checking and the best simple rule-based baseline.",
-    "why": "Most quantum error-correction schemes measure on a fixed schedule, so treating the measurement timing itself as something to learn is a new angle, and it reports lower error at lower measurement cost. The results come from simulation only, so how well they carry over to real hardware is not established by this text.",
-    "background": "- Qubits: the basic units of quantum computers; they are easily disturbed by noise.\n- Logical error: an error that corrupts the protected (encoded) information after correction.\n- Stabilizer measurement: a parity check on neighboring qubits that reveals errors without reading out the stored data directly.\n- Surface code: a widely studied layout of qubits for error correction.\n- Syndrome and decoder: the pattern of check results is fed to a decoder that infers which errors occurred.\n- Reinforcement learning: a training method where a policy learns actions by trial, guided by a reward.\n- Graph neural network: a neural network that operates on data arranged as nodes and connections, here the qubit layout over time.\n- Circuit-level simulation: modeling noise in each individual gate and measurement, not just abstract qubit errors.",
+    "one_liner": "The paper proves that, for a fixed code, deterministic protocols with a bounded number of queries cannot reach optimal entanglement fidelity for every unknown noise channel, and quantifies the query cost of allowing a small additive fidelity loss.",
+    "plain": "The paper asks how well quantum information can be protected when the receiver does not know what kind of noise corrupted it. It shows that a fixed protection scheme cannot reach the best possible fidelity for every unknown noise without a limit on how many test queries are used. If a small fidelity loss is allowed, the task becomes possible with finitely many queries, but the cost grows exponentially with the number of physical qubits.</plain>\n<parameter name=\"why\">The results are negative limits (no-go theorems), which matter for designing fault-tolerant quantum computers that must cope with unknown noise. The authors suggest that good error correction needs either information about the noise or prior assumptions about its structure; the text does not show how directly this applies to real hardware.</plain>\n<parameter name=\"background\">- Quantum error correction: encoding logical qubits into more physical qubits so errors can be undone.\n- Quantum channel: a mathematical model of noise acting on a quantum state.\n- Entanglement fidelity: a measure of how well a quantum state is preserved, from 0 to 1.\n- Queries: probing the noise channel to learn about it; each query uses the channel once.\n- Deterministic protocol: a procedure with no randomness in its choices.\n- Additive loss delta: a small, allowed drop in fidelity.\n- Big-O/Theta notation: the asymptotic growth rate of the query count, here about 4^n/delta^2 for n physical qubits.",
+    "why": "",
+    "background": "",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Quantum error correction relies on repeated stabilizer measurements to detect errors, yet those measurement circuits are themselves noisy. Measuring too frequently adds gate and readout errors, while waiting too long allows idle errors to accumulate unobserved and leaves too little syndrome information for reliable decoding. Here we train a reinforcement-learning policy that adaptively chooses when and where to measure stabilizers based on the observed measurement history. Since adaptive schedules produce sparse, irregular records, we design STGNN-D, a spatiotemporal graph neural network with dual temporal attention that separates the background timeline from actual measurements, jointly serving both the policy and the decoder. In circuit-level simulations of rotated surface-code memories, the learned policy measures only 17% of stabilizers while reducing the storage-averaged logical error probability by about 30% relative to optimized periodic extraction and the best heuristic baseline. Two distinct measurement patterns emerge from reinforcement learning: sparse inspection of quiet stabilizers and dense follow-up after recent local events. These results establish adaptive measurement selection as a trainable component of quantum error correction that improves logical protection at low measurement overhead.",
+   "abstract": "Quantum error correction can protect quantum information without identifying the error that occurred. For a fixed code, we show that no deterministic quantum protocol using a bounded number of queries can attain the optimal entanglement fidelity for every unknown noise channel. Allowing a small additive loss $\\delta>0$ in fidelity makes the task possible with finitely many queries, at a cost exponential in the number of physical qubits. For any known encoding of $k\\geq1$ logical qubits into $n>k$ physical qubits, the optimal number of additional queries is $\\Theta(4^n/\\delta^2)$. The same scaling holds for the worst-case entanglement fidelity. We believe our no-go results indicate that high-performance quantum error correction requires the receiver to acquire information about the noise or to rely on prior constraints on its structure.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.29668",
-   "title": "Characterizing quantum metrological resources and dissipation-induced enhancement in quadratic Lindbladians",
-   "url": "https://arxiv.org/abs/2612.29668",
+   "uid": "arxiv:2612.35061",
+   "title": "Improved Quantum Triangle Finding via Graph Collision",
+   "url": "https://arxiv.org/abs/2612.35061",
    "authors": [
-    "Koray Aydo\\u{g}an",
-    "Fiona J. Burnell",
-    "Kade Head-Marsden",
-    "Anthony W. Schlimgen"
+    "Arjan Cornelissen",
+    "Amin Shiraz Gilani",
+    "Subhasree Patro",
+    "Fran\\c{c}ois Le Gall",
+    "Xingyu Zhou"
    ],
-   "label": "arXiv:2612.29668v1",
+   "label": "arXiv:2612.35061v1",
    "primary_category": "quant-ph",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper proposes decompositions of the quantum Fisher information (a measure of how precisely a parameter can be estimated) to identify which physical mechanisms enhance sensitivity in steady states of dissipative, quadratic (Gaussian) superconducting Lindbladian systems, including near critical points, boundary modes, and dissipation-altered symmetry.",
-    "plain": "This work is about using a system's interaction with its environment, usually seen as a nuisance, to make measurements more precise. The authors split a standard precision measure into parts so they can see which physical effects are responsible for any boost in sensitivity. They report that dissipation can open up sensing channels from energy bands that lie away from the Fermi level, which are unavailable in the ground state of the system without dissipation.",
-    "why": "Sensing that works under realistic environmental noise matters for quantum devices, and the paper offers a way to tell apart the sources of enhancement rather than just reporting that a gain exists. The text does not give numerical gains or experimental demonstrations, so the practical payoff remains to be shown.",
-    "background": "- Quantum Fisher information (QFI): a standard figure of merit that sets the best possible precision for estimating a parameter.\n- Lindbladian: the equation of motion for an open quantum system that exchanges energy or information with an environment.\n- Gaussian (quadratic) systems: systems whose Hamiltonians are quadratic in creation and annihilation operators, so they are mathematically tractable.\n- Steady state: the long-time state the system settles into under dissipation.\n- Non-Hermitian Hamiltonian: an effective description of short-time dynamics that drops certain loss-related terms.\n- Fermi level and band crossings: energy-band concepts from solid-state physics; the Fermi level marks the highest occupied energy in the ground state.\n- Boundary modes: states localized at the edges of a system, often tied to topological features.",
+    "one_liner": "The paper gives a quantum query algorithm for triangle finding in n-vertex graphs with exponent 5/4 minus a constant, improving on the previous 5/4 bound, by combining recent graph collision techniques with the combinatorial structure of triangle finding and introducing two graph-collision variants.",
+    "plain": "The paper studies how fast a quantum computer can find a triangle (three points that are all linked to each other) in a network, when it can only ask whether a given pair of points is connected. The authors give a method that needs roughly n^(5/4 − δ) such questions for some small positive δ, which is slightly fewer than the best previous known approach for this problem.",
+    "why": "Triangle finding is a standard test case for quantum query algorithms, so a better exponent is a technical advance in that line of work. The text does not claim wider practical consequences, and the size of the gain is only a small constant improvement in the exponent.",
+    "background": "- Graph: a set of vertices (points) with edges (links) between some pairs; a triangle is three vertices all linked to each other.\n- Query complexity: the cost of an algorithm measured by how many questions it asks an oracle (here, whether two vertices are adjacent), not by total running time.\n- Quantum walk: a quantum analogue of a random walk over a graph, used to design faster search algorithms.\n- Exponent: the power of n in the query count; smaller means faster as graphs grow. The previous best was 5/4.\n- Graph collision: a quantum search task of finding a match between two sets, which the paper builds on.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Recent advances in dissipative quantum sensing have demonstrated that environmentally-driven dynamics can enhance metrological performance. Most existing approaches rely on the short-time transient dynamics of Gaussian systems, described by effective non-Hermitian Hamiltonians, which approximate the underlying dynamics for short times. Although emerging theoretical sensing protocols can offer enhanced scaling of the total quantum Fisher information (QFI), fully leveraging this enhancement can face practical challenges. Here, we introduce decompositions of the QFI that can distinguish between physical mechanisms of sensitivity enhancement in steady states of Lindbladian superconducting Gaussian systems. The decomposition allows for the study of the QFI near critical points, when boundary modes are present, and when dissipation alters the symmetry of the system. We uncover enhanced sensing protocols leveraging dissipation, where environmental interactions can activate channels due to band crossings away from the Fermi level, which are inaccessible in the Hamiltonian ground state. Our findings provide practical guidance for designing quantum sensing protocols that are robust to environmental conditions in both steady-state and transient measurements.",
+   "abstract": "Triangle finding has played a central role in the development of quantum query algorithms, particularly those based on quantum walks and learning graphs. For an n-vertex graph given by an adjacency matrix oracle, the best previous quantum query exponent was 5/4, first achieved by Le Gall (FOCS 2014) and subsequently by Carette, Lauri\\`ere, and Magniez (STACS 2017). We give a quantum algorithm that finds a triangle or determines that none exists using $\\widetilde{O}(n^{5/4-\\delta})$ queries for some constant $\\delta > 0$. We obtain this improvement by combining recent advances in graph collision with the combinatorial structure of triangle finding. In particular, we introduce two natural variants of graph collision and give efficient quantum algorithms for both.",
    "source": "arxiv"
   },
   {

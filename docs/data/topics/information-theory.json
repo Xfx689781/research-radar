@@ -3,50 +3,52 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.30037",
-   "title": "Generalized Hamming Weights of Several Families of Punctured Binary Linear Codes",
-   "url": "https://arxiv.org/abs/2612.30037",
+   "uid": "arxiv:2612.31922",
+   "title": "Bounds on Approximate $k$-Uniform States",
+   "url": "https://arxiv.org/abs/2612.31922",
    "authors": [
-    "Wenwen Chen",
-    "Wei Lu",
-    "Xiaoqiang Wang",
-    "Dabin Zheng"
+    "Yu Ning",
+    "Fei Shi",
+    "Xiande Zhang",
+    "San Ling"
    ],
-   "label": "arXiv:2612.30037v1",
-   "primary_category": "cs.IT",
+   "label": "arXiv:2612.31922v1",
+   "primary_category": "quant-ph",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper determines complete generalized Hamming weight hierarchies for several families of punctured binary linear codes (trace-one sets, cyclotomic classes, relative trace functions, and quadratic extensions of first-order Reed–Muller codes), using a sufficient criterion that combines subcode support with affine-geometry properties of generator matrix columns.",
-    "plain": "The paper studies a family of error-correcting codes, the mathematical recipes used to protect digital data from noise. For several such codes that were already known in terms of their basic properties, it works out a finer set of numbers, called generalized Hamming weights, that describe how much information is spread across groups of codewords. The authors give a general test that settles these numbers for several families, and for some cases only partial results are obtained.",
-    "why": "Generalized Hamming weights measure how well a code can protect information when it is used by several users or in secret-sharing and cryptographic settings, so exact values are useful to specialists. The text does not show a wider practical impact beyond these coding-theory and cryptography applications, so its broader significance is unclear from the summary alone.",
-    "background": "- Linear binary code: a set of binary strings (sequences of 0s and 1s) closed under adding them bit by bit, used for error correction.\n- Hamming weight: the number of 1s in a codeword.\n- Generalized Hamming weights: for each k, the smallest possible size of the set of positions covered by a k-dimensional subcode; together they form the \"weight hierarchy\".\n- Puncturing: deleting some coordinate positions from every codeword, which changes the code's parameters.\n- Trace function, cyclotomic class, and Reed–Muller code: standard algebraic objects from finite fields used to define the codes and the sets of positions kept.\n- Weight distribution: how many codewords have each Hamming weight.",
+    "one_liner": "The paper proves non-existence results for approximate k-uniform states by generalizing the shadow bound for exact k-uniform states, and as a side result establishes the shadow bound for k-uniform states of ququart (four-level) systems, settling a conjecture of Shi et al.",
+    "plain": "The paper studies quantum states of many particles in which every small group of k particles looks completely random when examined alone. Exact versions of these states do not always exist, and even when they do, they cannot be made perfectly in a lab, so researchers use a looser \"approximate\" version. The authors show that certain approximate versions also cannot exist for some parameter choices.",
+    "why": "Knowing which parameter combinations are impossible guides where researchers should look for useful multiparty quantum states, such as those used in quantum error-correcting codes and secret sharing. The text does not itself describe those applications, so this link is my inference rather than a stated result.",
+    "background": "- A pure quantum state describes a whole system of particles with no added randomness from outside.\n- A reduced density matrix describes the state of a subset of the particles when the rest are ignored.\n- The maximally mixed state is the fully random state, the quantum analogue of a fair coin for each particle.\n- A k-uniform state is one where every group of k particles is maximally mixed.\n- A \"shadow bound\" is an inequality limiting which parameters allow such states; the paper extends it to the approximate case.\n- Ququart means a four-level quantum system, the generalization of a qubit (two-level).\n- Non-existence results show that no state with the given properties can exist for certain parameters.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Generalized Hamming weights are important parameters of linear codes and have applications in information theory and cryptography. The parameters and weight distributions of several families of punctured binary linear codes with trace-one sets or cyclotomic classes as position sets have been determined in the literature. However, their generalized Hamming weights were not investigated in the original study. In this paper, we establish a sufficient criterion for determining the complete weight hierarchy of a binary linear code by combining the support properties of subcodes with the affine geometry of generator matrix columns. Applying this criterion, we determine the complete weight hierarchy of a general family of binary defining-set codes. By establishing permutation equivalences between two families of punctured binary linear codes and particular members of this family, we obtain their complete weight hierarchies. Combining quadratic form techniques with the proposed criterion, we further determine the complete weight hierarchies of punctured codes arising from relative trace functions and quadratic extensions of first-order Reed--Muller codes. Finally, for punctured codes with cyclotomic classes as position sets, we determine the complete weight hierarchy in the nontrivial case where the underlying function is constant on the position set, and the first two generalized Hamming weights when the function takes three distinct values.",
+   "abstract": "A $k$-uniform state is a pure state whose $k$-party reduced density matrices are all equal to the maximally mixed state. $k$-uniform states are important objects in quantum information theory and have been thoroughly studied in the literature. However, $k$-uniform states may neither exist for certain parameters, nor be exactly realized in physical experiments even when they exist. These limitations motivated a relaxation of $k$-uniform states, namely approximate $k$-uniform states, whose $k$-party reduced density matrices are all sufficiently close to the maximally mixed state. Yet, approximate $k$-uniform states may still not exist for certain parameters, even if they satisfy a relaxed condition. In this paper, we show the non-existence of approximate $k$-uniform states, by generalizing the shadow bound for $k$-uniform states to approximate $k$-uniform states. As a byproduct, we also establish the shadow bound for $k$-uniform states in ququart systems, thereby settling a conjecture posed by Shi et al. [IEEE Trans. Inf. Theory, 71 (2025), 413--425].",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.30826",
-   "title": "Full characterization of empirical coordination in the finite-blocklength regime\\iffull---Extended version",
-   "url": "https://arxiv.org/abs/2612.30826",
+   "uid": "arxiv:2612.32005",
+   "title": "Perceptual Distributed Image Compression via Controlled Stochastic Reconstruction",
+   "url": "https://arxiv.org/abs/2612.32005",
    "authors": [
-    "Olivier Massicot",
-    "Giulia Cervia",
-    "Ma\\\"el Le Treust"
+    "Guojun Xu",
+    "Jianwen Xiang",
+    "Yaning Xie",
+    "Yanchao Yang",
+    "Junwei Zhou"
    ],
-   "label": "arXiv:2612.30826v1",
-   "primary_category": "cs.IT",
+   "label": "arXiv:2612.32005v1",
+   "primary_category": "cs.CV",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper gives a second-order (finite-blocklength) expansion of the minimum rate needed for empirical coordination between a sender and receiver, where the correction term is a quantile of a maximum of Gaussian variables and so is generally non-Gaussian.",
-    "plain": "The paper studies how two parties, one who observes a sequence of data and one who must choose actions, can end up producing action sequences that statistically match a target pattern while communicating only a limited amount of information. It works out a more precise estimate of the minimum communication rate needed when messages are finite in length, rather than only in the long-run limit. The authors find that the correction to that estimate is not a simple bell-curve (Gaussian) shape but a quantile of a maximum of Gaussian variables.",
-    "why": "It refines a central question in information theory about coordination under communication limits, and the authors say the converse arguments recover known Gaussian approximations for classical lossless and lossy compression. Whether the proof techniques extend to other source coding problems is suggested by the authors but not shown in this text.",
-    "background": "- Empirical coordination: the receiver's actions, paired with the sender's source data, should have a joint statistical pattern close to a target distribution.\n- Communication rate: the number of bits per symbol needed to send information.\n- Finite blocklength: the message length is finite, so results are approximations that improve with length.\n- Second-order expansion: a refined estimate that adds a correction term beyond the leading-order limit, scaled by the square root of the blocklength.\n- Gaussian approximation: approximating fluctuations by a normal (bell-curve) distribution; here the correction departs from this in general.\n- Lossless and lossy compression: classical problems about encoding data with zero or tolerated distortion in minimal bits.\n- Typicality: sequences whose empirical statistics match the expected distribution.",
+    "one_liner": "The paper studies the perception-distortion trade-off in distributed image compression, where the decoder uses correlated side information, and proposes SPDIC, which combines controlled stochastic latent refinement with textual and multiscale visual side information.",
+    "plain": "When an image is compressed, the decoder can sometimes use a related picture it already has (such as the other camera view in a stereo pair) to help rebuild it. This paper looks at how that extra information affects the tradeoff between an image looking realistic and matching the original pixel by pixel. The authors propose a method that adds controlled random detail back during decoding to restore texture lost in compression, and report better perceptual quality across several bitrates on KITTI Stereo and Cityscapes.",
+    "why": "Lossy compression often produces smooth, blurry images, so restoring realistic detail without hurting accuracy is a practical concern for transmitting camera and driving data. The text's analysis uses a local Gaussian approximation, which is a simplified model, so its conclusions rest on that assumption; the reported gains are from experiments on two datasets only.",
+    "background": "- Lossy compression: discarding some image information to save bits, which can blur fine texture.\n- Distributed compression: the decoder has side information (a correlated image or text description) that the encoder does not send, so it can reduce the bits needed.\n- Perception-distortion trade-off: making an image look realistic often costs some pixel-level accuracy, and vice versa.\n- Stochastic refinement: adding random but controlled detail during decoding, usually via a generative or denoising model, to make the output look more natural.\n- Gaussian approximation: modeling local image statistics as bell-curve (normal) distributions to make the analysis tractable.\n- Stereo and driving datasets: KITTI Stereo and Cityscapes are standard benchmarks with paired or street-scene images.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Empirical coordination studies how agents coordinate their actions under communication constraints. We derive a second-order expansion of the minimum communication rate required for a receiver to produce, with a prescribed probability, an action sequence jointly typical with a source sequence observed by a sender, with respect to a target distribution. The second-order term is governed by a quantile of a maximum of Gaussian variables and is therefore generally non-Gaussian. Although empirical coordination is distinct from classical lossless and lossy compression, our expansion takes a form that generalizes their known Gaussian approximations. Moreover, our converse arguments recover the converse parts of these classical expansions. These connections suggest that the proof techniques developed here may apply to more general source coding problems.",
+   "abstract": "Distributed image compression (DIC) reduces transmission cost by exploiting correlated side information (SI) available only at the decoder. Existing perceptual DIC methods exploit SI to improve visual quality, at the cost of increased pixel distortion. However, these methods offer limited insight into how SI affects the perception-distortion (P-D) trade-off. We analyze this P-D behavior under a local Gaussian approximation, using reconstruction scale and source--reconstruction correlation in the DIC setting. Controlled stochastic refinement can restore local variance suppressed by compression, while better utilization of SI can increase source--reconstruction correlation and reduce the associated pixel-level distortion. Guided by the analysis, we propose SPDIC, a perceptual DIC framework based on controlled stochastic reconstruction that performs stochastic latent refinement under decoder-side SI guidance. Textual SI conditions a pretrained denoising network during stochastic refinement, while multiscale visual SI is introduced to enhance source--reconstruction correlation. Experiments on KITTI Stereo and Cityscapes show perceptual gains across multiple bitrates. Ablation studies further support the roles of stochastic refinement and decoder-side SI. The project page is available at https://github.com/Mommqq/SPDIC.",
    "source": "arxiv"
   },
   {

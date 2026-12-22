@@ -3,45 +3,47 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.30113",
-   "title": "Matrix representations of crossed products and applications to twisted skew group codes",
-   "url": "https://arxiv.org/abs/2612.30113",
+   "uid": "arxiv:2612.31947",
+   "title": "On subgroups of the same exponent in finite groups",
+   "url": "https://arxiv.org/abs/2612.31947",
    "authors": [
-    "N. Snanou"
+    "Songtai Li",
+    "Heng Lv"
    ],
-   "label": "arXiv:2612.30113v1",
-   "primary_category": "math.CO",
-   "date": "2026-12-22",
-   "summary": {
-    "one_liner": "The paper studies the matrix of right multiplication in crossed products of finite groups over a field, relating its determinant to Hamming isometries and reduced norms, and describes certain such crossed products as matrix rings for cyclic-product and split metacyclic group actions on finite fields, with implications for twisted skew group code dimensions.",
-    "plain": "This is a pure-mathematics paper about a way of building algebraic structures from a finite group acting on a field, and about the error-correcting codes that can be built from them. The authors show that a certain number attached to these structures, the determinant of a matrix, does not change under transformations that preserve Hamming distance (the count of positions where two codewords differ). For some specific group actions they identify the structures as grids of matrices and work out which code dimensions are possible.",
-    "why": "Codes built from such algebras are a line of work in coding theory, and tying a code's behaviour to a known algebraic invariant may help in classifying them. The text gives only the abstract, so I cannot say how far the results extend beyond the stated special cases.",
-    "background": "- Finite group: a set of symmetries with finitely many elements, combined by composition.\n- Field: a number system where addition, subtraction, multiplication and division work (e.g. rational numbers, or finite fields with a fixed number of elements).\n- Crossed product: an algebra built from a field and a group acting on it, combining both structures.\n- Matrix ring over a centre: the set of grids of numbers of fixed size whose entries come from a base set of elements that commute with everything (the centre).\n- Determinant: a single number computed from a square grid of numbers, which indicates whether the grid is invertible.\n- Hamming isometry: a rearrangement or relabelling of code positions that preserves the number of differing positions between codewords.\n- Reduced norm: a generalised determinant-like invariant for algebras.\n- Linear code: a subspace of vectors over a field, used to detect and correct transmission errors; its dimension measures how many messages it can carry.\n- Cyclic, direct product and metacyclic groups: standard families of finite groups built from cyclic (repeating) groups.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "In this work, we study the matrix of right multiplication in a crossed product of a finite group over a field and its relation to twisted skew group codes. We prove that its determinant is invariant under Hamming isometries and coincides with the reduced norm when the action is faithful. For certain actions of direct products of two cyclic groups and of split metacyclic groups on finite fields, we describe the corresponding crossed products as matrix rings over their centres and determine the possible code dimensions.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.29496",
-   "title": "Classification of locally sharply doubly transitive transformation groups in dimension three",
-   "url": "https://arxiv.org/abs/2612.29496",
-   "authors": [
-    "Andrei A. Simonov"
-   ],
-   "label": "arXiv:2612.29496v1",
+   "label": "arXiv:2612.31947v1",
    "primary_category": "math.GR",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper classifies local, real-analytic, locally transitive actions on three-dimensional manifolds in which some ordered pair of points has a local-diffeomorphism orbit map at the identity (equivalently, conjugate isotropy subalgebras are complementary), giving seven nonsolvable and nineteen solvable families.",
-    "plain": "This is a mathematical classification: it sorts a particular kind of symmetry action of small local groups on 3-dimensional spaces into families. The authors state that every such action falls into exactly one of 26 families (seven nonsolvable, nineteen solvable), and that fifteen of these families have a translation subgroup in suitable coordinates. They also give explicit formulas and find all the \"regular\" pairs of points in each family.",
-    "why": "A complete list with explicit formulas settles which symmetric three-dimensional geometries of this type exist, which is useful as a reference for specialists in transformation groups and homogeneous geometry. The text does not discuss applications beyond this field, so any wider connection is unclear from the abstract alone.",
-    "background": "- Lie group: a continuous group of symmetries, such as rotations or translations, that also has smooth structure.\n- Local Lie group: a group only defined near its identity element, not globally.\n- Transitive action: the group can move any point of the space to any other point (locally here).\n- Orbit map and isotropy subalgebra: the orbit map sends group elements to the points they move a base point to; the isotropy subalgebra is the part of the Lie algebra that fixes a point.\n- Complementary subalgebras: two subspaces of the Lie algebra that together span it with no overlap, which is the stated equivalent condition.\n- Solvable vs. nonsolvable: a rough split of groups by how tangled their internal structure is.\n- Real analytic: smooth in a strong sense where functions equal their Taylor series.",
+    "one_liner": "The paper answers a question of Lucchini (Kourovka Notebook Problem 20.49) negatively by constructing finite groups of exponent 30q (q a power of 2, at least 4) with no 2-generated subgroup of the same exponent, shows 120 is the least possible exponent of such a counterexample, and gives positive sufficient conditions based on Sylow nilpotency class and the solvable residual.</one_liner>\n<parameter name=\"plain\">The question is whether every finite group always contains a small piece, generated by just two elements, that has the same \"exponent\" (the smallest number n such that raising every element to the power n gives the identity) as the whole group. The authors show the answer is no by building counterexamples for infinitely many cases, and they find the smallest possible exponent for such a counterexample. They also prove the answer is yes under certain structural conditions, such as when the group is built from simple pieces with a solvable (easily broken-down) part.</plain>\n<parameter name=\"why\">This settles an open question from a well-known list of problems in group theory, so it matters to specialists in that area. The text does not indicate applications beyond pure group theory, and I am not sure how far its methods reach.</why>\n<parameter name=\"background\">- A finite group: a set of finitely many elements with a rule for combining them, such as rotations of a shape.\n- Exponent: the smallest n such that every element raised to the n-th power gives the identity.\n- Subgroup: a subset of a group that is itself a group under the same rule.\n- 2-generated: can be built from just two of its elements.\n- Sylow p-subgroup: a maximal subgroup whose order is a power of a prime p; nilpotency class measures how far it is from being abelian.\n- Solvable group: a group that can be broken into layers of abelian pieces; the solvable residual is what remains after removing all such layers.\n- Non-abelian simple group: a group with no nontrivial normal subgroups that is not commutative.\n- Kourovka Notebook: a public list of open problems in group theory.</background>\n<parameter name=\"difficulty\">research-level",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": true
+   },
+   "abstract": "In Problem 20.49 of the Kourovka Notebook, A. Lucchini asked whether every finite group contains a $2$-generated subgroup of the same exponent. We answer this question in the negative by constructing, for every $2$-power $q\\geq 4$, a finite group of exponent $30q$ with no such subgroup. We show that $120$ is the least possible exponent of a counterexample and determine when this minimum is attained. On the positive side, a finite group has a $2$-generated subgroup of the same exponent if each Sylow $p$-subgroup has nilpotency class at most $p$. We also give a sufficient condition for the existence of such a subgroup in terms of the solvable residual and its radical. In particular, the same conclusion holds for every finite group that is an extension of a direct product of non-abelian simple groups by a solvable group.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.33450",
+   "title": "Algebras defined by Lyndon words and Artin-Schelter regularity II",
+   "url": "https://arxiv.org/abs/2612.33450",
+   "authors": [
+    "Tatiana Gateva-Ivanova",
+    "Violeta N. Ivanova-Rohling"
+   ],
+   "label": "arXiv:2612.33450v1",
+   "primary_category": "math.RA",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper classifies 8-dimensional standard monomial Lie algebras over a field of characteristic 0 with two or three generators, uses them to identify Artin-Schelter regular algebras of global dimension 8 as their enveloping algebras, and gives a combinatorial criterion for when the standard bracketings form a Gröbner-Shirshov basis.</one_liner>\n<parameter name=\"plain\">The paper studies a family of algebraic structures built from words in a small alphabet (two or three letters) and their \"Lie\" versions, which are based on bracketed combinations of letters. The authors sort these structures into a classification, then pick out the ones whose associated enveloping algebras have a specific regularity property (Artin-Schelter regular, of dimension 8). They also give a condition, stated in terms of combinatorial data about the words, that decides when a certain set of relations forms a Gröbner-Shirshov basis, a standard tool for working with such algebras.",
+    "plain": "",
+    "why": "This is a specialist result in noncommutative algebra, and the text gives no broader claims about applications. It may be of interest to researchers studying Artin-Schelter regular algebras and their classification, and it extends earlier work on the same topic, as the title \"II\" suggests.",
+    "background": "- Lie algebra: a vector space with a bracket operation satisfying certain rules, here built freely from letters.\n- Enveloping algebra: a standard associative algebra constructed from a Lie algebra.\n- Artin-Schelter regular algebra: a well-behaved class of noncommutative algebras, analogous to polynomial rings, classified by a \"global dimension\".\n- Lyndon words: a special class of words over an ordered alphabet, used to index a basis of free Lie algebras.\n- Gröbner-Shirshov basis: a generating set of relations that makes computations in a quotient algebra systematic.\n- Field of characteristic 0: a number-like field such as the rationals, where integer multiples never vanish.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We classify effective, locally transitive real analytic actions of local Lie groups on connected three-dimensional manifolds for which the orbit map of some ordered pair of points is a local diffeomorphism at the identity. Equivalently, two conjugate isotropy subalgebras are complementary in the Lie algebra of the group. Up to local equivalence, every such action belongs to exactly one of seven nonsolvable and nineteen solvable families. We give explicit transformations and determine all regular pairs in each family. Exactly fifteen families admit a subgroup of translations in suitable local coordinates.",
+   "abstract": "Let $X$ be an alphabet of order 2, or 3, $X= \\{x<y \\}$ or $X = \\{x< y <z\\}$, and let $K$ be a field of characteristic $0$. We use Lyndon pairs $(N,W)$ in the alphabet $X$, to classify the 8 dimensional \\emph{standard monomial Lie algebras} $\\mathfrak{g}=Lie(X)/([W])$ over $K$ generated by $X$ and with defining relations the set $[W]$ of all standard bracketings $[w], w \\in W$. In this case $[W]$ forms a Gr\\\"{o}bner-Shirshov basis of the Lie ideal $J= ([W])$ of the free Lie $K$-algebra $Lie(X)$. As a result we classify Artin-Schelter regular algebras of global dimension $8$ in two and three generators occurring as enveloping $U = U\\mathfrak{g}$ of \\emph{standard monomial Lie algebras}. We find an interesting combinatorial condition in terms of $N$ and $W$ necessary and sufficient so that the set $[W]$ forms a Gr\\\"{o}bner-Shirshov basis.",
    "source": "arxiv"
   },
   {

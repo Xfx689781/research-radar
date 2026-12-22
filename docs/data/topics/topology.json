@@ -3,47 +3,47 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.30495",
-   "title": "Homology inference via the Flood complex with random landmarks",
-   "url": "https://arxiv.org/abs/2612.30495",
+   "uid": "arxiv:2612.33017",
+   "title": "The Bottleneck Distance: Clarifications, Examples, and Limitations",
+   "url": "https://arxiv.org/abs/2612.33017",
    "authors": [
-    "Francesco Conti",
-    "Eloy Mosig Garc\\'ia",
-    "Nicola Quercioli"
+    "Chuan-Shen Hu"
    ],
-   "label": "arXiv:2612.30495v1",
+   "label": "arXiv:2612.33017v1",
    "primary_category": "math.AT",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper analyzes the Flood complex built on randomly chosen landmarks from a point cloud, giving conditions for covering, persistent homology bounds in each degree, and a counterexample to a conjecture of Graf et al. in intermediate degrees for D≥3.",
-    "plain": "Researchers often need the overall shape of a large cloud of data points, such as a set of samples from a curved surface, but computing that shape directly is expensive. This paper studies a shortcut: pick a small random subset of the points as \"landmarks,\" build a simplified shape from them (the Flood complex), and ask how faithfully it reflects the shape of the full cloud. The authors give bounds on how many landmarks are needed and what the shortcut can and cannot guarantee.",
-    "why": "It gives theoretical guarantees for a practical method for estimating the holes and loops in large datasets, and it shows that one conjectured bound fails in some intermediate dimensions. The text does not say how these results compare with practical applications or other methods, so the wider significance is unclear from this summary alone.",
-    "background": "- Point cloud: a finite set of data points in space.\n- Topology and homology: a way to count holes and loops of different dimensions in a shape (Betti numbers count them).\n- Persistent homology: tracks which holes appear and disappear as you grow a scale parameter around the points.\n- Delaunay complex: a standard way to turn points into a simplicial shape (triangles, tetrahedra, and their higher analogues) based on nearest-neighbour regions.\n- Flood complex: a filtered version of the Delaunay complex of landmarks, where scale values depend on all the points, not just the landmarks.\n- Covering radius: the largest distance from any data point to its nearest landmark.\n- Positive reach: a condition on a smooth-like set that prevents it from folding back too sharply on itself.\n- Conjecture and counterexample: a proposed general claim and a specific case showing it is false.",
-    "difficulty": "research-level",
+    "one_liner": "An expository note giving a set-based, matching-style treatment of the bottleneck distance between persistence diagrams, with proofs of its pseudometric properties, a discussion of completeness on finite diagrams, and examples of its limitations.",
+    "plain": "This paper is a careful, teaching-oriented explanation of a standard way to measure how different two shapes-of-data summaries are, called persistence diagrams, which are produced by topological data analysis. The bottleneck distance is the measure in question, and the authors explain it from its basic definitions. They also show, through explicit examples often inspired by digital images, several ways in which the measure falls short.",
+    "why": "Persistence diagrams and the bottleneck distance are widely used to compare data across many applied fields, so a clear, rigorous explanation of what the measure does and does not guarantee is useful. The text itself is a tutorial and does not claim new results beyond clarifications and examples.",
+    "background": "- Metric space basics: what a distance function is, and what a pseudometric (a distance that can give zero for distinct objects) is.\n- Persistence diagrams: a summary of features (such as loops or holes) in data, recorded as points showing when each feature appears and disappears across a range of scales.\n- Matchings and infima: pairing up points between two diagrams and taking the best (smallest) worst-case pairing cost.\n- Completeness: whether every Cauchy sequence (a sequence whose terms get arbitrarily close together) converges within the space.\n- Multisets versus sets: whether repeated points are counted, which the paper handles by using sets.",
+    "difficulty": "intermediate",
     "ai": true
    },
-   "abstract": "The Flood complex, introduced by Graf et al. for computing the persistent homology of large point clouds, is a filtration of the Delaunay complex of a small set of landmarks, with filtration values that depend on the entire point cloud. We study its guarantees when the landmarks are drawn at random from the data. The probability that random landmarks cover the point cloud at a given scale is governed by the minimal mass of a ball of that scale, which leads to bounds on the number of landmarks needed. Once the landmarks cover the point cloud, the persistent Betti numbers of the Flood complex are bounded below by those of the point cloud in every degree, and above in degrees $0$ and $D-1$. When the data sample a set of positive reach, the homology of this set appears at a scale quadratic in the covering radius. Finally, we construct an open set of counterexamples to a conjecture of Graf et al., showing that our upper bounds cannot hold in intermediate degrees for dimension $D\\ge 3$.",
+   "abstract": "The bottleneck distance is one of the most widely used metrics for comparing persistence diagrams in topological data analysis. Beginning with a motivating discussion of how persistence diagrams arise from data and why they should be compared, this expository note provides both a conceptual introduction to and a detailed mathematical discussion of the bottleneck distance for readers with a basic background in mathematical analysis. By representing persistence diagrams as sets rather than multisets, we present a matching-based formulation that clarifies several technical aspects of the definition and leads to accessible proofs of its basic pseudometric properties. We also give an elementary discussion of the completeness behavior of the bottleneck distance on finite persistence diagrams and illustrate several limitations through explicit examples motivated in part by digital image analysis. Our aim is to provide an accessible entry point to the metric geometry of persistence diagrams and its applications to topological data analysis.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.27636",
-   "title": "Structure data of $S^1$-fibred nilBott manifolds",
-   "url": "https://arxiv.org/abs/2612.27636",
+   "uid": "arxiv:2612.32758",
+   "title": "Norms on Multiparameter Persistence Modules with Applications to Morphological Image Analysis",
+   "url": "https://arxiv.org/abs/2612.32758",
    "authors": [
-    "Mayumi Nakayama"
+    "Kun-Siang Yu",
+    "Kaitlin Keegan",
+    "Chuan-Shen Hu"
    ],
-   "label": "arXiv:2612.27636v1",
-   "primary_category": "math.GT",
+   "label": "arXiv:2612.32758v1",
+   "primary_category": "math.AT",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper determines the holonomy group of S^1-fibred nilBott manifolds, showing it is an elementary abelian 2-group acting by signs on an adapted Lie algebra basis, and characterizes the realizable structure data (constants and signs) to compute Betti numbers.",
-    "plain": "This paper studies a family of smooth, closed geometric shapes (manifolds) built by stacking circle bundles over one another. The authors identify a finite symmetry pattern, the \"holonomy,\" that describes how these shapes twist, and they give the conditions that the numerical data describing them must satisfy. They also state when such data can actually be realized by a manifold, and note that this data can be used to compute Betti numbers, which count independent holes of each dimension.</plain>\n<parameter name=\"why\">The result gives a concrete, checkable way to pin down these manifolds by finite data, which matters for classifying them. The text does not indicate wider applications beyond this classification and the Betti number computation.</including>\n<parameter name=\"background\">[\"Manifold: a smooth space that locally looks like ordinary Euclidean space, such as a sphere or torus.\", \"Fibration / fibred manifold: a space built by attaching a fibre (here a circle, S^1) to every point of a base space.\", \"Nilmanifold and infra-nilmanifold: quotients of nilpotent Lie groups (groups built from repeated commutators), possibly further quotiented by a finite group.\", \"Fundamental group: a algebraic invariant recording the loops in a space; here it classifies these manifolds.\", \"Holonomy group: the group of symmetries describing how the geometry twists when you go around loops.\", \"Lie algebra and structure constants: the linear-algebra data encoding how the group multiplies infinitesimally.\", \"Betti numbers: integers counting independent holes in each dimension of a space.\"]",
-    "why": "",
-    "background": "",
+    "one_liner": "The paper builds bifiltrations of digital images by combining intensity thresholding with morphological operations, and defines norms and pseudonorms on vector spaces inside multiparameter persistence modules to measure how long individual algebraic elements persist, with an application to firn image data.",
+    "plain": "Scientists often analyze images by looking at how bright or dark regions form and merge, but this alone says little about the size, shape, and location of those regions. This paper combines two steps, cutting an image at different brightness levels and reshaping its regions with standard image-processing operations, to track topological features across two settings at once. It then proposes a way to measure how persistent individual features are, and applies this to images of firn (compacted snow found in glaciers and ice sheets).",
+    "why": "It offers a mathematical way to tie geometric image information, such as shape and size, to topological features that persist across changing parameters. The text does not report how well the approach performs against other methods, so its practical value is not yet established from this description alone.",
+    "background": "- Persistent homology: a method that tracks holes, loops, and connected pieces as a shape or image is gradually filtered, recording when each feature appears and disappears.\n- Filtration: a nested family of shapes or sets, often obtained by thresholding pixel intensities.\n- Multiparameter persistence: a version that uses two or more filtration parameters at once, which is richer but mathematically harder than the single-parameter case.\n- Persistence module: the algebraic object that stores the topological information across all parameter values.\n- Norm and pseudonorm: measures of \"size\" on vector spaces; a pseudonorm is a relaxed version that can assign zero size to nonzero elements.\n- Mathematical morphology: image operations such as erosion and dilation that reshape regions using a structuring element.\n- Firn: partly compacted snow, an intermediate stage before glacier ice.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "$S^1$-fibred nilBott manifolds are known to be diffeomorphic to infra-nilmanifolds, and hence to be classified by their fundamental groups. In this paper we determine the holonomy group of an $S^1$-fibred nilBott manifold. We show that the holonomy group is an elementary abelian $2$-group $(\\mathbb{Z}/2)^s$ with $0\\le s\\le n-1$, where $n=\\dim M$, and that it acts diagonally, by $\\pm1$, on a basis of the Lie algebra adapted to the tower of fibrations. We also give the conditions that the structure constants satisfy with respect to this basis. Together, the holonomy signs and the structure constants form the structure data of the manifold. Conversely, we show that a pair of structure constants and signs satisfying these conditions is realized by an $S^1$-fibred nilBott manifold if and only if the structure constants become rational after a suitable change of basis. Finally, we explain how these results can be used to compute the Betti numbers.",
+   "abstract": "Persistent homology provides an algebraic framework for characterizing topological changes along filtrations. Although sublevel-set filtrations naturally arise from pixel intensities in digital images, the resulting persistence information does not explicitly represent the shapes, sizes, and spatial locations of the corresponding topological structures. In this paper, we investigate the relationship between mathematical morphology and multiparameter persistent homology by combining intensity thresholding and morphological operations to construct bifiltrations of digital images and studying the associated persistence modules. We introduce a framework for defining norms and pseudonorms on vector spaces within persistence modules, providing a means of characterizing the persistence of individual algebraic elements across filtration parameters. This framework connects the algebraic structure of persistence modules with the geometric information encoded by morphological operations. We further apply it to firn image data, showing how morphological and topological information can be integrated into a unified approach to digital image analysis.",
    "source": "arxiv"
   },
   {

@@ -3,50 +3,48 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.30801",
-   "title": "Does Regret Matching Converge in Potential Games?",
-   "url": "https://arxiv.org/abs/2612.30801",
+   "uid": "arxiv:2612.34781",
+   "title": "The Optimality of the Straight-Jacket Auction",
+   "url": "https://arxiv.org/abs/2612.34781",
    "authors": [
-    "Tingyi Lin",
-    "Qingyun Qian",
-    "Yichen Shi",
-    "Jiazhuo Li"
+    "Joseph Basford",
+    "Daniele Condorelli"
    ],
-   "label": "arXiv:2612.30801v1",
-   "primary_category": "cs.GT",
+   "label": "arXiv:2612.34781v1",
+   "primary_category": "econ.TH",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "This paper studies whether regret matching (RM) and RM+ learning dynamics converge to Nash equilibria in finite exact potential games, showing convergence under alternating or clipped-regret updates, a bounded-gap counterexample for simultaneous RM with two actions and at least four players, and almost-sure convergence after a random payoff perturbation.</one_liner>\n<parameter name=\"plain\">The paper asks whether a simple learning rule, where each player shifts toward actions they wish they had played more often, settles into a stable outcome in games where everyone's incentives are captured by one shared score. It finds that the answer depends on details: taking turns, or resetting negative regret to zero, leads to convergence, while the simultaneous version of plain regret matching can stay away from equilibrium in a constructed example. A small random nudge to payoffs makes convergence happen with probability one.",
-    "plain": "",
-    "why": "The text shows the work answers an open question posed by Anagnostides et al. (2026c) about alternating RM and gives negative answers for two other settings, so it sharpens which learning rules are reliable in games. Its wider relevance to multi-agent learning is plausible but the text does not discuss applications.",
-    "background": "- Nash equilibrium: a situation where no player can gain by changing their own choice alone.\n- Nash gap: how far a strategy profile is from being an equilibrium; zero means equilibrium.\n- Regret matching: each player tracks how much they regret not having played each action and picks actions in proportion to positive regret.\n- RM+: a variant that resets negative regret to zero each step.\n- Exact potential game: a game where one shared function tracks every player's change in payoff when they switch actions.\n- Simultaneous vs. alternating updates: all players update at once, versus taking turns.\n- Mixed equilibrium: players randomize over actions rather than always picking one.\n- Almost-sure convergence: convergence with probability one.",
+    "one_liner": "The paper proves that the Straight-Jacket Auction is revenue-optimal for a monopolist selling several goods to one buyer with independent uniform values, even when lotteries are allowed, confirming a conjecture of Giannakopoulos and Koutsoupias (2018).",
+    "plain": "This is about how a seller should price a bundle of several items to a single buyer so as to earn the most money. The buyer decides which items to take, and the seller sets a price that depends only on how many items she takes. The paper shows that a specific pricing scheme, the Straight-Jacket Auction, is the best possible for any number of goods, and that the optimal design is essentially unique.",
+    "why": "A long-standing conjecture about optimal multi-item pricing is settled, which matters for mechanism design, the theory of how to sell things well. The text also says the seller loses nothing at first order from small changes to the value distribution, a robustness property; how far this extends beyond the stated setting is not addressed in the text.",
+    "background": "- Mechanism design: the study of how to set up selling rules (auctions, price menus) that maximise a seller's revenue given buyers' private values.\n- Monopolist and single buyer: one seller, one customer, whose willingness to pay is unknown to the seller.\n- Additive preferences: the buyer's value for a set of goods is the sum of her values for each good.\n- Independent uniform values: each good's value is drawn separately, with every value between 0 and 1 equally likely.\n- Lotteries: the seller may offer randomised outcomes (e.g. a chance of getting a good), which the paper allows.\n- Posted price: a fixed price the buyer can accept or decline, here depending only on quantity.\n- Conjecture: a plausible claim that had been proposed but not proven.\n- Unique almost everywhere: the optimal design is determined except on a negligible set of cases.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We study regret matching (RM) and RM+ in finite exact potential games with full expected payoffs and zero initial regrets. Taking turns or resetting negative regrets to zero suffices to approach the Nash set. With alternating updates, both rules converge to a single Nash equilibrium. With simultaneous updates, the squared Nash gaps under RM+ are summable. For simultaneous RM we construct a common-payoff game with two actions per player where, from uniform play, the Nash gap stays bounded away from zero. Such an example requires at least four players. We turn the time spent near each profile into a lower bound on the Nash gap in a larger game. If action payoffs are perturbed once by a vector with a joint density, both simultaneous rules converge almost surely to a single Nash equilibrium. With payoffs evaluated against opponents' draws, there is a positive probability that strategies reach a mixed equilibrium after one round while no draw is a pure equilibrium. Our convergence theorem resolves the open question of Anagnostides et al. (2026c) on alternating RM. We give negative answers for realized play (Marden et al., 2007) and for simultaneous RM in congestion games with full expected payoffs (Kleinberg et al., 2009).",
+   "abstract": "A monopolist sells several goods to a single buyer with additive preferences and independent values uniformly distributed on the unit interval. We prove the conjecture of Giannakopoulos and Koutsoupias (2018) that the Straight-Jacket Auction maximises expected revenue for any finite number of goods, even when the seller can offer lotteries. The buyer chooses which goods to purchase and pays a posted price that depends only on how many she takes. Effective marginal prices decrease strictly while positive and are zero thereafter. We show that the optimal mechanism is unique almost everywhere. Consequently, the seller incurs no first-order revenue loss from retaining the original prices under small perturbations of the joint density of values. Our proof is entirely analytic.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.30903",
-   "title": "Computing Near-Optimal Auctions with Linear-Size Menus",
-   "url": "https://arxiv.org/abs/2612.30903",
+   "uid": "arxiv:2612.34348",
+   "title": "Optimal Multi-Item Auctions with I.I.D. Values: The Three-Point Barrier",
+   "url": "https://arxiv.org/abs/2612.34348",
    "authors": [
-    "Tingyi Lin",
-    "Yichen Shi",
-    "Hongrui Xie"
+    "Boyu Liu",
+    "Zhengyang Liu",
+    "Zihe Wang"
    ],
-   "label": "arXiv:2612.30903v1",
+   "label": "arXiv:2612.34348v1",
    "primary_category": "cs.GT",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "For a seller facing one buyer with additive values over m independent items, the paper shows a menu of about (1-ε)m options suffices for near-optimal revenue, computable in polynomial time, improving a prior exponential bound and resolving two parts of an open problem.",
-    "plain": "This paper asks how many different price options a seller must offer one buyer, so that the seller still earns close to the best possible revenue, and how quickly those options can be computed. The authors show that a number of options proportional to the number of items is enough, and that a method exists to find them in polynomial time, meaning the running time grows at a manageable rate as the problem gets larger. Earlier work had only given a bound that grew exponentially.",
-    "why": "It settles two specific open questions posed by Babaioff, Gonczarowski and Nisan, so it narrows a known gap in the theory of how sellers should price bundles of goods. The text does not say how these results affect real pricing practice, so any wider application is unclear from this text alone.",
-    "background": "- Additive buyer: the buyer's value for a bundle is the sum of its items' individual values.\n- Menu: a list of options, each giving a price and a probability of receiving each item (a randomized \"lottery\" over items).\n- Revenue-optimal auction: the mechanism that gives the seller the highest expected income; finding it exactly can be very complicated.\n- Relative loss ε: the allowed fractional shortfall from optimal revenue; here 0 < ε < 1.\n- Menu size: how many options are needed; the paper's worst-case bound is about (1-ε)m for m items.\n- Polynomial time: an algorithm whose running time grows like a fixed power of the input size.\n- Independent items with unbounded support: item values are unrelated to each other and can take arbitrarily large values.",
+    "one_liner": "The paper shows that finding revenue-maximizing randomized, dominant-strategy incentive-compatible multi-item auctions with i.i.d. additive buyers and a fixed support size K ≥ 3 is #P-hard, along with evaluating allocation probabilities and expected payments under an optimal mechanism, while two-point priors admit a polynomial-time optimal auction.",
+    "plain": "This paper is about how a seller should sell several items to several buyers so as to earn the most money, when each buyer's willingness to pay is drawn at random from the same small set of possible values. For the simplest case, with only two possible values, the authors already know an explicit auction that is optimal and can be computed quickly. The paper shows that once there are three or more possible values, computing the best revenue, and answering basic questions about what the best auction does, become computationally very hard in the formal sense.",
+    "why": "It sharpens the boundary between auction designs that can be computed efficiently and those that cannot, which matters for mechanism design in practice. The text does not indicate applications beyond this theoretical boundary, so its wider significance is unclear from the summary alone.",
+    "background": "- Auction design: a seller chooses which buyers get which items and how much they pay, aiming to maximize revenue.\n- Incentive compatibility: the rules make truthful reporting of one's value the best strategy for each buyer.\n- Individual rationality: no buyer is forced to pay more than the value they get from the outcome.\n- Randomized mechanisms: the auction may use random lotteries to decide outcomes.\n- Additive buyers: a buyer's value for a bundle of items is the sum of their values for each item.\n- i.i.d. values: buyers' values are independent draws from the same probability distribution.\n- Support size: the number of distinct values that can occur in that distribution.\n- #P-hardness: a class of counting problems believed to be far harder than standard polynomial-time computation; a hardness result means no known efficient algorithm is expected to solve them in general.\n- Information rent: extra payoff a buyer can extract because the seller cannot observe their true value.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "How many options does a seller need to earn nearly optimal revenue from one additive buyer, and how long does it take to find them? We show that a linear number of options suffices for every fixed relative loss. Given a finite list of rational values and probabilities for each item, we can find the menu in polynomial time for any fixed loss. The degree of the polynomial is independent of the loss. The buyer values a set at the sum of its item values. Each option specifies a price and a delivery probability for each item. The \\(m\\) item values are independent and may have different distributions with unbounded support. We assume positive finite optimal revenue. At fixed relative loss \\(0<\\varepsilon<1\\), the worst-case minimum menu size is \\((1-\\varepsilon+o(1))m\\). This improves the exponential upper bound of Babaioff, Gonczarowski, and Nisan [BGN17] and answers both parts of their Open Problem 1.6.",
+   "abstract": "We study revenue-maximizing multi-item auctions for additive buyers whose values are drawn independently from a common finite distribution. The seller optimizes over randomized mechanisms satisfying dominant-strategy incentive compatibility and ex-post individual rationality. For two-point distributions and any numbers of buyers and items, an explicit deterministic auction is optimal and its revenue is computable in polynomial time. We show that for every fixed support size \\(K \\geq 3\\), computing the optimal expected revenue is \\(\\#\\mathrm{P}\\)-hard. Evaluating an allocation probability and evaluating an expected payment at a reported profile are each \\(\\#\\mathrm{P}\\)-hard for any chosen optimal mechanism. In all three tasks, an additive error tolerance is given as part of the input. All three results hold even when the prior has \\(K\\) positive support points in \\((0, 1]\\) and all values and probabilities have finite binary expansions. Our reductions add a rare, very high value to a two-point prior, creating information rent whenever an item is allocated to lower reports. This rent offsets nearly all base revenue, reducing optimal auction design to supply competition across simple buyer menus. Although a symmetric prior cannot plant a graph into distinct item distributions, varying the high-value probability shifts returns on items with slack supply. After rescaling, optimal revenue closely tracks a piecewise-linear function whose slope changes let two queries isolate a perfect-matching count. For mechanism evaluation, the queried reports encode the graph, while optimal mechanisms may break symmetry. Nearly binding supply constraints let polynomially many queries estimate averages over buyer permutations, and comparing two report families recovers the count.",
    "source": "arxiv"
   },
   {

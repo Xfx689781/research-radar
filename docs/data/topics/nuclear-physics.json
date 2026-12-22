@@ -3,53 +3,45 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.29780",
-   "title": "Features of $\\alpha$ and $\\beta$ decay heating rates and their role in the behavior of late-time kilonova curves",
-   "url": "https://arxiv.org/abs/2612.29780",
+   "uid": "arxiv:2612.31540",
+   "title": "Conference highlights: jets",
+   "url": "https://arxiv.org/abs/2612.31540",
    "authors": [
-    "D. F. Hernandez Porras",
-    "N. G. Kelkar",
-    "D. F. Rojas-Gamboa",
-    "R. V. Lobato",
-    "M. Nowakowski",
-    "O. L. Caballero"
+    "Adam Takacs"
    ],
-   "label": "arXiv:2612.29780v1",
-   "primary_category": "nucl-th",
+   "label": "arXiv:2612.31540v1",
+   "primary_category": "hep-ph",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Revisits an early kilonova luminosity model by using a large nuclear reaction network to compute alpha- and beta-decay heating rates, examining their deviations from a power law and the late-time light-curve bumps they can cause, with a sensitivity test over 120 ejecta trajectories.",
-    "plain": "Kilonovae are faint, short-lived glows that follow neutron-star mergers, and they are thought to be powered by radioactive decay of freshly made heavy elements in the ejected material. This paper recalculates how fast that decay releases heat over time, using a very large set of nuclei and decay rates. It finds that the heat does not always fall off in a smooth, simple power law, and that small wiggles in the heating can produce bumps in the light curve at particular times.",
-    "why": "Late-time kilonova brightness depends on how heating falls off, so the bumps and the heavy reliance on theoretical decay rates matter for interpreting observed signals and the heavy elements they may reveal. The text does not show how large or observable these bumps would be in real events, so their practical significance is not established here.",
-    "background": "- Kilonova: a glow from ejected neutron-rich material after a black hole–neutron star or neutron star–neutron star merger.\n- Radioactive decay heating: unstable nuclei release energy as they decay; the total heating rate drops over time.\n- Alpha decay: a nucleus emits a helium nucleus; beta-minus decay: a neutron turns into a proton and emits an electron.\n- Nuclear reaction network: a catalogue of nuclei and the reactions and decays linking them, used to track abundances over time.\n- Power law: a relation where one quantity scales as a fixed power of time (here heating ~ t to the power of minus x, with x about 1 to 1.4).\n- Experimental versus theoretical rates: many decay rates are measured in labs, but most in this network are model predictions.",
+    "one_liner": "A conference review of jet-physics highlights from Hard Probes 2026, covering vacuum baselines, theory of jet quenching, first oxygen-collision jet results, a modified energy-energy correlator in proton-lead collisions, and medium-response evidence in the quark-gluon plasma.",
+    "plain": "This is a summary of talks on \"jets,\" sprays of particles produced when fast quarks and gluons fly apart after high-energy collisions, presented at a nuclear physics conference in 2026. It covers reference measurements from simpler collisions, how jets lose energy when they pass through the hot soup of quarks and gluons formed in heavy-ion collisions, and new results from oxygen and proton-lead collisions. The text is an outline of these highlights and does not give the detailed numbers behind them.",
+    "why": "Jet measurements are one of the main ways physicists probe the quark-gluon plasma, a state of matter thought to have existed in the early universe. The text only lists the topics, so it is unclear how large any single result is; readers should consult the original talks or proceedings for the actual findings.",
+    "background": "- Quark-gluon plasma: an extremely hot, dense state of matter made of unbound quarks and gluons, created in heavy-ion collisions.\n- Jets: narrow showers of particles from a single high-energy quark or gluon.\n- Jet quenching: jets losing energy as they travel through the plasma, making them less energetic on exit.\n- Baselines: measurements in electron-positron and proton-proton collisions, used as reference points without the plasma.\n- Energy-energy correlator: a statistic describing how energy is distributed in angle across pairs of particles in a jet.\n- Medium response: how the plasma itself reacts to a passing jet.\n- Conference proceedings summaries are overviews; they usually omit detailed methods and uncertainties.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Kilonovae, or the electromagnetic signals that emerge from the ejecta of black hole-neutron star (NS) or NS-NS mergers, are expected to be powered by nuclear decays, since the ejecta are promising sites for the nucleosynthesis of heavy, unstable elements. One of the earliest models for the luminosity curves of kilonovae is revisited here, incorporating modifications that include the implementation of a nuclear reaction network with 6757 nuclei and 78910 reaction rates where 1439 are $\\alpha$ decays and 4861 are $\\beta^{-}$ decays of which 938 and 4669 are relevant ranging from ($Z=50$, $A=102$) to ($Z=110$, $A=281$) and ($Z=0$, $A=1$) to ($Z=110$, $A=373$) respectively. Just 256 and 1041 are experimental $\\alpha$ and $\\beta^{-}$ decay rates, respectively, indicating a strong dependence of heating rates on theoretical decay rates. With the data complemented by theoretical rates for the cases where data are not available, it has been found that the heating rate, $\\dot\\varepsilon(t)$, shows deviations over time from the commonly assumed power-law behavior, $\\dot\\varepsilon(t)\\propto t^{-x}$, where $x$ typically ranges between 1 and 1.4. Small fluctuations from the power-law behavior of $\\dot{\\varepsilon}(t)$ can lead to bumps in the luminosity curves at specific times. The latter can be related to the decays of a few nuclear species that contribute significantly at late times. Comparison of decay rates from empirical formulae and models, and the sensitivity of the heating rates and luminosity curves to these inputs, is presented. Sensitivity of the heating rate results to trajectories with different initial thermodynamical conditions is tested with an ensemble of 120 trajectories.",
+   "abstract": "I summarize selected highlights on jets presented at Hard Probes 2026 in Nashville, including precision baselines from electron-positron and proton-proton collisions, progress in the theoretical description of jet quenching and comparison to new measurements, the first jet quenching results from Oxygen collisions at RHIC and the LHC, a modification of the energy-energy correlator in proton-lead collisions, and new evidence for the response of the quark-gluon plasma to jets. Finally, I give an outlook on how to systematize medium response calculations.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.30190",
-   "title": "Extended quantum diffusion approach to capture reactions with actinides",
-   "url": "https://arxiv.org/abs/2612.30190",
+   "uid": "arxiv:2612.35303",
+   "title": "Relativistic Navier-Stokes description of heavy-ion collisions",
+   "url": "https://arxiv.org/abs/2612.35303",
    "authors": [
-    "Sargsyan V. V.",
-    "Seif W. M.",
-    "Antonenko N. V.",
-    "Adamian G. G"
+    "Yago Bea"
    ],
-   "label": "arXiv:2612.30190v1",
+   "label": "arXiv:2612.35303v1",
    "primary_category": "nucl-th",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Applies the Extended Quantum Diffusion Approach, with coordinate-dependent friction, to compute capture cross sections for actinide targets (238U, 244Pu, 248Cm), including a two-neutron-transfer-modified effective entrance channel, and compares against constant friction.",
-    "plain": "This paper looks at how heavy atomic nuclei (the very large ones near uranium) join together when one is fired at another, which is what happens when superheavy elements are made. The authors use a theoretical model to predict how often fusion happens at energies well below the usual energy barrier, and compare those predictions with existing measurements. They find the model matches the available data reasonably well, even about 15 MeV below the barrier, and that the way the nuclei's shapes and the energy loss during approach matter most at these low energies.",
-    "why": "Predicting fusion at very low energies is what decides whether new superheavy elements can be produced in the lab, so better models help plan those experiments. The text reports a reasonable match to data and a systematic study, but it does not show the model settles the question, and its wider implications for superheavy synthesis are not stated in the text.",
-    "background": "- Capture/fusion cross section: how likely two nuclei are to merge when they collide, measured against collision energy.\n- Coulomb barrier: the electrical repulsion two positively charged nuclei must overcome to touch; \"sub-barrier\" means below this energy.\n- Actinides: heavy elements such as uranium, plutonium and curium.\n- Nuclear deformation: nuclei are not perfect spheres; their shape changes how they collide.\n- Friction/dissipation: energy lost as the nuclei move, analogous to drag; \"coordinate-dependent\" means it varies with the distance and shape during approach.\n- Two-neutron transfer: two neutrons hop from one nucleus to the other before fusion, changing the effective starting configuration.\n- Q-value (Q2n): the energy gained or lost when two neutrons transfer; positive means energetically favourable.\n- Excitation function: a plot of cross section versus collision energy.",
+    "one_liner": "The paper compares a newer causal relativistic Navier-Stokes (BDNK) hydrodynamic framework with the widely used second-order DNMR theory for Pb-Pb and Xe-Xe quark-gluon plasma simulations, using a new 2+1D code (NASIC).",
+    "plain": "Heavy nuclei smashed together at near light speed briefly form a hot fluid of quarks and gluons, the quark-gluon plasma. This paper models that fluid with two competing sets of flow equations and checks them against measured particle spectra and flow patterns from the ALICE experiment. Both sets matched the data about equally well, but the older set produced regions where the simulated fluid signal travels faster than light, which is unphysical.",
+    "why": "Hydrodynamic models are the main tool for turning collider measurements into information about this fluid, so whether the standard model is causal matters for how far its results can be trusted. The text reports that the newer framework is less sensitive to its tuning parameters, but it does not show that this settles which theory is correct.",
+    "background": "- Quark-gluon plasma: an extremely hot state of matter made of freed quarks and gluons, produced in heavy-ion collisions at CERN's LHC.\n- Relativistic hydrodynamics: equations treating the plasma as a fluid, with corrections for viscosity (internal friction) and heat flow.\n- Causality: the requirement that no signal travels faster than light; violations signal an inconsistent theory.\n- Second-order DNMR theory: the widely used standard framework; it includes a relaxation time (tau_pi) that sets how quickly the fluid's stresses settle.\n- BDNK theory: a newer formulation designed to be causal and well-posed (mathematically stable) with extra \"frame\" coefficients as regulators.\n- Event-by-event TRENTo initial conditions: randomized starting states of each collision, used to model fluctuations.\n- Spectra and elliptic flow: measured particle momentum distributions and the anisotropic pattern of emitted particles, used as benchmarks.\n- Effective field theory regime: the range where the approximation remains valid, which here constrains how small tau_pi can be.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "The Extended Quantum Diffusion Approach (EQDA), incorporating coordinate-dependent friction, is applied in a systematic study of capture cross sections for various projectile-target combinations involving the actinide nuclei ($^{238}$U, $^{244}$Pu, and $^{248}$Cm). For reactions with positive $Q_{2n}$ values, two-neutron transfer is assumed to occur before capture, resulting in an effective post-transfer entrance channel with modified nuclear properties and quadrupole deformations. The calculated excitation functions describe the available experimental data reasonably well down to deep sub-barrier energies, reaching about 15 MeV below the spherical Coulomb barrier. The systematic analysis shows that the sub-barrier slopes of the excitation functions are governed by an interplay between nuclear deformation and the dissipative entrance-channel dynamics. A comparison of the initial and effective post-transfer channels illustrates the influence of the adopted effective-channel prescription, including the change in the description of projectile deformation. A comparison with constant friction demonstrates the role of coordinate-dependent dissipation in the deep sub-barrier region.",
+   "abstract": "We use the causal and well-posed relativistic Navier-Stokes theory of Bemfica, Disconzi, Noronha and Kovtun (BDNK) to describe the quark-gluon plasma produced in Pb-Pb collisions at $\\sqrt{s_{\\rm NN}}=2.76$ TeV. We introduce NASIC, a new code that solves the BDNK equations in 2+1 dimensions, as well as the second-order theory of Denicol, Niemi, Moln\\'ar and Rischke (DNMR) that underlies most current simulations. Using event-by-event fluctuating TRENTo initial conditions, with identical equation of state and transport coefficients, both theories describe the spectra and elliptic flow of identified hadrons measured by ALICE, with largely compatible results. The DNMR evolutions, however, violate causality in sizable regions of the fireball. We then analyze the sensitivity to the regulators: doubling the frame coefficients in BDNK theory changes the spectra by less than $1\\%$ in off-central collisions, whereas doubling $\\tau_\\pi$ in DNMR theory changes them by about $6\\%$. Reducing $\\tau_\\pi$ brings the DNMR observables closer to the BDNK ones, but introduces larger causality violations, revealing a tension between being in the effective-field-theory regime and preserving causality. In the smaller Xe-Xe system these effects are accentuated. Relativistic Navier-Stokes theory thus emerges as a viable and robust framework for heavy-ion phenomenology.",
    "source": "arxiv"
   },
   {

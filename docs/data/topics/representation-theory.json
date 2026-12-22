@@ -3,46 +3,50 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.30192",
-   "title": "Hesselink strata and closure orders in exceptional groups and Lie algebras",
-   "url": "https://arxiv.org/abs/2612.30192",
+   "uid": "arxiv:2612.34001",
+   "title": "Associated varieties of simple affine vertex algebras",
+   "url": "https://arxiv.org/abs/2612.34001",
    "authors": [
-    "Alexander Premet",
-    "Adam R. Thomas"
+    "Cuipo Jiang",
+    "Jingtian Song",
+    "Tong Wu",
+    "Yubing Zhang"
    ],
-   "label": "arXiv:2612.30192v1",
+   "label": "arXiv:2612.34001v1",
    "primary_category": "math.RT",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper shows that Hesselink strata of the nullcone for split reductive group schemes over Z acting on admissible modules keep the same closure ordering after base change to any algebraically closed field, and identifies them with Mizuno–Spaltenstein pieces when each stratum over C is a single orbit.",
-    "plain": "The paper studies symmetry groups acting on spaces of vectors, and the set of vectors that get squashed to zero by the group's action (the \"nullcone\"). It divides this set into pieces called Hesselink strata and asks how these pieces fit together, in particular which pieces lie in the closure of which. The authors show that this picture of how the pieces fit together does not change when the underlying field of numbers is changed to any algebraically closed field, starting from the complex numbers.",
-    "why": "The result gives a way to transfer knowledge about how these pieces fit together from the complex numbers to other fields, which matters for working with exceptional groups and Lie algebras in positive characteristic. The text does not say more about wider applications, so the broader connections are unclear from this abstract alone.",
-    "background": "- Algebraic group: a group of symmetries described by polynomial equations, such as matrix groups.\n- Representation (module): a way the group acts on a vector space.\n- Nullcone: the set of vectors whose orbit under the group closes up on zero, i.e. those the action drives to zero.\n- Hesselink strata: a partition of the nullcone into pieces indexed by data from the group action.\n- Closure ordering: which pieces lie in the closure (limit points) of other pieces.\n- Base change: viewing the same integer-defined object over a different field, here an algebraically closed one.\n- Reductive group scheme over Z: a symmetry group defined over the integers, split so it has a standard form.\n- Mizuno–Spaltenstein pieces: a classical decomposition of nilpotent elements of Lie algebras into finitely many pieces.",
+    "one_liner": "The paper determines the associated variety (a Jordan-class closure in the nilpotent cone) of every simple affine vertex algebra L_k(g) at rational level k > -h^∨, using Bala-Carter theory and covering Barbasch-Vogan duality, and states that this confirms a conjecture of Shan-Yan-Zhao in simply laced types and extends it to all types.",
+    "plain": "This work concerns a classification problem in the algebra of symmetries of physics-style \"vertex algebras,\" which are built from Lie algebras. For each simple Lie algebra and each allowed rational \"level\" (a parameter controlling the algebra), the authors identify a geometric shadow of the algebra, called its associated variety, as a specific set of matrices. The abstract says they do this explicitly by combining two classical tools from Lie theory, Bala-Carter theory and Barbasch-Vogan duality.",
+    "why": "It settles a question that was posed as a conjecture by other authors, so it matters to researchers tracking how representation-theoretic invariants of vertex algebras relate to nilpotent orbits. The text itself does not describe applications beyond this classification, so its wider significance is uncertain from the abstract alone.",
+    "background": "- Simple Lie algebra: a basic symmetry structure in continuous symmetry groups, classified by root systems.\n- Vertex algebra: an algebraic structure modeling chiral (one-dimensional, conformal) quantum field theory; L_k(g) is its simple quotient at level k.\n- Level k: a number that parameters the algebra; k > -h^∨ (h^∨ the dual Coxeter number) is the range considered.\n- Associated variety: a geometric object (an affine variety) attached to a vertex algebra, here a closure of a Jordan class inside the nilpotent cone.\n- Nilpotent orbit / Jordan class: sets of matrices with the same Jordan-form type; Bala-Carter theory labels these orbits.\n- Barbasch-Vogan duality: an order-reversing correspondence between nilpotent orbits of a Lie algebra and its Langlands dual.\n- Simply laced: types A, D, E, where all roots have the same length; the conjecture was proved there first.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Let $G_\\mathbb{Z}$ be a split reductive group scheme over $\\mathbb{Z}$, let $V_\\mathbb{Z}$ be an admissible $G_\\mathbb{Z}$-module, and write $G_\\Bbbk$ and $V_\\Bbbk$ for their base changes to an algebraically closed field $\\Bbbk$. We show that the Hesselink strata of the nullcone $\\mathcal{N}(V_\\Bbbk)$ have the same closure ordering as those of $\\mathcal{N}(V_\\mathbb{C})$, and that they are the Mizuno--Spaltenstein pieces of $\\mathcal{N}(V_\\Bbbk)$ when each stratum of $\\mathcal{N}(V_\\mathbb{C})$ is a single orbit.",
+   "abstract": "For every finite-dimensional complex simple Lie algebra $\\mathfrak{g}$ and rational level $k>-h^\\vee$, we determine the associated variety of the simple affine vertex algebra $L_k(\\mathfrak{g})$, which is the closure of a Jordan class. Using Bala-Carter theory and covering Barbasch-Vogan duality, we determine this class explicitly. This proves the conjecture of Shan-Yan-Zhao (arXiv:2507.09254, arXiv:2606.08990) in simply laced types and extends it to all types.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.30309",
-   "title": "Rationality and higher Zhu algebras of $L(\\frac{1}{2},0)$ in characteristic $7$",
-   "url": "https://arxiv.org/abs/2612.30309",
+   "uid": "arxiv:2612.33511",
+   "title": "Arthur Packets, Harder-Narasimhan Filtrations, and Quantum Circuit Synthesis",
+   "url": "https://arxiv.org/abs/2612.33511",
    "authors": [
-    "Haihua Huang"
+    "Clifton L. R. Cunningham",
+    "Ali A. A. Mahmoud",
+    "James Steele"
    ],
-   "label": "arXiv:2612.30309v1",
-   "primary_category": "math.QA",
+   "label": "arXiv:2612.33511v1",
+   "primary_category": "math.RT",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Over the field with 7 elements, the paper shows that the simple Virasoro vacuum vertex operator algebra at central charge 1/2 is rational and determines its two versions of higher Zhu algebras, which differ from each other only by square-zero off-diagonal blocks for n ≥ 7.",
-    "plain": "This paper studies a specific algebraic structure, the simple vacuum part of the Virasoro algebra at central charge 1/2, but over a finite field with seven elements rather than the usual complex numbers. The authors show it is \"rational\" (it has only finitely many building-block representations, so it is well behaved) and compute two related algebras that encode its representations. They find these two versions agree in low orders and differ only by a small, nilpotent (square-zero) piece from order 7 onward.",
-    "why": "The text is a technical result in a specialised area, so its importance is mainly for researchers in vertex operator algebras and modular representation theory. It may matter for understanding how well-known rational structures behave when the characteristic of the field is positive, but the text does not say more than that.",
-    "background": "- Vertex operator algebra (VOA): an algebraic structure from conformal field theory, used to model symmetries of physical systems in two dimensions.\n- Virasoro algebra and central charge: the symmetry algebra of conformal transformations; the central charge is a fixed parameter labelling it (here 1/2).\n- Simple graded quotient: the version of the algebra with no nontrivial ideals, graded by an integer \"degree\".\n- Rational: having only finitely many irreducible representations, all of which are well behaved.\n- Zhu algebras: finite-dimensional algebras attached to a VOA that classify its representations; higher Zhu algebras A_n refine this using degree up to n.\n- Characteristic 7: working over the integers modulo 7, where arithmetic wraps around, which changes many classical facts.\n- Square-zero kernel: a piece whose square is zero, i.e. a small nilpotent correction.",
+    "one_liner": "The paper proves the Closure-Order Conjecture for all pure classical groups using new geometric results from the local Langlands program, and uses these to extend bounds on how far local components of automorphic representations are from being tempered, as needed for quantum circuit synthesis.",
+    "plain": "This paper is about a deep question in pure mathematics, the study of symmetry groups and their representations, and it claims an application to quantum computing. The authors prove a conjecture about how certain geometric families of objects are ordered by inclusion, for a broad class of groups. They then use this to widen the range of cases where known limits apply, limits that matter for how quantum computers can be programmed with circuits.",
+    "why": "The abstract connects a pure-math result to quantum circuit design, which is an unusual bridge. The text is only the abstract, so it does not show how strong the quantum-computing consequences are or how the bounds are used in practice; that link is an open question for a reader to check in the full paper.",
+    "background": "- Representation theory: studying groups (abstract symmetries) by how they act on vector spaces.\n- Local Langlands program: a large web of conjectures relating representations of groups over local fields to Galois symmetry.\n- Arthur packets: families of representations predicted by Arthur's conjectures, a refinement of the Langlands framework.\n- Tempered representations: a 'well-behaved' class of representations; the paper bounds how far others deviate from this.\n- Harder-Narasimhan filtrations: a way of splitting geometric objects into layered pieces ordered by a stability measure.\n- Closure-Order Conjecture: a predicted description of which geometric families lie inside the closure of others.\n- Pure classical groups: specific families of matrix-type symmetry groups (orthogonal and symplectic types).\n- Quantum circuit synthesis: writing a quantum algorithm as a sequence of basic gates.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Let $k=\\mathbb F_7$ and let $V=L(\\frac12,0)_k$ be the simple graded quotient of the Virasoro vacuum vertex operator algebra of central charge $\\frac12$. We prove that $V$ is rational and determine two versions of its higher Zhu algebras. For each nonnegative integer $n$, $\\widetilde A_n(V)$ is a direct product of endomorphism algebras, one for each nonzero homogeneous subspace in relative degrees $0$ through $n$ of the two irreducible admissible modules. For $n<7$, the natural map from $A_n(V)$ to $\\widetilde A_n(V)$ is an isomorphism. For $n\\geq7$, its kernel consists of the off-diagonal blocks and has square zero. Each such block consists of linear maps between two distinct homogeneous subspaces of the same irreducible module. Their degrees are congruent modulo $7$. The main step is to prove that the module induced from the top level of highest weight $4$ is irreducible. We use level-one representations of affine $G_2$ and vertex operators on root lattices to bound the relative degrees that can occur at a given Cartan weight.",
+   "abstract": "This paper applies new geometric results in the local Langlands program to two problems in quantum computing. For this application, we prove the Closure-Order Conjecture for all pure classical groups and we extend the scope of bounds on the failure or temperedness of local components of automorphic representations required for circuit synthesis in current and proposed models of quantum computing.",
    "source": "arxiv"
   },
   {

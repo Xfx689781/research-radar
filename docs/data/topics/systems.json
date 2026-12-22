@@ -3,51 +3,57 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.30928",
-   "title": "Universally Optimal CONGEST Broadcast",
-   "url": "https://arxiv.org/abs/2612.30928",
+   "uid": "arxiv:2612.34356",
+   "title": "Hepha OS: Towards Generative IoT Operating Systems by Automatically Synthesizing Verified System Specifications",
+   "url": "https://arxiv.org/abs/2612.34356",
    "authors": [
-    "Grigorii Emdin",
-    "Rachid Guerraoui",
-    "Anton Paramonov"
+    "Tong Sun",
+    "Haotian Zhong",
+    "Renjie Li",
+    "Ang Li",
+    "Borui Li",
+    "Yi Gao",
+    "Wei Dong"
    ],
-   "label": "arXiv:2612.30928v1",
-   "primary_category": "cs.DC",
+   "label": "arXiv:2612.34356v1",
+   "primary_category": "cs.OS",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper gives a randomized CONGEST algorithm that broadcasts k packets from one source to all nodes of any graph in O(OPT·log^3 n) rounds w.h.p., where OPT is the best achievable round count on that graph, answering Ghaffari's open question on universal optimality.",
-    "plain": "The paper studies how to send a batch of many pieces of data from one computer to every computer in a network, where each link can carry only a small amount per round. It asks whether a single distributed method can be nearly as fast as the best possible schedule on every specific network shape. The authors report an algorithm that achieves this up to a logarithmic factor on every graph, and it works by packing many short paths so they share the links with little overlap.",
-    "why": "It settles a question posed by Ghaffari in 2015 about whether one algorithm can be optimal on every graph, rather than only on worst-case graphs. The text does not discuss practical applications, so any wider impact is uncertain.",
-    "background": "- CONGEST model: a network of nodes that exchange only small messages (about O(log n) bits) per link per round.\n- Broadcast of k packets: one source must deliver k items to all n nodes; the cost is measured in rounds.\n- Universal optimality: an algorithm that is near-optimal on each individual graph, not just on the worst graph.\n- OPT: the minimum number of rounds any schedule needs on that particular graph.\n- Low-congestion path packing: choosing many short routes so that no link is overloaded.\n- Convex optimization, mirror-prox, and Sherman's regularizer: mathematical tools for solving the packing problem in a distributed way.\n- With high probability: the guarantee holds except with very small failure probability; log n factors are polylogarithmic overhead.",
+    "one_liner": "Hepha OS uses an LLM-driven pipeline to generate missing capabilities for IoT operating systems by completing mechanisms guided by obligations and linking verified function specifications across a codebase, evaluated on four tasks across TF-M, NuttX, RT-Thread, and OP-TEE.",
+    "plain": "Many small \"Internet of Things\" operating systems (the software that runs cheap connected devices) each lack features the others have, but adding a missing feature usually means rebuilding a tangled piece of code by hand. This paper presents Hepha OS, which tries to generate such missing features automatically from a high-level description. The authors report that, using GPT-5.4, it reached 100% function accuracy on three tasks that had existing code to borrow from, and that it added multithreading to OP-TEE with two targeted pieces of architectural guidance.",
+    "why": "Reusing features across fragmented device operating systems could lower the effort of maintaining them, and automatic generation with checked specifications could make the results more trustworthy. The text gives only four evaluation tasks and does not describe how broadly the results generalize, so the practical value is still unclear.",
+    "background": "- Operating system (OS): core software that manages a device's hardware and programs.\n- Internet of Things (IoT): networked small devices such as sensors and controllers, often with tight memory and power limits.\n- Multithreading: running several sequences of tasks within one program at once.\n- Function specification: a formal statement of what a piece of code must do, which can be checked against the code.\n- Large language model (LLM): an AI system that generates code from natural-language or structured prompts; GPT-5.4 is the model used here.\n- Donor code: existing working code in another project that can be adapted as a building block.\n- Trusted Firmware-M (TF-M), NuttX, RT-Thread, OP-TEE: named embedded or secure-world OS projects used as test targets.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We study the broadcast of many packets in the CONGEST model: a source node holds $k$ packets, and every node of an $n$-node network must receive all of them. Ghaffari (``Distributed Broadcast Revisited: Towards Universal Optimality'', ICALP 2015) asked whether a distributed algorithm can solve this problem optimally on every graph it runs on. We resolve this question by giving a randomized CONGEST algorithm that, on every graph $G$, finishes in $O(\\mathrm{OPT}\\cdot \\log^3 n)$ rounds with high probability, where $\\mathrm{OPT}$ is the smallest number of rounds in which broadcast on $G$ can be completed. Our main technique is a distributed subroutine that packs many short paths with low congestion. It solves a convex optimization problem in a distributed way, using mirror-prox with Sherman's regularizer.",
+   "abstract": "The Internet of Things (IoT) operating system (OS) ecosystem is fragmented. A capability missing from one OS may already exist in another, yet adding it often requires reconstructing a mechanism that spans OS-specific state, control paths, and lifecycle operations. We present \\textbf{Hepha OS}, a system that generates missing IoT OS capabilities from high-level requirements. Its \\emph{obligation-guided mechanism completion} distinguishes functionality already provided by the target OS from code that can serve as a building block, and completes the missing mechanism while resolving dependencies introduced by each design choice. Hepha OS then applies \\emph{design-preserving global specification linking} to translate the design into coordinated function specifications, reconciling interfaces, shared state, ownership, lifecycles, and build dependencies across the repository. We evaluate \\name{} on four tasks across TF-M, NuttX, RT-Thread, and OP-TEE. Under GPT-5.4, Hepha OS achieves 100\\% function accuracy on the three donor-backed tasks and realizes multithreading in OP-TEE with two targeted pieces of architectural knowledge. Our work is available at https://gitee.com/emnets/HephaOS",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.29913",
-   "title": "AGEN-Compiler: An Agent-Assisted Meta-Compiler for Neural Network Accelerators",
-   "url": "https://arxiv.org/abs/2612.29913",
+   "uid": "arxiv:2612.32094",
+   "title": "Intermittent Hardware Faults in ML Training: Modeling Fidelity and Detection Gaps",
+   "url": "https://arxiv.org/abs/2612.32094",
    "authors": [
-    "Zhouhua Xie",
-    "Jeffrey Yu",
-    "Steve Dai",
-    "Ben Keller",
-    "Priyanka Raina"
+    "Anubhav Bhatla",
+    "Vincent Quentin Ulitzsch",
+    "Peter W. Deutsch",
+    "Sudhanva Gurumurthi",
+    "Vilas Sridharan",
+    "Joel S. Emer",
+    "Mengjia Yan"
    ],
-   "label": "arXiv:2612.29913v1",
+   "label": "arXiv:2612.32094v1",
    "primary_category": "cs.AR",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "AGEN-Compiler uses LLM agents to write the hardware-specific parts and performance models of a compiler for a new neural-network accelerator once, then reuses a shared analytical core to map later workloads without new agent search per kernel.",
-    "plain": "Specialized chips that run AI models need a compiler, which is the software that translates a model into instructions the chip can run efficiently, and writing one by hand takes a lot of expert time. This paper proposes having AI agents build such a compiler once for a new chip, so that the effort does not have to be repeated for every new model layer or size. The authors report results on two accelerators, Gemmini and Trainium2, including speeds relative to the reference software for each chip.",
-    "why": "Compiler effort is a real bottleneck for custom AI hardware, so reducing its per-kernel cost could matter for chip designers. The paper also reports that accelerator designs co-designed with the system were faster under the same area budget, though the text gives only a summary of these comparisons and not the full evaluation.",
-    "background": "- Neural network accelerator: a specialized chip (here Gemmini, Trainium2) built to run AI models faster than a general processor.\n- Compiler: software that turns a model into low-level instructions tailored to a specific chip.\n- Kernel: a small, performance-critical piece of computation, such as a single matrix multiply or convolution layer.\n- LLM agent: a language model that writes and tests code in a loop.\n- Analytical performance model: a formula-based estimate of how fast a given mapping will run, used to choose good options without running them all.\n- Quantization: storing numbers with fewer bits to make models smaller and faster.\n- Vendor library: the chip maker's own optimized software, used here as the speed reference.\n- Area budget: a limit on chip silicon size, used when comparing designs.",
+    "one_liner": "ENDURE, a software fault-injection framework calibrated to netlist-level hardware behavior, is used to study how intermittent hardware faults affect Transformer training on processing-element arrays, exposing gaps in anomaly detectors and proposing a spatial-fingerprint detector.",
+    "plain": "Large AI models are trained over many days on huge clusters of chips, and occasionally a chip has a flaky fault that comes and goes. This paper studies how such faults damage training without running it at the slow, detailed hardware-simulation level. The authors report two blind spots in existing monitors: some faulty runs end up worse but never trigger an alarm, and others get badly damaged before the alarm fires. They also propose a new detector that looks for the repeating pattern a single faulty spot leaves behind, which the text says catches faults the others miss and can help locate them.",
+    "why": "Hyperscaler reports cited in the text describe intermittent hardware faults as a growing threat to large training runs, so detectors that miss silent damage matter for reliability. Whether the proposed fingerprint detector works beyond the three Transformer models and array setups studied is not shown in this brief.",
+    "background": "- Model training: an AI model is improved over a long run by repeatedly adjusting its numbers; a bad chip can corrupt those numbers.\n- Processing element (PE) array: a grid of small arithmetic units on a chip that performs the matrix multiplications at the heart of Transformers.\n- Intermittent fault: a hardware defect that appears only sometimes, unlike a permanent break.\n- Gate-level simulation: modeling the chip's logic circuits one by one; accurate but too slow for full training runs.\n- Software fault injection: deliberately inserting errors into a running software model to mimic hardware faults, which is faster but can be unrealistic.\n- Anomaly detector: a monitor that raises an alert when training signals such as loss move outside their normal range.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Custom accelerators deliver the performance that neural network inference demands, but each needs a compiler that maps workloads onto it efficiently, and building one by hand takes substantial expert effort. LLM agents can write efficient kernels for accelerators, but they repeat their search and validation whenever the workload shape, quantization scheme, or hardware changes. We present AGEN-Compiler, a meta-compiler with which agents build an optimizing compiler for a new accelerator: agents write its hardware-specific components and performance models, and a shared analytical core then derives mappings for subsequent workloads, so agent effort is spent once per accelerator and not once per kernel. On Gemmini, compilers generated in one autonomous run execute ResNet-18 $1.40\\times$ faster than directly agent-written code. On Trainium2, an expert-guided compiler built for 14 kernels compiles all 28 new shapes without tuning and runs Llama-3.1-8B and Qwen3-8B at $0.90$-$1.13\\times$ vendor-library speed. Accelerators that agents co-design with AGEN-Compiler are $1.4$-$1.9\\times$ faster on average than those with agent-written mapping under the same area budget.",
+   "abstract": "Recent hyperscaler reports identify intermittent hardware faults as a growing threat to machine learning training. Understanding their impact requires full training runs, but gate-level simulation is prohibitively slow. Prior studies therefore use software injection with simplifying assumptions about error placement, values, and timing. We present ENDURE, a framework for faithful software injection that preserves these aspects through reverse binding, netlist-derived, operand-keyed tables, and intermittent activation. Modeling three Transformer architectures on processing element arrays, we identify two gaps in training-anomaly detectors, which flag excursions in training signals: faults can harm model quality without triggering them (damaged but undetected runs), or cause substantial damage before detection (late detection). Prior simplifications distort these findings: sampled error values make faults appear detectable, while random placement hides them. We propose a fingerprint detector that leverages recurring spatial error patterns of a localized defect. It catches faults prior detectors miss and helps localize them.",
    "source": "arxiv"
   },
   {

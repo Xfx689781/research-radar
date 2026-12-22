@@ -3,47 +3,47 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.29729",
-   "title": "Weak Banach Mazur Distance estimates of finite dimensional Banach spaces",
-   "url": "https://arxiv.org/abs/2612.29729",
+   "uid": "arxiv:2612.32346",
+   "title": "Fourier multipliers and amenability of discrete groups",
+   "url": "https://arxiv.org/abs/2612.32346",
    "authors": [
-    "Emmanouil Stavrakakis"
+    "Zhe Dong",
+    "Jicheng Tao",
+    "Yafei Zhao"
    ],
-   "label": "arXiv:2612.29729v1",
+   "label": "arXiv:2612.32346v1",
    "primary_category": "math.FA",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper improves the known upper bound on the \"weak\" Banach–Mazur distance between any two n-dimensional Banach spaces from O(n^{13/14}) to O(n^{5/6}) (up to log factors), and sharpens a trichotomy theorem on embeddings of ℓ∞^m and ℓ2^m into a space X and its dual X*.",
-    "plain": "The paper is about how different two finite-dimensional normed spaces (shapes of unit balls in n dimensions) can be from one another, measured by a distance-like number called the Banach–Mazur distance. The \"weak\" version, used here, is a relaxed way of comparing them. The author shows that any two spaces of dimension n are within a weak distance of roughly n^{5/6} (ignoring logarithmic factors), a better bound than the earlier n^{13/14} due to Rudelson.",
-    "why": "Upper bounds on how far apart all n-dimensional spaces can be are a central quantitative question in local Banach space theory, so a improved exponent is a concrete technical step forward. The text does not say what further consequences it has, so its wider significance is uncertain.",
-    "background": "- Banach space: a complete normed vector space; in finite dimension n it is essentially a convex, symmetric \"unit ball\" in R^n.\n- Banach–Mazur distance: a number measuring how far two n-dimensional spaces are from being linearly isomorphic; it is always at least 1 and at most n in the classical case.\n- \"Weak\" Banach–Mazur distance: a variant of this distance, defined in the source paper's framework, that is smaller in general than the classical one.\n- Dual space X*: the space of all linear functionals on X, with its own norm.\n- ℓ∞^m and ℓ2^m: the m-dimensional spaces with the maximum norm and the Euclidean norm, respectively.\n- Embedding: placing one space inside another, preserving the norm up to a constant factor.\n- Big-O notation with \"up to logarithmic factors\": the bound holds ignoring slowly growing log terms.",
+    "one_liner": "The paper proves that a countable discrete group is amenable exactly when every bounded Fourier multiplier of its Fourier algebra is completely bounded, and shows that for nonamenable groups the ratio between these two norms is unbounded even on finitely supported functions.",
+    "plain": "The paper studies a property of groups, meaning collections of symmetries or operations that combine, such as the integers under addition. It shows that a certain well-behaved condition, called amenability, can be characterized by whether two ways of measuring how a transformation acts on functions always agree. For groups that are not amenable, the two measures can drift arbitrarily far apart, even when only simple, finitely supported functions are used.",
+    "why": "The result gives a precise dividing line between amenable and nonamenable groups in terms of Fourier multipliers, which connects group theory with operator algebras and harmonic analysis. The text does not say more about its broader impact, so the wider significance is unclear from the abstract alone.",
+    "background": "- Discrete group: a countable set of symmetries or elements with a combining rule (for example, the integers under addition).\n- Amenable group: a group that admits approximately invariant averaging; it is a standard, well-studied class with many equivalent definitions.\n- Fourier algebra: a space of functions on a group, built from its Fourier transform, which carries a multiplication structure.\n- Fourier multiplier: a linear operation that acts on Fourier-side data by multiplying by a fixed function; its size is measured by a multiplier norm.\n- Completely bounded: a stronger boundedness condition from operator algebra theory, measured by a completely bounded norm; it is always at least as large as the multiplier norm.\n- Unbounded ratio: the paper shows that for nonamenable groups no constant bounds the ratio of the two norms.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "In this note, we prove that all Banach spaces $X,Y$ of dimension $n$ have weak Banach Mazur distance at most $O(n^{5/6})$ up to logarithmic factors. This result improves the previous best known bound, which was of order $O(n^{13/14})$ up to logarithmic factors, due to M.Rudelson. We also prove a trichotomy theorem on embeddings of the classical spaces $\\ell _{\\infty}^m$ and $\\ell _2^m$ into $X$ and its dual space $X^*$, for any Banach space $X$ of dimension $n$, which improves a previous theorem of the same flavour.",
+   "abstract": "We prove that a countable discrete group is amenable if and only if every bounded multiplier of its Fourier algebra is completely bounded. If the group is nonamenable, the ratio of the completely bounded norm to the multiplier norm is unbounded even on nonzero finitely supported functions.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.29793",
-   "title": "Exact Constants in the Weighted Bohnenblust--Hille Inequality",
-   "url": "https://arxiv.org/abs/2612.29793",
+   "uid": "arxiv:2612.34240",
+   "title": "Variational Inequalities for Rough Bilinear Singular Integrals",
+   "url": "https://arxiv.org/abs/2612.34240",
    "authors": [
-    "Daniel N\\'u\\~nez-Alarc\\'on",
-    "Daniel M. Pellegrino",
-    "Eduardo V. Teixeira"
+    "Yunan Zeng"
    ],
-   "label": "arXiv:2612.29793v1",
-   "primary_category": "math.FA",
+   "label": "arXiv:2612.34240v1",
+   "primary_category": "math.CA",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper determines the sharp (optimal) constant in the weighted polynomial Bohnenblust–Hille inequality of Carando, Defant and Sevilla-Peris for degrees m ≥ 20, identifies the extremizers, extends to asymptotic constants for other weights, and refines Kulikov's coefficient inequality for homogeneous polynomials.",
-    "plain": "The paper studies a known inequality that bounds how large a polynomial's coefficients can be relative to the polynomial's overall size, in a setting with many variables. It pins down the best possible constant in that bound for polynomials of degree at least 20, and says the only cases where the bound is tight are scalar multiples of simple single-variable powers. The authors also prove a sharpened version of a related coefficient inequality by Kulikov, which they use in the degree-20 case.",
-    "why": "Sharp constants show exactly how much room an inequality leaves, and identifying extremizers tells you which objects make it tight. The text does not say what wider applications this has, so its connections beyond the stated inequalities are unclear from this text alone.",
-    "background": "- Polynomials in several complex variables, and homogeneous polynomials (all terms have the same total degree).\n- Coefficients: the numbers multiplying each monomial term.\n- Bohnenblust–Hille inequality: a classical bound relating a polynomial's coefficients to its sup-norm on the unit polydisk; \"weighted\" versions change the weights in that bound.\n- Sharp constant: the smallest (or best) constant that still makes the inequality true; an extremizer is an object where equality holds.\n- Asymptotic/\"for large m\": results that hold only once the degree is big enough.",
+    "one_liner": "The paper proves q-variational inequalities (for every q>2) for bilinear homogeneous singular integral operators with mean-zero angular kernels in L log L on the sphere, across the full Banach range of exponents, via a low/high-frequency split and vector-valued bilinear average and multiplier estimates.",
+    "plain": "The paper studies a kind of averaging operator from harmonic analysis: it combines two functions in a bilinear way and takes a singular integral of the result. The authors show that a certain \"variational\" size measure of how these averages change as the scale varies stays controlled, for any exponent q above 2. The results hold across the whole standard range of function-space exponents allowed by the setting.",
+    "why": "Variational inequalities quantify how fast a family of averages can change, and they are a standard route to almost-everywhere convergence results. The text does not say what specific applications follow, so any further connection is beyond what is shown here.",
+    "background": "- Singular integral: an operator that averages a function against a kernel with a singularity at the origin; here it is homogeneous (scale-invariant) with an angular part on a sphere.\n- Mean-zero angular kernel: the kernel's angular part averages to zero over the sphere, which is what makes the operator well-behaved.\n- Bilinear operator: takes two input functions and combines them, rather than one.\n- Lebesgue (Banach) exponents r1, r2, r: measures of integrability; the relation 1/r = 1/r1 + 1/r2 links the three.\n- q-variational seminorm: a way of measuring the total oscillation of a family of averages as the scale parameter varies, over a chain of points of length q.\n- Low/high-frequency decomposition: splitting a function into slowly and rapidly varying parts and treating each separately.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We settle the sharp-constant problem for the weighted polynomial Bohnenblust--Hille inequality of Carando, Defant and Sevilla-Peris in degrees $m\\ge20$. The best constant is $(m+1)^{-1/2}$, and the nonzero extremizers are precisely the scalar multiples of coordinate powers. We also prove that, for every fixed $\\beta>0$, the optimal constant in the analogous inequality is $(m+1)^{-\\beta}$ for all sufficiently large $m$. Of independent interest is a refinement of Kulikov's coefficient inequality [Geom. Funct. Anal. \\textbf{32} (2022), 938--949] for homogeneous polynomials, with a coefficient weight depending explicitly on the number of unit exponents. The refinement is used in the proof in degree $20$.",
+   "abstract": "We establish $q$-variational inequalities for bilinear homogeneous singular integrals with mean-zero angular kernels $\\Omega\\in L\\log L(\\mathbb S^{2n-1})$ for every $q>2$. Our estimates hold throughout the full Banach range $1<r_1,r_2<\\infty$ and $1\\leq r<\\infty$ with $1/r=1/r_1+1/r_2$. The proof relies on a low- and high-frequency decomposition, combined with vector-valued estimates for bilinear averages, bilinear multiplier estimates, and an angular decomposition of $\\Omega$.",
    "source": "arxiv"
   },
   {

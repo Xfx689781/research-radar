@@ -3,47 +3,47 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.29469",
-   "title": "Risk-Budgeted Mean-Variance Portfolios",
-   "url": "https://arxiv.org/abs/2612.29469",
+   "uid": "arxiv:2612.31824",
+   "title": "Parameter Selection for Topological Data Analysis of Financial Market Instabilities",
+   "url": "https://arxiv.org/abs/2612.31824",
    "authors": [
-    "Bernardo Freitas Paulo da Costa",
-    "Raul Riva",
-    "Rodrigo Targino"
+    "Gustavo Didier",
+    "Marian Gidea",
+    "Ruslan Gokhman"
    ],
-   "label": "arXiv:2612.29469v1",
-   "primary_category": "q-fin.PM",
+   "label": "arXiv:2612.31824v1",
+   "primary_category": "q-fin.ST",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper proposes a portfolio construction method that adds minimum expected return and maximum volatility constraints to a risk budgeting problem, yielding a convex program with a unique solution and a cost curve linking risk-budget deviation to expected return.",
-    "plain": "Investors often build portfolios in one of two ways: chasing the highest expected returns, which tends to pile risk into a few holdings, or spreading risk evenly across holdings, which ignores returns. This paper proposes a blend of the two: a portfolio that targets a set share of risk for each asset while requiring a minimum expected return and capping overall volatility. In out-of-sample tests on U.S. stocks, industry portfolios, and multi-asset ETFs, the authors report higher average returns than risk parity, with much lower turnover and concentration than standard mean-variance portfolios.",
-    "why": "Mean-variance and risk parity are both widely used in practice, so a method that combines return targets with explicit risk sharing could matter for portfolio design. The cost curve, which shows how much risk-budget fit is given up per extra unit of expected return, is a useful way to read the trade-off; its practical value depends on how robust the reported out-of-sample gains are, which the summary alone cannot verify.",
-    "background": "- Expected return: the average gain an investment is forecast to earn.\n- Volatility (risk): how much returns swing, usually measured as standard deviation.\n- Mean-variance portfolio: picks asset weights to trade off expected return against variance; known to be sensitive to estimation errors and often concentrated.\n- Risk budgeting: sets each asset's share of total portfolio risk to a target, ignoring expected returns.\n- Risk parity: a special case of risk budgeting where every asset contributes equal risk.\n- Convex optimization: a class of mathematical problems that can be solved reliably and have a single best answer under the stated conditions.\n- Out-of-sample test: evaluating a strategy on data not used to design it.\n- Turnover: how much the portfolio must be traded over time; high turnover means high trading costs.",
-    "difficulty": "intermediate",
+    "one_liner": "The paper proposes a wavelet-based procedure for choosing the time-delay and sliding-window parameters of a topological data analysis method, and reports that the method flags early warnings before the 2008 S&P 500 crash and the 2018 Bitcoin crash.",
+    "plain": "The paper looks at whether a mathematical method that studies the overall \"shape\" of a price history can give early warning that a market is becoming unstable. The authors focus on how to set two technical knobs of that method: how far back in time each data point is compared with, and how wide a moving window of recent prices is. They choose these settings using a frequency analysis of the price series, test the approach on a known bubble model, and then apply it to the 2008 S&P 500 crash and the 2018 Bitcoin crash.</plain>\n<parameter name=\"why\">Early warning signals for crashes are of obvious interest to investors and regulators, so a more systematic way to set the method's parameters could make such tools easier to reproduce. The text only reports that the method detected warnings in two episodes, so it does not show that it would work reliably on other markets or periods; this is a limited, two-case test.",
+    "why": "",
+    "background": "- Time series: a sequence of values recorded over time, such as daily index closes.\n- Topological data analysis (TDA): a family of methods that measures the shape and connectedness of data, here applied to a price series reshaped into many dimensions.\n- Time delay embedding: turning a single series into a set of points by pairing each value with earlier values spaced a set time apart.\n- Sliding window: a fixed-length segment of recent data that moves forward through time.\n- Wavelet transform: a tool that breaks a signal into components at different frequencies and time scales.\n- Log-periodic power law singularity (LPPLS) model: a model that describes the price pattern expected during a speculative bubble, used here to calibrate the procedure.\n- Early warning signal: a measurable change that tends to appear before a system tips into a crash or collapse.</plain>\n<parameter name=\"difficulty\">research-level",
+    "difficulty": "",
     "ai": true
    },
-   "abstract": "Mean-variance portfolios exploit expected returns but concentrate risk, while risk budgeting controls how risk is shared but ignores expected returns. We propose the Risk-Budgeted Mean-Variance (RBMV) portfolio, which adds a minimum expected return and a maximum volatility to the risk budgeting problem. The resulting program is convex, has a unique solution when feasible, and nests risk budgeting. The portfolio's distance to the risk budget traces a cost curve showing how much risk budgeting is given up for each extra unit of expected return. Out of sample, in U.S. stocks, industry portfolios, and multi-asset ETFs, RBMV earns higher average returns than risk parity, with much lower turnover and concentration than mean-variance portfolios.",
+   "abstract": "We further develop an existing Topological Data Analysis (TDA) method to detect early warning signals of financial market instabilities in time-series. Specifically, we introduce a new procedure for selecting suitable values for two parameters of the TDA method, namely the time delay used to embed the time series in a high-dimensional space and the size of the sliding window applied to the time series. This procedure is based on time-frequency analysis of the time series via the wavelet transform. We first use the Log-Periodic Power Law Singularity (LPPLS) model to calibrate the procedure. We then apply it to two financial crashes, namely the S&P 500 index during the 2008 market crash and Bitcoin during the 2018 cryptocurrency market crash. For both data sets, the TDA method successfully detects early warning signals of financial instabilities.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.31148",
-   "title": "Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book",
-   "url": "https://arxiv.org/abs/2612.31148",
+   "uid": "arxiv:2612.31948",
+   "title": "How Much Do You Earn as a Stock Trader? Investment Performance, Trading Costs, and the Implicit Wage of Individual Investors",
+   "url": "https://arxiv.org/abs/2612.31948",
    "authors": [
-    "Sreraman Muralidharan"
+    "Honggao Cao"
    ],
-   "label": "arXiv:2612.31148v1",
-   "primary_category": "cs.LG",
+   "label": "arXiv:2612.31948v1",
+   "primary_category": "q-fin.PM",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper proposes and compares three deep learning variants of the DeepLOB limit-order-book model (separated price/volume streams, volatility-gated conditioning, and sparse attention) for predicting short-term mid-price moves on the FI-2010 dataset.",
-    "plain": "The paper looks at whether a computer model can guess which way the middle price of a stock will move in the next few trades, using the list of buy and sell orders waiting in the market. It tests three new versions of an existing model, each changing one part of how the data is handled. The text reports that one version (PVSLOB) scored higher than the baseline at the longest horizon, and another (VGLOB) gave the largest gain at the shortest horizon.",
-    "why": "Short-term price prediction from order book data is a core question in market microstructure, the study of how trading actually happens. The reported gains are modest in size and come from a single benchmark dataset, so they show a comparison on one setup rather than a proven improvement for real trading.",
-    "background": "- Limit order book (LOB): the live list of buy and sell orders at different prices and sizes for a stock.\n- Mid-price: the average of the best buy and best sell price.\n- DeepLOB: a widely used neural network baseline for this prediction task.\n- FI-2010: a public benchmark dataset of order book data from Finnish stocks.\n- Prediction horizon: how many events (trades or order updates) ahead the model predicts.\n- Macro-F1: an accuracy-style score averaged across up, down and no-change classes; higher is better.\n- Feature-wise linear modulation (FiLM): a way of letting one set of inputs scale and shift the internal features of a network.\n- Sparse attention: a mechanism letting a network focus on a few relevant past time steps rather than all of them.\n- Random seeds: repeated runs with different starting randomness, used to check results are stable.",
-    "difficulty": "research-level",
+    "one_liner": "A simulation study that values the hours individual investors spend trading as an implicit hourly wage, comparing their after-cost returns with a buy-and-hold benchmark under varying forecasting skill, trading costs, and trading frequency.",
+    "plain": "The paper asks what people who manage their own stock portfolios actually earn for their time, once trading costs and the hours spent are counted. Brokerage records show investment results but not how many hours people worked, so the authors used computer simulations of 10,000 investors to estimate what those hours might pay. In their main scenario, about two-thirds of frequent traders whose accounts grew still would have done better by simply holding their investments, with a median shortfall of 75 cents per hour of work.",
+    "why": "It puts a plain dollar-per-hour figure on a question that brokerage data alone cannot answer, which matters for anyone judging whether active personal trading is worth the effort. The text also mentions AI as a possible way to change the work and the appeal of a chance at an unusually large gain, but it does not show how those points were tested, so they should be read as considerations rather than findings.",
+    "background": "- Buy-and-hold: keeping investments unchanged rather than buying and selling. This is the benchmark the paper compares against.\n- Round-trip trading cost: the total cost of buying and later selling a position, here 0.05%.\n- Implicit wage: the extra money gained (or lost) from trading versus holding, divided by the extra hours spent trading.\n- Simulation: a computer model that generates many hypothetical investors under stated assumptions, rather than observing real people.\n- Forecasting ability: how accurately an investor predicts which stocks will rise; the paper varies this.\n- Median: the middle value when results are sorted, less affected by a few extreme cases than the average.",
+    "difficulty": "intermediate",
     "ai": true
    },
-   "abstract": "The prediction of short-term mid-price movements from the limit order book (LOB) data is a central problem in market microstructure. DeepLOB, a widely used reference architecture, processes LOB features through a shared convolutional pathway, without separate normalization of price and volume information, explicit conditioning on the instantaneous market state, or attention-based temporal aggregation. This paper investigates three novel architectures, each targeting one of these characteristics. Price volume separated LOB (PVSLOB) separates price, volume and derived features into independent streams with stream-specific normalization. Volatility gated LOB (VGLOB) conditions the learned representation on bid--ask spread and order book imbalance through feature-wise linear modulation. Sparse attention LOB (SAL) introduces sparse self-attention between the DeepLOB backbone and its recurrent layer. All models are evaluated on the FI-2010 dataset under a common protocol using seven training days, a three-day test set, prediction horizons of 10, 50 and 100 events, and three random seeds. We identify the models that perform the best across the three horizons. PVSLOB achieves the highest Macro-F1 of $92.41 \\pm 0.12$ at the 100-event horizon, compared with $89.18 \\pm 0.94$ for the baseline, while VGLOB achieves the largest improvement at the 10-event horizon.",
+   "abstract": "People who trade their own stocks supply both the capital and the labor. How much do they earn for the work? We compare what an investor ends up with after expenses with what she would have had by leaving her investments alone. Dividing the difference by the additional hours spent on trading gives her implicit hourly wage. Published studies using brokerage records can compare investment outcomes, but the records do not show how many hours investors worked. We use simulations to examine what those hours might pay under different assumptions about forecasting ability, trading costs, and trading frequency. In a five-year simulation of 10,000 investors with modest forecasting ability and a round-trip trading cost of 0.05%, about two-thirds of daily traders whose accounts grew would have ended up with more by leaving their investments alone. The median shortfall relative to holding was 75 cents per hour of work. With trading costs set to zero from the outset, the median gain over holding was six cents per hour. Waiting for stronger forecasts brought the average result close to what investors would have earned by holding, while leaving the hours spent looking for opportunities unchanged. We consider how AI might change that work and why an investor might willingly pay for the chance of an extraordinary gain.",
    "source": "arxiv"
   },
   {

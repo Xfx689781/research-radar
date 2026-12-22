@@ -3,48 +3,70 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.30781",
-   "title": "Getting out of the water: waves, vortices and the take-off of a parawing foil board",
-   "url": "https://arxiv.org/abs/2612.30781",
+   "uid": "arxiv:2612.34224",
+   "title": "Effectively one-dimensional streamers in nitrogen and air",
+   "url": "https://arxiv.org/abs/2612.34224",
    "authors": [
-    "Giancarlo Reali"
+    "Patrick P. Potts",
+    "Eduardo Cuervo Reyes",
+    "Edgar A. Engel"
    ],
-   "label": "arXiv:2612.30781v1",
-   "primary_category": "physics.flu-dyn",
-   "date": "2026-12-22",
-   "summary": {
-    "one_liner": "A pedagogical study of parawing foil board take-off that couples two simple numerical models (a moving pressure patch radiating linear gravity waves, and a thin plate shedding a free vortex wake) to the board's equation of motion, to illustrate classical fluid dynamics concepts such as Doppler resonance, Kelvin wakes, lift circulation, and unsteady lift.",
-    "plain": "The paper looks at how a foil board, a surfboard lifted out of the water by an underwater wing and pulled by a hand-held kite, gets from floating to flying. The authors use this sequence as a teaching example of classic ideas in fluid flow, such as the waves a moving object makes and the swirling wake behind a wing. Their two simple computer models reproduce the take-off and suggest that pumping the board lowers the wind speed needed to lift off, as long as the foil does not stall.",
-    "why": "The text presents this as a teaching resource, with derivations, codes and movies offered for student projects, so its value is mainly pedagogical. It is a worked example linking everyday watersports to classical hydrodynamics; the text does not claim any new physical discovery or wider application.",
-    "background": "- Lift: the upward force on a wing, tied to circulation (the swirling flow around it).\n- Stall: when a wing's angle is too steep and lift suddenly drops.\n- Gravity waves: surface waves whose restoring force is gravity, as on a pond or the sea.\n- Doppler resonance: a source that moves while oscillating can build up waves most efficiently at a specific speed-to-frequency ratio.\n- Kelvin wake: the V-shaped pattern of waves trailing a moving ship.\n- Unsteady lift models (Wagner, Theodorsen): describe how lift builds up with a delay when a wing's motion or speed changes.\n- Von Karman street: an alternating row of vortices shed behind a body; the paper treats a reverse version.\n- Vortex wake: a trail of swirling flow left behind a wing in numerical models.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "A parawing foil board is a surfboard carried above the water by a small underwater wing, the foil, and pulled by a hand-held soft kite, the parawing. The most interesting moment of a session is the take-off: the rider, standing on a board that floats, pumps it rhythmically while the parawing pulls, until the foil carries the whole weight and the board leaves the water. We use this sequence to introduce, in the order in which they appear, a set of classical ideas of fluid dynamics: the ring waves of a bobbing body, the Doppler resonance tau = U omega/g = 1/4 of a source oscillating at angular frequency omega while moving at speed U, Kelvin's ship wake and the wave-resistance hump, lift and circulation, the Knoller-Betz propulsion of a flapping wing, the delay of lift described by Wagner and Theodorsen, and the reverse von Karman street. Two simple numerical models, both validated against classical results, describe the board as a moving pressure patch that radiates linear gravity waves and the foil as a thin plate that sheds a free vortex wake. Coupled to the equation of motion of the board, they reproduce the take-off and show that pumping lowers the wind needed to get out of the water, provided the foil is kept away from stall; once out of the water, the board stays up in a lighter wind than it needs to take off. The derivations and the approximations are explained in appendices, and the codes and the movies are provided as material for student projects.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.30621",
-   "title": "Analytic three-dimensional toroidal MHD equilibria with non-parallel flow",
-   "url": "https://arxiv.org/abs/2612.30621",
-   "authors": [
-    "D. A. Kaltsas",
-    "A. Evangelias",
-    "A. Kuiroukidis",
-    "G. N. Throumoulopoulos"
-   ],
-   "label": "arXiv:2612.30621v1",
+   "label": "arXiv:2612.34224v1",
    "primary_category": "physics.plasm-ph",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper constructs exact, non-axisymmetric 3D toroidal MHD equilibria with isotropic pressure and incompressible flow non-parallel to the magnetic field, using a shared first integral whose level sets are common invariant surfaces, and examines resonance-driven secondary surface families.",
-    "plain": "The paper studies a model of a hot, electrically conducting fluid (such as a fusion plasma) confined by magnetic fields in a donut-shaped, twisted geometry. The authors write down exact mathematical solutions where the plasma flows at an angle to the magnetic field, and where the magnetic field lines and flow lines both lie on the same nested family of surfaces. The pressure in these solutions is worked out directly from the requirement that the forces balance.",
-    "why": "Exact solutions are useful as test cases for numerical codes and for building intuition about how magnetic, flow and pressure surfaces relate in 3D plasma equilibria, which matters for stellarator fusion designs. The text does not claim applications beyond this analytic setting, so the practical reach is uncertain.",
-    "background": "- Magnetohydrodynamics (MHD): the description of conducting fluids and plasmas coupled to magnetic fields.\n- Equilibrium: a steady state where pressure forces balance magnetic and flow forces.\n- Toroidal, nested surfaces: magnetic field lines lie on stacked donut-shaped surfaces, like layers of an onion.\n- Stellarator: a non-axisymmetric (no rotational symmetry) fusion device with twisted magnetic fields.\n- Rotational transform: how much a field line twists around the torus per circuit; a key confinement property.\n- First integral: a conserved quantity whose constant level sets trace out the surfaces that field lines and flows follow.\n- Resonance: a special condition on the parameters where extra conserved quantities exist and additional surface families appear.\n- Incompressible flow: a flow whose density stays constant.",
+    "one_liner": "The paper studies planar and spherically symmetric one-dimensional reductions of the 3D fluid model of positive streamers in nitrogen and air, arguing spherical streamers capture key air-streamer features while remaining exact solutions of the 3D problem.",
+    "plain": "Streamers are thin, branching sparks of electric discharge that form when a strong electric field is applied to a gas. This paper looks at a simplified version of these discharges in which the shape depends on only one distance, making them far easier to analyze. The authors report that spherical streamers, under a constant voltage, keep a strong electric field ahead of the advancing front, which helps them keep moving into regions where the field is otherwise too weak.",
+    "why": "Streamers are the first stage of lightning and many industrial plasma processes, and a one-dimensional model that still captures their essential behavior could make them much easier to study. The text does not say how widely this idea will be adopted, so its practical reach is uncertain.",
+    "background": "- Streamer: a fast-moving, thin ionized channel in a gas, produced when the electric field is strong enough to ionize the gas locally.\n- Positive vs. negative streamers: positive streamers, in air, can advance into regions where the field is weaker than the gas's intrinsic breakdown strength.\n- Fluid model: describes the charged particles as a continuous fluid governed by equations for density, drift in the field, and diffusion.\n- Photoionization: ionization caused by ultraviolet light emitted from the discharge itself; it is neglected in nitrogen but important in air.\n- Diffusion: the spreading of charged particles; it is reduced in air compared with nitrogen, per the abstract.\n- Dimensional reduction: simplifying a 3D problem to a 1D one by assuming symmetry (planar or spherical).",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We construct exact, non-axisymmetric, three-dimensional (3D) magnetohydrodynamic equilibria with isotropic pressure, nested toroidal magnetic surfaces and incompressible flows non-parallel to the magnetic field. The construction extends the first analytic equilibrium family reported in [M. Landreman, arXiv:2609.26742 (2026)], including its generalization without stellarator symmetry [O. Issan et al., arXiv:2610.07304 (2026)]. The magnetic and velocity fields share a first integral whose level sets define common invariant surfaces to which both fields are tangent. A flow profile depending on this integral controls the magnetic rotational transform and its shear. For a constant flow profile function, additional single-valued first integrals can be found under appropriate resonance conditions yielding distinct families of nested magnetic and stream surfaces. These secondary families coexist with the common invariant surfaces, illustrating the nonuniqueness of invariant surface families under resonance conditions. The plasma pressure follows explicitly from steady momentum balance, and its isosurfaces generally differ from both the magnetic and stream surfaces. These solutions provide an analytic setting for examining the relation between magnetic, stream, and pressure surfaces in 3D equilibria.",
+   "abstract": "We investigate effectively one-dimensional streamers by analyzing planar and spherically symmetric reductions of the three-dimensional fluid dynamics problem. For spherical streamers, a constant voltage results in an enhanced field ahead of the charge front, a crucial feature of positive streamers in air that allows them to propagate into regions where the electric field is below the intrinsic dielectric withstand. We consider streamers in nitrogen, where photoionization can be neglected, as well as in air, where diffusion is reduced. While positive streamers propagate in nitrogen due to diffusion, both photoionization as well as field enhancement is required for propagation in air. Our results illustrate that spherical streamers provide a one-dimensional model system that captures the relevant features of positive streamers in air while remaining a solution to the three-dimensional fluid dynamics problem.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.34495",
+   "title": "Deterministic Description of Shot-to-Shot Fluctuations and Drifts in a 1 Hz Laser-Driven Multi-Species Ion Source",
+   "url": "https://arxiv.org/abs/2612.34495",
+   "authors": [
+    "Michael Bachhammer (Faculty of Physics",
+    "Ludwig-Maximilians-Universit\\\"at M\\\"unchen)",
+    "Xiang Chen (Faculty of Physics",
+    "Ludwig-Maximilians-Universit\\\"at M\\\"unchen)",
+    "Leonard Doyle (Faculty of Physics",
+    "Ludwig-Maximilians-Universit\\\"at M\\\"unchen)",
+    "Sonja Gerlach (Faculty of Physics",
+    "Ludwig-Maximilians-Universit\\\"at M\\\"unchen)",
+    "Luis Gwinner (Faculty of Physics",
+    "Ludwig-Maximilians-Universit\\\"at M\\\"unchen)",
+    "Lianren He (Faculty of Physics",
+    "Ludwig-Maximilians-Universit\\\"at M\\\"unchen)",
+    "Julia Liese (Faculty of Physics",
+    "Ludwig-Maximilians-Universit\\\"at M\\\"unchen)",
+    "Timo Pohle (Faculty of Physics",
+    "Ludwig-Maximilians-Universit\\\"at M\\\"unchen)",
+    "Alexander Pra{\\ss}elsperger (Faculty of Physics",
+    "Ludwig-Maximilians-Universit\\\"at M\\\"unchen)",
+    "Anna-Katharina Schmidt (Faculty of Physics",
+    "Ludwig-Maximilians-Universit\\\"at M\\\"unchen)",
+    "Florian Schweiger (Faculty of Physics",
+    "Ludwig-Maximilians-Universit\\\"at M\\\"unchen)",
+    "J\\\"org Schreiber (Faculty of Physics",
+    "Ludwig-Maximilians-Universit\\\"at M\\\"unchen)"
+   ],
+   "label": "arXiv:2612.34495v1",
+   "primary_category": "physics.plasm-ph",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "Over 1300 consecutive 1 Hz shots from a liquid leaf target driven by petawatt-class lasers, the authors link shot-to-shot ion signal variation to five non-invasively recorded observables and fit a linear regression that predicts the ion signal on held-out shots (R^2 = 0.59).",
+    "plain": "Powerful laser pulses hitting a very thin liquid sheet can blast out short bursts of charged particles (protons, carbon and oxygen ions). Each burst varies from one laser shot to the next, and the cause has been hard to pin down. Here the team ran the system for 1300 shots in a row and found that most of the variation tracks five measurable settings, such as laser pulse energy and small focus errors, and a slow drift in the beam's pointing.",
+    "why": "Shot-to-shot variation is a main obstacle to using laser-driven ion sources in practice, so a simple predictive model built from recorded data is a useful step toward more stable operation. The model explains only part of the variation (R^2 = 0.59), and its use for closed-loop stabilisation is proposed rather than demonstrated in the text.",
+    "background": "- Laser-plasma ion acceleration: an intense laser hits a thin target and pulls out ions over micrometre distances, giving very short bunches.\n- Shot-to-shot fluctuation: the output differs each time the laser fires, even when settings are nominally the same.\n- Petawatt: a laser power of about a quadrillion watts, delivered in a very short pulse.\n- MeV/u: energy per nucleon (per unit of mass), a way to compare ions of different masses.\n- Second harmonic: light at double the laser frequency; its reflected centroid (average position) is used here as a pointing indicator.\n- Multiple linear regression: fitting a weighted sum of several measured inputs to predict an output; R^2 is the fraction of variation explained (1 is perfect).\n- Virtual diagnostic: a model that estimates a quantity from other measurements instead of measuring it directly.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Laser-driven ion acceleration in a plasma delivers ultrashort, multi-species ion bunches that are accelerated over micrometre scales. However, these bunches exhibit pronounced shot-to-shot fluctuations, which pose a major limitation for practical applications. The origin of these fluctuations remains unclear, largely owing to the limited shot numbers and the highly nonlinear nature of laser-plasma interactions. Here, we report on the continuous operation and production of multi-species ion bunches from a liquid leaf target for 1300 consecutive shots at 1 Hz driven by Petawatt-class laser pulses. Protons with energies exceeding 43.9 MeV are detected in parallel with fully ionised carbon and oxygen ions at 12.2 MeV/u and 11.3 MeV/u, respectively. The combination of high statistics and operational stability of the ion source enables identification and quantification of correlations between experimental observables and the shot-resolved spectral ion signal. This reveals that the majority of the signal variation can be explained by only five observables. Shot-to-shot fluctuations follow laser pulse energy, defocus and vertical astigmatism, whereas slow drifts are tracked by the centroid of the specularly reflected second harmonic, consistent with an angular drift of the ion emission. After calibration on 450 shots, a multiple linear regression model based on these observables is able to predict the measured ion signal for the remaining 850 shots with R^2 = 0.59. Since all inputs are recorded non-invasively on every shot, the model serves as a virtual diagnostic of the locally sampled ion spectrum and sheds light on a potential route towards a more reproducible laser-plasma interaction through closed-loop stabilisation.",
    "source": "arxiv"
   },
   {

@@ -3,51 +3,47 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.30090",
-   "title": "An Open Event-Frame Dataset for Free-Space and Underwater Optical Communications",
-   "url": "https://arxiv.org/abs/2612.30090",
+   "uid": "arxiv:2612.32015",
+   "title": "mmGhost: Geometry-Guided Statistical Inference for Ghost Suppression and Reflector Mapping via Collaborative mmWave Radar",
+   "url": "https://arxiv.org/abs/2612.32015",
    "authors": [
-    "Da Huang",
-    "Yapeng Xie",
-    "Chengwei Fang",
-    "Akram Al-Hourani",
-    "Ke Wang"
+    "Anirban Banik",
+    "Upamanyu Madhow"
    ],
-   "label": "arXiv:2612.30090v1",
+   "label": "arXiv:2612.32015v1",
    "primary_category": "eess.SP",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A hybrid event-frame dataset of 50 on-off keying optical communication recordings across nine bit rates, several distances and lighting conditions, collected in free-space and underwater channels with event-based cameras.",
-    "plain": "This paper releases a collection of recordings in which light is switched on and off to send digital data, and a special camera picks up the signal. The recordings were made through air and through water, at different speeds, distances, and under different room lighting and light sources. The aim is to give researchers a shared set of examples for studying how these cameras behave in such links.",
-    "why": "Optical camera communication uses ordinary or specialised cameras to receive data sent by light, which could matter for underwater links where radio performs poorly. The text does not report any results or performance comparisons, so its practical impact is uncertain beyond providing data for others to use.",
-    "background": "- On-off keying (OOK): sending data as rapid light on/off pulses, like a simple blinking code.\n- Bit rate: how many on/off bits are sent per second.\n- Event-based camera: a sensor that reports only pixels whose brightness changes, instead of taking full frames at fixed intervals.\n- Frame camera: a conventional camera that records complete images at regular intervals.\n- Optical camera communication (OCC): using a camera as the receiver for light-based data.\n- Free-space vs underwater channel: the path the light travels through, either air or water.\n- Dataset: a published collection of recordings for others to analyse and model.",
-    "difficulty": "intermediate",
-    "ai": true
-   },
-   "abstract": "This work presents a hybrid event-frame optical communication dataset comprising 50 on-off keying (OOK) recordings across nine bit rates, varying transmission distances, and diverse ambient lighting conditions. The recordings were collected in both free-space and underwater optical channels using different light sources to enhance dataset diversity. The dataset enables the analysis and modeling of event-based camera characteristics across various optical camera communication (OCC) scenarios.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.29656",
-   "title": "Physics-Guided Neural Surrogates for Tree-Canopy Electromagnetic Responses in Sub-6 GHz Wireless Ray Tracing",
-   "url": "https://arxiv.org/abs/2612.29656",
-   "authors": [
-    "Saif Ur Rahman",
-    "Rafid Umayer Murshed",
-    "Elahe Soltanaghai"
-   ],
-   "label": "arXiv:2612.29656v1",
-   "primary_category": "cs.LG",
-   "date": "2026-12-22",
-   "summary": {
-    "one_liner": "FoliaRT is a neural-network surrogate, trained on a tractable multiple-scattering electromagnetic model, that predicts how tree canopies transmit, absorb, and scatter sub-6 GHz radio waves so it can be plugged into standard site-specific ray tracers such as SionnaRT.",
-    "plain": "Radio signals from cell towers or drones lose strength and bounce around when they pass through trees, and common prediction software handles foliage too crudely. This paper builds a fast learned model of tree canopies that is trained on detailed physics simulations and can be dropped into existing coverage-prediction tools. The authors report that it runs in milliseconds and, on one set of real drone measurements, cut the median received-power prediction error from 4.2 dB to 2.0 dB.",
-    "why": "Vegetation is a common source of error in wireless coverage planning, so a faster and more physically grounded canopy model could matter for network planning and drone communications. The reported gains come from the authors' own evaluation on one AERPAW measurement dataset, so how well they generalize to other forests and sites is not shown in the text.",
-    "background": "- Ray tracing: simulating radio waves as straight-line paths that reflect, diffract and scatter off objects in a 3D map of a site.\n- Sub-6 GHz: lower-frequency radio bands (below 6 GHz) used by cellular and Wi-Fi networks.\n- Full-wave electromagnetic simulation: very accurate but slow numerical solution of Maxwell's equations; too costly for whole city-scale scenes.\n- Scattering vs. attenuation: attenuation is simple loss of signal strength; scattering is signal being redirected in other directions, which simple models often ignore.\n- Surrogate model: a fast learned approximation trained on outputs of slower physics simulations.\n- Decibel (dB): a logarithmic unit of signal power; a lower error in dB means a closer prediction.\n- ITU-R vegetation model: a standard empirical model from the International Telecommunication Union for loss through foliage.\n- AERPAW: a US research testbed for aerial (UAV) wireless experiments.",
+    "one_liner": "mmGhost is a multi-stage statistical framework that uses several stationary mmWave radars to separate moving targets from multipath ghost returns, while jointly estimating the reflector geometry (walls) that causes the ghosts.",
+    "plain": "Radar sensors can mistake reflections off walls for extra people, called ghosts. This paper describes a method where several fixed radar units work together: they check where a moving person appears from different viewpoints, use the motion they detect to tell real people from reflections, and build a map of the walls along the way. In simulations and two indoor experiments, the method reportedly produced cleaner person tracks and recovered more wall segments than radars working alone.",
+    "why": "Ghost targets are a practical problem for indoor radar sensing, such as monitoring people for health or safety, and the paper ties ghost removal to learning the room layout. The evidence comes from simulations and two indoor sites, so its reach beyond those settings is not yet clear.",
+    "background": "- mmWave radar: a short-wavelength radio sensor that measures distance, angle and speed of objects.\n- Monostatic radar: a unit that both transmits and receives from the same location.\n- Multipath: radio signals bouncing off walls before returning, which can make a target appear in the wrong place.\n- Ghost target: a false detection created by such a bounce.\n- Doppler velocity: the speed of motion along the radar's line of sight, inferred from frequency shifts.\n- Cross-view consistency: checking whether detections from different radars agree on the same real location.\n- Statistical inference: estimating hidden quantities (positions, walls) from noisy measurements, with uncertainty.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Accurately modeling radio propagation through vegetation is essential for wireless coverage prediction and network planning. However, conventional ray tracers often rely on simplified foliage representations that primarily account for attenuation, overlooking the directional scattering caused by electromagnetic interactions within tree canopies. Detailed electromagnetic simulations can capture these interactions but are computationally prohibitive for large-scale wireless scenes. We present FoliaRT, a reusable neural canopy representation that enables efficient, physics-informed vegetation modeling in site-specific ray tracing. FoliaRT first develops a tractable multiple-scattering model to generate electromagnetic responses across diverse canopy structures and incident wave conditions. Using these responses, we train a morphology-conditioned neural model, the learned canopy portal, that predicts transmission, absorption, and directional scattering without requiring detailed foliage reconstruction. Unlike scene-specific neural wireless models, FoliaRT can be integrated into different 3D environments through conventional ray-tracing frameworks such as SionnaRT. We evaluate FoliaRT against full-wave electromagnetic simulations, held-out canopy states, and real-world wireless measurements. FoliaRT computes a canopy response in a few milliseconds, up to 35,000 times faster than our electromagnetic scattering model. In an end-to-end evaluation using real-world AERPAW UAV measurements, FoliaRT reduces median received-power prediction error by 53%, from 4.2 dB with conventional ITU-R vegetation modeling to 2.0 dB.",
+   "abstract": "We consider collaborative sensing using stationary monostatic millimeter wave (mmWave) radar nodes, exploiting the interdependence between estimating moving target states and learning the propagation environment. Multipath returns involving moving targets and stationary reflectors give rise to ghost targets, but also contain information regarding reflector geometry. We present mmGhost, a geometry-guided framework for statistical inference that exploits spatial and temporal diversity to decompose the joint inference problem into stages, accommodating measurement uncertainty and incomplete observations without requiring resolution of all ambiguities at each stage. We use cross-view spatial consistency to provisionally identify targets and ghosts, and exploit planar velocity estimates from multi-view Doppler fusion to interpret individual multipath returns. We retain competing hypotheses for reflector geometry in each frame, exploiting reflector stationarity to resolve ambiguities across frames. The recovered reflector map is, in turn, used for further ghost suppression. Our evaluation focuses on indoor human sensing. In simulations with eight radar placements and up to three targets, despite errors in more than a quarter of the provisional target associations, the mean distance from reconstructed segments to the true walls in the common field of view is below 10 cm. Maps learned from separate runs enable further ghost suppression. Experiments at two indoor sites illustrate cleaner target trajectories after cross-view association and the utility of collaboration in exploiting incomplete multipath observations: in a three-radar experiment, we recover 11.65 m of wall compared with 6.35 m obtained by combining maps reconstructed independently by each radar.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.33678",
+   "title": "Operator-Norm Robust LASSO: A Precise Analysis and an AMP-style Algorithm",
+   "url": "https://arxiv.org/abs/2612.33678",
+   "authors": [
+    "Vikrant Malik",
+    "Babak Hassibi"
+   ],
+   "label": "arXiv:2612.33678v1",
+   "primary_category": "stat.ML",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper uses the Convex Gaussian Min-max Theorem to precisely characterize the asymptotic error of an operator-norm robust LASSO estimator under adversarial perturbations of the sensing matrix, and derives an AMP-style iterative algorithm from its finite-dimensional fixed point.",
+    "plain": "When we try to recover a sparse signal from measurements, the measuring device's matrix may be slightly wrong, and that error can distort the answer even when the noise is small. This paper studies a version of the standard sparse-recovery method (LASSO) that guards against the worst-case version of that matrix error. The authors derive a precise formula for how large the resulting error is, and use it to build a faster iterative solver.",
+    "why": "Robustness to errors in the measurement matrix matters for any sensing or estimation system that relies on sparse recovery. The text reports that the derived iteration reaches the same optimal objective values as standard solvers (FISTA and PDHG) in substantially fewer iterations, and that the scalar error prediction tracks trends under isotropic attacks; the text does not indicate how far these results extend beyond the tested settings.",
+    "background": "- LASSO: a regression method that fits data while penalizing large coefficients, so the answer is sparse (mostly zeros).\n- Sensing matrix: the table of coefficients that maps the unknown signal to the measurements.\n- Operator norm: a way of measuring the size of a matrix; here it bounds how much the matrix may be perturbed by an adversary.\n- Robust regression: fitting the model to minimize the worst-case error over all allowed perturbations.\n- CGMT (Convex Gaussian Min-max Theorem): a probability tool that turns a hard optimization over random matrices into a simpler low-dimensional problem.\n- AMP (approximate message passing): an iterative algorithm for high-dimensional sparse problems whose behavior can be tracked by a few scalar equations.\n- FISTA and PDHG: standard first-order optimization algorithms used as baselines.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "In sparse signal recovery, uncertainty in the sensing matrix can significantly affect the estimator, even when the measurement noise is small. An approach to alleviate this issue is robust regression, which minimizes the worst-case residual over bounded perturbations of the data matrix. In this work, we use the Convex Gaussian Min-max Theorem (CGMT) to study an operator-norm robust LASSO for sparse linear regression with adversarial uncertainty in the measurement operator. The analysis yields a precise characterization of the asymptotic error of such robust estimators. Furthermore, the CGMT stationarity equations reveal a finite-dimensional fixed point for the robust estimator. While standard first-order methods can solve the robust objective, this fixed point naturally yields a nonseparable AMP-style algorithm for computing the robust estimator. Numerical experiments demonstrate that our scalar prediction captures the error trend under isotropic attacks, and that the derived iteration matches the optimal objective values of standard solvers like FISTA and PDHG in substantially fewer iterations.",
    "source": "arxiv"
   },
   {

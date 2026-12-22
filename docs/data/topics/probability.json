@@ -3,47 +3,46 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.30677",
-   "title": "Parameter estimation for multi-species interacting diffusions",
-   "url": "https://arxiv.org/abs/2612.30677",
+   "uid": "arxiv:2612.32410",
+   "title": "On the finiteness of moments of the H\\\"older norms of solutions to stochastic differential equations driven by standard and fractional Brownian motion with Hurst index greater than 1/4",
+   "url": "https://arxiv.org/abs/2612.32410",
    "authors": [
-    "Louis Sharrock",
-    "Nikolas Kantas",
-    "Grigorios A. Pavliotis"
+    "Maksim Vaskouski",
+    "Matsvei Zorka"
    ],
-   "label": "arXiv:2612.30677v1",
-   "primary_category": "stat.ME",
-   "date": "2026-12-22",
-   "summary": {
-    "one_liner": "The paper develops a continuous-time stochastic-gradient estimator for unknown parameters of multi-species interacting diffusions observed through a small number of particles, with uniform-in-time propagation-of-chaos bounds, almost sure convergence to constrained stationary points, and asymptotic normality under extra assumptions.",
-    "plain": "The paper studies how to learn the unknown settings of a system made of several interacting groups of randomly moving particles, using only a handful of observed particle paths. The authors build an online estimator that runs alongside the data and compares it with two auxiliary simulated particle systems. They show that, even though the estimate does not exactly hit the true values for a finite population, its error can be controlled, and they prove convergence and a normal-distribution form for the averaged estimate under additional assumptions.",
-    "why": "Estimating parameters from only a few observed particles in large interacting systems is a practical problem in neuroscience and swarm or ecological modelling, and the paper tests its method on a neuron firing-rate model and a predator-prey swarm. The mathematical results are technical, and the text does not indicate how the approach compares with other estimation methods in applied use.",
-    "background": "- Diffusion: a random process describing a particle that jitters continuously over time, like a pollen grain in water.\n- Interacting particles: each particle's motion depends on the others, often through their average (mean-field) behaviour.\n- Mean-field limit: the idealised behaviour as the number of particles grows very large.\n- Propagation of chaos: the property that, in large systems, any few particles behave almost independently, each following the averaged dynamics.\n- Stochastic gradient: an iterative method that nudges an estimate downhill on an objective using noisy slope information, here run in continuous time.\n- Stationary point: a parameter value where the slope of the objective is zero, so the method has no reason to move further.\n- Asymptotic normality: over long observation times, the estimation error follows a bell-shaped (Gaussian) distribution.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "We study online parameter estimation for multi-species systems of interacting diffusions based on continuous observation of a small number of particles. We start by formulating the problem as the recursive minimisation of a suitably chosen mean-field objective, which is minimised at the true parameter. We then target this objective using a continuous-time stochastic-gradient scheme, which combines the observed trajectories with two independently driven systems of virtual particles. For finite populations, this estimator targets a finite-population analogue of the mean-field objective and generally does not converge to the true parameter. Nonetheless, based on novel uniform-in-time propagation-of-chaos results for the virtual particle systems and their first two parameter derivatives, we show that the distance between the finite-population minimiser and the true parameter can be systematically controlled. We then prove almost sure convergence to the set of constrained stationary points of the finite-population objective and, under additional assumptions, asymptotic normality of the time-averaged estimate, with a covariance which can be consistently estimated using trajectories. Finally, we study which parameters can be identified from observations of only certain species. Our methodology is illustrated in several numerical examples, including a firing-rate model of excitatory and inhibitory neurons and a predator-prey swarm.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.29619",
-   "title": "On the number and sizes of coalescence classes in finite Markov chains",
-   "url": "https://arxiv.org/abs/2612.29619",
-   "authors": [
-    "Paul Luongo"
-   ],
-   "label": "arXiv:2612.29619v1",
+   "label": "arXiv:2612.32410v1",
    "primary_category": "math.PR",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper studies how many eventual coalescence classes (groups of states that end up merged into one under a shared random update map) a finite Markov chain can produce, answering two open problems of Grimmett and Holmes and characterizing the possible class-size profiles.",
-    "plain": "The paper asks how a set of simulated walkers, each following the same random rules but driven by one shared source of randomness, end up merging into groups. It shows that some group-size patterns are possible for a six-state example and gives a general rule for which patterns can occur. It also uses a classical fact about equal stationary mass to say that almost every strictly positive transition matrix allows only one final group.",
-    "why": "The work settles two open questions posed in a 2026 monograph on coalescence in Markov chains, so it matters mainly to specialists in that area. Its link to wider uses (such as perfect sampling or coupling-based simulation) is not stated in the text, so I cannot say more.",
-    "background": "- Markov chain: a process that moves between a finite set of states, where the next state depends only on the current one, according to a transition matrix.\n- Stationary distribution: the long-run fraction of time spent in each state.\n- Coupling: running several copies of a chain on the same randomness so that they are linked.\n- Grand coupling: one shared random map used at every step for all starting states; the \"eventual classes\" are the groups of starting states that have merged by the end.\n- Coalescence: copies that meet and stay together after they merge.\n- Strictly positive matrix: every transition has nonzero probability.\n- Cardinality profile: the list of group sizes, e.g. (2,4) means two groups of sizes 2 and 4.\n- Lebesgue-almost every: all matrices except a set of zero volume in the space of matrices.",
+    "one_liner": "The paper proves that Hölder norms of solutions to mixed stochastic differential equations driven by standard and fractional Brownian motion (Hurst index above 1/4) have finite moments of all positive orders.",
+    "plain": "The paper studies random equations that describe how a quantity changes under noise, where the noise is a mix of ordinary random jitter and a smoother, longer-memory kind of random motion. It asks how large the \"roughness\" measure of the solution can get, in an averaged sense. The authors show that every positive power of that measure has a finite average, so its typical size is controlled in a strong sense.",
+    "why": "Knowing that these averages are finite is a basic technical guarantee that other results on such equations can rely on. The text does not say which specific applications it feeds into, so its wider significance is uncertain beyond this technical role.",
+    "background": "- Stochastic differential equation: an equation whose solution evolves under random noise, like a particle pushed by random kicks.\n- Standard Brownian motion: the basic random walk in continuous time, the model for ordinary noise.\n- Fractional Brownian motion: a generalization whose increments are correlated; the Hurst index H (between 0 and 1) controls its smoothness and memory, with H = 1/2 giving standard Brownian motion.\n- Hölder norm: a measure of how rough or regular a function is; a larger value means a rougher path.\n- Moments: averages of powers of a random quantity; \"finite moments of all orders\" means these averages do not blow up, so large values are very rare.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We construct an i.i.d. random map grand coupling of a strictly positive six-state transition matrix with identical rows for which the eventual coalescence classes have cardinalities $(2,4)$ or $(3,3)$, each with probability $1/2$, yielding a negative answer to Open Problem 3.11 of Grimmett and Holmes, Coalescence in Markov Chains (2026). More generally, two distinct cardinality profiles of $r$ classes on $n$ states can occur with positive probability under a single grand coupling of an irreducible chain if and only if they have the same number of entries equal to one. It follows that the least number of states on which an irreducible chain admits $r\\geq2$ eventual classes of varying sizes is $r+4$. Using the classical equal stationary mass theorem, we also show that Lebesgue-almost every strictly positive transition matrix admits only couplings with one eventual class, thereby answering Open Problem 3.8 affirmatively. A strictly positive transition matrix with identical rows admits a coupling with precisely $r$ eventual classes if and only if its state space admits a partition into $r$ sets of equal stationary mass. Finally, every law of the eventual coalescence partition attainable for an irreducible chain with stationary distribution $\\pi$ can be realized by a grand coupling in which every row of the transition matrix equals $\\pi$ and the eventual classes are the fibers of the first map.",
+   "abstract": "We prove that the H\\\"older norms of solutions to mixed stochastic differential equations driven by standard and fractional Brownian motion with Hurst index greater than 1/4 have finite moments of all positive orders.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.33622",
+   "title": "Fourier Method for Pointwise Propagation of Chaos in Stochastic Systems",
+   "url": "https://arxiv.org/abs/2612.33622",
+   "authors": [
+    "Chenguang Liu"
+   ],
+   "label": "arXiv:2612.33622v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper develops a Fourier-analytic method that gives pointwise propagation-of-chaos error rates (near N^-1, and N^-1 for interacting diffusions on the torus) for interacting particle systems such as Kac models and velocity alignment.",
+    "plain": "The paper studies large groups of particles that influence each other, such as gas molecules or agents aligning their velocities. It asks how closely the behaviour of one or a few particles, viewed on its own, matches the idealised limit that holds when the group is infinitely large. The authors use a Fourier method (a way of breaking functions into simple wave components) to show that the error shrinks roughly like 1 over the number of particles.",
+    "why": "Precise error rates for this kind of limit matter for justifying mean-field approximations used in physics and in modelling collective behaviour. The text does not say how the results will be used beyond the listed examples, so wider impact is uncertain.",
+    "background": "- Propagation of chaos: the idea that, in a large system of interacting particles, any fixed small group of particles behaves approximately like independent particles drawn from a limiting law.\n- Marginal: the joint behaviour of a fixed small number of particles, ignoring the rest.\n- Kac system: a simplified stochastic particle model (random pairwise collisions) used to approximate gas kinetic equations such as Boltzmann and Landau.\n- Maxwell molecules: a special interaction law for which the collision equations simplify and can be solved more explicitly.\n- Fourier method: analysing functions through their frequency components, here used to control errors.\n- Pointwise convergence: the error is bounded at each fixed point of the state space, not just on average.\n- Interacting diffusions on the torus: randomly moving particles on a periodic domain, each pushed by the others.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "We develop a Fourier method for pointwise propagation of chaos in systems of interacting particles. Starting from smooth product data with Gaussian tails, we obtain (point-wise) convergence rates arbitrarily close to $N^{-1}$ for each fixed marginal on bounded time intervals, together with Gaussian decay in the velocity variables. Applications include Kac systems for the Boltzmann and Landau equations with Maxwell molecules, linear velocity alignment. For interacting diffusions on the torus with smooth interactions, by a separate Fourier argument, we obtain a pointwise error bound of order $N^{-1}$ for each fixed marginal, uniformly for $t\\ge0$.",
    "source": "arxiv"
   },
   {

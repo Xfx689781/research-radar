@@ -3,57 +3,60 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "biorxiv:10.64898/2026.12.14.773918",
-   "title": "Maternal RNA dynamics and energy-store changes during early embryogenesis in the kissing bug Rhodnius prolixus",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773918v1",
+   "uid": "biorxiv:10.64898/2026.12.18.774546",
+   "title": "Characterizing transcriptome dynamics during human iPSC-derived megakaryocyte maturation with g-PRISM: a simple and versatile framework",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.774546v1",
    "authors": [
-    "Berni, M.",
-    "Coelho, V.",
-    "de Brito, T. F.",
-    "de Carvalho, S. S.",
-    "Pane, A.",
-    "Araujo, H.",
-    "Ramos, I.",
-    "Logullo, C.",
-    "Nunes-da-Fonseca, R."
+    "Maehashi, T.",
+    "Kawai, Y.",
+    "Chen, S. J.",
+    "Harada, Y.",
+    "Yamamoto, T.",
+    "Takayama, N.",
+    "Eto, K.",
+    "Hayamizu, M."
    ],
-   "label": "bioRxiv doi:10.64898/2026.12.14.773918 v1",
-   "primary_category": "developmental biology",
-   "date": "2026-12-22",
-   "summary": {
-    "one_liner": "RNA-seq, RT-qPCR and energy-store measurements of the first 12 hours of Rhodnius prolixus (kissing bug) embryogenesis, integrated with a published 12-48 h transcriptome, to map maternal RNA clearance and zygotic gene onset and test for a Zelda/TAGteam promoter signature.",
-    "plain": "Early animal embryos first run on molecules the mother packed into the egg, and later switch on their own genes. This paper studies that switch in the kissing bug, which carries Chagas disease, by comparing unfertilized eggs with embryos from the first 6 and 12 hours after being laid. The authors found that early changes mostly involved RNAs already present in the egg, that key developmental genes such as twist and even-skipped were still undetectable at 12 hours, and that stored glycogen fell while fats rose.",
-    "why": "Most of what is known about this maternal-to-embryo handover comes from fruit flies, which develop very quickly. Showing how the timing and the promoter signals differ in a distantly related insect helps test whether the fly-based picture generalizes; the paper's own data are limited (only one retained 0-6 h library for some measures), so the conclusions are provisional.",
-    "background": "- Maternal-to-zygotic transition (MZT): the stage when the embryo stops relying on mother-supplied RNA and proteins and starts expressing its own genes.\n- Transcript / RNA-seq: sequencing of RNA molecules to measure which genes are active and how much; TPM is a standard abundance unit.\n- RT-qPCR: a targeted method to measure specific RNAs more precisely.\n- Zelda / TAGteam: a transcription factor in fruit flies that binds a short DNA motif in promoters of early genes; used here as a reference signature.\n- Promoter: the DNA region just before a gene that controls when it is switched on.\n- 3' UTR and introns: non-coding parts of a gene's RNA and DNA; their lengths are associated with RNA stability and expression control.\n- Blastoderm: the early embryo stage of a layer of cells forming around the yolk.\n- Oxidative phosphorylation: the cell's main energy-producing chemical pathway.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "The maternal-to-zygotic transition (MZT) couples maternal RNA remodeling with the onset of embryonic gene expression, but its timing outside rapidly developing dipterans is poorly resolved. We compared unfertilized eggs of the Chagas disease vector Rhodnius prolixus with embryos at 0-6 h and 6-12 h after oviposition using RNA-seq, RT-qPCR and energy-store measurements, and integrated a published 12-48 h transcriptome series. Abundance-change ranking identified 602 and 524 changed genes across the two intervals. Most early increases (76%) involved transcripts already present in unfertilized eggs, only ten genes rose from <1 to [&ge;]5 TPM by 0-6 h, and zygotic markers such as twist and even-skipped remained undetectable for 12 h. Glycogen decreased and triglycerides increased without coordinated changes in enzyme transcripts, whereas oxidative-phosphorylation transcript abundance dipped in the single retained 0-6 h library. In the published series, 350 candidate genes, including twist, hairy and caudal, increased in abundance from 12 to 48 h. Including public unfertilized and 0 h samples in the early reference reduced the set to 132. The 350 candidates had shorter 3'UTRs and modestly fewer introns in the representative transcript, and their tested proximal promoters showed no Zelda/TAGteam enrichment despite abundant maternal zelda transcripts. Thus, early R. prolixus development is dominated by remodeling of maternal RNAs and energy stores, whereas developmental-regulator transcripts increase from around blastoderm formation, without enrichment of the canonical dipteran promoter signature.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.12.17.774878",
-   "title": "Non-Muscle Myosin 2 is required for INF2-actin mediated regulation of ER-Mitochondrial contacts and mitochondrial division",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774878v1",
-   "authors": [
-    "Ghosh, A.",
-    "Tabori, B.",
-    "Zavala, M. R.",
-    "Beach, J.",
-    "Chakrabarti, R."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.17.774878 v1",
+   "label": "bioRxiv doi:10.64898/2026.12.18.774546 v1",
    "primary_category": "cell biology",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Shows that non-muscle myosin 2A, a contractile motor protein, is needed to turn INF2-nucleated actin filaments into a linker that tethers endoplasmic reticulum to mitochondria, supporting calcium transfer, Drp1 recruitment and mitochondrial division.",
-    "plain": "Cells constantly split their mitochondria, the small power-producing structures inside them, and the membrane network called the endoplasmic reticulum (ER) helps mark where that splitting happens by touching the mitochondria. This paper looks at how filaments of the cell's internal scaffolding, built with help from the INF2 protein, are made to pull the two structures together. The authors report that a motor protein called non-muscle myosin 2A is needed for this, that blocking or removing it reduces ER-mitochondria contacts, and that adding a artificial linker restored calcium transfer, Drp1 recruitment and mitochondrial division in cells lacking the motor.",
-    "why": "Mitochondrial division and ER contact sites are linked to normal cell energy use and calcium signalling, so the mechanism may matter for understanding how these processes are controlled. The text does not establish any disease connection, so its wider relevance is uncertain.",
-    "background": "- Mitochondria are organelles that make cellular energy and divide in a regulated way.\n- The endoplasmic reticulum (ER) is a membrane network that physically touches mitochondria at contact sites, which allows calcium to pass between them.\n- Actin filaments are protein threads forming the cell's internal scaffold; INF2 is a protein that builds them on these membranes.\n- Myosin motor proteins pull on actin filaments to generate contraction; non-muscle myosin 2A is the version found in ordinary cells.\n- Drp1 is a protein that gathers at mitochondria and pinches them apart.\n- Spire1 is another actin-related protein; the paper reports it affects Drp1 recruitment but not the actin polarity needed for myosin activity.",
+    "one_liner": "g-PRISM is a statistical framework that builds a principal-component maturation axis, models each gene's expression kinetics along it, and summarizes genes in a Global Dynamics Map, tested on iPSC-derived megakaryocyte scRNA-seq and published cardiomyocyte bulk RNA-seq data.",
+    "plain": "Cells grown in the lab from stem cells gradually mature, and their gene activity changes across thousands of genes over time. This paper describes a computational tool, g-PRISM, that tracks these changes along a single maturation path and sorts genes by how they change. The authors used it on lab-grown platelet-precursor cells over 3 days and on heart muscle cells over 60 days, and report that it recovered known marker patterns and suggested additional candidate genes.",
+    "why": "Many maturation studies involve thousands of genes, and a method that flags a short list of candidate key genes could help researchers choose what to test next. The text reports reproducing a previous cardiomyocyte study's findings, but it does not show that the candidate genes have been validated experimentally, so their biological importance remains to be tested.",
+    "background": "- Stem cells can be coaxed to become specialized cells (here, megakaryocytes, the platelet-producing cells, and cardiomyocytes, heart muscle cells).\n- Transcriptome: the full set of gene activity readouts (RNA levels) in a cell or sample.\n- Single-cell RNA sequencing (scRNA-seq) measures gene activity in individual cells; bulk RNA sequencing averages over many cells.\n- Principal component analysis: a standard way to compress many measurements into a few main axes of variation; here used as a \"maturation axis\".\n- Trajectory inference: methods that order cells along a developmental path; most target branching paths, whereas this work targets mostly linear maturation.\n- Gene kinetics: how a gene's activity rises, falls, or stays flat as cells progress along the path.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "INF2-mediated actin filaments play an imperative role in mitochondrial division promoting ER-Mitochondrial contact, ER to Mitochondrial calcium transport and Drp1 recruitment. The precise mechanism of how the linear actin filaments transform into a contractile linker to promote ER-Mitochondrial contact remains elusive. In the present study we demonstrate that non-muscle Myosin 2A is required to transform INF2-mediated actin filaments from steric spacers to linkers promoting ER-Mitochondrial contact. Chemical inhibition and genetic depletion of non-muscle Myosin 2A significantly decreases ER-Mitochondrial contacts. Agonist stimulated INF2-dependent actin filaments significantly disrupt ER-Mitochondrial contacts in the absence of non-muscle Myosin 2A. Moreover, our work shows that in addition to incorporation into the actin meshwork, non-muscle Myosin 2A is recruited close to mitochondria and physically interacts with molecules at outer mitochondrial membrane. Generation of actin polarity for non-muscle myosin activity is independent of Spire1 and solely dependent on INF2. Spire1 depletion regulates mitochondrial division through regulation of Drp1 recruitment. Finally, expressing constitutive linkers to promote ER-Mitochondrial contacts completely restored ER-Mitochondrial calcium transfer, Drp1 recruitment and mitochondrial division in non-muscle Myosin 2A depleted cells",
+   "abstract": "MOTIVATION Cellular maturation is a dynamic process in which coordinated changes across thousands of genes progressively reshape cell state and function. Yet how these transcriptome-wide programs unfold along maturation trajectories remains incompletely characterized. Most existing trajectory inference methods were developed to reconstruct branching paths of cell differentiation and are not optimized for essentially linear maturation processes. More importantly, it remains challenging not only to define the global dynamics of gene expression during maturation, but also to systematically identify and prioritize a small number of previously unrecognized candidate key genes from transcriptome-wide data. A framework that can both capture the global dynamics of gene expression and extract biologically informative candidate genes from these complex patterns is therefore needed. To address this gap, we developed g-PRISM (Gene expression dynamics modeling along the PRIncipal trajectory of Stem cell Maturation), a statistically grounded framework that models gene expression kinetics along maturation trajectories and helps interpret transcriptome-wide dynamics by classifying genes according to their kinetic patterns and prioritizing those with pronounced dynamics. SUMMARY Maturation of stem cell-derived progenitors involves transcriptome-wide expression changes, yet these dynamics remain difficult to characterize systematically. We present g-PRISM, a simple, versatile framework that defines a principal-component-based maturation axis, models gene-wise expression kinetics, and summarizes the transcriptome-wide kinetic landscape in a Global Dynamics Map. The map systematically classifies genes by kinetic pattern and highlights genes with pronounced dynamics. In our single-cell RNA sequencing data of human iPSC-derived megakaryocyte maturation over 3 days, g-PRISM recovered biologically coherent marker kinetics and revealed broader maturation-associated programs. In published bulk RNA sequencing data of human pluripotent cell-derived cardiomyocyte maturation over 60 days, g-PRISM recapitulated the original study's findings while providing a more systematic and fine-grained view of gene kinetics and candidate key genes. g-PRISM thus systematically characterizes gene expression kinetics during cell maturation across data modalities, cell lines, and time scales.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.18.773123",
+   "title": "BRAFV600E-driven ERK activation induces reversible sarcomere disruption and H3K27ac redistribution in neonatal cardiomyocytes",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.773123v1",
+   "authors": [
+    "Ueda, K.",
+    "Inoue, H.",
+    "Yang, R.",
+    "Okamoto, C.",
+    "Kioka, H.",
+    "Tsukamoto, O.",
+    "Matsuoka, K.",
+    "Takashima, S.",
+    "Kato, H."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.773123 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "In cultured neonatal rat cardiomyocytes, expressing the cancer-linked BRAFV600E mutant disrupts sarcomeres and reduces sarcomere gene expression, and MEK inhibition after onset partly reverses this, with H3K27ac chromatin marks shifting at MEF2- and AP-1-motif regions.",
+    "plain": "Heart muscle cells contract constantly for a whole lifetime, and they barely divide. This study asks what happens when a cancer-causing signal, a mutated BRAF protein that keeps the MAPK growth pathway switched on, is forced into newborn rat heart cells grown in the lab. The cells lost their organized contractile bundles, became elongated, and turned down many of the genes that build those bundles. When the pathway was blocked with a MEK inhibitor after the changes had appeared, much of the structure recovered.",
+    "why": "It suggests that the contractile machinery of heart cells can be disrupted by an oncogenic signal and then restored, which matters for understanding how growth signals affect heart muscle. The text does not establish any link to human heart disease or to cancer therapy outcomes, so those connections remain speculative.",
+    "background": "- Sarcomeres: the repeating protein units inside muscle cells that make them shorten and contract.\n- MAPK/ERK pathway: a chain of signaling proteins that tells cells to grow and divide; BRAF is one of its switches, and the V600E mutation keeps it permanently on, as seen in some cancers.\n- MEK inhibitor: a drug that blocks a step downstream of BRAF to shut the pathway off.\n- Neonatal cardiomyocytes: heart muscle cells taken from newborn rats and grown in a dish.\n- Transcriptome: the full set of gene activity readouts from a cell sample.\n- H3K27ac and CUT&Tag: a chemical mark on histone proteins that flags active gene-control regions of DNA, and a lab method for mapping it.\n- MEF2 and AP-1 motifs: short DNA sequences that bind regulatory proteins; MEF2 is important for heart-muscle genes, AP-1 for stress and growth responses.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "Adult cardiomyocytes sustain lifelong contraction despite limited proliferative capacity. Growth signals in these cells generally induce hypertrophy rather than cell division, raising the question of how sustained oncogenic MAPK signaling affects their contractile apparatus and its regulatory state. We expressed BRAFV600E in neonatal rat cardiomyocytes to examine this response. BRAFV600E profoundly disrupted sarcomere organization and induced an elongated cellular morphology. Transcriptome-wide analysis revealed decreased expression of sarcomere-associated genes, consistent with the observed structural changes. MEK inhibition initiated after the phenotype emerged promoted sarcomere reorganization and attenuated the downregulation of sarcomere-associated genes. H3K27ac profiling by CUT&Tag revealed selective gains and losses at regulatory regions. Regions losing H3K27ac were enriched for MEF2 motifs and overlapped published mouse cardiomyocyte MEF2 binding sites associated with cardiac genes, whereas regions gaining H3K27ac were enriched for AP-1 motifs. Together, these findings link oncogenic MAPK signaling to a reversible disruption of cardiomyocyte sarcomere organization, accompanied by changes in gene expression and regulatory chromatin.",
    "source": "biorxiv"
   },
   {

@@ -3,6 +3,28 @@
  "updated": "2026-12-22",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.18.775236",
+   "title": "Nanalogue-chat: executable natural-language specifications for genomics analysis",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775236v1",
+   "authors": [
+    "Thiyagarajan, S.",
+    "Nieduszynski, C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.775236 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "Nanalogue-chat is a tool that turns plain-English requests into sandboxed programs built from approved genomic operations, demonstrated on spliced-transcript coverage, chromatin architecture and DNA replication dynamics, with both frontier and small local language models.",
+    "plain": "Scientists often have loose, exploratory questions about genetic data that do not fit any ready-made software package. This paper describes a system where a person writes the question in everyday language, and a language model writes a small program that runs locally using approved data-handling steps. The authors report demonstrations on three kinds of analysis and say a much smaller, cheaper open model that runs on the user's own machine can do this too.",
+    "why": "It offers a way to explore genomic data without first learning or building specialised tools, and it keeps the code and conversation records so the work can be checked. The text does not report accuracy or how often the generated programs were correct, so its reliability is not yet clear from this summary alone.",
+    "background": "- Genomics: the study of an organism's full set of DNA and how it is read and used.\n- Spliced transcripts: RNA copies of genes in which non-coding pieces are cut out before the message is used; coverage means how many reads map to each part.\n- Chromatin architecture: how DNA is packed around proteins inside the cell nucleus, which affects which genes are active.\n- DNA replication dynamics: how and when a cell copies its DNA.\n- Large language model: an AI system that generates text or code from written instructions; \"open-weight\" means its trained parameters are publicly available.\n- Sandbox: a restricted environment that limits what generated code can access or do.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "Genomics exploration often begins with questions too tentative for dedicated tools. Nanalogue-chat translates natural-language specifications into programs combining approved genomic and file-processing operations. Programs run locally in a restricted sandbox; code and conversations are preserved. We demonstrate analyses of spliced-transcript coverage, chromatin architecture and DNA replication dynamics. With frontier models and a ~100-fold smaller, cheaper open-weight large language model, also run locally, nanalogue-chat analyses data without invoking purpose-built software.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.17.773841",
    "title": "A catalog of genetic variation in the MHC region obtained by whole-genome sequencing of public datasets",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.773841v1",
@@ -19,38 +41,14 @@
    "primary_category": "genomics",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A resource paper that reprocesses whole-genome sequencing data from 5,352 people to release phased SNP and InDel variants across 3.45 Mb of the MHC, with HLA allele calls up to 4-field resolution for 16 genes, on GRCh38 coordinates.",
-    "plain": "The MHC is a dense stretch of human chromosome 6 that carries genes for immune recognition, and its HLA genes are famously hard to read accurately from sequencing data. The authors reanalysed genome sequences from about 5,000 people in public datasets and the Brazilian SABE cohort, producing a catalog of genetic variants, HLA gene types, and long stretches of inherited DNA (haplotypes) in this region. They report that comparisons with other HLA typing methods and long-read sequencing supported the accuracy of their calls, and they illustrate uses by looking at links between HLA diversity, population history, and ancestry.",
-    "why": "Because HLA genes matter for transplantation, infection, and autoimmune disease, a shared, phased, genome-coordinate resource could make it easier to include this region in genome-wide studies and to build HLA imputation tools. The text does not show direct disease findings, so its impact on clinical work is a possibility rather than a demonstrated result.",
-    "background": "- MHC (major histocompatibility complex): a densely packed region of chromosome 6 containing immune genes, including the HLA genes.\n- HLA alleles: variant forms of immune genes; \"4-field resolution\" is a naming scheme that specifies the allele at the finest protein-level detail.\n- SNPs and InDels: single-letter DNA changes and short insertions or deletions.\n- Phasing: working out which variants sit on the same chromosome copy, giving haplotypes.\n- Haplotype: a set of variants inherited together along one chromosome.\n- GRCh38: the standard human reference genome build that coordinates refer to.\n- Imputation: predicting unmeasured variants from known nearby ones, often used in genetic association studies.\n- Long-read sequencing: a sequencing method that reads longer DNA fragments, used here as an independent check.",
+    "one_liner": "A resource paper reporting phased SNP and InDel variants across 3.45 Mb of the MHC region, with up-to-4-field HLA allele calls for 16 genes, derived from whole-genome sequencing of 5,352 individuals in public and cohort datasets, with variants given in GRCh38 coordinates.",
+    "plain": "Scientists built a public catalog of genetic variation in the MHC, a dense stretch of human chromosome 6 that carries immune-system genes such as HLA. They reanalyzed genome sequencing data from about 5,000 people from several populations, producing detailed immune gene type calls and the stretches of DNA that tend to be inherited together. The authors report that comparisons with independent HLA typing and long-read sequencing supported the accuracy of the calls.",
+    "why": "The MHC region is strongly linked to immune function and to many diseases, but its variation is hard to study alongside the rest of the genome. A resource that puts HLA types and nearby variants on one coordinate system could help researchers with imputation, evolutionary studies and disease association work across diverse populations, though the text does not show its impact on any specific disease finding.",
+    "background": "- MHC (major histocompatibility complex): a gene-dense region on chromosome 6 involved in immune recognition and transplant matching.\n- HLA (human leukocyte antigen) genes: the most variable MHC genes; \"4-field resolution\" means allele types specified to the level of the actual DNA sequence, not just protein-level groups.\n- SNP / InDel: single-letter DNA differences and short insertions or deletions.\n- Phasing: working out which variants sit on the same copy of a chromosome (a haplotype).\n- Imputation: predicting unmeasured genetic variants from known ones, often used in genome-wide studies.\n- Whole-genome sequencing and long-read sequencing: methods for reading the full genome; long reads are used here as an independent check.\n- GRCh38: the standard human reference genome build that coordinates refer to.",
     "difficulty": "research-level",
     "ai": true
    },
    "abstract": "Understanding the genetic architecture and evolutionary history of the MHC region requires investigating HLA alleles within their broader genomic context. However, most available genomic resources do not integrate high-resolution HLA allele calls with phased genetic variation across the MHC. Here, we generated a genomic resource that combines genetic variants, high-resolution HLA alleles calls, and extended MHC haplotypes across diverse human populations. To do so, we analyzed whole-genome sequencing data from 5,352 individuals from the 1000 Genomes Project, the Human Genome Diversity Project, and the Brazilian SABE cohort using a computational pipeline that first remapped reads with hla-mapper to minimize alignment bias, followed by variant calling, read-aware and probabilistic haplotype phasing, and HLA allele reconstruction. The resulting dataset comprises phased SNPs and InDels spanning 3.45 Mb of the MHC, along with allele calls at up to 4-field resolution for 16 classical and non-classical HLA and non-HLA genes within the MHC. All genetic variants are presented using the same coordinates as the GRCh38 reference genome, enabling the integration of MHC variation into genome-wide analyses. Comparisons with independent HLA typing and long-read sequencing datasets supported the accuracy of HLA allele calls and extended MHC haplotypes. We demonstrate the potential of this resource by exploring the relationships between HLA diversity, demographic history, genetic ancestry, and extended haplotype structure. By integrating multiple levels of variation within a common genomic framework, this resource opens new opportunities to investigate MHC diversity and evolution, develop HLA imputation strategies, and interpret disease associations across diverse populations.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.12.17.774927",
-   "title": "Population Structure, Hybridization, and Repeatable Patterns of Exceptional Hybrid Ancestry Across North American Alloberberis Lineages",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774927v1",
-   "authors": [
-    "Ellis, B.",
-    "Zalmat, A.",
-    "Mottet, A.",
-    "Martin, N."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.17.774927 v1",
-   "primary_category": "genetics",
-   "date": "2026-12-22",
-   "summary": {
-    "one_liner": "A population genomic and morphometric study of four nominal Alloberberis species that uses chloroplast ancestry and Bayesian genomic cline analysis to test how well taxonomy, genetic structure, and leaf-shape variation align, and to characterize hybridization directionality and repeatable locus-specific ancestry patterns across two hybrid zones.",
-    "plain": "Plant species are often named by looking at their appearance, but their genes do not always follow those names, especially where related species interbreed. This paper looks at four named Alloberberis plant groups in North America, comparing their genes, their physical shape, and their mixing at two places where they hybridize. The authors report that genetics and appearance only partly match the existing names, that some genetic groups had not been recognized before, and that certain gene regions behave similarly in both hybrid zones.",
-    "why": "The work bears on a basic question in evolution: whether genetic differences that build up before two groups mix predictably shape which parts of their genomes are passed on in hybrids. The text suggests some consequences of hybridization may repeat across different settings, which could matter for how species boundaries are drawn, though the abstract alone does not show how broadly this holds beyond this genus.",
-    "background": "- Hybridization: when two related groups interbreed and produce offspring with mixed ancestry.\n- Chloroplast: the energy-producing structure in plant cells; it carries its own DNA, usually inherited only from the mother plant, so it reveals maternal ancestry.\n- Genomic cline: a way of plotting, along the genome, how the share of ancestry from each parent changes; loci that depart from the genome-wide average are said to show \"exceptional ancestry.\"\n- Morphometrics: measuring the shape and size of organisms to compare them quantitatively.\n- Nominal taxonomy: the species names currently assigned, which may not match genetic groupings.\n- Bayesian analysis: a statistical method that estimates parameters while weighing prior assumptions and data uncertainty.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "[bullet] Understanding how genomic and phenotypic divergence accumulates and persists in the face of gene flow is fundamental to explaining the generation and maintenance of biodiversity. This study examines concordance between genetic and phenotypic variation, the extent and directionality of hybridization, and the relationship between parental divergence and locus-specific ancestry across four nominal species within the recently redefined genus Alloberberis. [bullet] Population genomic and morphometric analyses were integrated to evaluate concordance among nominal taxonomy, genetic structure, and phenotypic variation. Chloroplast ancestry and Bayesian genomic cline analyses characterize the directionality of hybridization and locus-specific departures from genome-wide ancestry expectations. [bullet] Genetic and phenotypic variation only partially aligned with nominal taxonomy, revealing previously unrecognized genetic lineages and an intraspecific hybrid zone within A. trifoliolata. The two hybrid zones exhibited contrasting hybrid class compositions and asymmetries in cytoplasmic and nuclear ancestry. Highly differentiated parental loci disproportionately exhibited exceptional ancestry in both hybrid zones, and homologous loci exhibited exceptional ancestry in both zones more frequently than expected by chance. [bullet] These findings suggest that genomic divergence accumulated prior to hybridization influences subsequent patterns of locus-specific ancestry and that some genomic consequences of hybridization are evolutionarily repeatable despite distinct demographic, geographic, and evolutionary contexts.",
    "source": "biorxiv"
   },
   {

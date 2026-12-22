@@ -3,25 +3,47 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.31339",
-   "title": "Tariff Propagation and Strategic Trade Policy in Multimarket Networks",
-   "url": "https://arxiv.org/abs/2612.31339",
+   "uid": "arxiv:2307.11846",
+   "title": "Social and individual learning in the Minority Game",
+   "url": "https://arxiv.org/abs/2307.11846",
    "authors": [
-    "Alba Ochoa",
-    "Norma Olaizola"
+    "Bryce Morsky",
+    "Fuwei Zhuang",
+    "Zuojun Zhou"
    ],
-   "label": "arXiv:2612.31339v1",
+   "label": "arXiv:2307.11846v2",
+   "primary_category": "physics.soc-ph",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "Agent-based study of the Minority Game showing that imitation over a social network can reduce market efficiency by eroding strategy diversity, and that individual trial-and-error learning can counteract this.",
+    "plain": "This paper uses a simple simulated market game in which traders repeatedly try to be on the minority side of a choice. It compares two ways traders adapt: copying the strategies of neighbours in a social network, and changing their own strategies independently. The authors report that copying alone can make the market less efficient by reducing the variety of strategies, which can trap the group in a very inefficient state, and that individual changes can help rescue it.",
+    "why": "It offers a concrete model of how imitation in social networks can, perhaps counterintuitively, make collective outcomes worse in financial-style markets. The text alone does not show how far these results carry over to real markets.",
+    "background": "- Minority Game: an agent-based model where agents each pick one of two options and win by being in the minority; it is used to study market efficiency.\n- Agent-based model: a simulation where many simple individual agents follow rules and collective patterns emerge.\n- Social network: a map of who interacts with whom; here agents copy neighbours' strategies.\n- Strategy diversity: how many different strategies exist in the population; losing diversity can cause lock-in.\n- Negative frequency-dependent selection: a strategy does better when it is rare and worse when common, so popular strategies fade out.\n- Market efficiency: how well prices or outcomes reflect available information and avoid wasted opportunities.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "We study the roles of social and individual learning on outcomes of the Minority Game model of a financial market. Social learning occurs via agents adopting the strategies of their neighbours within a social network, while individual learning results in agents changing their strategies without input from other agents. In particular, we show how social learning can undermine efficiency of the market due to negative frequency dependent selection and loss of strategy diversity. The latter of which can lock the population into a maximally inefficient state. We show how individual learning can rescue a population engaged in social learning from such inefficiencies.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.33597",
+   "title": "A Lexicographic Characterization of Admissibility",
+   "url": "https://arxiv.org/abs/2612.33597",
+   "authors": [
+    "Ashwin Kambhampati"
+   ],
+   "label": "arXiv:2612.33597v1",
    "primary_category": "econ.TH",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A theoretical model of how a tariff on one firm-market link propagates through a bipartite network of firms and markets with linear demand, quadratic costs, and output-dependent costs, introducing a link-level propagation centrality and characterizing welfare-maximizing tariffs and Nash tariff equilibria.",
-    "plain": "This paper studies how a trade tax (tariff) placed on one firm selling into one foreign market ripples through the whole set of markets that firms serve. The authors model firms and markets as a network and show how the network's shape controls how far the effect travels, how it splits into parts, and whether countries have reason to set tariffs. The text reports that more connected networks raise gross ripple effects but lower the net change in total output, and that a positive tariff can raise global welfare even when all parameters are identical.",
-    "why": "Tariffs rarely act on a single market, so a model that tracks spillovers across linked markets speaks to current trade-policy debates. Its claims about when tariffs vanish or settle at a positive level as networks grow are theoretical; the text does not show empirical validation, so how far they apply to real trade data is unclear.",
-    "background": "- Tariff: a tax on imported goods, which raises the cost of foreign sellers.\n- Oligopoly/Cournot-style competition: a few firms choose quantities, and each one's output affects prices and rivals.\n- Bipartite network: a graph with two node types (here firms and markets), where edges mark which firm serves which market.\n- Linear demand and quadratic costs: simple functional forms that make equilibria solvable in closed form.\n- Welfare: a measure of total benefit to consumers and producers; \"concave quadratic\" means it has a single peak in the tariff level.\n- Nash equilibrium: a set of choices where no player gains by changing its choice alone.\n- Prohibitive tariff: a tax high enough to push foreign firms out of a market entirely.",
+    "one_liner": "The paper shows that admissibility (not being weakly dominated) of a decision under affine payoffs is equivalent to being a lexicographic expected-utility maximizer for some full-support lexicographic belief system with at most |Θ| levels.",
+    "plain": "When a decision-maker is uncertain about several possible states of the world, some reasonable choices cannot be justified by any single set of probabilities that gives every state some chance. This note shows that such choices can still be justified using a ranked list of belief sets, where the first is used and later ones only break ties. It proves that a choice is \"admissible\" (no other choice does at least as well everywhere and strictly better somewhere) exactly when it can be justified this way, using no more belief levels than there are states.",
+    "why": "It gives a precise link between a basic rationality requirement, admissibility, and the lexicographic beliefs used in decision theory and game theory. The text does not say more about specific applications, so its wider significance is uncertain.",
+    "background": "- Admissible decision: no alternative does at least as well in every state and strictly better in some state.\n- Full support belief: a probability distribution giving positive probability to every state.\n- Best response: the choice that maximizes expected payoff given a belief.\n- Lexicographic probability system: an ordered list of beliefs where later ones matter only when earlier ones tie, like alphabetical sorting.\n- Affine payoff: payoff that is linear in the decision (plus a constant), so expected utility is linear in the decision.\n- Convex set: a set where any mix of two points also lies in the set.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "We study how tariffs propagate across interconnected markets when firms compete in several destinations and their production costs depend on total output. Market participation is represented as a bipartite network of firms and markets, and a tariff on a single firm--market link affects quantities across the entire network through two channels: competition within markets and cost linkages across markets. With linear demand and quadratic costs, we characterize equilibrium responses and introduce propagation centrality, a link-specific measure of the total quantity adjustment generated by a marginal tariff change. We show how network structure shapes the distribution of propagation across links and decompose the response to a tariff into own, rival, diversion, and indirect components. As the network becomes more connected, gross propagation rises but the net effect on total output falls. Propagation centrality bounds the indirect welfare effect of a tariff but determines neither its sign nor its size, and a positive tariff can raise global welfare even with homogeneous parameters. When all links remain active, global and national welfare are concave quadratic functions of tariffs, which allows us to characterize welfare-maximizing tariffs and the strategic tariff-setting game. We give a sufficient condition for a Nash equilibrium that rules out every unilateral deviation, including prohibitive tariffs that drive foreign firms out of a market, and show that, as the network grows, equilibrium tariffs may vanish or converge to a positive level, depending on its structure. Network structure shapes both how tariff shocks are transmitted and the incentives to set them.",
+   "abstract": "Let $X$ be a nonempty convex set of decisions, $\\Theta$ be a nonempty finite set of states, and $u:X \\times \\Theta \\rightarrow \\mathbb{R}$ be a payoff function that is affine in its first argument. An admissible decision need not be a best-response to any single full support belief. This note shows, however, that a decision is admissible if and only if it maximizes lexicographic expected utility with respect to a full support lexicographic probability system with at most $|\\Theta|$ beliefs.",
    "source": "arxiv"
   },
   {

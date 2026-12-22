@@ -3,53 +3,48 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.30072",
-   "title": "Sparsity-Promoting Redistributive Battery Cell Balancing via Model Predictive Control",
-   "url": "https://arxiv.org/abs/2612.30072",
+   "uid": "arxiv:2612.33201",
+   "title": "Input-Output Koopman Modeling and Predictive Control of a Pneumatic Artificial Muscle",
+   "url": "https://arxiv.org/abs/2612.33201",
    "authors": [
-    "Khoa V. H. Vu",
-    "Luke Nuculaj",
-    "Nghia Van Vo",
-    "Wanqun Yang",
-    "Tran T. A. Nghia",
-    "Jun Chen"
+    "Johannes Heeg",
+    "Tomislav Bazina",
+    "Ervin Kamenar"
    ],
-   "label": "arXiv:2612.30072v1",
+   "label": "arXiv:2612.33201v1",
    "primary_category": "eess.SY",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper adds an l1-regularized, sparsity-promoting term to a minimum-time model predictive control scheme for redistributive state-of-charge balancing in cell-to-stack battery topologies, and analyzes exact finite-time balancing, a relaxed balancing constraint, and convergence and time bounds.",
-    "plain": "Battery packs are made of many cells whose charge levels drift apart, and balancing circuits move charge between cells to even them out. This paper designs a controller that plans these transfers so that fewer transfer links are switched on at once, while still bringing the cells into balance. The authors prove the method reaches exact balance in finite time in the basic case, and describe a relaxed version that trades a small allowed leftover imbalance for more flexibility.",
-    "why": "Balancing with fewer active links could reduce switching and losses in battery management, which matters for large packs such as those in electric vehicles and grid storage. The text does not report experiments or hardware results, so practical benefit is not established here.",
-    "background": "- State of charge (SOC): how full a battery cell is, similar to a fuel gauge.\n- Cell balancing: moving charge between cells so they all reach similar SOC.\n- Redistributive balancing: charge is passed between cells directly, rather than dissipated as heat.\n- Cell-to-stack topology: cells exchange charge through links to a shared stack-level structure.\n- Model predictive control (MPC): at each step, the controller optimizes a plan over a short future horizon and applies the first step, then repeats.\n- l1 regularization: a penalty on the sum of absolute values that pushes many commands to exactly zero, giving a sparse (few-active-links) solution.\n- Finite-time convergence: reaching the goal in a bounded number of steps rather than only approaching it asymptotically.",
+    "one_liner": "A data-driven predictive controller for a pneumatic artificial muscle, built on linear and bilinear Koopman models with neural-network observables learned from valve-command and displacement histories only.",
+    "plain": "Pneumatic artificial muscles are air-powered actuators that behave like soft, stretchy muscles, but they are hard to position precisely because their response is nonlinear and depends on their recent history. This paper learns a predictive controller directly from recorded valve commands and position readings, without needing a physical model or extra sensors. On a test bench, the controller tracked a target displacement better than a standard PI controller, and the bilinear version did best.",
+    "why": "Precise control of soft, compliant actuators is a practical problem in robotics and assistive devices, and a method that needs only the existing inputs and outputs could simplify such systems. The results come from a single test bench as described in the text, so how far they generalize to other actuators or conditions is not shown here.",
+    "background": "- Pneumatic artificial muscle (PAM): an air-filled actuator that contracts when pressurized, similar in feel to a muscle.\n- Hysteresis: the output depends on the direction and history of past inputs, so the same command can give different positions.\n- PI controller: a standard feedback controller using proportional and integral terms; the usual baseline in industry.\n- Koopman operator: a method that rewrites a nonlinear system as a linear (or bilinear, i.e., input-times-state) model in a lifted set of measured features, so linear prediction tools can be applied.\n- Neural-network observables: learned features that serve as the lifted coordinates for the Koopman model.\n- Predictive control (MPC-style): choosing inputs by repeatedly predicting future behavior with a model and optimizing.\n- RMS tracking error and total variation: measures of how closely the output follows the target and how jumpy the input signal is.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "This paper develops sparsity-promoting model predictive control (MPC) for redistributive battery cell state-of-charge (SOC) balancing. Starting from a conventional minimum-time formulation, we introduce an $\\ell_1$-regularized objective to promote balancing commands with fewer active links. We show that the exact regularized MPC still achieves exact balancing in finite time. For the cell-to-stack topology considered here, the maximum number of simultaneously inactive links under exact balancing equals the largest number of cells sharing the same capacity-weighted SOC deviation from the balanced state. If these deviations are pairwise distinct, at most one link can be inactive. To overcome this restriction, we introduce a relaxed balancing constraint that enlarges the feasible set while maintaining a prescribed bound on the residual SOC imbalance. The relaxed formulation yields a strictly smaller optimal regularized objective at every nonbalanced state with positive relaxation tolerance. We further show that persistent relaxation prevents exact finite-time balancing, while for homogeneous battery packs, vanishing tolerances guarantee convergence of the imbalance to zero. We derive two upper bounds on the time and MPC iterations required to achieve prescribed balancing accuracy: an explicit bound for geometrically decaying tolerances and a recursively computable bound for general vanishing tolerance sequences. Complementary lower bounds are also established.",
+   "abstract": "Pneumatic artificial muscles (PAMs) offer high power-to-weight ratios and intrinsic compliance, but their nonlinear and hysteretic dynamics complicate accurate displacement control. This paper develops a data-driven predictive control approach using only valve-command and displacement measurements, without requiring an explicit physical model or additional sensing. We learn linear and bilinear Koopman models with neural-network observables from input-output histories and use them for Koopman-based predictive control (KPC). Experiments on a PAM test bench show that the bilinear model achieves lower prediction errors than the linear model. Compared with a proportional-integral (PI) controller, linear KPC reduces the root-mean-square tracking error by 51%, while bilinear KPC achieves a reduction of 68%. Both KPC schemes produce smoother control inputs, reducing input total variation by approximately 40%.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.29486",
-   "title": "Power Grid Representation for Large Language Models: A Case Study on Voltage Control",
-   "url": "https://arxiv.org/abs/2612.29486",
+   "uid": "arxiv:2612.32932",
+   "title": "Barrier Control for Current and Frequency Limitation of Grid-Following Inverters under Grid Disturbances",
+   "url": "https://arxiv.org/abs/2612.32932",
    "authors": [
-    "Juliane Meyer zu K\\\"ocker",
-    "Jonas Augustin",
-    "Rico Schrage",
-    "Astrid Nie{\\ss}e"
+    "Grigorios Michos",
+    "Christos K. Verginis"
    ],
-   "label": "arXiv:2612.29486v1",
+   "label": "arXiv:2612.32932v1",
    "primary_category": "eess.SY",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper studies how different ways of encoding power grid measurements and topology affect how well large language models can solve a voltage control task, benchmarked against a conventional optimal power flow solver across two grid sizes, seven representations, and two models.",
-    "plain": "Electric grids must keep voltages within safe limits, and standard optimization software can be rigid when something unexpected happens. This paper asks whether large language models, which reason over text, can help with that task if the grid's readings and layout are written out in different formats. The authors tested seven ways of presenting the data and found that the format and the choice of model both noticeably change the answer quality and how long it takes; using JSON (a structured, labeled data format) consistently beat plain text.",
-    "why": "It tests whether language models can act as a practical aid for grid operators, a question that is still open. Its practical value depends on how reliable and fast such models are compared with conventional solvers, which the summary alone does not establish.",
-    "background": "- Voltage control: adjusting equipment so voltage stays within safe ranges across an electric network.\n- Optimal power flow (OPF): a standard optimization calculation that finds the cheapest or safest settings for a grid; used here as the baseline.\n- Topology: how the grid's components (buses, lines, transformers) are connected.\n- Large language model (LLM): an AI system trained on text that generates answers from written prompts.\n- Data representation: the way grid numbers and connections are written into the prompt, such as plain text or JSON.",
-    "difficulty": "intermediate",
+    "one_liner": "A barrier-function control design for grid-following inverters that enforces frequency and current limits under unknown local bus dynamics, with Carathéodory-type analysis so it covers non-differentiable PCC voltage events such as sags and phase jumps, and with boundedness and practical input-to-state stability claims validated in grid-fault simulations against industry-standard controllers.",
+    "plain": "Power inverters that feed solar panels, batteries, or wind turbines into the electrical grid can be damaged or lose synchronization when the grid suffers faults such as sudden voltage dips or jumps in phase. This paper proposes a control method that keeps the inverter's frequency and current inside safe limits during these events, and it tests the method in computer simulations of grid faults. The text reports that the authors proved the controlled states stay bounded and compared the method's robustness with standard industry control techniques.",
+    "why": "Keeping grid-connected inverters within safe current and frequency limits during faults matters for the reliability of renewable power plants as grids carry more of them. The text does not give the comparison results or detail on hardware tests, so how strongly the method outperforms existing practice cannot be judged from this abstract alone.",
+    "background": "- Grid-following inverter: a power-electronic converter that tracks the grid's voltage and frequency, as used by most solar and battery systems.\n- PCC (point of common coupling): the connection point between the inverter and the wider grid.\n- Barrier function: a mathematical term that grows without limit as a system approaches a forbidden boundary, so a controller that keeps it finite keeps the system inside safe bounds.\n- Reciprocal barrier function: a specific barrier form whose value blows up at the limit, often used to enforce hard constraints.\n- Boundedness: the system's states stay within some finite range rather than growing unchecked.\n- Input-to-state stability (practical): the system's internal states remain bounded and settle to a small region when external disturbances stay bounded.\n- Carathéodory solutions: a generalized notion of solution for equations whose inputs may jump or fail to be smooth, which is why the authors can handle abrupt voltage changes.",
+    "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Power system operation requires handling complex physical constraints and responding to unexpected events, where optimization-based tools may not always provide practical guidance. Large language models (LLMs) offer a new way to reason about such situations using natural-language descriptions of system states. In this paper, we explore different ways to represent power grid data (measurements and topology) as a basis for solving an operational task, here voltage control, using LLMs. We compare the results with a baseline solution obtained with a conventional optimal power flow solver. In our study, we include two differently sized power grids, seven data representation choices, and two large language models. Our experiments indicate that both representation format and model selection significantly affect solution quality and runtime. In particular, using JSON as the grids' structural representation consistently outperforms plain text.",
+   "abstract": "This paper presents a barrier control design for grid-following inverters with unknown local bus dynamics. Specifically, the proposed control scheme utilizes reciprocal barrier functions to introduce frequency and current state constraints, thus providing safety against current surges and loss of synchronization during abnormal operating conditions. In order to broaden the range of applications, the proposed analysis utilizes Caratheodory-type arguments to allow for instances where the PCC voltage is not differentiable, e.g., during abrupt voltage sags or phase jumps. It is analytically proven that the proposed control scheme guarantees boundedness of the closed-loop frequency/current trajectories, and the respective dynamics are practically input-to-state stable, w.r.t. the exogenous signals. The established theoretical results are demonstrated in simulation scenarios involving grid faults, where the robustness of the proposed control system is compared against the industry standard control techniques.",
    "source": "arxiv"
   },
   {

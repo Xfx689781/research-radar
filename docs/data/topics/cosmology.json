@@ -3,47 +3,54 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.31140",
-   "title": "An upper bound on soft gravitational wave emission from the early Universe thermal plasma",
-   "url": "https://arxiv.org/abs/2612.31140",
+   "uid": "arxiv:2612.35494",
+   "title": "A Hubble-Scale Dark Force and the Apparent DESI Phantom Crossing",
+   "url": "https://arxiv.org/abs/2612.35494",
    "authors": [
-    "Satyanarayan Mukhopadhyay"
+    "Zackaria Chacko",
+    "Can Kilic",
+    "Gustavo Marques-Tavares",
+    "Shourya Mukherjee",
+    "Taewook Youn"
    ],
-   "label": "arXiv:2612.31140v1",
-   "primary_category": "hep-ph",
-   "date": "2026-12-22",
-   "summary": {
-    "one_liner": "The paper derives an upper bound on the soft graviton (low-frequency gravitational wave) emission from thermal scatterings in the early Universe, using Weinberg's soft theorem together with a partial-wave unitarity bound, and applies it to elastic scalar scattering to estimate the cosmic gravitational wave background and its implications for N_eff.",
-    "plain": "The paper looks at faint gravitational waves that may have been produced by particles colliding in the hot, dense early Universe, forming a background of waves that still fills the cosmos today. Rather than computing the full signal, the authors use general physics rules to put an upper limit on the low-frequency part of this signal for each extra type of particle that takes part in those collisions. They then apply that limit to an example of two scalar particles scattering and estimate the highest the signal could be, along with its spectral shape and its effect on the N_eff parameter, which counts the effective number of light particle types in the early Universe.",
-    "why": "A cosmic gravitational wave background from the early Universe would be a potential window onto physics beyond the Standard Model, and N_eff is constrained by cosmological measurements, so a bound on this contribution is relevant to those tests. The text does not show how tight the bound is compared with current or planned detector sensitivity, so its practical significance is not established here.",
-    "background": "- Gravitational waves: ripples in spacetime; a \"background\" is a sea of them from many sources rather than one event.\n- Cosmic gravitational wave background (CGWB): the relic background produced in the early hot Universe.\n- Standard Model (SM) plasma: the hot soup of known particles just after the Big Bang.\n- Soft graviton: a low-energy quantum of gravity; Weinberg's theorem says how such emission depends universally on the hard process.\n- S-matrix and partial wave unitarity: the bookkeeping of particle scattering probabilities, and a general limit that keeps those probabilities consistent (at most 1).\n- N_eff: the effective number of relativistic light species in the early Universe, measured from the cosmic microwave background and light element abundances.\n- Scalar particle: a spin-zero particle.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "There has been significant progress in the computation of the cosmic gravitational wave background (CGWB) emitted by the standard model (SM) plasma. For every additional degree of freedom beyond the SM undergoing scatterings in the early Universe thermal bath, we obtain an upper bound on the soft gravitational radiation contribution to the CGWB. This follows from the application of the universal leading soft graviton theorem by Weinberg, in conjunction with the general upper bound on the corresponding hard process $S$-matrix elements from partial wave unitarity. Taking an example of high energy elastic scattering between a scalar particle pair, we apply this bound to estimate the upper envelope of its soft contribution to the CGWB, along with its spectral features and implications for the so-called $N_{\\rm eff}$ parameter.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.30725",
-   "title": "Galaxy multiplet alignments in the effective field theory of large-scale structure",
-   "url": "https://arxiv.org/abs/2612.30725",
-   "authors": [
-    "Casper Vedder",
-    "Nora Elisa Chisari",
-    "Henk Hoekstra"
-   ],
-   "label": "arXiv:2612.30725v1",
+   "label": "arXiv:2612.35494v1",
    "primary_category": "astro-ph.CO",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Modelling the two- and three-point alignment statistics of galaxy multiplets (small, not necessarily bound groups of neighbouring galaxies) with the effective field theory of large-scale structure, using the FLAMINGO hydrodynamical simulation.",
-    "plain": "Galaxies that sit close together tend to have their shapes lined up with the large-scale web of matter around them, and this lining-up can confuse weak-lensing measurements. This paper looks at small groups of neighbouring galaxies, called multiplets, and asks whether their shared alignment can be predicted by a standard theory of how matter clusters on large scales. The authors find in a large computer simulation that it can, with the key alignment strength matching earlier estimates to about one percent.</plain>\n<parameter name=\"why\">Multiplet shapes are proposed as a stronger signal than individual galaxy shapes, so if they can be modelled reliably they may help cosmological analyses of spectroscopic surveys such as DESI. The text does not show how far this will translate into survey constraints beyond the simulation results it reports.</why>\n<parameter name=\"background\">- Galaxy intrinsic alignment: galaxies near each other can have their orientations correlated by the surrounding matter, which mimics or contaminates lensing signals.\n- Multiplet: a small set of neighbouring galaxies, not necessarily gravitationally bound, unlike a cluster.\n- Two- and three-point correlation functions: statistics measuring how often pairs (or triples) of objects show related properties at given separations.\n- Effective field theory of large-scale structure: a perturbative framework that describes how galaxies trace matter on large scales, including bias parameters.\n- Spin-2 tracer: an object whose orientation is described by a quantity with spin 2 (like an ellipse's shape), used to treat shapes in this framework.\n- Hydrodynamical simulation (FLAMINGO): a large computer simulation including gas physics, used here as a test bed.\n- Aperture-mass statistic: a filtered measure of shear or shape correlations within a circular aperture.</plain>\n<parameter name=\"difficulty\">research-level",
-    "why": "",
-    "background": "",
-    "difficulty": "",
+    "one_liner": "A proposed ultralight scalar field with a Yukawa coupling to dark matter, with mass near H0, is argued to produce an apparent phantom crossing in the dark energy equation of state, improving fits to CMB, DESI DR2 BAO, and supernova data relative to ΛCDM.",
+    "plain": "Recent measurements of how the universe expands hint that dark energy may have changed its character over time, which would be odd for a simple cosmological constant. This paper proposes a hidden field that interacts with dark matter and slowly shifts as the universe expands, so that standard fitting tools would read it as dark energy changing over time. The authors report that their model fits combined cosmic microwave background, galaxy-survey, and supernova data somewhat better than the standard model, with about as good a fit as a common phenomenological alternative that has the same number of parameters.",
+    "why": "If dark energy really evolves, that would matter for cosmology, and this paper offers a physical mechanism instead of a purely empirical parameterization. The text reports only fit statistics, though, and does not establish that the signal is real; the improvements are modest and depend on which supernova dataset is used.",
+    "background": "- Dark energy: the unknown component driving the accelerating expansion of the universe; the simplest version is a constant (ΛCDM model).\n- Equation of state (w): the ratio of dark energy's pressure to its energy density; -1 corresponds to a constant. A \"phantom crossing\" means w moves across -1 over time.\n- w0wa model: a standard empirical description letting w vary linearly with time, with two parameters.\n- Scalar field: a field filling space, like a hidden cousin of the Higgs; an ultralight one changes very slowly.\n- Yukawa interaction: a short-range force-like coupling; here it links the scalar to dark matter, so dark matter's density pushes the field away from its resting value.\n- H0: today's expansion rate (the Hubble constant); the field's mass is comparable to this scale.\n- DESI BAO: baryon acoustic oscillation measurements from the DESI galaxy survey, used as a cosmic ruler.\n- CMB, supernova datasets (Pantheon+, Union3.1, DES-Dovekie): the observational inputs; Δχ² measures fit improvement over ΛCDM, with more negative values meaning a better fit.",
+    "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Multiplets are small sets of neighbouring galaxies that, unlike galaxy groups and clusters, need not be gravitationally bound. Their shapes have recently been proposed as tracers of intrinsic alignments, offering a higher signal-to-noise ratio than galaxy shapes. In this work, we demonstrate that their alignment statistics can be described within the effective field theory framework. We identify multiplets in the largest FLAMINGO hydrodynamical simulation and measure their two- and three-point alignment correlation functions with the matter field. By modelling the three-point signal using the third-order aperture-mass statistic, we recover the linear alignment amplitude $b_K$ inferred from linear-regime two-point statistics, finding percent-level agreement across several redshifts, galaxy samples, and multiplet-finding algorithms. We compare the quadratic bias parameters with predictions from the linear Lagrangian bias ansatz and find generally poorer agreement than for alignments using galaxy shapes, primarily driven by smaller multiplets. Accounting for their different mean ellipticities, FLAMINGO multiplets align several times more strongly than observed galaxy samples at similar number density, with amplitudes comparable to those of DESI DR2 multiplets. Our results show that multiplets can be consistently modelled as a spin-2 tracer of large-scale structure, supporting their use in cosmological analyses of spectroscopic surveys.",
+   "abstract": "When a scalar field has a Yukawa interaction with dark matter in an expanding universe, the dark matter density acts as a source for the scalar, displacing it from its vacuum minimum. As the universe expands, the dilution of the dark matter density causes the scalar to evolve with time. The evolution of such a scalar field and the associated change in the dark matter mass can mimic an evolving equation of state for dark energy in standard cosmological fits. We consider an ultralight scalar field with a mass comparable to $H_0$ and show that its non-monotonic evolution can give rise to an apparent phantom crossing at late times. Joint fits to CMB spectra and lensing, DESI DR2 baryon acoustic oscillations, and supernovae favor such a scenario over $\\Lambda$CDM, with $\\Delta\\chi^2=-8.73$, $-8.48$, and $-10.31$ for Pantheon+, Union3.1, and DES-Dovekie, respectively. The overall quality of fit is comparable to that of the phenomenological $w_0w_a$ model, with the same number of parameters.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.32967",
+   "title": "Dark Matter Constraints from Cosmological Matter Power Reconstruction",
+   "url": "https://arxiv.org/abs/2612.32967",
+   "authors": [
+    "Roger de Belsunce",
+    "James M. Sullivan",
+    "Mikhail M. Ivanov",
+    "Vera Gluscevic",
+    "Anton Chudaykin",
+    "Oliver H. E. Philcox"
+   ],
+   "label": "arXiv:2612.32967v1",
+   "primary_category": "astro-ph.CO",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "The paper reconstructs the linear matter power spectrum P(k) as band-powers from combined CMB, galaxy/quasar clustering and Lyman-alpha forest data, and uses it to constrain warm dark matter mass and ultralight axion fractions.",
+    "plain": "Astronomers map how clumpy the universe's matter is at many different sizes, from huge cosmic scales down to very small ones. This paper combines several large datasets (microwave background light from the early universe, maps of galaxies and quasars, and absorption patterns in distant starlight) to rebuild that clumpiness profile in pieces. The pieces are then used to test whether dark matter could be a warm or ultralight form rather than the standard cold type.",
+    "why": "The reconstruction is a general-purpose tool that can test many dark matter alternatives without fitting each model separately. The authors report that the Lyman-alpha forest gives the tightest limits to date for axion masses above about 10^-25 eV, which matters for whether these candidates are viable; the wider impact depends on how robust those limits prove to be.",
+    "background": "- Dark matter: unseen matter that shapes galaxies; the standard model assumes it is \"cold\" (slow-moving).\n- Power spectrum P(k): a graph of how strongly matter clumps at each size scale k.\n- Band-powers: the power spectrum split into bins of scale, each with its own estimated value.\n- CMB (cosmic microwave background): leftover light from about 380,000 years after the Big Bang.\n- Lyman-alpha forest: dips in light from distant quasars caused by hydrogen gas, used to trace small-scale structure.\n- Warm dark matter and ultralight axions: alternatives that smooth out clumping at small scales, and so leave a signature in P(k).\n- Effective field theory at one-loop order: a standard approximation for modeling how galaxies trace matter.\n- Gaussian approximation and LambdaCDM: simplifying assumptions about the likelihood and the background expansion history.",
+    "difficulty": "research-level",
+    "ai": true
+   },
+   "abstract": "A broad range of models beyond the cold dark matter (CDM) paradigm affect the large-scale structure of the Universe through characteristic modulations of the linear matter power spectrum, P(k). Many of them lead to scale-dependent modifications of P(k), including free-streaming and interacting dark matter, ultralight axions, non-standard neutrinos, and primordial black holes. We propose an efficient method to constrain such models with a reconstruction of P(k) from its band-powers. Combining Planck and the Atacama Cosmology Telescope (ACT) DR6 observations of the cosmic microwave background (CMB) primary anisotropies and lensing, Dark Energy Spectroscopic Instrument (DESI) DR1 galaxy and quasar clustering, and high-resolution Lyman-$\\alpha$ (Ly-$\\alpha$) forest data from MIKE/HIRES, we reconstruct P(k) as a set of bandpowers over nearly five decades in wavenumber. We assume a $\\Lambda$CDM expansion history and account for the cosmology dependence of the matter power spectrum via a Gaussian approximation to the full large-scale structure likelihoods. We model each tracer except the CMB primaries at one-loop order in effective field theory which allows an efficient analytic reconstruction of the underlying linear matter power spectrum. The resulting bandpowers can be used to constrain dark matter models. As an illustration, we apply it to two dark matter candidates and constrain (i) the thermal-relic warm dark matter mass to $m_{\\rm WDM} > 4.27\\,\\mathrm{keV}$ (95\\% C.L.); and (ii) density fractions $f_{\\rm ax}$ of an ultralight axion subcomponent in the range $10^{-32}\\leq m_a\\, [\\mathrm{eV}] \\leq 10^{-22}$. In particular, the Ly-$\\alpha$ forest yields the tightest constraints to date for axion masses ($m_a \\geq 10^{-25}\\,\\mathrm{eV}$), $f_{\\rm ax}\\lesssim 10\\%$~(95\\% C.L.).",
    "source": "arxiv"
   },
   {

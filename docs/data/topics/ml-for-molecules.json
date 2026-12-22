@@ -3,48 +3,59 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "arxiv:2612.29459",
-   "title": "Deep machine learning interatomic potential for vanadium oxide",
-   "url": "https://arxiv.org/abs/2612.29459",
+   "uid": "arxiv:2612.35169",
+   "title": "A unifying approach to generative denoising and classical and quantum annealing",
+   "url": "https://arxiv.org/abs/2612.35169",
    "authors": [
-    "Jemal Yimer Damte",
-    "Hassan Ataalite",
-    "Jiri Houska"
+    "Alfredo Fiorentino",
+    "Timo Reents",
+    "Filippo Montorsi",
+    "Enrico Drigo",
+    "Giovanni Pizzi",
+    "Federico Grasselli",
+    "Nicola Marzari"
    ],
-   "label": "arXiv:2612.29459v1",
+   "label": "arXiv:2612.35169v1",
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A deep-learning interatomic potential for vanadium dioxide and related vanadium oxides, trained on DFT+U reference data across several polymorphs, stoichiometries, defects, surfaces and finite temperatures, validated mainly on the R and M1 phases.",
-    "plain": "Vanadium dioxide is a material that changes how it reflects light when heated, which makes it useful for smart windows and similar devices. This paper builds a fast computer model that predicts how the atoms in this material pull on each other, so simulations can run far more cheaply than full quantum calculations. The authors report that the model reproduces energies, forces, lattice sizes, thermal expansion, atomic spacing patterns and stiffness for the key phases, with the stiffness values reported as about 141 GPa for the R phase and 130 GPa for the M1 phase.</plain>\n<parameter name=\"why\">A validated, cheaper model of this kind lets researchers simulate larger systems and longer times for a technologically relevant material than direct quantum calculations allow. The text does not show how well it performs on properties beyond those tested, or in real device conditions, so its wider usefulness is untested here.",
-    "why": "",
-    "background": "- Interatomic potential: a mathematical rule giving the energy and forces between atoms from their positions; it replaces slow quantum calculations in simulations.\n- Machine-learning potential: such a rule fitted to many reference quantum calculations, here using a deep neural network.\n- Density functional theory (DFT): a standard quantum-mechanical method for computing material energies; DFT+U adds a correction for strongly interacting electrons such as vanadium 3d states.\n- Polymorphs: the same chemical composition arranged in different crystal structures (for example R and M1 phases of VO2).\n- Thermochromic: changes optical properties with temperature; VO2 switches its reflectivity near room-to-warm temperatures.\n- Concurrent learning: iteratively adding new simulated configurations to the training set where the model is uncertain.\n- RMSE (root-mean-square error): a typical size of prediction error; meV/atom and eV/Å are energy and force units.\n- Young's modulus: a measure of material stiffness.",
+    "one_liner": "The paper proposes a unified adiabatic (slow-evolution) framework linking simulated and quantum annealing with score-based generative denoising, and compares the force fields that drive these searches for low-energy atomic configurations, illustrated on silicon recrystallization.",
+    "plain": "Materials scientists often need to find the most stable arrangement of atoms under given conditions, and several computer search methods exist for this, each with different strengths. This paper argues that several of these methods share a common mathematical structure, which lets their settings be compared and tuned more systematically. The authors use silicon recrystallization as a hard test case, examining how rugged the search landscapes are and how easily the search moves through them.",
+    "why": "Choosing and tuning search strategies for atomic structures is a practical bottleneck in materials design, so a common framework could guide better schedules and method choices. The text does not report specific performance gains, so its practical payoff is still to be shown.",
+    "background": "- Annealing: a search method that slowly lowers a \"temperature\" or other control knob so a system settles into a low-energy state, borrowed from metallurgy.\n- Simulated annealing: random thermal jiggling that is gradually cooled.\n- Quantum annealing: a similar search that uses quantum effects (tunnelling through barriers) rather than heat.\n- Denoising generative models: AI models that learn to turn random noise into realistic data by following a learned \"score\" (a direction pointing toward likely configurations).\n- Fokker–Planck equation: a standard equation describing how random motion of a system spreads over time; the paper maps it onto a quantum-style evolution.\n- Potential energy surface / force field: the landscape of energy over atomic positions, whose slopes push atoms around.\n- Machine-learning interatomic potential: a learned model that estimates the energy of an atomic arrangement quickly.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Vanadium dioxide is a technologically important thermochromic material with many applications. A deep machine learning interatomic potential was developed for VO2 using density functional theory reference data spanning its thermochromic polymorphs VO2 (R) and VO2 (M1), non-thermochromic polymorphs VO2 (A) and VO2 (B), other stoichiometries including V2O3, V3O5, V3O7 and V2O5, scaled bulk cells, vacancy-containing configurations, low-index surfaces, and finite-temperature environments. The reference calculations employed DFT+U with the effective Hubbard U parameter applied to V 3d states, while the configurational space was progressively expanded through concurrent learning over 300-1200 K. For example, independent phase- and temperature-resolved tests yielded energy RMSE values of 2.70-4.93 meV/atom and force RMSE values of 0.144-0.233 eV/Angstrom for VO2 (R) and (M1), as well as reasonably reproduced lattice parameters, linear thermal expansion coefficients and partial radial distribution functions. Stress-strain simulations performed along all three Cartesian directions yielded Young's moduli of approximately 141 GPa for VO2 (R) and 130 GPa for VO2 (M1). Overall, the developed potential provides an accurate and computationally efficient description of the energetic, structural, thermal, and mechanical behavior of the principal VO2 phases, while calculations for additional VO2 polymorphs and VOx stoichiometries provide broader structural assessments beyond the primary R/M1 validation set.",
+   "abstract": "Finding the optimal atomic configuration under given thermodynamic or chemical conditions is a central challenge in materials science. A wide range of approaches has been proposed for this task, from simulated and quantum annealing to score-based denoising with generative models. However, no method is considered universally optimal, and systematic comparisons are often lacking, limiting our ability to understand, select, and improve these strategies. In this work, we propose a unifying perspective on annealing and denoising methods through a twofold analysis. First, we highlight their common adiabatic structure by using the mapping between the Fokker--Planck equation and an imaginary-time quantum evolution, whose Hamiltonian depends on the control parameter of each method. This unified adiabatic framework allows us to identify qualitative differences between the methods and to design more efficient control-parameter schedules for illustrative problems. Second, we analyze the properties of the force field driving the optimization. Simulated annealing, quantum annealing, and simulated quantum annealing rely on the Born--Oppenheimer potential, whereas score-based generative models are driven by the score, a data-dependent pseudo-force field. Taking silicon recrystallization as a challenging test case, we characterize the ruggedness of the score field and of a machine-learning interatomic potential through an analysis of local minima and diffusivity. This twofold analysis paves the way toward systematic improvements of control-parameter schedules and toward an informed choice of the most suitable landscape.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.30008",
-   "title": "Scalable Wannier Hamiltonian learning with long-range electrostatics for dynamically disordered materials",
-   "url": "https://arxiv.org/abs/2612.30008",
+   "uid": "arxiv:2612.31412",
+   "title": "BindSeed: an agentic cross-species molecular-surface seed platform for de novo protein binder design",
+   "url": "https://arxiv.org/abs/2612.31412",
    "authors": [
-    "Haobo Wang",
-    "Fan Zheng"
+    "Fukang Ge",
+    "Linjie Zhang",
+    "Danyang Chen",
+    "Ziqian Guan",
+    "Jiarui Zhu",
+    "Qian Zhu",
+    "ZiAng Yao",
+    "Jinhao Bi",
+    "Yingying Zhu"
    ],
-   "label": "arXiv:2612.30008v1",
-   "primary_category": "cond-mat.mtrl-sci",
+   "label": "arXiv:2612.31412v1",
+   "primary_category": "q-bio.BM",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A scalable machine-learning framework that predicts electronic Hamiltonians (the matrices describing electron energies and couplings) for dynamically disordered MAPbI3 supercells of over one million atoms, using a graph neural network with long-range electrostatics and a Wannier-basis model.",
-    "plain": "Researchers studied how the electrons in a lead-halide perovskite solar-absorber material behave when its atoms are constantly jiggling at room temperature. They built a method that pairs a machine-learned model of atomic motion with a machine-learned model of electron behaviour, so very large simulations become feasible. The text reports that including long-range electrical forces was important for getting the electronic structure right, and that the approach was used to estimate band gaps and optical absorption at finite temperature.",
-    "why": "Perovskite materials are of interest for solar cells, and their properties depend on disordered atomic motion that small simulations miss, so a scalable route could help link structure to optical behaviour. The text does not compare against experiment or other methods in the summary given, so the practical impact is not yet established.",
-    "background": "- Electronic Hamiltonian: a matrix that encodes the energies and interactions of electrons in a material; solving it gives band structure.\n- Wannier functions: localized, atom-like orbitals used as a compact basis for describing electrons in solids.\n- Machine-learned interatomic potential: a trained model that predicts the forces between atoms much faster than quantum calculations, enabling long molecular dynamics runs.\n- Graph neural network: a neural network that operates on atoms as nodes and their neighbourhoods as edges.\n- Long-range electrostatics: the Coulomb (charge) interactions that extend beyond nearest neighbours and matter in ionic, polar materials.\n- Band gap and optical absorption: the energy needed to excite electrons, and which light wavelengths a material absorbs.\n- Spin-orbit coupling: a relativistic effect that shifts electron energy levels, important for heavy elements like lead and iodine.",
+    "one_liner": "BindSeed is a cross-species library of reusable molecular-surface seeds (from human, mouse, cat and dog proteins) plus an agentic software platform that automates MaSIF-based de novo protein binder design, with computational benchmarks and experimental screening reported against TrkA.",
+    "plain": "The paper describes a shared resource that helps researchers design new proteins that stick to a chosen target protein, by starting from the shape and chemical \"fingerprint\" of the target's surface. The authors built a catalogue of about 72,000 protein structures and nearly 400,000 helix fragments, and an automated software agent that runs the whole workflow from preparing the target to reviewing results. In their tests, the computer-generated designs were screened in the lab, with 71 of 90 candidates binding their target and four TrkA binders showing submicromolar affinity.",
+    "why": "Making surface-guided binder design easier to run at scale could lower the barrier for labs without deep software expertise, which matters for drug and tool development. The text reports benchmarks against one comparison method and a single experimental target, so how well the gains generalize beyond these sites is not yet clear.",
+    "background": "- A protein binder is a designed protein that attaches tightly to a specific target protein.\n- The molecular surface is the outer shape and chemical character of a protein that determines what it can grip.\n- MaSIF is a earlier computer method that represents protein surfaces as fingerprints; \"seeds\" are reusable surface patches used as starting points for design.\n- RFdiffusion3 is a recent AI tool that generates protein backbone structures; \"scaffolding\" means building a new protein around a fixed motif.\n- Submicromolar affinity means the binder grips its target at a concentration below one micromole, a common sign of useful binding strength.\n- Benchmarks here are computed scores (neural-network and energy-based) on predicted structures, not measured lab results, except for the screening step.",
     "difficulty": "research-level",
     "ai": true
    },
-   "abstract": "Machine-learned electronic Hamiltonians enable large-scale electronic-structure simulations, but achieving both accuracy and scalability in dynamically disordered bulk materials remains challenging. Here, we develop a scalable computational framework using methylammonium lead iodide (MAPbI$_3$) as an example. By combining a Wannier Hamiltonian model with a machine-learned interatomic potential, this framework enables molecular dynamics simulations and Hamiltonian prediction for systems exceeding one million atoms. We design a graph neural network that integrates local atomic environments and long-range electrostatics, achieving accurate Hamiltonian predictions across supercells of different sizes and shapes. Our results demonstrate that long-range electrostatic interactions are critical for accurately predicting the electronic structure of dynamically disordered materials such as MAPbI$_3$ supercells. We further calculate electronic band gaps and optical absorption spectra at a finite temperature with spin-orbit coupling. It illustrates the potential of our approach to investigating structure-property relationships in dynamically disordered materials.",
+   "abstract": "Protein molecular surfaces encode determinants of molecular recognition, but MaSIF-seed-based binder design remains difficult to deploy at scale. We present BindSeed, a cross-species resource of reusable molecular-surface seeds for surface- fingerprint-guided protein binder design. The resource contains 71,994 protein structures and 397,654 {\\alpha}-helical fragments from human, mouse, cat and dog. In a paired seed benchmark, BindSeed produced higher neural-network and descriptor scores than SURFACE-Bind at 14 of 15 and 13 of 15 matched sites, respectively. Conventional BindSeed-supported grafting produced larger pre- dicted buried interfaces at 10 of 15 sites than standalone RFdiffusion3 (RFD3), whereas retaining BindSeed seeds as motifs for RFD3 scaffolding yielded more favorable interface energies at 12 of 15 sites and larger buried interfaces at 11 of 15 sites. Experimental screening detected expression for 90 of 90 candidates and tar- get binding for 71 of 90 candidates, with submicromolar affinities for four selected TrkA binders. Second, an agentic platform automates end-to-end use of MaSIF- derived seeds, from target preparation and surface mapping through retrieval, generation, evaluation and traceable review, to reduce the learning and software- setup burden for users. BindSeed therefore provides a reusable seed resource that connects surface-guided design with automated execution and experimental evaluation",
    "source": "arxiv"
   },
   {

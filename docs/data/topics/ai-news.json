@@ -3,6 +3,25 @@
  "updated": "2026-12-22",
  "papers": [
   {
+   "uid": "news:f3e7113f70edab9f",
+   "title": "Bringing real-time security oversight to AI agents",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "authors": [],
+   "label": "Google DeepMind News",
+   "primary_category": "deepmind.google",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "A short early assessment of a built-in security oversight agent that Google DeepMind has described for monitoring AI agents in real time.",
+    "plain": "The article is about keeping AI agents, programs that carry out multi-step tasks on their own, under watch while they work. It reports on an early look at a security oversight agent that Google DeepMind built in, which checks what the main agent is doing as it happens. The text provided is only a one-line summary, so it does not say what the agent found or how well it performed.",
+    "why": "As AI agents take actions on computers and in software, catching unsafe actions while they happen matters for safety and trust. The text is too thin to show results, so its weight is uncertain until the full article's findings can be checked.",
+    "background": "- AI agent: an AI system that takes actions with tools (such as browsing, running code, or editing files), not just answering questions.\n- Real-time oversight: a second system that monitors the first one's actions as they occur and can flag or stop risky ones.\n- Security oversight: checking for harmful, unauthorized, or unsafe behavior, such as misuse of tools or data leaks.\n- Google DeepMind: Google's main AI research lab.\n- Early assessment: a preliminary evaluation, which usually means limited testing and tentative conclusions.",
+    "difficulty": "intermediate",
+    "ai": true
+   },
+   "abstract": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "source": "rss"
+  },
+  {
    "uid": "news:8f47520dc9a151f9",
    "title": "Proton takes on Google Translate with a privacy-focused translation service",
    "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
@@ -13,10 +32,10 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Proton has launched an AI translation service covering text, images and documents in 75 languages, positioned as a privacy-focused alternative to Google Translate, with the company saying it does not keep user content or use it for AI training.",
-    "plain": "Proton, a company known for privacy-focused email and storage, has released an AI tool that translates written text, pictures containing text, and documents into 75 languages. Its main selling point is that it says it does not store what users translate and does not use that content to train its AI models. The text is a short announcement and does not describe how the system works internally.",
-    "why": "It is a small example of privacy becoming a competitive feature in consumer AI tools, where many free services are funded by user data. The article gives no independent testing or user numbers, so the privacy claims are the company's own and have not been verified here.",
-    "background": "- Google Translate is a widely used free translation service and the main comparison point here.\n- \"Privacy-focused\" usually means the provider limits collection or retention of user data, often with encryption.\n- AI models are trained on large amounts of data; some services use user inputs to improve them, which this service says it avoids.\n- Proton is a Swiss company best known for encrypted email and related tools.\n- The article is brief and gives few technical details, such as how data is handled or how accurate translations are.",
+    "one_liner": "Proton has launched an AI translation service covering text, images, and documents in 75 languages, positioned as a privacy-focused alternative to Google Translate, with user content not retained or used for AI training.",
+    "plain": "A privacy-focused company called Proton has released an AI tool that translates text, pictures containing words, and whole documents into 75 languages. The main selling point is that it says it does not keep users' content or use it to train its AI models. The article is short and does not describe how the service works internally.",
+    "why": "Many people hesitate to paste sensitive documents into free translation tools, so a service that promises not to store or reuse content speaks to that concern. It may be part of a wider trend of privacy-minded alternatives to large tech companies, though the article alone does not show how much this will matter to users.",
+    "background": "- Machine translation: software that automatically converts text from one language to another, now often built on AI language models.\n- Training data: the examples an AI model learns from; companies sometimes reuse user inputs for this, which is what Proton says it avoids.\n- Data retention: whether a service keeps copies of what users submit, and for how long.\n- Proton: a company known for privacy-focused products such as encrypted email.\n- Google Translate: a widely used free translation service from Google, the comparison point in the headline.\n- The article gives no details on accuracy, pricing, security methods, or independent testing, so privacy claims are the company's own as reported here.",
     "difficulty": "introductory",
     "ai": true
    },
@@ -34,10 +53,10 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "OpenAI has released a new cybersecurity-focused model, reportedly with looser usage restrictions for security professionals, in response to enterprise complaints, aimed at helping defenders patch systems faster.",
-    "plain": "AI company OpenAI has put out a new version of its AI model built for computer security work. Businesses had complained that the usual limits on its models got in the way of their security teams. The new model is meant to help defenders find and fix weaknesses in their systems more quickly.",
-    "why": "It shows how AI companies are balancing safety limits against the needs of professionals who use AI to defend computer systems. The article is short, so it does not show how the restrictions were changed or what safeguards remain.",
-    "background": "- A \"model\" here means an AI system, such as the one behind a chatbot, that can be built for specific tasks.\n- AI companies usually limit what their models will help with, partly to stop misuse such as writing attack code.\n- \"Enterprise\" means large business customers, which often pay for access and press for fewer restrictions.\n- \"Patching\" means installing software updates that fix security holes.\n- \"Defenders\" are security staff who protect systems, as opposed to attackers.\n- The source text is a brief summary; details of the model's capabilities and limits are not given.",
+    "one_liner": "OpenAI has released a new cybersecurity-focused model, reportedly with looser usage restrictions for security professionals, in response to enterprise complaints, and designed to help defenders patch systems faster.",
+    "plain": "AI companies often limit what their chatbots will help with, and some security teams said those limits got in their way. OpenAI responded by releasing a new model aimed at people who defend computer systems, meant to help them fix weaknesses more quickly. The article is short, so it gives few details beyond that.",
+    "why": "It shows how AI firms are balancing safety limits against the needs of professional users, which matters because the same tools can be used to attack as well as defend. The article does not give details on how the restrictions changed or how the model performs, so its wider significance is unclear.",
+    "background": "- Large language models are AI systems trained on text that can write, explain, and analyze code.\n- AI providers set usage rules that block some requests, such as ones that could help build malware.\n- \"Enterprise\" customers are businesses that pay for AI services, and their complaints can shape product decisions.\n- \"Patching\" means installing updates that fix known security flaws in software.\n- Defenders are security staff who protect systems; the same knowledge can be used by attackers.\n- The article is brief and does not describe the model's capabilities, the exact restriction changes, or independent evaluation.",
     "difficulty": "introductory",
     "ai": true
    },
@@ -45,43 +64,24 @@
    "source": "rss"
   },
   {
-   "uid": "news:9d5c7c324c85b93f",
-   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+   "uid": "news:bb5b5535dff82203",
+   "title": "Are we in the middle of the next crypto war?",
+   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
    "authors": [
-    "Sarah Perez"
+    "Lucas Ropek"
    ],
    "label": "AI News & Artificial Intelligence | TechCrunch",
    "primary_category": "techcrunch.com",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Amazon and AI agent startup Instinct have partnered on agentic commerce, letting users browse Amazon through Instinct while checkout still runs through Alexa.",
-    "plain": "An AI assistant called Instinct can now let people look through Amazon's products. To actually buy something, though, the purchase has to go through Amazon's voice assistant, Alexa. The article is short, so it gives only this basic arrangement and little else.",
-    "why": "It is a small example of how AI helper apps may connect to large online stores, with one company keeping control of the final payment step. The text does not say how widely the arrangement will spread or what it means for other shops.",
-    "background": "- \"AI agent\": software that acts on a user's behalf, such as searching for and comparing products, rather than only answering questions.\n- \"Agentic commerce\": shopping carried out by such AI agents, including searching and ordering.\n- Alexa: Amazon's voice assistant, which handles the purchase step in this deal.\n- Checkout: the final step where payment and the order are confirmed.\n- The text is brief and gives no details on terms, fees, or user numbers.",
-    "difficulty": "introductory",
-    "ai": true
-   },
-   "abstract": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:996a2b0ffaad8494",
-   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "authors": [],
-   "label": "OpenAI News",
-   "primary_category": "openai.com",
-   "date": "2026-12-22",
-   "summary": {
-    "one_liner": "OpenAI announces GPT-6.2 Cyber, a cybersecurity-focused model for vulnerability research and binary reverse engineering, offered in early access through a program called Daybreak Red.",
-    "plain": "OpenAI has announced a new AI model aimed at security work: finding weaknesses in software and studying compiled programs to understand how they work. Access is initially limited to a group of early users through a program called Daybreak Red. The text is a short announcement and does not describe how the model was built or how well it performs.",
-    "why": "Security tools that can find software flaws can help defenders patch problems faster, but the same abilities could be misused by attackers. The announcement is brief, so its real-world impact is unclear from this text alone.",
-    "background": "- Vulnerability research: searching software for bugs that could be exploited.\n- Binary reverse engineering: working out what a compiled program does without its original source code.\n- Early access: a limited release to selected users before general availability.\n- \"Daybreak\" and \"Daybreak Red\" are program names mentioned here; the text does not explain them.\n- The text gives no benchmarks, technical details, or safety measures, so claims about capability cannot be checked from it.",
+    "one_liner": "A news piece reporting that restrictions on cryptanalysis introduced by major AI labs have upset the American cryptography community, which sees it as a new chapter in the long dispute over who controls encryption.",
+    "plain": "The article is about rules that big AI companies have recently put in place limiting cryptanalysis, the work of breaking or testing secret codes. Many people in the American code-making and code-breaking community are unhappy with these rules. The article frames them as the latest round of an older argument about who gets to control encryption, the technology that keeps messages and data private. The text is short and gives no details of the specific restrictions.",
+    "why": "Limits on who can study or attack encryption touch on security research, open science, and government policy on privacy. The text is too brief to show how far these restrictions reach or how they connect to earlier policy fights, so those links should be treated as open questions.",
+    "background": "- Encryption: scrambling information so only someone with the right key can read it.\n- Cryptanalysis: the study of breaking or weakening codes, used both by attackers and by researchers testing defenses.\n- The \"crypto wars\": a long-running dispute, especially in the 1990s and after, over whether governments should limit strong encryption or get access to it.\n- Cryptography community: academic and industry researchers who design and test secret codes, and who often value open publication of their work.\n- AI labs: companies that build large AI models and set rules on how their systems may be used.",
     "difficulty": "intermediate",
     "ai": true
    },
-   "abstract": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "abstract": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
    "source": "rss"
   },
   {
@@ -93,10 +93,10 @@
    "primary_category": "openai.com",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A news item reporting that two preprints describe physicists using an AI model called GPT-Ada to help model an accelerating universe and make progress toward real-time simulation of the Standard Model of particle physics.",
-    "plain": "Physicists have been working on long-standing puzzles about how the universe expands and how the basic particles and forces behave. This short article says that in two preprints (draft papers not yet peer reviewed), they used an AI system called GPT-Ada to help build a model of the accelerating universe and to move closer to simulating the Standard Model, the main theory of particles and forces, as events unfold in real time. The text is a brief summary and does not give details of the methods or results.",
-    "why": "It shows AI being used as a research aid on hard physics problems, which may matter for how such tools are used in science. The article is thin, though, and does not show how much the AI actually contributed or whether the results hold up.",
-    "background": "- Preprint: a research paper posted publicly before formal peer review, so its claims are not yet checked by independent experts.\n- Accelerating universe: the observation that the expansion of the universe is speeding up, usually attributed to a mysterious \"dark energy\" in cosmology.\n- Standard Model: the main physics theory describing the known fundamental particles and three of the four fundamental forces.\n- Simulating in real time: computing how a system evolves as it happens, which is very hard for quantum-scale physics.\n- GPT-Ada: the name given in the article; the text gives no further description of what it is or how it was built or trained.",
+    "one_liner": "A news piece reporting that two preprints credit an AI model, GPT-Ada, with helping physicists model an accelerating universe and move closer to simulating the Standard Model in real time.",
+    "plain": "The article reports that physicists used an AI system called GPT-Ada on two long-standing problems in physics. One concerns modeling a universe that is speeding up in its expansion, and the other concerns simulating the basic rules of particle physics, known as the Standard Model, as events unfold in real time. The text says the work appears in two early-stage papers, but it gives little detail about how the AI was used or what the results were.",
+    "why": "If the claims hold up, it would be an example of AI being used as a research aid on hard physics problems. The text does not give enough detail to judge how large the contribution was, and the papers have not been peer reviewed as far as the text shows.",
+    "background": "- Preprint: a research paper posted publicly before formal peer review.\n- Accelerating universe: the observation that the expansion of the universe is speeding up, usually attributed to a mysterious quantity called dark energy.\n- Standard Model: the current main theory describing the known fundamental particles and three of the four fundamental forces.\n- Real-time simulation: computing how a system evolves as it happens, which is very demanding for quantum particle physics.\n- GPT-Ada: the name given in the article for an AI model; the article does not describe its design.",
     "difficulty": "research-level",
     "ai": true
    },
