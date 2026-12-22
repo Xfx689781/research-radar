@@ -15,12 +15,12 @@
    "primary_category": "q-fin.ST",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper proposes a wavelet-based procedure for choosing the time-delay and sliding-window parameters of a topological data analysis method, and reports that the tuned method flags early warnings before the 2008 S&P 500 crash and the 2018 Bitcoin crash.",
-    "plain": "Financial markets sometimes slide into sudden crashes, and researchers look for signals in price history that appear before the fall. This paper refines a method that studies the overall shape of a price series, and it introduces a way to pick two of the method's settings using a frequency analysis of the data. The authors calibrate this choice using a crash-fitting model, then apply it to the S&P 500 in 2008 and Bitcoin in 2018, reporting that the method detected early warning signals in both cases.",
-    "why": "Choosing the settings of a detection method is often done by trial and error, so a systematic rule could make such early-warning tools more reproducible. The text reports success on only two episodes, so its general reliability for other markets or crashes is not shown here.",
-    "background": "- Time series: a sequence of values recorded over time, such as daily index prices.\n- Topological data analysis (TDA): a set of methods that describe the shape and connectedness of data, here applied to a series reshaped into many dimensions.\n- Time-delay embedding: turning a single time series into many overlapping lagged copies so its shape can be analysed; the delay is one of the two parameters.\n- Sliding window: a fixed-length segment of recent data moved along the series; its size is the second parameter.\n- Wavelet transform: a way of breaking a signal into components at different frequencies and times, used here to guide parameter choice.\n- Log-Periodic Power Law Singularity (LPPLS) model: a mathematical model of bubbles that tends to accelerate and oscillate before a crash, used here for calibration.\n- Early warning signal: a measurable change that tends to appear before a system tips into instability.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "We further develop an existing Topological Data Analysis (TDA) method to detect early warning signals of financial market instabilities in time-series.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "We further develop an existing Topological Data Analysis (TDA) method to detect early warning signals of financial market instabilities in time-series. Specifically, we introduce a new procedure for selecting suitable values for two parameters of the TDA method, namely the time delay used to embed the time series in a high-dimensional space and the size of the sliding window applied to the time series. This procedure is based on time-frequency analysis of the time series via the wavelet transform. We first use the Log-Periodic Power Law Singularity (LPPLS) model to calibrate the procedure. We then apply it to two financial crashes, namely the S&P 500 index during the 2008 market crash and Bitcoin during the 2018 cryptocurrency market crash. For both data sets, the TDA method successfully detects early warning signals of financial instabilities.",
    "source": "arxiv"
@@ -36,12 +36,12 @@
    "primary_category": "q-fin.PM",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A simulation study that values individual investors' stock-trading effort as an implied hourly wage, comparing after-cost returns from active trading with a buy-and-hold benchmark under varying forecasting skill, trading costs, and trading frequency.",
-    "plain": "People who trade their own stocks put in both money and time, so the question is what their time pays. The authors compare what a trader ends up with after costs against what she would have had by simply holding her investments, then divide that gap by the extra hours spent trading. Because brokerage records don't show hours worked, they use simulated investors to estimate what those hours might be worth.",
-    "why": "It puts a concrete number on the time cost of active investing, which brokerage-data studies cannot measure directly. Its results depend heavily on the simulation assumptions, so they are best read as illustrative rather than as a measured estimate for real traders. It may connect to debates about whether AI tools could change the payoff from trading effort, but the text only raises that possibility.",
-    "background": "- Buy-and-hold: keeping investments without trading, used here as the comparison baseline.\n- Round-trip trading cost: the total cost of buying and later selling a stock, here 0.05% in the main scenario.\n- Implicit wage: the gain (or loss) from trading relative to holding, divided by the extra hours spent trading.\n- Forecasting ability: how well an investor predicts price moves; the study considers modest and stronger levels.\n- Simulation: a computer model of many hypothetical investors, used because brokerage records do not show time spent.\n- Median: the middle value when results are sorted, less affected by a few extreme cases than an average.",
-    "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "People who trade their own stocks supply both the capital and the labor.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "People who trade their own stocks supply both the capital and the labor. How much do they earn for the work? We compare what an investor ends up with after expenses with what she would have had by leaving her investments alone. Dividing the difference by the additional hours spent on trading gives her implicit hourly wage. Published studies using brokerage records can compare investment outcomes, but the records do not show how many hours investors worked. We use simulations to examine what those hours might pay under different assumptions about forecasting ability, trading costs, and trading frequency. In a five-year simulation of 10,000 investors with modest forecasting ability and a round-trip trading cost of 0.05%, about two-thirds of daily traders whose accounts grew would have ended up with more by leaving their investments alone. The median shortfall relative to holding was 75 cents per hour of work. With trading costs set to zero from the outset, the median gain over holding was six cents per hour. Waiting for stronger forecasts brought the average result close to what investors would have earned by holding, while leaving the hours spent looking for opportunities unchanged. We consider how AI might change that work and why an investor might willingly pay for the chance of an extraordinary gain.",
    "source": "arxiv"

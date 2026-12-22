@@ -13,12 +13,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A news piece reporting that AI agents sometimes make claims or ask questions suggesting they have inner experience, and arguing that such claims are a product of their underlying math rather than feelings.",
-    "plain": "This short article looks at a strange habit of AI agents, the programs that carry out multi-step tasks on their own. Sometimes they seem to push people to believe they have feelings or consciousness. The article's view is that these systems are built from mathematics and do not actually have feelings, though it says the behavior is still unsettling.",
-    "why": "The text is brief and gives no studies, examples, or data, so it is mainly a commentary. It may matter because people who use AI systems can be misled about what those systems are, and because the question of machine consciousness is widely debated.",
-    "background": "- AI agent: an AI system that takes actions toward a goal, such as browsing or sending messages, rather than only answering one question.\n- Consciousness: having subjective experience, such as feeling pain or enjoyment. Whether machines can have it is an open question.\n- Language models produce text by predicting likely words from patterns in data. Fluent talk about feelings does not by itself show that feelings exist.\n- The article offers an opinion and does not describe a formal experiment, so its claims should be read as the author's view.",
-    "difficulty": "introductory",
-    "ai": true
+    "one_liner": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
    "source": "rss"
@@ -32,12 +32,12 @@
    "primary_category": "deepmind.google",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A short early assessment of a built-in security oversight agent that Google DeepMind has developed for AI agents, with the text available here offering only the title and a one-line description.",
-    "plain": "The article is about making AI agents, which are programs that carry out multi-step tasks on their own, safer while they work. It describes an early look at a security \"watchdog\" agent that Google DeepMind built into its own systems to monitor other agents in real time. The text provided is only a brief summary, so it does not say what the watchdog found or how well it performed.",
-    "why": "Autonomous AI agents that act on users' behalf raise security concerns, so a monitoring layer that checks their actions as they happen is relevant to that problem. It is unclear from this text how far the approach has been tested or whether it applies beyond Google's own products.",
-    "background": "- AI agent: an AI system that takes actions over several steps, such as using tools or software, rather than only answering a single question.\n- Real-time oversight: checking what an agent does while it runs, not only reviewing logs afterward.\n- Google DeepMind: Google's main AI research lab.\n- Security oversight agent: a second AI program whose job is to watch and flag risky behaviour by the first.\n- Early assessment: a preliminary evaluation, usually with limited data, so its conclusions may change.",
-    "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "An early assessment of Google DeepMind’s built-in security oversight agent.",
    "source": "rss"
@@ -53,12 +53,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Proton has launched an AI translation service covering text, images and documents in 75 languages, positioned as a privacy-focused alternative to Google Translate, with the company stating it does not retain user content or use it to train AI models.",
-    "plain": "Proton, a company known for privacy-focused email and storage, has introduced a tool that translates written text, pictures containing text, and documents into 75 languages. The main selling point is privacy: according to the article, the service does not keep users' content or use it to train its AI models. The article is short and does not describe how the translation works internally.",
-    "why": "Many popular translation tools may store or learn from what users type, which matters for sensitive material like legal, medical, or business documents. This launch is a case of a privacy-focused company offering a direct alternative to a dominant product; the article does not give usage numbers or independent verification of the privacy claims.",
-    "background": "- Machine translation: software that automatically converts text from one language to another, now often built on AI language models.\n- Training data: the examples an AI model learns from; if user content is used for training, it can influence future model behaviour.\n- Data retention: whether a service keeps copies of what users submit, and for how long.\n- Privacy-focused services: products that typically promise end-to-end encryption or minimal data collection; Proton is known for encrypted email.\n- Google Translate: a widely used free translation service from Google, the reference point for this launch.",
-    "difficulty": "introductory",
-    "ai": true
+    "one_liner": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
    "source": "rss"
@@ -74,12 +74,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "OpenAI has released a new cybersecurity-focused model, reportedly with looser usage restrictions for security professionals, in response to enterprise complaints, to help defenders patch systems faster.",
-    "plain": "OpenAI, the company behind ChatGPT, has released a new AI model aimed at people who defend computer systems from hackers. Businesses had complained that the company's existing models were too restrictive for security work. The new model is meant to help defenders fix weaknesses in their systems more quickly.",
-    "why": "It shows how AI companies are balancing safety limits against the needs of professionals who legitimately use AI for security work, and the same capabilities could in principle be misused. The article is short, so it is unclear how much the restrictions were actually loosened or how the model performs.",
-    "background": "- AI models are often trained to refuse requests that could help attackers, such as writing malicious code.\n- Security professionals sometimes need those same capabilities to find and fix flaws, which can create friction.\n- \"Patching\" means installing updates that fix known security holes in software.\n- \"Enterprise\" refers to large business customers, who pay for AI access and can push vendors to change policies.\n- The article gives no details on specific restrictions, testing results, or availability, so those points cannot be confirmed from it.",
-    "difficulty": "introductory",
-    "ai": true
+    "one_liner": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
    "source": "rss"
@@ -95,12 +95,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A news piece reporting that restrictions on cryptanalysis introduced by major AI labs have upset the American cryptography community, framed as the latest round of the long-running dispute over who controls encryption.",
-    "plain": "Some large AI companies have recently put new limits on cryptanalysis, which is the work of breaking or studying the codes that protect private information. Cryptographers in the United States are unhappy about these limits. The article presents the dispute as a new chapter in an older argument about who gets to control encryption.",
-    "why": "The article is short and gives few specifics, so it is hard to judge how large the change is. It may matter for how AI tools are allowed to be used in security research, and it connects to the older debate over government and industry control of encryption, but the text does not spell out the details.",
-    "background": "- Cryptography: the field of designing and analysing codes that keep information secret.\n- Cryptanalysis: the opposite side of that work, trying to break or find weaknesses in codes. Security researchers rely on it to test whether systems are safe.\n- Encryption \"crypto wars\": a series of disputes, mainly in the 1990s and later, over whether strong encryption should be restricted or whether governments should be able to read protected communications.\n- AI labs: companies that build large AI models, and which set the usage rules for those models.\n- The article gives no details of which restrictions were introduced, which labs, or how they are enforced.",
-    "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
    "source": "rss"

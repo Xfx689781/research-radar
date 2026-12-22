@@ -14,12 +14,12 @@
    "primary_category": "genomics",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Nanalogue-chat is a tool that turns plain-language requests into runnable genomic analysis programs built from approved operations, executed in a restricted local sandbox, and demonstrated on transcript coverage, chromatin architecture and DNA replication analyses.",
-    "plain": "Scientists often have loose, exploratory questions about DNA data that do not fit neatly into specialised software. This paper describes a system where you describe the analysis in ordinary language, and a language model writes a program from a set of vetted operations that runs on your own computer. The authors show it on three kinds of genomic questions and report that it can analyse data without relying on purpose-built software, including with a much smaller open-weight model that runs locally.",
-    "why": "It offers a way for researchers to explore genomic data using plain-language requests while keeping code and conversations recorded and running in a restricted environment, which may matter for reproducibility and data privacy. The text does not give detailed accuracy or benchmark results, so how reliably it performs against dedicated tools is unclear from this summary alone.",
-    "background": "- Genomics: the study of an organism's full set of DNA and how it is read and regulated.\n- Spliced transcripts: RNA copies of genes after unwanted segments are cut out; coverage means how many sequencing reads map along them.\n- Chromatin architecture: how DNA is packed around proteins inside the cell nucleus, which affects which genes are active.\n- DNA replication dynamics: how and when a cell copies its DNA.\n- Large language model (LLM): an AI system that generates text or code from natural-language prompts; \"frontier\" models are the largest commercial ones, \"open-weight\" models are publicly downloadable.\n- Sandbox: an isolated environment that limits what a program can access or do.",
-    "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "Genomics exploration often begins with questions too tentative for dedicated tools.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "Genomics exploration often begins with questions too tentative for dedicated tools. Nanalogue-chat translates natural-language specifications into programs combining approved genomic and file-processing operations. Programs run locally in a restricted sandbox; code and conversations are preserved. We demonstrate analyses of spliced-transcript coverage, chromatin architecture and DNA replication dynamics. With frontier models and a ~100-fold smaller, cheaper open-weight large language model, also run locally, nanalogue-chat analyses data without invoking purpose-built software.",
    "source": "biorxiv"
@@ -41,12 +41,12 @@
    "primary_category": "genomics",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A resource paper that reconstructs phased SNP and InDel variation, 4-field HLA allele calls for 16 MHC genes, and extended MHC haplotypes from whole-genome sequences of 5,352 individuals, all reported on GRCh38 coordinates.",
-    "plain": "The MHC is a dense stretch of human chromosome 6 that carries the HLA genes, which help the immune system tell self from non-self and are highly variable between people. This paper builds a catalog of genetic variants and HLA gene types across this region by re-analyzing existing sequencing data from about 5,000 people in several populations. The authors checked the HLA calls and haplotypes against independent typing and long-read sequencing data and then used the catalog to look at links between HLA diversity, population history, and ancestry.",
-    "why": "Many disease studies rely on HLA genes, but HLA calls are rarely linked to the surrounding genetic variation, so this public resource may help with imputation and with interpreting disease associations across diverse populations. The text reports accuracy checks against other datasets but does not give the size of those agreements here, so how well the resource performs in practice should be judged from the full paper.",
-    "background": "- MHC (major histocompatibility complex): a crowded region of chromosome 6 containing the HLA genes, which are central to immune recognition and strongly linked to many diseases.\n- HLA alleles: named variants of HLA genes; \"4-field resolution\" means the finest level of naming, distinguishing differences even within the protein-coding and regulatory regions.\n- SNPs and InDels: single-letter DNA differences and short insertions or deletions.\n- Phasing: working out which variants sit on the same chromosome copy, giving haplotypes.\n- Imputation: estimating unmeasured genetic variants from known ones, often used in large association studies.\n- Whole-genome sequencing and long-read sequencing: methods for reading an individual's full DNA, the latter producing longer reads to check complex regions.\n- GRCh38: the current standard human reference genome coordinate system.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Understanding the genetic architecture and evolutionary history of the MHC region requires investigating HLA alleles within their broader genomic context.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "Understanding the genetic architecture and evolutionary history of the MHC region requires investigating HLA alleles within their broader genomic context. However, most available genomic resources do not integrate high-resolution HLA allele calls with phased genetic variation across the MHC. Here, we generated a genomic resource that combines genetic variants, high-resolution HLA alleles calls, and extended MHC haplotypes across diverse human populations. To do so, we analyzed whole-genome sequencing data from 5,352 individuals from the 1000 Genomes Project, the Human Genome Diversity Project, and the Brazilian SABE cohort using a computational pipeline that first remapped reads with hla-mapper to minimize alignment bias, followed by variant calling, read-aware and probabilistic haplotype phasing, and HLA allele reconstruction. The resulting dataset comprises phased SNPs and InDels spanning 3.45 Mb of the MHC, along with allele calls at up to 4-field resolution for 16 classical and non-classical HLA and non-HLA genes within the MHC. All genetic variants are presented using the same coordinates as the GRCh38 reference genome, enabling the integration of MHC variation into genome-wide analyses. Comparisons with independent HLA typing and long-read sequencing datasets supported the accuracy of HLA allele calls and extended MHC haplotypes. We demonstrate the potential of this resource by exploring the relationships between HLA diversity, demographic history, genetic ancestry, and extended haplotype structure. By integrating multiple levels of variation within a common genomic framework, this resource opens new opportunities to investigate MHC diversity and evolution, develop HLA imputation strategies, and interpret disease associations across diverse populations.",
    "source": "biorxiv"

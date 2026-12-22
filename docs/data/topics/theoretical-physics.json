@@ -15,12 +15,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper reports an AI-generated construction of a generalized-metric formulation of double field theory that includes the universal alpha-prime-cubed string correction with the transcendental coefficient zeta(3).",
-    "plain": "String theory predicts that gravity gets small corrections at very high energies, and physicists try to write those corrections into the equations that describe spacetime. This short report says an AI system was used to build such a version of \"double field theory,\" a framework that treats space and its dual coordinates more symmetrically. The summary given here is brief, so the details of what was checked are not clear from this text alone.",
-    "why": "Corrections of this kind are a known target in string theory, and a consistent way to include them in a symmetric framework could help test ideas about the structure of gravity. The text does not say whether the construction has been verified or how it compares with earlier work, so its significance is uncertain.",
-    "background": "- String theory: a leading candidate theory in which particles are tiny vibrating strings; it predicts corrections to ordinary gravity.\n- alpha-prime (α'): a constant setting the string length scale; the α'^3 term is a small correction that appears at high energy.\n- zeta(3): a specific mathematical constant (about 1.202), appearing as the coefficient of this correction.\n- Double field theory: a reformulation of gravity that doubles the coordinates so that some symmetries of string theory are manifest.\n- Generalized metric: the object that encodes the geometry and background fields in this framework.\n- AI-generated construction: the derivation was produced with AI assistance; the text does not describe how its results were checked.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "We report on an AI-generated construction of a generalized metric formulation of double field theory for the universal $\\alpha'^{\\,3}$ corrections of string theory with transcendental coefficient $\\zeta(3)$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "We report on an AI-generated construction of a generalized metric formulation of double field theory for the universal $\\alpha'^{\\,3}$ corrections of string theory with transcendental coefficient $\\zeta(3)$.",
    "source": "arxiv"
@@ -36,12 +36,12 @@
    "primary_category": "gr-qc",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper presents a new nonaligned type-D Einstein–Maxwell solution describing accelerating Kerr–Newman–NUT black holes embedded in a Bertotti–Robinson electromagnetic background, and analyzes its horizon and rod structure and the equilibrium and extremal limits.",
-    "plain": "This paper is a theoretical study of a black hole that is simultaneously spinning, electrically charged, possibly has a \"NUT\" twist parameter, and is being accelerated, sitting inside a uniform background electromagnetic field. The authors write down an exact solution of Einstein's equations coupled to electromagnetism, then examine its horizons and how its structure behaves at the ends of the axis. They report that the solution can be in balance when two parameters satisfy a specific relation, and describe what extremal (maximally \"tight\") versions look like.",
-    "why": "Exact solutions like this map out how black holes behave in more general settings than the standard spinning or charged case, which helps test theory. The text does not claim any link to observations, and its relevance beyond mathematical general relativity is not shown here.",
-    "background": "- General relativity describes gravity as curvature of spacetime; Einstein–Maxwell theory adds electromagnetic fields to that picture.\n- Kerr–Newman black holes are the standard rotating, charged black holes; a \"NUT\" parameter is a less familiar twist-like term in the solution.\n- Accelerating black holes are pulled apart or pushed by an external force, such as a cosmic string or strut, so they are not freely falling.\n- The Bertotti–Robinson universe is a special uniform electromagnetic background geometry, and the paper shows the far axis ends of the solution look locally like it.\n- Type-D refers to a classification of how curved spacetime is, in a simplified algebraic sense.\n- Extremal black holes are the limiting case where the horizons merge, analogous to the most tightly packed state.\n- A \"rod structure\" is a diagram of the axis of symmetry used to track which parts of the axis are regular.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "We present a new form of the nonaligned type-D Einstein--Maxwell solutions of Ovcharenko and Podolsk\\'y, describing accelerating Kerr--Newman--NUT black holes in a Bertotti--Robinson electromagnetic background.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "We present a new form of the nonaligned type-D Einstein--Maxwell solutions of Ovcharenko and Podolsk\\'y, describing accelerating Kerr--Newman--NUT black holes in a Bertotti--Robinson electromagnetic background. In the absence of the background field, the metric reduces to the aligned Pleba\\'nski--Demia\\'nski solution in the $A^+$ form. We examine the horizon and rod structures and show that the axial conformal ends are locally described by the Bertotti--Robinson geometry. In the NUT-free sector, electromagnetic equilibrium requires $Am=Be$, with balanced rotating black holes lying in the subcritical acceleration regime. Neutral extremal horizons exhibit electromagnetic flux expulsion, while balanced charged extremal black holes have the near-horizon geometry and electromagnetic field of extremal Kerr--Newman black holes with effective parameters.",
    "source": "arxiv"

@@ -16,12 +16,12 @@
    "primary_category": "q-fin.MF",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper shows that dynamic hedging in the rough Heston stochastic volatility model can be done with the stock plus one liquid option, with hedge ratios derived from rough-volatility considerations rather than standard Greeks, and studies time-discretization effects and the cost of recalibrating a misspecified conventional model.",
-    "plain": "The paper is about how traders protect (\"hedge\") a portfolio of options against price swings when the market's volatility, the amount prices move up and down, behaves in a rough, jagged way over time. The authors argue that this can be handled with a simple combination of the underlying stock and one liquid option. They also test how coarse time steps in rebalancing affect accuracy, and show that repeatedly refitting a simpler, wrong model can produce large hedging errors.",
-    "why": "Rough volatility models have drawn attention because they fit observed option prices better than many classical models, so whether they can be hedged practically matters for anyone using them. The text does not indicate how the approach compares with hedging in practice at scale, so its practical reach is uncertain from the abstract alone.",
-    "background": "- Options: contracts giving the right to buy or sell an asset at a set price later; their prices depend on expected future volatility.\n- Stochastic volatility: models in which volatility itself moves randomly over time.\n- Rough volatility: a model family where volatility is much more irregular at short time scales than classical models assume.\n- Rough Heston model: a specific rough volatility model that extends the classic Heston model.\n- Markovian: a model whose future depends only on its current state; the rough Heston model is not, which makes hedging harder.\n- Dynamic hedging: repeatedly adjusting holdings in the stock and options to offset risk.\n- Greeks: standard sensitivity measures (such as delta, how option value changes with the stock price) used for hedging.\n- Calibration: fitting model parameters to observed market prices; recalibration means refitting them frequently.\n- Time-discretization: rebalancing at discrete time steps rather than continuously.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "We explain that in the rough Heston model, dynamic hedging strategies are as easy to build as in conventional stochastic volatility models.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "We explain that in the rough Heston model, dynamic hedging strategies are as easy to build as in conventional stochastic volatility models. Although the model is not Markovian, a combination of the stock and one liquid option is enough to eliminate all sources of risk. Compared to the traditional approach, hedging quantities are no longer obtained from standard Greeks but should be derived according to the rough volatility paradigm. We investigate in this setting the effect of time-discretization on hedging accuracy. We also show that frequent recalibration of a misspecified conventional stochastic volatility model can lead to significant hedging errors in a rough volatility market.",
    "source": "arxiv"
@@ -38,12 +38,12 @@
    "primary_category": "q-fin.MF",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A deep-learning pipeline that first learns a filter from simulated data with a recurrent network, then solves the forward-backward SDE for the optimal control via deep Picard iteration, tested on multi-asset execution and portfolio selection with partial information.",
-    "plain": "This paper looks at how to make good decisions when some of the relevant quantities cannot be observed directly, such as a hidden market trend, and only noisy signals are available. The authors use a neural network to learn how to estimate the hidden quantity from simulated data, then use a second neural-network method to compute the decision rule. In tests with up to 50 assets, they report that the learned strategies come close to the best possible ones.",
-    "why": "Many realistic control problems lack closed-form solutions, and the text claims the method scales with dimension and works where no exact filter exists, which could matter for trading and portfolio problems. The text reports only simulation results, so how well this carries over to real data or other settings is not established here.",
-    "background": "- Stochastic control: choosing actions over time when outcomes are random.\n- Latent factor: a hidden variable that drives the system but is not directly observed.\n- Filter: a rule that updates the best estimate of the hidden variable as new observations arrive.\n- Forward-backward SDE (FBSDE): a pair of random-process equations, one run forward and one backward in time, whose solution gives the optimal control.\n- Picard iteration: a repeated refinement scheme that improves an approximate solution step by step.\n- Recurrent neural network: a network that processes sequences and keeps a memory of past inputs, here used to track the filter.\n- Optimal execution: splitting a large trade over time to limit price impact and cost.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Stochastic control problems with latent factors arise naturally in many applications involving decision-making under uncertainty, yet they often do not admit closed-form optimal strategies.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "Stochastic control problems with latent factors arise naturally in many applications involving decision-making under uncertainty, yet they often do not admit closed-form optimal strategies. Moreover, when the state space is high-dimensional, or when the filter has no closed form, approximating optimal controls often proves challenging. Here, we propose a deep learning method that scales well with dimension and can handle settings where no closed-form filters are available. In our approach, a recurrent neural network first learns the filter from simulated paths of the latent factor and the observations. We then use a deep Picard iteration to solve the forward-backward stochastic differential equation that characterizes the optimal control, with the learned filter in place of the exact one. We test the method on two classes of control problems with latent information: multi-asset optimal execution, with both linear and nonlinear filters, and portfolio selection. Through extensive numerical experiments with up to $50$ assets, we demonstrate that the learned policies are close to optimal, with mean relative control errors below 2.5\\% and estimated mean relative value losses below 0.05\\%.",
    "source": "arxiv"

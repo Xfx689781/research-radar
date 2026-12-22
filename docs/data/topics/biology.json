@@ -14,12 +14,12 @@
    "primary_category": "systems biology",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A general input-output framework based on dynamical systems theory that explains how binding of downstream targets to upstream molecules (retroactivity) produces thresholding, response delays, reduced ultrasensitivity, sign reversal, squelching, and scaffolding in gene regulation and signaling.",
-    "plain": "Biological control circuits are often drawn as separate blocks, with one block's output feeding the next. This paper points out that the next block can grab molecules from the first one, which changes how the first one behaves. The authors build a general mathematical framework for this \"load\" effect and show that it can account for several odd behaviors seen in gene regulation and cell signaling.",
-    "why": "It offers one shared explanation for a range of behaviors that have looked unrelated or puzzling, and it gives a way to judge when parts of a system can safely be treated as independent. The text does not say how widely the framework has been tested against experiments, so its practical reach is unclear from this abstract alone.",
-    "background": "- Gene regulation: genes are switched on or off by proteins (transcription factors) that bind DNA.\n- Signal transduction: cells pass messages along chains of interacting proteins, often in cascades.\n- Modularity: the idea that parts of a biological system can be studied and understood separately.\n- Retroactivity: the effect where a downstream target binds upstream molecules and so loads, or drains, the upstream part of the circuit.\n- Ultrasensitivity: a sharp, switch-like response to an input rather than a gradual one.\n- Dynamical systems theory: mathematics for how quantities change over time under interacting rules.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Biological regulatory networks are often viewed as interconnected modules, in which the output of one module serves as the input to another.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "Biological regulatory networks are often viewed as interconnected modules, in which the output of one module serves as the input to another. This view implicitly assumes that connections to downstream modules do not alter upstream dynamics. In biochemical systems, however, downstream targets bind upstream molecules, thereby imposing a load on the upstream system, a phenomenon known as retroactivity. Here, we develop a general input-output framework based on dynamical systems theory to describe retroactivity and unify a broad range of seemingly disparate and sometimes paradoxical behaviors in gene regulation and signal transduction. These include thresholding, delays in regulatory responses, reduced ultrasensitivity in signaling cascades, reversal of the sign of transcriptional regulation, squelching and auto-squelching in gene regulation, and scaffolding. The framework identifies a common underlying mechanism: binding interactions between upstream outputs and downstream targets generate a retroactivity signal, S, a reaction flux that alters upstream dynamics. Conventional regulatory behavior is recovered when this flux is negligible, which occurs when downstream targets bind only a small fraction of the upstream species, either because these species are at relatively higher abundance compared to the targets or because binding is weak. Thus, the framework provides a systematic basis for determining when biological modules can be treated as independent and when instead their behavior depends on context. More broadly, it offers a unified perspective for understanding unexpected behaviors in natural systems and for guiding the design of biomolecular systems with predictable modularity.",
    "source": "biorxiv"
@@ -39,12 +39,12 @@
    "primary_category": "bioinformatics",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper presents Epione, a software toolkit for chromatin-accessibility analysis of sparse single-cell data, and ACESO, a sequence model that infers chromatin accessibility and variant effects in cells from RNA measurements across fetal and adult organs and mouse embryos.",
-    "plain": "Genes are switched on or off by regions of DNA that are open or closed to the cell's machinery, and this \"openness\" (chromatin accessibility) is often measured directly, but it is harder to measure than RNA. This paper builds a computer model that predicts how open those regions are in a cell using only its RNA readings, and then uses that prediction to estimate how a genetic variant might affect different cells in developing organs.",
-    "why": "Knowing how one genetic variant acts in different cell types during development could help connect disease-linked variants to the tissues where they matter. The text reports applications to a human fetal heart and mouse embryos, but the abstract alone does not show how accurate the predictions are or how they compare with experimental checks, so the practical value is still to be tested.",
-    "background": "- Chromatin accessibility: how tightly DNA is packed; open regions are where genes can be read.\n- RNA profiling (single-cell RNA-seq): measures which genes are active in each cell; cheaper and more common than accessibility assays.\n- eQTL (expression quantitative trait locus): a genetic variant linked to how much a gene is expressed.\n- Sequence model: a machine-learning model that learns patterns from DNA sequence.\n- Single-cell data are sparse: many gene or region readings are zero or missing, which makes analysis harder.\n- Fetal and adult organ atlases: large reference datasets of cells from developing and mature tissues.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "How does the same genetic variant affect different cells in a developing organism?",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "How does the same genetic variant affect different cells in a developing organism? Answering this requires inferring chromatin accessibility in cells where only RNA has been measured. Here we introduce Epione (https://github.com/aristoteleo/epione), which unifies and extends 24 chromatin tools and introduces eight methods for sparse single-cell data, and ACESO, a sequence model that learns cell states from chromatin and infers them from RNA. Trained on 2,038,905 nuclei from 19 fetal and adult organs, ACESO predicts variant effects from RNA profiles. Across 228,635 imaged cells of a human fetal heart, predicted eQTL responses recapitulated cardiac anatomy and localized trait-associated variants to distinct compartments. ACESO mapped regulatory elements across mouse embryos, predicted accessibility along continuous endothelial states, and revealed that conserved lineage programs cannot guarantee conserved variant effects, driven by local sequence context. Together, Epione and ACESO provide Virtual Embryos and Tissues with a predictive regulatory layer beyond measured chromatin accessibility.",
    "source": "biorxiv"

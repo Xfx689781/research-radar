@@ -14,12 +14,12 @@
    "primary_category": "cond-mat.stat-mech",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper studies stochastic evolutionary games with heterogeneous players on a square lattice with quenched disorder, modeled as variants of the Random-Field Ising Model, and reports simulations and heuristic arguments for two stationary states and a phase transition in the thermodynamic limit.",
-    "plain": "The paper looks at a model of a population of players, each choosing one of two strategies, arranged on a grid where each player has its own fixed random trait. The authors run computer simulations that support the idea that the population can settle into one of two stable patterns, and that the time needed to reach a stable state grows exponentially with the size of the grid. They also give heuristic (non-rigorous) arguments that a phase transition exists.",
-    "why": "The work bridges evolutionary game theory and statistical physics, showing how frozen random differences between players can produce collective behavior like that of magnetic materials. The text gives only simulation support and heuristic arguments, so the existence of the transition is a conjecture here rather than a proven result.",
-    "background": "- Evolutionary game theory: models where strategies spread or die out depending on payoffs in a population.\n- Square lattice: players sit on a grid and interact with their neighbors.\n- Ising model: a standard physics model of magnetic spins on a grid, each pointing up or down, with neighbors influencing each other.\n- Random-Field Ising Model: the Ising model with a random local field at each site, representing fixed disorder (quenched disorder means the randomness is frozen in time).\n- Detailed balance: a condition that makes a system settle into equilibrium in a reversible way; these models violate it, so they are not in equilibrium in the usual sense.\n- Stationary state: a long-run pattern the system keeps fluctuating around.\n- Phase transition: an abrupt change in large-scale behavior, like water freezing, as a parameter varies.\n- Relaxation time: how long the system takes to forget its starting condition.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "We introduce stochastic evolutionary games with heterogeneous players on the square lattice with a quenched disorder.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "We introduce stochastic evolutionary games with heterogeneous players on the square lattice with a quenched disorder. They are modifications of the Random-Field Ising Model. The stochastic processes describing the evolution of a population of players in our models do not satisfy the detailed balance conditions. We perform stochastic simulations which support a conjecture about the existence of two stationary states in the thermodynamic limit. In particular, we show that the expected relaxation time grows exponentially with the size of the system. We present heuristic arguments for the existence of a phase transition.",
    "source": "arxiv"
@@ -36,12 +36,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A theoretical study of a quasiperiodic symplectic Hatano-Nelson model, mapping its PT-symmetry breaking, Anderson localization, skin effect, and entanglement-entropy transitions under periodic and open boundary conditions.",
-    "plain": "This paper studies a model of particles hopping along a chain with a built-in direction bias (nonreciprocity), a quasi-regular pattern of disorder, and spin-orbit coupling. The authors analytically locate the phase boundaries and examine the energy spectra, the shapes of the states, and how much quantum entanglement grows with system size. They report that the system changes between regimes where states spread out, get trapped by disorder, or pile up at the edges, and that these changes show up as shifts in how entanglement scales.",
-    "why": "It extends the non-Hermitian Hatano-Nelson framework, where the skin effect and entanglement transitions are active research topics, by combining it with quasiperiodic disorder. The text does not establish applications, so its relevance beyond theoretical condensed-matter and non-Hermitian physics is unclear.",
-    "background": "- Hermitian vs non-Hermitian systems: non-Hermitian models describe open or gain/loss systems, and can have complex energies.\n- Nonreciprocal hopping: particles hop more easily in one direction than the other.\n- Skin effect: in non-Hermitian systems with open edges, states can pile up at one boundary.\n- Anderson localization: disorder can trap wavefunctions in a small region, stopping them from spreading.\n- Quasiperiodic disorder: a deterministic pattern that is neither fully random nor perfectly periodic.\n- PT symmetry: a combined parity (mirror) and time-reversal symmetry; \"breaking\" it means the energy spectrum loses this symmetry.\n- Entanglement entropy: a measure of quantum correlations between parts of a system; \"volume law\", \"log law\", and \"area law\" describe how it scales with subsystem size.\n- Point-gap topology: a topological classification specific to non-Hermitian systems.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The Hatano-Nelson (HN) model and its symplectic extension serve as paradigms for exploring point-gap topology, non-Hermitian skin effects, and entanglement phase transitions.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "The Hatano-Nelson (HN) model and its symplectic extension serve as paradigms for exploring point-gap topology, non-Hermitian skin effects, and entanglement phase transitions. In this work, we introduce a quasiperiodic symplectic HN model and reveal its rich phases and transitions that originate from the interplay among nonreciprocity, disorder, and spin-orbit coupling. We identify all phase boundaries analytically and elucidate the physical properties of the system by examining its spectrum, state profiles, and entanglement entropy from a unified perspective. Under periodic boundary conditions, the system exhibits parity and time-reversal ($PT$) symmetry-breaking under weak disorder and undergoes Anderson localization at different disorder strengths in the $PT$-invariant and $PT$-broken regions. These transitions are accompanied by entanglement phase transitions from volume-law and log-law to area-law scalings. Meanwhile, complex spectra emerge when the nonreciprocity exceeds a threshold, regardless of whether the underlying phase is extended or localized. Under open boundary conditions, we identify an area-law-to-area-law entanglement transition due to the interplay between skin- and Anderson-dominated localization. Further studies of the entanglement entropy along phase boundaries reveal sub-volume scaling laws jointly determined by critical-state profiles and boundary conditions. Our work thus establishes the symplectic HN quasicrystal as a unique platform for exploring $PT$, localization, and entanglement transitions with competing mechanisms, thus enriching the physics of non-Hermitian disordered systems.",
    "source": "arxiv"

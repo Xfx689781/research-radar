@@ -13,12 +13,12 @@
    "primary_category": "nlin.SI",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper gives a complete classification of two-dimensional classical systems with second-order integrability, shows these are integrable but not superintegrable, and constructs polynomial integrals of motion for Post-Winternitz systems with k=2 and k=4.",
-    "plain": "The paper studies mathematical models of motion in two dimensions, such as a particle moving in a plane under a force. It sorts these systems into complete families according to how many conserved quantities they have, and reports that the systems in question have enough conserved quantities to be solvable, but not so many that they are \"superintegrable.\" It also builds explicit conserved quantities for a particular family of nonlinear systems.",
-    "why": "Conserved quantities are what let physicists solve motion exactly rather than numerically, so a complete classification is a useful map of which systems are solvable. The text does not say what applications it may have beyond the mathematical physics of integrable systems.",
-    "background": "- Classical mechanics: a system's motion can be described by a set of equations, and a \"constant of motion\" is a quantity that stays fixed as the system moves.\n- Integrable system: a system with enough independent constants of motion to be solved in closed form.\n- Superintegrable system: an integrable system with more constants of motion than the minimum needed.\n- Order of an integral: how complicated the constant of motion is; \"second order\" refers to quadratic-type quantities built from momenta.\n- Post-Winternitz systems: a family of nonlinear systems with a parameter k, here k=2 and k=4 are treated.\n- Polynomial integral: a conserved quantity written as a polynomial in position and momentum.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The complete classification of the 2d systems with second order integrability is presented.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "The complete classification of the 2d systems with second order integrability is presented. These systems are integrable but not superintegrable. Polynomial integrals of motion for Post-Winternitz systems with $k=2$ and $k=4$ are constructed.",
    "source": "arxiv"
@@ -34,12 +34,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper classifies the symplectic leaves of rational Coulomb branches of 3d N=4 gauge theories by reducing them to zero-dimensional leaves of smaller Coulomb branches, and applies this to quiver gauge theories, including affine type A.",
-    "plain": "The paper studies a certain kind of geometric space, called a Coulomb branch, that comes from a physics model of gauge theory. Such spaces split into pieces called symplectic leaves, and the authors show how to sort these pieces by reducing the problem to a smaller version of the same kind of space. They test this on quiver models, a family of networks of nodes and arrows, and report preliminary links to pieces of a related space called the Higgs branch.",
-    "why": "The classification of leaves gives a structural map of these singular spaces, which is useful for anyone studying their geometry or representation theory. The text only gives preliminary results on the Higgs branch connection, so how far that link extends is not yet clear from this summary.",
-    "background": "- Gauge theory: a physics framework where symmetry groups act on fields; here 3-dimensional with N=4 supersymmetry.\n- Coulomb branch: a geometric space of vacuum states of such a theory, defined by Braverman, Finkelberg and Nakajima.\n- Symplectic singularity: a singular space with a special geometric structure (a symplectic form) that allows it to be sliced into smooth pieces.\n- Symplectic leaf: a maximal smooth piece of such a space on which the symplectic structure is well behaved; a transverse slice is a cross-section near a point of a leaf.\n- Rational Coulomb branch: a Coulomb branch of a special, well-behaved type.\n- Quiver gauge theory: a model built from a directed graph of nodes and arrows; affine type A refers to a specific cyclic family of such graphs.\n- Higgs branch: the companion geometric space of the same theory, from the other side of the physics duality.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Coulomb branches of 3-dimensional $\\mathcal{N}=4$ gauge theories, as defined by Braverman-Finkelberg-Nakajima, are symplectic singularities, and so have finitely many symplectic leaves.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "Coulomb branches of 3-dimensional $\\mathcal{N}=4$ gauge theories, as defined by Braverman-Finkelberg-Nakajima, are symplectic singularities, and so have finitely many symplectic leaves. Using a local description of these varieties, we reduce the classification of the symplectic leaves of rational Coulomb branches to that of the zero-dimensional leaves of certain smaller Coulomb branches, and identify their transverse slices with slices in these smaller Coulomb branches. We apply this to quiver gauge theories, including those of affine type A, and give preliminary results relating these slices to leaves of Higgs branches.",
    "source": "arxiv"

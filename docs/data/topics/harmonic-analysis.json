@@ -15,12 +15,12 @@
    "primary_category": "math.FA",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper shows that a countable discrete group is amenable exactly when every bounded Fourier multiplier of its Fourier algebra is completely bounded, and that for nonamenable groups the ratio between these two norms is unbounded even on finitely supported functions.",
-    "plain": "The paper studies a question about groups, meaning collections of symmetries or rearrangements that can be combined. It gives a precise test for when a group is \"amenable,\" a notion roughly meaning the group is not too spread out or tree-like. The authors show that this property is equivalent to a particular kind of well-behaved behaviour of certain operations on functions over the group.",
-    "why": "The result gives a characterization of amenability through operator-theoretic properties of Fourier multipliers, a connection between group structure and analysis. The text does not say more about applications, so its wider significance beyond this equivalence is unclear from the abstract alone.",
-    "background": "- Countable discrete group: a countable set of elements with a combining rule, where each element is isolated.\n- Amenable group: a group admitting a kind of approximately invariant averaging; a central concept in group theory and analysis.\n- Fourier algebra: a space of functions on a group built from its dual (Fourier) picture, playing the role of Fourier series for the group.\n- Multiplier: an operation that rescales the Fourier side of a function; \"bounded\" means its size is controlled.\n- Completely bounded: a stronger, operator-space version of boundedness that accounts for matrix-valued extensions.\n- Norm: a way of measuring the size of a function or operation.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "We prove that a countable discrete group is amenable if and only if every bounded multiplier of its Fourier algebra is completely bounded.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "We prove that a countable discrete group is amenable if and only if every bounded multiplier of its Fourier algebra is completely bounded. If the group is nonamenable, the ratio of the completely bounded norm to the multiplier norm is unbounded even on nonzero finitely supported functions.",
    "source": "arxiv"
@@ -36,12 +36,12 @@
    "primary_category": "math.CA",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper proves q-variational inequalities (for every q>2) for bilinear homogeneous singular integrals whose angular kernels are mean-zero and lie in L log L on the sphere, across the full Banach range of exponents.",
-    "plain": "The paper studies a type of averaging operator that combines two input functions in a singular, direction-dependent way, and asks how much its output can jump as the scale changes. It shows that these outputs are controlled in a specific sense (a \"variational\" bound with exponent q greater than 2) across the full range of allowed function spaces. The proof splits the problem into low- and high-frequency parts and uses several known estimates together with a decomposition of the angular kernel.",
-    "why": "Variational inequalities are a standard way to get almost-everywhere convergence results for families of averages, so this extends that toolkit to bilinear singular integrals with rough kernels. The text does not say what specific applications it leads to, so its wider significance beyond the technical result is unclear from the abstract alone.",
-    "background": "- Singular integral: an averaging operator whose kernel blows up near a point and has a direction-dependent (angular) part; these arise in PDE and Fourier analysis.\n- Bilinear: the operator takes two input functions and combines them into one output.\n- Mean-zero angular kernel: the kernel's average over directions is zero, a cancellation condition.\n- L log L: a slightly stronger integrability condition than L1 on the sphere, describing how \"rough\" the kernel may be.\n- Variational inequality: a bound on the total variation of a family of averages over scales, with exponent q; it implies pointwise convergence results.\n- Banach range: the allowed L^p-type exponents r1, r2, r with 1/r = 1/r1 + 1/r2.\n- Low/high-frequency decomposition: splitting a function into smooth slowly varying and rapidly oscillating parts, treated separately.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "We establish $q$-variational inequalities for bilinear homogeneous singular integrals with mean-zero angular kernels $\\Omega\\in L\\log L(\\mathbb S^{2n-1})$ for every $q>2$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "We establish $q$-variational inequalities for bilinear homogeneous singular integrals with mean-zero angular kernels $\\Omega\\in L\\log L(\\mathbb S^{2n-1})$ for every $q>2$. Our estimates hold throughout the full Banach range $1<r_1,r_2<\\infty$ and $1\\leq r<\\infty$ with $1/r=1/r_1+1/r_2$. The proof relies on a low- and high-frequency decomposition, combined with vector-valued estimates for bilinear averages, bilinear multiplier estimates, and an angular decomposition of $\\Omega$.",
    "source": "arxiv"

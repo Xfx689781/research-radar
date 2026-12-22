@@ -15,12 +15,12 @@
    "primary_category": "eess.SY",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A data-driven predictive controller for a pneumatic artificial muscle, built on linear and bilinear Koopman models with neural-network observables learned from valve-command and displacement histories only.",
-    "plain": "Pneumatic artificial muscles are air-powered actuators that behave like stretchy, springy muscles, but they are hard to position precisely because their response is nonlinear and depends on their recent history. This paper builds a controller that learns how the muscle behaves purely from recorded air-valve commands and measured displacement, without needing a physics model or extra sensors. In bench experiments, the authors report that their learned-model controllers track a target position more accurately than a standard PI controller.",
-    "why": "Precise control of soft, compliant actuators matters for robotics and assistive devices, and the approach avoids needing a hand-built physical model. The text reports only a single test bench, so how well the gains carry over to other actuators or conditions is not shown.",
-    "background": "- Pneumatic artificial muscle (PAM): a flexible tube that contracts when pressurized with air, driven by a valve.\n- Hysteresis: the output depends on the direction and history of the input, so the same command can give different positions.\n- PI controller: a classic feedback controller using proportional and integral terms; the common baseline here.\n- Koopman operator: a way to represent a nonlinear system as a linear (or bilinear, input-multiplied) system in a lifted space of observable functions; here the observables are learned by neural networks.\n- Predictive control (MPC-style): choosing inputs by predicting future behavior with a model and optimizing over a short horizon.\n- RMS tracking error and total variation: measures of how far the output deviates from the target and how jerky the input signal is.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Pneumatic artificial muscles (PAMs) offer high power-to-weight ratios and intrinsic compliance, but their nonlinear and hysteretic dynamics complicate accurate displacement control.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "Pneumatic artificial muscles (PAMs) offer high power-to-weight ratios and intrinsic compliance, but their nonlinear and hysteretic dynamics complicate accurate displacement control. This paper develops a data-driven predictive control approach using only valve-command and displacement measurements, without requiring an explicit physical model or additional sensing. We learn linear and bilinear Koopman models with neural-network observables from input-output histories and use them for Koopman-based predictive control (KPC). Experiments on a PAM test bench show that the bilinear model achieves lower prediction errors than the linear model. Compared with a proportional-integral (PI) controller, linear KPC reduces the root-mean-square tracking error by 51%, while bilinear KPC achieves a reduction of 68%. Both KPC schemes produce smoother control inputs, reducing input total variation by approximately 40%.",
    "source": "arxiv"
@@ -37,12 +37,12 @@
    "primary_category": "eess.SY",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A barrier-function control design for grid-following inverters that enforces frequency and current limits under grid disturbances, with Carathéodory-type analysis so it still applies when the grid voltage is non-differentiable (e.g., abrupt sags or phase jumps), and with proven boundedness and practical input-to-state stability.",
-    "plain": "Inverters are the power electronics that feed solar panels, batteries and wind turbines into the electric grid. When the grid suffers a sudden fault, such as a sharp voltage dip or a jump in phase, an inverter can draw dangerously large currents or lose its synchronization with the grid. This paper proposes a control method that keeps the inverter's frequency and current inside safe limits during such events, and the authors prove mathematically that the controlled values stay bounded. They also report simulated grid-fault scenarios where they compare their method with standard industry controllers.",
-    "why": "Keeping grid-connected inverters within safe current and frequency limits during faults matters for the reliability of power systems with growing shares of renewable generation. The text reports simulation comparisons against industry-standard controllers but does not give the size of any improvement, so its practical advantage is not established from this description alone.",
-    "background": "- Grid-following inverter: a power converter that tracks the grid's voltage and frequency, as opposed to one that sets them.\n- PCC (point of common coupling): the connection point between the inverter and the grid.\n- Control barrier (reciprocal barrier) function: a mathematical device that blows up near a forbidden boundary, so a controller that keeps it finite keeps the system inside a safe set.\n- Carathéodory solutions: a generalized notion of solutions for equations whose inputs may jump or have kinks, which is needed when voltage changes abruptly.\n- Input-to-state stability: a property stating that bounded external disturbances produce only bounded (here, practically small) effects on the system's state.\n- Unknown local bus dynamics: the grid-side behaviour is not precisely known to the designer.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This paper presents a barrier control design for grid-following inverters with unknown local bus dynamics.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "This paper presents a barrier control design for grid-following inverters with unknown local bus dynamics. Specifically, the proposed control scheme utilizes reciprocal barrier functions to introduce frequency and current state constraints, thus providing safety against current surges and loss of synchronization during abnormal operating conditions. In order to broaden the range of applications, the proposed analysis utilizes Caratheodory-type arguments to allow for instances where the PCC voltage is not differentiable, e.g., during abrupt voltage sags or phase jumps. It is analytically proven that the proposed control scheme guarantees boundedness of the closed-loop frequency/current trajectories, and the respective dynamics are practically input-to-state stable, w.r.t. the exogenous signals. The established theoretical results are demonstrated in simulation scenarios involving grid faults, where the robustness of the proposed control system is compared against the industry standard control techniques.",
    "source": "arxiv"

@@ -18,12 +18,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "SlotWorld is an object-centric world model that encodes each frame as a few learned object slots and learns those slots jointly with their action-conditioned dynamics, enabling fast long-horizon rollouts for robot policy learning.",
-    "plain": "Robots can learn skills faster if they can practice in a simulated \"imagination\" instead of on real hardware, but existing simulators are either too slow or drift off track over long sequences. This paper presents SlotWorld, which describes each camera frame using a handful of object \"slots\" and learns those descriptions together with how the objects respond to actions. According to the text, this compact state makes predictions much faster, allowing it to run as a real-time simulator on a consumer graphics card.",
-    "why": "The paper reports that a policy trained inside SlotWorld for 29 seconds matched or beat one trained for over 15 hours in a state-of-the-art video world model on an air-hockey task, which, if it holds up, suggests a large efficiency gain for robot learning. The text is an abstract-level summary, so the strength of these claims and how broadly they generalize beyond the reported tasks are not yet clear.",
-    "background": "- World model: a learned predictive model that forecasts how a scene will change given an action, so a robot can test options in simulation.\n- Policy: the control strategy a robot uses to choose actions; reinforcement learning improves it by trial and reward.\n- Object-centric representation: describing a scene as a set of objects rather than raw pixels.\n- Slots: fixed-size containers, each meant to hold one object's appearance and position, learned by the model.\n- Rollout: a predicted sequence of future states produced by repeatedly applying the model.\n- Behavior cloning: teaching a policy by imitating recorded demonstrations.\n- Bimanual manipulation: tasks performed with two robot arms.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "World models let robots plan and learn policies without costly trials on real hardware.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "World models let robots plan and learn policies without costly trials on real hardware. Existing world models typically learn dynamics on top of a frozen visual representation that was never trained to be predictable, and are either too slow for policy learning or inaccurate over long horizons. We present SlotWorld, a world model that represents every frame with a few object slots and learns them jointly with their action-conditioned dynamics, predicting hundreds of steps from a single frame. This small object-centric state makes its rollouts up to two orders of magnitude faster than prior world models, fast enough to run as a real-time interactive simulator on a consumer GPU. SlotWorld predicts long rollouts of real bimanual manipulation and dynamics more accurately than prior world models, and makes reinforcement learning in imagination practical. An air-hockey policy trained inside SlotWorld in 29s beats one trained for over 15 hours inside a state-of-the-art video world model. SlotWorld also supports planning and behavior cloning, and renders 3-D scenes better than a recent 3-D world model.",
    "source": "arxiv"
@@ -44,12 +44,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Driving-LRM is a feed-forward 4D large reconstruction model that uses a spatio-temporal BEV decoder with multi-scale temporal and frame-level spatial cross-attention to turn multi-view driving video into temporally coherent 3D voxel representations for driving simulation.",
-    "plain": "Self-driving cars are tested partly in computer simulations, and those simulations need to look realistic and stay consistent over time. This paper proposes a model that takes video from several cameras on a real car and quickly builds a 3D, moving representation of the scene that can be used to render new views. The text describes the approach; it does not report measured results.",
-    "why": "Realistic simulation could reduce how much costly real-world driving data must be collected, and better sim-to-real matching matters for testing self-driving systems. The text does not include experiments, so how well it works compared with existing methods cannot be judged from this summary alone.",
-    "background": "- Simulation for autonomous driving: virtual roads and traffic used to train and test self-driving software.\n- Sim-to-real gap: the mismatch between simulated and real-world sensor data that can hurt performance when models move from simulation to real cars.\n- 3D reconstruction: building a 3D model of a scene from 2D images or video.\n- Feed-forward reconstruction: producing the 3D model in a single pass through a neural network, without slow per-scene optimization.\n- Voxel: a small cube in a 3D grid, like a pixel in three dimensions.\n- BEV (bird's-eye view): a top-down map-like representation of the area around a vehicle.\n- Cross-attention: a neural network mechanism that lets one set of features gather information from another set.\n- Multi-view tokens: compact numerical summaries of image patches from several cameras.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "High-fidelity driving simulation is essential for advancing autonomous driving systems in perception, planning, and policy learning.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "High-fidelity driving simulation is essential for advancing autonomous driving systems in perception, planning, and policy learning. As simulation becomes a scalable alternative to real-world data collection, photorealistic and spatio-temporally consistent rendering is critical for bridging the sim-to-real gap. However, achieving such realism is challenging due to complex motion dynamics, diverse scene appearances, and sparse sensor observations in real-world driving data. To address these, we propose Driving-LRM, a 4D large reconstruction model for driving scenes built around a Spatio-Temporal BEV decoder that lifts multi-view tokens into per-timestep voxel volumes and refines patch-centric queries with multi-scale temporal and frame-level spatial cross-attention. By leveraging feed-forward reconstruction, Driving-LRM converts real-world video sequences into reliable and temporally coherent 3D representations, providing a strong foundation for high-fidelity driving simulation and autonomous driving development. Project website: https://driving-lrm.github.io/",
    "source": "arxiv"

@@ -16,12 +16,12 @@
    "primary_category": "cs.DS",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper proves improved query lower bounds for finding the sink of a Unique Sink Orientation: deterministic algorithms need Ω(d³/log d) queries (up from Ω(d²/log d)) and randomized algorithms need Ω(d²/log d) (up from Ω(d)).",
-    "plain": "This paper studies a puzzle about a cube-shaped graph where each corner has a direction pointing along its edges, and one corner is the \"sink\" that every path eventually leads to. An algorithm must find the sink by asking about corners one at a time, and the question is how many questions are needed in the worst case. The authors show that both deterministic (fixed-rule) and randomized (coin-flipping) algorithms need substantially more questions than previously proven.</plain>\n<parameter name=\"why\">Lower bounds say how much work any algorithm must do, so tightening them narrows the gap with the best known upper bounds for this problem. The text does not say what practical applications follow; the problem is tied to linear programming and related optimization, but the text itself does not make that connection.</why>\n<parameter name=\"background\">- A \"query\" is one question an algorithm asks, here checking the direction at one vertex.\n- A Unique Sink Orientation (USO) is an orientation of the edges of a d-dimensional cube with a unique sink vertex.\n- d is the dimension of the cube; the bounds are stated as functions of d.\n- Ω(·) notation means \"at least proportional to\" for large d, up to constant factors.\n- Deterministic algorithms always behave the same on the same input; randomized algorithms may flip coins.\n- A lower bound shows that no algorithm can do better than a given cost, not that a specific algorithm achieves it.</background>\n<parameter name=\"difficulty\">research-level",
+    "one_liner": "We provide new query lower bounds for the Unique Sink Orientation (USO) problem.",
+    "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
-    "ai": true
+    "ai": false
    },
    "abstract": "We provide new query lower bounds for the Unique Sink Orientation (USO) problem. Prior work has shown that deterministic algorithms for the problem require $\\Omega(d^2/\\log d)$ queries in the worst case, while randomized algorithms require $\\Omega(d)$ queries. We improve both bounds: we show that deterministic algorithms require $\\Omega(d^3/\\log d)$ queries and randomized algorithms require $\\Omega(d^2/\\log d)$ queries.",
    "source": "arxiv"
@@ -37,12 +37,12 @@
    "primary_category": "cs.DS",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper gives a fixed-parameter algorithm that, for a graph and bound k, either certifies clique-width exceeds k or builds a clique-expression using at most 2k labels, obtained via an exact fixed-parameter algorithm for module-width.",
-    "plain": "The paper is about a measure of how complicated a network (graph) is, called clique-width, which says how many labels are needed to build the graph step by step. Given a graph and a number k, the authors describe a procedure that either proves the graph needs more than k labels or produces a construction using at most 2k labels. Their running time is exponential only in a function of k, not in the size of the graph, and the authors say this is the first such method to approximate clique-width within a constant factor.",
-    "why": "Many hard graph problems become easier when the clique-width is small, so a method that finds a reasonably good construction quickly could make those algorithms usable more often. The text does not discuss practical applications or implementations, so the practical reach is unclear.",
-    "background": "- Graph: a set of vertices (points) joined by edges (links).\n- Clique-width: a score for how structured a graph is; lower means simpler, built by repeatedly adding vertices with labels and joining label groups.\n- Clique-expression: the step-by-step recipe for building a graph that achieves a given clique-width.\n- Fixed-parameter algorithm (FPT): runs in time f(k) times a polynomial in the graph size n, so it is practical when k is small.\n- Approximation within a constant factor: the output is guaranteed to be within a fixed multiple of the optimal value (here, 2k versus the true optimum).\n- Rank-width and module-width: related graph width measures; the earlier best bound came from rank-width.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "We present an algorithm that, given an $n$-vertex graph $G$ and an integer $k>0$, runs in time $2^{O(k^{10})}n^2$ and either correctly reports that the clique-width of $G$ is larger than $k$ or constructs a clique-expression for $G$ with at most $2k$ labels.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "We present an algorithm that, given an $n$-vertex graph $G$ and an integer $k>0$, runs in time $2^{O(k^{10})}n^2$ and either correctly reports that the clique-width of $G$ is larger than $k$ or constructs a clique-expression for $G$ with at most $2k$ labels. This is the first fixed-parameter algorithm to approximate clique-width within a constant factor. The previous best bound, obtained via rank-width, was $2^{k+1}-1$ labels. We obtain this approximation by giving an exact fixed-parameter algorithm for module-width.",
    "source": "arxiv"

@@ -18,12 +18,12 @@
    "primary_category": "physics.atom-ph",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper reports laser spectroscopy of an inner-shell 4f-to-5d clock transition at 431 nm in lattice-trapped 171Yb atoms, giving a magic frequency and an absolute frequency referenced to a strontium-87 optical lattice clock.",
-    "plain": "Atomic clocks keep time by locking a laser to a very sharp color of light that a specific atom absorbs. This paper measures such a color in ytterbium atoms, held in a lattice of laser light, for a transition where an electron deep inside the atom's shell is moved. The authors pin down the transition frequency to a precision of about 27 Hz out of roughly 695 trillion Hz by comparing it against a strontium clock.",
-    "why": "Very precise frequency measurements of this kind are the basis for tests of fundamental physics, such as checking whether the fine structure constant changes over time; the text says the spectroscopy is intended for such searches, but it does not report any new limit on such a variation.",
-    "background": "- Optical atomic clock: uses a laser locked to an atomic transition at visible-light frequencies (hundreds of trillions of Hz).\n- Transition: the atom jumping between two energy levels; here from the ground state 4f14 6s2 to an excited state with an electron moved into a 5d orbital.\n- Inner-shell electron: an electron in a layer closer to the nucleus, usually shielded from the environment, which can make a clock less sensitive to disturbances.\n- Optical lattice: a standing wave of laser light that traps atoms in an array of small potential wells.\n- Magic frequency: a lattice laser color chosen so that it shifts the two clock levels equally, so trapping does not broaden or shift the measured line.\n- Hyperfine level (F=3/2): a sub-level set by the coupling between the nuclear and electronic spin.\n- Frequency ratio: comparing two clock frequencies against each other, which can be measured more precisely than an absolute frequency.\n- Fine structure constant: a dimensionless number setting the strength of electromagnetic interaction; testing whether it varies is a fundamental-physics question.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Precision spectroscopy is applied to various fundamental physics searches.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "Precision spectroscopy is applied to various fundamental physics searches. One of the transitions useful for such applications is the $4f^{14}6s^{2}~^1S_0- 4f^{13}5d6s^{2}(J=2)$ transition at 431 nm in neutral ytterbium (Yb), where an inner-shell electron in an $f$ orbital is excited. Precision spectroscopy of the $4f^{14}6s^{2}~^1S_0- 4f^{13}5d6s^{2}(J=2)$ transition in $^{171}$Yb atoms trapped in a one-dimensional optical lattice is performed. A magic frequency for this transition to the $m_F=\\pm1/2$ states in the $F=3/2$ hyperfine level is measured to be 375 968.53(60) GHz. The absolute frequency for the $F=3/2$ hyperfine level is determined to be $695~171~054~857~056.9\\pm 7.2({\\rm stat}) \\pm 25.6({\\rm syst})$ Hz by measuring its frequency ratio to a strontium-87 optical lattice clock. Even more accurate spectroscopy allows a search for variation of the fine structure constant and some other fundamental physics searches.",
    "source": "arxiv"
@@ -46,12 +46,12 @@
    "primary_category": "physics.atom-ph",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A Doppler-free, wavelength-modulated NICE-OHMS study of intracavity two-photon rovibrational absorption lines of H2(16)O near 1.39 µm, reporting few-kHz line positions, pressure and power effects, and comparisons with theory and single-photon Lamb-dip data.",
-    "plain": "This paper looks at how water vapor absorbs light when two photons are absorbed together at once, rather than one at a time. The researchers measured the exact frequencies of these absorption lines very precisely, with an accuracy of a few kilohertz, and checked how pressure and light power shift and broaden them. They also compared measured strengths with calculations, finding good agreement when an intermediate energy level is far from resonance, and extra signal when it is close.",
-    "why": "Water vapor's spectral lines serve as reference data for atmospheric and climate measurements, so more accurate line positions help refine those databases. The text reports that the new values correct and update transitions in the 13,800–14,800 cm⁻¹ range within existing spectroscopic networks; the broader impact beyond this is not described in the text.",
-    "background": "- Absorption spectroscopy: measuring which colors of light a gas absorbs, which reveals its molecular energy levels.\n- Rovibrational transition: a jump in a molecule's vibration and rotation energy, probed here with near-infrared light.\n- Two-photon absorption: a molecule takes in two photons together, so the energy adds up; it can reach levels that single photons cannot, and selection rules differ.\n- Doppler broadening: gas molecules moving at different speeds smear lines; Doppler-free methods remove this blurring to get sharp, precise peaks.\n- NICE-OHMS and Lamb dips: high-sensitivity laser techniques inside an optical cavity; a Lamb dip is a narrow feature from saturated absorption.\n- Spectroscopic network: a set of linked, highly accurate transition energies that checks consistency among measured lines.\n- Intermediate state detuning: how far the energy of an intermediate step is from the photon energy; near-resonance can boost the signal.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Using the wavelength-modulated NICE-OHMS detection technique, Doppler-free measurements of intracavity two-photon absorption resonances of H$_2{}^{16}$O, resulting in a few kHz accuracy, are reported in the wavelength range near 1.39 $\\mu$m.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "Using the wavelength-modulated NICE-OHMS detection technique, Doppler-free measurements of intracavity two-photon absorption resonances of H$_2{}^{16}$O, resulting in a few kHz accuracy, are reported in the wavelength range near 1.39 $\\mu$m. Pressure- and power-induced line broadening and shifts are investigated and compared to results from single-photon Lamb dip measurements. Two-photon line strengths are quantitatively assessed and compared to predictive calculations, where the detuning of a near-resonant intermediate quantum state is the decisive parameter. Good agreement is found for the non-resonant intermediates. Strong additional signal enhancement is observed in cases where the intermediate-state detuning lies within the Doppler profile of the corresponding one-photon transition. Precision measurements of parity-conserving two-photon transitions contribute to refining the ultrahigh-accuracy spectroscopic network of H$_2{}^{16}$O. The small set of newly determined, highly accurate data serves to update and correct transitions in the wavenumber range of 13 800-14 800 cm$^{-1}$, forming part of prevailing spectroscopic networks of H$_2{}^{16}$O.",
    "source": "arxiv"

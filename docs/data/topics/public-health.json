@@ -14,38 +14,48 @@
    "primary_category": "health policy",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "An ex-ante policy evaluation, using routine 2022–2025 data from 442 Senegalese health posts, tests three assumptions behind a planned switch from a flat per-episode fee to fee-for-service for under-five care for malaria, diarrhea and acute respiratory infections.",
-    "plain": "Senegal pays public health posts a fixed fee for each treated childhood illness, and plans to change to paying per service in 2027. This study checked the reasons behind that plan using clinic records from 442 health posts in four regions. It found that posts did not claim the fee at every visit, that the fee was higher than the cost of care in nearly all posts, and that evidence of medicines being withheld was not robust.",
-    "why": "Health financing choices like this decide how much public money is spent and whether care is delivered, and the paper argues that a cheaper, illness-specific fee combined with claims checks and timely payment could work better. The text does not say whether the government will adopt this recommendation, and the findings rest on routine records whose accuracy is itself a question.",
-    "background": "- Flat fee: a single fixed payment per illness episode, regardless of what care costs.\n- Fee-for-service: payment per individual service or visit delivered.\n- Illness-specific fee: a fee set separately for each type of illness.\n- Universal health coverage: a policy goal of making essential health services affordable to everyone; Senegal's agency runs a scheme for this.\n- Partner disengagement: donors reducing their funding, so governments must cover more costs.\n- Ex-ante evaluation: a forecast of how a policy would work before it is put in place.\n- Routine data: records collected as part of normal service operations, not from a research study.\n- Fixed-effects model: a statistical method that compares each health post with itself over time, reducing the effect of fixed differences between posts.\n- Confidence interval: the range of values consistent with the data; the paper reports 0.93 recorded consultations per new case (95% CI 0.88–0.99).\n- Protocol-based care: treatment following national clinical guidelines, costed at regulated public prices.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Senegal's Agency for Universal Health Coverage pays public health posts a flat fee of 1,400 francs for each illness episode in children under five but plans to replace this arrangement with fee-for-service in 2027.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "Senegal's Agency for Universal Health Coverage pays public health posts a flat fee of 1,400 francs for each illness episode in children under five but plans to replace this arrangement with fee-for-service in 2027. The agency's decision rests on three assumptions: health posts claim the fee at every visit, the fee exceeds the cost of most episodes, and posts withhold medicines covered by the scheme. Focusing on malaria, diarrhea, and acute respiratory infections, we examined these assumptions through an ex-ante policy evaluation using routine data from 442 health posts across four regions between 2022 and 2025. We estimated the ratio of recorded consultations to new cases using fixed-effects models, costed protocolbased care at regulated public prices, assessed cases left untreated despite medicine availability, and compared expenditure under alternative payment mechanisms for equivalent care. The estimated ratio was 0.93 recorded consultations per new case (95% confidence interval 0.88-0.99), but was 0.98 (0.94-1.01) among posts reporting in at least 75% of months. The median cost of protocol-based care was 836 francs per episode, below the flat fee in 99.7% of health posts. The flat-fee arrangement generated payments of 630.2 million francs between 2022 and 2025, compared with 410.3 million under fee-for-service and 409.8 million under an illness-specific fee. Among cases in which the medicine was reported in stock, 5.9% had no corresponding treatment recorded; this measure was sensitive to differences in the timing of case and treatment reporting. The results did not support the assumption that posts systematically claim reimbursement at every recorded visit. They confirmed that the flat fee exceeded the cost of protocol-based care in almost all posts, while evidence of systematic medicine withholding was not robust to the sensitivity analysis. Revising the flat fee according to illness, alongside claims verification and timely reimbursement, may therefore offer a more efficient purchasing arrangement.",
    "source": "medrxiv"
   },
   {
-   "uid": "medrxiv:10.64898/2026.12.21.26371090",
-   "title": "Uneven progress in survival across high-income Asia: a comparative analysis of age, cause, and geographic inequalities",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371090v1",
+   "uid": "medrxiv:10.64898/2026.12.19.26370964",
+   "title": "How credible is the evidence that Basic Income would improve health? A structured expert elicitation linking microsimulation, value of information analysis and lived experience",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.19.26370964v1",
    "authors": [
-    "Wang, J.-Z.",
-    "Nomura, S.",
-    "Chang, A. Y.",
-    "Lin, H.-H."
+    "Thew, A.",
+    "Reed, H.",
+    "Madan, J.",
+    "Villadsen, A.",
+    "Al-Janabi, H.",
+    "Hines, J.",
+    "Smith, M.",
+    "Mcmeekin, P.",
+    "Suggitt, A.",
+    "Stewart-Brown, S.",
+    "Nettle, D.",
+    "Pickett, K. E.",
+    "Johnson, E. A.",
+    "Johnson, M. T."
    ],
-   "label": "medRxiv doi:10.64898/2026.12.21.26371090 v1",
+   "label": "medRxiv doi:10.64898/2026.12.19.26370964 v1",
    "primary_category": "public and global health",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A comparison of 2000-2019 cause-specific mortality and 2019 subnational life expectancy across Taiwan, Japan, Korea and Singapore, using Arriaga decomposition to attribute life expectancy gains by age, cause and sex.",
-    "plain": "Taiwan has near-universal health insurance but has gained life expectancy more slowly than its neighbours Japan, South Korea and Singapore. The authors looked at which age groups and causes of death explain that slower progress, and how much life expectancy differs between regions within each country. They found Taiwan's gains were smaller, especially for men aged 40 to 59, and that its regional gap between best and worst areas was wider than in Japan or Korea.",
-    "why": "The paper asks whether broad insurance coverage alone is enough to produce steady and fair gains in survival, a question relevant to health policy in many countries. The findings point to chronic disease, suicide and disadvantaged areas as targets, though the text does not show which specific policies would work.",
-    "background": "- Life expectancy: average number of years a newborn would live if current death rates stayed the same.\n- Cause-specific mortality: death rates broken down by cause, such as heart disease, cancer, injuries or suicide.\n- Arriaga decomposition: a standard method that splits the change in life expectancy into parts due to each age group and cause of death.\n- Subnational comparison: comparing regions within a country (Taiwan's 20 counties, Japan's 47 prefectures, Korea's 17 provinces).\n- Interquartile range: the spread of the middle half of regional values; a larger value means bigger gaps between regions.\n- Data sources: WHO Global Health Estimates for Japan, Korea and Singapore; Taiwan's national death registry. The data were harmonised to a common cause list so they could be compared.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Governments at every income level face a dilemma when considering income policies as public health measures: observational evidence links low income to poor health and to health inequalities, but causality is contested, cash transfer trials have produced mixed results, and trials may be slow, costly…",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
-   "abstract": "Background: Taiwan has near-universal health insurance, yet its life expectancy has risen more slowly than in neighbouring high-income Asian countries. We aimed to identify the age groups and causes of death underlying this slower progress and to compare geographic inequalities with neighbouring countries. Methods: We analysed cause-specific mortality for 2000-2019 from World Health Organization Global Health Estimates for Japan, the Republic of Korea, and Singapore, and from the national death registry for Taiwan, harmonised to a common classification. Arriaga decomposition quantified age- and cause-specific contributions to life expectancy change by sex. Subnational life expectancy in 2019 was compared across 20 Taiwanese counties, 47 Japanese prefectures and 17 Korean provinces. Results: Taiwan gained less life expectancy (males: 3.6 years; females: 4.3 years) than Korea (8.1; 6.9) and Singapore (5.7; 5.6). Reductions in cardiovascular and cancer mortality were the leading contributors in most country-sex groups but contributed less in Taiwan, where unintentional injuries were the largest single contributor among males. Gains were particularly limited among Taiwanese men aged 40-59 years. Among males, the subnational range of life expectancy in Taiwan was 9.4 years (95% confidence interval: 8.4, 10.3) versus 4.0 years in Japan and 3.1 years in Korea; among females, Taiwan's interquartile range was about twice that in both countries. Conclusions: Near-universal financial coverage has not by itself translated into sustained and equitable survival gains in Taiwan. Stronger prevention and long-term management of chronic disease, suicide prevention, and attention to disadvantaged areas are needed, particularly for midlife men.",
+   "abstract": "Governments at every income level face a dilemma when considering income policies as public health measures: observational evidence links low income to poor health and to health inequalities, but causality is contested, cash transfer trials have produced mixed results, and trials may be slow, costly or infeasible. We assessed whether evidence that a Basic Income would improve health in the United Kingdom is strong enough to act on, using structured expert elicitation, a formal method for documenting expert judgement not previously applied to income policy. A panel of 13 experts from ten fields, including epidemiology, health economics, psychiatry and community engagement, met four times between June 2025 and November 2026. Before each discussion, members recorded individual judgements, rationales and potential biases, and their recommendations were tested in microsimulation, value of information analysis and a lived experience panel. Judgements of the accuracy of existing estimates were evenly spread, with no member choosing either extreme: arguments for underestimation centred on omitted benefits of secure, predictable income, and arguments for overestimation on confounding, reverse causality and using differences between people to predict the effect of changing a person's income. Panel-recommended revisions left the main estimates robust. In a final assessment, ten of 11 respondents judged that the evidence had improved to a moderate or large extent, becoming more precise, robust and transparent rather than more favourable to Basic Income; six favoured a pilot or trial and two that no further evidence was needed. The panel broadly accepted that income affects health but disagreed about how much, for reasons traceable to specific modelling choices. Structured elicitation offers governments, including in low- and middle-income countries where trials are often unaffordable, a transparent and transferable way to judge whether evidence on upstream policies is strong enough to act on.",
    "source": "medrxiv"
   },
   {

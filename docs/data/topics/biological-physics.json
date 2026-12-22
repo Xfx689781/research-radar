@@ -14,12 +14,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A simple continuum model of nanopores in a lipid bilayer argues that a metastable pore, whose rim is a single monolayer, can shuttle lipids between the two leaflets of a protocell faster than flip-flop across an intact membrane, with the effect mattering for phospholipids but not single-chain amphiphiles.",
-    "plain": "Cell membranes are double layers of fatty molecules, and the two layers normally swap molecules very slowly. This paper uses a simplified physical model to show that a small, temporary hole (a nanopore) can form in such a membrane and stay open, acting like a conveyor belt that moves fat molecules from one layer to the other. The authors report that this matters for common phospholipids but not for simpler single-chain molecules, which already swap quickly.",
-    "why": "It offers a physical mechanism by which early protocell membranes could grow unevenly and so possibly help cells grow and divide, a question linked to the origin of life. The text gives only a model-based argument, so how far it applies to real cells is not established here.",
-    "background": "- Lipid bilayer: a membrane made of two sheets (leaflets) of fat-like molecules, each sheet called a monolayer.\n- Flip-flop: a lipid hopping from one leaflet to the other; normally slow for phospholipids.\n- Nanopore: a tiny transient hole in the membrane, only nanometres wide.\n- Line tension: the energy cost at the edge of a hole, which tends to close it.\n- Spontaneous curvature: how strongly a molecule prefers to bend a sheet into a curve.\n- Protocell: a simple, cell-like compartment thought to resemble early life forms.\n- \"Complete similarity\": a scaling idea where results collapse onto one curve when measured in natural units.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "We use a simple model to show how nanopores form in a lipid bilayer and why they last.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "We use a simple model to show how nanopores form in a lipid bilayer and why they last. The rim of each pore is lined by a single monolayer. Its bending acts like a line tension that closes large pores, but it opens small ones, and the repulsion between the head-group dipoles adds a small contribution. The resulting metastable pore has a diameter of about half the bilayer thickness. Measured in units of the monolayer thickness, the pore radius depends only on the product of this thickness and the spontaneous curvature of the lipids, an instance of complete similarity. When the two leaflets of a protocell are out of balance, for instance when the inside is warmer or when new lipids are made inside, the pore acts like the end of a conveyor belt, moving lipids from one leaflet to the other much faster than across a membrane without pores. Pores matter for phospholipids, whose direct flip-flop is slow, but not for single-chain amphiphiles, which flip within milliseconds. The temperature difference that can be sustained across a membrane is, however, far too small to reshape a protocell, whereas lipids made inside can drive the conveyor belt. This supports the idea that simple physical processes could have helped early cells grow and divide, which might have been important for the origin of life.",
    "source": "arxiv"
@@ -39,12 +39,12 @@
    "primary_category": "q-bio.BM",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper proposes ALoRA, an add-on method that teaches a pretrained transferable machine-learned coarse-grained protein model new chemistry (zinc ions) using a small set of parameters that activate only when that species is present, without retraining or the original training data.",
-    "plain": "Simulating proteins on a computer is expensive when every atom is modeled, so researchers use simplified \"coarse-grained\" models trained by machine learning. This paper addresses a limitation: such a model cannot handle a chemical that was missing from its training, such as a zinc ion bound to a protein, unless it is rebuilt from scratch. The authors add a small set of new parameters that only switch on when zinc is present, leaving the existing model untouched, and report that the enriched model was checked on zinc-finger proteins and human metallothionein 2.",
-    "why": "It offers a way to extend a large, reusable simulation model to new chemistry one element at a time without degrading what it already knows, which could matter for modeling metal-binding proteins that are common in biology. The text does not give quantitative accuracy comparisons, so the strength of the validation is hard to judge from this summary alone.",
-    "background": "- Proteins are chains of amino acids; simulating their motion helps explain how they work.\n- Coarse-grained models represent groups of atoms as single beads, making simulations much cheaper.\n- Machine-learned models learn the forces between beads from data; \"transferable\" means one trained model can be applied to proteins it never saw.\n- Fine-tuning means adjusting a trained model on new data; it can accidentally overwrite what the model previously learned (\"forgetting\").\n- Zinc-finger proteins bind zinc ions to fold correctly; metallothioneins are small metal-binding proteins.\n- LoRA (low-rank adaptation) is a technique that adds small trainable add-on parameters instead of changing the whole model; ALoRA here is a gated variant that activates only for the new chemistry.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Transferable machine-learned coarse-grained (MLCG) models have been proposed for proteins, and are able to simulate unseen systems accurately at a fraction of the cost of atomistic methods.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "Transferable machine-learned coarse-grained (MLCG) models have been proposed for proteins, and are able to simulate unseen systems accurately at a fraction of the cost of atomistic methods. But they inherit a rigid limitation: if a protein contains chemistry absent from training, such as a bound metal ion, the model cannot represent it without retraining from scratch. We show how to teach new chemistry to an existing protein MLCG model without retraining and without access to its original training data. Our method, ALoRA, introduces a small set of new parameters that switch on only when the new chemical species is present, maintaining all previously learned interactions untouched. This approach avoids a common failure of standard adaptation methods, where fine-tuning subtly corrupts previously learned crucial information. We use this approach to enrich an MLCG model to simulate zinc proteins, an abundant class of proteins rarely modeled explicitly. The enriched MLCG model is validated across zinc-finger proteins and human metallothionein 2. This work offers a practical recipe to extend biomolecular foundation models to new chemistry incrementally, one species at a time, completely avoiding forgetting, and establishes MLCG as a viable approach to simulate more complex protein systems.",
    "source": "arxiv"

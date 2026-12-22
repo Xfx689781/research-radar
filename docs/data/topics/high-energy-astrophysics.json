@@ -15,12 +15,12 @@
    "primary_category": "astro-ph.HE",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Simulations and CHIME/FRB Catalog 2 sightline analysis show that small-scale scattering of fast radio bursts by cool gas clouds can hide bursts behind high-column hot halo gas, biasing inferences about galaxy-halo hot gas and feedback.",
-    "plain": "Fast radio bursts are brief flashes of radio light from distant sources, and as they travel through galaxy halos, the gas along the way delays their signal in a way that reveals how much gas is there. This paper asks whether scattering of the signal by small, dense clouds in the halo can make some bursts disappear, which would make the halo look like it holds less gas than it really does. Using 1,290 CHIME/FRB Catalog 2 sightlines and 20,429 nearby galaxies, the authors report that a model where clouds cover only about a quarter of the sky area fits the observed long scattering tails better, and that scattering removes about 20% of bursts that halo gas alone would make detectable.",
-    "why": "If scattering hides the bursts that pass through the densest gas, surveys could wrongly conclude that galaxies have lost hot gas, for example to feedback from star formation or black holes. The work is a modeling and survey-analysis study, so its conclusions depend on the scattering strength and source distances the authors adopted, and the text does not establish how robust these are.",
-    "background": "- Fast radio bursts (FRBs): millisecond radio flashes from distant, mostly unknown sources.\n- Dispersion measure (DM): the total amount of ionized gas a burst's signal passes through, measured from how its frequencies arrive at different times.\n- Galaxy halo: the diffuse gas surrounding a galaxy, which can be hot and extended or cooler and clumpy.\n- Scattering: small-scale density variations in cool clouds that broaden a burst's signal into a long tail and can make faint bursts undetectable.\n- Covering fraction: the share of sightlines through a halo that intersect cool clouds.\n- Feedback: energy from stars or black holes that can push gas out of galaxies.\n- CHIME/FRB: the Canadian Hydrogen Intensity Mapping Experiment's fast radio burst project, whose catalog is used here.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Fast radio bursts (FRBs) probe ionized gas in galaxy halos through their dispersion measures (DMs).",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "Fast radio bursts (FRBs) probe ionized gas in galaxy halos through their dispersion measures (DMs). Hot gas can supply most of the halo DM, while small-scale electron density fluctuations in cool clouds scatter the pulses. Where the phases overlap in projection, scattering can hide the bursts behind the largest hot gas columns. Long scattering tails in the surviving bursts help constrain cloud coverage. We analyze 1,290 CHIME/FRB Catalog 2 sightlines and 20,429 nearby galaxies. We compare covering fractions $f=1$ and $1/4$ at a mean cool column of 8 pc cm$^{-3}$ per virial disk. Within each DM bin, we fix the observed burst counts by position and the total number of long tails. For the adopted scattering strength and source distances, the tail locations favor $f=1/4$ at about 99% confidence. To quantify the bias, we simulate the same bursts with and without halo scattering. At $f=1/4$, scattering removes 20% of the background bursts detectable with halo dispersion alone. The lost sightlines carry 63% of the summed cool column. After scattering, halos with smooth hot gas add 18 pc cm$^{-3}$ to the difference in mean DM inside and outside their virial radii. Placing the same hot mass entirely on sightlines covered by clouds lowers this contribution to 12 pc cm$^{-3}$. A smooth halo with half as much hot gas gives nearly the same signal. With equal priors, counts, tails, and DMs together identify the correct hot gas model in only 56.5% of simulations. Ignoring scattering can thus overstate the loss of hot gas to feedback.",
    "source": "arxiv"
@@ -36,12 +36,12 @@
    "primary_category": "nucl-th",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Using thermodynamic stability and causality, the paper derives lower bounds on the pressure of cold-to-hot dense QCD matter from lattice and perturbative QCD, and finds that nine hadronic equation-of-state models used in neutron star merger simulations fall below the lattice bound at T=100 MeV.",
-    "plain": "Neutron star mergers are collisions of extremely dense stellar remnants, and computer simulations of them need a rule describing how matter's pressure depends on temperature and density. The physics of that matter cannot be calculated directly in the relevant range, so the authors use two firmer benchmarks, lattice QCD and perturbative QCD, to set a minimum pressure. They report that the pressure in all nine hadronic models they tested is too low at 100 MeV to agree with lattice QCD, and most also break a perturbative limit at high density.",
-    "why": "Merger simulations feed directly into predictions of gravitational-wave signals and whether a phase transition to quark matter occurs, so a model that is too soft could skew those results. The text suggests the models are missing particles or interactions, but it does not show how large the effect on observable signals would be.",
-    "background": "- Neutron stars: extremely dense remnants of massive stars, roughly city-sized but heavier than the Sun.\n- Equation of state: the rule linking a material's pressure to its temperature and density; simulations need it.\n- QCD (quantum chromodynamics): the theory of the strong force binding quarks into protons and neutrons; it is hard to solve at high density and temperature.\n- Lattice QCD: a numerical method that computes QCD on a grid; reliable at high temperature and low density, but not at the densities in merger cores.\n- Perturbative QCD: approximate calculations valid at very high density, where the strong force weakens.\n- Hadronic models: descriptions in which matter consists of protons, neutrons and other hadrons; the paper argues these are incomplete.\n- First-order phase transition: an abrupt change of state, like water boiling, here between hadronic matter and quark matter.\n- Thermodynamic stability and causality: basic requirements that pressure must increase with density and that sound cannot travel faster than light.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Neutron star merger simulations rely on models at temperatures ($T$) and baryon densities where QCD cannot be solved directly.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "Neutron star merger simulations rely on models at temperatures ($T$) and baryon densities where QCD cannot be solved directly. Using thermodynamic stability and causality, we show that lattice and perturbative QCD set lower bounds on the pressure in this regime. At $T=100$ MeV, the pressure of all nine hadronic models we test is too low to be consistent with lattice QCD, and most models also violate a perturbative bound at high density. Hence, the models are missing degrees of freedom and/or interactions, which must appear before the bounds are reached to avoid a first-order phase transition.",
    "source": "arxiv"

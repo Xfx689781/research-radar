@@ -19,12 +19,12 @@
    "primary_category": "cs.OS",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Hepha OS uses an LLM-driven pipeline to generate missing capabilities for IoT operating systems by completing mechanisms guided by obligations and linking function specifications across a repository, evaluated on four tasks across TF-M, NuttX, RT-Thread, and OP-TEE.",
-    "plain": "Many small-device operating systems (the software that runs things like smart sensors) each lack features the others already have, but adding a feature usually means rebuilding it by hand across many interlocking parts of the code. This paper describes a system called Hepha OS that tries to generate such missing features from a high-level description, borrowing working pieces from existing systems. The authors report that, using the GPT-5.4 language model, it reached 100% function accuracy on three tasks that had existing code to draw from, and added multithreading (running several tasks at once) to OP-TEE with two pieces of targeted architectural guidance.",
-    "why": "It points toward using AI to extend embedded and IoT software that is hard to modify safely, which matters because such devices are widespread and often hard to update. The text is a short abstract, so the evidence base, the scope of the four tasks, and how well this generalizes beyond them are not clear from it.",
-    "background": "- IoT operating system: lightweight software that runs on small, resource-limited devices; examples named here include TF-M, NuttX, RT-Thread, and OP-TEE.\n- Multithreading: running several sequences of instructions concurrently within one system.\n- Function specification: a formal description of what a piece of code must do, its inputs, outputs, and side effects.\n- Large language model (LLM): an AI system that generates code from text instructions; GPT-5.4 is the model used in the evaluation.\n- \"Donor\" code: existing working code from another project that is adapted for the new feature.\n- Build dependencies: the links between source files and libraries that must be consistent for a system to compile.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "The Internet of Things (IoT) operating system (OS) ecosystem is fragmented.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "The Internet of Things (IoT) operating system (OS) ecosystem is fragmented. A capability missing from one OS may already exist in another, yet adding it often requires reconstructing a mechanism that spans OS-specific state, control paths, and lifecycle operations. We present \\textbf{Hepha OS}, a system that generates missing IoT OS capabilities from high-level requirements. Its \\emph{obligation-guided mechanism completion} distinguishes functionality already provided by the target OS from code that can serve as a building block, and completes the missing mechanism while resolving dependencies introduced by each design choice. Hepha OS then applies \\emph{design-preserving global specification linking} to translate the design into coordinated function specifications, reconciling interfaces, shared state, ownership, lifecycles, and build dependencies across the repository. We evaluate \\name{} on four tasks across TF-M, NuttX, RT-Thread, and OP-TEE. Under GPT-5.4, Hepha OS achieves 100\\% function accuracy on the three donor-backed tasks and realizes multithreading in OP-TEE with two targeted pieces of architectural knowledge. Our work is available at https://gitee.com/emnets/HephaOS",
    "source": "arxiv"
@@ -46,12 +46,12 @@
    "primary_category": "cs.AR",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "ENDURE, a software fault-injection framework that models intermittent hardware faults in Transformer training more faithfully, reveals two detector gaps (undetected damage and late detection) and proposes a spatial-fingerprint detector for them.",
-    "plain": "Large AI models are trained on arrays of specialized chips, and some chips develop faults that come and go rather than failing for good. Full-scale gate-level simulation of such faults is too slow to run on whole training runs, so the authors built a faster software method that mimics these faults more closely. Using it, they found that existing anomaly detectors can miss faults that still damage the model, or notice them only after much harm is done.",
-    "why": "Hyperscaler reports cited in the paper flag intermittent hardware faults as a growing risk to large training runs, so better ways to detect them matter for cost and reliability. The text does not show how the method performs beyond the three Transformer architectures tested, so its wider applicability is unclear.",
-    "background": "- Training a machine learning model means running a long computation on many chips; a silent error can corrupt the result.\n- Intermittent hardware faults are defects that appear only sometimes, unlike permanent broken parts.\n- Gate-level simulation models the chip's logic circuits in detail but is very slow.\n- Software fault injection deliberately introduces errors into a running program to study their effects, usually with simplifying assumptions.\n- Processing element arrays are grids of small compute units that do the matrix arithmetic in AI chips.\n- Training-anomaly detectors watch signals such as loss values and flag unusual jumps.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Recent hyperscaler reports identify intermittent hardware faults as a growing threat to machine learning training.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "Recent hyperscaler reports identify intermittent hardware faults as a growing threat to machine learning training. Understanding their impact requires full training runs, but gate-level simulation is prohibitively slow. Prior studies therefore use software injection with simplifying assumptions about error placement, values, and timing. We present ENDURE, a framework for faithful software injection that preserves these aspects through reverse binding, netlist-derived, operand-keyed tables, and intermittent activation. Modeling three Transformer architectures on processing element arrays, we identify two gaps in training-anomaly detectors, which flag excursions in training signals: faults can harm model quality without triggering them (damaged but undetected runs), or cause substantial damage before detection (late detection). Prior simplifications distort these findings: sampled error values make faults appear detectable, while random placement hides them. We propose a fingerprint detector that leverages recurring spatial error patterns of a localized defect. It catches faults prior detectors miss and helps localize them.",
    "source": "arxiv"

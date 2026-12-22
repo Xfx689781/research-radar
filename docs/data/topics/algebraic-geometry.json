@@ -13,12 +13,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper shows that, under numerical conditions, moduli spaces of Gieseker semistable sheaves on a projective primitive symplectic surface (a K3 surface with finitely many (-2)-curve configurations contracted) have normalisations that are primitive symplectic varieties, by comparing them with twisted moduli spaces of perverse coherent sheaves on the minimal resolution K3 surface.",
-    "plain": "The paper studies families of geometric objects called sheaves (roughly, algebraic ways of describing bundles of data over a surface) on a special kind of singular surface. The surface is obtained from a smooth K3 surface, a standard type of \"shape\" in geometry, by pinching together some curves. The authors show that, under certain counting conditions, the spaces of these objects have a well-behaved singular form that resembles the hyperkähler manifolds studied in geometry.",
-    "why": "It extends the theory of hyperkähler-type spaces to singular cases, which matters for classifying and understanding such spaces. The text does not describe wider applications, so the broader connections are unclear from this summary alone.",
-    "background": "- Surface: a two-dimensional space; K3 surfaces are smooth, special surfaces with trivial canonical bundle.\n- Symplectic form: an extra geometric structure that measures area-like quantities in a way preserved by flows; hyperkähler manifolds carry such a structure along with a metric.\n- (-2)-curves: smooth rational curves with self-intersection -2; contracting them produces singular points.\n- Minimal resolution: a smooth surface that maps onto a singular one, replacing singular points without changing the rest.\n- Sheaf: an algebraic object generalising vector bundles; moduli space: a space parametrising such objects up to equivalence.\n- Gieseker semistability: a stability condition used to build well-behaved moduli spaces.\n- Perverse coherent sheaves: a generalisation of sheaves adapted to the singular setting.\n- K3^[n]-type: a family of hyperkähler manifolds built from Hilbert schemes of points on K3 surfaces.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A primitive symplectic surface is a compact surface $\\Sigma$ obtained from a K3 surface $S$ by contracting finitely many configurations of $(-2)$-curves.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "A primitive symplectic surface is a compact surface $\\Sigma$ obtained from a K3 surface $S$ by contracting finitely many configurations of $(-2)$-curves. In this paper, we study moduli spaces of Gieseker semistable sheaves on a projective such $\\Sigma$ and show that, under suitable numerical conditions, their normalisations are primitive symplectic varieties (PSVs), i.e. the singular analogues of hyperk\\\"ahler manifolds. The main idea of the proof is to compare various moduli spaces via the minimal resolution $\\pi : S\\to\\Sigma$: indeed, each such normalisation is the contraction of a moduli space of twisted semistable perverse coherent sheaves on $S$, which is a hyperk\\\"ahler manifold of $\\mathrm{K3}^{[n]}$-type.",
    "source": "arxiv"
@@ -34,12 +34,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper determines the algebraic degree of linear optimization over linear sections of a real algebraic variety, bounds it by the polar degrees of the projective closure, and gives an exact formula for sectional LO degrees of Segre-Veronese varieties.",
-    "plain": "The paper studies how many complex solutions an optimization problem can have when you minimize a simple linear function over a curved geometric shape cut by flat slices. It counts this number, called the algebraic degree, and shows it is bounded above by a related count, the polar degree. For a specific family of shapes, the Segre-Veronese varieties, the authors give an exact formula, and they note the gap between the two counts can be large.",
-    "why": "The text says the results give new bounds on the algebraic complexity of computing the Wasserstein distance to independence models in statistics. How far these bounds matter for practical computation is not stated in the text, so the connection should be read as a stated application rather than a demonstrated gain.",
-    "background": "- Algebraic variety: the solution set of polynomial equations, a curved geometric object.\n- Linear section: the variety intersected with a flat subspace (a linear slice).\n- Algebraic degree: a count of how many complex solutions a problem generically has; a measure of intrinsic difficulty.\n- Polar degrees: numerical invariants of a variety from projective geometry, used here as an upper bound.\n- Segre-Veronese varieties: a standard family of algebraic varieties built from products of projective spaces and polynomial powers.\n- Wasserstein distance: a way to measure how far apart two probability distributions are, here to the set of independent distributions.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "We determine the algebraic degree of linear optimization over linear sections of a real algebraic variety.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "We determine the algebraic degree of linear optimization over linear sections of a real algebraic variety. These degrees are bounded above by the polar degrees of the projective closure. The gap can be large, as shown by our analysis for Segre-Veronese varieties. We derive an exact formula for the sectional LO degrees of arbitrary Segre-Veronese varieties. This yields new bounds for the algebraic complexity of computing the Wasserstein distance to independence models in statistics.",
    "source": "arxiv"

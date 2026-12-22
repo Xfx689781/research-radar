@@ -14,12 +14,12 @@
    "primary_category": "econ.TH",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper proves that the Straight-Jacket Auction is revenue-optimal for a monopolist selling several goods to one buyer with independent uniform values, even when lotteries are allowed, confirming a conjecture of Giannakopoulos and Koutsoupias (2018).",
-    "plain": "This is about how a seller should price a bundle of several items to a single customer so as to earn the most money. The paper shows that a particular pricing scheme, the Straight-Jacket Auction, is the best possible for any number of goods, even if the seller is allowed to offer random lotteries. The price for a set of items depends only on how many the buyer takes, and the effective price per extra item drops with each addition until it reaches zero.",
-    "why": "Optimal multi-item pricing is a long-standing hard problem in mechanism design, so a proof settling a specific conjecture for all finite numbers of goods is a substantive result within that area. The text also notes that the optimal mechanism is unique almost everywhere and that the revenue is robust to small changes in the value distribution, but it does not say how far these results extend beyond this specific uniform setting.",
-    "background": "- Mechanism design: the study of how to design selling rules (prices, auctions) that get the best outcome for the seller when buyers have private values.\n- Monopolist and single buyer: one seller, one customer, who decides what to buy.\n- Additive preferences: the buyer's value for a bundle is the sum of her values for the individual items.\n- Independent uniform values: each item's value is independently equally likely anywhere between 0 and 1.\n- Lottery: a randomized offer, where the buyer pays for a chance at items rather than for certain items.\n- Conjecture: a claim believed likely but not yet proven.\n- Expected revenue: the average income the seller earns over the randomness in buyer values.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "A monopolist sells several goods to a single buyer with additive preferences and independent values uniformly distributed on the unit interval.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "A monopolist sells several goods to a single buyer with additive preferences and independent values uniformly distributed on the unit interval. We prove the conjecture of Giannakopoulos and Koutsoupias (2018) that the Straight-Jacket Auction maximises expected revenue for any finite number of goods, even when the seller can offer lotteries. The buyer chooses which goods to purchase and pays a posted price that depends only on how many she takes. Effective marginal prices decrease strictly while positive and are zero thereafter. We show that the optimal mechanism is unique almost everywhere. Consequently, the seller incurs no first-order revenue loss from retaining the original prices under small perturbations of the joint density of values. Our proof is entirely analytic.",
    "source": "arxiv"
@@ -37,12 +37,12 @@
    "primary_category": "cs.GT",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper shows that revenue-maximizing multi-item auctions with i.i.d. buyer values on a finite support of size K≥3 are #P-hard to compute and evaluate, in contrast to the polynomial-time solvable two-point case.",
-    "plain": "This paper is about how a seller should sell several items to several buyers, when each buyer's value for each item is drawn from the same small set of possible values, so that the seller can maximize revenue while keeping buyers honest. The authors find that for two possible values the best auction can be written down explicitly and computed quickly, but once there are three or more possible values, finding the best revenue (and evaluating the best auction at given bids) becomes computationally very hard in the formal sense of #P-hardness.",
-    "why": "It establishes a sharp complexity boundary (a \"three-point barrier\") for optimal auction design, which matters for whether such mechanisms can be computed in practice. The text does not indicate applications beyond theoretical auction design, so its practical reach is unclear from this text alone.",
-    "background": "- Auction design: a seller chooses who gets which items and what each buyer pays, aiming to maximize revenue.\n- Dominant-strategy incentive compatibility: each buyer does best by reporting its true values, whatever others report.\n- Ex-post individual rationality: buyers never end up paying more than the value they receive.\n- Additive buyers: a buyer's value for a bundle is the sum of its values for the individual items.\n- i.i.d. prior: all buyer values are independent draws from one common probability distribution.\n- Randomized mechanisms: the auction may use lotteries over allocations.\n- #P-hardness: a complexity-theory notion meaning the problem is at least as hard as counting solutions to hard counting problems (such as counting perfect matchings in a graph); it is a strong sign that no efficient exact algorithm is expected.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "We study revenue-maximizing multi-item auctions for additive buyers whose values are drawn independently from a common finite distribution.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "We study revenue-maximizing multi-item auctions for additive buyers whose values are drawn independently from a common finite distribution. The seller optimizes over randomized mechanisms satisfying dominant-strategy incentive compatibility and ex-post individual rationality. For two-point distributions and any numbers of buyers and items, an explicit deterministic auction is optimal and its revenue is computable in polynomial time. We show that for every fixed support size \\(K \\geq 3\\), computing the optimal expected revenue is \\(\\#\\mathrm{P}\\)-hard. Evaluating an allocation probability and evaluating an expected payment at a reported profile are each \\(\\#\\mathrm{P}\\)-hard for any chosen optimal mechanism. In all three tasks, an additive error tolerance is given as part of the input. All three results hold even when the prior has \\(K\\) positive support points in \\((0, 1]\\) and all values and probabilities have finite binary expansions. Our reductions add a rare, very high value to a two-point prior, creating information rent whenever an item is allocated to lower reports. This rent offsets nearly all base revenue, reducing optimal auction design to supply competition across simple buyer menus. Although a symmetric prior cannot plant a graph into distinct item distributions, varying the high-value probability shifts returns on items with slack supply. After rescaling, optimal revenue closely tracks a piecewise-linear function whose slope changes let two queries isolate a perfect-matching count. For mechanism evaluation, the queried reports encode the graph, while optimal mechanisms may break symmetry. Nearly binding supply constraints let polynomially many queries estimate averages over buyer permutations, and comparing two report families recovers the count.",
    "source": "arxiv"

@@ -13,12 +13,12 @@
    "primary_category": "math.AT",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "An expository note giving a set-based, matching-style treatment of the bottleneck distance between persistence diagrams, with elementary proofs of its pseudometric properties, a discussion of completeness on finite diagrams, and examples of its limitations.",
-    "plain": "This paper is a guide to a standard way of measuring how different two shapes-of-data summaries are, called the bottleneck distance. Such summaries, called persistence diagrams, record the holes and loops that appear in a data set at different scales. The author reformulates the definition so it is cleaner to work with, proves its basic properties in an accessible way, and shows through examples where the measure falls short, partly motivated by digital images.",
-    "why": "Topological data analysis is used in areas such as image analysis and the study of complex datasets, and the bottleneck distance is one of its most common comparison tools. The note is useful for understanding what this tool does and does not guarantee; the text itself does not make claims about specific applications beyond digital image analysis.",
-    "background": "- Persistence diagram: a plot of points, each marking when a feature (such as a loop or a cluster) appears and disappears as a scale parameter grows.\n- Metric (distance): a rule that assigns a nonnegative number to a pair of objects, typically satisfying symmetry and the triangle inequality. A pseudometric is a relaxed version that allows distinct objects to have distance zero.\n- Matching: pairing up points from two diagrams (or sending them to the diagonal), with the bottleneck distance being the worst-case cost of the best such pairing.\n- Completeness: whether every sequence that is getting closer together converges to a diagram within the space.\n- Basic real analysis (limits, supremum and infimum) and some familiarity with metric spaces.",
-    "difficulty": "intermediate",
-    "ai": true
+    "one_liner": "The bottleneck distance is one of the most widely used metrics for comparing persistence diagrams in topological data analysis.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "The bottleneck distance is one of the most widely used metrics for comparing persistence diagrams in topological data analysis. Beginning with a motivating discussion of how persistence diagrams arise from data and why they should be compared, this expository note provides both a conceptual introduction to and a detailed mathematical discussion of the bottleneck distance for readers with a basic background in mathematical analysis. By representing persistence diagrams as sets rather than multisets, we present a matching-based formulation that clarifies several technical aspects of the definition and leads to accessible proofs of its basic pseudometric properties. We also give an elementary discussion of the completeness behavior of the bottleneck distance on finite persistence diagrams and illustrate several limitations through explicit examples motivated in part by digital image analysis. Our aim is to provide an accessible entry point to the metric geometry of persistence diagrams and its applications to topological data analysis.",
    "source": "arxiv"
@@ -36,12 +36,12 @@
    "primary_category": "math.AT",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper builds bifiltrations of digital images by combining intensity thresholding with morphological operations, and defines norms and pseudonorms on vector spaces inside multiparameter persistence modules to measure how long individual algebraic elements persist across filtration parameters, applied to firn image data.",
-    "plain": "Digital images can be sorted by brightness, which reveals holes and blobs, but that method does not say how big or where those features are. This paper combines brightness thresholds with shape-changing image operations to track features across two settings at once, and it introduces a way to measure how long each feature persists. The authors apply the approach to images of firn, the compacted snow layer found in glaciers.",
-    "why": "The text offers a new mathematical tool for linking shape, size and location to topological features in images, which may be useful for image analysis in earth science. The text does not report quantitative comparisons with existing methods, so its practical value beyond the firn example is unclear.",
-    "background": "- Persistent homology: a method that tracks holes and connected pieces in data as a threshold changes, recording when each feature appears and disappears.\n- Sublevel-set filtration: building up an image by including pixels below an increasing brightness cutoff.\n- Mathematical morphology: image operations (such as erosion and dilation) that grow, shrink, or reshape regions based on a shape template.\n- Multiparameter (bifiltration) persistence: tracking features across two changing parameters at once instead of one.\n- Persistence module: the algebraic structure that stores this tracking information.\n- Norm: a way of assigning a size or length to an algebraic object; a pseudonorm is a looser version that can give zero to some nonzero objects.\n- Firn: partly compacted snow that is an intermediate stage between fresh snow and glacier ice.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Persistent homology provides an algebraic framework for characterizing topological changes along filtrations.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "Persistent homology provides an algebraic framework for characterizing topological changes along filtrations. Although sublevel-set filtrations naturally arise from pixel intensities in digital images, the resulting persistence information does not explicitly represent the shapes, sizes, and spatial locations of the corresponding topological structures. In this paper, we investigate the relationship between mathematical morphology and multiparameter persistent homology by combining intensity thresholding and morphological operations to construct bifiltrations of digital images and studying the associated persistence modules. We introduce a framework for defining norms and pseudonorms on vector spaces within persistence modules, providing a means of characterizing the persistence of individual algebraic elements across filtration parameters. This framework connects the algebraic structure of persistence modules with the geometric information encoded by morphological operations. We further apply it to firn image data, showing how morphological and topological information can be integrated into a unified approach to digital image analysis.",
    "source": "arxiv"

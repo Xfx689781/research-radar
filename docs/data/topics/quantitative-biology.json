@@ -17,12 +17,12 @@
    "primary_category": "q-bio.GN",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "CS2 is a large language model, post-trained on imaging-based spatial transcriptomics data, that predicts whether a target gene is up- or downregulated in a cell from its neighboring cells, evaluated zero-shot on unseen organs, genes, and cell types.",
-    "plain": "Cells in tissue are shaped by their neighbors, and this paper asks whether a language model can learn those neighborhood effects on gene activity. The authors encode each cell's surroundings as a set of text \"sentences\" describing each neighbor's gene activity, location, and cell type, then train the model to predict whether a gene is turned up or down. They report that the model makes these predictions on new tissues, genes, and cell types without extra training.",
-    "why": "If a model trained on one set of tissues really transfers to others, it could help researchers study how cell neighborhoods drive development and disease with less dataset-specific work. The text reports zero-shot results across three imaging technologies, but gives no accuracy figures or comparisons to rival methods in the excerpt, so the size of the advance is hard to judge from this text alone.",
-    "background": "- Spatial transcriptomics: a method that measures which genes are active in each cell while keeping track of where the cell sits in the tissue.\n- Gene expression: how strongly a gene is switched on in a cell; \"upregulated\" means more active than usual, \"downregulated\" means less.\n- Cell niche: the local neighborhood of cells around a given cell, which can influence its behavior.\n- Large language model (LLM): a neural network trained on huge amounts of text that here is adapted to read cell data written as sentences.\n- Post-training: extra training of an existing model on a specialized dataset.\n- Zero-shot: making predictions on new cases without any further training on them.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Cells within multicellular tissues reside in spatially organized microenvironments, where intercellular interactions shape gene expression and cellular functions.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "Cells within multicellular tissues reside in spatially organized microenvironments, where intercellular interactions shape gene expression and cellular functions. Deciphering cell state-niche relationships is therefore fundamental to understanding the regulatory networks governing tissue development, homeostasis, and disease. However, existing methods typically require dataset-specific training and are architecturally constrained in their ability to generalize to unseen cell types and genes, leaving the transferability of these relationships across gene panels, cell types, and tissues largely unexplored. Here, we introduce CS2 (Cell Sentence Spatial), a spatially post-trained large language model for learning and predicting intercellular regulatory relationships. CS2 represents a cell's niche as a collection of sentences, each encoding a neighboring cell's gene expression profile, spatial location, and cell type, and predicts whether a target gene is up- or downregulated relative to its cell-type-specific expression baseline. We assembled human imaging-based spatial transcriptomics datasets comprising 11.5 million cells across 412 tissue sections and three imaging technologies. Post-training combined 898.7 million direct question--answer pairs with 423.8 million pairwise comparisons and processed $7.6 \\times 10^{10}$ tokens. Through zero-shot evaluation on held-out datasets spanning unseen organs, genes, and cell types across all three imaging technologies, we demonstrate that CS2 predicts niche-associated gene expression changes without fine-tuning. Together, CS2 establishes a generalizable framework for learning spatial intercellular regulatory relationships using LLMs and demonstrates the transferability of cell state-niche relationships across diverse human tissues and spatial transcriptomics datasets.",
    "source": "arxiv"
@@ -39,12 +39,12 @@
    "primary_category": "q-bio.MN",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper gives explicit Foster-Lyapunov function constructions, under linear-type conditions on reactions, that certify positive recurrence or transience for stochastic chemical reaction networks with bounded and unbounded species, and a linear-programming algorithm to check these conditions.",
-    "plain": "The paper studies whether a randomly fluctuating model of chemical reactions settles down to a stable long-run behaviour or drifts off toward ever-growing amounts. Some chemical species have bounded amounts and others can grow without limit, and the authors give simple linear checks, based on how the reactions push the unbounded species, that decide between these two outcomes. They also built an algorithm that runs these checks with linear programming and applied it to large collections of real biochemical models.",
-    "why": "Knowing whether a biochemical model is stable or transient matters for modelling cell behaviour, and the checks here are explicit and automatable, which makes them usable across many models. The text does not report how the method compares with existing criteria, so its practical reach beyond the cited application is not established.",
-    "background": "- Stochastic reaction network: a model where molecule counts change randomly by discrete reaction events.\n- Positive recurrence: the process keeps returning to a bounded region and has a stationary (long-run) distribution.\n- Transience: the process tends to escape to infinity over time.\n- Foster-Lyapunov function: an auxiliary function whose expected drift is negative outside some region; its existence is a standard tool for proving recurrence or transience.\n- Drift: the average direction and speed of change in the process at a given state.\n- Asymptotically linear: for large amounts, the reaction's effect on the unbounded species behaves like a linear function of the state.\n- Linear programming: a standard optimisation method for finding solutions subject to linear constraints.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Certifying positive recurrence or transience for stochastic models of chemical reaction networks has been an active area of research in the last decades, with impact on biochemical applications.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "Certifying positive recurrence or transience for stochastic models of chemical reaction networks has been an active area of research in the last decades, with impact on biochemical applications. In biochemistry, often the chemical species can be classified as either bounded or unbounded. In this setting, we explicitly construct Foster-Lyapunov functions for positive recurrence and transience under sufficient linear conditions. More specifically, we require that reactions that do not have an asymptotically linear contribution to the drift of unbounded species satisfy another explicit constraint. Lastly, we design an algorithm to check our conditions via linear programming techniques and apply it to large repositories of real-world biochemical models.",
    "source": "arxiv"

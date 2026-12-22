@@ -13,12 +13,12 @@
    "primary_category": "math.LO",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper gives sound and strongly complete Hilbert-style axiomatizations, with finite-model property and decidability, for five modal logics of covering systems from rough set theory, using bounded morphic representations and Kripke-style models.",
-    "plain": "The paper studies formal logics that describe \"what is known or certain\" when knowledge is organized by overlapping groups of possibilities (covering systems, from rough set theory, a method for reasoning about imprecise information). The authors write down rule sets (axioms) for five such logics and prove that each one is complete, meaning every valid statement can be derived from them. They also show that each logic can be checked by a finite procedure.",
-    "why": "Rough set theory is used in data analysis and reasoning under incomplete information, so giving these systems precise logical foundations may help clarify what they can express. The work is also a methodological example: it shows relational representations and bounded morphisms being applied to nonnormal modal logics, which may be of interest to researchers in that area. The text does not indicate applications beyond logic.",
-    "background": "- Modal logic: a logic with operators like \"necessarily\" and \"possibly,\" interpreted over possible worlds.\n- Kripke models: a standard semantics for modal logic, using worlds and accessibility relations between them.\n- Rough sets: a way of approximating a concept from imprecise information, using lower and upper approximations.\n- Covering systems: collections of overlapping sets of possibilities that generalize partitions used in rough sets.\n- Hilbert-style deductive system: a set of axioms plus inference rules from which theorems are derived.\n- Soundness and completeness: the derivable statements are exactly the valid ones.\n- Normal vs. nonnormal modal logics: nonnormal logics drop some standard principles (such as closure of necessity under conjunction), which makes them harder to handle.\n- Finite-model property and decidability: any non-theorem fails in some finite model, so a finite check settles validity.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "We investigate modal logics for five covering systems in rough set theory, comprising two dual and three nondual systems.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "We investigate modal logics for five covering systems in rough set theory, comprising two dual and three nondual systems. We obtain sound and strongly complete Hilbert-style deductive systems using bounded morphic representations, auxiliary Kripke models, and canonical covering constructions. Three of these systems use finitely many axiom schemes, while the other two use infinite families of schemes. Four logics admit alternative deductive characterizations via translations into the normal modal systems KTB, S4, and KDB. We also give an equivalent axiomatization of one logic using theoremhood in $\\mathrm{S5}$. All five logics have the finite-model property and are decidable. The results illustrate how relational representations and bounded morphisms can be employed in the study of nonnormal modal logics.",
    "source": "arxiv"
@@ -35,12 +35,12 @@
    "primary_category": "math.GN",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper shows, via a consistency result, that the existence of a Michael space (a topological space whose product with the irrationals is not normal) is independent of ZFC, by building a countable support iteration of two proper forcings with the Laver property over a CH model.",
-    "plain": "This is about a long-standing question in topology: does there exist a certain kind of space, called a Michael space, that has an unusual behavior when multiplied by the irrational numbers? The authors show that the answer cannot be settled by the standard axioms of set theory (ZFC) alone, because it can be true in one consistent model of set theory and false in another. They do this by constructing a specific extended model of set theory in which the irrationals behave in a particular way.",
-    "why": "The text says this settles Michael's problem, which has been open for a long time, so it resolves a named question rather than only adding partial evidence. It connects topology with the study of cardinal invariants of the continuum (such as b and d), which is where the independence comes from; the text does not say more about wider applications.",
-    "background": "- Topology: a space is a set with a notion of nearness; \"Lindelöf\" means every open cover has a countable subcover, and \"Menger\" is a stronger covering property.\n- The irrationals: the real numbers without rationals, a standard example space.\n- ZFC: the standard axioms of set theory; a statement is \"independent\" if ZFC can neither prove nor refute it.\n- CH (Continuum Hypothesis): the claim that there is no set size strictly between the countable infinity and the continuum.\n- Cardinal invariants b and d (bounding and dominating numbers) and c (the continuum): sizes measuring how reals can be bounded by functions.\n- Forcing: a method of extending a model of set theory by adding new objects; \"proper\" and \"Laver property\" are technical conditions on such extensions that control what new reals can appear.\n- Countable support iteration: repeatedly applying forcings in stages, indexed by countable ordinals.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "We prove that the existence of a Michael space is independent of $\\mathsf{ZFC}$, settling Michael's problem.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "We prove that the existence of a Michael space is independent of $\\mathsf{ZFC}$, settling Michael's problem. Starting from $\\mathsf{CH}$, we construct a cardinal-preserving forcing extension in which $\\mathfrak{b}=\\mathfrak{d}=\\mathfrak{c}=\\aleph_2$ and the product of any Lindel\\\"of space with the irrationals is Lindel\\\"of. In particular, the irrationals are productively Lindel\\\"of but not Menger. We use a countable support iteration of two proper forcings with the Laver property. From a putative counterexample we extract a sequence of reals and consider an initial segment in an intermediate model. The choice of forcing depends on whether one real in that model bounds each term of this initial segment on infinitely many prescribed finite intervals.",
    "source": "arxiv"

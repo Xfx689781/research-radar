@@ -16,12 +16,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper classifies four-dimensional kappa-solutions of the Ricci flow, showing compactness and uniqueness results when the backward tangent flow is the round shrinking cylinder R^2×S^2, and describing the noncompact cases via rank of the quadratic mode and Tits cones of time slices.",
-    "plain": "This is a pure mathematics paper about \"Ricci flow,\" a process that smoothly reshapes a curved space over time, much like a model of a shape evolving under its own curvature. The authors study a special family of such evolving spaces in four dimensions, the kappa-solutions, and sort them by their behavior far in the past. For one main case they show the space is compact (closed and finite) exactly when a certain algebraic quantity equals two, and that the flow is then determined up to a fixed relabeling of points and a shift in time.",
-    "why": "Ricci flow was central to the proof of the Poincaré conjecture, and classifying its singularity models in four dimensions is a key step in understanding how such flows break down. The text does not say how far these results extend beyond the stated cases, so the wider significance is unclear from the excerpt alone.",
-    "background": "- Ricci flow: a process that deforms a curved space so that regions of high curvature flatten over time.\n- Kappa-solution: an idealized, ancient, non-collapsed flow used as a model for singularities.\n- Tangent flow at minus infinity: the limiting shape of the flow as one looks far into the past, here the round shrinking cylinder R^2×S^2.\n- Quadratic mode and rank: an algebraic invariant attached to the limit; \"rank\" counts its independent directions.\n- Tits cone: a geometric object built from a space's symmetries; the paper uses it to describe whether a space splits off a line.\n- Steady gradient Ricci soliton: a special self-similar flow whose shape is unchanged up to a diffeomorphism.\n- Lichnerowicz heat equation: a diffusion-type equation on tensors used as a tool in the uniqueness argument.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "In this paper, we classify four-dimensional $\\kappa$-solutions to the Ricci flow.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "In this paper, we classify four-dimensional $\\kappa$-solutions to the Ricci flow. For solutions whose tangent flow at $-\\infty$ is the round shrinking cylinder $\\IR^2\\times S^2$, we show that the underlying manifold is compact if and only if the quadratic mode has rank two. In this case the asymptotic invariant of Bamler and Lai determines the flow up to a fixed diffeomorphism and a time translation. The uniqueness proof combines a deformation of the metrics away from the central cylinder with a weighted estimate for the Lichnerowicz heat equation. If the quadratic mode has rank one, we obtain a nonconstant solution of the heat equation whose Hessian is a constant multiple of the Ricci tensor. The flow then splits off a line or is a steady gradient Ricci soliton. For every noncompact solution with this backward tangent flow, the Tits cone of each time slice is a ray or splits off a line.",
    "source": "arxiv"
@@ -37,12 +37,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "For nonabelian nilpotent Lie groups with left-invariant metrics, the paper bounds the conjugate and injectivity radii in terms of scalar curvature, with sharp cases identified for two-step, three-step, and codimension-one abelian-ideal groups.",
-    "plain": "The paper studies curved spaces that have a group-like structure, specifically certain symmetric \"nilpotent\" Lie groups equipped with a uniform way of measuring distance. It asks how far one can travel from a point before geodesics (shortest paths) stop being minimizing, measured against how negatively curved the space is. The authors give explicit upper and lower bounds on these distances and identify when the bounds are exactly attained.",
-    "why": "Radii of injectivity and conjugacy control how geometry is \"spread out\" in a space, so sharp bounds of this kind are useful reference points in Riemannian geometry. The text does not show wider applications, so the practical reach beyond this area is unclear.",
-    "background": "- Riemannian metric: a rule for measuring lengths and angles on a smooth curved space.\n- Lie group: a smooth space that is also a group, where the group operation is smooth; its tangent space at the identity forms a Lie algebra with a bracket (the Lie bracket).\n- Nilpotent: repeated brackets eventually vanish; the lower central series records these successive layers.\n- Geodesic: a locally shortest path; a geodesic loop is a geodesic that starts and ends at the same point.\n- Conjugate radius and injectivity radius: distances within which geodesics from a point remain minimizing (conjugate: no nearby geodesics refocus; injectivity: the exponential map is one-to-one).\n- Scalar curvature: a single number summarizing the overall curvature at each point; negative here, so the bounds use its square root.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "For connected nonabelian nilpotent Lie groups with left-invariant metrics $g$, we give an explicit upper bound for $\\ConjRad\\sqrt{-\\Scal_g}$ in terms of the lower central series, yielding a bound that grows at most exponentially with the dimension.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "For connected nonabelian nilpotent Lie groups with left-invariant metrics $g$, we give an explicit upper bound for $\\ConjRad\\sqrt{-\\Scal_g}$ in terms of the lower central series, yielding a bound that grows at most exponentially with the dimension. For simply connected nonabelian nilpotent Lie groups, we prove $\\InjRad\\sqrt{-\\Scal_g}\\ge\\pi/\\sqrt2$. A key step is the estimate $L\\|\\mu\\|\\ge2\\sqrt2\\,\\pi$ for every nonconstant geodesic loop of length $L$ on such a group, where $\\mu$ denotes the Lie bracket. On any metric Lie group whose Lie exponential map is a global diffeomorphism, every such loop satisfies $L\\|\\mu\\|\\ge2\\pi$. For simply connected two-step nilpotent Lie groups, we characterize equality in the upper bound by a spectral condition on the central operators. When the center has even codimension, equality holds precisely for products of a scaled H-type group and Euclidean space. The two radii coincide, and their common normalized value is at least $\\sqrt2\\,\\pi$, with equality precisely for products of a scaled standard three-dimensional Heisenberg group and Euclidean space. On simply connected three-step nilpotent Lie groups, the radii also coincide and their common normalized value is at least $\\pi$. In arbitrary step, we rule out nonconstant geodesic loops on simply connected nonabelian nilpotent Lie groups whose Lie algebras contain an abelian ideal of codimension one. On each such group the radii coincide, and their common normalized value has infimum $\\sqrt2\\,\\pi$ over all left-invariant metrics.",
    "source": "arxiv"

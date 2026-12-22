@@ -16,12 +16,12 @@
    "primary_category": "math.RT",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper determines the associated variety (a geometric invariant, a closure of a Jordan class in the nilpotent cone) of every simple affine vertex algebra L_k(g) at rational level k > -h^vee, using Bala-Carter theory and covering Barbasch-Vogan duality, and proves a conjecture of Shan-Yan-Zhao in simply laced types while extending it to all types.</one_liner>\n<parameter name=\"plain\">The paper studies a family of algebraic structures called simple affine vertex algebras, which arise in conformal field theory and come with a geometric shape attached to them, called the associated variety. The authors work out exactly which shape this is for every simple Lie algebra and every rational level above a certain threshold. They describe it using known classification tools, and the result confirms a conjecture from earlier work by Shan, Yan and Zhao for simply laced types and extends it to the remaining types.",
+    "one_liner": "For every finite-dimensional complex simple Lie algebra $\\mathfrak{g}$ and rational level $k>-h^\\vee$, we determine the associated variety of the simple affine vertex algebra $L_k(\\mathfrak{g})$, which is the closure of a Jordan class.",
     "plain": "",
-    "why": "Associated varieties are a main way of linking these algebras to geometry and to the classification of their representations, so a complete answer for all types is a substantial step within this program. The text does not discuss applications beyond this link, so its wider significance is uncertain from the abstract alone.",
-    "background": "- Lie algebra: a family of symmetry objects (like matrix groups' infinitesimal versions) classified by Dynkin diagrams; \"simple\" means it has no nontrivial quotient of this kind.\n- Vertex algebra: an algebraic structure from conformal field theory (a model of physics on a line or plane) and the study of symmetries of such models.\n- Affine vertex algebra L_k(g): the simple vertex algebra built from a Lie algebra g at a \"level\" k, a fixed number parameter; rational means k is a fraction.\n- Associated variety: a geometric object (a subset of a space of matrices) that captures the leading behaviour of the algebra; here it is a closure of a Jordan class, a piece of the nilpotent cone of g.\n- Bala-Carter theory: a classification of nilpotent elements of a Lie algebra by a standard label.\n- Barbasch-Vogan duality: a combinatorial correspondence between nilpotent orbits of a Lie algebra and of its dual.",
-    "difficulty": "research-level",
-    "ai": true
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "For every finite-dimensional complex simple Lie algebra $\\mathfrak{g}$ and rational level $k>-h^\\vee$, we determine the associated variety of the simple affine vertex algebra $L_k(\\mathfrak{g})$, which is the closure of a Jordan class. Using Bala-Carter theory and covering Barbasch-Vogan duality, we determine this class explicitly. This proves the conjecture of Shan-Yan-Zhao (arXiv:2507.09254, arXiv:2606.08990) in simply laced types and extends it to all types.",
    "source": "arxiv"
@@ -39,12 +39,12 @@
    "primary_category": "math.RT",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper proves the Closure-Order Conjecture for all pure classical groups using geometric results from the local Langlands program, and applies this to extend bounds on non-tempered local components of automorphic representations relevant to quantum circuit synthesis.",
-    "plain": "This is a pure-mathematics paper about the symmetry groups that appear in the Langlands program, a large web of conjectures linking number theory and representation theory. The authors prove a long-proposed ordering rule (the Closure-Order Conjecture) for a family of these groups, and they use the same geometric tools to push further some known limits on how \"well-behaved\" certain mathematical objects are. They then say these limits matter for two problems in quantum computing, namely how quantum circuits are built.",
-    "why": "The result is a proof of a specific conjecture within a technical area, and the text does not show how far the quantum computing link goes beyond the stated application. It is worth noting mainly for researchers working on the geometry of the local Langlands program or on the quantum circuit application; the connection to quantum computing is asserted in the abstract, and the text gives no detail on it.",
-    "background": "- Representation theory: the study of how abstract groups (symmetry structures) act on vector spaces.\n- Langlands program: a broad set of conjectures connecting number theory, geometry and representation theory.\n- Classical groups: families of matrix groups preserving a bilinear or quadratic form; \"pure\" refers to a specific subclass in the paper.\n- Arthur packets and tempered representations: classifications of representations; \"tempered\" roughly means \"not too wild\" in a precise growth sense.\n- Harder-Narasimhan filtrations: a way of splitting geometric objects into layers ordered by a stability measure.\n- Closure-order conjecture: a claim about which strata of a geometric space lie in the closure of which others.\n- Quantum circuit synthesis: the task of building a target quantum operation from a set of basic gates.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This paper applies new geometric results in the local Langlands program to two problems in quantum computing.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "This paper applies new geometric results in the local Langlands program to two problems in quantum computing. For this application, we prove the Closure-Order Conjecture for all pure classical groups and we extend the scope of bounds on the failure or temperedness of local components of automorphic representations required for circuit synthesis in current and proposed models of quantum computing.",
    "source": "arxiv"

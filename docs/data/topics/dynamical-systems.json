@@ -15,12 +15,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper proves exponential mixing for the billiard map of 3D Sinai billiards with finite horizon and spherical scatterers, and uses this to establish a central limit theorem for the finite-horizon Lorentz gas.",
-    "plain": "The paper studies an idealized model in which a point particle bounces off fixed round obstacles arranged in three-dimensional space, like a ball in a billiard hall with no friction. The authors show that the particle's bounce-to-bounce motion mixes very quickly, meaning it forgets its starting state at an exponential rate. From this they derive a central limit theorem, the statistical result that sums of such motions look like a bell-shaped (Gaussian) random variable over long times.",
-    "why": "Mixing and central limit results for billiards and the Lorentz gas are long-standing questions in the study of how simple deterministic motion can look random at large scales. The text does not say how the new methods compare with earlier work beyond noting that they handle the anisotropy of standard pairs without any complexity assumption, so its wider significance is best judged by specialists.",
-    "background": "- Billiard map: a discrete-time description recording where and at what angle a particle leaves each bounce off a wall or obstacle.\n- Sinai billiard: a billiard with convex scatterers (obstacles) in a periodic or bounded domain, whose dynamics are chaotic.\n- Finite horizon: free flight between collisions is bounded, so no infinite corridors let the particle escape without bouncing.\n- Lorentz gas: a model of a particle moving among fixed scatterers, used to study diffusion in physics.\n- Exponential mixing: correlations between states at different times decay exponentially fast.\n- Central limit theorem (CLT): the statistical fact that normalized sums of weakly dependent quantities approach a Gaussian distribution.\n- Standard pairs: a technical tool describing families of nearby trajectories, used to track how they spread out.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "We show that the billiard map of Sinai billiards with finite horizon and spherical scatterers in 3D is exponentially mixing.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "We show that the billiard map of Sinai billiards with finite horizon and spherical scatterers in 3D is exponentially mixing. This allows us to establish a CLT for the Lorentz gas with finite horizon. Our methods are based on a one-step expansion for a new boundary functional which takes into account the anisotropy of standard pairs and do not require any assumption on the complexity.",
    "source": "arxiv"
@@ -36,12 +36,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper proves Ivrii's conjecture for 3-periodic trajectories of outer (symplectic) billiards in any even dimension, and shows that each boundary point lies on at most one such 3-periodic trajectory, using a purely geometric argument that also gives a new proof in the planar case.",
-    "plain": "This paper studies a mathematical \"game\" where a point moves around a closed convex shape by repeatedly reflecting over boundary points, a bit like a billiard ball but bouncing outward rather than inward. It concerns a conjecture (proposed by Ivrii) about which closed paths of exactly three steps can exist, in spaces of any even number of dimensions. The authors prove the conjecture for these three-step paths and show that every point on the boundary belongs to at most one such path, using only geometric reasoning.",
-    "why": "The result settles a specific case of a known conjecture and also gives a new, purely geometric proof in the familiar two-dimensional setting. The text does not say how it connects to wider applications, so its broader significance is unclear from this abstract alone.",
-    "background": "- Billiards: a dynamical system where a point moves in a convex region and changes direction at the boundary; outer billiards instead reflect the point across boundary points from outside the shape.\n- Periodic trajectory: a path that closes up after a fixed number of steps; here, 3-periodic means it returns after three reflections.\n- Symplectic structure: a geometric structure from classical mechanics that outer billiards preserve; in this setting it sets the even-dimensional context.\n- Ivrii's conjecture: a conjecture about how many periodic trajectories an outer billiard can have, in the sense that periodic orbits cover a sizable part of the boundary.\n- Planar case: the ordinary two-dimensional version of the problem, which the paper treats as a special case.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "We give a proof for 3-periodic Ivrii's conjecture for outer (symplectic) billiards in any even dimension.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "We give a proof for 3-periodic Ivrii's conjecture for outer (symplectic) billiards in any even dimension. Moreover, we prove an even stronger statement that any boundary point belongs at most to one 3-periodic trajectory. The proof is purely geometric, and it is also a new proof for the planar case.",
    "source": "arxiv"

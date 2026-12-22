@@ -20,12 +20,12 @@
    "primary_category": "cs.AI",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The paper trains Qwen3 4B and 8B provers to predict Lean goal states and error messages alongside proof steps, using supervised fine-tuning then GRPO, and reports gains over a standard prover on miniF2F and ProofNet.",
-    "plain": "Computer-checked math proofs in the Lean language are usually written by AI models in one go, and Lean only reports whether the whole thing works at the end. This paper trains a model to also predict what Lean will show at each step, including the error messages it expects, so the model can notice and fix mistakes within the same attempt. The authors report that this approach beats a standard prover on two benchmarks of formal math problems.",
-    "why": "It addresses a concrete weakness of writing whole proofs without feedback, and it reports that the model can flag many of its own failed proofs before Lean checks them. Its wider significance is unclear from the text, which reports benchmark results on two datasets only.",
-    "background": "- Lean is a programming language and proof assistant that checks whether a mathematical proof is valid.\n- A \"prover\" here is a language model that writes Lean proofs of theorems.\n- miniF2F and ProofNet are benchmark collections of formal math problems used to compare provers.\n- pass@32 means the share of problems solved when the model gets 32 attempts.\n- Supervised fine-tuning means training on example correct outputs; GRPO is a reinforcement learning method that rewards better attempts.\n- \"Open-loop\" means generating an answer without checking intermediate feedback along the way.\n- Distilled reasoning means training a smaller model on informal reasoning produced by a larger model.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "Most recent neural provers write a whole formal proof before Lean checks it, so they run open-loop: without intermediate observations, a wrong assumption about the proof state can derail the attempt.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "Most recent neural provers write a whole formal proof before Lean checks it, so they run open-loop: without intermediate observations, a wrong assumption about the proof state can derail the attempt. Many also use informal reasoning distilled from larger, more expensive models before writing Lean proofs. We propose to train a \\emph{Lean world model}, where the prover predicts Lean's goal states and error messages alongside its proof steps, learning explicit \\emph{Lean-level reasoning} from Lean's feedback rather than from a large LLM teacher. Because it predicts errors, it can repair a proof within the same response, using the failed attempt and its predicted diagnosis. We train 4B and 8B Qwen3 models by supervised fine-tuning on feedback-annotated proofs followed by reinforcement learning (GRPO), and compare them with a standard prover trained through the same stages on targets without Lean annotations. After GRPO, the 8B world-model prover reaches $75.54\\%$ mean pass@32 on miniF2F and $16.35\\%$ on ProofNet, against $70.36\\%$ and $13.93\\%$ for the standard prover. Without informal reasoning, the world-model prover nearly matches the standard prover with distilled reasoning on miniF2F and leads it on ProofNet. As a bonus, the world-model prover can spot many of its own mistakes before Lean checks its proofs. It flags $70.6\\%$ of attempts that Lean rejects on miniF2F ($98.5\\%$ precision) and $58.7\\%$ on ProofNet ($100\\%$ precision). We release the data and models on Hugging Face and the code on GitHub.",
    "source": "arxiv"
@@ -42,12 +42,12 @@
    "primary_category": "cs.LO",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "AssertALL is an LLM-agent flow that writes a Lean specification, a design-faithful model and a proof, then generates per-clock SystemVerilog assertions that a commercial model checker proves on the RTL, with a machine-checked bridge theorem linking them into one block-level completeness guarantee.",
-    "plain": "Chip designers check their hardware with small rules called assertions, and they have never had a clean way to prove that a set of rules is complete. This paper describes a workflow where an AI agent writes a formal specification and a model of a hardware block in the Lean proof assistant, and the rules are generated from that proved model and then checked against the actual chip design. The authors applied it to a 14-module data-routing block in a production tensor engine and compared it with a mature hand-written rule set.",
-    "why": "Assertion sets for chips are large and mostly judged indirectly, so a method that turns \"are they complete?\" into a checked result could matter for hardware sign-off. The reported comparison is on one block from one production design, so its wider reach is unclear from this text alone.",
-    "background": "- Hardware description language (RTL): code that defines a chip's logic, clock cycle by clock cycle.\n- SystemVerilog Assertions (SVA): timed rules that a chip's signals must satisfy.\n- Model checking: automatically testing whether a rule holds in every reachable state of a design.\n- Theorem proving (Lean): software that checks mathematical proofs mechanically.\n- Formal coverage and mutation testing: ways to measure how much of a design's behaviour, or how many deliberately injected bugs, a rule set catches.\n- Sign-off: the final check before a chip design is released.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "LLMs now write SystemVerilog Assertions (SVAs) quickly and in large numbers, which makes an old sign-off question harder: are the assertions complete?",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "LLMs now write SystemVerilog Assertions (SVAs) quickly and in large numbers, which makes an old sign-off question harder: are the assertions complete? Teams answer it only indirectly, with formal coverage, mutation scores and bug hunts. We present AssertALL, a flow in which an LLM agent does the heavy work and a theorem prover keeps it honest, so that completeness is proved rather than argued. The agent writes, in Lean, a functional specification of the block, a design-faithful model that follows the RTL, and a proof that the model meets the specification. A design-independent generator turns the proved model into per-clock SVAs, which a commercial model checker proves on the RTL. A machine-checked bridge theorem states that if every generated SVA holds, the RTL's port behaviour is allowed by the specification, so the many small model-checking results compose into one block-level guarantee. We applied the flow to a 14-module data-routing block of a production tensor engine, using Claude Code with Claude Opus 5.5; one engineer reviewed only the specification and the signal map. Measured with standard sign-off metrics against the block's mature hand-written suite (482 assertions), the generated suite (182 assertions) puts 65% of the functional registers into its formal core (hand-written: 53%). It detects 92% of functional mutation faults (89%). It catches every historical RTL bug in our experiments except one. The work also uncovered new specification, testbench and RTL issues.",
    "source": "arxiv"

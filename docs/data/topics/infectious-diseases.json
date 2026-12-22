@@ -3,30 +3,6 @@
  "updated": "2026-12-22",
  "papers": [
   {
-   "uid": "medrxiv:10.64898/2026.12.21.26371099",
-   "title": "Access to safe water or sanitation and gut colonisation with extended-spectrum cephalosporin-resistant Enterobacterales: a global ecological analysis",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371099v1",
-   "authors": [
-    "Ingelbeen, B.",
-    "de Korne-Elenbaas, J.",
-    "Kreppel, K.",
-    "Riems, B."
-   ],
-   "label": "medRxiv doi:10.64898/2026.12.21.26371099 v1",
-   "primary_category": "infectious diseases",
-   "date": "2026-12-22",
-   "summary": {
-    "one_liner": "A global ecological study linking 125 surveys of gut carriage of third-generation cephalosporin-resistant Enterobacterales (3GCR-E) in healthy people (2000s to 2023, 62 countries) to national drinking water and sanitation service levels, using Bayesian mixed models.",
-    "plain": "Bacteria that resist a common family of antibiotics can live harmlessly in people's guts, and carrying them can later lead to infection. This study asked whether access to safe water and toilets across countries is linked to how often healthy people carry these resistant bacteria. It found that moving populations to safely managed services was associated with less carriage, while smaller improvements at lower service levels were not clearly linked.",
-    "why": "Resistant gut bacteria spread through communities, so the finding that safely managed water and sanitation may be linked to lower carriage suggests a possible non-antibiotic lever for containing antimicrobial resistance. Because the design is ecological (comparing countries and periods, not individuals), it shows association rather than cause, and the text itself notes limits such as imputed water data and sparse data from Southern Asia.",
-    "background": "- Enterobacterales: a large group of gram-negative bacteria that includes E. coli and Klebsiella; many live in the gut.\n- Third-generation cephalosporins: a class of antibiotics; resistance to them is a key concern in antimicrobial resistance (AMR).\n- Colonisation: harbouring bacteria in the gut without being sick; it can precede infection.\n- WHO/UNICEF Joint Monitoring Programme: the official tracker of water and sanitation access; \"safely managed\" is the top tier and the benchmark in Sustainable Development Goal 6.\n- Ecological study: uses group-level data (countries, years), so it cannot prove individual-level cause.\n- Bayesian mixed model: a statistical method that estimates effects while accounting for differences between countries and regions; odds ratios below 1 indicate lower odds of carriage, and credible intervals that span 1 indicate uncertainty.",
-    "difficulty": "research-level",
-    "ai": true
-   },
-   "abstract": "Background Gut colonisation with third-generation cephalosporin-resistant Enterobacterales (3GCR-E) may precede infection and reflects community transmission of antimicrobial resistance (AMR). Inadequate water and sanitation have been associated with AMR, but the service level needed to limit transmission is unknown. We investigated which drinking water and sanitation service levels are associated with lower 3GCR-E colonisation, to inform AMR control interventions. Methods and findings We linked 125 observations of 3GCR-E colonisation in healthy populations (67,843 participants; 62 countries; 1999-2023) by country, year and setting to WHO/UNICEF Joint Monitoring Programme coverage of five drinking water and sanitation service levels (from surface water or open defecation to safely managed), and to national antibiotic consumption. Bayesian beta-binomial mixed models, adjusted for study year, setting and antibiotic consumption, with random intercepts for country and subregion, estimated adjusted odds ratios (aOR) with 95% credible intervals (CrI) for the population-weighted mean service level and each adjacent-level transition. Median 3GCR-E prevalence rose from 6.7% (interquartile range 2.5-12.1) before 2010 to 22.0% (7.3-50.0) in the 2010s and 34.4% (17.1-43.3) in 2020-2023. Overall, higher population-weighted mean service levels were weakly associated with colonisation (sanitation aOR 0.82 [95%CrI 0.56-1.25], drinking water 0.90 [0.54-1.51]), but shifting 10% of a population from basic to safely managed services was associated with lower colonisation (sanitation 0.79 [0.70-0.90], drinking water 0.86 [0.74-0.99]), or 5.5 and 3.6 percentage-points lower prevalence at a 40% baseline. Transitions between lower service levels, and antibiotic consumption, were not clearly associated. Limitations include the ecological design, imputed safely managed water coverage for some observations, and limited data from Southern Asia. Conclusions Safely managed sanitation and drinking water, but not improvements between lower service levels, were associated with lower community 3GCR-E carriage. These findings support prioritising safely managed services, the Sustainable Development Goal 6 benchmark, within AMR containment strategies.",
-   "source": "medrxiv"
-  },
-  {
    "uid": "medrxiv:10.64898/2026.12.19.26371026",
    "title": "Differential boosting of antibody responses to JN.1 lineage and BA.3.2 SARS-CoV-2 variants after immunization with the updated 2025-2026 COVID-19 vaccine",
    "url": "https://www.medrxiv.org/content/10.64898/2026.12.19.26371026v1",
@@ -59,14 +35,38 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Paired pre- and post-vaccination sera from 65 adults given the 2025-2026 COVID-19 vaccine were tested against eight SARS-CoV-2 variants in a lentiviral pseudotype neutralization assay and a live-virus microneutralization assay, with cartography and hierarchical correlation used to compare the two assays.",
-    "plain": "The study asks whether the updated 2025-2026 COVID-19 vaccine still produces antibodies that block the newest coronavirus variants, especially BA.3.2, which is genetically far from the dominant JN.1 family. Researchers took blood before and after vaccination from 65 adults and measured how well it neutralized eight variants, using two different lab tests. Vaccination raised antibody levels against every variant, but the rise was smallest for the original strain and the gap to BA.3.2 remained.",
-    "why": "Vaccine updates are chosen based on which variants are circulating, so data on how well a new formula covers distant variants like BA.3.2 informs whether future updates need to change. The finding that the two lab assays mostly agree also matters for comparing results across studies, though the text reports this only at the level of the abstract.",
-    "background": "- SARS-CoV-2 is the virus behind COVID-19; it keeps mutating, producing \"variants\" with different names (JN.1, XFG, BA.3.2, etc.).\n- Neutralizing antibodies are immune proteins that block a virus from infecting cells; a \"titer\" is how far a blood sample can be diluted and still block the virus.\n- \"Fold-rise\" compares antibody levels after vaccination with levels before it.\n- Pseudotype assay: a harmless virus shell carrying the variant's spike protein, used as a safer stand-in for the real virus.\n- Microneutralization assay: tests blocking using live virus over several rounds of infection.\n- Antigenic cartography: a map that places variants by how different their immune recognition is.\n- Immunobridging: inferring protection from antibody levels rather than from clinical trials.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "As severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) continues to evolve, it remains unclear how well updated vaccines protect against the newest circulating variants, particularly antigenically divergent ones like BA.3.2 that fall outside the currently dominant JN.1 lineage.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "As severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) continues to evolve, it remains unclear how well updated vaccines protect against the newest circulating variants, particularly antigenically divergent ones like BA.3.2 that fall outside the currently dominant JN.1 lineage. Continued antigenic evolution within the JN.1 lineage, together with the divergent saltation variant BA.3.2, challenges the breadth of vaccine-elicited neutralizing immunity. Pseudotype and authentic-virus assays are both used to benchmark this immunity, but differ in sensitivity and dynamic range, complicating cross-study comparison. Paired pre- and post-vaccination sera from 65 adults who received the updated 2025-2026 coronavirus disease 2019 (COVID-19) vaccines were tested against eight SARS-CoV-2 variants (ancestral B.1, XBB.1.5, JN.1, LP.8.1, NB.1.8.1, XFG.1.1, XFG, BA.3.2) using lentiviral pseudotype neutralization and multicycle live-virus microneutralization assays. Antigenic relationships were summarized by cartography and inter-assay agreement by hierarchical correlation analysis. Vaccination boosted neutralizing titers against every variant in both assays. Fold-rises were smallest for ancestral B.1 (1.3-fold) and largest for antigenically distant JN.1 descendants (up to 8.6-fold for XFG). Absolute post-vaccination titers remained lowest against NB.1.8.1 and BA.3.2, which showed the most modest fold-increase (2.5-fold), consistent with reported antigenic distance. The updated vaccines broadened neutralizing responses across JN.1 lineage variants but a gap to BA.3.2 persisted. The data with pseudotype and authentic-virus assays correlated well in most cases supporting use of either test platform for population-level immunobridging.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.21.26371099",
+   "title": "Access to safe water or sanitation and gut colonisation with extended-spectrum cephalosporin-resistant Enterobacterales: a global ecological analysis",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371099v1",
+   "authors": [
+    "Ingelbeen, B.",
+    "de Korne-Elenbaas, J.",
+    "Kreppel, K.",
+    "Riems, B."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.21.26371099 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-22",
+   "summary": {
+    "one_liner": "Background Gut colonisation with third-generation cephalosporin-resistant Enterobacterales (3GCR-E) may precede infection and reflects community transmission of antimicrobial resistance (AMR).",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background Gut colonisation with third-generation cephalosporin-resistant Enterobacterales (3GCR-E) may precede infection and reflects community transmission of antimicrobial resistance (AMR). Inadequate water and sanitation have been associated with AMR, but the service level needed to limit transmission is unknown. We investigated which drinking water and sanitation service levels are associated with lower 3GCR-E colonisation, to inform AMR control interventions. Methods and findings We linked 125 observations of 3GCR-E colonisation in healthy populations (67,843 participants; 62 countries; 1999-2023) by country, year and setting to WHO/UNICEF Joint Monitoring Programme coverage of five drinking water and sanitation service levels (from surface water or open defecation to safely managed), and to national antibiotic consumption. Bayesian beta-binomial mixed models, adjusted for study year, setting and antibiotic consumption, with random intercepts for country and subregion, estimated adjusted odds ratios (aOR) with 95% credible intervals (CrI) for the population-weighted mean service level and each adjacent-level transition. Median 3GCR-E prevalence rose from 6.7% (interquartile range 2.5-12.1) before 2010 to 22.0% (7.3-50.0) in the 2010s and 34.4% (17.1-43.3) in 2020-2023. Overall, higher population-weighted mean service levels were weakly associated with colonisation (sanitation aOR 0.82 [95%CrI 0.56-1.25], drinking water 0.90 [0.54-1.51]), but shifting 10% of a population from basic to safely managed services was associated with lower colonisation (sanitation 0.79 [0.70-0.90], drinking water 0.86 [0.74-0.99]), or 5.5 and 3.6 percentage-points lower prevalence at a 40% baseline. Transitions between lower service levels, and antibiotic consumption, were not clearly associated. Limitations include the ecological design, imputed safely managed water coverage for some observations, and limited data from Southern Asia. Conclusions Safely managed sanitation and drinking water, but not improvements between lower service levels, were associated with lower community 3GCR-E carriage. These findings support prioritising safely managed services, the Sustainable Development Goal 6 benchmark, within AMR containment strategies.",
    "source": "medrxiv"
   },
   {

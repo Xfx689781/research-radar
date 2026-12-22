@@ -21,12 +21,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "RADEO is a 98-million-parameter self-supervised foundation model pretrained on about 60 million 2D medical images across 14 imaging categories, using a shared backbone with a modality-aware conditioning pathway, and evaluated on 46 downstream tasks.",
-    "plain": "Hospitals produce many kinds of medical pictures, such as X-rays, scans and microscope images, and each kind usually needs its own specialised software. This paper describes one general-purpose model trained on about 60 million such images without human labels, so it learns useful picture features on its own. The authors report that it performed consistently across 46 test tasks and had the best average ranking against other vision and vision-language models they compared with.",
-    "why": "A single model that works across many imaging types could reduce the need to build separate tools for each one, which matters for medical AI development. The text reports only average rankings on the authors' chosen benchmarks, so how well it would hold up in real clinical use is not shown here.",
-    "background": "- Foundation model: a large model trained on broad data once, then reused for many specific tasks.\n- Self-supervised learning: training without human-written labels, e.g. by having the model predict hidden parts of its input.\n- Modality: a type of imaging method (for example X-ray, MRI, CT, ultrasound, or microscopy).\n- Downstream tasks: specific applied tests, such as classifying or segmenting images, used to judge what a model has learned.\n- Backbone: the shared core network that processes the input.\n- Vision-language model: a model that handles both images and text.\n- Average rank: a summary that orders models by how well they do across many tests, rather than by raw score.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "We introduce RADEO, a unified self-supervised foundation model designed to learn generalizable representations across diverse medical imaging modalities.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "We introduce RADEO, a unified self-supervised foundation model designed to learn generalizable representations across diverse medical imaging modalities. RADEO is pretrained on a curated dataset of about 60 million 2D medical images spanning 14 imaging categories organized into 10 broad imaging families, without using any form of external supervision. To advance toward general-purpose medical imaging intelligence, we develop a unified architecture with two key components: (1) a shared network backbone that learns representations across all imaging modalities, and (2) a modality-aware conditioning pathway that accommodates heterogeneity. We comprehensively evaluate RADEO across 46 downstream tasks using 20 public datasets and 3 private datasets for external evaluation. With only 98 million total parameters, RADEO achieves strong and consistent performance across diverse tasks, attaining the best average rank among competing vision-only and vision-language foundation models. These results demonstrate the potential of unified self-supervised learning to develop generalizable foundation models across heterogeneous medical imaging modalities.",
    "source": "arxiv"
@@ -45,12 +45,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "FBPFT-VI is a one-shot federated learning method for medical image classification that freezes a pretrained encoder, sends only variational posterior parameters over class-conditional feature statistics from each client, and trains a cosine classifier head on server-sampled synthetic features.",
-    "plain": "Hospitals often want to train a shared image classifier without sending patient scans to one place. This paper proposes a way to do this in a single communication round: each hospital turns its scans into features with a fixed model, summarizes them with a probability description, and sends only that summary. The paper reports that across several medical imaging benchmarks, including IID and heterogeneous data splits, this improves the trade-off between communication cost and accuracy.",
-    "why": "Reducing how many times hospitals must exchange data with a central server, and avoiding sharing raw images, matters for privacy-sensitive settings. The text is a short abstract, so it does not show how large the gains are or how the method compares with stronger baselines; those details would need the full paper.",
-    "background": "- Federated learning: many sites train a shared model without pooling their raw data.\n- One-shot: each site communicates just once with the server, rather than over many rounds.\n- Feature extraction: a pretrained neural network turns images into numerical summaries; here that network is frozen (not retrained).\n- Variational inference: a method for approximating a complicated probability distribution with a simpler one that has adjustable parameters.\n- Class-conditional statistics: per-category summaries (e.g., average and spread of features for each diagnosis label).\n- Cosine classifier: a final decision layer that compares feature directions by angle rather than raw magnitude.\n- IID vs. heterogeneous: whether each site's data look like a random sample of the whole or differ in distribution.",
-    "difficulty": "research-level",
-    "ai": true
+    "one_liner": "This study introduces a one-shot federated technique for medical imaging called FBPFT-VI, a Variational Inference parametric feature-transfer approach.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
    },
    "abstract": "This study introduces a one-shot federated technique for medical imaging called FBPFT-VI, a Variational Inference parametric feature-transfer approach. Each client freezes an Attention-MobileNetV2 encoder to extract features, then fits a variational posterior over its class-conditional feature statistics and transmits only the posterior parameters. The server samples synthetic features from these posteriors and trains a cosine classifier head, using Variational Inference to combine client contributions in a single aggregation round. Across multiple medical imaging benchmarks under IID and heterogeneous settings, FBPFT-VI improves the communication-accuracy trade-off.",
    "source": "arxiv"
