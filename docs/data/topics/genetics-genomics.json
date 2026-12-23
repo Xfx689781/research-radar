@@ -3,60 +3,48 @@
  "updated": "2026-12-23",
  "papers": [
   {
-   "uid": "biorxiv:10.64898/2026.12.16.774480",
-   "title": "The bovine blood epigenome provides complementary information to the genome for predicting complex traits",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774480v1",
+   "uid": "biorxiv:10.64898/2026.12.19.775431",
+   "title": "When does PCA accurately represent population structure?",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775431v1",
    "authors": [
-    "Sanchez, M.-P.",
-    "Besnard, F.",
-    "Costes, V.",
-    "Fouere, C.",
-    "Castro Dias Cuyabano, B.",
-    "Patry, C.",
-    "Le Danvic, C.",
-    "Costa Monteiro Moreira, G.",
-    "Asset, A.",
-    "Boussaha, M.",
-    "Foucras, G.",
-    "Fritz, S.",
-    "Kiefer, H.",
-    "Boichard, D."
+    "Selim, A.",
+    "Novembre, J."
    ],
-   "label": "bioRxiv doi:10.64898/2026.12.16.774480 v1",
+   "label": "bioRxiv doi:10.64898/2026.12.19.775431 v1",
    "primary_category": "genetics",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Background DNA methylation is an important layer of biological regulation that may contribute to phenotypic variation beyond genetic differences.",
+    "one_liner": "Principal component analysis is routinely used to visualize population structure and to correct for it in genome-wide association studies, but the observed principal components are only estimates of the true axes of variation.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Background DNA methylation is an important layer of biological regulation that may contribute to phenotypic variation beyond genetic differences. However, its contribution to complex traits and potential value as a complementary source of information for prediction remain poorly characterized in livestock. This study investigated the contribution of blood DNA methylation in explaining phenotypic variability and in predicting economically important traits in Holstein dairy cattle, and its added value beyond genomic information. Results Blood DNA methylation was measured with the RUMIGEN EpiChip for 4,484 Holstein cows, all genotyped and phenotyped for 35 traits related to milk production, fertility, udder health, type traits, and functional longevity. Bayesian RKHS models were used to partition phenotypic variance and evaluate prediction accuracy using genomic and methylation similarity matrices. A Bayesian variable selection model was further used to identify individual genomic and methylation markers with high posterior inclusion probabilities. When genomic and methylation information were jointly modelled, methylation profiles accounted on average for 10.1% of phenotypic variance (5.8% to 16.1% across traits), with its contribution generally higher for milk yields, fertility, and type traits. The proportion of phenotypic variance associated with methylation was substantially higher when this component was modelled alone, than with the full model for all traits, suggesting that part of the information captured by methylation profiles was shared with genomic information. The extent of this overlap was highly trait-dependent. Adding methylation information improved prediction accuracy for 19 of the 35 traits, with the largest improvements observed for several type traits and cow non-return rate. The number of informative methylation markers was not consistently associated with the additional percentage of variance provided by methylation. Several genomic regions contained both associated genetic and methylation markers and overlapped previously reported QTL for production and fertility traits. Conclusions Blood DNA methylation captures a measurable and trait-dependent component of phenotypic variation in dairy cattle. Although part of this information overlaps with genomic variation, methylation profiles can provide additional predictive information for specific traits. Further studies are needed to determine whether stable and heritable methylation features can improve the prediction of genetic merit and ultimately contribute to genomic selection.",
+   "abstract": "Principal component analysis is routinely used to visualize population structure and to correct for it in genome-wide association studies, but the observed principal components are only estimates of the true axes of variation. Results from random matrix theory establish that an axis of variation is detected only when the strength of structure exceeds a threshold set by the numbers of samples and markers, but detecting the presence of an axis does not imply that the observed principal component accurately reflects that axis. Here, we combine a coalescent-based description of the genetic relatedness matrix with recent developments from random matrix theory to describe when principal components accurately align with the true axes of variation for arbitrary demographic histories and sampling schemes. For example, for two recently diverged populations, a high degree of alignment (cosine similarity {rho} = 0.9) requires at least five times as many samples or independent markers as baseline detection does, and uneven sampling raises this requirement substantially. %Among closely related populations within a larger diverse sample, differences in diversity also affect the alignment. We additionally derive the conditions under which principal components reveal spatial structure, expressed in terms of the migration rate in one- and two-dimensional stepping-stone models. We test all our theoretical predictions against coalescent simulations and find close agreement in most cases. These results provide practical guidance on the numbers of samples and markers needed for principal components to reliably recover the true axes of variation for given hypothesized population histories.",
    "source": "biorxiv"
   },
   {
-   "uid": "biorxiv:10.64898/2026.12.15.774189",
-   "title": "Transcriptomic and genomic evidence is consistent with a putative S-RNase-based gametophytic self-incompatibility system in Spondias tuberosa",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774189v1",
+   "uid": "biorxiv:10.64898/2026.12.21.775857",
+   "title": "The Regulatory and Structural Architecture of Mendelian Disease Genes",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775857v1",
    "authors": [
-    "Silva, D. K.",
-    "Marques, A.",
-    "Almeida, C."
+    "Hadar, N.",
+    "Dahary, D.",
+    "Pilpel, Y."
    ],
-   "label": "bioRxiv doi:10.64898/2026.12.15.774189 v1",
-   "primary_category": "genomics",
+   "label": "bioRxiv doi:10.64898/2026.12.21.775857 v1",
+   "primary_category": "genetics",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Self-incompatibility (SI) is an important reproductive mechanism that promotes outcrossing in flowering plants, but its molecular basis remains poorly characterized in many tropical species.",
+    "one_liner": "Clinical genetics classifies genes as dominant or recessive by pedigree, yet the biological basis remains unclear.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Self-incompatibility (SI) is an important reproductive mechanism that promotes outcrossing in flowering plants, but its molecular basis remains poorly characterized in many tropical species. Spondias tuberosa, a native species of the Brazilian Caatinga, exhibits reproductive evidence consistent with self-incompatibility, although the genetic and molecular mechanisms underlying pollen rejection remain unknown. Here, we investigated the transcriptional landscape of S. tuberosa pollen to identify molecular components potentially associated with gametophytic self-incompatibility (GSI). Single-nucleus RNA sequencing was performed using 10x Genomics technology, and 11,551 pollen nuclei were retained after quality control. Unsupervised clustering identified 14 transcriptional clusters, which were described using the functions of their top marker genes. Trajectory inference (Monocle3) did not establish a developmental order of the clusters. The discrete cluster 12 (180 nuclei; 1.6%) showed enriched expression of candidate genes selected a priori, namely pollen-expressed F-box/SLF-related genes and components of the SCF ubiquitin-ligase complex, including SKP1, CUL1, and RBX1. Genomic analysis further identified a putative S-locus on chromosome 3 containing a putative S-RNase gene flanked by ten F-box-related genes, including SLF8 and SLF9. A phylogeny of RNase T2 proteins placed the S-RNase candidate in a major clade that also contains known S-RNases, although the deep nodes had low support. Together, these transcriptomic and genomic patterns are consistent with an S-RNase-mediated GSI system in S. tuberosa, providing molecular evidence for candidate components of the male SI response and a framework for further functional validation.",
+   "abstract": "Clinical genetics classifies genes as dominant or recessive by pedigree, yet the biological basis remains unclear. Analyzing 128,564 pathogenic variants across 4,078 human autosomal genes, we establish inheritance mode as a bimodal property preserved across mammals, separating two distinct classes. Dominant genes are dosage-sensitive, strongly conserved, phylogenetically younger, and tightly regulated, encoding less compact regulatory and signaling proteins; recessive genes are dosage-tolerant, older, and less regulated, encoding compact, enzyme-enriched proteins prone to mutational destabilization. Protein architecture divides dominant genes into disordered \"dominant loose\" transcription factors and folded \"dominant compact\" proteins, which bifurcate into truncation-skewed, tumor-suppressor-enriched genes and missense-skewed, oncogene-enriched genes acting via gain-of-function, dominant-negative, or proteotoxic mechanisms. A classifier trained on biological features predicts inheritance mode (AUC=0.93) and uncovers 103 clinically dominant genes with recessive architectures, predominantly late-onset tumor suppressors and post-mitotic cardiac or neuromuscular disorders requiring genetic or environmental second hits. Grounding Mendelian inheritance in gene regulation and protein architecture reveals when clinical dominance masks recessive molecular mechanisms, informing variant interpretation and experimental modeling.",
    "source": "biorxiv"
   },
   {

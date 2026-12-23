@@ -472,11 +472,22 @@ Non-invasively recovering the sources of cardiac arrhythmias, such as premature 
 ### [Inside Anthropic, AI agents run the show and humans try to catch up](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)
 *Tim Fernholz* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.17
 
-- **In one sentence**: Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab. (first sentence of the abstract; AI summaries are off)
+- **In one sentence**: Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab. (first sentence of the abstract; AI summaries are off)
 
 <details><summary>Original abstract</summary>
 
-Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.
+Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.
+
+</details>
+
+### [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)
+*Amanda Silberling* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.08
+
+- **In one sentence**: "Models are now smarter than people in some important ways," Altman wrote in a post on X. (first sentence of the abstract; AI summaries are off)
+
+<details><summary>Original abstract</summary>
+
+"Models are now smarter than people in some important ways," Altman wrote in a post on X.
 
 </details>
 
@@ -510,17 +521,6 @@ Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability rese
 <details><summary>Original abstract</summary>
 
 Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.
-
-</details>
-
-### [Earendil releases Pi Roam, an open source agentic operating system](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/)
-*Tim Fernholz* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.06
-
-- **In one sentence**: Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system. (first sentence of the abstract; AI summaries are off)
-
-<details><summary>Original abstract</summary>
-
-Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.
 
 </details>
 
@@ -1415,14 +1415,14 @@ Ovarian cancer is the fifth-deadliest cancer in women in the US with 1 in 6 pati
 
 </details>
 
-### [Efficient exact stochastic simulation of large biochemical networks and rule-based models on CPUs and GPUs](https://www.biorxiv.org/content/10.64898/2026.12.15.772956v1)
-*Danko, R. P.; Kutuva, A. R.; Faeder, J. R.* · `systems biology` · bioRxiv doi:10.64898/2026.12.15.772956 v1 · relevance 0.08
+### [Structure-Informed Scoring Bridges the Generation-Selection Gap in Antibody-Antigen Structure Prediction](https://www.biorxiv.org/content/10.64898/2026.12.21.775951v1)
+*Kim, Y.; Ku, B.; Kim, S. et al.* · `bioinformatics` · bioRxiv doi:10.64898/2026.12.21.775951 v1 · relevance 0.09
 
-- **In one sentence**: Gillespie's stochastic simulation algorithm (SSA) models cell signalling at low copy numbers, where molecular noise matters. (first sentence of the abstract; AI summaries are off)
+- **In one sentence**: Protein co-folding models often sample accurate antibody-antigen complex structures, yet their confidence scores fail to reliably identify them, exposing a gap between structure generation and candidate selection. (first sentence of the abstract; AI summaries are off)
 
 <details><summary>Original abstract</summary>
 
-Gillespie's stochastic simulation algorithm (SSA) models cell signalling at low copy numbers, where molecular noise matters. Fitting single-cell data and sampling rare events require large trajectory ensembles whose cost grows with network size. Combinatorial complex formation in rule-based models often generates tens of thousands of reactions or networks too large to enumerate. Network-based simulators keep per-trajectory states growing with network size, limiting graphics processing unit (GPU) concurrency, whereas network-free simulators perform graph operations at every event. We present ezgillespz, an engine that accelerates exact network-based and network-free simulation through three core elements. First, a compact state stores partial propensities only for present species, so memory and work follow present species. Second, 64-bit fixed-point arithmetic exceeds double-precision choice accuracy at consumer-GPU speed without hardware double precision, running natively on NVIDIA CUDA and Apple Metal GPUs while reproducing CPU trajectories identically across platforms. Third, for rule-based models, including ungeneratable networks, a rule-level kernel computes rates over species counts and fills a shared dictionary on the fly, restricting graph operations to unseen species and reactant pairs. Past the gel point of aggregating systems, a graph store tracks molecules and bonds directly. Across BioNetGen and Systems Biology Markup Language (SBML) networks, CPU throughput stays nearly flat with network size, outpacing pSSAlib, bngsim, COPASI, libRoadRunner and JumpProcesses over tenfold on the largest networks. GPUs multiply that throughput 2 to 5 times on Apple Silicon and 3 to 71 times on NVIDIA GPUs, exceeding 10 billion events per second on both platforms. On network-free BioNetGen and Kappa benchmarks, the rule-level kernel beats NFsim, KaSim and RuleMonkey by geometric means of 36 to 224 times on CPU and 237 to 1,015 times on GPU. In aggregating systems, the graph store outperforms NFsim on CPU and by 7 to 48 times on GPU. Large exact ensembles thus become practical for large networks and combinatorially complex models.
+Protein co-folding models often sample accurate antibody-antigen complex structures, yet their confidence scores fail to reliably identify them, exposing a gap between structure generation and candidate selection. In particular, original confidence is more sensitive to variation across seeds than to structural differences among diffusion samples within a seed. Extending prior work on structure-informed rescoring, we introduce ReCon, which reconstructs a candidate-specific representation from each full-complex structure while preserving its interchain geometry for confidence evaluation. By scoring candidates with separately reconstructed representations, ReCon improves overall ranking and exhibits stronger discrimination among samples generated within the same seed. Uncertainty in the original pair representations further identifies targets likely to benefit from rescoring, enabling selective application at reduced computational cost. Together, these results establish full-complex, candidate-conditioned representation reconstruction as a practical, uncertainty-guided approach to improving antibody-antigen structure selection.
 
 </details>
 
@@ -1452,25 +1452,25 @@ Dynamics of activity across the cerebral cortex at the mesoscopic scale, which r
 
 ## Genetics and genomics
 
-### [The bovine blood epigenome provides complementary information to the genome for predicting complex traits](https://www.biorxiv.org/content/10.64898/2026.12.16.774480v1)
-*Sanchez, M.-P.; Besnard, F.; Costes, V. et al.* · `genetics` · bioRxiv doi:10.64898/2026.12.16.774480 v1 · relevance 0.07
+### [When does PCA accurately represent population structure?](https://www.biorxiv.org/content/10.64898/2026.12.19.775431v1)
+*Selim, A.; Novembre, J.* · `genetics` · bioRxiv doi:10.64898/2026.12.19.775431 v1 · relevance 0.10
 
-- **In one sentence**: Background DNA methylation is an important layer of biological regulation that may contribute to phenotypic variation beyond genetic differences. (first sentence of the abstract; AI summaries are off)
+- **In one sentence**: Principal component analysis is routinely used to visualize population structure and to correct for it in genome-wide association studies, but the observed principal components are only estimates of the true axes of variation. (first sentence of the abstract; AI summaries are off)
 
 <details><summary>Original abstract</summary>
 
-Background DNA methylation is an important layer of biological regulation that may contribute to phenotypic variation beyond genetic differences. However, its contribution to complex traits and potential value as a complementary source of information for prediction remain poorly characterized in livestock. This study investigated the contribution of blood DNA methylation in explaining phenotypic variability and in predicting economically important traits in Holstein dairy cattle, and its added value beyond genomic information. Results Blood DNA methylation was measured with the RUMIGEN EpiChip for 4,484 Holstein cows, all genotyped and phenotyped for 35 traits related to milk production, fertility, udder health, type traits, and functional longevity. Bayesian RKHS models were used to partition phenotypic variance and evaluate prediction accuracy using genomic and methylation similarity matrices. A Bayesian variable selection model was further used to identify individual genomic and methylation markers with high posterior inclusion probabilities. When genomic and methylation information were jointly modelled, methylation profiles accounted on average for 10.1% of phenotypic variance (5.8% to 16.1% across traits), with its contribution generally higher for milk yields, fertility, and type traits. The proportion of phenotypic variance associated with methylation was substantially higher when this component was modelled alone, than with the full model for all traits, suggesting that part of the information captured by methylation profiles was shared with genomic information. The extent of this overlap was highly trait-dependent. Adding methylation information improved prediction accuracy for 19 of the 35 traits, with the largest improvements observed for several type traits and cow non-return rate. The number of informative methylation markers was not consistently associated with the additional percentage of variance provided by methylation. Several genomic regions contained both associated genetic and methylation markers and overlapped previously reported QTL for production and fertility traits. Conclusions Blood DNA methylation captures a measurable and trait-dependent component of phenotypic variation in dairy cattle. Although part of this information overlaps with genomic variation, methylation profiles can provide additional predictive information for specific traits. Further studies are needed to determine whether stable and heritable methylation features can improve the prediction of genetic merit and ultimately contribute to genomic selection.
+Principal component analysis is routinely used to visualize population structure and to correct for it in genome-wide association studies, but the observed principal components are only estimates of the true axes of variation. Results from random matrix theory establish that an axis of variation is detected only when the strength of structure exceeds a threshold set by the numbers of samples and markers, but detecting the presence of an axis does not imply that the observed principal component accurately reflects that axis. Here, we combine a coalescent-based description of the genetic relatedness matrix with recent developments from random matrix theory to describe when principal components accurately align with the true axes of variation for arbitrary demographic histories and sampling schemes. For example, for two recently diverged populations, a high degree of alignment (cosine similarity {rho} = 0.9) requires at least five times as many samples or independent markers as baseline detection does, and uneven sampling raises this requirement substantially. %Among closely related populations within a larger diverse sample, differences in diversity also affect the alignment. We additionally derive the conditions under which principal components reveal spatial structure, expressed in terms of the migration rate in one- and two-dimensional stepping-stone models. We test all our theoretical predictions against coalescent simulations and find close agreement in most cases. These results provide practical guidance on the numbers of samples and markers needed for principal components to reliably recover the true axes of variation for given hypothesized population histories.
 
 </details>
 
-### [Transcriptomic and genomic evidence is consistent with a putative S-RNase-based gametophytic self-incompatibility system in Spondias tuberosa](https://www.biorxiv.org/content/10.64898/2026.12.15.774189v1)
-*Silva, D. K.; Marques, A.; Almeida, C.* · `genomics` · bioRxiv doi:10.64898/2026.12.15.774189 v1 · relevance 0.06
+### [The Regulatory and Structural Architecture of Mendelian Disease Genes](https://www.biorxiv.org/content/10.64898/2026.12.21.775857v1)
+*Hadar, N.; Dahary, D.; Pilpel, Y.* · `genetics` · bioRxiv doi:10.64898/2026.12.21.775857 v1 · relevance 0.09
 
-- **In one sentence**: Self-incompatibility (SI) is an important reproductive mechanism that promotes outcrossing in flowering plants, but its molecular basis remains poorly characterized in many tropical species. (first sentence of the abstract; AI summaries are off)
+- **In one sentence**: Clinical genetics classifies genes as dominant or recessive by pedigree, yet the biological basis remains unclear. (first sentence of the abstract; AI summaries are off)
 
 <details><summary>Original abstract</summary>
 
-Self-incompatibility (SI) is an important reproductive mechanism that promotes outcrossing in flowering plants, but its molecular basis remains poorly characterized in many tropical species. Spondias tuberosa, a native species of the Brazilian Caatinga, exhibits reproductive evidence consistent with self-incompatibility, although the genetic and molecular mechanisms underlying pollen rejection remain unknown. Here, we investigated the transcriptional landscape of S. tuberosa pollen to identify molecular components potentially associated with gametophytic self-incompatibility (GSI). Single-nucleus RNA sequencing was performed using 10x Genomics technology, and 11,551 pollen nuclei were retained after quality control. Unsupervised clustering identified 14 transcriptional clusters, which were described using the functions of their top marker genes. Trajectory inference (Monocle3) did not establish a developmental order of the clusters. The discrete cluster 12 (180 nuclei; 1.6%) showed enriched expression of candidate genes selected a priori, namely pollen-expressed F-box/SLF-related genes and components of the SCF ubiquitin-ligase complex, including SKP1, CUL1, and RBX1. Genomic analysis further identified a putative S-locus on chromosome 3 containing a putative S-RNase gene flanked by ten F-box-related genes, including SLF8 and SLF9. A phylogeny of RNase T2 proteins placed the S-RNase candidate in a major clade that also contains known S-RNases, although the deep nodes had low support. Together, these transcriptomic and genomic patterns are consistent with an S-RNase-mediated GSI system in S. tuberosa, providing molecular evidence for candidate components of the male SI response and a framework for further functional validation.
+Clinical genetics classifies genes as dominant or recessive by pedigree, yet the biological basis remains unclear. Analyzing 128,564 pathogenic variants across 4,078 human autosomal genes, we establish inheritance mode as a bimodal property preserved across mammals, separating two distinct classes. Dominant genes are dosage-sensitive, strongly conserved, phylogenetically younger, and tightly regulated, encoding less compact regulatory and signaling proteins; recessive genes are dosage-tolerant, older, and less regulated, encoding compact, enzyme-enriched proteins prone to mutational destabilization. Protein architecture divides dominant genes into disordered "dominant loose" transcription factors and folded "dominant compact" proteins, which bifurcate into truncation-skewed, tumor-suppressor-enriched genes and missense-skewed, oncogene-enriched genes acting via gain-of-function, dominant-negative, or proteotoxic mechanisms. A classifier trained on biological features predicts inheritance mode (AUC=0.93) and uncovers 103 clinically dominant genes with recessive architectures, predominantly late-onset tumor suppressors and post-mitotic cardiac or neuromuscular disorders requiring genetic or environmental second hits. Grounding Mendelian inheritance in gene regulation and protein architecture reveals when clinical dominance masks recessive molecular mechanisms, informing variant interpretation and experimental modeling.
 
 </details>
 
@@ -1588,7 +1588,7 @@ Lipid nanoparticles (LNPs) are the leading nonviral carriers for messenger RNA (
 </details>
 
 ### [Engineering Human XIST-Derived RNA-RBP Architectures in Yeast Reveals Combinatorial Design Rules for RNA-Guided Repression](https://www.biorxiv.org/content/10.64898/2026.12.19.775515v1)
-*Sharma, S.; Kim, S. H.; Eusse, B. et al.* · `synthetic biology` · bioRxiv doi:10.64898/2026.12.19.775515 v1 · relevance 0.08
+*Sharma, S.; Kim, S. H.; Eusse, B. et al.* · `synthetic biology` · bioRxiv doi:10.64898/2026.12.19.775515 v1 · relevance 0.07
 
 - **In one sentence**: Long noncoding RNAs (lncRNAs) can organize chromatin-associated proteins to regulate gene expression, but how lncRNA sequence, architecture, and protein recruitment combine to encode regulatory activity remains poorly understood. (first sentence of the abstract; AI summaries are off)
 
@@ -2018,22 +2018,22 @@ Energy management of Fuel Cell (FC) plug-in hybrid electric vehicles involves lo
 | AI for chemistry and materials | 22 | 22 | 2 |
 | Biochemistry | 27 | 24 | 2 |
 | Pharmacology and drug discovery | 5 | 4 | 2 |
-| Computational and systems biology | 73 | 69 | 2 |
+| Computational and systems biology | 105 | 101 | 2 |
 | Neuroscience | 90 | 88 | 2 |
-| Genetics and genomics | 33 | 29 | 2 |
-| Cell and molecular biology | 63 | 58 | 2 |
+| Genetics and genomics | 63 | 59 | 2 |
+| Cell and molecular biology | 64 | 59 | 2 |
 | Immunology and microbiology | 90 | 85 | 2 |
 | Cancer biology | 15 | 10 | 0 |
 | Ecology and evolution | 81 | 75 | 2 |
 | Plant biology | 40 | 37 | 2 |
-| Bioengineering and synthetic biology | 20 | 17 | 2 |
+| Bioengineering and synthetic biology | 32 | 29 | 2 |
 | Mathematical biology (arXiv) | 17 | 17 | 2 |
-| Epidemiology | 39 | 35 | 2 |
+| Epidemiology | 44 | 40 | 2 |
 | Infectious diseases | 17 | 13 | 2 |
-| Public and global health | 34 | 30 | 2 |
-| Psychiatry and neurology | 46 | 42 | 2 |
-| Oncology | 13 | 10 | 2 |
-| Health informatics and medical AI | 23 | 19 | 2 |
+| Public and global health | 35 | 31 | 2 |
+| Psychiatry and neurology | 49 | 45 | 2 |
+| Oncology | 14 | 11 | 2 |
+| Health informatics and medical AI | 25 | 21 | 2 |
 | Econometrics and applied economics | 11 | 11 | 2 |
 | Economic theory | 6 | 5 | 2 |
 | Game theory and algorithmic economics | 14 | 13 | 2 |
