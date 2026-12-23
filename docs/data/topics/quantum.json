@@ -1,7 +1,56 @@
 {
  "slug": "quantum",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.37740",
+   "title": "Fast Quantum Algorithms for Collision Finding Require Exponential Memory",
+   "url": "https://arxiv.org/abs/2612.37740",
+   "authors": [
+    "Matthew Ding",
+    "Fangqi Dong",
+    "Qipeng Liu",
+    "Kewen Wu",
+    "Tzu-Yi Yang",
+    "Mark Zhandry"
+   ],
+   "label": "arXiv:2612.37740v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "We prove that any quantum algorithm making \\(T\\) queries to a uniformly random function \\(H:[N]\\to[N]\\) and using \\(S\\) qubits of workspace finds a collision with probability at most \\(O(T^{5/2}S/N)\\).",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We prove that any quantum algorithm making \\(T\\) queries to a uniformly random function \\(H:[N]\\to[N]\\) and using \\(S\\) qubits of workspace finds a collision with probability at most \\(O(T^{5/2}S/N)\\). From a standard reduction, this also gives a quantum time-space lower bound of \\(T^{5/2}S=\\Omega(M^2)\\) for solving element distinctness with constant probability on functions $f:[M]\\rightarrow[M^2]$. Our work gives the first improvements in the space-bounded setting over the query-only lower bounds of $T=\\Omega(N^{1/3})$ and $T=\\Omega(M^{2/3})$, respectively, and the first time-space lower bounds against general quantum attacks for a natural short-output problem.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.36532",
+   "title": "Reducing Measurement Overhead for Near-Term Quantum Error Correction Demonstrations",
+   "url": "https://arxiv.org/abs/2612.36532",
+   "authors": [
+    "Pei-Hao Liou",
+    "Hsin-Yu Yao",
+    "Ching-Yi Lai"
+   ],
+   "label": "arXiv:2612.36532v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Repeated syndrome measurements are essential to fault-tolerant quantum error correction (QEC).",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Repeated syndrome measurements are essential to fault-tolerant quantum error correction (QEC). However, the relatively long measurement durations on superconducting processors can lead to additional error accumulation on data qubits. This motivates the investigation of simplified QEC circuits that retain repeated parity-check interactions while omitting intermediate measurements and resets. Under matched local Pauli noise, we show that this circuit reduction preserves the terminal data-error distribution and spatial fault-correction radius. For repetition codes, we derive exact logical error probabilities and demonstrate that terminal decoding can outperform optimal decoding with intermediate syndrome records when measurement-induced idle errors are sufficiently large. The circuit reduction also extends to individual Pauli sectors of CSS codes. To facilitate QEC experiments on cloud quantum processors, we develop a QPU--HPC hybrid execution framework and a layout optimization algorithm that combines device calibration data with a geometric penalty to avoid densely folded qubit chains. Experiments on the Rigetti Cepheus-1-108Q processor with a distance-nine repetition code achieve a terminal logical bit-flip error rate of approximately $10^{-5}$ after executing 144 controlled-Z gates on 17 physical qubits. Our results provide a methodology for near-term QEC demonstrations with reduced measurement overhead while preserving selected error-correction properties.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.34378",
    "title": "No-go theorems for optimal quantum error correction with unknown noise",
@@ -14,12 +63,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Quantum error correction can protect quantum information without identifying the error that occurred.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Quantum error correction can protect quantum information without identifying the error that occurred.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Quantum error correction can protect quantum information without identifying the error that occurred. For a fixed code, we show that no deterministic quantum protocol using a bounded number of queries can attain the optimal entanglement fidelity for every unknown noise channel. Allowing a small additive loss $\\delta>0$ in fidelity makes the task possible with finitely many queries, at a cost exponential in the number of physical qubits. For any known encoding of $k\\geq1$ logical qubits into $n>k$ physical qubits, the optimal number of additional queries is $\\Theta(4^n/\\delta^2)$. The same scaling holds for the worst-case entanglement fidelity. We believe our no-go results indicate that high-performance quantum error correction requires the receiver to acquire information about the noise or to rely on prior constraints on its structure.",
    "source": "arxiv"
@@ -39,12 +88,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Triangle finding has played a central role in the development of quantum query algorithms, particularly those based on quantum walks and learning graphs.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Triangle finding has played a central role in the development of quantum query algorithms, particularly those based on quantum walks and learning graphs.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Triangle finding has played a central role in the development of quantum query algorithms, particularly those based on quantum walks and learning graphs. For an n-vertex graph given by an adjacency matrix oracle, the best previous quantum query exponent was 5/4, first achieved by Le Gall (FOCS 2014) and subsequently by Carette, Lauri\\`ere, and Magniez (STACS 2017). We give a quantum algorithm that finds a triangle or determines that none exists using $\\widetilde{O}(n^{5/4-\\delta})$ queries for some constant $\\delta > 0$. We obtain this improvement by combining recent advances in graph collision with the combinatorial structure of triangle finding. In particular, we introduce two natural variants of graph collision and give efficient quantum algorithms for both.",
    "source": "arxiv"

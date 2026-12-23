@@ -1,7 +1,56 @@
 {
  "slug": "soft-matter",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.37257",
+   "title": "A network-based framework for inclusion-driven mechanical strengthening in particulate gels",
+   "url": "https://arxiv.org/abs/2612.37257",
+   "authors": [
+    "Robert A. Campbell",
+    "Ziye Zhuang",
+    "Ali Mohraz",
+    "Safa Jamali"
+   ],
+   "label": "arXiv:2612.37257v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Adding a small amount of a second phase is one of the oldest routes to strengthening a material.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Adding a small amount of a second phase is one of the oldest routes to strengthening a material. In particulate gels, however, attractive inclusions can either stiffen or soften the network, and the network features that decide between the two remain unresolved. Here, we combine particle-resolved network analysis with rheology of bimodal depletion gels at a fixed total particle volume fraction of 0.20 and a small-to-large diameter ratio of approximately 1:2. Comparing the full contact network with the small-particle subgraph left behind when large particles are removed, we follow how edge-betweenness centrality (EBC) redistributes between the two. Large particles act as topological shortcuts and carry the highest EBC bonds. The difference lies in what is left without them. At low inclusion content, near the observed modulus maximum, the shortcuts are local: the small-particle matrix stays connected, high EBC bonds re-emerge within a few contacts of the removed inclusions, and connected pairs need only a few additional contacts. At equal small and large particle volume fractions, the shortcuts are global, the remaining matrix fragments, and paths between the surviving pairs grow by tens of contacts. Across all mixed compositions, the cycle structure of the small-particle matrix alone, quantified by its first Betti number, follows the measured elastic modulus. In other words, inclusions reinforce a gel when the matrix they bridge has redundant paths of its own. While static graph connectivity is not itself a measure of load sharing, these results provide a network-based framework for inclusion-driven strengthening in amorphous particulate materials.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.37063",
+   "title": "Topological Consequences of Symmetry-based Scalar Heterogeneity in Polar Active Matter",
+   "url": "https://arxiv.org/abs/2612.37063",
+   "authors": [
+    "Chung Wing Chan",
+    "Marie Tani",
+    "Masatoshi Ichikawa",
+    "Ibuki Kawamata",
+    "Akira Kakugo"
+   ],
+   "label": "arXiv:2612.37063v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Can a scalar landscape organize a vectorial ordered state without prescribing a local direction?",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Can a scalar landscape organize a vectorial ordered state without prescribing a local direction? We study polar active particles whose alignment strength varies in space and derive the corresponding effective hydrodynamic theory, in which the landscape modulates only scalar ordering and advection coefficients. In both particle and continuum models, a square lattice of alignment-free vacancies shifts the onset of flocking and supports a charge-neutral quadrupole of $\\pm1$ polarization defects without boundary anchoring. The critical vacancy radius for this topological transition grows linearly with the polarization healing length, revealing a competition between landscape geometry and the recovery of polar order. The landscape symmetry also selects the direction of collective motion: strip and lattice landscapes reduce the continuous rotational degeneracy to discrete, symmetry-related headings. Scalar heterogeneity thus provides a non-conjugate route to controlling the onset, topology, and direction of polar flocks.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.34792",
    "title": "Nonreciprocal travelling states lower dissipation in a thermodynamically consistent model of chemotactic active matter",
@@ -14,12 +63,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Continuum theories of nonreciprocal active matter, such as the nonreciprocal Cahn-Hilliard model, are typically formulated phenomenologically, and their irreversibility can only be quantified through the informational entropy production of the coarse-grained fields.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Continuum theories of nonreciprocal active matter, such as the nonreciprocal Cahn-Hilliard model, are typically formulated phenomenologically, and their irreversibility can only be quantified through the informational entropy production of the coarse-grained fields.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Continuum theories of nonreciprocal active matter, such as the nonreciprocal Cahn-Hilliard model, are typically formulated phenomenologically, and their irreversibility can only be quantified through the informational entropy production of the coarse-grained fields. Here we introduce a fully thermodynamically consistent continuum model of two catalytically active species (enzymes) that interconvert a substrate and a product, with all transport fluxes following from an ideal mixing free energy and a symmetric Onsager matrix, and all reactions obeying local detailed balance with respect to a chemostatted fuel. The only source of activity is the chemical potential difference $\\Delta\\mu$ that drives catalysis. We show that, upon eliminating the substrate and product, the model reduces at long wavelengths to a nonreciprocal two-field theory whose instability criterion coincides with known minimal models of chemically interacting particles in an appropriate limit, and whose nonreciprocal coupling is proportional to $\\tanh(\\Delta\\mu/2)$. Because the theory is fully thermodynamically consistent, we can compute the total entropy production, resolved in space and into transport and reaction contributions. We find that the drift bifurcation from static to travelling states, which is a critical exceptional point, systematically lowers the total dissipation. At the same bifurcation, the informational entropy production of the coarse-grained enzyme fields rises from zero but remains a negligible fraction of the total entropy production. The reduction in entropy production is of chemical origin: chase-and-run motion separates the two enzymes and slows the catalytic cycle that powers the system. Our work thus shows that irreversibility measured on the active fields and the true thermodynamic cost of activity can respond in opposite directions to the emergence of collective motion.",
    "source": "arxiv"
@@ -44,12 +93,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "We present a deformable pressure sensor, resolved in space and time, based on a soft mechanochromic hydrogel.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We present a deformable pressure sensor, resolved in space and time, based on a soft mechanochromic hydrogel.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We present a deformable pressure sensor, resolved in space and time, based on a soft mechanochromic hydrogel. The sensor consists of three layers: a glass slide, the mechanochromic gel, and a PDMS membrane that encloses the gel. It has an active area of $5\\times5$~cm$^2$, a pressure range of 1--8~kPa, a millimetric lateral resolution, and a temporal bandwidth of at least 100~Hz. A cross-validated calibration combining RGB imaging and hyperspectral microscopy maps the colour to the local compression of the gel and, through a mechanical calibration, to the local pressure within the gel. A simple elastic model rationalises the response of the device and provides design rules for tuning the spatial resolution and the accessible range of applied pressures through the mechanical properties of the two elastic layers. Finally, we demonstrate the versatility of the platform with four examples of possible use: shape recognition from the contact geometry, squeeze flow of a yield-stress fluid, trajectory tracking of a rotating sphere, and simultaneous mapping of contact position, contact area and normal pressure during the sliding of a human finger. These results establish the sensor as a metrological tool at the intersection of rheology, tribology and soft tactile sensing.",
    "source": "arxiv"

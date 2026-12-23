@@ -1,7 +1,49 @@
 {
  "slug": "theoretical-physics",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.35754",
+   "title": "Massive scattering amplitudes from Carroll CFT",
+   "url": "https://arxiv.org/abs/2612.35754",
+   "authors": [
+    "Sudipta Dutta"
+   ],
+   "label": "arXiv:2612.35754v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "We study massive scattering amplitudes in the framework of Carrollian holography in three-dimensional Minkowski spacetime.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study massive scattering amplitudes in the framework of Carrollian holography in three-dimensional Minkowski spacetime. Using a complex parametrisation of the momentum shell, we construct Carrollian primary operators associated with massive spinning particles and establish how their scaling dimensions and boost charges are determined by the mass and helicity of the corresponding bulk particles. We develop a prescription for expressing scattering amplitudes as Carrollian correlation functions and illustrate it through three-point amplitudes involving scalars, Maxwell--Chern--Simons gauge bosons and gravitons in topologically massive gravity. We further consider four-point scalar amplitudes mediated by scalar and spin-one exchange, demonstrating how the bulk dynamics are encoded in functions of Carrollian cross-ratios. These results provide a unified framework for describing massive and massless scattering in terms of Carrollian correlators at null infinity.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.36426",
+   "title": "Landscape of Advanced Quantum Field Theory",
+   "url": "https://arxiv.org/abs/2612.36426",
+   "authors": [
+    "Boris Latosh"
+   ],
+   "label": "arXiv:2612.36426v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "We review how quantum field theory connects the classification of relativistic particles to predictions for their interactions.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We review how quantum field theory connects the classification of relativistic particles to predictions for their interactions. Poincar\\'e symmetry characterises one-particle states independently of the fields chosen to describe them. Colombeau generalised functions provide a setting for multiplying embedded distributions, and perturbative examples show how local subtractions yield renormalised distributions while leaving finite couplings to be fixed. Effective field theory and renormalisation-group flow place renormalisable and non-renormalisable models in a common theory space, where power counting explains why finitely many inputs suffice at a given order in the low-energy expansion. For both massive and massless particles, spinor-helicity variables make the symmetry constraints on scattering explicit, while locality and factorisation relate amplitudes to lower-point interactions. We apply these ideas to gravity, where quantum field theory gives controlled predictions for low-energy graviton scattering. Quadratic gravity and string theory illustrate what further information a predictive ultraviolet description must supply about the physical spectrum and its interactions.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.33789",
    "title": "Transcendental Double Field Theory: $\\alpha'^{\\,3}\\,\\zeta(3)$",
@@ -15,12 +57,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "We report on an AI-generated construction of a generalized metric formulation of double field theory for the universal $\\alpha'^{\\,3}$ corrections of string theory with transcendental coefficient $\\zeta(3)$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We report on an AI-generated construction of a generalized metric formulation of double field theory for the universal $\\alpha'^{\\,3}$ corrections of string theory with transcendental coefficient $\\zeta(3)$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We report on an AI-generated construction of a generalized metric formulation of double field theory for the universal $\\alpha'^{\\,3}$ corrections of string theory with transcendental coefficient $\\zeta(3)$.",
    "source": "arxiv"
@@ -36,12 +78,12 @@
    "primary_category": "gr-qc",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "We present a new form of the nonaligned type-D Einstein--Maxwell solutions of Ovcharenko and Podolsk\\'y, describing accelerating Kerr--Newman--NUT black holes in a Bertotti--Robinson electromagnetic background.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We present a new form of the nonaligned type-D Einstein--Maxwell solutions of Ovcharenko and Podolsk\\'y, describing accelerating Kerr--Newman--NUT black holes in a Bertotti--Robinson electromagnetic background.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We present a new form of the nonaligned type-D Einstein--Maxwell solutions of Ovcharenko and Podolsk\\'y, describing accelerating Kerr--Newman--NUT black holes in a Bertotti--Robinson electromagnetic background. In the absence of the background field, the metric reduces to the aligned Pleba\\'nski--Demia\\'nski solution in the $A^+$ form. We examine the horizon and rod structures and show that the axial conformal ends are locally described by the Bertotti--Robinson geometry. In the NUT-free sector, electromagnetic equilibrium requires $Am=Be$, with balanced rotating black holes lying in the subcritical acceleration regime. Neutral extremal horizons exhibit electromagnetic flux expulsion, while balanced charged extremal black holes have the near-horizon geometry and electromagnetic field of extremal Kerr--Newman black holes with effective parameters.",
    "source": "arxiv"

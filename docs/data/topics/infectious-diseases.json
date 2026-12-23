@@ -1,7 +1,73 @@
 {
  "slug": "infectious-diseases",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.22.26371164",
+   "title": "Durability and Cross-Neutralising Antibody Responses to Bundibugyo Virus following Zaire Ebolavirus-specific Prime and Boost Vaccinations",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371164v1",
+   "authors": [
+    "Basu, N.",
+    "Fontannaz, P.",
+    "Sarmiento, Y.",
+    "Hoffmann, M.",
+    "Serrus, L.",
+    "Seguin Estevez, Q.",
+    "Hulo, N.",
+    "Waldvogel Abramowski, S.",
+    "Kobinger, G.",
+    "Didierlaurent, A. M.",
+    "Huttner, A.",
+    "Vetter, P.",
+    "Poehlmann, S.",
+    "Eberhardt, C. S.",
+    "Eckerle, I."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.22.26371164 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Background.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background. In the absence of a Bundibugyo virus (BDBV)-specific vaccine, the 2026 BDBV outbreak in the Democratic Republic of the Congo underlines the need for better understanding of the cross-reactive antibody responses elicited by existing vaccines designed against Zaire ebolavirus (EBOV), particularly the durability of these responses, and their capacity to be recalled by booster immunisation. Methods. We assessed neutralising antibody responses against EBOV (1976)-GP and BDBV (2026)-GP using vesicular stomatitis virus-based pseudovirus neutralisation assays in three cohorts of EBOV vaccine recipients: 19 participants from the 2014 phase 1 trial of rVSV{Delta}G-ZEBOV-GP, followed up for 5 years; 30 participants primed with rVSV{Delta}G-ZEBOV-GP followed by an intradermal INO-4201 DNA-based vaccine booster; and four health-care workers primed and boosted with rVSV{Delta}G-ZEBOV-GP. Mean interval between prime and boost was approximately 6.5 years. Findings. Following a single dose of rVSV{Delta}G-ZEBOV-GP, BDBV-neutralising titres peaked at day 84, with detectable responses in 7 out of 19 (36.8%) participants, before declining substantially, with detectable activity present in 2 out of 19 (10.5%) participants at each of years 2 and 5. Heterologous boosting with DNA-based vaccine increased the proportion of participants with detectable BDBV cross-neutralisation from 3 out of 30 (10.0%) before boosting to 17 out of 30 (56.7%) at day 14, although number of responders subsequently waned to 6 out of 30 (20.0%) by day 168. In the four individuals who received an rVSV{Delta}G-ZEBOV-GP booster, BDBV neutralisation was detectable in all four at year 1. Interpretation. Cross-neutralising antibody responses against BDBV following a single dose of rVSV{Delta}G-ZEBOV-GP vaccination are detectable but limited in magnitude and durability. Booster vaccination can substantially increase these responses, although the extent and durability appear to differ according to vaccine regime. Although no direct inference about protection can be drawn from these data, boosting with an EBOV-specific vaccine may offer an interim measure to restore cross-neutralising antibodies until BDBV-specific vaccines become available.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.21.26370848",
+   "title": "Dose--/time-- escalation and safety of an outpatient controlled human Staphylococcus aureus skin infection model in the United Kingdom: The STARS study protocol.",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26370848v1",
+   "authors": [
+    "Beaumont, M.",
+    "Willan, O. C.",
+    "Chisala, W.",
+    "Ni, Y.",
+    "Hope, P.",
+    "Stevens, D. R.",
+    "Lata, P.",
+    "Smith, N.",
+    "Liu, X.",
+    "Urwin, L.",
+    "Darton, T. C."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.21.26370848 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Introduction Staphylococcus aureus is a leading opportunistic human pathogen and the predominant cause of bacterial skin and soft tissue infections (SSTI) worldwide.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Introduction Staphylococcus aureus is a leading opportunistic human pathogen and the predominant cause of bacterial skin and soft tissue infections (SSTI) worldwide. Rates of S. aureus SSTI (SaSSTI) are increasing and with the advancing threat of antimicrobial resistance and consistently poor clinical outcomes after invasive infection, new prevention and treatment approaches are urgently needed. The STARS study aims to establish a controlled human infection model for S. aureus to characterise the earliest human responses to localised skin infection, providing a novel platform to develop and evaluate new interventions for SaSSTI. Methods and analysis Up to 60 healthy participants aged 18--55 years will be enrolled into this dose--/time--escalation and safety study. After nasal and skin decolonisation, participants will receive microneedle epidermal abrasion of the anterior forearm and challenge with a well-characterised methicillin--sensitive S. aureus strain, herein termed SAUCHAL16. SAUCHAL16, belonging to sequence type (ST) 45, is a widely circulating strain in UK adults associated with colonisation and infection. S. aureus ST45 is encountered worldwide and contains globally relevant methicillin--resistant S. aureus (MRSA) lineages including USA600, ST45--MRSA--IV and --V. The study primary objective is to determine the dose of SAUCHAL16 (colony-forming units) and duration of exposure required to produce local infection in 60--75% of participants. The co--primary objective is to assess the safety and tolerability of this model. Continual Reassessment Methodology will be utilised to conduct the dose/time finding and escalation plan and to minimise the exposure and risk to participants. Secondary objectives include characterisation of the microbiological, clinical and immunological responses to S. aureus challenge. Exploratory objectives will assess infection related changes in the skin architecture and the experience and motivations of participants. Ethics and dissemination Ethical approval has been granted by NHS HRA (North East -- Tyne and Wear South Research Ethics Committee, 26/NE/0175). Dissemination will include participant and public engagement, conference presentations and peer-reviewed publications and open--access repository. Trial registration number: ISRCTN38860497",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.19.26371026",
    "title": "Differential boosting of antibody responses to JN.1 lineage and BA.3.2 SARS-CoV-2 variants after immunization with the updated 2025-2026 COVID-19 vaccine",
@@ -35,12 +101,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "As severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) continues to evolve, it remains unclear how well updated vaccines protect against the newest circulating variants, particularly antigenically divergent ones like BA.3.2 that fall outside the currently dominant JN.1 lineage.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "As severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) continues to evolve, it remains unclear how well updated vaccines protect against the newest circulating variants, particularly antigenically divergent ones like BA.3.2 that fall outside the currently dominant JN.1 lineage.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "As severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) continues to evolve, it remains unclear how well updated vaccines protect against the newest circulating variants, particularly antigenically divergent ones like BA.3.2 that fall outside the currently dominant JN.1 lineage. Continued antigenic evolution within the JN.1 lineage, together with the divergent saltation variant BA.3.2, challenges the breadth of vaccine-elicited neutralizing immunity. Pseudotype and authentic-virus assays are both used to benchmark this immunity, but differ in sensitivity and dynamic range, complicating cross-study comparison. Paired pre- and post-vaccination sera from 65 adults who received the updated 2025-2026 coronavirus disease 2019 (COVID-19) vaccines were tested against eight SARS-CoV-2 variants (ancestral B.1, XBB.1.5, JN.1, LP.8.1, NB.1.8.1, XFG.1.1, XFG, BA.3.2) using lentiviral pseudotype neutralization and multicycle live-virus microneutralization assays. Antigenic relationships were summarized by cartography and inter-assay agreement by hierarchical correlation analysis. Vaccination boosted neutralizing titers against every variant in both assays. Fold-rises were smallest for ancestral B.1 (1.3-fold) and largest for antigenically distant JN.1 descendants (up to 8.6-fold for XFG). Absolute post-vaccination titers remained lowest against NB.1.8.1 and BA.3.2, which showed the most modest fold-increase (2.5-fold), consistent with reported antigenic distance. The updated vaccines broadened neutralizing responses across JN.1 lineage variants but a gap to BA.3.2 persisted. The data with pseudotype and authentic-virus assays correlated well in most cases supporting use of either test platform for population-level immunobridging.",
    "source": "medrxiv"
@@ -59,12 +125,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Background Gut colonisation with third-generation cephalosporin-resistant Enterobacterales (3GCR-E) may precede infection and reflects community transmission of antimicrobial resistance (AMR).",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background Gut colonisation with third-generation cephalosporin-resistant Enterobacterales (3GCR-E) may precede infection and reflects community transmission of antimicrobial resistance (AMR).",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background Gut colonisation with third-generation cephalosporin-resistant Enterobacterales (3GCR-E) may precede infection and reflects community transmission of antimicrobial resistance (AMR). Inadequate water and sanitation have been associated with AMR, but the service level needed to limit transmission is unknown. We investigated which drinking water and sanitation service levels are associated with lower 3GCR-E colonisation, to inform AMR control interventions. Methods and findings We linked 125 observations of 3GCR-E colonisation in healthy populations (67,843 participants; 62 countries; 1999-2023) by country, year and setting to WHO/UNICEF Joint Monitoring Programme coverage of five drinking water and sanitation service levels (from surface water or open defecation to safely managed), and to national antibiotic consumption. Bayesian beta-binomial mixed models, adjusted for study year, setting and antibiotic consumption, with random intercepts for country and subregion, estimated adjusted odds ratios (aOR) with 95% credible intervals (CrI) for the population-weighted mean service level and each adjacent-level transition. Median 3GCR-E prevalence rose from 6.7% (interquartile range 2.5-12.1) before 2010 to 22.0% (7.3-50.0) in the 2010s and 34.4% (17.1-43.3) in 2020-2023. Overall, higher population-weighted mean service levels were weakly associated with colonisation (sanitation aOR 0.82 [95%CrI 0.56-1.25], drinking water 0.90 [0.54-1.51]), but shifting 10% of a population from basic to safely managed services was associated with lower colonisation (sanitation 0.79 [0.70-0.90], drinking water 0.86 [0.74-0.99]), or 5.5 and 3.6 percentage-points lower prevalence at a 40% baseline. Transitions between lower service levels, and antibiotic consumption, were not clearly associated. Limitations include the ecological design, imputed safely managed water coverage for some observations, and limited data from Southern Asia. Conclusions Safely managed sanitation and drinking water, but not improvements between lower service levels, were associated with lower community 3GCR-E carriage. These findings support prioritising safely managed services, the Sustainable Development Goal 6 benchmark, within AMR containment strategies.",
    "source": "medrxiv"

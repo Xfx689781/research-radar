@@ -1,7 +1,63 @@
 {
  "slug": "pharmacology",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.21.775893",
+   "title": "An immune-competent 3D vascular microphysiological model for preclinical assessment of drug-induced vascular injury",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775893v1",
+   "authors": [
+    "Wang, E.",
+    "Kamperschroer, C.",
+    "Adkins, K.",
+    "Bajaj, P.",
+    "Soni, D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.21.775893 v1",
+   "primary_category": "pharmacology and toxicology",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Drug-induced vascular injury (DIVI) is a safety liability for small-molecule and biologic therapeutics.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Drug-induced vascular injury (DIVI) is a safety liability for small-molecule and biologic therapeutics. A subset of agents causes immune-mediated DIVI (iDIVI) by activating circulating immune cells, an injury that endothelial monocultures, 2D monolayers and static Transwell(R) cocultures are poorly suited to detect. Existing in vitro and in vivo platforms are limited by physiological fidelity, throughput or ethical feasibility, which motivates human-relevant new approach methodologies (NAMs). Here, the OrganoPlate(R) 3-Lane 64, a perfused three-dimensional (3D) microphysiological platform with gravity-driven, bidirectional flow, was adapted to combine a human endothelial tubule with peripheral blood mononuclear cells (PBMCs). Unlike static systems, the membrane-free, glass-bottom 64-chip format combined plate-level throughput with real-time trans-endothelial electrical resistance (TEER) monitoring, high-content imaging of endothelial activation and PBMC adhesion, and cytokine measurements in the same chips. R848, a TLR7/8 agonist, reduced TEER, altered endothelial morphology, increased ICAM-1 fluorescence intensity and elevated proinflammatory cytokines, responses that were largely absent in endothelial-only chips although these responded to direct cytokine stimulation. Barrier loss occurred at lower R848 concentrations than in Transwell(R) cocultures. A panel of small molecules and biologics associated with vasculitis in clinical reports showed both direct and PBMC-dependent effects on barrier function. Daclizumab, an anti-IL-2R antibody withdrawn in 2018 after immune-mediated adverse events, caused concentration- and PBMC-dependent endothelial injury below reported clinical peak serum levels, an effect that endothelial-only chips did not detect. Inhibition of the nodal inflammatory kinase TAK1 attenuated daclizumab-induced TEER loss, cytokine release, ICAM-1 fluorescence intensity, morphological change and PBMC adhesion, showing that the model can interrogate mechanism. These findings provide proof of concept for a human, immune-competent NAM that detects iDIVI missed by endothelial monocultures and with greater sensitivity than Transwell(R) cocultures. Used as an early filter in preclinical safety assessment, this model could flag immune-mediated vascular liabilities before animal studies, focus in vivo testing on the compounds that need it and help reduce animal use.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.21.775807",
+   "title": "Preclinical development of IN-002, a shelf-stable, inhaled biologic effective against RSV infections even at peak viral titer",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775807v1",
+   "authors": [
+    "McSweeney, M. D.",
+    "Alnajjar, S.",
+    "Farmer, E.",
+    "Botta, L.",
+    "Bueller, K.",
+    "Card, M.",
+    "Shen, L.",
+    "Farrer, B.",
+    "Pickles, R.",
+    "Moench, T.",
+    "Lai, S. K."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.21.775807 v1",
+   "primary_category": "pharmacology and toxicology",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Respiratory syncytial virus (RSV) remains a leading cause of bronchiolitis and hospitalization in infants and high-risk populations, yet no approved treatment exists for infected individuals.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Respiratory syncytial virus (RSV) remains a leading cause of bronchiolitis and hospitalization in infants and high-risk populations, yet no approved treatment exists for infected individuals. RSV spreads through a continuous cycle of apical infection and shedding that concentrates progeny virions in airway mucus, a pathophysiology well suited to inhaled therapy. IN-002 is an inhalable neutralizing tetra-Fab mAb with picomolar potency. In neonatal lambs infected with human RSV and treatment initiated only at peak lung viral titers, nebulized IN-002 reduced infectious virus in lung tissue and bronchial alveolar lavage fluid by >5,000-fold within 3 days, and improved gross lesions scores and histopathology to levels approaching those in uninfected animals over the same time frame. Importantly, IN-002 remains stable for at least 12 months at room temperature, and retains full activity after nebulization with a handheld vibrating mesh nebulizer. A 14-day GLP inhalation toxicology study in rats identified no test article-related adverse effects, supporting clinical development of IN-002 for RSV.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.19.775418",
    "title": "Stability, biodistribution, pharmacokinetic and pharmacodynamic properties of pain-relieving peptide mambalgin-1 and a stabilized variant",
@@ -27,12 +83,12 @@
    "primary_category": "pharmacology and toxicology",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Mambalgins (Mamb) are snake three-finger toxins acting as pain-relieving peptides in rodents mostly through an opioid-independent pathway involving the specific inhibition of a set of Acid-Sensing Ion Channels (ASICs) widely expressed throughout the pain pathways (ASIC1a- and ASIC1b-containing chann…",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Mambalgins (Mamb) are snake three-finger toxins acting as pain-relieving peptides in rodents mostly through an opioid-independent pathway involving the specific inhibition of a set of Acid-Sensing Ion Channels (ASICs) widely expressed throughout the pain pathways (ASIC1a- and ASIC1b-containing chann…",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Mambalgins (Mamb) are snake three-finger toxins acting as pain-relieving peptides in rodents mostly through an opioid-independent pathway involving the specific inhibition of a set of Acid-Sensing Ion Channels (ASICs) widely expressed throughout the pain pathways (ASIC1a- and ASIC1b-containing channels). We investigate here the properties of the Mamb1 isoform and an analog. Mamb1 was quickly degraded in the serum (almost undetectable after 4h) under the combined effect of carboxypeptidases and trypsin-like activities. We produced a stabilized analog (Mamb1-Stab) incorporating two modifications, a C-terminal amidation and substitution of Asn29 with D-alanine, displaying no detectable degradation in human serum after up to 48h. Mamb1-Stab and Mamb1 inhibit ASICs with almost similar IC50 values. PK and biodistribution analysis of radiolabeled forms showed that Mamb1-Stab exhibited higher early circulating radioactivity than Mamb1 up to 10 min after i.v. administration, and that following exit from the blood compartment 20 min after injection, more radioactivity is found associated with various organs but none in brain and spinal cord. The Mamb1-Stab analog retains the analgesic potency of Mamb1 in two mouse pain models (inflammatory and neuropathic), with a longer lasting effect in the CCI model of neuropathic pain. In a non-GLP toxicity study in rats, Mamb1-Stab is well tolerated when administered i.v. daily for 7 consecutive days at approximately 50 fold the pharmacologically active dose. Together, the Mamb1-Stab serum stability, its early blood kinetics, its biodistribution, its GOF in a chronic pain model, and its lack of apparent toxicity make this peptide analog of Mamb1 of interest in pathophysiological situations involving ASICs.",
    "source": "biorxiv"

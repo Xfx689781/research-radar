@@ -1,7 +1,75 @@
 {
  "slug": "cell-molecular-biology",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.21.775801",
+   "title": "A Suv420H2 Splice Variant regulates gene expression independent of methyltransferase activity",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775801v1",
+   "authors": [
+    "Hussain, M.",
+    "Hermance, N. M.",
+    "Manning, A. L."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.21.775801 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "The KMT5C/Suv420H2 histone methyltransferase promotes trimethylation of lysine 20 on Histone H4, a repressive mark that is a hallmark of constitutive heterochromatin.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The KMT5C/Suv420H2 histone methyltransferase promotes trimethylation of lysine 20 on Histone H4, a repressive mark that is a hallmark of constitutive heterochromatin. Working alongside H3K9me3 and HP1, H4K20me3 promotes chromatin compaction and helps stabilize condensed chromatin structure that functions to silence repetitive DNA and transposable elements and has been implicated in lineage-specific gene silencing and cellular senescence. However, the extent to which Suv420H2 influences cellular pathways through its enzymatic activity or through protein- protein interactions remain unclear. Here, we describe an alternatively spliced KMT5C transcript that encodes for a Suv420H2 variant that retains its C terminal heterochromatin targeting module (HTM) but lacks methyltransferase activity. We demonstrate that overexpression of the canonical or alternatively spliced isoforms leads to similar gene expression changes, suggesting a methyltransferase- independent role for Suv420H2 in gene regulation.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.21.775638",
+   "title": "Restoration of NRG-ERBB signalling rescues cardiac functional deficits in paediatric dilated cardiomyopathy",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775638v1",
+   "authors": [
+    "Sande-Melon, M.",
+    "Ianprintsev, V.",
+    "Rahmani Mehdiabadi, N.",
+    "Huckstep, H.",
+    "Lee, L. H. H.",
+    "Venkat, P.",
+    "Piers, A. T.",
+    "King, I.",
+    "Mathew, J.",
+    "Konstantinov, I. E.",
+    "Weintraub, R. G.",
+    "Smith-Diaz, C. C.",
+    "Butters, A.",
+    "Rossello, F. J.",
+    "Ramialison, M.",
+    "Ingles, J.",
+    "Theodoris, C. V.",
+    "Hidalgo, A.",
+    "Quick, B.",
+    "Thomas, W. G.",
+    "Reichelt, M. E.",
+    "Watt, K. I.",
+    "Humphrey, S. J.",
+    "Elliott, D.",
+    "Porrello, E. R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.21.775638 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Paediatric dilated cardiomyopathy (pDCM) is the leading cause of heart failure in children.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Paediatric dilated cardiomyopathy (pDCM) is the leading cause of heart failure in children. pDCM has few treatment options available, and its broad genetic diversity hampers therapeutic development. We hypothesized that despite this genetic heterogeneity, pDCM may converge on shared signalling networks amenable to targeted intervention. Here, we develop an integrated phosphoproteomic platform combining human heart tissue and patient-derived iPSC models, spanning diverse genetic aetiologies, to define perturbed signalling cascades in pDCM. We quantified 51,403 unique phosphosites across 133 phosphoproteomes, with 8,890 differentially phosphorylated sites captured among human myocardium, 2D iPSC-derived cardiac monolayers and 3D iPSC-derived cardiac organoids. These data sets uncover highly complex and temporally resolved signalling programmes during the development of pDCM in vitro and in vivo. Integrated kinase activity inference and pathway analysis revealed suppression of ERBB/PI3K/AKT and cyclic-nucleotide (PKA/PKG) kinase signalling as a convergent feature of pDCM. Treatment with Neuregulin-1B; (NRG1B) improved cardiac contractility across four independent iPSC genetic models of pDCM harbouring disease-causing variants in TTN, TPM1, TNNT2 and DSP. NRG1B treatment reactivated ERBB signalling and cell cycle activity, restoring contractile force toward isogenic control levels in an ERBB2-dependent manner. Thus, this work delineates signalling alterations underlying pDCM and identifies the NRG1/ERBB/PI3K/AKT signalling axis as a tractable therapeutic target in pDCM of diverse genetic origins.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.18.774546",
    "title": "Characterizing transcriptome dynamics during human iPSC-derived megakaryocyte maturation with g-PRISM: a simple and versatile framework",
@@ -20,12 +88,12 @@
    "primary_category": "cell biology",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "MOTIVATION Cellular maturation is a dynamic process in which coordinated changes across thousands of genes progressively reshape cell state and function.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "MOTIVATION Cellular maturation is a dynamic process in which coordinated changes across thousands of genes progressively reshape cell state and function.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "MOTIVATION Cellular maturation is a dynamic process in which coordinated changes across thousands of genes progressively reshape cell state and function. Yet how these transcriptome-wide programs unfold along maturation trajectories remains incompletely characterized. Most existing trajectory inference methods were developed to reconstruct branching paths of cell differentiation and are not optimized for essentially linear maturation processes. More importantly, it remains challenging not only to define the global dynamics of gene expression during maturation, but also to systematically identify and prioritize a small number of previously unrecognized candidate key genes from transcriptome-wide data. A framework that can both capture the global dynamics of gene expression and extract biologically informative candidate genes from these complex patterns is therefore needed. To address this gap, we developed g-PRISM (Gene expression dynamics modeling along the PRIncipal trajectory of Stem cell Maturation), a statistically grounded framework that models gene expression kinetics along maturation trajectories and helps interpret transcriptome-wide dynamics by classifying genes according to their kinetic patterns and prioritizing those with pronounced dynamics. SUMMARY Maturation of stem cell-derived progenitors involves transcriptome-wide expression changes, yet these dynamics remain difficult to characterize systematically. We present g-PRISM, a simple, versatile framework that defines a principal-component-based maturation axis, models gene-wise expression kinetics, and summarizes the transcriptome-wide kinetic landscape in a Global Dynamics Map. The map systematically classifies genes by kinetic pattern and highlights genes with pronounced dynamics. In our single-cell RNA sequencing data of human iPSC-derived megakaryocyte maturation over 3 days, g-PRISM recovered biologically coherent marker kinetics and revealed broader maturation-associated programs. In published bulk RNA sequencing data of human pluripotent cell-derived cardiomyocyte maturation over 60 days, g-PRISM recapitulated the original study's findings while providing a more systematic and fine-grained view of gene kinetics and candidate key genes. g-PRISM thus systematically characterizes gene expression kinetics during cell maturation across data modalities, cell lines, and time scales.",
    "source": "biorxiv"
@@ -49,12 +117,12 @@
    "primary_category": "cell biology",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Adult cardiomyocytes sustain lifelong contraction despite limited proliferative capacity.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Adult cardiomyocytes sustain lifelong contraction despite limited proliferative capacity.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Adult cardiomyocytes sustain lifelong contraction despite limited proliferative capacity. Growth signals in these cells generally induce hypertrophy rather than cell division, raising the question of how sustained oncogenic MAPK signaling affects their contractile apparatus and its regulatory state. We expressed BRAFV600E in neonatal rat cardiomyocytes to examine this response. BRAFV600E profoundly disrupted sarcomere organization and induced an elongated cellular morphology. Transcriptome-wide analysis revealed decreased expression of sarcomere-associated genes, consistent with the observed structural changes. MEK inhibition initiated after the phenotype emerged promoted sarcomere reorganization and attenuated the downregulation of sarcomere-associated genes. H3K27ac profiling by CUT&Tag revealed selective gains and losses at regulatory regions. Regions losing H3K27ac were enriched for MEF2 motifs and overlapped published mouse cardiomyocyte MEF2 binding sites associated with cardiac genes, whereas regions gaining H3K27ac were enriched for AP-1 motifs. Together, these findings link oncogenic MAPK signaling to a reversible disruption of cardiomyocyte sarcomere organization, accompanied by changes in gene expression and regulatory chromatin.",
    "source": "biorxiv"

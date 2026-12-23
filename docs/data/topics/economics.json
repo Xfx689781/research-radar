@@ -1,7 +1,50 @@
 {
  "slug": "economics",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.36073",
+   "title": "Spectrally Residualized Shift-Share Instruments",
+   "url": "https://arxiv.org/abs/2612.36073",
+   "authors": [
+    "Mengsi Gao",
+    "Menglu Xu"
+   ],
+   "label": "arXiv:2612.36073v1",
+   "primary_category": "econ.EM",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Shift-share instrumental variables (SSIV) are widely used in empirical economics.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Shift-share instrumental variables (SSIV) are widely used in empirical economics. Standard shock-based approaches to identification and inference allow endogenous exposure shares but rely on exogenous shocks and sufficiently dispersed aggregate exposure across shocks. We propose a spectral residualization approach that relaxes both requirements by exploiting an approximately low-rank structure of systematic variation in exposure shares. The method projects the instrument onto the orthogonal complement of the leading left singular space of the share matrix. Under suitable conditions, including sufficient first-stage relevance of the residualized instrument, this adjustment can restore consistency when conventional SSIV fails and yield faster convergence when it is already consistent. We further allow latent characteristics that shape exposure shares to predict shocks. When the resulting conditional shock means are sufficiently aligned with the leading right singular space, the same adjustment can mitigate shock endogeneity without directly estimating these means. In both settings, we establish consistency and asymptotic normality of the residualized SSIV estimator and develop a unified procedure for feasible inference. Monte Carlo simulations illustrate the theoretical results. In empirical applications, residualization yields smaller estimated standard errors.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.35568",
+   "title": "Blended Finance: From First Principles to Practice",
+   "url": "https://arxiv.org/abs/2612.35568",
+   "authors": [
+    "Muhammad Izzatullah"
+   ],
+   "label": "arXiv:2612.35568v1",
+   "primary_category": "q-fin.GN",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Blended finance uses public or philanthropic capital to improve the risk-return profile of investments that advance sustainable development and to mobilise additional commercial finance.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Blended finance uses public or philanthropic capital to improve the risk-return profile of investments that advance sustainable development and to mobilise additional commercial finance. This monograph develops a first-principles framework for deciding when such intervention is justified and how it should be designed, priced, governed, monitored and exited. It connects project and corporate finance fundamentals with development additionality, minimum concessionality, capital-stack design, guarantees, risk-sharing facilities, local-currency finance, mobilisation accounting and impact verification. The framework separates economic viability from financial viability and requires a diagnosed market failure, an explicit counterfactual, proportionate support and transparent allocation of risks and returns. Worked examples show how expected loss, attachment and detachment points, weighted average cost of capital, net present value, debt-service capacity, foreign-exchange stress and leverage metrics affect transaction design. Institutional and transaction case studies are used to distinguish announced commitments and sponsor-reported mobilisation from disbursements and independently evaluated outcomes. The monograph also addresses governance, environmental and social risk, moral hazard, fiscal exposure, data quality and the conditions under which grants, public provision or policy reform are preferable to blending. It concludes with a transaction-design sequence, diligence and term-sheet templates, review questions with answers, and a source-audit protocol. The intended audience includes researchers, practitioners, public officials and students working in development finance, infrastructure, climate finance, impact investing and catalytic philanthropy.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.31778",
    "title": "Any-One Robust Treatment Effect Estimation with Higher-Order Neyman Orthogonality",
@@ -13,12 +56,12 @@
    "primary_category": "econ.EM",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "In many empirical settings, a unit is treated only when $C$ conditions are satisfied, such as in difference-in-differences ($C=2$) and triple-difference ($C=3$) designs.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In many empirical settings, a unit is treated only when $C$ conditions are satisfied, such as in difference-in-differences ($C=2$) and triple-difference ($C=3$) designs.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In many empirical settings, a unit is treated only when $C$ conditions are satisfied, such as in difference-in-differences ($C=2$) and triple-difference ($C=3$) designs. Researchers typically estimate the average treatment effect on the treated (ATT) using linear regressions, which can be biased if the functional form is misspecified. I develop a semiparametric estimation framework for these settings that combines an outcome regression with $C$ condition-specific density-ratio weights, each analogous to a propensity score. This framework nests many common estimators, including double/debiased machine learning and difference-in-differences. The resulting estimator is any-one robust, meaning it is consistent if any one of the $C+1$ nuisance functions is correctly specified. Additionally, its score is Neyman orthogonal of order $C$, so it is possible to achieve root-$n$ inference if the product of the $C+1$ nuisance estimation errors shrinks faster than $1/\\sqrt{n}$. In a simulation with slowly converging random forests, the estimator achieves near-nominal coverage, while a first-order Neyman orthogonal estimator does not. In an application to the USPTO's 2020 switch to automated examiner assignment, the estimator produces an increase in examiner specialization approximately 40% smaller than the difference-in-differences estimate.",
    "source": "arxiv"
@@ -35,12 +78,12 @@
    "primary_category": "econ.EM",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "This paper introduces estimation and inference tools for mixtures of quantile functions that themselves are quantile functions, in short, quantile mixtures.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "This paper introduces estimation and inference tools for mixtures of quantile functions that themselves are quantile functions, in short, quantile mixtures.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "This paper introduces estimation and inference tools for mixtures of quantile functions that themselves are quantile functions, in short, quantile mixtures. We begin by showing that these objects naturally appear as the solution to a myriad of economic problems, ranging from financial economics to causal inference applications. We then introduce an estimator of mixture weights based on L-moments, a robust alternative to standard moments. In our context, the proposed estimator takes a particularly convenient computational form, being the solution of a quadratic program with convex constraints. We consider a statistical distribution theory for the proposed estimator that allows the number of mixed components to be large relative to sample size, and provide inference tools that explicitly account for biases due to ridge regularization and limited expressivity of the quantiles being mixed. We illustrate our proposed methods in three empirical applications, where we (i) conduct portfolio management while remaining robust to misspecification of the model adopted for asset return dependence; (ii) estimate and validate an ambiguity-averse consumption based asset pricing model; and (iii) assess the effects of a barrage rupture in Brumadinho, Brazil, on the distribution of wages of the affected municipality.",
    "source": "arxiv"

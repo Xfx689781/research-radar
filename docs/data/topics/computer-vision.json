@@ -1,7 +1,56 @@
 {
  "slug": "computer-vision",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.36356",
+   "title": "Does GPT-6.3 Astra End the Era of Task-Specific Models in Medical Imaging? An Empirical Study Across Multiple Tasks and Datasets",
+   "url": "https://arxiv.org/abs/2612.36356",
+   "authors": [
+    "Bangwei Guo",
+    "Guoning Zhang",
+    "Yang Zhou",
+    "Difei Gu",
+    "Jiaojiao Han",
+    "Wujiang Xu",
+    "Leon Axel",
+    "Dimitris Metaxas"
+   ],
+   "label": "arXiv:2612.36356v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Medical image analysis has long relied on specialist models developed for individual tasks.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Medical image analysis has long relied on specialist models developed for individual tasks. The emergence of increasingly capable general-purpose multimodal large language models (MLLMs), such as GPT-6.3 Astra, raises a fundamental question: Do we still need task-specific models in medical imaging? To investigate this question, we conduct a large-scale, multi-dataset empirical study across 19 public datasets and a private clinical cohort, comparing GPT-6.3 Astra with 41 medical baselines across multimodal question answering, radiology report generation, image classification, and segmentation. Without task-specific fine-tuning, Astra demonstrates remarkable capabilities across all four tasks, outperforming several medical MLLMs and competing with specialized models. Perhaps most surprisingly, Astra can directly generate anatomical contours, approaching the best specialists on several large organs and surpassing multiple dedicated segmentation models. This capability also extends to previously unreleased clinical data. Although specialists retain considerable advantages in classification and fine-grained segmentation, our findings suggest that general-purpose MLLMs are beginning to overcome the long-standing barriers to medical image analysis without explicit task-specific training, opening new possibilities for the development of medical AI.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.35529",
+   "title": "A Survey of 3D CT Report Generation: From Volume to Text",
+   "url": "https://arxiv.org/abs/2612.35529",
+   "authors": [
+    "Renjie Liang"
+   ],
+   "label": "arXiv:2612.35529v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Computed tomography (CT) is a widely used medical imaging technique that produces three-dimensional images of the internal structures of the human body.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Computed tomography (CT) is a widely used medical imaging technique that produces three-dimensional images of the internal structures of the human body. Radiologists examine the entire CT volume, consider the patient's clinical history and compare the scan with prior examinations when available. They communicate their findings and clinical interpretation through radiology reports. As the number of CT examinations grows, radiology services face increasing pressure to deliver timely reports. Automated CT report generation aims to translate rich volumetric information into accurate, coherent and clinically meaningful radiology reports. Its primary clinical goal is to reduce radiologists' reporting workload by providing drafts they can efficiently verify, correct and finalize. This survey provides a comprehensive overview of 3D CT report generation across medical imaging, machine learning and clinical practice. We present a unified framework for understanding how automated systems transform 3D CT images into radiology reports. We review the available datasets and supervision strategies, examine how models represent and compress volumetric information, and discuss how they generate and revise reports. We also examine training and inference strategies, automated evaluation and clinical validation. Our review covers 142 papers on 3D CT report generation, including quantitative results from 124 papers. We show how differences in model inputs, test populations, reporting targets and evaluation protocols can complicate comparisons across studies, even when they use the same dataset. We discuss the challenges of preserving clinically relevant information, verifying generated reports and integrating these systems into clinical workflows.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.32389",
    "title": "RADEO: A Unified Self-supervised Foundation Model Across Diverse Medical Imaging Modalities",
@@ -21,12 +70,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "We introduce RADEO, a unified self-supervised foundation model designed to learn generalizable representations across diverse medical imaging modalities.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We introduce RADEO, a unified self-supervised foundation model designed to learn generalizable representations across diverse medical imaging modalities.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We introduce RADEO, a unified self-supervised foundation model designed to learn generalizable representations across diverse medical imaging modalities. RADEO is pretrained on a curated dataset of about 60 million 2D medical images spanning 14 imaging categories organized into 10 broad imaging families, without using any form of external supervision. To advance toward general-purpose medical imaging intelligence, we develop a unified architecture with two key components: (1) a shared network backbone that learns representations across all imaging modalities, and (2) a modality-aware conditioning pathway that accommodates heterogeneity. We comprehensively evaluate RADEO across 46 downstream tasks using 20 public datasets and 3 private datasets for external evaluation. With only 98 million total parameters, RADEO achieves strong and consistent performance across diverse tasks, attaining the best average rank among competing vision-only and vision-language foundation models. These results demonstrate the potential of unified self-supervised learning to develop generalizable foundation models across heterogeneous medical imaging modalities.",
    "source": "arxiv"
@@ -45,12 +94,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "This study introduces a one-shot federated technique for medical imaging called FBPFT-VI, a Variational Inference parametric feature-transfer approach.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "This study introduces a one-shot federated technique for medical imaging called FBPFT-VI, a Variational Inference parametric feature-transfer approach.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "This study introduces a one-shot federated technique for medical imaging called FBPFT-VI, a Variational Inference parametric feature-transfer approach. Each client freezes an Attention-MobileNetV2 encoder to extract features, then fits a variational posterior over its class-conditional feature statistics and transmits only the posterior parameters. The server samples synthetic features from these posteriors and trains a cosine classifier head, using Variational Inference to combine client contributions in a single aggregation round. Across multiple medical imaging benchmarks under IID and heterogeneous settings, FBPFT-VI improves the communication-accuracy trade-off.",
    "source": "arxiv"

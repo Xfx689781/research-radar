@@ -1,7 +1,52 @@
 {
  "slug": "programming-languages",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.37070",
+   "title": "Submodel Enumeration of Kripke Structures in Modal Logic",
+   "url": "https://arxiv.org/abs/2612.37070",
+   "authors": [
+    "Nicolas Fr\\\"ohlich",
+    "Arne Meier"
+   ],
+   "label": "arXiv:2612.37070v1",
+   "primary_category": "cs.LO",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Enumeration complexity (Johnson et al.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Enumeration complexity (Johnson et al. 1988) is about finding algorithms that produce all solutions to a given problem. Moreover, one strives for a stream of solutions that should be as uniform as possible without much waiting time in between two output solutions and avoiding duplicates. In this paper, we study the problem of model checking in modal logic from this point of view. We consider a particular submodel satisfaction relation that keeps the reference to the transition relation of the original model. Then, we distinguish between enumerating subtrees and subgraphs of Kripke structures that satisfy a modal logic formula. We devise enumeration algorithms for both problems that sort them into the class DelayP.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.37731",
+   "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+   "url": "https://arxiv.org/abs/2612.37731",
+   "authors": [
+    "Zhiyang Chen",
+    "Fan Long",
+    "Zhendong Su"
+   ],
+   "label": "arXiv:2612.37731v1",
+   "primary_category": "cs.PL",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x, yet finds fewer distinct valid bugs than standalone Claude Code because validity collapses from 68% to 22%. We show that this paradox arises because expensive LLMs write new generators dynamically while CPU execution remains an essential physical check whose feedback is sparse, delayed, and noisy with undefined behavior. We formulate this two-level orchestration problem and present FARM, a decoupled compiler-testing framework combining soft-doubling Thompson Sampling, validity-gated scheduling, event-triggered builder callbacks, and four-level lazy online deduplication. Across 28 paired dual-rater GCC runs, decoupled short-context execution consistently cuts per-run LLM cost by 42%-47% compared to standalone Claude Code. In our 16-run end-to-end comparison, 2-worker FARM leads every arm under exact single-commit bisection in mean yield, cross-run bug union, and cost per valid bug (\\$2.84 vs. \\$13.16 for standalone Claude Code), though small-sample variance remains wide. Across our project, our agents filed 218 real-world bug reports (156 confirmed, 68 fixed), including 107 GCC wrong-code reports (87 confirmed, 36 fixed), 71 LLVM reports (44 confirmed, 15 fixed), and 40 reports across Solidity compilers, SMT solvers, and the formally verified C compiler CompCert (2 fixed).",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.32431",
    "title": "When AI Writes the Code: Rethinking the Software Engineering Curriculum",
@@ -13,12 +58,12 @@
    "primary_category": "cs.SE",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "What should a software engineering course teach students who develop software with AI assistants?",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "What should a software engineering course teach students who develop software with AI assistants?",
+    "plain": "",
+    "why": ""
    },
    "abstract": "What should a software engineering course teach students who develop software with AI assistants? The established curriculum guidance offers instructors only partial help, and we are not aware of a software engineering textbook that organises its teaching around current AI-native challenges. This paper supports curriculum development by providing evidence from existing practice and the body of knowledge. To do so, we first performed a systematic literature review of empirical studies of AI-assisted software development. We identified fourteen competencies, such as verifying AI-generated code against its requirements, judging whether AI-generated tests exercise the specified behaviour, or deciding whether to repair or rewrite generated code. We interpret twelve of the fourteen as forms of human oversight. Second, we checked whether the reference curricula already include them. Neither SWEBOK v4 nor CS2023 lists any of the AI-specific competencies among its topics or learning outcomes, although CS2023's separate guidance on generative AI discusses verification and code comprehension. Third, we analysed the learning objectives and teaching topics of 109 globally distributed software engineering courses. Only ten courses state any of the fourteen competencies, and only six link one to AI. Eight competencies are stated in no course. Meanwhile, 26 courses publish a policy on AI use, so students are more often told whether they may use AI than what they should learn to do with it. Finally, we propose, for each competency, an existing topic under which it could be taught in the current curricular framework, along with two assessment tasks and learning outcomes worded for a syllabus. These proposals give instructors and curriculum committees a concrete place to start.",
    "source": "arxiv"
@@ -39,12 +84,12 @@
    "primary_category": "cs.SE",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Generative and agentic artificial intelligence is transforming system operation and management across engineering domains, enabling natural-language interaction, automated workflows, and decision support.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Generative and agentic artificial intelligence is transforming system operation and management across engineering domains, enabling natural-language interaction, automated workflows, and decision support.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Generative and agentic artificial intelligence is transforming system operation and management across engineering domains, enabling natural-language interaction, automated workflows, and decision support. Frontier Large Language Models (LLMs) demonstrate increasing capabilities in domain-specific engineering tasks, including the operation of Water Distribution Networks (WDNs). However, reliance on proprietary models introduces recurring costs, vendor lock-in, and data confidentiality concerns. Custom fine-tuning and deployment of LLMs can be prohibitive due to training data scarcity and computational and maintenance costs. This work proposes a two-stage framework for developing resource-efficient EPANET coding agents based on open-weight language models, combining synthetic data generation with targeted fine-tuning. First, a synthetic data-generation pipeline constructs natural-language problem descriptions and corresponding code solutions and iteratively validates their quality. Second, six open-weight Qwen2.5-Coder models are fine-tuned on the generated corpus, resulting in EPANET-Coder, a family of domain-specialized models for EPANET modelling tasks. We evaluate the framework against general-purpose LLMs and state-of-the-art code generation models across different coding scenarios. EPANET-Coder-32B outperformed all evaluated frontier models, surpassing the best-performing one (GPT-6 Astra) by 3.1 percentage points at lower inference costs, while fine-tuning consistently improved performance, with gains of up to 73.96 percentage points over the respective base models. These findings demonstrate that the framework provides a practical and scalable approach for developing resource-efficient, domain-specialized coding assistants that enable local deployment without transmitting sensitive data to external providers, reducing vendor dependence and protecting data confidentiality.",
    "source": "arxiv"

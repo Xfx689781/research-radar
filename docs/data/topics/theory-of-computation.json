@@ -1,7 +1,52 @@
 {
  "slug": "theory-of-computation",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.36657",
+   "title": "On Throughput with a Span Budget",
+   "url": "https://arxiv.org/abs/2612.36657",
+   "authors": [
+    "Adrian Calinescu",
+    "Gruia Calinescu"
+   ],
+   "label": "arXiv:2612.36657v1",
+   "primary_category": "cs.DS",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "We consider two variants of the following scheduling maximization problem.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We consider two variants of the following scheduling maximization problem. The input consists of a set J of jobs and a budget K. Each job j in J is defined by its release time deadline, processing time, and a weight (which we call gain). We have access to one machine that can process an unlimited number of jobs in parallel, but it can only be turned on for at most K units of time (the so-called span, or active time, or busy time is bounded by K). The objective is to select at most K units of time to maximize the total gain of the jobs that can be scheduled during the selected time slots, the so-called throughput. In the first variant, the jobs must be scheduled without preemption. We observe that this problem is NP-hard obtain pseudopolynomial algorithms and a fully polynomial-time approximation scheme (FPTAS). In the second variant, preemption is allowed for free at integer time slot boundaries. Previous results consist of a Strong NP-hardness proof and an Omega(1/log K) approximation algorithm. We provide APX-hardness and a constant-factor approximation algorithm with running time polynomial in nK.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.35694",
+   "title": "Fine-Grained Complexity of Finding Collinear Points and Arithmetic Progressions",
+   "url": "https://arxiv.org/abs/2612.35694",
+   "authors": [
+    "Sayan Dutta",
+    "Adam Polak",
+    "Jonas Schmidt"
+   ],
+   "label": "arXiv:2612.35694v1",
+   "primary_category": "cs.DS",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "For every $k \\geq 3$, one can decide in time $O(n^2)$ whether $n$ given points in the plane contain $k$ that are collinear.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "For every $k \\geq 3$, one can decide in time $O(n^2)$ whether $n$ given points in the plane contain $k$ that are collinear. For $k=3$, the seminal reduction from the 3SUM problem by Gajentaan and Overmars gives a conditional lower bound. Since the recent truly subquadratic, $O(n^{1.998})$-time algorithm for 3SUM, this lower bound is no longer tight, but it still gives us some understanding of the complexity of the problem. For $k \\geq 4$ we have no such understanding: to our best knowledge, the true complexity of finding four collinear points can be anything between $\\Theta(n)$ and $\\Theta(n^2)$, and there are no natural barriers; moreover, it can be the case that finding, say, five collinear points is easier than finding four, but the opposite can also be true. Another problem with a similar complexity landscape is that of deciding whether a given set of $n$ integers contains an arithmetic progression of length $k$. For $k=3$ this problem is equivalent to 3SUM, but for every $k \\geq 4$ we have only an $O(n^2)$-time algorithm and no conditional lower bounds. In this paper we explain this apparent similarity between the two problems with a fine-grained reduction. We show that, for every $k \\geq 3$, if $k$ collinear points can be detected in time $T(n)$ then an arithmetic progression of length $k$ can be detected in time $T(n)\\cdot n^{o(1)}$. Our second result is a truly subquadratic time algorithm for finding three collinear points that works for integer coordinates bounded by $n^c$ for any $c < 3/2$. Our algorithm uses as a black box the subquadratic 3SUM algorithm, and can be seen as a fine-grained reduction in the opposite direction to Gajentaan-Overmars, albeit only in a restricted parameter regime. To prove our result, we develop a new structure-vs-randomness approach that relies on the Bombieri-Pila bound on the number of integer zeros of algebraic curves.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.31706",
    "title": "Finding the Sink Takes More Time: An Almost Cubic Lower Bound for Finding the Sink of a USO",
@@ -16,12 +61,12 @@
    "primary_category": "cs.DS",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "We provide new query lower bounds for the Unique Sink Orientation (USO) problem.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We provide new query lower bounds for the Unique Sink Orientation (USO) problem.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We provide new query lower bounds for the Unique Sink Orientation (USO) problem. Prior work has shown that deterministic algorithms for the problem require $\\Omega(d^2/\\log d)$ queries in the worst case, while randomized algorithms require $\\Omega(d)$ queries. We improve both bounds: we show that deterministic algorithms require $\\Omega(d^3/\\log d)$ queries and randomized algorithms require $\\Omega(d^2/\\log d)$ queries.",
    "source": "arxiv"
@@ -37,12 +82,12 @@
    "primary_category": "cs.DS",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "We present an algorithm that, given an $n$-vertex graph $G$ and an integer $k>0$, runs in time $2^{O(k^{10})}n^2$ and either correctly reports that the clique-width of $G$ is larger than $k$ or constructs a clique-expression for $G$ with at most $2k$ labels.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We present an algorithm that, given an $n$-vertex graph $G$ and an integer $k>0$, runs in time $2^{O(k^{10})}n^2$ and either correctly reports that the clique-width of $G$ is larger than $k$ or constructs a clique-expression for $G$ with at most $2k$ labels.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We present an algorithm that, given an $n$-vertex graph $G$ and an integer $k>0$, runs in time $2^{O(k^{10})}n^2$ and either correctly reports that the clique-width of $G$ is larger than $k$ or constructs a clique-expression for $G$ with at most $2k$ labels. This is the first fixed-parameter algorithm to approximate clique-width within a constant factor. The previous best bound, obtained via rank-width, was $2^{k+1}-1$ labels. We obtain this approximation by giving an exact fixed-parameter algorithm for module-width.",
    "source": "arxiv"

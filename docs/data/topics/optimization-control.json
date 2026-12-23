@@ -1,7 +1,50 @@
 {
  "slug": "optimization-control",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.37292",
+   "title": "Error analysis of PINNs for HJB equations via forward-backward splitting",
+   "url": "https://arxiv.org/abs/2612.37292",
+   "authors": [
+    "Samuele Cipriani",
+    "Philipp Schmocker"
+   ],
+   "label": "arXiv:2612.37292v1",
+   "primary_category": "math.OC",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "We combine physics-informed neural networks (PINNs) with forward-backward (FB) splitting to solve Hamilton--Jacobi--Bellman (HJB) equations in stochastic optimal control.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We combine physics-informed neural networks (PINNs) with forward-backward (FB) splitting to solve Hamilton--Jacobi--Bellman (HJB) equations in stochastic optimal control. We establish consistency using universal approximation in weighted Sobolev spaces and derive quantitative rates assuming spectral Barron regularity. Under suitable ellipticity and regularity conditions, we obtain $L^2$-stability estimates bounding the approximation error by the PDE residual, terminal mismatch, and Hamiltonian minimization error. We extend consistency and stability to viscosity solutions via suitable recovery sequences. By analyzing stochastic gradient descent with inexact Hamiltonian minimization, we derive a total error bound accounting for network approximation, optimization, gradient bias, and generalization. Numerical experiments illustrate the accuracy of the method on three stochastic control problems.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.36017",
+   "title": "Two-Sided L-BFGS: Safeguarded Quasi-Newton Optimization with Convergence Rates for Ill-Conditioned Problems",
+   "url": "https://arxiv.org/abs/2612.36017",
+   "authors": [
+    "Don Li"
+   ],
+   "label": "arXiv:2612.36017v1",
+   "primary_category": "math.OC",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Two-Sided L-BFGS improves standard L-BFGS on large-scale, ill-conditioned nonconvex problems by filtering secant pairs $(s_k, y_k)$ through a two-sided geometric envelope, $\\epsilon \\le y_k^T s_k / \\|s_k\\|^2$ and $\\|y_k\\|^2 / (y_k^T s_k) \\le M$, while preserving $O(mn)$ space and per-iteration time…",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Two-Sided L-BFGS improves standard L-BFGS on large-scale, ill-conditioned nonconvex problems by filtering secant pairs $(s_k, y_k)$ through a two-sided geometric envelope, $\\epsilon \\le y_k^T s_k / \\|s_k\\|^2$ and $\\|y_k\\|^2 / (y_k^T s_k) \\le M$, while preserving $O(mn)$ space and per-iteration time complexities and ensuring $\\kappa(H_k) \\le \\kappa_{\\max} < \\infty$ for all $k$. Building on prior trace-determinant analysis in the style of Byrd and Nocedal, we restrict the argument to the active low-rank subspace spanned by the stored curvature pairs. This yields a bound $\\kappa_{\\max}$ depending solely on the memory depth $m$ and envelope parameters $(\\epsilon, M)$, sidestepping the curse of dimensionality in full-space spectral bounds. Leveraging this dimension-independent conditioning guarantee under strong Wolfe line searches, we derive an explicit $O(1/\\sqrt{T})$ non-asymptotic ergodic convergence rate for general smooth nonconvex objectives, an $R$-linear rate of $O(\\rho^{T/2})$ with $\\rho \\in (0, 1)$ under local strong convexity, and an eventual envelope-acceptance guarantee near nondegenerate local minimizers. We evaluate Two-Sided L-BFGS on two scientific computing benchmarks: 2D Ginzburg--Landau superconducting vortex lattice minimization across refined meshes and 3D Lennard-Jones molecular cluster relaxation with $r^{-12}$ steric singularities. Empirical results demonstrate strong performance in preventing line-search stagnation, controlling inverse Hessian approximation conditioning, and achieving fast wall-clock convergence compared to L-BFGS with Oren-Spedicato scaling, Li-Fukushima cautious L-BFGS, and Hager-Zhang conjugate gradient (HZ-CG).",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.32501",
    "title": "Learning Mean-field Games of Optimal Stopping via Entropy Regularization",
@@ -16,12 +59,12 @@
    "primary_category": "math.OC",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Many problems in economics, finance, and operations research involve deciding when to stop a stochastic process, under limited model knowledge and competition from other agents.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Many problems in economics, finance, and operations research involve deciding when to stop a stochastic process, under limited model knowledge and competition from other agents.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Many problems in economics, finance, and operations research involve deciding when to stop a stochastic process, under limited model knowledge and competition from other agents. We study continuous-time mean-field games of optimal stopping algorithmically, using the entropy regularization. First, the regularization yields Lipschitz continuity of the best-response map and its contractivity when the interaction is weak relative to the temperature. Second, we develop actor-critic and direct boundary methods for learning equilibria from observed paths and rewards. The latter, a new approach to free-boundary learning, minimizes the residual of an integral condition, with gradients computed via Malliavin calculus. Third, we establish convergence rates: in the contractive case, best-response iteration and the fictitious play converge exponentially and polynomially, respectively; in the Lasry-Lions monotone regime, fictitious play achieves $O(n^{-1})$ exploitability and $O(n^{-1/2})$ strategy error. These rates quantify how best-response errors affect equilibrium learning. Numerically, direct boundary learning reduces exploitability faster than actor-critic.",
    "source": "arxiv"
@@ -39,12 +82,12 @@
    "primary_category": "math.OC",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The Performance Estimation Problem (PEP) offers a computer-assisted framework for discovering novel first-order methods.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The Performance Estimation Problem (PEP) offers a computer-assisted framework for discovering novel first-order methods.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The Performance Estimation Problem (PEP) offers a computer-assisted framework for discovering novel first-order methods. This paper explores methodological extensions of the standard PEP framework allowing one to enforce useful practical properties such as horizon independence, parameter independence, and validity in non-Euclidean geometries for the discovered algorithms. We develop these ideas in the setting of projection-free smooth convex optimization and construct new projection-free first-order methods that are parameter-independent and horizon-independent. Our new algorithms converge with rate $(1+\\epsilon)LD^2/N$ in the Euclidean setting (for any $\\epsilon>0$) and $1.91LD^2/N$ in the non-Euclidean setting up to lower order terms, where $L$ is the smoothness of the objective function and $D$ is the diameter of the domain. These rates improve upon the standard $2LD^2/N$ convergence rate of the Frank--Wolfe algorithm.",
    "source": "arxiv"

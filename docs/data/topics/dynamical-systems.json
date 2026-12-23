@@ -1,7 +1,50 @@
 {
  "slug": "dynamical-systems",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.37352",
+   "title": "Nonlinear thermodynamic formalism and entropy spectra for random dynamical systems",
+   "url": "https://arxiv.org/abs/2612.37352",
+   "authors": [
+    "Cunyi Nan"
+   ],
+   "label": "arXiv:2612.37352v1",
+   "primary_category": "math.DS",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "We develop a nonlinear thermodynamic formalism for continuous random dynamical systems with finite fiber topological entropy over an invertible ergodic base.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We develop a nonlinear thermodynamic formalism for continuous random dynamical systems with finite fiber topological entropy over an invertible ergodic base. Assuming either the abundance of ergodic measures or convexity of the nonlinearity, we establish a variational principle and express the nonlinear fiber pressure almost surely via the fiber Bowen entropy of Birkhoff level sets. We prove a conditional variational principle and characterize nonlinear equilibrium states. Under the abundance property, nonlinear and classical pressures recover the same upper semicontinuous envelope of the entropy spectrum, though we construct distinct spectra with identical nonlinear pressures.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.37343",
+   "title": "Exponential mixing for the measure of maximal entropy of finite horizon Sinai billiards",
+   "url": "https://arxiv.org/abs/2612.37343",
+   "authors": [
+    "Yuri Lima",
+    "Carlos Matheus"
+   ],
+   "label": "arXiv:2612.37343v1",
+   "primary_category": "math.DS",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "This article shows exponential decay of correlations for H\\\"older observables with respect to the measure of maximal entropy of every finite horizon Sinai billiard map.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "This article shows exponential decay of correlations for H\\\"older observables with respect to the measure of maximal entropy of every finite horizon Sinai billiard map. The proof uses a symbolic criterion for $\\beta$-mixing of the measure of maximal entropy of a subshift on a finite alphabet, which is of independent interest.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.34990",
    "title": "Sinai billiards and the Lorentz gas in dimension three",
@@ -15,12 +58,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "We show that the billiard map of Sinai billiards with finite horizon and spherical scatterers in 3D is exponentially mixing.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We show that the billiard map of Sinai billiards with finite horizon and spherical scatterers in 3D is exponentially mixing.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We show that the billiard map of Sinai billiards with finite horizon and spherical scatterers in 3D is exponentially mixing. This allows us to establish a CLT for the Lorentz gas with finite horizon. Our methods are based on a one-step expansion for a new boundary functional which takes into account the anisotropy of standard pairs and do not require any assumption on the complexity.",
    "source": "arxiv"
@@ -36,12 +79,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "We give a proof for 3-periodic Ivrii's conjecture for outer (symplectic) billiards in any even dimension.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We give a proof for 3-periodic Ivrii's conjecture for outer (symplectic) billiards in any even dimension.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We give a proof for 3-periodic Ivrii's conjecture for outer (symplectic) billiards in any even dimension. Moreover, we prove an even stronger statement that any boundary point belongs at most to one 3-periodic trajectory. The proof is purely geometric, and it is also a new proof for the planar case.",
    "source": "arxiv"

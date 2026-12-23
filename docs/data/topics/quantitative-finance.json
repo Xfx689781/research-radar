@@ -1,7 +1,52 @@
 {
  "slug": "quantitative-finance",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.36323",
+   "title": "What is a robust stochastic volatility model? Measure changes, martingality and a common pricing method",
+   "url": "https://arxiv.org/abs/2612.36323",
+   "authors": [
+    "Artur Sepp",
+    "Parviz Rakhmonov"
+   ],
+   "label": "arXiv:2612.36323v1",
+   "primary_category": "q-fin.MF",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "A stochastic-volatility model that is estimated under the physical measure must support the changes of measure for valuation of derivative securities under pricing measures.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A stochastic-volatility model that is estimated under the physical measure must support the changes of measure for valuation of derivative securities under pricing measures. The standard price of volatility risk is proportional to volatility, so the Girsanov kernel is unbounded and the martingale property of the asset price can differ between pricing measures. We classify kernels as proportional, deterministic and inverse, and we reduce the closure of a polynomial drift family to one exponent for each type. We call a specification robust when its drift family is closed with valid densities and its asset price is a true martingale under each pricing measure, also when the return--volatility dependence is positive. We also require a positive volatility state and a stationary variance with a finite second moment under the pricing measure. Among seven one-factor specifications of stochastic volatility, only lognormal volatility with the quadratic drift $A+B\\sigma-C\\sigma^2$ and return loading $\\beta$ is closed under all three kernel types. Its asset price is a true martingale under a pricing measure if and only if $C\\geq\\beta$, and only the proportional part of a kernel moves $C$. We develop a spectral semi-analytic method that prices European options in all seven specifications. We calibrate the seven specifications under the robustness conditions on 38 option surfaces of four asset classes. Among the six specifications with a positive volatility state, quadratic-drift lognormal volatility has the lowest root-mean-square implied-volatility error on 24 surfaces. The choice among one-factor specifications can therefore rest on admissibility, because one method prices them all.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.37692",
+   "title": "Neural De-Americanisation for Implied Volatility",
+   "url": "https://arxiv.org/abs/2612.37692",
+   "authors": [
+    "Ruben Wiedemann",
+    "Antoine Jacquier",
+    "Lukas Gonon"
+   ],
+   "label": "arXiv:2612.37692v1",
+   "primary_category": "q-fin.CP",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "De-Americanisation estimates the early-exercise premium in American option quotes to obtain pseudo-European prices for implied volatility surface construction.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "De-Americanisation estimates the early-exercise premium in American option quotes to obtain pseudo-European prices for implied volatility surface construction. The classical procedure fits a separate constant volatility to each contract and requires repeated numerical American pricing within a carry estimation loop. In theory, a shared local volatility function accounts for the smile and term structure when valuing early exercise, but its calibration entails a coupled, computationally demanding, and ill-conditioned inverse problem. We propose a neural approach that directly learns the map from an American option chain to pseudo-European implied volatilities and residual carry under this local volatility assumption. We formulate a prior for American option chains by combining a generative volatility surface model learned from historical market data with samplers for interest rate and carry curves, discrete dividends, and bid-ask quotes. A transformer trained on this prior approximates marginal posterior quantiles of implied volatility and carry. After training, the transformer de-Americanises a real option chain in a single forward pass. On out-of-sample 2025 chains across nineteen US equities, over 99% of contracts reprice inside the quoted spread. On near-the-money Puts beyond three months, where assuming constant volatility introduces the largest bias, this share is 98%, compared with 88% under the classical procedure. At the same time, inference on CPU is more than an order of magnitude faster, by moving numerical American pricing to offline training data generation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.31558",
    "title": "Simple dynamic hedging in the rough Heston model",
@@ -16,12 +61,12 @@
    "primary_category": "q-fin.MF",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "We explain that in the rough Heston model, dynamic hedging strategies are as easy to build as in conventional stochastic volatility models.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We explain that in the rough Heston model, dynamic hedging strategies are as easy to build as in conventional stochastic volatility models.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We explain that in the rough Heston model, dynamic hedging strategies are as easy to build as in conventional stochastic volatility models. Although the model is not Markovian, a combination of the stock and one liquid option is enough to eliminate all sources of risk. Compared to the traditional approach, hedging quantities are no longer obtained from standard Greeks but should be derived according to the rough volatility paradigm. We investigate in this setting the effect of time-discretization on hedging accuracy. We also show that frequent recalibration of a misspecified conventional stochastic volatility model can lead to significant hedging errors in a rough volatility market.",
    "source": "arxiv"
@@ -38,12 +83,12 @@
    "primary_category": "q-fin.MF",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Stochastic control problems with latent factors arise naturally in many applications involving decision-making under uncertainty, yet they often do not admit closed-form optimal strategies.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Stochastic control problems with latent factors arise naturally in many applications involving decision-making under uncertainty, yet they often do not admit closed-form optimal strategies.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Stochastic control problems with latent factors arise naturally in many applications involving decision-making under uncertainty, yet they often do not admit closed-form optimal strategies. Moreover, when the state space is high-dimensional, or when the filter has no closed form, approximating optimal controls often proves challenging. Here, we propose a deep learning method that scales well with dimension and can handle settings where no closed-form filters are available. In our approach, a recurrent neural network first learns the filter from simulated paths of the latent factor and the observations. We then use a deep Picard iteration to solve the forward-backward stochastic differential equation that characterizes the optimal control, with the learned filter in place of the exact one. We test the method on two classes of control problems with latent information: multi-asset optimal execution, with both linear and nonlinear filters, and portfolio selection. Through extensive numerical experiments with up to $50$ assets, we demonstrate that the learned policies are close to optimal, with mean relative control errors below 2.5\\% and estimated mean relative value losses below 0.05\\%.",
    "source": "arxiv"

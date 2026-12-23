@@ -1,7 +1,61 @@
 {
  "slug": "chemistry",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.36567",
+   "title": "The Role of a Multicenter Target in Hard Electron Scattering by Dressed Ions",
+   "url": "https://arxiv.org/abs/2612.36567",
+   "authors": [
+    "S. Nanos",
+    "M. A. Quinto",
+    "G. Spithakis",
+    "G. Savvakis",
+    "T. J. M. Zouros",
+    "J. M. Monti",
+    "R. D. Rivarola",
+    "E. P. Benis"
+   ],
+   "label": "arXiv:2612.36567v1",
+   "primary_category": "physics.atom-ph",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "We report on a target-induced reversal of the characteristic zero-degree binary-encounter electron (BEe) response in an extended molecular target.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We report on a target-induced reversal of the characteristic zero-degree binary-encounter electron (BEe) response in an extended molecular target. Absolute double-differential cross sections for electron emission in 9 MeV C$^{q+}$ ($q=3$-$5$) collisions with He and CH$_4$ show a striking target dependence: whereas helium exhibits the characteristic non-Rutherford charge-state dependence of dressed-ion collisions, methane recovers the Rutherford-like ordering of the BEe yield. Continuum distorted-wave calculations reproduce this contrasting behavior and indicate that the spatially extended multicenter electronic structure of CH$_4$ plays a central role in the reversal. These results show that localization of the hard electron-projectile encounter does not eliminate sensitivity to the target electronic structure, which can qualitatively alter the response to the screened projectile potential.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.37047",
+   "title": "What is the best density functional for adsorption? Assessment on CADS36",
+   "url": "https://arxiv.org/abs/2612.37047",
+   "authors": [
+    "Giaan Kler-Young",
+    "Flaviano Della Pia",
+    "Timo Lebeda",
+    "G\\'abor Cs\\'anyi",
+    "Fabian Berger",
+    "Angelos Michaelides"
+   ],
+   "label": "arXiv:2612.37047v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Density functional theory has provided insight into a multitude of chemical and physical questions, but its accuracy depends on the density functional approximation (DFA) and dispersion treatment.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Density functional theory has provided insight into a multitude of chemical and physical questions, but its accuracy depends on the density functional approximation (DFA) and dispersion treatment. This is particularly relevant for adsorption of molecules on surfaces, where the opposing requirements imposed by molecules and solids challenge the reliability of DFAs. However, assessments of DFAs for adsorption remain scattered across the literature, and several modern DFAs that have shown promise in other domains remain unassessed. This work curates two decades of high-accuracy calculations for surface adsorption into a unified reference set, CADS36 (Computed Adsorption on Diverse Surfaces), and evaluates 29 DFAs against its 36 adsorbate-surface combinations. The five best-performing DFAs, with similar performance, are HSE06-D3(0), HSE06-MBDNL, PBE-MBDNL, B86bPBE-XDM and PBE-XDM. While the best-performing DFA is a hybrid, we see no systematic improvement in performance at higher rungs of Jacob's ladder. The best-performing DFAs achieve a mean absolute percentage error (MAPE) of 15-20% and a mean absolute error (MAE) of 55-65 meV. Accuracy varies substantially across systems for all DFAs, as reflected in the sizable standard deviations of absolute errors. Moreover, we find that errors on CADS36 are only moderately correlated with those on two related molecular benchmarks, indicating that CADS36 probes aspects of DFA performance not captured elsewhere. Our findings highlight the need for additional reference data to enable improved assessments of DFA performance for interfaces, and for interacting surfaces to be routinely considered in the design and assessment of DFAs.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.31646",
    "title": "Linear response theory for open-shell systems with multiconfigurational short-range density functional theory",
@@ -15,12 +69,12 @@
    "primary_category": "physics.chem-ph",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "This paper presents the derivation and implementation of singlet linear response for open-shell reference wave functions within the hybrid multiconfigurational short-range density functional theory (MC-srDFT) model.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "This paper presents the derivation and implementation of singlet linear response for open-shell reference wave functions within the hybrid multiconfigurational short-range density functional theory (MC-srDFT) model.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "This paper presents the derivation and implementation of singlet linear response for open-shell reference wave functions within the hybrid multiconfigurational short-range density functional theory (MC-srDFT) model. This new development allows for determining singlet response properties for systems that are often challenging for methods utilizing single-determinant wave function parameterizations. We demonstrate how MC-srDFT can obtain the correct UV-vis spectra for a seemingly simple hexaaqua nickel(II) ion, [Ni(H2O)6]2+. In regular KS-DFT, however, the obtained spectrum is qualitatively wrong, which is corrected by the MC-srDFT method.",
    "source": "arxiv"
@@ -38,12 +92,12 @@
    "primary_category": "physics.chem-ph",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Machine learning potentials (MLPs) promise to transfer the accuracy of quantum mechanics to large-scale atomistic simulations.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Machine learning potentials (MLPs) promise to transfer the accuracy of quantum mechanics to large-scale atomistic simulations.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Machine learning potentials (MLPs) promise to transfer the accuracy of quantum mechanics to large-scale atomistic simulations. To reach this goal, they need to capture the underlying physics of the system. Consequently, several MLP generations have been proposed to extend their scope to increasingly complex systems by incorporating additional physical principles. Still, the available methods are not applicable if the potential energy surface depends on the details of the electronic structure, which is not considered in current MLPs. Here, we overcome this limitation by introducing a quantum-aware fifth-generation high-dimensional neural network potential (5G-HDNNP) based on descriptors which carry explicit information about the electronic structure, making them physically interpretable. The performance of the method, which is implemented as a modular Python library facilitating a combination with many types of MLPs, is illustrated for a series of challenging benchmark systems. 5G-HDNNPs can be used as a computational potentiostat extending simulations to the grand-canonical ensemble.",
    "source": "arxiv"

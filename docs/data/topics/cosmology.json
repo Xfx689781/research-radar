@@ -1,7 +1,58 @@
 {
  "slug": "cosmology",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.35891",
+   "title": "Galactic constraints on dark matter forces",
+   "url": "https://arxiv.org/abs/2612.35891",
+   "authors": [
+    "P. B. Barbosa",
+    "E. Boero",
+    "S. Landau",
+    "A. Mart\\'{\\i}nez-Pedre\\~no",
+    "C. J. A. P. Martins",
+    "M. T. Murphy"
+   ],
+   "label": "arXiv:2612.35891v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Astrophysical tests of the stability of nature's dimensionless fundamental couplings, such as the fine-structure constant, $\\alpha$, and the proton-to-electron mass ratio, $\\mu$, are among the most sensitive tests of our standard particle cosmology paradigm, and of possible extensions thereof.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Astrophysical tests of the stability of nature's dimensionless fundamental couplings, such as the fine-structure constant, $\\alpha$, and the proton-to-electron mass ratio, $\\mu$, are among the most sensitive tests of our standard particle cosmology paradigm, and of possible extensions thereof. Here we rely on measurements of both couplings within our Galaxy to provide constraints on long range fifth forces which mainly couple to dark matter. We find that if only $\\alpha$ data is used the current astrophysical constraints on the model's parameters are much weaker than local laboratory constraints, while if $\\mu$ data is also used (under additional assumptions) the astrophysical constraints are significantly improved and become comparable to the laboratory ones. We also show how these constraints depend on the assumed dark matter profile,",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.35744",
+   "title": "Cosmological Implications of the Interacting Metastability in Emergent Dark Energy",
+   "url": "https://arxiv.org/abs/2612.35744",
+   "authors": [
+    "Himanshu Chaudhary",
+    "Salvatore Capozziello",
+    "Dhruba Jyoti Gogoi",
+    "G. Mustafa",
+    "Chengxun Yuan"
+   ],
+   "label": "arXiv:2612.35744v1",
+   "primary_category": "gr-qc",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "The nature of dark energy remains one of the most fundamental open questions in modern cosmology.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The nature of dark energy remains one of the most fundamental open questions in modern cosmology. Among the proposed extensions of the standard cosmological model, interacting dark energy scenarios provide a physically motivated framework for exploring possible energy exchange within the dark sector and the dynamical evolution of cosmic acceleration. In this work, we present a comprehensive observational study of the Interacting Metastable Emergent Dark Energy (IMEDE) model using the Dark Energy Spectroscopic Instrument Data Release 2 (DESI DR2) baryon acoustic oscillation measurements, together with Planck PR4 CamSpec cosmic microwave background observations and three independent Type Ia supernova compilations: Pantheon$+$, DES-Dovekie, and Union3. We find that the IMEDE model provides a better fit than the standard $\\Lambda$CDM cosmology for all dataset combinations, with Gaussian significances ranging from $2.37\\sigma$ to $3.14\\sigma$. Both information criteria (AIC and DIC) and Bayesian model comparison favour the IMEDE model over $\\Lambda$CDM, even after accounting for the additional model parameters. The IMEDE model shows better agreement with several DESI DR2 BAO distance measurements, particularly in the intermediate redshift range $0.51\\leq z\\leq1.32$. The reconstructed dark energy equation of state shows a transition from a phantom phase to a quintessence phase, crossing the phantom divide at $z\\simeq0.45$-$0.48$, characteristic of a Quintom-B dark energy scenario. Despite the statistical preference for the IMEDE model over $\\Lambda$CDM, the $H_0$ tension remains unsolved. More importantly, the interaction parameter $Q$ remains consistent with zero within $1\\sigma$ for all dataset combinations, indicating no statistical evidence for a non-zero dark-sector interaction ($Q\\neq0$).",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.35494",
    "title": "A Hubble-Scale Dark Force and the Apparent DESI Phantom Crossing",
@@ -17,12 +68,12 @@
    "primary_category": "astro-ph.CO",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "When a scalar field has a Yukawa interaction with dark matter in an expanding universe, the dark matter density acts as a source for the scalar, displacing it from its vacuum minimum.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "When a scalar field has a Yukawa interaction with dark matter in an expanding universe, the dark matter density acts as a source for the scalar, displacing it from its vacuum minimum.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "When a scalar field has a Yukawa interaction with dark matter in an expanding universe, the dark matter density acts as a source for the scalar, displacing it from its vacuum minimum. As the universe expands, the dilution of the dark matter density causes the scalar to evolve with time. The evolution of such a scalar field and the associated change in the dark matter mass can mimic an evolving equation of state for dark energy in standard cosmological fits. We consider an ultralight scalar field with a mass comparable to $H_0$ and show that its non-monotonic evolution can give rise to an apparent phantom crossing at late times. Joint fits to CMB spectra and lensing, DESI DR2 baryon acoustic oscillations, and supernovae favor such a scenario over $\\Lambda$CDM, with $\\Delta\\chi^2=-8.73$, $-8.48$, and $-10.31$ for Pantheon+, Union3.1, and DES-Dovekie, respectively. The overall quality of fit is comparable to that of the phenomenological $w_0w_a$ model, with the same number of parameters.",
    "source": "arxiv"
@@ -43,12 +94,12 @@
    "primary_category": "astro-ph.CO",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A broad range of models beyond the cold dark matter (CDM) paradigm affect the large-scale structure of the Universe through characteristic modulations of the linear matter power spectrum, P(k).",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "A broad range of models beyond the cold dark matter (CDM) paradigm affect the large-scale structure of the Universe through characteristic modulations of the linear matter power spectrum, P(k).",
+    "plain": "",
+    "why": ""
    },
    "abstract": "A broad range of models beyond the cold dark matter (CDM) paradigm affect the large-scale structure of the Universe through characteristic modulations of the linear matter power spectrum, P(k). Many of them lead to scale-dependent modifications of P(k), including free-streaming and interacting dark matter, ultralight axions, non-standard neutrinos, and primordial black holes. We propose an efficient method to constrain such models with a reconstruction of P(k) from its band-powers. Combining Planck and the Atacama Cosmology Telescope (ACT) DR6 observations of the cosmic microwave background (CMB) primary anisotropies and lensing, Dark Energy Spectroscopic Instrument (DESI) DR1 galaxy and quasar clustering, and high-resolution Lyman-$\\alpha$ (Ly-$\\alpha$) forest data from MIKE/HIRES, we reconstruct P(k) as a set of bandpowers over nearly five decades in wavenumber. We assume a $\\Lambda$CDM expansion history and account for the cosmology dependence of the matter power spectrum via a Gaussian approximation to the full large-scale structure likelihoods. We model each tracer except the CMB primaries at one-loop order in effective field theory which allows an efficient analytic reconstruction of the underlying linear matter power spectrum. The resulting bandpowers can be used to constrain dark matter models. As an illustration, we apply it to two dark matter candidates and constrain (i) the thermal-relic warm dark matter mass to $m_{\\rm WDM} > 4.27\\,\\mathrm{keV}$ (95\\% C.L.); and (ii) density fractions $f_{\\rm ax}$ of an ultralight axion subcomponent in the range $10^{-32}\\leq m_a\\, [\\mathrm{eV}] \\leq 10^{-22}$. In particular, the Ly-$\\alpha$ forest yields the tightest constraints to date for axion masses ($m_a \\geq 10^{-25}\\,\\mathrm{eV}$), $f_{\\rm ax}\\lesssim 10\\%$~(95\\% C.L.).",
    "source": "arxiv"

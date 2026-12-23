@@ -1,7 +1,52 @@
 {
  "slug": "exoplanets",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.37695",
+   "title": "Validating Gaia's Cold Jupiters around Hot Stars with Pulsation Timing",
+   "url": "https://arxiv.org/abs/2612.37695",
+   "authors": [
+    "Caleb Lammers (Princeton University)",
+    "Joshua N. Winn (Princeton University)"
+   ],
+   "label": "arXiv:2612.37695v1",
+   "primary_category": "astro-ph.EP",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "The demographics of giant planets as a function of orbital separation and stellar mass provide clues about the physics of planet formation.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The demographics of giant planets as a function of orbital separation and stellar mass provide clues about the physics of planet formation. Surveys have discovered hundreds of giant planets orbiting Sun-like stars at distances from 1-10 au, a range spanning the water-ice line of protoplanetary disks. However, little is known about such planets orbiting intermediate-mass main-sequence stars. Gaia's fourth data release includes 178 astrometric planet candidates around stars with effective temperatures of 7000-8500 K. Confirming them with the Doppler method is challenging because of the stars' rapid rotation. Fortunately, the coherent pulsations of delta Scuti stars can serve as clocks, betraying the stars' line-of-sight motion through variations in light-travel time. We searched TESS photometry of 52 of these stars for pulsation timing variations. We confirmed one planet, ASOI-06624 b, with a mass of $12.4^{+1.7}_{-1.3}\\,M_\\mathrm{J}$. Although two orbital periods are compatible with the data (4.3 and 9.2 years), the inferred planet mass is nearly identical in the two solutions. We also identified five likely stellar binaries masquerading as planets, accounting for 9.6% of our timing sample. In 19 additional systems, the data favor a dark substellar companion over a stellar twin.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.35594",
+   "title": "Leaky Dust Traps in Planet-Embedded Protoplanetary Disks: Robust Leakage across Codes and Dust-Diffusion Closures",
+   "url": "https://arxiv.org/abs/2612.35594",
+   "authors": [
+    "Fangyuan Yu",
+    "Rixin Li",
+    "Eve J. Lee"
+   ],
+   "label": "arXiv:2612.35594v1",
+   "primary_category": "astro-ph.EP",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Pressure maxima outside planet-opened gaps can trap drifting dust, but global disk simulations show that these traps leak substantially.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Pressure maxima outside planet-opened gaps can trap drifting dust, but global disk simulations show that these traps leak substantially. We test how strongly this leakage depends on the numerical scheme and on the dust-diffusion closure, using FARGO3D and Athena++ to simulate a planet of mass ratio $q \\equiv M_p/M_\\star = 3\\times 10^{-4}$ embedded in a disk with $\\alpha=10^{-2}$, over a range of grain Stokes number ${\\rm St}=0.01$--$0.1$. We find the two codes are consistent within a few percent for the ring mass, dust flux, and trapping efficiency. Like previous finding, we recover high level of leakage through the trap, passing through $\\gtrsim$97\\% of the inflowing supply by the end of the simulation (1500 periods) reaching a steady state (flux in = flux out) while maintaining the visibility of the rings. We further find the leakage to be consistent within sub-percent whether dust diffusion is explicitly carrying momentum changes or not, demonstrating the robustness of leaky traps. Physically, the leak is initially carried by diffusion across the ring's inner side. While the larger spiral-driven advection mostly cancels in the azimuthal average, it is able to carry the escaped dust on through the gap to the inner orbits. Two-dimensional simulations overestimate the efficacy of dust trapping as they lose the vertical variance of the radial pressure gradient profile, which stays negative at the midplane---as large grains settle closely to the midplane, they are sensitive to the midplane pressure gradient which locally slows down the grains but never completely halts them.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.33124",
    "title": "Edge-on Disk Tomography as a Test Bed for Protoplanetary Disk Chemistry: The Flying Saucer Revealed",
@@ -19,12 +64,12 @@
    "primary_category": "astro-ph.EP",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Edge-on protoplanetary disks resolve the radial and vertical structure of planet-forming environments and test physicochemical disk models against spatially resolved molecular emission.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Edge-on protoplanetary disks resolve the radial and vertical structure of planet-forming environments and test physicochemical disk models against spatially resolved molecular emission.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Edge-on protoplanetary disks resolve the radial and vertical structure of planet-forming environments and test physicochemical disk models against spatially resolved molecular emission. We present the coupled physical-astrochemical model of the Flying Saucer, a nearly edge-on Class II disk, combining ALMA continuum, spectral energy distribution, and molecular-line tomography of 9 tracers from the Edge-On Disk Study (EODS). The framework links the three-phase gas-grain code PEGASIS to two distinct dust populations, with synthetic emission reconstructed tomographically using DRIVE and benchmarked against observed tomography. Strong dust settling is favoured: 99.75% of the dust mass resides in a large-grain component truncated at ~190 au, with a gas-to-dust ratio of ~15. The model reproduces vertical chemical stratification: DCN is concentrated near the cold midplane, $\\rm N_2D^+$ traces cold CO-depleted gas at larger radii, while HCN, CN, and CS arise from the elevated molecular layer. Since DCN and HCN arise from different vertical layers, their column density ratio does not reflect local deuterium fractionation. $\\rm N_2D^+$ and DCN show a double-peaked radial morphology beyond the $\\sim$190 au dust edge, revealing an outer reservoir with severe CO depletion and efficient deuterium fractionation. Reproducing this requires a radially varying C/O ratio with O depletion, reflecting radial drift and altered grain-surface chemistry at the continuum edge. CO emission alone cannot break the degeneracy between elemental depletion and total gas mass; multi-tracer modelling of HCN, DCN, $\\rm N_2D^+$, and CS constrains both. Edge-on molecular tomography reveals how the millimetre dust edge drives chemical transitions, linking dust evolution to volatile reservoirs for planet formation.",
    "source": "arxiv"
@@ -42,12 +87,12 @@
    "primary_category": "astro-ph.EP",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A collisional family is a collection of sizable asteroid fragments produced by a large-scale collision between asteroids.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "A collisional family is a collection of sizable asteroid fragments produced by a large-scale collision between asteroids.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "A collisional family is a collection of sizable asteroid fragments produced by a large-scale collision between asteroids. Prior works cataloged 335 notable collisional families in the main asteroid belt. This record is known to be incomplete because members of small families are subject to Yarkovsky drift, disperse over time, and eventually become indistinguishable from the background population (unless a family formed less than 10 Myr ago). Here we show that overlapping secular resonances, mainly $g-2g_6+g_5$ and $g-2g_6+g_7$, where $g$ is the apsidal precession frequency of an asteroid and $g_j$ are the apsidal precession frequencies of planets, prevent an accurate determination of proper eccentricity for orbits with semimajor axes $2.5 < a < 2.7$ au and orbital inclinations $i \\lesssim 10^\\circ$ (hereafter the ``Land of Confusion'' or LoC). This limits our ability to identify asteroid breakups in this region. Thus far, only three families, those associated with (18777) Hobson, (103022) 1999 XU109, and (267333) 2001 UZ193, have been identified there. All three are younger than 3 Myr. Here we investigate the effect of secular resonances on synthetic and observed families. By scaling from the number of asteroid families found elsewhere in the middle main belt, we estimate that $\\sim 18$ asteroid families should have formed in the LoC region. Moreover, because the LoC lies adjacent to Jupiter's 3:1 mean motion resonance, it may be an underappreciated source of meteorites reaching Earth.",
    "source": "arxiv"

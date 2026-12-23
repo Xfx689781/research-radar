@@ -1,7 +1,59 @@
 {
  "slug": "biochemistry",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.18.775347",
+   "title": "Cytomegalovirus US11 exploits Derlin-1 oligomerization and unconventional ubiquitin ligase recruitment to mediate MHC class I degradation",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775347v1",
+   "authors": [
+    "Pfitzner, A.-K.",
+    "Rapoport, T."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.775347 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Human cytomegalovirus exploits its US11 protein to trigger proteasomal degradation of MHC class I heavy chains (HC), thereby evading cytotoxic T cell immunosurveillance.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Human cytomegalovirus exploits its US11 protein to trigger proteasomal degradation of MHC class I heavy chains (HC), thereby evading cytotoxic T cell immunosurveillance. US11 acts together with Derlin1, a rhomboid family protein, and the RING finger ubiquitin ligase TMEM129, but the molecular mechanism of HC degradation remains unclear. Using cryo-EM, we show that Derlin1 assembles into a trimer whose lateral gates face a central thinned membrane region. Unlike ubiquitin ligases that associate with the lateral gate of monomeric rhomboid-like proteins, TMEM129 binds the exterior of the Derlin1 trimer and positions its RING finger above the lateral gate, converting Derlin1 into a quasi-ubiquitin ligase. US11 engages Derlin1's lateral gate and promotes the formation of Derlin1 oligomers that enable HC translocation through the membrane. Together, our findings lead to a mechanistic model for Derlin1-dependent protein degradation and define oligomerizing Derlin family proteins as a distinct, ubiquitous branch of protein quality control.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.20.775558",
+   "title": "Inverted substrate specificity in a thermostable NylB-type nylonase: structural basis and engineering for nylon-6 degradation",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775558v1",
+   "authors": [
+    "Hu, Z.",
+    "Lee, J.",
+    "Rota, G.",
+    "Trofimova, D.",
+    "Rangaswamy, A.",
+    "Keillor, J. W.",
+    "diCenzo, G. C.",
+    "Allingham, J. S.",
+    "Zechel, D. L.",
+    "Howe, G. W."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.20.775558 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Presumed to hydrolyse only chain ends, NylB-type nylonases have been less studied than the endohydrolytic NylC enzymes.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Presumed to hydrolyse only chain ends, NylB-type nylonases have been less studied than the endohydrolytic NylC enzymes. Sequence similarity networks identified TmbB, a NylB-type enzyme from a Thermomicrobiales bacterium, more thermostable than NylBp2 (Tm = 59.7 vs. 45.7 {degrees}C) and retaining activity over seven days at 40 {degrees}C, where NylBp2 is completely inactivated within 3 hours. Against nylon oligomers and mimics, TmbB inverts NylBp2 specificity, disfavouring substrates with terminal amines, and preferring longer oligomers over the nylon-6 dimer. Structures of the apoenzyme and four enzyme-substrate complexes, the first for a natural NylB-type enzyme, reveal the molecular basis for these differences. In TmbB, H212 replaces the aspartate that anchors the dimer substrate's ammonium group in NylBp2, so TmbB cannot bind this substrate productively, while compounds lacking terminal ammonium groups bind with their scissile carbonyl positioned in TmbB's oxyanion hole. A tetrameric nylon-6 analogue adopts two binding registers, one positioning an internal amide in the active site, consistent with the observed cleavage of this bond in solution. The NylB family is therefore not strictly exohydrolytic. Structure-guided substitutions increased monomer release from nylon-6 film 23-fold, making the NylB family, with no member discovered since 1993, a credible starting point for nylon biorecycling catalysts.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.14.774034",
    "title": "CYP4F2*3 (V433M) Polymorphism Impacts Benzalkonium Chloride Metabolism in an Alkyl Chain Length-Dependent Manner",
@@ -17,12 +69,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Benzalkonium chlorides (BACs) are a class of quaternary ammonium compounds widely used as disinfectants and preservatives with widespread human exposure and documented toxicities.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Benzalkonium chlorides (BACs) are a class of quaternary ammonium compounds widely used as disinfectants and preservatives with widespread human exposure and documented toxicities.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Benzalkonium chlorides (BACs) are a class of quaternary ammonium compounds widely used as disinfectants and preservatives with widespread human exposure and documented toxicities. BACs are cleared primarily by hepatic cytochrome P450 (CYP)-mediated {omega}-hydroxylation by CYP4F2 and CYP4F11, and by ({omega}-1)-hydroxylation by CYP2D6 and CYP4F12, with CYP4F2 contributing more to the metabolism of longer-chain BACs. Genetic polymorphisms in these enzymes may therefore contribute to interindividual variability in BAC clearance. The common CYP4F2*3 (V433M, rs2108622) variant reduces the metabolism of other CYP4F2 substrates such as vitamin K, but its effect on BAC metabolism has not been investigated. In this study, we used genotyped human liver microsomes (HLM) pooled from 10 donors each of CYP4F2*1/*1, *1/*3, and *3/*3 to evaluate the metabolism of C12- and C16-BAC, and used quinidine to assess the contribution of CYP2D6. CYP4F2 protein abundance was significantly reduced only in *3/*3 HLM (23% of *1/*1), whereas CYP4F11 abundance was not significantly changed. Parent C16-BAC depletion was significantly reduced in *3/*3 HLM (65.9% remaining vs 29.2% in *1/*1), but C12-BAC depletion was not significantly affected. Total {omega}-oxidation was lower in *3/*3 HLM for both BACs, with a larger decrease for C16-BAC. A compensatory increase in ({omega}-1)-oxidation was found for C16-BAC in an allele-dependent manner, but not for C12-BAC. Quinidine inhibited ({omega}-1)-oxidation of both chain lengths without affecting {omega}-oxidation, with a greater effect on C12-BAC than C16-BAC. These findings indicate that the CYP4F2*3 allele reduces BAC metabolism in a chain-length-dependent manner, with a larger impact on the clearance of longer-chain BACs.",
    "source": "biorxiv"
@@ -43,12 +95,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "1-Acylglycerol-3-phosphate O-acyltransferase 3 (AGPAT3) contributes to the biosynthesis of phospholipids containing docosahexaenoic acid (DHA), a highly unsaturated fatty acid susceptible to lipid peroxidation.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "1-Acylglycerol-3-phosphate O-acyltransferase 3 (AGPAT3) contributes to the biosynthesis of phospholipids containing docosahexaenoic acid (DHA), a highly unsaturated fatty acid susceptible to lipid peroxidation.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "1-Acylglycerol-3-phosphate O-acyltransferase 3 (AGPAT3) contributes to the biosynthesis of phospholipids containing docosahexaenoic acid (DHA), a highly unsaturated fatty acid susceptible to lipid peroxidation. However, the impact of AGPAT3 deficiency on susceptibility to chemically induced liver injury remains unclear. Here, we investigated carbon tetrachloride (CCl4)-induced acute liver injury in wild-type (WT) and AGPAT3 knockout (KO) mice. AGPAT3 KO mice exhibited increased mortality and greater body weight loss following CCl4 administration. Serum alanine aminotransferase, aspartate aminotransferase, and lactate dehydrogenase levels increased earlier in AGPAT3 KO mice than in WT mice, accompanied by elevated bilirubin levels and reduced blood glucose concentrations. Hepatic lipid peroxidation, as assessed by 4-hydroxynonenal (4-HNE) accumulation, was enhanced in AGPAT3 KO mice. Furthermore, AGPAT3 KO mice exhibited increased numbers of TUNEL-positive cells, although marked differences in overall histological appearance were not evident on hematoxylin and eosin staining. Notably, despite exacerbated liver injury, the induction of CCAAT/enhancer-binding protein homologous protein (CHOP) was markedly attenuated at both the mRNA and protein levels in AGPAT3 KO mice. Attenuated CHOP induction was also observed in the kidney, accompanied by increased expression of the renal injury marker neutrophil gelatinase-associated lipocalin (NGAL). These findings suggest that AGPAT3 plays an important role in susceptibility to chemically induced tissue injury and the associated cellular stress responses, highlighting a dissociation between the severity of liver injury and CHOP induction in AGPAT3-deficient mice.",
    "source": "biorxiv"

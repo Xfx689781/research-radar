@@ -1,7 +1,53 @@
 {
  "slug": "statistical-physics",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.36714",
+   "title": "A stochastic refrigerator at the human scale",
+   "url": "https://arxiv.org/abs/2612.36714",
+   "authors": [
+    "Lagoin Marc",
+    "Naert Antoine",
+    "G\\'eminard Jean-Christophe"
+   ],
+   "label": "arXiv:2612.36714v1",
+   "primary_category": "cond-mat.stat-mech",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "We report the experimental realization of a stochastic refrigerator that provides direct access to thermodynamic fluctuations far from the thermodynamic limit.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We report the experimental realization of a stochastic refrigerator that provides direct access to thermodynamic fluctuations far from the thermodynamic limit. The working fluid is reduced to a single Brownian degree of freedom successively coupled to two thermal baths, while an electronic circuit imposes the refrigeration cycles through controlled transformations, analogous to expansions and compressions. As a result, the exchanged heat, supplied work, and cycle efficiency fluctuate strongly from one realization to the next and can be measured directly over thousands of cycles. We show that a statistical-thermodynamic description accounting for the non-Gaussian energy fluctuations of the nonequilibrium reservoirs quantitatively reproduces both the average performance of the refrigerator and the full probability distributions of its stochastic thermodynamic observables.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.36818",
+   "title": "Counting Fixed Points in Partially Symmetric Randomly Coupled Dynamics: A Replica Approach",
+   "url": "https://arxiv.org/abs/2612.36818",
+   "authors": [
+    "Shuta Takeuchi",
+    "Takashi Takahashi",
+    "Yoshiyuki Kabashima"
+   ],
+   "label": "arXiv:2612.36818v1",
+   "primary_category": "cond-mat.dis-nn",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "We count all and stable fixed points in random recurrent neural networks characterized by coupling strength and correlations between reciprocal couplings.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We count all and stable fixed points in random recurrent neural networks characterized by coupling strength and correlations between reciprocal couplings. Assuming self-averaging of the Jacobian log-determinant, we combine the Kac-Rice formula and the replica method to derive the growth exponent of the mean fixed-point count. For nonnegative correlations, we count stable fixed points by fixing the Jacobian spectral edge; for negative correlations, a conditional bound excludes their exponential growth. Fixed points can be exponentially numerous even when stable ones are not.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.34395",
    "title": "Phase transitions in stochastic evolutionary games with heterogeneous players and quenched disorder",
@@ -14,12 +60,12 @@
    "primary_category": "cond-mat.stat-mech",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "We introduce stochastic evolutionary games with heterogeneous players on the square lattice with a quenched disorder.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We introduce stochastic evolutionary games with heterogeneous players on the square lattice with a quenched disorder.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We introduce stochastic evolutionary games with heterogeneous players on the square lattice with a quenched disorder. They are modifications of the Random-Field Ising Model. The stochastic processes describing the evolution of a population of players in our models do not satisfy the detailed balance conditions. We perform stochastic simulations which support a conjecture about the existence of two stationary states in the thermodynamic limit. In particular, we show that the expected relaxation time grows exponentially with the size of the system. We present heuristic arguments for the existence of a phase transition.",
    "source": "arxiv"
@@ -36,12 +82,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The Hatano-Nelson (HN) model and its symplectic extension serve as paradigms for exploring point-gap topology, non-Hermitian skin effects, and entanglement phase transitions.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The Hatano-Nelson (HN) model and its symplectic extension serve as paradigms for exploring point-gap topology, non-Hermitian skin effects, and entanglement phase transitions.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The Hatano-Nelson (HN) model and its symplectic extension serve as paradigms for exploring point-gap topology, non-Hermitian skin effects, and entanglement phase transitions. In this work, we introduce a quasiperiodic symplectic HN model and reveal its rich phases and transitions that originate from the interplay among nonreciprocity, disorder, and spin-orbit coupling. We identify all phase boundaries analytically and elucidate the physical properties of the system by examining its spectrum, state profiles, and entanglement entropy from a unified perspective. Under periodic boundary conditions, the system exhibits parity and time-reversal ($PT$) symmetry-breaking under weak disorder and undergoes Anderson localization at different disorder strengths in the $PT$-invariant and $PT$-broken regions. These transitions are accompanied by entanglement phase transitions from volume-law and log-law to area-law scalings. Meanwhile, complex spectra emerge when the nonreciprocity exceeds a threshold, regardless of whether the underlying phase is extended or localized. Under open boundary conditions, we identify an area-law-to-area-law entanglement transition due to the interplay between skin- and Anderson-dominated localization. Further studies of the entanglement entropy along phase boundaries reveal sub-volume scaling laws jointly determined by critical-state profiles and boundary conditions. Our work thus establishes the symplectic HN quasicrystal as a unique platform for exploring $PT$, localization, and entanglement transitions with competing mechanisms, thus enriching the physics of non-Hermitian disordered systems.",
    "source": "arxiv"

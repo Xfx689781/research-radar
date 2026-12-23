@@ -1,7 +1,53 @@
 {
  "slug": "combinatorics",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.37713",
+   "title": "A proof of the Hakimi-Schmeichel-Thomassen Conjecture on Hamiltonian cycles",
+   "url": "https://arxiv.org/abs/2612.37713",
+   "authors": [
+    "Xiaonan Liu",
+    "Zhiyu Wang",
+    "Xingxing Yu"
+   ],
+   "label": "arXiv:2612.37713v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "We prove that every 4-connected planar triangulation on $n$ vertices has at least $2(n-2)(n-4)$ Hamiltonian cycles, with equality if and only if it is a double wheel.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We prove that every 4-connected planar triangulation on $n$ vertices has at least $2(n-2)(n-4)$ Hamiltonian cycles, with equality if and only if it is a double wheel. This settles a conjecture of Hakimi, Schmeichel, and Thomassen [J. Graph Theory, 1979].",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.36889",
+   "title": "Separating Online and Private Learnability Using Random Graphs",
+   "url": "https://arxiv.org/abs/2612.36889",
+   "authors": [
+    "Shay Moran",
+    "Alexander Shlimovich",
+    "Chao Yan"
+   ],
+   "label": "arXiv:2612.36889v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "We resolve three open problems in differentially private PAC learning.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We resolve three open problems in differentially private PAC learning. First, we construct a total multiclass concept class with an unbounded label space and Littlestone dimension two that is not approximately privately PAC learnable. In contrast, every total multiclass class of Littlestone dimension at most one is approximately privately PAC learnable, even with no bound on the label space. Second, we construct a partial binary concept class of Littlestone dimension one that is not approximately privately PAC learnable, whereas every such class of dimension zero is. These two results show that the equivalence between online and private learnability for total binary classes does not extend to either setting, resolving two questions left open by Fioravanti et al. (2024). Finally, we answer a question of Hanneke et al. (2025) by showing that finite $k$-Littlestone and $k$-monotone dimensions do not together suffice for private $k$-list learning. All three separations follow from a direct construction based on cliques in random graphs. We developed this construction to give a simpler proof of a theorem of Alon, Hanneke, Holzman, and Moran (2021): a partial binary class of VC dimension one can have no total disambiguation of finite VC dimension. Our construction achieves this with Littlestone dimension one as well.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.35498",
    "title": "On subgraph thresholds in random Cayley sum graphs",
@@ -15,12 +61,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "For $n \\geq 3$ prime and $S \\subseteq \\mathbb{Z}_n$, the Cayley sum graph $\\Gamma_S$ has vertex set $\\mathbb{Z}_n$, with two distinct vertices $x,y$ adjacent if and only if $x+y \\in S$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "For $n \\geq 3$ prime and $S \\subseteq \\mathbb{Z}_n$, the Cayley sum graph $\\Gamma_S$ has vertex set $\\mathbb{Z}_n$, with two distinct vertices $x,y$ adjacent if and only if $x+y \\in S$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "For $n \\geq 3$ prime and $S \\subseteq \\mathbb{Z}_n$, the Cayley sum graph $\\Gamma_S$ has vertex set $\\mathbb{Z}_n$, with two distinct vertices $x,y$ adjacent if and only if $x+y \\in S$. In 2005, Green asked the following question: to what extent does choosing a $p$-random subset $S \\subseteq \\mathbb{Z}_n$ and forming $\\Gamma_S$ simulate the selection of a binomial random graph on $n$ vertices? Motivated by this problem, we show that in the random Cayley sum graph $\\Gamma_p$, the thresholds for containing $K_k$ and $C_\\ell$ coincide with those in $G_{n,p}$ for all $3 \\le k = o(\\log n)$ and $5 \\le \\ell \\le n/15$. For cycles, this follows from a deterministic statement: if $n$ is sufficiently large, then $\\Gamma_S$ contains $C_\\ell$ for every such $\\ell$ and every 4-set $S$. In contrast, and perhaps surprisingly, the thresholds differ for $K_{s,t}$ whenever $2 \\le s \\le t \\le e^{O(s)}$ and $st =o(\\log n)$. Inspired by the work of Green, our main tool is a linear-algebraic method for counting sets and pairs of sets with small restricted sumsets, based on rank bounds for matrices which encode sumset collisions.",
    "source": "arxiv"
@@ -37,12 +83,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A strong clique in a graph is a set of edges such that any two share an endpoint or have endpoints joined by an edge.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "A strong clique in a graph is a set of edges such that any two share an endpoint or have endpoints joined by an edge.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "A strong clique in a graph is a set of edges such that any two share an endpoint or have endpoints joined by an edge. Cames van Batenburg et~al.\\ (\\emph{J. Graph Theory}, 2022) proved that every \\(K_k\\)-minor-free simple graph of maximum degree \\(\\Delta\\) has strong clique number at most \\((k-1)(\\Delta+1)\\) and constructed examples with strong clique number \\((k-1)\\Delta-(k-2)\\). We show that their construction is extremal for \\(k\\ge5\\) and sufficiently large \\(\\Delta\\). In addition, for \\(K_{s,t}\\)-minor-free simple graphs with \\(2\\le s\\le t\\) and sufficiently large \\(\\Delta\\), we prove a sharp upper bound of the form \\((s+t-1)\\Delta-c_{s,t}\\) on the strong clique number and determine \\(c_{s,t}\\) explicitly. These results yield sharp bounds on the strong chromatic index of weakly chordal graphs with the same excluded minors.",
    "source": "arxiv"

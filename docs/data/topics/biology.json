@@ -1,7 +1,55 @@
 {
  "slug": "biology",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.21.775833",
+   "title": "Data-driven mathematical modeling of sensitive, resistant, and fibroblast interactions informs adaptive cisplatin scheduling in ovarian cancer",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775833v1",
+   "authors": [
+    "Del Pino Herrera, A.",
+    "Lehel, A. L.",
+    "Adams, K. E.",
+    "Moore, H.",
+    "Ferrall-Fairbanks, M. C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.21.775833 v1",
+   "primary_category": "systems biology",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Ovarian cancer is the fifth-deadliest cancer in women in the US with 1 in 6 patients dying within the first 3 months of diagnosis.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Ovarian cancer is the fifth-deadliest cancer in women in the US with 1 in 6 patients dying within the first 3 months of diagnosis. Standard of care involves surgery, targeted therapies, and platinum-based chemotherapies delivered at the maximum tolerated dose (MTD), which kills treatment-sensitive cells, allowing resistant clones to dominate. As a result, resistant disease emerges contributing to recurrence in up to 80% of ovarian cancer patients. Mathematical oncology leverages population dynamics models of tumor ecology to determine alternative treatment schedules. Instead of MTDs, lower doses with treatment holidays can be used to control overall tumor size, while allowing sensitive cells to outcompete resistant cells. The effectiveness of this treatment strategy for ovarian cancer remains unresolved due to the lack of models explaining sensitive and resistant interactions and the difficulty of complex model parameterization. In this work, we developed ovarian cancer mathematical models using data collected in vitro from the Tyk-nu ovarian cancer cell line with both cisplatin-sensitive and cisplatin-resistant phenotype varieties, which were then cultured in vitro under no-treatment, cisplatin-treated, mono-culture, and co-culture conditions. These different datasets were then used to parameterize multiple candidate mathematical models with different structures. Bayesian information criterion was used to select the most-parsimonious model structures. Parameter sensitivity and identifiability analyses were used to determine the most-influential parameters that could be estimated from data, which were re-estimated using the most-parsimonious model structure and all of the data. The final model was used to test novel treatment schedules on growth dynamics, which were evaluated by ability to delay dominance of resistant populations, reduction in average daily drug dose, and speed at which the total population approached the system's carrying capacity. Adaptive therapy schedules were able to delay resistance dominance and average daily drug dosages compared to MTD. While able to delay resistance, certain schedules still allowed population growth, highlighting the potential benefit of adaptive therapy regimens and the importance of determining treatment threshold selection for optimizing efficacy for personalizing ovarian cancer treatments.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.15.772956",
+   "title": "Efficient exact stochastic simulation of large biochemical networks and rule-based models on CPUs and GPUs",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.772956v1",
+   "authors": [
+    "Danko, R. P.",
+    "Kutuva, A. R.",
+    "Faeder, J. R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.15.772956 v1",
+   "primary_category": "systems biology",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Gillespie's stochastic simulation algorithm (SSA) models cell signalling at low copy numbers, where molecular noise matters.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Gillespie's stochastic simulation algorithm (SSA) models cell signalling at low copy numbers, where molecular noise matters. Fitting single-cell data and sampling rare events require large trajectory ensembles whose cost grows with network size. Combinatorial complex formation in rule-based models often generates tens of thousands of reactions or networks too large to enumerate. Network-based simulators keep per-trajectory states growing with network size, limiting graphics processing unit (GPU) concurrency, whereas network-free simulators perform graph operations at every event. We present ezgillespz, an engine that accelerates exact network-based and network-free simulation through three core elements. First, a compact state stores partial propensities only for present species, so memory and work follow present species. Second, 64-bit fixed-point arithmetic exceeds double-precision choice accuracy at consumer-GPU speed without hardware double precision, running natively on NVIDIA CUDA and Apple Metal GPUs while reproducing CPU trajectories identically across platforms. Third, for rule-based models, including ungeneratable networks, a rule-level kernel computes rates over species counts and fills a shared dictionary on the fly, restricting graph operations to unseen species and reactant pairs. Past the gel point of aggregating systems, a graph store tracks molecules and bonds directly. Across BioNetGen and Systems Biology Markup Language (SBML) networks, CPU throughput stays nearly flat with network size, outpacing pSSAlib, bngsim, COPASI, libRoadRunner and JumpProcesses over tenfold on the largest networks. GPUs multiply that throughput 2 to 5 times on Apple Silicon and 3 to 71 times on NVIDIA GPUs, exceeding 10 billion events per second on both platforms. On network-free BioNetGen and Kappa benchmarks, the rule-level kernel beats NFsim, KaSim and RuleMonkey by geometric means of 36 to 224 times on CPU and 237 to 1,015 times on GPU. In aggregating systems, the graph store outperforms NFsim on CPU and by 7 to 48 times on GPU. Large exact ensembles thus become practical for large networks and combinatorially complex models.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.18.775398",
    "title": "The ubiquity of paradoxical regulation due to retroactivity",
@@ -14,12 +62,12 @@
    "primary_category": "systems biology",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Biological regulatory networks are often viewed as interconnected modules, in which the output of one module serves as the input to another.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Biological regulatory networks are often viewed as interconnected modules, in which the output of one module serves as the input to another.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Biological regulatory networks are often viewed as interconnected modules, in which the output of one module serves as the input to another. This view implicitly assumes that connections to downstream modules do not alter upstream dynamics. In biochemical systems, however, downstream targets bind upstream molecules, thereby imposing a load on the upstream system, a phenomenon known as retroactivity. Here, we develop a general input-output framework based on dynamical systems theory to describe retroactivity and unify a broad range of seemingly disparate and sometimes paradoxical behaviors in gene regulation and signal transduction. These include thresholding, delays in regulatory responses, reduced ultrasensitivity in signaling cascades, reversal of the sign of transcriptional regulation, squelching and auto-squelching in gene regulation, and scaffolding. The framework identifies a common underlying mechanism: binding interactions between upstream outputs and downstream targets generate a retroactivity signal, S, a reaction flux that alters upstream dynamics. Conventional regulatory behavior is recovered when this flux is negligible, which occurs when downstream targets bind only a small fraction of the upstream species, either because these species are at relatively higher abundance compared to the targets or because binding is weak. Thus, the framework provides a systematic basis for determining when biological modules can be treated as independent and when instead their behavior depends on context. More broadly, it offers a unified perspective for understanding unexpected behaviors in natural systems and for guiding the design of biomolecular systems with predictable modularity.",
    "source": "biorxiv"
@@ -39,12 +87,12 @@
    "primary_category": "bioinformatics",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "How does the same genetic variant affect different cells in a developing organism?",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "How does the same genetic variant affect different cells in a developing organism?",
+    "plain": "",
+    "why": ""
    },
    "abstract": "How does the same genetic variant affect different cells in a developing organism? Answering this requires inferring chromatin accessibility in cells where only RNA has been measured. Here we introduce Epione (https://github.com/aristoteleo/epione), which unifies and extends 24 chromatin tools and introduces eight methods for sparse single-cell data, and ACESO, a sequence model that learns cell states from chromatin and infers them from RNA. Trained on 2,038,905 nuclei from 19 fetal and adult organs, ACESO predicts variant effects from RNA profiles. Across 228,635 imaged cells of a human fetal heart, predicted eQTL responses recapitulated cardiac anatomy and localized trait-associated variants to distinct compartments. ACESO mapped regulatory elements across mouse embryos, predicted accessibility along continuous endothelial states, and revealed that conserved lineage programs cannot guarantee conserved variant effects, driven by local sequence context. Together, Epione and ACESO provide Virtual Embryos and Tissues with a predictive regulatory layer beyond measured chromatin accessibility.",
    "source": "biorxiv"
@@ -1558,59 +1606,6 @@
     "why": "Antibody-antigen structures matter for drug and vaccine design, and the paper offers a fairly cheap way to improve predictions without massive sampling. The text reports benchmark gains only, so how far these results carry to real-world antibody design is not something it establishes."
    },
    "abstract": "Motivation: In spite of the much improved protein structure prediction methods, the success rate remains low for antibody-antigen complexes. While this can be improved by computationally demanding massive sampling, results are still much poorer than for most other types of protein-protein interactions. In principle, improvement can be achieved by using templates that are close enough to the native structure of the complex, but these are generally not available for antibody-antigen complexes. Results: We explore the use of templates, generated by the computationally inexpensive rigid body docking program PIPER. Applied to a leakage-free antibody-antigen benchmark set, standard AlphaFold 3 with 1000 random seeds yields acceptable or better models as the top predictions for 56.2% of complexes. Adding the PIPER generated templates in the unmasked version of AlphaFold 3 either increases the success rate to 63.4%, or reaches the same 56.2% success rate in about 200 runs. The template-based approach similarly improves antibody-antigen prediction by Boltz-2. This result demonstrates that the space explored by the ML based approach can be expanded by adding templates prepared by traditional docking, compensating for the lack of evolutionary relationship and the limited availability of training data. Availability and Implementation: The ClusPro server (https://cluspro.bu.edu/login.php) containing the PIPER program is free for non-commercial applications and the program is available by request (https://www.vajdalab.org/). All other study data are included in the article and/or supporting information.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.14.765729",
-   "title": "Macrophage signaling history constrains subsequent transcriptional responses to cytokine stimulation",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.14.765729v1",
-   "authors": [
-    "Hochfelder, J. B.",
-    "McGinn, R. A.",
-    "Gunnarsson, C.",
-    "Gong, D. N.",
-    "Bryson, B. D."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.14.765729 v1",
-   "primary_category": "systems biology",
-   "date": "2026-11-22",
-   "summary": {
-    "ai": true,
-    "background": "- Macrophages: immune cells that engulf microbes and coordinate responses in tissues.\n- Cytokines: signaling proteins that cells use to communicate and trigger responses.\n- Transcriptional response: changes in which genes a cell switches on or off, measured here as the cell's gene-expression response.\n- Interferon-beta (IFN-beta): a cytokine involved in antiviral and antibacterial defense.\n- Mycobacterium tuberculosis: the bacterium that causes tuberculosis.\n- ESX-1: a secretion system the bacterium uses to inject molecules into host cells; it is a known virulence factor.\n- \"Plasticity\" here means the cell's ability to change its response to new signals.",
-    "difficulty": "research-level",
-    "one_liner": "Using primary human macrophages, this paper shows that prior cytokine exposure asymmetrically constrains later transcriptional responses, with IFN-beta acting as a dominant regulator, and that Mycobacterium tuberculosis-induced IFN-beta restricts later cytokine responses in an ESX-1-dependent way.",
-    "plain": "Immune cells called macrophages receive many chemical signals (cytokines) in sequence, and what they received earlier can change how they react later. This study tested that in human macrophages, showing that the order and identity of earlier signals limit how the cells respond to later ones. It also found that interferon-beta, a signal produced when tuberculosis bacteria infect the cells, restricts later responses, and that this depends on a bacterial secretion system called ESX-1.",
-    "why": "Infected tissue sees signals arrive one after another, so how earlier signals shape later reactions bears on pathogen clearance and tissue repair. The text does not show clinical consequences, so the link to treatment or disease outcomes remains a question for future work."
-   },
-   "abstract": "Macrophages perform a wide array of distinct and crucial functions, and therefore tightly regulate their responses to external stimuli. These cells must integrate sequential signals over time to mount an appropriate response to their immunological niche. How prior cytokine stimulation shares macrophage responses to a subsequent stimulus remains poorly understood, yet has important implications for pathogen clearance as well as tissue repair and homeostasis. Here, we systematically characterize transcriptional responses to sequential cytokine stimulation in primary human macrophages, as well as demonstrate the effect of interactions with bacterial pathogens on macrophage transcriptional responses and plasticity. We find that prior stimulation history constrains subsequent transcriptional responses in a stimulus-specific and asymmetric manner. Across the cytokines we tested, we observe that IFN{beta} is a dominant regulator of subsequent responses to other cytokines. We observe that this plasticity restriction is concentration dependent, rapidly established, and persists after cytokine removal. Additionally, we show that endogenous IFN{beta} produced during infection with Mycobacterium tuberculosis restricts subsequent cytokine responses in a manner that is dependent on the activity of the bacterial secretion system ESX-1. Taken together, these findings establish a hierarchical model of macrophage responses to cytokines that depends on cytokine identity and order.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.18.767742",
-   "title": "RADSuite: Improving Species-Level Identification in Microbiome Research",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767742v1",
-   "authors": [
-    "Christensen, R. N.",
-    "Gilliland, M.",
-    "Young, J.",
-    "Manning-Neal, R.",
-    "Fan, H.",
-    "Lu, S.",
-    "Payne, S.",
-    "Johnson, W. E."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.18.767742 v1",
-   "primary_category": "bioinformatics",
-   "date": "2026-11-22",
-   "summary": {
-    "ai": true,
-    "background": "- 16S rRNA gene: a stable gene found in bacteria and archaea, used as a barcode to identify them.\n- Amplicon sequencing: copying and reading just one targeted region of DNA, cheaper than sequencing everything in a sample.\n- V regions: variable stretches within the 16S gene; different stretches differ in how well they distinguish species.\n- Genus vs. species: a genus is a broader group that can contain several species; species-level resolution is more precise.\n- Intragenomic variants: a single bacterial genome can carry several slightly different copies of the 16S gene, which reference databases may not fully capture.\n- Metagenomic profiling: estimating which microbes are present in a mixed sample.",
-    "difficulty": "intermediate",
-    "one_liner": "RADSuite is a toolkit (a curated 16S rRNA gene copy database, RADlib; a variable-region selector, RADx; and an integration guide for metagenomic profilers) aimed at improving species-level identification in 16S amplicon sequencing.",
-    "plain": "Scientists often identify bacteria by reading a short, standard piece of their genetic code called the 16S gene. This paper describes a set of software tools that work out which parts of that gene can tell closely related bacterial species apart, rather than only their broader genus group. The authors report that their tool can recommend regions that give species-level results for most microbes of interest, even where the commonly used default regions (V3/V4) fall short.",
-    "why": "Many microbiome studies, in areas from human health to environmental monitoring, can only name bacteria to the genus level, so better species-level naming could sharpen their conclusions. The paper's claims are about the tools' usefulness as a guide for experiment design; the text alone does not show how well they perform in practice against other methods."
-   },
-   "abstract": "In the last twenty years, the microbiome has become a central focus of biomedical research, with amplicon sequencing of the 16S rRNA gene considered the industry standard for taxon identification of prokaryotes due to its cost-effectiveness. However, common target regions in 16S amplicons often do not uniquely distinguish closely related species, restricting many analyses to the genus level. Additionally, curated databases such as NCBI's 16S curated database often do not contain all intragenomic variants of the 16S gene and lack annotation of the 16S genomic composition and gene structure. To address these limitations, our team created RADSuite, a collection of tools which includes a more robust database of 16S gene copies (RADlib), an application that identifies which V regions will allow for species level identification (RADx), and a step-by-step guide for how to integrate RADlib within existing metagenomic profiling software tools. Here we demonstrate the utility of using RADSuite as a guide for designing 16S amplicon sequencing experiments. For example, RADx can be used to recommend 16S components that enable species-level resolution for most microbes of interest, even when industry-standard default amplicon choices (V3/V4) are insufficient. These findings suggest that targeted variable region selection is critical for reliable species identification. As researchers use RADSuite to improve the quality of their experiments, we anticipate improved experimental accuracy in fields of microbiome research from human health to environmental conservation.",
    "source": "biorxiv"
   }
  ]

@@ -1,7 +1,56 @@
 {
  "slug": "ai4math",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.36722",
+   "title": "CS-OPD: On-Policy Distillation with Calibrated Set Supervision",
+   "url": "https://arxiv.org/abs/2612.36722",
+   "authors": [
+    "Bingxiao Wu",
+    "Lei Ye",
+    "Tao Wu",
+    "Jian Li"
+   ],
+   "label": "arXiv:2612.36722v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Sampled-token negative feedback in on-policy distillation (OPD) suppresses teacher-disfavored actions without specifying which alternatives should receive probability or how much they should receive.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Sampled-token negative feedback in on-policy distillation (OPD) suppresses teacher-disfavored actions without specifying which alternatives should receive probability or how much they should receive. We introduce CS-OPD, which reformulates negative feedback as calibrated set supervision for directed probability redistribution. Our diagnostics reveal that uncalibrated mass targets are sensitive to teacher concentration, while adding within-set teacher matching improves conditional fit yet lowers task accuracy. CS-OPD adapts the teacher reference to the student's local score scale, selects under-supported teacher candidates, and matches their collective probability through a Bernoulli objective. The student retains freedom over within-set allocation, while positive feedback continues to reinforce sampled tokens. We establish an information-projection interpretation and derive an exact relationship between the local logit-gradient $L_1$ norm and the residual mass gap. Across two Qwen3 Base students and four mathematical reasoning benchmarks, CS-OPD outperforms Vanilla OPD on every benchmark for both students and achieves the highest four-benchmark average among the compared systems. Without supervised warm-start, absolute average-accuracy gains over Vanilla OPD reach 4.82% at 1.7B and 14.11% at 0.6B.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.36966",
+   "title": "FinLean: Towards Autonomous Discovery and Formal Verification of Financial Theories",
+   "url": "https://arxiv.org/abs/2612.36966",
+   "authors": [
+    "Wentao Zhang",
+    "Yilei Zhao",
+    "Guangyan Gan",
+    "Shuo Sun",
+    "Lin William Cong"
+   ],
+   "label": "arXiv:2612.36966v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Financial theories predict how changes in market rules affect prices and incentives.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Financial theories predict how changes in market rules affect prices and incentives. Automated theorem provers can help researchers explore these predictions and verify their derivations. Translating a financial claim into formal language can erase a distinction that determines the answer. A record may preserve every holding and every risk tolerance yet omit which investor holds which position. Two markets consistent with that record can then disagree on whether a short-sale ban raises the price above a threshold. We introduce FinLean, a framework for discovering and verifying the conditions under which financial claims hold. FinLean-Bench links tasks to their sources in financial economics and classifies them by what a solver must discover. The FinLean language makes information, payment dates and trading constraints explicit in Lean. FinLean-Agent selects tests that distinguish a proposed rule from competing explanations. Lean checks a proof of the rule or a counterexample that guides its revision. In a market with quadratic utility, we derive the minimum number of holdings needed to resolve the price question. The agent recovers the rule within a supplied grammar, yet we show that any finite sample admits a rival that fails in a larger market. In a separate experiment using calculations from FinQA, a dataset of financial report questions, the agent matches a greedy policy's accuracy while asking fewer questions under the same budget.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.34760",
    "title": "Formal Theorem Proving with Lean World Models",
@@ -20,12 +69,12 @@
    "primary_category": "cs.AI",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Most recent neural provers write a whole formal proof before Lean checks it, so they run open-loop: without intermediate observations, a wrong assumption about the proof state can derail the attempt.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Most recent neural provers write a whole formal proof before Lean checks it, so they run open-loop: without intermediate observations, a wrong assumption about the proof state can derail the attempt.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Most recent neural provers write a whole formal proof before Lean checks it, so they run open-loop: without intermediate observations, a wrong assumption about the proof state can derail the attempt. Many also use informal reasoning distilled from larger, more expensive models before writing Lean proofs. We propose to train a \\emph{Lean world model}, where the prover predicts Lean's goal states and error messages alongside its proof steps, learning explicit \\emph{Lean-level reasoning} from Lean's feedback rather than from a large LLM teacher. Because it predicts errors, it can repair a proof within the same response, using the failed attempt and its predicted diagnosis. We train 4B and 8B Qwen3 models by supervised fine-tuning on feedback-annotated proofs followed by reinforcement learning (GRPO), and compare them with a standard prover trained through the same stages on targets without Lean annotations. After GRPO, the 8B world-model prover reaches $75.54\\%$ mean pass@32 on miniF2F and $16.35\\%$ on ProofNet, against $70.36\\%$ and $13.93\\%$ for the standard prover. Without informal reasoning, the world-model prover nearly matches the standard prover with distilled reasoning on miniF2F and leads it on ProofNet. As a bonus, the world-model prover can spot many of its own mistakes before Lean checks its proofs. It flags $70.6\\%$ of attempts that Lean rejects on miniF2F ($98.5\\%$ precision) and $58.7\\%$ on ProofNet ($100\\%$ precision). We release the data and models on Hugging Face and the code on GitHub.",
    "source": "arxiv"
@@ -42,12 +91,12 @@
    "primary_category": "cs.LO",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "LLMs now write SystemVerilog Assertions (SVAs) quickly and in large numbers, which makes an old sign-off question harder: are the assertions complete?",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "LLMs now write SystemVerilog Assertions (SVAs) quickly and in large numbers, which makes an old sign-off question harder: are the assertions complete?",
+    "plain": "",
+    "why": ""
    },
    "abstract": "LLMs now write SystemVerilog Assertions (SVAs) quickly and in large numbers, which makes an old sign-off question harder: are the assertions complete? Teams answer it only indirectly, with formal coverage, mutation scores and bug hunts. We present AssertALL, a flow in which an LLM agent does the heavy work and a theorem prover keeps it honest, so that completeness is proved rather than argued. The agent writes, in Lean, a functional specification of the block, a design-faithful model that follows the RTL, and a proof that the model meets the specification. A design-independent generator turns the proved model into per-clock SVAs, which a commercial model checker proves on the RTL. A machine-checked bridge theorem states that if every generated SVA holds, the RTL's port behaviour is allowed by the specification, so the many small model-checking results compose into one block-level guarantee. We applied the flow to a 14-module data-routing block of a production tensor engine, using Claude Code with Claude Opus 5.5; one engineer reviewed only the specification and the signal map. Measured with standard sign-off metrics against the block's mature hand-written suite (482 assertions), the generated suite (182 assertions) puts 65% of the functional registers into its formal core (hand-written: 53%). It detects 92% of functional mutation faults (89%). It catches every historical RTL bug in our experiments except one. The work also uncovered new specification, testbench and RTL issues.",
    "source": "arxiv"

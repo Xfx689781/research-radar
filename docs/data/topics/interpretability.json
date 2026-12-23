@@ -1,7 +1,57 @@
 {
  "slug": "interpretability",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.36745",
+   "title": "Measuring and Improving Sparse Autoencoder Monosemanticity",
+   "url": "https://arxiv.org/abs/2612.36745",
+   "authors": [
+    "Yunhang Yao",
+    "Shijie Ren",
+    "Haoyang Zhou",
+    "Xiting Wang",
+    "Zongwei Wang",
+    "Jialing Tao",
+    "Jiaqi Weng"
+   ],
+   "label": "arXiv:2612.36745v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Sparse autoencoders (SAEs) have recently attracted substantial attention in the field of mechanistic interpretability as a promising tool for interpreting the internal representations of large language models (LLMs), due to their ability to decompose dense LLM activations into more monosemantic and…",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Sparse autoencoders (SAEs) have recently attracted substantial attention in the field of mechanistic interpretability as a promising tool for interpreting the internal representations of large language models (LLMs), due to their ability to decompose dense LLM activations into more monosemantic and interpretable features. However, the training objectives of most existing SAEs primarily focus on reconstruction fidelity and sparsity, without explicitly encouraging semantic disentanglement. As a result, many SAE features are not monosemantic in a strict sense: a single feature often responds to multiple unrelated patterns, which limits both interpretability of SAE features and the effectiveness of feature-level model interventions. In this paper, we investigate the monosemanticity of features learned by SAEs. Specifically, we first introduce a simple monosemanticity metric that measures the monosemanticity of a feature by computing the similarity among context-aware embeddings of all tokens that strongly activate a given feature. We then propose the Contrastive Latents Sparse Autoencoder (CLSAE), which imposes contrastive learning constraints on SAE latent representations and jointly optimizes reconstruction and contrastive objectives. This training paradigm encourages polysemous latent units to decompose into a larger set of semantically purer latent units, thereby improving the monosemanticity of the learned features. Extensive experiments conducted on Llama-3.2-1B-Instruct demonstrate that CLSAE extracts more interpretable features and achieves higher monosemanticity scores. Moreover, CLSAE enables more effective control of model behavior in downstream model steering tasks. The code is available at https://anonymous.4open.science/r/CLSAE-C621",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.35760",
+   "title": "Evolutionary Search for Epistatic Circuits in LLMs",
+   "url": "https://arxiv.org/abs/2612.35760",
+   "authors": [
+    "Aviral Chawla",
+    "Giorgio Boccarella",
+    "Juniper Lovato"
+   ],
+   "label": "arXiv:2612.35760v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "We show that simple evolutionary search is an effective tool for discovering sparse, faithful circuits in language models.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We show that simple evolutionary search is an effective tool for discovering sparse, faithful circuits in language models. Attribution-based circuit discovery scores each edge while the model is largely intact, then assembles a circuit from the highest-scoring edges. However, an edge's importance can change substantially once other edges are removed. Such interactions call for evaluating each circuit as a whole, yet the space of candidate subgraphs is too vast to search exhaustively. We find that exhaustive search is unnecessary: the circuit fitness landscape is structured enough for local search to succeed. Our method, attribution-guided evolutionary search (AES), refines attribution-derived circuits under a fixed edge budget through simple edge swaps, or mutations. Across all nine model-task pairs we test from the Mechanistic Interpretability Benchmark (MIB), AES achieves the lowest circuit-model distance (CMD) of the compared methods, tied with EAP-IG in three, while remaining robust to unseen prompt templates and name orderings. On indirect object identification (IOI) in Qwen-2.5, AES raises held-out faithfulness from 0.33 to 0.83 while retaining only 0.1% of the model's edges, and independent runs uncover distinct, comparably faithful circuits. Using this circuit as a case study, we find two things. First, mutations are epistatic: a swap that improves a circuit late in search can worsen it at the start, so scoring edges in isolation can mislead. Second, independent attribution-derived circuits lie on a slope leading to a common basin of high faithfulness, where diverse solutions are linked by near-neutral paths. These results provide an evolutionary framework for understanding how faithful circuits are organized within a model.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.35258",
    "title": "Reconstruct What Matters: Representation Cleaning for Sparse Autoencoders",
@@ -16,12 +66,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Mechanistic interpretability aims to uncover how deep neural networks (DNNs) represent and process information, for example, by mapping neural representations to semantically meaningful concepts.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Mechanistic interpretability aims to uncover how deep neural networks (DNNs) represent and process information, for example, by mapping neural representations to semantically meaningful concepts.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Mechanistic interpretability aims to uncover how deep neural networks (DNNs) represent and process information, for example, by mapping neural representations to semantically meaningful concepts. In this context, sparse autoencoders (SAEs) have emerged as popular tools for learning more monosemantic features by reconstructing neural activations as sparse combinations of features. While the resulting features can be more interpretable, the reconstruction objective does not consider how the downstream model uses the activations to produce its output. The SAE can therefore learn interpretable features that have little relevance for the model's output, limiting their utility for several mechanistic interpretability applications such as identifying concepts that drive decisions or steering model behavior. In this work, we address this mismatch at two levels: (i) the representational level and (ii) the semantic level of the SAE dictionary. Specifically, we first propose CLEAR, a representation cleaning approach that removes components with little influence on downstream computation from the reconstruction target. This allows the SAE to devote its limited capacity to components with greater downstream influence, improving the sparsity-output-reconstruction trade-off. Second, we propose CUT, a semantic reweighting approach that uses each sample's retained magnitude after CLEAR cleaning as a relevance signal, indicating the task relevance of that sample. By emphasizing the reconstruction of samples with greater retained magnitude, we encourage the SAE to learn more task-relevant concepts. Our experiments demonstrate that the combined CLEARCUT improves existing SAEs in both downstream fidelity and the task relevance of the learned concepts.",
    "source": "arxiv"
@@ -38,12 +88,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "When feature discovery algorithms in mechanistic interpretability decompose neural activations, does the recovered geometry reflect the structure learned by the network or the geometric preferences of the algorithm?",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "When feature discovery algorithms in mechanistic interpretability decompose neural activations, does the recovered geometry reflect the structure learned by the network or the geometric preferences of the algorithm?",
+    "plain": "",
+    "why": ""
    },
    "abstract": "When feature discovery algorithms in mechanistic interpretability decompose neural activations, does the recovered geometry reflect the structure learned by the network or the geometric preferences of the algorithm? We study this question in synthetic configurations with known features, explore known feature discovery failures, and connect our findings to the condition number of join decompositions by Breiding-Vannieuwenhoven. Our experiments are guided by the geometry of that condition number. Even when the decomposition with respect to the ground-truth features is unique, poorly conditioned feature arrangements can lead to feature splitting and merging, often resulting in smaller reported condition numbers. For a simplified linear encoder, we show that under certain assumptions, the reconstruction loss contains a condition-dependent term. This provides a possible mechanism for favoring well-conditioned arrangements. Our results show that a well-conditioned recovered feature arrangement does not necessarily imply a well-conditioned underlying one. This calls into question whether learned dictionaries can be used as evidence for the geometry of neural representations. We further show that when features are considered as nonlinear manifolds, decompositions on these feature manifolds can be substantially better conditioned than those in their linear spans.",
    "source": "arxiv"

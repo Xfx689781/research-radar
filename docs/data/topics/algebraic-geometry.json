@@ -1,7 +1,50 @@
 {
  "slug": "algebraic-geometry",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.36353",
+   "title": "Projectivity of Bridgeland moduli spaces",
+   "url": "https://arxiv.org/abs/2612.36353",
+   "authors": [
+    "Yuki Mizuno",
+    "Tomoki Yoshida"
+   ],
+   "label": "arXiv:2612.36353v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Let $X$ be a projective scheme over $\\mathbb{C}$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Let $X$ be a projective scheme over $\\mathbb{C}$. For every stability condition in the distinguished component of the stability manifold $\\mathrm{Stab}(X)$, we prove that the Bayer--Macr\\`i divisor is ample on each nonempty good moduli space of semistable objects of a fixed numerical class. In particular, these moduli spaces are projective.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.35767",
+   "title": "Analytic Good Moduli Spaces",
+   "url": "https://arxiv.org/abs/2612.35767",
+   "authors": [
+    "Yung-Chen Li"
+   ],
+   "label": "arXiv:2612.35767v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "We introduce analytic good moduli spaces and prove that they are stable under arbitrary base change.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We introduce analytic good moduli spaces and prove that they are stable under arbitrary base change. For quotient stacks, we identify them with analytic Hilbert quotients. Let $\\mathcal{X}$ be an algebraic stack of finite type over $\\mathbb{C}$ with affine diagonal and let $Y$ be a separated algebraic space of finite type over $\\mathbb{C}$. We prove a GAGA-type theorem: a morphism $\\pi\\colon\\mathcal{X}\\to Y$ is a good moduli space if and only if its analytification is an analytic good moduli space. As a key ingredient in the proof, we establish an analytic version of Luna's fundamental lemma.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.33188",
    "title": "Moduli spaces of semistable sheaves on primitive symplectic surfaces",
@@ -13,12 +56,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A primitive symplectic surface is a compact surface $\\Sigma$ obtained from a K3 surface $S$ by contracting finitely many configurations of $(-2)$-curves.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "A primitive symplectic surface is a compact surface $\\Sigma$ obtained from a K3 surface $S$ by contracting finitely many configurations of $(-2)$-curves.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "A primitive symplectic surface is a compact surface $\\Sigma$ obtained from a K3 surface $S$ by contracting finitely many configurations of $(-2)$-curves. In this paper, we study moduli spaces of Gieseker semistable sheaves on a projective such $\\Sigma$ and show that, under suitable numerical conditions, their normalisations are primitive symplectic varieties (PSVs), i.e. the singular analogues of hyperk\\\"ahler manifolds. The main idea of the proof is to compare various moduli spaces via the minimal resolution $\\pi : S\\to\\Sigma$: indeed, each such normalisation is the contraction of a moduli space of twisted semistable perverse coherent sheaves on $S$, which is a hyperk\\\"ahler manifold of $\\mathrm{K3}^{[n]}$-type.",
    "source": "arxiv"
@@ -34,12 +77,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "We determine the algebraic degree of linear optimization over linear sections of a real algebraic variety.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We determine the algebraic degree of linear optimization over linear sections of a real algebraic variety.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We determine the algebraic degree of linear optimization over linear sections of a real algebraic variety. These degrees are bounded above by the polar degrees of the projective closure. The gap can be large, as shown by our analysis for Segre-Veronese varieties. We derive an exact formula for the sectional LO degrees of arbitrary Segre-Veronese varieties. This yields new bounds for the algebraic complexity of computing the Wasserstein distance to independence models in statistics.",
    "source": "arxiv"

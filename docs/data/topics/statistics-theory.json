@@ -1,7 +1,53 @@
 {
  "slug": "statistics-theory",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.37746",
+   "title": "Sample rates for covariance estimation on the sphere",
+   "url": "https://arxiv.org/abs/2612.37746",
+   "authors": [
+    "Felipe Marceca",
+    "Jose Luis Romero",
+    "Michael Speckbacher"
+   ],
+   "label": "arXiv:2612.37746v1",
+   "primary_category": "math.ST",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "We study the problem of estimating the covariance of a rotation-invariant Gaussian process on the sphere from a single observation taken on a restricted observation domain.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study the problem of estimating the covariance of a rotation-invariant Gaussian process on the sphere from a single observation taken on a restricted observation domain. Importantly, we consider domains with potentially intricate geometry, as needed in applications to geophysics. We find precise minimax rates for the estimation of spherical spectral coefficients depending on the spectral regularity (moderately colored spectra) and the geometry of the acquisition domain. Specifically, we identify different regimes depending on whether the domain contains pairs of points realizing all possible distances on the sphere. We also find that optimal minimax rates are achieved by appropriately calibrating the Simons--Dahlen--Wieczorek multi-taper estimator, which is the estimator preferred by practitioners. The number of estimation tapers in the resulting calibration rule lies below the so-called Shannon-number (supporting the practice of short multi-tapering). To prove the results, we develop precise non-asymptotic estimates for the eigenvalues of concentration operators, which quantify the extent to which functions with bounded spherical harmonic degree can be concentrated on a given spherical domain.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.36049",
+   "title": "Minimax estimation in entropic optimal transport",
+   "url": "https://arxiv.org/abs/2612.36049",
+   "authors": [
+    "Pui Kuen Leung",
+    "Riku Okada",
+    "Samuel Lok-Hei Wong"
+   ],
+   "label": "arXiv:2612.36049v1",
+   "primary_category": "math.ST",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "We study the minimax risk of estimating the entropic optimal transport cost and the density of its optimal coupling jointly in the sample size $n$ and the regularization parameter $\\varepsilon$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study the minimax risk of estimating the entropic optimal transport cost and the density of its optimal coupling jointly in the sample size $n$ and the regularization parameter $\\varepsilon$. For the cost $\\|x-y\\|^p$ on $[0,1]^d$ with $p>0$, $s=p\\wedge2$, and $d>2s$, we establish the minimax rates $n^{-s/d}\\wedge n^{-1/2}\\varepsilon^{1-d/(2s)}$ and $1\\wedge n^{-1/2}\\varepsilon^{-d/(2s)}$ for estimating the cost under absolute loss and the coupling density under squared Hellinger loss, respectively, up to logarithmic factors in the lower bounds. The former holds for $0<\\varepsilon\\leq1$ and the latter for $0<\\varepsilon\\leq c_{d,p}/\\log n$ where $c_{d,p} >0$ is a sufficiently small constant. Thus, both problems exhibit a phase transition at $\\varepsilon\\asymp n^{-s/d}$. In particular, uniformly consistent estimation of the coupling density is possible if and only if $n\\varepsilon^{d/s}\\to\\infty$. By relating the growth of the Bregman divergence of the entropic optimal transport cost functional to the geometry of its approximate subdifferential, we reduce the construction of a minimax lower bound to solving a tractable constrained optimization problem.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.35086",
    "title": "Minimax Rates for Wasserstein Barycenters and Quantile Covariance Kernels: Three Sampling Regimes",
@@ -15,12 +61,12 @@
    "primary_category": "math.ST",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "We study how accurately the mean and covariance of random quantile functions can be estimated from a fixed number of observations per individual.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study how accurately the mean and covariance of random quantile functions can be estimated from a fixed number of observations per individual.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study how accurately the mean and covariance of random quantile functions can be estimated from a fixed number of observations per individual. In our two-level sampling model for distributional data, $n$ individual distributions on a common compact real interval are sampled independently from the same population. We observe $m$ independent draws from each. The mean quantile function determines the quadratic Wasserstein barycenter. We derive finite-sample minimax rates for estimating the barycenter in expected $W_2$ distance and the full quantile covariance kernel in expected Hilbert-Schmidt norm. For all $n \\ge 2$ and $m \\ge 1$, the minimax risk for each target is of order $n^{-1/2} + m^{-1/2} + \\{m\\log(2n)\\}^{-1/4}$ over arbitrary distributions, including those with atoms. For distributions whose densities are uniformly bounded away from zero and uniformly bounded in $C^\\alpha$, with $\\alpha > 0$ fixed, the rate is $n^{-1/2} + m^{-(1+\\alpha)} + \\{m\\log(2n)\\}^{-(1+\\alpha)/2}$. These rates quantify the respective gains from recruiting more individuals and collecting more observations per individual. For fixed $m$, risk decreases with $n$ at the parametric rate in the dense regime but only logarithmically in the intermediate regime. In the sparse regime, nonidentifiability prevents recruiting more individuals from improving the rate, yet the choice of estimator still matters: the sample mean and covariance of empirical quantile functions are suboptimal on both classes. To attain the minimax rates, we use order statistics to estimate Legendre projections of quantile functions without bias. For covariance estimation, we use sample splitting to remove shared sampling noise. Moment matching yields the lower bounds in the sparse and intermediate regimes.",
    "source": "arxiv"
@@ -37,12 +83,12 @@
    "primary_category": "stat.ME",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Two-stage procedures often screen hypotheses before formal testing.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Two-stage procedures often screen hypotheses before formal testing.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Two-stage procedures often screen hypotheses before formal testing. We study how to give the selected hypotheses priority while retaining opportunities to detect signals below the screening cutoff. We develop three procedures for strong control of the familywise error rate (FWER). Adaptive two-stage Bonferroni estimates the true-null count in the selected family and uses it in the Bonferroni denominator. Selective gatekeeping uses truncated Holm rejections in the selected family to determine the level available for ordinary Holm in the nonselected family. Data-driven weighted selective testing allocates level across families using the screening statistics and applies adaptive Bonferroni within each family receiving a positive share. We extend the framework to ordered blocks formed by ranking the hypotheses by their screening statistics. We establish finite-sample strong FWER control conditional on the full screening vector and hence unconditionally. Gatekeeping requires conditional super-uniformity of the true-null testing $p$-values, and the adaptive and weighted procedures additionally use conditional independence. Simulations show when adaptation and weighting improve power, when recycling recovers signals missed by screening, and how dependence affects FWER. An exploratory HIV microarray analysis illustrates the resulting level allocations and rejection sets.",
    "source": "arxiv"

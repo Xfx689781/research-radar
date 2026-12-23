@@ -1,7 +1,61 @@
 {
  "slug": "climate-earth",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.36589",
+   "title": "Are thermals getting stronger? Insights from soaring data in a warming France",
+   "url": "https://arxiv.org/abs/2612.36589",
+   "authors": [
+    "Cesar Hernandez-Aguayo",
+    "Michael Benzaquen"
+   ],
+   "label": "arXiv:2612.36589v1",
+   "primary_category": "physics.flu-dyn",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Paraglider pilots follow rising air; their flight logs record how it is changing.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Paraglider pilots follow rising air; their flight logs record how it is changing. We combine French competition data with ERA5 reanalysis to quantify changes in summer thermals over 2010--2025 and compare sites with contrasting regional warming rates. At faster-warming sites, mostly in the Alps, midday thermal ceilings rose by 25 m yr$^{-1}$, mean climb rates by 15 mm s$^{-1}$ yr$^{-1}$ and within-climb variability by 14 mm s$^{-1}$ yr$^{-1}$, consistent with higher, stronger and more turbulent thermals. At slower-warming sites, ceiling and variability trends were smaller, with no significant climb-rate trend. Within every terrain class, climb-rate trends were also steeper at faster-warming sites. Air dryness and boundary-layer depth track year-to-year thermal variations more closely than temperature alone, while adjusting separately for either variable or soil moisture accounts for roughly half of the ceiling and climb-rate trends, but only a quarter of the variability trend. Overall these findings reveal substantial changes in summer convection and establish soaring records as a valuable record of individual thermals in a warming climate.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.37530",
+   "title": "CarboSAMY: An automated deep-learning workflow for characterizing carbonaceous particles in transmission electron microscopy images",
+   "url": "https://arxiv.org/abs/2612.37530",
+   "authors": [
+    "Ethan T. Xiong (Department of Mechanical Engineering",
+    "University of British Columbia)",
+    "Nishan Sapkota (Department of Mechanical Engineering",
+    "University of British Columbia)",
+    "James Tordiff (Nanotechnology Research Centre",
+    "National Research Council Canada)",
+    "Timothy A. Sipkens (Department of Mechanical Engineering",
+    "University of British Columbia",
+    "Metrology Research Centre",
+    "National Research Council Canada)",
+    "Steven N. Rogak (Department of Mechanical Engineering",
+    "University of British Columbia)"
+   ],
+   "label": "arXiv:2612.37530v1",
+   "primary_category": "physics.ao-ph",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Transmission electron microscopy (TEM) images provide direct information on nanoparticle morphology, but quantitative analysis remains labor-intensive, with image segmentation being particularly challenging for heterogeneous particles and complex grid backgrounds.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Transmission electron microscopy (TEM) images provide direct information on nanoparticle morphology, but quantitative analysis remains labor-intensive, with image segmentation being particularly challenging for heterogeneous particles and complex grid backgrounds. Carbonaceous particles, displaying complex morphologies, often with low contrast on carbon substrates, are especially challenging. Recent advances in machine learning have opened new opportunities for automated image processing. Here, we present CarboSAMY, two-stage deep-learning technique combining You Only Look Once (YOLO) with the Segment Anything Model for Microscopy (${\\mu}$SAM) to address these challenges in TEM image analysis. YOLO identifies particle-containing regions of interest and classifies objects (e.g., tar balls and aggregates), after which CarboSAM, a ${\\mu}$SAM model fine-tuned for nanoparticle aggregates, generates binary segmentation masks. CarboSAMY is implemented at two levels, namely CarboSAMY-agg and CarboSAMY-pp. CarboSAMY-agg segments the images at the aggregate level with a mean intersection-over-union (IoU) score of ~93\\% on carbon film grids and ~89\\% on lacey carbon grids. CarboSAMY-pp segments individual primary particles with a mean bias of 11\\% in primary particle diameter relative to manual measurements, compared to 40\\% and 57\\% for the CHT and SAGE, respectively. The novel 2-stages workflow appears to be adaptable to other nanoparticle systems with complex morphologies, such as welding fumes and metal oxide nanoparticles, with modest additional training data.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.31698",
    "title": "Climate- and population-attributable change in global urban tropical cyclone exposure risk",
@@ -18,12 +72,12 @@
    "primary_category": "physics.ao-ph",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Tropical cyclones devastate cities worldwide, with increased exposure driven by changes in population growth and tropical cyclone intensification due to climate change.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Tropical cyclones devastate cities worldwide, with increased exposure driven by changes in population growth and tropical cyclone intensification due to climate change.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Tropical cyclones devastate cities worldwide, with increased exposure driven by changes in population growth and tropical cyclone intensification due to climate change. Assessing risk attributable to each of these components is essential for climate policy, litigation, and adaptation but has not been possible to date. Here, we developed a novel and validated global tropical cyclone dataset to estimate previously unquantified population- and climate change-attributable change in average annual risk of exposure to category 1+ (>64 knots), category 3+ (>96 knots), and 5+ (>137 knots) tropical cyclones from 1980 to 2020 by city and subnational district. Climate drove a greater proportion of exposure risk as tropical cyclone severity increased and among inland cities and states while population drove exposure in all megacities except for Tokyo, Japan. Exposure attribution varied among cities even within the same state, country, or territory, demonstrating the importance of geographically granular analyses that reflect demographic shifts.",
    "source": "arxiv"
@@ -40,12 +94,12 @@
    "primary_category": "physics.geo-ph",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Global models of the geomagnetic and gravity fields are spherical harmonic expansions, and evaluating a model of degree $L$ by direct summation costs $O(L^2)$ operations at each point.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Global models of the geomagnetic and gravity fields are spherical harmonic expansions, and evaluating a model of degree $L$ by direct summation costs $O(L^2)$ operations at each point.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Global models of the geomagnetic and gravity fields are spherical harmonic expansions, and evaluating a model of degree $L$ by direct summation costs $O(L^2)$ operations at each point. The processing of satellite data needs these models at many millions of scattered points. We present a method that evaluates internal potential-field models and their first and second derivatives at arbitrary points in a spherical shell, at a cost per point that does not depend on $L$. The radial factors are approximated on the shell by a small set of functions from a weighted singular value decomposition. The weights come from the per-degree mean squares of the irreducible components of the field (radial, horizontal and shear), so that one radial basis serves all of them. Each resulting angular function is represented exactly as a two-dimensional Fourier series on a torus that covers the sphere twice, and is sampled once, by fast Fourier transforms. A point then costs a single weighted sum over a small block of nearby grid nodes. The set-up costs $O(L^3)$ operations, and the memory of the grid grows as $L^2$ for each requested component. We tested the method with the lithospheric field model LCS-1 (degree 185) at 13 years of positions of the three Swarm satellites, and with the Earth Gravitational Model 2008 (degree 2190) at 4 years of positions of the Gravity field and steady-state Ocean Circulation Explorer (GOCE) satellite, against direct summation on every position, and the gravity model also on Earth's topographic surface. With both methods run on the same processors, and including the set-up, the method was up to 74 times faster than direct summation for the magnetic model and up to 3200 times faster for the gravity model at the satellite positions, the gain growing with the model degree.",
    "source": "arxiv"

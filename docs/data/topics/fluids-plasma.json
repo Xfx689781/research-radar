@@ -1,7 +1,52 @@
 {
  "slug": "fluids-plasma",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.35610",
+   "title": "The density spectrum does not trace the cascade in magnetized turbulence",
+   "url": "https://arxiv.org/abs/2612.35610",
+   "authors": [
+    "Ish Kaul",
+    "James R. Beattie",
+    "S. Peng Oh"
+   ],
+   "label": "arXiv:2612.35610v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "The density spectrum of a turbulent plasma is widely used to infer how turbulence transfers energy across scales.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The density spectrum of a turbulent plasma is widely used to infer how turbulence transfers energy across scales. We derive density variance transfer functions and apply them to an exhaustive ensemble of 65 simulations of magnetic turbulence driven on large scales. Compression generates density fluctuations at every scale we probe, even in subsonic flows. At Mach 2--3, compression of existing fluctuations becomes dominant, explaining why density spectra flatten as the Mach number increases. Density spectra alone therefore cannot uniquely reveal where turbulence is driven or dissipated.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.36842",
+   "title": "Dynamical Low-Rank Approximation of the Non-Linear Vlasov-Poisson-Fokker-Planck Equation for Weakly Collisional Plasmas",
+   "url": "https://arxiv.org/abs/2612.36842",
+   "authors": [
+    "Omar Malik",
+    "Katharina Kormann"
+   ],
+   "label": "arXiv:2612.36842v1",
+   "primary_category": "math.NA",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "High-dimensional problems have system sizes that increase exponentially with increasing resolution, such that resolutions in practical applications give rise to systems with exorbitant storage costs.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "High-dimensional problems have system sizes that increase exponentially with increasing resolution, such that resolutions in practical applications give rise to systems with exorbitant storage costs. An example of such a system is that of a collisional plasma described by the kinetic, non-linear Vlasov-Poisson-Fokker-Planck (VPFP) equation in the Rosenbluth form, where the phase space consists of position and velocity. Given $N_x$ and $N_v$ degrees of freedom along each of the $d_{\\mathbf{x}}$ and $d_{\\mathbf{v}}$ dimensions in position and velocity, respectively, the highest computational cost in solving the VPFP equation is due to evaluating the collision term, which is expressed as a convolution in velocity space, growing as $\\mathcal{O}(N_x^{d_{\\mathbf{x}}}N_v^{2d_{\\mathbf{v}}})$ for a naive evaluation. We solve the 3D3V VPFP equation ($d_{\\mathbf{x}} = d_{\\mathbf{v}} = 3$) using dynamical low-rank approximation (DLRA), where the starting high-dimensional problem is projected into several lower-dimensional problems, the size of each of which is subject to the system rank $r$. These lower-dimensional problems can then be solved using standard methods. Several aspects are addressed to ensure the scalability of our method. For example, the Rosenbluth form of the collision term admits efficient evaluation via solving auxiliary Poisson equations in velocity space. Moreover, local basis functions are employed in velocity space, allowing for sparse tensor calculations, where the number of non-zero elements is a function of the parameter $k$. Our scheme reduces the computational bottleneck to $\\mathcal{O}(N_v^{d_{\\mathbf{v}}}(r^3 + k^{d_{\\mathbf{v}}} r^2) + N_x^{d_{\\mathbf{x}}} r^3)$, where $k,r \\ll \\min\\{N_x^{d_{\\mathbf{x}}},N_v^{d_{\\mathbf{v}}}\\}$, and can be applied to problems with general boundary conditions. We conclude with numerical experiments for benchmarks in plasma physics.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.34224",
    "title": "Effectively one-dimensional streamers in nitrogen and air",
@@ -15,12 +60,12 @@
    "primary_category": "physics.plasm-ph",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "We investigate effectively one-dimensional streamers by analyzing planar and spherically symmetric reductions of the three-dimensional fluid dynamics problem.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We investigate effectively one-dimensional streamers by analyzing planar and spherically symmetric reductions of the three-dimensional fluid dynamics problem.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We investigate effectively one-dimensional streamers by analyzing planar and spherically symmetric reductions of the three-dimensional fluid dynamics problem. For spherical streamers, a constant voltage results in an enhanced field ahead of the charge front, a crucial feature of positive streamers in air that allows them to propagate into regions where the electric field is below the intrinsic dielectric withstand. We consider streamers in nitrogen, where photoionization can be neglected, as well as in air, where diffusion is reduced. While positive streamers propagate in nitrogen due to diffusion, both photoionization as well as field enhancement is required for propagation in air. Our results illustrate that spherical streamers provide a one-dimensional model system that captures the relevant features of positive streamers in air while remaining a solution to the three-dimensional fluid dynamics problem.",
    "source": "arxiv"
@@ -59,12 +104,12 @@
    "primary_category": "physics.plasm-ph",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Laser-driven ion acceleration in a plasma delivers ultrashort, multi-species ion bunches that are accelerated over micrometre scales.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Laser-driven ion acceleration in a plasma delivers ultrashort, multi-species ion bunches that are accelerated over micrometre scales.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Laser-driven ion acceleration in a plasma delivers ultrashort, multi-species ion bunches that are accelerated over micrometre scales. However, these bunches exhibit pronounced shot-to-shot fluctuations, which pose a major limitation for practical applications. The origin of these fluctuations remains unclear, largely owing to the limited shot numbers and the highly nonlinear nature of laser-plasma interactions. Here, we report on the continuous operation and production of multi-species ion bunches from a liquid leaf target for 1300 consecutive shots at 1 Hz driven by Petawatt-class laser pulses. Protons with energies exceeding 43.9 MeV are detected in parallel with fully ionised carbon and oxygen ions at 12.2 MeV/u and 11.3 MeV/u, respectively. The combination of high statistics and operational stability of the ion source enables identification and quantification of correlations between experimental observables and the shot-resolved spectral ion signal. This reveals that the majority of the signal variation can be explained by only five observables. Shot-to-shot fluctuations follow laser pulse energy, defocus and vertical astigmatism, whereas slow drifts are tracked by the centroid of the specularly reflected second harmonic, consistent with an angular drift of the ion emission. After calibration on 450 shots, a multiple linear regression model based on these observables is able to predict the measured ion signal for the remaining 850 shots with R^2 = 0.59. Since all inputs are recorded non-invasively on every shot, the model serves as a virtual diagnostic of the locally sampled ion spectrum and sheds light on a potential route towards a more reproducible laser-plasma interaction through closed-loop stabilisation.",
    "source": "arxiv"

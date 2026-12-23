@@ -1,7 +1,49 @@
 {
  "slug": "game-theory",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.36871",
+   "title": "EFX exists for four agents along a cycle or at most ten goods",
+   "url": "https://arxiv.org/abs/2612.36871",
+   "authors": [
+    "Yaqiao Li"
+   ],
+   "label": "arXiv:2612.36871v1",
+   "primary_category": "cs.GT",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Whether an EFX allocation always exists for four additive agents dividing indivisible goods is a major open problem in fair division.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Whether an EFX allocation always exists for four additive agents dividing indivisible goods is a major open problem in fair division. We prove two existence results for complete allocations. First, if the four agents sit around a round table and EFX is required only between neighbors, we prove an EFX allocation always exists. In fact, our result is stronger. Second, we give a partially computer-assisted proof that an EFX allocation exists when there are at most ten goods.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.37030",
+   "title": "The Welfare-Stability Equilibrium: Escaping the Prisoner's Dilemma via Individual Subsidies",
+   "url": "https://arxiv.org/abs/2612.37030",
+   "authors": [
+    "Huaiguang Cai"
+   ],
+   "label": "arXiv:2612.37030v1",
+   "primary_category": "cs.GT",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "In the Prisoner's Dilemma, rational agents converge to mutual defection even though cooperation benefits everyone.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In the Prisoner's Dilemma, rational agents converge to mutual defection even though cooperation benefits everyone. We introduce a new solution concept, the Welfare-Stability Equilibrium (WSE): a coordinator commits to a public rule that pays conditional subsidies to offset players' unilateral deviation gains. Under this rule, complying with any recommended or independently chosen strategy profile becomes each player's best response. A single parameter alpha >= 1, the empirically measured marginal cost of public funds (MCPF), trades a profile's welfare gain against the subsidy needed to sustain it. We develop a basic theory of WSE: a WSE exists for every finite game; a Nash equilibrium is a WSE exactly when the MCPF meets or exceeds a profile-dependent threshold; and a WSE is a Nash equilibrium of the induced exact potential game. Exploiting that structure, our BlockAscent algorithm finds an epsilon-WSE from any initialization in polynomial time, and from a Nash start it never regresses in welfare. Unlike the search for an approximate Nash equilibrium, which is PPAD-complete, an approximate WSE is an approximate block-coordinate maximum, found by simple coordinate ascent. We demonstrate WSE on the Braess paradox, a two-player matrix game, and smart-grid demand response, tracing BlockAscent's computation and the welfare gains over Nash.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.34781",
    "title": "The Optimality of the Straight-Jacket Auction",
@@ -14,12 +56,12 @@
    "primary_category": "econ.TH",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A monopolist sells several goods to a single buyer with additive preferences and independent values uniformly distributed on the unit interval.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "A monopolist sells several goods to a single buyer with additive preferences and independent values uniformly distributed on the unit interval.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "A monopolist sells several goods to a single buyer with additive preferences and independent values uniformly distributed on the unit interval. We prove the conjecture of Giannakopoulos and Koutsoupias (2018) that the Straight-Jacket Auction maximises expected revenue for any finite number of goods, even when the seller can offer lotteries. The buyer chooses which goods to purchase and pays a posted price that depends only on how many she takes. Effective marginal prices decrease strictly while positive and are zero thereafter. We show that the optimal mechanism is unique almost everywhere. Consequently, the seller incurs no first-order revenue loss from retaining the original prices under small perturbations of the joint density of values. Our proof is entirely analytic.",
    "source": "arxiv"
@@ -37,12 +79,12 @@
    "primary_category": "cs.GT",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "We study revenue-maximizing multi-item auctions for additive buyers whose values are drawn independently from a common finite distribution.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study revenue-maximizing multi-item auctions for additive buyers whose values are drawn independently from a common finite distribution.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study revenue-maximizing multi-item auctions for additive buyers whose values are drawn independently from a common finite distribution. The seller optimizes over randomized mechanisms satisfying dominant-strategy incentive compatibility and ex-post individual rationality. For two-point distributions and any numbers of buyers and items, an explicit deterministic auction is optimal and its revenue is computable in polynomial time. We show that for every fixed support size \\(K \\geq 3\\), computing the optimal expected revenue is \\(\\#\\mathrm{P}\\)-hard. Evaluating an allocation probability and evaluating an expected payment at a reported profile are each \\(\\#\\mathrm{P}\\)-hard for any chosen optimal mechanism. In all three tasks, an additive error tolerance is given as part of the input. All three results hold even when the prior has \\(K\\) positive support points in \\((0, 1]\\) and all values and probabilities have finite binary expansions. Our reductions add a rare, very high value to a two-point prior, creating information rent whenever an item is allocated to lower reports. This rent offsets nearly all base revenue, reducing optimal auction design to supply competition across simple buyer menus. Although a symmetric prior cannot plant a graph into distinct item distributions, varying the high-value probability shifts returns on items with slack supply. After rescaling, optimal revenue closely tracks a piecewise-linear function whose slope changes let two queries isolate a perfect-matching count. For mechanism evaluation, the queried reports encode the graph, while optimal mechanisms may break symmetry. Nearly binding supply constraints let polynomially many queries estimate averages over buyer permutations, and comparing two report families recovers the count.",
    "source": "arxiv"

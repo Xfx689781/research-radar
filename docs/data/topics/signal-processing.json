@@ -1,7 +1,51 @@
 {
  "slug": "signal-processing",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.37699",
+   "title": "Shape from Radar: Panoramic Point Splatting for 3D Geometry and Novel Views from Rotating mmWave Radar Apertures",
+   "url": "https://arxiv.org/abs/2612.37699",
+   "authors": [
+    "Adnan Armouti",
+    "Rajalakshmi Nandakumar"
+   ],
+   "label": "arXiv:2612.37699v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Millimeter-wave radar sees through adverse weather that breaks cameras and LiDAR, but forward-facing deployments view a scene from few angles, record sparse specular returns and cannot resolve geometry.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Millimeter-wave radar sees through adverse weather that breaks cameras and LiDAR, but forward-facing deployments view a scene from few angles, record sparse specular returns and cannot resolve geometry. Rotating radar apertures instead record hundreds of 360-degree views. Existing differentiable radar renderers synthesize novel views and geometry but render only real-valued power and ignore the rotating aperture's phase coherence and image formation. Signal processing methods recover geometry but cannot synthesize novel views. We present Panoramic Point Splatting (PPS), a differentiable renderer co-designed for the rotating aperture. We render the complex returns of oriented points through the radar's own image formation and fit their positions, normals and materials to every rotation. As the render follows the radar's acquisition, fitting moves points toward the scatterers that produce the returns, and the radar reconstruction and geometry improve together. To fit hundreds of rotations, PPS splats each point only into the azimuth beams and range bins where focusing makes it compact. On 428 held-out views, PPS reaches a range-azimuth correlation of 0.579, against at most 0.458 for differentiable renderers. On 42 sequences from two radars, its Chamfer distance is 29.0/24.7 cm, against 131.2/132.9 cm for prior renderers and 40.5/37.6 cm for back-projection. Project page: https://shape-from-radar.github.io",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.37353",
+   "title": "Target Detection using Denoising Score Matching",
+   "url": "https://arxiv.org/abs/2612.37353",
+   "authors": [
+    "Shir Schneorson",
+    "Ami Wiesel"
+   ],
+   "label": "arXiv:2612.37353v1",
+   "primary_category": "eess.SP",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Target detection under general background distri- butions requires expressive statistical models and detection rules suited to the target regime of interest.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Target detection under general background distri- butions requires expressive statistical models and detection rules suited to the target regime of interest. Learning a background model independently of the detection rule enables its reuse across target signatures and statistical tests. Diffusion-based score models provide an appealing framework for this separation: denoising score matching flexibly estimates the scores of general background distributions for use in classical detectors. We focus on the one-sided Rao test for additive targets, which depends directly on the score, and bound its local detection regret in terms of directional score error. A score-integrated generalized likelihood ratio test (GLRT) on the same background model separates the effects of background estimation from those of the detection rule. Despite its local optimality, the exact Rao test can lose power at larger amplitudes. We investigate spatial context mixing as a mechanism underlying this behavior and demonstrate how conditioning on neighboring observations can mitigate it. We further show that the smoothing level, beyond regularizing score estimation, tunes the test to a target amplitude, at which it becomes most powerful for a class of conditionally Gaussian backgrounds, and propose a tuning rule applied prior to detection. The resulting hyperspectral background model, DARTS, estimates conditional scores through denoising score matching with a blind-spot convolutional encoder. At the selected level, its Rao test generally outperforms its GLRT for weaker targets at substantially lower evaluation cost and attains the highest detection probability on three of four scenes with real or implanted targets, while remaining competitive on the fourth.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.32015",
    "title": "mmGhost: Geometry-Guided Statistical Inference for Ghost Suppression and Reflector Mapping via Collaborative mmWave Radar",
@@ -14,12 +58,12 @@
    "primary_category": "eess.SP",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "We consider collaborative sensing using stationary monostatic millimeter wave (mmWave) radar nodes, exploiting the interdependence between estimating moving target states and learning the propagation environment.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We consider collaborative sensing using stationary monostatic millimeter wave (mmWave) radar nodes, exploiting the interdependence between estimating moving target states and learning the propagation environment.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We consider collaborative sensing using stationary monostatic millimeter wave (mmWave) radar nodes, exploiting the interdependence between estimating moving target states and learning the propagation environment. Multipath returns involving moving targets and stationary reflectors give rise to ghost targets, but also contain information regarding reflector geometry. We present mmGhost, a geometry-guided framework for statistical inference that exploits spatial and temporal diversity to decompose the joint inference problem into stages, accommodating measurement uncertainty and incomplete observations without requiring resolution of all ambiguities at each stage. We use cross-view spatial consistency to provisionally identify targets and ghosts, and exploit planar velocity estimates from multi-view Doppler fusion to interpret individual multipath returns. We retain competing hypotheses for reflector geometry in each frame, exploiting reflector stationarity to resolve ambiguities across frames. The recovered reflector map is, in turn, used for further ghost suppression. Our evaluation focuses on indoor human sensing. In simulations with eight radar placements and up to three targets, despite errors in more than a quarter of the provisional target associations, the mean distance from reconstructed segments to the true walls in the common field of view is below 10 cm. Maps learned from separate runs enable further ghost suppression. Experiments at two indoor sites illustrate cleaner target trajectories after cross-view association and the utility of collaboration in exploiting incomplete multipath observations: in a three-radar experiment, we recover 11.65 m of wall compared with 6.35 m obtained by combining maps reconstructed independently by each radar.",
    "source": "arxiv"
@@ -36,12 +80,12 @@
    "primary_category": "stat.ML",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "In sparse signal recovery, uncertainty in the sensing matrix can significantly affect the estimator, even when the measurement noise is small.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In sparse signal recovery, uncertainty in the sensing matrix can significantly affect the estimator, even when the measurement noise is small.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In sparse signal recovery, uncertainty in the sensing matrix can significantly affect the estimator, even when the measurement noise is small. An approach to alleviate this issue is robust regression, which minimizes the worst-case residual over bounded perturbations of the data matrix. In this work, we use the Convex Gaussian Min-max Theorem (CGMT) to study an operator-norm robust LASSO for sparse linear regression with adversarial uncertainty in the measurement operator. The analysis yields a precise characterization of the asymptotic error of such robust estimators. Furthermore, the CGMT stationarity equations reveal a finite-dimensional fixed point for the robust estimator. While standard first-order methods can solve the robust objective, this fixed point naturally yields a nonseparable AMP-style algorithm for computing the robust estimator. Numerical experiments demonstrate that our scalar prediction captures the error trend under isotropic attacks, and that the derived iteration matches the optimal objective values of standard solvers like FISTA and PDHG in substantially fewer iterations.",
    "source": "arxiv"

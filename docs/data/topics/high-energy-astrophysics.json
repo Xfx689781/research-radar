@@ -1,7 +1,53 @@
 {
  "slug": "high-energy-astrophysics",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.35652",
+   "title": "A unified framework for regular black holes and their thermodynamics",
+   "url": "https://arxiv.org/abs/2612.35652",
+   "authors": [
+    "Athanasios Bakopoulos",
+    "Thanasis Karakasis"
+   ],
+   "label": "arXiv:2612.35652v1",
+   "primary_category": "gr-qc",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "In this work, we investigate the construction and thermodynamics of regular black holes in the framework of shift and parity symmetric beyond Horndeski gravity.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In this work, we investigate the construction and thermodynamics of regular black holes in the framework of shift and parity symmetric beyond Horndeski gravity. Starting from a family of black holes featuring primary scalar hair, we regularize the spacetime by appropriately relating the scalar parameter to the ADM mass of the black hole. As a result, the scalar hair becomes secondary, while the mass remains a free parameter of the solution. For particular choices of the action functionals, we recover the Bardeen, Dymnikova and Lorentzian-smeared Schwarzschild geometries, as well as a subclass of the Zhao density profiles. The Gaussian-smeared Schwarzschild geometry is also recovered in an appropriate limit. Utilizing Euclidean methods, we show that, although the scalar hair is secondary, the scalar field contributes nontrivially to the boundary terms of the action, resulting in a thermodynamic energy different from the ADM mass of the black hole. The entropy respects Bekenstein's area law, while the temperature is determined entirely by the spacetime geometry. Finally, we examine the thermal stability of these black holes and show that their temperature exhibits a single maximum for all the configurations examined.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.35582",
+   "title": "Weighing neutron stars and white dwarfs in wide accreting binaries",
+   "url": "https://arxiv.org/abs/2612.35582",
+   "authors": [
+    "Sayantan Bhattacharya (TIFR",
+    "Mumbai)",
+    "Sudip Bhattacharyya (TIFR",
+    "Mumbai)"
+   ],
+   "label": "arXiv:2612.35582v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Neutron-star masses probe cold matter at several times nuclear density and the supernovae that form them, and white-dwarf masses decide whether accreting white dwarfs explode as type Ia supernovae.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Neutron-star masses probe cold matter at several times nuclear density and the supernovae that form them, and white-dwarf masses decide whether accreting white dwarfs explode as type Ia supernovae. Precise masses come mostly from short-period binaries with measurable inclinations, yet many accreting neutron stars and white dwarfs orbit Be stars or red giants with periods of months to years. There only the companion star's velocity or the pulsar's orbit is measurable, so compact-object masses have been assumed or modelled. Here we use Gaia epoch astrometry to trace the companion star's orbit on the sky in fourteen such binaries, giving the first astrometric masses for their compact objects. The masses, validated on interferometric and eclipsing binaries, show that the best-measured accreting neutron stars remain near their birth masses (1.3-1.4 M$_\\odot$). The companions of at least three $\\gamma$ Cassiopeiae stars are lighter than any precisely weighed neutron star. The white-dwarf mass of the overdue recurrent nova T Coronae Borealis (1.23 M$_\\odot$) lies below near-Chandrasekhar model predictions. This first demonstration establishes astrometry as a way to weigh compact objects in wide accreting binaries, which future Gaia data will extend to population level.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.32251",
    "title": "Scattering Can Mimic a Deficit of Halo Gas in Fast Radio Burst Surveys",
@@ -15,12 +61,12 @@
    "primary_category": "astro-ph.HE",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Fast radio bursts (FRBs) probe ionized gas in galaxy halos through their dispersion measures (DMs).",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Fast radio bursts (FRBs) probe ionized gas in galaxy halos through their dispersion measures (DMs).",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Fast radio bursts (FRBs) probe ionized gas in galaxy halos through their dispersion measures (DMs). Hot gas can supply most of the halo DM, while small-scale electron density fluctuations in cool clouds scatter the pulses. Where the phases overlap in projection, scattering can hide the bursts behind the largest hot gas columns. Long scattering tails in the surviving bursts help constrain cloud coverage. We analyze 1,290 CHIME/FRB Catalog 2 sightlines and 20,429 nearby galaxies. We compare covering fractions $f=1$ and $1/4$ at a mean cool column of 8 pc cm$^{-3}$ per virial disk. Within each DM bin, we fix the observed burst counts by position and the total number of long tails. For the adopted scattering strength and source distances, the tail locations favor $f=1/4$ at about 99% confidence. To quantify the bias, we simulate the same bursts with and without halo scattering. At $f=1/4$, scattering removes 20% of the background bursts detectable with halo dispersion alone. The lost sightlines carry 63% of the summed cool column. After scattering, halos with smooth hot gas add 18 pc cm$^{-3}$ to the difference in mean DM inside and outside their virial radii. Placing the same hot mass entirely on sightlines covered by clouds lowers this contribution to 12 pc cm$^{-3}$. A smooth halo with half as much hot gas gives nearly the same signal. With equal priors, counts, tails, and DMs together identify the correct hot gas model in only 56.5% of simulations. Ignoring scattering can thus overstate the loss of hot gas to feedback.",
    "source": "arxiv"
@@ -36,12 +82,12 @@
    "primary_category": "nucl-th",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Neutron star merger simulations rely on models at temperatures ($T$) and baryon densities where QCD cannot be solved directly.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Neutron star merger simulations rely on models at temperatures ($T$) and baryon densities where QCD cannot be solved directly.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Neutron star merger simulations rely on models at temperatures ($T$) and baryon densities where QCD cannot be solved directly. Using thermodynamic stability and causality, we show that lattice and perturbative QCD set lower bounds on the pressure in this regime. At $T=100$ MeV, the pressure of all nine hadronic models we test is too low to be consistent with lattice QCD, and most models also violate a perturbative bound at high density. Hence, the models are missing degrees of freedom and/or interactions, which must appear before the bounds are reached to avoid a first-order phase transition.",
    "source": "arxiv"

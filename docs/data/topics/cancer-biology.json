@@ -1,6 +1,6 @@
 {
  "slug": "cancer-biology",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
   {
    "uid": "biorxiv:10.64898/2026.12.18.775341",
@@ -28,12 +28,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Background.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background. Lipid metabolism supports membrane remodelling and mitochondrial fuel use in lung cancer. We investigated which primary-to-node lipid shifts recur across patients and which pathways their predicted targets share. Methods. Targeted mass spectrometry quantified 306 lipids across 25 classes in paired specimens from five patients with non-small cell lung cancer. Three sampled lymph nodes contained tumour and two were histologically negative. One non-malignant pair provided additional context. We integrated paired lipid shifts, specimen pathology, clinical histories and pathway annotation of predicted targets. Results. Thirty-five lipid species showed concordant shifts across the three tumour-positive pairs and 236 across the two tumour-negative pairs. Selected long-chain acylcarnitines increased in tumour-positive nodes. In both tumour-negative pairs, 39 triacylglycerols and 13 diacylglycerols were more abundant in lymph nodes, whereas 20 cholesteryl esters were more abundant in primary tumours. No lipid species met the adjusted 5% significance threshold. Neuroactive ligand-receptor interaction and phospholipase D signalling ranked among the five leading pathway annotations in both groups. Patient-level balanced accuracy was 0.83 (exact P = 0.30). Conclusions. Lipid differences between primary lung tumours and lymph nodes extended to histologically negative nodes. These exploratory findings prioritise phospholipid turnover and mitochondrial fatty acid handling for further investigation in defined cell populations. All nonstandard dashes have been replaced with standard ASCII hyphens. The numerical results and scientific interpretation remain unchanged.",
    "source": "biorxiv"
@@ -70,12 +70,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "ABSTRACT Background and aims: Merkel Cell Carcinomas (MCCs) are malignant skin tumors with an increasing incidence and the highest mortality rate amongst skin cancers.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "ABSTRACT Background and aims: Merkel Cell Carcinomas (MCCs) are malignant skin tumors with an increasing incidence and the highest mortality rate amongst skin cancers.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "ABSTRACT Background and aims: Merkel Cell Carcinomas (MCCs) are malignant skin tumors with an increasing incidence and the highest mortality rate amongst skin cancers. The molecular pathogenesis of MCCs remains poorly understood as reflected by the current lack of effective targeted therapies for advanced cases. MCCs, display a neuroendocrine phenotype, from a yet unknown cellular/molecular origin and are divided in two types: Merkel cell polyomavirus (MCP+) cases (55-90% of the total) and a subset of non-viral cases with UV-derived mutational signatures, high mutational burdens and lower survival (UV+). Recently, activated CREB was associated with poorer MCC outcomes (HR=5.6) independently of multiple clinical variables and MCP status. Thus here, we aimed at studying the biology and the molecular mechanisms controlled by CREB in MCCs. Methods: We studied CREB roles in the biology of MCCs using a combination of 2D cell cultures and, in vivo, using a chicken-derived CAM assay. In these settings, CREB was inhibited using conditional shRNA constructs or specific inhibitors. The activity of CREB and its effectors was characterized using comparative mRNA-seq and Nanostring-based transcriptomics in cells and in a cohort of 49 MCC cases. Results: Activation of CREB in MCC cells was triggered by multiple mechanisms including the classical cAMP-PKA pathway and also by EGFR and FGFR. Inhibition of CREB impaired MCC cell proliferation and tumor growth in vivo. A comparative transcriptomic analysis in CREB-inactivated cells identified multiple genes and gene-sets commonly regulated by CREB regardless of MCC type or the activating stimuli. These hits are associated with known malignant activities like metastasis (e.g., CXCR4), proliferation (e.g., AURKB) or transcription (e.g., RUNX1T1). In addition, neuroendocrine markers like CHGA, SSTR2 or CHGB were identified. In a cohort of MCC cases, CREB hits were differentially expressed when compared to epidermoid tumors. Moreover, RUNX1T1 and AURKB were significantly deregulated in MCP+ and UV+ MCC cases respectively. Thus, we studied MCCs in the context of CREB and identified multiple molecular effectors, including specific candidate targets for therapy to explain important MCC malignant activities.",
    "source": "biorxiv"

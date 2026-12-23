@@ -1,7 +1,49 @@
 {
  "slug": "logic",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.36986",
+   "title": "Prelinearity and Russell's Paradox: The Inconsistency of Cantor--{\\L}ukasiewicz Set Theory",
+   "url": "https://arxiv.org/abs/2612.36986",
+   "authors": [
+    "Takahiro Sanada"
+   ],
+   "label": "arXiv:2612.36986v1",
+   "primary_category": "math.LO",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "We prove that MTLset, the naive set theory obtained by adding rules for universal quantification and unrestricted comprehension to monoidal t-norm logic MTL, is inconsistent.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We prove that MTLset, the naive set theory obtained by adding rules for universal quantification and unrestricted comprehension to monoidal t-norm logic MTL, is inconsistent. As a corollary, we answer the consistency question for Cantor--{\\L}ukasiewicz set theory in the negative. The key observation is that prelinearity can partially substitute for contraction. More precisely, if $B$ is derivable from finitely many copies of $\\neg A\\to A$, then $B$ is derivable from two copies of $A$. We use this observation to reconstruct Russell's paradox and derive a contradiction without contraction.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.36019",
+   "title": "The failure of the Ultimate-L conjecture",
+   "url": "https://arxiv.org/abs/2612.36019",
+   "authors": [
+    "Alejandro Poveda"
+   ],
+   "label": "arXiv:2612.36019v1",
+   "primary_category": "math.LO",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "We prove Tower Sealing from a supercompact cardinal and a proper class of Woodin cardinals.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We prove Tower Sealing from a supercompact cardinal and a proper class of Woodin cardinals. This implies that under Woodin's $V=\\mathrm{Ultimate}$-$L$ there are no supercompact cardinals. In particular, Woodin's $\\mathrm{Ultimate}$-$L$ conjecture fails. This constitutes a major shift in paradigm in the foundations of mathematics.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.32970",
    "title": "Modal Logics for Covering Systems in Rough Set Theory",
@@ -13,12 +55,12 @@
    "primary_category": "math.LO",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "We investigate modal logics for five covering systems in rough set theory, comprising two dual and three nondual systems.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We investigate modal logics for five covering systems in rough set theory, comprising two dual and three nondual systems.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We investigate modal logics for five covering systems in rough set theory, comprising two dual and three nondual systems. We obtain sound and strongly complete Hilbert-style deductive systems using bounded morphic representations, auxiliary Kripke models, and canonical covering constructions. Three of these systems use finitely many axiom schemes, while the other two use infinite families of schemes. Four logics admit alternative deductive characterizations via translations into the normal modal systems KTB, S4, and KDB. We also give an equivalent axiomatization of one logic using theoremhood in $\\mathrm{S5}$. All five logics have the finite-model property and are decidable. The results illustrate how relational representations and bounded morphisms can be employed in the study of nonnormal modal logics.",
    "source": "arxiv"
@@ -35,12 +77,12 @@
    "primary_category": "math.GN",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "We prove that the existence of a Michael space is independent of $\\mathsf{ZFC}$, settling Michael's problem.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We prove that the existence of a Michael space is independent of $\\mathsf{ZFC}$, settling Michael's problem.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We prove that the existence of a Michael space is independent of $\\mathsf{ZFC}$, settling Michael's problem. Starting from $\\mathsf{CH}$, we construct a cardinal-preserving forcing extension in which $\\mathfrak{b}=\\mathfrak{d}=\\mathfrak{c}=\\aleph_2$ and the product of any Lindel\\\"of space with the irrationals is Lindel\\\"of. In particular, the irrationals are productively Lindel\\\"of but not Menger. We use a countable support iteration of two proper forcings with the Laver property. From a putative counterexample we extract a sequence of reals and consider an initial segment in an intermediate model. The choice of forcing depends on whether one real in that model bounds each term of this initial segment on infinitely many prescribed finite intervals.",
    "source": "arxiv"

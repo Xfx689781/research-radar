@@ -1,7 +1,51 @@
 {
  "slug": "differential-geometry",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.36462",
+   "title": "Nonuniqueness of four-dimensional Ricci flow through a quotient neckpinch",
+   "url": "https://arxiv.org/abs/2612.36462",
+   "authors": [
+    "Dylan Adams"
+   ],
+   "label": "arXiv:2612.36462v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "For each integer $k\\geq 3$, we exhibit a smooth warped product metric on $S^1\\times L(k,1)$ whose Ricci flow develops a Type I quotient neckpinch at its first singular time $T$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "For each integer $k\\geq 3$, we exhibit a smooth warped product metric on $S^1\\times L(k,1)$ whose Ricci flow develops a Type I quotient neckpinch at its first singular time $T$. We construct two continuations as four-dimensional metric Ricci flows in the sense of Haslhofer's Definition 1.4, interpreted below for a single flow. A marked isometry on $[0,T]$ intertwines their conjugate heat kernels for all $0\\leq s\\leq t\\leq T$, yet no time slice after $T$ of one continuation is homeomorphic to any time slice after $T$ of the other. As $t\\downarrow T$, the rescaled cap metrics at both ends converge in the pointed smooth sense to Appleton's steady soliton in the smooth continuation and, equivariantly on the cover, to Bryant's steady soliton in the cyclic orbifold continuation. This proves Haslhofer's nonuniqueness conjecture in the sense specified here. At each of the two tips at time $T$, the unique tangent flow up to isometry is the shrinking quotient cylinder $\\mathbb{R}\\times L(k,1)$. We approximate each tangent flow in these examples separately by smooth Ricci flows on closed four-manifolds in the measured transport sense described below. I worked closely with publicly available AI models from Anthropic and OpenAI to develop the mathematics, write this proof sketch and prove the precise joint statement in Lean. In the coming months, I plan to post a revised version with a full proof written entirely by me and an updated Lean formalization.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.37006",
+   "title": "Direct Sums of Transitive Lie Algebroids and Constructions of Gauge Field Theories",
+   "url": "https://arxiv.org/abs/2612.37006",
+   "authors": [
+    "Serge Lazzarini",
+    "Thierry Masson",
+    "Leandre Portela"
+   ],
+   "label": "arXiv:2612.37006v1",
+   "primary_category": "math-ph",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "In this paper, we introduce and study two notions of direct sums of transitive Lie algebroids and we investigate the mathematical structures on top of them required to construct gauge field theories.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In this paper, we introduce and study two notions of direct sums of transitive Lie algebroids and we investigate the mathematical structures on top of them required to construct gauge field theories. The first construction is defined over the disjoint union of the underlying manifolds, while the second one relies on a pull-back along the anchor maps of transitive Lie algebroids defined over the same base manifold. We study and compare the mathematical structures involved in the construction of gauge field theories in both situations, namely differential calculi, representations, metrics, Hodge star operators, connections, curvature and action. We show that, in the case of the direct sum along the anchors, ordinary connections decompose into families of ordinary connections on the individual Lie algebroids, whereas generalized connections exhibit additional degrees of freedom relating the different summands. We investigate the contributions of these new scalar fields to the corresponding Yang-Mills-Higgs action functionals. The particular case of Atiyah Lie algebroids associated with principal fiber bundles whose structure groups are direct products of Lie groups is also investigated.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.33116",
    "title": "On the classification of four-dimensional kappa-solutions to the Ricci flow",
@@ -16,12 +60,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "In this paper, we classify four-dimensional $\\kappa$-solutions to the Ricci flow.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In this paper, we classify four-dimensional $\\kappa$-solutions to the Ricci flow.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In this paper, we classify four-dimensional $\\kappa$-solutions to the Ricci flow. For solutions whose tangent flow at $-\\infty$ is the round shrinking cylinder $\\IR^2\\times S^2$, we show that the underlying manifold is compact if and only if the quadratic mode has rank two. In this case the asymptotic invariant of Bamler and Lai determines the flow up to a fixed diffeomorphism and a time translation. The uniqueness proof combines a deformation of the metrics away from the central cylinder with a weighted estimate for the Lichnerowicz heat equation. If the quadratic mode has rank one, we obtain a nonconstant solution of the heat equation whose Hessian is a constant multiple of the Ricci tensor. The flow then splits off a line or is a steady gradient Ricci soliton. For every noncompact solution with this backward tangent flow, the Tits cone of each time slice is a ray or splits off a line.",
    "source": "arxiv"
@@ -37,12 +81,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "For connected nonabelian nilpotent Lie groups with left-invariant metrics $g$, we give an explicit upper bound for $\\ConjRad\\sqrt{-\\Scal_g}$ in terms of the lower central series, yielding a bound that grows at most exponentially with the dimension.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "For connected nonabelian nilpotent Lie groups with left-invariant metrics $g$, we give an explicit upper bound for $\\ConjRad\\sqrt{-\\Scal_g}$ in terms of the lower central series, yielding a bound that grows at most exponentially with the dimension.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "For connected nonabelian nilpotent Lie groups with left-invariant metrics $g$, we give an explicit upper bound for $\\ConjRad\\sqrt{-\\Scal_g}$ in terms of the lower central series, yielding a bound that grows at most exponentially with the dimension. For simply connected nonabelian nilpotent Lie groups, we prove $\\InjRad\\sqrt{-\\Scal_g}\\ge\\pi/\\sqrt2$. A key step is the estimate $L\\|\\mu\\|\\ge2\\sqrt2\\,\\pi$ for every nonconstant geodesic loop of length $L$ on such a group, where $\\mu$ denotes the Lie bracket. On any metric Lie group whose Lie exponential map is a global diffeomorphism, every such loop satisfies $L\\|\\mu\\|\\ge2\\pi$. For simply connected two-step nilpotent Lie groups, we characterize equality in the upper bound by a spectral condition on the central operators. When the center has even codimension, equality holds precisely for products of a scaled H-type group and Euclidean space. The two radii coincide, and their common normalized value is at least $\\sqrt2\\,\\pi$, with equality precisely for products of a scaled standard three-dimensional Heisenberg group and Euclidean space. On simply connected three-step nilpotent Lie groups, the radii also coincide and their common normalized value is at least $\\pi$. In arbitrary step, we rule out nonconstant geodesic loops on simply connected nonabelian nilpotent Lie groups whose Lie algebras contain an abelian ideal of codimension one. On each such group the radii coincide, and their common normalized value has infimum $\\sqrt2\\,\\pi$ over all left-invariant metrics.",
    "source": "arxiv"

@@ -1,7 +1,52 @@
 {
  "slug": "systems",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.37468",
+   "title": "Conformal Packet Delay Budget Estimation for TSN-5G Networks",
+   "url": "https://arxiv.org/abs/2612.37468",
+   "authors": [
+    "Gourav Prateek Sharma"
+   ],
+   "label": "arXiv:2612.37468v1",
+   "primary_category": "cs.NI",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Integrating 5G into Time-Sensitive Networking (TSN) requires the wireless network to expose a packet delay budget (PDB) for TSN schedule computation.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Integrating 5G into Time-Sensitive Networking (TSN) requires the wireless network to expose a packet delay budget (PDB) for TSN schedule computation. A static PDB either over-provisions the schedule or fails to stay reliable as wireless conditions change. We formulate PDB estimation for a mobile TSN-5G endpoint as an epoch-updated quantile estimation problem and propose a conformal prediction based estimator. We show that a condition-agnostic conformal estimator provides only marginal coverage and under-covers after the channel condition changes, and propose a localized variant that conditions its calibration window on the operating condition to restore per-condition coverage. On a 5G delay trace from a simulated warehouse scenario, the localized estimator is the only method meeting the 99.9\\% target in every operating condition, while also achieving a lower average delay budget than static allocation.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.35546",
+   "title": "RTA-SMA: Harnessing Ray Tracing Accelerators for Learned Speculative Memory Access in GPUs",
+   "url": "https://arxiv.org/abs/2612.35546",
+   "authors": [
+    "Xinjin Gao",
+    "Wei Chen",
+    "Sen Yang",
+    "Xia Zhao"
+   ],
+   "label": "arXiv:2612.35546v1",
+   "primary_category": "cs.AR",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "GPU applications can be limited by memory accesses while leaving substantial bandwidth unused, because the requests that could use this bandwidth are exposed too late.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "GPU applications can be limited by memory accesses while leaving substantial bandwidth unused, because the requests that could use this bandwidth are exposed too late. Idle ray tracing accelerators (RTAs) offer the concurrency to issue such requests earlier. However, exploiting this capacity is challenging. Traversal-oriented RTA reuse relies on an explicitly supplied structure that determines what to access and how to proceed, whereas speculative application accesses have no such input. Our key insight is that the execution structure an RTA needs can be constructed online from demand accesses. Learned successor rules describe likely future accesses, while per-stream contexts track progress. Together, they provide executable memory work without an application-defined traversal structure. We present RTA-SMA, an architecture that learns these rules and combines them with progression contexts to drive concurrent speculative memory streams on idle RTAs. RTA-SMA reuses RTA state storage and asynchronous execution resources, with event-driven control advancing requests ahead of shader execution while keeping speculative work subordinate to demand traffic. Useful requests thus reach the memory system before demand execution exposes them, using otherwise idle bandwidth and reducing demand stalls. Across 20 workloads, RTA-SMA achieves a 1.46x geometric-mean speedup over the baseline GPU without RTA-SMA, with 0.8% additional modeled RTA area.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.34356",
    "title": "Hepha OS: Towards Generative IoT Operating Systems by Automatically Synthesizing Verified System Specifications",
@@ -19,12 +64,12 @@
    "primary_category": "cs.OS",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The Internet of Things (IoT) operating system (OS) ecosystem is fragmented.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The Internet of Things (IoT) operating system (OS) ecosystem is fragmented.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The Internet of Things (IoT) operating system (OS) ecosystem is fragmented. A capability missing from one OS may already exist in another, yet adding it often requires reconstructing a mechanism that spans OS-specific state, control paths, and lifecycle operations. We present \\textbf{Hepha OS}, a system that generates missing IoT OS capabilities from high-level requirements. Its \\emph{obligation-guided mechanism completion} distinguishes functionality already provided by the target OS from code that can serve as a building block, and completes the missing mechanism while resolving dependencies introduced by each design choice. Hepha OS then applies \\emph{design-preserving global specification linking} to translate the design into coordinated function specifications, reconciling interfaces, shared state, ownership, lifecycles, and build dependencies across the repository. We evaluate \\name{} on four tasks across TF-M, NuttX, RT-Thread, and OP-TEE. Under GPT-5.4, Hepha OS achieves 100\\% function accuracy on the three donor-backed tasks and realizes multithreading in OP-TEE with two targeted pieces of architectural knowledge. Our work is available at https://gitee.com/emnets/HephaOS",
    "source": "arxiv"
@@ -46,12 +91,12 @@
    "primary_category": "cs.AR",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Recent hyperscaler reports identify intermittent hardware faults as a growing threat to machine learning training.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Recent hyperscaler reports identify intermittent hardware faults as a growing threat to machine learning training.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Recent hyperscaler reports identify intermittent hardware faults as a growing threat to machine learning training. Understanding their impact requires full training runs, but gate-level simulation is prohibitively slow. Prior studies therefore use software injection with simplifying assumptions about error placement, values, and timing. We present ENDURE, a framework for faithful software injection that preserves these aspects through reverse binding, netlist-derived, operand-keyed tables, and intermittent activation. Modeling three Transformer architectures on processing element arrays, we identify two gaps in training-anomaly detectors, which flag excursions in training signals: faults can harm model quality without triggering them (damaged but undetected runs), or cause substantial damage before detection (late detection). Prior simplifications distort these findings: sampled error values make faults appear detectable, while random placement hides them. We propose a fingerprint detector that leverages recurring spatial error patterns of a localized defect. It catches faults prior detectors miss and helps localize them.",
    "source": "arxiv"

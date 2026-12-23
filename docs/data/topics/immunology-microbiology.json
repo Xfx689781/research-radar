@@ -1,7 +1,70 @@
 {
  "slug": "immunology-microbiology",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.18.775405",
+   "title": "A Stalk-Truncated Nipah Virus G Immunogen Elicits Durable Neutralizing Antibody Responses in Thermostable Protein and mRNA-LNP Vaccine Platforms",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775405v1",
+   "authors": [
+    "Nag, M.",
+    "Sharma, C.",
+    "Rajmani, R. S.",
+    "Sah, R.",
+    "Thakur, M.",
+    "Baidya, S.",
+    "Seetharam, M.",
+    "Mohandas, S.",
+    "Yadav, P. D.",
+    "Singh, R.",
+    "Ringe, R. P.",
+    "De, M.",
+    "Varadarajan, R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.775405 v1",
+   "primary_category": "immunology",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Nipah virus (NiV) is a highly pathogenic bat-associated zoonotic virus responsible for recurrent outbreaks in South and Southeast Asia.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Nipah virus (NiV) is a highly pathogenic bat-associated zoonotic virus responsible for recurrent outbreaks in South and Southeast Asia. It remains a WHO priority pathogen, with no licensed vaccine. Although both attachment (G) and fusion (F) glycoproteins have been explored as vaccine antigens, the relative contributions of each to protective immunity remain unclear, and recombinant G production is limited by low yield. Here, we engineered head domain-focused G immunogens for recombinant protein and mRNA-LNP vaccine platforms. A stalk-truncated construct (NsGdel; residues 97-146 deleted) showed improved protein yield (98 mg/L), retained thermal stability, and, in the mRNA-LNP format, exhibited reduced mRNA length, enhanced hydrolytic stability, and increased in vitro expression. In mice, NsGdel elicited significant neutralizing antibody responses after a single immunization, unlike F-only or clinically evaluated prefusion F-G (PreF/G) mRNA-LNP formulations. Following boosting, it induced neutralization of a heterologous, recently circulating Indian NiV isolate, with titres comparable to those elicited by F-only and G-plus-F formulations. Except for F-specific CD8 plus IFN-gamma plus responses, inclusion of F-based immunogens provided no consistent additional advantage in the T-cell responses evaluated. In summary, we identify a stalk-truncated G immunogen as a promising candidate for further development in both protein subunit and mRNA vaccine platforms.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.18.775162",
+   "title": "Oxygen concentration alters host-pathogen dynamics during Salmonella infection of intestinal epithelial cells",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775162v1",
+   "authors": [
+    "Haenel, M.",
+    "Sey, A. A.",
+    "Meurer, M.",
+    "Lipinski, S.",
+    "Kuennemann, K.",
+    "Schwermann, N.",
+    "Hensel, M.",
+    "Lochner, M.",
+    "von Koeckritz-Blickwede, M.",
+    "Grassl, G."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.775162 v1",
+   "primary_category": "microbiology",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "The intestinal epithelium resides within a steep oxygen gradient, yet standard in vitro infection models typically utilize atmospheric oxygen levels that fail to replicate this physiological environment.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The intestinal epithelium resides within a steep oxygen gradient, yet standard in vitro infection models typically utilize atmospheric oxygen levels that fail to replicate this physiological environment. To address this discrepancy, we investigated how oxygen tension influences Salmonella Typhimurium (STm) infection dynamics using human colonic HT29-MTX-E12 cells under normoxia (~21% O2), hypoxia (1% O2), and anoxia (0% O2). We found that low oxygen concentration significantly enhanced STm invasiveness. In contrast, intracellular bacterial survival and replication were markedly impaired under oxygen limitation, associated with elevated host production of reactive nitrogen species (RNS). Infection induced HIF-1 stabilization, nuclear translocation and activity independent of oxygen levels; however, chemical stabilization of HIF-1 with CoCl2 significantly reduced intracellular bacterial loads, pointing towards an involvement of HIF-1 in bactericidal response in a context dependent manner. Furthermore, oxygen availability dictated intracellular STm morphology; while bacteria formed long filaments under normoxia, this filamentation was absent under oxygen limitation, indicating oxygen-dependent regulation of cell division. These findings underscore the critical impact of oxygen tension on bacterial virulence and host defense, highlighting the necessity of employing physiologically relevant oxygen conditions to accurately recapitulate host-pathogen interactions in vitro.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.20.775576",
    "title": "NAD(P)H quinone oxidoreductases: Novel regulators of biofilm formation and pathogenesis in Pseudomonas aeruginosa",
@@ -24,12 +87,12 @@
    "primary_category": "microbiology",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Antimicrobial resistance is a growing global health threat, increasing the need for alternative therapeutic strategies, including approaches that target bacterial virulence rather than viability.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Antimicrobial resistance is a growing global health threat, increasing the need for alternative therapeutic strategies, including approaches that target bacterial virulence rather than viability.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Antimicrobial resistance is a growing global health threat, increasing the need for alternative therapeutic strategies, including approaches that target bacterial virulence rather than viability. Pseudomonas aeruginosa is an important opportunistic and nosocomial pathogen that is particularly difficult to treat because of its intrinsic and acquired antimicrobial resistance and its capacity to form persistent biofilms. NAD(P)H-dependent quinone oxidoreductases (NQOs) are ubiquitous bacterial redox enzymes that have primarily been associated with oxidative stress defence, but their contribution to virulence-associated phenotypes remains poorly understood. To investigate this, we generated eight single-gene deletion strains lacking representative members of major NQO families in P. aeruginosa, assessed their effects using a range of virulence-associated phenotypic assays, and assessed selected phenotypes using genetic complementation. Deletion of individual NQO genes affected several virulence-associated traits, including motility, biofilm formation, extracellular proteolytic activity and pyocyanin production. The magnitude and spectrum of these effects varied between mutants, with azoreductase deletions producing some of the broadest phenotypic changes, while deletion of MdaB reduced biofilm formation and pyocyanin production without a major growth phenotype. These findings show that individual bacterial NQOs make distinct contributions to virulence-associated physiology in P. aeruginosa and identify selected NQOs, including azoreductases and MdaB, as candidates for further evaluation as anti-virulence targets.",
    "source": "biorxiv"
@@ -67,12 +130,12 @@
    "primary_category": "immunology",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Dietary excess alters lipid availability and adaptive immunity, yet the contribution of lipid antigen presentation to metabolic outcomes remains unclear.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Dietary excess alters lipid availability and adaptive immunity, yet the contribution of lipid antigen presentation to metabolic outcomes remains unclear.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Dietary excess alters lipid availability and adaptive immunity, yet the contribution of lipid antigen presentation to metabolic outcomes remains unclear. Here, we show that transgenic expression of human CD1a, a lipid antigen-presenting molecule absent from mice, produces sex-dependent responses to high fat feeding. Despite comparable diet-induced adiposity, male CD1a transgenic mice resist hyperinsulinemia and exhibit altered substrate utilization and hepatic lipid composition. Conversely, females develop hyperglycemia, impaired glucose tolerance, elevated luteinizing hormone and testosterone, disrupted estrous cycling, and cystic follicles. These divergent outcomes accompany distinct adipose immune responses. Males accumulate T cells despite suppressed immune effector transcriptional programs, whereas females exhibit B cell enrichment and increased immunoglobulin-associated programs. Adipose lipidomics further reveals sex-dependent lipid environments. Together, these findings identify CD1a as a determinant of sex-dependent immunometabolic responses to dietary excess and establish a model for investigating how lipid antigen presentation shapes adaptive immunity and metabolic physiology.",
    "source": "biorxiv"
@@ -1939,77 +2002,6 @@
     "why": "The text suggests that how much virus is present does not fully predict the strength or type of the host's immune response, which matters for understanding why some infections trigger brain inflammation and others do not. The work is limited to mice and a direct brain-injection model, so any link to human rabies or to vaccine design is an open question the text does not settle."
    },
    "abstract": "Viral burden does not necessarily predict the extent or composition of the host immune response, reflecting the complexity of virus - host interactions. Rabies virus (RABV) provides a powerful model to investigate this question because genetically distinct RABVs differ in replication, immune evasion, and neuroimmune activation. Here, we performed integrated temporal proteomic and spatial imaging analyses of recombinant RABV, including pathogenic, attenuated, and a newly generated interferon-sensitive variant with disrupted phosphoprotein antagonistic activity. Following intracerebral infection of mice, viruses established distinct neuroimmune states that diverged over time in antiviral signaling, complement activation, and immune response. Notably, the pathogenic field viruses rDogA and rFox both exhibited substantial viral accumulation, but elicited markedly different central nervous system (CNS) responses, with rDogA inducing limited host immune engagement, whereas rFox triggered early and broad antiviral, complement, and immune recruitment programs. Disruption of phosphoprotein-mediated interferon antagonism in rDogA enhanced interferon-stimulated gene expression and antiviral effectors, restricting viral accumulation without inducing broad neuroimmune remodeling. Conversely, the attenuated glycoprotein-modified rSAD GASGAS elicited strong complement activation and T cell recruitment with little detectable viral levels, revealing a highly immunogenic neuroimmune state. Spatial profiling further identified virus-dependent patterns of myeloid, astrocyte-associated, complement, and lymphocyte responses across brain regions. Together, these findings demonstrate how viral genetic background and its modulation of host antiviral responses shape divergent neuroimmune states in which viral accumulation, antiviral immunity, and CNS immune activation are differentially coordinated.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.15.766608",
-   "title": "Distinct innate immune states associate with divergent serological outcomes after syphilis treatment",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.15.766608v1",
-   "authors": [
-    "Wei, Q.",
-    "Jin, Y.",
-    "Zhang, Y.",
-    "Li, X.",
-    "Zheng, Q.",
-    "Gan, L.",
-    "Le, W.",
-    "Hong, A.",
-    "Zhao, Y.",
-    "Li, S.",
-    "Huang, L.",
-    "Liu, F.",
-    "Wang, Q.",
-    "Chen, S.",
-    "Su, X.",
-    "Wang, Q.",
-    "Chen, X.",
-    "Feng, S.",
-    "Ke, W.",
-    "Xu, W.",
-    "Yan, N.",
-    "Chen, W.",
-    "Li, Z.",
-    "Yu, X.",
-    "Lin, T.",
-    "Wang, Y."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.15.766608 v1",
-   "primary_category": "immunology",
-   "date": "2026-11-22",
-   "summary": {
-    "ai": true,
-    "background": "- Syphilis is a sexually transmitted bacterial infection (Treponema pallidum) treated with antibiotics.\n- Nontreponemal antibody titer: a blood antibody level measured to follow treatment response; falling levels suggest cure.\n- Seroreversion: antibody levels returning to normal after treatment. Serofast: antibodies remaining detectably elevated.\n- Single-cell transcriptomics: measuring which genes are active in individual cells.\n- Monocytes and NK (natural killer) cells: types of white blood cells involved in inflammation and killing infected or abnormal cells.\n- Degranulation: NK cells releasing stored toxic granules to kill targets; a common measure of NK function.\n- JNK/JUN and STAT1: intracellular signalling pathways that switch genes on; mitochondrial complex I is part of the cell's energy-producing machinery.\n- HIV coinfection: many syphilis patients also carry HIV, which affects immunity.",
-    "difficulty": "research-level",
-    "one_liner": "Single-cell transcriptomics and functional assays of circulating CD14+ monocytes and NK cells across syphilis seroreversion, low- and high-titer serofast states, and HIV coinfection, linking JUN/JNK signalling and mitochondrial complex I to impaired NK degranulation.",
-    "plain": "Syphilis is treated with antibiotics, and blood tests for antibodies are then used to check recovery. Some patients' antibody levels drop back to normal (seroreversion), while others stay stuck at a detectable level (serofast). This study looked at two types of immune cells in the blood to see whether patients whose antibody tests look normal have fully recovered immune function, and found signs that they may not have.",
-    "why": "Antibody titers are the main tool for deciding whether syphilis treatment has worked, so finding immune changes that persist after antibodies normalize suggests cell-based markers could complement them. The text does not show how these findings would translate into clinical testing, so this remains a research-stage observation."
-   },
-   "abstract": "The global resurgence of syphilis poses a major public health challenge, even in the era of effective antibiotic therapy. Following treatment, some patients achieve seroreversion, whereas others remain serofast with persistent nontreponemal antibody reactivity. Although nontreponemal antibody titers guide clinical follow-up, it remains unclear how closely they reflect the resolution of inflammation and recovery of immune function. We integrated single-cell transcriptomics, immunophenotyping in clinical samples, and functional assays to characterize circulating monocytes and natural killer (NK) cells across seroreversion and low- and high-titer serofast states, and further examined the impact of HIV coinfection. CD14+ monocytes retained inflammatory and CD163-associated scavenging programs after seroreversion, whereas serofast patients showed additional IFN-STAT1 activation in this subset. NK cells from serofast patients exhibited reduced JUN expression and impaired degranulation. JNK inhibition reduced the magnitude and altered the kinetics of NK cell degranulation, IFN-{gamma} production, and amphiregulin (AREG) induction. Among low-titer serofast patients, HIV coinfection was associated with higher mitochondrial complex I gene expression and partially restored NK cell degranulation compared with patients with syphilis alone. Complex I inhibition also reduced NK cell degranulation. These findings suggest that seroreversion does not necessarily indicate immune normalization and identify post-treatment immune alterations not fully captured by conventional serological monitoring, providing a rationale for investigating cellular immune markers as complementary measures of recovery after syphilis treatment.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.20.768214",
-   "title": "Homologs of the Major Vault Protein defend bacteria against ribotoxins",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.20.768214v1",
-   "authors": [
-    "Bullen, N. P.",
-    "Holiday, L. C.",
-    "Nagy, T. A.",
-    "Robbins, L. K.",
-    "Whiteley, A. T."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.20.768214 v1",
-   "primary_category": "microbiology",
-   "date": "2026-11-22",
-   "summary": {
-    "ai": true,
-    "background": "- Bacteria compete with each other using toxins delivered by systems such as type VI secretion, bacteriocins, and contact-dependent inhibition.\n- Ribotoxins are toxins that damage RNA; here, one cuts the anticodon loop of specific transfer RNAs (tRNAs), which are needed to read genetic code into proteins.\n- A major vault protein is a component of a large, barrel-shaped particle found in eukaryotic (animal) cells whose function is still unclear.\n- Band7 proteins are a family that includes this vault-related protein homolog.\n- Non-coding RNA is RNA that is not translated into protein but has regulatory or structural roles.\n- A transcriptional response means cells switching genes on or off in reaction to a signal.",
-    "difficulty": "research-level",
-    "one_liner": "In Pseudomonas aeruginosa, a band7 homolog of the major vault protein and a candidate non-coding RNA (bRNA) are required, together with the ribotoxin's target site, for defense against a tRNA-anticodon-cleaving ribotoxin, with bioinformatic evidence that these components are widespread in bacterial RNA repair systems.",
-    "plain": "Bacteria often fight each other with toxins that attack their cells, and this paper looks at how one bacterium, Pseudomonas aeruginosa, protects itself against toxins that chop up RNA, the molecule cells use to build proteins. The authors found that when such damage occurred, the bacterium switched on a set of repair genes, including one related to a protein found in human cells called the major vault protein. Bacteria carrying this gene were better protected against a toxin that cuts a specific tRNA, and a short non-coding RNA made from the same region was also needed.",
-    "why": "It offers a possible clue to the long-unexplained function of the human vault, a large cell structure, and suggests a general way bacteria may repair RNA damage caused by rivals. The text does not show how far these findings extend beyond the bacteria tested, so the link to human vaults remains a hypothesis that the authors themselves propose."
-   },
-   "abstract": "Bacteria use sophisticated mechanisms to defend themselves against antibiotics and bacteriophages, yet how they combat toxins deployed during interbacterial competition remains poorly understood. Bacteria use type VI secretion, bacteriocins, and contact dependent inhibition systems to deliver antibacterial toxins that inhibit growth by antagonizing essential processes. Here, we discover that Pseudomonas aeruginosa uses homologs of the eukaryotic major vault protein and a tRNA-like noncoding RNA to defend against RNA-damaging ribotoxins. Using an engineered pyocin delivery system, we showed that P. aeruginosa sensed ribotoxin damage and activated transcription of an RNA repair operon, which included band7, a homolog of the major vault protein. Genetic analyses demonstrated that band7-expressing bacteria were significantly more protected against growth inhibition by a ribotoxin that cleaved the anticodon loop of specific tRNA. Band7 was necessary but not sufficient, and defense also required a non-coding band7 RNA (bRNA). bRNA was cleaved by the ribotoxin, suggesting a mechanism for specificity and defense. Bioinformatic analyses revealed that band7 and candidate bRNA are widely distributed within RNA repair systems across diverse bacteria. Our data suggest that bacteria use structures related to the eukaryotic vault complex to respond to RNA damage thereby providing a hypothesis for the function of the enigmatic human vault.",
    "source": "biorxiv"
   }
  ]

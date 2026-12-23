@@ -1,7 +1,53 @@
 {
  "slug": "math-physics",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.37571",
+   "title": "Arrow groupoid-graded Hopf algebras and the hidden symmetries of quiver gauge theories",
+   "url": "https://arxiv.org/abs/2612.37571",
+   "authors": [
+    "Raschid Abedin",
+    "Elli Pomoni",
+    "Ana L. Retore",
+    "Paul Ryan"
+   ],
+   "label": "arXiv:2612.37571v1",
+   "primary_category": "math-ph",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Motivated by the planar spectral problem of supersymmetric quiver gauge theories obtained as abelian orbifolds of $\\mathcal{N} = 4$ super Yang-Mills theory, we study Hopf algebras graded by the arrow groupoid $\\mathcal{G}^2$ of a groupoid $\\mathcal{G}$, in the sense of Ani\\'c and Felder.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Motivated by the planar spectral problem of supersymmetric quiver gauge theories obtained as abelian orbifolds of $\\mathcal{N} = 4$ super Yang-Mills theory, we study Hopf algebras graded by the arrow groupoid $\\mathcal{G}^2$ of a groupoid $\\mathcal{G}$, in the sense of Ani\\'c and Felder. These are the natural symmetry algebras of the spin chains governing this spectral problem, whose state spaces are $\\mathcal{G}$-graded vector spaces. Orbifolding breaks part of the symmetry algebra of $\\mathcal{N} = 4$ super Yang-Mills theory, which is however recovered in the groupoid graded setting. For an abelian group $\\Gamma$ acting on a finite set $I$ and a $(\\Gamma \\times \\Gamma)$-graded Hopf algebra $A$, we construct a $\\mathcal{G}^2$-graded Hopf algebra $A_{\\mathcal{G}/\\Gamma}$ for $\\mathcal{G} = \\Gamma \\ltimes I$. For $A = U(\\mathfrak{sl}_2(\\mathbb{C}))$ and $\\Gamma = \\mathbb{Z}_2$ acting on $I = \\{1,2\\}$, this gives a mathematical formulation of (a subalgebra of) the symmetry algebra of the $\\mathbb{Z}_2$ orbifold spin chain, which was previously found on physical grounds. We then study deformations of this Hopf algebra, aiming to describe the marginal deformation of the gauge theory away from the orbifold point (where the two gauge couplings coincide). The natural coassociative candidate turns out to describe a doubled XXZ spin chain and not the gauge theory. We therefore propose a $\\mathcal{G}^2$-graded quasi-Hopf algebra, obtained from $U_\\kappa(\\mathfrak{sl}_2(\\mathbb{C}))_{\\mathcal{G}/\\Gamma}$ by a twist, whose coproduct commutes with the two-site Hamiltonian. It is the symmetry algebra of a twisted XXZ Hamiltonian which differs from the spin chain Hamiltonian of the gauge theory by an explicit nilpotent operator. We regard this as a first step towards the full symmetry algebra away from the orbifold point.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.37374",
+   "title": "Exact Static Potential at Second Self-Force Order in General Relativity: Elliptic Structure and Gauge Collapse",
+   "url": "https://arxiv.org/abs/2612.37374",
+   "authors": [
+    "Zhengwen Liu",
+    "Yong Zhang"
+   ],
+   "label": "arXiv:2612.37374v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "We derive the static gravitational potential of two masses in general relativity at second order in the mass ratio and to all orders in Newton's constant $G$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We derive the static gravitational potential of two masses in general relativity at second order in the mass ratio and to all orders in Newton's constant $G$. This correction is quadratic in the gauge parameter of a family of harmonic gauges. When the harmonic condition holds exactly, the linear response to the lighter mass leaves the Schwarzschild rod undeformed and the second-order potential is algebraic. In the standard harmonic gauge, adjacent multipoles generate a new function expressed as an integral over products of complete elliptic integrals. The expansion coefficients are rational whenever the gauge parameter is rational. A separate calculation in the standard harmonic gauge matches the result through $G^{54}$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.32587",
    "title": "Integrable and superintegrable systems in two dimensions",
@@ -13,12 +59,12 @@
    "primary_category": "nlin.SI",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The complete classification of the 2d systems with second order integrability is presented.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The complete classification of the 2d systems with second order integrability is presented.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The complete classification of the 2d systems with second order integrability is presented. These systems are integrable but not superintegrable. Polynomial integrals of motion for Post-Winternitz systems with $k=2$ and $k=4$ are constructed.",
    "source": "arxiv"
@@ -34,12 +80,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Coulomb branches of 3-dimensional $\\mathcal{N}=4$ gauge theories, as defined by Braverman-Finkelberg-Nakajima, are symplectic singularities, and so have finitely many symplectic leaves.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Coulomb branches of 3-dimensional $\\mathcal{N}=4$ gauge theories, as defined by Braverman-Finkelberg-Nakajima, are symplectic singularities, and so have finitely many symplectic leaves.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Coulomb branches of 3-dimensional $\\mathcal{N}=4$ gauge theories, as defined by Braverman-Finkelberg-Nakajima, are symplectic singularities, and so have finitely many symplectic leaves. Using a local description of these varieties, we reduce the classification of the symplectic leaves of rational Coulomb branches to that of the zero-dimensional leaves of certain smaller Coulomb branches, and identify their transverse slices with slices in these smaller Coulomb branches. We apply this to quiver gauge theories, including those of affine type A, and give preliminary results relating these slices to leaves of Higgs branches.",
    "source": "arxiv"

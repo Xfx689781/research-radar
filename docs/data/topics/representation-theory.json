@@ -1,7 +1,49 @@
 {
  "slug": "representation-theory",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.36096",
+   "title": "Subregular tensor categories of type $G_2$",
+   "url": "https://arxiv.org/abs/2612.36096",
+   "authors": [
+    "Justin Greenough"
+   ],
+   "label": "arXiv:2612.36096v1",
+   "primary_category": "math.QA",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "We prove Conjectures 6.1 and 6.2 of Ostrik and Utiralova on subregular tensor categories of type $G_2$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We prove Conjectures 6.1 and 6.2 of Ostrik and Utiralova on subregular tensor categories of type $G_2$. We extend their identification of the M\\\"uger center with Rep$(S_3)$ from level seven to every admissible level, including those divisible by three. As an application we calculate $76$ pairwise distinct Witt classes not admitting a fusion representative.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.36115",
+   "title": "Failure of Chiral Formality",
+   "url": "https://arxiv.org/abs/2612.36115",
+   "authors": [
+    "Ahsan Z. Khan"
+   ],
+   "label": "arXiv:2612.36115v1",
+   "primary_category": "math.QA",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "By Kontsevich's formality theorem, every Poisson bracket on affine space admits a deformation quantization.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "By Kontsevich's formality theorem, every Poisson bracket on affine space admits a deformation quantization. We show that the chiral analogue of this formality statement fails. For $N\\ge6$, we construct a Poisson vertex bracket on the algebra $A_N$ of differential polynomials in $N$ variables which can be quantized to third order in $\\hbar$, but not to fourth order. Consequently, the dg Lie algebra of vertex algebra cochains of $A_N$ is not formal. In our example the obstruction arises because the normally ordered $\\mathfrak{sl}_2$ Casimir fails to be primary at the critical level. We reproduce the same obstruction as a two-loop anomaly in the Poisson vertex sigma model.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.34001",
    "title": "Associated varieties of simple affine vertex algebras",
@@ -16,12 +58,12 @@
    "primary_category": "math.RT",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "For every finite-dimensional complex simple Lie algebra $\\mathfrak{g}$ and rational level $k>-h^\\vee$, we determine the associated variety of the simple affine vertex algebra $L_k(\\mathfrak{g})$, which is the closure of a Jordan class.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "For every finite-dimensional complex simple Lie algebra $\\mathfrak{g}$ and rational level $k>-h^\\vee$, we determine the associated variety of the simple affine vertex algebra $L_k(\\mathfrak{g})$, which is the closure of a Jordan class.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "For every finite-dimensional complex simple Lie algebra $\\mathfrak{g}$ and rational level $k>-h^\\vee$, we determine the associated variety of the simple affine vertex algebra $L_k(\\mathfrak{g})$, which is the closure of a Jordan class. Using Bala-Carter theory and covering Barbasch-Vogan duality, we determine this class explicitly. This proves the conjecture of Shan-Yan-Zhao (arXiv:2507.09254, arXiv:2606.08990) in simply laced types and extends it to all types.",
    "source": "arxiv"
@@ -39,12 +81,12 @@
    "primary_category": "math.RT",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "This paper applies new geometric results in the local Langlands program to two problems in quantum computing.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "This paper applies new geometric results in the local Langlands program to two problems in quantum computing.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "This paper applies new geometric results in the local Langlands program to two problems in quantum computing. For this application, we prove the Closure-Order Conjecture for all pure classical groups and we extend the scope of bounds on the failure or temperedness of local components of automorphic representations required for circuit synthesis in current and proposed models of quantum computing.",
    "source": "arxiv"

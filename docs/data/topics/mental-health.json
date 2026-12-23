@@ -1,7 +1,64 @@
 {
  "slug": "mental-health",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.21.26371109",
+   "title": "Video-based digital measures are more sensitive than clinical ratings for monitoring progression of the bradykinesia complex in early Parkinson's disease",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371109v1",
+   "authors": [
+    "Zarrat Ehsan, T.",
+    "Tangermann, M.",
+    "Shin, S.",
+    "Bloem, B. R.",
+    "Evers, L. J. W."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.21.26371109 v1",
+   "primary_category": "neurology",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Objective: We evaluated whether interpretable video-based measures of the bradykinesia complex in Parkinson's disease capture disease progression and dopaminergic medication effects more sensitively than clinical ratings.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Objective: We evaluated whether interpretable video-based measures of the bradykinesia complex in Parkinson's disease capture disease progression and dopaminergic medication effects more sensitively than clinical ratings. Methods: We analyzed 5,999 videos from 419 individuals with early-stage Parkinson's disease assessed annually across three visits in both OFF- and ON-medication states. Bayesian linear mixed-effects models compared the sensitivity of video-based measures derived from finger-tapping and leg-agility tasks with that of clinical ratings. Results: For finger tapping, three video-based measures in the OFF state and one in the ON state showed significantly greater annual worsening (OFF range: 0.12-0.23, ON: 0.25) than clinical ratings (OFF: 0.06, ON: 0.14). For leg agility, six measures in the OFF state and eight in the ON state showed significantly greater annual worsening (OFF range: 0.18-0.32, ON range: 0.10-0.21) than clinical ratings (OFF: 0.05, ON: 0.00). All progression effects are expressed in standard deviation units per year. In contrast, video-based measures did not show greater sensitivity to dopaminergic medication. Hesitation-halt measures consistently worsened over time but showed limited medication responsiveness. Bradykinesia improved after medication intake and, unexpectedly, longitudinally. Longitudinal improvements were associated with worsening hypokinesia, suggesting a shift toward faster but smaller movements. Sequence-effect measures showed little evidence of change. Interpretation: Computer vision-based quantification of motor tasks, particularly of hesitations-halts, offers increased sensitivity to disease progression. Accounting for strategy shifts and familiarization during data collection could further improve reliability. Video-derived motor assessments offer scalable approaches for future home-based monitoring and for providing more sensitive outcome measures in disease-modifying trials.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.22.26371246",
+   "title": "Free-living wrist accelerometry detects gait alterations years before Parkinson's disease diagnosis in a population cohort",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371246v1",
+   "authors": [
+    "Zhou, L.",
+    "Brill, A.",
+    "Wickramaratne, S. D.",
+    "Ricciardiello Mejia, G.",
+    "Ryu, K. H.",
+    "Xiong, Y.",
+    "Marwaha, S.",
+    "Gunter, K.",
+    "Parekh, A.",
+    "Elahi, F. M.",
+    "Brink-Kjaer, A.",
+    "During, E."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.22.26371246 v1",
+   "primary_category": "neurology",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Parkinson's disease (PD) develops over years before clinical diagnosis is made, yet scalable approaches for detecting early motor alterations remain limited.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Parkinson's disease (PD) develops over years before clinical diagnosis is made, yet scalable approaches for detecting early motor alterations remain limited. Wrist-worn accelerometers offer a low participant-burden method for capturing gait patterns in free-living conditions, but their ability to identify pre-diagnostic PD-related motor features has not been demonstrated at population scale. Here, we validated a walking-bout detection algorithm using two independent datasets (Capture-24, n = 151; WearGait-PD, n = 185) and applied it to wrist accelerometry data from 74,147 UK Biobank subjects (73,687 controls, 132 prevalent PD, 328 incident PD). From detected walking periods, we extracted clinically interpretable gait-related features: arm swing amplitude, cadence, and movement micro-irregularity. Individuals with prevalent PD exhibited trends toward reduced arm swing amplitude, variability, and increased cadence. Prospectively, lower arm swing amplitude and higher cadence were associated with incident PD risk over a mean follow-up of 5.5 years. A survival random forest model incorporating gait-related features achieved a time-dependent AUROC of 0.77 and AUPRC of 0.03 by year 7. These findings suggest that single-wrist accelerometry can detect subtle gait alterations in free-living conditions several years before diagnosis, providing clinically interpretable, walking-derived markers for phenotyping pre-diagnostic motor alterations beyond broader accelerometry-based measures.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.19.26370977",
    "title": "The Rise in Depression During Medical Internship is Not Explained by Fatigue and is Closely Linked to Anxiety",
@@ -19,12 +76,12 @@
    "primary_category": "psychiatry and clinical psychology",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Despite how common depression is among medical interns, there is still a lack of understanding of how individual depressive symptoms evolve during training or identifying early indicators that precede elevated risk.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Despite how common depression is among medical interns, there is still a lack of understanding of how individual depressive symptoms evolve during training or identifying early indicators that precede elevated risk.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Despite how common depression is among medical interns, there is still a lack of understanding of how individual depressive symptoms evolve during training or identifying early indicators that precede elevated risk. To help bridge this gap, we analyzed longitudinal survey data from the Intern Health Study (up to 26,316 interns across 92,630 surveys from 2007 to 2023) to characterize the direction of depressive and anxiety symptoms across the first year of residency. Positive depression screening rates (PHQ-9 [&ge;] 10) nearly quadrupled from 4.8% before internship to 18.4% at month 3, which peaked at 20.5% at month 6 before leveling off through month 12. Importantly, this trend remained virtually unchanged after excluding tiredness and sleep variables from the PHQ-9 (20.3% at month 6), suggesting that the increase is not explained by physical exhaustion alone. Additionally, depression and anxiety scores correlated strongly at month 6 (r = 0.73), and interns who screened positive for anxiety at month 3 (GAD-7 [&ge;] 10) had nearly twice the adjusted odds of subsequently screening positive for depression later in the year (49.3% vs. 19.9%). By identifying this early three-month escalation window and the prospective link with anxiety, these findings potentially contribute to constructing a framework for, when, and how targeted mental health support can best reach at-risk interns.",
    "source": "medrxiv"
@@ -44,12 +101,12 @@
    "primary_category": "neurology",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "BACKGROUND: Stroke incidence trends appear less favorable in younger than in older adults in high-income countries, but long-term population-based data on all stroke subtypes from middle-income countries are scarce.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "BACKGROUND: Stroke incidence trends appear less favorable in younger than in older adults in high-income countries, but long-term population-based data on all stroke subtypes from middle-income countries are scarce.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "BACKGROUND: Stroke incidence trends appear less favorable in younger than in older adults in high-income countries, but long-term population-based data on all stroke subtypes from middle-income countries are scarce. We examined age-specific first-ever stroke incidence trends in Joinville, Brazil. METHODS: Using the population-based Joinville Stroke Registry (JOINVASC), with mortality-record linkage, across 9 biennia (2005-2006 and 2010-2025), we identified first-ever ischemic stroke (IS), intracerebral hemorrhage (ICH), and subarachnoid hemorrhage (SAH). Incidence was directly standardized to the 2010 Brazilian census. Poisson models tested whether temporal trends differed between ages 20-44 and 45 years (age-group x time interaction), with false discovery rate (FDR) correction. We performed sensitivity analyzes for various cutoff age ranges and biennial intervals. RESULTS: Among 16,445 registered events, 10,190 were first-ever strokes (8,725 IS; 948 ICH; 517 SAH). Crude incidence rose from 78.16 to 108.53 per 100,000 person-years, whereas age-standardized incidence declined from 103.70 to 86.06 (rate ratio, 0.83 [95% CI, 0.76-0.91]). IS trends diverged by age: incidence rate ratio (IRR) per decade, 1.16 (95% CI, 1.00-1.34) at 20-44 years versus 0.92 (95% CI, 0.89-0.96) at 45 years (ratio of IRRs, 1.26 [95% CI, 1.08-1.47]; interaction P=0.003; FDR q=0.011). Standardized IS incidence rose from 8.84 to 14.40 at 20-44 years and fell from 314.44 to 254.26 at 45 years. The interaction was attenuated after excluding 2005-2006 (P=0.14) and when the younger band was extended to 20-54 years. No age divergence was found for ICH or SAH. CONCLUSIONS: In this Brazilian population, IS incidence increased among adults aged 20-44 years while decreasing among older adults, despite declining overall age-standardized stroke incidence. The divergence depended on the age cutoff and on the earliest surveillance period, supporting continued surveillance and age-targeted prevention in young adults.",
    "source": "medrxiv"

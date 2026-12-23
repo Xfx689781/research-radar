@@ -1,7 +1,52 @@
 {
  "slug": "topology",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.37143",
+   "title": "Mapping Class Groups and Teichm\\\"uller Spaces of Digraphs via GLMY Homotopy",
+   "url": "https://arxiv.org/abs/2612.37143",
+   "authors": [
+    "Pravin Kumar",
+    "Jie Wu",
+    "Shing-Tung Yau"
+   ],
+   "label": "arXiv:2612.37143v1",
+   "primary_category": "math.AT",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "The aim of this paper is to bring techniques of geometric topology, mapping class groups and Teichm\\\"uller-type spaces, into the GLMY homotopy theory of digraphs.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The aim of this paper is to bring techniques of geometric topology, mapping class groups and Teichm\\\"uller-type spaces, into the GLMY homotopy theory of digraphs. We define the mapping class group of a locally finite digraph as the group of GLMY-homotopy classes of its self-homotopy equivalences. For a finite connected GLMY-core digraph $D$ and an integer $N\\geq | V_{D}|$, we construct, in analogy with the Outer space of a free group, a space $\\mathcal{T}_{N}(D)$ of marked metric digraphs with at most $N$ vertices, on which the mapping class group of $D$ acts. The space $\\mathcal{T}_{N}(D)$ is a finite union of orbifold cells, and it deformation retracts onto a finite spine. The space $\\mathcal{T}_{N}(D)$ is homotopy equivalent to the quotient of the order complex of a finite poset of marked digraphs by the symmetric group $S_{N}$. We prove that $\\mathcal{T}_{N}(D)$ is simply connected for every $N\\geq | V_{D}|$, and contractible for $N=| V_{D}|$ and $N=| V_{D}|+1$. A Mayer--Vietoris spectral sequence for coinvariant homology shows that $\\mathcal{T}_{6}(C_{3})$, for the directed $3$-cycle $C_{3}$, has the rational homotopy type of the $2$-sphere, so $\\mathcal{T}_{N}(D)$ is not contractible in general.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.37064",
+   "title": "The Gromov-Landweber-Adachi problem concerning complex structures on open manifolds",
+   "url": "https://arxiv.org/abs/2612.37064",
+   "authors": [
+    "Chao Qian",
+    "Zizhou Tang"
+   ],
+   "label": "arXiv:2612.37064v1",
+   "primary_category": "math.GT",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "A fundamental problem in complex geometry is to determine if a given almost complex structure on an open manifold is homotopic to a complex one.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A fundamental problem in complex geometry is to determine if a given almost complex structure on an open manifold is homotopic to a complex one. Since 1973, M. Gromov, P. S. Landwenber and M. Adachi made important contributions. They solved the problem for dimensions $4$ and $6$. Very recently, the problem for dimension $8$ was solved. The present paper completely solves the problem for arbitrary dimensions. That is, we show that every almost complex structure on an open manifold is homotopic to a complex one.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.33017",
    "title": "The Bottleneck Distance: Clarifications, Examples, and Limitations",
@@ -13,12 +58,12 @@
    "primary_category": "math.AT",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The bottleneck distance is one of the most widely used metrics for comparing persistence diagrams in topological data analysis.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The bottleneck distance is one of the most widely used metrics for comparing persistence diagrams in topological data analysis.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The bottleneck distance is one of the most widely used metrics for comparing persistence diagrams in topological data analysis. Beginning with a motivating discussion of how persistence diagrams arise from data and why they should be compared, this expository note provides both a conceptual introduction to and a detailed mathematical discussion of the bottleneck distance for readers with a basic background in mathematical analysis. By representing persistence diagrams as sets rather than multisets, we present a matching-based formulation that clarifies several technical aspects of the definition and leads to accessible proofs of its basic pseudometric properties. We also give an elementary discussion of the completeness behavior of the bottleneck distance on finite persistence diagrams and illustrate several limitations through explicit examples motivated in part by digital image analysis. Our aim is to provide an accessible entry point to the metric geometry of persistence diagrams and its applications to topological data analysis.",
    "source": "arxiv"
@@ -36,12 +81,12 @@
    "primary_category": "math.AT",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Persistent homology provides an algebraic framework for characterizing topological changes along filtrations.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Persistent homology provides an algebraic framework for characterizing topological changes along filtrations.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Persistent homology provides an algebraic framework for characterizing topological changes along filtrations. Although sublevel-set filtrations naturally arise from pixel intensities in digital images, the resulting persistence information does not explicitly represent the shapes, sizes, and spatial locations of the corresponding topological structures. In this paper, we investigate the relationship between mathematical morphology and multiparameter persistent homology by combining intensity thresholding and morphological operations to construct bifiltrations of digital images and studying the associated persistence modules. We introduce a framework for defining norms and pseudonorms on vector spaces within persistence modules, providing a means of characterizing the persistence of individual algebraic elements across filtration parameters. This framework connects the algebraic structure of persistence modules with the geometric information encoded by morphological operations. We further apply it to firn image data, showing how morphological and topological information can be integrated into a unified approach to digital image analysis.",
    "source": "arxiv"

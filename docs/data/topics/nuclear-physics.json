@@ -1,7 +1,62 @@
 {
  "slug": "nuclear-physics",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.37108",
+   "title": "Melting of Deuteron and Antideuteron in Hot Hadronic Matter",
+   "url": "https://arxiv.org/abs/2612.37108",
+   "authors": [
+    "Zhanduo Tang",
+    "Li-Yuan Zhang",
+    "Kai-Jia Sun",
+    "Nathan Holt",
+    "Ralf Rapp",
+    "Yu-Gang Ma"
+   ],
+   "label": "arXiv:2612.37108v1",
+   "primary_category": "nucl-th",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Whether deuterons and antideuterons, with a binding energy of merely $2.22\\,\\mathrm{MeV}$, can emerge from a hot hadronic medium with temperatures at the order of $T\\sim 100~\\mathrm{MeV}$, constitutes a long-standing puzzle in high-energy nuclear collisions.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Whether deuterons and antideuterons, with a binding energy of merely $2.22\\,\\mathrm{MeV}$, can emerge from a hot hadronic medium with temperatures at the order of $T\\sim 100~\\mathrm{MeV}$, constitutes a long-standing puzzle in high-energy nuclear collisions. Here, we provide a microscopic resolution to this puzzle by investigating the in-medium properties of the deuteron with an analytical continuation of the thermodynamic nucleon-nucleon $T$-matrix into the complex energy plane. By tracking the deuteron pole in the complex energy plane, we determine the deuteron melting boundary across the plane of temperature and baryon chemical potential ($\\mu_B$) and find that it is close to the chemical freeze-out line from heavy-ion collisions. At $\\mu_B=0$, the (anti-)deuteron persists as a broad resonance beyond the temperature at which its binding energy vanishes and melts only at about $T=135~\\mathrm{MeV}$, which is much larger than its vacuum binding energy but below the chiral crossover temperature from lattice quantum chromodynamics (LQCD). For large $\\mu_B$, the deuteron dissolves more readily due to Pauli blocking. Our results provide a basis for incorporating deuteron dissolution and regeneration into dynamical descriptions of heavy-ion collisions and are particularly useful for understanding and modeling the production of light (anti-)nuclei and other more exotic states.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.36234",
+   "title": "Measuring dense nuclear matter parameters with supernova gravitational waves",
+   "url": "https://arxiv.org/abs/2612.36234",
+   "authors": [
+    "Y. S. Abylkairov",
+    "A. Akhmetali",
+    "P. Cerd\\'a-Dur\\'an",
+    "J. A. Font",
+    "A. Torres-Forn\\'e",
+    "A. S. Schneider",
+    "E. O'Connor",
+    "M. Zanolin",
+    "E. Abdikamalov"
+   ],
+   "label": "arXiv:2612.36234v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "The equation of state of hot, dense nuclear matter remains poorly constrained.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The equation of state of hot, dense nuclear matter remains poorly constrained. We present the first Bayesian inference of individual nuclear matter parameters from the core-bounce gravitational-wave signals of rapidly rotating core-collapse supernovae, using 2135 simulations with 97 parametrized equations of state and real LIGO--Virgo noise. For a Galactic event, the nucleon effective mass and the symmetry energy are constrained out to $\\sim$10 kpc, while the slope and curvature of the symmetry energy require nearby events. These results establish Galactic CCSNe as a probe of dense matter.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.31540",
    "title": "Conference highlights: jets",
@@ -13,12 +68,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "I summarize selected highlights on jets presented at Hard Probes 2026 in Nashville, including precision baselines from electron-positron and proton-proton collisions, progress in the theoretical description of jet quenching and comparison to new measurements, the first jet quenching results from Oxy…",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "I summarize selected highlights on jets presented at Hard Probes 2026 in Nashville, including precision baselines from electron-positron and proton-proton collisions, progress in the theoretical description of jet quenching and comparison to new measurements, the first jet quenching results from Oxy…",
+    "plain": "",
+    "why": ""
    },
    "abstract": "I summarize selected highlights on jets presented at Hard Probes 2026 in Nashville, including precision baselines from electron-positron and proton-proton collisions, progress in the theoretical description of jet quenching and comparison to new measurements, the first jet quenching results from Oxygen collisions at RHIC and the LHC, a modification of the energy-energy correlator in proton-lead collisions, and new evidence for the response of the quark-gluon plasma to jets. Finally, I give an outlook on how to systematize medium response calculations.",
    "source": "arxiv"
@@ -34,12 +89,12 @@
    "primary_category": "nucl-th",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "We use the causal and well-posed relativistic Navier-Stokes theory of Bemfica, Disconzi, Noronha and Kovtun (BDNK) to describe the quark-gluon plasma produced in Pb-Pb collisions at $\\sqrt{s_{\\rm NN}}=2.76$ TeV.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We use the causal and well-posed relativistic Navier-Stokes theory of Bemfica, Disconzi, Noronha and Kovtun (BDNK) to describe the quark-gluon plasma produced in Pb-Pb collisions at $\\sqrt{s_{\\rm NN}}=2.76$ TeV.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We use the causal and well-posed relativistic Navier-Stokes theory of Bemfica, Disconzi, Noronha and Kovtun (BDNK) to describe the quark-gluon plasma produced in Pb-Pb collisions at $\\sqrt{s_{\\rm NN}}=2.76$ TeV. We introduce NASIC, a new code that solves the BDNK equations in 2+1 dimensions, as well as the second-order theory of Denicol, Niemi, Moln\\'ar and Rischke (DNMR) that underlies most current simulations. Using event-by-event fluctuating TRENTo initial conditions, with identical equation of state and transport coefficients, both theories describe the spectra and elliptic flow of identified hadrons measured by ALICE, with largely compatible results. The DNMR evolutions, however, violate causality in sizable regions of the fireball. We then analyze the sensitivity to the regulators: doubling the frame coefficients in BDNK theory changes the spectra by less than $1\\%$ in off-central collisions, whereas doubling $\\tau_\\pi$ in DNMR theory changes them by about $6\\%$. Reducing $\\tau_\\pi$ brings the DNMR observables closer to the BDNK ones, but introduces larger causality violations, revealing a tension between being in the effective-field-theory regime and preserving causality. In the smaller Xe-Xe system these effects are accentuated. Relativistic Navier-Stokes theory thus emerges as a viable and robust framework for heavy-ion phenomenology.",
    "source": "arxiv"

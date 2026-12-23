@@ -1,7 +1,53 @@
 {
  "slug": "complex-analysis",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.36718",
+   "title": "The Second Goldberg Constant and Its Extremal Functions",
+   "url": "https://arxiv.org/abs/2612.36718",
+   "authors": [
+    "Xiang Ji",
+    "Long Wang",
+    "Wensheng Yu"
+   ],
+   "label": "arXiv:2612.36718v1",
+   "primary_category": "math.CV",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "How small a closed disk centered at the origin can contain all the zeros and $1$-points of a holomorphic function in the unit disk if their total multiplicities are finite, positive and unequal?",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "How small a closed disk centered at the origin can contain all the zeros and $1$-points of a holomorphic function in the unit disk if their total multiplicities are finite, positive and unequal? This question arises in the study of simultaneous stabilization of linear systems through holomorphic interpolation and avoidance. We prove the conjecture of Bergweiler and Eremenko that the least radius $A_2$ equals the radius $\\mu$ of their two-puncture covering. We express $A_2$ in terms of harmonic measure and classify all extremal functions. A monodromy argument on an outer annulus and a Dirichlet energy estimate for radial slits leave three possible pairs of multiplicities, up to interchange. We estimate logarithmic derivatives and count the same critical points in two ways to reduce the list to $(2,1)$. A holomorphic variation at a critical point then forces the two zeros of every minimizer to coalesce. We solve the unrestricted and real-symmetric three-point problems and prove $A_2<t_*$, where $t_*$ is the critical disk parameter in the Belgian chocolate problem of simultaneous stabilization. The main theorem and all three corollaries have been formally verified in Lean 4.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.37115",
+   "title": "Truncated $H$-defects for Gauss-Pl\\\"ucker maps of complete pluriharmonic immersions in $\\mathbb R^n$",
+   "url": "https://arxiv.org/abs/2612.37115",
+   "authors": [
+    "Xianjing Dong",
+    "Yanda Lv",
+    "Zuxing Xuan"
+   ],
+   "label": "arXiv:2612.37115v1",
+   "primary_category": "math.CV",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "We establish the truncated $H$-defect relations for Gauss-Pl\\\"ucker maps of pluriharmonic immersions $X\\colon M\\to\\mathbb{R}^{n},$ in which $M$ is a complete K\\\"ahler manifold under the associated metric.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We establish the truncated $H$-defect relations for Gauss-Pl\\\"ucker maps of pluriharmonic immersions $X\\colon M\\to\\mathbb{R}^{n},$ in which $M$ is a complete K\\\"ahler manifold under the associated metric. Such class of immersions includes complete real K\\\"ahler minimal immersions and weakly complete harmonic surfaces. While the classical $H$-defect theory was primarily established for complete Riemann surfaces, this is the first systematical work to develop it to the higher-dimensional setting by using a curve-fiber reduction method. Our results recover Fujimoto's four-point theorem and the classical $H$-defect relations for complete immersed minimal surfaces in $\\mathbb R^n.$ We construct an example of pluriharmonic immersions attaining our $H$-defect bounds, which demonstrates the sharpness of the main theorems.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.33123",
    "title": "Dimension-free distortion of quasiconformal mappings and rigidity on annuli",
@@ -14,12 +60,12 @@
    "primary_category": "math.CV",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Let $f$ be a quasiconformal map between domains in $\\R^n$ with maximal dilatation at most $K^{n-1}$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Let $f$ be a quasiconformal map between domains in $\\R^n$ with maximal dilatation at most $K^{n-1}$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Let $f$ be a quasiconformal map between domains in $\\R^n$ with maximal dilatation at most $K^{n-1}$. On every proper subdomain, the restriction of $f$ and its inverse have a common modulus of continuity $C_K\\max\\{t^{1/K},t\\}$ in the quasihyperbolic metrics. On concentric $q$-subballs the sharp exponents for quasisymmetry are $1/K$ and $K$, and the optimal dimension-free coefficient has order $(1-q)^{-3K}$ as $q\\uparrow1$. These results answer Problems~1 and~4 in \\Vaisala's \\emph{The Free Quasiworld} in the affirmative. For maps of linear dilatation at most $K$, we also characterize equality in a spherical volume comparison on a single annulus.",
    "source": "arxiv"
@@ -35,12 +81,12 @@
    "primary_category": "math.CA",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "In this paper, we investigate interpolation and sampling at critical density in a broad class of Paley-Wiener spaces in several variables for the range $1 < p < \\infty$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In this paper, we investigate interpolation and sampling at critical density in a broad class of Paley-Wiener spaces in several variables for the range $1 < p < \\infty$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In this paper, we investigate interpolation and sampling at critical density in a broad class of Paley-Wiener spaces in several variables for the range $1 < p < \\infty$. The classical Euclidean Paley-Wiener spaces constitute a special case of this setting. We prove that every interpolating or sampling sequence at critical density admits a completely interpolating weak limit. More precisely, we construct an invariant ergodic probability measure on the translation hull whose support consists entirely of completely interpolating sequences. Finally, we derive some strict density conditions.",
    "source": "arxiv"

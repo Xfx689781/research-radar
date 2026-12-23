@@ -1,7 +1,85 @@
 {
  "slug": "epidemiology",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.22.26371249",
+   "title": "Genetic Interaction with Cardiometabolic Risk Factors Implicates Neurovascular Pathways in Alzheimer's Disease",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371249v1",
+   "authors": [
+    "Lee, A. J.",
+    "Liu, M.",
+    "Yilmaz, E.",
+    "Gunasekaran, T. I.",
+    "Reyes-Dumeyer, D.",
+    "De Jager, P. L.",
+    "Bennett, D. A.",
+    "Schneider, J. A.",
+    "Menon, V.",
+    "Hohman, T. J.",
+    "Dumitrescu, L. C.",
+    "Mez, J.",
+    "Lantigua, R. A.",
+    "Medrano, M.",
+    "Rivera, D.",
+    "Kukull, W. A.",
+    "Gutierrez, J. D.",
+    "Tom, S. E.",
+    "Rundek, T.",
+    "Brickman, A. M.",
+    "Kizil, C.",
+    "Mayeux, R.",
+    "Vardarajan, B. N."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.22.26371249 v1",
+   "primary_category": "epidemiology",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Cardiovascular and cerebrovascular risk factors (CVRFs) contribute to Alzheimer's disease (AD), but the underlying genetic factors and pathways remain unclear.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Cardiovascular and cerebrovascular risk factors (CVRFs) contribute to Alzheimer's disease (AD), but the underlying genetic factors and pathways remain unclear. Genome-wide gene by CVRF score interaction analysis for AD in 28,591 non-Hispanic White, African American and Hispanic individuals (13,088 AD cases and 15,503 controls) prioritized CALM3, POMP, COL4A2 and CALD1. COL4A2 and CALD1 variants interacting with the CVRF score for AD were also associated with their expression in brain. CALM3 expression was decreased in participants with acute infarcts. Higher POMP expression was associated with lower odds of pathological AD and mediated infarct associations with lower AD pathology. Higher COL4A2 expression, including in vascular cells and astrocytes, was associated with acute infarcts. CALD1 expression was associated with infarcts, particularly in individuals without pathological AD, and mediated infarct associations with amyloid-{beta} and tau pathology. These findings implicate calcium signaling, proteostasis, vascular basement membrane organization and cytoskeletal remodeling in vascular contributions to AD.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.22.26370830",
+   "title": "Estimating the hospital burden of respiratory viruses after adjustment for partial virological testing",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26370830v1",
+   "authors": [
+    "Shirreff, G.",
+    "Diallo, A. B.",
+    "Abou Chakra, C. N.",
+    "Dananche, C.",
+    "Rasigade, J.-P.",
+    "Vanhems, P.",
+    "Casalegno, J.-S.",
+    "Monneret, D.",
+    "Gaymard, A.",
+    "Bal, A.",
+    "Escuret, V.",
+    "Bouscambert-Duchamp, M.",
+    "Josset, L.",
+    "Chauvel, C.",
+    "Nunes, M. C."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.22.26370830 v1",
+   "primary_category": "epidemiology",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Introduction Respiratory viruses cause significant morbidity and mortality, but estimates of virus-specific burden are often biased by non-systematic virological testing and imperfect attribution of disease to individual pathogens.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Introduction Respiratory viruses cause significant morbidity and mortality, but estimates of virus-specific burden are often biased by non-systematic virological testing and imperfect attribution of disease to individual pathogens. We developed a framework to improve estimation of respiratory virus burden from hospital data. Methods We analysed routine clinical, laboratory and administrative data from patients with respiratory signs and symptoms visiting a multisite university hospital between 2016 and 2025. Hospital indicators including emergency department (ED) visits, hospital admissions and deaths were attributed to viruses present at admission based on PCR test. To improve ascertainment, we developed dynamic viral clearance and classification models to adjust burden estimates for delayed testing, absence of testing and deaths occurring after discharge. Results Routine testing was limited across all respiratory viruses, particularly among patients attending the ED only. Overall adjusted incidence increased by approximately 20% for influenza viruses but by 100% or higher for rhinovirus/enterovirus, adenovirus and parainfluenza virus. After adjustment, the relative contribution of SARS-CoV-2 and influenza to overall burden decreased. Conclusion Non-systematic virological testing underestimates the contribution of less frequently tested viruses. This analytical approach provides the means of generating more accurate disease burden estimates from routine hospital data, which may improve prioritisation.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.20.26371073",
    "title": "Protocol for the development of sex specific population attributable risks for all-cause dementia",
@@ -21,12 +99,12 @@
    "primary_category": "epidemiology",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Introduction The prevalence of all-cause dementia is over 40% higher in women than men, and women have higher incidence of Alzheimer's disease possibly due to difference in risk burden(1).",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Introduction The prevalence of all-cause dementia is over 40% higher in women than men, and women have higher incidence of Alzheimer's disease possibly due to difference in risk burden(1).",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Introduction The prevalence of all-cause dementia is over 40% higher in women than men, and women have higher incidence of Alzheimer's disease possibly due to difference in risk burden(1). Despite this disparity, estimates of risk burden for dementia risk factors have typically combined data from men and women into single risk and prevalence estimates. We aim to evaluate the sex specific burden of dementia risk factors and develop sex specific population attributable risk (PAR) models for men and women for common risk factors, as well as a PAR model for women that also includes female reproductive health factors. Methods and analysis Risk factors will be selected for inclusion based on international guidelines and reports, and recent high-quality reviews (for reproductive variables). We will conduct an umbrella review to obtain the risk estimates and prevalence estimates for inclusion in the PAR Model. If the umbrella review does not yield the estimates, we will obtain them from primary studies identified in the umbrella review, a pre-registered de novo review following PRISMA guidelines or from analysis of primary studies. For analysis of primary studies to obtain risk estimates, we will apply a Fine and Gray subdistribution model within each cohort, adjusted for competing risk of death and relevant covariates, and pool estimates using random-effects meta-analysis where more than one estimate is available. We will use the Levin formula for estimating the unweighted population attributable risk for individual risk factors. For combined PAR we will use a multiplicative model. Keywords: sex differences, brain health, female, women, prevention, neuroendocrine, Alzheimer's disease",
    "source": "medrxiv"
@@ -43,12 +121,12 @@
    "primary_category": "epidemiology",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Background: The Ayora Score, a physician-authored, rules-based health index, had not been evaluated against health outcomes.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background: The Ayora Score, a physician-authored, rules-based health index, had not been evaluated against health outcomes.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background: The Ayora Score, a physician-authored, rules-based health index, had not been evaluated against health outcomes. Objective: To evaluate whether the score's laboratory core is associated with all-cause and cardiovascular mortality and adds discrimination beyond age and sex. Methods: Pre-registered evaluation of adults aged 20 years or older in the fasting subsample of the National Health and Nutrition Examination Survey (NHANES) 2005-2010, linked to the National Death Index through 2019. Scores from 10 blood markers, produced by a frozen engine, were locked before outcome data were read. We fitted survey-weighted Cox models adjusted for age and sex and assessed Harrell's C and observed 10-year mortality by decile. Results: Among 6,721 participants, 1,114 died (355 cardiovascular; median follow-up 133 months). Each 10-point lower score was associated with higher all-cause mortality (hazard ratio [HR] 1.21, 95% CI 1.17-1.26). The lowest quartile had 1.89 times the hazard of the highest (1.55-2.29), but the two highest quartiles did not differ (0.95, 0.75-1.21), and proportional hazards did not hold. The score added little discrimination to age and sex (change in C 0.009, 0.007-0.012; phenotypic age, 0.025). For cardiovascular mortality the HR was 1.24 (1.16-1.32); the gain over PREVENT was imprecise (change in C 0.005, <0.001-0.017). HRs exceeded 1 in every prespecified subgroup (95% CI including 1 at ages 20-39 years and in Other Hispanic participants) and varied by sex and age. A post hoc crossover adjustment gave HR 1.22 (1.17-1.26). Conclusions: In a US national cohort, a lower laboratory-core Ayora Score was associated with higher all-cause mortality independent of age and sex, mainly in the lower half of scores, with little added discrimination. The registered \"Strong\" classification relied on a post hoc reading of the gradient criterion. The study cannot show that changing a score changes risk.",
    "source": "medrxiv"

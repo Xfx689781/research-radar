@@ -1,7 +1,64 @@
 {
  "slug": "genetics-genomics",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.16.774480",
+   "title": "The bovine blood epigenome provides complementary information to the genome for predicting complex traits",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774480v1",
+   "authors": [
+    "Sanchez, M.-P.",
+    "Besnard, F.",
+    "Costes, V.",
+    "Fouere, C.",
+    "Castro Dias Cuyabano, B.",
+    "Patry, C.",
+    "Le Danvic, C.",
+    "Costa Monteiro Moreira, G.",
+    "Asset, A.",
+    "Boussaha, M.",
+    "Foucras, G.",
+    "Fritz, S.",
+    "Kiefer, H.",
+    "Boichard, D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.16.774480 v1",
+   "primary_category": "genetics",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Background DNA methylation is an important layer of biological regulation that may contribute to phenotypic variation beyond genetic differences.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background DNA methylation is an important layer of biological regulation that may contribute to phenotypic variation beyond genetic differences. However, its contribution to complex traits and potential value as a complementary source of information for prediction remain poorly characterized in livestock. This study investigated the contribution of blood DNA methylation in explaining phenotypic variability and in predicting economically important traits in Holstein dairy cattle, and its added value beyond genomic information. Results Blood DNA methylation was measured with the RUMIGEN EpiChip for 4,484 Holstein cows, all genotyped and phenotyped for 35 traits related to milk production, fertility, udder health, type traits, and functional longevity. Bayesian RKHS models were used to partition phenotypic variance and evaluate prediction accuracy using genomic and methylation similarity matrices. A Bayesian variable selection model was further used to identify individual genomic and methylation markers with high posterior inclusion probabilities. When genomic and methylation information were jointly modelled, methylation profiles accounted on average for 10.1% of phenotypic variance (5.8% to 16.1% across traits), with its contribution generally higher for milk yields, fertility, and type traits. The proportion of phenotypic variance associated with methylation was substantially higher when this component was modelled alone, than with the full model for all traits, suggesting that part of the information captured by methylation profiles was shared with genomic information. The extent of this overlap was highly trait-dependent. Adding methylation information improved prediction accuracy for 19 of the 35 traits, with the largest improvements observed for several type traits and cow non-return rate. The number of informative methylation markers was not consistently associated with the additional percentage of variance provided by methylation. Several genomic regions contained both associated genetic and methylation markers and overlapped previously reported QTL for production and fertility traits. Conclusions Blood DNA methylation captures a measurable and trait-dependent component of phenotypic variation in dairy cattle. Although part of this information overlaps with genomic variation, methylation profiles can provide additional predictive information for specific traits. Further studies are needed to determine whether stable and heritable methylation features can improve the prediction of genetic merit and ultimately contribute to genomic selection.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.15.774189",
+   "title": "Transcriptomic and genomic evidence is consistent with a putative S-RNase-based gametophytic self-incompatibility system in Spondias tuberosa",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774189v1",
+   "authors": [
+    "Silva, D. K.",
+    "Marques, A.",
+    "Almeida, C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.15.774189 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Self-incompatibility (SI) is an important reproductive mechanism that promotes outcrossing in flowering plants, but its molecular basis remains poorly characterized in many tropical species.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Self-incompatibility (SI) is an important reproductive mechanism that promotes outcrossing in flowering plants, but its molecular basis remains poorly characterized in many tropical species. Spondias tuberosa, a native species of the Brazilian Caatinga, exhibits reproductive evidence consistent with self-incompatibility, although the genetic and molecular mechanisms underlying pollen rejection remain unknown. Here, we investigated the transcriptional landscape of S. tuberosa pollen to identify molecular components potentially associated with gametophytic self-incompatibility (GSI). Single-nucleus RNA sequencing was performed using 10x Genomics technology, and 11,551 pollen nuclei were retained after quality control. Unsupervised clustering identified 14 transcriptional clusters, which were described using the functions of their top marker genes. Trajectory inference (Monocle3) did not establish a developmental order of the clusters. The discrete cluster 12 (180 nuclei; 1.6%) showed enriched expression of candidate genes selected a priori, namely pollen-expressed F-box/SLF-related genes and components of the SCF ubiquitin-ligase complex, including SKP1, CUL1, and RBX1. Genomic analysis further identified a putative S-locus on chromosome 3 containing a putative S-RNase gene flanked by ten F-box-related genes, including SLF8 and SLF9. A phylogeny of RNase T2 proteins placed the S-RNase candidate in a major clade that also contains known S-RNases, although the deep nodes had low support. Together, these transcriptomic and genomic patterns are consistent with an S-RNase-mediated GSI system in S. tuberosa, providing molecular evidence for candidate components of the male SI response and a framework for further functional validation.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.18.775236",
    "title": "Nanalogue-chat: executable natural-language specifications for genomics analysis",
@@ -14,12 +71,12 @@
    "primary_category": "genomics",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Genomics exploration often begins with questions too tentative for dedicated tools.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Genomics exploration often begins with questions too tentative for dedicated tools.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Genomics exploration often begins with questions too tentative for dedicated tools. Nanalogue-chat translates natural-language specifications into programs combining approved genomic and file-processing operations. Programs run locally in a restricted sandbox; code and conversations are preserved. We demonstrate analyses of spliced-transcript coverage, chromatin architecture and DNA replication dynamics. With frontier models and a ~100-fold smaller, cheaper open-weight large language model, also run locally, nanalogue-chat analyses data without invoking purpose-built software.",
    "source": "biorxiv"
@@ -41,12 +98,12 @@
    "primary_category": "genomics",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Understanding the genetic architecture and evolutionary history of the MHC region requires investigating HLA alleles within their broader genomic context.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Understanding the genetic architecture and evolutionary history of the MHC region requires investigating HLA alleles within their broader genomic context.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Understanding the genetic architecture and evolutionary history of the MHC region requires investigating HLA alleles within their broader genomic context. However, most available genomic resources do not integrate high-resolution HLA allele calls with phased genetic variation across the MHC. Here, we generated a genomic resource that combines genetic variants, high-resolution HLA alleles calls, and extended MHC haplotypes across diverse human populations. To do so, we analyzed whole-genome sequencing data from 5,352 individuals from the 1000 Genomes Project, the Human Genome Diversity Project, and the Brazilian SABE cohort using a computational pipeline that first remapped reads with hla-mapper to minimize alignment bias, followed by variant calling, read-aware and probabilistic haplotype phasing, and HLA allele reconstruction. The resulting dataset comprises phased SNPs and InDels spanning 3.45 Mb of the MHC, along with allele calls at up to 4-field resolution for 16 classical and non-classical HLA and non-HLA genes within the MHC. All genetic variants are presented using the same coordinates as the GRCh38 reference genome, enabling the integration of MHC variation into genome-wide analyses. Comparisons with independent HLA typing and long-read sequencing datasets supported the accuracy of HLA allele calls and extended MHC haplotypes. We demonstrate the potential of this resource by exploring the relationships between HLA diversity, demographic history, genetic ancestry, and extended haplotype structure. By integrating multiple levels of variation within a common genomic framework, this resource opens new opportunities to investigate MHC diversity and evolution, develop HLA imputation strategies, and interpret disease associations across diverse populations.",
    "source": "biorxiv"
@@ -1656,34 +1713,6 @@
     "why": "The finding argues against the common view that hormones from the gonads are the main source of sex differences in the brain, which matters for how sex differences in brain disease are studied. The authors also link the sex-biased genes to conditions such as anxiety, Alzheimer's disease, epilepsy and schizophrenia, but the text gives only the association, not evidence that these genes cause those conditions."
    },
    "abstract": "Sex differences are prominent in neuropsychiatric, neurological, and neurodegenerative conditions. While both gonads (ovaries vs. testes) and sex chromosome complement (SCC; XX vs. XY) contribute to sex differences, these effects are hard to differentiate in humans and gonadal contributions have been considered dominant in the brain. The four core genotypes (FCG) mouse model distinguishes between SCC and gonadal effects but whether findings are conserved across species remains unclear. Here, we present the first application of the novel FCG-derived rat model to explore cell-type-specific sex differences in the medial septum (MS), which shows robust structural sex differences, and convergence/divergence between species. Differential gene expression, pathway, transcription factor, and gene regulatory network analyses show dominant SCC effects and concordant gonadal effects on gene and network regulation in rat MS cell types. Comparison between the FCG rat and mouse models find convergence across species on the dominance of the SCC in regulating gene expression in concert with gonadal effects in the MS, despite divergence in individual sex-biased genes. In both species, the sex-biased, cell-type-specific MS genes and networks are associated with diverse diseases relevant to MS functions, such as anxiety, Alzheimers Disease, epilepsy, and schizophrenia, that can be targeted by proposed therapeutic candidates. Our cross-species investigation identifies a conserved dominance of SCC effects in sex-biased gene expression in the MS, thereby challenging the classical gonad-centric view of sexual differentiation in the brain and highlighting the MS as an important region for the study of sex differences driven by the sex chromosome complement.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.20.768104",
-   "title": "Single-base 5mC and 5hmC profiling identifies a dynamic 5hmC-to-5mC transition at gene bodies and transcription end sites during neuronal differentiation of mouse embryonic stem cells.",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.20.768104v1",
-   "authors": [
-    "Evanich, D. J.",
-    "Blum, L. N.",
-    "Sen, S.",
-    "Campbell, M. A.",
-    "Williams, L.",
-    "Langhorst, B. W.",
-    "Ponnaluri, V. K. C.",
-    "Pradhan, S."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.20.768104 v1",
-   "primary_category": "genomics",
-   "date": "2026-11-22",
-   "summary": {
-    "ai": true,
-    "background": "- DNA is a chain of four letters; some C letters carry a methyl chemical tag (5mC).\n- 5hmC is a related tag made by oxidizing 5mC; it is thought to be an intermediate in removing or changing methylation.\n- Epigenetic marks are chemical changes that affect gene activity without altering the DNA sequence itself.\n- Single-base resolution means the method measures the tag at each individual C position, not in averaged blocks.\n- EM-seq is an enzyme-based sequencing method that distinguishes methylation marks; E5hmC-seq is a related enzyme-based method specific to 5hmC.\n- Embryonic stem cells can be guided to form embryoid bodies and then neural progenitor cells, which are early precursors of nerve cells.\n- Differentially hydroxymethylated regions (DhMRs) are DNA stretches where 5hmC levels differ between conditions.",
-    "difficulty": "research-level",
-    "one_liner": "The paper validates Enzymatic 5hmC-seq (E5hmC-seq) and combines it with EM-seq to map 5mC and 5hmC at single-base resolution during neuronal differentiation of mouse embryonic stem cells, linking shifts in these marks to gene expression.",
-    "plain": "Cells carry chemical tags on their DNA that help control which genes are switched on. This study tracked two of these tags, one called 5mC and a related one called 5hmC, as mouse stem cells turned into brain-type progenitor cells. The authors report that 5hmC fell and 5mC rose at the key early step, and that genes which were turned down tended to lose 5hmC and gain 5mC.",
-    "why": "Mapping these DNA tags precisely over time helps show how cell identity changes are wired to gene activity, which matters for developmental biology and for reading epigenetic data. The text reports correlations between modification changes and expression, so it does not by itself show that the tag changes cause the expression changes."
-   },
-   "abstract": "5-methylcytosine (5mC) and 5-hydroxymethylcytosine (5hmC) are genome-wide epigenetic modifications involved in chromatin organization and transcriptional regulation. Although Enzymatic Methyl-seq (EM-seq) can enable the combined profiling of 5mC and 5hmC, Enzymatic 5hmC-seq (E5hmC-seq) can provide selective profiling of 5hmC at single-base resolution. In this context, we systematically validated E5hmC-seq using diverse genomic DNA samples. Next, we integrated E5hmC-seq with EM-seq to distinguish between 5mC and 5hmC landscapes during neuronal differentiation of mouse embryonic stem cells. First, we observed dynamic remodeling of both modifications throughout differentiation, with pronounced changes during the transition from embryoid bodies (EBs) to neural progenitor cells (NPCs), characterized by a global decrease in 5hmC accompanied by an increase in 5mC. Subsequently, differentially hydroxymethylated regions (DhMRs) exhibiting 5hmC depletion frequently showed a concurrent increase in 5mC, whereas regions gaining 5hmC displayed an opposing trend, reflecting the genome-wide relationship. Mapping these modifications to transcriptional profiles revealed an association between cytosine modification dynamics and gene expression, where transcriptional downregulation correlated with 5hmC depletion with concomitant 5mC enrichment. In summary, combined mapping of EM-seq and E5hmC-seq can decipher the dynamic interplay between 5mC and 5hmC at single-base resolution and provide insights into the relationships among cytosine modification dynamics, genomic context and transcriptional regulation during differentiation.",
    "source": "biorxiv"
   }
  ]

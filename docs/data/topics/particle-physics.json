@@ -1,7 +1,51 @@
 {
  "slug": "particle-physics",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.36776",
+   "title": "Bremsstrahlung Flashes from Captured Protons as a Probe of Compact Dark Stars",
+   "url": "https://arxiv.org/abs/2612.36776",
+   "authors": [
+    "Sourav Gope",
+    "Tirtha Sankar Ray"
+   ],
+   "label": "arXiv:2612.36776v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Dissipative, self-interacting dark matter can collapse into compact dark stars, containing an extremely hot stellar core.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Dissipative, self-interacting dark matter can collapse into compact dark stars, containing an extremely hot stellar core. We study the diffuse X-ray and $\\gamma$-ray emission from a cosmological population of dark stars, in which captured ambient protons are heated in the core and produce a bremsstrahlung flash. This emission competes with the loss of dark matter from the stellar envelope, which we treat as a parametrized, conduction-limited heat loss. The resulting constraints on the fraction of dark matter confined within compact dark stars are competitive with microlensing limits. For a dark matter mass of 100 MeV, we find this fraction is constrained to be below $3\\times10^{-5}$ from diffuse X-ray and soft $\\gamma$-ray measurements at HEAO-1, Swift/BAT, SMM and COMPTEL.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.37160",
+   "title": "One-loop scotogenic models with a $\\mathbb{Z}_N$ symmetry",
+   "url": "https://arxiv.org/abs/2612.37160",
+   "authors": [
+    "Carlos E. Yaguna",
+    "\\'Oscar Zapata"
+   ],
+   "label": "arXiv:2612.37160v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Neutrino masses and dark matter are two of the clearest indications of physics beyond the Standard Model.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Neutrino masses and dark matter are two of the clearest indications of physics beyond the Standard Model. Scotogenic models account for both: neutrino masses are generated radiatively by new particles that are charged under a symmetry, which also stabilizes the dark matter. We classify one-loop scotogenic models for Majorana neutrino masses in which this symmetry is an unbroken $\\Z{N}$, with $3\\le N\\le8$, instead of the usual $\\Z2$, and the new fields are up to five $SU(2)$ singlets and doublets. We find 378 field contents with viable dark matter; with one copy of each field, 212 of them give at least two massive neutrinos. Unlike a $\\Z2$, a $\\Z{N}$ allows neutrino masses to arise from loops with Dirac fermions, in which the $\\Z{N}$ charge flows unbroken around the loop. For odd $N$ this is the only possibility, and with one copy of each field it leaves the lightest neutrino massless at one loop. The dark sector displays features that a single $\\Z2$ does not allow: in most models the dark matter necessarily contains a particle that does not take part in neutrino masses, many models have semi-annihilations that produce a monochromatic neutrino, and up to four dark matter particles can be stable. We give benchmark models for each $N$ and the complete catalog, with the main features of each model, also as an interactive file. To our knowledge, most of these models have not been studied before, so the catalog provides a starting point for exploring new scenarios that link neutrino masses and dark matter.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.34064",
    "title": "Freeze-in Dark Matter as Late-Time Heat Engine for Neutron Stars",
@@ -14,12 +58,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Present-day neutron stars (NS) can contain an abundant but extremely weakly-coupled population of $\\sim {\\cal O}(1-100)\\,{\\rm MeV}$ dark matter (DM) particles $\\chi$ produced in the same core-collapse supernova event that gave birth to a NS.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Present-day neutron stars (NS) can contain an abundant but extremely weakly-coupled population of $\\sim {\\cal O}(1-100)\\,{\\rm MeV}$ dark matter (DM) particles $\\chi$ produced in the same core-collapse supernova event that gave birth to a NS.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Present-day neutron stars (NS) can contain an abundant but extremely weakly-coupled population of $\\sim {\\cal O}(1-100)\\,{\\rm MeV}$ dark matter (DM) particles $\\chi$ produced in the same core-collapse supernova event that gave birth to a NS. Building on our previous work, we analyze the case of freeze-in dark matter connected to the Standard Model via a massive dark photon. The effective coupling constant that regulates dark matter abundance is very small, e.g. $\\alpha_{\\rm FI} \\sim \\mathcal{O}(10^{-26})$, but even that range can be probed by the late-time annihilation of DM and resulting energy injection that raises the observable NS temperature. The production of DM is enhanced when $m_{V}$ is close to the plasma frequency ($\\sim 20$ MeV), in which case the $\\mathcal{O}(10^{-3})$ number of $\\chi$ particles per baryon can be produced. Using the observational limit on PSR J2144-3933, we derive new constraint on dark photon and dark matter parameter space beyond the reach of other probes, including direct and indirect detection, laboratory beam dumps and supernovae energy loss to DM.",
    "source": "arxiv"
@@ -166,12 +210,12 @@
    "primary_category": "astro-ph.GA",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The universe is expected to be filled with dark objects that interact with their surroundings primarily through gravity.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The universe is expected to be filled with dark objects that interact with their surroundings primarily through gravity.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The universe is expected to be filled with dark objects that interact with their surroundings primarily through gravity. This includes dark matter halos that host all massive galaxies in the universe, and free-floating intermediate mass black holes. Observations of flux anomalies of gravitationally-lensed quasars hint towards a population of low-mass dark matter halos of order million solar masses, with characteristics that challenge the cold dark matter (CDM) paradigm of the standard model of cosmology. Here, we report the discovery of a perturber of $\\sim$12,000 solar masses towards image A of the quasar lens PTJ1330-0905 via spatially-resolved interferometric observations with the GRAVITY+ instrument. Data modelling shows that the perturber splits image A of the quasar's broad line region into four subimages. The perturber is required to be compact and its mass distribution is consistent with a point mass or a truncated steep cusp. Based on abundances, a collapsed dark matter halo is favoured over an intermediate mass black hole as the origin of the perturber. Such low-mass compact halos are expected in models of self-interacting dark matter, where a velocity-dependent cross section leads to gravothermal collapse. The observations are incompatible with halos formed of canonical CDM.",
    "source": "arxiv"

@@ -1,7 +1,62 @@
 {
  "slug": "health-informatics",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.21.26371131",
+   "title": "The Johns Hopkins Research Enclave for Analyzing Clinical Health Data (REACH): A Governed Electronic Health Record Resource for Reproducible Clinical Research",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371131v1",
+   "authors": [
+    "Barrett, R. B.",
+    "Davoodi, M.",
+    "Liu, S.",
+    "Park, W. Y.",
+    "Wiegel, B.",
+    "Martin, B.",
+    "Kalyanam, S. M.",
+    "Ray, S. C.",
+    "Daumit, G.",
+    "Smothers, V.",
+    "Yegnasubramanian, S.",
+    "Chute, C. G.",
+    "Aziz, K. B."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.21.26371131 v1",
+   "primary_category": "health informatics",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Objectives To describe the Johns Hopkins Research Enclave for Analyzing Clinical Health Data (REACH), a governed, multimodal, deidentified electronic health record (EHR) research resource designed to support reproducible research within an academic medical center (AMC).",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Objectives To describe the Johns Hopkins Research Enclave for Analyzing Clinical Health Data (REACH), a governed, multimodal, deidentified electronic health record (EHR) research resource designed to support reproducible research within an academic medical center (AMC). Materials and Methods REACH integrates 11 years of longitudinal EHR data from six Johns Hopkins Health System hospitals and 40 practice sites in a secure enclave. Multimodal structured and unstructured data, including tabular, note, and imaging data are extracted from corresponding source data warehouses (e.g. Epic Clarity, Vendor Neutral Archive) into derived tables. Data are additionally transformed into an Observational Medical Outcomes Partnership (OMOP) common data model (CDM). Deidentification used re-identification risk measures and natural language processing (NLP) based PHI redaction. Access is governed through technical controls and administrative oversight. Results As of November 2026, REACH includes 8.4 million unique patients, 324 million encounters, 381 million clinical notes, and >1 billion records spanning 2015-2026. Available domains include demographics, encounters, diagnoses, procedures, medications, laboratory results, vitals, and clinical notes. Discussion REACH addresses barriers to EHR research in AMCs by pairing a governed enclave with dual representations (derived and OMOP CDM). By documenting provenance, deidentification, data composition, and validation, this manuscript provides a reference for REACH users to cite in future work. Conclusion REACH provides governed access to longitudinal EHR data in two complementary representations: derived tables preserving EHR fidelity and an OMOP CDM supporting standardized analytics. Investigators using REACH should cite this manuscript and REACH data resource directly, as well as the representation(s) used, the data coverage window, and modalities included.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.22.26371143",
+   "title": "Are Post-COVID Conditions Equally Predictable? A Machine Learning Study Across Body Systems and Follow-up Periods",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371143v1",
+   "authors": [
+    "Phan, T. T. D.",
+    "Dzomba, B. J."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.22.26371143 v1",
+   "primary_category": "health informatics",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Post-COVID conditions (PCCs) are heterogeneous and include a wide range of health problems, but prediction studies on specific PCC outcomes remain limited.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Post-COVID conditions (PCCs) are heterogeneous and include a wide range of health problems, but prediction studies on specific PCC outcomes remain limited. We aimed to assess the predictability of specific PCC across thirdteen body systems and four follow-up periods after initial COVID-19 infection from 31 to 365 days, compare the composite \"Any PCC\" outcome with specific outcomes, and examine important features by body system and period using SHAP analysis. We retrospectively analyzed 78,010 eligible patients in the Track PCC Temple EHR dataset, between March 01, 2020 and January 31, 2025. Using machine learning approaches, composite any PCC, congestive heart failure, kidney disease, type 2 diabetes, and cognitive disorders were more consistently predictable than other outcomes across periods. SHAP analysis showed age at initial COVID-19 diagnosis, pre-existing condition burden, and body-system-specific pre-existing conditions were important predictors, with variation across PCC outcomes and follow-up periods. Acute-phase clinical features were more prominent in the 31-90-day period, while insurance-related features were more prominent in later periods. Our findings may improve understanding of specific PCC predictability and support earlier identification, intervention, and personalized post-COVID care.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.21.26371149",
    "title": "Impact of missing data imputation on the structure of real-world clinical datasets: a comparison of median, k-nearest neighbours, and MICE",
@@ -16,12 +71,12 @@
    "primary_category": "health informatics",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Missing data are pervasive in clinical registries and electronic health records, and single-value imputation remains common for simplicity.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Missing data are pervasive in clinical registries and electronic health records, and single-value imputation remains common for simplicity.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Missing data are pervasive in clinical registries and electronic health records, and single-value imputation remains common for simplicity. Replacing missing values with a single value is not statistically neutral and alters the distribution and dispersion of the completed data. We quantified statistical changes associated with median imputation in two clinical cohorts, compared with k-nearest neighbours (KNN) and multiple imputation by chained equations with predictive mean matching (MICE/PMM). We analysed a lung transplantation cohort (n=408; 52 quantitative variables; 0.2 to 77.9% missingness) and a public myocardial infarction cohort (n=1,700; 11 quantitative variables; 0.47 to 63.29% missingness), assessing univariate (mean, median, SD, IQR, Kolmogorov-Smirnov D) and multivariate correlation-structure changes relative to observed data. Median imputation showed the largest univariate departures in both cohorts (mean IQR change 26.19% / 27.60%; mean D 0.0763 / 0.1080), versus KNN (10.74% / 11.50%; 0.0362 / 0.0436) and MICE/PMM (3.14% / 1.66%; 0.0188 / 0.0091). Correlation-structure changes were less consistent, with no method uniformly closest to observed data. Median imputation was associated with consistent univariate changes across two distinct datasets, while KNN and MICE/PMM produced different patterns. Imputation is an analytical decision, not a neutral step: since true values are unknown, similarity to observed data is not accuracy, and no method is shown superior.",
    "source": "medrxiv"
@@ -48,12 +103,12 @@
    "primary_category": "health informatics",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Importance: People with cancer and their caregivers often struggle to identify appropriate resources.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Importance: People with cancer and their caregivers often struggle to identify appropriate resources.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Importance: People with cancer and their caregivers often struggle to identify appropriate resources. Artificial intelligence (AI)-based navigation assistants offer a scalable approach, but published cancer chatbots each cover 1 cancer type and draw on up to 144 resources; an assistant for any type of cancer must choose among many more. Objective: To evaluate whether an agentic retrieval-augmented generation (RAG) assistant that considers cancer type and phase of care recommends resources accurately and consistently. Design: This cross-sectional study evaluated the assistant and its design components. Setting: BC Cancer, British Columbia, Canada, October 2025 to December 2026. Participants: One hundred patient inquiries to the BC Cancer Library, reworded to remove identifying details, each linked to appropriate resources in a hand-curated knowledge base of 888 resources across cancer types. To test robustness to wording, we generated 400 rephrased questions after the pipeline was frozen, at 3 reading levels and as search-style queries (keywords with abbreviations and typos). Exposures: The agentic assistant vs conventional RAG. Design components: large language model (LLM)-inferred navigation-site and journey-phase filters, example patient questions, and LLM-based verification. Main Outcomes and Measures: The primary outcome was Recall@3 (proportion of appropriate resources among the top 3 recommendations). Secondary outcomes were Recall@5, Hit@1 (an appropriate resource ranked first), and the change in Recall@3 for rephrased questions (prespecified margin, 5 percentage points). Results: Across 100 questions, the agentic assistant outperformed conventional RAG (Recall@3, 84.7% vs 64.0%; difference, 20.7 percentage points; 95% CI, 15.0-26.3; Recall@5, 80.8% vs 58.6%; Hit@1, 92.0% vs 79.0%). LLM-based verification yielded the largest improvement (7.3 percentage points; 95% CI, 2.0-12.7). Accuracy remained consistent at low and medium reading levels (changes, -1.3 and -0.6 percentage points), but consistency was not established at a high reading level (-2.3 percentage points; 95% CI, -5.8 to 0.9) or for search-style queries (-6.9 percentage points; 95% CI, -11.0 to -3.0). Conclusions and Relevance: In this cross-sectional study, an agentic RAG assistant choosing among 888 vetted resources across cancer types outperformed conventional RAG and ranked an appropriate resource first for 92% of questions. Such assistants could help extend navigation services and apply to other areas of health care that match patients to many resources.",
    "source": "medrxiv"

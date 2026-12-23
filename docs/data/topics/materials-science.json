@@ -1,7 +1,53 @@
 {
  "slug": "materials-science",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.36583",
+   "title": "Surface defect-driven nucleation of dislocations in coherent Ge films on Si(001): A classical molecular dynamics study",
+   "url": "https://arxiv.org/abs/2612.36583",
+   "authors": [
+    "Luis Mart\\'in-Encinar",
+    "Luis A. Marqu\\'es",
+    "Lourdes Pelaz"
+   ],
+   "label": "arXiv:2612.36583v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Classical molecular dynamics simulations were used to investigate the atomic-scale origin of dislocation nucleation in coherently strained Ge films on Si(001), comparing defect-free films with films containing controlled hemispherical surface defects.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Classical molecular dynamics simulations were used to investigate the atomic-scale origin of dislocation nucleation in coherently strained Ge films on Si(001), comparing defect-free films with films containing controlled hemispherical surface defects. In defect-free Ge films well above the critical thickness, dislocations nucleated from sufficiently large amorphous regions that spontaneously formed at the surface through thermal agitation. They were predominantly 90$^{\\circ}$ misfit dislocations with a random location, propagating mostly perpendicular to the surface dimer rows. In contrast, amorphous, vacancy-rich, or cavity-type surface defects induced the nucleation of dislocations at smaller film thicknesses, always starting at the defective region. The trigger was a strong distortion of the stress field caused by these defects, which produces intense compressive stress at their bottom and promotes an order-to-disorder transition. The resulting amorphous region acted as a transient high-energy state with enhanced atomic mobility, which favored diffusion toward the film surface and recrystallization into a dislocation half-loop that relaxes the film as it evolved. Localized defects allow for control over the nucleation site and, through defect channels, over the propagation direction, offering a route to deterministic defect engineering in strained epitaxial films.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.35842",
+   "title": "Surface structures on Te(0001) observed by STM",
+   "url": "https://arxiv.org/abs/2612.35842",
+   "authors": [
+    "Michael Dreyer",
+    "Pengke Li",
+    "Robert E. Butera"
+   ],
+   "label": "arXiv:2612.35842v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "We imaged various surface reconstruction on two semiconducting tellurium (0001) single crystals using a low-temperature scanning tunneling microscopy (LT-STM) system.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We imaged various surface reconstruction on two semiconducting tellurium (0001) single crystals using a low-temperature scanning tunneling microscopy (LT-STM) system. One of the crystals was heated to the point of tellurium sublimation. It reveals a $2\\times 2$ reconstruction on small hexagonal terraces, predominantly a $4\\times 3$ and a novel, apparently compressed $6\\times 2$ reconstruction. The $6\\times 2$ reconstructed surface exhibits 1~\\AA\\ high steps between terraces which is not feasible within the established crystal structure. We thus propose a novel modified structure which accommodates 1~\\AA\\ steps. A second crystal displayed widely spaced atomic rows with a quasi-random atomic arrangement in between. Furthermore, scanning tunneling spectroscopy data show in-gap states tied to these rows. In this study, neither crystal ever showed a clear $2\\times 1$ reconstruction as expected from an earlier \\hl{low-energy electron diffraction (LEED)} study. Also, despite multiple rounds of preparation in ultra-high vacuum amorphous regions remained on both crystals.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.33361",
    "title": "Staged Crystal Generation for Structure Prediction and Bandgap-Guided Discovery",
@@ -17,12 +63,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Crystal structure prediction and property-guided materials discovery rely on generating plausible crystal candidates, yet chemical composition, lattice parameters, and atomic coordinates have distinct representations and conditional dependencies.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Crystal structure prediction and property-guided materials discovery rely on generating plausible crystal candidates, yet chemical composition, lattice parameters, and atomic coordinates have distinct representations and conditional dependencies.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Crystal structure prediction and property-guided materials discovery rely on generating plausible crystal candidates, yet chemical composition, lattice parameters, and atomic coordinates have distinct representations and conditional dependencies. Monolithic sequence models require large parameter counts and struggle to propagate structural conditions accurately across variables. Here we present StageCrystal, a staged framework that decouples crystal generation into conditionally linked composition, lattice, and fractional-coordinate modules, using feature-wise linear modulation (FiLM) and cross-attention to unify crystal structure prediction and bandgap-guided design. Given composition alone, StageCrystal (about 65 M parameters, under one-third the size of 200 M-scale autoregressive baselines) exceeds an 80% match rate across 20 candidates on MP-20, outperforming 200 M-scale counterparts. For 3.0 eV wide-bandgap discovery, StageCrystal (about 42 M parameters) achieves a 6.3% overall yield of stability-, novelty-, and first-principles-verified target candidates. Ablations confirm that lattice FiLM conditioning and coordinate cross-attention drive these gains, establishing dependency-aware modular decoupling as a compact paradigm for crystal generation.",
    "source": "arxiv"
@@ -43,12 +89,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Defects govern the functionality of many materials, yet their subtle structural distortions and complex energy landscapes pose challenges for machine-learned interatomic potentials (MLIPs).",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Defects govern the functionality of many materials, yet their subtle structural distortions and complex energy landscapes pose challenges for machine-learned interatomic potentials (MLIPs).",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Defects govern the functionality of many materials, yet their subtle structural distortions and complex energy landscapes pose challenges for machine-learned interatomic potentials (MLIPs). Here, we construct a dataset of nitrogen-related defects in diamond and compare the performance of MLIPs trained from scratch with that of foundation models used both with and without fine-tuning. Going beyond conventional energy and force errors, we evaluate defect energetics, migration barriers, off-center distortions, and learned atomic representations. We find that fine-tuning does not yield accuracy gains over training from scratch when sufficient defect-specific data are available. Notably, MIRAP matches or surpasses well-established MLIPs in accuracy at a fraction of their computational cost, enabling long-timescale molecular dynamics simulations. The resulting simulations reveal thermally activated reorientation of substitutional nitrogen, as well as distinct defect mobilities that govern vacancy capture and defect recombination. Our findings establish physical fidelity as a critical criterion for defect modeling, demonstrating how accurate and efficient MLIPs bridge reliable defect energetics with long-timescale dynamics.",
    "source": "arxiv"

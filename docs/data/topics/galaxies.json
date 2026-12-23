@@ -1,7 +1,68 @@
 {
  "slug": "galaxies",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.37648",
+   "title": "A kink in the Orphan-Chenab stream constrains the past orbit of the LMC",
+   "url": "https://arxiv.org/abs/2612.37648",
+   "authors": [
+    "Denis Erkal",
+    "Sergey E. Koposov",
+    "Ting S. Li",
+    "Oliver Newton",
+    "Lara R. Cullinane",
+    "Gary S. Da Costa",
+    "Alexander P. Ji",
+    "Kyler Kuehn",
+    "Geraint F. Lewis",
+    "Guilherme Limberg",
+    "Sarah L. Martell",
+    "Madeleine McKenzie",
+    "Aldo Mura-Guzm\\'an",
+    "Andrew B. Pace",
+    "Nora Shipp",
+    "Sam A. Usman",
+    "Yong Yang",
+    "Daniel B. Zucker",
+    "Nathaniel Starkman"
+   ],
+   "label": "arXiv:2612.37648v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "The Orphan-Chenab (OC) stream is a poster child for the effect of the Large Magellanic Cloud (LMC) on structures in the Milky Way.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The Orphan-Chenab (OC) stream is a poster child for the effect of the Large Magellanic Cloud (LMC) on structures in the Milky Way. In this work, we report the discovery of a previously predicted kink in the OC stream at the location of the closest passage of the LMC $\\sim240$ Myr ago at a distance of $\\sim15$ kpc. We fit the stream with a triaxial Milky Way and LMC potential, and we reproduce the positions and kinematics of the $\\sim 210^\\circ$ extent of the stream. We explore how the kink is formed and find that it is due to a precise flyby of the LMC as the stream is approaching apocenter. We find that the Milky Way halo must be substantially flattened and triaxial ($c/a \\sim 0.38$, $b/a \\sim 0.83$) with symmetry axes significantly misaligned with the Milky Way disk ($\\sim45^\\circ$ from normal to the disk). Interestingly, the long axis of our halo is close to the long axis needed to maintain the Gaia-Sausage-Enceladus debris. However, the orientation of this dark halo differs significantly from the orientation inferred from previous fits to the Sagittarius stream. This suggests that the streams may be experiencing a different effective potential due to the mutual deformation of the Milky Way and the LMC. We infer a Milky Way mass of $4.72^{+0.13}_{-0.12}\\times10^{11} {\\rm M}_\\odot$ within 50 kpc, and a total LMC mass of $(1.64\\pm0.28)\\times10^{11} {\\rm M}_\\odot$, comparable to recent measurements. As forming the kink feature requires a precise flyby of the LMC, it enables a more precise localization of the LMC's past orbit, and we use this feature to measure how much dynamical friction the LMC has experienced. We find that the LMC requires $3.1^{+0.9}_{-0.7}$ times as much dynamical friction as expected from the Chandrasekhar dynamical friction formalism.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.35667",
+   "title": "Fast intermediate-mass black hole growth via repeated mergers of Population III and II stellar black holes",
+   "url": "https://arxiv.org/abs/2612.35667",
+   "authors": [
+    "Manuel Arca Sedda",
+    "Alessandro Lupi"
+   ],
+   "label": "arXiv:2612.35667v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Observations of supermassive black hole (SMBH) candidates at redshifts ($z>7$), enabled by the James Webb Space Telescope, challenge current theoretical models of SMBH formation and early-galaxy evolution.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Observations of supermassive black hole (SMBH) candidates at redshifts ($z>7$), enabled by the James Webb Space Telescope, challenge current theoretical models of SMBH formation and early-galaxy evolution. Light black-hole seeds, possibly the remnants of massive Population III stars, represent viable building blocks for SMBHs. However, most theoretical models predict that these seeds form in environments whose gravitational potentials are too shallow to ensure their retention and sustain efficient long-term growth. In this work, we explore an alternative scenario in which black holes formed during early episodes of Population III star formation are captured by star clusters that subsequently form in the same protogalaxy. We show that Population III seeds with masses $>100$ M$_\\odot$ can grow to $10^3-10^4$ M$_\\odot$ over timescales of $10-300$ Myr through repeated mergers with black holes originating from Population II stars, provided that their host clusters have masses $> 10^6$ M$_\\odot$ and half-mass radii $\\lesssim 1$ pc. We apply this scenario to Cosmic Gems Arc and globular cluster models, showing that it can lead to the rapid formation of IMBHs as massive as $10^4$ M$_\\odot$. This scenario reduces the need for sustained accretion at or above the Eddington limit and circumvents some of the uncertainties associated with the formation of heavy black-hole seeds.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.33410",
    "title": "A Truncated Disk is Revealed by Light Echoes from an Active Supermassive Black Hole",
@@ -23,12 +84,12 @@
    "primary_category": "astro-ph.GA",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Accretion phenomena shape structures across the universe, from stars and planets to the cosmic web.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Accretion phenomena shape structures across the universe, from stars and planets to the cosmic web.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Accretion phenomena shape structures across the universe, from stars and planets to the cosmic web. It is widely accepted that supermassive black holes grow during the active phases of their host galaxies by accreting material through a rotationally supported accretion disk, giving rise to the quasar phenomenon. However, the details of the process remain contentious as the disk cannot be spatially resolved by direct imaging and the contribution of non-disk components to the observed signal may be non-negligible. Here we report observations by the \\textit{Hubble Space Telescope} of the low-luminosity quasar Mrk\\,279 that enable the extraction of its bare accretion-disk spectrum through reverberation mapping. The spectrum reveals a remarkably featureless continuum signal that is well fit by standard models but has an unexpectedly small effective outer radius compared to theoretical predictions, possibly due to shielding effects. Importantly, a significant and potentially dominant fraction of the nuclear ultraviolet-to-near-infrared signal is associated with non-disk emission, whose spectrum exhibits a rich set of broad-line and continuum features. This has far-reaching implications for models of accretion, quasar physics, and the reliable estimation of the properties of supermassive black holes over cosmic time.",
    "source": "arxiv"
@@ -47,12 +108,12 @@
    "primary_category": "astro-ph.GA",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The most massive satellite halos in collisionless cold dark matter (CDM) simulations are systematically denser than inferred from stellar kinematics of Milky Way dwarf spheroidal galaxies, giving rise to the too-big-to-fail problem.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The most massive satellite halos in collisionless cold dark matter (CDM) simulations are systematically denser than inferred from stellar kinematics of Milky Way dwarf spheroidal galaxies, giving rise to the too-big-to-fail problem.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The most massive satellite halos in collisionless cold dark matter (CDM) simulations are systematically denser than inferred from stellar kinematics of Milky Way dwarf spheroidal galaxies, giving rise to the too-big-to-fail problem. Whether this discrepancy follows a universal relation with baryonic structure remains unclear. We match nine Milky Way dwarf spheroidals by luminosity to Via Lactea II subhalos ranked by present-day maximum circular speed. The simulated subhalos have already undergone collisionless tidal evolution. Under this rank-matching scheme, the fractional deficit in nonstellar acceleration at the half-light radius rises from 29\\% to 59\\% below a mean stellar density of $2.2\\times10^{-3}\\,M_\\odot\\,{\\rm pc}^{-3}$. The deficit also rises from 25\\% to 57\\% above a three-dimensional half-light radius of 330 pc. Fits with two thresholds recover both scales when we include Antlia II and Crater II and reveal a possible second transition at a half-light radius of $\\sim1.08$ kpc, beyond which the combined deficit reaches 90--93\\%. The observed deficits cluster into distinct levels, favoring a stepwise rather than a smooth dependence on stellar structure. These characteristic scales provide empirical constraints on how baryonic structure and dark matter dynamics shape the too-big-to-fail discrepancy in the Milky Way.",
    "source": "arxiv"

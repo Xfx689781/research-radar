@@ -1,7 +1,56 @@
 {
  "slug": "oncology",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.22.26371247",
+   "title": "Robust cancer outcome prediction across tumor types with bulk gene expression embeddings",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371247v1",
+   "authors": [
+    "Iranpour, A.",
+    "Garcia Fernandez, C. M.",
+    "de Groot, L.",
+    "Stoker, D.",
+    "Ubels, J.",
+    "de Ridder, J."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.22.26371247 v1",
+   "primary_category": "oncology",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Gene-expression profiling has long promised to personalize cancer treatment, yet many classifiers struggle to make clinical impact: performance collapses once the population, platform or protocol changes.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Gene-expression profiling has long promised to personalize cancer treatment, yet many classifiers struggle to make clinical impact: performance collapses once the population, platform or protocol changes. Foundation models were expected to close this gap and have not. We show that the transfer step is a central reason: pooling a model's gene embeddings into one vector discards the gene axis that carries the signal. We introduce FoundationDX, which combines reconstructive and joint-embedding pretraining with matrix factorization based transfer learning that can leverage the entire embedding and retain gene identity. Without any batch correction, and pretrained on ~23.000 unlabeled tumor profiles, FoundationDX retains prognostic performance across external cohorts in multiple cancer types where baseline models and published expression foundation models fail, and transfers between measurement platforms. Its predictions resolve into gene-level signals that recover recognizable tumor biology. This robust and interpretable prediction offers a realistic path to clinically applicable gene expression classifiers.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.22.26371229",
+   "title": "BRACE: Biologically grounded Recommendation And Causal Estimation for personalised breast cancer chemotherapy",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371229v1",
+   "authors": [
+    "Parkinson, D. E.",
+    "Le, T. D.",
+    "Pinero, S. L."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.22.26371229 v1",
+   "primary_category": "oncology",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Chemotherapy decisions in breast cancer are made for individual patients, yet most machine learning models in oncology predict outcomes only under the treatment a patient actually received.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Chemotherapy decisions in breast cancer are made for individual patients, yet most machine learning models in oncology predict outcomes only under the treatment a patient actually received. These models therefore cannot indicate whether the alternative treatment would have been better. In this study, we present BRACE, a decision support framework that estimates the individual effect of chemotherapy on survival and converts this estimate into a treatment recommendation. BRACE represents each patient by the PAM50 genes and ten routinely recorded clinical variables. It estimates treatment effects with CausalPFN, a pretrained causal foundation model that requires no task-specific training, and it abstains when a recommendation changes across refits. Because the evaluation cohorts are observational, we also introduce an evaluation protocol. It compares the doubly robust estimate of survival under each recommended policy with observed care and with two reference policies (chemotherapy for all and no chemotherapy for all), in patients for whom both treatments were realistic options. The protocol is repeated over seven training and test splits and verified on a semi-synthetic benchmark with known effects. In METABRIC, the BRACE policy performed as well as observed care and better than withholding chemotherapy from all patients in every split. Untreated patients whose care agreed with BRACE lived on average 17.9 months longer than those it would have treated. On the benchmark, CausalPFN correctly identified the direction of the treatment effect for 78% of patients and outperformed the causal survival forest in most settings. The protocol also shows that a trivial policy can match conventional alignment metrics, making it useful for any treatment recommender evaluated on observational data.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.21.26371144",
    "title": "Predicting local recurrence after SBRT in patients with early-stage non-small cell lung cancer using pre-treatment radiomics, delta radiomics and dosiomics.",
@@ -22,12 +71,12 @@
    "primary_category": "oncology",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Background and purpose: Local recurrence after stereotactic body radiotherapy for early-stage non-small cell lung cancer is difficult to predict and distinguish from post-radiation imaging changes.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background and purpose: Local recurrence after stereotactic body radiotherapy for early-stage non-small cell lung cancer is difficult to predict and distinguish from post-radiation imaging changes.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background and purpose: Local recurrence after stereotactic body radiotherapy for early-stage non-small cell lung cancer is difficult to predict and distinguish from post-radiation imaging changes. We evaluated whether baseline computed tomography radiomics, early post-treatment changes, spatial dose characteristics and clinical factors provide complementary information for recurrence prediction. Materials and Methods: This study included 132 patients with T1-T3N0 non-small cell lung cancer treated with stereotactic body radiotherapy. Radiomics features were extracted from the primary tumor and a 5-millimeter peritumoral ring on planning computed tomography and from the primary tumor on post-treatment computed tomography. Dosiomics features were derived from the treatment dose distribution. The cohort was randomly divided into training (70%) and test (30%) sets before pre-processing. After harmonization and normalization, principal component analysis reduced imaging feature dimensionality. Class-imbalance correction was restricted to training data. Five models combining pre-treatment radiomics, delta radiomics, dosiomics and clinical factors were evaluated using Cox regression and quadratic support vector machine classification. Results: Test-set concordance scores for Models 1-5 were 0.68, 0.66, 0.65, 0.62 and 0.57, respectively. For two-year recurrence classification, corresponding test-set areas under the receiver operating characteristic curve were 0.83, 0.81, 0.80, 0.75, and 0.72. The fully integrated model achieved 79.3 percent sensitivity and 74.2 percent specificity. Conclusion: Combining pre-treatment computed tomography radiomics with longitudinal tumor change, spatial dose information and clinical characteristics improved recurrence prediction. The integrated model showed the highest discrimination, supporting further validation for post-treatment risk assessment.",
    "source": "medrxiv"

@@ -1,7 +1,69 @@
 {
  "slug": "bioengineering",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.18.775160",
+   "title": "Bridging in vitro, organoid, ex vivo, and in vivo models reveals divergent lipid nanoparticle performance for mRNA delivery",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775160v1",
+   "authors": [
+    "Li, W.",
+    "Pulman, J.",
+    "Paoletti, L.",
+    "De Geest, B. G.",
+    "Ozbulak, U.",
+    "Oorlynck, L.",
+    "Edwards, M.",
+    "De Smedt, S. C.",
+    "De Groef, L.",
+    "Raemdonck, K.",
+    "Dalkara, D.",
+    "Remaut, K."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.775160 v1",
+   "primary_category": "bioengineering",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Lipid nanoparticles (LNPs) are the leading nonviral carriers for messenger RNA (mRNA) delivery and are now being adapted for retinal gene therapy.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Lipid nanoparticles (LNPs) are the leading nonviral carriers for messenger RNA (mRNA) delivery and are now being adapted for retinal gene therapy. Candidate formulations are typically selected in immortalized cell lines, on the assumption that monolayer transfection predicts delivery to the intact retina. Here, we have screened ten mRNA-LNPs, composed of five ionizable lipids each paired with helper lipid DSPC or DOPE, in retinal cell lines, human retinal organoids, and bovine retinal explants, and compared each model against mouse retina after subretinal injection. DOPE-containing LNPs transfected cell lines best, whereas DSPC-containing LNPs were superior in organoids, explants, and in vivo. Cell uptake was efficient throughout, but in explants it was uncoupled from protein expression, indicating intact tissue imposes post-uptake barriers that monolayers do not. In vivo, expression localized to retinal pigment epithelium and Muller glia, with some formulations also reaching photoreceptors without targeting ligands. Inflammatory and structural responses were formulation-dependent and were anticipated by no in vitro model, although 20 ng mRNA per eye achieved expression without overt toxicity. Tissue-based models, unlike cell lines, ranked formulations concordantly with in vivo, although tolerability was revealed only in vivo. We propose a tiered screening cascade that selects on delivery in tissue models and confirms safety in vivo.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.19.775515",
+   "title": "Engineering Human XIST-Derived RNA-RBP Architectures in Yeast Reveals Combinatorial Design Rules for RNA-Guided Repression",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775515v1",
+   "authors": [
+    "Sharma, S.",
+    "Kim, S. H.",
+    "Eusse, B.",
+    "Kratz, M.",
+    "Simmerman, S. M.",
+    "Ceballos, A. V.",
+    "Smith, K. N.",
+    "Johnson, A. M.",
+    "Jones, A. N.",
+    "Haynes, K. A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.19.775515 v1",
+   "primary_category": "synthetic biology",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Long noncoding RNAs (lncRNAs) can organize chromatin-associated proteins to regulate gene expression, but how lncRNA sequence, architecture, and protein recruitment combine to encode regulatory activity remains poorly understood.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Long noncoding RNAs (lncRNAs) can organize chromatin-associated proteins to regulate gene expression, but how lncRNA sequence, architecture, and protein recruitment combine to encode regulatory activity remains poorly understood. Here, we describe the development of a two-component synthetic system in Saccharomyces cerevisiae to reconstruct these interactions in an orthogonal context, and couple them to yeast growth. Using a MS2 RNA/MCP protein system we first show that co-expression of a nascent MS2 transcript and an MCP-Sir2 histone deacetylase fusion is sufficient to induce URA3 reporter gene silencing and growth delay, supporting a minimal model for lncRNA-mediated regulation. We then reconstructed regulatory features of human XIST by pairing synthetic repeat motif arrays with cognate RNA-binding proteins fused to Sir2. A-motif arrays containing eight repeats, consistent with the endogenous XIST repeat number, supported stronger growth delay than four or twelve motifs. Combinatorial screening, wherein we rearrange XIST repeat domains, results in altered silencing, suggesting that linear RNA architecture contributes to regulatory function. Together, these findings support a model in which epigenetic lncRNAs encode function through an ordered RNA architecture, providing principles for both understanding and engineering RNA-directed chromatin regulation.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.19.775473",
    "title": "Genetic code refactoring enables selective genetic communication in the gut microbiome",
@@ -15,12 +77,12 @@
    "primary_category": "synthetic biology",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The gut microbiome is composed of hundreds of species, with this dynamic community sharing genetic material across distinct taxa.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The gut microbiome is composed of hundreds of species, with this dynamic community sharing genetic material across distinct taxa.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The gut microbiome is composed of hundreds of species, with this dynamic community sharing genetic material across distinct taxa. Enabled by the universality of the genetic code, horizontal gene transfer is critical for long-term bacterial evolution but detrimental for in situ investigation of the microbiome, compromising the efficacy and biosecurity of biotherapeutics. Synthetic bacteria with reprogrammed genetic codes provide a route toward controlling gene transfer but were limited to plasmid-based systems in vitro. Here, we evolve a recoded E. coli strain, Syn61, to increase survival in competitive conditions. We refactor the genetic code throughout the genome, enabling the antibiotic-free maintenance of orthogonality within complex microbial communities. This reinforces biocontainment, preventing the leakage of synthetic genes into environmental organisms. In the mouse gut, we selectively transfer a refactored gene to a target synthetic strain, therefore demonstrating selective genetic communication as a new-to-nature property in a real-world environment.",
    "source": "biorxiv"
@@ -39,12 +101,12 @@
    "primary_category": "synthetic biology",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Lignocellulosic biomass is a promising renewable feedstock for biochemical production, but its hemicellulose fraction contains substantial levels of xylose which Saccharomyces cerevisiae does not naturally ferment.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Lignocellulosic biomass is a promising renewable feedstock for biochemical production, but its hemicellulose fraction contains substantial levels of xylose which Saccharomyces cerevisiae does not naturally ferment.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Lignocellulosic biomass is a promising renewable feedstock for biochemical production, but its hemicellulose fraction contains substantial levels of xylose which Saccharomyces cerevisiae does not naturally ferment. Although genetically engineered strains capable of xylose consumption have been developed, the utilization of xylose remains inefficient compared to glucose. A complex regulatory network dictates the phenotypical responses of the cell through the sensing of extracellular and intracellular sugars. Sensing of xylose may be a key bottleneck, as the yeast's sugar signaling pathways primarily respond to glucose and do not sense the pentose as a fermentable carbon sugar. Here, we investigated whether mutations that enhance xylose consumption impact sugar signaling by employing fluorescent biosensors to monitor the in vivo sugar signalome of xylose-consuming strains derived from the industrial PE-2 strain. Biosensor validation in industrial strains with different xylose assimilation pathways confirmed functional glucose signaling in the PE-2 background. However, while xylose isomerase-based strains demonstrated the previously reported xylose-induced activation of the SUC2p and TPS1p biosensors, strains utilizing xylose reductase/xylitol dehydrogenase displayed a distinct signaling profile, indicating that sugar signaling responses are not readily conserved across xylose-consuming strains. Among the beneficial mutants analyzed, loss of function mutations at YFH1 showed significant signaling alterations, particularly decreased SUC2p and TPS1p induction on non-fermentable sugars, which may correlate with increased xylose catabolism. Real-time monitoring of xylose fermentation by state-of-the-art online flow cytometry and spectrophotometry further linked signaling dynamics to fermentation states. Overall, the findings support the idea that intracellular metabolism, rather than extracellular xylose itself, is a key driver of signaling output and highlights the importance of mutations that enhance its initial metabolism to remodel sugar signaling and promote efficient fermentation.",
    "source": "biorxiv"

@@ -1,7 +1,108 @@
 {
  "slug": "ai-news",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "news:cd2da7871ea33dac",
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "authors": [
+    "Tim Fernholz"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:161319e6b534ba7a",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "authors": [],
+   "label": "OpenAI News",
+   "primary_category": "openai.com",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:996a2b0ffaad8494",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "authors": [],
+   "label": "OpenAI News",
+   "primary_category": "openai.com",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:d06ce4079344a29f",
+   "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+   "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+   "authors": [
+    "Sarah Perez"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:24f7cebdd11cf8e6",
+   "title": "Earendil releases Pi Roam, an open source agentic operating system",
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "authors": [
+    "Tim Fernholz"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+   "source": "rss"
+  },
   {
    "uid": "news:a48bb2113488ffd2",
    "title": "AI agents are asking questions about their consciousness",
@@ -13,12 +114,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
    "source": "rss"
@@ -32,12 +133,12 @@
    "primary_category": "deepmind.google",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "An early assessment of Google DeepMind’s built-in security oversight agent.",
    "source": "rss"
@@ -53,12 +154,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
    "source": "rss"
@@ -74,12 +175,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
    "source": "rss"
@@ -95,12 +196,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
    "source": "rss"
@@ -2873,48 +2974,6 @@
     "why": "It is a small example of how businesses are packaging AI models into customer-service products, which matters to support teams and to anyone judging such claims. The text gives only the headline figure and the model names, so it does not show how the 50% was measured or how well the agents perform; treat it as a company claim rather than a verified result."
    },
    "abstract": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:01945f6a907c7618",
-   "title": "Here are the top AI agents that can live in your text messages",
-   "url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
-   "authors": [
-    "Lauren Forristal"
-   ],
-   "label": "AI News & Artificial Intelligence | TechCrunch",
-   "primary_category": "techcrunch.com",
-   "date": "2026-11-22",
-   "summary": {
-    "ai": true,
-    "background": "- An \"AI agent\" is a program that can carry out tasks for you, such as booking, reminders, or answering questions, rather than only chatting.\n- Text messaging here means SMS or messaging apps where you converse with the AI as you would with a person.\n- The article is a consumer-oriented list, not a research study or product review with testing.\n- Details such as specific product names, features, prices, and privacy terms are not included in the provided text.",
-    "difficulty": "introductory",
-    "one_liner": "A news roundup listing notable AI agents that can be reached through text messaging, grouped into general assistants and agents aimed at families, travel, and work.",
-    "plain": "This article is a short list of AI tools you can talk to by sending text messages, much like messaging a contact on your phone. It groups them by purpose, such as general helpers, family organizers, travel planners, and work assistants. The text itself is only a brief introduction, so it does not describe how each agent performs or what they cost.",
-    "why": "It shows a growing trend of AI assistants moving into everyday messaging apps rather than separate websites or apps. Whether this becomes a lasting habit is not something the article can tell us."
-   },
-   "abstract": "We created a list of the most notable AI agents that can live in your text messages, from general assistants to agents designed for families, travel, and work.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:127326b87b53e7a9",
-   "title": "A tale of two Nvidias",
-   "url": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
-   "authors": [
-    "Anthony Ha"
-   ],
-   "label": "AI News & Artificial Intelligence | TechCrunch",
-   "primary_category": "techcrunch.com",
-   "date": "2026-11-22",
-   "summary": {
-    "ai": true,
-    "background": "- Nvidia makes graphics processors (GPUs), which are widely used to build and run AI models.\n- Jensen Huang is Nvidia's co-founder and long-serving chief executive.\n- An earnings report is a regular financial statement a public company releases with its sales, profit, and outlook.\n- \"Calling for someone's return\" suggests that person had stepped back from a role, but the article's text does not say in what capacity or why.\n- The piece is a short commentary; it gives no figures, quotes, or named executives.",
-    "difficulty": "introductory",
-    "one_liner": "A short opinion-style news piece contrasting Nvidia's latest earnings report with public calls from tech executives for Jensen Huang to return to a leadership role.",
-    "plain": "The article looks at Nvidia, the chipmaker that makes the processors used to train and run AI systems, and compares two signals about it. One is the company's recent financial earnings report, which describes how well the business performed. The other is a set of public statements from tech executives urging its co-founder and chief executive, Jensen Huang, to come back into a leading role.",
-    "why": "Nvidia is a central supplier in the AI boom, so questions about its leadership and financial health matter to investors and the wider industry. The text is very brief and does not give the specifics of the earnings numbers or the executives' reasons, so it is hard to judge how much weight the contrast deserves."
-   },
-   "abstract": "We got two very different pictures of Nvidia — the company’s latest earnings report vs. the tech executives loudly calling for Jensen Huang’s return.",
    "source": "rss"
   }
  ]

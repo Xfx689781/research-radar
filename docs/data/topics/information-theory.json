@@ -1,7 +1,53 @@
 {
  "slug": "information-theory",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.36420",
+   "title": "Sum-Rate of Two-Terminal Source Coding with Doubly Symmetric Binary Sources and Equal Hamming Distortion",
+   "url": "https://arxiv.org/abs/2612.36420",
+   "authors": [
+    "Jun Chen",
+    "Haoyu Sun",
+    "Yinfei Xu"
+   ],
+   "label": "arXiv:2612.36420v1",
+   "primary_category": "cs.IT",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "We study the minimum sum-rate for two-terminal source coding of a memoryless doubly symmetric binary source under equal Hamming distortion constraints.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study the minimum sum-rate for two-terminal source coding of a memoryless doubly symmetric binary source under equal Hamming distortion constraints. We derive an upper bound by time-sharing between two Berger-Tung coding constructions. In the binary symmetric channel (BSC) construction, both encoders use binary symmetric test channels with independent noises. In the one-encoder construction, only one encoder describes its source and the decoder uses that description for both reconstructions. For the lower bound, we specialize the Wagner-Anantharam sum-rate inequality to a one-parameter family of remote sources. For fixed remote-source and reference-measure parameters and a fixed supporting slope, we reduce the optimization over all local test channels and reconstruction functions to two scalar maximizations. We establish necessary and sufficient conditions for the two bounds to coincide, with one condition corresponding to each achievable construction. The BSC condition determines the operational sum rate for all sufficiently small distortions at each fixed crossover probability $0<p<1/2$, and for every distortion if $p\\geq 1/3$. The one-encoder condition determines the operational sum rate for $p<(9-\\sqrt{33})/12$ and distortions sufficiently close to $1/2$. When both conditions fail, we prove a strict gap between the stated bounds. The operational sum rate in that region remains open.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.37621",
+   "title": "Achieving Optimal Age of Information in Discontinuous Reception Devices",
+   "url": "https://arxiv.org/abs/2612.37621",
+   "authors": [
+    "Hung-Chun Lin",
+    "Kuang-Hsun Lin",
+    "Hung-Yu Wei"
+   ],
+   "label": "arXiv:2612.37621v1",
+   "primary_category": "cs.NI",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "The variety of low latency applications in 6G makes the issue of maintaining data freshness increasingly important.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The variety of low latency applications in 6G makes the issue of maintaining data freshness increasingly important. However, due to battery life limitations, User Equipment (UE) should also apply power-saving procedures, such as Discontinuous Reception (DRX), which may result in additional latency. Therefore, this paper aims to study the relationship between data freshness and power-saving performance. To capture the information freshness, we use Age of Information (AoI) as the performance metric. To the best of our knowledge, unlike previous studies that primarily focus on the trade-off between power saving and delay, this is the first study to consider the impact of DRX on the Age of Information (AoI). We have derived the closed-form solutions for both the peak-average AoI (PAoI) and time-average AoI (TAoI) under the DRX mechanism, along with their respective parameter adjustment strategies. Based on our simulation validation, these proposed strategies enable the UE to maintain the average AoI close to the theoretical lower bound while simultaneously achieving high power-saving efficiency. This positions our approach at the forefront of balancing information freshness and energy conservation in mobile and IoT networks.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.31922",
    "title": "Bounds on Approximate $k$-Uniform States",
@@ -16,12 +62,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "A $k$-uniform state is a pure state whose $k$-party reduced density matrices are all equal to the maximally mixed state.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "A $k$-uniform state is a pure state whose $k$-party reduced density matrices are all equal to the maximally mixed state.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "A $k$-uniform state is a pure state whose $k$-party reduced density matrices are all equal to the maximally mixed state. $k$-uniform states are important objects in quantum information theory and have been thoroughly studied in the literature. However, $k$-uniform states may neither exist for certain parameters, nor be exactly realized in physical experiments even when they exist. These limitations motivated a relaxation of $k$-uniform states, namely approximate $k$-uniform states, whose $k$-party reduced density matrices are all sufficiently close to the maximally mixed state. Yet, approximate $k$-uniform states may still not exist for certain parameters, even if they satisfy a relaxed condition. In this paper, we show the non-existence of approximate $k$-uniform states, by generalizing the shadow bound for $k$-uniform states to approximate $k$-uniform states. As a byproduct, we also establish the shadow bound for $k$-uniform states in ququart systems, thereby settling a conjecture posed by Shi et al. [IEEE Trans. Inf. Theory, 71 (2025), 413--425].",
    "source": "arxiv"
@@ -41,12 +87,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Distributed image compression (DIC) reduces transmission cost by exploiting correlated side information (SI) available only at the decoder.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Distributed image compression (DIC) reduces transmission cost by exploiting correlated side information (SI) available only at the decoder.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Distributed image compression (DIC) reduces transmission cost by exploiting correlated side information (SI) available only at the decoder. Existing perceptual DIC methods exploit SI to improve visual quality, at the cost of increased pixel distortion. However, these methods offer limited insight into how SI affects the perception-distortion (P-D) trade-off. We analyze this P-D behavior under a local Gaussian approximation, using reconstruction scale and source--reconstruction correlation in the DIC setting. Controlled stochastic refinement can restore local variance suppressed by compression, while better utilization of SI can increase source--reconstruction correlation and reduce the associated pixel-level distortion. Guided by the analysis, we propose SPDIC, a perceptual DIC framework based on controlled stochastic reconstruction that performs stochastic latent refinement under decoder-side SI guidance. Textual SI conditions a pretrained denoising network during stochastic refinement, while multiscale visual SI is introduced to enhance source--reconstruction correlation. Experiments on KITTI Stereo and Cityscapes show perceptual gains across multiple bitrates. Ablation studies further support the roles of stochastic refinement and decoder-side SI. The project page is available at https://github.com/Mommqq/SPDIC.",
    "source": "arxiv"

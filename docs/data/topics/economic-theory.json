@@ -1,7 +1,51 @@
 {
  "slug": "economic-theory",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.36886",
+   "title": "Mechanism design with a status quo game",
+   "url": "https://arxiv.org/abs/2612.36886",
+   "authors": [
+    "Marcin P\\k{e}ski"
+   ],
+   "label": "arXiv:2612.36886v1",
+   "primary_category": "econ.TH",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "I study a mechanism design problem in which a rejection of the principal's offer leads to a status quo game whose payoffs depend on the beliefs about the agent's type.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "I study a mechanism design problem in which a rejection of the principal's offer leads to a status quo game whose payoffs depend on the beliefs about the agent's type. The principal evaluates a mechanism by the worst equilibrium of the induced accept--reject game and there is no revelation principle. Nevertheless, I show that often her problem reduces to a maximization over incentive compatible allocations subject to a new individual rationality constraint, which depends on the status quo payoffs at all beliefs. The reduction holds if, for example, the status quo game is played with a delay and the principal can offer its allocations without the delay.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.37137",
+   "title": "Congestion Games with Resource-Dependent Weights and Weight-Scaled Payoff Functions",
+   "url": "https://arxiv.org/abs/2612.37137",
+   "authors": [
+    "Grigorii Siialov",
+    "Alex Suzdaltsev",
+    "Iakov Zhukov"
+   ],
+   "label": "arXiv:2612.37137v1",
+   "primary_category": "econ.TH",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "We consider the question of pure equilibrium existence in a class of weighted congestion games where each player's payoff is scaled by her weight and this weight may be resource-dependent.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We consider the question of pure equilibrium existence in a class of weighted congestion games where each player's payoff is scaled by her weight and this weight may be resource-dependent. A prominent example of such a game is the proportional resource allocation game. First, we show that, with two resources and any number of players, a pure-strategy Nash equilibrium (PNE) exists under appropriate monotonicity assumptions despite the possibility of improvement cycles. Second, we provide an example showing that in general a PNE need not exist even in the (singleton) resource allocation game, thus providing a counterexample to a conjecture in Gusev et al. (2024). Third, we show that, when the payoffs are sub-exponential, an approximate PNE with vanishing relative error exists for every fixed number of resources when the number of players is large. We discuss some unexpected differences between utility-maximization and cost-minimization games along the way.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2307.11846",
    "title": "Social and individual learning in the Minority Game",
@@ -15,12 +59,12 @@
    "primary_category": "physics.soc-ph",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "We study the roles of social and individual learning on outcomes of the Minority Game model of a financial market.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study the roles of social and individual learning on outcomes of the Minority Game model of a financial market.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study the roles of social and individual learning on outcomes of the Minority Game model of a financial market. Social learning occurs via agents adopting the strategies of their neighbours within a social network, while individual learning results in agents changing their strategies without input from other agents. In particular, we show how social learning can undermine efficiency of the market due to negative frequency dependent selection and loss of strategy diversity. The latter of which can lock the population into a maximally inefficient state. We show how individual learning can rescue a population engaged in social learning from such inefficiencies.",
    "source": "arxiv"
@@ -36,12 +80,12 @@
    "primary_category": "econ.TH",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Let $X$ be a nonempty convex set of decisions, $\\Theta$ be a nonempty finite set of states, and $u:X \\times \\Theta \\rightarrow \\mathbb{R}$ be a payoff function that is affine in its first argument.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Let $X$ be a nonempty convex set of decisions, $\\Theta$ be a nonempty finite set of states, and $u:X \\times \\Theta \\rightarrow \\mathbb{R}$ be a payoff function that is affine in its first argument.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Let $X$ be a nonempty convex set of decisions, $\\Theta$ be a nonempty finite set of states, and $u:X \\times \\Theta \\rightarrow \\mathbb{R}$ be a payoff function that is affine in its first argument. An admissible decision need not be a best-response to any single full support belief. This note shows, however, that a decision is admissible if and only if it maximizes lexicographic expected utility with respect to a full support lexicographic probability system with at most $|\\Theta|$ beliefs.",
    "source": "arxiv"

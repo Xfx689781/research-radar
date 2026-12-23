@@ -1,7 +1,67 @@
 {
  "slug": "audio-speech",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.37259",
+   "title": "An end-to-end speech accent recognition method based on hybrid CTC/attention transformer ASR",
+   "url": "https://arxiv.org/abs/2612.37259",
+   "authors": [
+    "Qiang Gao",
+    "Haiwei Wu",
+    "Yanqing Sun",
+    "Yitao Duan"
+   ],
+   "label": "arXiv:2612.37259v1",
+   "primary_category": "eess.AS",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "This paper proposes a novel accent recognition system in the framework of a transformer-based end-to-end speech recognition system.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "This paper proposes a novel accent recognition system in the framework of a transformer-based end-to-end speech recognition system. To incorporate the pronunciation and linguistic knowledge into the network, we first pre-train an ASR model in a hybrid CTC/attention manner. Then, focusing on accent recognition, we extend the output token list by inserting accent labels to the transcripts and finetune the network parameters with an accented speech dataset. Our work is evaluated on the Interspeech 2020 Accented English Speech Recognition Challenge. Experiments show that our method achieves an accuracy of 72.39% on the test set and 80.98% on the development set, outperforming the baseline system by a very large margin. Our submitted system ranked second in the accent recognition task in the challenge.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.37240",
+   "title": "dots.scribe Technical Report",
+   "url": "https://arxiv.org/abs/2612.37240",
+   "authors": [
+    "Yufeng Ma",
+    "Jing Peng",
+    "Junfeng Tian",
+    "Da Zheng",
+    "Bohan Li",
+    "Hankun Wang",
+    "Shi Lian",
+    "Changtao Li",
+    "Chiyang Zeng",
+    "Yun Xing",
+    "Yun Tian",
+    "La Mi",
+    "Hongye Luan",
+    "Colin Zhang",
+    "Shuai Wang",
+    "Kai Yu"
+   ],
+   "label": "arXiv:2612.37240v1",
+   "primary_category": "cs.SD",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Real-world multi-party speech transcription requires jointly determining who spoke, what was said, and when across natural conversations with frequent speaker turns, heavy overlapping speech, and varying durations.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Real-world multi-party speech transcription requires jointly determining who spoke, what was said, and when across natural conversations with frequent speaker turns, heavy overlapping speech, and varying durations. We present dots$.$scribe, a unified end-to-end bilingual (English and Chinese) speaker-attributed ASR (SA-ASR) model fine-tuned from Qwen3-Omni-30B-A3B-Instruct, coupling a 0.65B audio tower with a 30B-parameter (3B active) Mixture-of-Experts (MoE) language model. Primarily targeting 2-8 speaker conversations, dots$.$scribe processes recordings in a single inference pass without sliding windows and extrapolates to 12+ speakers and an estimated 25-30 minutes within its 64K token context. We introduce interleaved decimal timestamps for accurate temporal grounding without vocabulary expansion, and post-train the MoE language model with GSPO-token stabilized by Rollout Routing Replay (R3) and truncated importance correction (IcePOP). To expose overlap avoidance in evaluation, we pair standard transcription and diarization metrics with frame-level overlap F1 (ovF1) and Sustained Overlap Recall at 0.6 s (SOR@0.6s). Evaluated single-pass on the official blind CHiME-8 NOTSOFAR-1 single-channel test set, dots$.$scribe reaches 23.25% tcpWER@5s and 5.43% DER@0.25s. Across six standardized bilingual meeting splits covering short (<=60 s) and long (~10 min) sessions on AMI, AliMeeting, and AISHELL-4, it achieves state-of-the-art joint transcription and diarization accuracy over open-weight and proprietary baselines. On a human-annotated out-of-domain test set spanning 18 conversational scenarios, it achieves the lowest diarization error and lowest English cpWER. Across every evaluated suite, dots$.$scribe obtains the highest suite-level ovF1 and overlap recall, demonstrating reliable resolution of heavy overlapping speech.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.33049",
    "title": "MUUNE: Towards Fine-Grained Full-Song Music Retrieval with Multimodal Large Language Models",
@@ -25,12 +85,12 @@
    "primary_category": "cs.SD",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Music retrieval requires correspondence between complete songs and diverse linguistic expressions, together with recognition of multiple levels of musical attributes, including style, instrumentation, vocals and music theory.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Music retrieval requires correspondence between complete songs and diverse linguistic expressions, together with recognition of multiple levels of musical attributes, including style, instrumentation, vocals and music theory.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Music retrieval requires correspondence between complete songs and diverse linguistic expressions, together with recognition of multiple levels of musical attributes, including style, instrumentation, vocals and music theory. Existing methods make substantial progress in short-clip alignment, but preserving full-song detail, understanding complex queries and constructing high-quality supervision remain key challenges. We present MUUNE (MUsic UNderstanding Embedding), which combines music-text data construction, music knowledge adaptation and unified representation learning with a multimodal large language model (MLLM). Audio language models and music information retrieval tools provide structured metadata for multi-view retrieval supervision and atomic counterfactual evaluation. MUUNE adapts a pretrained audio language model into a Music Reasoner and learns shared music-text representations supporting inputs of up to 300 seconds. MUUNE-EH with Music-Meta-of-Thought (MMOT) exceeds all compared baselines on all seven primary retrieval tasks, reaching 44.48% mean R@10 and 93.93% mean counterfactual accuracy, exceeding CLaMP3 by 23.30 and 15.37 percentage points, respectively. Relative to MuQ-MuLan adapted with the same contrastive data, the gains are 16.09 and 7.70 percentage points. Controlled ablations show that music knowledge adaptation and an independent embedding head improve retrieval. With the model and queries fixed, extending audio from 30 to 300 seconds improves the retrieval mean by 10.95 points. The benefit of explicit music analysis depends on the representation design.",
    "source": "arxiv"
@@ -49,12 +109,12 @@
    "primary_category": "eess.AS",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Speech reveals not only linguistic content and speaker identity, but also static traits such as age presentation, gender presentation, pitch, and voice quality, which can support profiling or unwanted inference.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Speech reveals not only linguistic content and speaker identity, but also static traits such as age presentation, gender presentation, pitch, and voice quality, which can support profiling or unwanted inference.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Speech reveals not only linguistic content and speaker identity, but also static traits such as age presentation, gender presentation, pitch, and voice quality, which can support profiling or unwanted inference. Although speaker anonymization aims to reduce such risks, most systems modify the speaker representation as a single identity variable, offering limited control over which traits are changed, preserved, or traded off against utility. To address this problem, we propose RAFT-Edit, a rectified-flow editor for controllable static-trait manipulation in normalized speaker-embedding space. Because paired recordings with controlled single-trait changes are unavailable, RAFT-Edit learns from real source-target transport pairs in embedding space using weakly supervised relative attribute rankers. By editing only the speaker embedding during resynthesis, RAFT-Edit provides a controllable tool for privacy-aware speech synthesis and studying how individual static-trait changes affect linkability and intelligibility in edited speech. Experiments show that requested trait changes are reflected consistently in synthesized speech and that, under a fixed-ASV evaluation with original enrollment and edited trials, single-axis trait edits can increase original-edited EER while preserving ASR intelligibility.",
    "source": "arxiv"

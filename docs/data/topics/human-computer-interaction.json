@@ -1,7 +1,69 @@
 {
  "slug": "human-computer-interaction",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.36533",
+   "title": "When Cognitive Behavioural Therapy Becomes Interaction: A Scoping Review of CBT-based interactive systems",
+   "url": "https://arxiv.org/abs/2612.36533",
+   "authors": [
+    "Dongyijie Primo Pan",
+    "Mandi Yang",
+    "Rui Yu",
+    "Hongni Chen",
+    "Lan Luo",
+    "Pan Hui",
+    "Mirjana Prpa"
+   ],
+   "label": "arXiv:2612.36533v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Cognitive behavioural therapy (CBT) helps patients adjust potentially distorted thinking and learn coping skills to reduce symptoms and support physical and mental recovery.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Cognitive behavioural therapy (CBT) helps patients adjust potentially distorted thinking and learn coping skills to reduce symptoms and support physical and mental recovery. We conducted a scoping review of 234 reports across human-computer interaction, psychology, and clinical research, identified through six databases searched in July 2026. We identified most commonly used CBT practices and contribute five interaction configurations to describe how systems support CBT practices through: guided progression, dialogic reflection, embodied rehearsal, human-mediated bridges, and situated practice. We translate CBT practices into a language of user actions, system responses, and human responsibilities and provide examples to show how evaluations of a whole programme can leave the contribution of individual interactions unresolved. Finally we provide discussion to guide HCI researchers in future design and evaluation of CBT interactive systems.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.35829",
+   "title": "BioSET: Interactive Visual Analysis of Biomarker Co-localization in Large Multi-Volume Tissue Data",
+   "url": "https://arxiv.org/abs/2612.35829",
+   "authors": [
+    "Chahat Kalsi",
+    "Hossein Fathollahian",
+    "Luca Reichmann",
+    "Sophia Gaupp",
+    "Yuancheng Shen",
+    "Aleksandra Shabanova",
+    "Ada Junquera",
+    "Ang\\'ela Szab\\'o",
+    "Alfredo Rodr\\'iguez",
+    "Tuulia Vallius",
+    "Meri Rogava",
+    "G. Elisabeta Marai",
+    "Michael Krone",
+    "Saeed Boorboor",
+    "Robert Kr\\\"uger"
+   ],
+   "label": "arXiv:2612.35829v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "We present BioSET, a set-based visual analytics approach for exploring and analyzing terabyte-scale biological multi-volume tissue data at cellular resolution.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We present BioSET, a set-based visual analytics approach for exploring and analyzing terabyte-scale biological multi-volume tissue data at cellular resolution. Advances in 3D immunofluorescence microscopy enable detailed observation of protein biomarkers that reflect cellular functions. Regions where these biomarkers co-localize can reveal cellular interactions and mechanisms underlying diseases such as cancer. BioSET enables the analysis of these co-localizations through visual guidance methods integrated with scalable, interactive multi-volume visualization. Our workflow quantifies intersections of biomarkers across spatial scales, from direct overlap to broader neighborhoods, and presents them through two complementary approaches: UpSet plots summarize marker expressions and co-localizing marker sets, while spatial visual cues embedded in the volume guide users to the corresponding regions of interest (ROIs). A user-steered lens can display optimal viewing angles of an ROI, maximizing co-localization clarity. To enrich these regions with semantic context and assist users in interpretation, BioSET queries vision-language models (VLMs) that evaluate the scene to generate two forms of textual output: labels rendered directly into the volume, and reports for bookmarked ROIs. We validate our approach through hands-on user studies that evaluate the guidance functionality, case studies with domain experts on cancerous tissues, biological validation through comparison with published findings and a VLM ablation study.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.31594",
    "title": "How addictive are Short-form Videos? Simulating Users to Study Addiction Risk And Identify Addictive Content at Scale",
@@ -17,12 +79,12 @@
    "primary_category": "cs.HC",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The average TikTok user spends 107 minutes daily on the platform, with heavy users exceeding 4 hours.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The average TikTok user spends 107 minutes daily on the platform, with heavy users exceeding 4 hours.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The average TikTok user spends 107 minutes daily on the platform, with heavy users exceeding 4 hours. Despite this high level of consumption, our understanding of short-form video addiction is limited. Current research focuses predominantly on direct user studies, which are difficult to scale across populations and do not focus on content-level addiction. In this paper, we bridge these gaps by deploying social media agents at scale, building on recent advances in LLMs' ability to mimic human responses. In particular, we construct social media agents that simulate short- and long-form video users and validate that their generated outputs are indistinguishable from real user responses to social media content. To examine users' addiction tendencies at scale, we adapt and administer the Short Video Addiction Scale (SVAS), a validated psychological instrument, to 5,000 social media agents representing short- and long-form video users, and find substantially higher addiction-related tendencies among short-form video users. Furthermore, we examine addiction at the content level and use social media agents to develop a reliable, automatic method for identifying short-form videos with more addiction-related features. Together, these results provide a scalable framework for studying problematic short-form video use from both the user and content perspectives.",
    "source": "arxiv"
@@ -44,12 +106,12 @@
    "primary_category": "cs.HC",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Large language model (LLM) agents increasingly support visual analytics by generating data processing, statistical analysis, and visualization workflows from natural-language queries.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Large language model (LLM) agents increasingly support visual analytics by generating data processing, statistical analysis, and visualization workflows from natural-language queries.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Large language model (LLM) agents increasingly support visual analytics by generating data processing, statistical analysis, and visualization workflows from natural-language queries. However, ambiguous queries can produce plausible workflows that misalign with users' latent intent, requiring costly post-hoc correction. Preventing such misalignment requires agents to identify consequential ambiguity before execution while avoiding unnecessary interruptions. We introduce ClarifyVA, an uncertainty-aware proactive clarification framework for agentic visual analytics that uses a decision-theoretic method for determining what and whether to clarify. ClarifyVA approximates uncertainty about users' latent analytical intent through a belief distribution over generated candidate plans and identifies key divergent decision dimensions among plans. It selects clarification questions by balancing their expected value of clarification against interaction cost to decide whether and what to clarify. User responses will update the plan belief across multi-turn collaboration, progressively constraining the agent's execution. We implement ClarifyVA as an interactive prototype and evaluate it through a technical evaluation, case studies, and a user study. ClarifyVA improved outcome accuracy and clarification quality on controlled tasks, supported open-ended expert analysis, and increased perceived alignment and trust while reducing workload. These results demonstrate that proactive clarification can support more reliable and efficient human-LLM agent visual analytics.",
    "source": "arxiv"

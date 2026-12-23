@@ -1,7 +1,50 @@
 {
  "slug": "probability",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.36902",
+   "title": "Continuous symmetry breaking in discrete interacting particle systems: a Mermin--Wagner theorem and massless correlation bounds",
+   "url": "https://arxiv.org/abs/2612.36902",
+   "authors": [
+    "Jonas K\\\"oppl"
+   ],
+   "label": "arXiv:2612.36902v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "We consider interacting particle systems on $\\mathbb{Z}^d$ with finite local state space whose dynamics admits a stationary Gibbs measure for a quasilocal specification.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We consider interacting particle systems on $\\mathbb{Z}^d$ with finite local state space whose dynamics admits a stationary Gibbs measure for a quasilocal specification. Neither reversibility nor translation invariance is assumed. In this setting, we ask under which conditions the system can maintain sufficient spatial order to move coherently along a time-periodic orbit, thereby breaking the time-translation invariance of the underlying dynamical equation. The main findings are twofold. First, we prove a Mermin--Wagner-type theorem: in dimensions one and two, if the dependence of the rates and of the specification on distant spins decays at least like $\\lvert x\\rvert^{-2d}$, then every Gibbs measure for the specification is stationary. This excludes time-translation symmetry breaking, such as non-trivial time-periodic orbits, for translation-invariant, non-degenerate dynamics and translation-invariant initial distributions. Second, in dimensions $d\\geq3$, we show that if time-periodic behaviour occurs, then the system must exhibit strong spatial order, expressed in terms of an algebraic lower bound of the order $\\lvert x\\rvert^{2-d}$ on point-to-set correlations, as predicted via non-rigorous arguments in the physics literature. Our arguments in particular apply to the examples of time-periodic orbits constructed by Jahnel and K\\\"ulske.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.36796",
+   "title": "Poisson approximation for windows around visits to a rare set by a conditioned Markov chain",
+   "url": "https://arxiv.org/abs/2612.36796",
+   "authors": [
+    "Thomas van Vuren",
+    "Jaron Sanders"
+   ],
+   "label": "arXiv:2612.36796v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "We study fixed-length windows around visits to a rare set in a finite trajectory of a Markov chain.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study fixed-length windows around visits to a rare set in a finite trajectory of a Markov chain. The underlying chain is stationary and irreducible on a finite state space, and is conditioned on (i) its values at prescribed times and (ii) avoiding a second rare set on the rest of the horizon. We show that the windows are close in total variation to independent stationary windows of the chain, each conditioned on the state it visits at its center. The number of visits is approximately Poisson for each state in the rare set. The challenge is that the visits, the surrounding windows, and the conditioning all depend on the same trajectory. We disentangle them through mixing and visitation bounds for conditioned chains. The approximation's error is controlled by the $\\psi$-mixing coefficient and another quantifying the effect of conditioning at nearby times. This error is small when the mixing time and window length are short compared to a lower bound, uniform in the chain's values at nearby times, on the time it takes to reach the rare sets.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.32410",
    "title": "On the finiteness of moments of the H\\\"older norms of solutions to stochastic differential equations driven by standard and fractional Brownian motion with Hurst index greater than 1/4",
@@ -14,12 +57,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "We prove that the H\\\"older norms of solutions to mixed stochastic differential equations driven by standard and fractional Brownian motion with Hurst index greater than 1/4 have finite moments of all positive orders.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We prove that the H\\\"older norms of solutions to mixed stochastic differential equations driven by standard and fractional Brownian motion with Hurst index greater than 1/4 have finite moments of all positive orders.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We prove that the H\\\"older norms of solutions to mixed stochastic differential equations driven by standard and fractional Brownian motion with Hurst index greater than 1/4 have finite moments of all positive orders.",
    "source": "arxiv"
@@ -35,12 +78,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "We develop a Fourier method for pointwise propagation of chaos in systems of interacting particles.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We develop a Fourier method for pointwise propagation of chaos in systems of interacting particles.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We develop a Fourier method for pointwise propagation of chaos in systems of interacting particles. Starting from smooth product data with Gaussian tails, we obtain (point-wise) convergence rates arbitrarily close to $N^{-1}$ for each fixed marginal on bounded time intervals, together with Gaussian decay in the velocity variables. Applications include Kac systems for the Boltzmann and Landau equations with Maxwell molecules, linear velocity alignment. For interacting diffusions on the torus with smooth interactions, by a separate Fourier argument, we obtain a pointwise error bound of order $N^{-1}$ for each fixed marginal, uniformly for $t\\ge0$.",
    "source": "arxiv"

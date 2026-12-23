@@ -1,7 +1,51 @@
 {
  "slug": "ecology-evolution",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.21.775889",
+   "title": "Phenotype bias can overpower natural selection during protein evolution",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775889v1",
+   "authors": [
+    "Papkou, A.",
+    "Wagner, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.21.775889 v1",
+   "primary_category": "evolutionary biology",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Protein evolution occurs in a vast space of DNA sequences, in which some proteins can be easier to find than others, because they are encoded by more DNA sequences.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Protein evolution occurs in a vast space of DNA sequences, in which some proteins can be easier to find than others, because they are encoded by more DNA sequences. As a result, evolution may be biased towards proteins that are easier to find even when such proteins convey lower fitness than rare proteins. We demonstrate that this is the case, with experimental data from a recently mapped E. coli fitness landscape. In this landscape fitness was measured for 14,853 DNA sequences (genotypes) encode 800 amino acid sequences (phenotypes) of the antibiotic resistance protein dihydrofolate reductase (DHFR). We computationally studied the adaptive evolution of populations on this landscape, and find that amino acid sequences encoded by more synonymous genotypes evolve up to 500 times more frequently than rare sequences. This holds even when rare amino acid sequences convey higher fitness. This phenotype bias persists in very small and very large populations, at both low and high mutation rates. Our work shows that phenotype bias can overpower selection across a broad range of evolutionary conditions, and dominate the outcome of adaptive evolution. Because this bias is caused by the degeneracy of the genetic code, it may be important for the evolution of all proteins.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.17.774873",
+   "title": "Deformed algebra for non-additive species interactions: a step-by-step theory, from functional responses to chaos, tested on Gause's Paramecium experiments",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774873v1",
+   "authors": [
+    "Mundim, K. C.",
+    "Mundim, B. P."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.17.774873 v1",
+   "primary_category": "ecology",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Population models usually treat the effects of multiple competitors or predators on a focal population as additive.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Population models usually treat the effects of multiple competitors or predators on a focal population as additive. We relax this assumption with the deformed sum x (+)d y = x + y + d*x*y, whose single dimensionless parameter d describes super-additive (d > 0) or sub-additive (d < 0) aggregation of positive effects and recovers ordinary addition at d = 0. We first develop the theory step by step. The same rule yields a non-additive Lotka-Volterra competition model for two or more species; a survival function, S_d(x) = (1 + d*x)^(-1/d), that converts deformed sums of predation pressures into products of survival probabilities and, for d > 0, describes gamma-distributed attack rates; and a family of functional responses that contains the capped type I, Ivlev and Holling type II responses at d = -1, 0 and 1 and approaches a logarithmic form as d -> infinity. In two-species competition the deformation leaves the mutual-invasibility conditions unchanged but alters isoclines, equilibrium densities, local stability and transients. Using numerical continuation, Floquet multipliers and Lyapunov exponents, we show that d shifts the enrichment-induced Hopf bifurcation of a predator-prey model. In the Hastings-Powell food chain it produces a Hopf bifurcation at d = 0.060, a period-doubling bubble over 0.41 < d < 0.61, a fold of cycles at d = 0.665 and chaos for d of about 0.69 and above; in four-species competition, sub-additive interactions suppress chaos through a reverse period-doubling cascade that accumulates near d = -0.035. We then confront the framework with data at three levels of organisation. In 486 leaf-litter mixtures, departures from additivity were small and constant rather than product-scaled. In five functional-response experiments, the logarithmic limit outperformed both Ivlev and Holling type II for Gammarus pulex, whereas two sigmoidal responses lay outside the family. In four of Gause's experiments with Paramecium aurelia and P. caudatum, the deformed model improved the fit in two (Delta AIC = -5.4 and -18.8), the experiments jointly rejected additivity (p < 0.001), and d changed sign between low (d = -0.72) and high (d = 2.46) food supply. Non-additivity is therefore a measurable, context-dependent property of interactions that shapes both abundances and dynamics. A documented Python package supports reuse of the methods.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.18.775119",
    "title": "Resource-mediated ecological structures and robustness: what makes a community richer does not make it stronger",
@@ -16,12 +60,12 @@
    "primary_category": "ecology",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "From the human gut to the soil, strong environmental changes can cause permanent shifts in microbial community composition through species extinction, often reducing ecosystem health.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "From the human gut to the soil, strong environmental changes can cause permanent shifts in microbial community composition through species extinction, often reducing ecosystem health.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "From the human gut to the soil, strong environmental changes can cause permanent shifts in microbial community composition through species extinction, often reducing ecosystem health. Yet, the community properties that favor or limit species loss upon disturbance remain poorly understood. Theoretical studies often focus on direct species-species interaction networks and analyze their asymptotic stability--the ability of a community to recover from minor perturbations on species abundances. These phenomenological approaches ignore the explicit mechanisms behind both species interactions and disturbances, making it difficult to predict the fate of a microbial ecosystem facing strong and prolonged environmental changes. Here, we simulate the dynamics of species-rich ecosystems with different resource consumption strategies, cross-feeding networks and environmental resource supplies, and compare the propensity to lose species across these different ecological structures. Modeling interactions through explicit metabolite exchanges and disturbances through environmental parameters, we identify a trade-off between community richness and robustness: The same ecological structures that favor species richness--resource specialization, non-nested cross-feeding, and resource richness--exacerbate species loss upon disturbance. This richness-robustness trade-off changed whether we considered absolute or relative species loss, and whether the disturbance affected the species' growth rates or the resources. Mapping our resource-explicit framework into species-species interactions further revealed that the interaction networks alone could not explain the variation in community robustness. We argue that a mechanistic understanding of interactions is essential to fully capture the community dynamics. Our work provides an explicit link between ecological structures, richness and community robustness, advancing our understanding of how microbial ecosystems can respond to future environmental challenges like antibiotic treatments and temperature increase.",
    "source": "biorxiv"
@@ -68,12 +112,12 @@
    "primary_category": "ecology",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Background: Migration is a movement behaviour adopted by several species to cope with environmental spatio-temporal heterogeneity that has a critical role in ecosystemic dynamics.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background: Migration is a movement behaviour adopted by several species to cope with environmental spatio-temporal heterogeneity that has a critical role in ecosystemic dynamics.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background: Migration is a movement behaviour adopted by several species to cope with environmental spatio-temporal heterogeneity that has a critical role in ecosystemic dynamics. Climate and global change are shifting this heterogeneity, so understanding how animal migration can be affected in turn requires the analysis of large scale multi-population and multi-species datasets. Automated routines are customarily applied to this aim, but their application comes with challenges. In particular, there is increasing awareness on the risk of misclassifications due to the complexity of migratory behaviour. Here, we propose to treat these routines as typical measuring exercises and we quantify the accuracy, precision and consistency for three of them in the discrimination among migration, residency, and dispersal behaviour for a large partial migratory ungulate. Methods: We classified the movement tactic of 260 annual trajectories from 21 European red deer (Cervus elaphus) populations using the Net Squared Displacement ('NSD') modelling, a spatio-temporal clustering algorithm ('MigrO/Stop@'), and a segmentation procedure ('Segmentation'). For reference, we asked two groups of experts of animal movement to perform a visual individual assessment of the trajectories, one group with a minimal knowledge of the study system (uninformed experts), the other sharing a definition of migration and more complete information on animal trajectories (informed experts, considered as ground truth). We performed an inter-rater reliability (IRR) analysis to assess the precision and accuracy of classification of movement tactics by the experts and the automatic routines. Lastly, we assessed the consistency of classification across movement behaviours using a multiple correspondence analysis. Results: The precision in the classification among informed experts was high ({kappa}=0.77), while among uninformed experts it was relatively low ({kappa}=0.34) and sensitive to outliers. The accuracy of classifications by uninformed experts with respect to the informed ones was good ({kappa}=0.65). 'MigrO/Stop@' and 'Segmentation' had a good precision among them (=0.64), and good accuracy with respect to the ground truth ({kappa}MigrO/Stop@=0.71, {kappa}Segmentation=0.68). On the contrary, 'NSD' had low accuracy ({kappa}=0.28) and it lowered the precision across the three routines drastically ({kappa}=0.29). The Correspondence Analysis evidenced that, in general, residency, migration and dispersal were well discriminated from each other by all methods, with the exception of dispersal for 'NSD'. Conclusion: We have shown that at least some automated methods could classify movement behaviour with good precision and accuracy. The classification inconsistencies should not be overlooked, as they may be rooted both in routine implementation and assumptions, and in inherent complexity of movement. Migration cannot be limited to dichotomic descriptions, rather it belongs to a continuum of behaviours. Despite some formal and conceptual attempts, an automated classification index based on this continuum is not customarily applied and would be needed. Alternatively, a combination of methods with human supervision should avoid most obvious misclassifications. In view of AI-based routines becoming more common, it is important to keep a strong link between classification methods and ecology.",
    "source": "biorxiv"

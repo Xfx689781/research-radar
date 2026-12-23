@@ -1,7 +1,60 @@
 {
  "slug": "stars-sun",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.36992",
+   "title": "Solar radio burst observations: first results from Uzbekistan CALLISTO",
+   "url": "https://arxiv.org/abs/2612.36992",
+   "authors": [
+    "Diyorbek Pulatov",
+    "Zavkiddin Mirtoshev",
+    "Nandita Srivastava",
+    "Nat Gopalswamy",
+    "Mirabbos Mirkamalov",
+    "Christian Monstein"
+   ],
+   "label": "arXiv:2612.36992v1",
+   "primary_category": "astro-ph.SR",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "The Compound Astronomical Low-frequency Low-cost Instrument for Spectroscopy and Transportable Observatory (CALLISTO) spectrometer at Samarkand State University, Uzbekistan, was installed during the Committee on Space Research (COSPAR) Capacity Building Workshop in August 2024 and expands solar radi…",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The Compound Astronomical Low-frequency Low-cost Instrument for Spectroscopy and Transportable Observatory (CALLISTO) spectrometer at Samarkand State University, Uzbekistan, was installed during the Committee on Space Research (COSPAR) Capacity Building Workshop in August 2024 and expands solar radio observations in Central Asia (CA). This study presents the first scientific results of the station through a type II radio burst recorded on August 30, 2024, between 12:21 and 12:26 UT. The event was associated with an M3.9 solar flare in NOAA active region 13806 (S12E55) and a partial-halo coronal mass ejection (CME). The type II burst consists of a harmonic lane split into two bands with a frequency ratio of 1.24-1.28 and the fundamental of its upper band, which drift continuously from 12:21:45 to 12:25:25 UT. For a 2.75-fold Newkirk density model these lanes give shock speeds of 687-790 km/s, and a short fundamental lane at the start of the burst gives $950 \\pm 142$ km/s. These speeds are comparable to the speeds of the CME and of the shock front observed in EUV. Extreme Ultraviolet Imager (EUVI) images from the Solar TErrestrial RElations Observatory Ahead (STEREO-A) place the shock front at $\\sim 1.44 R_\\odot$ at the burst onset, and coronagraph images show that the CME erupted between two streamers and that its southern flank approached the southern streamer during the burst. These results suggest that the type II burst was produced by the CME-driven shock and demonstrate that the Uzbekistan CALLISTO station provides reliable solar radio observations for space weather research in CA.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.37021",
+   "title": "Overlapping twins: Mapping the stellar overlap and probing the kinematics of $h$ and $\\chi$ Persei",
+   "url": "https://arxiv.org/abs/2612.37021",
+   "authors": [
+    "Yufei Cai",
+    "Qingshun Hu",
+    "Yu Dai",
+    "Yuting Li",
+    "Mingfeng Qin",
+    "Yangping Luo",
+    "Yuqi Sun"
+   ],
+   "label": "arXiv:2612.37021v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "The iconic binary cluster NGC~869 ($h$~Persei) and NGC~884 ($\\chi$~Persei) is an archetypal system in the Milky Way.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The iconic binary cluster NGC~869 ($h$~Persei) and NGC~884 ($\\chi$~Persei) is an archetypal system in the Milky Way. Yet traditional membership schemes assign each star exclusively to one cluster, imposing artificial spatial boundaries that prevent the discovery of any shared stellar population and preclude a unified dynamical treatment of the pair. We present the comprehensive multi-dimensional study of this system without enforcing spatial segregation, aiming to map its overlapping stellar population, probe the internal expansion and rotation states of both clusters, and characterize their dynamical properties. We applied \\texttt{HDBSCAN} clustering in the proper-motion plane combined with parallax constraints to \\textit{Gaia}~DR3 astrometry to identify the overlapping population, corrected proper motions for projection effects using \\textit{LAMOST} and \\textit{APOGEE} radial velocities to obtain expansion and rotation diagnostics, and compared the spatial structure, kinematic fields, mass segregation, and binary-star distributions of both clusters to constrain their dynamical evolution. We identified 1166 members for NGC~869, 627 for NGC~884, and for the first time, 333 high-probability common members forming a projected overlapping region. Both clusters are coeval ($14\\pm1$ and $12\\pm1$~Myr) with solar metallicity, but have developed divergent dynamical states. NGC~869 exhibits a quadrupolar azimuthal anisotropy, a diffuse outer halo requiring a two-component density model, no significant velocity gradient, and a rotation pattern dominated by the quadrupolar. NGC~884 preserves tangential anisotropy for almost all radius but the rotation signature is weak. NGC~869 also shows a higher binary fraction of 63.72\\% $\\pm$ 1.32\\%, compared with 51.52\\% $\\pm$ 1.97\\% for NGC~884, and more evident mass segregation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.33807",
    "title": "Universal correlations for supernova explosions of single and binary-stripped stars",
@@ -29,12 +82,12 @@
    "primary_category": "astro-ph.SR",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Recent surveys of massive stars have revealed that the majority of these stars form binary systems.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Recent surveys of massive stars have revealed that the majority of these stars form binary systems.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Recent surveys of massive stars have revealed that the majority of these stars form binary systems. We investigate the nature of supernova explosions of stars that have experienced binary mass exchange. We perform two-dimensional neutrino-radiation hydrodynamic simulations for the core collapse of single and binary-stripped stars. We select stars with initial masses of 13--65$M_\\odot$ and simulate the core collapse of eight models for single stars and nine models for binary-stripped stars. We find universal correlations applicable to both single and binary stars, between the compactness parameter of the progenitor star and explosion outcomes such as the explosion energy, the neutron star mass, and the neutrino signals. This universality originates from a correlation between the compactness parameter and the mass accretion rate, which holds for both single and binary-stripped stars. In addition, we present a fitting formula for the neutron star mass as a function of the compactness parameter and the carbon-oxygen core mass of the progenitors. Binary evolution primarily changes the mapping among initial mass, CO core mass, and pre-supernova structure, whereas the mapping from core structure to the properties of a successful explosion is largely shared by single and binary-stripped stars. Our relations provide a unified way to estimate remnant and neutrino properties from progenitor models without dedicated multidimensional simulations. Longer simulations are required to determine asymptotic explosion energies and the final fate of the highest-compactness models.",
    "source": "arxiv"
@@ -50,12 +103,12 @@
    "primary_category": "astro-ph.SR",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Surface rotation via starspot modulations contains information about the ages of stars, since stars have long been thought to steadily lose angular momentum over time.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Surface rotation via starspot modulations contains information about the ages of stars, since stars have long been thought to steadily lose angular momentum over time.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Surface rotation via starspot modulations contains information about the ages of stars, since stars have long been thought to steadily lose angular momentum over time. The field of \"gyrochronology\", calibrated through benchmark open clusters, has revealed this spin-down evolution is not constant over time. Here we explore a sample of rotation periods for 1.6 million field stars within 500 pc of the Sun from Gaia DR4. The enigmatic long-period gap, first seen in Kepler data, is recovered in remarkable detail. For stars crossing this gap, we find a weak decline in their starspot amplitudes. A new phenomenological gyrochronology model is presented, which includes a stall-and-resume prescription to account for the gap. Importantly, this model can both describe the well studied open cluster rotation tracks, and broadly reproduce the field star distribution.",
    "source": "arxiv"

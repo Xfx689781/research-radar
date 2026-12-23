@@ -1,7 +1,55 @@
 {
  "slug": "ml-theory",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.37053",
+   "title": "Conformal Prediction for Time-Series Forecasting: A Large-Scale Empirical Study",
+   "url": "https://arxiv.org/abs/2612.37053",
+   "authors": [
+    "Valery Manokhin",
+    "Bek-Myrza Nurmatov",
+    "Prajwal Sreenivas",
+    "Lichen Liang"
+   ],
+   "label": "arXiv:2612.37053v1",
+   "primary_category": "stat.AP",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Conformal prediction has become the most successful way to put prediction intervals around time-series forecasts.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Conformal prediction has become the most successful way to put prediction intervals around time-series forecasts. Many conformal methods for time series have appeared since 2021, but each was tested on a few datasets, against a few rivals, under its own protocol. We report the first large-scale study of them: 33 published methods in 58 configurations, plus eight non-conformal baselines, 66 configurations in all, run on 50,143 series from 158 public datasets at eleven interval levels under one rolling-origin protocol. Methods that wrap a point forecaster share the same one, so their differences come from the conformal layer. We introduce a metric for the comparison, the relative conformal weighted interval score (rcWIS). Like RMSSE in the M5 competition, it divides a method's error by that of a simple reference on the same series; here the reference is split conformal prediction on the same point forecasts. Its complement, the probabilistic forecast value added (PFVA = 1 - rcWIS), is the share by which a method improves on split conformal prediction. Missing, infinite or inverted forecasts and declined levels are scored as failures, not dropped. We find, first, that many methods of the last five years do not beat split (inductive) conformal prediction, which Papadopoulos et al. introduced in 2002 for data that are not time series: 18 configurations have a 95% bootstrap interval of rcWIS entirely below one, 8 have one that contains one, and 39 are worse. Second, 65 of 66 configurations cover less than they promise at the 90% level (median coverage 84%). Third, the scoring of failures decides rankings: widely used implementations leave failed cells out of their scores; when the series a method fails on are dropped, the adaptive method of the R package conformalForecast moves from 64th place to first. Fourth, a training-free method, Conformal Seasonal Pools, ranks first.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.35662",
+   "title": "Online Conformal Risk Control with Regret Guarantees via Constrained Online Optimization",
+   "url": "https://arxiv.org/abs/2612.35662",
+   "authors": [
+    "Christopher Yeh",
+    "Natalia Zhang",
+    "Yisong Yue",
+    "Adam Wierman"
+   ],
+   "label": "arXiv:2612.35662v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "We study online decision-making under conformal risk constraints, where decisions must remain safe despite potentially adversarial distribution shift.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study online decision-making under conformal risk constraints, where decisions must remain safe despite potentially adversarial distribution shift. Existing online conformal prediction and online conformal risk control methods provide long-run guarantees on miscoverage or a safety loss, but generally do not account for the quality of the decisions used to achieve them. We introduce an explicit objective for decision quality and characterize performance by regret on this objective, which we call decision regret. Our key perspective is to optimize decision quality while treating risk control as a constraint, connecting online conformal risk control to constrained online optimization and yielding simultaneous sublinear decision regret and long-run safety guarantees for convex decision and safety losses. We further develop algorithms for monotone, potentially discontinuous safety losses, including indicator-type losses common in conformal prediction, and show that the resulting decision-regret and safety guarantees extend to optimized certainty equivalent risk measures such as conditional value-at-risk (CVaR). Experiments across several online decision-making tasks show that explicitly optimizing decision quality can substantially reduce cost while maintaining long-run risk control.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.31686",
    "title": "Hidden sub-type failures in conformal intrusion detection: Sub-type-max conformal triage with per-attack coverage guarantees for IoT networks",
@@ -14,12 +62,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Machine-learning intrusion detection systems (IDSs) for IoT networks are increasingly paired with conformal prediction to produce distribution-free prediction sets and route ambiguous traffic to analysts.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Machine-learning intrusion detection systems (IDSs) for IoT networks are increasingly paired with conformal prediction to produce distribution-free prediction sets and route ambiguous traffic to analysts.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Machine-learning intrusion detection systems (IDSs) for IoT networks are increasingly paired with conformal prediction to produce distribution-free prediction sets and route ambiguous traffic to analysts. The established safeguard for rare attacks is class-conditional (Mondrian) calibration at the attack-family level. We show this safeguard is insufficient: attack families are mixtures of sub-types with widely varying difficulty, so a family-level guarantee is satisfied by easy, abundant sub-types while hard, rare ones fail silently. On CICIoMT2024, CICIoT2023 and Edge-IIoTset, after removing a capture-time artefact and other leakage sources, family-level Mondrian calibration attains its nominal 95% family coverage, yet the worst-covered sub-type is covered in only 0.01--0.66 of cases across three classifier families. We propose Sub-type-Max Conformal Prediction (SubMax-CP), a post-hoc rule that computes a conformal threshold per attack sub-type, assigns each family the most permissive threshold of its sub-types, and pools sub-types too rare for individual calibration, while the IDS still predicts only families at run time. We prove that SubMax-CP guarantees $1 - \\alpha$ coverage for every sub-type with at least $\\lceil (1 - \\alpha)/\\alpha \\rceil$ calibration samples. Across 216 settings (three datasets, three classifiers, two scores, four miscoverage levels, three seeds), SubMax-CP meets the per-sub-type target in 81--90% of settings, versus 3--17% for family-level Mondrian CP and 26--42% for clustered CP. At $\\alpha = 0.05$, it raises worst sub-type coverage to 0.93--0.95 while escalating 1.6--18.3% of flows, whereas a bottom-up sub-type classifier escalates 28--100%. SubMax-CP thus turns conformal triage from an average-case into a per-attack guarantee at a viable analyst workload.",
    "source": "arxiv"
@@ -36,12 +84,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "We study streaming estimation of Shannon entropy from independent samples on a known $k$-symbol alphabet.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study streaming estimation of Shannon entropy from independent samples on a known $k$-symbol alphabet.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study streaming estimation of Shannon entropy from independent samples on a known $k$-symbol alphabet. At fixed small error $\\varepsilon$, previous estimators used $O_\\varepsilon(k)$ samples and $O(\\log(k/\\varepsilon))$ bits (Acharya et al., 2019, and Aliakbarpour et al., 2022). With $S\\ge C_0\\log(k/\\varepsilon)$ bits of working memory, the optimal sample complexity for additive error $\\varepsilon$ and success probability at least $2/3$ is $\\Theta(\\frac{(1+\\log k)^2+k/(S+1)}{\\varepsilon^2}+\\frac{k}{\\varepsilon[1+\\log\\min\\{S+1,k\\}]})$. Here $k\\ge2$, $0<\\varepsilon\\le1/48$, and the constants are absolute. At fixed small $\\varepsilon$, the sharp rate with logarithmic memory is $\\Theta_\\varepsilon(k/\\log\\log k)$, disproving the linear lower bound conjectured by Aliakbarpour et al. (2022). Attaining the unrestricted rate $\\Theta_\\varepsilon(k/\\log k)$ (Valiant and Valiant, 2011, and Wu and Yang, 2016) requires polynomially many bits, answering a question of Acharya et al. (2019). Our estimator extrapolates from counts of distinct symbols in short prefixes to estimate the contribution of rare symbols. For the rare-symbol lower bound, we match moments to make short streams identical in law and bound the information an $S$-bit state can retain over longer streams.",
    "source": "arxiv"

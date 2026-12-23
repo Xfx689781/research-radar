@@ -1,7 +1,56 @@
 {
  "slug": "quantitative-biology",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.35883",
+   "title": "A Distributed Parameter Identification Approach for Habitat-Modulated Population Dynamics via Physics-Informed Neural Networks",
+   "url": "https://arxiv.org/abs/2612.35883",
+   "authors": [
+    "Ashraf Alassani",
+    "Ayoub Farkane",
+    "David Lassounon",
+    "R\\'egis Ouvrard",
+    "Thierry Poinot"
+   ],
+   "label": "arXiv:2612.35883v1",
+   "primary_category": "q-bio.QM",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Identifying distributed-parameter models of population dynamics from sparse, noisy observations is a difficult inverse problem.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Identifying distributed-parameter models of population dynamics from sparse, noisy observations is a difficult inverse problem. The unknown coefficients interact with both the spatial structure of the state and the observation process. We study a habitat-modulated reaction--diffusion--advection model with Robin boundary conditions. Diffusivity, advective velocity, growth rate, and carrying capacity depend on a habitat-suitability index. We analyze the qualitative properties of its weak solutions and derive a persistence--extinction criterion. The inverse problem is solved for the reaction--diffusion case. A physics-informed neural network jointly reconstructs the population field and estimates the habitat-dependent coefficients. An adaptive observation model couples the latent state to single-visit counts, extending the framework to count prediction. We apply it to French Breeding Bird Survey data for the Yellowhammer (Emberiza citrinella), a passerine bird in France. The reconstructed field achieves a coefficient of determination of $R^2 = 0.716$ relative to the denoised reference. A diffusion-misfit profile leaves the diffusivity weakly constrained and favors a reaction-dominated regime. Count prediction is competitive with a Random Forest baseline. This comparison is conditional on habitat and initial-state maps built from the same data source.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.37596",
+   "title": "Structuring contact matrices only by age biases epidemic model outcomes",
+   "url": "https://arxiv.org/abs/2612.37596",
+   "authors": [
+    "Tom Britton",
+    "Leon Danon",
+    "Nick Golding",
+    "Michael J. Plank"
+   ],
+   "label": "arXiv:2612.37596v1",
+   "primary_category": "q-bio.PE",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Social contact surveys have established that mixing patterns differ substantially between age groups, but systematic differences in contact rates also exist between individuals within the same age group.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Social contact surveys have established that mixing patterns differ substantially between age groups, but systematic differences in contact rates also exist between individuals within the same age group. Both forms of heterogeneity influence the potential for infectious disease spread, yet standard age-structured contact matrices capture only the former. We analyse social contact survey data from France and Hong Kong with repeat measurements on the same participants. This enables us to partition the total variance in individual contact rates into three components: differences between age groups (5-10% of total variance), stable differences between individuals within the same age group (30-40%), and day-to-day variation within individuals (50-65%). We use this decomposition to parameterise an augmented contact matrix model in which individuals are assigned an activity level drawn from a lognormal distribution, in addition to their age class. We calculate the basic reproduction number $R_0$ and the final epidemic size under this model and show that these depend on both between-individual heterogeneity (after accounting for age) and an assortativity parameter governing the extent to which individuals preferentially contact others with a similar activity level. While between-individual heterogeneity can be estimated from repeat-measurement surveys, activity assortativity cannot be directly inferred from contact data, as the activity levels of contacts are not recorded. We quantify how uncertainty of the estimated between-individual heterogeneity scales with survey sample size, providing design guidance for future social contact studies. Our work offers: (1) a way to quantify the degree of heterogeneity between individuals in the same age group from contact survey data; and (2) a method for incorporating the effects of this heterogeneity into infectious disease transmission models.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.33516",
    "title": "Teaching Large Language Models Spatial Intercellular Regulatory Relationships",
@@ -17,12 +66,12 @@
    "primary_category": "q-bio.GN",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Cells within multicellular tissues reside in spatially organized microenvironments, where intercellular interactions shape gene expression and cellular functions.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Cells within multicellular tissues reside in spatially organized microenvironments, where intercellular interactions shape gene expression and cellular functions.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Cells within multicellular tissues reside in spatially organized microenvironments, where intercellular interactions shape gene expression and cellular functions. Deciphering cell state-niche relationships is therefore fundamental to understanding the regulatory networks governing tissue development, homeostasis, and disease. However, existing methods typically require dataset-specific training and are architecturally constrained in their ability to generalize to unseen cell types and genes, leaving the transferability of these relationships across gene panels, cell types, and tissues largely unexplored. Here, we introduce CS2 (Cell Sentence Spatial), a spatially post-trained large language model for learning and predicting intercellular regulatory relationships. CS2 represents a cell's niche as a collection of sentences, each encoding a neighboring cell's gene expression profile, spatial location, and cell type, and predicts whether a target gene is up- or downregulated relative to its cell-type-specific expression baseline. We assembled human imaging-based spatial transcriptomics datasets comprising 11.5 million cells across 412 tissue sections and three imaging technologies. Post-training combined 898.7 million direct question--answer pairs with 423.8 million pairwise comparisons and processed $7.6 \\times 10^{10}$ tokens. Through zero-shot evaluation on held-out datasets spanning unseen organs, genes, and cell types across all three imaging technologies, we demonstrate that CS2 predicts niche-associated gene expression changes without fine-tuning. Together, CS2 establishes a generalizable framework for learning spatial intercellular regulatory relationships using LLMs and demonstrates the transferability of cell state-niche relationships across diverse human tissues and spatial transcriptomics datasets.",
    "source": "arxiv"
@@ -39,12 +88,12 @@
    "primary_category": "q-bio.MN",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Certifying positive recurrence or transience for stochastic models of chemical reaction networks has been an active area of research in the last decades, with impact on biochemical applications.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Certifying positive recurrence or transience for stochastic models of chemical reaction networks has been an active area of research in the last decades, with impact on biochemical applications.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Certifying positive recurrence or transience for stochastic models of chemical reaction networks has been an active area of research in the last decades, with impact on biochemical applications. In biochemistry, often the chemical species can be classified as either bounded or unbounded. In this setting, we explicitly construct Foster-Lyapunov functions for positive recurrence and transience under sufficient linear conditions. More specifically, we require that reactions that do not have an asymptotically linear contribution to the drift of unbounded species satisfy another explicit constraint. Lastly, we design an algorithm to check our conditions via linear programming techniques and apply it to large repositories of real-world biochemical models.",
    "source": "arxiv"

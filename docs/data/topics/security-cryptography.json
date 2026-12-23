@@ -1,7 +1,56 @@
 {
  "slug": "security-cryptography",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.35590",
+   "title": "Can You Track Your Post-Quantum Migration? Lessons from a Ground-Truth Testbed for PQC Readiness Tools",
+   "url": "https://arxiv.org/abs/2612.35590",
+   "authors": [
+    "Ferhat Ozgur Catak",
+    "Murat Kuzlu"
+   ],
+   "label": "arXiv:2612.35590v1",
+   "primary_category": "cs.CR",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "In recent years, organizations have widely used assessment tools and cryptographic inventories to track their migration to post-quantum cryptography (PQC).",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In recent years, organizations have widely used assessment tools and cryptographic inventories to track their migration to post-quantum cryptography (PQC). This study aims to investigate and evaluate well-known assessment tools on an open testbed of 16 TLS, SSH, and MQTT server configurations with 108 predefined properties. It also measured the default key exchange of client applications along with merged network, certificate, and source-code scans into a Cryptography Bill of Materials (CBOM). Results indicated that several tools did not report supported post-quantum groups, especially on servers with NIST-curve hybrid groups, pure ML-KEM groups, or an ML-DSA certificate. While 13 of the 16 services support post-quantum key exchange, no post-quantum algorithms were identified among the 66 algorithm entries in the combined inventory of 112 assets. This suggests that organizations relying only on assessment reports or cryptographic inventories may underestimate their progress toward post-quantum migration. This study also discusses the implications for network operators and makes the testbed along with the experimental results publicly available.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.37007",
+   "title": "S3C2 Summit 2026-02: Industry Secure Supply Chain Summit",
+   "url": "https://arxiv.org/abs/2612.37007",
+   "authors": [
+    "Ranindya Paramitha",
+    "Michel Cukier",
+    "William Enck",
+    "Christian K\\\"astner",
+    "Alexandros Kapravelos",
+    "Dominik Wermke",
+    "Laurie Williams"
+   ],
+   "label": "arXiv:2612.37007v1",
+   "primary_category": "cs.CR",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "The software supply chain enables practitioners to engineer scalable software systems, yet it also presents attack vectors.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The software supply chain enables practitioners to engineer scalable software systems, yet it also presents attack vectors. The recent rise of Artificial Intelligence (AI) and Large Language Models (LLMs) has brought benefits for securing the software supply chain, but also poses security risks. At the same time, software supply chain attacks are not only becoming more frequent but also more sophisticated. These opportunities and challenges encouraged efforts to strengthen software supply chain security by both the software industry and the U.S. government. Various practices and initiatives have been implemented to address the rapidly evolving software supply chain landscape. To foster collaborations and facilitate a focused discussion among industry practitioners on software supply chain security, three researchers from the NSF-backed Secure Software Supply Chain Center (S3C2) organized an Industry Secure Software Supply Chain Summit on February 12th, 2026. This Summit focused on six major topics in software supply chain security: malicious commits, LLMs and the software supply chain, end-of-life/deprecated/unmaintained/abandoned components, vulnerable dependencies, build infrastructure, and culture. This report summarizes the main ongoing themes that build on previous summits and highlights the new ideas/themes that have emerged in this particular Summit.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.34091",
    "title": "Understanding Differential Privacy Guarantees in Split Vertical Federated Learning",
@@ -15,12 +64,12 @@
    "primary_category": "cs.CR",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Vertical federated learning (VFL) enables parties holding different features about the same users to train a joint model by exchanging intermediate results rather than their raw data.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Vertical federated learning (VFL) enables parties holding different features about the same users to train a joint model by exchanging intermediate results rather than their raw data.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Vertical federated learning (VFL) enables parties holding different features about the same users to train a joint model by exchanging intermediate results rather than their raw data. In this setting, differential privacy (DP) can limit the information disclosed through these exchanges. However, in VFL, data held by different parties may be statistically dependent. These dependencies can persist after encoding, allowing an attacker to infer private data from representations released by other parties, particularly when protection levels are heterogeneous. We demonstrate this risk through a reconstruction attack, which motivates a closer examination of privacy guarantees in VFL. To clarify their scope, we develop a framework for formalizing privacy guarantees across common VFL settings. We introduce a unified framework of adjacency relations in VFL, covering different protection granularities and types of changes, including settings with partially observed users. Building on this framework, we study noise calibration for VFL protocols that release intermediate embeddings. Our analysis of linear releases then reveals that the cost of differential privacy strongly depends on how representations are combined: at a fixed privacy budget, the required noise can exhibit sublinear to linear growth with the number of protected fragments. Experiments on tabular and image datasets confirm these predicted calibration gaps, providing a common basis for analyzing the scope and cost of DP guarantees across embedding-based VFL protocols. We also examine existing split-VFL mechanisms and compare their utility under matched user-level embedding privacy budgets.",
    "source": "arxiv"
@@ -37,12 +86,12 @@
    "primary_category": "cs.CR",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "With the increasing volume of information in modern society, the importance of research on privacy protection is often highlighted.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "With the increasing volume of information in modern society, the importance of research on privacy protection is often highlighted.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "With the increasing volume of information in modern society, the importance of research on privacy protection is often highlighted. In particular, the concept of differential privacy has attracted attention in both theoretical and practical aspects. However, further refinement of the fundamental differentially private mechanisms remains an important challenge. First, this study aims to deepen the basic probability distributions associated with outputs and proposes $(\\epsilon,\\beta)$-smooth indistinguishable distributions, a novel family of probability distributions for the unified and more flexible constructions of $\\epsilon$-differentially private mechanisms. The distributions are generated based on a given $\\beta$ value for both global sensitivity- and smooth sensitivity- based cases without fixing a base function, enhancing the flexibility of mechanism construction. Next, we focus on the staircase mechanism, which theoretically achieves the smallest expected amount of noise among mechanisms based on the global sensitivity with unbounded output range. However, the incorporation of smooth sensitivity into the staircase mechanism was not straightforward. In this situation, we use the proposed framework of smooth indistinguishable distributions. Specifically, we first realize that the staircase mechanism can be implemented within the smooth indistinguishable framework and propose the advanced staircase mechanism. Based on the observations, we also refine the basic smooth indistinguishable distributions. Overall, this study will be a key piece for deepening the fundamental concept of differential privacy and exploring optimal mechanisms. The Python implementation of the experiments are available at https://github.com/ay0408/SID.",
    "source": "arxiv"

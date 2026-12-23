@@ -1,7 +1,51 @@
 {
  "slug": "financial-markets",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.36754",
+   "title": "Entropy and Randomness of Financial Time Series: Models, Tests, Applications",
+   "url": "https://arxiv.org/abs/2612.36754",
+   "authors": [
+    "Silvia Onofri",
+    "Andrey Shternshis",
+    "Stefano Marmi"
+   ],
+   "label": "arXiv:2612.36754v1",
+   "primary_category": "q-fin.ST",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Entropy offers a quantitative way to study the uncertainty and temporal organization of financial time series.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Entropy offers a quantitative way to study the uncertainty and temporal organization of financial time series. From the historical connection between information and capital growth, we introduce the principal entropy and complexity measures used in finance and examine what they reveal about price predictability, market efficiency and liquidity. Standard stochastic models illustrate how dependence, volatility and sampling affect the entropy of return signs. We then survey empirical evidence from daily to transaction-level data, with particular emphasis on microstructure and the emergence of randomness under temporal aggregation. Entropy-based statistical tests and methods developed for random-number generators provide complementary ways to detect regularities. Finally, we discuss the use of financial markets as sources of public randomness, where statistical uncertainty, the rate at which entropy is produced and resistance to adversarial manipulation become essential. The resulting perspective connects information theory, financial econometrics and cryptography through the study of randomness across time scales.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.37698",
+   "title": "The Liquidity Engine: Engineering Financial Markets as Complex Adaptive Systems",
+   "url": "https://arxiv.org/abs/2612.37698",
+   "authors": [
+    "James B. Glattfelder"
+   ],
+   "label": "arXiv:2612.37698v1",
+   "primary_category": "q-fin.TR",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Liquidity is the first concern of any financial market and the last thing it can take for granted: it is supplied by a few specialized firms whose commitment evaporates when it is needed most, and nearly every crash is at heart a liquidity event.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Liquidity is the first concern of any financial market and the last thing it can take for granted: it is supplied by a few specialized firms whose commitment evaporates when it is needed most, and nearly every crash is at heart a liquidity event. This document asks whether liquidity can instead be engineered as an intrinsic property of a market, guided by insights from complexity theory. We present a closed simulated market of 2n agents (n = 7,500 per side for the analysis, and the engine runs up to n = 100,000) with no memory, no strategy, no information, and no market maker. Each agent follows four simple mechanical rules, with no parameters tuned. The emergent limit order book is almost always two-sided, quotes a median spread of 0.03-0.04%, and reproduces the stylized facts of real markets and partial scaling laws. In other words, much of the structure and function of real-world currency pairs arises from order-book mechanics alone, with zero-intelligence agents. This null model's code is public, and its engine is deployed as a simulated trading terminal that runs in any browser. Furthermore, giving each agent its own event-driven clock at its own scale moves the scaling laws towards the exponents of real markets and yields a book that is two-sided in every snapshot, with a median spread of 0.0035%, a tenth of the null model's. The Liquidity Engine is a proof-of-concept of an agent-based market-maker able to supply liquidity to markets that have none.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.31824",
    "title": "Parameter Selection for Topological Data Analysis of Financial Market Instabilities",
@@ -15,12 +59,12 @@
    "primary_category": "q-fin.ST",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "We further develop an existing Topological Data Analysis (TDA) method to detect early warning signals of financial market instabilities in time-series.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We further develop an existing Topological Data Analysis (TDA) method to detect early warning signals of financial market instabilities in time-series.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We further develop an existing Topological Data Analysis (TDA) method to detect early warning signals of financial market instabilities in time-series. Specifically, we introduce a new procedure for selecting suitable values for two parameters of the TDA method, namely the time delay used to embed the time series in a high-dimensional space and the size of the sliding window applied to the time series. This procedure is based on time-frequency analysis of the time series via the wavelet transform. We first use the Log-Periodic Power Law Singularity (LPPLS) model to calibrate the procedure. We then apply it to two financial crashes, namely the S&P 500 index during the 2008 market crash and Bitcoin during the 2018 cryptocurrency market crash. For both data sets, the TDA method successfully detects early warning signals of financial instabilities.",
    "source": "arxiv"
@@ -36,12 +80,12 @@
    "primary_category": "q-fin.PM",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "People who trade their own stocks supply both the capital and the labor.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "People who trade their own stocks supply both the capital and the labor.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "People who trade their own stocks supply both the capital and the labor. How much do they earn for the work? We compare what an investor ends up with after expenses with what she would have had by leaving her investments alone. Dividing the difference by the additional hours spent on trading gives her implicit hourly wage. Published studies using brokerage records can compare investment outcomes, but the records do not show how many hours investors worked. We use simulations to examine what those hours might pay under different assumptions about forecasting ability, trading costs, and trading frequency. In a five-year simulation of 10,000 investors with modest forecasting ability and a round-trip trading cost of 0.05%, about two-thirds of daily traders whose accounts grew would have ended up with more by leaving their investments alone. The median shortfall relative to holding was 75 cents per hour of work. With trading costs set to zero from the outset, the median gain over holding was six cents per hour. Waiting for stronger forecasts brought the average result close to what investors would have earned by holding, while leaving the hours spent looking for opportunities unchanged. We consider how AI might change that work and why an investor might willingly pay for the chance of an extraordinary gain.",
    "source": "arxiv"

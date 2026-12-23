@@ -1,7 +1,70 @@
 {
  "slug": "condensed-matter",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "papers": [
+  {
+   "uid": "arxiv:2612.37406",
+   "title": "Only Time Can Tell: Zero-Frequency vs. Equal-Time Magnetic Correlations in the Triangular Lattice Fermi-Hubbard model and Cold Atoms Simulators",
+   "url": "https://arxiv.org/abs/2612.37406",
+   "authors": [
+    "M. O. Malcolms",
+    "Dominik Kiese",
+    "Henri Menke",
+    "Nils Wentzell",
+    "Julian Stobbe",
+    "Maria Daghofer",
+    "Olivier Parcollet",
+    "Georg Rohringer",
+    "Michel Ferrero",
+    "Antoine Georges",
+    "Thomas Sch\\\"afer"
+   ],
+   "label": "arXiv:2612.37406v1",
+   "primary_category": "cond-mat.str-el",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Ultracold atoms in optical lattices offer a controlled platform to simulate quantum many-body systems.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Ultracold atoms in optical lattices offer a controlled platform to simulate quantum many-body systems. Recent experiments have investigated the interplay of geometric frustration and itinerant magnetism in triangular Fermi-Hubbard models, uncovering ferromagnetic correlations driven by particle doping, even under conditions deviating from the Nagaoka limit. In this work, we study the doped triangular lattice Hubbard model using a suite of advanced numerical methods, including (cluster) dynamical mean-field theory, the dynamical vertex approximation, and numerically exact diagrammatic Monte Carlo simulations. We compute the evolution of real-space spin correlations upon particle doping, demonstrating the onset of nearest-neighbor ferromagnetic correlations and showing quantitative agreement with the experiment. Further, we point out that the physics revealed by the actual zero-frequency response can differ substantially from an analysis based on equal-time correlations. This motivates further experiments on ultracold atoms with two-photon spin-sensitive Bragg spectroscopy to determine the nature of magnetic ordering tendencies.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.36667",
+   "title": "Valley-balanced reentrant integer quantum Hall effect in bilayer graphene",
+   "url": "https://arxiv.org/abs/2612.36667",
+   "authors": [
+    "Gibril Aissani",
+    "Eric Anderson",
+    "Aifei Zhang",
+    "Kenji Watanabe",
+    "Takashi Taniguchi",
+    "Jean-Marc Berroir",
+    "Emmanuel Baudin",
+    "Gwendal F\\`eve",
+    "Gerbold C. M\\'enard",
+    "Chunxiao Liu",
+    "Rebeca Ribeiro-Palau",
+    "Fran\\c{c}ois D. Parmentier"
+   ],
+   "label": "arXiv:2612.36667v1",
+   "primary_category": "cond-mat.mes-hall",
+   "date": "2026-12-23",
+   "summary": {
+    "one_liner": "Electron solids in partially filled Landau levels compete with fractional quantum Hall liquids, and internal degrees of freedom such as layer or valley can change how they form.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Electron solids in partially filled Landau levels compete with fractional quantum Hall liquids, and internal degrees of freedom such as layer or valley can change how they form. In Bernal bilayer graphene, the valley index of electrons in the zero energy Landau level largely determines the layer they occupy, so that a displacement field continuously tunes the valley balance. Here we report a reentrant integer quantum Hall state in ultra-clean bilayer graphene, where the nu=-2 plateau reappears inside a partially filled sub-Landau level, consistent with an electron solid. This state forms only near the crossing of two specific sub-Landau levels of opposite valleys. It survives within a displacement field window several times smaller than the field driving the nearby orbital transitions, yet an order of magnitude wider than the valley transition of the surrounding liquid. Its boundary in filling factor, displacement field and temperature follows an elliptic form. This form is captured by a phenomenological Ginzburg-Landau model in which charge order competes with valley polarization, and which predicts a reduced valley polarizability of the solid. As the magnetic field increases, the state shifts toward half filling of the sub-Landau level while its onset temperature barely changes. Our results establish valley balance as an in situ control parameter for the competition between electron solids and fractional quantum Hall liquids.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.33840",
    "title": "A TWA solver of open quantum many-body dynamics beyond Lindblad paradigm",
@@ -18,12 +81,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "The Lindblad master equation has been a cornerstone of open quantum dynamics for decades.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The Lindblad master equation has been a cornerstone of open quantum dynamics for decades.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The Lindblad master equation has been a cornerstone of open quantum dynamics for decades. Yet, recent advances have revealed a growing number of platforms where its underlying assumptions break down. In this work, we extend the truncated Wigner approximation to systems coupled to non-Markovian environments, based on a generalized Langevin equation with memory integrals and correlated noise. The computational cost grows only polynomially with the number of system degrees of freedom, while the independent evolution of trajectories enables efficient parallelization on GPUs, providing a scalable approach to non-Markovian open quantum many-body dynamics. We apply the method to a number of case studies, ranging from open systems close to criticality and/or driven by time-dependent fields, to the combined effect of Markovian and non-Markovian dissipation in strongly coupled light-matter systems. We benchmark its predictions against exact solutions when available, finding agreement over a wide range of parameters where the conventional Lindblad description breaks down. Our method thus offers a versatile, scalable route to open quantum many-body dynamics beyond the Lindblad framework, with potential applications to trapped ions, multimode cavity QED, waveguide QED, and reservoir engineering beyond the Markovian limit.",
    "source": "arxiv"
@@ -52,12 +115,12 @@
    "primary_category": "cond-mat.str-el",
    "date": "2026-12-22",
    "summary": {
-    "one_liner": "Recently, magnets with kagome lattice have garnered significant attention due to intriguing magnetic and electronic properties, and potential device applications.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Recently, magnets with kagome lattice have garnered significant attention due to intriguing magnetic and electronic properties, and potential device applications.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Recently, magnets with kagome lattice have garnered significant attention due to intriguing magnetic and electronic properties, and potential device applications. Here, we report crystal growth and transport properties of Fe$_2$Ge crystals, in which Fe atoms form a quasi-kagome lattice within the $ab$-plane. Remarkably, Fe$_2$Ge simultaneously exhibits giant anomalous Hall effect (AHE) and topological Hall effect (THE) over a wide temperature range up to above room temperature. The anomalous Hall conductivity reaches 501.56 $\\Omega^{-1}\\cdot cm^{-1}$ at 320 K, which exceeds that of most kagome magnetic materials above room-temperature. Additionally, the topological Hall resistivity in Fe$_2 $Ge gradually increases with rising temperature, reaching 0.34 $\\mu\\Omega$ cm ($-$0.7 T) at 320 K. Scaling analyses combined with first-principles calculations reveal that the giant AHE is predominantly contributed by the intrinsic Berry curvature associated with nodal-line features in momentum space within canted ferromagnetic state. Anisotropic magneto-transport, magnetic measurements and structural analysis suggest that the THE arises from the field-induced noncoplanar spin texture with nonzero scalar spin chirality in real space. These findings highlight a promising platform for elucidating the synergistic effects of Berry phases in both momentum and real spaces, and further provide clue to develop novel material candidates for topological spintronic devices working at room temperatures.",
    "source": "arxiv"
