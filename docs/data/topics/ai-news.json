@@ -3,6 +3,27 @@
  "updated": "2026-12-24",
  "papers": [
   {
+   "uid": "news:c556a47a1de8ae24",
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "authors": [
+    "Amanda Silberling"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+   "source": "rss"
+  },
+  {
    "uid": "news:11af01232ac10b2f",
    "title": "A Sonnet for Another Machine",
    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
@@ -41,48 +62,6 @@
    "source": "rss"
   },
   {
-   "uid": "news:8100670d07e30f71",
-   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-   "authors": [
-    "Sarah Perez"
-   ],
-   "label": "AI News & Artificial Intelligence | TechCrunch",
-   "primary_category": "techcrunch.com",
-   "date": "2026-12-24",
-   "summary": {
-    "one_liner": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:24f7cebdd11cf8e6",
-   "title": "Earendil releases Pi Roam, an open source agentic operating system",
-   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-   "authors": [
-    "Tim Fernholz"
-   ],
-   "label": "AI News & Artificial Intelligence | TechCrunch",
-   "primary_category": "techcrunch.com",
-   "date": "2026-12-24",
-   "summary": {
-    "one_liner": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-   "source": "rss"
-  },
-  {
    "uid": "news:28d968d7b7b008c0",
    "title": "Opening an OpenAI Office in Canada",
    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
@@ -99,6 +78,27 @@
     "ai": false
    },
    "abstract": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:560831b9404afc89",
+   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "authors": [
+    "Sarah Perez"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
    "source": "rss"
   },
   {

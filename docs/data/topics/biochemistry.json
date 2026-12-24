@@ -3,30 +3,6 @@
  "updated": "2026-12-24",
  "papers": [
   {
-   "uid": "biorxiv:10.64898/2026.12.19.775511",
-   "title": "The Energetic Cost of Anomer-Inverting Glucan Cyclization in GH186 Transglycosylases",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775511v1",
-   "authors": [
-    "Alonso-Gil, S.",
-    "Sanchez-Murcia, P. A.",
-    "Nakajima, M.",
-    "Motouchi, S."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.19.775511 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-12-24",
-   "summary": {
-    "one_liner": "Glycoside hydrolase family 186 (GH186) contains anomer-inverting transglycosylases that close linear beta-(1,2)-glucans through an alpha-(1,6) linkage.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Glycoside hydrolase family 186 (GH186) contains anomer-inverting transglycosylases that close linear beta-(1,2)-glucans through an alpha-(1,6) linkage. How these enzymes promote intramolecular substitution without a covalent glycosyl-enzyme intermediate, and why turnover decreases as the preferred ring expands, remain open questions. Here, we investigate the DP21-producing enzyme from Pseudoalteromonas espejiana (PeOpgD) using ab initio quantum mechanics/molecular mechanics (QM/MM) enhanced sampling with QM_eMMa. The reactive complex features a distorted glucosyl donor whose geometry already resembles the oxocarbenium-ion-like transition region, positioning the nucleophile for attack. A chemical activation free energy of 13.0 +/- 0.5 kcal/mol characterizes a dissociative, asynchronous substitution with early acid-assisted cleavage and late nucleophilic bond formation coupled to a water- and substrate-mediated relay terminating at D304. Conformational preparation of the Michaelis complex costs approximately 6.1 kcal/mol, yielding an effective activation free energy of approximately 19.1 kcal/mol, consistent with the turnover inferred from homolog activities. The overall reaction is exergonic (Delta G0 = -7.9 kcal/mol), consistent with experimental product formation. Exploratory Monte Carlo estimates suggest that the decreasing accessibility of near-attack conformations with glucan length contributes to the family-wide activity trend. Together, these findings link the local stereoelectronic mechanism of anomer inversion to the conformational cost of assembling a cyclization-competent complex.",
-   "source": "biorxiv"
-  },
-  {
    "uid": "biorxiv:10.64898/2026.12.18.775215",
    "title": "Limited proteolysis mass spectrometry guides the biochemical interpretation of AI-generated protein conformational ensembles",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775215v1",
@@ -49,6 +25,30 @@
     "ai": false
    },
    "abstract": "Proteins are dynamic molecules whose functions depend on their ability to adopt alternative conformations. While artificial intelligence (AI) is transforming our ability to explore protein conformational landscapes, assigning biochemical meaning to individual conformations remains a fundamental challenge. Here, we show that limited proteolysis coupled with mass spectrometry (LiP-MS) provides experimental signatures that can guide the interpretation of these landscapes. By mapping ATP- and staurosporine-responsive peptides onto experimentally determined structures of 41 proteins, we identified recurring ligand-associated structural trends involving reduced solvent accessibility, increased residue depth and increased local packing. These trends were most apparent in regions covered by fully tryptic LiP-responsive peptides and enabled discrimination of experimental conformational states with 72% accuracy across 25 structural comparisons. Exploiting these structural signatures to rank AI-generated conformations of six proteins, we achieved balanced accuracies of 79% and 85% when prioritizing 20% and 14% of the analyzed models, respectively. Our findings establish a proof of principle for using proteome-scale experimental probing to assign biochemical relevance to AI-generated protein conformations, providing a route toward condition-specific interpretation of protein conformational landscapes.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.19.775511",
+   "title": "The Energetic Cost of Anomer-Inverting Glucan Cyclization in GH186 Transglycosylases",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775511v1",
+   "authors": [
+    "Alonso-Gil, S.",
+    "Sanchez-Murcia, P. A.",
+    "Nakajima, M.",
+    "Motouchi, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.19.775511 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Glycoside hydrolase family 186 (GH186) contains anomer-inverting transglycosylases that close linear beta-(1,2)-glucans through an alpha-(1,6) linkage.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Glycoside hydrolase family 186 (GH186) contains anomer-inverting transglycosylases that close linear beta-(1,2)-glucans through an alpha-(1,6) linkage. How these enzymes promote intramolecular substitution without a covalent glycosyl-enzyme intermediate, and why turnover decreases as the preferred ring expands, remain open questions. Here, we investigate the DP21-producing enzyme from Pseudoalteromonas espejiana (PeOpgD) using ab initio quantum mechanics/molecular mechanics (QM/MM) enhanced sampling with QM_eMMa. The reactive complex features a distorted glucosyl donor whose geometry already resembles the oxocarbenium-ion-like transition region, positioning the nucleophile for attack. A chemical activation free energy of 13.0 +/- 0.5 kcal/mol characterizes a dissociative, asynchronous substitution with early acid-assisted cleavage and late nucleophilic bond formation coupled to a water- and substrate-mediated relay terminating at D304. Conformational preparation of the Michaelis complex costs approximately 6.1 kcal/mol, yielding an effective activation free energy of approximately 19.1 kcal/mol, consistent with the turnover inferred from homolog activities. The overall reaction is exergonic (Delta G0 = -7.9 kcal/mol), consistent with experimental product formation. Exploratory Monte Carlo estimates suggest that the decreasing accessibility of near-attack conformations with glucan length contributes to the family-wide activity trend. Together, these findings link the local stereoelectronic mechanism of anomer inversion to the conformational cost of assembling a cyclization-competent complex.",
    "source": "biorxiv"
   },
   {

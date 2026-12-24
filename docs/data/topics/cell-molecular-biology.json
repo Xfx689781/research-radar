@@ -3,6 +3,35 @@
  "updated": "2026-12-24",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.16.774389",
+   "title": "Stimulus-dependent hypertrophic induction of induced pluripotent stem cell derived cardiomyocytes to mimic human health and disease",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774389v1",
+   "authors": [
+    "Garcia Canales, A. P.",
+    "Bretherton, R. C.",
+    "Chimienti, M. M.",
+    "Krause, J.",
+    "Bonnichsen, B.",
+    "Nielsen, A. V.",
+    "Bachmann, J. C.",
+    "Benquet, S.",
+    "Herum, K. M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.16.774389 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Hypertrophy of cardiomyocytes (CM) is a fundamental response to increased cardiac load, both under physiological and pathological conditions.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Hypertrophy of cardiomyocytes (CM) is a fundamental response to increased cardiac load, both under physiological and pathological conditions. Prolonged pathological hypertrophy leads to decompensation, and ultimately, progression to heart failure (HF). Modeling this process in vitro using human induced pluripotent stem cell derived cardiomyocytes (iPSC-CMs) can offer improved translatability and relevance to human patients over preclinical animal models, yet a systematic comparison of different hypertrophic stimuli in these models has not yet been performed. To evoke different modes of cardiac hypertrophy, iPSC-CMs and cardiac spheroids were exposed to various neurohumoral and growth-factor stimuli, including endothelin-1 (ET-1), phenylephrine (PE), insulin-like growth factor 1 (IGF-1), norepinephrine (NOR) and transforming growth factor beta-1 (TGF-{beta}1) for 24 or 48 hours. Cellular hypertrophy, ROS generation, and actin organization were measured by high-content imaging and linked to the cellular transcriptome using RNA sequencing (RNAseq). The stimuli induced comparable cell enlargement, but divergent oxidative stress, actin alignment, chronotropic, secretory, and transcriptional responses. Using RNA sequencing to identify conserved and divergent molecular fingerprints of hypertrophy, we identified the differentially expressed gene Follistatin-like 3 (FSTL3), a known mediator of cardiac hypertrophy and myocardial fibrosis. Further mechanistic investigation using siRNA-mediated knockdown demonstrated that FSTL3 suppression significantly attenuated the hypertrophic phenotype. These findings highlight the utility of iPSC-CMs and cardiac spheroids as robust in vitro models for studying cardiac hypertrophy and identify FSTL3 as a potential biomarker and important mediator of maladaptive cardiac remodeling.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.22.776044",
    "title": "Active DNA demethylation upon pluripotency exit is affected by chromatin context and maintains 5fC/5caC symmetry at CpG-dyads",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776044v1",
@@ -24,29 +53,6 @@
     "ai": false
    },
    "abstract": "TET-dependent oxidation of 5-methylcytosine (5mC) is an established way to reshape a cell's DNA methylome, but the extreme scarcity of 5-formyl- (5fC) and 5-carboxylcytosine (5caC) has limited their investigation. To better understand TET-TDG-dependent active DNA demethylation, we used pyridine borane treatment to map 5fC and 5caC at base resolution, in a non-discriminatory manner, in TDG-proficient and -deficient mouse embryonic stem cells (mESC) in naive pluripotency and across two cell-state transitions towards differentiation. TDG-dependent excision of 5fC/5caC occurs genome-wide in all genomic contexts, with strongest activity at enhancers, whereas CTCF-binding sites and bivalent promoters carry abundant, stable 5fC/5caC with little turnover. Both genotypes undergo similar 5fC/5caC changes across transitions, indicating that TET activity drives these directional changes; part of the 5fC/5caC loss is independent of both TDG and cell division. TDG activity limits asymmetric CpG-dyad modification, particularly at enhancers. Changes in gene expression correlate with altered 5fC/5caC dynamics at gene bodies and nearby enhancers, where they accompany changes in enhancer RNA levels. Our work provides deep insight into the global 5fC/5caC landscape and its association with gene expression in differentiating mESC, and advances our understanding of the role of TDG-dependent active DNA demethylation in controlling these modifications.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.12.21.775546",
-   "title": "Mechanistic insights into inducer peptide recognition by the transmembrane histidine kinase of the Sakacin P system",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775546v1",
-   "authors": [
-    "Scadden, W.",
-    "Zaker, M.",
-    "Sankaran, S."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.21.775546 v1",
-   "primary_category": "molecular biology",
-   "date": "2026-12-24",
-   "summary": {
-    "one_liner": "Bacterial two-component systems enable bacteria to detect and respond to environmental signals, often through sensor histidine kinases and their cognate response regulators.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Bacterial two-component systems enable bacteria to detect and respond to environmental signals, often through sensor histidine kinases and their cognate response regulators. One such system, the Sakacin P quorum-sensing pathway (Spp) from Latilactobacillus sakei, has been widely adapted for inducible gene expression in Lactiplantibacillus plantarum and is increasingly being explored for applications in biosensing, disease detection, and engineered intercellular communication. Central to this pathway is the recognition of the peptide pheromone, SppIP, by the tranmembrane histidine kinase, SppK, which activates downstream gene expression through the response regulator, SppR. Despite its growing relevance in synthetic biology, the molecular basis of SppIP recognition by SppK remains poorly understood, limiting opportunities for rationally engineering their interaction. To address this gap, we combine computational protein modelling with experimental mutagenesis to investigate the SppK-SppIP interaction. AlphaFold 3 and HADDOCK were used to generate different structural models of the complex, followed by in silico mutagenesis to identify residues potentially involved in peptide recognition. Selected mutations in SppK and SppIP were subsequently characterized experimentally in L. plantarum to assess their effects on signal transduction. The results identified residues critical for SppK activation and revealed that none of the individual computational models adequately explained the experimental observations. Instead, our findings support a proposed structural model combining features of both approaches, in which the N-terminal tail of SppIP inserts into a pocket within SppK, while its helical region contacts extracellular regions of the transmembrane domain. These findings provide new mechanistic insights into peptide recognition by SppK and a foundation for rational engineering of this biotechnologically relevant signaling system.",
    "source": "biorxiv"
   },
   {

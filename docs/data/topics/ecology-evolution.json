@@ -29,27 +29,29 @@
    "source": "biorxiv"
   },
   {
-   "uid": "biorxiv:10.64898/2026.12.22.775897",
-   "title": "Can we detect a trade-off between social network quantity and quality across species?",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775897v1",
+   "uid": "biorxiv:10.64898/2026.12.22.775818",
+   "title": "Proxies for visual performance predict repeatable individual differences in exploratory but not social behaviours",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775818v1",
    "authors": [
-    "Gould, C. J.",
-    "Silk, M. J.",
-    "Siracusa, E. R.",
-    "Wijayatilake, N."
+    "Hamilton, N. M.",
+    "Dunkley, K.",
+    "How, M. J.",
+    "Drerup, C.",
+    "Matchette, S. R.",
+    "Herbert-Read, J. E."
    ],
-   "label": "bioRxiv doi:10.64898/2026.12.22.775897 v1",
-   "primary_category": "ecology",
+   "label": "bioRxiv doi:10.64898/2026.12.22.775818 v1",
+   "primary_category": "animal behavior and cognition",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "When time and energy are constrained, maintaining more social relationships is often assumed to require reduced investment in each, creating a trade-off between relationship quantity and quality.",
+    "one_liner": "The ability of animals to extract information from their environment is likely to differ between individuals within populations.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "When time and energy are constrained, maintaining more social relationships is often assumed to require reduced investment in each, creating a trade-off between relationship quantity and quality. The Adaptive Relationships Framework (ARF) distinguishes between high-cost behaviours, such as grooming, which should favour quality, and low-cost behaviours, such as spatial proximity, which should favour quantity. However, little is known about the extent to which quantity and quality trade off, and whether the strength of this depends on behaviour type. Using 661 social networks across 63 species from the Animal Social Network Repository (ASNR), we conducted a cross-species test of whether the number of social connections (i.e.,degree; quantity) is associated with three measures of quality. We predicted that, under a strict trade-off, individuals with more partners would invest less in each, such that strength (summed edge weights) would remain constant as degree increased, reflecting a fixed social budget. We predicted the coefficient of variation in edge weights (CV) and the proportion of investment directed toward an individual's top three partners (TPP3) would decrease as degree increased. In all cases, we predicted that the trade-off would be strongest in high-cost behaviours. Among individuals, we found no simple quality-quantity trade-off, indicating a more complex pattern between partner number and investment. Strength increased with degree, although less than proportionally, suggesting a weak trade-off. Consistent with this, TPP3 decreased with increasing degree, although CV showed the opposite pattern, contrary to our expectations. The effect of degree on CV and TPP3 was stronger for high- than low-cost behaviours, offering clear evidence that, across taxa, the strength of the trade-off between quantity and quality can be shaped by the relative behavioural cost. However, we highlight that cross-sectional data cannot distinguish active reallocation of investment from among-individual differences in behaviour and constraints.",
+   "abstract": "The ability of animals to extract information from their environment is likely to differ between individuals within populations. In turn, differences in perceptual performance may shape repeatable differences in individuals behaviour, such as their tendencies to explore novel environments or interact with others. Measuring if individual differences in visual performance are related to differences in behaviour, therefore, allows us to explore the mechanisms shaping intraspecific behavioural variation. Here we investigate relationships between intraspecific variation in visual performance and the behaviour of three-spined sticklebacks (Gasterosteus aculeatus). Using optomotor tests, we first detected consistent differences in individuals responses to visual stimuli (optic flow and contrast), suggesting that individuals differ in their visual performance. Individuals that scored higher in proxies for visual performance were more exploratory in a novel environment, increasing their speed and spending less time stationary, compared to individuals which scored lower in their visual performance. However, there was no relationship between individuals visual performance and their sociability, measured by their tendency to shoal with others. These results identify a link between the visual performance of individuals and repeatable differences in their exploratory behaviour. We discuss these findings in relation to the interdependencies between visual performance and behavioural actions.",
    "source": "biorxiv"
   },
   {

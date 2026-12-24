@@ -469,6 +469,17 @@ Publicly available clinical trial databases are valuable resources for developin
 
 ## AI industry news
 
+### [In defense of OpenAI’s anti-capitalist poet AI agents](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)
+*Amanda Silberling* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.09
+
+- **In one sentence**: These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital. (first sentence of the abstract; AI summaries are off)
+
+<details><summary>Original abstract</summary>
+
+These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.
+
+</details>
+
 ### [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)
 ** · `openai.com` · OpenAI News · relevance 0.07
 
@@ -491,28 +502,6 @@ Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger fina
 
 </details>
 
-### [Cognition brings its AI coding agent Devin to iPhone and iPad](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/)
-*Sarah Perez* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.06
-
-- **In one sentence**: Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers. (first sentence of the abstract; AI summaries are off)
-
-<details><summary>Original abstract</summary>
-
-Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.
-
-</details>
-
-### [Earendil releases Pi Roam, an open source agentic operating system](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/)
-*Tim Fernholz* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.06
-
-- **In one sentence**: Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system. (first sentence of the abstract; AI summaries are off)
-
-<details><summary>Original abstract</summary>
-
-Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.
-
-</details>
-
 ### [Opening an OpenAI Office in Canada](https://openai.com/index/opening-an-openai-office-in-canada)
 ** · `openai.com` · OpenAI News · relevance 0.06
 
@@ -521,6 +510,17 @@ Earendil, the makers of the coding harness Pi, has raised $25 million in seed fu
 <details><summary>Original abstract</summary>
 
 OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.
+
+</details>
+
+### [Friend’s AI pendant now does errands — for a whopping $999 a month](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)
+*Sarah Perez* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.06
+
+- **In one sentence**: The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model. (first sentence of the abstract; AI summaries are off)
+
+<details><summary>Original abstract</summary>
+
+The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.
 
 </details>
 
@@ -1356,25 +1356,25 @@ Antimonene, a 2D allotrope of antimony has gained popularity as a 2D material fo
 
 ## Biochemistry
 
-### [The Energetic Cost of Anomer-Inverting Glucan Cyclization in GH186 Transglycosylases](https://www.biorxiv.org/content/10.64898/2026.12.19.775511v1)
-*Alonso-Gil, S.; Sanchez-Murcia, P. A.; Nakajima, M. et al.* · `biochemistry` · bioRxiv doi:10.64898/2026.12.19.775511 v1 · relevance 0.06
-
-- **In one sentence**: Glycoside hydrolase family 186 (GH186) contains anomer-inverting transglycosylases that close linear beta-(1,2)-glucans through an alpha-(1,6) linkage. (first sentence of the abstract; AI summaries are off)
-
-<details><summary>Original abstract</summary>
-
-Glycoside hydrolase family 186 (GH186) contains anomer-inverting transglycosylases that close linear beta-(1,2)-glucans through an alpha-(1,6) linkage. How these enzymes promote intramolecular substitution without a covalent glycosyl-enzyme intermediate, and why turnover decreases as the preferred ring expands, remain open questions. Here, we investigate the DP21-producing enzyme from Pseudoalteromonas espejiana (PeOpgD) using ab initio quantum mechanics/molecular mechanics (QM/MM) enhanced sampling with QM_eMMa. The reactive complex features a distorted glucosyl donor whose geometry already resembles the oxocarbenium-ion-like transition region, positioning the nucleophile for attack. A chemical activation free energy of 13.0 +/- 0.5 kcal/mol characterizes a dissociative, asynchronous substitution with early acid-assisted cleavage and late nucleophilic bond formation coupled to a water- and substrate-mediated relay terminating at D304. Conformational preparation of the Michaelis complex costs approximately 6.1 kcal/mol, yielding an effective activation free energy of approximately 19.1 kcal/mol, consistent with the turnover inferred from homolog activities. The overall reaction is exergonic (Delta G0 = -7.9 kcal/mol), consistent with experimental product formation. Exploratory Monte Carlo estimates suggest that the decreasing accessibility of near-attack conformations with glucan length contributes to the family-wide activity trend. Together, these findings link the local stereoelectronic mechanism of anomer inversion to the conformational cost of assembling a cyclization-competent complex.
-
-</details>
-
 ### [Limited proteolysis mass spectrometry guides the biochemical interpretation of AI-generated protein conformational ensembles](https://www.biorxiv.org/content/10.64898/2026.12.18.775215v1)
-*Bassot, C.; Januska, D.; Fuerst, E. et al.* · `biochemistry` · bioRxiv doi:10.64898/2026.12.18.775215 v1 · relevance 0.06
+*Bassot, C.; Januska, D.; Fuerst, E. et al.* · `biochemistry` · bioRxiv doi:10.64898/2026.12.18.775215 v1 · relevance 0.05
 
 - **In one sentence**: Proteins are dynamic molecules whose functions depend on their ability to adopt alternative conformations. (first sentence of the abstract; AI summaries are off)
 
 <details><summary>Original abstract</summary>
 
 Proteins are dynamic molecules whose functions depend on their ability to adopt alternative conformations. While artificial intelligence (AI) is transforming our ability to explore protein conformational landscapes, assigning biochemical meaning to individual conformations remains a fundamental challenge. Here, we show that limited proteolysis coupled with mass spectrometry (LiP-MS) provides experimental signatures that can guide the interpretation of these landscapes. By mapping ATP- and staurosporine-responsive peptides onto experimentally determined structures of 41 proteins, we identified recurring ligand-associated structural trends involving reduced solvent accessibility, increased residue depth and increased local packing. These trends were most apparent in regions covered by fully tryptic LiP-responsive peptides and enabled discrimination of experimental conformational states with 72% accuracy across 25 structural comparisons. Exploiting these structural signatures to rank AI-generated conformations of six proteins, we achieved balanced accuracies of 79% and 85% when prioritizing 20% and 14% of the analyzed models, respectively. Our findings establish a proof of principle for using proteome-scale experimental probing to assign biochemical relevance to AI-generated protein conformations, providing a route toward condition-specific interpretation of protein conformational landscapes.
+
+</details>
+
+### [The Energetic Cost of Anomer-Inverting Glucan Cyclization in GH186 Transglycosylases](https://www.biorxiv.org/content/10.64898/2026.12.19.775511v1)
+*Alonso-Gil, S.; Sanchez-Murcia, P. A.; Nakajima, M. et al.* · `biochemistry` · bioRxiv doi:10.64898/2026.12.19.775511 v1 · relevance 0.05
+
+- **In one sentence**: Glycoside hydrolase family 186 (GH186) contains anomer-inverting transglycosylases that close linear beta-(1,2)-glucans through an alpha-(1,6) linkage. (first sentence of the abstract; AI summaries are off)
+
+<details><summary>Original abstract</summary>
+
+Glycoside hydrolase family 186 (GH186) contains anomer-inverting transglycosylases that close linear beta-(1,2)-glucans through an alpha-(1,6) linkage. How these enzymes promote intramolecular substitution without a covalent glycosyl-enzyme intermediate, and why turnover decreases as the preferred ring expands, remain open questions. Here, we investigate the DP21-producing enzyme from Pseudoalteromonas espejiana (PeOpgD) using ab initio quantum mechanics/molecular mechanics (QM/MM) enhanced sampling with QM_eMMa. The reactive complex features a distorted glucosyl donor whose geometry already resembles the oxocarbenium-ion-like transition region, positioning the nucleophile for attack. A chemical activation free energy of 13.0 +/- 0.5 kcal/mol characterizes a dissociative, asynchronous substitution with early acid-assisted cleavage and late nucleophilic bond formation coupled to a water- and substrate-mediated relay terminating at D304. Conformational preparation of the Michaelis complex costs approximately 6.1 kcal/mol, yielding an effective activation free energy of approximately 19.1 kcal/mol, consistent with the turnover inferred from homolog activities. The overall reaction is exergonic (Delta G0 = -7.9 kcal/mol), consistent with experimental product formation. Exploratory Monte Carlo estimates suggest that the decreasing accessibility of near-attack conformations with glucan length contributes to the family-wide activity trend. Together, these findings link the local stereoelectronic mechanism of anomer inversion to the conformational cost of assembling a cyclization-competent complex.
 
 </details>
 
@@ -1456,25 +1456,25 @@ Single-cell DNA sequencing can resolve tumor heterogeneity and clonal structure,
 
 ## Cell and molecular biology
 
+### [Stimulus-dependent hypertrophic induction of induced pluripotent stem cell derived cardiomyocytes to mimic human health and disease](https://www.biorxiv.org/content/10.64898/2026.12.16.774389v1)
+*Garcia Canales, A. P.; Bretherton, R. C.; Chimienti, M. M. et al.* · `cell biology` · bioRxiv doi:10.64898/2026.12.16.774389 v1 · relevance 0.10
+
+- **In one sentence**: Hypertrophy of cardiomyocytes (CM) is a fundamental response to increased cardiac load, both under physiological and pathological conditions. (first sentence of the abstract; AI summaries are off)
+
+<details><summary>Original abstract</summary>
+
+Hypertrophy of cardiomyocytes (CM) is a fundamental response to increased cardiac load, both under physiological and pathological conditions. Prolonged pathological hypertrophy leads to decompensation, and ultimately, progression to heart failure (HF). Modeling this process in vitro using human induced pluripotent stem cell derived cardiomyocytes (iPSC-CMs) can offer improved translatability and relevance to human patients over preclinical animal models, yet a systematic comparison of different hypertrophic stimuli in these models has not yet been performed. To evoke different modes of cardiac hypertrophy, iPSC-CMs and cardiac spheroids were exposed to various neurohumoral and growth-factor stimuli, including endothelin-1 (ET-1), phenylephrine (PE), insulin-like growth factor 1 (IGF-1), norepinephrine (NOR) and transforming growth factor beta-1 (TGF-{beta}1) for 24 or 48 hours. Cellular hypertrophy, ROS generation, and actin organization were measured by high-content imaging and linked to the cellular transcriptome using RNA sequencing (RNAseq). The stimuli induced comparable cell enlargement, but divergent oxidative stress, actin alignment, chronotropic, secretory, and transcriptional responses. Using RNA sequencing to identify conserved and divergent molecular fingerprints of hypertrophy, we identified the differentially expressed gene Follistatin-like 3 (FSTL3), a known mediator of cardiac hypertrophy and myocardial fibrosis. Further mechanistic investigation using siRNA-mediated knockdown demonstrated that FSTL3 suppression significantly attenuated the hypertrophic phenotype. These findings highlight the utility of iPSC-CMs and cardiac spheroids as robust in vitro models for studying cardiac hypertrophy and identify FSTL3 as a potential biomarker and important mediator of maladaptive cardiac remodeling.
+
+</details>
+
 ### [Active DNA demethylation upon pluripotency exit is affected by chromatin context and maintains 5fC/5caC symmetry at CpG-dyads](https://www.biorxiv.org/content/10.64898/2026.12.22.776044v1)
-*Mueller, T.; Schwarz, S. D.; Waldvogel, J. et al.* · `molecular biology` · bioRxiv doi:10.64898/2026.12.22.776044 v1 · relevance 0.10
+*Mueller, T.; Schwarz, S. D.; Waldvogel, J. et al.* · `molecular biology` · bioRxiv doi:10.64898/2026.12.22.776044 v1 · relevance 0.09
 
 - **In one sentence**: TET-dependent oxidation of 5-methylcytosine (5mC) is an established way to reshape a cell's DNA methylome, but the extreme scarcity of 5-formyl- (5fC) and 5-carboxylcytosine (5caC) has limited their investigation. (first sentence of the abstract; AI summaries are off)
 
 <details><summary>Original abstract</summary>
 
 TET-dependent oxidation of 5-methylcytosine (5mC) is an established way to reshape a cell's DNA methylome, but the extreme scarcity of 5-formyl- (5fC) and 5-carboxylcytosine (5caC) has limited their investigation. To better understand TET-TDG-dependent active DNA demethylation, we used pyridine borane treatment to map 5fC and 5caC at base resolution, in a non-discriminatory manner, in TDG-proficient and -deficient mouse embryonic stem cells (mESC) in naive pluripotency and across two cell-state transitions towards differentiation. TDG-dependent excision of 5fC/5caC occurs genome-wide in all genomic contexts, with strongest activity at enhancers, whereas CTCF-binding sites and bivalent promoters carry abundant, stable 5fC/5caC with little turnover. Both genotypes undergo similar 5fC/5caC changes across transitions, indicating that TET activity drives these directional changes; part of the 5fC/5caC loss is independent of both TDG and cell division. TDG activity limits asymmetric CpG-dyad modification, particularly at enhancers. Changes in gene expression correlate with altered 5fC/5caC dynamics at gene bodies and nearby enhancers, where they accompany changes in enhancer RNA levels. Our work provides deep insight into the global 5fC/5caC landscape and its association with gene expression in differentiating mESC, and advances our understanding of the role of TDG-dependent active DNA demethylation in controlling these modifications.
-
-</details>
-
-### [Mechanistic insights into inducer peptide recognition by the transmembrane histidine kinase of the Sakacin P system](https://www.biorxiv.org/content/10.64898/2026.12.21.775546v1)
-*Scadden, W.; Zaker, M.; Sankaran, S.* · `molecular biology` · bioRxiv doi:10.64898/2026.12.21.775546 v1 · relevance 0.09
-
-- **In one sentence**: Bacterial two-component systems enable bacteria to detect and respond to environmental signals, often through sensor histidine kinases and their cognate response regulators. (first sentence of the abstract; AI summaries are off)
-
-<details><summary>Original abstract</summary>
-
-Bacterial two-component systems enable bacteria to detect and respond to environmental signals, often through sensor histidine kinases and their cognate response regulators. One such system, the Sakacin P quorum-sensing pathway (Spp) from Latilactobacillus sakei, has been widely adapted for inducible gene expression in Lactiplantibacillus plantarum and is increasingly being explored for applications in biosensing, disease detection, and engineered intercellular communication. Central to this pathway is the recognition of the peptide pheromone, SppIP, by the tranmembrane histidine kinase, SppK, which activates downstream gene expression through the response regulator, SppR. Despite its growing relevance in synthetic biology, the molecular basis of SppIP recognition by SppK remains poorly understood, limiting opportunities for rationally engineering their interaction. To address this gap, we combine computational protein modelling with experimental mutagenesis to investigate the SppK-SppIP interaction. AlphaFold 3 and HADDOCK were used to generate different structural models of the complex, followed by in silico mutagenesis to identify residues potentially involved in peptide recognition. Selected mutations in SppK and SppIP were subsequently characterized experimentally in L. plantarum to assess their effects on signal transduction. The results identified residues critical for SppK activation and revealed that none of the individual computational models adequately explained the experimental observations. Instead, our findings support a proposed structural model combining features of both approaches, in which the N-terminal tail of SppIP inserts into a pocket within SppK, while its helical region contacts extracellular regions of the transmembrane domain. These findings provide new mechanistic insights into peptide recognition by SppK and a foundation for rational engineering of this biotechnologically relevant signaling system.
 
 </details>
 
@@ -1504,7 +1504,27 @@ Background Next-generation sequencing is currently the primary approach for prof
 
 ## Cancer biology
 
-Nothing notable this time.
+### [Epigenomic modifications enable cell fate adaptation post tumor suppressor loss](https://www.biorxiv.org/content/10.64898/2026.12.21.775690v1)
+*Laisne, M.; Schwartz, M.; Schwager, A. et al.* · `cancer biology` · bioRxiv doi:10.64898/2026.12.21.775690 v1 · relevance 0.04
+
+- **In one sentence**: Cancer-driving mutations can persist in normal tissues for extended periods without leading to tumour formation, yet the molecular adaptations that enable mutant cells to survive and evolve under oncogenic stress remain poorly understood. (first sentence of the abstract; AI summaries are off)
+
+<details><summary>Original abstract</summary>
+
+Cancer-driving mutations can persist in normal tissues for extended periods without leading to tumour formation, yet the molecular adaptations that enable mutant cells to survive and evolve under oncogenic stress remain poorly understood. Here, we combine in vivo lineage tracing with ultra-low-input multi-omic profiling to reconstruct clonal, transcriptional and epigenomic trajectories of rare Brca1/Trp53-deficient mammary epithelial cells before tumour formation. We identify a reproducible sequence of pre-tumoural phases, beginning with an acute interferon-associated stress response and followed by progressive acquisition of cancer-associated transcriptional programs. Rather than converging on a single pre-tumoural state, expanding clones progressively broaden their functional repertoire by giving rise to transcriptionally and epigenomically heterogeneous cells that simultaneously activate multiple adaptive programs. This functional diversification is accompanied by epigenomic relaxation of cell identity constraints, enabling mutant luminal cells to generate progeny with alternative epithelial identities and providing direct evidence of in vivo cellular plasticity. Multi-omic reconstruction further reveals that basal-like cells arise through incomplete epithelial reprogramming, occupying hybrid luminal-basal states that emerge early along the pre-tumoural trajectory and retain restricted functional repertoires. Together, our findings reveal that adaptation to oncogenic stress proceeds through progressive functional diversification, cellular plasticity and exploration of alternative epithelial identities, rather than convergence on a single pre-tumoural state.
+
+</details>
+
+### [Dubermatinib radiosensitises tumour models through AXL-independent AURKB inhibition in a p53-dependent manner](https://www.biorxiv.org/content/10.64898/2026.12.17.774269v1)
+*Garnes Garcia, C.; Fernandez-Aroca, P.; Fernandez-Aroca, D. M. et al.* · `cancer biology` · bioRxiv doi:10.64898/2026.12.17.774269 v1 · relevance 0.03
+
+- **In one sentence**: Dubermatinib (TP-0903) is a clinical-stage inhibitor developed against AXL. (first sentence of the abstract; AI summaries are off)
+
+<details><summary>Original abstract</summary>
+
+Dubermatinib (TP-0903) is a clinical-stage inhibitor developed against AXL. Whether it modifies the cellular response to ionising radiation, and through which target, is unknown. Here we show that dubermatinib is a potent radiosensitiser whose activity tracks with TP53 status rather than tumour type. Dubermatinib reduced the surviving fraction at 2 Gy from 0.76 to 0.43 in TP53 wild-type colorectal HCT 116 cells and from 0.66 to 0.39 in lung A549 cells, while leaving TP53-mutant HT-29 and TP53-null H1299 cells, of the same two tissue origins, unaffected. shRNA-mediated AXL depletion did not abolish radiosensitisation, and neither the early DNA damage response nor the candidate off-target CDK7 was involved. Instead, dubermatinib produced an Aurora kinase B (AURKB) phenotype: G2/M arrest with polyploidy, loss of histone H3 phosphorylation with preserved phosphorylation of the AURKA substrate Merlin, and radiosensitisation quantitatively indistinguishable from the selective AURKB inhibitor barasertib. Using isogenic HCT 116 p53+/+ and p53-/- cells and TP53 silencing in A549, we establish that functional p53 is required. Dubermatinib raised p53 protein without altering TP53 mRNA, consistent with relief of AURKB-dependent p53 turnover. Activity was retained in an HCT 116 model of acquired radioresistance, in three-dimensional culture and in patient-derived colorectal organoids, where radiosensitisation was confined to the TP53 wild-type lines. Dubermatinib therefore behaves as an AURKB-directed rather than an AXL-directed radiosensitiser, and TP53 status is a candidate biomarker for selecting patients for its combination with radiotherapy.
+
+</details>
 
 ## Ecology and evolution
 
@@ -1519,14 +1539,14 @@ Antibiotic resistance typically emerges within microbial communities, yet the ru
 
 </details>
 
-### [Can we detect a trade-off between social network quantity and quality across species?](https://www.biorxiv.org/content/10.64898/2026.12.22.775897v1)
-*Gould, C. J.; Silk, M. J.; Siracusa, E. R. et al.* · `ecology` · bioRxiv doi:10.64898/2026.12.22.775897 v1 · relevance 0.08
+### [Proxies for visual performance predict repeatable individual differences in exploratory but not social behaviours](https://www.biorxiv.org/content/10.64898/2026.12.22.775818v1)
+*Hamilton, N. M.; Dunkley, K.; How, M. J. et al.* · `animal behavior and cognition` · bioRxiv doi:10.64898/2026.12.22.775818 v1 · relevance 0.09
 
-- **In one sentence**: When time and energy are constrained, maintaining more social relationships is often assumed to require reduced investment in each, creating a trade-off between relationship quantity and quality. (first sentence of the abstract; AI summaries are off)
+- **In one sentence**: The ability of animals to extract information from their environment is likely to differ between individuals within populations. (first sentence of the abstract; AI summaries are off)
 
 <details><summary>Original abstract</summary>
 
-When time and energy are constrained, maintaining more social relationships is often assumed to require reduced investment in each, creating a trade-off between relationship quantity and quality. The Adaptive Relationships Framework (ARF) distinguishes between high-cost behaviours, such as grooming, which should favour quality, and low-cost behaviours, such as spatial proximity, which should favour quantity. However, little is known about the extent to which quantity and quality trade off, and whether the strength of this depends on behaviour type. Using 661 social networks across 63 species from the Animal Social Network Repository (ASNR), we conducted a cross-species test of whether the number of social connections (i.e.,degree; quantity) is associated with three measures of quality. We predicted that, under a strict trade-off, individuals with more partners would invest less in each, such that strength (summed edge weights) would remain constant as degree increased, reflecting a fixed social budget. We predicted the coefficient of variation in edge weights (CV) and the proportion of investment directed toward an individual's top three partners (TPP3) would decrease as degree increased. In all cases, we predicted that the trade-off would be strongest in high-cost behaviours. Among individuals, we found no simple quality-quantity trade-off, indicating a more complex pattern between partner number and investment. Strength increased with degree, although less than proportionally, suggesting a weak trade-off. Consistent with this, TPP3 decreased with increasing degree, although CV showed the opposite pattern, contrary to our expectations. The effect of degree on CV and TPP3 was stronger for high- than low-cost behaviours, offering clear evidence that, across taxa, the strength of the trade-off between quantity and quality can be shaped by the relative behavioural cost. However, we highlight that cross-sectional data cannot distinguish active reallocation of investment from among-individual differences in behaviour and constraints.
+The ability of animals to extract information from their environment is likely to differ between individuals within populations. In turn, differences in perceptual performance may shape repeatable differences in individuals behaviour, such as their tendencies to explore novel environments or interact with others. Measuring if individual differences in visual performance are related to differences in behaviour, therefore, allows us to explore the mechanisms shaping intraspecific behavioural variation. Here we investigate relationships between intraspecific variation in visual performance and the behaviour of three-spined sticklebacks (Gasterosteus aculeatus). Using optomotor tests, we first detected consistent differences in individuals responses to visual stimuli (optic flow and contrast), suggesting that individuals differ in their visual performance. Individuals that scored higher in proxies for visual performance were more exploratory in a novel environment, increasing their speed and spending less time stationary, compared to individuals which scored lower in their visual performance. However, there was no relationship between individuals visual performance and their sociability, measured by their tendency to shoal with others. These results identify a link between the visual performance of individuals and repeatable differences in their exploratory behaviour. We discuss these findings in relation to the interdependencies between visual performance and behavioural actions.
 
 </details>
 
@@ -1985,17 +2005,17 @@ Recursive feasibility and cost descent are basic guarantees of model predictive 
 | Materials science | 68 | 68 | 2 |
 | Soft matter and polymers | 24 | 24 | 2 |
 | AI for chemistry and materials | 14 | 14 | 2 |
-| Biochemistry | 22 | 18 | 2 |
+| Biochemistry | 24 | 20 | 2 |
 | Pharmacology and drug discovery | 5 | 2 | 0 |
-| Computational and systems biology | 95 | 90 | 2 |
+| Computational and systems biology | 121 | 116 | 2 |
 | Neuroscience | 90 | 86 | 2 |
-| Genetics and genomics | 54 | 50 | 2 |
-| Cell and molecular biology | 53 | 49 | 2 |
+| Genetics and genomics | 61 | 57 | 2 |
+| Cell and molecular biology | 63 | 59 | 2 |
 | Immunology and microbiology | 97 | 93 | 2 |
-| Cancer biology | 12 | 9 | 0 |
-| Ecology and evolution | 58 | 52 | 2 |
+| Cancer biology | 26 | 23 | 2 |
+| Ecology and evolution | 63 | 57 | 2 |
 | Plant biology | 37 | 32 | 2 |
-| Bioengineering and synthetic biology | 28 | 24 | 2 |
+| Bioengineering and synthetic biology | 31 | 27 | 2 |
 | Mathematical biology (arXiv) | 18 | 18 | 2 |
 | Epidemiology | 48 | 42 | 2 |
 | Infectious diseases | 19 | 13 | 2 |
