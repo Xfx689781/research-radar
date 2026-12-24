@@ -1,7 +1,52 @@
 {
  "slug": "numerical-analysis",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.38973",
+   "title": "Derivative-based dimension reduction for uncertainty quantification",
+   "url": "https://arxiv.org/abs/2612.38973",
+   "authors": [
+    "Tiangang Cui",
+    "Olivier Zahm"
+   ],
+   "label": "arXiv:2612.38973v1",
+   "primary_category": "math.NA",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Over the past two decades, uncertainty quantification has developed into a discipline for assessing the reliability of predictions made by computer models.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Over the past two decades, uncertainty quantification has developed into a discipline for assessing the reliability of predictions made by computer models. It involves two fundamental tasks: propagating uncertainty in the model parameters to quantities of interest, and solving inverse problems to reduce this uncertainty using observational data. In large-scale applications, the high parameter dimension makes both tasks computationally challenging. In many cases, however, the quantities of interest and the observations depend mostly on low-dimensional parameter features, owing to the smoothing properties of the underlying models and the limited information carried by the data. This article provides a unified analysis of such low-dimensional structure. Derivative information is used to identify the features, and functional inequalities, such as the Poincar\\'e and logarithmic Sobolev inequalities, yield error certificates for the reduced problem formulated on these features. These certificates determine the features and their dimension for a prescribed accuracy. For forward uncertainty quantification, the analysis recovers derivative-based global sensitivity measures and the active subspace method; for Bayesian inverse problems, it yields the likelihood-informed subspace method, including data-free feature identification and accelerated posterior sampling; and for experimental design, it provides computable bounds on mutual information that guide the selection and compression of data, as well as the joint reduction of data and parameter dimensions.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39554",
+   "title": "A cut finite element method for fourth-order geometric curvature flows",
+   "url": "https://arxiv.org/abs/2612.39554",
+   "authors": [
+    "Nanna Berre",
+    "Eric Neiva",
+    "Andr\\'e Massing"
+   ],
+   "label": "arXiv:2612.39554v1",
+   "primary_category": "math.NA",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "We present a cut finite element method for fourth-order geometric flows of closed surfaces, namely surface diffusion and Willmore flow with and without spontaneous curvature.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We present a cut finite element method for fourth-order geometric flows of closed surfaces, namely surface diffusion and Willmore flow with and without spontaneous curvature. The surface is the zero level set of a finite element function and cuts a fixed background mesh arbitrarily. We discretize an evolution equation for the scalar mean curvature, which is computed together with the normal velocity from one linear system per time step. Continuous finite elements suffice, and no surface mesh is needed. A normal-gradient stabilization controls the discrete functions independently of the cut position and extends the curvature to a neighborhood of the moving surface. For a circle under Willmore flow, we observe first-order convergence of the radius and the curvature. In three dimensions, ellipsoids relax to spheres, a perturbed torus approaches the Clifford torus, and capsules form pearls under Willmore flow with spontaneous curvature. Under surface diffusion, we follow a rod through its pinch-off until the two parts become spheres.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.36914",
    "title": "Stability of residual-based error estimators for quasilinear PDEs beyond lowest-order FEM",
@@ -15,12 +60,12 @@
    "primary_category": "math.NA",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "We prove stability of residual-based error estimators for quasilinear PDEs with gradient-dependent nonlinearities using conforming Lagrange finite elements of arbitrary polynomial degree.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We prove stability of residual-based error estimators for quasilinear PDEs with gradient-dependent nonlinearities using conforming Lagrange finite elements of arbitrary polynomial degree.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We prove stability of residual-based error estimators for quasilinear PDEs with gradient-dependent nonlinearities using conforming Lagrange finite elements of arbitrary polynomial degree. This removes the persistent restriction to lowest-order finite elements in the existing stability results for such problems. Our result holds for a class of globally Lipschitz continuous flux functions that are bounded perturbations of a linear flux and satisfy a second-derivative decay condition. This result allows the generalization of the convergence analysis for adaptive finite element methods to higher-order discretizations of strongly monotone problems within this class. Numerical experiments illustrate the theoretical findings.",
    "source": "arxiv"
@@ -37,12 +82,12 @@
    "primary_category": "math.NA",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "We establish an estimate for a class of nonlinear differential inequalities involving a small parameter, which frequently arise in the error analysis of numerical methods for nonlinear partial differential equations.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We establish an estimate for a class of nonlinear differential inequalities involving a small parameter, which frequently arise in the error analysis of numerical methods for nonlinear partial differential equations.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We establish an estimate for a class of nonlinear differential inequalities involving a small parameter, which frequently arise in the error analysis of numerical methods for nonlinear partial differential equations. By combining a bootstrap argument with Gronwall's inequality, we derive the desired estimate under an explicit condition on the small parameter and the exponents appearing in the nonlinear differential inequality. Both the sufficient condition for the size of small parameter and the resulting bound are given quantitatively. As applications, we revisit the error analyses of existing local discontinuous Galerkin (LDG) methods for the Burgers--Poisson equation, the Novikov equation, and Fornberg--Whitham-type equations. Our result provides a unified and simpler approach to deriving the error estimates and clarifies certain steps in the proofs given in the literature that appear to be insufficiently justified. In addition, we establish optimal-order approximation error estimates for the central Gauss--Radau projection under an additional global regularity assumption.",
    "source": "arxiv"
@@ -811,51 +856,6 @@
     "why": ""
    },
    "abstract": "We develop and analyze a high-order geometry-conforming immersed finite element (GC-IFE) method for elliptic interface problems on curved domains. The method uses a triangular mesh that conforms to the outer boundary but need not fit the internal interface. Using Frenet--Serret coordinates, the method combines GC-IFE spaces on interface elements, geometry-conforming finite element spaces on curved boundary elements, and standard Lagrange spaces elsewhere. The global degrees of freedom of the proposed method are asymptotically the same as that of the standard continuous finite element method on the same mesh. The main analytical contributions are approximation estimates and trace inequalities for triangular GC-IFE functions. These estimates are used to establish stability and an optimal $O(h^m)$ error bound in an energy norm for the proposed method, which is based on a symmetric selective discontinuous Galerkin formulation. An optimal $O(h^{m+1})$ error bound in the $L^2$ norm is also obtained under the standard regularity assumption on the dual problem. Numerical experiments confirm theoretical convergence rates and demonstrate a reduction in global degrees of freedom to a fully discontinuous Galerkin method.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27969",
-   "title": "Convergence of a finite element Chorin projection method for the stochastic Navier--Stokes equations",
-   "url": "https://arxiv.org/abs/2611.27969",
-   "authors": [
-    "Franziska Weber"
-   ],
-   "label": "arXiv:2611.27969v1",
-   "primary_category": "math.NA",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Navier--Stokes equations: the standard equations describing how viscous fluids move.\n- Incompressible: the fluid's density stays constant, so its velocity must be divergence free (no net sources or sinks).\n- Stochastic / multiplicative noise: random forcing whose strength depends on the current state of the flow.\n- Finite element method: splitting a domain into small pieces and approximating the solution with simple functions on them.\n- Chorin projection method: a two-step time-stepping trick that first moves the flow forward, then corrects it to restore incompressibility.\n- Martingale solution: a weak notion of a random solution, defined on a possibly different probability space, which need not be unique.\n- Moment estimates and tightness: bounds on average sizes of the random quantities and a way to guarantee that a sequence of random paths has convergent subsequences.\n- Aldous' criterion: a standard test for tightness of random processes.\n- Vortex sheet: an idealized flow with a concentrated jump in velocity across a curve, a hard test case.",
-    "difficulty": "research-level",
-    "one_liner": "Proves that a fully discrete finite element Chorin projection scheme for the stochastic incompressible Navier--Stokes equations with multiplicative noise and Dirichlet boundary conditions converges (along a subsequence) to a martingale solution in two and three dimensions, under a coupling of space and time step sizes.",
-    "plain": "This paper studies a computer method for simulating fluid flow (like water or air) that is randomly disturbed by noise, where the fluid is kept incompressible and sits inside a container with fixed walls. The authors show that their step-by-step numerical scheme stays well-behaved and, as the grid gets finer, its results settle toward a valid random-solution of the underlying equations. They also test the method numerically in two dimensions on smooth and vortex-sheet starting conditions.",
-    "why": "Random fluid models are used when uncertainty or noise matters, so a convergence proof gives some confidence that the computed results mean something. The text does not say how the method compares with other schemes or what applications it targets, so its wider impact is uncertain."
-   },
-   "abstract": "We analyze a fully discrete finite element projection method for the stochastic incompressible Navier--Stokes equations with homogeneous Dirichlet boundary conditions and multiplicative noise. We show solvability and uniform moment estimates for the intermediate and the corrected velocity approximations under the assumption that the initial data is square-integrable and divergence free, and that the deterministic forcing term is bounded in $L^{q}(0,T;H^{-1}(D))$ for a sufficiently large $q$. Under standard stability and approximation assumptions on the finite element spaces and a coupling condition on the spatial and temporal discretization parameters, we prove convergence of a subsequence to a martingale solution of the stochastic Navier--Stokes equations. The analysis combines the complementary spatial and temporal estimates of the predicted and the corrected velocity approximations and uses the numerical dissipation to identify their common limit. We establish tightness of the piecewise constant temporal interpolations of the velocity field approximations using Aldous' criterion combined with the uniform discrete moment estimates. The convergence result holds in two and three space dimensions as it does not rely on any additional regularity of the limiting martingale solution beyond the one naturally available from the energy inequality. Finally, we demonstrate the performance of the scheme in numerical experiments in two space dimensions for smooth and vortex sheet initial data.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27347",
-   "title": "A Validation-Driven Bilevel Optimization Method for Mesh-Free PDE Solvers and Its Error Analysis",
-   "url": "https://arxiv.org/abs/2611.27347",
-   "authors": [
-    "Yongcun Song",
-    "Shangzhi Zeng",
-    "Jin Zhang",
-    "Lvgang Zhang"
-   ],
-   "label": "arXiv:2611.27347v1",
-   "primary_category": "math.OC",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- PDE (partial differential equation): an equation relating a function to its rates of change, used to model physical processes such as heat or waves.\n- Mesh-free solver: a numerical method that works from scattered points rather than a fixed grid of cells.\n- Residual: how far a candidate solution misses satisfying the equation at chosen points.\n- Bilevel optimization: an outer problem (choose settings) wrapped around an inner problem (fit the solution to the settings).\n- Validation set: held-out points used to score choices without fitting to them.\n- Hypergradient: the gradient of the outer score with respect to the settings, which lets the outer choice be improved by gradient steps.\n- Gauss-Newton method: an iterative method for nonlinear least-squares fitting; \"damped\" means step sizes are tempered for stability.\n- Adjoint system: an auxiliary linear system used to compute hypergradients efficiently.\n- Preconditioning: transforming a linear system so an iterative solver converges faster.\n- Physics-informed neural network (PINN): a neural network trained to satisfy a PDE and its boundary conditions.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes a validation-driven bilevel optimization framework for tuning design parameters of mesh-free PDE solvers (Kansa, random feature/extreme learning machine, and physics-informed neural network methods), using an efficient implicit hypergradient with warm-started damped Gauss-Newton and preconditioned minimum-residual adjoint solves, and derives local error bounds linking validation residuals to solution accuracy.",
-    "plain": "Mesh-free methods solve equations like heat or fluid flow by checking the equation at scattered sample points instead of on a grid. These methods have settings, such as network shape or regularization strength, that strongly affect accuracy and are hard to choose. The authors choose these settings by fitting the solution on training points and scoring it on separate held-out validation points, and they make the search for good settings computationally cheaper for nonlinear equations.",
-    "why": "Choosing solver settings is a practical bottleneck for these methods, and a single selection framework that works across several solver families could be useful. The text reports numerical experiments, including a high-dimensional nonlinear problem, but I cannot judge from the abstract alone how large the practical gains are."
-   },
-   "abstract": "Mesh-free partial differential equation (PDE) solvers construct discrete systems from residuals at sampled points. These solvers fit coefficients in a parameterized trial representation and select solver-design parameters governing the representation, training-residual weighting, and regularization. These parameters strongly affect solution accuracy, yet existing selection strategies are largely tailored to particular solver classes. To address this limitation, we formulate a unified validation-driven bilevel optimization framework applicable across different solver classes, in which the lower level fits coefficients using training collocation residuals, while the upper level selects solver-design parameters using held-out validation residuals. For nonlinear PDEs, however, solving the nonlinear lower-level problem to high accuracy is costly, while the adjoint system is typically ill-conditioned and indefinite. To address this issue, we propose an efficient implicit hypergradient method that approximates the lower-level response using finite, warm-started damped Gauss-Newton (GN) updates. For the adjoint solve, we use the damped GN matrix to compute an initial adjoint and to precondition a finite number of minimum residual iterations. To quantify the errors introduced by these approximations, we derive local hypergradient error bounds that separate the contributions of the finite lower-level solve, adjoint damping, and the final adjoint residual. Combining this analysis with validation sampling bounds and residual stability, we relate validation residuals to PDE solution accuracy and establish error bounds for the computed PDE solution. Numerical experiments on several nonlinear PDEs, including a high-dimensional problem, demonstrate the accuracy and efficiency of the proposed method across Kansa, random feature and extreme learning machine, and physics-informed neural network solvers.",
    "source": "arxiv"
   }
  ]

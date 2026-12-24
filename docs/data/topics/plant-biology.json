@@ -1,7 +1,55 @@
 {
  "slug": "plant-biology",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.15.774149",
+   "title": "Nutrient stress-driven astaxanthin accumulation and antioxidant response dynamics in Haematococcus lacustris.",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774149v1",
+   "authors": [
+    "Ghasemi, S.",
+    "Mohajel Kazemi, E.",
+    "Zarezade, S.",
+    "Movafeghi, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.15.774149 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Haematococcus lacustris (Gir.-Chantr.) Rostaf.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Haematococcus lacustris (Gir.-Chantr.) Rostaf. (syn. H. pluvialis Flot.) is a leading natural source of astaxanthin, a high-value ketocarotenoid with strong antioxidant activity. Nutrient stress is a classic trigger of astaxanthin accumulation, but severe limitation often sacrifices biomass for pigment. Here we examined how graded nutrient limitation balances growth, pigment accumulation, and antioxidant defense in H. lacustris. Cultures were grown for 14 days in Bold's Basal Medium diluted to 1/2, 1/3, 1/4, and 1/5 of its standard nitrogen and phosphorus concentration. Increasing stress progressively shifted resources from growth toward photoprotection and secondary metabolism. Under severe limitation, cell numbers continued to rise while biomass accumulation was constrained, indicating a population-level survival response. Moderate stress instead drove substantial pigment remodeling, with chlorophyll b decreasing by 49% and total carotenoids approaching 10 mg g-1 fresh weight (FW) in 1/4-strength medium. CAT and APX activities exhibited transient increases, whereas SOD and POD activities remained elevated under nutrient stress. Concurrently, carotenoid and astaxanthin accumulation increased, suggesting the involvement of both enzymatic and non-enzymatic antioxidant defenses in the response to nutrient stress. By day 14, astaxanthin in nutrient-diluted cultures exceeded the control by up to 2.7-fold, with the 1/5 and 1/4 treatments giving the highest contents. The 1/2 dilution offered the best compromise, combining substantial astaxanthin accumulation with the highest biomass retention among the stressed cultures. These findings show that mild-to-moderate nutrient dilution is a simple, cost-effective route to enhanced astaxanthin production and a practical, scalable strategy for industrial cultivation that avoids energy-intensive stressors.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.18.775327",
+   "title": "Tracking the life cycles of diverse maize inbreds in 3D",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775327v1",
+   "authors": [
+    "JI, Z.",
+    "Benes, B.",
+    "Ge, Y.",
+    "Schnable, J. C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.775327 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Background: High-frequency longitudinal phenotyping datasets combining multi-view RGB imaging with reconstructed three-dimensional (3D) plant architecture remain limited, especially those spanning vegetative through reproductive development.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background: High-frequency longitudinal phenotyping datasets combining multi-view RGB imaging with reconstructed three-dimensional (3D) plant architecture remain limited, especially those spanning vegetative through reproductive development. Findings: We generated a near-life-cycle phenotyping dataset for 20 representative maize genotypes using the Greenhouse Innovation Center high-throughput phenotyping facility at the University of Nebraska-Lincoln. Plants were imaged at one- to two-day intervals, with ten side-view images and one top-view RGB image acquired per imaging session. The multi-view images were used to computationally reconstruct 3D voxel representations via a voxel-carving approach. From the RGB images and reconstructed 3D models, we derived longitudinal phenotypes, including plant height, leaf number, voxel-based geometric traits, and skeleton-derived architectural traits such as leaf angle, phyllotaxy, and leaf internode distance. The dataset also includes anthesis timing and endpoint dry biomass measurements. Conclusions: This dataset provides longitudinal multi-view RGB images, reconstructed 3D plant representations, and derived phenotypic measurements for 20 representative maize genotypes, supporting the development and benchmarking of methods for plant image analysis, 3D reconstruction, temporal phenotyping, and plant architecture quantification.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.18.775130",
    "title": "Dyskerin-associated factors influence telomerase activity, photosynthetic performance, and reproduction in Arabidopsis thaliana",
@@ -23,12 +71,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "The dyskerin complex is a conserved ribonucleoprotein machinery involved in RNA pseudouridylation, ribosome biogenesis, and telomerase function, yet the composition and functional specialization of its associated factors remain incompletely understood in plants.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The dyskerin complex is a conserved ribonucleoprotein machinery involved in RNA pseudouridylation, ribosome biogenesis, and telomerase function, yet the composition and functional specialization of its associated factors remain incompletely understood in plants.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The dyskerin complex is a conserved ribonucleoprotein machinery involved in RNA pseudouridylation, ribosome biogenesis, and telomerase function, yet the composition and functional specialization of its associated factors remain incompletely understood in plants. Here, we combined affinity purification-mass spectrometry with genetic, biochemical, and phenotypic analyses to characterize dyskerin-associated factors in Arabidopsis thaliana. Proteomic profiling identified conserved H/ACA ribonucleoprotein components and assembly factors, including NOP10, NHP2, GAR1, and NAF1, alongside additional associated proteins, including TCAB1, nucleolin, and fibrillarin. Enrichment of telomerase RNA and co-purification of enzymatically active telomerase established an association between dyskerin and the active plant telomerase complex. Mutant analyses revealed distinct contributions of individual dyskerin-associated factors to telomere homeostasis, plant development and reproduction, and photosynthetic performance. Whereas disruption of NAF1 reduced telomerase activity, TCAB1 deficiency increased telomerase activity and the abundance of telomerase RNA and TERT transcripts and resulted in longer telomeres. Homozygous mutants of dyskerin, nop10, and nhp2 could not be recovered, and heterozygous mutants exhibited reproductive defects. Analysis of three independent nhp2 alleles and reciprocal crosses revealed that impaired reproductive success was predominantly attributable to female gametophyte defects occurring prior to fertilization. In contrast to heterozygous dyskerin, nop10, and nhp2 mutants, homozygous gar1-1, naf1, and tcab1 mutants exhibited distinct alterations in rosette development, pigmentation, and photosystem II quantum yield. Together, our findings reveal functional specialization among conserved dyskerin-associated factors in plants, identify NHP2 as a critical determinant of female gametophyte development, and establish TCAB1 as a regulator of telomerase homeostasis.",
    "source": "biorxiv"
@@ -52,12 +100,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "The chloroplast alarmone guanosine 5'-diphosphate 3'-diphosphate (ppGpp) regulates plastid gene expression, photosynthesis and plant growth, but how different levels of ppGpp affect plant physiology remains poorly understood.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The chloroplast alarmone guanosine 5'-diphosphate 3'-diphosphate (ppGpp) regulates plastid gene expression, photosynthesis and plant growth, but how different levels of ppGpp affect plant physiology remains poorly understood.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The chloroplast alarmone guanosine 5'-diphosphate 3'-diphosphate (ppGpp) regulates plastid gene expression, photosynthesis and plant growth, but how different levels of ppGpp affect plant physiology remains poorly understood. Here, we generated two Arabidopsis thaliana lines (OX1 and OX2) overexpressing RSH3, encoding a chloroplast ppGpp synthetase, in an rsh1-rsh2-rsh3 background lacking major ppGpp hydrolase activity. OX1 showed strong RSH3 expression and substantial ppGpp accumulation, accompanied by a pale-green phenotype, reduced photosystem II efficiency and enhanced non-photochemical quenching. By contrast, OX2 showed more moderate RSH3 expression and ppGpp accumulation, maintained near-wild-type photosynthetic performance and exhibited increased biomass. Transcriptome and metabolome profiling revealed both shared and distinct responses between the two lines. Both accumulated polyamine-related metabolites and exhibited hypoxia-related transcriptional signatures, whereas the identities of differentially expressed genes and several metabolic responses differed markedly. Notably, OX2 preferentially accumulated S-methylmethionine and showed higher S-adenosylmethionine abundance than OX1. Exogenous S-methylmethionine affected plant growth and chlorophyll a content, supporting a possible contribution of altered SMM metabolism to the physiological phenotype of OX2, although SMM supplementation did not reproduce its enhanced-biomass phenotype. Together, these findings demonstrate that different states of RSH3 overexpression and chloroplast ppGpp homeostasis are associated with distinct transcriptional, metabolic and photosynthetic outcomes rather than simply graded physiological responses. Our results suggest that controlled modulation of chloroplast ppGpp homeostasis may provide a means to alter plant metabolism and biomass while avoiding severe impairment of photosynthetic performance.",
    "source": "biorxiv"
@@ -1645,56 +1693,6 @@
     "why": ""
    },
    "abstract": "Stomatal pores modulate gas exchange between plants and the environment and are the first layer of defense against pathogens entry. Hydrogen sulfide (H2S) is a recognized component of the signalling network in guard cells that control stomatal responses. We previously showed that the mitochondrial H2S source {beta}-cyanoalanine synthase (CAS-C1) is required for flg22-induced stomatal closure. Using genetically encoded redox biosensors in Arabidopsis thaliana guard cells, we found that the mitochondrially-targeted H2S donor AP39 and the pathogen-associated molecular pattern (PAMP) flg22 both increased mitochondrial H2O2 within 5 min, while the flg22-triggered rise was attenuated in cas-c1 mutants. Dissipating the mitochondrial membrane potential ({Delta}{psi}m) with the uncoupler 2,4-dinitrophenol prevented both mitochondrial oxidation and stomatal closure. Cytochrome c (CYTc), the mobile electron carrier between complexes III and IV, proved essential for this pathway. CYTc-deficient lines showed a stomatal response similar than wild-type (wt) to ABA and light but failed to trigger stomatal closure upon exposure to different PAMPs. In these plants, neither AP39 nor flg22 induced guard cell mitochondrial hyperpolarization or an increase in cytosolic H2O2. By the dimedone-switch method, we show that CYTc is persulfidated in vivo, identifying this respiratory protein as a target of H2S-mediated posttranslational modification. At the whole-plant level, cytc plants were more susceptible to spray inoculation with Pseudomonas syringae pv. tomato hrcC- at early stages of infection. Together, these results position CYTc as a mitochondrial node that links H2S signalling to guard cell redox dynamics during stomatal immunity.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.19.767892",
-   "title": "Circadian clock components CCA1 and LHY shape heat responses across regulatory layers",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767892v1",
-   "authors": [
-    "Strout, R. I.",
-    "Grubb, L. E.",
-    "Uhrig, R. G.",
-    "Nagel, D. H."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.19.767892 v1",
-   "primary_category": "plant biology",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Circadian clock: an internal roughly 24-hour timekeeper that controls when many genes are switched on in a plant.\n- CCA1 and LHY: two closely related clock genes; the mutant plants have altered levels of them.\n- Transcriptome, proteome, metabolome: the full sets of RNA messages, proteins and small molecules in a sample, measured to see how a stress ripples through the cell.\n- Heat stress: a short period of high temperature that changes gene activity.\n- Thermotolerance: a plant's ability to survive and function under high heat.\n- Post-translational regulation: control of protein activity or levels after a protein is made.\n- Arabidopsis: a small model plant widely used in laboratory research.",
-    "difficulty": "research-level",
-    "one_liner": "A time-resolved transcriptome, proteome and metabolome study of Arabidopsis clock mutants (altered CCA1 and LHY) after short heat stress, mapping shared and distinct clock-linked heat-response regulation across gene expression layers.",
-    "plain": "Heat is especially harmful to crops when it hits at night, so plants may need to respond differently depending on the time of day. This paper looks at how the plant's internal daily clock, specifically two clock genes called CCA1 and LHY, shapes the plant's response to a short burst of heat. The authors measured genes, proteins and metabolites over time in normal plants and in mutants lacking these clock genes.",
-    "why": "Crop losses from heat are a practical concern, and the text suggests timing-dependent heat tolerance could guide breeding or engineering. The work is mainly a data resource and set of candidate connections; the text does not show that these findings would translate to crops."
-   },
-   "abstract": "High temperatures reprogram gene regulatory responses and are particularly deleterious for crop yield, especially when these events occur at night. This emphasizes that partitioning of heat responses is based on time of day. Coordination between time of day and environmental responses relies on the circadian clock. However, the precise regulatory mechanism of how the clock achieves this partitioning at different levels of gene regulation is poorly understood. Using circadian clock mutants with altered CCA1 and LHY expression, we generated a time-resolved transcriptome, proteome, and metabolome following a short-term heat stress in Arabidopsis. We identified regulatory connections specific to CCA1 and LHY, as well as those shared with other clock components linked to heat stress responses. Additionally, new connections between CCA1 and LHY and non-cycling genes highlight a broader role for the clock in regulating heat responsive gene expression. CCA1 and LHY regulated processes, such as sulfur assimilation and ROS scavenging, may contribute to time-of-day specific thermotolerance. Overall, heat responses were dampened in both the transcriptome and proteome in cca1lhy, suggesting both transcriptional and post-translational circadian-regulated processes are important for heat responses. Lastly, we identified differences in metabolic responses in cca1lhy and suggest a role for circadian regulation of starch degradation in thermotolerance. This study generates and utilizes data across levels of gene regulation to identify heat responses in the transcriptome and proteome regulated by CCA1 and LHY. These findings establish shared and distinct regulatory mechanisms of clock components in response to heat stress and provide new candidates for network integration and a foundation to engineer plants more tolerant to high temperatures depending on time of day.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.19.767829",
-   "title": "Auxin regulates the proportions, but not the initiation, of Hibiscus trionum bullseyes",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767829v1",
-   "authors": [
-    "Salvi, E.",
-    "Gatti, S.",
-    "Yeo, M. T. S.",
-    "Riglet, L.",
-    "Doody, E.",
-    "Moyroud, E."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.19.767829 v1",
-   "primary_category": "plant biology",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Petal patterns such as bullseyes are made of epidermis cells (the outer skin layer of the petal) that differ in pigment and surface texture across regions.\n- Auxin is a plant hormone that controls cell growth and direction of development across many plant organs.\n- A petal primordium is the very young, not-yet-open petal tissue, where early pattern layout is set.\n- \"Pre-patterning\" means the early stage when regions of the petal are first marked out before colours appear.\n- \"Distal region\" means the part of the petal farthest from where it attaches to the flower.\n- \"Proportions\" here means the relative sizes of the bullseye's inner and outer zones.",
-    "difficulty": "research-level",
-    "one_liner": "In the petals of Hibiscus trionum, auxin signalling is not needed to set up the initial bullseye boundary during pre-patterning, but it is needed in the distal petal region to maintain the bullseye's proportions established in young primordia.",
-    "plain": "Many flowers have coloured patterns on their petals, such as the dark centre of a bullseye, that guide pollinators. This paper asks whether a plant growth hormone called auxin helps draw the boundaries of these patterns in the hibiscus Hibiscus trionum. The authors report that auxin does not start the boundary, but it is needed to keep the pattern's proportions steady as the petal grows.",
-    "why": "The study suggests that a general growth hormone could change how big different parts of a pattern are, which may help explain how flower patterns vary between species over evolutionary time. The summary provided is limited to the abstract, so the strength of the evidence and the specific experiments cannot be judged from it."
-   },
-   "abstract": "Colourful motifs on the surface of flower petals fulfill important ecological functions, mediating pollination and providing protection against environmental stressors. These patterns form when epidermis cells in different subdomains of the petal acquire contrasting chemical and structural features. While some of the enzymes and transcription factors involved in specifying the production of different pigments, cell shapes and textures have been identified, the signalling events and upstream processes that divide the petal surface in distinct regions are not yet understood. Plant hormones play key roles in orchestrating all aspects of plant development but whether and how they contribute to the establishment of petal patterns remain to be tested. Here, we investigate the roles of auxin during bullseye pattern development in Hibiscus trionum. We found that auxin does not initiate bullseye boundary formation during the pre-patterning phase. Instead, auxin signalling is essential for regulating cell behaviour in the distal region and preserving the bullseye proportions established in young petal primordia. Therefore, auxin could act as a pattern modifier over evolutionary timescales, shifting bullseye dimensions by modulating the relative growth of different petal regions.",
    "source": "biorxiv"
   }
  ]

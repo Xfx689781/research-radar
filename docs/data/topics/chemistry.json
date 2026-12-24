@@ -1,7 +1,54 @@
 {
  "slug": "chemistry",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.38193",
+   "title": "Water-Oxide Interfaces: The Role of Surface Chemistry, pH Environments and Density Functionals from \\emph{Ab initio} Molecular Dynamics",
+   "url": "https://arxiv.org/abs/2612.38193",
+   "authors": [
+    "Jack Yang"
+   ],
+   "label": "arXiv:2612.38193v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Water-oxide interfaces are central to a wide range of physicochemical processes, including heterogeneous catalysis, electrochemistry, and corrosion.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Water-oxide interfaces are central to a wide range of physicochemical processes, including heterogeneous catalysis, electrochemistry, and corrosion. Computational modellings plays a critical role in understanding the atomistic mechanisms of these processes, particularly in light of recent advances in machine-learned interatomic potentials and atomistic foundation models. However, most existing foundation models focus predominantly on bulk inorganic materials, molecular systems, and solid surfaces \\emph{in vacuo}. Because water-oxide interfaces lie at the intersection of quantum chemistry and condensed matter physics, their complexity has left them underrepresented in existing training sets. Here, we present the initial release of a consistently curated \\emph{ab initio} molecular dynamics database of water-oxide interfaces. It encompasses diverse oxide chemistries, aqueous environments, and two exchange-correlation approximations. We combine the database with unsupervised machine-learning approaches to systematically identify how these factors jointly affect interfacial water structure. Continued expansion of the database will help bridge the configurational and chemical gaps between existing inorganic and molecular datasets, supporting the development of foundation models for materials chemistry.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.37931",
+   "title": "Atom-Wise Capacity Scaling Shifts the Accuracy--Cost Frontier for Machine Learning Force Fields",
+   "url": "https://arxiv.org/abs/2612.37931",
+   "authors": [
+    "Joshua Futterer",
+    "Johannes Mae{\\ss}",
+    "J. Thorben Frank",
+    "Klaus-Robert M\\\"uller",
+    "Wolfgang Wenzel",
+    "Stefan Chmiela"
+   ],
+   "label": "arXiv:2612.37931v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Machine learning force fields (MLFFs) are evolving from system-specific to broadly transferable, general-purpose models for molecular dynamics simulations.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Machine learning force fields (MLFFs) are evolving from system-specific to broadly transferable, general-purpose models for molecular dynamics simulations. Learning from increasingly diverse chemical environments requires greater model capacity. The resulting increase in inference cost, however, limits the system sizes and simulation times accessible to molecular dynamics. We address the architectural origin of this trade-off and reconsider how model capacity is allocated within equivariant architectures. Our analysis identifies atom-wise transformations as a particularly effective target for scaling, leading us to develop the tensor-attention stack (TAS) as a general mechanism for efficiently increasing the representational capacity of equivariant architectures. Across four representative state-of-the-art MLFFs, TAS substantially shifts the accuracy--cost frontier, enabling 2--10 times faster force evaluations than conventional message-width scaling at equal or better accuracy. These gains extend beyond the molecular environments encountered during training and translate into improved predictions of vibrational frequencies and intermolecular interaction energies. Models incorporating TAS further reproduce emergent condensed-phase properties and enable nanosecond-scale simulations of water transport in an aquaporin membrane system.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.36567",
    "title": "The Role of a Multicenter Target in Hard Electron Scattering by Dressed Ions",
@@ -20,12 +67,12 @@
    "primary_category": "physics.atom-ph",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "We report on a target-induced reversal of the characteristic zero-degree binary-encounter electron (BEe) response in an extended molecular target.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We report on a target-induced reversal of the characteristic zero-degree binary-encounter electron (BEe) response in an extended molecular target.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We report on a target-induced reversal of the characteristic zero-degree binary-encounter electron (BEe) response in an extended molecular target. Absolute double-differential cross sections for electron emission in 9 MeV C$^{q+}$ ($q=3$-$5$) collisions with He and CH$_4$ show a striking target dependence: whereas helium exhibits the characteristic non-Rutherford charge-state dependence of dressed-ion collisions, methane recovers the Rutherford-like ordering of the BEe yield. Continuum distorted-wave calculations reproduce this contrasting behavior and indicate that the spatially extended multicenter electronic structure of CH$_4$ plays a central role in the reversal. These results show that localization of the hard electron-projectile encounter does not eliminate sensitivity to the target electronic structure, which can qualitatively alter the response to the screened projectile potential.",
    "source": "arxiv"
@@ -46,12 +93,12 @@
    "primary_category": "physics.chem-ph",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Density functional theory has provided insight into a multitude of chemical and physical questions, but its accuracy depends on the density functional approximation (DFA) and dispersion treatment.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Density functional theory has provided insight into a multitude of chemical and physical questions, but its accuracy depends on the density functional approximation (DFA) and dispersion treatment.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Density functional theory has provided insight into a multitude of chemical and physical questions, but its accuracy depends on the density functional approximation (DFA) and dispersion treatment. This is particularly relevant for adsorption of molecules on surfaces, where the opposing requirements imposed by molecules and solids challenge the reliability of DFAs. However, assessments of DFAs for adsorption remain scattered across the literature, and several modern DFAs that have shown promise in other domains remain unassessed. This work curates two decades of high-accuracy calculations for surface adsorption into a unified reference set, CADS36 (Computed Adsorption on Diverse Surfaces), and evaluates 29 DFAs against its 36 adsorbate-surface combinations. The five best-performing DFAs, with similar performance, are HSE06-D3(0), HSE06-MBDNL, PBE-MBDNL, B86bPBE-XDM and PBE-XDM. While the best-performing DFA is a hybrid, we see no systematic improvement in performance at higher rungs of Jacob's ladder. The best-performing DFAs achieve a mean absolute percentage error (MAPE) of 15-20% and a mean absolute error (MAE) of 55-65 meV. Accuracy varies substantially across systems for all DFAs, as reflected in the sizable standard deviations of absolute errors. Moreover, we find that errors on CADS36 are only moderately correlated with those on two related molecular benchmarks, indicating that CADS36 probes aspects of DFA performance not captured elsewhere. Our findings highlight the need for additional reference data to enable improved assessments of DFA performance for interfaces, and for interacting surfaces to be routinely considered in the design and assessment of DFAs.",
    "source": "arxiv"
@@ -885,53 +932,6 @@
     "why": "Reliable calculations of hard reaction chemistry are slow and expert-dependent, so automating them could help generate high-quality data at scale. The paper's main evidence is a demonstration on five transition-metal reactions, and it reports that in two cases CASPER caught problems that a separate, unstructured Claude session missed; the broader claim about future value is the authors' outlook rather than something the text establishes."
    },
    "abstract": "Accurately describing chemical reactions that involve strongly correlated electrons remains a major challenge in computational chemistry. Multireference electronic structure methods can address this challenge, but their application requires expert decisions that are di!cult to automate, particularly when the electronic structure changes as chemical bonds form and break. Here we introduce CASPER, an autonomously agentic workflow that performs multireference calculations along chemical reaction pathways. CASPER combines chemical knowledge, electronic structure calculations, and iterative assessment to identify chemically meaningful active spaces and maintain their consistency as bonds form and break. We demonstrate its capabilities on five transition-metal reactions, for which CASPER generates consistent multireference potential energy profiles with minimal human intervention. Importantly, in two reactions, CASPER identifies critical electronic-structure problems that an independent Claude session fails to recognize without the structured workflow. These include an electronic-state crossing and the exclusion of an orbital involved in bond breaking. Our results show the importance of combining language models with chemical knowledge and independent assessment of computational results. Beyond automating calculations, such agents have the potential to help researchers better understand the underlying physics and chemistry and open new opportunities for investigating complex chemical reactivity and generating high-quality quantum chemical data at scale.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27955",
-   "title": "Molecular structure breaks universality in screening behavior of electrolyte solutions",
-   "url": "https://arxiv.org/abs/2611.27955",
-   "authors": [
-    "Anna T. Bui",
-    "Connie J. Fairchild",
-    "Dominic P. W. Thomas",
-    "Stephen J. Cox"
-   ],
-   "label": "arXiv:2611.27955v1",
-   "primary_category": "cond-mat.stat-mech",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Electrolyte: a liquid containing dissolved ions (charged atoms or molecules), such as salt in water.\n- Screening length: the distance over which an electric charge's effect is cancelled out by nearby ions; a shorter length means stronger shielding.\n- Debye–Hückel theory: the classic, simple theory of screening that works for dilute solutions.\n- Universality: the idea that very different systems follow the same scaling law once measured in the right way.\n- Underscreening: when a salt solution shields charge less well than the classic theory predicts.\n- Classical density functional theory: a statistical method for computing how particle densities arrange themselves near charges; \"machine-learned\" means part of it was learned from data.\n- Decay mode: the way correlations fade with distance, for example monotonically (steadily) or with oscillations.",
-    "difficulty": "research-level",
-    "one_liner": "Using machine-learned classical density functional theory, the authors compute decay lengths of electrolyte screening across several solvent and ion models and find that molecular detail breaks the apparent universal scaling seen in concentrated electrolytes.",
-    "plain": "Salt water shields electric charges so that their pull fades over a certain distance, called the screening length. Experiments on concentrated salt solutions have suggested that this length follows one common pattern regardless of the salt, and this paper asks whether that pattern holds once the shapes and interactions of the solvent and ions are modelled in detail. The authors report that it does not: the molecular details change how the screening fades, so no single rule covers all the models they tested.",
-    "why": "The result bears on a debate about whether concentrated electrolytes show \"anomalous underscreening,\" which matters for batteries, colloids and biological fluids. The text does not show how far the findings extend beyond the model systems studied, so the connection to real experiments remains a question the paper itself raises rather than settles."
-   },
-   "abstract": "Electrostatic screening is one of the most fundamental phenomena in electrolyte solutions. While dilute electrolytes are described by the universal Debye--H\\\"uckel theory, recent experiments have reported an apparently universal scaling law for screening lengths in concentrated electrolytes, fueling ongoing debate over anomalous underscreening. Yet, liquid state theory has been unable to determine whether molecular details of the solvent, the ions, or both should preserve or break such universality. Using machine-learned classical density functional theory, we compute numerically exact decay lengths across a hierarchy of electrolyte models of increasing molecular complexity. We find that molecular details qualitatively reshape screening: solvent attraction generates a new monotonic decay mode, solvent polarity produces re-entrant behavior, and ionic structure alone can drastically alter screening-length exponents. Consequently, no single scaling law describes screening universally across these molecularly distinct electrolytes. Our results challenge equilibrium interpretations of experimentally observed universality in concentrated electrolytes.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26892",
-   "title": "Length and Sequence-Dependent Dipolar and Electronic Properties of $\\alpha$-helical Polypeptides",
-   "url": "https://arxiv.org/abs/2611.26892",
-   "authors": [
-    "Faezeh Shabani",
-    "Florian G\\\"unther",
-    "Sibylle Gemming"
-   ],
-   "label": "arXiv:2611.26892v1",
-   "primary_category": "physics.chem-ph",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Alpha-helix: a common coiled backbone shape of proteins, held together by hydrogen bonds between nearby residues.\n- Polypeptide: a chain of amino acids linked end to end; here short synthetic model chains.\n- Dipole moment: a measure of how unevenly charge is distributed in a molecule, like a tiny built-in magnet for electric charge.\n- HOMO-LUMO gap: the energy difference between the highest occupied and lowest empty electronic levels; it roughly sets how easily a molecule's electrons are excited.\n- Density-functional tight-binding: a fast, approximate quantum-mechanical simulation method suited to large molecules.\n- Stark effect: shifting of energy levels by an electric field.\n- Results come from computational modelling only; the abstract gives no experimental validation.",
-    "difficulty": "research-level",
-    "one_liner": "A density-functional tight-binding study of how chain length and residue chemistry set the dipole moment and frontier orbital energies of polyalanine, leucine-modified and cysteine-capped lysine-containing alpha-helical polypeptides, including responses to external electric fields.",
-    "plain": "This paper uses computer simulations to ask how the length of a helical peptide chain and the kinds of amino acids along it change its electrical behaviour. The authors studied three families of short helices and found that longer chains gain a larger overall dipole, meaning a stronger built-in separation of positive and negative charge, with the aligned backbone carbonyl groups doing most of the work. Side-chain changes mainly alter electronic states locally, and applying external electric fields shifts the energy gap and mainly distorts the flexible ends rather than the helix core.",
-    "why": "Understanding how sequence and length tune a helix's electronic energy levels is relevant to designing peptide-based materials for bio-electronic interfaces, biosensors and electron-transfer systems. The text itself frames these as possible applications; it does not show any device built or tested, so the practical link remains speculative."
-   },
-   "abstract": "Helical polypeptides combine the chemical tunability of synthetic macromolecules with the highly ordered backbone architecture of natural proteins. Here, density-functional tight-binding calculations are used to determine how chain length and sequence chemistry govern the dipolar and electronic properties of three $\\alpha$-helical polypeptide families: polyalanine [AAAAA]$_n$, leucine-modified [AAAAL]$_n$, and cysteine-capped, lysine-containing C[AAAAK]$_n$. Increasing chain length produces systematic shifts and splitting of the molecular orbital levels together with an approximately additive increase in the molecular dipole. Analysis of the C[AAAAK]$_3$ helix shows that aligned backbone carbonyl groups provide the dominant contribution to the macro dipole, whose growing electrostatic potential is consistent with an intrinsic Stark-like contribution to the length-dependent orbital-energy evolution. Side-chain and terminal modifications introduce localized perturbations to frontier electronic states while preserving this global backbone-driven trend. Residue-resolved frontier levels additionally form a staircase-like energy landscape along the helical scaffold: individual peptide units retain large local HOMO-LUMO gaps of approximately 5 eV, whereas spatially proximate hydrogen-bonded residues exhibit smaller inter-residue energy separations. Application of external electrostatic fields modifies the frontier-level separation in a direction-dependent manner and induces structural distortions predominantly near the flexible termini, while the helical core remains comparatively robust. By establishing these fundamental sequence-structure-property relationships, this work provides a foundational blueprint for the rational design of peptide-based biomacromolecules tailored for next-generation bio-electronic interfaces, biosensors, and artificial electron-transfer systems.",
    "source": "arxiv"
   }
  ]

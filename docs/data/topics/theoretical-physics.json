@@ -1,7 +1,52 @@
 {
  "slug": "theoretical-physics",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.39171",
+   "title": "Second law of horizon thermodynamics",
+   "url": "https://arxiv.org/abs/2612.39171",
+   "authors": [
+    "G. E. Volovik"
+   ],
+   "label": "arXiv:2612.39171v1",
+   "primary_category": "gr-qc",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "In the Page approach, a black hole starts in a pure quantum state and evaporates by the Hawking radiation in a unitary process.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In the Page approach, a black hole starts in a pure quantum state and evaporates by the Hawking radiation in a unitary process. In our approach, the black hole is a mixed state. The quantum tunneling process of Hawking radiation represents the quantum fluctuation, which is similar to the thermal fluctuation. This quantum fluctuation transforms the black hole into the less mixed state with the smaller entropy. However, the second law of thermodynamics is not violated. The further thermodynamic process either restores the initial entropy of the black hole or produces the state with the total entropy exceeding the initial entropy. This is illustrated on example of the energy exchange between two black holes and on example of the energy exchange between the black hole horizon and the cosmological horizons in the Schwarzschild-de Sitter black hole.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39447",
+   "title": "$(\\alpha')^4$ couplings from one loop in eleven dimensions",
+   "url": "https://arxiv.org/abs/2612.39447",
+   "authors": [
+    "James Liu",
+    "Ruben Minasian",
+    "Raffaele Savelli",
+    "Andreas Schachner"
+   ],
+   "label": "arXiv:2612.39447v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Recently, the existence of a novel ten-derivative coupling between the dilaton and the ten-dimensional Euler density in the one-loop effective action of Type II string theory has been established by Ashoke Sen using worldsheet methods [arXiv:2607.12031].",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Recently, the existence of a novel ten-derivative coupling between the dilaton and the ten-dimensional Euler density in the one-loop effective action of Type II string theory has been established by Ashoke Sen using worldsheet methods [arXiv:2607.12031]. Its explicit logarithmic dependence on the string coupling, though, appears puzzling from the perspective of the soft-dilaton theorem. We provide a spacetime derivation of this interaction in Type IIA string theory by a one-loop computation in eleven-dimensional supergravity compactified on a circle, and identify its origin with a logarithmic threshold associated with the Kaluza-Klein tower. By evaluating the one-loop effective action on Calabi-Yau fivefolds and employing a local version of the index theorem, we reproduce both the functional dependence and the precise numerical coefficient of the expected coupling. We comment on the implications of our findings for the corresponding interaction in Type IIB string theory.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.35754",
    "title": "Massive scattering amplitudes from Carroll CFT",
@@ -13,12 +58,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "We study massive scattering amplitudes in the framework of Carrollian holography in three-dimensional Minkowski spacetime.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study massive scattering amplitudes in the framework of Carrollian holography in three-dimensional Minkowski spacetime.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study massive scattering amplitudes in the framework of Carrollian holography in three-dimensional Minkowski spacetime. Using a complex parametrisation of the momentum shell, we construct Carrollian primary operators associated with massive spinning particles and establish how their scaling dimensions and boost charges are determined by the mass and helicity of the corresponding bulk particles. We develop a prescription for expressing scattering amplitudes as Carrollian correlation functions and illustrate it through three-point amplitudes involving scalars, Maxwell--Chern--Simons gauge bosons and gravitons in topologically massive gravity. We further consider four-point scalar amplitudes mediated by scalar and spin-one exchange, demonstrating how the bulk dynamics are encoded in functions of Carrollian cross-ratios. These results provide a unified framework for describing massive and massless scattering in terms of Carrollian correlators at null infinity.",
    "source": "arxiv"
@@ -34,12 +79,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "We review how quantum field theory connects the classification of relativistic particles to predictions for their interactions.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We review how quantum field theory connects the classification of relativistic particles to predictions for their interactions.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We review how quantum field theory connects the classification of relativistic particles to predictions for their interactions. Poincar\\'e symmetry characterises one-particle states independently of the fields chosen to describe them. Colombeau generalised functions provide a setting for multiplying embedded distributions, and perturbative examples show how local subtractions yield renormalised distributions while leaving finite couplings to be fixed. Effective field theory and renormalisation-group flow place renormalisable and non-renormalisable models in a common theory space, where power counting explains why finitely many inputs suffice at a given order in the low-energy expansion. For both massive and massless particles, spinor-helicity variables make the symmetry constraints on scattering explicit, while locality and factorisation relate amplitudes to lower-point interactions. We apply these ideas to gravity, where quantum field theory gives controlled predictions for low-energy graviton scattering. Quadratic gravity and string theory illustrate what further information a predictive ultraviolet description must supply about the physical spectrum and its interactions.",
    "source": "arxiv"
@@ -815,53 +860,6 @@
     "why": "It shows that the state-update rules of a rigorous measurement framework for quantum fields are compatible with strongly nonclassical correlations, which matters for foundations of quantum field theory and quantum information. The reach beyond this model is unclear from the abstract alone, and the result depends on the stated assumptions and on the idealisation of perfect vacuum rejection."
    },
    "abstract": "State update rules and their behaviour in Bell tests play an important role in the study of measurement schemes and quantum information. We consider the state updates of the Fewster-Verch measurement framework for quantum field theory using their connection to the probability distribution of measurement outcomes. We focus on a set of observables of the form $A(f_i)^*A(f_i)$, where $A(f)$ is the (complex) smeared field operator for any theory induced by a formally hermitian, Green hyperbolic differential operator, and where the $(A(f_i))_{i=1, \\dots, m}$ are assumed to be normal and mutually commuting. Under the assumption that these operators have a sufficiently nice representation on a bosonic Fock space, we derive the joint moment generating functional and the unique joint probability distribution for the observables $(A(f_i)^*A(f_i))_{i=1,\\dots,m}$. As an application of these results, we construct a model of a Bell inequality test within quantum field theory using a recently developed coupled Proca-scalar model for polarization measurements. We show that our Bell test model can violate the CHSH inequality, approaching Tsirelson's bound for maximally entangled states in the limit where vacuum effects are perfectly rejected. These results show that the state update rules derived in the Fewster-Verch framework are compatible with strongly quantum correlations. They also support a viewpoint in which state updates should be understood in relation to available information.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27195",
-   "title": "Type-II quasinormal modes of dilaton--Euler--Heisenberg AdS black holes",
-   "url": "https://arxiv.org/abs/2611.27195",
-   "authors": [
-    "Chao-Ming Zhang",
-    "Fu-Wen Shu",
-    "Yun Soo Myung",
-    "Ming Zhang",
-    "De-Cheng Zou"
-   ],
-   "label": "arXiv:2611.27195v1",
-   "primary_category": "gr-qc",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- A black hole's quasinormal modes are damped oscillations with a real frequency (pitch) and an imaginary part (how fast they fade); negative imaginary part means stability.\n- AdS (anti-de Sitter) is a universe with negative curvature that acts like a box confining signals.\n- The dilaton is a hypothetical scalar field coupled to electromagnetism, appearing in some string-inspired gravity theories.\n- Euler–Heisenberg corrections are nonlinear modifications to electromagnetism at strong fields, from quantum vacuum effects.\n- ℓ is the angular-momentum label of a mode: ℓ=0 monopole, ℓ=1 dipole, ℓ=2 quadrupole.\n- Chebyshev pseudospectral methods are numerical techniques for solving the governing equations accurately.\n- A thermodynamic phase transition is a qualitative change in a system's state (like water boiling); here it is studied in the black hole's isobaric (constant-pressure) process.",
-    "difficulty": "research-level",
-    "one_liner": "Computes Type-II quasinormal modes (coupled gravitational, dilaton and electromagnetic perturbations for ℓ=0,1,2) of a magnetically charged dilaton–Euler–Heisenberg black hole in AdS, using direct integration and Chebyshev pseudospectral methods, and links the ℓ=0 dilaton modes to the black hole's thermodynamic phase transition.</one_liner>\n<parameter name=\"plain\">The paper studies how a charged black hole in a curved, AdS-type universe \"rings\" after being disturbed, the way a struck bell rings at certain tones that fade over time. It looks at several coupled kinds of disturbance (gravity, a scalar \"dilaton\" field, and electromagnetism) and computes the tones and fading rates numerically. It reports that the black hole appears stable, since all modes it computes decay, and that the fading rate shows a change near the black hole's thermodynamic phase transition.",
-    "plain": "",
-    "why": "Quasinormal modes are the characteristic signals a black hole emits when perturbed, so they are a theoretical handle on black-hole stability and on how such objects might be probed. The link drawn between these modes and a thermodynamic phase transition is the most unusual part; the text does not say how directly this could be tested, so the broader significance is uncertain."
-   },
-   "abstract": "In this paper, we investigate Type-II quasinormal modes (QNMs) of a magnetically charged dilaton--Euler--Heisenberg black hole in anti-de Sitter (AdS) spacetime. The Type-II includes coupled gravitational, dilaton and electromagnetic perturbations. Its coupled equations are derived for $\\ell=0,1,2$ modes and the QNM frequencies are calculated by employing direct integration and Chebyshev pseudospectral methods, giving consistent results. For nondegenerate dipole ($\\ell=1$) mode at fixed curvature, the nonlinear correction starts at order $Q^2$ for electromagnetic-led branch and at order $Q^4$ for scalar-led branch. In this case, stronger AdS curvature enhances reduction of the electromagnetic-led real frequency for positive coupling, while gravitational-led quadrupole real frequency changes weakly with charge. As the curvature weakens, the dipole frequencies approach the AdS normal-mode scale and their damping decreases. We find that all modes computed have negative imaginary parts for nonextremal black holes, implying this black hole is stable against Type-II perturbations. Furthermore, we explore the connection between thermodynamic phase transition and QNMs for $\\ell=0$ dilaton. For a subcritical isobaric process, the QNM real frequency of $\\ell=0$ dilaton decreases with increasing temperature of small black holes, while it increases with increasing temperature of large black holes. At coexistence, the damping rate for large black holes is about 4.28 times that for small black holes.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26694",
-   "title": "Onset of quantum chaos in a family of two-dimensional conformal field theories",
-   "url": "https://arxiv.org/abs/2611.26694",
-   "authors": [
-    "Felix M. Haehl",
-    "Moshe Rozali"
-   ],
-   "label": "arXiv:2611.26694v1",
-   "primary_category": "hep-th",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Conformal field theory (CFT): a quantum theory on a 2D surface that is scale-invariant; its states have \"scaling dimensions,\" which act like energy levels.\n- Sigma model with K3 target space: a 2D theory whose fields live on the K3 surface, a special four-dimensional shape from geometry.\n- Supersymmetry (N=(4,4)): an extra symmetry relating bosons and fermions.\n- Orbifold: a space made by quotienting a simpler space (here a torus) by a symmetry; the Kummer point is one such special point.\n- BPS operators: protected states whose energies do not change under deformation; non-BPS ones can shift.\n- Marginal deformation: a small change to the theory that does not change its scale-invariance at leading order.\n- Degenerate levels and first-order splitting: several states with equal energy that separate under a small perturbation; the size of the separation at leading order is what is measured.\n- Random matrix theory and GOE: statistics of eigenvalues of random symmetric matrices, used as the benchmark for chaotic quantum systems; diagnostics include gap ratios and rigidity.",
-    "difficulty": "research-level",
-    "one_liner": "In a family of two-dimensional K3 sigma models near the Kummer orbifold point, the first-order splitting of degenerate non-BPS spin-zero operator dimensions along generic blow-up deformation directions follows GOE random-matrix statistics once exact symmetries are resolved, unlike the singlet deformation.",
-    "plain": "This paper studies a quantum field theory on a two-dimensional surface, a sort of idealized model of string theory on a special shape called K3. At a special point the energy levels of certain particle-like states sit exactly on top of one another. The authors nudge the model in small directions and measure how these tied levels split apart, and find that the pattern of splittings looks statistically like the random-matrix patterns seen in complicated physical systems.",
-    "why": "Random-matrix statistics are a sign of quantum chaos, and finding them in a solvable conformal field theory is a question of interest for how chaos arises in quantum gravity-related models. The text supports the comparison with the singlet deformation, but whether this connects to broader holographic or gravitational questions is not established by the abstract alone."
-   },
-   "abstract": "We exhibit random matrix statistics in the scaling dimensions of non-BPS primary operators in a family of two-dimensional conformal field theories. Specifically, we consider the sigma model with K3 target space and $\\mathcal N=(4,4)$ supersymmetry in a neighborhood of the Kummer orbifold point $\\mathbb T^4/\\mathbb Z_2$. At the free-fermion radius, the spin-zero spectrum of the $\\mathbb Z_2^4$-invariant sector is exactly degenerate at integer energies. The exactly marginal blow-up deformations that preserve this symmetry form a four-dimensional space, whose directions we parametrize by unit quaternions. Along each deformation direction, we compute the first-order splitting of the degenerate levels, i.e., the leading anomalous dimensions as the coupling goes to zero. In sectors where all exact symmetries are resolved, including a hidden $\\mathbb Z_2$ at the even levels, the non-zero first-order shifts along a generic direction follow the Gaussian orthogonal ensemble (GOE), as we verify by computing several spectral diagnostics. We compare quantitatively with the well-known singlet deformation, which has enhanced symmetry: even after all its known symmetries are resolved, its first-order spectrum has exact degeneracies, its gap ratio approaches the GOE value only slowly as the energy increases, and its unfolded spectrum lacks the long-range rigidity of the GOE.",
    "source": "arxiv"
   }
  ]

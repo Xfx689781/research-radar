@@ -1,7 +1,69 @@
 {
  "slug": "stars-sun",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.37897",
+   "title": "Gaia Exoplanet Orbits, Demographics, and Evolution Survey (GEODES) III: Twin Binaries Are Rare Among Gaia's G Dwarf Planet Candidates and Common Among M Dwarfs",
+   "url": "https://arxiv.org/abs/2612.37897",
+   "authors": [
+    "Erik A. Petigura",
+    "Brendan P. Bowler",
+    "Lauren M. Weiss",
+    "Howard Isaacson",
+    "Lauren I. Biddle",
+    "Jack Foley",
+    "Kyle Franson",
+    "Benjamin J. Fulton",
+    "Rocio Kiman",
+    "Marvin Morgan",
+    "Judah Van Zandt",
+    "Jerry W. Xuan",
+    "Samuel W. Yee",
+    "Jingwen Zhang",
+    "Ryan J. Foley",
+    "Luke B. Handley",
+    "Jared R. Kolecki",
+    "Emma McIntyre",
+    "Nicholas Saunders"
+   ],
+   "label": "arXiv:2612.37897v1",
+   "primary_category": "astro-ph.EP",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Gaia Data Release 4 (DR4) contains thousands of planet candidates, which promise to yield new insights into the properties and formation of planets, provided they can be confirmed or statistically validated.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Gaia Data Release 4 (DR4) contains thousands of planet candidates, which promise to yield new insights into the properties and formation of planets, provided they can be confirmed or statistically validated. The dominant false positive is a binary of two nearly equal brightness stars that results in a small photocenter motion. DR4 includes an estimate of each candidate's false positive probability. We tested these predictions by obtaining Keck/HIRES spectra of 72 planet candidate hosts. We chose targets where the astrometric orbit predicts well-separated spectral lines for the twin binary scenario. Among 24 cool stars (M1.5-M4), we found 16 double-lined binaries (SB2s), compared to 9-14 predicted by the Gaia team (1$\\sigma$). Among 32 hot stars below the Kraft break (F8-G9), we found none, compared to 2-6 predicted. Stars above the Kraft break have broad lines, often rendering SB2 searches inconclusive. In this sample, the measured rates of SB2s are consistent with the Gaia team's predictions at the $\\sim$2$\\sigma$ level, although our measured SB2 rates are lower than expected for G stars and higher than expected for M stars. For F8-G9 hosts, candidates with a high published probability of having a dark companion ($p_{\\rm dark} > 0.85$) are at least as pure against near-twin binaries as the Gaia team predicts and demographic studies could proceed with these candidates alone, factoring in the published FP rates. Cool hosts suffer significant contamination ($\\gtrsim$50%), and demographic studies should remove these false positives first.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.37927",
+   "title": "Reconstruction of the Global Three-dimensional Coronal Electron Density Using the Log-density Tomography Method with Multiview Coronagraph Observations",
+   "url": "https://arxiv.org/abs/2612.37927",
+   "authors": [
+    "Tongjiang Wang",
+    "Shaela I. Jones",
+    "C. Nick Arge"
+   ],
+   "label": "arXiv:2612.37927v1",
+   "primary_category": "astro-ph.SR",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Tomographic reconstructions of the global coronal electron density using white-light coronagraph observations from a single viewpoint have been extensively developed, whereas applications using simultaneous observations from multiple viewpoints remain relatively limited.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Tomographic reconstructions of the global coronal electron density using white-light coronagraph observations from a single viewpoint have been extensively developed, whereas applications using simultaneous observations from multiple viewpoints remain relatively limited. Here we develop a log-density tomography technique for reconstructing the three-dimensional coronal electron density from single-view and multiview polarized-brightness (pB) observations. The new method avoids unphysical negative-density artifacts and recovers more compact and fine-scale density structures while preserving globally averaged radial density profiles consistent with previous approaches. Applied to coordinated observations from STEREO/COR1-A, STEREO/COR1-B, and SOHO/LASCO-C2, the technique enables static multiview tomographic reconstructions of the global corona at a cadence of approximately four days, substantially reducing the data-acquisition interval compared with single-view tomography. The resulting three-dimensional density distributions provide valuable quantitative constraints for evaluating global coronal magnetic and thermodynamic models, demonstrating the potential of multiview tomography for studying the structure and evolution of the global corona.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.36992",
    "title": "Solar radio burst observations: first results from Uzbekistan CALLISTO",
@@ -18,12 +80,12 @@
    "primary_category": "astro-ph.SR",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "The Compound Astronomical Low-frequency Low-cost Instrument for Spectroscopy and Transportable Observatory (CALLISTO) spectrometer at Samarkand State University, Uzbekistan, was installed during the Committee on Space Research (COSPAR) Capacity Building Workshop in August 2024 and expands solar radi…",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The Compound Astronomical Low-frequency Low-cost Instrument for Spectroscopy and Transportable Observatory (CALLISTO) spectrometer at Samarkand State University, Uzbekistan, was installed during the Committee on Space Research (COSPAR) Capacity Building Workshop in August 2024 and expands solar radi…",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The Compound Astronomical Low-frequency Low-cost Instrument for Spectroscopy and Transportable Observatory (CALLISTO) spectrometer at Samarkand State University, Uzbekistan, was installed during the Committee on Space Research (COSPAR) Capacity Building Workshop in August 2024 and expands solar radio observations in Central Asia (CA). This study presents the first scientific results of the station through a type II radio burst recorded on August 30, 2024, between 12:21 and 12:26 UT. The event was associated with an M3.9 solar flare in NOAA active region 13806 (S12E55) and a partial-halo coronal mass ejection (CME). The type II burst consists of a harmonic lane split into two bands with a frequency ratio of 1.24-1.28 and the fundamental of its upper band, which drift continuously from 12:21:45 to 12:25:25 UT. For a 2.75-fold Newkirk density model these lanes give shock speeds of 687-790 km/s, and a short fundamental lane at the start of the burst gives $950 \\pm 142$ km/s. These speeds are comparable to the speeds of the CME and of the shock front observed in EUV. Extreme Ultraviolet Imager (EUVI) images from the Solar TErrestrial RElations Observatory Ahead (STEREO-A) place the shock front at $\\sim 1.44 R_\\odot$ at the burst onset, and coronagraph images show that the CME erupted between two streamers and that its southern flank approached the southern streamer during the burst. These results suggest that the type II burst was produced by the CME-driven shock and demonstrate that the Uzbekistan CALLISTO station provides reliable solar radio observations for space weather research in CA.",
    "source": "arxiv"
@@ -45,12 +107,12 @@
    "primary_category": "astro-ph.GA",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "The iconic binary cluster NGC~869 ($h$~Persei) and NGC~884 ($\\chi$~Persei) is an archetypal system in the Milky Way.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The iconic binary cluster NGC~869 ($h$~Persei) and NGC~884 ($\\chi$~Persei) is an archetypal system in the Milky Way.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The iconic binary cluster NGC~869 ($h$~Persei) and NGC~884 ($\\chi$~Persei) is an archetypal system in the Milky Way. Yet traditional membership schemes assign each star exclusively to one cluster, imposing artificial spatial boundaries that prevent the discovery of any shared stellar population and preclude a unified dynamical treatment of the pair. We present the comprehensive multi-dimensional study of this system without enforcing spatial segregation, aiming to map its overlapping stellar population, probe the internal expansion and rotation states of both clusters, and characterize their dynamical properties. We applied \\texttt{HDBSCAN} clustering in the proper-motion plane combined with parallax constraints to \\textit{Gaia}~DR3 astrometry to identify the overlapping population, corrected proper motions for projection effects using \\textit{LAMOST} and \\textit{APOGEE} radial velocities to obtain expansion and rotation diagnostics, and compared the spatial structure, kinematic fields, mass segregation, and binary-star distributions of both clusters to constrain their dynamical evolution. We identified 1166 members for NGC~869, 627 for NGC~884, and for the first time, 333 high-probability common members forming a projected overlapping region. Both clusters are coeval ($14\\pm1$ and $12\\pm1$~Myr) with solar metallicity, but have developed divergent dynamical states. NGC~869 exhibits a quadrupolar azimuthal anisotropy, a diffuse outer halo requiring a two-component density model, no significant velocity gradient, and a rotation pattern dominated by the quadrupolar. NGC~884 preserves tangential anisotropy for almost all radius but the rotation signature is weak. NGC~869 also shows a higher binary fraction of 63.72\\% $\\pm$ 1.32\\%, compared with 51.52\\% $\\pm$ 1.97\\% for NGC~884, and more evident mass segregation.",
    "source": "arxiv"
@@ -979,57 +1041,6 @@
     "why": "The result bears on why some stars spin slowly while most fast spinners look normal, a question that connects star formation and binary evolution. The authors report that only 6 of the 80 companion-bearing stars have orbits shorter than 10 days, so tides are probably not the main reason for their slow spin; the text does not establish a single cause."
    },
    "abstract": "While nearly all rapidly rotating (vsini > 120 km/s) A stars are observed to have normal spectra, a significant fraction (~43%) of slow rotators have peculiar spectra although many do not. For over 30 years, we conducted a radial velocity survey of 119 non-peculiar, slowly rotating dwarf or subgiant A stars. We determined orbital elements and related parameters for 43 systems and along with known visual binaries, common proper motion companions and stars with proper motion anomalies, find a multiplicity fraction of 0.64. We compared our results to recent findings concerning similar stars. We also examined whether the slow rotation of our sample of could have been caused by tidal interactions in short-period binaries. Of the 80 stars that we determined to be at least binary in nature or to show other evidence of having companions, only 6 have periods < 10 days. Thus, a large majority have periods that are much too long for tidal forces to have reduced their rotation rates while they are on the main-sequence. We also observed a small sample of rapid rotators (vsini = 125-230 km/s) over a shorter time interval to judge the accuracy of our measuring techniques on A stars with very broad lines. Orbital elements for 5 non-survey A-type stars, also with low vsini, are listed with our results, but are not included in the statistical discussion.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27680",
-   "title": "Characterisation of B-type stars in four young Galactic open clusters. II. Photometric variability with TESS and identification of pulsating stars",
-   "url": "https://arxiv.org/abs/2611.27680",
-   "authors": [
-    "Federica Nardini",
-    "Dominic M. Bowman",
-    "Julia Bodensteiner",
-    "Pieterjan Van Daele",
-    "Laura J. A. Scott",
-    "Keegan Thomson-Paressant",
-    "Jan Henneco",
-    "Hugues Sana"
-   ],
-   "label": "arXiv:2611.27680v1",
-   "primary_category": "astro-ph.SR",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- B-type stars: hot, luminous, massive stars, a few to tens of times the Sun's mass.\n- Open cluster: a group of stars born together from the same cloud, so they share an age and roughly the same composition.\n- TESS: a NASA space telescope that records brightness over time across large sky areas.\n- Light curve: a record of how a star's brightness changes over time.\n- Pulsation: rhythmic expansion and contraction of a star's outer layers, seen as regular brightness changes.\n- Beta Cephei star: a class of massive pulsating stars.\n- Be star: a B-type star with a surrounding disc of gas, often rapidly spinning.\n- Spectroscopic binary: two stars orbiting each other, detected by the back-and-forth shifts in the light's spectrum; the 20 km/s figure is the speed-change threshold used to flag them.\n- This is Part II of a series; Part I is not described in the text provided.",
-    "difficulty": "research-level",
-    "one_liner": "Photometric study with TESS full-frame images of 82 early B-type stars in five young Galactic open clusters (ages 15-30 Myr), classifying pulsators (notably beta Cephei stars, 29 in total), Be stars, and binarity.",
-    "plain": "This paper looks at 82 hot, massive young stars in five loose star groups in our Milky Way galaxy. Using brightness measurements from NASA's TESS space telescope, the authors tracked how each star's light rises and falls over time. Most of the stars with usable data turned out to pulsate, meaning their surfaces swell and shrink rhythmically, and many were also checked for hidden partner stars.",
-    "why": "The work suggests that pulsation is common among young massive stars, and that it does not much hide the presence of close companion stars when they are detected by their wobbling motion, except in Be stars. Its importance rests on how well these clusters' ages and compositions are known, so it is a measured contribution to understanding massive-star evolution rather than a sweeping result."
-   },
-   "abstract": "Pulsations and binarity are important properties of massive stars and influence their structure and evolution. Young open clusters are ideal laboratories to study massive stars, since they are mostly coeval and chemically homogeneous. We analyse 82 B-type stars in the Galactic open clusters $h$ and $\\chi$ Persei, NGC 457, NGC 581, and NGC 1960, which have ages between 15 and 30 Myr. We extract light curves using both simple aperture photometry and a point-spread-function-based method that minimises contamination from crowded fields in full-frame images from the Transiting Exoplanet Survey Satellite (TESS) mission. We successfully extract light curves for 63 stars. The majority have photometric variability caused by pulsations, showing how pulsations are a common property of young B-type stars in clusters. We classify stars into different pulsator types based on their spectral type and frequency spectrum. The most common pulsator class are beta Cephei stars, with 29 stars in total, and we discover pulsation modes in almost all stars with a spectral type of B2 or earlier. All Be stars show pulsations, which supports the consensus of the ubiquity of pulsations in these stars. Finally, we confirm that the majority of early B-type stars are in binary systems, except for two pulsating Be stars and a star with rotational modulation. This indicates that pulsations do not significantly bias the spectroscopic detection of short-period binaries, except for Be stars where the spectroscopic radial velocity variability threshold should be higher than the typical value of 20 km s$^{-1}$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26973",
-   "title": "Accretor Luminosity as Probe of Orbital Evolution and Magnetic Braking in AM CVn Binaries",
-   "url": "https://arxiv.org/abs/2611.26973",
-   "authors": [
-    "Tin Long Sunny Wong",
-    "Peter Scherbak",
-    "Jim Fuller"
-   ],
-   "label": "arXiv:2611.26973v1",
-   "primary_category": "astro-ph.SR",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- White dwarf: the dense, cooling remnant of a Sun-like star; its brightness falls as it cools with age.\n- AM CVn binary: an ultracompact pair with orbital period under about 70 minutes, where a white dwarf accretes helium-rich material from a semidegenerate donor.\n- Orbital period and mass transfer: as the pair loses orbital energy it shrinks and speeds up; as it widens, mass transfer slows and the accretor cools.\n- Gravitational-wave emission: the energy loss from orbiting masses that shrinks the orbit; it is the baseline model here.\n- Magnetic braking: a magnetised, wind-carrying star loses angular momentum, adding extra orbital shrinkage. Several formalisms (Rappaport 1983, Matt 2015, CARB) are compared.\n- Evolved cataclysmic variable (CV) channel: one of the proposed formation routes for AM CVn systems, alongside the white dwarf and helium star channels.",
-    "difficulty": "research-level",
-    "one_liner": "Uses the cooling luminosity of the white dwarf accretor in AM CVn binaries as a probe of orbital evolution, testing whether magnetic braking of the donor (in several formalisms, including CARB for the evolved CV channel) can explain observed accretor brightness at long orbital periods.",
-    "plain": "AM CVn systems are pairs of stars orbiting very closely, where a dense dead star (a white dwarf) pulls helium-rich gas off a companion. The authors look at how bright the white dwarf is at different orbital periods, since that brightness reveals how fast the pair is spiralling together. Observed white dwarfs look younger (brighter) than predicted when only gravitational-wave energy loss is assumed, so they test whether an extra drag from magnetic braking of the donor star fits better.",
-    "why": "It offers a new way to use the faint glow of a white dwarf to test how binaries lose orbital energy, a question that affects predictions for gravitational-wave sources. The text says the results show which magnetic braking models fit and which do not, and it suggests UV spectroscopy and better white dwarf atmosphere models as next steps; how far these conclusions generalise beyond AM CVn systems is not addressed in the text."
-   },
-   "abstract": "AM CVn binaries are ultracompact systems with orbital periods $P_{\\rm orb} \\lesssim 70$ min, where a white dwarf accretes from a He-rich semidegenerate donor. At short orbital periods ($P_{\\rm orb} \\lesssim 20$ min), rapid accretion reheats the accretor. As the system widens and the mass transfer rate decreases, the accretor follows standard white dwarf cooling at longer orbital periods ($P_{\\rm orb} \\gtrsim 30$ min). The accretor cooling luminosity then acts as a powerful probe into the orbital evolution of the binary. Recent observations show that the accretor appears brighter (younger) at long orbital periods, compared to models where orbital angular momentum loss is solely set by gravitational wave emission. We show that additional angular momentum loss, which we ascribe to magnetic braking of the donor, can better reproduce observations of accretor luminosity. We test and constrain various proposed magnetic braking formalisms, for the white dwarf, helium star, and evolved cataclysmic variable (CV) channels for AM CVn formation. None of the magnetic braking formalisms in their original form can reproduce the observations, but the widely popular magnetic braking proposed by Rappaport et al. 1983 boosted by a factor $\\approx 5$, or the saturated magnetic braking proposed by Matt et al. 2015 boosted by a factor of $\\approx 150$, yields satisfactory results. We also find that the CARB formalism, recently applied to the evolved CV channel, is strongly in tension with observations of accretor luminosity. Our models motivate UV spectroscopy observations, and dedicated WD atmosphere models for AM CVn accretors.",
    "source": "arxiv"
   }
  ]

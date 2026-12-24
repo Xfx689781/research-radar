@@ -1,7 +1,63 @@
 {
  "slug": "large-language-models",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.39538",
+   "title": "Majstroj: Benchmarking Machine Translation from Classical Chinese into Esperanto with Limited Parallel Data",
+   "url": "https://arxiv.org/abs/2612.39538",
+   "authors": [
+    "Junhong Liang",
+    "Bochuan Li"
+   ],
+   "label": "arXiv:2612.39538v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Esperanto was designed as a neutral second language, and translation into it makes a text available to readers of many first languages on equal terms.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Esperanto was designed as a neutral second language, and translation into it makes a text available to readers of many first languages on equal terms. Machine translation resources for Esperanto, however, pair it with European languages, and no public benchmark pairs it with Classical Chinese, a language that leaves implicit much of what Esperanto grammar must mark. We introduce Majstroj, a benchmark of 6,194 parallel sentence groups from four foundational works of early Chinese philosophy, the Mozi, Zhuangzi, Mengzi and Xunzi, with published Esperanto translations by Teruhiro Sasaki, used with permission. On held-out chapters we compare zero-shot translation, pivot languages, preceding context, few-shot prompting and fine-tuning. Examples retrieved by their similarity to the source help every model far more than random examples, pivots or context, and the best retrieval setting outperforms every zero-shot system. Fine-tuning on the full training pool raises chrF++ above retrieval for all five language models tested. Quality also varies with the kind of writing: technical passages are hardest, and where the source omits a subject, systems agree with the translator's choice in only about a quarter of the passages. Restoring the omitted subjects before translation does not help.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.38906",
+   "title": "LFBx: A Fluency Benchmark from Post-Edits and Synthetic Distractors for 23 European Languages",
+   "url": "https://arxiv.org/abs/2612.38906",
+   "authors": [
+    "Tapio Nojonen",
+    "Maria Barrett",
+    "Jonathan Burdge",
+    "Federica Gamba",
+    "Filip Ginter",
+    "Marko Hlavat\\'y",
+    "Jenna Kanerva",
+    "V\\v{e}ra Kloudov\\'a",
+    "Veronika Laippala",
+    "Anna Lokrantz",
+    "Lucie Pol\\'akov\\'a",
+    "Sampo Pyysalo",
+    "Georgios Stampoulidis",
+    "Daniel Zautner"
+   ],
+   "label": "arXiv:2612.38906v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "We introduce the Multilingual Lingsoft Fluency Benchmark (LFBx), which tests whether models identify the most fluent continuation in context.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We introduce the Multilingual Lingsoft Fluency Benchmark (LFBx), which tests whether models identify the most fluent continuation in context. It uses professional post-edits of machine-translated EU legal summaries in 23 European languages. We create a linguistically motivated definition of fluency and manually identify fluency-only post-edits in eight languages. We then extend coverage to the remaining 15 languages using LLMs with in-context learning. LFBx consists of two tasks: continuation-scored cloze for base models and round-robin pairwise preference for instruction-tuned models. Each test item contrasts the post-edit with the original machine translation and five synthetic distractors. The tasks separate models of similar sizes, with English-focused models being the weakest. Original machine translation is a challenging distractor even for strong models, while local reformulations and redundant insertions are the hardest synthetic distractors for several models. Native human annotators prefer post-edits over distractors in $92.5\\%$ of nearly 800 pairwise comparisons. In a separate comparison across 11 languages, monolingual models trained on machine-translated data underperform size- and training-budget-matched models trained on cleaned web data by 11.7 percentage points.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.37377",
    "title": "Experience-Guided Behavior Adaptation for Large Language Models",
@@ -17,12 +73,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Large language models (LLMs) cannot accumulate experience across interactions without parameter updates.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Large language models (LLMs) cannot accumulate experience across interactions without parameter updates.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Large language models (LLMs) cannot accumulate experience across interactions without parameter updates. Retrieval-augmented generation and memory-based approaches attempt to leverage past interactions but typically rely on semantic similarity alone and ignore whether experiences actually improve performance. We introduce an uncertainty-aware guidance framework that distills compact guidance from past failures and selects it via a contextual bandit formulation. Each guidance item maintains a Beta posterior over effectiveness, and Thompson sampling balances exploration and exploitation, allowing the model to downweight unhelpful guidance over time. Across benchmarks, our method corrects up to 69.5% of prior errors and improves Haiku 4.5 accuracy by up to 26%. Notably, guidance distilled from a weaker open-weight model (Qwen3 4B) transfers effectively to a stronger proprietary model (Haiku 4.5), demonstrating experience exchange across models in the context space.",
    "source": "arxiv"
@@ -40,12 +96,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Training on translated data is widely used to improve multilingual capabilities, particularly for low-resource languages.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Training on translated data is widely used to improve multilingual capabilities, particularly for low-resource languages.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Training on translated data is widely used to improve multilingual capabilities, particularly for low-resource languages. However, translated data can contain noise, making effective data selection crucial. While data quality can help identify noisy instances, it does not indicate how informative an instance is for learning. We therefore propose selecting translated data by jointly considering data quality and example difficulty. We study this approach in extraction tasks, where predictions are made over words or phrases and must be precisely grounded in the input text. Such tasks pose a particular challenge for translation: label annotations may become invalid after translation even when sentence-level translation quality is high. We find that standard machine translation metrics fail to capture such errors, motivating the use of label transfer accuracy, which we assess using an LLM-as-a-judge. We evaluate our selection strategies by fine-tuning an LLM on English extraction tasks and their translations into 20 languages. Our results show that selection based on quality alone generally outperforms random selection, while additionally prioritizing high-quality instances within a target difficulty range yields further improvements on 8 evaluation datasets. Finally, fine-tuning on translated data remains beneficial even for LLMs with strong multilingual capabilities, outperforming few-shot prompting on 6 of 8 datasets.",
    "source": "arxiv"
@@ -1074,72 +1130,6 @@
     "why": "Better evaluation is what lets translation systems be improved and compared fairly, and the paper's finding that LLM judges show position and self-preference biases is useful for anyone using LLMs as graders. The claimed gains are based on the authors' own benchmark and existing MQM datasets, so they should be checked by independent work."
    },
    "abstract": "Developing reliable machine translation (MT) systems hinges on our ability to distinguish superior translations from inferior ones. However, existing evaluation paradigms, whether limited to coarse overall rankings or misaligned with human preferences, fail to deliver interpretable, fine-grained feedback in reference-free settings. We present a Fine-Grained Ranking Evaluation method (FiRE) that leverages off-the-shelf large language models to perform criterion-driven pairwise comparison across three complementary dimensions: faithfulness, fluency, and consistency of style, instead of producing a single holistic judgment. To enable rigorous meta-evaluation of evaluation paradigms in the absence of any suitable testbed, we construct the first human-annotated, reference-free benchmark for fine-grained ranking evaluation, achieving substantial inter-annotator agreement. Through meta-evaluation on this benchmark and existing MQM datasets, FiRE demonstrably outperforms regression-based and error-analysis metrics in aligning with human comparative judgments, while providing more informative insights into translation quality. Finally, our examination of LLM evaluator biases (position and self-enhancement) and their handling of tied cases offers guidance for more nuanced MT evaluation. Code and benchmark resources are available at https://github.com/wygao8/FiRE-MT.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26920",
-   "title": "Partially canonical axes in large language model representations",
-   "url": "https://arxiv.org/abs/2611.26920",
-   "authors": [
-    "Andrea Gregor de Varda",
-    "Ferdinando D'Elia",
-    "Greta Tuckute",
-    "Evelina Fedorenko",
-    "Meenakshi Khosla"
-   ],
-   "label": "arXiv:2611.26920v1",
-   "primary_category": "cs.CL",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Hidden representation: the list of numbers a neural network produces internally for a piece of text.\n- Coordinate axis: one of those numbered positions; rotating the whole space changes the axes but not the overall geometry of the points.\n- Random rotation baseline: a control in which the same data is spun to a random orientation, to test whether the original axes are special.\n- Representational alignment: a measure of how similar two systems' internal geometry is, used here to compare models with each other and with brain recordings.\n- Interpretable linguistic features: properties such as part of speech or syntactic role that humans can name.\n- Canonical vs. arbitrary axes: canonical means the axes pick out meaningful units; arbitrary means any rotation would work equally well.",
-    "difficulty": "research-level",
-    "one_liner": "Across 12 LLMs from six families, the native coordinate axes of hidden representations align better with other models, human brain responses, and interpretable linguistic features than randomly rotated axes with the same geometry, yet fall short of the best achievable alignment, so the axes are \"partially canonical.\"",
-    "plain": "A common assumption is that the individual numbered slots inside a language model's internal state are arbitrary, and only whole directions carry meaning. This paper tests that by comparing the model's actual slots against versions of the same data rotated to a random orientation. The authors find the real slots match other models, human brain activity during language, and simple linguistic features somewhat better than the rotated versions, but not as well as the best possible alignment.",
-    "why": "If individual units in language models carry consistent meaning, that matters for interpreting how these systems work and for comparing them with brains. The paper's claim is a middle position rather than a full answer, and the text does not show how large or robust the effects are beyond the summary given."
-   },
-   "abstract": "Large language models (LLMs) develop rich internal representations of language, but whether their individual coordinate axes carry meaning, or whether meaning is encoded only in directions in representation space, is still an open question. A common assumption is that individual axes in LLMs are arbitrary. We here challenge this view: across 12 LLMs from six model families, the native axes are reliably more aligned with other models' representations, with human brain responses to language, and with interpretable linguistic features than randomly rotated axes that preserve the same geometry. The native axes nonetheless fall well short of the best achievable alignment, so LLM coordinates are not fully arbitrary but also not fully canonical: they are partially canonical. A theory of how LLMs represent language must explain both the population geometry they learn and why individual units acquire patterns of response profiles that recur across systems.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27211",
-   "title": "Explicit Style Extraction for Personalized Long-Form Text Generation",
-   "url": "https://arxiv.org/abs/2611.27211",
-   "authors": [
-    "Jenitha Reddy Patel",
-    "Sameeksha Kini",
-    "Amulya Rayasam",
-    "Anisa Dye",
-    "Abhinav Sharma",
-    "Sai Karthik Navuluru",
-    "Bo Ni",
-    "Li Li",
-    "Junda Wu",
-    "Tong Yu",
-    "Nedim Lipka",
-    "Xiaolei Huang",
-    "Tyler Derr",
-    "Yue Zhao",
-    "Zhengzhong Tu",
-    "Yu Wang",
-    "Hongjie Chen",
-    "Thien Huu Nguyen",
-    "Nesreen K. Ahmed",
-    "Franck Dernoncourt",
-    "Ryan A. Rossi"
-   ],
-   "label": "arXiv:2611.27211v1",
-   "primary_category": "cs.CL",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Retrieval-augmented generation (RAG): putting relevant examples from a user's past into the model's prompt before it writes.\n- Personalized long-form generation: producing multi-paragraph text that matches a specific person's style.\n- ROUGE and METEOR: automatic scores that measure word overlap between generated text and a reference text; they are imperfect proxies for quality or style match.\n- Inference-time method: a technique applied when the model is run, without retraining it.\n- Ablation: a test that removes one component to see how much it contributes.\n- Oracle variant: a version that peeks at the answer, used to estimate an upper bound.",
-    "difficulty": "intermediate",
-    "one_liner": "SP-Refine makes style extraction an explicit inference-time step for personalized long-form generation, using a 28-aspect taxonomy (StylePrism) to build a user style profile that guides draft revision on LongLaMP tasks.",
-    "plain": "Language models that write in a particular person's voice usually get a few of that person's past texts pasted into the prompt and must work out the style on their own. This paper proposes a method where the model first writes down an explicit profile of the user's writing habits, with quoted examples, then drafts and revises against that profile. Across three long-form writing tasks and three models, the method beat the standard retrieval-based baseline in 25 of 27 ROUGE and METEOR comparisons, by 10.2% on average.",
-    "why": "Personalizing text generation is a practical goal for writing assistants, and the paper's ablations suggest the explicit profile works mainly as revision guidance rather than a replacement for the user's samples. Whether the gains carry over to real users and to other metrics is not shown in the text; the authors also note that larger gains depend on information unavailable at inference time."
-   },
-   "abstract": "Personalized long-form generation asks a language model to write new text the way a specific user would. The standard recipe, retrieval-augmented generation, places a few of the user's past texts in the prompt but leaves the model to decide what to take from them. We introduce StylePrism, a taxonomy of 28 stylistic aspects in seven categories, and SP-Refine, an inference-time method that makes style extraction an explicit step: the model first fills StylePrism with the user's patterns, quoted evidence, and habits to avoid, then drafts from the user's samples and revises the draft twice against this profile, guided by its own style scores. On the three long-form tasks of LongLaMP with three LLMs, SP-Refine outperforms LongLaMP's retrieval-augmented baseline in 25 of 27 ROUGE and METEOR comparisons, by 10.2% on average and by up to 35.8%. Annotating users' own texts with the extracted profiles shows that StylePrism captures concrete, checkable habits, from the order of rhetorical moves to a reviewer's sign-off. Ablations show that the profile helps as revision guidance, not as a replacement for the samples: writing from the profile alone is worse in all 27 comparisons, while a single implicit-inference call is a cheaper alternative that comes close. Oracle variants that let the reviser see the reference, together with reference-free controls, show that larger refinement gains require information unavailable at inference time.",
    "source": "arxiv"
   }
  ]

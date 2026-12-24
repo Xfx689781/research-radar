@@ -1,7 +1,57 @@
 {
  "slug": "ecology-evolution",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.18.775239",
+   "title": "Microbial antagonism constrains the evolution of antibiotic resistance but amplifies the advantage of resistant mutants",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775239v1",
+   "authors": [
+    "Espinosa-Cantu, A.",
+    "Krause, A.",
+    "Petrungaro, G.",
+    "Wittenstein, T.",
+    "Grossbach, J.",
+    "Bollenbach, T."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.775239 v1",
+   "primary_category": "evolutionary biology",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Antibiotic resistance typically emerges within microbial communities, yet the rules of its evolution come almost entirely from bacteria grown alone.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Antibiotic resistance typically emerges within microbial communities, yet the rules of its evolution come almost entirely from bacteria grown alone. Here we show that microbial antagonism acts on resistance in two opposing directions, limiting how far it evolves and amplifying the advantage of each mutant that arises. To separate them, we built an evolution platform that tracks a focal population by bioluminescence and tunes each culture's dose to hold that population at the same size while it coexists with a partner. We evolved an Escherichia coli strain alone and with each of 69 urinary tract infection isolates. Antagonistic partners constrained resistance evolution, almost completely under nitrofurantoin, partially under ciprofloxacin. Yet the more strongly a partner suppressed the ancestor, the greater the mutant's advantage. Most Pseudomonas isolates broke this pattern, giving mutants no advantage. Alongside Pseudomonas lurida, a hundred-fold more independent populations still failed to evolve resistance, whereas connecting them by migration succeeded, so the partner blocks spread, not emergence. Sequencing found the same canonical resistance genes in both contexts but different alleles, including a clinically common gyrA variant absent from monoculture. Whether resistance evolves, and which allele prevails, therefore depends as much on the neighborhood as on the drug.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.775897",
+   "title": "Can we detect a trade-off between social network quantity and quality across species?",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775897v1",
+   "authors": [
+    "Gould, C. J.",
+    "Silk, M. J.",
+    "Siracusa, E. R.",
+    "Wijayatilake, N."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.775897 v1",
+   "primary_category": "ecology",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "When time and energy are constrained, maintaining more social relationships is often assumed to require reduced investment in each, creating a trade-off between relationship quantity and quality.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "When time and energy are constrained, maintaining more social relationships is often assumed to require reduced investment in each, creating a trade-off between relationship quantity and quality. The Adaptive Relationships Framework (ARF) distinguishes between high-cost behaviours, such as grooming, which should favour quality, and low-cost behaviours, such as spatial proximity, which should favour quantity. However, little is known about the extent to which quantity and quality trade off, and whether the strength of this depends on behaviour type. Using 661 social networks across 63 species from the Animal Social Network Repository (ASNR), we conducted a cross-species test of whether the number of social connections (i.e.,degree; quantity) is associated with three measures of quality. We predicted that, under a strict trade-off, individuals with more partners would invest less in each, such that strength (summed edge weights) would remain constant as degree increased, reflecting a fixed social budget. We predicted the coefficient of variation in edge weights (CV) and the proportion of investment directed toward an individual's top three partners (TPP3) would decrease as degree increased. In all cases, we predicted that the trade-off would be strongest in high-cost behaviours. Among individuals, we found no simple quality-quantity trade-off, indicating a more complex pattern between partner number and investment. Strength increased with degree, although less than proportionally, suggesting a weak trade-off. Consistent with this, TPP3 decreased with increasing degree, although CV showed the opposite pattern, contrary to our expectations. The effect of degree on CV and TPP3 was stronger for high- than low-cost behaviours, offering clear evidence that, across taxa, the strength of the trade-off between quantity and quality can be shaped by the relative behavioural cost. However, we highlight that cross-sectional data cannot distinguish active reallocation of investment from among-individual differences in behaviour and constraints.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.21.775889",
    "title": "Phenotype bias can overpower natural selection during protein evolution",
@@ -14,12 +64,12 @@
    "primary_category": "evolutionary biology",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Protein evolution occurs in a vast space of DNA sequences, in which some proteins can be easier to find than others, because they are encoded by more DNA sequences.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Protein evolution occurs in a vast space of DNA sequences, in which some proteins can be easier to find than others, because they are encoded by more DNA sequences.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Protein evolution occurs in a vast space of DNA sequences, in which some proteins can be easier to find than others, because they are encoded by more DNA sequences. As a result, evolution may be biased towards proteins that are easier to find even when such proteins convey lower fitness than rare proteins. We demonstrate that this is the case, with experimental data from a recently mapped E. coli fitness landscape. In this landscape fitness was measured for 14,853 DNA sequences (genotypes) encode 800 amino acid sequences (phenotypes) of the antibiotic resistance protein dihydrofolate reductase (DHFR). We computationally studied the adaptive evolution of populations on this landscape, and find that amino acid sequences encoded by more synonymous genotypes evolve up to 500 times more frequently than rare sequences. This holds even when rare amino acid sequences convey higher fitness. This phenotype bias persists in very small and very large populations, at both low and high mutation rates. Our work shows that phenotype bias can overpower selection across a broad range of evolutionary conditions, and dominate the outcome of adaptive evolution. Because this bias is caused by the degeneracy of the genetic code, it may be important for the evolution of all proteins.",
    "source": "biorxiv"
@@ -36,12 +86,12 @@
    "primary_category": "ecology",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Population models usually treat the effects of multiple competitors or predators on a focal population as additive.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Population models usually treat the effects of multiple competitors or predators on a focal population as additive.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Population models usually treat the effects of multiple competitors or predators on a focal population as additive. We relax this assumption with the deformed sum x (+)d y = x + y + d*x*y, whose single dimensionless parameter d describes super-additive (d > 0) or sub-additive (d < 0) aggregation of positive effects and recovers ordinary addition at d = 0. We first develop the theory step by step. The same rule yields a non-additive Lotka-Volterra competition model for two or more species; a survival function, S_d(x) = (1 + d*x)^(-1/d), that converts deformed sums of predation pressures into products of survival probabilities and, for d > 0, describes gamma-distributed attack rates; and a family of functional responses that contains the capped type I, Ivlev and Holling type II responses at d = -1, 0 and 1 and approaches a logarithmic form as d -> infinity. In two-species competition the deformation leaves the mutual-invasibility conditions unchanged but alters isoclines, equilibrium densities, local stability and transients. Using numerical continuation, Floquet multipliers and Lyapunov exponents, we show that d shifts the enrichment-induced Hopf bifurcation of a predator-prey model. In the Hastings-Powell food chain it produces a Hopf bifurcation at d = 0.060, a period-doubling bubble over 0.41 < d < 0.61, a fold of cycles at d = 0.665 and chaos for d of about 0.69 and above; in four-species competition, sub-additive interactions suppress chaos through a reverse period-doubling cascade that accumulates near d = -0.035. We then confront the framework with data at three levels of organisation. In 486 leaf-litter mixtures, departures from additivity were small and constant rather than product-scaled. In five functional-response experiments, the logarithmic limit outperformed both Ivlev and Holling type II for Gammarus pulex, whereas two sigmoidal responses lay outside the family. In four of Gause's experiments with Paramecium aurelia and P. caudatum, the deformed model improved the fit in two (Delta AIC = -5.4 and -18.8), the experiments jointly rejected additivity (p < 0.001), and d changed sign between low (d = -0.72) and high (d = 2.46) food supply. Non-additivity is therefore a measurable, context-dependent property of interactions that shapes both abundances and dynamics. A documented Python package supports reuse of the methods.",
    "source": "biorxiv"
@@ -1593,55 +1643,6 @@
     "why": "A working model of tick populations could support public health information and help compare tick control measures. The authors say it could later be extended to track tick-borne pathogens, but the abstract does not show that this has been done."
    },
    "abstract": "The American dog tick, Dermacentor variabilis (Say), is found across most of the central and eastern portions of North America, and is a known vector of human and veterinary pathogens. While this tick has been found throughout this region for decades, there is still little understanding of the drivers for the highly variable annual densities. To explore the relative effects of hosts, environmental conditions, and tick biology, we introduce ADTSIM 2.0, an upgraded version of the ADTSIM model that simulates the lifecycle of D. variabilis. The model uses a weekly time step and follows the life stages (egg, larvae, nymph, and adult), questing behavior, host-seeking dynamics, and survival rates under varying environmental conditions. The model includes calculations for tick interactions with small- and medium-sized mammal hosts and factors in critical environmental influences such as temperature on tick development and questing activity. It addresses the effect of questing behavior on tick longevity, emphasizing the trade off between survival and host-seeking. The results show that accurate estimates of both host densities and weather information are critical to predict local D. variabilis densities. This model provides the first step to building a tool for public health information, offering a framework for assessing tick control measures and is adaptable to add tick-borne pathogen dynamics for both human and animal diseases.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.20.768031",
-   "title": "Biotic interactions buffer the effects of biodiversity loss on ecosystem functioning",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.20.768031v1",
-   "authors": [
-    "Vidiella, B.",
-    "Montoya, J. M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.20.768031 v1",
-   "primary_category": "ecology",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Ecosystem functioning: the processes an ecosystem performs, such as producing plant biomass (primary production) and storing carbon.\n- Trophic link: a feeding relationship, such as a predator eating prey or a herbivore eating a plant.\n- Species interaction network: a map of which species interact with which, drawn as nodes (species) joined by links (interactions).\n- Interaction strength: how much one species affects another's numbers or activity.\n- Compensation: when surviving species take over the role of lost ones, cushioning the effect on the whole system.\n- Theory vs. data: this is a model-based argument; the abstract does not report empirical tests.",
-    "difficulty": "research-level",
-    "one_liner": "A theoretical model of species interaction networks suggests that the number and strength of trophic links determine how strongly losing species reduces ecosystem functions such as primary production and carbon retention.",
-    "plain": "Losing species from an ecosystem often weakens things like plant growth and carbon storage, but it is hard to say when the damage will be large. This paper builds a theoretical model showing that the web of who eats or affects whom shapes the answer. In networks with many or strong feeding links, surviving species can make up for lost ones through alternative pathways, so the loss hurts less; in networks with fewer or weaker links, the ecosystem is much more sensitive to extinctions.",
-    "why": "It offers a single framework for why biodiversity loss matters more in some systems than others, and it proposes that losing interactions, not just species, is a hidden part of the biodiversity crisis. The text is only an abstract, so the strength of the evidence and how well the model fits real ecosystems cannot be judged from it."
-   },
-   "abstract": "Biodiversity loss generally impairs functions on which nature and societies depend upon. Yet, it is difficult to predict under which conditions losing biodiversity has larger effects on functions such as primary production or carbon retention. We present a theory that demonstrates that biotic interactions mediate the intensity of these effects. In species interaction networks with many or strong trophic links, biodiversity loss has weaker effects on functioning because alternative interaction pathways allow surviving species to compensate for species loss. In contrast, in networks with fewer or weaker links, ecosystem functioning is very sensitive to the extinction of species. Here, we identify interaction erosion as a hidden dimension of the biodiversity crisis that provides a unifying explanation for functional consequences of biodiversity loss across ecological contexts.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.20.768032",
-   "title": "Resistance evolution in a single species reorganizes community responses across a resource-antibiotic landscape",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.20.768032v1",
-   "authors": [
-    "Aapalampi, I.-K.",
-    "Bischofberger, A. M.",
-    "Kiciatovas, D.",
-    "Kivikoski, M.",
-    "Mustonen, V.",
-    "Hiltunen, T.",
-    "Cairns, J."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.20.768032 v1",
-   "primary_category": "ecology",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Antibiotic resistance: a heritable ability of bacteria to survive a drug that would normally kill or stop them.\n- Community: a set of coexisting species interacting in the same place.\n- Community-state boundary: the tipping line between environmental conditions where different sets of species dominate or persist.\n- Inhibitory concentration: the drug level high enough to stop a species growing; below it, the drug may still affect growth.\n- Intrinsic resistance: a species' inherent tolerance to a drug, as opposed to one acquired by evolution.\n- Dominance and diversity: which species take over a community, and how evenly many species coexist.",
-    "difficulty": "research-level",
-    "one_liner": "Mapping how antibiotic resistance evolution in one Aeromonas caviae lineage reshapes three- and 16-species bacterial community states, diversity and dominance across a grid of resource and antibiotic conditions.",
-    "plain": "Evolution can happen fast enough to change a whole community of organisms, not just the species that evolves. This study asked how one bacterial species becoming antibiotic-resistant changed the wider community, and whether those changes depended on food supply and antibiotic level. The authors tested 64 combinations of resources and antibiotic and found that the same resistance change had different effects in different settings.",
-    "why": "It suggests that the ecological effects of evolution cannot be judged from one environment alone, which matters for predicting how resistance spreads through microbial communities. The text does not indicate applications beyond this experimental system, so the wider significance is uncertain."
-   },
-   "abstract": "Rapid evolution in one species can restructure ecological communities, but how its effects vary across environmental conditions remains poorly understood. Here we mapped the consequences of antibiotic resistance evolution in Aeromonas caviae across 64 combinations of resource availability and antibiotic stress in three- and 16-species bacterial communities. Resistance evolution changed where community-state boundaries were located, with boundaries lost or gained depending on resource availability. The same evolutionary change increased diversity in some environments but decreased it in others. Species success was partly explained by growth traits at zero or low antibiotic concentrations and by intrinsic resistance at inhibitory concentrations. Resistance evolution reversed dominance between the two dominant species and changed which traits mattered. It also altered other species' responses below inhibitory concentrations, mostly between closely related species. Our findings show that the consequences of evolution depend on environmental context but can be partly explained by species traits.",
    "source": "biorxiv"
   }
  ]

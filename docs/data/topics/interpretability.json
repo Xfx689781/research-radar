@@ -1,7 +1,59 @@
 {
  "slug": "interpretability",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.39152",
+   "title": "Investigating Shared Safety Representations Across Languages and Modalities via Mechanistic Interpretability",
+   "url": "https://arxiv.org/abs/2612.39152",
+   "authors": [
+    "Abdulhady Abas Abdulla",
+    "Fatemeh Daneshfar",
+    "Mourad Oussalah",
+    "Hussein Mohammed Ali"
+   ],
+   "label": "arXiv:2612.39152v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Preference alignment techniques enhance language model safety, yet the internal representational mechanics governing zero-shot cross-lingual and cross-modal safety transfer remain poorly understood.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Preference alignment techniques enhance language model safety, yet the internal representational mechanics governing zero-shot cross-lingual and cross-modal safety transfer remain poorly understood. In this work, we investigate whether preference alignment executed on high-resource English text produces a shared safety representation in multimodal models, an internal subspace that transfers across languages and speech modalities without explicit multilingual safety supervision (though exploiting partial cross-lingual alignment from multilingual pre-training). We study two architecturally distinct multimodal architectures (SeamlessM4T-v2 2.3B and Qwen2-Audio 7B), first localizing this shared subspace in a standard Direct Preference Optimization (DPO) aligned model before employing a topology-regularized variant (TUR-DPO) to stabilize these representations for mechanistic analysis. Using activation patching, Sparse Autoencoder (SAE) feature dictionaries, and cross-modal linear probing, we observe that refusal-associated representations localize predominantly within intermediate decoder layers (Layers 16-22). Bidirectional interventions (full subspace ablation and steering, validated against Activation Addition and DAS baselines) provide empirical evidence supporting the hypothesis that this subspace strongly modulates zero-shot refusal behavior across English, Central Kurdish, Arabic, and Kurdish speech under targeted causal interventions, while largely preserving general model capability.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39630",
+   "title": "Finding the Zeitgeist in Time Series Foundation Models",
+   "url": "https://arxiv.org/abs/2612.39630",
+   "authors": [
+    "Felix Divo",
+    "Paul Rabich",
+    "Maurice Kraus",
+    "Ruben H\\\"arle",
+    "Simon Kohaut",
+    "Patrick Ahrend",
+    "Devendra S. Dhami",
+    "Kristian Kersting"
+   ],
+   "label": "arXiv:2612.39630v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Time series foundation models (TSFMs) achieve strong zero-shot and transfer performance across diverse tasks, yet their internal representations remain poorly understood.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Time series foundation models (TSFMs) achieve strong zero-shot and transfer performance across diverse tasks, yet their internal representations remain poorly understood. Although sparse autoencoders (SAEs) have emerged as a powerful tool for mechanistic interpretability in language and vision models, this has not yet been established with TSFMs. We conduct the first large-scale exploration of their internal representations using SAEs, uncovering sparse features that align with interpretable temporal patterns. Moving beyond only probing for hypothesized concepts, SAEs cast opaque model internals into disentangled, often monosemantic features. To structure their large latent space, we establish Zeitgeist, an unsupervised method for fully automated characterization of individual latent features. Zeitgeist enables creating a characterizing atlas of activating geometries, captions, frequency, locality, and positional affinity, describing the inner workings of TSFMs. We demonstrate Zeitgeist's generality across 9 TSFMs, spanning 3 architectural families, and provide new insights into their systematic differences in representation structure. Moreover, we show that Zeitgeist's internal representations are not only a tool for interpretability but can also be leveraged for targeted interventions on a TSFM's activations, providing a strong foundation for steering downstream applications.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.36745",
    "title": "Measuring and Improving Sparse Autoencoder Monosemanticity",
@@ -19,12 +71,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Sparse autoencoders (SAEs) have recently attracted substantial attention in the field of mechanistic interpretability as a promising tool for interpreting the internal representations of large language models (LLMs), due to their ability to decompose dense LLM activations into more monosemantic and…",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Sparse autoencoders (SAEs) have recently attracted substantial attention in the field of mechanistic interpretability as a promising tool for interpreting the internal representations of large language models (LLMs), due to their ability to decompose dense LLM activations into more monosemantic and…",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Sparse autoencoders (SAEs) have recently attracted substantial attention in the field of mechanistic interpretability as a promising tool for interpreting the internal representations of large language models (LLMs), due to their ability to decompose dense LLM activations into more monosemantic and interpretable features. However, the training objectives of most existing SAEs primarily focus on reconstruction fidelity and sparsity, without explicitly encouraging semantic disentanglement. As a result, many SAE features are not monosemantic in a strict sense: a single feature often responds to multiple unrelated patterns, which limits both interpretability of SAE features and the effectiveness of feature-level model interventions. In this paper, we investigate the monosemanticity of features learned by SAEs. Specifically, we first introduce a simple monosemanticity metric that measures the monosemanticity of a feature by computing the similarity among context-aware embeddings of all tokens that strongly activate a given feature. We then propose the Contrastive Latents Sparse Autoencoder (CLSAE), which imposes contrastive learning constraints on SAE latent representations and jointly optimizes reconstruction and contrastive objectives. This training paradigm encourages polysemous latent units to decompose into a larger set of semantically purer latent units, thereby improving the monosemanticity of the learned features. Extensive experiments conducted on Llama-3.2-1B-Instruct demonstrate that CLSAE extracts more interpretable features and achieves higher monosemanticity scores. Moreover, CLSAE enables more effective control of model behavior in downstream model steering tasks. The code is available at https://anonymous.4open.science/r/CLSAE-C621",
    "source": "arxiv"
@@ -42,12 +94,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "We show that simple evolutionary search is an effective tool for discovering sparse, faithful circuits in language models.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We show that simple evolutionary search is an effective tool for discovering sparse, faithful circuits in language models.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We show that simple evolutionary search is an effective tool for discovering sparse, faithful circuits in language models. Attribution-based circuit discovery scores each edge while the model is largely intact, then assembles a circuit from the highest-scoring edges. However, an edge's importance can change substantially once other edges are removed. Such interactions call for evaluating each circuit as a whole, yet the space of candidate subgraphs is too vast to search exhaustively. We find that exhaustive search is unnecessary: the circuit fitness landscape is structured enough for local search to succeed. Our method, attribution-guided evolutionary search (AES), refines attribution-derived circuits under a fixed edge budget through simple edge swaps, or mutations. Across all nine model-task pairs we test from the Mechanistic Interpretability Benchmark (MIB), AES achieves the lowest circuit-model distance (CMD) of the compared methods, tied with EAP-IG in three, while remaining robust to unseen prompt templates and name orderings. On indirect object identification (IOI) in Qwen-2.5, AES raises held-out faithfulness from 0.33 to 0.83 while retaining only 0.1% of the model's edges, and independent runs uncover distinct, comparably faithful circuits. Using this circuit as a case study, we find two things. First, mutations are epistatic: a swap that improves a circuit late in search can worsen it at the start, so scoring edges in isolation can mislead. Second, independent attribution-derived circuits lie on a slope leading to a common basin of high faithfulness, where diverse solutions are linked by near-neutral paths. These results provide an evolutionary framework for understanding how faithful circuits are organized within a model.",
    "source": "arxiv"
@@ -845,57 +897,6 @@
     "why": "It bears on whether AI systems can improve themselves in a loop, a long-discussed idea called recursive self-improvement. The text's own caveats mean the gains should not be read as evidence that this works reliably or for understood reasons."
    },
    "abstract": "Frontier language models can now read and edit the weights of a neural network much like code and thereby improve a small model, an approach known as Weight-Space Programming (WSP). We further explore applying WSP to a language model itself, which we call Self-WSP. Specifically, Qwen3.5-0.8B reads its own weights, proposes an edit, and then continues with the edited weights as both problem solver and editor. We find many cases of genuine self-improvement. Self-edits can raise GSM8K accuracy from 11.8% to 62.2% and MATH500 accuracy from 7.0% to 32.2%, sometimes by changing only 16 parameters, and in some cases repeated self-editing keeps improving the model. A closer look, however, reveals that these gains lack interpretability. The model shows little understanding of the edits it makes, and WSP driven by random search sometimes performs comparably. Self-WSP thus holds promise as a path toward recursive self-improvement (RSI), but realizing this promise requires further exploration.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26711",
-   "title": "Parasite Features: Causal Abstraction Through Spurious Pathways",
-   "url": "https://arxiv.org/abs/2611.26711",
-   "authors": [
-    "Denis Sutter",
-    "Qing Yao",
-    "Sasha Boguraev",
-    "Julian Minder",
-    "Antonio Di Maio",
-    "Thomas Hofmann",
-    "Kyle Mahowald",
-    "Tiago Pimentel"
-   ],
-   "label": "arXiv:2611.26711v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Neural network \"representation space\": the internal numerical state of a model, where concepts can be encoded as directions.\n- Mechanistic interpretability: reverse-engineering what internal parts of a model do.\n- Causal abstraction: testing whether a network's internal computation matches a simpler algorithm by intervening on internal states and checking that outputs match.\n- Distributed Alignment Search (DAS): a method that learns a linear map to find directions in the network that correspond to an algorithm's variables.\n- Spurious feature: something that looks like the real mechanism in a test but is not actually what the model relies on.",
-    "difficulty": "research-level",
-    "one_liner": "The paper shows that Distributed Alignment Search, a causal-abstraction interpretability method, can be fooled into crediting a neural network with a feature it does not actually use, via \"parasite features\" formed by two directions in representation space that together pass equivalence tests.",
-    "plain": "Researchers study how to check whether a neural network does a task in the same way a human-written algorithm would. They argue that a common checking method can be fooled: two separate directions inside the network, one that sorts inputs by some feature and one that pushes the output toward an answer, can together mimic the intended behavior. The method then appears to show the network uses that feature when it may not. They test this on grammar agreement and two-digit addition.",
-    "why": "Causal abstraction is a leading tool for explaining what neural networks compute, so a case where it gives false positives matters for how its results should be read. The text does not say how widespread this failure is in practice, and it only reports experiments on two tasks."
-   },
-   "abstract": "Causal Abstraction defines a notion of \\emph{equivalence} between a neural network and an algorithm, thus serving as a powerful framework for mechanistic interpretability. In this paper, however, we show the existence of a class of \\emph{spurious features} which straightforwardly pass such equivalence tests. Suppose there are two directions in a model's representation space where: (i) one discriminates the input based on some feature, and (ii) the other steers the model towards a certain output. Interpretability methods based on Causal Abstraction (e.g., Distributed Alignment Search) can \\emph{spuriously} simulate these directions' combined behavior by leveraging pathways passing through them, giving the impression that the model implements this feature. In such cases, we say the method discovered a \\defn{parasite feature}. Experimentally, we show that Distributed Alignment Search finds parasite features using linear alignment maps in two tasks: syntactic agreement and two-digit addition. Our paper highlights an important consideration for Causal Abstraction and contributes to the ongoing debate about best practices for mechanistic interpretability.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27353",
-   "title": "WaXup: Weight Averaging of Experts as Data Augmentation for Robust Introspection",
-   "url": "https://arxiv.org/abs/2611.27353",
-   "authors": [
-    "Marc Bo\\\"elle",
-    "Lucas Dixon",
-    "Alexandre Ram\\'e"
-   ],
-   "label": "arXiv:2611.27353v1",
-   "primary_category": "cs.CL",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Mechanistic interpretability: studying a model's internal parts (weights and activations) to understand what it computes.\n- Finetuning: extra training of a general model on a narrow task or behavior, producing a specialized \"expert\" version.\n- Introspection (here): training a model to describe, in natural language, the behavior it acquired during finetuning.\n- Weight space and weight averaging: each model is a long list of numbers (weights); blending two such lists gives a model whose behavior is often between the originals.\n- Linear mode connectivity: the observation that some finetuned models can be averaged without losing performance, suggesting they lie in a smooth region together.\n- Data augmentation: creating extra training examples from existing ones to make learning more robust. MiXup, the framework built on, is a related augmentation method.\n- Alignment auditing and AuditBench: checking whether a model has hidden or concealed behaviors; AuditBench is a suite of models adversarially trained to hide theirs.",
-    "difficulty": "research-level",
-    "one_liner": "WaXup augments the training data for trainable introspection (models trained to describe their own finetuned behaviors) by linearly interpolating weights of finetuned experts, motivated by linear mode connectivity, and evaluates it on hidden-behavior models, a real-world NLP meta-dataset, and AuditBench.",
-    "plain": "Researchers are trying to get AI language models to explain, in plain words, what they were taught during extra training, rather than relying on hard-to-read technical inspection of their internals. This paper proposes WaXup, which creates extra training examples by blending the settings of several specialized versions of a model. The authors report that this improves how accurately the model describes its behaviors and how well it holds up when the test situations change.",
-    "why": "Being able to ask a model what it has learned, and trust the answer, could help people audit models for hidden or concealed behaviors, which matters for safety. The text reports gains in accuracy and robustness but gives limited detail on size or scale of those gains, so its practical impact is not yet clear."
-   },
-   "abstract": "As the capabilities of large language models keep improving, traditional mechanistic interpretability methods struggle to keep pace. In contrast, trainable introspection methods emerge as a promising alternative; they repurpose the model itself as a self-diagnostic tool, trained to verbalize what it has learned during finetuning in natural language. While training on datasets of finetuned experts achieves encouraging results, it currently lacks robustness and generalization. Building on the data augmentation framework of MiXup, we introduce WaXup, a method that augments the introspection training set through linear interpolation in the weight space. This is motivated by the linear mode connectivity property: weight averaged experts interpolate the behaviors of the initial experts. We evaluate WaXup on three benchmarks: hidden-behavior models, a meta-dataset of real-world NLP tasks and AuditBench, a challenging alignment auditing suite of models adversarially trained to conceal their behaviors. WaXup improves the accuracy of generated descriptions as well as robustness to various distribution shifts. We hope to improve the reliability of trainable introspection methods towards better and safer models.",
    "source": "arxiv"
   }
  ]

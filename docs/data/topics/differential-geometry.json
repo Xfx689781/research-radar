@@ -1,7 +1,52 @@
 {
  "slug": "differential-geometry",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.39757",
+   "title": "Four-dimensional ancient solutions to the Ricci flow with nonnegative isotropic curvature",
+   "url": "https://arxiv.org/abs/2612.39757",
+   "authors": [
+    "Huai-Dong Cao",
+    "Junming Xie"
+   ],
+   "label": "arXiv:2612.39757v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "We prove that, in dimension four, every complete ancient solution to the Ricci flow with nonnegative isotropic curvature has nonnegative curvature operator.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We prove that, in dimension four, every complete ancient solution to the Ricci flow with nonnegative isotropic curvature has nonnegative curvature operator.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39424",
+   "title": "Homogeneous four-manifolds of neutral signature and Lie groups",
+   "url": "https://arxiv.org/abs/2612.39424",
+   "authors": [
+    "Esteban Calvi\\~no-Louzao",
+    "Eduardo Garcia-Rio",
+    "Ramon Vazquez-Lorenzo"
+   ],
+   "label": "arXiv:2612.39424v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "We show that every four-dimensional homogeneous manifold of neutral signature is locally symmetric or locally isometric to a Lie group with a left-invariant metric, with exactly three families of exceptions.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We show that every four-dimensional homogeneous manifold of neutral signature is locally symmetric or locally isometric to a Lie group with a left-invariant metric, with exactly three families of exceptions. Two of them have Lorentzian counterparts, namely a family of singular homogeneous plane waves and, up to homothety, a one-parameter family of non-reductive homogeneous spaces. The third one consists of three spaces up to homothety and has no Lorentzian counterpart.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.36462",
    "title": "Nonuniqueness of four-dimensional Ricci flow through a quotient neckpinch",
@@ -13,12 +58,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "For each integer $k\\geq 3$, we exhibit a smooth warped product metric on $S^1\\times L(k,1)$ whose Ricci flow develops a Type I quotient neckpinch at its first singular time $T$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "For each integer $k\\geq 3$, we exhibit a smooth warped product metric on $S^1\\times L(k,1)$ whose Ricci flow develops a Type I quotient neckpinch at its first singular time $T$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "For each integer $k\\geq 3$, we exhibit a smooth warped product metric on $S^1\\times L(k,1)$ whose Ricci flow develops a Type I quotient neckpinch at its first singular time $T$. We construct two continuations as four-dimensional metric Ricci flows in the sense of Haslhofer's Definition 1.4, interpreted below for a single flow. A marked isometry on $[0,T]$ intertwines their conjugate heat kernels for all $0\\leq s\\leq t\\leq T$, yet no time slice after $T$ of one continuation is homeomorphic to any time slice after $T$ of the other. As $t\\downarrow T$, the rescaled cap metrics at both ends converge in the pointed smooth sense to Appleton's steady soliton in the smooth continuation and, equivariantly on the cover, to Bryant's steady soliton in the cyclic orbifold continuation. This proves Haslhofer's nonuniqueness conjecture in the sense specified here. At each of the two tips at time $T$, the unique tangent flow up to isometry is the shrinking quotient cylinder $\\mathbb{R}\\times L(k,1)$. We approximate each tangent flow in these examples separately by smooth Ricci flows on closed four-manifolds in the measured transport sense described below. I worked closely with publicly available AI models from Anthropic and OpenAI to develop the mathematics, write this proof sketch and prove the precise joint statement in Lean. In the coming months, I plan to post a revised version with a full proof written entirely by me and an updated Lean formalization.",
    "source": "arxiv"
@@ -36,12 +81,12 @@
    "primary_category": "math-ph",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "In this paper, we introduce and study two notions of direct sums of transitive Lie algebroids and we investigate the mathematical structures on top of them required to construct gauge field theories.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In this paper, we introduce and study two notions of direct sums of transitive Lie algebroids and we investigate the mathematical structures on top of them required to construct gauge field theories.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In this paper, we introduce and study two notions of direct sums of transitive Lie algebroids and we investigate the mathematical structures on top of them required to construct gauge field theories. The first construction is defined over the disjoint union of the underlying manifolds, while the second one relies on a pull-back along the anchor maps of transitive Lie algebroids defined over the same base manifold. We study and compare the mathematical structures involved in the construction of gauge field theories in both situations, namely differential calculi, representations, metrics, Hodge star operators, connections, curvature and action. We show that, in the case of the direct sum along the anchors, ordinary connections decompose into families of ordinary connections on the individual Lie algebroids, whereas generalized connections exhibit additional degrees of freedom relating the different summands. We investigate the contributions of these new scalar fields to the corresponding Yang-Mills-Higgs action functionals. The particular case of Atiyah Lie algebroids associated with principal fiber bundles whose structure groups are direct products of Lie groups is also investigated.",
    "source": "arxiv"
@@ -799,49 +844,6 @@
     "why": "The text describes how the method applies to several questions about invariant sections near singular strata, including whether the Guillemin–Sternberg map stays asymptotically unitary there. Its wider significance beyond this specialist setting is not stated in the text, so I cannot say more about it."
    },
    "abstract": "Suppose that a compact and connected Lie group acts holomorphically on a Hodge manifold, and that the action linearises to the associated Hermitian ample line bundle. Assume that zero is a singular value of the associated moment map. The spaces of global holomorphic sections of powers of the line bundle decompose over the finite dimensional irreducible representations of the group. The main goal of this paper is to study the scaling limits for equivariant Szeg\\H{o} kernels near a singular point of the moment map. As an application, we discuss the quantization of the singular reduced space: the behaviour of invariant sections along the singular strata, the failure of the asymptotic unitarity of the Guillemin--Sternberg map near the singular strata, and the number of invariant sections concentrated near a singular orbit.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27723",
-   "title": "Projectively Flat Spherically Symmetric Sprays of Constant Curvature",
-   "url": "https://arxiv.org/abs/2611.27723",
-   "authors": [
-    "Yajing Gui",
-    "Benling Li"
-   ],
-   "label": "arXiv:2611.27723v1",
-   "primary_category": "math.DG",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Manifold: a space that looks locally like ordinary Euclidean space, on which calculus can be done.\n- Finsler metric: a way of measuring length in which the length of a vector can depend on its direction, generalizing Riemannian metrics.\n- Spray: a geometric object on the space of directions that determines the \"natural paths\" (geodesics) of a Finsler metric.\n- Projective flatness: the spray's paths match straight lines up to reparametrization, the Finsler analogue of a flat-looking geometry.\n- Spherical symmetry: the spray looks the same in all directions around a point, so it depends only on the radius r and a direction variable s.\n- Flag curvature: a measure of how curved the space is along a given 2-dimensional direction; constant means the same everywhere and in all directions.\n- Projective factor p(r,s): the function that encodes the spray's projective structure and is solved for in the paper.",
-    "difficulty": "research-level",
-    "one_liner": "The paper classifies projectively flat, spherically symmetric sprays of constant curvature by solving the equations that constant curvature imposes on the projective factor p(r,s), obtaining four explicit families that include the spray cases for constant flag curvature K = 0, -1, and 1.",
-    "plain": "This is a pure mathematics paper about \"sprays,\" which are rules describing how straight-line-like paths behave on a curved space, the kind used in Finsler geometry (a generalization of Riemannian geometry where distances can depend on direction). The authors write down the conditions that make such a spray have constant curvature, solve them, and sort every possible solution into four explicit families. They also check that the known constant-curvature examples with curvature 0, -1, and 1 fall inside these families.",
-    "why": "The result gives a complete list rather than a set of examples, which matters for anyone studying which curved geometries of this type exist. The text does not describe applications outside geometry, so its wider relevance is uncertain."
-   },
-   "abstract": "In this paper, we study projectively flat spherically symmetric sprays of constant curvature. We derive a system of equations that is equivalent to the constant-curvature condition for such sprays and solve it to obtain a complete classification of the projective factor \\(p(r,s)\\) into four explicit families. We further show that the sprays induced by projectively flat spherically symmetric Finsler metrics of constant flag curvature \\(K=0\\), \\(K=-1\\), and \\(K=1\\) are all special cases of our classification, thereby confirming that the sprays induced by these constant-flag-curvature Finsler metrics are fully contained in our framework.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27345",
-   "title": "A local symmetry forces positivity for projectively induced Kahler-Einstein metrics",
-   "url": "https://arxiv.org/abs/2611.27345",
-   "authors": [
-    "Filippo Salis"
-   ],
-   "label": "arXiv:2611.27345v1",
-   "primary_category": "math.DG",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Kähler manifold: a complex geometric space with a compatible notion of distance and angle.\n- Kähler–Einstein metric: a Kähler metric whose Ricci curvature is a constant multiple of the metric; the sign of that constant (positive, zero, negative) is the key quantity.\n- Projective space and submanifold: the complex analogue of the sphere-like space of lines through the origin; a submanifold is a smaller shape embedded inside it.\n- Killing field: a smooth vector field whose flow preserves the metric, i.e. a continuous symmetry.\n- Real-holomorphic vector field: a flow that respects the complex structure.\n- Calabi rigidity: a result saying that local symmetries of such embeddings extend in a controlled way.\n- Omori–Yau maximum principle and Yau's Liouville theorem: standard tools for showing that certain bounded functions on non-compact spaces must be constant.\n- Hulin's continuation: a known construction extending the embedded metric; the text uses it as an input.",
-    "difficulty": "research-level",
-    "one_liner": "The paper shows that a projectively induced Kähler–Einstein metric must have positive Einstein constant whenever it has at least one nonzero local real-holomorphic Killing field, with no completeness or global group-action assumption, and extends this to a non-Einstein obstruction and compact equivariant continuations.",
-    "plain": "The paper studies curved geometric shapes that sit inside a flat-style projective space and carry a specific kind of balanced, evenly curved structure. The authors show that if such a shape has even a local symmetry (a smooth flow that preserves the geometry in a neighbourhood), then its curvature must be strictly positive, so negative and zero curvature are ruled out. The argument uses a global extension of the local symmetry, which the text describes as coming from a known rigidity result of Calabi.",
-    "why": "The general question of whether such embedded Kähler–Einstein submanifolds of projective space must have positive curvature is open, and this gives a partial answer under a local symmetry hypothesis. The text does not say how far the method extends beyond this setting, so its wider reach is uncertain."
-   },
-   "abstract": "We prove that a projectively induced Kahler-Einstein metric has positive Einstein constant as soon as it admits one nonzero local real-holomorphic Killing field. Neither completeness nor a prescribed global group action is assumed. This gives a partial answer, under a local symmetry hypothesis, to the general positivity problem for Kahler-Einstein submanifolds of (finite-dimensional) projective space. The key observation is that, by Calabi rigidity, a local real-holomorphic Killing field is induced by a projective unitary vector field whose tangency propagates along any connected global Kahler immersion, without a simple-connectivity assumption. Applied to Hulin's complete continuation, this produces a global Killing field with a bounded Hamiltonian potential given by the ambient projective moment map. The resulting Laplace equation, the Omori--Yau maximum principle and Yau's Liouville theorem exclude both negative and zero Einstein curvature. We also prove a non-Einstein obstruction under uniformly negative Ricci curvature and obtain compact equivariant continuations.",
    "source": "arxiv"
   }
  ]

@@ -1,7 +1,51 @@
 {
  "slug": "pde",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.39069",
+   "title": "When Waves Meet Free Boundaries: Obstacle and Bernoulli Problems in Scattering",
+   "url": "https://arxiv.org/abs/2612.39069",
+   "authors": [
+    "Pu-Zhao Kow",
+    "Mikko Salo",
+    "Henrik Shahgholian"
+   ],
+   "label": "arXiv:2612.39069v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "What does it mean for an object to be invisible to a wave?",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "What does it mean for an object to be invisible to a wave? We explain how this question in inverse scattering leads naturally to free boundary problems. If an inhomogeneity produces no scattered wave for some incident field, then the scattered field vanishes outside the inhomogeneity together with its gradient, and it solves a free boundary problem of obstacle or Bernoulli type. We illustrate this with explicit examples, including invisible domains with cusps and invisible corners whose angles are rational multiples of $\\pi$. We then describe the blow-up method from free boundary regularity theory and show how it explains why corners typically scatter. This is an expository article written for a general mathematical audience.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.38502",
+   "title": "Two-phase free boundary problem for a compressible-incompressible model",
+   "url": "https://arxiv.org/abs/2612.38502",
+   "authors": [
+    "Feng Ji"
+   ],
+   "label": "arXiv:2612.38502v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "This paper studies a two-phase free boundary problem motivated by the steady motion of a compressible-incompressible, inviscid, irrotational fluid governed by the Euler equations in two dimensions.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "This paper studies a two-phase free boundary problem motivated by the steady motion of a compressible-incompressible, inviscid, irrotational fluid governed by the Euler equations in two dimensions. The model leads to a quasilinear-linear variational functional, and the regularity theory for minimizers and their free boundaries is developed. The quasilinear term prevents direct application of the classical ACF monotonicity formula and Weiss monotonicity formula. A dichotomy argument based on the rule of ``flatness implies $C^{1,\\gamma}$\"--whose proof relies on partial boundary Harnack inequalities and linearization techniques--yields the local Lipschitz regularity of the minimizer without relying on the ACF monotonicity formula. By a planar translation argument, the author proves that every blow-up limit at a two-phase point is a two-plane solution, without assuming one-homogeneity derived from Weiss monotonicity formula or imposing a density condition on the zero phase. This classification supplies the flatness need to obtain $C^{1,\\gamma}$ regularity of each phase boundary even at branch points. These results provide a foundation for further study of regular and singular free boundary behavior in compressible-incompressible flows.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.37110",
    "title": "Large time behaviour of solutions to nonlinear Fokker-Planck equations and the convergence to equilibrium",
@@ -14,12 +58,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "This work is concerned with longtime behaviour of solutions to nonlineare Fokker-Planck equations.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "This work is concerned with longtime behaviour of solutions to nonlineare Fokker-Planck equations.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "This work is concerned with longtime behaviour of solutions to nonlineare Fokker-Planck equations.",
    "source": "arxiv"
@@ -35,12 +79,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "We introduce a notion of weak solutions to gradient flows of quasiconvex energies, prove their global existence and weak-strong uniqueness.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We introduce a notion of weak solutions to gradient flows of quasiconvex energies, prove their global existence and weak-strong uniqueness.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We introduce a notion of weak solutions to gradient flows of quasiconvex energies, prove their global existence and weak-strong uniqueness. These new solutions are Young-measure valued and satisfy an energy dissipation relation in the spirit of De Giorgi. We show that they are generated by minimizing movements, the natural time-discretization of a gradient flow; and they satisfy a weak--strong uniqueness and stability principle.",
    "source": "arxiv"
@@ -792,49 +836,6 @@
     "why": "The text itself is a short abstract, so its main value is as a sharpened result in a specialized area of PDE theory: it claims to extend a previous theorem to a sharper range of data. It is not clear from the text what wider applications, if any, it has; I cannot say how it connects to physical or engineering problems."
    },
    "abstract": "Let $\\Omega=\\mathbb{R}^3\\setminus\\overline{B(0,1)}$ and $3<p<5$. We prove sharp global well-posedness of the defocusing Dirichlet boundary value problem of nonlinear wave equation with radial data in the critical space $\\dot H^{s_c}_{D,\\mathrm{rad}}(\\Omega)\\times \\dot H^{s_c-1}_{D,\\mathrm{rad}}(\\Omega)$, where $s_c=\\frac32-\\frac{2}{p-1}$, thereby improve the result in \\cite{XuYangYou2025}. The proof combines the distorted Fourier transform in \\cite{LiSZ:NLS,XuYang2024} with the energy--Morawetz estimate by Dodson in \\cite{DodsonCubic2018,Dodson2018}.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26636",
-   "title": "Overview and recent progress on the classical Bernoulli free boundary problem",
-   "url": "https://arxiv.org/abs/2611.26636",
-   "authors": [
-    "Xavier Fern\\'andez-Real"
-   ],
-   "label": "arXiv:2611.26636v1",
-   "primary_category": "math.AP",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- A partial differential equation (PDE) describes how a quantity, such as temperature or pressure, varies across space.\n- A free boundary is an edge of a region whose position is unknown and must be solved for along with the function.\n- The Bernoulli (one-phase) problem is a classic example in which the function is zero on one side of the boundary and the rate of change across the boundary is tied to the boundary's shape.\n- A survey is a review that collects and organizes existing work rather than presenting new results.",
-    "difficulty": "research-level",
-    "one_liner": "A survey of the classical Bernoulli (one-phase) free boundary problem in PDE theory, emphasizing recent progress.",
-    "plain": "This is an overview article about a mathematical problem where a function is defined in a region, but the edge of that region is not known in advance and must be found as part of the solution. The text is a short abstract that says the survey covers the Bernoulli or one-phase version of this problem and highlights recent progress. The abstract does not list specific results, so details of what was found cannot be taken from it.",
-    "why": "Free boundary problems model settings such as fluid flow, heat spread and phase changes, where the shape of a boundary is part of the answer. The abstract gives no specific results or links to applications, so its wider relevance cannot be judged from the text alone."
-   },
-   "abstract": "This survey gives an overview of the Bernoulli or one-phase free boundary problem, with emphasis on recent progress.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27774",
-   "title": "On the fully nonlinear degenerate parabolic quenching problem",
-   "url": "https://arxiv.org/abs/2611.27774",
-   "authors": [
-    "Seunghyun Kim",
-    "Jos\\'{e} Miguel Urbano"
-   ],
-   "label": "arXiv:2611.27774v1",
-   "primary_category": "math.AP",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Parabolic equation: an equation describing evolution in time, like heat spreading, with u_t the rate of change in time.\n- Free boundary: the edge between the region where the solution is positive and where it is zero; its location is part of the answer.\n- Fully nonlinear, degenerate operator: the equation depends non-linearly on the second derivatives (and here on the size of the gradient |Du|), and can lose ellipticity in some directions; convex or concave uniformly elliptic F means F is bounded in a controlled way.\n- Viscosity solution: a weak notion of solution that works when classical derivatives may not exist.\n- Growth rate and non-degeneracy: how fast the solution rises away from the edge and a lower bound ensuring it does not flatten out.\n- Scaling: parabolic cylinders are regions adapted to the equation's time-space scaling, so estimates hold at every size.\n- Barrier arguments and compactness: standard tools for building comparison functions and extracting convergent subsequences of solutions.",
-    "difficulty": "research-level",
-    "one_liner": "The paper studies a fully nonlinear, degenerate parabolic quenching (free boundary) problem with a gradient-dependent operator, proving existence of nonnegative viscosity solutions with prescribed boundary data, an optimal upper growth rate along the free boundary, and matching non-degeneracy estimates.",
-    "plain": "The paper looks at a time-dependent equation in which a quantity u must stay nonnegative, and the region where u is positive has a moving edge called the free boundary. The authors show that a suitable solution exists for given nonnegative boundary values, and they pin down how fast u can grow as one approaches that edge. They also prove that u cannot be too flat near the edge, with estimates matched to the natural time-and-space scaling of the problem.",
-    "why": "Free boundary problems of this type model situations where a process turns off or saturates once a quantity reaches zero, so the sharp growth and non-degeneracy bounds describe how the solution behaves at that switching edge. The text does not describe specific applications, so any wider connection is uncertain; the work is mainly a technical contribution to the theory of fully nonlinear equations."
-   },
-   "abstract": "We study the fully nonlinear degenerate parabolic free boundary problem $$|Du|^\\kappa F(D^2u)-u_t=u^{\\gamma-1} \\qquad \\textrm{in} \\quad \\{u>0\\},$$ where $\\kappa>0$, $0<\\gamma<1$, and $F$ is a convex or concave uniformly elliptic operator with $F(0)=0$. We establish the existence of a nonnegative viscosity solution with prescribed continuous nonnegative boundary data and prove its optimal upper growth along the free boundary, together with matching non-degeneracy estimates in parabolic cylinders adapted to the scaling. Our approach combines a weak Bernstein estimate with barrier arguments to obtain local compactness and boundary attainment. To obtain the optimal growth rate, we further use persistence of positivity for limits with vanishing absorption coefficients to identify the homogeneous equation across the zero set, and then combine the optimal spatial regularity estimate of \\cite{LLYZ25} with an iteration argument.",
    "source": "arxiv"
   }
  ]

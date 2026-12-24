@@ -1,7 +1,60 @@
 {
  "slug": "computer-vision",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.38729",
+   "title": "Event-ReHead: Event-Aware Head Retrieval and Memory-Augmented Streaming Video Understanding",
+   "url": "https://arxiv.org/abs/2612.38729",
+   "authors": [
+    "Jinhu Fu",
+    "Jiachen Lei",
+    "Yan Bai",
+    "Fufangchen Zhao",
+    "Yihang Lou",
+    "Jiahong Wu",
+    "Xiangxiang Chu"
+   ],
+   "label": "arXiv:2612.38729v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Vision Language Models (VLMs) have achieved strong performance in video understanding, while streaming video question answering remains challenging due to the need for accurate retrieval under strict memory and latency constraints.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Vision Language Models (VLMs) have achieved strong performance in video understanding, while streaming video question answering remains challenging due to the need for accurate retrieval under strict memory and latency constraints. Existing KV-cache-based methods mainly organize video memory as independent visual tokens, which ignores underlying temporal semantics of videos and leads to fragmented retrieval, failing to capture continuous evidence . We propose Event-ReHead, a training-free framework that improves streaming video understanding by introducing event semantics into KV-cache retrieval. Our method preserves the efficiency of frame-level retrieval while reorganizing retrieved evidence into an \\emph{event skeleton}, a compact and coherent representation capturing the underlying temporal structure. Building on this, we introduce a query-specific attention head selection strategy to construct more discriminative retrieval representations, enabling precise alignment with question-relevant visual signals. We further incorporate a lightweight interaction memory that selectively reuses prior question-answer context, providing useful temporal priors without introducing noise. We evaluate Event-ReHead on four streaming and three offline benchmarks, demonstrating consistent improvements across diverse VLM backbones. In streaming settings, it achieves up to +4.1\\% gains, while also yielding consistent improvements in offline scenarios, with an average gain of around +2--3\\%.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39466",
+   "title": "Before the Question Arrives: Causal Evidence Budgeting for Streaming Video Understanding",
+   "url": "https://arxiv.org/abs/2612.39466",
+   "authors": [
+    "Xusheng He",
+    "Wei Liu",
+    "Zhengkang Chen",
+    "Zhaoyang Xu",
+    "Xiaotian Yu",
+    "Jianlong Wu"
+   ],
+   "label": "arXiv:2612.39466v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Streaming video understanding is crucial for AI systems to interpret dynamic environments, yet providing accurate, real-time responses remains challenging.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Streaming video understanding is crucial for AI systems to interpret dynamic environments, yet providing accurate, real-time responses remains challenging. Models must process a growing visual history within limited context and memory budgets. Existing methods reduce this pressure through visual-token compression or key-value (KV) cache management, but they often fix what to retain at frame arrival, before considering earlier and later evidence together. Such early decisions can discard evidence needed by future questions, and later retrieval cannot recover it. To address this mismatch, we introduce StreamingReTAKE, a training-free framework for causal evidence budgeting that allocates visual-token and KV capacity over time. Visual-token capacity is directed toward informative frames to build a compact evidence pool, from which shared evidence is selected jointly after more frames arrive. Then retrieval combines evidence importance with question relevance to build the answer context. The framework bounds visual-history storage and answer contexts as the stream grows. Extensive experiments show that our proposed method achieves state-of-the-art accuracy of 75.52% and 81.80% on OVO-Bench Real-Time and StreamingBench Real-Time, respectively.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.36356",
    "title": "Does GPT-6.3 Astra End the Era of Task-Specific Models in Medical Imaging? An Empirical Study Across Multiple Tasks and Datasets",
@@ -20,12 +73,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Medical image analysis has long relied on specialist models developed for individual tasks.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Medical image analysis has long relied on specialist models developed for individual tasks.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Medical image analysis has long relied on specialist models developed for individual tasks. The emergence of increasingly capable general-purpose multimodal large language models (MLLMs), such as GPT-6.3 Astra, raises a fundamental question: Do we still need task-specific models in medical imaging? To investigate this question, we conduct a large-scale, multi-dataset empirical study across 19 public datasets and a private clinical cohort, comparing GPT-6.3 Astra with 41 medical baselines across multimodal question answering, radiology report generation, image classification, and segmentation. Without task-specific fine-tuning, Astra demonstrates remarkable capabilities across all four tasks, outperforming several medical MLLMs and competing with specialized models. Perhaps most surprisingly, Astra can directly generate anatomical contours, approaching the best specialists on several large organs and surpassing multiple dedicated segmentation models. This capability also extends to previously unreleased clinical data. Although specialists retain considerable advantages in classification and fine-grained segmentation, our findings suggest that general-purpose MLLMs are beginning to overcome the long-standing barriers to medical image analysis without explicit task-specific training, opening new possibilities for the development of medical AI.",
    "source": "arxiv"
@@ -41,12 +94,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Computed tomography (CT) is a widely used medical imaging technique that produces three-dimensional images of the internal structures of the human body.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Computed tomography (CT) is a widely used medical imaging technique that produces three-dimensional images of the internal structures of the human body.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Computed tomography (CT) is a widely used medical imaging technique that produces three-dimensional images of the internal structures of the human body. Radiologists examine the entire CT volume, consider the patient's clinical history and compare the scan with prior examinations when available. They communicate their findings and clinical interpretation through radiology reports. As the number of CT examinations grows, radiology services face increasing pressure to deliver timely reports. Automated CT report generation aims to translate rich volumetric information into accurate, coherent and clinically meaningful radiology reports. Its primary clinical goal is to reduce radiologists' reporting workload by providing drafts they can efficiently verify, correct and finalize. This survey provides a comprehensive overview of 3D CT report generation across medical imaging, machine learning and clinical practice. We present a unified framework for understanding how automated systems transform 3D CT images into radiology reports. We review the available datasets and supervision strategies, examine how models represent and compress volumetric information, and discuss how they generate and revise reports. We also examine training and inference strategies, automated evaluation and clinical validation. Our review covers 142 papers on 3D CT report generation, including quantitative results from 124 papers. We show how differences in model inputs, test populations, reporting targets and evaluation protocols can complicate comparisons across studies, even when they use the same dataset. We discuss the challenges of preserving clinically relevant information, verifying generated reports and integrating these systems into clinical workflows.",
    "source": "arxiv"
@@ -939,61 +992,6 @@
     "why": "Streaming video assistants, such as those that monitor a camera feed and alert a user, need to act in real time, and standard benchmarks do not measure that well. The paper reports that extensive experiments reveal strengths and limitations of existing models, but the text does not give specific results, so its practical impact is not yet clear from this summary alone."
    },
    "abstract": "Proactive streaming video understanding requires models to interpret unfolding events, respond timely, and retrieve relevant historical evidence. To systematically evaluate these capabilities, we introduce SVUBench, a comprehensive proactive streaming video benchmark comprising 12,131 questions and 62,881 answer points across ten proactive tasks spanning Perception, Understanding, and Reasoning. Constructed through model-assisted annotation and human verification, SVUBench introduces two complementary interaction modes. Basic evaluates sustained proactive responses from video onset, while Trajectory requires historical recovery and continuous response updates following task activation during streaming. A Duration-Scaled Challenge further evaluates these capabilities across four video duration tiers. We develop the Proactive Response Score (PRS) with task-adaptive answer windows to jointly assess answer correctness, response timeliness, historical consistency, and content quality. Extensive experiments and analysis reveal the strengths and limitations of existing models, highlighting directions for advancing proactive streaming video understanding.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27266",
-   "title": "PP-CFG: Polarity-Preserving Guidance for Controllable Few-Step Image and Video Generation",
-   "url": "https://arxiv.org/abs/2611.27266",
-   "authors": [
-    "Junyi He",
-    "Xu Peng",
-    "Chengming Xu",
-    "Sixiao Zheng",
-    "Donghao Luo",
-    "Chao Wen",
-    "Peng Tang",
-    "Xijie Huang",
-    "Chengjie Wang",
-    "Yanwei Fu"
-   ],
-   "label": "arXiv:2611.27266v1",
-   "primary_category": "cs.CV",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Diffusion models generate images or videos by starting from noise and removing it over many denoising steps.\n- Distillation trains a faster \"student\" model with few steps to imitate a slower \"teacher\" model.\n- Classifier-free guidance (CFG) is a dial that controls how strongly the output follows a text prompt.\n- Negative prompts tell the model what to leave out of the output.\n- Attention is the mechanism through which parts of the model weigh and combine information from the text and image.\n- VBench is a standard benchmark suite for scoring video generation quality.\n- Distribution matching distillation (DMD) and latent consistency models (LCM) are two specific distillation techniques named in the paper.",
-    "difficulty": "research-level",
-    "one_liner": "PP-CFG is a few-step diffusion distillation method that keeps positive and negative text conditions separate, combines their attention responses with opposite signs, and uses a scale-and-timestep mixer to keep adjustable classifier-free guidance and negative prompting for image and video generation.",
-    "plain": "Modern AI image and video generators often need many small refinement steps to produce output, and speeding them up by distilling them into fewer steps tends to remove the ability to fine-tune how strongly a prompt is followed or to tell the model what to avoid. This paper proposes a way to keep those controls in a four-step student model. The authors report results on video (Wan2.1) and image (Qwen-Image) generators, including a VBench score of 81.46 in four steps and higher target-removal rates on their own 1,000-case negative-prompt benchmark than the teacher models.",
-    "why": "Making generation both fast and controllable is a practical bottleneck for image and video tools, so a method that preserves guidance and negative prompts in few-step models is worth watching. The text supports claims across two backbones and two distillation methods, but the evaluation is described only at a high level and the benchmark is the authors' own, so the strength of the generality claim is not yet established."
-   },
-   "abstract": "Few-step diffusion distillation reduces sampling cost but often weakens adjustable classifier-free guidance (CFG) and runtime negative prompting. We introduce PP-CFG, an architecture that keeps positive and negative text conditions separate and combines their attention responses with opposite signs within a shared visual backbone. Its Scale-Time Polarity Mixer refines each condition using the guidance scale and denoising timestep, allowing prompt influence to vary throughout generation. The student retains a continuous scale input and selectable negative prompts with one visual backbone pass per step. We evaluate PP-CFG on Wan2.1 for video generation with distribution matching distillation (DMD), and on Qwen-Image with both latent consistency model (LCM) distillation and DMD. PP-CFG achieves 81.46 VBench in four steps and lower video teacher-student distances across guidance scales than step-distilled DMD. On NegElement-1K, our benchmark of 1,000 matched image and video prompt cases, it achieves higher target-removal rates than the corresponding teachers. These experiments support the method's generality across attention architectures, generation modalities, and distillation objectives while retaining competitive generation quality.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27057",
-   "title": "Learning 3D MRI Representations with Generative Adversarial Networks",
-   "url": "https://arxiv.org/abs/2611.27057",
-   "authors": [
-    "Sujeet Lahane",
-    "Sapna Mishra",
-    "Akash Suryavanshi",
-    "Tapan Gandhi",
-    "Bharat Biswal"
-   ],
-   "label": "arXiv:2611.27057v1",
-   "primary_category": "cs.CV",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Representation learning: training a model to turn raw data into compact numerical features that other tasks can use.\n- Reconstruction-based learning: learning by trying to rebuild the original input from its compressed form, with no human labels needed.\n- Contrastive learning: learning by pulling similar examples together and pushing different ones apart in feature space; a common alternative.\n- CNN (convolutional neural network): a common type of image model that detects local patterns; a 3D version works on volumes rather than flat images.\n- GAN (generative adversarial network): two networks trained against each other, one generating images and one judging them, often used to make outputs look realistic.\n- MRI: magnetic resonance imaging, which produces 3D scans of soft tissue such as the brain.\n- Parkinson's and Alzheimer's classification: deciding from scans whether a patient has these diseases, used here as a test of the learned features.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes R2RG, a 3D CNN-based representation learning method that uses an auto-encoding GAN and a composite loss to learn reconstruction-based features from 3D MRI scans with limited data, reporting gains over contrastive methods on Parkinson's and Alzheimer's classification.",
-    "plain": "Medical scans like MRI are 3D, but many AI methods handle only flat 2D slices, which throws away depth information, and they often need more data than medical datasets provide. This paper presents a method that learns compact summaries of whole 3D brain MRI volumes by training a network to rebuild the scans, with a generative adversarial network (a pair of AI models that compete to make realistic images) helping sharpen the rebuilt results. The authors report that these learned summaries work across several datasets, including small ones, and perform better than certain competing approaches on Parkinson's and Alzheimer's disease classification.",
-    "why": "Many medical AI tasks have little labelled data, so methods that learn useful features without labels could matter in clinical research. The text reports results on a few datasets, but it does not show how well the approach would hold up in routine clinical use, so its wider significance is still to be tested."
-   },
-   "abstract": "Learning representations of visual images is a challenging task. It requires extracting abstract patterns from high-dimensional data without explicit supervision. This becomes pronounced with 3D MR imaging due to sparse features, higher dimensional inputs, and smaller datasets. Many state-of-the-art representation learning algorithms successfully rely on transformers and diffusion-based architectures. However, these methods struggle with smaller datasets. In effect, solution methods relax the problem by slicing 3D volumes and solving the problem for 2D medical imaging, resulting in a loss of spatial 3D information. We present R2RG, a representation learning method based on Convolutional Neural Networks (CNNs), with Generative Adversarial Networks (GANs) honing the reconstruction task. Our key insights lie in exploiting architectural biases in 3D CNNs, combined with data-efficient auto-encoding GANs and a composite loss function to enhance reconstruction fidelity and stabilize training. Our experiments on three standard datasets and a locally collected dataset show that R2RG not only achieves superior performance but also generalizes to heterogeneous and smaller datasets. Furthermore, representations learned with R2RG outperform those learned with contrastive-based representation learning methods on Parkinson's and Alzheimer's disease classification. Our work demonstrates that reconstruction-based representation learning is a promising direction for 3D medical imaging under limited data availability.",
    "source": "arxiv"
   }
  ]

@@ -1,7 +1,56 @@
 {
  "slug": "statistical-methods",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.38941",
+   "title": "FDsens+: Tractable Bayesian global sensitivity with nonparametric neighbourhoods",
+   "url": "https://arxiv.org/abs/2612.38941",
+   "authors": [
+    "Arina Odnoblyudova",
+    "Charita Dellaporta",
+    "Fran\\c{c}ois-Xavier Briol"
+   ],
+   "label": "arXiv:2612.38941v1",
+   "primary_category": "stat.ME",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Assessing the sensitivity of posterior inferences to the prior is central to the Bayesian workflow, yet it is often neglected due to its computational cost.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Assessing the sensitivity of posterior inferences to the prior is central to the Bayesian workflow, yet it is often neglected due to its computational cost. Odnoblyudova et al. (2026) recently introduced FDsens, a Bayesian global sensitivity measure based on the Fisher divergence and whose computational cost is typically negligible relative to that of running Markov chain Monte Carlo. However, their approach is limited to priors within a parametric family. In this paper, we propose FDsens+, a generalisation that substantially broadens this framework by allowing candidate priors to lie within a divergence ball around a reference prior, thereby enabling more flexible sensitivity analysis. Crucially, the proposed method retains many of the computational benefits of the original approach, making it practical for a wide range of modern applications.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39176",
+   "title": "SPRINTing ahead: Practical guidance for readying public data for longitudinal analyses",
+   "url": "https://arxiv.org/abs/2612.39176",
+   "authors": [
+    "Sophia Yazzourh",
+    "Janie Coulombe",
+    "Erica E. M. Moodie",
+    "Dany El-Riachi",
+    "Fanxing Du",
+    "Tianze Jiao"
+   ],
+   "label": "arXiv:2612.39176v1",
+   "primary_category": "stat.AP",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Publicly available clinical trial databases are valuable resources for developing and evaluating statistical methods for longitudinal data, as well as studying clinical and epidemiological questions beyond the original study objectives.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Publicly available clinical trial databases are valuable resources for developing and evaluating statistical methods for longitudinal data, as well as studying clinical and epidemiological questions beyond the original study objectives. However, preparing analysis-ready longitudinal datasets often requires extensive preprocessing, which is not always documented in reproducible workflows, limiting accessibility and reuse. We present a reproducible workflow for longitudinal data preparation, illustrated using the Systolic Blood Pressure Intervention Trial (SPRINT). Starting from the original BioLINCC release, the workflow integrates repeated clinical measurements, harmonizes antihypertensive medications, reconstructs patient and treatment histories, and addresses missing covariates through multiple imputation. The resulting dataset includes 7,704 participants across seven standardized visits during the first year after randomization. We also investigate large language model-assisted medication harmonization, achieving 97.0% agreement with expert classifications among medication names classified by both approaches. To illustrate the dataset's utility, we use generalized estimating equations to examine associations between cumulative treatment exposure and systolic blood pressure, and Q-learning to explore individualized treatment recommendations under different regression approaches and clinical objectives. The detailed workflow and accompanying R code support reproducible analyses of SPRINT data while providing a transferable template for preparing other publicly available clinical trial datasets.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2607.22443",
    "title": "A Human-Augmenting Agentic Workflow for Observational Causal Inference",
@@ -17,12 +66,12 @@
    "primary_category": "stat.CO",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Data analysis agents are becoming increasingly common tools for applied and scientific research.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Data analysis agents are becoming increasingly common tools for applied and scientific research.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Data analysis agents are becoming increasingly common tools for applied and scientific research. Yet, for highly specialized tasks such as Observational Causal Inference (OCI), human oversight remains essential to ensuring the validity of results. We introduce oci-agent, an open-source Python package that implements a human-in-the-loop agentic workflow for observational causal inference. oci-agent is designed to automate vital but laborious aspects of applied causal inference, such as covariate balance checking, propensity score trimming, and sensitivity analysis, so that humans can focus on more nuanced tasks, such as framing questions, scrutinizing assumptions, and evaluating diagnostics and results. We initially open-sourced oci-agent in June 2026 with support for doubly robust learning of the average treatment effect of a single binary treatment. Since then, we have added support for heterogeneous treatment effect estimation and for multiple continuous treatments via partially linear models. In this paper, we describe the principles behind oci-agent and illustrate its capabilities through internal Netflix case studies and evaluations on public data. Across numerous evaluations, oci-agent outperforms less structured baselines while remaining competitive with hand-tuned benchmarks. oci-agent is used extensively for causal inference at Netflix and presently orchestrates all new analyses on our internal OCI platform.",
    "source": "arxiv"
@@ -40,12 +89,12 @@
    "primary_category": "stat.AP",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Non-invasively recovering the sources of cardiac arrhythmias, such as premature ventricular contractions (PVCs), can guide their ablation and shorten the invasive procedure.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Non-invasively recovering the sources of cardiac arrhythmias, such as premature ventricular contractions (PVCs), can guide their ablation and shorten the invasive procedure.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Non-invasively recovering the sources of cardiac arrhythmias, such as premature ventricular contractions (PVCs), can guide their ablation and shorten the invasive procedure. Existing inverse approaches typically return a single deterministic solution, and therefore do not quantify the uncertainty arising from the ill-posedness of the inverse problem, uncertain biophysical parameters and measurement noise. We propose a Bayesian framework, based on a reversible-jump Markov chain Monte Carlo sampler, that jointly reconstructs the earliest activation sites, quantifies the uncertainty on their number and locations, and assesses the presence of a scar. The method was first evaluated on synthetic data with increasing levels of modeling error, then on in-vivo datasets. On real data, the method reduced the localization error of epicardial ectopies compared with a deterministic baseline. Our method provides clinically relevant indicators to help clinicians plan the ablation of ventricular arrhythmias. Posterior probability maps of the earliest activation sites delineate candidate regions for the arrhythmia origin, whose size reflects the confidence in the localization. We also assess the presence of tissue scars, by estimating the posterior probability of several candidate scar configurations. For proposed sets of earliest activation sites, the activation front is represented as a union of geodesic balls centered on these sites. Their time-varying radii form a low-dimensional hidden state, which is marginalized with an unscented Kalman filter to approximate the likelihood of this set. This likelihood is embedded in a reversible-jump Markov chain Monte Carlo sampler, allowing posterior inference on both the number and the locations of the sites. Candidate geodesic metrics incorporating possible scars are added to the sampler state, yielding the posterior probability of each scar hypothesis.",
    "source": "arxiv"
@@ -825,52 +874,6 @@
     "why": "Count data with changing behavior are common in health and environmental monitoring, so a model that allows regime-dependent dynamics may be useful there. The evidence shown is limited to one application and in-sample error, so its value for forecasting or other datasets is not established by this text alone."
    },
    "abstract": "Non-Gaussian time series often exhibit nonlinear dynamics and changes in dependence structures that may not be adequately captured by conventional single-regime models. To address this limitation, we introduce a class of threshold generalized autoregressive moving-average (TGARMA) models that combines observation-driven GARMA dynamics with threshold-based regime switching. The proposed framework accommodates multiple regimes, determined by a lagged endogenous or exogenous threshold variable, and allows regression coefficients, autoregressive and moving-average orders and coefficients, and, where applicable, dispersion parameters to vary across regimes. Parameters are estimated by maximum partial likelihood, while model selection is conducted using information criteria. We examine model admissibility and stability, assess model adequacy through residual diagnostics, and conduct a Monte Carlo simulation study to investigate the finite-sample performance of the estimators. The proposed methodology is illustrated using monthly counts of hospitalizations due to respiratory diseases among older adults in S\\~ao Paulo, Brazil. In this application, the TGARMA model outperforms its single-regime GARMA counterpart in terms of in-sample mean squared error, highlighting the potential benefits of incorporating regime-dependent dynamics into the analysis of non-Gaussian time series.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26838",
-   "title": "Hidden Semi-Markov Models for Fully Functional Time Series",
-   "url": "https://arxiv.org/abs/2611.26838",
-   "authors": [
-    "Jake Hoover",
-    "Adam B Kashlak",
-    "Giseon Heo"
-   ],
-   "label": "arXiv:2611.26838v1",
-   "primary_category": "stat.ME",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Hidden Markov model: a model where an unseen state changes over time, and each state produces the observed data.\n- Markov property: the next state depends only on the current one, which makes durations decay geometrically.\n- Semi-Markov / sojourn time: a model that lets the time spent in a state follow its own distribution, such as a negative binomial.\n- Baum-Welch and Viterbi: standard algorithms for fitting such models and finding the most likely hidden state sequence.\n- Functional time series: data where each observation is a whole curve or function, not a single number.\n- Gaussian measures on locally convex spaces: a generalization of normal distributions to infinite-dimensional settings, used here to handle curves.\n- EEG and polysomnography: recordings of brain electrical activity and other signals during sleep.",
-    "difficulty": "research-level",
-    "one_liner": "The paper extends hidden semi-Markov models, with data-driven state durations, to fully functional time series, embedding the hidden chain in a larger Markov chain so Baum-Welch and Viterbi fitting can be used, and applies this to pediatric EEG signals in the Gaussian-measure setting of locally convex spaces.",
-    "plain": "Many signals, such as brain recordings, switch between hidden modes over time, and a common model for this is the hidden Markov model. That model forces each mode to last for a random time that drops off quickly, which often does not fit real data. This paper replaces it with a version where each hidden mode can last for a more flexible, data-driven length, and applies the approach to overnight sleep-study EEG recordings from children.",
-    "why": "Modeling how long a hidden state lasts is central to interpreting physiological signals such as sleep stages, so a more realistic duration model may matter for that kind of analysis. The provided text does not report comparative results against standard models, so its practical gain is not established here."
-   },
-   "abstract": "Functional time series have a wide range of practical applications to modeling complex datasets such as Electroencephalogram (EEG) and other biological signals. Often latent states are hidden within the data dictating how a system is behaving and changing over time. The Hidden Markov Model (HMM) is one common and highly applicable latent state space model where the hidden state sequence evolves as a Markov chain. While the HMM has had much success modeling discrete, multivariate, and fully functional time series, it is also restricted by the Markov property which causes hidden states to persist only at geometrically decaying rates. This work investigates the implementation of hidden semi-Markov models for modeling fully functional time series data. This allows for the hidden state sequence to persist in a given state for a data-driven sojourn time, which can be parametrized by a discrete distribution (e.g. negative binomial) or left non-parametric. For efficient fitting of such a model, the hidden semi-Markov chain is embedded into a larger state space Markov chain and classic methods like the Baum-Welch and Viterbi algorithms are applied. We furthermore consider functional time series in the general setting of Gaussian measures in locally convex topological vector spaces. This is applied to a time series of pediatric EEG signals collected via overnight polysomnography.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26955",
-   "title": "A generalized Bayesian method for identifying local and global changepoints in dynamic network data",
-   "url": "https://arxiv.org/abs/2611.26955",
-   "authors": [
-    "Yuhui Wang",
-    "Michael Jauch",
-    "Joshua Daniel Loyal"
-   ],
-   "label": "arXiv:2611.26955v1",
-   "primary_category": "stat.ME",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- A dynamic network is a sequence of snapshots over time, each recorded as an adjacency matrix (a grid where an entry marks whether two nodes are linked).\n- A changepoint is a time at which the underlying process generating the data shifts.\n- Bayesian inference combines a prior belief with observed data to get a posterior distribution, which expresses uncertainty about unknown quantities.\n- A generalized posterior replaces the usual likelihood with a loss function, so the method does not depend on knowing the exact data-generating process.\n- Low-rank structure and sparsity are simplifying assumptions that keep the model parameters compact and mostly zero.\n- Gibbs sampling and Pólya-Gamma data augmentation are computational techniques for drawing samples from the posterior.",
-    "difficulty": "research-level",
-    "one_liner": "A generalized Bayesian changepoint method for dynamic networks uses a multinomial log loss, a low-rank sparse prior, and a Pólya-Gamma Gibbs sampler to locate local and global structural shifts in time-indexed adjacency matrices.",
-    "plain": "The paper addresses how to find the moments when a network that changes over time (such as who emails whom, or which countries are in conflict) suddenly shifts its pattern. The authors build a statistical method that looks at both the full set of connections and simple summary measures of the network, and it estimates where the change points are along with how uncertain those estimates are. They report that in simulations it was often more accurate than competing methods, and they illustrate it on an email network and an international conflict network.",
-    "why": "Detecting when relationships in a network change matters for fields that track communication, social ties, or political conflict over time. The text does not say how broadly the method will transfer beyond the benchmark simulations and the two applications shown."
-   },
-   "abstract": "We introduce a generalized Bayesian approach to multiple changepoint analysis in dynamic network data based on a multinomial log loss function and a prior distribution that imposes low-rank structure and sparsity on the model parameters. The method can detect local and global changes in network structure by incorporating information from both the full adjacency matrices and network summary statistics. Moreover, the proposed method is agnostic to the true data-generating process. From the generalized posterior distribution, we can make simultaneous inferences with meaningful uncertainty quantification about the locations of changepoints as well as deduce the network attributes and summary statistics that characterize them. For posterior simulation, we develop an efficient Gibbs sampler based on P\\'olya-Gamma data augmentation with a computational cost that grows linearly with the number of observed edges in the dynamic network. Simulations across several benchmark network models show that the proposed method is often more accurate and flexible than competitors. We demonstrate the practical value of the method through applications to an email communication network and an international conflict network.",
    "source": "arxiv"
   }
  ]

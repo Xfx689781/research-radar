@@ -1,7 +1,56 @@
 {
  "slug": "biology",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.15.772956",
+   "title": "Efficient exact stochastic simulation of large biochemical networks and rule-based models on CPUs and GPUs",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.772956v1",
+   "authors": [
+    "Danko, R. P.",
+    "Kutuva, A. R.",
+    "Faeder, J. R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.15.772956 v1",
+   "primary_category": "systems biology",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Gillespie's stochastic simulation algorithm (SSA) models cell signalling at low copy numbers, where molecular noise matters.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Gillespie's stochastic simulation algorithm (SSA) models cell signalling at low copy numbers, where molecular noise matters. Fitting single-cell data and sampling rare events require large trajectory ensembles whose cost grows with network size. Combinatorial complex formation in rule-based models often generates tens of thousands of reactions or networks too large to enumerate. Network-based simulators keep per-trajectory states growing with network size, limiting graphics processing unit (GPU) concurrency, whereas network-free simulators perform graph operations at every event. We present ezgillespz, an engine that accelerates exact network-based and network-free simulation through three core elements. First, a compact state stores partial propensities only for present species, so memory and work follow present species. Second, 64-bit fixed-point arithmetic exceeds double-precision choice accuracy at consumer-GPU speed without hardware double precision, running natively on NVIDIA CUDA and Apple Metal GPUs while reproducing CPU trajectories identically across platforms. Third, for rule-based models, including ungeneratable networks, a rule-level kernel computes rates over species counts and fills a shared dictionary on the fly, restricting graph operations to unseen species and reactant pairs. Past the gel point of aggregating systems, a graph store tracks molecules and bonds directly. Across BioNetGen and Systems Biology Markup Language (SBML) networks, CPU throughput stays nearly flat with network size, outpacing pSSAlib, bngsim, COPASI, libRoadRunner and JumpProcesses over tenfold on the largest networks. GPUs multiply that throughput 2 to 5 times on Apple Silicon and 3 to 71 times on NVIDIA GPUs, exceeding 10 billion events per second on both platforms. On network-free BioNetGen and Kappa benchmarks, the rule-level kernel beats NFsim, KaSim and RuleMonkey by geometric means of 36 to 224 times on CPU and 237 to 1,015 times on GPU. In aggregating systems, the graph store outperforms NFsim on CPU and by 7 to 48 times on GPU. Large exact ensembles thus become practical for large networks and combinatorially complex models.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.21.775827",
+   "title": "TRM-inclusive mechanistic modeling of delayed-onset psoriasis relapse after guselkumab withdrawal",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775827v1",
+   "authors": [
+    "Asztalos, L.",
+    "Juhasz, N.",
+    "Nagy, M.",
+    "Bartha, F. A.",
+    "Rost, G.",
+    "Gyulai, R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.21.775827 v1",
+   "primary_category": "systems biology",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Psoriasis lesions can recur at previously affected sites even after months of remission.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Psoriasis lesions can recur at previously affected sites even after months of remission. Tissue-resident memory T (TRM) cells can persist in resolved skin, but their potential to drive delayed relapse without new external triggers remains incompletely understood. By developing a mechanistic model incorporating TRM cells, we show that clinically resolved skin can remain dynamically committed to relapse. In our simulations, the IL-23 inhibitor guselkumab cleared psoriatic plaques, but TRM cell numbers remained elevated. Guselkumab withdrawal was followed by about three months of apparent remission and then rapid relapse without a new trigger. After longer treatment, the plaque no longer recurred spontaneously. A brief immune stimulus was sufficient to induce relapse, but only in the presence of elevated TRM cell numbers. TRM cells may therefore increase susceptibility to triggers even when they no longer drive spontaneous recurrence. Our mathematical model demonstrates that the proposed mechanism can indeed generate delayed spontaneous relapse.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.21.775833",
    "title": "Data-driven mathematical modeling of sensitive, resistant, and fibroblast interactions informs adaptive cisplatin scheduling in ovarian cancer",
@@ -17,12 +66,12 @@
    "primary_category": "systems biology",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Ovarian cancer is the fifth-deadliest cancer in women in the US with 1 in 6 patients dying within the first 3 months of diagnosis.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Ovarian cancer is the fifth-deadliest cancer in women in the US with 1 in 6 patients dying within the first 3 months of diagnosis.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Ovarian cancer is the fifth-deadliest cancer in women in the US with 1 in 6 patients dying within the first 3 months of diagnosis. Standard of care involves surgery, targeted therapies, and platinum-based chemotherapies delivered at the maximum tolerated dose (MTD), which kills treatment-sensitive cells, allowing resistant clones to dominate. As a result, resistant disease emerges contributing to recurrence in up to 80% of ovarian cancer patients. Mathematical oncology leverages population dynamics models of tumor ecology to determine alternative treatment schedules. Instead of MTDs, lower doses with treatment holidays can be used to control overall tumor size, while allowing sensitive cells to outcompete resistant cells. The effectiveness of this treatment strategy for ovarian cancer remains unresolved due to the lack of models explaining sensitive and resistant interactions and the difficulty of complex model parameterization. In this work, we developed ovarian cancer mathematical models using data collected in vitro from the Tyk-nu ovarian cancer cell line with both cisplatin-sensitive and cisplatin-resistant phenotype varieties, which were then cultured in vitro under no-treatment, cisplatin-treated, mono-culture, and co-culture conditions. These different datasets were then used to parameterize multiple candidate mathematical models with different structures. Bayesian information criterion was used to select the most-parsimonious model structures. Parameter sensitivity and identifiability analyses were used to determine the most-influential parameters that could be estimated from data, which were re-estimated using the most-parsimonious model structure and all of the data. The final model was used to test novel treatment schedules on growth dynamics, which were evaluated by ability to delay dominance of resistant populations, reduction in average daily drug dose, and speed at which the total population approached the system's carrying capacity. Adaptive therapy schedules were able to delay resistance dominance and average daily drug dosages compared to MTD. While able to delay resistance, certain schedules still allowed population growth, highlighting the potential benefit of adaptive therapy regimens and the importance of determining treatment threshold selection for optimizing efficacy for personalizing ovarian cancer treatments.",
    "source": "biorxiv"
@@ -43,12 +92,12 @@
    "primary_category": "bioinformatics",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Protein co-folding models often sample accurate antibody-antigen complex structures, yet their confidence scores fail to reliably identify them, exposing a gap between structure generation and candidate selection.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Protein co-folding models often sample accurate antibody-antigen complex structures, yet their confidence scores fail to reliably identify them, exposing a gap between structure generation and candidate selection.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Protein co-folding models often sample accurate antibody-antigen complex structures, yet their confidence scores fail to reliably identify them, exposing a gap between structure generation and candidate selection. In particular, original confidence is more sensitive to variation across seeds than to structural differences among diffusion samples within a seed. Extending prior work on structure-informed rescoring, we introduce ReCon, which reconstructs a candidate-specific representation from each full-complex structure while preserving its interchain geometry for confidence evaluation. By scoring candidates with separately reconstructed representations, ReCon improves overall ranking and exhibits stronger discrimination among samples generated within the same seed. Uncertainty in the original pair representations further identifies targets likely to benefit from rescoring, enabling selective application at reduced computational cost. Together, these results establish full-complex, candidate-conditioned representation reconstruction as a practical, uncertainty-guided approach to improving antibody-antigen structure selection.",
    "source": "biorxiv"
@@ -1561,54 +1610,6 @@
     "why": "The approach aims to give a global, rather than only local, simplification of nonlinear biological dynamics, which is a long-standing difficulty. Its value depends on whether the reported links to biology hold up in other models and in experiments; the text alone does not show that."
    },
    "abstract": "Living systems are complex nonlinear systems that operate far from thermodynamic equilibrium, and this nonlinearity makes their dynamics difficult to analyze. Several linearization techniques have been developed to address this problem, but most are local. Koopman operator theory is a powerful alternative that linearizes a system globally. Here we show that it not only achieves global linearization but also reveals collective modes that govern the dynamics of complex, out-of-equilibrium nonlinear systems. Applying the approach to whole-cell dynamical models, we find that these collective modes have physical and biological significance and relate to distinct processes in the cell cycle and in cell-state transitions. Collective and normal modes are widespread in many-body systems, particularly in condensed matter (e.g., magnons, phonons, hydrodynamic modes) and in macromolecular dynamics (e.g., normal mode analysis). By demonstrating that such modes also exist in cell-state transition dynamics, and in non-equilibrium nonlinear systems more generally, we offer a new theoretical-physics perspective on these systems. The collective modes separate into slow and fast modes. Long-term dynamics are governed by a few dominant slow modes that form a slow manifold of much lower dimension than the original state space. Thus, although the cell is a very high-dimensional system, its cell-cycle dynamics ultimately reduce to a low-dimensional space. Each mode comprises the coordinated behavior of groups of genes and reflects the structure of the underlying gene regulatory network. The modes can also be decomposed into terms that behave like damped harmonic oscillators, drawing an analogy between the modes of a nonlinear system and the normal modes of many-body systems. Finally, our analysis suggests that the dominant modes are closely associated with biological processes in the cell cycle, including mitosis, spindle checkpoint signaling, and DNA replication and repair.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.20.768082",
-   "title": "Integrating CRISPRi perturbation responses and transcription-factor binding priors for regulatory network inference in triple-negative breast cancer",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.20.768082v1",
-   "authors": [
-    "Faroque, O.",
-    "Jannaty, M. H.",
-    "Abir, S. H.",
-    "Biswas, S."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.20.768082 v1",
-   "primary_category": "bioinformatics",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Gene regulatory network: a map of which regulatory proteins (transcription factors) control which genes.\n- Enhancer: a DNA region that boosts nearby gene activity; many are non-coding.\n- CRISPRi (CRISPR interference): a way to switch off specific genes or regions, here paired with single-cell sequencing (Perturb-seq) to read out the effects in each cell.\n- ChIP-seq binding priors: lab data showing where a protein physically sits on DNA, used to constrain which links are plausible.\n- Co-expression correlation: genes that rise and fall together; often confounded, so it can produce false links.\n- AUROC / AUPRC / FDR: standard measures of how well predicted links match held-out truth and how many false positives appear.\n- SHAP: a method for explaining which inputs drove a machine-learning model's predictions.\n- Survival cohorts (METABRIC, TCGA-BRCA): patient databases used to test whether a gene signature relates to outcome.",
-    "difficulty": "research-level",
-    "one_liner": "An interventional gene regulatory network framework combining single-cell CRISPRi Perturb-seq data with ChIP-seq transcription factor binding priors, applied to enhancer loci in MDA-MB-231 triple-negative breast cancer cells, with benchmarking against GENIE3 and co-expression baselines and survival analysis in METABRIC and TCGA-BRCA cohorts.",
-    "plain": "Cancer cells run on networks of genes switched on and off by regulatory proteins that bind to switch-like DNA regions called enhancers. This paper tries to map those networks by actually switching genes off in cells (using CRISPR interference) and watching what changes, rather than only looking at which genes move up and down together. The authors report that their method predicted which gene-control links were real more accurately than two common comparison methods, and that some proteins, such as MYC and AP-1 family members, appear central to the network.",
-    "why": "Triple-negative breast cancer has few targeted drug options, so better maps of the control circuits driving it could help point toward candidate targets. The work is computational and the text reports predictions and retrospective associations only; the claimed candidate circuits still require experimental validation, which the authors themselves note is pending."
-   },
-   "abstract": "Triple-Negative Breast Cancer (TNBC) represents an aggressive breast cancer subtype that lacks actionable cell-surface receptors, restricting frontline systemic management to cytotoxic chemotherapy. While recent functional epigenomics shows that TNBC progression is governed by non-coding regulatory remodeling at distal super-enhancers, conventional Gene Regulatory Network (GRN) inference methods rely on observational transcriptomic co-expression, which suffers from technical dropouts and confounding correlations that inflate false discoveries (>30%). Here, we present an interventional network inference framework that integrates large-scale single-cell CRISPR-interference perturbation sequencing (Perturb-seq; GSE224986, 95,678 cells across 11,975 sgRNAs) with ENCODE Factorbook ChIP-seq physical transcription factor binding priors across 819 somatic mutation-associated enhancer loci in human TNBC (MDA-MB-231). Our pipeline reconstructed a tripartite network yielding 5,935 physical TF-enhancer edges, 383,757 functional enhancer-gene edges, and 542,760 unique TF-target gene functional pairs across 372 active enhancers. Topological centrality prioritized master transcriptional drivers governing TNBC oncogenic signaling, including CTCF, POLR2A, EP300, JUND, MYC, and FOS, which regulate Hallmark programs for Epithelial-Mesenchymal Transition (p = 1.2 x 10-9) and cell cycle progression. Explainable machine learning (SHAP TreeExplainer) revealed non-linear, thresholded transactivation dynamics for AP-1 and MYC. Quantitative benchmarking against held-out CRISPRi ground truth demonstrated strong discriminatory accuracy (AUROC = 0.8999, AUPRC = 0.8745, Precision = 90.13%, FDR = 9.87%), substantially outperforming GENIE3 (AUPRC = 0.6323, FDR = 35.73%) and co-expression correlation (AUPRC = 0.6814). In silico-simulated driver feature silencing correlated with experimental responses (R2 = 0.473, p < 10-122), and master driver signatures significantly stratified overall survival in the METABRIC (n = 320) and TCGA-BRCA (n = 160; p [&le;] 0.019) cohorts. Finally, in silico perturbation modeling indicated that multi-target epigenetic combinations achieved 93% topological disruption of oncogenic regulatory connectivity, nominating prioritized candidate circuits for experimental validation.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.20.768078",
-   "title": "Predicted templates improve the prediction of antibody-antigen structures by AlphaFold 3 and Boltz-2",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.20.768078v1",
-   "authors": [
-    "Ziaee, O.",
-    "Lazou, M.",
-    "Joseph-McCarthy, D.",
-    "Vajda, S."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.20.768078 v1",
-   "primary_category": "bioinformatics",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Antibody: an immune protein that binds a specific target; its binding site varies a lot between antibodies.\n- Antigen: the molecule an antibody binds to.\n- Protein structure prediction: using AI or computation to estimate a protein's 3D shape from its sequence.\n- AlphaFold 3 and Boltz-2: AI models that predict structures of protein complexes.\n- Rigid-body docking (PIPER): a traditional method that places two molecular shapes against each other without bending them; it is fast but less accurate.\n- Template: a known or approximate structure given to a predictor as a starting guide.\n- \"Acceptable or better\" models: a standard quality grade for predicted protein-protein complexes.\n- Random seeds: different starting points for the AI's sampling; running many seeds is expensive.\n- Leakage-free benchmark: a test set with no overlap with the data the AI was trained on, so results are not inflated.",
-    "difficulty": "research-level",
-    "one_liner": "Adding rigid-body docking-generated templates from PIPER to AlphaFold 3 and Boltz-2 raises the rate of acceptable antibody-antigen complex predictions on a leakage-free benchmark.",
-    "plain": "Antibodies are immune proteins that bind to foreign targets (antigens), and computer tools still often fail to predict how the two fit together. This paper tests whether giving AI structure predictors a rough starting \"template\" of the pair, made by a cheaper traditional docking program called PIPER, helps them find the right shape. The authors report that this raised the share of cases with acceptable top predictions from 56.2% to 63.4% for AlphaFold 3, and that a similar gain appeared with Boltz-2.",
-    "why": "Antibody-antigen structures matter for drug and vaccine design, and the paper offers a fairly cheap way to improve predictions without massive sampling. The text reports benchmark gains only, so how far these results carry to real-world antibody design is not something it establishes."
-   },
-   "abstract": "Motivation: In spite of the much improved protein structure prediction methods, the success rate remains low for antibody-antigen complexes. While this can be improved by computationally demanding massive sampling, results are still much poorer than for most other types of protein-protein interactions. In principle, improvement can be achieved by using templates that are close enough to the native structure of the complex, but these are generally not available for antibody-antigen complexes. Results: We explore the use of templates, generated by the computationally inexpensive rigid body docking program PIPER. Applied to a leakage-free antibody-antigen benchmark set, standard AlphaFold 3 with 1000 random seeds yields acceptable or better models as the top predictions for 56.2% of complexes. Adding the PIPER generated templates in the unmasked version of AlphaFold 3 either increases the success rate to 63.4%, or reaches the same 56.2% success rate in about 200 runs. The template-based approach similarly improves antibody-antigen prediction by Boltz-2. This result demonstrates that the space explored by the ML based approach can be expanded by adding templates prepared by traditional docking, compensating for the lack of evolutionary relationship and the limited availability of training data. Availability and Implementation: The ClusPro server (https://cluspro.bu.edu/login.php) containing the PIPER program is free for non-commercial applications and the program is available by request (https://www.vajdalab.org/). All other study data are included in the article and/or supporting information.",
    "source": "biorxiv"
   }
  ]

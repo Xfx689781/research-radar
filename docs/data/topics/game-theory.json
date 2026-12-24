@@ -1,7 +1,51 @@
 {
  "slug": "game-theory",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.39522",
+   "title": "Uniform-Price Mechanism Design for AMMs with Optimal Volume Guarantees",
+   "url": "https://arxiv.org/abs/2612.39522",
+   "authors": [
+    "Jing Chen",
+    "Zhike Peng"
+   ],
+   "label": "arXiv:2612.39522v1",
+   "primary_category": "cs.GT",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "A uniform-price batch auction can match buyers and sellers directly and clear the remaining imbalance against an automated market maker (AMM).",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A uniform-price batch auction can match buyers and sellers directly and clear the remaining imbalance against an automated market maker (AMM). We study how much feasible volume the auction must forgo to limit price manipulation and discourage quantity withholding. The pool's reserve product must not decrease after clearing. Users have private unit values or costs and private target quantities. Trading volume is the sum of users' executed quantities. Let $V^*$ denote the maximum feasible volume on submitted orders. We construct a randomized uniform-price mechanism using consensus and certification. It computes prices from orders outside each potential trade and retains a trade only when its price is certified to agree with the uniform clearing price. The mechanism is feasible and satisfies ex-post individual rationality under truthful reporting and ex-post weak quantity incentive compatibility (WQIC) for every realization of its random seed. Under WQIC, at any fixed quantity report, misreporting one's limit price cannot beat the better of truthful limit-price reporting and zero utility; with a truthful unit value or cost, understating quantity cannot help. The mechanism's expected volume loss is $V^*-\\mathbb{E} V=O(\\sqrt{\\bar q V^*}+\\bar q)$, where $V$ is its executed volume and $\\bar q$ is the public upper bound on users' quantities. We prove a matching lower bound: every uniform-price mechanism with these per-seed incentive and feasibility guarantees incurs expected loss $\\Omega(\\sqrt{\\bar q V^*})$ on worst-case profiles chosen independently of the random seed as $V^*/\\bar q$ grows. Thus our mechanism achieves the optimal worst-case order of volume loss in large markets. Reusing market data across price calculations yields the same guarantees in $O(N\\log(N+1))$ exact arithmetic operations and comparisons for $N$ users.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39646",
+   "title": "Off-Path Experimentation and Equilibrium Selection",
+   "url": "https://arxiv.org/abs/2612.39646",
+   "authors": [
+    "Drew Fudenberg",
+    "Kevin He"
+   ],
+   "label": "arXiv:2612.39646v1",
+   "primary_category": "econ.TH",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "We study how steady-state learning in finite games selects among Nash equilibria as agents become patient and long-lived.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study how steady-state learning in finite games selects among Nash equilibria as agents become patient and long-lived. Call a learning limit balanced if it can arise while the planning horizon remains at least a fixed positive fraction of expected lifetime. In perfect-information games where no one moves multiple times on any path, balanced learning selects the unique subgame-perfect outcome under a no-ties payoff condition. This conclusion can fail if the same player can act multiple times. In signaling games with independent prior beliefs, balanced learning limits are outcome-equivalent to experimentation-consistent equilibria for almost all payoffs. In these equilibria, every off-path signal is strictly unprofitable for every type. If some types could gain under a different receiver response to an off-path signal, the receiver's off-path belief is determined by the Kullback-Leibler divergences from the actual response to the sets of responses that make the signal profitable for different types.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.36871",
    "title": "EFX exists for four agents along a cycle or at most ten goods",
@@ -13,12 +57,12 @@
    "primary_category": "cs.GT",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Whether an EFX allocation always exists for four additive agents dividing indivisible goods is a major open problem in fair division.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Whether an EFX allocation always exists for four additive agents dividing indivisible goods is a major open problem in fair division.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Whether an EFX allocation always exists for four additive agents dividing indivisible goods is a major open problem in fair division. We prove two existence results for complete allocations. First, if the four agents sit around a round table and EFX is required only between neighbors, we prove an EFX allocation always exists. In fact, our result is stronger. Second, we give a partially computer-assisted proof that an EFX allocation exists when there are at most ten goods.",
    "source": "arxiv"
@@ -34,12 +78,12 @@
    "primary_category": "cs.GT",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "In the Prisoner's Dilemma, rational agents converge to mutual defection even though cooperation benefits everyone.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In the Prisoner's Dilemma, rational agents converge to mutual defection even though cooperation benefits everyone.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In the Prisoner's Dilemma, rational agents converge to mutual defection even though cooperation benefits everyone. We introduce a new solution concept, the Welfare-Stability Equilibrium (WSE): a coordinator commits to a public rule that pays conditional subsidies to offset players' unilateral deviation gains. Under this rule, complying with any recommended or independently chosen strategy profile becomes each player's best response. A single parameter alpha >= 1, the empirically measured marginal cost of public funds (MCPF), trades a profile's welfare gain against the subsidy needed to sustain it. We develop a basic theory of WSE: a WSE exists for every finite game; a Nash equilibrium is a WSE exactly when the MCPF meets or exceeds a profile-dependent threshold; and a WSE is a Nash equilibrium of the induced exact potential game. Exploiting that structure, our BlockAscent algorithm finds an epsilon-WSE from any initialization in polynomial time, and from a Nash start it never regresses in welfare. Unlike the search for an approximate Nash equilibrium, which is PPAD-complete, an approximate WSE is an approximate block-coordinate maximum, found by simple coordinate ascent. We demonstrate WSE on the Braess paradox, a two-player matrix game, and smart-grid demand response, tracing BlockAscent's computation and the welfare gains over Nash.",
    "source": "arxiv"
@@ -844,51 +888,6 @@
     "why": "Leader-follower commitments under uncertainty, such as security or pricing decisions, are a natural setting for risk-aware evaluation, so the work connects game theory with risk management. The text does not indicate how the results would be used in practice, and the approximation guarantee is conditional on the gradient method reaching global optimality."
    },
    "abstract": "Stackelberg games have important real-world applications in which reliable commitments require accounting for multiple sources of uncertainty. We study finite Stackelberg games in which environmental uncertainty makes each mixed strategy profile induce a random reward, and each player evaluates that reward with a convex monetary risk criterion. In reward form, it is a concave, monotone, translation-equivariant utility and also represented as penalized expected reward over distributions of environmental outcomes. We provide two conditions under which the follower has a unique continuous mixed response, which leads to inducible optimistic equilibrium. We show that even approximate equilibrium computation is NP Hard. We then derive an exact mathematical program with equilibrium constraints for the problem. We also develop an action entropy smoothed implicit-gradient method and prove an end-to-end additive approximation guarantee under the assumption that the gradient method reaches global optimality. We validate our scalability and other results with experiments on synthetic and real data.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27251",
-   "title": "Stinespring's Dilation, Universal-NOT, and Limitations of Quantum Uncoupled Learning",
-   "url": "https://arxiv.org/abs/2611.27251",
-   "authors": [
-    "Emmanouil-Vasileios Vlatakis-Gkaragkounis",
-    "Pucheng Xiong"
-   ],
-   "label": "arXiv:2611.27251v1",
-   "primary_category": "quant-ph",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "",
-    "one_liner": "The paper shows that quantum versions of uncoupled learning dynamics, where each player updates a quantum strategy using only their own payoff and a physical copy of the opponent's state, cannot reach Nash equilibrium in certain conjugation games under memoryless or finite-memory rules, while small classical memory can help for finite target families.",
-    "plain": "The paper studies how two players, each choosing a quantum state, might learn their way to a stable outcome when each only sees their own payoff and gets a physical copy of the other's current state. The authors show that for a specific family of simple two-player games, no memoryless rule that follows the laws of quantum physics can reach the equilibrium. They also show that a small amount of classical memory fixes this for a finite set of target strategies, but not for all possible pure qubit targets.",
-    "why": "It sharpens the question of what decentralized learning can achieve when updates must be physically realizable, a constraint with no classical counterpart. The connections it draws to quantum information theory (Stinespring's dilation theorem and the universal-NOT fidelity bound) suggest a useful bridge between game-theoretic learning and quantum physics, though the broader implications are not spelled out in the text.</why>\n<parameter name=\"background\">- Nash equilibrium: a set of strategies where no player gains by switching alone.\n- Uncoupled learning: each player adjusts using only their own payoff, not others' payoffs or strategies.\n- Qubit: the quantum analogue of a bit; a strategy here is a quantum state of one qubit.\n- Quantum channel: a physically allowed way to transform a quantum state (it must be realizable by a physical process).\n- Conjugation game: a game where one player's best reply is the transpose (a mathematical flip) of the other's pure strategy.\n- Stinespring's dilation theorem: a standard result stating every physical quantum operation can be implemented by adding an auxiliary system and acting unitarily.\n- Universal-NOT: a quantum operation that tries to flip an unknown state; its best achievable fidelity is a known limit (Buzek, Hillery, Werner).\n- Memoryless vs. finite-memory: whether the update rule can use past information beyond the current state.</background>\n<parameter name=\"difficulty\">research-level"
-   },
-   "abstract": "Uncoupled learning, in which players know only their own payoff, are a standard model of decentralized learning toward Nash equilibrium. We study their quantum counterpart, where strategies are quantum states and, in each round, a player receives a physical copy of their opponent's current strategy and updates their own state by a quantum channel. This adds to uncoupledness a constraint with no classical analogue: every update must be physically realizable. In fact, this constraint is decisive in conjugation games, in which Bob has a strictly dominant pure strategy and Alice's unique best response is its transpose. In this work, we show some limitations of uncoupled (learning) dynamics in finding the Nash equilibrium for conjugation games. First, we prove that no autonomous, memoryless, uncoupled dynamics converge to Nash equilibrium in a family of four single-qubit conjugation games. Specifically, any memoryless channel that keeps all four equilibria fixed will leave Alice's strategy frozen. This result also extends to $4^n$ games on $n$-qubit registers. Second, we show that this barrier disappears with a small classical memory: for any finite family of $L$ pure targets, a guess-and-test rule with $O(\\log L)$ classical bits converges to equilibrium, with an explicit bound on its convergence rate. Finally, we prove that no finite memory, classical or quantum, suffices for the continuum of all pure-qubit targets. Our proof of the impossibility for memoryless channels relies on Stinespring's dilation theorem, while the impossibility for finite-memory channels relies on the optimal universal-NOT (in)fidelity bound by Bu\\v{z}ek, Hillery, and Werner.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26736",
-   "title": "Learning under Bounded Manipulation for Quadratic Incentive Design",
-   "url": "https://arxiv.org/abs/2611.26736",
-   "authors": [
-    "Arda G\\\"u\\c{c}l\\\"u",
-    "Subhonmesh Bose",
-    "Tamer Ba\\c{s}ar"
-   ],
-   "label": "arXiv:2611.26736v1",
-   "primary_category": "cs.GT",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Incentive design: a leader offers rewards or rules (here an affine rule) to shape a follower's actions.\n- Private type: a hidden parameter of the follower that the leader must estimate.\n- Regret: the total loss of the leader compared with an optimal player who knew the type from the start; minimax means the best worst-case guarantee over all followers.\n- Manipulation budget C_T: a cap on the expected total squared deviation the follower may make from his myopic best response over T rounds.\n- Approximately rational follower: one who responds nearly optimally, not perfectly.\n- Lower bound: a proof that no policy can do better than a given rate, here information-theoretic, meaning it holds regardless of computing power.\n- Log T: a slowly growing term typical of learning problems where the number of rounds is T.",
-    "difficulty": "research-level",
-    "one_liner": "A repeated quadratic incentive design game in which a leader learns a follower's private type from noisy actions while the follower may strategically deviate from myopic best responses, giving a minimax regret rate of max{log T, min{C_T, T}} under a manipulation budget C_T, with a matching lower bound and policy.",
-    "plain": "A leader wants to set incentives for a follower but does not know the follower's private type, so she estimates it from the follower's noisy actions. The follower knows how she learns and may act slightly differently from his best short-term choice to steer her future estimates. The paper measures how much this manipulation, capped by a budget, costs the leader in regret, and finds a matching best-possible rate along with a simple learning method that achieves it.",
-    "why": "It gives a precise accounting of how strategic behavior that distorts the data a learner sees limits learning performance, which matters for pricing, mechanism design and any setting where the people being learned about can game the learner. The text does not show applications beyond this formal model, so broader relevance is uncertain."
-   },
-   "abstract": "We study a repeated quadratic incentive design game in which a leader learns a follower's private type from noisy observations of the follower's actions and uses her estimates in an affine incentive rule. The follower knows the leader's learning policy, which incorporates past observations to produce estimates of the follower's type, and can deviate from his myopic best response to influence the leader's future estimates. We ask how the follower's ability to manipulate these observations affects the leader's performance. Under a manipulation budget $C_T$ constraining the expected cumulative squared deviation of the follower's actions from his myopic best response, we establish a minimax regret rate of order $\\max\\{\\log T, \\min\\{C_T,T\\}\\}$ for approximately rational followers. Our information-theoretic lower bound applies to a general class of causal estimation and manipulation policies for the leader and the follower. We provide a simple learning policy that achieves the lower bound. Finally, we show that under a fixed learning rule, increasing the manipulation budget of the follower can counterintuitively reduce the leader's regret.",
    "source": "arxiv"
   }
  ]

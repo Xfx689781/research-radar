@@ -1,7 +1,35 @@
 {
  "slug": "quantitative-finance",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.37911",
+   "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+   "url": "https://arxiv.org/abs/2612.37911",
+   "authors": [
+    "Ni Ma",
+    "Chen-Tse Tsai",
+    "Yeu-Chern Harn",
+    "Chirag Gupta",
+    "Prabhanjan Kambadur",
+    "Ioana Baldini",
+    "David Rosenberg",
+    "Camilo Ortiz"
+   ],
+   "label": "arXiv:2612.37911v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways: spatially, it routes through a hierarchy of pricing agents which look at trades from bonds in progressively broader cohorts, stopping when an agent's elicited confidence crosses a threshold; temporally, each agent selects its lookback window and time-decay profile based on trade density and market conditions. Each SHARP agent has the following features: a structured chain-of-thought (CoT) schema that forces it to declare numerical intermediates before committing to a final prediction, joint yield-spread predictions that provide a complementary reasoning signal, and inputs of past prediction errors that are used for online calibration. We evaluate SHARP on TRACE corporate bond trades from February to May 2026---all beyond the training cutoffs of LLMs that we use. SHARP generally outperforms LightGBM, Chronos-2, a single-agent CoT-LLM, and Last Trade across liquidity tiers and market regimes. Relative to Chronos-2 and the same-backbone CoT-LLM, the largest improvements occur for the least-liquid bonds; relative to LightGBM, the improvement is larger in the volatile period; and relative to Last Trade, SHARP has higher prediction coverage, especially for the least-liquid bonds. In addition to improved predictive accuracy and coverage, SHARP produces a trace of structured evidence, intermediate calculations, adjustments, and rationales underlying each prediction, enabling systematic analysis of the pricing process.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.36323",
    "title": "What is a robust stochastic volatility model? Measure changes, martingality and a common pricing method",
@@ -14,12 +42,12 @@
    "primary_category": "q-fin.MF",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "A stochastic-volatility model that is estimated under the physical measure must support the changes of measure for valuation of derivative securities under pricing measures.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "A stochastic-volatility model that is estimated under the physical measure must support the changes of measure for valuation of derivative securities under pricing measures.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "A stochastic-volatility model that is estimated under the physical measure must support the changes of measure for valuation of derivative securities under pricing measures. The standard price of volatility risk is proportional to volatility, so the Girsanov kernel is unbounded and the martingale property of the asset price can differ between pricing measures. We classify kernels as proportional, deterministic and inverse, and we reduce the closure of a polynomial drift family to one exponent for each type. We call a specification robust when its drift family is closed with valid densities and its asset price is a true martingale under each pricing measure, also when the return--volatility dependence is positive. We also require a positive volatility state and a stationary variance with a finite second moment under the pricing measure. Among seven one-factor specifications of stochastic volatility, only lognormal volatility with the quadratic drift $A+B\\sigma-C\\sigma^2$ and return loading $\\beta$ is closed under all three kernel types. Its asset price is a true martingale under a pricing measure if and only if $C\\geq\\beta$, and only the proportional part of a kernel moves $C$. We develop a spectral semi-analytic method that prices European options in all seven specifications. We calibrate the seven specifications under the robustness conditions on 38 option surfaces of four asset classes. Among the six specifications with a positive volatility state, quadratic-drift lognormal volatility has the lowest root-mean-square implied-volatility error on 24 surfaces. The choice among one-factor specifications can therefore rest on admissibility, because one method prices them all.",
    "source": "arxiv"
@@ -37,12 +65,12 @@
    "primary_category": "q-fin.CP",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "De-Americanisation estimates the early-exercise premium in American option quotes to obtain pseudo-European prices for implied volatility surface construction.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "De-Americanisation estimates the early-exercise premium in American option quotes to obtain pseudo-European prices for implied volatility surface construction.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "De-Americanisation estimates the early-exercise premium in American option quotes to obtain pseudo-European prices for implied volatility surface construction. The classical procedure fits a separate constant volatility to each contract and requires repeated numerical American pricing within a carry estimation loop. In theory, a shared local volatility function accounts for the smile and term structure when valuing early exercise, but its calibration entails a coupled, computationally demanding, and ill-conditioned inverse problem. We propose a neural approach that directly learns the map from an American option chain to pseudo-European implied volatilities and residual carry under this local volatility assumption. We formulate a prior for American option chains by combining a generative volatility surface model learned from historical market data with samplers for interest rate and carry curves, discrete dividends, and bid-ask quotes. A transformer trained on this prior approximates marginal posterior quantiles of implied volatility and carry. After training, the transformer de-Americanises a real option chain in a single forward pass. On out-of-sample 2025 chains across nineteen US equities, over 99% of contracts reprice inside the quoted spread. On near-the-money Puts beyond three months, where assuming constant volatility introduces the largest bias, this share is 98%, compared with 88% under the classical procedure. At the same time, inference on CPU is more than an order of magnitude faster, by moving numerical American pricing to offline training data generation.",
    "source": "arxiv"
@@ -798,53 +826,6 @@
     "why": "Simulating rough volatility models accurately and quickly is a practical problem for pricing options, since Monte Carlo methods are costly. The paper offers both a convergence proof and a computational speed-up claim, though the text does not establish how it compares with other existing simulation methods."
    },
    "abstract": "We develop a discrete-time Monte Carlo algorithm for the rough Hawkes-Heston model based on a nearly unstable marked integer-valued autoregressive (INAR) process. We implement the algorithm with a block fast Fourier transform (FFT) scheme that evaluates the excitation convolution in $O(N\\log^2 N)$ operations per path on an $N$-bin grid. We prove joint convergence in law of the spot variance, log price and common marked point measure to their rough Hawkes-Heston limits. We prove convergence of European call and put option prices, as well as convergence of arithmetic Asian and down-and-out put option prices to their continuously monitored values. For European options, the one-year implied volatility smiles computed from the grid transform approach the continuous affine reference across four roughness levels. Monte Carlo experiments on the same three grids compare arithmetic Asian and down-and-out put option prices with a finer-grid reference and demonstrate the efficiency of the proposed algorithm.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26670",
-   "title": "A Solvency II-Based Framework for Pricing Structural Longevity Risk under an Affine Mortality Model",
-   "url": "https://arxiv.org/abs/2611.26670",
-   "authors": [
-    "Madiha Bouhouche (INSEA)",
-    "Said Khalil (TREE",
-    "INSEA)",
-    "Fadoua Badaoui (INSEA)"
-   ],
-   "label": "arXiv:2611.26670v1",
-   "primary_category": "q-fin.PR",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Longevity risk: the danger that people live longer than an insurer or pension fund has assumed, so payouts last longer than planned.\n- Solvency II: the European Union regulatory regime for insurers, which sets how much capital they must hold.\n- Best Estimate: the probability-weighted present value of future cash flows, without a safety margin.\n- Solvency Capital Requirement (SCR) and Risk Margin: the capital buffer for severe losses, and the extra charge reflecting the cost of holding that capital for others to pay for.\n- Cost-of-Capital principle: the Risk Margin is the annual cost of the capital held, discounted over time.\n- Affine mortality model: a model where mortality rates depend on a hidden (latent) factor in a way that keeps calculations, such as survival probabilities, in simple closed form.\n- Value-at-Risk (VaR): a loss level not expected to be exceeded at a given confidence level.\n- Incomplete market: a market where some risks cannot be fully hedged or traded away.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes a Solvency II Cost-of-Capital pricing framework for structural longevity risk, using a continuous-time affine mortality model with a latent longevity factor, and compares a trend-based stress with a mortality-level stress on Belgian data.",
-    "plain": "The paper looks at how an insurer should price the risk that people live longer than expected, a risk that matters for pension and annuity books. It builds a pricing method that follows the European insurance rules (Solvency II) for holding capital against that risk, using a mathematical model of how mortality changes over time. On Belgian mortality data, the authors find that stressing the mortality level produces much larger capital-cost figures than stressing the long-run trend.",
-    "why": "Longevity risk is a major concern for insurers and pension funds, and the paper ties together mortality modelling and prudential capital rules. The text shows that the choice of adverse scenario changes the result a lot, which is a useful point for regulators and practitioners; its wider practical impact is not established from the abstract alone."
-   },
-   "abstract": "This paper develops a Solvency II-based pricing framework for structural longevity risk in incomplete longevity markets. The valuation scheme relies on the Cost-of-Capital principle underlying the Risk Margin and combines it with a continuous-time affine mortality model. Mortality dynamics are specified in calendar time, with age-dependent mortality patterns linked to a latent longevity factor driving long-term mortality improvements. The affine structure preserves closed-form survival probabilities and provides a tractable basis for repeated Best Estimate, Solvency Capital Requirement and Risk Margin calculations. We derive the conditional distribution of one-year discounted Best Estimate variations, obtaining analytical expressions for their asymmetry and Value-at-Risk under the Gaussian affine specification. Within this setting, we introduce a stress-based assessment by applying adverse shocks to the deterministic parameters governing the longevity trend. The trend-based stress is compared with a mortality-level stress and with a Value-at-Risk-based capital assessment. The methodology links stochastic mortality modelling, prudential capital valuation and longevity-linked payoff assessment within a unified actuarial framework. A numerical application based on Belgian mortality data illustrates the implementation and shows that the mortality-level stress produces substantially larger scenario-based capital-cost measures than the trend-based stress. These findings highlight the sensitivity of longevity risk valuation to the specification of adverse mortality scenarios. The approach offers a transparent and operational basis for assessing and pricing structural longevity risk under a Solvency II Cost-of-Capital perspective.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27485",
-   "title": "Risk sharing for background risk models with infinite mean",
-   "url": "https://arxiv.org/abs/2611.27485",
-   "authors": [
-    "Ziting Miao",
-    "Yuyu Chen",
-    "Han Li"
-   ],
-   "label": "arXiv:2611.27485v1",
-   "primary_category": "q-fin.RM",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Risk sharing: splitting a total loss among several agents, e.g., through linear or conditional-mean allocation rules.\n- Background risk: an extra independent source of uncertainty that affects every agent's wealth.\n- Infinite-mean (heavy-tailed) losses: distributions such as Pareto where the average loss is unbounded, so usual averages and variances do not exist.\n- Positive dependence and copulas: a copula is a function describing how variables move together, separate from their individual distributions; Archimedean copulas (e.g., Clayton, Gumbel-type) are common examples.\n- Stochastic order: one risk is \"larger\" than another if it takes bigger values with higher probability across all thresholds.\n- Law-invariant monotone risk measure: a rule for scoring risk that depends only on the distribution and gives higher scores to larger losses.\n- Stable distributions and peakedness: stable laws generalize the normal and allow heavy tails; peakedness compares how concentrated a distribution is around its center.",
-    "difficulty": "research-level",
-    "one_liner": "The paper studies when risk sharing among agents with positively dependent infinite-mean losses, modeled with background risk, can increase total risk in the usual stochastic order, under linear and conditional mean sharing rules.",
-    "plain": "The paper asks whether pooling and splitting a risk among several people, which normally makes things safer, can backfire when the possible losses are so heavy-tailed that their average size is effectively infinite. The authors show that under the stated conditions, sharing such losses can make the overall risk larger, and they check this for common heavy-tailed multivariate models. In that setting, keeping the original risk or a less diversified split is preferred under any law-invariant monotone risk measure that works for infinite-mean models.",
-    "why": "Risk sharing is a basic idea in insurance and finance, and the usual argument that diversification helps assumes finite averages. This work points to a specific setting where that assumption fails, which matters for pricing and regulating heavy-tailed risks; the text itself does not go beyond the stated results, so wider practical impact is unclear."
-   },
-   "abstract": "Risk sharing is usually viewed as beneficial for risk-averse agents facing independent risks with finite means, but this situation can be reversed for infinite-mean losses. In this paper, we explore the effects of risk sharing for positively dependent infinite-mean losses using background risk models. Under both linear and conditional mean risk sharing, we show that risk sharing of infinite-mean losses can increase the risk in the sense of usual stochastic order. Our results cover classical multivariate loss distributions, including the Pareto-Clayton and the Fr\\'echet-Gumbel models. For linear risk sharing, we further derive stochastic dominance relations between diversified portfolios, including those with Pareto marginals coupled by convex mixtures of commonly used Archimedean copulas. For conditional mean risk sharing, we additionally discuss peakedness and stochastic order relations for stable distributions. Consequently, under the stated conditions, retaining the original risk or a less diversified portfolio is preferred under every law-invariant monotone risk measure that is well defined for infinite-mean models.",
    "source": "arxiv"
   }
  ]

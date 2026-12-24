@@ -1,7 +1,63 @@
 {
  "slug": "bioengineering",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.19.775462",
+   "title": "De novo design of target-activated fluorogenic proteins with an expanded amino acid alphabet",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775462v1",
+   "authors": [
+    "Jiang, Y.",
+    "Su, Y.",
+    "Zhang, W.",
+    "Xie, W.",
+    "Zhang, J.",
+    "Li, Y.",
+    "Huang, Y.",
+    "Lou, X.",
+    "Zheng, S.",
+    "Liu, T."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.19.775462 v1",
+   "primary_category": "bioengineering",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "De novo protein design typically relies on 20 canonical amino acids, limiting chemical and functional space.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "De novo protein design typically relies on 20 canonical amino acids, limiting chemical and functional space. However, current design pipelines optimize bound-state interactions rather than how binding reshapes the local environment of a functional residue. Here, we establish a computational workflow for designing target-activated fluorogenic proteins using the molecular rotor amino acid PAPd. Analyzing unbound and bound modeled features around PAPd across known protein-protein interactions defined residue-level criteria. Without prior binder screening, these criteria prioritized unvalidated de novo designs, yielding fluorescent biosensors across protein, small-molecule and DNA targets. A sparse interface graph neural network trained on first-round measurements further improved hit rates and fluorescence responses. We demonstrate that these de novo proteins enable wash-free live-cell imaging and conformation-sensitive tracking of target allosteric inhibition, providing a potential strategy for drug screening. Our approach expands the design of target-activated fluorogenic proteins and offers a general route to engineering de novo proteins with functional non-canonical amino acids.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.20.775584",
+   "title": "INSIHGT+: a chemical toolbox for deep volumetric histochemistry with physics-driven design",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775584v1",
+   "authors": [
+    "Zhang, L.",
+    "Wong, B. T. Y.",
+    "Pang, B. P. S.",
+    "Huang, C.",
+    "Li, J. J. X.",
+    "Lai, H. M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.20.775584 v1",
+   "primary_category": "bioengineering",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Non-destructive tissue optical sectioning requires deep, uniform molecular probe and light penetration within a reasonable timeframe while preserving tissue biomolecules.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Non-destructive tissue optical sectioning requires deep, uniform molecular probe and light penetration within a reasonable timeframe while preserving tissue biomolecules. To address the challenges of working with three-dimensional (3D) biological samples non-destructively, we analyzed the physical framework underlying molecular and light transport phenomena, and derived a set of chemical and biochemical solutions with quantitative validation. These include fast, deep, uniform penetration staining of extremely densely expressed antigens, glycosylations, and nucleic acids; a strategy for same-species multiplexed 3D immunostaining using off-the-shelf primary antibodies; DNA- and RNA-preserving tissue decolorization; and a supramolecular active dehydration and deionization approach for robust human tissue clearing in challenging mucin-rich cases. Our study provides a rationally designed toolbox for reliable 3D histology applicable across organoids, whole animal organs, and human tissues, while easily adaptable to other protocols as modules to address specific challenging cases.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.18.775160",
    "title": "Bridging in vitro, organoid, ex vivo, and in vivo models reveals divergent lipid nanoparticle performance for mRNA delivery",
@@ -24,12 +80,12 @@
    "primary_category": "bioengineering",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Lipid nanoparticles (LNPs) are the leading nonviral carriers for messenger RNA (mRNA) delivery and are now being adapted for retinal gene therapy.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Lipid nanoparticles (LNPs) are the leading nonviral carriers for messenger RNA (mRNA) delivery and are now being adapted for retinal gene therapy.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Lipid nanoparticles (LNPs) are the leading nonviral carriers for messenger RNA (mRNA) delivery and are now being adapted for retinal gene therapy. Candidate formulations are typically selected in immortalized cell lines, on the assumption that monolayer transfection predicts delivery to the intact retina. Here, we have screened ten mRNA-LNPs, composed of five ionizable lipids each paired with helper lipid DSPC or DOPE, in retinal cell lines, human retinal organoids, and bovine retinal explants, and compared each model against mouse retina after subretinal injection. DOPE-containing LNPs transfected cell lines best, whereas DSPC-containing LNPs were superior in organoids, explants, and in vivo. Cell uptake was efficient throughout, but in explants it was uncoupled from protein expression, indicating intact tissue imposes post-uptake barriers that monolayers do not. In vivo, expression localized to retinal pigment epithelium and Muller glia, with some formulations also reaching photoreceptors without targeting ligands. Inflammatory and structural responses were formulation-dependent and were anticipated by no in vitro model, although 20 ng mRNA per eye achieved expression without overt toxicity. Tissue-based models, unlike cell lines, ranked formulations concordantly with in vivo, although tolerability was revealed only in vivo. We propose a tiered screening cascade that selects on delivery in tissue models and confirms safety in vivo.",
    "source": "biorxiv"
@@ -54,12 +110,12 @@
    "primary_category": "synthetic biology",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Long noncoding RNAs (lncRNAs) can organize chromatin-associated proteins to regulate gene expression, but how lncRNA sequence, architecture, and protein recruitment combine to encode regulatory activity remains poorly understood.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Long noncoding RNAs (lncRNAs) can organize chromatin-associated proteins to regulate gene expression, but how lncRNA sequence, architecture, and protein recruitment combine to encode regulatory activity remains poorly understood.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Long noncoding RNAs (lncRNAs) can organize chromatin-associated proteins to regulate gene expression, but how lncRNA sequence, architecture, and protein recruitment combine to encode regulatory activity remains poorly understood. Here, we describe the development of a two-component synthetic system in Saccharomyces cerevisiae to reconstruct these interactions in an orthogonal context, and couple them to yeast growth. Using a MS2 RNA/MCP protein system we first show that co-expression of a nascent MS2 transcript and an MCP-Sir2 histone deacetylase fusion is sufficient to induce URA3 reporter gene silencing and growth delay, supporting a minimal model for lncRNA-mediated regulation. We then reconstructed regulatory features of human XIST by pairing synthetic repeat motif arrays with cognate RNA-binding proteins fused to Sir2. A-motif arrays containing eight repeats, consistent with the endogenous XIST repeat number, supported stronger growth delay than four or twelve motifs. Combinatorial screening, wherein we rearrange XIST repeat domains, results in altered silencing, suggesting that linear RNA architecture contributes to regulatory function. Together, these findings support a model in which epigenetic lncRNAs encode function through an ordered RNA architecture, providing principles for both understanding and engineering RNA-directed chromatin regulation.",
    "source": "biorxiv"
@@ -1679,68 +1735,6 @@
     "why": "It shows that a more realistic, non-nested head model can be used practically for EEG source localization, with reported run times of about 4.5 minutes per channel on a single modest workstation. The authors suggest it may matter for infants or patients with skull defects, injuries, or tumors, where layered models do not fit the anatomy, but the text does not test those groups."
    },
    "abstract": "While MEG source localization pipelines often employ head models of one single compartment with homogeneous conductivity, researchers and clinicians use at least 3 different layers in head models for EEG source localization. Recent AI-based segmentation makes it possible to generate individualized head models with 40 high-resolution, non-nested tissues. We present a pipeline that can make use of, and test, these highly realistic models for EEG source localization: with the boundary element fast multipole method (BEM-FMM), we compute transcranial electric stimulation (TES) solutions on the full 40-tissue geometry and use them reciprocally to obtain the EEG leadfields. Out approach runs on a single modest workstation, requiring approximately 4.5 min per EEG channel for a mesh of about one million elements at a relative residual of 1e-4. We applied the pipeline to six participants undergoing intermittent photic stimulation at half their individual alpha peak frequency, comparing 61-channel EEG source localizations from 40-tissue and 5-layer models with each other and with localizations from simultaneously recorded MEG. We further compared noiseless synthetic EEG topographies of the two models across the entire cortex. The two models produced highly consistent EEG source localizations (weighed relative difference below 3%), both in close agreement with the MEG localizations within the visual cortex. The synthetic topographies also agreed closely, with differences scaling approximately linearly with the angle between the source orientations of the two models, underscoring the importance of accurate source normals in fixed-orientation source models. These results establish 40-tissue models as a practical and robust basis for EEG source localization, and open the way to applications where nested geometries cannot represent the anatomy, such as infants or patients with skull defects, injuries, or tumors.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.20.768013",
-   "title": "Internalizing-peptide engineering converts blocking anti-EGFR antibodies into EGFR lysosomal targeting degraders",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.20.768013v1",
-   "authors": [
-    "Petrov, P. D.",
-    "Vinueza-Gavilanes, R.",
-    "Vicente, A. P.",
-    "Kaur, M.",
-    "Simon-Extremera, P.",
-    "Carabelli, J.",
-    "Padilla, L.",
-    "Montuenga, L. M.",
-    "Calvo, A.",
-    "Ruiz, J. S."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.20.768013 v1",
-   "primary_category": "bioengineering",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- EGFR (epidermal growth factor receptor) is a cell-surface protein that drives growth signals; it is overactive in some lung cancers.\n- Antibodies such as cetuximab usually block EGFR activity without removing the protein from the cell.\n- Tyrosine kinase inhibitors (TKIs such as gefitinib and osimertinib) block EGFR's internal signaling switch.\n- Cell-penetrating peptides (here polyarginine peptides like R12) help molecules enter cells.\n- Endocytosis and lysosomes: cells take in surface proteins in bubbles, which fuse with acidic lysosomes that break them down; bafilomycin A1 blocks this acidification.\n- Fusion protein: a single engineered protein combining an antibody with a peptide.\n- 2D cell wound-healing assays and 3D spheroids are lab models that mimic tumors more closely than flat cell layers.\n- siRNA: a tool that silences a gene to reduce a protein's production.",
-    "difficulty": "research-level",
-    "one_liner": "Engineering full-length anti-EGFR antibodies (cetuximab and the blocking antibody LEI) with cell-penetrating arginine-rich peptides yields recombinant fusion proteins that promote EGFR lysosomal degradation and enhance growth inhibition of NSCLC cells in 2D and 3D models, alone and with EGFR tyrosine kinase inhibitors.",
-    "plain": "Many cancer drugs that target the EGFR protein only block its signaling, leaving the protein sitting on the cell surface. This study attaches short peptides that help cells take in material to antibodies against EGFR, so the antibody pulls the receptor inside the cell where it is broken down. In lung cancer cell cultures and 3D clumps of cells, the engineered fusion proteins reduced EGFR levels and slowed growth more than the unmodified antibodies, especially when combined with EGFR kinase inhibitors.",
-    "why": "It offers a possible complementary approach to kinase inhibitors: removing the target protein rather than only blocking it, which may matter for drug resistance in lung cancer. The text reports laboratory and 3D culture results only, so whether this works in animals or patients is unknown."
-   },
-   "abstract": "Conventional antibodies targeting the epidermal growth factor receptor (EGFR) primarily inhibit receptor activation rather than efficiently eliminating the receptor from tumor cells. Here, we investigated whether engineering full-length anti-EGFR antibodies with internalizing peptides could promote receptor degradation, enhance their biological activity and enable the development of recombinant receptor-depleting antibodies. Chemical conjugation of cetuximab (CTX) to the polyarginine peptide R12 enhanced intracellular uptake, reduced surface-accessible EGFR and decreased total receptor abundance in vitro. CTX-R12 conjugate also enhanced inhibition of wound repopulation in non-small cell lung cancer (NSCLC) cell lines, an effect reproduced using the R12 variant LINC18, and transferred to the independent blocking anti-EGFR antibody LEI. Incorporation of LINC19, a variant of LINC18, into recombinant full-length antibody fusion proteins preserved their activity. The LEI-LINC19 fusion (LEIP), reduced surface-accessible and total EGFR, with bafilomycin A1 reversing receptor loss and supporting an acidification-dependent endolysosomal component of degradation. Functional studies indicated that the antibody-peptide reduced DNA synthesis rate. Furthermore, siRNA-mediated EGFR depletion increased TKI-associated reductions in cellular biomass in PC9 cells and increased gefitinib responsiveness in H1975 cells. Consistently, combining LEIP with either osimertinib or gefitinib produced greater inhibition of H1975 wound repopulation than the corresponding individual treatments. LDH analysis revealed increased membrane-damage-associated LDH release following LEIP-gefitinib treatment but no additional increase with LEIP-osimertinib relative to osimertinib alone. These effects extended to 3D NSCLC models. CTX-R12 inhibited PC9 3D colony development, whereas LEIP restricted expansion of established PC9 colonies and reduced the projected area of H1975 spheroids. In H1975 spheroids initiated with 1,000 or 5,000 cells per well, LEIP-containing combinations with osimertinib or gefitinib produced greater inhibition of the spheroid size than the corresponding TKI-only treatments. Nuclear Green DCS1 staining revealed no detectable baseline core necrosis in untreated H1975 spheroids, whereas LEIP treatment was associated with DNA-positive material within and surrounding the spheroids. Moreover, LEIP-treated H1975 spheroids exhibited markedly reduced EGFR immunofluorescence compared with control and parental LEI-treated spheroids. Together, these findings demonstrate that internalizing-peptide engineering of blocking anti- EGFR antibodies can generate full-length EGFR-depleting fusion proteins with enhanced biological activity. The recombinant LEIP format and its activity in 3D in vitro NSCLC tumor models support further investigation of fusion antibody-mediated EGFR degradation as a complementary strategy to EGFR kinase inhibition.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.18.767535",
-   "title": "Dual photoresponsive hydrogel surfaces enabling integrated single-cell analysis of morphology and gene expression",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767535v1",
-   "authors": [
-    "Li, X.",
-    "Uehara, R.",
-    "Mizuno, K.",
-    "Sato, S.",
-    "Tanji, A.",
-    "Tanaka, K.",
-    "Murase, N.",
-    "Yamahira, S.",
-    "Kato, R.",
-    "Yoshino, T.",
-    "Okamoto, A.",
-    "Yamaguchi, S."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.18.767535 v1",
-   "primary_category": "bioengineering",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Hydrogel: a water-swollen, soft gel-like material that cells can sit on or be held in.\n- Photoactivatable / photodegradable: materials that change behavior or break down when hit with specific light.\n- Single-cell gene expression analysis: measuring which genes a single cell is actively using, usually by reading its RNA.\n- Morphological dynamics: how a cell's shape and structure change over time, often followed by microscope imaging.\n- Heterogeneity: the fact that cells of the same type can behave differently from one another.\n- Invasive cancer cells: cancer cells that move into surrounding tissue, a key step in spread.",
-    "difficulty": "research-level",
-    "one_liner": "A dual photoresponsive hydrogel surface that uses light to trap single cells in a uniform array, track their shape changes over time, and then photodegrade the gel locally to release chosen cells for single-cell gene expression analysis.",
-    "plain": "Scientists want to watch individual cells change shape over time and then check which genes those cells are switching on. This paper describes a gel-coated surface that uses two kinds of light: one beam holds cells in place in an evenly spaced grid, and a second beam melts the gel under chosen cells so they can be collected. The authors report using this to link cell shape changes to gene activity, including in invasive cancer cells.",
-    "why": "Separating what a cell looks like from what it is doing inside is a central problem in studying cell variation, and this workflow tries to connect the two in the same cells. The text does not report how broadly the approach has been tested, so its wider usefulness remains to be seen."
-   },
-   "abstract": "Integrated single-cell analysis linking time-resolved cellular phenotypic dynamics with gene expression is essential for understanding cellular heterogeneity but remains technically challenging. Here, we report a dual photoresponsive hydrogel that combines a photoactivatable cell-trapping material with a photodegradable hydrogel, enabling light-directed single-cell capture, time-resolved imaging, and the on-demand release of selected cells for downstream gene expression analysis. This approach allows cells to be arrayed at a high density with uniform spacing, facilitating high-throughput monitoring of morphological dynamics. Cells exhibiting phenotypes of interest can be precisely retrieved by localized hydrogel degradation induced by secondary light irradiation and subsequently subjected to single-cell gene expression analysis. Using this workflow in combination with high-throughput real-time image processing technology, we directly link dynamic morphological features to gene expression and demonstrated the ability of the workflow to examine transcriptional alterations associated with invasive cancer cell behavior.",
    "source": "biorxiv"
   }
  ]

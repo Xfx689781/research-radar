@@ -1,7 +1,65 @@
 {
  "slug": "genetics-genomics",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.775993",
+   "title": "Shin-RamDA-seq: High-sensitivity stranded total RNA sequencing for identifying genomic structural variations through breakpoint detection at single-base and single-cell resolution",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775993v1",
+   "authors": [
+    "Hayashi, T.",
+    "Ozaki, H.",
+    "Kuse, M.",
+    "Yoshimura, M.",
+    "Sato, T.",
+    "Ichikawa, T.",
+    "Umeda, M.",
+    "Sasagawa, Y.",
+    "Taniue, K.",
+    "Akimitsu, N.",
+    "Nikaido, I."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.775993 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Shin-RamDA-seq enables highly sensitive single-cell full-length stranded total RNA sequencing.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Shin-RamDA-seq enables highly sensitive single-cell full-length stranded total RNA sequencing. This streamlined, cost-effective protocol combines modified RT-RamDA cDNA amplification with Tn5 tagmentation to reduce rRNA-derived reads and preserve transcriptional directionality. Its coverage of non-polyadenylated transcripts enables detection of intronic and intergenic fusion junctions. Genomic DNA sequencing confirmed single-base concordance between RNA junctions and genomic breakpoints for three known fusions in K562 cells. We also detected a junction at a reported enhancer-hijacking region. In etoposide-treated K562 cells, we identified de novo fusion junction candidates and characterized their microhomology and associated transcription at single-cell resolution. Shin-RamDA-seq links fusion-junction detection with gene expression in individual cells, providing a platform for studying transcriptionally active structural variants and candidate rearrangements.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.776192",
+   "title": "Recurrence as a signal axis enables variant detection from low-pass single-cell genome sequencing",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776192v1",
+   "authors": [
+    "West, J. A.",
+    "Wallace, B. D.",
+    "Hukari, K. W.",
+    "Mone, Y.",
+    "Ahmed, A.",
+    "Ehrlich, G. D.",
+    "Lonergan, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.776192 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Single-cell DNA sequencing can resolve tumor heterogeneity and clonal structure, but nucleotide-level analyses generally require substantial sequencing depth, limiting the number of cells that can be examined.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Single-cell DNA sequencing can resolve tumor heterogeneity and clonal structure, but nucleotide-level analyses generally require substantial sequencing depth, limiting the number of cells that can be examined. Here, we introduce REVEAL (Recurrence-based Variant Evaluation Across Large populations), a framework for extracting high-quality genomic sequence data from ultra-low-pass single-cell DNA sequencing by leveraging recurrence across independently sampled cells. Rather than requiring comprehensive reconstruction of each cellular genome, REVEAL treats each cell as an independent measurement: stochastic sequencing and amplification errors become rapidly improbable with increasing cellular recurrence, whereas reproducible genomic sequence features persist. Systematic signals arising from sequence homology and alignment ambiguity are distinguished through orthogonal sequence-placement and genomic-context analysis. Applying REVEAL to independently generated data from 9,094 cells across eight primary breast tumors, sequenced predominantly with 36 50-bp single-end reads at approximately one million reads per cell, we recover and integrate copy-number variation, recurrence-supported SNVs and INDELs, focal amplification architecture, and mitochondrial lineage markers. Ambiguity-aware analyses distinguish recurrent mapping artifacts from biological structure and reveal an extreme ~899-kb focal MYC amplicon in TN8 with a mean copy number of 43.8 and recurrent breakpoint architecture. At a deliberately selected clustering resolution of 15 CNV-derived groups per tumor (120 analysis groups across eight tumors), integration of genomic layers demonstrates that nuclear and mitochondrial sequence variation provides additional resolution within CNV-defined populations. These results establish cellular recurrence as an orthogonal signal axis for low-pass single-cell genome analysis. REVEAL shifts genomic inference from comprehensive reconstruction of individual cells toward population-scale genomic reconstruction, providing a scalable framework for mapping tumor heterogeneity from sparse single-cell genomes.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.19.775431",
    "title": "When does PCA accurately represent population structure?",
@@ -14,12 +72,12 @@
    "primary_category": "genetics",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Principal component analysis is routinely used to visualize population structure and to correct for it in genome-wide association studies, but the observed principal components are only estimates of the true axes of variation.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Principal component analysis is routinely used to visualize population structure and to correct for it in genome-wide association studies, but the observed principal components are only estimates of the true axes of variation.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Principal component analysis is routinely used to visualize population structure and to correct for it in genome-wide association studies, but the observed principal components are only estimates of the true axes of variation. Results from random matrix theory establish that an axis of variation is detected only when the strength of structure exceeds a threshold set by the numbers of samples and markers, but detecting the presence of an axis does not imply that the observed principal component accurately reflects that axis. Here, we combine a coalescent-based description of the genetic relatedness matrix with recent developments from random matrix theory to describe when principal components accurately align with the true axes of variation for arbitrary demographic histories and sampling schemes. For example, for two recently diverged populations, a high degree of alignment (cosine similarity {rho} = 0.9) requires at least five times as many samples or independent markers as baseline detection does, and uneven sampling raises this requirement substantially. %Among closely related populations within a larger diverse sample, differences in diversity also affect the alignment. We additionally derive the conditions under which principal components reveal spatial structure, expressed in terms of the migration rate in one- and two-dimensional stepping-stone models. We test all our theoretical predictions against coalescent simulations and find close agreement in most cases. These results provide practical guidance on the numbers of samples and markers needed for principal components to reliably recover the true axes of variation for given hypothesized population histories.",
    "source": "biorxiv"
@@ -37,12 +95,12 @@
    "primary_category": "genetics",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Clinical genetics classifies genes as dominant or recessive by pedigree, yet the biological basis remains unclear.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Clinical genetics classifies genes as dominant or recessive by pedigree, yet the biological basis remains unclear.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Clinical genetics classifies genes as dominant or recessive by pedigree, yet the biological basis remains unclear. Analyzing 128,564 pathogenic variants across 4,078 human autosomal genes, we establish inheritance mode as a bimodal property preserved across mammals, separating two distinct classes. Dominant genes are dosage-sensitive, strongly conserved, phylogenetically younger, and tightly regulated, encoding less compact regulatory and signaling proteins; recessive genes are dosage-tolerant, older, and less regulated, encoding compact, enzyme-enriched proteins prone to mutational destabilization. Protein architecture divides dominant genes into disordered \"dominant loose\" transcription factors and folded \"dominant compact\" proteins, which bifurcate into truncation-skewed, tumor-suppressor-enriched genes and missense-skewed, oncogene-enriched genes acting via gain-of-function, dominant-negative, or proteotoxic mechanisms. A classifier trained on biological features predicts inheritance mode (AUC=0.93) and uncovers 103 clinically dominant genes with recessive architectures, predominantly late-onset tumor suppressors and post-mitotic cardiac or neuromuscular disorders requiring genetic or environmental second hits. Grounding Mendelian inheritance in gene regulation and protein architecture reveals when clinical dominance masks recessive molecular mechanisms, informing variant interpretation and experimental modeling.",
    "source": "biorxiv"
@@ -1642,65 +1700,6 @@
     "why": "Visible mutants are the basic tools geneticists use to study how a gene produces a trait, so a documented, publicly usable set for a second model worm makes comparisons between species easier. The text describes this as a resource and does not claim a specific new biological finding beyond the mapping and gene identifications."
    },
    "abstract": "Caenorhabditis briggsae is a widely used model for comparative genetic studies involving C. elegans. Genetic analysis in C. briggsae depends on mutations with clear, easily recognizable phenotypes, yet most mutants reported so far have been mentioned only as names and linkage groups, without underlying experimental data. This study reports 183 C. briggsae mutants belonging to 11 phenotypic classes, which represent the most comprehensive collection to date. Almost all mutants were recovered in EMS screens of the reference strain AF16. Our analysis revealed that 121 mutations define 55 loci and 62 remain unassigned. A combination of complementation tests, linkage tests, two- and three-factor crosses, and polymorphism-based mappings helped place 51 loci and 15 further mutations to the six linkage groups. We report the supporting data, map distances, linkage groups, and corrections to several earlier assignments. Twenty-three loci correspond to molecularly identified orthologs of C. elegans genes, including six for which we report genetic, rescue, or sequence evidence here. The levamisole-resistant mutants fall into at least three complementation groups, two of which correspond to Cbr-unc-38 and Cbr-unc-29 (levamisole-sensitive nicotinic acetylcholine receptor a and non-a subunit, respectively). Transgene rescue experiments identify Cbr-dpy-1 (mucin-like), Cbr-sma-6 (TGFb type receptor kinase), and Cbr-unc-4 (homeodomain transcription factor), genes that have long been in use as genetic markers. In all cases, molecularly identified genes are located on the same chromosome as their C. elegans orthologs, although gene order within chromosomes differs. The strains, map, and underlying data provide a resource for genetic and comparative studies in Caenorhabditis nematodes.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.20.768136",
-   "title": "Population-level learning of non-additive effects enables accurate and efficient prediction of combinatorial perturbation responses",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.20.768136v1",
-   "authors": [
-    "An, s.",
-    "Gong, Q.",
-    "Cao, K."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.20.768136 v1",
-   "primary_category": "genomics",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Perturbation experiment: deliberately switching off a gene (often with CRISPR) or adding a drug, then measuring what changes in cells.\n- Combinatorial perturbation: applying two or more perturbations together; the number of possible pairs grows quickly with the number of targets.\n- Additive baseline: predicting the combined effect as the sum of the two single effects, which is the default expectation when treatments do not interact.\n- Non-additive effect (interaction or synergy): when the combined result differs from the sum, for example stronger or weaker than expected.\n- Single-cell data vs. pseudobulk: single-cell data measure each cell separately; pseudobulk averages cells within a group into one profile per condition.\n- Foundation model: a large, general-purpose machine-learning model trained on very large datasets and adapted to specific tasks.\n- Histone chaperone FACT: a protein complex that helps package DNA around histones and regulates gene activity.",
-    "difficulty": "intermediate",
-    "one_liner": "GAIN is a lightweight model that predicts the population-level (pseudobulk) response to a two-perturbation combination as the sum of the two single-perturbation responses plus a learned interaction term, and is evaluated on single-cell genetic and drug combination datasets.",
-    "plain": "Scientists often want to know what happens when two genetic changes or two drugs are applied together, but testing every pair is impossible because the number of pairs grows fast. This paper proposes a simple model that starts from how each treatment acts on its own and learns only the extra effect that appears when they are combined. The authors report that this approach predicted combination responses more accurately than a plain additive baseline and than more complex cell-level methods, while training much faster.",
-    "why": "Predicting combination effects could help choose which genetic or drug pairs to test in costly lab screens, and the text suggests that a simple model can match or beat more complex deep-learning tools on these tasks. The text does not establish how well the approach transfers beyond the three datasets and one leukemia screen it reports, so its broader usefulness remains to be seen."
-   },
-   "abstract": "Combinatorial perturbations are widely used to study genetic interactions and to develop drug combinations, but the number of possible combinations grows quadratically with the number of perturbations, and only a small fraction can be measured in a screen experiment. Despite their growing sophistication, deep-learning and foundation models often fail to outperform a simple additive baseline based on measured single-perturbation responses. This suggests a simpler approach that builds on these measurements and directly learns deviations from additivity at the population level. We therefore developed GAIN, a lightweight model that implements these principles by predicting the pseudobulk response to a combination as the sum of its two single-perturbation responses and a learned interaction term. Across three single-cell datasets of genetic and drug combinations, GAIN corrected deviations from additivity and outperformed the additive model and cell-level methods across generalization settings and metrics, while training 3- to 64-fold faster. Applied to a combinatorial CRISPR screen of leukemia differentiation regulators, GAIN revealed synergy between key regulators of the differentiation block and genes that restrain differentiation but have little effect alone. It also revealed dampening by the histone chaperone FACT, which supports the induction of differentiation genes. These results establish population-level modeling of the deviation from additivity as a simple, accurate and scalable approach to predicting combination responses.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.19.767942",
-   "title": "Single-cell study of the FCG rat model and cross-species comparison reveal stronger gene regulation by sex chromosome complement in the medial septum",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767942v1",
-   "authors": [
-    "Turnbill, V.",
-    "Zhang, G.",
-    "Harris, E.",
-    "Shin, J.",
-    "Chen, X.",
-    "Ahn, I. S.",
-    "Rivera, M.",
-    "Tran, E.",
-    "Reddy, D.",
-    "Wani, R.",
-    "Dwinell, M.",
-    "Harley, V.",
-    "Geurts, A. M.",
-    "Arnold, A. P.",
-    "Bangasser, D. A.",
-    "Yang, X."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.19.767942 v1",
-   "primary_category": "genomics",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Sex chromosome complement (SCC): whether an animal has XX or XY chromosomes, separate from whether it has ovaries or testes.\n- Gonads: the ovaries or testes, which produce sex hormones.\n- Four core genotypes (FCG) model: a mouse (and here rat) system that crosses these two factors, so chromosome and gonad effects can be compared directly.\n- Medial septum: a small brain region involved in mood, memory and rhythm of brain activity; it shows structural sex differences.\n- Single-cell gene expression: measuring which genes are active in each individual cell, then grouping cells by type.\n- Gene regulatory network and transcription factor analysis: computational methods that infer which regulatory proteins control groups of genes.\n- Cross-species comparison: checking whether a pattern found in one animal also holds in another, here rats and mice.",
-    "difficulty": "research-level",
-    "one_liner": "Single-cell transcriptomics of the medial septum in a novel four-core-genotype (FCG) rat model, compared with the FCG mouse, tests whether sex chromosome complement (XX vs. XY) or gonads drive sex-biased gene regulation across species.",
-    "plain": "Men and women differ in many brain-related conditions, but it is hard to tell whether the cause is the sex chromosomes or the sex hormones made by the gonads. The authors used a special rat model that separates these two effects and measured gene activity in individual brain cells from a small brain region called the medial septum. They report that differences in the sex chromosomes had a stronger effect on gene activity than gonads, and that this pattern was similar in mice and rats even though many individual genes differed.",
-    "why": "The finding argues against the common view that hormones from the gonads are the main source of sex differences in the brain, which matters for how sex differences in brain disease are studied. The authors also link the sex-biased genes to conditions such as anxiety, Alzheimer's disease, epilepsy and schizophrenia, but the text gives only the association, not evidence that these genes cause those conditions."
-   },
-   "abstract": "Sex differences are prominent in neuropsychiatric, neurological, and neurodegenerative conditions. While both gonads (ovaries vs. testes) and sex chromosome complement (SCC; XX vs. XY) contribute to sex differences, these effects are hard to differentiate in humans and gonadal contributions have been considered dominant in the brain. The four core genotypes (FCG) mouse model distinguishes between SCC and gonadal effects but whether findings are conserved across species remains unclear. Here, we present the first application of the novel FCG-derived rat model to explore cell-type-specific sex differences in the medial septum (MS), which shows robust structural sex differences, and convergence/divergence between species. Differential gene expression, pathway, transcription factor, and gene regulatory network analyses show dominant SCC effects and concordant gonadal effects on gene and network regulation in rat MS cell types. Comparison between the FCG rat and mouse models find convergence across species on the dominance of the SCC in regulating gene expression in concert with gonadal effects in the MS, despite divergence in individual sex-biased genes. In both species, the sex-biased, cell-type-specific MS genes and networks are associated with diverse diseases relevant to MS functions, such as anxiety, Alzheimers Disease, epilepsy, and schizophrenia, that can be targeted by proposed therapeutic candidates. Our cross-species investigation identifies a conserved dominance of SCC effects in sex-biased gene expression in the MS, thereby challenging the classical gonad-centric view of sexual differentiation in the brain and highlighting the MS as an important region for the study of sex differences driven by the sex chromosome complement.",
    "source": "biorxiv"
   }
  ]

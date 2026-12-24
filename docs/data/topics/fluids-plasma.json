@@ -1,7 +1,61 @@
 {
  "slug": "fluids-plasma",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.39395",
+   "title": "Predictive approach for Energetic particle transport in burning plasmas",
+   "url": "https://arxiv.org/abs/2612.39395",
+   "authors": [
+    "M. V. Falessi",
+    "Ph. Lauber",
+    "A. Bottino",
+    "S. Briguglio",
+    "G. Brochard",
+    "L. Chen",
+    "Z. Qiu",
+    "T. Hayward-Schneider",
+    "A. Mishchenko",
+    "X. Wang",
+    "F. Zonca"
+   ],
+   "label": "arXiv:2612.39395v1",
+   "primary_category": "physics.plasm-ph",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Predicting energetic-particle transport on the energy confinement time scale is a fundamental challenge in burning plasma physics, owing to the self-consistent interplay between resonant wave-particle interactions, the nonlinear evolution of fluctuation spectra, and the resulting modifications of pa…",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Predicting energetic-particle transport on the energy confinement time scale is a fundamental challenge in burning plasma physics, owing to the self-consistent interplay between resonant wave-particle interactions, the nonlinear evolution of fluctuation spectra, and the resulting modifications of particle distribution functions. Building on the phase-space zonal structure transport theory and the concept of Zonal State as a renormalized nonlinear plasma equilibrium, we formulate a unified approach to energetic-particle transport in which the essential physics of this interplay can be retained at different levels of approximation. The resulting hierarchy encompasses fully nonlinear gyrokinetics, the Dyson-Schr\\\"odinger description of coherent mesoscopic dynamics, and reduced statistical transport models, including the quasilinear limit. Numerical diagnostics of phase-space zonal structures and the corresponding phase-space fluxes are presented for HMGC, ORB5 and GTC, while the EPCoM infrastructure provides a common representation of particle distributions for coupling different numerical descriptions. Within this theoretical framework, the ATEP transport solver enables the evolution of phase-space zonal structures using different closures for fluctuation-induced transport in the presence of sources and collisions. The present approach provides a systematic basis for assessing the applicability of reduced transport descriptions and for developing predictive models of the self-consistent evolution of burning plasmas on long time scales.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.38269",
+   "title": "Chemically sustained turbulence in active emulsions",
+   "url": "https://arxiv.org/abs/2612.38269",
+   "authors": [
+    "Yuxuan Lai",
+    "David Zwicker",
+    "Jiaxing Yuan"
+   ],
+   "label": "arXiv:2612.38269v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "The interplay between active chemical reactions, phase separation, and hydrodynamics drives rich nonequilibrium dynamics in active emulsions.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The interplay between active chemical reactions, phase separation, and hydrodynamics drives rich nonequilibrium dynamics in active emulsions. Using simulations of a reactive Cahn--Hilliard--Navier--Stokes model, we investigate how these dynamics emerge and are energetically organized across inertial regimes. In three dimensions, we find chemically sustained turbulence with higher flow speeds and distinct droplet morphologies compared with two dimensions, while increasing inertia reorganizes interfacial flow topology. Energy budgets identify capillary work as the energetic bridge linking chemical reactions to fluid motion. Most of the energy is dissipated by diffusivity, and little is transferred to the flow, yet their scale-by-scale organization changes qualitatively: capillary work balances viscous dissipation at weak inertia, whereas stronger inertia induces bidirectional capillary energy exchange and predominantly forward advective transfer accompanied by a weak inverse-cascade branch. The spectral overlap of energy exchange, redistribution, and dissipation distinguishes these flows from classic Kolmogorov turbulence, revealing how reaction--interface--hydrodynamics coupling sustains active turbulence.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.35610",
    "title": "The density spectrum does not trace the cascade in magnetized turbulence",
@@ -15,12 +69,12 @@
    "primary_category": "astro-ph.GA",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "The density spectrum of a turbulent plasma is widely used to infer how turbulence transfers energy across scales.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The density spectrum of a turbulent plasma is widely used to infer how turbulence transfers energy across scales.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The density spectrum of a turbulent plasma is widely used to infer how turbulence transfers energy across scales. We derive density variance transfer functions and apply them to an exhaustive ensemble of 65 simulations of magnetic turbulence driven on large scales. Compression generates density fluctuations at every scale we probe, even in subsonic flows. At Mach 2--3, compression of existing fluctuations becomes dominant, explaining why density spectra flatten as the Mach number increases. Density spectra alone therefore cannot uniquely reveal where turbulence is driven or dissipated.",
    "source": "arxiv"
@@ -37,12 +91,12 @@
    "primary_category": "math.NA",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "High-dimensional problems have system sizes that increase exponentially with increasing resolution, such that resolutions in practical applications give rise to systems with exorbitant storage costs.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "High-dimensional problems have system sizes that increase exponentially with increasing resolution, such that resolutions in practical applications give rise to systems with exorbitant storage costs.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "High-dimensional problems have system sizes that increase exponentially with increasing resolution, such that resolutions in practical applications give rise to systems with exorbitant storage costs. An example of such a system is that of a collisional plasma described by the kinetic, non-linear Vlasov-Poisson-Fokker-Planck (VPFP) equation in the Rosenbluth form, where the phase space consists of position and velocity. Given $N_x$ and $N_v$ degrees of freedom along each of the $d_{\\mathbf{x}}$ and $d_{\\mathbf{v}}$ dimensions in position and velocity, respectively, the highest computational cost in solving the VPFP equation is due to evaluating the collision term, which is expressed as a convolution in velocity space, growing as $\\mathcal{O}(N_x^{d_{\\mathbf{x}}}N_v^{2d_{\\mathbf{v}}})$ for a naive evaluation. We solve the 3D3V VPFP equation ($d_{\\mathbf{x}} = d_{\\mathbf{v}} = 3$) using dynamical low-rank approximation (DLRA), where the starting high-dimensional problem is projected into several lower-dimensional problems, the size of each of which is subject to the system rank $r$. These lower-dimensional problems can then be solved using standard methods. Several aspects are addressed to ensure the scalability of our method. For example, the Rosenbluth form of the collision term admits efficient evaluation via solving auxiliary Poisson equations in velocity space. Moreover, local basis functions are employed in velocity space, allowing for sparse tensor calculations, where the number of non-zero elements is a function of the parameter $k$. Our scheme reduces the computational bottleneck to $\\mathcal{O}(N_v^{d_{\\mathbf{v}}}(r^3 + k^{d_{\\mathbf{v}}} r^2) + N_x^{d_{\\mathbf{x}}} r^3)$, where $k,r \\ll \\min\\{N_x^{d_{\\mathbf{x}}},N_v^{d_{\\mathbf{v}}}\\}$, and can be applied to problems with general boundary conditions. We conclude with numerical experiments for benchmarks in plasma physics.",
    "source": "arxiv"
@@ -880,52 +934,6 @@
     "why": "Being able to set both how strong and how large the gusts are, independently, could make wind-tunnel tests more representative of real conditions such as wind over buildings or vehicles. The text does not establish how far these results transfer to other facilities or to real-world flows, so that link is uncertain."
    },
    "abstract": "Wind-tunnel experiments often require inflows with specific combinations of turbulence intensity and integral length scale because both can influence the measured response. To broaden the range of attainable inflows, this study uses pseudorandom vane excitation to generate large-scale turbulence and examines how both quantities vary with the amplitude and spectral shape of the vane-angle command. In each test, the 15 servo-driven vanes downstream of a 768-fan array received the same angle command, and all fans operated at a common, constant duty cycle. Hot-wire measurements covered twenty heights and selected spanwise and downstream positions. At a fan-control duty cycle of 60%, increasing vane angular amplitude raised profile-mean turbulence intensity from 7.3% to 31.8% under periodic forcing and from 6.2% to 23.0% under pseudorandom forcing. With the normalized pseudorandom command spectrum held fixed, larger angular amplitudes increased the low-frequency share of velocity variance, accompanied by longer correlation times and larger integral scales. At a root-mean-square angular amplitude of 15 degrees, changing the command spectrum yielded profile-mean integral length scales of 0.88-1.67 m at similar turbulence intensities. The principal features of the velocity spectra persisted between 2 and 4 m downstream, while integral scales continued to change. Both forcing types exhibited middle-region minima in turbulence intensity and integral scale. Regional analysis of a representative pseudorandom case linked these minima to weaker low-frequency fluctuations and shorter correlation times. These findings provide a basis for selecting vane inputs according to the turbulence-intensity and integral-scale requirements of the intended test region.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27760",
-   "title": "Hot-Layer Ignition in High-Gain Inertial Confinement Fusion",
-   "url": "https://arxiv.org/abs/2611.27760",
-   "authors": [
-    "M. Lourmande",
-    "B. Canaud"
-   ],
-   "label": "arXiv:2611.27760v1",
-   "primary_category": "physics.plasm-ph",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Inertial confinement fusion (ICF): a tiny fuel pellet is compressed and heated so fusion reactions happen before it flies apart.\n- Deuterium and tritium: heavy forms of hydrogen, the usual fusion fuel.\n- Hot spot: the central, very hot, low-density region where ignition is normally thought to start.\n- Shocked shell: the denser outer fuel layer heated by the compression shock wave.\n- Alpha particles: helium nuclei released by fusion; they deposit their energy locally and heat nearby fuel.\n- Ignition: the point where self-heating from fusion outpaces energy losses and burning becomes self-sustaining.\n- Gain: ratio of fusion energy released to the laser or driver energy put in.\n- 1D simulation: a computer model that varies in only one spatial direction, simpler than full 3D models.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes an analytical ignition criterion for a shocked deuterium-tritium shell (a \"hot layer\") that can ignite independently of the hot spot in very high-gain inertial confinement fusion targets, and checks it with a three-zone model and 1D simulations.",
-    "plain": "Inertial confinement fusion squeezes a small fuel capsule with lasers or X-rays until it fuses. This paper looks at a case where a thin, heated outer layer of the fuel starts burning on its own, and the energy from that burn helps squeeze the hot core again. The authors describe this in a simple three-zone model and in 1D computer simulations, and report that it adds roughly 50% to the energy the target releases.",
-    "why": "Energy gain is the central measure of whether fusion targets can produce more energy than they take in, so a mechanism that boosts output by about 50% in simulation is worth attention. The text does not say how well this holds up in full 3D experiments, so the result should be read as a modelling claim for now."
-   },
-   "abstract": "Ignition of the shocked deuterium tritium shell is identified during the thermonuclear combustion of very high-gain targets in inertial confinement fusion (ICF). This mechanism is due to the local energy deposition of the fusion alphas created in this shocked shell, independently of hot-spot ignition, and generates sufficient energy to fully recompress the hot spot. A new analytical criterion for the ignition of the hot layer is presented. A simple three zone model, based on the thick layer hot-spot model, reproduces this mechanism, which breaks down into successive stages: ignition of the hot spot, compression of the shocked shell, ignition of the shocked shell, and subsequent recompression of the hot spot. 1D numerical simulations highlight the onset of this hot layer ignition thereby satisfying the analytical ignition criterion. It is shown that this mechanism amplifies the energy released by the combustion of the target by approximately 50 %.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27351",
-   "title": "A 3D PINN-Based Framework for Patient-Specific Pulmonary Hemodynamics Using Windkessel Models",
-   "url": "https://arxiv.org/abs/2611.27351",
-   "authors": [
-    "Celia Taboada",
-    "Luis Nu\\~nez",
-    "Ang\\'elica Casero",
-    "Pedro Navas"
-   ],
-   "label": "arXiv:2611.27351v1",
-   "primary_category": "math.NA",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Computational Fluid Dynamics (CFD): computer simulation of fluid flow, usually by dividing space into a mesh of small cells.\n- Physics-Informed Neural Network (PINN): a neural network trained so its output satisfies the governing equations of physics (here, fluid flow), instead of needing a mesh.\n- Windkessel model: a simple lumped electrical-style analogy (resistors and capacitors) that represents how the smaller vessels downstream resist and store pressure, used as a boundary condition at an outlet.\n- RCR model: a Windkessel variant with two resistances and one capacitance; its three parameters are what the inverse problem estimates.\n- Pulsatile flow: flow that rises and falls with each heartbeat.\n- Inverse problem: inferring unknown model parameters from observed data, rather than predicting data from known parameters.\n- Digital twin: a computer model tuned to mirror a specific patient's system.",
-    "difficulty": "research-level",
-    "one_liner": "A physics-informed neural network (PINN) framework that solves pulsatile blood flow in a patient-specific pulmonary artery, coupled to a three-parameter Windkessel outlet model, with validation on 2D channels and an inverse identification of the outlet parameters from synthetic data.",
-    "plain": "Doctors often simulate blood flow in arteries using detailed computer meshes, which are slow and hard to set up for each patient. This paper tries a different route: a neural network trained to obey the fluid equations directly, without a mesh. The authors test it on simple channels, then on a patient's right pulmonary artery, and also use it to work backward and estimate the outlet resistance and compliance settings from synthetic data.",
-    "why": "Faster, mesh-free simulations could make patient-specific blood-flow modeling more practical in clinics and support \"digital twin\" models of a patient. The reported results are on 2D test cases and one geometry with synthetic data, and the authors themselves note open issues such as residual bias in local pressure and untested robustness to noisy clinical data, so the practical value is not yet established."
-   },
-   "abstract": "Cardiovascular fluid dynamics modeling relies heavily on mesh-based numerical methods such as Computational Fluid Dynamics (CFD). While accurate, these methods entail significant computational costs and complex meshing workflows that limit their translation to clinical practice. Physics-Informed Neural Networks (PINNs) are a promising meshless alternative that embeds the governing equations directly into neural network training. In this work, we propose a PINN framework for pulsatile blood flow in patient-specific geometries with dynamic lumped-parameter Windkessel (RCR) outlet conditions representing distal vascular impedance. Coupling the Windkessel ODE to a 3D network raises two difficulties: the ODE alone does not fix the pressure level, and the local pressure variations that drive the flow are orders of magnitude smaller than the basal pressure imposed by the outlet. We address them by decomposing pressure into a time-dependent basal part and a spatially varying part, an initial condition and gauge for the Windkessel equation, a global mass-balance constraint, and a periodic Fourier embedding of time. Validated on 2D canonical channels (steady and pulsatile, with and without RCR outlet), the framework is then applied to a patient-specific right pulmonary artery, reproducing outlet flow, mean pressure, and the velocity and dynamic pressure fields with errors on the order of the data resolution. Finally, we solve the inverse problem of identifying the three Windkessel parameters of the outlet from synthetic data, recovering them with errors of about 0.3% from deliberately wrong initial values. Residual biases in the local pressure field and the need to test robustness to noisy clinical data remain open, but the results support PINNs as complementary tools for meshless hemodynamics and patient-specific digital twins.",
    "source": "arxiv"
   }
  ]

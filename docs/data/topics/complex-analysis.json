@@ -1,7 +1,51 @@
 {
  "slug": "complex-analysis",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.39512",
+   "title": "Algebraic Dependence of Meromorphic Functions Sharing Four Values",
+   "url": "https://arxiv.org/abs/2612.39512",
+   "authors": [
+    "Zhi-Tao Wen",
+    "Shi-Jian Wu",
+    "Qing-Ye Yao"
+   ],
+   "label": "arXiv:2612.39512v1",
+   "primary_category": "math.CV",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Let $f$ and $g$ be nonconstant meromorphic functions on $\\C$ that share four distinct values ignoring multiplicities.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Let $f$ and $g$ be nonconstant meromorphic functions on $\\C$ that share four distinct values ignoring multiplicities. We prove that $f$ and $g$ are algebraically dependent over $\\C$. Moreover, we determine all possible irreducible polynomial relations between $f$ and $g$ up to a common M\\\"obius transformation. In particular, this settles a question of Gundersen: if one of the four values is shared counting multiplicities, then so are the other three.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.38749",
+   "title": "On the extension of proper holomorphic mappings between domains with real-analytic boundaries",
+   "url": "https://arxiv.org/abs/2612.38749",
+   "authors": [
+    "Armen Edigarian"
+   ],
+   "label": "arXiv:2612.38749v1",
+   "primary_category": "math.CV",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Let $f:D\\to D'$ be a proper holomorphic mapping between bounded domains in $\\mathbb C^n$ with real-analytic boundaries.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Let $f:D\\to D'$ be a proper holomorphic mapping between bounded domains in $\\mathbb C^n$ with real-analytic boundaries. We prove that $f$ extends holomorphically to a neighborhood of $\\overline D$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.36718",
    "title": "The Second Goldberg Constant and Its Extremal Functions",
@@ -15,12 +59,12 @@
    "primary_category": "math.CV",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "How small a closed disk centered at the origin can contain all the zeros and $1$-points of a holomorphic function in the unit disk if their total multiplicities are finite, positive and unequal?",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "How small a closed disk centered at the origin can contain all the zeros and $1$-points of a holomorphic function in the unit disk if their total multiplicities are finite, positive and unequal?",
+    "plain": "",
+    "why": ""
    },
    "abstract": "How small a closed disk centered at the origin can contain all the zeros and $1$-points of a holomorphic function in the unit disk if their total multiplicities are finite, positive and unequal? This question arises in the study of simultaneous stabilization of linear systems through holomorphic interpolation and avoidance. We prove the conjecture of Bergweiler and Eremenko that the least radius $A_2$ equals the radius $\\mu$ of their two-puncture covering. We express $A_2$ in terms of harmonic measure and classify all extremal functions. A monodromy argument on an outer annulus and a Dirichlet energy estimate for radial slits leave three possible pairs of multiplicities, up to interchange. We estimate logarithmic derivatives and count the same critical points in two ways to reduce the list to $(2,1)$. A holomorphic variation at a critical point then forces the two zeros of every minimizer to coalesce. We solve the unrestricted and real-symmetric three-point problems and prove $A_2<t_*$, where $t_*$ is the critical disk parameter in the Belgian chocolate problem of simultaneous stabilization. The main theorem and all three corollaries have been formally verified in Lean 4.",
    "source": "arxiv"
@@ -38,12 +82,12 @@
    "primary_category": "math.CV",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "We establish the truncated $H$-defect relations for Gauss-Pl\\\"ucker maps of pluriharmonic immersions $X\\colon M\\to\\mathbb{R}^{n},$ in which $M$ is a complete K\\\"ahler manifold under the associated metric.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We establish the truncated $H$-defect relations for Gauss-Pl\\\"ucker maps of pluriharmonic immersions $X\\colon M\\to\\mathbb{R}^{n},$ in which $M$ is a complete K\\\"ahler manifold under the associated metric.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We establish the truncated $H$-defect relations for Gauss-Pl\\\"ucker maps of pluriharmonic immersions $X\\colon M\\to\\mathbb{R}^{n},$ in which $M$ is a complete K\\\"ahler manifold under the associated metric. Such class of immersions includes complete real K\\\"ahler minimal immersions and weakly complete harmonic surfaces. While the classical $H$-defect theory was primarily established for complete Riemann surfaces, this is the first systematical work to develop it to the higher-dimensional setting by using a curve-fiber reduction method. Our results recover Fujimoto's four-point theorem and the classical $H$-defect relations for complete immersed minimal surfaces in $\\mathbb R^n.$ We construct an example of pluriharmonic immersions attaining our $H$-defect bounds, which demonstrates the sharpness of the main theorems.",
    "source": "arxiv"
@@ -791,50 +835,6 @@
     "why": "Central limit theorems tell us when random fluctuations become predictable, which matters for understanding how well such random point models can be tested or simulated. The text does not say what wider applications it has, so its broader significance is uncertain from this excerpt alone."
    },
    "abstract": "We study the Bergman determinantal point process associated with a positive line bundle on a compact Riemann surface. Consider the U-statistic given by the Green function, called the Green energy. For a configuration of $N$ points, the expectation of Green energy is $\\frac12 N\\log N+O(N)$, and the variance is $(\\log 2-\\pi^2/24)N+O(\\log^2 N)$. We prove a central limit theorem for the Green energy by combining local Bergman kernel asymptotics with an expansion for the cumulants. A central limit theorem also holds for the logarithmic energy of Bergman determinantal point process on complex manifolds.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27475",
-   "title": "An affine surface with 3-step nilpotent fundamental group",
-   "url": "https://arxiv.org/abs/2611.27475",
-   "authors": [
-    "Sergey Polevoy",
-    "Vasily Rogov"
-   ],
-   "label": "arXiv:2611.27475v1",
-   "primary_category": "math.AG",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Complex affine surface: a smooth solution set of polynomial equations in two complex variables, with the points at infinity removed.\n- Fundamental group: a group recording which loops on a space can be continuously deformed into one another.\n- Nilpotent group: a group that becomes trivial after repeatedly taking commutators; \"k-step nilpotent\" measures how many such levels are needed.\n- Virtually nilpotent: the group has a finite-index subgroup that is nilpotent.\n- Campana's nilpotency problem: a conjectural link between the loop structure of a space and its nilpotency, asked in the projective and quasi-projective settings.\n- Quasi-projective: a space that is an open subset of a projective (compact-type) algebraic variety.",
-    "difficulty": "research-level",
-    "one_liner": "The paper constructs a smooth complex affine surface whose fundamental group is virtually 3-step nilpotent but not virtually 2-step nilpotent, giving a negative answer to the quasi-projective version of Campana's nilpotency problem.",
-    "plain": "The paper is about the shapes that complex algebraic surfaces can have, as seen through their \"loops\" (the fundamental group, a way of recording which closed paths can be deformed into one another). The author builds a specific smooth surface of this kind whose loop structure is nested three levels deep but not two, which settles a question in the negative.",
-    "why": "The result answers a specific open question (a version of Campana's nilpotency problem) by showing the answer is no in the quasi-projective setting. Beyond that, the text does not say more about wider implications, so its significance beyond this question is unclear from the summary alone."
-   },
-   "abstract": "We construct a smooth complex affine surface $Y$ such that $\\pi_1(Y)$ is virtually $3$-step nilpotent, but not virtually $2$-step nilpotent. This gives a negative answer to the quasi-projective version of Campana's nilpotency problem.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26654",
-   "title": "Local connectivity of Julia sets of Newton maps of trigonometric and hyperbolic functions",
-   "url": "https://arxiv.org/abs/2611.26654",
-   "authors": [
-    "Molla Basir Ahamed",
-    "Sayantan Chakraborty"
-   ],
-   "label": "arXiv:2611.26654v1",
-   "primary_category": "math.DS",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Newton's method: an iterative rule for approximating roots of an equation; each starting point is mapped step by step.\n- Julia set: the boundary between starting points whose iterates behave tamely and those that behave chaotically.\n- Basin of attraction: the set of starting points that converge to a given attracting point; \"immediate\" means the component touching that point directly.\n- Transcendental meromorphic function: a complex function that is not a polynomial or rational function, with poles allowed, such as sin or cos.\n- Local connectivity: a topological property saying the boundary is not pinched in a way that makes it hard to approach locally; here it is stated for the boundary of each basin.\n- Repelling petal: a region near infinity where iteration pushes points away, used as a technical tool.\n- Affine conjugacy: two maps are the same up to a linear change of coordinates.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves local connectivity of Julia sets (the boundaries between stable and chaotic behaviour) for Newton maps of sin, cos, sinh and cosh, by verifying repelling petals at infinity for the cosine map and showing the hyperbolic family is affinely conjugate to the sine case.",
-    "plain": "The paper studies a method for finding roots of equations, called Newton's method, applied to four standard trigonometric and hyperbolic functions, and asks how the boundary between starting points that converge and those that do not is shaped. The authors show that for the cosine version, certain half-plane regions far from the origin behave in a way that lets an existing mathematical criterion apply, giving a clean boundary shape. They also show that a whole family of hyperbolic functions is, after a change of coordinates, the same as the sine version, so a previously published result covers them too.",
-    "why": "It settles a structural question about the boundaries of these dynamical systems for a whole family of maps by reducing them to one known case. Its wider relevance is mainly to specialists in complex dynamics; the text does not claim applications beyond that field."
-   },
-   "abstract": "We study the Newton maps of $\\sin z$, $\\cos z$, $\\sinh z$, and $\\cosh z$, each of which is transcendental meromorphic and has infinitely many unbounded immediate attracting basins. We first verify directly that, for the cosine Newton map $N_{\\cos}(z) = z + \\cot z$, the half-planes $\\{\\pm \\operatorname{Im} z > M\\}$ are repelling petals at infinity for every $M \\ge 2$. These explicit petals allow us to apply the tame-basin criterion of Bara\\'nski, Fagella, Jarque, and Karpi\\'nska and obtain local connectivity of the spherical boundary of each immediate basin of $N_{\\cos}$. We also show that the Newton map of $Ae^{\\lambda z} + Be^{-\\lambda z}$, where $AB\\lambda \\neq 0$, is affinely conjugate to the sine Newton map $N_{\\sin}(z) = z - \\tan z$. The published local-connectivity theorem for $J(N_{\\sin})$ therefore applies to this entire family, including the cosine and the two hyperbolic Newton maps. We describe the invariant lines and basin geometry of the four maps and illustrate the corresponding dynamical planes numerically.",
    "source": "arxiv"
   }
  ]

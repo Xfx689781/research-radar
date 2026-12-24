@@ -1,7 +1,55 @@
 {
  "slug": "dynamical-systems",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.39685",
+   "title": "Contact structures that force entropy",
+   "url": "https://arxiv.org/abs/2612.39685",
+   "authors": [
+    "Hansj\\\"org Geiges",
+    "Jakob Hedicke",
+    "Murat Sa\\u{g}lam"
+   ],
+   "label": "arXiv:2612.39685v1",
+   "primary_category": "math.SG",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "A recent result of Cristofaro-Gardiner and Edtmair on the existence of Birkhoff sections for Reeb flows in dimension three implies that contact structures on non-graph manifolds force positive topological entropy.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A recent result of Cristofaro-Gardiner and Edtmair on the existence of Birkhoff sections for Reeb flows in dimension three implies that contact structures on non-graph manifolds force positive topological entropy. We relate their result to our previous work on Bott-integrable contact structures and extend it to graph manifolds, subject to a homological condition on the contact structure. We also establish this dichotomy: An overtwisted contact structure on a closed $3$-manifold is either Bott integrable or it forces topological entropy.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.37905",
+   "title": "A unified mathematical framework for tipping",
+   "url": "https://arxiv.org/abs/2612.37905",
+   "authors": [
+    "Hao Wang",
+    "Jacob Serpico",
+    "Shohel Ahmed",
+    "Tao Feng",
+    "Shan Gao"
+   ],
+   "label": "arXiv:2612.37905v1",
+   "primary_category": "math.DS",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Abrupt regime shifts, often called tipping points or critical transitions, occur across physical, biological, and engineered dynamical systems, yet the mathematical theory used to define and analyze them remains fragmented across subdisciplines.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Abrupt regime shifts, often called tipping points or critical transitions, occur across physical, biological, and engineered dynamical systems, yet the mathematical theory used to define and analyze them remains fragmented across subdisciplines. Conflating distinct dynamical mechanisms obscures both risk assessment and the design of reliable diagnostics. This review bridges these gaps by establishing a unified framework for the five principal drivers of critical transitions: bifurcation, rate, noise, phase, and frequency. We integrate tools from dynamical systems, including normal forms, perturbation theory, and large deviation theory, to emphasize that tipping risk is governed not only by local linear stability but by basin geometry, transient pathways, and forcing time scales, which also determine when classical early warning signals are expected to fail, particularly in high-dimensional or rate-dependent systems, and address the diagnostic challenge of distinguishing genuine stable states from \"long transients\" (e.g., ghost attractors) that mimic stability. We propose complementary machine learning strategies to resolve these ambiguities. Through selected case studies, we illustrate the practical implications of basin geometry and transient mimicry. We conclude with open mathematical and computational problems, providing applied mathematicians and domain researchers with a coherent foundation for linking observed transitions to their underlying mechanisms.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.37352",
    "title": "Nonlinear thermodynamic formalism and entropy spectra for random dynamical systems",
@@ -13,12 +61,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "We develop a nonlinear thermodynamic formalism for continuous random dynamical systems with finite fiber topological entropy over an invertible ergodic base.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We develop a nonlinear thermodynamic formalism for continuous random dynamical systems with finite fiber topological entropy over an invertible ergodic base.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We develop a nonlinear thermodynamic formalism for continuous random dynamical systems with finite fiber topological entropy over an invertible ergodic base. Assuming either the abundance of ergodic measures or convexity of the nonlinearity, we establish a variational principle and express the nonlinear fiber pressure almost surely via the fiber Bowen entropy of Birkhoff level sets. We prove a conditional variational principle and characterize nonlinear equilibrium states. Under the abundance property, nonlinear and classical pressures recover the same upper semicontinuous envelope of the entropy spectrum, though we construct distinct spectra with identical nonlinear pressures.",
    "source": "arxiv"
@@ -35,12 +83,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "This article shows exponential decay of correlations for H\\\"older observables with respect to the measure of maximal entropy of every finite horizon Sinai billiard map.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "This article shows exponential decay of correlations for H\\\"older observables with respect to the measure of maximal entropy of every finite horizon Sinai billiard map.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "This article shows exponential decay of correlations for H\\\"older observables with respect to the measure of maximal entropy of every finite horizon Sinai billiard map. The proof uses a symbolic criterion for $\\beta$-mixing of the measure of maximal entropy of a subshift on a finite alphabet, which is of independent interest.",
    "source": "arxiv"
@@ -801,50 +849,6 @@
     "why": "Counting topologically distinct flows and height functions gives a concrete, checkable way to organize a classical area of dynamical systems. The text does not say how these counts will be used beyond the paper itself, so its wider impact is unclear from this excerpt."
    },
    "abstract": "This is the fourth part of a series on algorithms and topological invariants for dynamical systems. We study the topological equivalence of smooth functions and of Hamiltonian flows on surfaces, and the discrete invariants, Reeb graphs and cell decompositions, that classify them. We recall the notions of topological equivalence and structural stability, introduce two equivalences of functions (with and without the order of the critical values) and show that simple Morse functions on closed orientable surfaces are classified by their Reeb graphs with vertex odering, while simple Hamiltonian flows are classified by Reeb graphs with marked edges. For the disc and for the sphere we obtain a recursive description and a generating function for the numbers of such trees, and compute the numbers of topologically non-equivalent simple Morse functions and Hamiltonian flows with a given number of saddles. We also describe functions with isolated, possibly degenerate, critical points by cell decompositions, and give an algorithm and computational results for functions with three critical points. In the first part (arXiv:2501.15657) we discussed the basic concepts of differential topology. In the second part (arXiv:2502.00506) we discussed the discrete topological structures used in the topological theory of dynamical systems. In the third part (arXiv:2502.09958) we constructed algorithms that recognize $2$- and $3$-manifolds in simplicial complexes and regular CW-complexes and determine the topological type of a $2$-manifold (connectivity, orientability, genus, number of boundary components).",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27887",
-   "title": "Recurrent sets and Lyapunov functions: from topological dynamics to weak KAM theory",
-   "url": "https://arxiv.org/abs/2611.27887",
-   "authors": [
-    "Olga Bernardi",
-    "Mattia Sensi",
-    "Jim Wiseman"
-   ],
-   "label": "arXiv:2611.27887v1",
-   "primary_category": "math.DS",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Dynamical system: a rule that describes how a state evolves over time.\n- Recurrent set: a region a system keeps coming back to, at least approximately, after leaving it.\n- Chain recurrence (Conley): a way to track returns using short jumps that allow small errors.\n- Lyapunov function: a measuring function that decreases along trajectories, like an energy that settles, used to prove stability.\n- Homeomorphism: a continuous, reversible change of a space, used as the discrete-time analogue of a flow.\n- Hamilton-Jacobi equation: a partial differential equation from mechanics and optimal control; its stationary form is time-independent.\n- Weak KAM theory: a generalized framework from Hamiltonian mechanics relating dynamics to solutions of this equation.\n- Compartmental model: an epidemiology model that splits a population into groups such as susceptible and infected.\n- Allee effect: a condition where populations grow poorly when they are very small.",
-    "difficulty": "research-level",
-    "one_liner": "A survey linking Lyapunov functions and Conley's chain recurrent sets in topological dynamics, including recent weak KAM results for homeomorphisms, connections to the stationary Hamilton-Jacobi equation, and examples from epidemiology and predator-prey dynamics.",
-    "plain": "This survey looks at how to describe where a system that changes over time can keep returning near its starting points, and how \"energy-like\" measuring functions (Lyapunov functions) can reveal that structure. It reviews existing results, including newer ones from a field called weak KAM theory, and links them to a classical equation from physics and mathematics. To show how these sets change with a parameter, it works through a disease compartment model and a predator-prey model with an Allee effect (where small populations struggle to grow).",
-    "why": "The text presents this as a review of the current state of the field rather than a single new finding, so its value lies mainly in organizing known results. It may matter to researchers connecting stability analysis of dynamical systems with Hamilton-Jacobi equations, though the text does not spell out specific applications beyond the two examples."
-   },
-   "abstract": "The aim of this survey is to clarify the intimate relations between Lyapunov functions and chain recurrent sets. The study of this subject comes from a seminal paper by Conley and has had recent advances by the so-called Weak KAM Theory for homeomorphisms. We provide a survey of the state of the art, presenting recent improvements and connections with the stationary Hamilton-Jacobi equation. Finally, in order to illustrate the distinctions between recurrent sets in a non-trivial case as well as their dependence on a parameter, we discuss a compartmental model from mathematical epidemiology and a fast-slow version of a prey-predator model with Allee effect.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27429",
-   "title": "Non-local ergodic measures in symplectic dynamics",
-   "url": "https://arxiv.org/abs/2611.27429",
-   "authors": [
-    "Jaime Paradela"
-   ],
-   "label": "arXiv:2611.27429v1",
-   "primary_category": "math.DS",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Symplectomorphism: a transformation that preserves the area/volume structure of phase space, the basic symmetry of Hamiltonian mechanics.\n- Ergodic measure: a natural invariant measure under which almost every trajectory explores the set evenly over time.\n- Basic set: a compact invariant set with chaotic, hyperbolic dynamics, a building block in the theory of dynamical systems.\n- Elliptic equilibrium: a fixed point around which nearby orbits circle rather than run away or collapse.\n- Normally hyperbolic lamination: a layered family of invariant sets where motion transverse to the layers grows or shrinks at a controlled rate.\n- KAM theory: the body of results showing that many quasi-periodic motions survive small perturbations of a Hamiltonian system.\n- Real-analytic perturbation: a small change to the system's rules that is smooth in a strong, power-series sense.",
-    "difficulty": "research-level",
-    "one_liner": "For a product of two symplectomorphisms (one with a basic set, the other with a non-degenerate elliptic equilibrium on a compact surface), the paper shows that under a local domination condition a typical real-analytic perturbation yields a large normally hyperbolic lamination on which the natural invariant measure is ergodic.",
-    "plain": "This paper studies a mathematical model of a system that moves in a way that preserves a kind of \"volume\" from classical mechanics. The authors build a combined system from two simpler pieces and show that, after a small generic nudge to the rules, the system has a large structured set on which its typical behavior mixes thoroughly, so a long-run average over the set matches the average over the whole set. The text does not give the full statements, so details of the mixing claim are limited to the abstract.",
-    "why": "Ergodicity, the property that a system's time averages match its space averages, is a central question in dynamics, and this work addresses it for systems that are not uniformly hyperbolic, where such results are harder. The abstract says the technique, which combines KAM theory with geometric measure theory and introduces a new geometric source of \"semi-local\" ergodicity, may apply to more general settings, but how far it extends is not stated here."
-   },
-   "abstract": "We consider the direct product of two symplectomorphisms, one of which exhibits a basic set and the other one acts on a compact surface and has a non-degenerate elliptic equilibrium. Under a local domination condition we show that a typical real-analytic perturbation of this system displays a large normally hyperbolic lamination on which the natural invariant measure is ergodic. The proof, which introduces a novel geometric source of semi-local ergodicity, combines tools ranging from KAM theory to geometric measure theory and is robust enough to be of interest in more general configurations.",
    "source": "arxiv"
   }
  ]

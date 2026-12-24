@@ -1,7 +1,66 @@
 {
  "slug": "optics-atomic",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.39437",
+   "title": "A Chip-Scale Quantum-Anchored Laser Powered by a MEMS Microcell",
+   "url": "https://arxiv.org/abs/2612.39437",
+   "authors": [
+    "Suyang Wei",
+    "Zheng Xiao",
+    "Xiaomin Qin",
+    "Bowei An",
+    "Shuo Jia",
+    "Jifeng Qu",
+    "Wengao Lu",
+    "Wei Wang",
+    "Tiantian Shi",
+    "Jingbiao Chen"
+   ],
+   "label": "arXiv:2612.39437v1",
+   "primary_category": "physics.optics",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Compact quantum sensors require chip-scale lasers referenced to atomic transition frequencies.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Compact quantum sensors require chip-scale lasers referenced to atomic transition frequencies. However, conventional integrated lasers lack intrinsic resonance seeking, compromising environmental robustness and permitting unconstrained frequency excursions. Here we demonstrate a chip-scale quantum-anchored laser that enables geometry-independent, atom-referenced frequency selection and autonomously aligns with the cesium D$_2$ line at 852 nm. To realize this, a purpose-designed cesium microcell, fabricated using microelectromechanical systems technology, forms an intracavity, sub-1 mL Faraday anomalous dispersion optical filter whose response is quantitatively optimized for spectrally confined, low-drift lasing at either $6S_{1/2}, F=4 \\rightarrow 6P_{3/2}, F'$ transitions or the D$_2$ line center. We further validate the laser as a local oscillator for a compact optical frequency standard using modulation transfer spectroscopy, achieving a state-of-the-art frequency stability of $2.30\\times10^{-13}/\\sqrt{\\tau}$. These results establish a practical route toward chip-scale, field-deployable laser sources for quantum sensing applications.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.38450",
+   "title": "Ultrafast holographic photoelectron spectroscopy for molecular tunneling ionization",
+   "url": "https://arxiv.org/abs/2612.38450",
+   "authors": [
+    "Miao Yu",
+    "Yang Li",
+    "Liding Li",
+    "Mingrui He",
+    "Jia Tan",
+    "Qingbin Zhang",
+    "Min Li",
+    "Peixiang Lu",
+    "Yueming Zhou"
+   ],
+   "label": "arXiv:2612.38450v1",
+   "primary_category": "physics.atom-ph",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Tunneling ionization releases electron wavepackets that encode structural and dynamical information of atoms and molecules.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Tunneling ionization releases electron wavepackets that encode structural and dynamical information of atoms and molecules. A comprehensive characterization of the tunneling wavepackets is essential for understanding electron dynamics across a wide range of ultrafast processes. Conventional photoelectron spectroscopies predominantly measure intensity profiles and generally do not access their phase. Here, we demonstrate an ultrafast holographic photoelectron spectroscopy technique to characterize the phase distributions. We identify a transverse offset in the wavepacket launch position for aligned nitrogen molecules with picometer precision, providing unprecedented insight into tunneling dynamics. Our advanced multichannel theoretical calculations reproduce the previous experimental data and, importantly, reveal that this transverse offset serves as a sensitive probe of multi-orbital contributions. Our work provides new insight into multi-orbital effects in strong-field molecular tunneling ionization and offers a general framework to reconstruct the phase of the tunneling electron wavepacket, which is applicable to more complex molecules.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.35783",
    "title": "An exact analytic solution for the 3D target problem of a two-mirror laser scanner",
@@ -15,12 +74,12 @@
    "primary_category": "physics.optics",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "We investigate the 3D target problem for a two-mirror galvanometric laser scanner (2M-GLS), where the target is a given spatial point and where we aim to find a pair of mirror angles that deflect the laser such that it hits the target.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We investigate the 3D target problem for a two-mirror galvanometric laser scanner (2M-GLS), where the target is a given spatial point and where we aim to find a pair of mirror angles that deflect the laser such that it hits the target.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We investigate the 3D target problem for a two-mirror galvanometric laser scanner (2M-GLS), where the target is a given spatial point and where we aim to find a pair of mirror angles that deflect the laser such that it hits the target. We assume no knowledge about the specific geometry of the 2M-GLS, but we assume that we can measure the outgoing lasers. Our main contribution is an exact analytic solution of the target problem from a minimal given set of five outgoing lasers, assuming that three of them are generated by the same first mirror angle, and that three of them share the same second mirror angle. Our solution requires solving a quartic equation, which can be analytically solved in a closed form. In addition, we extend our minimal solution to a practical and robust algorithm, which is validated by synthetic and real experiments.",
    "source": "arxiv"
@@ -37,12 +96,12 @@
    "primary_category": "physics.optics",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Spontaneous Raman spectroscopy is a label-free and minimally-invasive modality of optical microscopy for the molecular fingerprinting and chemical analysis of materials.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Spontaneous Raman spectroscopy is a label-free and minimally-invasive modality of optical microscopy for the molecular fingerprinting and chemical analysis of materials.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Spontaneous Raman spectroscopy is a label-free and minimally-invasive modality of optical microscopy for the molecular fingerprinting and chemical analysis of materials. The strengths of spontaneous Raman are in its experimental simplicity and material non-intrusiveness, which also comes with weaknesses in low signal levels and susceptibility to parasitic background sources. Typically, coherent Raman effects and techniques are employed to overcome this signal limitation but at the cost of experimental complexity and, often, loss of chemical quantitation--the quantitative determination of relative chemical concentrations. In this work, we show how the intrinsic quantum correlations in spontaneous Raman scattering can be exploited to enhance the chemical and quantitative capabilities of Raman spectroscopy, using commercial single-photon detectors and common structured-light technologies. By heralding spectrally-resolved Stokes photons with their correlated antiStokes photons, originating from shared quanta of molecular vibrations under a single-beam laser excitation, we demonstrate chemical-specific and noise-suppressed spontaneous Raman spectroscopy. Our results establish these spontaneous Raman correlations as a promising resource for applications in robust chemical imaging and microspectroscopy.",
    "source": "arxiv"
@@ -939,70 +998,6 @@
     "why": "Insertion loss is a main obstacle to putting isolators on photonic chips, so a lower loss figure matters for that goal. The text reports a figure of merit 1.7 times higher than non-stoichiometric films, but it describes a single device demonstration, so its broader practical impact is not yet shown."
    },
    "abstract": "Integrated optical isolators play a crucial role in photonic integrated circuits (PICs) by effectively stabilizing optical signals, making them indispensable components for advanced photonic systems. However, integrated magneto-optical (MO) isolators suffer from their high insertion loss, which is mainly caused by the relatively low FoM of Ce:YIG MO thin films deposited on silicon. Here, we show that film stoichiometry plays a key role in controlling the FoM of Ce:YIG. We observed garnet phase Fe-rich and Ce-rich nano-clusters in non-stoichiometric Ce:YIG. By using an iron-deficient target, we demonstrated that nearly stoichiometric Ce:YIG films on Si(100) could be fabricated, eliminating the nano-cluster defects. Consequently, the film exhibited a saturation Faraday rotation angle of -5523 deg/cm and a figure of merit of 72.7 deg/dB, which is 1.7 times higher compared to nonstoichiometric films. An MZI-type optical isolator on SiN fabricated by this method demonstrated a record low insertion loss of 1.2 dB and isolation ratio of 27.6 dB at 1556 nm wavelength. Our results provide an important step toward the practical application of integrated MO nonreciprocal photonic devices.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26878",
-   "title": "Coherence Lengths of Laser Pointers",
-   "url": "https://arxiv.org/abs/2611.26878",
-   "authors": [
-    "Vaishnavi Rao Namakkal Ranga Rao",
-    "Marissa R. Godoy",
-    "Mark D. Sotnikov",
-    "Justin L. Oliver",
-    "Ayane Gomi",
-    "Bo Eickelberg",
-    "Mariana Rojas-Montoya",
-    "Henry B. Wahhab",
-    "Christopher L. Smallwood"
-   ],
-   "label": "arXiv:2611.26878v1",
-   "primary_category": "physics.optics",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Coherence length: the distance over which a light wave stays in step with itself; longer means more spectrally pure light.\n- Interferometer: an instrument that splits a beam, recombines it, and reads the bright and dark fringes formed by the overlap.\n- Noncollinear beam geometry: the two beams cross at an angle rather than travelling along the same line.\n- Multimodal behavior: a laser emitting several slightly different wavelengths (modes) at once, which shortens coherence length.\n- Diode laser and diode-pumped solid-state (DPSS) laser: two common designs; the green pointer uses a solid-state crystal that doubles an infrared neodymium laser's frequency to green.\n- CMOS detector array: the same kind of sensor chip found in cameras, used here to record the fringe pattern.",
-    "difficulty": "intermediate",
-    "one_liner": "The paper measures the coherence lengths of several low-cost green laser pointers, using a noncollinear-beam interferometer read out by a CMOS detector array, and finds values that can exceed 10 cm while varying from device to device.",
-    "plain": "Coherence length is how far a light beam can travel and still interfere with a copy of itself, a rough measure of how \"pure\" or single-colored the light is. The authors tested cheap green laser pointers, including three diode-type lasers and one frequency-doubled solid-state laser, to see how far their light stayed coherent. They found the answer varies between devices, but often reaches more than 10 cm.",
-    "why": "The work is modest in scope: it characterizes everyday consumer lasers and suggests the setup could serve as a teaching experiment for advanced undergraduates. The abstract also says it may inspire laser-pointer designs that rely on interference, but that is speculative and not demonstrated in the text."
-   },
-   "abstract": "We report on the coherence lengths of low-cost green laser pointers in the midst of multimodal behavior using an optical interferometer based on noncollinear beam geometries and a CMOS detector array. Examined devices include three diode lasers and a frequency-doubled neodymium-emission diode-pumped solid state (DPSS) laser. Coherence length measurements are variable among devices, but values can nevertheless regularly exceed 10 cm. The work serves as a template for an advanced undergraduate physics laboratory experiment and may inspire new kinds of laser pointer devices utilizing interference effects as operative principles.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27588",
-   "title": "Test of gravitational redshift by optical clocks at different latitudes",
-   "url": "https://arxiv.org/abs/2611.27588",
-   "authors": [
-    "Ingo Nosske",
-    "Chetan Vishwakarma",
-    "Tim L\\\"ucke",
-    "Martin Steinel",
-    "Melina Filzinger",
-    "Jochen Kronj\\\"ager",
-    "Alexander Kuhl",
-    "Shambo Mukherjee",
-    "Erik Benkler",
-    "Heiner Denker",
-    "Ronald Holzwarth",
-    "Thomas Udem",
-    "S\\\"oren D\\\"orscher",
-    "Nils Huntemann",
-    "Christian Lisdat"
-   ],
-   "label": "arXiv:2611.27588v1",
-   "primary_category": "physics.atom-ph",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- General relativity: Einstein's theory of gravity, which says gravity affects the passage of time.\n- Gravitational redshift: clocks lower in a gravitational field run slower compared with clocks higher up; the shift is seen as a change in frequency.\n- Optical atomic clocks: very precise clocks that count the oscillations of light absorbed by atoms, far more stable than ordinary clocks.\n- Geodetic measurements: precise surveys of the heights and positions of the clock sites relative to Earth's shape.\n- Centrifugal potential: the effective pull from Earth's spin, which depends on latitude and partly cancels gravity's height effect.\n- Uncertainty level: the size of the largest plausible error; smaller means a stricter test.",
-    "difficulty": "research-level",
-    "one_liner": "Two Earth-fixed optical atomic clocks at different latitudes are compared against the gravitational redshift predicted by general relativity, using independent geodetic height data, reaching a 4.6×10^-5 uncertainty and arguing that Earth's rotation can enhance sensitivity to a violation.",
-    "plain": "The paper checks a prediction of Einstein's general relativity: clocks sitting higher in a gravitational field tick slightly faster. The authors compared the ticking of two optical atomic clocks placed at different heights and latitudes on Earth, and found the measured difference matches the predicted shift. Their main new idea is that separating the clocks north-south, not just up-down, can make the test more sensitive because Earth's rotation partly offsets the height difference.",
-    "why": "The result tightens ground-based tests of a basic relativity prediction by about a factor of two, according to the text, and the latitude approach is presented as a new way to get closer to space-based test sensitivity. Its wider significance beyond precision testing of relativity is not stated in the text."
-   },
-   "abstract": "General relativity predicts that frequency comparisons between clocks are affected by both gravitational and kinematic time dilation. While the kinematic contribution has been tested with high accuracy, experimental tests of the gravitational redshift remain comparatively less stringent. Here, we measure the frequency shift between two Earth-fixed optical atomic clocks at different potentials and compare it to the redshift predicted by general relativity using independent geodetic measurements. The observed shift agrees with the prediction, testing the gravitational redshift at the $4.6 \\times 10^{-5}$ uncertainty level, improving ground-based tests by a factor two. Previous ground-based tests separated the clocks mainly vertically. For clocks at different latitudes, their height difference is governed not only by the gravitational potentials at their locations but also by the centrifugal potentials caused by Earth's rotation. As both contributions can partially cancel, the gravitational contribution can be considerably larger than their height difference suggests. In this work, a separation of the clocks by $4^\\circ$ in latitude enhances their sensitivity to a gravitational redshift violation threefold, to the equivalent of an approximately 1200 m difference in height for small latitudinal separation. Our results establish Earth's rotation as a so far unexploited resource for advancing ground-based tests of the gravitational redshift towards the sensitivity of previous space-based experiments.",
    "source": "arxiv"
   }
  ]

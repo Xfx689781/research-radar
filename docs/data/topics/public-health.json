@@ -1,7 +1,70 @@
 {
  "slug": "public-health",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.21.26371090",
+   "title": "Uneven progress in survival across high-income Asia: a comparative analysis of age, cause, and geographic inequalities",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371090v1",
+   "authors": [
+    "Wang, J.-Z.",
+    "Nomura, S.",
+    "Chang, A. Y.",
+    "Lin, H.-H."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.21.26371090 v1",
+   "primary_category": "public and global health",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Background: Taiwan has near-universal health insurance, yet its life expectancy has risen more slowly than in neighbouring high-income Asian countries.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background: Taiwan has near-universal health insurance, yet its life expectancy has risen more slowly than in neighbouring high-income Asian countries. We aimed to identify the age groups and causes of death underlying this slower progress and to compare geographic inequalities with neighbouring countries. Methods: We analysed cause-specific mortality for 2000-2019 from World Health Organization Global Health Estimates for Japan, the Republic of Korea, and Singapore, and from the national death registry for Taiwan, harmonised to a common classification. Arriaga decomposition quantified age- and cause-specific contributions to life expectancy change by sex. Subnational life expectancy in 2019 was compared across 20 Taiwanese counties, 47 Japanese prefectures and 17 Korean provinces. Results: Taiwan gained less life expectancy (males: 3.6 years; females: 4.3 years) than Korea (8.1; 6.9) and Singapore (5.7; 5.6). Reductions in cardiovascular and cancer mortality were the leading contributors in most country-sex groups but contributed less in Taiwan, where unintentional injuries were the largest single contributor among males. Gains were particularly limited among Taiwanese men aged 40-59 years. Among males, the subnational range of life expectancy in Taiwan was 9.4 years (95% confidence interval: 8.4, 10.3) versus 4.0 years in Japan and 3.1 years in Korea; among females, Taiwan's interquartile range was about twice that in both countries. Conclusions: Near-universal financial coverage has not by itself translated into sustained and equitable survival gains in Taiwan. Stronger prevention and long-term management of chronic disease, suicide prevention, and attention to disadvantaged areas are needed, particularly for midlife men.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.22.26371130",
+   "title": "Significant Decline in Maternal Mortality Alongside Health Systems Strengthening in a High-burden District in Madagascar, 2014 to 2023",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371130v1",
+   "authors": [
+    "Miller, A. C.",
+    "Garchitorena, A.",
+    "Finnegan, K. E.",
+    "Razanadranaivo, H. L. E.",
+    "Reitzug, F.",
+    "Andrianambinina, S.",
+    "Evans, M. V.",
+    "Randriamanambintsoa, M.",
+    "Razafinjato, B.",
+    "Ihantamalala, F. A.",
+    "Tsantanambinintsoa, T.",
+    "Velontafa, C. J.",
+    "Kotchofa, J. A.",
+    "Rakotonanahary, R. J. L.",
+    "Barriault, S.-A.",
+    "Ramanandraitsiory, V.",
+    "Rajoelina, M. T. H.",
+    "Cordier, L.",
+    "Bonds, M. H."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.22.26371130 v1",
+   "primary_category": "public and global health",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Introduction: Madagascar has high maternal mortality; in 2014, the Ministry of Public Health (MoPH) committed to reducing from an estimated 478/100,000 live births.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Introduction: Madagascar has high maternal mortality; in 2014, the Ministry of Public Health (MoPH) committed to reducing from an estimated 478/100,000 live births. That year, MoPH and a health care NGO partnered to strengthen the health system (HSS) of a rural district at hospital, health center, and community levels. Existing evidence on maternal mortality relies on descriptive country-level trends, lacking a true baseline and unable to evaluate district-level interventions. Here, we estimate changes in maternal mortality across the district over the first 9 years (2014-2023) of this HSS initiative, using a true baseline. Methods: We estimated maternal mortality ratios from two population-representative household surveys (2014, 2023) in Ifanadiana District, modeled on Demographic and Health Surveys. Face-to-face interviews with women (15-49) and men (15-59) used standardized DHS-style questionnaires. Using the direct sisterhood method, we calculated weighted estimates of maternal mortality (deaths during pregnancy, intrapartum, or within 42 days postpartum), and percentile bootstrap confidence intervals of these and their differences. Intervals of the difference excluding zero were considered statistically significant. We estimated the contribution of fertility changes to maternal mortality ratio (MMR) change using counterfactual decomposition. Results: In the 2014 survey, 1573 women reported 3122 sisters aged 15-49 at interview or, if deceased, at death. In 2023, 1594 women reported 3124 sisters by the same criteria. Estimated maternal mortality ratios fell between 2014-2023 from 1413/100,000 live births (95% CI 918-1818) to 606/100,000 (305-945); a statistically significant decline (807; 201-1280). Decomposition analysis showed that 96.5% of the decline was due to non-fertility factors. Maternal mortality rates (per 1000 reproductive-age women) fell from 2.62 to 1.02. Conclusion: A rural, low-resource district of Madagascar saw statistically significant declines in maternal mortality at the population level over 9 years, following deployment of an integrated, multilevel HSS collaboration between a healthcare NGO and the MoPH.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.22.26371148",
    "title": "Health equity was not at the forefront: Characterizing the role of Health Equity in COVID-19 to support pandemic preparedness",
@@ -25,12 +88,12 @@
    "primary_category": "public and global health",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Background: In a pandemic response, operationalizing health equity means that policies and resources address disproportionate risks of infection, of disease, and of onward transmission.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background: In a pandemic response, operationalizing health equity means that policies and resources address disproportionate risks of infection, of disease, and of onward transmission.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background: In a pandemic response, operationalizing health equity means that policies and resources address disproportionate risks of infection, of disease, and of onward transmission. To facilitate pandemic preparedness in Canada, this study evaluated how public health policies aligned with disproportionate risks in response to a recent emergent infectious disease pandemic. Methods: We conducted a comparative case study. Between May 2024 and March 2025, we conducted semi-structured interviews with decision-makers, advisors, and community representatives involved in COVID-19 public health measure or vaccine policy development or implementation in Ontario. Data were analyzed thematically to describe the response; identify perceptions of health equity; barriers and facilitators to integrating equity into health policy; and suggestions for future public health emergency preparedness. Results: We interviewed 60 participants. Health equity was perceived as broadly important but inconsistently operationalized. Participants perceived health equity as being considered reactively rather than proactively, particularly for early public health measures, which were commonly implemented as one-size-fits-all policies. The vaccine response demonstrated the benefits of shifting towards equity-rooted policy design and implementation. Health equity integration was hindered by data gaps, underuse of public health expertise, lack of community engagement, unclear governance, and lack of implementation planning; these gaps were exacerbated by structurally inequitable systems. Facilitators to health equity integration in policy included equity-oriented leadership, public health expertise, strong data systems, flexible resources, trusted community partnerships, cross-sector collaboration and local decision-making. Interpretation: Equity considerations were often introduced after disparities became visible. Preparedness should specify how equity principles can be operationalized at emergency onset.",
    "source": "medrxiv"
@@ -46,12 +109,12 @@
    "primary_category": "public and global health",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Abstract.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Abstract.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Abstract. Background: Climate variability and water scarcity threaten nutrition and infectious disease control in East Africa. Evidence linking household water insecurity with nutritional and HIV outcomes remains limited in Rwanda. Methods: We analyzed pooled, nationally representative cross-sectional data from women aged 15-49 years in the 2019-2020 (n = 14,629) and 2025 (n = 14,276) Rwanda Demographic and Health Surveys (N = 28,905). Household water insecurity was defined as reliance on an unimproved drinking water source or round-trip collection time [&ge;]30 minutes. Survey-weighted logistic regression estimated adjusted odds ratios (aORs) for underweight (n = 13,643), anemia (n = 7,296; 2019-2020 only), laboratory-confirmed HIV seropositivity (n = 14,415), and never having been tested for HIV (n = 28,890). Models adjusted for sociodemographic, household asset, geographic, and survey-wave characteristics. Urban-rural stratification and sensitivity analyses were conducted. Results: Overall, 53.0% (95% CI: 51.4%-54.6%) of women experienced water insecurity, declining from 54.4% in 2019-2020 to 51.7% in 2025. Prevalence was higher in rural than urban areas (63.5% vs. 22.8%) and in Eastern Province than Kigali (63.9% vs. 21.6%). Associations with underweight (aOR = 1.12, 95% CI: 0.94-1.34) and never having been tested for HIV (aOR = 1.03, 95% CI: 0.94-1.13) were nonsignificant after adjustment. Urban-rural residence modified the association with never having been tested (p for interaction = 0.010). Water insecurity was inversely associated with HIV seropositivity (aOR = 0.78, 95% CI: 0.62-0.98), with a stronger inverse association among severely water-insecure women (aOR = 0.60, 95% CI: 0.42-0.87). Conclusions: Household water insecurity remains widespread and geographically unequal in Rwanda. Its inverse association with HIV seropositivity should not be interpreted causally. Climate-resilient water infrastructure and integrated nutrition and HIV services are important priorities for equitable public health.",
    "source": "medrxiv"
@@ -1560,76 +1623,6 @@
     "why": "Misuse of antibiotics is one of the main drivers of drug resistance, which makes common infections harder to treat worldwide. The paper gives a snapshot of one group in one country, so it is best read as a local picture that may help shape education and prescribing policy rather than as a general measure of the problem."
    },
    "abstract": "Antimicrobial resistance (AMR) is a critical global health threat exacerbated by inappropriate antibiotic use, yet evidence on caregivers' awareness and practices in Bangladesh remains limited. This cross-sectional study assessed AMR awareness, antibiotic use practices, and information sources among 225 caregivers using a structured questionnaire that also captured socio-demographic characteristics. Understanding of AMR was poor: although 78% recognized that antibiotics are effective against bacterial infections, only 35% acknowledged that they are ineffective against viral infections. Regarding practices, 30% discontinued antibiotic courses prematurely and 40% reported self-medication, primarily guided by pharmacy advice (45%) or previous prescriptions (30%). Healthcare professionals were the leading source of information (55%), followed by media (30%) and community programs (15%). Knowledge differed significantly across socio-demographic groups, with higher awareness among caregivers who were more educated, urban-dwelling, and from wealthier households (p<0.05). These findings reveal a substantial gap between AMR knowledge and antibiotic practices, particularly regarding misuse for viral infections, premature cessation, and self-medication. Targeted educational interventions, stronger enforcement of prescription regulations, and improved healthcare access are urgently needed, and behavioral interventions should address both knowledge deficits and practical barriers to help curb AMR in Bangladesh.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.19.26368544",
-   "title": "Additional Vascular Imaging in Women With Acute Cerebral Ischemia: Thresholds for Cost-Effectiveness",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.19.26368544v1",
-   "authors": [
-    "Boettger, P.",
-    "Klug, J.",
-    "Agarwal, A.",
-    "Alhaj Omar, O.",
-    "Juenemann, M.",
-    "Buerke, M.",
-    "Sossalla, S.",
-    "Carrera, E."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.19.26368544 v1",
-   "primary_category": "health economics",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Acute cerebral ischemia: a stroke where blood flow to part of the brain is cut off, usually by a clot.\n- Intracranial vascular imaging: scans (such as CT or MR angiography) that show the blood vessels inside the skull and whether one is blocked.\n- M1 occlusion: a blockage in a major artery in the brain (the proximal middle cerebral artery).\n- Endovascular thrombectomy (EVT): a catheter procedure that threads into the brain's arteries to physically pull out the clot.\n- HERMES: a pooled analysis of randomized trials that measured the benefit of thrombectomy.\n- Modified Rankin Scale (mRS): a 0 to 6 scale of how dependent a person is after stroke; scores 0 to 2 are usually treated as functionally independent.\n- Decision tree and state-transition model: standard health economic tools that follow patients through possible outcomes and health states over time.\n- Cost-effectiveness threshold: the price per quality-adjusted life-year (QALY) a payer is willing to accept; here CAD 50,000 and USD 100,000.\n- Sensitivity analysis: rerunning the model with different assumptions to see how robust results are.",
-    "difficulty": "research-level",
-    "one_liner": "A decision-tree and lifetime state-transition model estimating how many additional intracranial vascular scans in women with acute cerebral ischemia would need to lead to timely endovascular thrombectomy to be cost-effective under Ontario and US Medicare assumptions.",
-    "plain": "Women with a sudden stroke caused by a blocked blood vessel in the brain are less likely than men to get a scan that looks at those brain vessels. This paper asks how much extra scanning would need to lead to a clot-removal procedure, and how well that procedure would need to work, before the extra care is worth its cost. The authors used computer models of costs and health over a lifetime, with results reported for Canada (Ontario) and the US Medicare program.",
-    "why": "The question matters for fairness in stroke care, since a sex gap in access to imaging and treatment is a concrete, actionable problem. The findings are conditional thresholds from modelling rather than measured outcomes, so they indicate what a future prospective program would have to achieve rather than showing that it would pay off."
-   },
-   "abstract": "Background: Women with acute cerebral ischemia receive intracranial vascular imaging less often than men, but the value of expanding imaging is uncertain. We estimated the treatment rates and functional benefits required for additional imaging to be cost-effective. Methods: We developed a decision tree and state-transition model comparing additional imaging followed by timely endovascular thrombectomy (EVT) for M1 occlusion with current care from Ontario public-payer and US Medicare perspectives. Women-specific 90-day modified Rankin Scale distributions from HERMES were projected over a lifetime. We jointly varied the proportion of additional scans leading to additional timely EVT and the treatment effect relative to HERMES. Cost-effectiveness thresholds were CAD 50,000 and USD 100,000 per quality-adjusted life-year. Program costs represented health-care resources in Ontario and additional payments under Medicare. Results: At variable program costs of CAD 1,000 or USD 1,000 per additional scan, assuming the full HERMES effect and no additional fixed costs or pathway-related harm, expected cost-effectiveness required one additional timely EVT per 48 scans in Ontario and 57 under Medicare (2.07% and 1.74%, respectively). Treatment rates of 3.07% and 2.65% were required for a 90% probability of cost-effectiveness under these assumptions. At three additional thrombectomies per 100 scans and the same costs, treatment effects had to reach 76.9% and 67.3% of the HERMES effect. With the full effect, 1,000 additional scans at this treatment rate yielded approximately 5 additional functionally independent survivors at 90 days. Deterministic analyses restricted to 5 years increased the required treatment rates to 4.44% and 4.22%. Conclusions: Additional vascular imaging in women could be cost-effective when a small proportion of scans leads to timely thrombectomy, provided sufficient functional benefit is retained. Prospective evaluations should assess additional treatment opportunities, functional outcomes and program costs against these conditional thresholds, which depend on projected long-term outcomes.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.18.26368458",
-   "title": "Enhancing Access to and Utilization of Maternal and Child Health Service through Implementation of a District-led Integrated Mobile Health Service Delivery Model in Pastoral Ethiopia: A Multi-Method Implementation Research",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.18.26368458v1",
-   "authors": [
-    "Semahegn, A.",
-    "Belete, M.",
-    "Tiruneh, G. T.",
-    "Siraneh, Y.",
-    "Mulu, S.",
-    "Teferi, M.",
-    "Girma, A.",
-    "Walelign, Y.",
-    "Muluneh, M. D.",
-    "Getnet, A.",
-    "Asfaw, M.",
-    "Kebede, M.",
-    "Tefera, L.",
-    "Hagos, K. L.",
-    "Ayehu, T.",
-    "Alemayehu, Y. K.",
-    "Emaway, D.",
-    "Taddesse, L.",
-    "Makonnen, M.",
-    "Tamire, A.",
-    "Worku, H.",
-    "Argaw, M."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.18.26368458 v1",
-   "primary_category": "public and global health",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Pastoralists move herds seasonally, so fixed clinics are often far away; the average facility-to-village distance here was 29.6 km.\n- MNCH means maternal, newborn and child health; ANC is antenatal care (check-ups during pregnancy).\n- Penta-3 is the third dose of a five-in-one childhood vaccine, used as a common coverage marker.\n- DHIS2 is a national routine health information database used for facility records.\n- Difference-in-differences is a comparison method: it compares the change over time in the intervention areas with the change in comparison areas, to estimate the program's added effect.\n- Quasi-experimental means there was an intervention and comparison group but people or areas were not randomly assigned.\n- Implementation research studies how a program is delivered in practice, not only whether it works in principle.\n- PHC means primary health care.",
-    "difficulty": "intermediate",
-    "one_liner": "A multi-method implementation study with a non-randomized quasi-experimental (difference-in-differences) design evaluates a district-led, monthly mobile health service model for maternal, newborn and child health in four pastoralist woredas of Ethiopia, using DHIS2 routine data and 143 interviews.",
-    "plain": "Many people in remote, mobile pastoralist communities in Ethiopia are far from clinics, so they often miss care during pregnancy and for young children. This study tested a monthly mobile health service, run through the local district, that brought antenatal care, vaccines and other services to 20 hard-to-reach villages. The authors report that over one year the service reached about 79,000 people across 190 sessions, and that it was linked to better antenatal and vaccination coverage compared with comparison areas.",
-    "why": "It addresses a real gap in reaching mobile and remote populations, where standard clinic-based models struggle, and it gives practical lessons on district leadership and community co-design. The design is non-randomized and the outcomes are from routine records, so the effect estimates are best read as suggestive rather than definitive; the text does not show long-term sustainability or costs."
-   },
-   "abstract": "Introduction: Lack of access to essential health services has remained a significant public health challenge in sub-Saharan Africa. The conventional health service delivery models often fail to account for the mobility patterns and socio-cultural values of these communities. These communities are frequently affected by recurrent droughts, conflicts, floods, and disease outbreaks. This study assessed the contribution of a mobile health services (MHS) delivery model designed to improve access to and utilisation of maternal, neonatal, and child health services in pastoralist contexts of Ethiopia. Methods: A multi-method embedded implementation research with a non-randomized controlled quasi-experimental study design was employed in four selected Woredas of Ethiopia. Baseline data from July 2022 to June 2023 and endline data from July 2023 to June 2024 were extracted from DHIS2. The MHS delivery model was co-designed with stakeholders, redefined communitycentred outreach sites, and established a multidisciplinary team, that was implemented monthly. The average distance between the health facility and the centre of the targeted community village was 29.6 kilometres. Data were captured from routine health service records, MHS databases, and program reports, and 143 in-depth interviews among service providers and beneficiaries. Quantitative data were analysed using descriptive statistical methods and difference-indifferences using Stata 18, while qualitative data were coded and analysed using ATLAS.ti. Results: During the twelve months, the MHS reached 79,404 people through 190 sessions held and offered an integrated essential health service in 20 hard-to-reach villages. In the study area, ANC use was 64.0% in Chifra and 75.6% in Dasenech. In addition, penta-3 antigen vaccination improved from 66.0% to 69.7% in Chifra and from 91.2% to 102.1% in Dasenech, respectively. In the difference-indifferences analysis, the MHS significantly enhanced access to ANC follow-up and completion of pentavalent and full vaccination coverage. A Woreda-led approach, community engagement, context-tailored and timely communication, and comprehensive service delivery by a multidisciplinary team enhanced the use and acceptability of the MHS in the pastoral setting. The contribution of MHS to ensuring access and use of MNCH services ranged from 13.0% to 19.1% for continuing family planning and antenatal care, respectively. Conclusions: The study highlights that the MHS delivery model is a suitable platform that has substantially contributed to improving access to and use of maternal, newborn, and child health services in pastoral, agropastoral, and scattered settlements. Being a woreda-led, participatory codesign, community-centred approach, and context-tailored health service delivery approach enhanced the acceptability and effectiveness of the MHS in reaching the underserved community. Integration of MHS with the existing PHC system, with an innovative, sustainable financing mechanism, is recommended to ensure access and use of MNCH in hard-to-reach settings.",
    "source": "medrxiv"
   }
  ]

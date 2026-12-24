@@ -1,7 +1,50 @@
 {
  "slug": "algebra",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.38287",
+   "title": "The isomorphism problem for one-relator groups",
+   "url": "https://arxiv.org/abs/2612.38287",
+   "authors": [
+    "O. Kharlampovich",
+    "A. Miasnikov"
+   ],
+   "label": "arXiv:2612.38287v1",
+   "primary_category": "math.GR",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "We give an algorithm which decides whether two finite one-relator presentations define isomorphic groups and constructs an isomorphism whenever one exists.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We give an algorithm which decides whether two finite one-relator presentations define isomorphic groups and constructs an isomorphism whenever one exists.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39587",
+   "title": "A Sharp lower bound for harada numbers of groups of order 512",
+   "url": "https://arxiv.org/abs/2612.39587",
+   "authors": [
+    "Louai Harouni"
+   ],
+   "label": "arXiv:2612.39587v1",
+   "primary_category": "math.GR",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "For a finite group G, its Harada number is the product of its conjugacy class sizes divided by the product of its irreducible complex character degrees.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "For a finite group G, its Harada number is the product of its conjugacy class sizes divided by the product of its irreducible complex character degrees. We prove that every nonabelian group of order 512 has Harada number at least 2 14 , and that this bound is attained by the dihedral group of order 512. In particular, Harada's conjecture II holds for every group of this order. The proof combines the class equation and the character degree-sum formula with column orthogonality. These yield two possible numerical distributions for a counterexample, both of which are excluded by a fixedpoint argument on an abelian normal subgroup.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.35936",
    "title": "On the existence of Cartan subalgebras over finite fields",
@@ -14,12 +57,12 @@
    "primary_category": "math.RA",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "The existence of Cartan subalgebras for finite-dimensional Lie algebras over small finite fields is a long-standing problem in modular Lie theory.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The existence of Cartan subalgebras for finite-dimensional Lie algebras over small finite fields is a long-standing problem in modular Lie theory.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The existence of Cartan subalgebras for finite-dimensional Lie algebras over small finite fields is a long-standing problem in modular Lie theory. We settle this question for every finite field of characteristic $p>3$, proving that every finite-dimensional Lie algebra over such a field admits a Cartan subalgebra with no restriction on the dimension. The main step is to show that, over any perfect field of characteristic $p>3$, every minimal ideal of a semisimple Lie algebra contains a nonzero element whose adjoint action on the whole algebra is semisimple.",
    "source": "arxiv"
@@ -37,12 +80,12 @@
    "primary_category": "math.GR",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Let $A_n$ be the alternating group of degree $n\\ge5$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Let $A_n$ be the alternating group of degree $n\\ge5$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Let $A_n$ be the alternating group of degree $n\\ge5$. We prove that a finite group with trivial center and the same set of conjugacy class sizes as $A_n$ is isomorphic to $A_n$. Together with the known results for the other finite nonabelian simple groups, this completes the proof of Thompson's conjecture.",
    "source": "arxiv"
@@ -799,49 +842,6 @@
     "why": "This is a structural classification result within group theory: it narrows down exactly what the pieces of a factorised group can look like. The text does not say what wider applications it has, so any connection beyond pure algebra is unclear from the summary alone."
    },
    "abstract": "Let $G=AB$ be a finite group, where $A$ and $B$ are supersoluble. We prove that every nonabelian composition factor of $G$ is isomorphic to $\\PSL_2(p)$ for some prime $p\\ge5$ and that the nonsoluble length of $G$ is at most one.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27824",
-   "title": "On coherence of enveloping algebras of infinite-dimensional Lie algebras",
-   "url": "https://arxiv.org/abs/2611.27824",
-   "authors": [
-    "Susan J. Sierra",
-    "James Timmins"
-   ],
-   "label": "arXiv:2611.27824v1",
-   "primary_category": "math.RA",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Lie algebra: a vector space with a bracket operation, used to describe continuous symmetries.\n- Universal enveloping algebra U(g): a ring built from a Lie algebra g that encodes its representations.\n- Loop algebra: functions from a circle (or Laurent polynomials) with values in a finite-dimensional Lie algebra.\n- Witt algebra: the derivations of Laurent polynomials, an infinite-dimensional example.\n- Coherent ring: a ring where finitely generated one-sided ideals are finitely presented; a finiteness property.\n- Noetherian ring: every ideal is finitely generated; coherence is a weaker related condition.\n- Nilpotent: a Lie algebra whose repeated brackets eventually vanish.\n- Graded and filtered rings: rings split into pieces indexed by integers or ordered by a size-like filtration; the Rees ring links the two.",
-    "difficulty": "research-level",
-    "one_liner": "The paper determines when universal enveloping algebras of infinite-dimensional Lie algebras (notably loop algebras and the Witt algebra) are coherent, and studies coherence of related graded and filtered rings.",
-    "plain": "The paper studies a property called \"coherence\" for a family of algebraic structures built from infinite-dimensional symmetry-like objects (Lie algebras). Coherence is a tidy-behaviour condition: roughly, certain systems of equations have solutions that are finitely described. The authors show that for loop algebras the property holds exactly when the underlying finite-dimensional algebra is nilpotent, and they find that several specific examples fail it.",
-    "why": "It sharpens what is known about which infinite-dimensional algebras behave well under standard finiteness conditions, and it extends earlier work on non-Noetherianity of the Witt-algebra enveloping algebra. The text does not indicate further applications beyond this algebraic classification."
-   },
-   "abstract": "We investigate when the universal enveloping algebra $U(\\mathfrak{g})$ of an infinite-dimensional Lie algebra $\\mathfrak{g}$ is coherent. We show that if $\\mathfrak{g}$ is the loop algebra of a finite-dimensional Lie algebra $\\mathfrak{h}$ then $U(\\mathfrak{g})$ is coherent exactly when $\\mathfrak{h}$ is nilpotent. As a consequence, we show that $U(\\mathfrak{g})$ is not coherent if $\\mathfrak{g}$ is complex, simple, $\\mathbb{Z}$-graded, of polynomially bounded growth, and not isomorphic to the Witt algebra $W = \\mathrm{Der} \\mathbb{C}[t,t^{-1}]$ or its one-sided version. We also demonstrate that the homomorphic image of $U(W)$ used to prove non-Noetherianity of $U(W)$ in previous work of the first author and Walton is not coherent. On the other hand, we establish that two closely related connected graded rings are graded coherent. Finally, we prove that any exhaustively filtered ring is coherent if its Rees ring is graded coherent.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27916",
-   "title": "Large orbits of $p$-groups on conjugacy classes of arbitrary finite groups",
-   "url": "https://arxiv.org/abs/2611.27916",
-   "authors": [
-    "Thomas Michael Keller"
-   ],
-   "label": "arXiv:2611.27916v1",
-   "primary_category": "math.GR",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Finite group: a group with finitely many elements, such as the symmetries of a finite object.\n- p-group: a group whose size is a power of a prime p.\n- Acting coprimely and faithfully: P applies symmetries to H in a way that is nontrivial and does not share prime factors with H's order in a problematic way.\n- Conjugacy class: a set of elements of H that are equivalent under relabeling by H itself.\n- Stabilizer / orbit: the stabilizer is the set of symmetries in P fixing a given class; the orbit is the set of classes it moves it to. Large orbit means small stabilizer.\n- Solvable group: a group built up by stacking simple pieces that are abelian; nonsolvable groups contain more complex simple pieces.\n- Classification of finite simple groups: a large completed classification of the basic building blocks of finite groups, used as a tool here.\n- Irreducible character and inertia group: basic objects of representation theory; the inertia group is the set of symmetries that preserve a given character.",
-    "difficulty": "research-level",
-    "one_liner": "The paper extends a known result on large orbits of coprime p-group actions from solvable to arbitrary finite groups, showing via the classification of finite simple groups that some conjugacy class (or irreducible character) has stabilizer of order at most |P|^{1/2}, with a new nonsolvable family attaining the bound.",
-    "plain": "This paper is about symmetries of finite groups: a small group P of symmetries (of prime-power size) acts on a finite group H, and the question is how many elements of H P can leave mostly in place. The author-level result is that, for every such action, some conjugacy class of H has a stabilizer in P of size at most the square root of |P|. A previous paper had proved this only when H is solvable, and this paper removes that restriction, using the classification of finite simple groups.",
-    "why": "The bound is sharp: the text says it is attained, and the paper gives a new family of nonsolvable examples where it is reached. The result also gives, as a consequence, an irreducible character of H whose inertia group in P is small, which links the question to representation theory; the text does not say more about wider applications."
-   },
-   "abstract": "Let $P$ be a $p$-group that acts faithfully and coprimely on a finite group $H$. In a previous paper it was shown that if $H$ is solvable, then there exists a conjugacy class $c$ of $H$ whose stabilizer in $P$ has order at most $|P|^{1/2}$, and that this bound is best possible. In this paper we remove the hypothesis that $H$ is solvable. As a consequence, there always exists an irreducible character of $H$ whose inertia group in $P$ has order at most $|P|^{1/2}$. The proof depends on the classification of finite simple groups. Its main new ingredient is a result on quasiprimitive linear actions of $p$-nilpotent groups which shows that the elements acting as field automorphisms can be ignored when one looks for vectors with small stabilizers. We also present a new family of examples, with nonsolvable $H$, in which the bound is attained.",
    "source": "arxiv"
   }
  ]

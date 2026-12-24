@@ -1,6 +1,6 @@
 {
  "slug": "pharmacology",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
   {
    "uid": "biorxiv:10.64898/2026.12.21.775893",
@@ -17,12 +17,12 @@
    "primary_category": "pharmacology and toxicology",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Drug-induced vascular injury (DIVI) is a safety liability for small-molecule and biologic therapeutics.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Drug-induced vascular injury (DIVI) is a safety liability for small-molecule and biologic therapeutics.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Drug-induced vascular injury (DIVI) is a safety liability for small-molecule and biologic therapeutics. A subset of agents causes immune-mediated DIVI (iDIVI) by activating circulating immune cells, an injury that endothelial monocultures, 2D monolayers and static Transwell(R) cocultures are poorly suited to detect. Existing in vitro and in vivo platforms are limited by physiological fidelity, throughput or ethical feasibility, which motivates human-relevant new approach methodologies (NAMs). Here, the OrganoPlate(R) 3-Lane 64, a perfused three-dimensional (3D) microphysiological platform with gravity-driven, bidirectional flow, was adapted to combine a human endothelial tubule with peripheral blood mononuclear cells (PBMCs). Unlike static systems, the membrane-free, glass-bottom 64-chip format combined plate-level throughput with real-time trans-endothelial electrical resistance (TEER) monitoring, high-content imaging of endothelial activation and PBMC adhesion, and cytokine measurements in the same chips. R848, a TLR7/8 agonist, reduced TEER, altered endothelial morphology, increased ICAM-1 fluorescence intensity and elevated proinflammatory cytokines, responses that were largely absent in endothelial-only chips although these responded to direct cytokine stimulation. Barrier loss occurred at lower R848 concentrations than in Transwell(R) cocultures. A panel of small molecules and biologics associated with vasculitis in clinical reports showed both direct and PBMC-dependent effects on barrier function. Daclizumab, an anti-IL-2R antibody withdrawn in 2018 after immune-mediated adverse events, caused concentration- and PBMC-dependent endothelial injury below reported clinical peak serum levels, an effect that endothelial-only chips did not detect. Inhibition of the nodal inflammatory kinase TAK1 attenuated daclizumab-induced TEER loss, cytokine release, ICAM-1 fluorescence intensity, morphological change and PBMC adhesion, showing that the model can interrogate mechanism. These findings provide proof of concept for a human, immune-competent NAM that detects iDIVI missed by endothelial monocultures and with greater sensitivity than Transwell(R) cocultures. Used as an early filter in preclinical safety assessment, this model could flag immune-mediated vascular liabilities before animal studies, focus in vivo testing on the compounds that need it and help reduce animal use.",
    "source": "biorxiv"
@@ -48,12 +48,12 @@
    "primary_category": "pharmacology and toxicology",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Respiratory syncytial virus (RSV) remains a leading cause of bronchiolitis and hospitalization in infants and high-risk populations, yet no approved treatment exists for infected individuals.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Respiratory syncytial virus (RSV) remains a leading cause of bronchiolitis and hospitalization in infants and high-risk populations, yet no approved treatment exists for infected individuals.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Respiratory syncytial virus (RSV) remains a leading cause of bronchiolitis and hospitalization in infants and high-risk populations, yet no approved treatment exists for infected individuals. RSV spreads through a continuous cycle of apical infection and shedding that concentrates progeny virions in airway mucus, a pathophysiology well suited to inhaled therapy. IN-002 is an inhalable neutralizing tetra-Fab mAb with picomolar potency. In neonatal lambs infected with human RSV and treatment initiated only at peak lung viral titers, nebulized IN-002 reduced infectious virus in lung tissue and bronchial alveolar lavage fluid by >5,000-fold within 3 days, and improved gross lesions scores and histopathology to levels approaching those in uninfected animals over the same time frame. Importantly, IN-002 remains stable for at least 12 months at room temperature, and retains full activity after nebulization with a handheld vibrating mesh nebulizer. A 14-day GLP inhalation toxicology study in rats identified no test article-related adverse effects, supporting clinical development of IN-002 for RSV.",
    "source": "biorxiv"
@@ -781,30 +781,6 @@
     "why": "Vesicles that are cheap to grow, easy to scale up, and stable in storage would matter for making plant-based therapies practical. The work is laboratory-only (cell cultures and one proof-of-concept drug), so its clinical relevance is still unknown and the text does not show animal or patient data."
    },
    "abstract": "Plant-derived vesicles (PDVs) are emerging as sustainable nanotherapeutic platforms, although challenges regarding isolation, scalability, biological activity, drug loading, and storage stability hinder their biomedical translation. This study aimed to optimize PDV production, exploring different sources to assess the one with greater translation potential, in terms of for yield and purity. To that end, PDVs from tea and red cabbage leaves, as well as ginger and turmeric roots were isolated by differential ultracentrifugation and size-exclusion chromatography (SEC), comparing both methodologies. Tea provided the highest vesicle yield and purity, with SEC outperforming ultracentrifugation in reducing soluble protein contamination. SEC isolated tea leaf-derived PDVs (Tea PDVs) were therefore further optimization using scalable fast protein liquid chromatography. Proteomic characterization showed enrichment in hydrolases, which could be related to an inherent capacity to induce tissue remodelling. Hence, regenerative potential was tested in vitro on mesenchymal stem cells (MSCs) and endothelial cells (HAECs). Firstly, Tea PDVs showed no cytotoxicity in MSCs and HAECs, even at high concentrations. Importantly, they significantly attenuated staurosporine-induced MSC death and promoted endothelial wound closure and capillary-like network formation, supporting their regenerative potential. Drug delivery potential was also assayed using quercetin, as a proof-of-concept drug. Saponin-mediated permeabilization significantly improved quercetin loading compared with passive incubation. Another important hurdle towards clinical translation, is determination of the ideal storage conditions for PDVs, which is still missing. To address this, we performed a six-months storage study at -80 C, analysing different cryopreservatives. The results showed that PBS alone caused substantial particle loss and increased vesicle size, whereas HEPES + trehalose-, sucrose-, and trehalose + human albumin-containing cryoprotective formulations preserved vesicle size and mitigated particle loss, facilitating long-term stability. Overall, these findings identify Tea PDVs as promising biocompatible nanocarriers with intrinsic regenerative properties. The optimized isolation, drug-loading, and preservation strategies provide a foundation for further development of plant-based nanotherapeutics targeting tissue regeneration and drug delivery applications in regenerative medicine.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.06.764605",
-   "title": "Evaluation of sources of variability in a TEER (trans-epithelial/endothelial electrical resistance) system",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.06.764605v1",
-   "authors": [
-    "Gutierrez, R.",
-    "Lund, S.",
-    "Reipa, V.",
-    "Petersen, E. J."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.06.764605 v1",
-   "primary_category": "pharmacology and toxicology",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- TEER (trans-epithelial/endothelial electrical resistance): an electrical resistance reading across a cell layer; higher values generally indicate a tighter barrier.\n- Cell inserts: small cup-like membranes on which cells are grown, letting researchers measure across the layer.\n- Gut co-culture model: a lab model in which two cell types are grown together to mimic the intestinal lining.\n- KCl and blank inserts: control measurements. KCl is a salt solution used as a reference reading; blank inserts have no cells and show the baseline.\n- Run: a batch of plates measured in one session.\n- Bayesian analysis: a statistical method that estimates how much each source of variation contributes, with uncertainty.\n- Correlation: a measure of whether two sets of deviations move together; here, whether control deviations track model deviations within a run.",
-    "difficulty": "intermediate",
-    "one_liner": "A case study of a chamber-based TEER system used with a gut co-culture model, analyzing 23 twenty-two-day experiments to separate within-run from run-to-run variability using Bayesian analysis and correlation of control measurements.",
-    "plain": "Scientists grow layers of cells on small porous inserts and measure how electrically resistant the layer is, as a way to check that it forms a tight barrier. This paper asks how much of the variation in those readings comes from within a single test session versus from one session to the next. The authors found that variation within a session was small, but differences between sessions, even ones run hours apart on the same day, were larger.",
-    "why": "Barrier measurements like this are used in drug testing and bioassays, so knowing where the noise comes from helps decide how results should be compared and analyzed. The text suggests the methods could be applied to other TEER measurements, though its scope is a single case study."
-   },
-   "abstract": "Trans-epithelial/endothelial electrical resistance (TEER) measurements are a key nondestructive measurement of the barrier integrity of cells grown on inserts. To support the use of TEER measurements in bioassays, we have evaluated the sources of variability in a case study involving a chamber-based TEER system to assess a gut co-culture model. Data from 23 separate experiments, each lasting 22 d, were evaluated. Multiple lines of evidence suggested minimal variability within a run, a period during which several plates were analyzed sequentially. In contrast, run-to-run variability was substantially larger, even when two runs were performed several hours apart on the same day. Bayesian analysis of both KCl and blank insert data revealed that run-to-run variability was among the largest sources of variability, with relative uncertainty values of 3 % to 6 % of the mean value. Correlational analysis investigated whether deviations of KCl or blank insert TEER values within a run compared to long-term median values were correlated with deviations of the biculture gut model values within that same run from their long-term median values. Unexpectedly, the KCl values were not correlated, while the blank insert values had a weak correlation. We also evaluated the information gained from different control measurements. The findings from this study can influence how statistical analyses are performed on TEER results and can inform the design of robust TEER methods. For example, the approaches described here can be used to characterize variability within and among runs in TEER measurements for other methods.",
    "source": "biorxiv"
   }
  ]

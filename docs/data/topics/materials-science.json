@@ -1,7 +1,56 @@
 {
  "slug": "materials-science",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.38605",
+   "title": "Magnetic structure prediction with E(3)-equivariant graph neural networks",
+   "url": "https://arxiv.org/abs/2612.38605",
+   "authors": [
+    "Jiefeng Ye",
+    "Haotian Liu",
+    "Yongping Zheng",
+    "Zhigao Huang",
+    "Jian-Min Zhang"
+   ],
+   "label": "arXiv:2612.38605v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Atomic-scale spin arrangements in crystals underpin diverse emergent quantum phenomena and spintronic functionalities.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Atomic-scale spin arrangements in crystals underpin diverse emergent quantum phenomena and spintronic functionalities. Predicting magnetic configurations remains challenging owing to the vast space of possible spin orientations, while experimental constraints leave most magnetic structures undetermined. Recent approaches to magnetic structure prediction typically combine symmetry-guided candidate enumeration with first-principles energy screening, a strategy that remains computationally demanding and has limited applicability to low-symmetry systems. Here we present an E(3)-equivariant graph neural network that directly predicts atom-resolved magnetic configurations from crystal structures alone. The network learns local geometric representations through self-supervised pretraining on a large dataset of crystal structures from the Materials Project and is subsequently fine-tuned on approximately 2,500 magnetic structures from MAGNDATA to predict atomic magnetic moments as axial vectors. High-throughput density functional theory (DFT) calculations demonstrate the energetic viability and fidelity of the predicted magnetic configurations. The resulting DFT-converged states further enable iterative model refinement, improving predictive accuracy. Finally, large-scale predictions reveal a rich landscape of spin arrangements and facilitate the exploration of emergent physical properties. Our work establishes a scalable and iterative framework for predicting complex magnetic structures and accelerating the discovery of functional magnetic materials.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.38186",
+   "title": "UV-induced negative growth of In nanodroplets and mounds from ultrathin In layers on sublimated InP(110)",
+   "url": "https://arxiv.org/abs/2612.38186",
+   "authors": [
+    "Songphol Kanjanachuchai",
+    "Thipusa Wongpinij",
+    "Pat Photongkam",
+    "Chanan Euaruksakul"
+   ],
+   "label": "arXiv:2612.38186v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Ultrathin In layers formed on InP(110) by vacuum sublimation act as reservoirs that, during cooling and simultaneous exposure to ultraviolet (UV) photons, grow into different nanostructures depending on the conductivity type of the underlying semiconductor.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Ultrathin In layers formed on InP(110) by vacuum sublimation act as reservoirs that, during cooling and simultaneous exposure to ultraviolet (UV) photons, grow into different nanostructures depending on the conductivity type of the underlying semiconductor. In situ observation by synchrotron-based spectroscopic low-energy electron microscopy shows that on n-type InP(110), the ultrathin layers grow into two-dimensional (2D) islands or mounds only. On p-type InP(110), similar 2D mounds also exist, but they are decorated by nanoscale droplets, indicating a Stranski-Krastanow growth mode. The effects that UV exposure has on the ultrathin In layers are optomechanical in nature as induced quantum electronic stress results in partial decoupling of the layers from the semiconductor surface, driving the released atoms to minimize their energies by forming conductivity type-dependent stable configurations. Semiconductor surfaces with different conductivity types have different workfunctions or, equivalently, different chemical potentials for adatoms which is the physical origin of the observed different morphologies of In on InP. The results provide an experimental proof that the conductivity type of substrates/supports could influence the final morphologies and thus properties of the overgrown metal structures. Consequently, strategies could be devised to ensure flat, ultrathin metallic or even superconducting films of technological and fundamental interests.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.36583",
    "title": "Surface defect-driven nucleation of dislocations in coherent Ge films on Si(001): A classical molecular dynamics study",
@@ -15,12 +64,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Classical molecular dynamics simulations were used to investigate the atomic-scale origin of dislocation nucleation in coherently strained Ge films on Si(001), comparing defect-free films with films containing controlled hemispherical surface defects.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Classical molecular dynamics simulations were used to investigate the atomic-scale origin of dislocation nucleation in coherently strained Ge films on Si(001), comparing defect-free films with films containing controlled hemispherical surface defects.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Classical molecular dynamics simulations were used to investigate the atomic-scale origin of dislocation nucleation in coherently strained Ge films on Si(001), comparing defect-free films with films containing controlled hemispherical surface defects. In defect-free Ge films well above the critical thickness, dislocations nucleated from sufficiently large amorphous regions that spontaneously formed at the surface through thermal agitation. They were predominantly 90$^{\\circ}$ misfit dislocations with a random location, propagating mostly perpendicular to the surface dimer rows. In contrast, amorphous, vacancy-rich, or cavity-type surface defects induced the nucleation of dislocations at smaller film thicknesses, always starting at the defective region. The trigger was a strong distortion of the stress field caused by these defects, which produces intense compressive stress at their bottom and promotes an order-to-disorder transition. The resulting amorphous region acted as a transient high-energy state with enhanced atomic mobility, which favored diffusion toward the film surface and recrystallization into a dislocation half-loop that relaxes the film as it evolved. Localized defects allow for control over the nucleation site and, through defect channels, over the propagation direction, offering a route to deterministic defect engineering in strained epitaxial films.",
    "source": "arxiv"
@@ -38,12 +87,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "We imaged various surface reconstruction on two semiconducting tellurium (0001) single crystals using a low-temperature scanning tunneling microscopy (LT-STM) system.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We imaged various surface reconstruction on two semiconducting tellurium (0001) single crystals using a low-temperature scanning tunneling microscopy (LT-STM) system.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We imaged various surface reconstruction on two semiconducting tellurium (0001) single crystals using a low-temperature scanning tunneling microscopy (LT-STM) system. One of the crystals was heated to the point of tellurium sublimation. It reveals a $2\\times 2$ reconstruction on small hexagonal terraces, predominantly a $4\\times 3$ and a novel, apparently compressed $6\\times 2$ reconstruction. The $6\\times 2$ reconstructed surface exhibits 1~\\AA\\ high steps between terraces which is not feasible within the established crystal structure. We thus propose a novel modified structure which accommodates 1~\\AA\\ steps. A second crystal displayed widely spaced atomic rows with a quasi-random atomic arrangement in between. Furthermore, scanning tunneling spectroscopy data show in-gap states tied to these rows. In this study, neither crystal ever showed a clear $2\\times 1$ reconstruction as expected from an earlier \\hl{low-energy electron diffraction (LEED)} study. Also, despite multiple rounds of preparation in ultra-high vacuum amorphous regions remained on both crystals.",
    "source": "arxiv"
@@ -949,53 +998,6 @@
     "why": "The text reports specific effects, such as edge defects lowering the water-dissociation energy barrier by up to 30 times and mono-vacancies boosting charge transfer by up to 12.4 times, which could guide the design of hydrovoltaic and catalytic devices. These are computed predictions from the abstract alone, so they still need experimental confirmation before any practical significance is clear."
    },
    "abstract": "Interactions at solid-liquid interfaces are fundamental to hydrovoltaic and catalytic technologies. While carbon nanomaterials have been extensively studied, the role of abundant defects in amorphous carbon remains poorly understood. Here, using first-principles calculations, we systematically investigate how various defects (topological, point, line, edge, and doping defects) modulate water-carbon interactions. We find that armchair-edge defects with dangling bonds reduce the energy barrier for water dissociation by up to 30 times compared with pristine carbon, while di-vacancies exhibit a near-zero Gibbs free energy for hydrogen evolution, enabling potential hydrogen evolution reaction activity on a purely carbon-based interface. Moreover, mono-vacancy defects, characterized by reduced electronic localization, enhance charge transfer to evaporating water molecules by up to 12.4 times, a key factor in evaporation-induced electricity generation. Crucially, we demonstrate that coupling distinct defects produces synergistic effects that outperform individual defects, revealing a promising strategy for designing multifunctional interfaces. These insights establish a defect-engineering framework for the rational design of high-efficiency hydrovoltaic and catalytic devices.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27580",
-   "title": "Designing Perovskites for Chemical Looping Hydrogen Production",
-   "url": "https://arxiv.org/abs/2611.27580",
-   "authors": [
-    "Ivana Stani\\v{c}i\\'c",
-    "Alfred Juhlin Onbeck",
-    "Anders Hellman",
-    "Tobias Mattisson",
-    "Magnus Ryd\\'en"
-   ],
-   "label": "arXiv:2611.27580v1",
-   "primary_category": "cond-mat.mtrl-sci",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Perovskites: a family of crystal materials with a flexible structure whose elements can be swapped (A and B sites) to tune properties.\n- Chemical looping: a cycle in which a solid material is reduced and then re-oxidized, here used to produce hydrogen from steam.\n- Hydrogen production capacity (HPC): the amount of hydrogen produced per gram of material, in mmol per gram.\n- Active learning: a loop where a model picks the next most informative experiments or calculations, then updates itself.\n- Autoencoder: a neural network that compresses data into a smaller set of numbers and reconstructs it; the Wasserstein variant is a specific training method.\n- Deep ensemble: many neural networks trained together whose spread gives a sense of uncertainty.\n- Multi-objective ranking: choosing candidates by balancing several criteria at once, such as performance, cost and environmental impact.",
-    "difficulty": "research-level",
-    "one_liner": "An autonomous active-learning loop (Wasserstein autoencoder plus deep-ensemble surrogate) searched perovskite compositions for hydrogen production capacity in chemical looping, and then ranked 20 candidates by cost, supply resilience and environmental/health impact.",
-    "plain": "Researchers wanted to find better solid materials for making hydrogen in a cyclic chemical process, where a metal-oxide-like material repeatedly gives up and takes back oxygen. There are too many possible mixtures of elements to test one by one, so they used a computer program that proposes new mixtures, learns from the results, and repeats. Over 50 cycles, the average hydrogen yield of the proposed materials rose from 0.41 to 2.05 mmol per gram, and the best reached about 2.65 to 2.99.",
-    "why": "It shows a way to speed up materials searches while also weighing price, supply and safety, which matters for practical deployment of cleaner hydrogen. The text does not report experimental validation or how far these computed values would hold up in a real reactor, so its practical impact is still uncertain."
-   },
-   "abstract": "Perovskites are promising materials for chemical looping hydrogen production (CLHP) due to their compositional flexibility and tunable redox properties. However, cation substitution opens a vast compositional space, making screening for new high-performing materials computationally demanding. Here, an autonomous active-learning framework combining a Wasserstein autoencoder (WAE) with a deep ensemble surrogate model was used to search for perovskites with a high hydrogen production capacity (HPC). In seven independent runs of 50 cycles, the mean HPC of the acquired compositions rose from 0.41 mmol H$_2$ g$^{-1}$ in the starting set to 2.05 mmol H$_2$ g$^{-1}$, and the best compositions reached 2.65-2.99 mmol H$_2$ g$^{-1}$. All runs enriched Sn on the B-site, mostly combined with Ti and with Mg, Ce, K and Y on the A-site. Twenty diverse candidates (2.22-2.84 mmol H$_2$ g$^{-1}$) were then selected by a multi-objective ranking that also accounts for raw-material price, supply resilience and potential environmental and health impacts. The approach links materials discovery with practical deployment constraints, and the methodology is transferable to other chemical looping processes.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27583",
-   "title": "Edge-dislocation interactions with sub 3 nm vacancy and interstitial clusters in FeCr alloys: Mechanisms, Obstacle strength and Fate",
-   "url": "https://arxiv.org/abs/2611.27583",
-   "authors": [
-    "Layatmika Sahoo",
-    "Suchandrima Das"
-   ],
-   "label": "arXiv:2611.27583v1",
-   "primary_category": "cond-mat.mtrl-sci",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Edge dislocation: a line defect in a crystal; its glide through the lattice is what makes metals deform.\n- Obstacle strength: how hard a defect resists a passing dislocation; here reported in MPa and as a dimensionless alpha in hardening models.\n- Vacancy / interstitial cluster: small groups of missing atoms or extra atoms in a crystal lattice, typically a few nanometres across.\n- Dispersed-barrier hardening: a standard model where hardening scales with the square root of defect density times defect strength.\n- Molecular dynamics (MD): simulating how atoms move according to interatomic forces, limited to very short timescales and small sample sizes.\n- Fe-Cr alloys: iron with 3-10% chromium, a model for reactor structural steels.\n- TEM (transmission electron microscopy): imaging technique that resolves defects only above a certain size.",
-    "difficulty": "research-level",
-    "one_liner": "Molecular dynamics simulations of an edge dislocation passing through sub-3 nm vacancy and mixed Fe-Cr interstitial clusters in Fe-3Cr, Fe-5Cr and Fe-10Cr at 300 K, quantifying obstacle strength, survival, and the dispersed-barrier alpha values implied for low-dose hardening.",
-    "plain": "Metal alloys used in nuclear reactors get harder and more brittle under radiation, even at doses where microscopes show no visible damage. This paper uses computer simulations of atoms to study tiny clusters of missing or extra atoms, too small to see under a microscope, and how strongly they block the movement of dislocations (line-like defects whose motion makes metals soft). The authors find that vacancy clusters (missing atoms) are strong blockers that always survive, while most interstitial clusters (extra atoms) are weaker and usually get absorbed.",
-    "why": "Models of radiation hardening are usually fitted to defects visible in electron microscopes, so they may overstate how strong those visible defects are if invisible clusters contribute. The paper argues that earlier fitted strength values are inflated for this reason, which could matter for predicting the lifetime of reactor steels; the link to real materials is inferred from simulations and has not been tested here."
-   },
-   "abstract": "Fe-Cr alloys harden at irradiation doses where transmission electron microscopy (TEM) shows no defects, implicating defects too small to be resolved. Their obstacle strength is unknown, so hardening models ignore them and fit measured hardening to visible defects alone. Here, molecular dynamics drives an edge dislocation through relaxed 1-3 nm vacancy and mixed Fe-Cr interstitial clusters in Fe-3Cr, Fe-5Cr and Fe-10Cr at 300 K. Vacancy clusters relax into platelets whose strength rises with size to about 350 MPa at 2.9 nm, following strong-obstacle scaling independently of Cr content, and always survive dislocation passage. Interstitial clusters relax into $\\frac{1}{2}\\langle 111 \\rangle$, mixed or $\\langle 100 \\rangle$ loops. They are mostly weaker than platelets of the same size, their strength varies up to fivefold with the local Cr arrangement, and most are absorbed. Only $\\langle 100 \\rangle$ loops in Fe-5Cr and Fe-10Cr often survive. During pinning, Cr collects at the junction between these loops and the dislocation; atom tracking for one loop shows that more than half comes from the loop itself. Surviving loops are not stronger than absorbed ones: strength and survival are thus distinct. Computed dispersed-barrier strengths ($\\alpha \\approx$ 0.02-0.25) are upper bounds that lie below the $\\alpha$ values obtained in earlier studies by fitting hardening to TEM-visible loops. These earlier values are therefore inflated by TEM-invisible defects. Wherever small vacancy clusters form, they are more effective obstacles than interstitial clusters of the same size. These defect-specific strengths and fates provide a physical basis for models of low-dose hardening.",
    "source": "arxiv"
   }
  ]

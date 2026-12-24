@@ -1,7 +1,69 @@
 {
  "slug": "immunology-microbiology",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.21.775771",
+   "title": "34-color full spectrum flow cytometry panel for deep phenotyping of the tumor immune cell landscape in syngeneic cancer mouse models",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775771v1",
+   "authors": [
+    "Hansen, A. S.",
+    "Jakobsen, M. R.",
+    "Jensen, L. S.",
+    "Lanng, K. R.",
+    "Jensen, J. B."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.21.775771 v1",
+   "primary_category": "immunology",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Sample availability is often limited for performing deep phenotyping of immune cell infiltration in syngeneic cancer mouse models using flow cytometry.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Sample availability is often limited for performing deep phenotyping of immune cell infiltration in syngeneic cancer mouse models using flow cytometry. Therefore, we developed a 34-color full spectrum flow cytometry panel for in-depth characterization of the major immune cell populations, their subpopulations and level of activation and exhaustion, from a single tumor sample. The panel can identify the main subsets of T cells, including cytotoxic T cells, T helper cells, regulatory T cells, and {gamma}{delta} T cells, as well as natural killer/innate lymphoid cells (NK/ILCs), NKT-like cells, B cells, granulocytes, tumor-associated macrophages, monocytes, and dendritic cells. For broader characterization of the functional immune cell subsets, the panel includes markers for cellular differentiation, activation, and checkpoint inhibition. These markers have been chosen based on their relevance in tumor biology. The panel is intended for studies aimed at investigating in-depth immune phenotypic changes in different cancer models across genetic mouse strains. Flow cytometry analysis on tumor tissue can be challenging, as the high degree of autofluorescence and debris in these samples can negatively affect the resolution of the panel. Consequently, to overcome these challenges, development and optimization of the panel was performed on murine tumor tissue. The performance of the full panel was evaluated on both tumor and spleen tissue from two different mouse strains, demonstrating its broad applicability for immune phenotyping of murine tissue.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.775817",
+   "title": "Independent targeted quantification allows identification of intestinal core bacteria and improves microbiome interpretation across studies",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775817v1",
+   "authors": [
+    "Turck, J. L.",
+    "Chen, C.-C.",
+    "Toresson, L.",
+    "Carciofi, A. C.",
+    "de Ramos, E. C.",
+    "Theodoro, S. S.",
+    "Scarpim, L. B.",
+    "Unterer, S.",
+    "Busch, K.",
+    "Blake, A. B.",
+    "Hong, M.",
+    "Correa Lopes, B.",
+    "Ivanov, I.",
+    "Vecchiato, C. G.",
+    "Giaretta, P. R.",
+    "Pilla, R.",
+    "Suchodolski, J. S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.775817 v1",
+   "primary_category": "microbiology",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Background Next-generation sequencing is currently the primary approach for profiling the gut microbiome.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background Next-generation sequencing is currently the primary approach for profiling the gut microbiome. However, methodological variation between laboratories and compositionality of sequencing data (percentages) limit comparisons across studies. Furthermore, established core taxa are inconsistently reported, complicating the definition of a core microbiome. Independent validation of results using targeted assays is rarely performed in microbiome studies. Quantitative PCR (qPCR) offers a complementary approach by independently quantifying selected bacteria. The study aim was to compare detection rates for core bacteria by qPCR, 16S rRNA gene sequencing, and shallow and deep shotgun metagenomics across canine and feline cohorts from five countries. The cohorts included research colonies of healthy cats and dogs undergoing nutrition interventions under controlled conditions and healthy pet dogs and pet dogs with spontaneous acute and chronic enteropathies. We further evaluated the potential for targeted taxa to predict shifts in the total metagenome and changes in important microbial metabolites. Results Overall, taxa abundances correlated between methods (Spearman, p-adj < 0.05), but sequencing inconsistently detected core bacteria. For example, across all healthy samples, sequencing reported Enterobacteriaceae in 56% (71/127) and Faecalibacterium in 77% (98/127). Detection rates varied according to sequencing method. In contrast, qPCR performed on the same DNA aliquots detected all targets in all samples, except pathobiont C. perfringens. Taxa like Streptococcus dominated relative abundance profiles, ranging from 0% to 93% across healthy dogs, potentially distorting relative abundance profiles. A previously established composite dysbiosis index (DI) based on 7 targeted qPCRs correlated with shifts observed by metagenomics. Across 193 samples from healthy dogs and dogs with chronic enteropathy, an abnormal DI (>0) was associated with altered abundance or prevalence in 86% of species detected by metagenomics, and associated with lower Shannon diversity, fecal short-chain fatty acids, and secondary bile acids. Conclusions Sequencing inconsistently detected core bacteria, while qPCR detected all targets, except some pathobionts. qPCR allows independent quantification of core bacteria that can be compared against laboratory-specific reference intervals. A panel of core bacteria, assessed through the DI, was associated with clear sequencing-based microbiome shifts and altered functional metabolites. Use of qPCR improves cross-study comparability and allows for clinically interpretable measurements.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.18.775405",
    "title": "A Stalk-Truncated Nipah Virus G Immunogen Elicits Durable Neutralizing Antibody Responses in Thermostable Protein and mRNA-LNP Vaccine Platforms",
@@ -25,12 +87,12 @@
    "primary_category": "immunology",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Nipah virus (NiV) is a highly pathogenic bat-associated zoonotic virus responsible for recurrent outbreaks in South and Southeast Asia.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Nipah virus (NiV) is a highly pathogenic bat-associated zoonotic virus responsible for recurrent outbreaks in South and Southeast Asia.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Nipah virus (NiV) is a highly pathogenic bat-associated zoonotic virus responsible for recurrent outbreaks in South and Southeast Asia. It remains a WHO priority pathogen, with no licensed vaccine. Although both attachment (G) and fusion (F) glycoproteins have been explored as vaccine antigens, the relative contributions of each to protective immunity remain unclear, and recombinant G production is limited by low yield. Here, we engineered head domain-focused G immunogens for recombinant protein and mRNA-LNP vaccine platforms. A stalk-truncated construct (NsGdel; residues 97-146 deleted) showed improved protein yield (98 mg/L), retained thermal stability, and, in the mRNA-LNP format, exhibited reduced mRNA length, enhanced hydrolytic stability, and increased in vitro expression. In mice, NsGdel elicited significant neutralizing antibody responses after a single immunization, unlike F-only or clinically evaluated prefusion F-G (PreF/G) mRNA-LNP formulations. Following boosting, it induced neutralization of a heterologous, recently circulating Indian NiV isolate, with titres comparable to those elicited by F-only and G-plus-F formulations. Except for F-specific CD8 plus IFN-gamma plus responses, inclusion of F-based immunogens provided no consistent additional advantage in the T-cell responses evaluated. In summary, we identify a stalk-truncated G immunogen as a promising candidate for further development in both protein subunit and mRNA vaccine platforms.",
    "source": "biorxiv"
@@ -55,12 +117,12 @@
    "primary_category": "microbiology",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "The intestinal epithelium resides within a steep oxygen gradient, yet standard in vitro infection models typically utilize atmospheric oxygen levels that fail to replicate this physiological environment.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The intestinal epithelium resides within a steep oxygen gradient, yet standard in vitro infection models typically utilize atmospheric oxygen levels that fail to replicate this physiological environment.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The intestinal epithelium resides within a steep oxygen gradient, yet standard in vitro infection models typically utilize atmospheric oxygen levels that fail to replicate this physiological environment. To address this discrepancy, we investigated how oxygen tension influences Salmonella Typhimurium (STm) infection dynamics using human colonic HT29-MTX-E12 cells under normoxia (~21% O2), hypoxia (1% O2), and anoxia (0% O2). We found that low oxygen concentration significantly enhanced STm invasiveness. In contrast, intracellular bacterial survival and replication were markedly impaired under oxygen limitation, associated with elevated host production of reactive nitrogen species (RNS). Infection induced HIF-1 stabilization, nuclear translocation and activity independent of oxygen levels; however, chemical stabilization of HIF-1 with CoCl2 significantly reduced intracellular bacterial loads, pointing towards an involvement of HIF-1 in bactericidal response in a context dependent manner. Furthermore, oxygen availability dictated intracellular STm morphology; while bacteria formed long filaments under normoxia, this filamentation was absent under oxygen limitation, indicating oxygen-dependent regulation of cell division. These findings underscore the critical impact of oxygen tension on bacterial virulence and host defense, highlighting the necessity of employing physiologically relevant oxygen conditions to accurately recapitulate host-pathogen interactions in vitro.",
    "source": "biorxiv"
@@ -1926,82 +1988,6 @@
     "why": "Antibiotic resistance is a major global health threat, and better ways to anticipate which resistance mutations will take hold could inform drug development and risk checks. The authors also report limits: the same approach did not explain success in the pmrB and adeS genes, so it is a proof of concept rather than a general predictor."
    },
    "abstract": "Established in vitro measures for the emergence of antimicrobial resistance, a critical global threat, can fail to predict which in vitro discovered mutations will dominate in the real world following widespread antibiotic use. Here, we introduce a multi-scale computational framework integrating genetic constraints and population pharmacokinetics and apply it to explain resistance allele success in Acinetobacter baumannii for the historic case of resistance to the fluoroquinolone antibiotic ciprofloxacin. By coupling intrinsic nucleotide substitution likelihoods with continuous-time stochastic modeling under fluctuating drug exposures, our framework clearly prioritizes the most common real world gyrA fluoroquinolone resistance allele S81L over rarer alleles, reflecting its clinical success. While gyrA serves as a proof-of-concept case study for direct, active-site drug-target interactions where the target space is constrained, we observe that the nucleotide substitution likelihoods are not explaining allele success in resistance-determining genes pmrB and adeS. Furthermore, \"virtual twin\" cohort simulations reveal that restricted drug penetration or compromised immunity expands selective windows, rescuing rare, low-fitness alleles. This advances our understanding of prospective, model-informed risk prediction during antibiotic development.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.21.768283",
-   "title": "Local macrophage and cDC1 cooperation in the liver drives T-cell immune surveillance against pioneering metastatic cancer cells.",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.21.768283v1",
-   "authors": [
-    "Pinci, B.",
-    "Manzanal, A.",
-    "Chiclana-Valcarcel, M. L.",
-    "Carlos, L.-R.",
-    "vercher, E.",
-    "Causape, D.",
-    "Garasa, S.",
-    "Leal, M.",
-    "Odriozola, L.",
-    "Soria, N.",
-    "Azpilikueta, A.",
-    "Bolanos, E.",
-    "Alexandru, R.",
-    "Valencia, K.",
-    "Rouzaut, A.",
-    "Garrido, M. J.",
-    "Lozano, T.",
-    "Calvo, A.",
-    "de Andrea, C. E.",
-    "Squadrito, M.",
-    "Collins, S. R.",
-    "Berraondo, P.",
-    "Hidalgo, A.",
-    "Melero, I.",
-    "Teijeira, A."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.21.768283 v1",
-   "primary_category": "immunology",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Metastasis: cancer cells leaving a tumor and seeding new growth elsewhere, here in the liver.\n- Intravital imaging: filming living cells inside an intact animal organ with microscopes.\n- Kupffer cells: macrophages (immune cells that engulf material) resident in the liver.\n- Dendritic cells (cDC1): immune cells that capture antigens (molecular pieces of a pathogen or tumor) and present them to T cells; cross-presentation means displaying material from outside the cell.\n- T cells: immune cells that can kill targeted cells once activated.\n- Flt3L-Ig: a drug used in mice to expand dendritic cell populations.",
-    "difficulty": "research-level",
-    "one_liner": "Intravital imaging of early liver metastasis in mice shows that resident Kupffer cells, macrophages and cDC1 dendritic cells cooperate via antigen cross-presentation to recruit T cells into activation clusters that help control arriving tumor cells.",
-    "plain": "Cancer often spreads to the liver through the bloodstream, and this study asks how the liver's own immune cells respond when the first tumor cells arrive. Using live imaging inside the organ, the authors describe three stages: routine immune patrolling, a rush of neutrophils and macrophage uptake of tumor material, and T-cell activation in small clusters within the liver. Boosting dendritic cell numbers with Flt3L-Ig reduced successful metastasis in their experiments.",
-    "why": "It maps the earliest immune steps against metastasis in a major target organ, which may matter for designing therapies that prime local immunity. The text does not show whether these mouse findings translate to human patients, so that link remains open."
-   },
-   "abstract": "The liver is one of the most frequent sites for hematogenous metastasis across different types of cancer, but how the liver mounts effective immune responses against arriving tumor cells is not fully understood. Using intravital imaging, we have visualized the initial steps of liver metastasis and delineated three phases in the immune response at the earliest stages of liver metastasis: first, there is continuous surveillance of the liver parenchyma by discrete immune cell subsets in the premetastatic tissue. Second, upon metastatic cell arrival, there is massive neutrophil recruitment and tumor-cell material uptake mediated by resident macrophages. Third, antitumor-specific T-cell activation takes place in situ within intrahepatic leukocyte clusters. We find that tumor-derived material uptake triggers transcriptional programs in liver myeloid cells that upregulate chemoattraction programs in Kupffer cells and cDCs, leading to T-cell activation. Antigen cross-presentation and a functional partnership between cDC1s and local macrophages to recruit and form T-cell activation clusters are required for the elicitation of these intrahepatic T-cell responses. Consequently, prior expansion of cDCs by Flt3L-Ig treatment significantly enhances immunosurveillance, curtailing successful metastasis development. Collectively, our findings identify coordinated immune responses that are essential for anti-metastatic immunity within the liver, uncovering a program to mount defenses against tumor cells arriving in the liver.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.20.768130",
-   "title": "Viral genetic variation programs divergent neuroimmune states during rabies infection",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.20.768130v1",
-   "authors": [
-    "Gassmann, S.",
-    "Mullner, R.",
-    "Zaeck, L. M.",
-    "Freuling, C. M.",
-    "Schmid, L.",
-    "Rzepa, L.",
-    "Bagato, O.",
-    "Mueller, T.",
-    "Butter, F.",
-    "Finke, S.",
-    "Ushakov, D. S."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.20.768130 v1",
-   "primary_category": "microbiology",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Rabies virus (RABV) spreads through the nervous system and is nearly always fatal once symptoms appear.\n- Field strains are viruses taken from wild or domestic animals; attenuated strains are weakened versions, often used as a basis for vaccines.\n- Interferons are signalling proteins that alarm cells and trigger antiviral defences; some viruses carry proteins (here, the phosphoprotein) that block this alarm.\n- Complement is a group of blood and tissue proteins that help clear pathogens and can also drive inflammation.\n- Proteomics measures the proteins present in tissue; spatial imaging shows where in the tissue they are found.\n- Recombinant viruses are built in the lab with specific genetic changes to test what each change does.",
-    "difficulty": "research-level",
-    "one_liner": "In mice infected intracerebrally with genetically distinct rabies viruses, temporal proteomics and spatial imaging show that viral genetics, through interferon antagonism, shape divergent brain immune states that are not simply proportional to viral load.",
-    "plain": "Rabies is a virus that attacks the brain, and different strains can cause very different immune reactions even when they reach similar levels in the tissue. The researchers infected mice directly into the brain with several engineered rabies viruses, including disease-causing field strains, a weakened strain, and a new variant that is more sensitive to interferon, an antiviral alarm signal. They then tracked protein changes over time and mapped where immune cells appeared in different brain regions.",
-    "why": "The text suggests that how much virus is present does not fully predict the strength or type of the host's immune response, which matters for understanding why some infections trigger brain inflammation and others do not. The work is limited to mice and a direct brain-injection model, so any link to human rabies or to vaccine design is an open question the text does not settle."
-   },
-   "abstract": "Viral burden does not necessarily predict the extent or composition of the host immune response, reflecting the complexity of virus - host interactions. Rabies virus (RABV) provides a powerful model to investigate this question because genetically distinct RABVs differ in replication, immune evasion, and neuroimmune activation. Here, we performed integrated temporal proteomic and spatial imaging analyses of recombinant RABV, including pathogenic, attenuated, and a newly generated interferon-sensitive variant with disrupted phosphoprotein antagonistic activity. Following intracerebral infection of mice, viruses established distinct neuroimmune states that diverged over time in antiviral signaling, complement activation, and immune response. Notably, the pathogenic field viruses rDogA and rFox both exhibited substantial viral accumulation, but elicited markedly different central nervous system (CNS) responses, with rDogA inducing limited host immune engagement, whereas rFox triggered early and broad antiviral, complement, and immune recruitment programs. Disruption of phosphoprotein-mediated interferon antagonism in rDogA enhanced interferon-stimulated gene expression and antiviral effectors, restricting viral accumulation without inducing broad neuroimmune remodeling. Conversely, the attenuated glycoprotein-modified rSAD GASGAS elicited strong complement activation and T cell recruitment with little detectable viral levels, revealing a highly immunogenic neuroimmune state. Spatial profiling further identified virus-dependent patterns of myeloid, astrocyte-associated, complement, and lymphocyte responses across brain regions. Together, these findings demonstrate how viral genetic background and its modulation of host antiviral responses shape divergent neuroimmune states in which viral accumulation, antiviral immunity, and CNS immune activation are differentially coordinated.",
    "source": "biorxiv"
   }
  ]

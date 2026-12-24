@@ -1,7 +1,50 @@
 {
  "slug": "topology",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.38100",
+   "title": "The first cohomology of the monochromatic comodule $M^1_{n-1}$ for an odd prime and $n\\ge 4$",
+   "url": "https://arxiv.org/abs/2612.38100",
+   "authors": [
+    "Katsumi Shimomura",
+    "Mao-no-suke Shimomura"
+   ],
+   "label": "arXiv:2612.38100v1",
+   "primary_category": "math.AT",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "From the view point of chromatic stable homotopy theory, it is interesting to know the structure of the cohomology of the monochromatic comodules $M^s_n$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "From the view point of chromatic stable homotopy theory, it is interesting to know the structure of the cohomology of the monochromatic comodules $M^s_n$. In the previous paper in Nagoya Mathematical Journal, R.~Kato and the first author tried to determine $H^1M^1_n$ for $n\\ge 3$, and now we find an error in the computation of it. In this paper, we make an elementary computation on the cobar complex, and determine $H^1M^1_{n}$ for an odd prime and $n\\ge 3$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.38917",
+   "title": "On alternating transvergent diagrams",
+   "url": "https://arxiv.org/abs/2612.38917",
+   "authors": [
+    "Paolo Lisca"
+   ],
+   "label": "arXiv:2612.38917v1",
+   "primary_category": "math.GT",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "For a knot K, let s(K) be the number of equivalence classes of strong inversions of K realizable by alternating transvergent diagrams.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "For a knot K, let s(K) be the number of equivalence classes of strong inversions of K realizable by alternating transvergent diagrams. We prove that each of the values 0, 1 and 2 is attained by infinitely many hyperbolic two-bridge knots. In particular, we exhibit a family of knots with two inequivalent strong inversions, exactly one of which can be realized by an alternating transvergent diagram. For an explicit two-parameter family with s(K)=0, we also determine the equivariant crossing number, showing that it exceeds the ordinary crossing number by one and verifying infinitely many instances of a conjecture of Lamm. The proofs rely on the flyping theorem, the structure of the associated Tait graphs and Sakuma's classification of the strong inversions of two-bridge knots.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.37143",
    "title": "Mapping Class Groups and Teichm\\\"uller Spaces of Digraphs via GLMY Homotopy",
@@ -15,12 +58,12 @@
    "primary_category": "math.AT",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "The aim of this paper is to bring techniques of geometric topology, mapping class groups and Teichm\\\"uller-type spaces, into the GLMY homotopy theory of digraphs.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The aim of this paper is to bring techniques of geometric topology, mapping class groups and Teichm\\\"uller-type spaces, into the GLMY homotopy theory of digraphs.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The aim of this paper is to bring techniques of geometric topology, mapping class groups and Teichm\\\"uller-type spaces, into the GLMY homotopy theory of digraphs. We define the mapping class group of a locally finite digraph as the group of GLMY-homotopy classes of its self-homotopy equivalences. For a finite connected GLMY-core digraph $D$ and an integer $N\\geq | V_{D}|$, we construct, in analogy with the Outer space of a free group, a space $\\mathcal{T}_{N}(D)$ of marked metric digraphs with at most $N$ vertices, on which the mapping class group of $D$ acts. The space $\\mathcal{T}_{N}(D)$ is a finite union of orbifold cells, and it deformation retracts onto a finite spine. The space $\\mathcal{T}_{N}(D)$ is homotopy equivalent to the quotient of the order complex of a finite poset of marked digraphs by the symmetric group $S_{N}$. We prove that $\\mathcal{T}_{N}(D)$ is simply connected for every $N\\geq | V_{D}|$, and contractible for $N=| V_{D}|$ and $N=| V_{D}|+1$. A Mayer--Vietoris spectral sequence for coinvariant homology shows that $\\mathcal{T}_{6}(C_{3})$, for the directed $3$-cycle $C_{3}$, has the rational homotopy type of the $2$-sphere, so $\\mathcal{T}_{N}(D)$ is not contractible in general.",
    "source": "arxiv"
@@ -37,12 +80,12 @@
    "primary_category": "math.GT",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "A fundamental problem in complex geometry is to determine if a given almost complex structure on an open manifold is homotopic to a complex one.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "A fundamental problem in complex geometry is to determine if a given almost complex structure on an open manifold is homotopic to a complex one.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "A fundamental problem in complex geometry is to determine if a given almost complex structure on an open manifold is homotopic to a complex one. Since 1973, M. Gromov, P. S. Landwenber and M. Adachi made important contributions. They solved the problem for dimensions $4$ and $6$. Very recently, the problem for dimension $8$ was solved. The present paper completely solves the problem for arbitrary dimensions. That is, we show that every almost complex structure on an open manifold is homotopic to a complex one.",
    "source": "arxiv"
@@ -790,50 +833,6 @@
     "why": "It offers a way to attach analytic, spectral information to persistence modules, which standard persistence diagrams do not directly encode. Its connection to applications is not established in the text, so its practical reach is uncertain."
    },
    "abstract": "Persistent homology provides a framework for studying the evolution of topological features across filtered spaces. While persistence diagrams give discrete invariants that record the birth and death of homological features, they do not directly encode analytic or geometric structure associated to persistence modules. This paper develops a spectral framework for persistent homology by introducing and studying a Laplace operator on the M\\\"obius chain complex, called the M\\\"obius homology Laplacian. M\\\"obius homology categorifies M\\\"obius inversion for persistence modules by replacing integer-valued data with vector-space-valued chain complexes. By equipping these chain complexes with inner products, we define a Laplace operator on the M\\\"obius chain complex whose kernel provides canonical cycle representatives for the associated M\\\"obius homology space. We analyze the spectral properties of this operator in two primary settings: one-parameter persistence modules and birth-death modules arising from filtrations of simplicial complexes. For one-parameter modules, we completely characterize the eigenvalues of the degree-one M\\\"obius homology Laplacian. For birth-death modules, we show that the trace and determinant of the degree-zero M\\\"obius homology Laplacian reflect the combinatorial structure of the persistence diagram.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26982",
-   "title": "Persistent Mayer Path Homology and Mayer Path Laplacian",
-   "url": "https://arxiv.org/abs/2611.26982",
-   "authors": [
-    "Dilan Karaguler",
-    "Guowei Wei"
-   ],
-   "label": "arXiv:2611.26982v1",
-   "primary_category": "math.AT",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Directed graph: a network whose edges have a one-way direction.\n- Homology: a counting method from topology that records loops and holes in a space; Betti numbers are the counts.\n- Boundary operator: a rule that maps a structure to its outline; in ordinary homology applying it twice gives zero, and Mayer homology relaxes this to applying it N times gives zero.\n- Persistent homology: tracking these counts as a distance threshold (filtration) grows, producing barcodes that show when features are born and die.\n- Laplacian (combinatorial): a matrix whose kernel and eigenvalues encode the same homology information in spectral form.\n- Feed-forward loop: a three-node directed motif where one node points to a second, which points to a third, and the first also points to the third.\n- Filtration by van der Waals radii: distances between atoms scaled by their typical contact size, used to decide when atoms count as connected.",
-    "difficulty": "research-level",
-    "one_liner": "The paper introduces persistent Mayer path homology and Mayer path Laplacians for filtered directed graphs, extending path homology built on a nilpotent boundary map with N-th roots of unity, with stability results and an application to cucurbit[7]uril molecular contacts.",
-    "plain": "The paper studies shape-like invariants of networks where connections have a direction, such as one-way links between points. It builds a new version of these invariants, called Mayer path homology, that tracks how structures appear and disappear as a distance threshold grows. The authors report that it can detect feed-forward loops, which the older standard method misses, and in a molecule example it changes at more filtration values than the older method.",
-    "why": "Tracking directed structures across scales could help analyze networks where direction matters, such as chemical contact graphs or signalling networks. The text shows the method is applied to one molecule, so its wider usefulness is not established here."
-   },
-   "abstract": "In topological data analysis, path homology accounts for directed graph while combinatorial Laplacian extends homology groups to spectral theory. However, these approaches are built on a boundary operator with condition $\\partial^2=0$. Mayer homology replaces this condition with $N$-nilpotent boundary map $\\partial^N=0$. By using the primitive $N$-th root of unity in the boundary operator, it relates each degree $n$ to the degrees $n-q$ and $n+N-q$. This work introduces persistent Mayer path homology. We show that Mayer path homology is functorial for strict digraph maps, which gives persistent Mayer path homology for filtered digraphs, and prove that its barcodes are stable under perturbations. For $N=3$ we derive formulas that reduce $\\beta_0^{3,1}$ and $\\beta_2^{3,2}$ to the classes of vertices identified by squares and the rank of a small matrix indexed by triangles. We also introduce the Mayer path Laplacian and its persistence theory, prove that their kernels recover (persistent) Mayer path homology, show that they distinguish digraphs with the same Mayer path Betti numbers, and prove a stability bound for the eigenvalues of the persistent up-Laplacian. We demonstrate that persistent Mayer path homology detects the formation of feed-forward loops, whose formation is not detected by ordinary path homology. In an application to cucurbit[7]uril, filtered by an interatomic distance normalized by van der Waals radii, Mayer path homology separates contacts that only close cycles from contacts that close feed-forward triangles, and changes at almost four times as many filtration values as path homology after the bonded framework is formed.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26989",
-   "title": "A simple approach to ends of manifolds and the Freudenthal compactification",
-   "url": "https://arxiv.org/abs/2611.26989",
-   "authors": [
-    "Rodrigo Hern\\'andez-Guti\\'errez",
-    "Carlos Rios-Mendoza"
-   ],
-   "label": "arXiv:2611.26989v1",
-   "primary_category": "math.GN",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Manifold: a space that locally looks like ordinary Euclidean space, such as a surface.\n- Compact set: a set that is closed and bounded in a strong sense; in everyday terms, it does not leak off to infinity.\n- Compactification: adding points to a space so that it becomes compact, in a controlled way.\n- Ends of a space: the different ways of escaping to infinity; the Freudenthal compactification adds one point per end.\n- Filter: a family of sets that is closed under taking supersets and finite intersections, used here to pick out \"directions toward infinity.\"\n- Metrizable: a space whose topology can be described by a distance function.",
-    "difficulty": "research-level",
-    "one_liner": "The paper gives a new, more streamlined definition of the Freudenthal end-compactification of non-compact manifolds, via filters of open sets with compact boundary that have a base of connected subsets, and shows it agrees with the older constructions.",
-    "plain": "The paper is about how a non-compact shape (a manifold, such as an infinitely long surface) can be closed up by adding points that describe the different ways it \"goes off to infinity.\" The author proposes a simpler way to define these added points, using collections of open regions with compact boundaries, and checks that this gives the same result as the standard construction. The text also gives an example of a non-metrizable manifold, and uses the new definitions to prove a known metrization theorem and to give an alternative proof of a known characterization.",
-    "why": "The Freudenthal compactification is a standard tool in topology, so a cleaner definition that is proven equivalent to the usual ones can make it easier to teach and apply. The text does not indicate further connections beyond the metrization and characterization results it mentions."
-   },
-   "abstract": "In this note we give an alternative definition of the Freudenthal end-compactification of a non-compact manifold by defining ends to be the filters of open subsets with compact boundaries that have a base of connected subsets. We start by defining these notions and proving that the resulting compactification is equivalent to the Freudenthal compactification. In particular, we explicitly discuss the equivalence between our definitions and those from two different approaches: maximal binding families and inverse limits. After that, we give an example of a non-metrizable manifold, showing how these new definitions make it easier to identify ends and understand the topology of the end-compactification. We also prove a well-known metrization theorem, showing an application of our definition. Finally, we also give an alternative proof of the topological characterization of the Freudenthal compactification.",
    "source": "arxiv"
   }
  ]

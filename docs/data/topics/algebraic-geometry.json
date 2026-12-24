@@ -1,7 +1,52 @@
 {
  "slug": "algebraic-geometry",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.38582",
+   "title": "Witt Cohen-Macaulayness of log canonical threefolds",
+   "url": "https://arxiv.org/abs/2612.38582",
+   "authors": [
+    "Jefferson Baudin",
+    "Fabio Bernasconi",
+    "Quentin Posva"
+   ],
+   "label": "arXiv:2612.38582v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "We study various weakenings of Serre's conditions on the depth of algebraic varieties over perfect fields of characteristic $p > 0$ via Witt vectors, and establish new vanishing theorems for Witt vector cohomology.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study various weakenings of Serre's conditions on the depth of algebraic varieties over perfect fields of characteristic $p > 0$ via Witt vectors, and establish new vanishing theorems for Witt vector cohomology. As applications, we prove that points on log canonical threefold singularities that are not log canonical centers are Witt--$S_3$, and that fibers of locally stable families are $S_2$ up to universal homeomorphism (and thus Witt-$S_2$).",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39645",
+   "title": "The classification of Enriques manifolds of $\\mathrm{K3}^{[n]}$-type",
+   "url": "https://arxiv.org/abs/2612.39645",
+   "authors": [
+    "Emanuele Macr\\`i",
+    "Giovanni Mongardi"
+   ],
+   "label": "arXiv:2612.39645v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "We show that an Enriques manifold whose universal covering is a hyper-K\\\"ahler manifold of $\\mathrm{K3}^{[n]}$-type is always associated to an Enriques surface.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We show that an Enriques manifold whose universal covering is a hyper-K\\\"ahler manifold of $\\mathrm{K3}^{[n]}$-type is always associated to an Enriques surface. More precisely, we show that a group of automorphisms of prime order on a hyper-K\\\"ahler manifold $X$ of $\\mathrm{K3}^{[n]}$-type has always fixed points, unless the order is 2, $X$ is isomorphic to a moduli space of Bridgeland stable twisted complexes on a K3 surface $S$, and the involution is induced from a fixed point free involution on $S$ preserving all numerical data.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.36353",
    "title": "Projectivity of Bridgeland moduli spaces",
@@ -14,12 +59,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Let $X$ be a projective scheme over $\\mathbb{C}$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Let $X$ be a projective scheme over $\\mathbb{C}$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Let $X$ be a projective scheme over $\\mathbb{C}$. For every stability condition in the distinguished component of the stability manifold $\\mathrm{Stab}(X)$, we prove that the Bayer--Macr\\`i divisor is ample on each nonempty good moduli space of semistable objects of a fixed numerical class. In particular, these moduli spaces are projective.",
    "source": "arxiv"
@@ -35,12 +80,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "We introduce analytic good moduli spaces and prove that they are stable under arbitrary base change.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We introduce analytic good moduli spaces and prove that they are stable under arbitrary base change.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We introduce analytic good moduli spaces and prove that they are stable under arbitrary base change. For quotient stacks, we identify them with analytic Hilbert quotients. Let $\\mathcal{X}$ be an algebraic stack of finite type over $\\mathbb{C}$ with affine diagonal and let $Y$ be a separated algebraic space of finite type over $\\mathbb{C}$. We prove a GAGA-type theorem: a morphism $\\pi\\colon\\mathcal{X}\\to Y$ is a good moduli space if and only if its analytification is an analytic good moduli space. As a key ingredient in the proof, we establish an analytic version of Luna's fundamental lemma.",
    "source": "arxiv"
@@ -777,49 +822,6 @@
     "why": "Results of this type classify which geometric structures are possible on a space, a central theme in algebraic geometry. The text does not say how it connects to other areas, so wider significance is unclear from this abstract alone."
    },
    "abstract": "We investigate holomorphic foliations on orbifold projective surfaces with cyclic divisor class group, assuming that the foliation has a unique singular point of algebraic multiplicity one. If the normal degree of the foliation is sufficiently large, then we prove that it admits no invariant algebraic curve. Furthermore, we present several examples showing that the bound obtained is optimal.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27238",
-   "title": "Combinatorial relative orientability for toric and tropical geometry",
-   "url": "https://arxiv.org/abs/2611.27238",
-   "authors": [
-    "Nathan Tiggemann"
-   ],
-   "label": "arXiv:2611.27238v1",
-   "primary_category": "math.AG",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Enumerative geometry: counting solutions to geometric problems, such as how many curves satisfy given conditions.\n- Vector bundle: a family of vector spaces attached smoothly to each point of a space; \"relatively oriented\" means a consistent choice of orientation is possible, which is needed for the count to be well-defined.\n- Chern class and Euler class: invariants of vector bundles whose degree gives a count of solutions; the Euler class lives in Chow-Witt groups, a refined version that works over any field.\n- A^1-homotopy theory: a framework from modern algebraic topology that lets topological tools be applied to algebraic varieties over arbitrary fields.\n- Toric variety: an algebraic variety built from combinatorial data (a fan of cones), so its geometry can be read off from polytopes and lattices.\n- Tropical geometry: a piecewise-linear shadow of algebraic geometry, where polynomial problems become problems about polyhedral complexes.\n- Bernstein-Khovanskii-Kushnirenko theorem: a classical result counting solutions of polynomial systems via the volumes of their Newton polytopes.\n- Quadratic enrichment: refining an integer count into a count valued in quadratic forms, which keeps track of extra arithmetic information.\n- Phase structure: extra data on a tropical hypersurface that records signs; the real case is the classical version that the paper generalizes to k phases.",
-    "difficulty": "research-level",
-    "one_liner": "The paper gives a combinatorial criterion for relative orientability of vector bundles on smooth proper toric varieties, shows it is preserved under tropicalization, and applies this to a quadratically enriched Bernstein-Khovanskii-Kushnirenko theorem and to k-phase structures on tropical hypersurfaces.",
-    "plain": "Many counting problems in geometry ask how many solutions a system of equations has, and modern methods answer these by computing a single numerical invariant. This paper works on making that invariant well-defined over any field, and it translates the question into a simpler combinatorial setting called tropical geometry, where the problem reduces to counting on piecewise-linear shapes. The authors give a checkable combinatorial test for when the needed geometric data is consistent, and they show that the test carries over to the tropical setting.",
-    "why": "It offers a route for using tropical geometry, which turns hard algebra into combinatorics, to answer enumerative questions over arbitrary fields, not only over the complex numbers. The text itself only indicates this as a goal and a demonstration, so the broader impact is something to judge from the full paper."
-   },
-   "abstract": "Many problems in enumerative geometry are solved by computing the degree of the top Chern class of a suitable vector bundle. Results from $\\mathbb{A}^1$-homotopy theory allow to answer enumerative questions over arbitrary fields, replacing the top Chern class by the Euler class in Chow-Witt groups. For its degree to be well-defined, one needs the vector bundle to be relatively oriented. Another way to solve enumerative problems is to translate them to tropical geometry, where they become combinatorial problems. In this paper, we give a combinatorial description of relative orientability for vector bundles over smooth proper toric varieties. We show that it behaves well under tropicalization, establishing a tropical version of relative orientability, which will allow to the use of tropical geometry to answer enumerative questions over arbitrary fields. As a demonstration, we prove a quadratically enriched version of the Bernstein-Khovanskii-Kushnirenko theorem via tropical geometry. Lastly, we define the notion of $k$-phase structures on tropical hypersurfaces, generalizing the real case.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27597",
-   "title": "Classification of strongly $F$-regular and $F$-pure surface singularities with imperfect residue fields",
-   "url": "https://arxiv.org/abs/2611.27597",
-   "authors": [
-    "Tatsuro Kawakami",
-    "Kenta Sato"
-   ],
-   "label": "arXiv:2611.27597v1",
-   "primary_category": "math.AG",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Singularity: a point where a surface fails to be smooth, e.g. a cone tip.\n- Minimal resolution: a way of replacing the singular point by a smooth surface with a chain or tree of curves, the exceptional components.\n- Dual graph: a diagram with one node per exceptional curve and edges for intersections, weighted by numerical data.\n- Characteristic p and Frobenius: working with arithmetic where adding p copies of 1 gives 0; Frobenius raises functions to the p-th power.\n- F-regular / F-pure: technical \"good behaviour under Frobenius\" conditions indicating mild singularities.\n- Residue field: the field of values at the singular point; \"imperfect\" means Frobenius is not surjective on it.\n- Geometric reducedness: a curve stays reduced (no repeated components) after passing to an algebraic closure.\n- Rational double point: a simple, well-classified type of surface singularity.",
-    "difficulty": "research-level",
-    "one_liner": "The paper classifies strongly F-regular and F-pure normal surface singularities over possibly imperfect residue fields, via weighted dual graphs and geometric reducedness of exceptional components of the minimal resolution, extending Hara's algebraically closed case.",
-    "plain": "The paper studies a family of \"mild\" singular points on surfaces, the kind of points where a shape folds in on itself, and asks when these points behave well under a specific arithmetic operation (the Frobenius map, which raises coefficients to a power p) in characteristic p. It works in a more general setting where the underlying number field need not be perfect, which the earlier classical results did not cover. The authors give a description of these singularities using the pattern of a graph built from the resolved surface, and they also list which graphs can occur for the weaker F-pure version.",
-    "why": "The work extends a known classification by Hara from algebraically closed fields to imperfect residue fields, so it covers a broader class of cases. The text also states a specific consequence: for F-pure surface singularities, the exceptional components are geometrically reduced unless the singularity is a rational double point. How far this reaches beyond surfaces is not stated in the text."
-   },
-   "abstract": "We study strongly $F$-regular and $F$-pure normal surface singularities whose residue fields are not necessarily perfect. We characterize strong $F$-regularity in terms of the weighted dual graph and geometric reducedness of the exceptional components of the minimal resolution, extending Hara's classification over algebraically closed residue fields. We also determine the possible dual graphs of $F$-pure surface singularities and give converse criteria. Notably, the exceptional components of an $F$-pure surface singularity are geometrically reduced unless the singularity is a rational double point.",
    "source": "arxiv"
   }
  ]

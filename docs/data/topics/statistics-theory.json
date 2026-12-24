@@ -1,7 +1,50 @@
 {
  "slug": "statistics-theory",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.38096",
+   "title": "On the Asymptotic Normality of Sparse Functional Data Analysis via Boundary Orthogonal Wavelets",
+   "url": "https://arxiv.org/abs/2612.38096",
+   "authors": [
+    "Quanhan Li",
+    "Xiaosheng Zhuang"
+   ],
+   "label": "arXiv:2612.38096v1",
+   "primary_category": "math.ST",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "This paper studies the nonparametric estimation of the mean function $\\mu$ and covariance function $\\gamma$ in sparse functional data analysis.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "This paper studies the nonparametric estimation of the mean function $\\mu$ and covariance function $\\gamma$ in sparse functional data analysis. Using boundary orthogonal wavelets and soft thresholding, we construct estimators that adapt to irregular and sparsely sampled observations. Under a uniform design, bounded observation counts, and mild moment conditions, we establish pointwise asymptotic normality for the mean estimator at any fixed interior point $t\\in(0,1)$ and for the covariance estimator at any fixed off-diagonal interior point $(t,t')\\in(0,1)^2$ with $t\\ne t'$. A key feature is that only weak smoothness assumptions on $\\mu$ and $\\gamma$ are required. The proofs are self-contained and cover reproducing kernel properties, uniform convergence of the mean estimator, and justification for using estimated residuals, providing a rigorous theoretical foundation for wavelet-based inference in sparse functional data analysis.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.38230",
+   "title": "Testing High-Dimensional Forecasts against Autoregressive Benchmarks",
+   "url": "https://arxiv.org/abs/2612.38230",
+   "authors": [
+    "Hasan Fallahgoul"
+   ],
+   "label": "arXiv:2612.38230v1",
+   "primary_category": "econ.EM",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Out-of-sample tests of whether many predictors improve on an autoregressive benchmark credit the larger model with the variance of its estimation noise.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Out-of-sample tests of whether many predictors improve on an autoregressive benchmark credit the larger model with the variance of its estimation noise. When the benchmark regresses on lags of the target, as the HAR does in volatility forecasting, the forecast weights depend on the innovations they multiply and the credit is miscentred. I integrate by parts in the standardised shocks of a GARCH recursion with Student-$t$ shocks and obtain a corrected forecast-encompassing statistic that has conditional mean zero at every origin under the null of no incremental signal. With nuisance parameters estimated on an expanding pre-window sample, the studentised statistic is asymptotically normal uniformly over a GARCH-$t$ class. The corrected squared-error comparison carries in addition a mean-zero noise penalty whose long-run variance grows with how far the forecast weights overlap across windows; where that overlap is large, its local power falls to the size of the test. In daily realised variance of the S\\&P~500 ETF, implied variance forecasts worse than the HAR yet carries information it does not use, with $t$-statistics of 6 to 7, while the Clark--West rejection for other estimators of the day's variance is accounted for by the correction terms.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.37746",
    "title": "Sample rates for covariance estimation on the sphere",
@@ -15,12 +58,12 @@
    "primary_category": "math.ST",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "We study the problem of estimating the covariance of a rotation-invariant Gaussian process on the sphere from a single observation taken on a restricted observation domain.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study the problem of estimating the covariance of a rotation-invariant Gaussian process on the sphere from a single observation taken on a restricted observation domain.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study the problem of estimating the covariance of a rotation-invariant Gaussian process on the sphere from a single observation taken on a restricted observation domain. Importantly, we consider domains with potentially intricate geometry, as needed in applications to geophysics. We find precise minimax rates for the estimation of spherical spectral coefficients depending on the spectral regularity (moderately colored spectra) and the geometry of the acquisition domain. Specifically, we identify different regimes depending on whether the domain contains pairs of points realizing all possible distances on the sphere. We also find that optimal minimax rates are achieved by appropriately calibrating the Simons--Dahlen--Wieczorek multi-taper estimator, which is the estimator preferred by practitioners. The number of estimation tapers in the resulting calibration rule lies below the so-called Shannon-number (supporting the practice of short multi-tapering). To prove the results, we develop precise non-asymptotic estimates for the eigenvalues of concentration operators, which quantify the extent to which functions with bounded spherical harmonic degree can be concentrated on a given spherical domain.",
    "source": "arxiv"
@@ -38,12 +81,12 @@
    "primary_category": "math.ST",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "We study the minimax risk of estimating the entropic optimal transport cost and the density of its optimal coupling jointly in the sample size $n$ and the regularization parameter $\\varepsilon$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study the minimax risk of estimating the entropic optimal transport cost and the density of its optimal coupling jointly in the sample size $n$ and the regularization parameter $\\varepsilon$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study the minimax risk of estimating the entropic optimal transport cost and the density of its optimal coupling jointly in the sample size $n$ and the regularization parameter $\\varepsilon$. For the cost $\\|x-y\\|^p$ on $[0,1]^d$ with $p>0$, $s=p\\wedge2$, and $d>2s$, we establish the minimax rates $n^{-s/d}\\wedge n^{-1/2}\\varepsilon^{1-d/(2s)}$ and $1\\wedge n^{-1/2}\\varepsilon^{-d/(2s)}$ for estimating the cost under absolute loss and the coupling density under squared Hellinger loss, respectively, up to logarithmic factors in the lower bounds. The former holds for $0<\\varepsilon\\leq1$ and the latter for $0<\\varepsilon\\leq c_{d,p}/\\log n$ where $c_{d,p} >0$ is a sufficiently small constant. Thus, both problems exhibit a phase transition at $\\varepsilon\\asymp n^{-s/d}$. In particular, uniformly consistent estimation of the coupling density is possible if and only if $n\\varepsilon^{d/s}\\to\\infty$. By relating the growth of the Bregman divergence of the entropic optimal transport cost functional to the geometry of its approximate subdifferential, we reduce the construction of a minimax lower bound to solving a tractable constrained optimization problem.",
    "source": "arxiv"
@@ -805,52 +848,6 @@
     "why": "Testing AI systems against opponents that adapt, such as in red-teaming or safety evaluations, is a practical problem where a strategy that looked good earlier may no longer work. The text reports that the sample-size rate is optimal even when the opponent does not adapt, and it tests the methods on coding-agent attack records and human rock-paper-scissors play; how far these results carry to other settings is not something the text establishes."
    },
    "abstract": "Selecting a strategy by testing it against an opponent is common in game-playing AI, red-teaming of language models, and safety evaluations of AI agents. In many of these settings, the opponent adapts to what it observes, so a strategy that keeps winning in practice may already have stopped working by the time it is used. Motivated by these settings, we study a player who tries strategies in practice games against an adaptive opponent, decides when to stop, and then either selects one strategy for the next game or abstains. The goal is to select a strategy that meets a target win probability while rarely selecting one that has already fallen below it. For a single strategy, we propose the Sequential Private Accumulated-excess Rule (SPAR), which accumulates evidence through a capped likelihood ratio and selects the strategy once this evidence reaches a privately drawn uniform threshold. We show that the stopping time must involve such private randomness. The number of games SPAR needs is inversely proportional to the error tolerance, and this rate is optimal even when the opponent happens not to adapt. To select among multiple strategies, we introduce Screen-then-SPAR, which screens candidates in stages before applying SPAR. The procedure adapts to the best strategy's unknown initial margin above the target and achieves the minimax rate up to logarithmic factors. The performance of Screen-then-SPAR is demonstrated through simulations and two real-data studies, one using recorded coding-agent attacks from MonitoringBench and the other using rock-paper-scissors matches between human players and an adaptive bot.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26761",
-   "title": "Pathwise Factorization and Uncertainty Quantification for Impedance Obstacles with Random Boundaries",
-   "url": "https://arxiv.org/abs/2611.26761",
-   "authors": [
-    "George Pelekanos",
-    "Koung Hee Leem"
-   ],
-   "label": "arXiv:2611.26761v1",
-   "primary_category": "math.NA",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Acoustic scattering: waves sent at an object and the echoes or far-field patterns recorded.\n- Impedance obstacle: an object whose surface partly absorbs or reflects waves, described by a boundary condition.\n- Factorization method: an inverse-scattering technique that tests sampling points to decide whether they lie inside the object.\n- Multistatic data: measurements taken from several sending and receiving positions.\n- Monte Carlo reference: a brute-force simulation used as a benchmark for accuracy.\n- Confidence band and coverage: a range that should contain the true value with a stated probability, and the check of how often that holds.\n- Integral equation: a reformulation of the wave problem that can be solved numerically.",
-    "difficulty": "research-level",
-    "one_liner": "A factorization method for locating two-dimensional impedance obstacles with random boundaries from finitely many noisy multistatic measurements, with finite-sample confidence guarantees, simultaneous confidence bands, and a combined-field integral equation computed numerically.",
-    "plain": "The paper looks at how to find an object that sound waves bounce off when the object's edge is not fixed but varies randomly from one trial to the next. Using a limited set of noisy measurements, the authors build an imaging method and attach statistical error bounds to it, so the picture of where the object is comes with stated uncertainty. They check the resulting coverage of those error bounds against a high-accuracy Monte Carlo reference.",
-    "why": "Imaging hidden objects from scattered waves is used in radar, sonar, and medical or geophysical imaging, and attaching confidence statements to the image is the kind of step those fields need. The text does not discuss applications, so any connection beyond this specialist setting is my inference rather than something the paper states."
-   },
-   "abstract": "We develop a factorization method with finite-sample statistical guarantees for two-dimensional acoustic scattering by impedance obstacles whose boundary is random and whose data are finitely many noisy multistatic measurements. In the two-dimensional far-field normalization, the symmetrization must act on a phase-rotated far-field operator; we prove the optical and range identities for every realization of a compact family of uniformly bi-Lipschitz domains, with jointly measurable regularized indicators. A quadrature-weighted finite-sample analysis separates angular approximation, measurement noise, test-vector error, and regularization, and yields a consistency theorem for empirical means and variances, joint in all data parameters. Bounded indicators admit simultaneous confidence bands, a diagonal threshold recovers the probability that a sampling point lies in the random obstacle, and a nested design yields unbiased variance components. Computations use a combined-field integral equation proved invertible at all frequencies, and the finite-grid guarantees are examined in a coverage study against a high-accuracy Monte Carlo reference.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27754",
-   "title": "An Asymptotic One-Sample Surrogate for Non-Gaussian ERM with General Convex Regularization",
-   "url": "https://arxiv.org/abs/2611.27754",
-   "authors": [
-    "Tianjian Zhang",
-    "Cosme Louart",
-    "Malik Tiomoko",
-    "Zhenyu Liao"
-   ],
-   "label": "arXiv:2611.27754v1",
-   "primary_category": "math.ST",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Empirical risk minimization (ERM): choosing model parameters to minimize average loss on a training sample.\n- Convex penalty: an added cost term (such as the Lasso's sum of absolute values) that keeps the problem well behaved and encourages simple solutions.\n- Gaussian approximation: replacing a complicated random quantity with a normal (bell-curve) one that has matching mean and variance.\n- Poincaré inequality: a condition limiting how much a random function can fluctuate, used to control the non-Gaussian data.\n- Anti-concentration: the requirement that random projections are not too likely to fall in a tiny interval.\n- Hamilton-Jacobi / cavity method: a technique from statistical physics that compares a system with and without one data point.",
-    "difficulty": "research-level",
-    "one_liner": "The paper builds a one-Gaussian-vector surrogate for convex empirical risk minimization with non-Gaussian features and nonsmooth penalties, calibrates it to the true joint law, and proves agreement of minimizers, prediction variances, and risks under a Poincaré inequality and regularity assumptions.",
-    "plain": "The paper studies a common way of fitting statistical models: pick settings that make the model's error small on training data while penalizing complexity. Real data are rarely Gaussian (bell-curve shaped), which makes exact analysis hard. The authors replace the messy data with a simpler surrogate built from one Gaussian random vector, and they show that, under stated conditions, the fitted solution and its predictions behave similarly to those of the surrogate.",
-    "why": "It offers a way to predict test error and classification risk for penalized models on non-Gaussian data without relying on the data being Gaussian, which matters for anyone relying on such formulas. The text does not show how widely the conditions apply in practice, so its reach beyond the stated settings is uncertain."
-   },
-   "abstract": "We study convex empirical risk minimization (ERM) with non-Gaussian features and nonsmooth penalties through a surrogate driven by a single Gaussian vector. The surrogate preserves the penalty and calibrates its coefficients using the actual joint law of the feature-label model. We prove that this population calibration exists and is unique. We prove a Gaussian approximation for fresh prediction scores when the data satisfy a Poincar\\'e inequality. Together with regularity conditions on the losses, this approximation yields agreement between the ERM minimizer and its surrogate in normalized means and prediction variances, as well as formulas for prediction and classification risks. The result covers general uniformly strongly convex penalties and pure Lasso under projection anti-concentration. The core proof relies on a cavity Hamilton-Jacobi argument that compares the main statistics of the two minimizers without differentiating the penalty.",
    "source": "arxiv"
   }
  ]

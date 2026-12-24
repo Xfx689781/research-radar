@@ -1,7 +1,51 @@
 {
  "slug": "biological-physics",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.39118",
+   "title": "Bridging-Induced Phase Separation Creates a Physical Memory of Transcriptional States",
+   "url": "https://arxiv.org/abs/2612.39118",
+   "authors": [
+    "Nishwal Gora",
+    "Zahra K. Valei",
+    "Davide Marenduzzo"
+   ],
+   "label": "arXiv:2612.39118v1",
+   "primary_category": "physics.bio-ph",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Cellular differentiation transforms genetically identical cells into distinct cell types through coordinated changes in gene activity and three-dimensional chromosome organisation.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Cellular differentiation transforms genetically identical cells into distinct cell types through coordinated changes in gene activity and three-dimensional chromosome organisation. But how these changes are related to each other remains unclear. Here, we simulate differentiating stem cells using a chromatin polymer model with switching transcription factors that drive bridging-induced phase separation (BIPS). We find that, as cells differentiate, transcriptional clusters (or factories) form and reorganise, creating a three-dimensional network of contacts between transcriptional units. As this network forms, silenced genes are rarely reactivated and cells progressively lose plasticity, a process we call transcriptional fossilisation. Thus, this network provides a physical basis for transcriptional memory, and suggests that disrupting transcriptional clusters could restore plasticity.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.38903",
+   "title": "Boundary mechanics and transport laws of multicomponent membranes",
+   "url": "https://arxiv.org/abs/2612.38903",
+   "authors": [
+    "Hao Wu"
+   ],
+   "label": "arXiv:2612.38903v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "A multicomponent Helfrich energy acquires physical meaning through its constraints, transport law, and boundary conditions.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A multicomponent Helfrich energy acquires physical meaning through its constraints, transport law, and boundary conditions. We formulate these elements in one constitutive-independent variational framework. Conserved surface density gives the dilution law $\\delta\\rho=-\\rho(\\nabla_i\\xi^i-J\\psi)$, the normal coefficient $\\mathcal E_{n,\\rho}+J\\rho\\mathcal E_\\rho$, and the tangential chemical force $-\\rho\\nabla_s\\mu_{\\rm chem}$. This separates material dilution from a fixed composition fraction and global area control from local incompressibility. Joint normal, tangential, and composition variations on a free edge produce four natural conditions for edge moment, normal force, composition flux, and conormal force. The polynomial cofactor retains Gaussian-rigidity contributions at cylindrical and other singular-curvature edges. For an open patch, the pressure-volume variation contains explicit edge terms associated with fixed caps or movable auxiliary surfaces. Uniform sphere and cylinder reductions, composition-multiplier elimination, fixed-total chain rules, and a uniform-dilation identity provide exact algebraic consequences of the augmented energy. A composition-dependent gradient matrix and the internal cofactor line flux connect this boundary mechanics to multicomponent interfaces and domain models.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.36735",
    "title": "Competition between propulsion and membrane adhesion in deformable active rings",
@@ -17,12 +61,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "The motion of cells in crowded tissue depends on the force generated within each cell and on the mechanical interactions between neighbors.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The motion of cells in crowded tissue depends on the force generated within each cell and on the mechanical interactions between neighbors.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The motion of cells in crowded tissue depends on the force generated within each cell and on the mechanical interactions between neighbors. We study this coupling in two-dimensional Langevin simulations of deformable rings containing self-propelled trimers. We compare their motion at matched contour area fractions to account for changes in the area enclosed by the rings. Adding membrane attraction while keeping a fixed short-range repulsion slows weakly driven rings, and the speed difference between adhesive and repulsive rings decreases at stronger propulsion. Crowding also narrows the rings and increases internal rod order. At fixed propulsion, the resultant active force increases in magnitude even as the displacement along the initial polarization falls. Our results show how internal propulsion modulates the mechanical effect of adhesion and how crowding changes the displacement produced by the active force.",
    "source": "arxiv"
@@ -40,12 +84,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Experiments have demonstrated that various eukaryotic cells, including immune cells, amoebae and fat body cells, can swim in viscous fluids while undergoing dynamic changes in cell shape.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Experiments have demonstrated that various eukaryotic cells, including immune cells, amoebae and fat body cells, can swim in viscous fluids while undergoing dynamic changes in cell shape.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Experiments have demonstrated that various eukaryotic cells, including immune cells, amoebae and fat body cells, can swim in viscous fluids while undergoing dynamic changes in cell shape. Here, we use a minimal model and coarse-grained hydrodynamic simulations to assess how locally induced non-reciprocal shape deformations generate cell swimming. Across a range of active surface-force strengths and frequencies, we find a universal, geometry-based scaling in which the swimming velocity increases quadratically with the resulting cell deformation amplitude. The resulting velocities are significant and comparable in order of magnitude to recent experimentally observed cell migration speeds in fluids. These findings suggest that non-reciprocal shape deformations could contribute to the motion of non-adhering cells swimming in viscous environments.",
    "source": "arxiv"
@@ -817,30 +861,6 @@
     "why": "Understanding the link between collective order and persistent memory in neural-like systems could matter for both neuroscience and the study of learning in artificial networks. The text, however, gives only an abstract-level account without the detailed derivations, data, or comparisons needed to judge how general the claims are, so their significance remains unclear."
    },
    "abstract": "We develop a microscopic field theory of collective order formation in interacting nonlinear neural systems. Integrating out microscopic neural degrees of freedom yields an effective action whose quadratic kernel determines the ordering threshold, while higher-order connected responses govern nonlinear stabilization. Spectral decomposition reveals that relaxation rates and collective-mode overlaps control collective instability and memory dynamics. Enhanced infrared spectral weight lowers the critical coupling and generates long-time memory, revealing a common spectral origin of collective ordering and persistent dynamics. Controlled numerical constructions verify the spectral dependence of collective instability and response, while nonlinear mean-field scaling follows from the microscopic Landau expansion. Transformer Jacobian spectra further reveal learning-induced infrared organization and transient memory enhancement consistent with critical-like response. Our results establish a microscopic framework linking neural interactions, collective order, and long-time memory.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27960",
-   "title": "Receptor Abundance Alone Underpredicts Red Blood Cell Adhesion in Gaucher Disease",
-   "url": "https://arxiv.org/abs/2611.27960",
-   "authors": [
-    "Zhaojie Chai",
-    "Pierre A. Buffet",
-    "Melanie Franco",
-    "George Em Karniadakis"
-   ],
-   "label": "arXiv:2611.27960v1",
-   "primary_category": "physics.bio-ph",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Red blood cells carry surface receptors; adhesion depends on how many bonds form with a partner surface.\n- Lu/BCAM is a receptor on red cells that binds laminin, a protein in the walls of blood vessels.\n- Gaucher disease is an inherited disorder of fat-breakdown enzymes that alters red cell behaviour.\n- Phosphorylation is the addition of a phosphate group that can switch a protein's activity on or off.\n- Shear stress is the force of flowing blood sliding along a surface.\n- Stochastic simulation models events, such as bond formation, as random processes over many trials.\n- Sickle cell disease and hydroxyurea (a treatment that alters red cell properties) are mentioned as a comparison case.",
-    "difficulty": "research-level",
-    "one_liner": "A simulation study asks whether the rise in Lu/BCAM laminin receptors on red blood cells in Gaucher disease explains their excess adhesion, and finds that total receptor abundance alone underpredicts it, pointing instead toward receptor activity state.",
-    "plain": "Gaucher disease is an inherited condition in which red blood cells stick abnormally to blood vessel walls. The authors built a computer model of cells that form stochastic molecular bonds with a protein called laminin, calibrated it on healthy donors, and asked whether the extra receptors on diseased cells could account for the stickiness. They found that the modest rise in receptor count predicts much less adhesion than measured, and that matching the data needs several-fold more receptors that can actually bind, which fits a rise in chemically modified (phosphorylated) receptors.",
-    "why": "The result suggests that counting how many receptors a cell has may miss what matters for sticking, and that receptor activity may be the better measure. The text also reports that the same approach, using active-receptor counts, tracks changes in sickle cell disease under hydroxyurea treatment, and that stiffening the membrane may keep cells trapped at the spleen's narrow slits; how far these links hold beyond the reported model is not established here."
-   },
-   "abstract": "Red blood cells (RBCs) in Gaucher disease (GD) adhere abnormally to vessel walls and carry more Lutheran/basal cell adhesion molecule (Lu/BCAM), a laminin receptor. Whether receptor abundance sets this adhesion is untested. We simulated RBCs carrying stochastic Lu/BCAM-laminin bonds, calibrated a population on control donors, and predicted GD adhesion from the 1.3-fold receptor rise. On laminin and endothelium the data exceed the prediction 1.6- to 1.7-fold. Matching them requires 2.4- and 4.6-fold more binding-competent receptors, compatible with the estimated 5.7-fold rise in phosphorylated receptors. Neither a stiffer membrane nor higher bond affinity removes the shortfall at high shear stress. In sickle cell disease, given active-receptor counts, the model predicts the fall in adhesion under hydroxyurea within 1.4-fold, while total receptors rise. Adhesion likely follows receptor state more than abundance. Stiffening instead retains cells at a splenic slit.",
    "source": "arxiv"
   }
  ]

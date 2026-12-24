@@ -1,7 +1,49 @@
 {
  "slug": "exoplanets",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.39263",
+   "title": "TESSting the relation between inner transiting planets and outer astrometric giants using Gaia DR4",
+   "url": "https://arxiv.org/abs/2612.39263",
+   "authors": [
+    "Gijs D. Mulders"
+   ],
+   "label": "arXiv:2612.39263v1",
+   "primary_category": "astro-ph.EP",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "The correlation between inner small planets and outer giant planets provides a key constraint on models of planet formation and evolution, but its strength has been debated.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The correlation between inner small planets and outer giant planets provides a key constraint on models of planet formation and evolution, but its strength has been debated. Here, we investigate the correlation using two homogeneous datasets: transiting planets from TESS and astrometric planets from Gaia DR4, compared with matched control stars. We find that TESS objects of interest are twice as likely ($2.1^{+0.6}_{-0.6}$, $2.4\\sigma$) to host outer giant planets as the control sample. Vice versa, Gaia astrometric giant planet candidates are twice as likely to host a TOI as the control ($2.2^{+0.5}_{-0.5}$, $3.0\\sigma$). These correlations persist for the more reliable candidates, and show no significant dependence on stellar metallicity or stellar mass. The enhancement around brown-dwarf companions ($3.0^{+3.1}_{-1.6}$) is consistent with that around planetary mass companions (ratio $1.0^{+0.9}_{-0.5}$), but is not detected around stellar-mass companions. The distributions of inner planet size and period and of outer companion mass, period, semi-major axis, and eccentricity do not differ significantly from the controls, and inner and outer planets are uncorrelated in size, period and mass-period slope, consistent with a random pairing. The only, tentative, exception is a lack of giants ($R\\geq6 R_\\oplus$) with short ($<$8 d) orbital periods around astrometric exoplanet hosts. An elegant interpretation of these results is that the formation of inner and outer planets is not connected, as if they were drawn independently from their respective occurrence rate distributions, with the apparent correlation arising because $53^{+10}_{-13}\\%$ of stars do not form any detectable planets.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.38084",
+   "title": "The Mass Budget of Planet Forming Disks: Dust, Pebbles, and Planetesimals",
+   "url": "https://arxiv.org/abs/2612.38084",
+   "authors": [
+    "Jonathan P. Williams"
+   ],
+   "label": "arXiv:2612.38084v1",
+   "primary_category": "astro-ph.EP",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Planet formation begins with the growth of micron-sized dust grains to pebbles that decouple from the gas, concentrate into dense clumps, and collapse into planetesimals.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Planet formation begins with the growth of micron-sized dust grains to pebbles that decouple from the gas, concentrate into dense clumps, and collapse into planetesimals. Following the evolution of the solid content is critical to understanding the relevant physical processes and for interpreting ALMA observations which are essentially blind to particles with sizes greater than about a millimeter. We create a one-dimensional model that forms a disk from a collapsing core and track the mass budget as it evolves through viscous and wind-driven surface accretion, grain growth and fragmentation, vertical settling and radial drift, ice sublimation and condensation, and planetesimal formation by the streaming instability. We confirm previous results on pebble pileup at the water snowline and subsequent planetesimal formation if grains are robust to fragmentation and dust diffusion is low. We also show that planetesimal formation can occur over a much wider range of radii and with more fragile grains in pressure bumps, reaching ~200 Earth masses within 1 Myr and dominating the solid mass budget. If icy grains are not stickier than rocky grains, however, no planetesimals form. We show that millimeter continuum observations underestimate the dust mass by as much as an order of magnitude throughout the Class I and early Class II disk evolutionary stages, up to about 1 Myr, due to high optical depth. The observations are more reliable measures of the dust mass in older Class II sources, > 2 Myr, but not of the total (gas dominated) disk mass. High resolution, high fidelity observations coupled with disk population synthesis are a promising way to study the hidden mass budget in planet-forming disks.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.37695",
    "title": "Validating Gaia's Cold Jupiters around Hot Stars with Pulsation Timing",
@@ -14,12 +56,12 @@
    "primary_category": "astro-ph.EP",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "The demographics of giant planets as a function of orbital separation and stellar mass provide clues about the physics of planet formation.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The demographics of giant planets as a function of orbital separation and stellar mass provide clues about the physics of planet formation.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The demographics of giant planets as a function of orbital separation and stellar mass provide clues about the physics of planet formation. Surveys have discovered hundreds of giant planets orbiting Sun-like stars at distances from 1-10 au, a range spanning the water-ice line of protoplanetary disks. However, little is known about such planets orbiting intermediate-mass main-sequence stars. Gaia's fourth data release includes 178 astrometric planet candidates around stars with effective temperatures of 7000-8500 K. Confirming them with the Doppler method is challenging because of the stars' rapid rotation. Fortunately, the coherent pulsations of delta Scuti stars can serve as clocks, betraying the stars' line-of-sight motion through variations in light-travel time. We searched TESS photometry of 52 of these stars for pulsation timing variations. We confirmed one planet, ASOI-06624 b, with a mass of $12.4^{+1.7}_{-1.3}\\,M_\\mathrm{J}$. Although two orbital periods are compatible with the data (4.3 and 9.2 years), the inferred planet mass is nearly identical in the two solutions. We also identified five likely stellar binaries masquerading as planets, accounting for 9.6% of our timing sample. In 19 additional systems, the data favor a dark substellar companion over a stellar twin.",
    "source": "arxiv"
@@ -37,12 +79,12 @@
    "primary_category": "astro-ph.EP",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Pressure maxima outside planet-opened gaps can trap drifting dust, but global disk simulations show that these traps leak substantially.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Pressure maxima outside planet-opened gaps can trap drifting dust, but global disk simulations show that these traps leak substantially.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Pressure maxima outside planet-opened gaps can trap drifting dust, but global disk simulations show that these traps leak substantially. We test how strongly this leakage depends on the numerical scheme and on the dust-diffusion closure, using FARGO3D and Athena++ to simulate a planet of mass ratio $q \\equiv M_p/M_\\star = 3\\times 10^{-4}$ embedded in a disk with $\\alpha=10^{-2}$, over a range of grain Stokes number ${\\rm St}=0.01$--$0.1$. We find the two codes are consistent within a few percent for the ring mass, dust flux, and trapping efficiency. Like previous finding, we recover high level of leakage through the trap, passing through $\\gtrsim$97\\% of the inflowing supply by the end of the simulation (1500 periods) reaching a steady state (flux in = flux out) while maintaining the visibility of the rings. We further find the leakage to be consistent within sub-percent whether dust diffusion is explicitly carrying momentum changes or not, demonstrating the robustness of leaky traps. Physically, the leak is initially carried by diffusion across the ring's inner side. While the larger spiral-driven advection mostly cancels in the azimuthal average, it is able to carry the escaped dust on through the gap to the inner orbits. Two-dimensional simulations overestimate the efficacy of dust trapping as they lose the vertical variance of the radial pressure gradient profile, which stays negative at the midplane---as large grains settle closely to the midplane, they are sensitive to the midplane pressure gradient which locally slows down the grains but never completely halts them.",
    "source": "arxiv"
@@ -2536,98 +2578,6 @@
     "why": "Planet Nine is proposed to explain why several distant small icy bodies cluster in their orbits, but it has not been observed, so a independent detection route would be valuable. The text says the method could be used after an optical detection to weigh such a planet, but it does not show that pulsar data are currently precise enough to find one."
    },
    "abstract": "Planet Nine is hypothesized to exist in the outer solar system in order to explain the physical orbital clustering of several trans-Neptunian objects. A Planet Nine would systematically change the location of the solar system barycenter (SSB). Therefore, the precise timing properties of millisecond radio pulsars would measure the acceleration, jerk, and snap of the currently-perceived SSB under the gravitational influence of a Planet Nine. We present a method on how to use pulsar spin frequency derivatives and binary pulsar orbital period derivatives to constrain the Planet Nine parameter space. We find that searches for unidentified massive objects in the solar system require at least cubic and quartic variations in the pulse times of arrival (corresponding to jerk and snap, respectively) in order to uniquely constrain an orbit. Otherwise, additional assumptions are required to fully constrain the mass and orbital parameters of the object. We use our method to weigh the ice giants Uranus and Neptune and obtain results consistent with the literature. This method could be used to weigh a Planet Nine after a putative optical detection. Future work will use updated pulsar timing datasets that benefit from longer observational baselines and advances in statistical modeling and noise characterization.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27643",
-   "title": "Hints of planet formation in progress around DR Tau from observations with LBT SHARK-NIR and SHARK-VIS",
-   "url": "https://arxiv.org/abs/2611.27643",
-   "authors": [
-    "D. Mesa",
-    "G. Li Causi",
-    "R. Gratton",
-    "E. Carolo",
-    "S. Antoniucci",
-    "J. Farinato",
-    "L. Marafatto",
-    "E. Rigliaco",
-    "D. Barbato",
-    "F. Battaini",
-    "M. Bergomi",
-    "A. Bianco",
-    "P. Cerpelloni",
-    "F. D'Alessio",
-    "S. Desidera",
-    "S. Di Filippo",
-    "V. D'Orazi",
-    "D. Fasano",
-    "T. S. Gomes Machado",
-    "D. Greggio",
-    "P. Grenz",
-    "F. Laudisio",
-    "C. Lazzoni",
-    "J. Leisenring",
-    "A. Lorenzetto",
-    "E. Marini",
-    "L. Merli",
-    "L. Mohr",
-    "F. Pedichini",
-    "R. Piazzesi",
-    "D. Ricci",
-    "K. K. R. Santhakumari",
-    "R. Simonetto",
-    "V. Testa",
-    "G. Umbriaco",
-    "P. Vaccari",
-    "D. Vassallo",
-    "M. C. Vega Pallauta",
-    "V. Viotto",
-    "A. Zurlo"
-   ],
-   "label": "arXiv:2611.27643v1",
-   "primary_category": "astro-ph.EP",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Protoplanetary disk: a rotating disk of gas and dust around a young star, where planets form.\n- Embedded planet: a planet still growing inside its disk, usually much harder to see than a finished planet.\n- Accretion: material falling onto a young object; hot falling gas emits specific colors of light, here hydrogen Halpha (visible red) and Paschen-beta (near-infrared).\n- Narrow-band vs broad-band filters: narrow filters isolate one emission line; broad filters capture a wider color range.\n- Signal-to-noise (S/N): how strong a signal is relative to background noise; S/N of 6 to 13 is a modest detection.\n- Keplerian rotation: orbital motion expected for objects around a star, with inner parts moving faster than outer parts.\n- MJup: Jupiter masses, a unit of planet mass.\n- SPHERE: a previous high-contrast imager on the European VLT telescope that first detected the disk features.",
-    "difficulty": "research-level",
-    "one_liner": "High-contrast narrow-band and broad-band imaging of the DR Tau protoplanetary disk with LBT SHARK-VIS and SHARK-NIR finds two compact features, consistent with reflected starlight rather than confirmed Halpha or Pabeta accretion from an embedded planet.",
-    "plain": "Young stars are surrounded by disks of gas and dust where planets form, and astronomers want to directly see newborn planets still inside them. This paper looks at one such disk, around the star DR Tau, using two cameras on a large telescope in Arizona. The team found two faint compact spots that have persisted over seven years and may move like objects orbiting the star, but the light they emit appears to be starlight bounced off dust rather than the glow of a forming planet.",
-    "why": "Direct detections of forming planets are rare, so candidate sources in disks matter for testing how planets form. This paper is a useful but tentative step: its main result is that the spots are most likely reflected dust light, so the planet interpretation remains unconfirmed."
-   },
-   "abstract": "Protoplanetary disks are the primary sites of planet formation. However, the direct imaging of protoplanets still embedded within their parental disks remains a significant challenge, with only a small number of confirmed detections to date and several candidates awaiting verification. We search for embedded planets in the protoplanetary disk of the young star DRTau by targeting accretion signatures from forming sub-stellar objects. Using narrow-band imaging, we observe both visible Halpha and near-infrared Paschen-beta (Pabeta) emission to identify actively accreting companions. To this end, we performed high-contrast observations of DRTau using the SHARK-VIS (0.40-0.95 micron) and SHARK-NIR (0.96-1.70 micron) imagers at the LBT. The study uses a combination of narrow-band filters to isolate accretion signatures and broad-band filters for multi-wavelength characterization in both the visible and near-infrared. Our observations recover the primary disk structures previously identified in the literature, albeit at low signal-to-noise (S/N). We identify two compact features with S/N between 6 and 13 in both narrow- and broad-band filters. The first, an elongated structure, matches previous SPHERE detections, while the second, more compact feature, is now confirmed despite its low S/N in earlier datasets. A comparison over a seven-year baseline confirms the stability of both structures. Their observed orbital motion is consistent with Keplerian rotation, potentially suggesting the presence of an undetected planetary-mass companion (few MJup) at the location of the second feature. However, our analysis does not confirm Halpha or Pabeta emission originating from localized accretion. Instead, we conclude that the observed flux is likely stellar light reflected by dust at these locations and discuss alternative mechanisms that could account for such detections.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27770",
-   "title": "2026 QQ8: Earth's temporary flyby of maximum lunation",
-   "url": "https://arxiv.org/abs/2611.27770",
-   "authors": [
-    "Grigori Fedorets",
-    "Marco Micheli",
-    "Samantha Hemmelgarn",
-    "Nicholas Moskovitz",
-    "Kriszti\\'an S\\'arneczky",
-    "David J. Tholen",
-    "Anlaug Amanda Djupvik",
-    "Mikael Granvik",
-    "Bill Gray",
-    "Robert Jedicke",
-    "William H. Ryan",
-    "Eileen V. Ryan"
-   ],
-   "label": "arXiv:2611.27770v1",
-   "primary_category": "astro-ph.EP",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Temporary captures: a small asteroid can orbit Earth for a limited time before escaping, unlike the Moon, which is permanently bound.\n- Astrometry: measuring precise sky positions over time to work out an orbit.\n- Photometry and spectrophotometry: measuring brightness and colour across wavelengths; an \"S-type\" asteroid is a stony class, as opposed to darker carbon-rich types.\n- Solar radiation pressure: the small push sunlight exerts on an object, which depends on its shape and density; here it helps separate natural from artificial objects.\n- Orbit of maximum lunation: an orbit geometry, tied to the Moon's influence, where capture lasts longest.\n- Discovery is recent, so the text gives no long-term follow-up.",
-    "difficulty": "research-level",
-    "one_liner": "Astrometric, photometric and dynamical study of asteroid 2026 QQ8, a natural temporary Earth companion on a long flyby orbit near the theoretical maximum-duration \"orbit of maximum lunation,\" with solar radiation pressure used to rule out an artificial origin.",
-    "plain": "Sometimes a small asteroid is briefly pulled into orbit around the Earth and then drifts away again. This paper examines one such object, 2026 QQ8, which was recently discovered. The authors tracked its position and brightness, modelled its path, and checked how sunlight pushes on it, concluding it is a natural rock rather than man-made debris.",
-    "why": "It is only the third known temporary Earth companion on a flyby orbit and the first of long duration, and its orbit sits near the predicted upper limit for how long such a capture can last in the Earth-Moon system. This makes it a useful test case for models of how Earth captures and releases small bodies; the text does not go beyond this."
-   },
-   "abstract": "Aims: On a rare occasion, asteroids are temporarily captured by the Earth to become the planet's interim companions. The discovery of asteroid 2026~QQ$_8$ provided an opportunity to study this class of objects, adding to the sparse discovery catalogue of Earth's temporary companions. Methods: We performed astrometric, photometric, and dynamical studies of 2026~QQ$_8$, and measured its solar radiation pressure signal to discern between a natural and an artificial origin. Results: We find 2026 QQ$_8$ to be of natural origin, with solar radiation pressure signal commensurable with natural objects and spectrophotometry of an S-type object. 2026 QQ$_8$ is Earth's third discovered otemporarily-captured companion on a flyby orbit, and the first long-duration one, owing this to being on the so-called \"orbit of maximum lunation\". Its unusual orbit lies close to the theoretical upper duration limit of an object captured in the Earth-Moon system, and has now been observed for the first time.",
    "source": "arxiv"
   }
  ]

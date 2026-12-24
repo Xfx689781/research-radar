@@ -1,7 +1,52 @@
 {
  "slug": "model-architectures",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.38070",
+   "title": "Understanding Transformer Training Dynamics via Decompilation",
+   "url": "https://arxiv.org/abs/2612.38070",
+   "authors": [
+    "Michael Y. Hu"
+   ],
+   "label": "arXiv:2612.38070v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Training data interventions, such as adding new datasets or changing data mixtures, are typically judged by loss curves, which show how quickly a model improves but not what changes inside the model.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Training data interventions, such as adding new datasets or changing data mixtures, are typically judged by loss curves, which show how quickly a model improves but not what changes inside the model. Comparing circuits across training runs, architectures, and model sizes is difficult because different parts of the models can perform the same computation. In this work, we decompile transformers into executable programs to track and compare learned mechanisms across training. We prune models into sparse RASP-like circuits and match their attention heads to a library of simple Python functions that specify the positions where each head attends. Across formal-language pre-pretraining, synthetic and natural-language data mixing, and five model sizes (70M-1.4B parameters), we find that the circuits we study are conserved up to attention head permutations and small program rewrites. Data interventions primarily change when and how strongly these circuits form, with earlier formation tracking the points where loss and accuracy diverge between runs. Decompiling weights into programs lets us compare training recipes by specific mechanisms arising in language models, not just the losses they reach.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.38596",
+   "title": "KVQSA: Lightweight Query-Selective Attention Heads for Zero-Backbone-Training Local Long-Context LLM Acceleration",
+   "url": "https://arxiv.org/abs/2612.38596",
+   "authors": [
+    "Zixing Wang",
+    "Zhuo Chen",
+    "Di Chai",
+    "Leye Wang"
+   ],
+   "label": "arXiv:2612.38596v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Long-context inference on consumer and workstation GPUs is bottlenecked by KV-cache bandwidth during decoding.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Long-context inference on consumer and workstation GPUs is bottlenecked by KV-cache bandwidth during decoding. Natively trained sparse attention (NSA, MoBA) requires costly pretraining or fine-tuning, while datacenter distillation (D-LSA) targets multi-GPU BF16 serving at 1M-10M scale using hundreds of millions of tokens, leaving single-GPU quantized KV-cache deployment underexplored. We present KVQSA, a zero-backbone-training framework for retrofitting lightweight Query-Selective Attention (QSA) block-routing heads onto frozen dense and hybrid LLMs. KVQSA freezes 100% of base weights, adds compact routing projections (<0.2% params; +106 MiB FP16 for 30B), and distills them layer-wise via KL divergence in 20.2s on 8xA100 GPUs from 6 unlabeled 8K documents using LeakyReLU-to-ReLU annealing to prevent dead-ReLU collapse. We develop fused D in {128, 256} block-sparse CUDA kernels supporting FP16, Q8_0, and Q4_0 KV caches with Hadamard rotation alignment, O(1) incremental r=4 pooling (97% CUDA Graph reuse), and zero-copy PCIe host-KV offloading. On Muse-Glimmer-1.5-30B-UD-IQ4_XS (39 sliding-window + 13 global NoPE layers), KVQSA bounds main KV reads to O(1) per decode step with O(T/r) index scanning, sustaining 49.85->47.71 tok/s from 8K to 1M tokens, achieving 5.18x GPU-KV decode and 1.63x prefill speedups at 1M in 24.43 GB VRAM, and up to 48.89x speedup under PCIe host-KV offloading at 512K. Across 1,058 paired questions (260 long-context: LongBench-v2, InfiniteBench En.MC, RULER-128K; 798 reasoning/coding: GPQA Diamond, MMLU, LiveCodeBench), KVQSA stays closely aligned with dense attention (99.3%-99.5% relative retention), with small bidirectional trade-offs (-3.0 pp on GPQA Diamond to +2.0 pp on LongBench-v2 Code Repo and LiveCodeBench).",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.37545",
    "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
@@ -18,12 +63,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about $2\\times10^{21}$ FLOPs, far less than we estimate for the models we compare with. Basil uses uniform-state diffusion inside blocks of 32 tokens, a diffusion transformer whose middle layers are looped, and self-conditioning between denoising passes. After supervised fine-tuning, we post-train it with reinforcement learning, train three domain experts and merge them, rescaling each merged update so that the sum does not break the model. On four reasoning benchmarks, Basil matches diffusion models of 1.7B to 8B parameters trained with 55 to 185 times more compute, and outperforms autoregressive models of its size. Self-speculative decoders and a dedicated inference engine let it commit several tokens per forward pass: it generates about 900 tokens per second on one H200 at its best accuracy, and more than 1,400 in FP8. We describe the full recipe: the training mixtures, what each stage cost, and the role of each component.",
    "source": "arxiv"
@@ -40,12 +85,12 @@
    "primary_category": "cs.AI",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Safety policies for artificial intelligence (AI) models vary by deployment region, so cross-border knowledge distillation poses a risk of safety mechanism contamination that warrants attention.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Safety policies for artificial intelligence (AI) models vary by deployment region, so cross-border knowledge distillation poses a risk of safety mechanism contamination that warrants attention.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Safety policies for artificial intelligence (AI) models vary by deployment region, so cross-border knowledge distillation poses a risk of safety mechanism contamination that warrants attention. We develop a joint statistical-mechanical model with three coarse-grained input states and use a renormalization-group approach to study how AI safety contamination evolves over successive generations of distillation and under what conditions it can be resisted. We first extend the reliability-safety trade-off we discovered in our previous work to the case of two policies that disagree on some inputs. The resulting inequality bounds the trade-off in terms of the common and policy-specific hazard discrimination capacities. We then consider a process in which each student learns from both its predecessor and a fixed external teacher. For inputs that the two policies classify differently, we derive a renormalization-group-like flow that describes the evolution and steady states of the student's safety. This flow reveals distinct phases. We find that reliability and safety can both improve on inputs the policies classify in the same way, even as safety declines on those they classify differently. When the external teacher's reliability and safety are both high, we obtain the safety threshold that the student must exceed in generation $0$ to resist contamination over successive generations. We also derive a testable square-root scaling law near the phase boundary. If the student's safety on inputs the two policies classify differently is low in generation $0$, distilling from a teacher with moderate reliability and safety can also improve it.",
    "source": "arxiv"
@@ -870,55 +915,6 @@
     "why": "Compressing models without any retraining or calibration data would make them cheaper to store and run, which matters for deploying them on modest hardware. The text reports the accuracy gap at five stages and says ablations support the design choices, but it does not show how the storage savings compare in practice with established quantizers beyond a general claim of trade-offs."
    },
    "abstract": "LLM quantization reduces storage but often degrades predictive fidelity at low bit rates. We propose a training-free, CDF-free, Gaussian-CLT-motivated progressive residual-sign quantization framework that uses randomized orthogonal mixing to promote Gaussian-like residual distributions and improve sign based reconstruction of Transformer weights. Each stage independently normalizes residuals and analytically calibrates reconstruction, progressively recovering quantization errors. The framework enables flexible storage-fidelity trade-offs without learned codebooks, empirical CDFs, or trellis optimization. We evaluate GPT-2 Large and Llama-3-8B across attention and MLP projections. At five residual stages, joint quantization preserves near-baseline predictive fidelity, achieving perplexities of 32.16 and 12.73, compared with full-precision values of 29.89 and 11.07, respectively. Ablations further demonstrate that orthogonal mixing substantially improves reconstruction over identity-based sign coding, while activation-aware scaling improves output fidelity and reduced-precision statistics lower storage overhead with negligible perplexity degradation. Comparisons with conventional quantizers establish the method's progressive fidelity recovery and characterize its storage-quality and runtime trade-offs. These results demonstrate the effectiveness of orthogonally mixed residual-sign coding for flexible, training-free Transformer weight compression.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27500",
-   "title": "Turnout: Adaptive Attention Switching for Efficient Reasoning",
-   "url": "https://arxiv.org/abs/2611.27500",
-   "authors": [
-    "Anna Kuzina",
-    "Mart van Baalen",
-    "Paul N. Whatmough",
-    "Babak Ehteshami Bejnordi"
-   ],
-   "label": "arXiv:2611.27500v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Transformer: the neural network architecture behind most modern language models.\n- Attention: the mechanism that lets the model look back at earlier tokens when producing the next one.\n- Key-value (KV) cache: stored memory of past tokens that grows as the output gets longer; it is the main memory cost during generation.\n- Linear attention: an approximation with a fixed-size memory that does not grow with length, but is typically less accurate.\n- Linearization / distillation: converting a trained model to use the cheaper mechanism by training the new path to mimic the original.\n- Hybrid model: a model that uses both full and linear attention in different layers.\n- Reinforcement learning: training a policy by rewarding good outcomes; here the reward combines correctness and memory use.\n- Pareto frontier: the set of trade-offs where you cannot improve accuracy without spending more memory, or vice versa.",
-    "difficulty": "research-level",
-    "one_liner": "Turnout converts a pretrained full-attention transformer into a hybrid that can switch each layer between full and linear attention at generation time, with the switching policy learned by reinforcement learning under a reward that trades off answer correctness against memory use.",
-    "plain": "Large language models remember what they have already written using a growing memory store, which gets expensive when they produce long chains of reasoning. This paper takes an existing model and swaps part of that memory for a fixed-size one, which saves memory but usually makes answers less accurate. The authors add a learned controller that decides, layer by layer and during writing, when to use the full memory and when to use the cheaper one, and report that this gives a better balance of accuracy and efficiency than fixed rules on reasoning tasks.",
-    "why": "Memory cost of long reasoning outputs is a practical limit on how these models are deployed, so a method that keeps accuracy while cutting memory could matter. The text reports only that the learned policy beats fixed-switching and static hybrid baselines on a Pareto frontier; it gives no specific numbers here, so the size of the gain is unclear from this summary alone."
-   },
-   "abstract": "Post-hoc transformer linearization replaces the key-value cache of full attention, which grows linearly with generation length, with a fixed size state. This change reduces memory consumption but often hurts accuracy. In reasoning tasks, which require long generations, this effect is especially pronounced. In this work we introduce Turnout, a method that mitigates accuracy loss as a result of linearization, while maintaining its memory-reduction benefits. We apply post-hoc linearization to a pretrained full-attention model, training a linear path through distillation while leaving the original full-attention path unchanged. During response generation, the resulting hybrid model retains both paths and uses a learned policy to control when each layer switches from full to linear attention. We train the policy with reinforcement learning using a reward that balances answer correctness and memory use. Empirical evaluation of our method shows that the learned adaptive policy achieves a better accuracy-efficiency Pareto frontier on reasoning tasks compared to fixed switching and static hybrid baselines.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27973",
-   "title": "MemOnce: A Scalable Memory Architecture for Large Language Models",
-   "url": "https://arxiv.org/abs/2611.27973",
-   "authors": [
-    "Chang Nie",
-    "Chaoyou Fu",
-    "Songlin Liu",
-    "Yiqing Hu",
-    "Caifeng Shan"
-   ],
-   "label": "arXiv:2611.27973v1",
-   "primary_category": "cs.CL",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Transformer language models store a \"KV cache\": per-token internal values reused for attention, which grows with context length.\n- Attention cost grows quadratically with context length in standard Transformers; linear-time models compress history into a fixed-size state instead.\n- Hidden states are the internal numerical representations a network produces at each layer.\n- Sparse attention means attending to only a selected subset of past items rather than all of them.\n- Pretraining trains a model from scratch on broad data; post-training adaptation tunes an existing model further.\n- Zero-shot generalization means applying a trained model to new tasks without task-specific training.",
-    "difficulty": "research-level",
-    "one_liner": "MemOnce proposes a language model memory architecture that caches a small set of final-layer hidden states, decodes them into attention KV caches on demand, and uses sparse retrieval whose indices are computed once and shared across layers, with reported gains in memory footprint, latency, and throughput at 1M-token contexts.",
-    "plain": "Chatbots and other language models normally keep a growing scratchpad of everything they have read, and this scratchpad takes up more and more computer memory as conversations get longer. This paper proposes a different way to store that history: it keeps only a compact summary of each part and rebuilds the detailed working memory from those summaries when needed. The authors report that, when they adapt a 4-billion-parameter Qwen3.5 model with this method, the stored memory shrinks about 1,313 times and the time to process a 1-million-token input drops about 6.9 times, though these results come from the authors' own experiments.",
-    "why": "Memory cost is a practical limit on running language models over long, continuing interactions, so a method that keeps detail while cutting storage could matter for that use. The text does not show how the approach compares under independent testing, so its significance is still open."
-   },
-   "abstract": "Deploying large language models (LLMs) in long-horizon and continual interactions requires maintaining reusable memory states for future inference, posing challenges for existing architectures. Standard Transformers accumulate layer-wise, token-level KV caches, incurring linear GPU memory growth and quadratic computational complexity as the context expands. In contrast, linear-time architectures compress history into fixed-size states, but struggle to retain fine-grained details. We introduce MemOnce, a foundation architecture that learns scalable memory states for language models. MemOnce is based on two core designs: (a) Memory encoder-decoder: it caches only a small subset of final-layer hidden states as compact memory representations and dynamically decodes them back into KV caches for attention layers; (b) Memory sparse attention: for each continual input, MemOnce adaptively retrieves relevant memory representations, with the sparse indices computed only once across layers. Coupling these two designs enables efficient on-the-fly memory loading and KV cache decoding, drastically reducing the GPU memory footprint and achieving linear-time complexity. We conduct extensive experiments to show that MemOnce outperforms Transformers and other architectures across varying model sizes, context lengths, and training paradigms (pretraining and post-training adaptation). In particular, adapting Qwen3.5-4B with MemOnce reduces memory state cache by 1313$\\times$ and prefill latency by 6.9$\\times$ at 1M context, and improves throughput by 3.5$\\times$ and overall memory performance by +5.77%. Finally, MemOnce generalizes zero-shot to downstream representation tasks, achieving competitive results against specialized models.",
    "source": "arxiv"
   }
  ]

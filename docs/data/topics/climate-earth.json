@@ -1,7 +1,61 @@
 {
  "slug": "climate-earth",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.38912",
+   "title": "Multiscale atmospheric information improves high-resolution AI prediction of regional high-impact weather",
+   "url": "https://arxiv.org/abs/2612.38912",
+   "authors": [
+    "Shijin Yuan",
+    "Ao Li",
+    "Bin Mu",
+    "Bo Qin",
+    "Tianyu Shen",
+    "Yuxuan Chen",
+    "Xingzhou Wang"
+   ],
+   "label": "arXiv:2612.38912v1",
+   "primary_category": "physics.ao-ph",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Accurate prediction of high-impact weather requires capturing both large-scale atmospheric conditions and the energy cascade processes that shape fine-scale atmospheric structures.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Accurate prediction of high-impact weather requires capturing both large-scale atmospheric conditions and the energy cascade processes that shape fine-scale atmospheric structures. This requirement challenges existing global AI weather forecasting models and motivates the development of high-resolution regional models. Here, we constructed a 0.1{\\deg} dataset through dynamical downscaling and developed Tianxing-RHRES, a regional AI model that efficiently integrates information associated with cross-scale energy transport to predict atmospheric states at 0.1{\\deg} spatial resolution and 6-h intervals. Compared with ERA5, the downscaled dataset better represents extreme weather events and fine-scale atmospheric structures. Tianxing-RHRES outperforms Aurora and IFS-HRES for most variables and lead times and better reproduces the intensity and structural evolution of typhoons, heatwaves, Meiyu fronts and Northeast China cold vortices. Background feature-replacement experiments reveal that Tianxing-RHRES adaptively captures the large-scale circulation features, fine-scale local signals and energy cascade processes linking them required for accurate prediction of extreme-event intensity. These findings demonstrate that high-quality data are a prerequisite for skillful AI weather prediction, while more appropriate modeling strategies can further enhance forecast skill.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.38227",
+   "title": "Diffusion-based Generative Modeling for Accelerating Atmospheric Data Assimilation",
+   "url": "https://arxiv.org/abs/2612.38227",
+   "authors": [
+    "Melissa Adrian",
+    "Dibyajyoti Chakraborty",
+    "Laura Dailey",
+    "Himanshu Singh",
+    "Steven J. Greybush",
+    "Ricardo Todling",
+    "Romit Maulik"
+   ],
+   "label": "arXiv:2612.38227v1",
+   "primary_category": "physics.ao-ph",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Generative modeling approaches have shown success in emulating physical systems at high resolutions.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Generative modeling approaches have shown success in emulating physical systems at high resolutions. The atmospheric sciences have particularly seen the successes of generative modeling for short-term weather predictions. With these computationally efficient generative models, large ensembles can be quickly generated, which has vast implications for accelerating ensemble-based data assimilation. In this work, we draw upon the successes of generative modeling approaches for weather prediction to build a diffusion-based generative model that constructs ensembles of 6-hourly forecasts for use in data assimilation. The present work is particularly focused on using the generated ensemble to estimate flow-dependent background error covariance required in hybrid ensemble-variational assimilation procedures. This work demonstrates that 1) our diffusion model can effectively emulate the atmospheric dynamics underlying NASA's GEOS-IT dataset at operational resolution (72 pressure levels on 0.5 $\\times$ 0.625 degree resolution for one surface and five vertically-varying fields), 2) the generated ensemble is able to construct reasonable analysis increments, compared against those from NASA's GEOS-FP ensemble backgrounds, and 3) flow-dependent background covariance constructed from our diffusion-based ensembles can effectively be used in a large-scale data assimilation setting when assimilating realistic, synthetically-generated observations. This work provides preliminary evidence towards successful integration of AI-based flow-dependent covariances in operational data assimilation systems.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.36589",
    "title": "Are thermals getting stronger? Insights from soaring data in a warming France",
@@ -14,12 +68,12 @@
    "primary_category": "physics.flu-dyn",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Paraglider pilots follow rising air; their flight logs record how it is changing.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Paraglider pilots follow rising air; their flight logs record how it is changing.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Paraglider pilots follow rising air; their flight logs record how it is changing. We combine French competition data with ERA5 reanalysis to quantify changes in summer thermals over 2010--2025 and compare sites with contrasting regional warming rates. At faster-warming sites, mostly in the Alps, midday thermal ceilings rose by 25 m yr$^{-1}$, mean climb rates by 15 mm s$^{-1}$ yr$^{-1}$ and within-climb variability by 14 mm s$^{-1}$ yr$^{-1}$, consistent with higher, stronger and more turbulent thermals. At slower-warming sites, ceiling and variability trends were smaller, with no significant climb-rate trend. Within every terrain class, climb-rate trends were also steeper at faster-warming sites. Air dryness and boundary-layer depth track year-to-year thermal variations more closely than temperature alone, while adjusting separately for either variable or soil moisture accounts for roughly half of the ceiling and climb-rate trends, but only a quarter of the variability trend. Overall these findings reveal substantial changes in summer convection and establish soaring records as a valuable record of individual thermals in a warming climate.",
    "source": "arxiv"
@@ -46,12 +100,12 @@
    "primary_category": "physics.ao-ph",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Transmission electron microscopy (TEM) images provide direct information on nanoparticle morphology, but quantitative analysis remains labor-intensive, with image segmentation being particularly challenging for heterogeneous particles and complex grid backgrounds.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Transmission electron microscopy (TEM) images provide direct information on nanoparticle morphology, but quantitative analysis remains labor-intensive, with image segmentation being particularly challenging for heterogeneous particles and complex grid backgrounds.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Transmission electron microscopy (TEM) images provide direct information on nanoparticle morphology, but quantitative analysis remains labor-intensive, with image segmentation being particularly challenging for heterogeneous particles and complex grid backgrounds. Carbonaceous particles, displaying complex morphologies, often with low contrast on carbon substrates, are especially challenging. Recent advances in machine learning have opened new opportunities for automated image processing. Here, we present CarboSAMY, two-stage deep-learning technique combining You Only Look Once (YOLO) with the Segment Anything Model for Microscopy (${\\mu}$SAM) to address these challenges in TEM image analysis. YOLO identifies particle-containing regions of interest and classifies objects (e.g., tar balls and aggregates), after which CarboSAM, a ${\\mu}$SAM model fine-tuned for nanoparticle aggregates, generates binary segmentation masks. CarboSAMY is implemented at two levels, namely CarboSAMY-agg and CarboSAMY-pp. CarboSAMY-agg segments the images at the aggregate level with a mean intersection-over-union (IoU) score of ~93\\% on carbon film grids and ~89\\% on lacey carbon grids. CarboSAMY-pp segments individual primary particles with a mean bias of 11\\% in primary particle diameter relative to manual measurements, compared to 40\\% and 57\\% for the CHT and SAGE, respectively. The novel 2-stages workflow appears to be adaptable to other nanoparticle systems with complex morphologies, such as welding fumes and metal oxide nanoparticles, with modest additional training data.",
    "source": "arxiv"
@@ -890,53 +944,6 @@
     "why": "Ensembles that are well calibrated, meaning their spread honestly reflects uncertainty, are central to useful weather and climate prediction, and cheaper emulators could make such experiments accessible to more groups. The text also notes that year-to-year variability of global mean temperature is not calibrated in either model, so the approach has a known limit. Broader impact is not established by the text alone."
    },
    "abstract": "We introduce ACE2.5-ERA5 (Ai2 Climate Emulator of ERA5, version 2.5), a stochastic autoregressive weather-climate AI model that produces calibrated weather ensembles with realistic small-scale structure on timescales from days to centuries. Its deterministic predecessor, ACE2-ERA5, retains 36% of its ERA5 target's precipitation spectral power at total wavenumbers 100--179; ACE2.5-ERA5 retains 86%. In weather forecasts its ensemble spread matches its error to within 4% from day 3. Time-mean climate is on par with or better than ACE2-ERA5, the precipitation response to ENSO is improved, and the model is stable over 1000 years. Interannual variability of global mean surface temperature is shown not to be calibrated in either ACE2.5-ERA5 or its predecessor. ACE2.5-ERA5 differs from ACE2-ERA5 in three ways. Noise-conditioned layer normalization, trained with a combined CRPS and spectral energy score loss in place of mean squared error, makes it stochastic. Spectral bottlenecking with grouped convolutions cuts the Spherical Fourier Neural Operator's spectral filter parameters by more than two orders of magnitude and leaves a model a tenth the size of ACE2-ERA5. Its time step is daily rather than 6-hourly. ACE2.5-ERA5 has 3.2 times the inference throughput of ACE2-ERA5. A 6-hourly variant has weather prediction skill similar to ACE2-ERA5. A 4-degree variant reaches comparable climate skill at an order of magnitude lower training cost, enabling rapid iteration during development. We release 1-degree daily, 4-degree daily and 1-degree 6-hourly checkpoints.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26908",
-   "title": "Carbon dioxide responses shape estimates of Amazon forest vulnerability under solar geoengineering",
-   "url": "https://arxiv.org/abs/2611.26908",
-   "authors": [
-    "Anupama K Xavier",
-    "Chris Jones"
-   ],
-   "label": "arXiv:2611.26908v1",
-   "primary_category": "physics.ao-ph",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "",
-    "one_liner": "Uses a CO2-dependent forest-sustainability threshold in a shared climate phase space to test whether stratospheric aerosol injection (SAI) reduces Amazon forest vulnerability under high-emission and mitigation scenarios.",
-    "plain": "The Amazon rainforest may be pushed toward dieback by heat and changes in rainfall. This paper asks whether spraying reflective particles into the upper atmosphere, a form of solar geoengineering, could ease that risk. The authors find it cuts projected warming a lot but leaves substantial drying and longer dry seasons, and the answer on forest risk depends heavily on how much extra CO2 is assumed to help plants.</plain>\n<parameter name=\"why\">Solar geoengineering is being discussed as a way to limit climate harm, so whether it protects a major forest matters for policy. The paper's main point is that its conclusion about forest protection swings sharply depending on whether elevated CO2 is assumed to make plants more resilient; the text does not establish how strong that effect is in reality.</plain>\n<parameter name=\"background\">- Stratospheric aerosol injection (SAI): releasing fine particles high in the atmosphere to reflect some sunlight and cool the planet.\n- Solar geoengineering: deliberate efforts to reduce warming by changing how much sunlight reaches or is absorbed by Earth.\n- Hydroclimate: the water side of climate, such as rainfall, dryness and dry-season length.\n- Climate phase space: a way of plotting different climate scenarios on shared axes (for example warming versus rainfall change) so they can be compared.\n- Sustainability threshold: a set of climate conditions beyond which forest is expected to be at risk of loss.\n- CO2 fertilisation: plants may grow more or use water more efficiently when CO2 is higher, which is the resilience benefit the paper treats as uncertain.\n- Grid cells: the map squares used in climate models; the paper reports the share of these exceeding the threshold.</background>\n<parameter name=\"difficulty\">research-level",
-    "why": ""
-   },
-   "abstract": "The Amazon rainforest is vulnerable to warming and changes in rainfall, yet whether solar geoengineering can reduce conditions associated with forest loss remains uncertain. Stratospheric aerosol injection (SAI) can offset greenhouse-gas-driven warming without fully restoring regional hydroclimate. Here we assess Amazon forest vulnerability under mitigation, high-emission and SAI scenarios using a Carbon dioxide-dependent forest-sustainability threshold in a common climate phase space. By late century, SAI reduces projected Amazon warming from 5.49 degree Celsius under high emissions to 2.45 degree Celsius, but substantial drying and longer dry seasons persist. Under SAI, 44.7 percentage of analysed grid cells exceed the present-day threshold, compared with 8.7 percentage when the future Carbon dioxide-dependent threshold is considered. This contrast reveals that apparent forest protection depends strongly on the assumed resilience benefits of elevated Carbon dioxide. Our findings highlight the importance of hydroclimatic changes and Carbon dioxide-dependent vegetation responses in assessing the potential of solar geoengineering to reduce Amazon forest vulnerability.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27132",
-   "title": "Spatiotemporal Landslide Runout Reconstruction from Sparse Observations with LAPIS-SHRED",
-   "url": "https://arxiv.org/abs/2611.27132",
-   "authors": [
-    "Xingyue Zhang",
-    "Yuxuan Bao",
-    "Jeffrey Keck",
-    "Erkan Istanbulluoglu",
-    "J. Nathan Kutz"
-   ],
-   "label": "arXiv:2611.27132v1",
-   "primary_category": "cs.CE",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Landslide runout: how far and how fast a slide or debris flow travels after it starts.\n- Physics-based simulation ensemble: many computer runs of a flow model with varied settings, used as training data.\n- Sparse observations: only a few sensor readings or deposit samples rather than full coverage.\n- Latent space: a compressed, simplified internal representation a neural network learns from data.\n- Recurrent decoder: a neural network that generates sequences over time from a compressed input.\n- NRMSE (normalized root-mean-square error): an error measure scaled to the data range; lower is better.\n- Spatial correlation (r): how closely two maps match in pattern, from 0 (none) to 1 (perfect).",
-    "difficulty": "research-level",
-    "one_liner": "The paper applies LAPIS-SHRED, a latent-space neural-network reconstruction method trained on physics-based simulation ensembles, to reconstruct the spatiotemporal runout of landslides near Mount St. Helens from sparse sensor data.",
-    "plain": "Landslides move fast and are rarely watched as they happen, so scientists usually only see the mud and debris left behind afterward. This paper describes a method that rebuilds the full path and timing of a landslide's runout from a small number of sensor readings, using computer simulations to learn from. The authors report that 32 sensor readings from one moment were enough to recover full trajectories with error below 5.8%.",
-    "why": "Better reconstruction of how far and how fast landslides travel could help hazard assessment where monitoring is thin. The text reports a spatial correlation of 0.843 against observed deposits, compared with 0.853 for the calibrated simulator, so it is close to but not better than the simulator; its practical value in real field settings is not shown in the text."
-   },
-   "abstract": "Reconstructing the spatiotemporal evolution of landslide runout from limited observations is a central challenge in geohazard assessment: transient flow dynamics are rarely observed directly, and available data are often confined to post-event deposits or brief monitoring windows. We apply LAPIS-SHRED (LAtent Phase Inference from Short time sequence using SHallow REcurrent Decoders) to reconstruct runout events near Mount St. Helens, USA. Trained on physics-based simulation ensembles, the framework supports both backward reconstruction from single frame and forward prediction from short initial window across different runout regimes. Using 32 sensor observations from a single timepoint, LAPIS-SHRED recovers complete runout trajectories with NRMSE below 5.8%, robust across varying observational and training conditions. Validation against observed deposits yields spatial correlation of r = 0.843 against the calibrated simulator's r = 0.853. These results suggest that latent-space temporal inference offers a viable pathway for spatiotemporal landslide reconstruction under extreme observational constraints typical of field settings.",
    "source": "arxiv"
   }
  ]

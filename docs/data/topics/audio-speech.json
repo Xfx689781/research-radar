@@ -1,7 +1,53 @@
 {
  "slug": "audio-speech",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.39586",
+   "title": "Improving Speech Recognition with Deep Cross-Layer Attention and Encoder Looping",
+   "url": "https://arxiv.org/abs/2612.39586",
+   "authors": [
+    "Amit Kumar Singh Yadav",
+    "Kratika Bhagtani",
+    "Robert Xu"
+   ],
+   "label": "arXiv:2612.39586v1",
+   "primary_category": "eess.AS",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "In Transformer- and Conformer-based speech recognition models, each encoder block processes the output of the preceding block.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In Transformer- and Conformer-based speech recognition models, each encoder block processes the output of the preceding block. When a speaker is far from the microphone, or speaking in a noisy environment, subtle acoustic features are important for recognizing the speech. We show that these frame-level acoustic features are, on average, harder to predict from the last encoder block than from the first. To address this, we propose Deep Cross-Layer Attention (DCA) to give later blocks access to speech features from earlier blocks. We also introduce Looping to repeat the last few encoder blocks when the model is uncertain about its predictions. We apply our method to eight open-weight speech recognition models: Whisper-v3-Turbo, Distil-Whisper-3.5, Parakeet-TDT-0.6B, Qwen3-ASR-0.6B, Cohere-Transcribe-2.0, Musci-Qwen-2B, TheStageAI's Whisper-Turbo and Oruk-Fourier-2B. We evaluate these models on ten public test sets from the Hugging Face OpenASR benchmark. On the seven standard test sets, our selected configurations reduce the average word error rate (WER) by 0.14 to 2.66 percentage points for six of the eight models. On far-field speech from Treble10 with added background noise at a signal-to-noise ratio of 5 dB, WER decreases for all eight models, with an average reduction of 2.72 percentage points.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.37829",
+   "title": "Adapting Pretrained ASR Models for Brain-to-Text Decoding",
+   "url": "https://arxiv.org/abs/2612.37829",
+   "authors": [
+    "Joseph T. Costello",
+    "Prateeksunder C. Pinchi",
+    "Matthew S. Willsey"
+   ],
+   "label": "arXiv:2612.37829v1",
+   "primary_category": "eess.AS",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Intracortical brain-computer interfaces that transcribe text from neural activity were first introduced by cascading a phoneme decoder with a language model converting phonemes to words.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Intracortical brain-computer interfaces that transcribe text from neural activity were first introduced by cascading a phoneme decoder with a language model converting phonemes to words. However, in the field of automatic speech recognition (ASR), many decoders transcribe audio using an end-to-end encoder-decoder architecture, in which the encoder produces flexible latent representations that the decoder converts into words. We introduce Whisper-NEURAL, which adapts Whisper, an encoder-decoder ASR model pretrained on 680k hours of audio/text data, using domain adaptation and auxiliary objectives. On two public datasets (T15 and T12), Whisper-NEURAL performed comparably to previously introduced high-performing cascaded architectures. We also show that Whisper-NEURAL can be used as a language model to re-rank sentences to achieve a lower word-error rate (WER). These preliminary results, presented at Neuroscience 2026, support Whisper-NEURAL as a computationally efficient decoding pipeline that does not depend on an intermediate phoneme latent layer.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.37259",
    "title": "An end-to-end speech accent recognition method based on hybrid CTC/attention transformer ASR",
@@ -16,12 +62,12 @@
    "primary_category": "eess.AS",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "This paper proposes a novel accent recognition system in the framework of a transformer-based end-to-end speech recognition system.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "This paper proposes a novel accent recognition system in the framework of a transformer-based end-to-end speech recognition system.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "This paper proposes a novel accent recognition system in the framework of a transformer-based end-to-end speech recognition system. To incorporate the pronunciation and linguistic knowledge into the network, we first pre-train an ASR model in a hybrid CTC/attention manner. Then, focusing on accent recognition, we extend the output token list by inserting accent labels to the transcripts and finetune the network parameters with an accented speech dataset. Our work is evaluated on the Interspeech 2020 Accented English Speech Recognition Challenge. Experiments show that our method achieves an accuracy of 72.39% on the test set and 80.98% on the development set, outperforming the baseline system by a very large margin. Our submitted system ranked second in the accent recognition task in the challenge.",
    "source": "arxiv"
@@ -52,12 +98,12 @@
    "primary_category": "cs.SD",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Real-world multi-party speech transcription requires jointly determining who spoke, what was said, and when across natural conversations with frequent speaker turns, heavy overlapping speech, and varying durations.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Real-world multi-party speech transcription requires jointly determining who spoke, what was said, and when across natural conversations with frequent speaker turns, heavy overlapping speech, and varying durations.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Real-world multi-party speech transcription requires jointly determining who spoke, what was said, and when across natural conversations with frequent speaker turns, heavy overlapping speech, and varying durations. We present dots$.$scribe, a unified end-to-end bilingual (English and Chinese) speaker-attributed ASR (SA-ASR) model fine-tuned from Qwen3-Omni-30B-A3B-Instruct, coupling a 0.65B audio tower with a 30B-parameter (3B active) Mixture-of-Experts (MoE) language model. Primarily targeting 2-8 speaker conversations, dots$.$scribe processes recordings in a single inference pass without sliding windows and extrapolates to 12+ speakers and an estimated 25-30 minutes within its 64K token context. We introduce interleaved decimal timestamps for accurate temporal grounding without vocabulary expansion, and post-train the MoE language model with GSPO-token stabilized by Rollout Routing Replay (R3) and truncated importance correction (IcePOP). To expose overlap avoidance in evaluation, we pair standard transcription and diarization metrics with frame-level overlap F1 (ovF1) and Sustained Overlap Recall at 0.6 s (SOR@0.6s). Evaluated single-pass on the official blind CHiME-8 NOTSOFAR-1 single-channel test set, dots$.$scribe reaches 23.25% tcpWER@5s and 5.43% DER@0.25s. Across six standardized bilingual meeting splits covering short (<=60 s) and long (~10 min) sessions on AMI, AliMeeting, and AISHELL-4, it achieves state-of-the-art joint transcription and diarization accuracy over open-weight and proprietary baselines. On a human-annotated out-of-domain test set spanning 18 conversational scenarios, it achieves the lowest diarization error and lowest English cpWER. Across every evaluated suite, dots$.$scribe obtains the highest suite-level ovF1 and overlap recall, demonstrating reliable resolution of heavy overlapping speech.",
    "source": "arxiv"
@@ -910,57 +956,6 @@
     "why": "Emotion recognition that works across languages matters for voice assistants, call-center analysis and health tools that listen to speech. The text suggests that certain features, such as intensity and pitch, may be shared across languages, but the abstract alone does not show how far these findings generalize, so this is best read as a preliminary result."
    },
    "abstract": "This study investigates the prosodic patterns of emotional speech across Chinese (CN), German (DE), and English (EN), with a focus on acoustic characteristics. Using ANOVA and mixed-effects modeling, we reveal cross-linguistic and emotion-specific prosodic patterns. A comparative analysis of Speech Emotion Recognition (SER) performance demonstrates that humans outperform Self-Supervised Learning (SSL) models in cross-lingual tasks, while SSL models show significant improvement in cross-lingual SER through an efficient fine-tuning process, achieving performance competitive with native human speakers. The study also analyzes the performance of Speech Emotion Diarization (SED) between models and humans, highlighting the effectiveness of SSL models in transfer learning scenarios. These findings emphasize the interplay between universal prosodic features (e.g., intensity, pitch) and language-specific factors. Moreover, the SSL model's outstanding performance indicates the potential value of these acoustic features in emotion processing, implying possible advancements in cross-lingual emotion recognition through refined training techniques.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27601",
-   "title": "PromptTTSD: Controllable Text to Spoken Dialogue Synthesis with Open-Ended Text Descriptions",
-   "url": "https://arxiv.org/abs/2611.27601",
-   "authors": [
-    "Sulong Yang",
-    "Zhi Zeng",
-    "Xiupeng Wu",
-    "Juewen Hu",
-    "Pring Wong",
-    "Shuwu Zhang",
-    "Shuo Chen"
-   ],
-   "label": "arXiv:2611.27601v1",
-   "primary_category": "cs.SD",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Text-to-speech (TTS): software that turns written text into spoken audio.\n- Spoken dialogue synthesis: generating a multi-turn conversation with several voices, not just one reading.\n- Zero-shot voice cloning: copying a voice from a short sample without extra training for that voice.\n- Prompt-based control: steering the speaking style by giving a text description (e.g., \"calm, slightly sad\") instead of choosing from preset labels.\n- Audiobook alignment: matching audio recordings to their text so that individual spoken lines can be cut out and labeled.\n- Large language model (LLM): an AI text model used here to write style descriptions from story passages.\n- Proprietary vs. open-source: the comparison models are closed commercial systems; this model's code and weights are publicly released.",
-    "difficulty": "research-level",
-    "one_liner": "PromptTTSD is an open-source model for generating multi-speaker conversational speech from dialogue scripts with open-ended natural-language style control, trained on a new dataset (PromptDialog) extracted from multi-narrator audiobooks.",
-    "plain": "Current systems that turn written dialogue into spoken conversation struggle to make each line sound right for its moment, such as shifting tone as a conversation changes. This paper builds a large set of conversational speech from audiobooks, with style descriptions written in ordinary language and pulled from the story text by a language model. The authors then train a model, PromptTTSD, that accepts both the script and a plain-language style description.",
-    "why": "The work targets a real gap: most prior datasets only label style with fixed tags, which limits how expressive the output can be. The text reports that the model keeps strong basic speech quality, competes with proprietary systems on style control, and improves how well lines fit the surrounding conversation; the evaluation details are not given in the summary, so the size of these gains is unclear."
-   },
-   "abstract": "Spoken dialogue synthesis aims to generate multi-turn conversational speech from dialogue scripts while maintaining speaker consistency and contextual appropriateness. However, existing models largely lack fine-grained controllability, which is critical for capturing the dynamic, context-dependent style shifts in natural conversations. While prompt-based TTS has enabled such control for single-speaker speech, existing datasets heavily rely on predefined tags, which fundamentally limits their capacity to capture open-ended styles. To address this gap, we propose a scalable pipeline for extracting conversational speech from multi-narrator audiobooks, featuring an improved two-stage alignment algorithm to preserve dialogue continuity, paired with LLM-based extraction of style descriptions directly from narrative text. We release PromptDialog, a large-scale multi-speaker conversational speech dataset comprising 8,383 hours of Chinese speech and 120 hours of English speech, with open-ended style descriptions for 79% of utterances. We further introduce PromptTTSD, a spoken dialogue synthesis model built via a prompt-aware fine-tuning strategy that integrates style prompts into text-speech interleaved sequences. PromptTTSD is an open-source spoken dialogue synthesis model that supports both zero-shot voice cloning and natural language style control. Experiments demonstrate that PromptTTSD not only maintains strong fundamental synthesis capabilities but also achieves competitive open-ended style control compared with proprietary models, and substantially improves contextual appropriateness in multi-turn dialogues.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27784",
-   "title": "Neural Defend ARCAS 290M: A Robust Foundation Model for AI-Generated Audio Detection",
-   "url": "https://arxiv.org/abs/2611.27784",
-   "authors": [
-    "Sivashankar Selvarajan",
-    "Piyush Verma",
-    "Sumit Kumar",
-    "Sharayu N. Deshmukh"
-   ],
-   "label": "arXiv:2611.27784v1",
-   "primary_category": "cs.SD",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Voice cloning / text-to-speech (TTS): software that generates speech in a chosen voice from text.\n- Voice conversion: changing one speaker's voice to sound like another.\n- Deepfake audio detection: classifiers that label a recording as real or AI-generated.\n- Foundation model: a large general-purpose model trained once and reused for many tasks.\n- Zero-shot / fine-tuning: testing on data the model was not specifically tuned for, versus adapting it to a benchmark.\n- Equal error rate (EER): a standard score where lower means the detector confuses real and fake less often.\n- Benchmarks and leaderboards (e.g., ASVspoof5, SpeechFake): shared test datasets and public rankings used to compare systems.\n- Codec language model: a speech generator that works on compressed audio tokens.\n- Channel effects: distortion from telephone or Bluetooth transmission that can confuse detectors.",
-    "difficulty": "research-level",
-    "one_liner": "A company report presents ARCAS 290M, a frozen foundation model for detecting AI-generated speech that is claimed to generalize across generators, channels, and languages without benchmark-specific fine-tuning, evaluated on ten public benchmarks and commercial leaderboards.",
-    "plain": "Cheap voice-cloning tools can now copy someone's voice from a few seconds of audio, which makes scam calls and fake recordings harder to spot. This work describes a single detector model, ARCAS 290M, built by a company called Neural Defend, that is meant to tell real speech from AI-generated speech across many kinds of fakes, phone lines, and languages. The authors report strong results on several public test sets and leaderboards, though these are self-reported claims in a summary.",
-    "why": "Reliable detection of synthetic voices matters for fraud prevention, platform safety, and verifying media. The text, however, is a promotional-style summary without the detailed methods, error rates, or independent verification needed to judge how strong the claims are."
-   },
-   "abstract": "Voice cloning now needs only seconds of audio, and detectors tuned to one dataset often fail when the generator, channel, or language changes. We introduce ARCAS 290M, Neural Defend's foundation model for detecting AI-generated audio. A single frozen production model, with no benchmark-specific fine-tuning, generalizes across text-to-speech, voice-conversion, and codec-language-model generators, telephone and Bluetooth channels, recording conditions, and languages. We evaluate it on the complete official test sets of ten public benchmarks, scoring every recording exactly as released, and against commercial systems on independent leaderboards. ARCAS 290M ranks first among all systems on the Podonos leaderboard and has the lowest equal error rate among commercial detectors on ASVspoof5. It separates real from AI-generated speech almost perfectly on ASVspoof5, SpeechFake, and ShiftySpeech, and detects nearly all AI-generated speech in Hindi, Tamil, Bengali, and Telugu. On every benchmark with a published zero-shot comparison, including in-the-wild audio, partial fakes, and the conditions hardest for the field, it surpasses the strongest reported detector by a wide margin. These results establish ARCAS 290M as a general-purpose foundation for AI-generated audio detection in fraud prevention, platform safety, and media verification.",
    "source": "arxiv"
   }
  ]

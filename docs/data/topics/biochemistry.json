@@ -1,7 +1,56 @@
 {
  "slug": "biochemistry",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.19.775511",
+   "title": "The Energetic Cost of Anomer-Inverting Glucan Cyclization in GH186 Transglycosylases",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775511v1",
+   "authors": [
+    "Alonso-Gil, S.",
+    "Sanchez-Murcia, P. A.",
+    "Nakajima, M.",
+    "Motouchi, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.19.775511 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Glycoside hydrolase family 186 (GH186) contains anomer-inverting transglycosylases that close linear beta-(1,2)-glucans through an alpha-(1,6) linkage.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Glycoside hydrolase family 186 (GH186) contains anomer-inverting transglycosylases that close linear beta-(1,2)-glucans through an alpha-(1,6) linkage. How these enzymes promote intramolecular substitution without a covalent glycosyl-enzyme intermediate, and why turnover decreases as the preferred ring expands, remain open questions. Here, we investigate the DP21-producing enzyme from Pseudoalteromonas espejiana (PeOpgD) using ab initio quantum mechanics/molecular mechanics (QM/MM) enhanced sampling with QM_eMMa. The reactive complex features a distorted glucosyl donor whose geometry already resembles the oxocarbenium-ion-like transition region, positioning the nucleophile for attack. A chemical activation free energy of 13.0 +/- 0.5 kcal/mol characterizes a dissociative, asynchronous substitution with early acid-assisted cleavage and late nucleophilic bond formation coupled to a water- and substrate-mediated relay terminating at D304. Conformational preparation of the Michaelis complex costs approximately 6.1 kcal/mol, yielding an effective activation free energy of approximately 19.1 kcal/mol, consistent with the turnover inferred from homolog activities. The overall reaction is exergonic (Delta G0 = -7.9 kcal/mol), consistent with experimental product formation. Exploratory Monte Carlo estimates suggest that the decreasing accessibility of near-attack conformations with glucan length contributes to the family-wide activity trend. Together, these findings link the local stereoelectronic mechanism of anomer inversion to the conformational cost of assembling a cyclization-competent complex.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.18.775215",
+   "title": "Limited proteolysis mass spectrometry guides the biochemical interpretation of AI-generated protein conformational ensembles",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775215v1",
+   "authors": [
+    "Bassot, C.",
+    "Januska, D.",
+    "Fuerst, E.",
+    "Koudelka, T.",
+    "Piazza, I."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.775215 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Proteins are dynamic molecules whose functions depend on their ability to adopt alternative conformations.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Proteins are dynamic molecules whose functions depend on their ability to adopt alternative conformations. While artificial intelligence (AI) is transforming our ability to explore protein conformational landscapes, assigning biochemical meaning to individual conformations remains a fundamental challenge. Here, we show that limited proteolysis coupled with mass spectrometry (LiP-MS) provides experimental signatures that can guide the interpretation of these landscapes. By mapping ATP- and staurosporine-responsive peptides onto experimentally determined structures of 41 proteins, we identified recurring ligand-associated structural trends involving reduced solvent accessibility, increased residue depth and increased local packing. These trends were most apparent in regions covered by fully tryptic LiP-responsive peptides and enabled discrimination of experimental conformational states with 72% accuracy across 25 structural comparisons. Exploiting these structural signatures to rank AI-generated conformations of six proteins, we achieved balanced accuracies of 79% and 85% when prioritizing 20% and 14% of the analyzed models, respectively. Our findings establish a proof of principle for using proteome-scale experimental probing to assign biochemical relevance to AI-generated protein conformations, providing a route toward condition-specific interpretation of protein conformational landscapes.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.18.775347",
    "title": "Cytomegalovirus US11 exploits Derlin-1 oligomerization and unconventional ubiquitin ligase recruitment to mediate MHC class I degradation",
@@ -14,12 +63,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Human cytomegalovirus exploits its US11 protein to trigger proteasomal degradation of MHC class I heavy chains (HC), thereby evading cytotoxic T cell immunosurveillance.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Human cytomegalovirus exploits its US11 protein to trigger proteasomal degradation of MHC class I heavy chains (HC), thereby evading cytotoxic T cell immunosurveillance.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Human cytomegalovirus exploits its US11 protein to trigger proteasomal degradation of MHC class I heavy chains (HC), thereby evading cytotoxic T cell immunosurveillance. US11 acts together with Derlin1, a rhomboid family protein, and the RING finger ubiquitin ligase TMEM129, but the molecular mechanism of HC degradation remains unclear. Using cryo-EM, we show that Derlin1 assembles into a trimer whose lateral gates face a central thinned membrane region. Unlike ubiquitin ligases that associate with the lateral gate of monomeric rhomboid-like proteins, TMEM129 binds the exterior of the Derlin1 trimer and positions its RING finger above the lateral gate, converting Derlin1 into a quasi-ubiquitin ligase. US11 engages Derlin1's lateral gate and promotes the formation of Derlin1 oligomers that enable HC translocation through the membrane. Together, our findings lead to a mechanistic model for Derlin1-dependent protein degradation and define oligomerizing Derlin family proteins as a distinct, ubiquitous branch of protein quality control.",
    "source": "biorxiv"
@@ -44,12 +93,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Presumed to hydrolyse only chain ends, NylB-type nylonases have been less studied than the endohydrolytic NylC enzymes.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Presumed to hydrolyse only chain ends, NylB-type nylonases have been less studied than the endohydrolytic NylC enzymes.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Presumed to hydrolyse only chain ends, NylB-type nylonases have been less studied than the endohydrolytic NylC enzymes. Sequence similarity networks identified TmbB, a NylB-type enzyme from a Thermomicrobiales bacterium, more thermostable than NylBp2 (Tm = 59.7 vs. 45.7 {degrees}C) and retaining activity over seven days at 40 {degrees}C, where NylBp2 is completely inactivated within 3 hours. Against nylon oligomers and mimics, TmbB inverts NylBp2 specificity, disfavouring substrates with terminal amines, and preferring longer oligomers over the nylon-6 dimer. Structures of the apoenzyme and four enzyme-substrate complexes, the first for a natural NylB-type enzyme, reveal the molecular basis for these differences. In TmbB, H212 replaces the aspartate that anchors the dimer substrate's ammonium group in NylBp2, so TmbB cannot bind this substrate productively, while compounds lacking terminal ammonium groups bind with their scissile carbonyl positioned in TmbB's oxyanion hole. A tetrameric nylon-6 analogue adopts two binding registers, one positioning an internal amide in the active site, consistent with the observed cleavage of this bond in solution. The NylB family is therefore not strictly exohydrolytic. Structure-guided substitutions increased monomer release from nylon-6 film 23-fold, making the NylB family, with no member discovered since 1993, a credible starting point for nylon biorecycling catalysts.",
    "source": "biorxiv"
@@ -1590,59 +1639,6 @@
     "why": "Having a readily made, mix-and-match set of laminin fragments could make it easier to study stem cells, organoids and the cell receptors (integrins) that grip laminin. The text does not report how widely these tools have been adopted or how they compare with existing laminin preparations, so their practical impact is still to be seen."
    },
    "abstract": "Laminins are large, heterotrimeric glycoproteins that are a major structural component of basement membranes and the extracellular matrix. Although they are difficult to produce recombinantly because of their large size, a smaller fragment of the laminin heterotrimer that supports cell adhesion and cell migration, termed E8, can be recombinantly expressed. Here, we use AlphaFold to optimize laminin E8 fragments and design a panel of interchangeable laminin , {beta}, and {gamma} chains that can be combined to produce all isoforms recombinantly. These recombinant E8 fragments support adhesion of cells bearing their cognate integrins, and will be useful tools for stem-cell, organoid, and laminin-binding integrin biology research.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.20.767675",
-   "title": "RUBRIC: rapid quality assessment tool for RNA 3D structures",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.20.767675v1",
-   "authors": [
-    "Dewan, K. J.",
-    "Yesselman, J. D."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.20.767675 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- RNA is a chain of nucleotides; each has a sugar (ribose), a phosphate backbone and a base.\n- Base pairs are hydrogen-bonded partner bases; Leontis-Westhof classes describe how the two bases pair geometrically.\n- Ribose \"pucker\" is the puckered shape of the sugar ring; backbone \"suites\" describe conformations of the chain between sugars.\n- Cryo-EM is an imaging method that yields 3D molecular models at near-atomic detail; \"resolution\" indicates how fine the detail is (lower numbers are better).\n- The PDB (Protein Data Bank) is the public archive of deposited 3D structures.\n- Validation means automated checks that find implausible geometry before a model is published or reused.",
-    "difficulty": "research-level",
-    "one_liner": "RUBRIC is an open-source tool that annotates RNA base pairs and checks their geometry, ribose sugar puckers and backbone conformations in 3D RNA structural models, flagging ambiguous or distorted features.",
-    "plain": "Cryo-electron microscopy now produces very large RNA molecule models quickly, but the checks used to catch errors in those models have not kept up. This paper presents RUBRIC, a free program that examines each RNA base pair, sugar ring and backbone segment, and flags shapes that are distorted or cannot be clearly classified. The authors report that it processes a complete human ribosome in under a second and that its base-pair labels mostly agree with established annotation programs.",
-    "why": "Errors in deposited RNA structures can propagate into the databases used to train and test structure prediction methods, so better validation could matter for both structural biology and computational modelling. The text reports that flagged problems were reduced in higher-resolution models or after targeted refinement, but its wider impact on the PDB is not yet shown."
-   },
-   "abstract": "Cryo-electron microscopy has transformed RNA structural biology, revealing increasingly large and complex structures at an unprecedented pace. However, validation methods have lagged behind, and deposited models can contain distorted base pairs, incorrect ribose puckers and backbone conformational outliers. Here, we introduce Rapid Unified Base-pair, Ribose and backbone Integrity Check (RUBRIC), an open-source program that combines RNA structural annotation with local validation of base pairs, sugars, and backbones. RUBRIC assigns Leontis-Westhof classes and identifies geometrically ambiguous pairs that cannot be confidently assigned to a single class. It scores unambiguous pairs against reference geometries for each type and class, identifying the parameters responsible for low scores. It also assigns backbone suites to known conformers, suggests target torsions for unassigned suites and flags incorrect ribose puckers. RUBRIC analyzes a complete human ribosome in under a second, with base-pair detection and classification consistent with leading annotation programs. These programs disagreed significantly more often on pairs RUBRIC flagged as ambiguous than on unambiguous pairs. The geometric problems flagged by RUBRIC were reduced in higher-resolution models of the same RNA or after refinement targeting the affected geometry, indicating that these problems are correctable. A PyMOL plug-in and machine-readable output support model building, correction before deposition and assessment of deposited structures before reuse. RUBRIC can therefore help improve RNA structures in the PDB and the datasets used to train and evaluate RNA structure prediction methods.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.19.767920",
-   "title": "A cytochrome P450 is essential for cardenolide biosynthesis in Chrysolina beetles",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767920v1",
-   "authors": [
-    "Xu, H.",
-    "Stathaki, A.",
-    "Florean, M.",
-    "Wu, S.",
-    "Luck, K.",
-    "Vogel, H.",
-    "Fischer, M. L.",
-    "Nakamura, Y.",
-    "Kaltenpoth, M.",
-    "Koellner, T.",
-    "O'Connor, S. E."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.19.767920 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Cardenolides: steroid-based defensive chemicals, also the class of compounds that includes digitoxin, a heart medicine.\n- Steroid backbone: the four-ring carbon skeleton shared by cholesterol and related molecules; pregnenolone is an early member of this family.\n- Cytochrome P450: a large family of enzymes that add oxygen to molecules, often at specific carbon positions.\n- Hydroxylation: adding an –OH group to a carbon atom; C14 and C15 refer to specific carbon positions on the steroid ring.\n- Biosynthetic intermediate: a molecule formed along the way to a final product.\n- Gene silencing: switching off a gene to see what happens to the organism's chemistry.\n- Isotope tracing: feeding labeled atoms to an organism to track which molecules are made from which.\n- Active-site residue: an amino acid lining the enzyme's reaction pocket that shapes which reaction it favors.",
-    "difficulty": "research-level",
-    "one_liner": "A cytochrome P450 enzyme from the leaf beetle Chrysolina coerulans, CcCYP9Z273, converts pregnenolone to caraumbellogenin via C14-hydroxylation, an early step in beetle cardenolide biosynthesis, and one active-site residue controls whether C14 or C15 hydroxylation occurs.",
-    "plain": "Some beetles make cardenolides, chemicals related to the heart drug digitoxin, to defend themselves. This paper identifies an enzyme in one leaf beetle species that performs an early chemical step in making these compounds. Silencing the gene for the enzyme reduced the beetle's cardenolide production, and tracing labeled molecules suggested the product it makes, caraumbellogenin, is a real intermediate on the route.",
-    "why": "Cardenolides have been studied in plants for a long time, but how insects make them was not known, so this identifies a missing step. The finding that insects and plants use different enzyme families to reach a shared intermediate is of interest to researchers in natural product chemistry and drug-related biosynthesis, though the text does not show direct medical applications."
-   },
-   "abstract": "Cardenolides are naturally occurring steroidal derivatives that function as chemical defense compounds. These natural products are also widely used in medicine, as exemplified by the use of digitoxin in treating cardiac disease. Although cardenolides are most widely known as plant-derived natural products, these compounds are also produced in certain beetle species. However, while the biosynthesis of cardenolides has been well-studied in plants, it is not known how insects produce these compounds. Here we report the identification of a cardenolide biosynthetic enzyme from the leaf beetle Chrysolina coerulans. This cytochrome P450, CcCYP9Z273, catalyzes an array of steroid oxidations, including the conversion of pregnenolone into caraumbellogenin through C14-hydroxylation. Gene silencing suggests that CcCYP9Z273 is essential for beetle cardenolide formation and isotope tracing experiments support caraumbellogenin as an on-pathway biosynthetic intermediate. Mutagenesis of CcCYP9Z273 identifies an active-site residue that controls the enzyme product selectivity between C14- and C15-hydroxylation. These findings establish an early step in beetle cardenolide biosynthesis and highlight how distinct enzyme families have been recruited in insects and plants to generate a shared intermediate in the biosynthesis of these important metabolites.",
    "source": "biorxiv"
   }
  ]

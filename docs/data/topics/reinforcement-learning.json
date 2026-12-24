@@ -1,7 +1,58 @@
 {
  "slug": "reinforcement-learning",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.38754",
+   "title": "Generalizable Racing at the Limit Directly from Hardware Interaction via Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2612.38754",
+   "authors": [
+    "Devdutt Subhasish",
+    "Henrik Hose",
+    "Bernd Frauenknecht",
+    "Sebastian Trimpe"
+   ],
+   "label": "arXiv:2612.38754v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Reinforcement learning (RL) is a popular method for pushing agile robots to their performance limits.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Reinforcement learning (RL) is a popular method for pushing agile robots to their performance limits. Most RL approaches train policies in randomized simulation and deploy them on hardware. However, doing so requires substantial engineering to design accurate simulators and domain randomization strategies that capture complex near-limit dynamics. In this work, we instead learn aggressive, generalizable racing directly from hardware interaction on a challenging, unstable platform, the Mini Wheelbot. Central to our approach is Infoprop Dyna, a recent model-based RL algorithm whose principled uncertainty quantification yields reliable long-horizon rollouts. This enables us to treat the learned dynamics model as a trusted simulator. Therefore, we can readily adopt strategies from the sim-to-real playbook, such as task context randomization and large-scale parallelization. We introduce a model-based data augmentation scheme that exploits the system's dynamics invariances to generalize beyond the strict support of real-world data. From just nine minutes of hardware interaction on a single track, we achieve more than three times the average speed of a joystick-driven nonlinear model predictive controller. The learned policy generalizes to tracks never seen in the real world, discovering aggressive corner-braking strategies absent from this operator-driven controller. It also outperforms model-based and model-free RL baselines given the same amount of hardware interaction. We release our large-scale parallel training pipeline as an open-source, robot-agnostic library, along with training and evaluation videos: https://github.com/dsubhasish09/Infoprop-JAX.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.38168",
+   "title": "Diversity-Preserving RLVR via Information Projection",
+   "url": "https://arxiv.org/abs/2612.38168",
+   "authors": [
+    "Yunlong Hou",
+    "Xintian Pan",
+    "Fengzhuo Zhang",
+    "Jiachun Pan",
+    "Zhichao Hou",
+    "Dirk Bergemann",
+    "Zhuoran Yang"
+   ],
+   "label": "arXiv:2612.38168v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Reinforcement Learning with Verifiable Rewards (RLVR), exemplified by Group Relative Policy Optimization (GRPO), is widely used for post-training of modern generative models.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Reinforcement Learning with Verifiable Rewards (RLVR), exemplified by Group Relative Policy Optimization (GRPO), is widely used for post-training of modern generative models. Although GRPO improves reasoning accuracy, it can also over-sharpen model output distributions, suppressing alternative correct responses and reducing solution diversity. We mitigate this issue through information projection, seeking the policy that best preserves the response diversity of the base model at a target expected reward. Divergence from the base policy serves as a proxy for diversity loss. To this end, we propose $\\beta$-Bregman Policy Optimization ($\\beta$BPO), a family of representation-based policy updates derived from information-projection dynamics under $\\beta$-Bregman divergences. In a tabular model, we characterize the resulting projection flow and prove that it minimizes the corresponding divergence from the base policy at every attained reward level. Experiments on the Hyper-Grid task and HypoSpace benchmark illustrate that $\\beta$BPO attains a reward-maximizing policy while preserving diversity among high-reward actions. Extensive experiments on mathematical reasoning further show that $\\beta$BPO maintains competitive Pass@1 while improving Pass@$k$ at large sampling budgets, and achieves the $KL$-divergence-accuracy Pareto frontier, supporting information projection as a principled framework for mitigating over-sharpening during RLVR.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.36407",
    "title": "Data-Driven Policy Gradient Learning for Continuous-Time Stochastic Control under Recursive Utility",
@@ -15,12 +66,12 @@
    "primary_category": "math.OC",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "This paper develops a model-free reinforcement learning (RL) algorithm for continuous-time stochastic control with recursive utility objective.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "This paper develops a model-free reinforcement learning (RL) algorithm for continuous-time stochastic control with recursive utility objective.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "This paper develops a model-free reinforcement learning (RL) algorithm for continuous-time stochastic control with recursive utility objective. Unlike the classical additive setting, the objective is given by the initial value of a backward stochastic differential equation (BSDE) whose driver depends on unobservable utility processes. Using the stochastic maximum principle (SMP), we derive a policy-gradient formula that factorizes the Hamiltonian gradient into a marginal utility process and a Markovian normalized gradient. The former is learned by minimizing a penalized dual objective derived from the dual representation of recursive utility, while the latter is estimated through minimizing a weighted $L^2$ approximation error using an SMP-based perturbation target. These two learning procedures form the inner loops of a policy-gradient algorithm, with an outer loop for policy optimization. We establish the convergence of the algorithm and derive quantitative error estimates that separately characterize the contributions from the two inner loops, numerical differentiation, and Monte Carlo samplings. We further develop a variant based on the unpenalized dual representation to accommodate settings in which the initial utility is unobservable. Finally, numerical experiments demonstrate the effectiveness of the proposed approach.",
    "source": "arxiv"
@@ -39,12 +90,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Vision-language-action (VLA) models have demonstrated strong performance in robotic manipulation, yet the conditions under which a given execution horizon maximises task success are an open research question.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Vision-language-action (VLA) models have demonstrated strong performance in robotic manipulation, yet the conditions under which a given execution horizon maximises task success are an open research question.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Vision-language-action (VLA) models have demonstrated strong performance in robotic manipulation, yet the conditions under which a given execution horizon maximises task success are an open research question. The execution horizon sets how many actions the robot takes before incorporating a new observation, resulting in a trade-off between timely corrections at short horizons and coordinated motion with less frequent inference at long horizons. State-of-the-art methods for adapting VLA execution horizons often use visual or motion cue heuristics derived from demonstrations to predict a horizon or trigger replanning during execution. We introduce PlanSpan, a horizon policy trained with reinforcement learning to select how many actions to execute from each sequence proposed by a frozen VLA. We formulate horizon selection as a Semi-Markov decision process in which each decision spans the execution of a selected action prefix. We train a lightweight horizon policy conditioned on the proposed action sequence, visual features and proprioceptive information to select an optimal execution horizon, using a single undiscounted terminal reward. We introduce the Horizon Wager, an analytically solvable task, and prove that a policy optimised for success alone outperforms the best fixed baseline while making fewer queries. Across two VLA backbones on 50 MetaWorld tasks, PlanSpan achieves a 7.9-10.5% higher success rate with 71.4-74.1% fewer VLA calls per episode than the most successful baseline for each backbone. Project page: https://alek5k.github.io/plan_span/",
    "source": "arxiv"
@@ -865,57 +916,6 @@
     "why": "It offers a single narrative connecting early sequence models to current safety problems, which may help non-specialists see how the pieces relate. The abstract gives only the outline, though, so readers should check the cited papers themselves before relying on its judgments of which work mattered most."
    },
    "abstract": "The rapid proliferation of Large Language Model (LLM) research makes it increasingly difficult to distinguish incremental refinements from true paradigm shifts. This review evaluates 22 of the most influential publications spanning nearly three decades (1997-2026), organized through a causal, chronologically anchored taxonomy centered on the author's birth year (1999). Beginning \"before 1999\" with how recurrent neural networks (RNNs) forgot earlier context (much like forgetting Chapter 1 by the time a reader reaches Chapter 9), we trace how Long Short-Term Memory (LSTM) networks introduced a \"bouncer\" mechanism of forget, input, and output gates to selectively preserve long-term memory. We then examine how Word2Vec turned language into vector mathematics (king - male + female ~ queen), why sequential RNNs hit a parallelization wall, and how the Transformer's all-to-all attention weights launched the modern LLM era alongside a quadratic bottleneck. Next, we analyze why scaling parameters alone leaves capacity under-trained unless data scales equally (Chinchilla), how Reinforcement Learning from Human Feedback (RLHF) left alignment superficial, and how that gap compounded into adversarial jailbreaks and single-direction refusal subspaces (J-space), where instructing a model not to think of a restricted concept surfaces it much like the human \"red ball\" paradox. Finally, we synthesize the current state of AI (2024-2026), encompassing recursive model collapse, autonomous reasoning-model jailbreak agents, machine-speed agentic intrusions, and closed-loop recursive self-improvement (AIDE^2).",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27368",
-   "title": "Testing for Coordination Failures in Cooperative Multi-Agent Reinforcement Learning",
-   "url": "https://arxiv.org/abs/2611.27368",
-   "authors": [
-    "Dennis Gross",
-    "J{\\o}rn Eirik Betten",
-    "Helge Spieker"
-   ],
-   "label": "arXiv:2611.27368v1",
-   "primary_category": "cs.MA",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Reinforcement learning: an AI learns by trying actions and receiving rewards.\n- Multi-agent reinforcement learning: several agents learn at the same time, here aiming at one shared goal.\n- Q-value: a learned estimate of the total future reward from taking an action in a given state.\n- Coordination failure: agents' individual choices work against each other, so the team does badly.\n- Test case selection: choosing which situations to run a system in, to find failures efficiently.\n- Random testing and genetic-algorithm search: standard baseline methods for finding failures.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes DisQ, a test-case selection method that uses a \"Q-value gap\" (disagreement between agents' value estimates in a state) to find failure-revealing states when testing value-based cooperative multi-agent reinforcement learning policies.",
-    "plain": "Teams of AI agents that learn to work together can behave unsafely in ways their reward signal does not capture, and those failures are hard to explain. This paper proposes a way to pick which situations to test by flagging states where the agents' estimates of future reward diverge beyond a set threshold. The authors report that, in most of four benchmark environments tested, this selection finds more failures than random testing or genetic-algorithm search methods borrowed from single-agent testing.",
-    "why": "Testing multi-agent systems for safety has received less attention than testing single agents, and the authors offer an explainable signal computable from one state without running the system. Its practical value beyond the four benchmarks evaluated is not established in the text."
-   },
-   "abstract": "Deep parallel cooperative multi-agent reinforcement learning (CMARL)} trains multiple agents that all act at every time step to optimize a common objective. Like single-agent RL, CMARL can produce unsafe behaviors that violate implicit safety requirements not captured by the reward, and these behaviors are hard to explain. However, testing CMARL policies for safety has received less attention than the safety testing of single-agent RL policies. In this paper, we propose DisQ, a test case selection method that identifies failure-revealing states in value-based CMARL by exploiting a signal specific to trained Q-learning agents. The signal is the Q-value gap, an explainable metric that flags a state when the agents' estimates of the achievable return diverge by more than a calibrated threshold. DisQ selects such states for execution and skips those without a gap. Our experiments in four CMARL benchmark environments show that, in most of the evaluated configurations, DisQ improves failure detection over single-agent RL testing methods applied to CMARL, namely random testing and search-based testing with genetic algorithms. Our main contributions are the Q-value gap, an indicator of potential miscoordination computable from a single state without executing the system, and DisQ, a test case selection method that adapts existing single-agent testing methods to CMARL.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27068",
-   "title": "Decision Models Are General-Purpose Process Reward Models",
-   "url": "https://arxiv.org/abs/2611.27068",
-   "authors": [
-    "Jiajun Fan",
-    "Qinglong Zheng",
-    "Ziwen Wang",
-    "Bangji Yang",
-    "Neil He",
-    "Ruihan Guo",
-    "Chaoran Cheng",
-    "Ge Liu"
-   ],
-   "label": "arXiv:2611.27068v1",
-   "primary_category": "cs.AI",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Reinforcement learning (RL): training by trial and reward; here an AI language agent learns from task success or failure.\n- Policy gradient: a family of RL update rules that make good actions more likely.\n- Reward and credit assignment: deciding which steps in a long attempt deserve the credit or blame for the result.\n- Process reward model (PRM): a scorer that rates intermediate steps, not just the final outcome.\n- Advantage: how much better an action turned out than expected; used to scale the learning update.\n- GRPO, PPO, GiGPO, HGPO, GraphGPO: named RL training methods for language agents; PPO uses a learned critic.\n- ALFWorld and WebShop: simulated benchmarks for household tasks and online shopping.\n- Zero-shot: used without task-specific training.",
-    "difficulty": "research-level",
-    "one_liner": "DM-PRM turns a general-purpose yes/no decision model into a zero-shot, step-level process reward that is added to the advantage in policy-gradient RL for language agents, evaluated on ALFWorld and WebShop.",
-    "plain": "Training AI agents with reinforcement learning usually gives one score at the end of a whole attempt, so the agent cannot tell which individual steps helped. This paper proposes asking a general yes/no question about each step, using a model's probability answer as a step-by-step score, without extra labels or training. The authors report that this improves the GRPO training method on two household and web-shopping task benchmarks, and that it helps other methods too.",
-    "why": "It offers a way to get per-step credit without hand-made step labels or a separately trained critic, which are costly to build. Whether this holds beyond the two benchmarks and one small model (Qwen2.5-1.5B) is not shown in the text, so its broader value remains to be tested."
-   },
-   "abstract": "Reinforcement learning (RL) from verifiable outcomes gives a language agent one reward per episode: every step is credited alike, and nothing about the task is learned when all rollouts fail. The last mile, step-level credit, usually requires step labels, a learned critic, costly LLM judges or hand-written rules. We introduce DM-PRM, which turns a general-purpose decision model -- one answering yes/no questions with probabilities -- into a general-purpose process reward model (PRM), zero-shot: no step labels, no fine-tuning, no critic. DM-PRM asks one question per step and adds the standardised answers to the advantage. It plugs into any policy-gradient method; one model, with one question text per environment, serves household tasks, web shopping and multiple RL methods. With Qwen2.5-1.5B it lifts GRPO by over twenty points on ALFWorld and over ten on WebShop, overtakes GiGPO on ALFWorld and learns in far fewer iterations; it also improves GiGPO and GraphGPO on both benchmarks and reaches the highest success of our comparison, ahead of critic-based PPO and of state-of-the-art GiGPO, HGPO and GraphGPO. Its scores locate useful steps in failed rollouts, and trained agents drop idle actions and explore instead of circling. DM-PRM shows that step credit need not be learned: it can be asked for.",
    "source": "arxiv"
   }
  ]

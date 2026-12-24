@@ -1,7 +1,55 @@
 {
  "slug": "ai-safety",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.37759",
+   "title": "Safety and KV Compression Do Not Couple: Harmfulness-Refusal-Guided Token Deletion against Jailbreaks",
+   "url": "https://arxiv.org/abs/2612.37759",
+   "authors": [
+    "Xue Piao",
+    "Xuying Li",
+    "Huizhen Shu",
+    "Wenjie Sun"
+   ],
+   "label": "arXiv:2612.37759v1",
+   "primary_category": "cs.CR",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "KV-cache compression has recently been repurposed as a training-free, input-level jailbreak defense, on the assumption that attention-importance rankings (RobustKV) and key-space geometry (AnchorKV) can contribute to a safety decision.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "KV-cache compression has recently been repurposed as a training-free, input-level jailbreak defense, on the assumption that attention-importance rankings (RobustKV) and key-space geometry (AnchorKV) can contribute to a safety decision. We show that safety and KV compression do not couple on the models we test. We find that (i) attention-based token importance is uncorrelated with harmfulness and with refusal, so eviction ordered by it cannot localize the harmful request, and (ii) no direction we find in the key projection causally mediates refusal, since keys route attention but do not determine the content that is refused. We identify a Harmfulness-then-Refusal Trajectory, in which the harmfulness signal peaks at the request and the refusal signal immediately after it; the model identifies the request as harmful before it constructs a refusal. We therefore propose HaRD (Harmfulness-Refusal-guided token Deletion), a defense against three major families of jailbreak attack, semantic manipulation, automated adversarial search and context accumulation, which deletes tokens before prefill and leaves the model and its inference unchanged. HaRD reads harmfulness and refusal directions to detect the jailbreak and locate the harmful query, then deletes the jailbreak prompt around it, exposing the query and leaving the model's own alignment to refuse. We evaluate HaRD on three models across seven jailbreak attacks. On Llama-3.1-8B-Instruct, relative to the undefended model, our method cuts the aggregate harm rate from 69% to 10% and raises explicit refusal from 30% to 86%. HaRD achieves this at minimal utility cost, without increased over-refusal or latency, and substantially reduces both memory and KV cache size on attack prompts. Our code is available at https://github.com/1752124/Harmfulness-Refusal-Guided-Token-Deletion.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.38785",
+   "title": "Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models",
+   "url": "https://arxiv.org/abs/2612.38785",
+   "authors": [
+    "Ziyad Fahoum",
+    "Ameen Ali",
+    "Lior Wolf",
+    "Mahmood Sharif"
+   ],
+   "label": "arXiv:2612.38785v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "We introduce PAJ (Pruning Awakens the Jailbreak), a training-free, pruning-activated jailbreak: a supply-chain attack that embeds a dormant vulnerability into an open-weight large language model (LLM) via only closed-form weight edits, without fine-tuning.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We introduce PAJ (Pruning Awakens the Jailbreak), a training-free, pruning-activated jailbreak: a supply-chain attack that embeds a dormant vulnerability into an open-weight large language model (LLM) via only closed-form weight edits, without fine-tuning. The released model keeps the attack success rate (ASR) low on standard safety benchmarks, close to the unmodified model, but applying standard pruning automatically activates the hidden exploit, causing the model to comply with harmful requests. The attack exploits the linear geometry of refusal by placing an injection on pruning-resistant weights and a cancelling repair on pruning-sensitive weights, both computed in closed form from cached activations. Across four models and three pruning algorithms, ASR increases sharply after pruning while performance on MMLU, HellaSwag, and ARC remains close to the unmodified baseline. Crucially, embedding vulnerabilities with PAJ is cheap and possible even without a GPU.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.37479",
    "title": "Nonmonotone Scaling of Best-of-N under Reward Misalignment",
@@ -15,12 +63,12 @@
    "primary_category": "cs.AI",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Optimizing an imperfect proxy reward can lead to a decline in the true reward (i.e., reward hacking), or even lead to richer nonmonotonicities.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Optimizing an imperfect proxy reward can lead to a decline in the true reward (i.e., reward hacking), or even lead to richer nonmonotonicities.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Optimizing an imperfect proxy reward can lead to a decline in the true reward (i.e., reward hacking), or even lead to richer nonmonotonicities. We study this phenomenon in best-of-N selection, asking more generally how often expected true reward can change direction as the number of candidates N increases. We characterize the number of such turning points using the tail alignment between proxy quantile and true reward. Specifically, the number of sign changes in the tail alignment upper bounds the number of turning points, while sustained sign changes provide a lower bound on the number of significant turning points. We then show that a suitable coarsening of the proxy reward, obtained by pooling scores within selected intervals, eliminates these nonmonotonicities without sacrificing performance at any budget. In fact, a single choice of such intervals maximizes expected true reward for all N among a broad class of score-monotone selection rules. Finally, we empirically evaluate best-of-N on two open-ended tasks with LLM judges. We find instances where the best-of-N curve exhibits two turning points, demonstrating that richer nonmonotonicities than reward hacking emerge empirically. Together, this work takes a step toward understanding and controlling how reward misalignment interacts with inference-time scaling.",
    "source": "arxiv"
@@ -38,12 +86,12 @@
    "primary_category": "cs.CY",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "The ML literature contains many distinct concepts falling under the heading of 'AI alignment'.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The ML literature contains many distinct concepts falling under the heading of 'AI alignment'.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The ML literature contains many distinct concepts falling under the heading of 'AI alignment'. After noting three concepts of AI alignment in the context of their corresponding research programs, we claim that realistic interventions may promote 'AI alignment' under one conception while being actively counterproductive from the perspective of others. We suggest that tensions between alignment ideals emerge due to differences in background threat-models, alongside differences in normative orientations. In light of our analysis, researchers aiming to further the goal of 'AI alignment' should do five things. First, they should not conflate distinctions of policy and distinctions of scientific scope; second, methodological disagreements should be acknowledged explicitly; third, researchers should distinguish between 'AI alignment' as a high-level ideal and specific 'alignment proxies' used in empirical research; fourth, they should use more granular concepts to identify both the source and nature of possible AI harms/benefits; fifth, they should explicitly acknowledge the diversity of 'alignment' concepts in both empirical work and in communication with non-technical audiences.",
    "source": "arxiv"
@@ -895,57 +943,6 @@
     "why": "Safety audits depend on what testers think to try, so a method that can detect hidden behaviour without needing the triggering context could be a useful addition to auditing toolkits for frontier models. The authors themselves say they have not compared it against other methods in a realistic auditing setting, so its practical value is still unclear."
    },
    "abstract": "Large language models can have behaviours which only arise in hard-to-anticipate contexts. These hidden behaviours pose a challenge to alignment audits, which seek to uncover problematic model behaviour but are limited by the scenarios the auditor can anticipate. To address this challenge, we explore limited-parameter finetuning (LPF) on examples of a target behaviour. While training 3-25% of LoRA parameters, LPF reveals whether the model has a hidden behaviour, even when standard behavioural evaluations cannot. LPF succeeds on a suite of model organisms with hidden behaviours (8-14B parameters), and also surfaces naturally occurring hidden behaviours in open-weight models (27-35B parameters). LPF can thus distinguish between models which appear behaviourally identical to an auditor, and does not require the context in which the hidden behaviour surfaces. LPF provides a novel affordance that may be useful for auditing frontier AI models. However, we do not evaluate LPF against baselines in a realistic auditing setting, so further work is needed to determine its practicality.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27288",
-   "title": "Preserving Pretrained CFG Structure in RL for Diffusion Models with Conditional Contrast Regularization",
-   "url": "https://arxiv.org/abs/2611.27288",
-   "authors": [
-    "Yunfei Zheng",
-    "Xiaolong Wang",
-    "Dandan Zheng",
-    "Xianjun Deng",
-    "Shenghao Liu",
-    "Wei Xiang",
-    "Yuqian Li",
-    "Laurence Tianruo Yang"
-   ],
-   "label": "arXiv:2611.27288v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Diffusion models: image generators that start from noise and refine it step by step.\n- Reinforcement learning (RL) post-training: adjusting a trained model to maximize a score (reward) on its outputs.\n- Reward hacking: the model improves the score in ways that do not reflect the real goal.\n- Classifier-free guidance (CFG): a standard sampling technique that pushes outputs toward the prompt, improving clarity and alignment.\n- Correction vectors: the difference between a model's prediction and a baseline, used here to compare CFG and RL updates geometrically.\n- Frozen reference model: a copy of the original model whose weights are not updated, used as an anchor.\n- Regularization: an extra penalty that keeps training close to a desired behavior.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes Conditional Contrast Regularization (CCR), which uses the frozen pretrained model's classifier-free guidance direction as a structural prior to keep diffusion-model generation quality from degrading during reinforcement-learning fine-tuning for a target reward.",
-    "plain": "Image-generating AI models are often fine-tuned with reinforcement learning to score higher on a chosen reward, but this can make the images worse overall even as the score rises. The authors treat this as a kind of reward hacking and look at a built-in guidance technique (classifier-free guidance) that already makes images clearer and better aligned with prompts. They use it as a reference point to keep the fine-tuning from drifting away from good-quality behavior.",
-    "why": "Reward-driven fine-tuning that quietly lowers overall quality is a practical concern for deployed generative models, and this work offers a concrete, cheap regularizer tied to an existing component. Its broader significance beyond the reported experiments is not established by the text, which describes results only across unspecified reward settings and backbones."
-   },
-   "abstract": "Reinforcement Learning (RL) has become an important component in the post-training of diffusion models. In practice, however, standard RL often improves the target reward without reliably preserving holistic generation quality, leading to unstable reward-quality trade-offs that we view as a form of reward hacking. Since Classifier-Free Guidance (CFG) is known to improve visual clarity, prompt alignment, and perceptual quality in generation, we investigate whether its underlying structure can serve as a useful prior during RL. We present a unified geometric view that interprets both CFG and RL as correction vectors in a common prediction space, and identify the projection of the RL-induced correction onto the pretrained CFG correction as a useful diagnostic of quality-related structural preservation. Geometric analysis and rotation intervention further show that the pretrained CFG direction carries information useful for generation quality that reward-driven RL updates do not necessarily preserve. Based on this insight, we propose Conditional Contrast Regularization (CCR), which uses the frozen reference model's conditional contrast as a local structural prior during RL. Experiments across multiple reward settings and backbones show that CCR more consistently preserves generation quality while maintaining competitive reward, yielding a better reward-quality trade-off than standard RL and generic regularization methods.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27504",
-   "title": "The Assistant Persona Differs Across Languages in Activation Space",
-   "url": "https://arxiv.org/abs/2611.27504",
-   "authors": [
-    "Daniel Yoo",
-    "Naama Rozen",
-    "Evan Harris"
-   ],
-   "label": "arXiv:2611.27504v1",
-   "primary_category": "cs.CL",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Activation space: the set of internal numerical states a neural network passes through when processing text.\n- Direction: a particular axis in that space; a \"persona direction\" is one linked to a role or personality the model adopts.\n- Cosine similarity: a score from -1 to 1 for how closely two directions point the same way; 1 means identical.\n- Steering: nudging the model's internal activations along a direction to change its behavior.\n- Jailbreak: a prompt crafted to get a model to ignore its safety rules.\n- Resource level: how much text data exists for a language; \"lower-resource\" languages have less.\n- Qwen3-32B: a specific open large language model with 32 billion parameters.",
-    "difficulty": "research-level",
-    "one_liner": "The paper extracts an \"assistant persona\" direction in activation space for 31 languages in Qwen3-32B and finds that these directions differ across languages, correlate with resource level, and affect how steering changes jailbreak susceptibility.",
-    "plain": "Language models are known to be less safe in languages with less training data. This paper looks inside a model to ask whether its internal \"helpful assistant\" setting is the same across languages. The authors found that the internal direction for this persona differs noticeably from language to language, and that the differences track how much data each language has.",
-    "why": "It offers a mechanistic, inside-the-model account of a safety gap that has so far mostly been measured from outside through behavior. The text suggests that multilingual alignment may need to target the assistant persona directly, though the findings come from a single model and the text does not show whether this carries over to other models."
-   },
-   "abstract": "Large language models behave differently across languages, and are noticeably less safe in lower-resource languages. This gap is well established behaviorally, but not mechanistically. Directions in activation space, including the assistant persona direction, are almost always extracted from English and assumed to generalize across languages. We extract the assistant persona direction in 31 languages in Qwen3-32B, and find that the resulting axes differ substantially: their cosine similarity to the English axis ranges from 0.378 to 0.911. Moreover, each language's assistant persona direction and its magnitude are correlated with the language's resource level. We also find that the model's default assistant state is farther from the helpful assistant pole in lower-resource languages. Finally, steering against a language's own axis amplifies persona-based jailbreak more than steering against the English axis. These results indicate that the model does not carry a single assistant representation across languages. More broadly, the assistant persona may need to be an explicit target of multilingual alignment.",
    "source": "arxiv"
   }
  ]

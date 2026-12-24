@@ -1,7 +1,56 @@
 {
  "slug": "cosmology",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.37779",
+   "title": "Rise of the Lepto-axion: Dark Matter and Baryogenesis with Lepton Flavor Instantons, Monopoles and Sphalerons",
+   "url": "https://arxiv.org/abs/2612.37779",
+   "authors": [
+    "Maximilian Berbig",
+    "Seth Koren"
+   ],
+   "label": "arXiv:2612.37779v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "With three right-handed neutrinos, the leptons of the Standard Model can enjoy their own $SU(N_c=3)$ gauge interactions with $N_f=2$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "With three right-handed neutrinos, the leptons of the Standard Model can enjoy their own $SU(N_c=3)$ gauge interactions with $N_f=2$. It seems only fair that they should have an axion too. The lepto-axion controls the relative phase between two contributions to the Dirac neutrino mass, from a Type II Seesaw built into the DFSZ structure and from lepton flavor instantons. Their interference generates a potential for the lepto-axion, which can constitute the dark matter via misalignment. We find examples both in the ultralight regime and, thanks to dilution following a transient epoch of lepton flavor monopole domination, around 100 keV. For even heavier lepto-axions, we explore spontaneous Dirac leptogenesis through lepton flavor sphalerons or through the same four-fermion interaction that enters the instanton potential. Entropy release from confined monopole annihilation or lepto-axion decay can reconcile three thermalized right-handed neutrinos with bounds on dark radiation. In the former case, the Universe can undergo an isothermal transition from matter to radiation domination. We also give a pedagogical construction of the field space of a multi-axion effective theory directly from the geometry of the ultraviolet theory.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.37631",
+   "title": "Bounds on 3+1 active-sterile neutrino oscillations in very low reheating scenarios",
+   "url": "https://arxiv.org/abs/2612.37631",
+   "authors": [
+    "Nicola Barbieri",
+    "Thejs Brinckmann",
+    "Mario Fern\\'andez Navarro",
+    "Stefano Gariazzo",
+    "Massimiliano Lattanzi",
+    "Sergio Pastor",
+    "Ofelia Pisanti"
+   ],
+   "label": "arXiv:2612.37631v1",
+   "primary_category": "astro-ph.CO",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "We investigate the cosmological viability of a light sterile neutrino mixed with the active states in scenarios with a very low reheating temperature.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We investigate the cosmological viability of a light sterile neutrino mixed with the active states in scenarios with a very low reheating temperature. Using {\\tt FortEPiaNO}, {\\tt PArthENoPE} and {\\tt CLASS}, we track the momentum-dependent thermalisation of the 3+1 neutrino ensemble in a low reheating scenario and derive constraints from Big Bang Nucleosynthesis (BBN), cosmic microwave background (CMB) and baryon acoustic oscillation (BAO) observations. We find that low reheating suppresses sterile-neutrino production, substantially relaxing the conventional cosmological bounds on extra radiation. At very low reheating temperatures, sizeable sterile mixing can compensate the deficit of active neutrino radiation to reconcile CMB observations. However, including measurements of the primordial abundances of light elements breaks the degeneracy and disfavors this possibility, because the depletion of electron neutrinos modifies the neutron-proton conversion rates and increases the primordial helium abundance. Therefore, recovering the standard value of $N_{\\rm eff}$ is not enough to reconcile the 3+1 scenario with cosmology. We also present forecasts for future CMB observatories and update the bound over the reheating temperature in the standard three-neutrino scenario to $T_{\\rm RH}>5.13\\,\\mathrm{MeV}$ at 95\\% CL.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.35891",
    "title": "Galactic constraints on dark matter forces",
@@ -18,12 +67,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Astrophysical tests of the stability of nature's dimensionless fundamental couplings, such as the fine-structure constant, $\\alpha$, and the proton-to-electron mass ratio, $\\mu$, are among the most sensitive tests of our standard particle cosmology paradigm, and of possible extensions thereof.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Astrophysical tests of the stability of nature's dimensionless fundamental couplings, such as the fine-structure constant, $\\alpha$, and the proton-to-electron mass ratio, $\\mu$, are among the most sensitive tests of our standard particle cosmology paradigm, and of possible extensions thereof.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Astrophysical tests of the stability of nature's dimensionless fundamental couplings, such as the fine-structure constant, $\\alpha$, and the proton-to-electron mass ratio, $\\mu$, are among the most sensitive tests of our standard particle cosmology paradigm, and of possible extensions thereof. Here we rely on measurements of both couplings within our Galaxy to provide constraints on long range fifth forces which mainly couple to dark matter. We find that if only $\\alpha$ data is used the current astrophysical constraints on the model's parameters are much weaker than local laboratory constraints, while if $\\mu$ data is also used (under additional assumptions) the astrophysical constraints are significantly improved and become comparable to the laboratory ones. We also show how these constraints depend on the assumed dark matter profile,",
    "source": "arxiv"
@@ -43,12 +92,12 @@
    "primary_category": "gr-qc",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "The nature of dark energy remains one of the most fundamental open questions in modern cosmology.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The nature of dark energy remains one of the most fundamental open questions in modern cosmology.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The nature of dark energy remains one of the most fundamental open questions in modern cosmology. Among the proposed extensions of the standard cosmological model, interacting dark energy scenarios provide a physically motivated framework for exploring possible energy exchange within the dark sector and the dynamical evolution of cosmic acceleration. In this work, we present a comprehensive observational study of the Interacting Metastable Emergent Dark Energy (IMEDE) model using the Dark Energy Spectroscopic Instrument Data Release 2 (DESI DR2) baryon acoustic oscillation measurements, together with Planck PR4 CamSpec cosmic microwave background observations and three independent Type Ia supernova compilations: Pantheon$+$, DES-Dovekie, and Union3. We find that the IMEDE model provides a better fit than the standard $\\Lambda$CDM cosmology for all dataset combinations, with Gaussian significances ranging from $2.37\\sigma$ to $3.14\\sigma$. Both information criteria (AIC and DIC) and Bayesian model comparison favour the IMEDE model over $\\Lambda$CDM, even after accounting for the additional model parameters. The IMEDE model shows better agreement with several DESI DR2 BAO distance measurements, particularly in the intermediate redshift range $0.51\\leq z\\leq1.32$. The reconstructed dark energy equation of state shows a transition from a phantom phase to a quintessence phase, crossing the phantom divide at $z\\simeq0.45$-$0.48$, characteristic of a Quintom-B dark energy scenario. Despite the statistical preference for the IMEDE model over $\\Lambda$CDM, the $H_0$ tension remains unsolved. More importantly, the interaction parameter $Q$ remains consistent with zero within $1\\sigma$ for all dataset combinations, indicating no statistical evidence for a non-zero dark-sector interaction ($Q\\neq0$).",
    "source": "arxiv"
@@ -965,53 +1014,6 @@
     "why": "Analytic solutions are useful because they let researchers check predictions and stability without relying on numerical simulation or the slow-roll shortcut. The reported singularity and its possible resolution by ordinary matter are the points that a reader would need to weigh, since the claim rests on numerical arguments given in the text. Its connection to observations is limited to the statement that the inflation indices depend only on n and m."
    },
    "abstract": "In this work we develop a fully analytic $k$-essence inflation solution which is compatible with the observational constraints on inflation, without the need for the slow-roll assumption being imposed dynamically in the field equations. The analytic solution is obtained for a kinetic scalar sector of the form $K(X)= \\frac{X^n}{X_s^{n-1}}$ and for the scalar field satisfying a tracking condition $\\dot{\\phi}^2=\\gamma H^{-m}$. For this class of theories, the sound speed of the primordial curvature perturbations is constant, so no gradient instabilities occur in the theory. The Hubble rate, the scale factor and the scalar field can be analytically expressed as functions of the cosmic time, and the observational indices of inflation depend solely on the parameters $n$ and $m$. The resulting evolution is inflationary and it develops a pressure singularity a few $e$-foldings after the end of inflation. However, using qualitative and quantitative numerical arguments, we show that the pressure singularity is classically avoided when the matter fluids of radiation and cold dark matter are taken into account.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27069",
-   "title": "Beyond the Peak: Constraining early dark energy with the damping tail",
-   "url": "https://arxiv.org/abs/2611.27069",
-   "authors": [
-    "Hao Wang",
-    "Gen Ye",
-    "Yun-Song Piao"
-   ],
-   "label": "arXiv:2611.27069v1",
-   "primary_category": "astro-ph.CO",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- The Hubble tension: measurements of the universe's current expansion rate (H0) from the early universe (CMB) and from nearby stars and supernovae disagree.\n- Early dark energy (EDE): a hypothetical scalar field that briefly contributes energy shortly before recombination, changing the sound-wave scale in the early universe; proposed as one way to ease the tension.\n- Scalar field and potential: a field whose energy depends on its value, like a ball rolling in a landscape; the \"potential\" is that landscape's shape.\n- Axion-like and alpha-attractor potentials: two classes of field-landscape shapes used in model building.\n- Observational datasets: CMB (light from about 380,000 years after the Big Bang), baryon acoustic oscillations (large-scale galaxy patterns), and supernovae (distance markers).\n- High-ℓ CMB: the small-angle, fine-scale part of the microwave sky map.",
-    "difficulty": "research-level",
-    "one_liner": "The paper argues that the post-peak \"tail\" of an early dark energy scalar field, not just its peak amplitude and location, carries observable information about a multiscale potential (axion-like plus alpha-attractor regimes) and can improve fits to high-ℓ CMB data and the inferred H0.",
-    "plain": "Cosmologists have proposed an \"early dark energy\" component that briefly existed before the universe's recombination era, which might ease a disagreement between two ways of measuring how fast the universe expands. This paper focuses on the part of that energy's behavior after its main burst, which the authors call the \"tail,\" and builds a simple model in which different parts of a field's energy landscape control its motion. Fitting the model to cosmic microwave background, galaxy-clustering (baryon acoustic oscillation), and supernova data, they report a better match to the high-resolution microwave data and a higher best-fit expansion rate.",
-    "why": "The Hubble tension is a well-known discrepancy in cosmology, and the paper suggests that a previously overlooked feature of early dark energy models could help distinguish between them and partly address it. The text does not establish how decisive the improvement is, and the claims would need independent checks against other datasets."
-   },
-   "abstract": "Early dark energy is commonly characterized by the amplitude and location of its primary energy-injection peak. We show that its post-peak evolution, which we call the \\emph{EDE tail}, provides an additional observable probe of the underlying scalar dynamics and can materially affect its ability to alleviate the Hubble tension. We construct a simple phenomenological framework in which distinct regions of a multiscale scalar potential govern the dynamics at different field scales. As a representative realization, we consider a potential that combines axion-like and $\\alpha$-attractor-like regimes, thereby allowing the EDE tail to be reshaped through reflection and asymmetric oscillations. Confronting this framework with cosmic microwave background, baryon acoustic oscillation, and supernova observations, we find an improved fit to the high-$\\ell$ CMB data together with a higher inferred bestfit $H_0$. Our results show that the EDE tail retains observable information about the underlying scalar potential that is not captured by the conventional peak parameters alone. This provides a complementary route for constructing and observationally distinguishing EDE scenarios, and potentially for further alleviating the Hubble tension.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27228",
-   "title": "Dark Energy Based on Modified Gravity: Where the Future Lies?",
-   "url": "https://arxiv.org/abs/2611.27228",
-   "authors": [
-    "Shin'ichi Nojiri",
-    "Sergei D. Odintsov",
-    "V. K. Oikonomou",
-    "Oem Trivedi"
-   ],
-   "label": "arXiv:2611.27228v1",
-   "primary_category": "gr-qc",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Dark energy: the unknown component driving the universe's accelerated expansion.\n- Phantom vs. quintessence: phantom dark energy has an equation-of-state value below -1, quintessence stays above it; the text says the behavior may have shifted between them.\n- DESI: a large galaxy survey whose data constrain dark energy.\n- F(R) gravity: a modification of Einstein's general relativity in which the gravitational Lagrangian depends on the Ricci scalar curvature R.\n- Scalar field: an extra field whose value can vary across space and time; here it carries the potential barrier.\n- Ghost graviton: a mode with negative kinetic energy, which signals instability.\n- Peculiar velocities and the kSZ (kinetic Sunyaev-Zel'dovich) effect: observable signatures used to test gravity and dark energy on large scales.\n- Fine-tuning: choosing special starting values for parameters to get a desired outcome.",
-    "difficulty": "research-level",
-    "one_liner": "The paper argues that realistic F(R) gravity models fitted to DESI-era dark energy data can drift into anti-gravity or ghost-graviton regimes in the future, and proposes a scalar-field potential barrier at small curvature to prevent this without fine-tuning initial conditions.",
-    "plain": "Recent measurements hint that dark energy, the mysterious cause of the universe's accelerating expansion, may have behaved in an unusual \"phantom\" way in the recent past and then switched to a more ordinary form. Some modified-gravity theories fit these data, but this paper finds that some of them may eventually lead to unphysical behavior, such as repulsive \"anti-gravity.\" The authors propose adding a barrier to a scalar field that keeps the universe out of that future, and suggest ways to test this with galaxy motion and the kinetic Sunyaev-Zel'dovich effect.",
-    "why": "It bears on whether the dark-energy models that currently fit DESI survey data are physically sound over the long term, a question that matters for the future of cosmology. The text does not show how strongly the proposed barrier would be supported by data, so its practical weight is still open."
-   },
-   "abstract": "Based on current observational data, there is a strong possibility that dark energy was in a phantom regime in the near past, and a transition from a phantom to a quintessential regime may have occurred. Since then, many scenarios compatible with the DESI data have been proposed. In particular, there exist several realistic models in the framework of $F(R)$ gravity. In this paper, we show that such realistic models of $F(R)$ gravity may produce an anti-gravity or ghost graviton in the future. The problem could be avoided by further changing the parameters and fine-tuning the initial conditions, but we propose to introduce a potential barrier of the scalar field for the small scalar curvature region, which prevents the Universe from evolving into the anti-gravity or having a ghost graviton region, without the fine-tuning of the initial conditions. We also discuss how this regime can be tested using peculiar velocity and kSZ effect probes.",
    "source": "arxiv"
   }
  ]

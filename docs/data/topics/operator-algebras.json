@@ -1,7 +1,52 @@
 {
  "slug": "operator-algebras",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.38413",
+   "title": "Entropies and Noncommutative Poisson boundaries of discrete quantum groups",
+   "url": "https://arxiv.org/abs/2612.38413",
+   "authors": [
+    "Benjamin Anderson-Sackaney",
+    "Beomrae Jang"
+   ],
+   "label": "arXiv:2612.38413v1",
+   "primary_category": "math.OA",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Using entropy in the sense of Das and Peterson, we introduce Furstenberg entropy of a von Neumann algebraic stationary action of a unimodular discrete quantum group and use it to study Zimmer amenability.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Using entropy in the sense of Das and Peterson, we introduce Furstenberg entropy of a von Neumann algebraic stationary action of a unimodular discrete quantum group and use it to study Zimmer amenability. We do this by adapting the framework recently established by the first author and coauthors and used for studying Zimmer amenable actions of groups with rapid decay. This is the first application of entropy to Zimmer amenability of this kind in the quantum groups setting. We also investigate subtleties that arise in the noncommutative setting, as shown to exist by the second author and coauthors for classical groups acting on noncommutative von Neumann algebras. We introduce relative Zimmer amenability and show it, under certain natural assumptions, is a suitable replacement for Zimmer amenability in desired theorems related to entropy, thus establishing new results even for classical groups.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39712",
+   "title": "The complete type decomposition of graph product von Neumann algebras",
+   "url": "https://arxiv.org/abs/2612.39712",
+   "authors": [
+    "Ian Charlesworth",
+    "David Jekel",
+    "Brent Nelson"
+   ],
+   "label": "arXiv:2612.39712v1",
+   "primary_category": "math.OA",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "We complete the type classification for arbitrary graph product von Neumann algebras, giving an analogue of Ueda's theorem on free products.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We complete the type classification for arbitrary graph product von Neumann algebras, giving an analogue of Ueda's theorem on free products. Our main result is that if $\\mathcal{G}$ is a finite, join-irreducible graph with at least three vertices and $(M,\\varphi)$ is a graph product over $\\mathcal{G}$ of non-trivial von Neumann algebras $(M_v,\\varphi_v)$ with faithful normal states, then $M$ is the direct sum of a diffuse full factor and a finite-dimensional part that was described explicitly by the previous work of the first two authors. We determine the type of the diffuse part in terms of the the modular automorphism groups of $(M_v,\\varphi_v)$. This also yields a complete characterization of when the graph product over any finite graph is a factor and when it is a full factor. For infinite join-irreducible graphs, we give a canonical decomposition into a non-amenable factor and an amenable part, but also provide examples where fullness of the non-amenable part can fail.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.36027",
    "title": "Subfactor planar algebras and ergodic actions of compact quantum groups",
@@ -14,12 +59,12 @@
    "primary_category": "math.OA",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "We establish an equivalence of categories between the category of subfactor planar algebras and that of a natural class of ergodic actions of compact quantum groups - more precisely, of planar-type braided commutative Yetter-Drinfeld C*-algebras over free orthogonal quantum groups.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We establish an equivalence of categories between the category of subfactor planar algebras and that of a natural class of ergodic actions of compact quantum groups - more precisely, of planar-type braided commutative Yetter-Drinfeld C*-algebras over free orthogonal quantum groups.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We establish an equivalence of categories between the category of subfactor planar algebras and that of a natural class of ergodic actions of compact quantum groups - more precisely, of planar-type braided commutative Yetter-Drinfeld C*-algebras over free orthogonal quantum groups. Based on the Tannaka-Krein reconstruction techniques in Pinzari-Roberts and Freslon-Taipe-Wang, our approach is purely combinatorial and diagrammatic, using simply the data of partition categories and subfactor planar algebras.",
    "source": "arxiv"
@@ -37,12 +82,12 @@
    "primary_category": "math.OA",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "In this paper, we extend the study of semi-doubly stochastic operators and majorization on classical $L^1$-spaces to the preduals of semifinite von Neumann algebras.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In this paper, we extend the study of semi-doubly stochastic operators and majorization on classical $L^1$-spaces to the preduals of semifinite von Neumann algebras.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In this paper, we extend the study of semi-doubly stochastic operators and majorization on classical $L^1$-spaces to the preduals of semifinite von Neumann algebras. We consider Markov, semi-doubly stochastic, and doubly stochastic operators on the predual $M_*$, and characterize semi-doubly stochastic operators in terms of majorization in the sense of Hiai. For positive elements $x$ and $y$ of $L^1(M,\\tau)$, we show that $y$ is majorized by $x$ if and only if $y$ belongs to the norm closure of the semi-doubly stochastic orbit of $x$, or equivalently, to the norm closure of its doubly stochastic orbit. The proof is based on finite-trace corner approximation and a separation argument. No factoriality or $\\sigma$-finiteness assumption on the algebra is required. These results extend the earlier work of Manjegani and Moein on semi-doubly stochastic operators and majorization on $L^1(X,\\mu)$ to the noncommutative setting. As an application, we give a formulation of the generalized Nielsen theorem for semifinite factors in terms of closed stochastic orbits.",
    "source": "arxiv"
@@ -790,48 +835,6 @@
     "why": "It removes the usual assumptions (faithfulness and normality) under which trace-based function spaces are built, which matters for noncommutative analysis and quantum probability. The text does not indicate applications beyond this framework, and the claimed role of Chernoff families is only briefly stated, so its wider significance is uncertain from the abstract alone.</why>\n<parameter name=\"background\">- Von Neumann algebra: an algebra of bounded operators on a Hilbert space, closed in a suitable topology; the noncommutative analogue of measurable functions.\n- Trace: a linear functional tau with tau(XY)=tau(YX); \"finite\" means tau of the identity is finite.\n- Faithful / normal: faithful means only zero has trace zero; normal means continuous under increasing limits of positive operators.\n- Affiliated operator: a possibly unbounded operator that commutes with the algebra's unitaries in a suitable sense.\n- Resolvent (I+hA)^{-1}: a smoothed inverse used to define the trace of unbounded operators.\n- L^p spaces: spaces of p-integrable functions, here generalized to operator algebras.\n- Chernoff family: a sequence of operators approximating a semigroup, here used in the approximation part of the paper.</history>\n<parameter name=\"difficulty\">research-level"
    },
    "abstract": "Let $\\tau$ be a positive tracial functional on a finite von Neumann algebra ${\\mathcal{M}}$, not necessarily normal. For a positive self-adjoint operator $A$ affiliated with ${\\mathcal{M}}$ we define ${\\tau_{\\mathrm{Y}}}(A)=\\lim_{h\\downarrow0}\\tau(A(\\mathrm{I}+hA)^{-1})\\in[0,\\infty]$. We show that $\\tau_{\\mathrm{Y}}(A)=\\sup_R\\tau(\\min(A,R \\mathrm{I}))$. We prove that ${\\tau_{\\mathrm{Y}}}$ is additive on positive affiliated operators, by a form--resolvent comparison valid for arbitrary positive traces. As a consequence, $\\tau$ has a positive linear extension to the span $\\mathscr D_\\tau$ of the positive affiliated operators of finite extended trace, and $\\tau_{\\mathrm{Y}}(T^*T)$ defines a pre-Hilbert structure for every positive trace. For every trace, $\\tau_{\\mathrm{Y}}(|S+T|)^{2/3}\\le \\tau_{\\mathrm{Y}}(|S|)^{2/3}+\\tau_{\\mathrm{Y}}(|T|)^{2/3}$; hence the operators $T$ with $\\tau_{\\mathrm{Y}}(|T|)<\\infty$ form a ${\\mathcal{M}}$-bimodule $\\mathscr L_Y^1$, on which the linear extension is defined and cyclic. It turns out that $\\mathscr L_Y^1=\\mathscr D_\\tau$; $d(S,T)={\\tau_{\\mathrm{Y}}}(|S-T|)^{2/3}$ is a translation-invariant pseudometric on $\\mathscr L^1_Y$ and is a metric iff $\\tau$ is faithful. On the approximation side, a Chernoff family in ${\\mathcal{M}}$ forces affiliation of its generator. Trace defects of Chernoff families need not converge to ${\\tau_{\\mathrm{Y}}}(A)$, even for faithful normal traces, while two-sided resolvent comparison suffices. For faithful normal traces, ${\\tau_{\\mathrm{Y}}}$ is the canonical extension and the associated space $\\mathscr L_Y^p$ coincide with the classical $L^p({\\mathcal{M}},\\tau)$ as well as their norms ($1\\leq p<\\infty$).",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27471",
-   "title": "On the AF embedding problem",
-   "url": "https://arxiv.org/abs/2611.27471",
-   "authors": [
-    "Christopher Schafhauser"
-   ],
-   "label": "arXiv:2611.27471v1",
-   "primary_category": "math.OA",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- A C*-algebra is a collection of bounded linear operators on a Hilbert space (a space of possible states or waves), closed under addition, multiplication, and taking adjoints.\n- An AF (approximately finite dimensional) algebra is a limit of a growing chain of finite-dimensional matrix-type algebras.\n- \"Embedding\" means placing one algebra inside another as a copy of a subalgebra.\n- Terms like exact, UCT, quasidiagonal, faithful trace, and simple are technical properties of these algebras; each is a condition restricting which algebras qualify.\n- Familiarity with linear algebra and basic functional analysis is needed.",
-    "difficulty": "research-level",
-    "one_liner": "A survey of the AF-embedding problem for C*-algebras, centred on the author's result that separable, exact, UCT C*-algebras with a faithful quasidiagonal trace embed into a unital simple AF algebra.",
-    "plain": "This paper is a survey about when a mathematical object called a C*-algebra can be placed inside a simpler kind of algebra, one built up step by step from finite-dimensional pieces. The main content, based on the author's earlier paper, is a sufficient condition for this kind of embedding to exist. The text also mentions some other results but gives only a brief outline of them.",
-    "why": "Embedding a complicated algebra into a simpler, well-understood one is a standard way to learn about the original, so results of this type help organise the field. The text does not say how far these results reach beyond operator algebras, so any wider connection is uncertain."
-   },
-   "abstract": "This article gives a survey of the AF-embedding problem for $C^*$-algebras. The problem asks when a given $C^*$-algebra $A$ embeds into an \\emph{approximately finite dimensional} (AF) $C^*$-algebra (a direct limit of finite dimensional $C^*$-algebras). This is largely based on my paper ``Subalgebras of simple AF algebras,'' which shows that separable, exact $C^*$-algebras satisfying the UCT and admitting a faithful, quasidiagonal trace embed into a unital, simple AF algebra. Some other results are also discussed.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27204",
-   "title": "Rigidity in the Lichnerowicz inequality for word-length semigroups",
-   "url": "https://arxiv.org/abs/2611.27204",
-   "authors": [
-    "Melchior Wirth"
-   ],
-   "label": "arXiv:2611.27204v1",
-   "primary_category": "math.OA",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Group von Neumann algebra: an operator-algebra version of a discrete group, used to model quantum systems built from a group.\n- Quantum Markov semigroup: a family of maps describing how a quantum system evolves randomly over time, analogous to a random walk.\n- Spectral gap: the smallest nonzero eigenvalue of a generator; it controls how fast the process mixes toward equilibrium.\n- Lichnerowicz inequality: a classical bound relating spectral gap to curvature-like geometric quantities; here its noncommutative versions are studied.\n- Cayley graph: a graph whose vertices are group elements, with edges given by multiplying by generators.\n- Partial cube: a graph that embeds isometrically (distances preserved) into a hypercube.\n- Word-length semigroup: a semigroup of operators generated by the length of group elements measured in generators.",
-    "difficulty": "research-level",
-    "one_liner": "The paper shows that, for word-length semigroups on group von Neumann algebras, equality in two noncommutative Lichnerowicz-type spectral gap inequalities (the complete Γ2 constant of Junge–Zeng and the geometric Ricci constant of Junge–LaRacuente–Li) holds exactly when the group's Cayley graph is a partial cube.",
-    "plain": "The paper studies a rate at which a random-walk-like process on a group settles down to equilibrium, and how that rate compares with a geometric bound. The authors ask when the bound is exactly tight, and they find that tightness happens precisely when the group's Cayley graph (the picture of the group's elements linked by generator steps) can be drawn isometrically inside a hypercube, a class called partial cubes. The text given is only the abstract, so the details of the proofs are not visible here.",
-    "why": "It gives a precise graph-theoretic characterization of when a noncommutative geometric inequality is sharp, linking operator algebras to discrete geometry. The abstract alone does not show how broadly the result extends beyond word-length semigroups."
-   },
-   "abstract": "We give an operator-algebraic characterization of Cayley graphs that are partial cubes, that is, embed isometrically into a hypercube. More precisely, noncommutative versions of the Lichnerowicz inequality control the spectral gap of the generator of a quantum Markov semigroup by the constant in the complete $\\Gamma_2$-criterion of Junge and Zeng or the constant in the geometric Ricci criterion of Junge, LaRacuente and Li. We show that for word-length semigroups on group von Neumann algebras, equality in either of these inequalities occurs exactly when the Cayley graph is a partial cube.",
    "source": "arxiv"
   }
  ]

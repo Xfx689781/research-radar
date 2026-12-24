@@ -1,7 +1,67 @@
 {
  "slug": "infectious-diseases",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.22.26371298",
+   "title": "Explainable machine learning to predict delayed detection of infectious disease outbreaks in Uganda: a retrospective analysis of the national public health emergency compendium, 2000-2020",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371298v1",
+   "authors": [
+    "Kiwalabye, C."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.22.26371298 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Background Detecting an outbreak quickly is the first step in limiting its impact, and the 7-1-7 target asks that every outbreak be detected within 7 days of emergence.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background Detecting an outbreak quickly is the first step in limiting its impact, and the 7-1-7 target asks that every outbreak be detected within 7 days of emergence. Whether information available when an outbreak begins can identify outbreaks likely to miss this target has not been assessed in Uganda. We developed and evaluated explainable machine learning models for this purpose. Results Of 438 outbreaks in 127 districts, 55 (12.6%) were detected more than 7 days after onset (median interval 2 days, interquartile range 1-5). Delayed detection occurred in 50.0% of viral haemorrhagic fever (VHF) outbreaks, compared with 9.7% of measles and 9.5% of rubella outbreaks. Cross-validated areas under the ROC curve (AUROC) were 0.55 for disease group alone, 0.58 for penalised logistic regression, 0.63 for random forest and 0.65 for XGBoost, against an outcome prevalence of 0.13. The random forest was best calibrated (calibration slope 0.88). In temporal validation, no model discriminated better than chance (AUROC 0.41-0.53). SHAP identified disease group and year of onset as the most influential predictors; the year effect reflected 11 outbreaks before 2015, all VHFs, of which 8 were detected late. Conclusions Beyond the high risk of delayed detection for VHFs, characteristics known at outbreak onset carried little information about which outbreaks would miss the 7-day detection target. Machine learning improved discrimination modestly over regression within the data but did not generalise to later years. Predicting detection delay is likely to require data on surveillance processes, such as reporting completeness and laboratory access, rather than more complex algorithms.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.22.26370896",
+   "title": "Enhanced genetic and phenotypic stability of novel type 1 and type 3 oral polio vaccine viruses shed from adult recipients",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26370896v1",
+   "authors": [
+    "Konopka-Anstadt, J.",
+    "Mercer, L. D.",
+    "Trujillo, C.",
+    "Sena, A. C.",
+    "Colgate, E. R.",
+    "Crothers, J. W.",
+    "Wright, P. F.",
+    "Al-Ibrahim, M.",
+    "Lamberigts, C.",
+    "Strating, J.",
+    "Abid, T.",
+    "Mainou, B. A. A.",
+    "Burns, C. C.",
+    "Andino, R. W.",
+    "Tritama, E.",
+    "Macadam, A.",
+    "Bandyopadhyay, A. S.",
+    "Konz, J. O.",
+    "Gast, C."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.22.26370896 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Traditional Sabin oral polio vaccines (OPV) have played a crucial role in polio eradication, contributing to the dramatic decline of poliomyelitis cases globally.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Traditional Sabin oral polio vaccines (OPV) have played a crucial role in polio eradication, contributing to the dramatic decline of poliomyelitis cases globally. However, challenges with continued use of OPV have become evident, due to the genetic instability of Sabin OPV strains. This instability can lead to loss of key attenuating features during intestinal replication, which in rare instances can progress to disease in recipients or susceptible contacts. In under-immunized populations, continued evolution of these mutated strains can lead to circulating vaccine-derived polioviruses. Achieving complete eradication may be facilitated by the development of new OPV strains with less inherent risk. Novel oral poliovirus vaccine (nOPV) strains have been designed to improve genetic stability while retaining similar safety and immunogenicity profiles to Sabin OPV. A first-in-human Phase 1 study of type 1 and 3 nOPV (nOPV1 and nOPV3) in adults demonstrated both vaccines are safe and immunogenic relative to Sabin OPV1 and OPV3. Here, we evaluated the genetic stability of shed nOPV and Sabin OPV vaccine viruses from that trial using next-generation sequencing and a mouse neurovirulence model. The Sabin OPV strains reverted rapidly during replication in the gut, mainly at the primary attenuation sites in domain V, with shed virus showing key genetic reversions soon after vaccination and high paralysis rates in a mouse neurovirulence model. In comparison, shed nOPV1 and nOPV3 had no equivalent mutations in domain V and no loss of engineered nOPV features, resulting in significantly lower mean paralysis rates in the mouse model versus the shed Sabin counterparts, providing strong support for improved genetic and phenotypic stability of nOPV1 and nOPV3.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.22.26371164",
    "title": "Durability and Cross-Neutralising Antibody Responses to Bundibugyo Virus following Zaire Ebolavirus-specific Prime and Boost Vaccinations",
@@ -27,12 +87,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Background.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background. In the absence of a Bundibugyo virus (BDBV)-specific vaccine, the 2026 BDBV outbreak in the Democratic Republic of the Congo underlines the need for better understanding of the cross-reactive antibody responses elicited by existing vaccines designed against Zaire ebolavirus (EBOV), particularly the durability of these responses, and their capacity to be recalled by booster immunisation. Methods. We assessed neutralising antibody responses against EBOV (1976)-GP and BDBV (2026)-GP using vesicular stomatitis virus-based pseudovirus neutralisation assays in three cohorts of EBOV vaccine recipients: 19 participants from the 2014 phase 1 trial of rVSV{Delta}G-ZEBOV-GP, followed up for 5 years; 30 participants primed with rVSV{Delta}G-ZEBOV-GP followed by an intradermal INO-4201 DNA-based vaccine booster; and four health-care workers primed and boosted with rVSV{Delta}G-ZEBOV-GP. Mean interval between prime and boost was approximately 6.5 years. Findings. Following a single dose of rVSV{Delta}G-ZEBOV-GP, BDBV-neutralising titres peaked at day 84, with detectable responses in 7 out of 19 (36.8%) participants, before declining substantially, with detectable activity present in 2 out of 19 (10.5%) participants at each of years 2 and 5. Heterologous boosting with DNA-based vaccine increased the proportion of participants with detectable BDBV cross-neutralisation from 3 out of 30 (10.0%) before boosting to 17 out of 30 (56.7%) at day 14, although number of responders subsequently waned to 6 out of 30 (20.0%) by day 168. In the four individuals who received an rVSV{Delta}G-ZEBOV-GP booster, BDBV neutralisation was detectable in all four at year 1. Interpretation. Cross-neutralising antibody responses against BDBV following a single dose of rVSV{Delta}G-ZEBOV-GP vaccination are detectable but limited in magnitude and durability. Booster vaccination can substantially increase these responses, although the extent and durability appear to differ according to vaccine regime. Although no direct inference about protection can be drawn from these data, boosting with an EBOV-specific vaccine may offer an interim measure to restore cross-neutralising antibodies until BDBV-specific vaccines become available.",
    "source": "medrxiv"
@@ -58,12 +118,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Introduction Staphylococcus aureus is a leading opportunistic human pathogen and the predominant cause of bacterial skin and soft tissue infections (SSTI) worldwide.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Introduction Staphylococcus aureus is a leading opportunistic human pathogen and the predominant cause of bacterial skin and soft tissue infections (SSTI) worldwide.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Introduction Staphylococcus aureus is a leading opportunistic human pathogen and the predominant cause of bacterial skin and soft tissue infections (SSTI) worldwide. Rates of S. aureus SSTI (SaSSTI) are increasing and with the advancing threat of antimicrobial resistance and consistently poor clinical outcomes after invasive infection, new prevention and treatment approaches are urgently needed. The STARS study aims to establish a controlled human infection model for S. aureus to characterise the earliest human responses to localised skin infection, providing a novel platform to develop and evaluate new interventions for SaSSTI. Methods and analysis Up to 60 healthy participants aged 18--55 years will be enrolled into this dose--/time--escalation and safety study. After nasal and skin decolonisation, participants will receive microneedle epidermal abrasion of the anterior forearm and challenge with a well-characterised methicillin--sensitive S. aureus strain, herein termed SAUCHAL16. SAUCHAL16, belonging to sequence type (ST) 45, is a widely circulating strain in UK adults associated with colonisation and infection. S. aureus ST45 is encountered worldwide and contains globally relevant methicillin--resistant S. aureus (MRSA) lineages including USA600, ST45--MRSA--IV and --V. The study primary objective is to determine the dose of SAUCHAL16 (colony-forming units) and duration of exposure required to produce local infection in 60--75% of participants. The co--primary objective is to assess the safety and tolerability of this model. Continual Reassessment Methodology will be utilised to conduct the dose/time finding and escalation plan and to minimise the exposure and risk to participants. Secondary objectives include characterisation of the microbiological, clinical and immunological responses to S. aureus challenge. Exploratory objectives will assess infection related changes in the skin architecture and the experience and motivations of participants. Ethics and dissemination Ethical approval has been granted by NHS HRA (North East -- Tyne and Wear South Research Ethics Committee, 26/NE/0175). Dissemination will include participant and public engagement, conference presentations and peer-reviewed publications and open--access repository. Trial registration number: ISRCTN38860497",
    "source": "medrxiv"

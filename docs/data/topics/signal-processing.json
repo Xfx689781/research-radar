@@ -1,7 +1,52 @@
 {
  "slug": "signal-processing",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.39392",
+   "title": "FDR Controlled Grouped Variable Selection for High-Dimensional Complex-Valued Data",
+   "url": "https://arxiv.org/abs/2612.39392",
+   "authors": [
+    "Fabian Scheidt",
+    "Michael Muma"
+   ],
+   "label": "arXiv:2612.39392v1",
+   "primary_category": "eess.SP",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "False discovery rate (FDR) control serves as a critical safeguard in high-dimensional statistical analysis, increasing reliability and ensuring reproducibility of discoveries.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "False discovery rate (FDR) control serves as a critical safeguard in high-dimensional statistical analysis, increasing reliability and ensuring reproducibility of discoveries. Although extensively studied for real-valued data, FDR methodologies remain underdeveloped for the complex-valued data domain despite their importance in signal processing, physics, and engineering applications. This work confronts a central challenge in FDR-controlled analysis: settings in which the data contain groups of highly correlated variables. To achieve this, we advance our Complex-Valued Terminating-Random Experiments (CT-Rex) framework by developing the CT-Rex+GVS, a grouped variable selector. The method comes in two variants: the elastic net (EN) and the informed elastic net (IEN), both with isotropic and phase agnostic regularization. We validate the framework by benchmarking it in the selection of complex-valued grouped variables for linear regression and in the estimation of the single-snapshot direction-of-arrival (DOA) based on compressed sensing using uniform linear arrays (ULA). The conducted numerical experiments confirm the FDR control property and demonstrate favorable performance compared to existing approaches.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.38323",
+   "title": "EvoFFT: Evolutionary Multi-Objective Design Space Exploration of Mixed-Precision FFT Architectures for RISC-V Systems",
+   "url": "https://arxiv.org/abs/2612.38323",
+   "authors": [
+    "Shaivi Nandi",
+    "H. Rohan Kamath",
+    "Madhav Rao"
+   ],
+   "label": "arXiv:2612.38323v1",
+   "primary_category": "cs.AR",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "As edge-computing demands increasingly dense on-chip digital signal processing (DSP) acceleration, navigating the trade-offs among precision, power dissipation, silicon area, and latency presents a massive design space intractable for manual optimization.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "As edge-computing demands increasingly dense on-chip digital signal processing (DSP) acceleration, navigating the trade-offs among precision, power dissipation, silicon area, and latency presents a massive design space intractable for manual optimization. This paper presents EvoFFT, an automated system-level design space exploration (DSE) framework for mixed-precision Fast Fourier Transform (FFT) processors using the NSGA-II algorithm. We have developed a closed-loop pipeline comprising a parameterized hardware template compiler, an Icarus Verilog simulation wrapper for Signal-to-Quantization-Noise Ratio (SQNR) evaluation, and a dual physical synthesis chain (Yosys+OpenROAD and Xilinx Vivado) for precise area, power, and timing extraction. The template dynamically explores multi-stage precision scaling between FP4 (E2M1) and FP8 (E4M3) formats. Driven by multi-objective cost functions, EvoFFT autonomously converges upon a non-dominated front over the evaluated space of optimized cores across transform lengths. Its efficacy is shown by integrating a 256-point Pareto-optimal core into a RISC-V SoC. This work shifts from static design to automated hardware-software co-synthesis.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.37699",
    "title": "Shape from Radar: Panoramic Point Splatting for 3D Geometry and Novel Views from Rotating mmWave Radar Apertures",
@@ -14,12 +59,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Millimeter-wave radar sees through adverse weather that breaks cameras and LiDAR, but forward-facing deployments view a scene from few angles, record sparse specular returns and cannot resolve geometry.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Millimeter-wave radar sees through adverse weather that breaks cameras and LiDAR, but forward-facing deployments view a scene from few angles, record sparse specular returns and cannot resolve geometry.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Millimeter-wave radar sees through adverse weather that breaks cameras and LiDAR, but forward-facing deployments view a scene from few angles, record sparse specular returns and cannot resolve geometry. Rotating radar apertures instead record hundreds of 360-degree views. Existing differentiable radar renderers synthesize novel views and geometry but render only real-valued power and ignore the rotating aperture's phase coherence and image formation. Signal processing methods recover geometry but cannot synthesize novel views. We present Panoramic Point Splatting (PPS), a differentiable renderer co-designed for the rotating aperture. We render the complex returns of oriented points through the radar's own image formation and fit their positions, normals and materials to every rotation. As the render follows the radar's acquisition, fitting moves points toward the scatterers that produce the returns, and the radar reconstruction and geometry improve together. To fit hundreds of rotations, PPS splats each point only into the azimuth beams and range bins where focusing makes it compact. On 428 held-out views, PPS reaches a range-azimuth correlation of 0.579, against at most 0.458 for differentiable renderers. On 42 sequences from two radars, its Chamfer distance is 29.0/24.7 cm, against 131.2/132.9 cm for prior renderers and 40.5/37.6 cm for back-projection. Project page: https://shape-from-radar.github.io",
    "source": "arxiv"
@@ -36,12 +81,12 @@
    "primary_category": "eess.SP",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Target detection under general background distri- butions requires expressive statistical models and detection rules suited to the target regime of interest.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Target detection under general background distri- butions requires expressive statistical models and detection rules suited to the target regime of interest.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Target detection under general background distri- butions requires expressive statistical models and detection rules suited to the target regime of interest. Learning a background model independently of the detection rule enables its reuse across target signatures and statistical tests. Diffusion-based score models provide an appealing framework for this separation: denoising score matching flexibly estimates the scores of general background distributions for use in classical detectors. We focus on the one-sided Rao test for additive targets, which depends directly on the score, and bound its local detection regret in terms of directional score error. A score-integrated generalized likelihood ratio test (GLRT) on the same background model separates the effects of background estimation from those of the detection rule. Despite its local optimality, the exact Rao test can lose power at larger amplitudes. We investigate spatial context mixing as a mechanism underlying this behavior and demonstrate how conditioning on neighboring observations can mitigate it. We further show that the smoothing level, beyond regularizing score estimation, tunes the test to a target amplitude, at which it becomes most powerful for a class of conditionally Gaussian backgrounds, and propose a tuning rule applied prior to detection. The resulting hyperspectral background model, DARTS, estimates conditional scores through denoising score matching with a blind-spot convolutional encoder. At the selected level, its Rao test generally outperforms its GLRT for weaker targets at substantially lower evaluation cost and attains the highest detection probability on three of four scenes with real or implanted targets, while remaining competitive on the fourth.",
    "source": "arxiv"
@@ -869,57 +914,6 @@
     "why": "Smaller signal representations could reduce the cost of storing, processing and transmitting radio data, which matters for edge devices and networks. The text does not establish how this compares with the state of the art, and the accuracy figure is modest, so its practical value is still uncertain.</why>\n<parameter name=\"background\">- Modulation: the way information is encoded onto a radio carrier wave (for example, different digital schemes).\n- IQ data: a standard way of recording a radio signal as two numbers per sample (in-phase and quadrature components).\n- Automatic modulation classification (AMC): automatically identifying which modulation scheme a received signal uses.\n- Compression ratio and dimensionality reduction: representing data with fewer numbers; here 2048 numbers are reduced to 16.\n- Learned semantic representation: a compact summary produced by a trained model rather than the raw measurements.\n- SNR (signal-to-noise ratio): how strong the signal is compared with background noise; lower means noisier.\n- CNN (convolutional neural network): a common type of neural network for pattern recognition.\n- Macro-F1: an accuracy-style score that averages performance equally across signal classes.</background>\n<parameter name=\"difficulty\">intermediate"
    },
    "abstract": "Automatic modulation classification (AMC) is an important component of modern wireless communication systems, but conventional signal representations can be expensive to store, process, and communicate, particularly under noisy channel conditions. This work investigates whether learned semantic representations can provide a compact alternative to high-dimensional in-phase and quadrature (IQ) representations while retaining robustness to noise. Starting from a 2048-dimensional IQ representation, we evaluate learned semantic representations with dimensions of 4, 8, 16, 32, and 64. Across the evaluated configurations, a 16-dimensional representation provides the strongest overall trade-off between classification performance, robustness, and representation size. The resulting representation achieves a 128x compression ratio and a 99.22% reduction in dimensionality. We further evaluate representation stability across signal-to-noise ratios (SNRs), compare semantic representations with a raw-IQ CNN, analyze per-class robustness, and perform five-seed validation. The five-seed evaluation produces an average accuracy of (49.22 +- 0.52)% and Macro-F1 of (49.27 +- 0.53)% across the evaluated SNR range. These results indicate that learned semantic compression can produce a substan- tially smaller representation while preserving useful classification information and improving geometric stability under noise.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26742",
-   "title": "DNN-Assisted Deterministic Policy Learning for Adaptive IRS-NOMA-OWC Networks",
-   "url": "https://arxiv.org/abs/2611.26742",
-   "authors": [
-    "Ahrar N. Hamad",
-    "Ahmad A. Qidan",
-    "Taisir E. H. El-Gorashi",
-    "Jaafar M. H. Elmirghani"
-   ],
-   "label": "arXiv:2611.26742v1",
-   "primary_category": "cs.IT",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Optoptical wireless communication (OWC): sending data with light, such as LEDs, instead of radio waves.\n- Line-of-sight (LoS) blockage: when a person or object cuts the direct light path between transmitter and receiver.\n- Intelligent reflecting surface (IRS): a flat array of adjustable reflectors that steers signals toward users.\n- Non-orthogonal multiple access (NOMA): several users share the same channel at once, with different power levels; the receiver decodes signals in a set order.\n- Sum rate and QoS: total data throughput across users, and minimum service guarantees per user.\n- Deep neural network (DNN) and deep reinforcement learning (DRL): machine-learning models; DRL learns decisions by trial and reward, and a deterministic policy gradient method is one specific DRL technique.\n- Non-convex optimization: a hard class of design problems where standard solvers can get stuck or be slow.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes a two-stage deep neural network plus deterministic-policy deep reinforcement learning framework that jointly sets power allocation and reflector (IRS mirror) orientations in an indoor IRS-assisted NOMA optical wireless network, with the decoding order adapted to channel gains.",
-    "plain": "The paper looks at how to keep indoor wireless-by-light connections fast and fair when people are moving and the light path can be blocked. A small set of mirrors, called an intelligent reflecting surface, bounces light toward users, and the system must decide how much power to give each user and where to aim the mirrors. The authors use a neural network to estimate where users are and how they are oriented, then a learning method to pick the power and mirror settings.",
-    "why": "Light-based indoor networks are a possible complement to radio, and the main difficulty is blocked line-of-sight paths for moving users. The reported comparisons (against standard learning methods, conventional optimization, and no-mirror setups) suggest the approach could help, but the text is only an abstract, so the size and realism of the gains cannot be judged from it."
-   },
-   "abstract": "Intelligent reflecting surface (IRS) has been considered a promising technology in optical wireless communication (OWC) networks due to its potential to overcome the line-of-sight (LoS) blockage issue and enhance coverage. In this paper, a dynamic IRS-assisted indoor non-orthogonal multiple access (NOMA)-OWC network is modeled, and an optimization problem is formulated to maximize the sum rate subject to the quality-of-service (QoS) requirements of multiple mobile users, by jointly optimizing the power allocation and the IRS mirror orientations, from which the user's decoding order is induced rather than being fixed. Since the problem is non-convex and the channel conditions vary with user mobility, conventional optimization methods may incur considerable computational overhead. Therefore, a two-stage deep neural network-deep reinforcement learning (DNN-DRL) framework is proposed. In the first stage, the DNN estimates the user's positions and orientations in real time, removing the need for perfect knowledge of the user state. In the second stage, a deterministic policy gradient (DPG)-based DRL algorithm uses these estimates to jointly optimize the power allocation and IRS mirror orientations, with the decoding order updated according to the resulting effective channel gains. The results show that the proposed framework approaches the performance upper bounds and outperforms standard DRL algorithms, conventional optimization methods, and deployments without IRS in terms of sum rate and fairness, while achieving faster convergence. Furthermore, online adaptation of the decoding order maintains higher QoS satisfaction than a fixed decoding order, particularly under high user mobility.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27503",
-   "title": "From Pilots to Position: Experimental Near-Field Localization for ISAC",
-   "url": "https://arxiv.org/abs/2611.27503",
-   "authors": [
-    "Yunxin Li",
-    "Emiel Vanspranghels",
-    "Jialun Kou",
-    "Georgios Mystriotis",
-    "Achiel Colpaert",
-    "Rodney Martinez Alonso",
-    "Sofie Pollin"
-   ],
-   "label": "arXiv:2611.27503v1",
-   "primary_category": "eess.SP",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- ISAC (integrated sensing and communication): using one wireless system to both transmit data and sense the surroundings.\n- OFDM: a common modulation scheme that splits a signal across many narrow frequency slots; pilot signals are known reference tones used to estimate the channel.\n- Near-field: the close-range zone around an antenna where wavefronts are curved, which changes how position is computed.\n- Multistatic / TDOA: using several separate transmitters and receivers and the small differences in signal arrival times to pin down a location.\n- Coherent vs. noncoherent: coherent methods use the full phase of the signal; noncoherent methods use only timing or power information, which is more robust to synchronization errors.\n- Backprojection: a method that maps measured signal echoes back onto a grid of candidate positions and picks the best match.\n- Occupied bandwidth: the width of the frequency band the signal uses; wider bandwidth generally allows finer timing resolution.",
-    "difficulty": "research-level",
-    "one_liner": "An experimental study of near-field target localization using OFDM pilot signals from a distributed multi-transmitter, multi-receiver ISAC testbed, comparing coherent backprojection with noncoherent delay-TDOA fusion at 3.4 GHz.",
-    "plain": "The paper asks whether wireless signals meant for communication can also be used to find where an object is, with good accuracy. The authors built a hardware setup with two transmitters and four receivers and tested it on 16 fixed target positions. Two localization methods gave average errors of about 19.8 cm and 18.8 cm, and the effect of signal bandwidth on accuracy was also examined.",
-    "why": "Reusing communication signals for sensing could reduce the need for dedicated radar hardware in future wireless networks, so real measurements of achievable accuracy are useful. The text reports only static targets and one hardware setup, so how well these results carry over to moving targets or other environments is not shown here."
-   },
-   "abstract": "Integrated sensing and communication (ISAC) enables wireless systems to reuse communication signals for environmental sensing, potentially reducing the need for dedicated sensing resources. However, the achievable localization accuracy of communication-centric waveforms under practical hardware constraints remains an important challenge. In this paper, we experimentally investigate near-field target localization using OFDM pilot signals in a distributed communication system. We consider both coherent and noncoherent localization approaches, exploiting multistatic propagation delays and time-difference-of-arrival (TDOA) information extracted from pilot-based channel estimates. A hardware setup comprising two transmitters and four receivers was developed and configured to operate at 3.4 GHz with 198 MHz occupied bandwidth to evaluate localization performance under realistic propagation and synchronization conditions. Experimental results across 16 static target positions demonstrate mean localization errors of 19.8 cm and 18.8 cm for coherent backprojection and noncoherent delay-TDOA fusion, respectively. Furthermore, we investigate the impact of occupied bandwidth on localization accuracy of the two proposed algorithms. These findings provide experimental insights into the capabilities and practical limitations of OFDM pilot-based sensing, supporting resource-efficient localization in future ISAC systems.",
    "source": "arxiv"
   }
  ]

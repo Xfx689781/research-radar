@@ -1,7 +1,54 @@
 {
  "slug": "condensed-matter",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.38504",
+   "title": "Hyperbolic Quantum Hall Effect and Lowest Landau Level Geometry",
+   "url": "https://arxiv.org/abs/2612.38504",
+   "authors": [
+    "Kazuki Hasebe"
+   ],
+   "label": "arXiv:2612.38504v1",
+   "primary_category": "cond-mat.str-el",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Based on the noncompact Hopf map, we develop a systematic formulation of the quantum Hall effect on a hyperboloid.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Based on the noncompact Hopf map, we develop a systematic formulation of the quantum Hall effect on a hyperboloid. We derive a holomorphic expression of the lowest Landau level eigenstates in terms of the noncompact Hopf spinor and construct hyperbolic counterparts of the Laughlin-Haldane, Moore-Read, and supersymmetric many-body wavefunctions. The corresponding pseudopotential Hamiltonian and fractionally charged excitations are presented. A relativistic hyperbolic Landau model is explored as well. Using the lowest Landau level eigenstates, we derive the quantum geometric tensor that encodes the geometry of the Bloch hyperboloid. In the lowest Landau level, the hyperboloid coordinates are realized as spinor-derivative operators satisfying the noncommutative algebra of a fuzzy hyperboloid. We also explicitly derive the matrix coordinates of the hyperboloid. Our results demonstrate the applicability of the quantum matrix geometry framework to noncompact manifolds.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39436",
+   "title": "Atomic scale visualization of edge photocurrent in topological crystalline insulator Pb$_{1-x}$Sn$_x$Se",
+   "url": "https://arxiv.org/abs/2612.39436",
+   "authors": [
+    "Seokjin Bae",
+    "Arjun Raghavan",
+    "Miles Knudtson",
+    "Rajeshkumar Ulaganathan",
+    "Raman Sankar",
+    "Vidya Madhavan"
+   ],
+   "label": "arXiv:2612.39436v1",
+   "primary_category": "cond-mat.mes-hall",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "The ability to measure light-matter interactions at ultrafast time scales has granted access to Floquet-Bloch states, the Higgs mode in superconductors, and potential light-induced superconductivity.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The ability to measure light-matter interactions at ultrafast time scales has granted access to Floquet-Bloch states, the Higgs mode in superconductors, and potential light-induced superconductivity. However, very little is known about the effects of light on 1D-boundary modes of topological phases. In this work, we use ultrafast scanning tunneling microscopy (USTM) to study the response of edge modes in the topological crystalline insulator (TCI) Pb$_{1-x}$Sn$_x$Se to near-infrared light. Pb$_{1-x}$Sn$_x$Se undergoes a trivial to topological phase transition at $x_c$ ~ 0.18. Previous work has shown that odd step-edges in topological phase display topological 1D states at energies close to the Dirac point, which are absent in the trivial compounds. Local USTM measurements on step edges of the non-trivial x=0.3 compounds show an edge-enhanced transient current which decays within a picosecond. The edge-enhanced current is most prominent for biases near the Dirac point and is completely absent in the topologically trivial (x=0.1) compound, indicating that that it is related to the presence of the edge states. Based on the band structure, we propose bulk-to-boundary photo-excited carrier diffusion as a possible mechanism of enhancement. Our work demonstrates the capability to measure light-matter interaction in topological materials with spatial, temporal and energy resolution, and paves the way for visualizing light-induced topological phases such as Floquet-Chern insulator at the atomic-scale.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.37406",
    "title": "Only Time Can Tell: Zero-Frequency vs. Equal-Time Magnetic Correlations in the Triangular Lattice Fermi-Hubbard model and Cold Atoms Simulators",
@@ -23,12 +70,12 @@
    "primary_category": "cond-mat.str-el",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Ultracold atoms in optical lattices offer a controlled platform to simulate quantum many-body systems.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Ultracold atoms in optical lattices offer a controlled platform to simulate quantum many-body systems.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Ultracold atoms in optical lattices offer a controlled platform to simulate quantum many-body systems. Recent experiments have investigated the interplay of geometric frustration and itinerant magnetism in triangular Fermi-Hubbard models, uncovering ferromagnetic correlations driven by particle doping, even under conditions deviating from the Nagaoka limit. In this work, we study the doped triangular lattice Hubbard model using a suite of advanced numerical methods, including (cluster) dynamical mean-field theory, the dynamical vertex approximation, and numerically exact diagrammatic Monte Carlo simulations. We compute the evolution of real-space spin correlations upon particle doping, demonstrating the onset of nearest-neighbor ferromagnetic correlations and showing quantitative agreement with the experiment. Further, we point out that the physics revealed by the actual zero-frequency response can differ substantially from an analysis based on equal-time correlations. This motivates further experiments on ultracold atoms with two-photon spin-sensitive Bragg spectroscopy to determine the nature of magnetic ordering tendencies.",
    "source": "arxiv"
@@ -55,12 +102,12 @@
    "primary_category": "cond-mat.mes-hall",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Electron solids in partially filled Landau levels compete with fractional quantum Hall liquids, and internal degrees of freedom such as layer or valley can change how they form.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Electron solids in partially filled Landau levels compete with fractional quantum Hall liquids, and internal degrees of freedom such as layer or valley can change how they form.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Electron solids in partially filled Landau levels compete with fractional quantum Hall liquids, and internal degrees of freedom such as layer or valley can change how they form. In Bernal bilayer graphene, the valley index of electrons in the zero energy Landau level largely determines the layer they occupy, so that a displacement field continuously tunes the valley balance. Here we report a reentrant integer quantum Hall state in ultra-clean bilayer graphene, where the nu=-2 plateau reappears inside a partially filled sub-Landau level, consistent with an electron solid. This state forms only near the crossing of two specific sub-Landau levels of opposite valleys. It survives within a displacement field window several times smaller than the field driving the nearby orbital transitions, yet an order of magnitude wider than the valley transition of the surrounding liquid. Its boundary in filling factor, displacement field and temperature follows an elliptic form. This form is captured by a phenomenological Ginzburg-Landau model in which charge order competes with valley polarization, and which predicts a reduced valley polarizability of the solid. As the magnetic field increases, the state shifts toward half filling of the sub-Landau level while its onset temperature barely changes. Our results establish valley balance as an in situ control parameter for the competition between electron solids and fractional quantum Hall liquids.",
    "source": "arxiv"
@@ -953,52 +1000,6 @@
     "why": "It is a proposal for controlling electron valley and spin with light and fields in a tunable material, which may matter for future electronics concepts. The text is theoretical only and gives no experimental confirmation, so the practical relevance is uncertain."
    },
    "abstract": "We theoretically investigate twisted bilayer graphene (tTBG) heterostructures subjected to circularly polarized light. Inversion symmetry is broken through the combined application of an out-of-plane electric field and the incorporation of insulating substrates, enabling precise control of the valley degrees of freedom and associated topological phases. We identify a regime in which the valley degeneracy is lifted: one valley retains a gapless, linear Dirac-like dispersion, whereas the other develops a finite band gap and becomes electronically inactive. The interplay between Floquet driving and inversion-symmetry breaking induces topological phase transitions characterized by Chern numbers C = -2, C = -1, and C = 0, together with the emergence of perfectly valley-polarized domain-wall channels. Furthermore, magnetic asymmetry arising from proximity to adjacent two-dimensional ferromagnetic contacts enables spin-valley filtering. These findings establish the potential of graphene-based heterostructures as highly tunable systems for controlling spin and valley degrees of freedom.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26693",
-   "title": "Topological phases protected by half-chiral symmetry",
-   "url": "https://arxiv.org/abs/2611.26693",
-   "authors": [
-    "Chen-Shen Lee",
-    "Itamar Kimchi"
-   ],
-   "label": "arXiv:2611.26693v1",
-   "primary_category": "cond-mat.mes-hall",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Topological phase: a property of a material's electronic structure that stays the same under smooth changes, often producing protected edge or corner states.\n- Sublattice (chiral) symmetry: in a lattice split into two interleaved sets of sites, hopping only between the sets; this makes zero-energy edge states robust.\n- Su-Schrieffer-Heeger (SSH) chain: a simple one-dimensional model of such a chain, a standard example.\n- Hamiltonian: the matrix describing a system's energies and how particles hop between sites.\n- Projection P: a mathematical operator that selects the states on one sublattice; the constraint PHP=0 means no direct hopping within that sublattice.\n- Higher-order topology: edge states that appear at corners or hinges rather than along full edges.\n- Graphene and hexagonal boron nitride (hBN): atomically thin honeycomb-lattice materials; Kekulé distortion is a pattern that changes hopping strengths on the honeycomb.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes topological phases protected by \"half-chiral\" symmetry, where the sublattice (chiral) symmetry holds on only one sublattice, and builds a real-space invariant framework with a 2D Kekulé honeycomb model showing higher-order corner modes.",
-    "plain": "Some materials have atoms arranged on two interlocking sublattices, and a special symmetry normally pins down their edge behavior. This paper looks at the case where that symmetry holds on only one of the two sublattices, which can happen when the sublattices are unequal or when orbitals are localized. The authors describe a new way to classify such systems and show, in a two-dimensional model, that a single zero-energy state can be stuck to one corner.",
-    "why": "It extends the well-known idea of topology protected by sublattice symmetry to a weaker, algebraic constraint that group-theory methods do not cover, which may matter for materials like graphene on hexagonal boron nitride. The text does not report experiments or quantify practical impact, so its wider significance is uncertain."
-   },
-   "abstract": "Chiral (or sublattice) symmetry describes bipartite systems such as the Su-Schrieffer-Heeger (SSH) chain where same-sublattice A-A and B-B hoppings are forbidden, enabling the protection of topological phases. Here we identify new topological phases protected by half-chiral symmetry wherein chiral symmetry is preserved on only one sublattice, as may occur with sublattice imbalance (e.g. graphene-hBN) or localized orbitals (e.g. zincblende). Unlike conventional symmetry operators described by group theory, half-chiral symmetry is an algebraic constraint on the sublattice-projected Hamiltonian such as $PHP=0$, requiring a new framework for topological protection. We develop such a framework, identifying real-space bulk topological invariants and corresponding topological boundary modes that stick to zero energy. In two dimensions we construct a half-chiral Kekule honeycomb model and show that its unusual higher-order topology protects a single zero-energy mode at a single corner.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27707",
-   "title": "Comparing weakly interacting and free quantum dynamics locally",
-   "url": "https://arxiv.org/abs/2611.27707",
-   "authors": [
-    "Jorge Acu\\~na Flores",
-    "Joscha Henheik",
-    "Marius Lemm",
-    "Daniele Toniolo"
-   ],
-   "label": "arXiv:2611.27707v1",
-   "primary_category": "math-ph",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Quantum many-body system: many interacting particles whose joint state is described by quantum mechanics.\n- Lieb-Robinson bound: a mathematical limit showing that effects spread through a lattice system at a finite speed, roughly like a light cone.\n- Non-interacting (one-body) dynamics: each particle evolves on its own, which is much easier to analyze.\n- Quantum diffusion: spreading that grows with time in the way heat or ink spreads, here measured by an operator spreading diagnostic.\n- Out-of-time-ordered correlator (OTOC): a correlation function used to measure how quickly quantum information scrambles.\n- Fermi-Hubbard model: a standard lattice model of interacting electrons.\n- Perturbative regime: results valid when interactions or disorder are weak and times are not too long.",
-    "difficulty": "research-level",
-    "one_liner": "Using Lieb-Robinson bounds to show that weakly interacting many-body quantum dynamics can be locally approximated by free (non-interacting) one-body dynamics on large perturbative time scales, yielding quantum diffusion results for weakly interacting Fermi systems and free-correlation approximations for Fermi-Hubbard models with low spin-down density.",
-    "plain": "This paper studies how quantum particles spread out and interact in a crowd. It shows that, for weak interactions and for a limited time, the complicated many-particle behavior can be locally replaced by a simpler version where the particles do not interact. Using this replacement, the authors prove that spreading behaves diffusively in certain systems and that some correlation patterns match their non-interacting counterparts.",
-    "why": "It gives a rigorous way to transfer known results for simple non-interacting systems to interacting ones over finite times, which matters for understanding how quantum information spreads. The text does not indicate direct experimental or applied consequences, and its link to the numerical work by Bippus et al. is described only as a counterpart, not as a confirmation."
-   },
-   "abstract": "Lieb-Robinson bounds (LRBs) have become a standard tool for perturbative results in quantum many-body physics, including gap stability and many-body adiabatic theory. Here, we use LRBs to locally approximate weakly interacting many-body dynamics with one-body dynamics on large, perturbative time scales. This allows us to use one-body transport results to establish the expected many-body transport behavior on finite time scales in the following two illustrative settings: (i) We prove quantum diffusion, as quantified by a certain operator spreading diagnostic, in weakly interacting and weakly disordered Fermi systems in dimensions $D\\geq2$ on large finite time scales based on the non-interacting diffusion result of Black, Drogin, and Hern\\'andez [arXiv:2506.06468]. (ii) We show for Fermi-Hubbard models with initially low spin-down density, that all local multi-time spin-up correlation functions are approximated by their free counterparts. In particular, we obtain an OTOC (out-of-time-ordered correlator) counterpart to the patterns of short-time entanglement related to lattice path counts observed numerically by Bippus et al. [Phys. Rev. B 113, 035152 (2026)].",
    "source": "arxiv"
   }
  ]

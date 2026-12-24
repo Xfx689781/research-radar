@@ -1,7 +1,54 @@
 {
  "slug": "high-energy-astrophysics",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.39650",
+   "title": "A simple form of the Kerr-Newman and Reissner-Nordstr\\\"om black holes accelerating in a Bertotti-Robinson field",
+   "url": "https://arxiv.org/abs/2612.39650",
+   "authors": [
+    "Marco Astorino",
+    "Andrea Di Pinto",
+    "Hryhorii Ovcharenko",
+    "Jiri Podolsky",
+    "Adriano Vigan\\`o"
+   ],
+   "label": "arXiv:2612.39650v1",
+   "primary_category": "gr-qc",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "In this paper we present a novel, and remarkably simple, form of the solution of the Einstein-Maxwell equations that describes an accelerating, rotating and charged black hole immersed in an external Bertotti-Robinson electromagnetic field.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In this paper we present a novel, and remarkably simple, form of the solution of the Einstein-Maxwell equations that describes an accelerating, rotating and charged black hole immersed in an external Bertotti-Robinson electromagnetic field. The main physical and geometrical properties of this class are analyzed. In particular, we find that, in this new parametrization, the resulting temperature, entropy, mass, angular momentum and charge are exactly those of the usual Kerr-Newman black hole, without any modification arising from the external electromagnetic field. We also present a comprehensive description of all the possible black hole subcases contained in this family of solutions, which can be straightforwardly obtained by simply setting the corresponding physical parameter to zero. This in particular results to the direct identification of the non-twisting Reissner-Nordstr\\\"om black hole accelerating in a Bertotti-Robinson background. Regarding the relations with other representations, we identify this solution within the conformal-to-Carter Ovcharenko-Podolsk\\'y class, we provide a direct connection of the non-twisting subcase to the Van den Bergh-Carminati class, and also to the Reissner-Nordstr\\\"om black hole in a Bertotti-Robinson field found by Alekseev.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.38945",
+   "title": "Dark Matter Thermodynamics Decides Whether Accretion Collapses Stable Neutron Stars",
+   "url": "https://arxiv.org/abs/2612.38945",
+   "authors": [
+    "Asim kumar Saha",
+    "Ritam Mallick"
+   ],
+   "label": "arXiv:2612.38945v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Can dark matter (DM) accretion collapse a neutron star that has a stable equilibrium with its particle numbers?",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Can dark matter (DM) accretion collapse a neutron star that has a stable equilibrium with its particle numbers? Using general-relativistic two-fluid hydrodynamics, we find that the thermodynamics of the shocked DM decides. Without thermal pressure, accreting $0.02$ solar masses of DM collapses stars up to $0.043$ solar masses below the equilibrium stability limit, more so for faster infall. A thermal index \\(\\gtrsim 1.04\\) in the DM alone prevents collapse; thermal pressure in ordinary matter does not. This holds for two hadronic and two DM equations of state and DM masses up to $0.2$ solar masses.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.35652",
    "title": "A unified framework for regular black holes and their thermodynamics",
@@ -14,12 +61,12 @@
    "primary_category": "gr-qc",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "In this work, we investigate the construction and thermodynamics of regular black holes in the framework of shift and parity symmetric beyond Horndeski gravity.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In this work, we investigate the construction and thermodynamics of regular black holes in the framework of shift and parity symmetric beyond Horndeski gravity.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In this work, we investigate the construction and thermodynamics of regular black holes in the framework of shift and parity symmetric beyond Horndeski gravity. Starting from a family of black holes featuring primary scalar hair, we regularize the spacetime by appropriately relating the scalar parameter to the ADM mass of the black hole. As a result, the scalar hair becomes secondary, while the mass remains a free parameter of the solution. For particular choices of the action functionals, we recover the Bardeen, Dymnikova and Lorentzian-smeared Schwarzschild geometries, as well as a subclass of the Zhao density profiles. The Gaussian-smeared Schwarzschild geometry is also recovered in an appropriate limit. Utilizing Euclidean methods, we show that, although the scalar hair is secondary, the scalar field contributes nontrivially to the boundary terms of the action, resulting in a thermodynamic energy different from the ADM mass of the black hole. The entropy respects Bekenstein's area law, while the temperature is determined entirely by the spacetime geometry. Finally, we examine the thermal stability of these black holes and show that their temperature exhibits a single maximum for all the configurations examined.",
    "source": "arxiv"
@@ -38,12 +85,12 @@
    "primary_category": "astro-ph.HE",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Neutron-star masses probe cold matter at several times nuclear density and the supernovae that form them, and white-dwarf masses decide whether accreting white dwarfs explode as type Ia supernovae.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Neutron-star masses probe cold matter at several times nuclear density and the supernovae that form them, and white-dwarf masses decide whether accreting white dwarfs explode as type Ia supernovae.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Neutron-star masses probe cold matter at several times nuclear density and the supernovae that form them, and white-dwarf masses decide whether accreting white dwarfs explode as type Ia supernovae. Precise masses come mostly from short-period binaries with measurable inclinations, yet many accreting neutron stars and white dwarfs orbit Be stars or red giants with periods of months to years. There only the companion star's velocity or the pulsar's orbit is measurable, so compact-object masses have been assumed or modelled. Here we use Gaia epoch astrometry to trace the companion star's orbit on the sky in fourteen such binaries, giving the first astrometric masses for their compact objects. The masses, validated on interferometric and eclipsing binaries, show that the best-measured accreting neutron stars remain near their birth masses (1.3-1.4 M$_\\odot$). The companions of at least three $\\gamma$ Cassiopeiae stars are lighter than any precisely weighed neutron star. The white-dwarf mass of the overdue recurrent nova T Coronae Borealis (1.23 M$_\\odot$) lies below near-Chandrasekhar model predictions. This first demonstration establishes astrometry as a way to weigh compact objects in wide accreting binaries, which future Gaia data will extend to population level.",
    "source": "arxiv"
@@ -878,54 +925,6 @@
     "why": "The probability of a leftover excess gives a way to rank which bursts are worth follow-up searches for intervening galaxies, groups, clusters or large-scale structure. The paper reports that bursts previously linked to foreground material tend to score high, which supports the idea, though the 18 new candidates still need observational checks that the text does not describe."
    },
    "abstract": "Fast radio bursts (FRBs) provide a unique probe of diffuse baryons through their dispersion measure (DM), but interpreting a large DM for an individual burst is limited by the uncertain contribution from its host galaxy, which is hard to directly observed. We address this gap with a source-level diagnostic framework that treats $\\mathrm{DM_{host}}$ as a latent variable drawn from a shared lognormal population, thereby marginalizing over the uncertain host contribution. Applying an expectation--maximization (EM) inference scheme to 92 localized FRBs, we jointly estimate the host-DM population and obtain a model-conditioned host-DM distribution for each burst. We propagate these distributions into an excess cosmological DM for each sightline, quantifying both its uncertainty and the probability that a positive excess remains after accounting for the host contribution. FRBs previously reported to show evidence for foreground or intervening contributions preferentially exhibit high probabilities of retaining such an excess, indicating that this source-level probability can provide a useful statistic for prioritizing foreground follow-up observations. Using this diagnostic, we identify 18 additional localized FRBs as high-priority candidates for follow-up searches for possible intervening galaxies, groups, clusters, or large-scale structure.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27527",
-   "title": "Modelling scintillation in Fast Radio Bursts",
-   "url": "https://arxiv.org/abs/2611.27527",
-   "authors": [
-    "L. Nicotera",
-    "T. Sprenger",
-    "O. Wucknitz",
-    "L. G. Spitler",
-    "F. Eppel",
-    "P. Limaye"
-   ],
-   "label": "arXiv:2611.27527v1",
-   "primary_category": "astro-ph.HE",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Fast radio burst (FRB): a very brief, very bright radio flash from outside our galaxy; repeaters emit more than once.\n- Scintillation: intensity changes caused by turbulence in the ionised gas between us and the source, similar to twinkling stars.\n- Scintle: one bright patch in the scintillation pattern across frequency.\n- Scintillation bandwidth (nu_s): the typical frequency width of one patch; it is linked to how strongly the gas scatters the signal.\n- Autocorrelation function (ACF): a curve showing how similar a spectrum is to a shifted copy of itself; its width gives nu_s.\n- Lorentzian profile: the expected bell-like shape of an ACF from ideal scintillation.\n- Bootstrap resampling: estimating uncertainty by repeatedly resampling the data.\n- Finite scintle error (FSE): an empirical uncertainty prescription for cases with limited numbers of scintles.",
-    "difficulty": "research-level",
-    "one_liner": "Simulation-based study of how reliably the scintillation bandwidth (nu_s) of fast radio bursts can be recovered from frequency autocorrelation functions under finite observing bandwidth, including tests of the finite scintle error prescription and an application to Effelsberg UBB data of FRB 20240114A.",
-    "plain": "Fast radio bursts are millisecond flashes of radio waves from distant galaxies. As they travel through clumpy gas, their radio spectra get a pattern of bright and dim patches, like ripples of light through water. This paper asks how accurately the typical size of those patches can be measured when only a few of them fit inside the receiver's frequency window, and it tests the methods using simulations and one repeating burst.",
-    "why": "The patch size tells us about the scattering material along the line of sight, so getting it right matters for interpreting the environment of these sources. The text reports that averaging several correlation measurements and bootstrap resampling help when there are few patches, but the broader implications are not claimed beyond the repeater analysis."
-   },
-   "abstract": "Fast Radio Bursts (FRBs) are bright, ms-duration, extragalactic radio transients. Propagation through inhomogeneities in the ionised medium produces scintillation, observed as frequency-dependent intensity variations in their spectra, with bright patches, called scintles. The characteristic scintillation bandwidth probes scattering material along the line of sight. Measuring this scale can be challenging when the observing bandwidth of the burst spectra contains a few scintles. We study the uncertainties associated with recovering $\\nu_s$ from frequency autocorrelation functions (ACFs) under finite-bandwidth conditions. We examine the recovery of $\\nu_s$ from individual ACFs and investigate if averaging multiple independent ACFs provides a more robust measurement. Using simulations, we reproduce observational conditions to investigate the modelling of scintillation in ACFs and the associated measurement uncertainties. We use these simulations to test the finite scintle error (FSE) prescription and assess its applicability to real observations. We test the resulting modelling framework on Effelsberg Ultra Broad Band receiver observations of the repeating FRB 20240114A. As the number of scintles decreases, individual ACFs develop fluctuations that deviate from the expected Lorentzian profile. This results in increased scatter in the recovered $\\nu_s$ and a less reliable FSE prescription. Averaging multiple independent ACFs mitigates these effects and improves the recovery of $\\nu_s$ in the low-scintle regime. Our results provide a framework for ACF modelling and uncertainty estimation in FRBs. For individual bursts, the FSE is effective with sufficient scintles; we find $\\eta = 0.055$ more suitable for FRB analysis and update the FSE accordingly. For repeaters, averaging multiple ACFs and bootstrap resampling improve the recovery and uncertainty estimation of $\\nu_s$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26696",
-   "title": "From Binary Wind to Radio Burst: Dispersion-Measure Evolution after Accretion-induced Collapse",
-   "url": "https://arxiv.org/abs/2611.26696",
-   "authors": [
-    "Smadar Naoz",
-    "Victoria M. Kaspi"
-   ],
-   "label": "arXiv:2611.26696v1",
-   "primary_category": "astro-ph.HE",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Fast radio bursts (FRBs): millisecond radio flashes from extragalactic sources; some repeat.\n- Dispersion measure (DM): the integrated amount of free electrons along the line of sight; it shifts the arrival time of lower-frequency radio waves, and changes in it signal changing plasma near the source.\n- White dwarf: a dense, Earth-sized remnant of a Sun-like star. Accretion-induced collapse (AIC): a white dwarf gaining mass from a companion until it collapses, likely into a neutron star.\n- Ejecta and wind bubble: material thrown out by the collapse, and the cavity carved by the star's earlier wind; shock fronts where fast material hits slower gas heat and ionize it.\n- Ionized vs. neutral gas: whether the surrounding gas already has free electrons; shocks can create new ones in neutral gas.\n- Toy model: a simplified, idealized calculation meant to show qualitative behavior rather than match specific data.",
-    "difficulty": "research-level",
-    "one_liner": "An angle-dependent toy model of aspherical accretion-induced white-dwarf collapse ejecta expanding through a binary wind bubble and surrounding gas, tracking how the dispersion measure of repeating fast radio bursts evolves with time for diffuse and compact environments.",
-    "plain": "Some repeating fast radio bursts (brief, bright flashes of radio waves from distant galaxies) show their dispersion measure, a number that tracks how much charged plasma the signal passes through, slowly changing over years. This paper asks whether a white dwarf that collapses into a neutron star, after pulling matter from a companion star, could produce such changes. The authors modeled the expanding debris moving through a lopsided, shell-like cloud of gas and found that in initially neutral gas the shock-heated plasma can make the dispersion measure rise after roughly 10 to 20 years, while in ionized gas it generally falls or levels off.",
-    "why": "Secular changes in dispersion measure are one of the few observable clues about the immediate surroundings of repeating fast radio bursts, so a model that predicts both signs of change could help test competing explanations. The text is a toy model with chosen parameters and does not fit any real source, so its relevance to actual observations remains to be shown."
-   },
-   "abstract": "Secular changes in the dispersion measures (DMs) of repeating fast radio bursts probe the source-local plasma. Such DM time variability has been interpreted with spherical, single-density-profile models. Accretion-induced collapse (AIC) of a white dwarf may instead follow binary interaction and occur inside a finite, anisotropic circumstellar structure. Here, we construct an angle-dependent toy model of aspherical AIC ejecta propagating through a pre-AIC free wind, shocked-wind bubble, swept-up external shell, and polar cavity, exploring a diffuse environment (number density of $1~{\\rm cm^{-3}}$, located at $10~$pc) and a compact cloud (number density of $500~{\\rm cm^{-3}}$, located at $0.3~$pc), bracketing ionized and initially neutral upstream gas. The unshocked ejecta initially yield ${\\rm DM}\\propto t^{-2}$, while crossings of the finite wind-bubble interfaces produce breaks and curvature in ${\\rm DM}(t)$. In initially neutral models, shock ionization can overcome geometric dilution: the total DM reverses from decline to growth after approximately $10$--$20$ yr and later turns over as the finite reservoir is processed. Ionized-upstream models instead generally decline or flatten. Without fitting individual sources, our models span both signs and the approximate magnitudes of the secular DM-variation rates measured among repeaters. In this dynamical framework, DM evolution is set by shock propagation through the circumsource density and ionization structure, rather than the contemporaneous burst rate, distinguishing it from photoionization-driven scenarios. Consequently, in our model, an instantaneous \\(d{\\rm DM}/dt\\) is not a unique indicator of source age. We suggest that the observed distribution of secular DM variation slope amplitudes and signs will be important for distinguishing among different models of DM variations in repeating FRBs.",
    "source": "arxiv"
   }
  ]

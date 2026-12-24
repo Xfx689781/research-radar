@@ -1,7 +1,52 @@
 {
  "slug": "economic-theory",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.38125",
+   "title": "Mechanism Design Beyond Expected Utility: Dynamic (In)Consistency and Full Surplus Extraction",
+   "url": "https://arxiv.org/abs/2612.38125",
+   "authors": [
+    "David S. Ahn",
+    "Mengxi Zhang",
+    "Mu Zhang"
+   ],
+   "label": "arXiv:2612.38125v1",
+   "primary_category": "econ.TH",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "We study mechanism design for selling an indivisible object to a buyer with non-expected-utility preferences under objective risk.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study mechanism design for selling an indivisible object to a buyer with non-expected-utility preferences under objective risk. The buyer's risk preference exhibits constant risk aversion, while his information preference is largely unrestricted. We develop a novel revelation principle for sophisticated non-expected-utility agents and establish Myersonian-style links between the buyer's information rent and the allocation rule. We then show that, with unrestricted dynamic mechanisms, the seller can approximately implement any allocation probability rule, including non-monotone ones, and any division of the associated surplus, including full surplus extraction. Full surplus extraction is robust to broader classes of non-expected-utility preferences and to private information about risk and information preferences. By contrast, restrictions on the number of stages or the branching structure of allocation lotteries can substantially limit surplus extraction.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.38693",
+   "title": "AI and the Labor Bubble: A General Equilibrium Theory of the Rise and Fall of Mass Employment",
+   "url": "https://arxiv.org/abs/2612.38693",
+   "authors": [
+    "Jiawei Chen",
+    "Chen Zhang"
+   ],
+   "label": "arXiv:2612.38693v1",
+   "primary_category": "econ.TH",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Advances in artificial intelligence have raised concerns that machines could displace large numbers of workers.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Advances in artificial intelligence have raised concerns that machines could displace large numbers of workers. We develop a general equilibrium model that explains how automation might first expand wage employment and eventually eliminate it. Automation leaves fewer tasks for employees but can also help entrepreneurs oversee more production. As more productive firms expand, some proprietors can earn more working for someone else. When automation is nearly complete, however, even large firms need few employees. We call the resulting rise and fall in the population share of wage earners the labor bubble, which captures the idea that mass wage employment may be a historically contingent feature of market economies. We prove that if the wage share of output has a nonnegative initial slope, wage employment initially rises and peaks later than the wage share. This holds for every correlation between entrepreneurial and worker ability in our baseline model. In our calibration, the wage share peaks when about 31 percent of tasks are automated. The fraction of the population earning wages continues to rise until about 91.5 percent are automated. In our simulations, moving from no automation to near-full automation lowers income inequality under equal capital ownership and raises it under concentrated ownership. At full automation, taxes on entrepreneurial profits finance transfers to nonparticipants. The tax rate that maximizes the transfer per recipient is lower than the revenue-maximizing rate because higher taxes increase the number of recipients.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.36886",
    "title": "Mechanism design with a status quo game",
@@ -13,12 +58,12 @@
    "primary_category": "econ.TH",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "I study a mechanism design problem in which a rejection of the principal's offer leads to a status quo game whose payoffs depend on the beliefs about the agent's type.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "I study a mechanism design problem in which a rejection of the principal's offer leads to a status quo game whose payoffs depend on the beliefs about the agent's type.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "I study a mechanism design problem in which a rejection of the principal's offer leads to a status quo game whose payoffs depend on the beliefs about the agent's type. The principal evaluates a mechanism by the worst equilibrium of the induced accept--reject game and there is no revelation principle. Nevertheless, I show that often her problem reduces to a maximization over incentive compatible allocations subject to a new individual rationality constraint, which depends on the status quo payoffs at all beliefs. The reduction holds if, for example, the status quo game is played with a delay and the principal can offer its allocations without the delay.",
    "source": "arxiv"
@@ -36,12 +81,12 @@
    "primary_category": "econ.TH",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "We consider the question of pure equilibrium existence in a class of weighted congestion games where each player's payoff is scaled by her weight and this weight may be resource-dependent.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We consider the question of pure equilibrium existence in a class of weighted congestion games where each player's payoff is scaled by her weight and this weight may be resource-dependent.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We consider the question of pure equilibrium existence in a class of weighted congestion games where each player's payoff is scaled by her weight and this weight may be resource-dependent. A prominent example of such a game is the proportional resource allocation game. First, we show that, with two resources and any number of players, a pure-strategy Nash equilibrium (PNE) exists under appropriate monotonicity assumptions despite the possibility of improvement cycles. Second, we provide an example showing that in general a PNE need not exist even in the (singleton) resource allocation game, thus providing a counterexample to a conjecture in Gusev et al. (2024). Third, we show that, when the payoffs are sub-exponential, an approximate PNE with vanishing relative error exists for every fixed number of resources when the number of players is large. We discuss some unexpected differences between utility-maximization and cost-minimization games along the way.",
    "source": "arxiv"
@@ -765,28 +810,6 @@
     "why": "Standard market theory assumes people do not affect each other through their social circles, so this work addresses a gap in that assumption. The extension to non-convex preferences, indivisible goods, and production may matter for applied questions like peer effects and social comparison, though the text alone does not show how far these results carry into practice."
    },
    "abstract": "This paper develops a new general equilibrium framework for large economies with social externalities, where agents have names as well as social types. Social types define the reference groups (neighborhoods, peers, or status classes) through which externalities operate, and are primitives of the market structure. We establish that every admissible economy admits a competitive equilibrium if and only if social anonymity holds. This condition requires that observable social types do not fully identify individuals within any non-negligible subeconomy. The framework extends to generalized large economies with incomplete preferences, indivisible goods, and production, and thus accommodates nonconvexity in preferences and consumption sets. Our proof replaces the standard aggregate convexification argument with conditional convexification. Applications include peer effects, social comparison, and risk sharing with local social benchmarks.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27684",
-   "title": "Exchange rights and vacancy priorities",
-   "url": "https://arxiv.org/abs/2611.27684",
-   "authors": [
-    "\\\"Ozg\\\"un Ekici",
-    "M. Bumin Yenmez"
-   ],
-   "label": "arXiv:2611.27684v1",
-   "primary_category": "econ.TH",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Strategy-proof rule: a matching procedure where reporting true preferences is always best, so no one gains by lying.\n- Individually rational: nobody is assigned something worse than what they already hold.\n- Priorities: rankings that decide who gets a vacant position first when several people want it.\n- Deferred acceptance and top trading cycles: two classic matching procedures in economic theory, used here as benchmarks.\n- Core allocation: an assignment that no group of participants could improve by trading among themselves.\n- Conflict cycle: a circular pattern of exchanges and vacancy claims that blocks a consistent rule.",
-    "difficulty": "research-level",
-    "one_liner": "The paper studies strategy-proof, individually rational allocation rules for policies that combine permitted position exchanges with priority-based allocation of announced vacancies, showing when such rules exist, introducing the propose-and-trade rule, and characterizing it against classic deferred acceptance and top trading cycles.",
-    "plain": "The paper looks at institutions, such as school or job placement systems, where people already holding positions can swap them, and where open spots go to whoever has priority. It asks when a fair assignment rule can protect both the right to swap and the priority for open spots, so that nobody gains by misreporting their preferences. The authors find that such a rule exists exactly when the policy has no \"conflict cycles,\" and they propose a rule called propose-and-trade that works in those cases.",
-    "why": "Allocation systems that mix reassignment with vacancy filling are common, and the paper clarifies exactly which policy designs allow a manipulation-resistant rule. The text does not show practical adoption or empirical impact, so its significance beyond theory is unclear from the summary alone."
-   },
-   "abstract": "Many institutions let incumbents exchange positions while allocating announced vacancies by priority, withdrawing positions released by vacancy recipients. A policy specifies permitted exchanges, vacancy eligibility, and priorities. A strategy-proof, individually rational rule protecting exchange rights and vacancy priorities exists precisely for policies without conflict cycles. Restricting protection to first choices does not enlarge this class. We introduce the propose-and-trade rule, which satisfies these properties and selects the applicant-optimal core allocation under every conflict-free policy. We identify when propose-and-trade is the unique strategy-proof, individually rational rule protecting first choices. These axioms characterize deferred acceptance and top trading cycles in their classic settings. Under a policy with a conflict cycle, propose-and-trade is manipulable but protects exchange rights and first-choice claims. Replacing it with any strategy-proof rule makes some applicant worse off at some profile. We show when priority reform alone can eliminate conflict cycles and when eligibility or exchange permissions must change.",
    "source": "arxiv"
   }
  ]

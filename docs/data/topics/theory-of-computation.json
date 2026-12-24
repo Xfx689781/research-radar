@@ -1,7 +1,53 @@
 {
  "slug": "theory-of-computation",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.39761",
+   "title": "A Tight Cell-Probe Lower Bound for Dynamic 2D Range Parity",
+   "url": "https://arxiv.org/abs/2612.39761",
+   "authors": [
+    "Young Kun Ko"
+   ],
+   "label": "arXiv:2612.39761v1",
+   "primary_category": "cs.DS",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "In dynamic two-dimensional range parity, a set of points in $[n]^2$ is maintained under insertions, and a query asks whether an axis-parallel rectangle contains an odd number of points.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In dynamic two-dimensional range parity, a set of points in $[n]^2$ is maintained under insertions, and a query asks whether an axis-parallel rectangle contains an odd number of points. We prove that every zero-error randomized data structure with word size $\\Theta(\\log n)$ and polylogarithmic amortized insertion time needs $\\Omega((\\log n/\\log\\log n)^2)$ expected query time in the cell-probe model. This is tight. The bound comes from a lower bound for dynamic path parity on butterfly graphs, a variant of a problem from Larsen, Weinstein, and Yu [SICOMP'20]. Consequently, the same lower bound also holds for rectangle stabbing parity, range selection and range median. In seminal work, Larsen [STOC'12 Best Paper] proved a lower bound of this order for weighted range counting, where every point carries a $\\Theta(\\log n)$-bit weight and a query returns a sum of weights. For parity the answer is a single bit, and the best previous lower bound was $\\widetilde{\\Omega}(\\log^{3/2}n)$, due to Larsen, Weinstein, and Yu [SICOMP'20]. Our bound matches the upper bound of He and Munro [CGTA'14] for counting, and resolves Problem 4 in Thorup's obituary of Mihai P\\u{a}tra\\c{s}cu [SIGACT News'13].",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39543",
+   "title": "High-order unitary designs with optimal gate count and depth",
+   "url": "https://arxiv.org/abs/2612.39543",
+   "authors": [
+    "Zimu Li",
+    "Zhengyi Han",
+    "Hexuan Li",
+    "Yiming Li",
+    "Zi-Wen Liu"
+   ],
+   "label": "arXiv:2612.39543v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "We prove that ancilla-free circuits of continuous one- and two-qudit gates on n qudits form multiplicative-error approximate unitary t-designs with simultaneously optimal gate count and circuit depth for all $t=n^{\\Omega(1)}$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We prove that ancilla-free circuits of continuous one- and two-qudit gates on n qudits form multiplicative-error approximate unitary t-designs with simultaneously optimal gate count and circuit depth for all $t=n^{\\Omega(1)}$. In particular, our construction achieves $\\Theta(nt/\\log n)$ gates and $\\Theta(t/\\log n)$ depth at polynomial orders, and $\\Theta(t)$ gates and $\\Theta(t/n)$ depth at exponential orders before complexity saturation. Under independent Haar-random local gates, high moments can be dominated by rare weakly entangling unitaries; our circuits instead couple multi-qudit blocks through correlated distributions that exclude them. Rather than relying on a single uniform spectral gap, we use quadratic Casimir operators on subsystems to obtain faster decay on irreducible representations with larger Casimir eigenvalues, overcoming the exponential dimension of the t-th moment space. Our results have strong implications for quantum circuit complexity and the fundamental cost of quantum circuit compilation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.36657",
    "title": "On Throughput with a Span Budget",
@@ -14,12 +60,12 @@
    "primary_category": "cs.DS",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "We consider two variants of the following scheduling maximization problem.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We consider two variants of the following scheduling maximization problem.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We consider two variants of the following scheduling maximization problem. The input consists of a set J of jobs and a budget K. Each job j in J is defined by its release time deadline, processing time, and a weight (which we call gain). We have access to one machine that can process an unlimited number of jobs in parallel, but it can only be turned on for at most K units of time (the so-called span, or active time, or busy time is bounded by K). The objective is to select at most K units of time to maximize the total gain of the jobs that can be scheduled during the selected time slots, the so-called throughput. In the first variant, the jobs must be scheduled without preemption. We observe that this problem is NP-hard obtain pseudopolynomial algorithms and a fully polynomial-time approximation scheme (FPTAS). In the second variant, preemption is allowed for free at integer time slot boundaries. Previous results consist of a Strong NP-hardness proof and an Omega(1/log K) approximation algorithm. We provide APX-hardness and a constant-factor approximation algorithm with running time polynomial in nK.",
    "source": "arxiv"
@@ -37,12 +83,12 @@
    "primary_category": "cs.DS",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "For every $k \\geq 3$, one can decide in time $O(n^2)$ whether $n$ given points in the plane contain $k$ that are collinear.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "For every $k \\geq 3$, one can decide in time $O(n^2)$ whether $n$ given points in the plane contain $k$ that are collinear.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "For every $k \\geq 3$, one can decide in time $O(n^2)$ whether $n$ given points in the plane contain $k$ that are collinear. For $k=3$, the seminal reduction from the 3SUM problem by Gajentaan and Overmars gives a conditional lower bound. Since the recent truly subquadratic, $O(n^{1.998})$-time algorithm for 3SUM, this lower bound is no longer tight, but it still gives us some understanding of the complexity of the problem. For $k \\geq 4$ we have no such understanding: to our best knowledge, the true complexity of finding four collinear points can be anything between $\\Theta(n)$ and $\\Theta(n^2)$, and there are no natural barriers; moreover, it can be the case that finding, say, five collinear points is easier than finding four, but the opposite can also be true. Another problem with a similar complexity landscape is that of deciding whether a given set of $n$ integers contains an arithmetic progression of length $k$. For $k=3$ this problem is equivalent to 3SUM, but for every $k \\geq 4$ we have only an $O(n^2)$-time algorithm and no conditional lower bounds. In this paper we explain this apparent similarity between the two problems with a fine-grained reduction. We show that, for every $k \\geq 3$, if $k$ collinear points can be detected in time $T(n)$ then an arithmetic progression of length $k$ can be detected in time $T(n)\\cdot n^{o(1)}$. Our second result is a truly subquadratic time algorithm for finding three collinear points that works for integer coordinates bounded by $n^c$ for any $c < 3/2$. Our algorithm uses as a black box the subquadratic 3SUM algorithm, and can be seen as a fine-grained reduction in the opposite direction to Gajentaan-Overmars, albeit only in a restricted parameter regime. To prove our result, we develop a new structure-vs-randomness approach that relies on the Bombieri-Pila bound on the number of integer zeros of algebraic curves.",
    "source": "arxiv"
@@ -806,52 +852,6 @@
     "why": "This narrows a long-standing gap between the best known online algorithms and lower bounds for coloring k-colorable graphs, a classic problem in theoretical computer science. The paper also reports that all numbered results were checked in the Lean 4 proof assistant, which is a notable feature for a theory result; the broader practical significance is limited to the theory itself."
    },
    "abstract": "In online coloring, the vertices of a graph arrive one at a time with their edges to earlier vertices, and each vertex must be colored irrevocably on arrival. For graphs promised to be $k$-colorable, with $k\\ge 3$ fixed, the best deterministic algorithms use $n^{1-\\Theta(1/k^2)}$ colors, while the best lower bound was Vishwanathan's $\\Omega(\\log^{k-1}n)$ from 1990 until Li recently proved $2^{\\Omega((\\log n)^{1/3}(\\log\\log n)^{2/3})}$. For every fixed $k\\ge 3$ and all sufficiently large $n$, we prove a lower bound of $n^{1/(\\log^*n+3)}$ colors for deterministic online algorithms on $n$-vertex $k$-colorable graphs, and the same lower bound in expectation for randomized online algorithms. Both bounds hold on a single triangle-free $3$-colorable graph: even an algorithm that is shown this graph in advance, but is not told which of its vertices each arriving vertex is, can be forced to use this many colors by a suitable arrival order. The hard instances are iterated blow-ups of a clique, in which every vertex becomes a block of independent vertices and every edge a private server in the earlier block; each blow-up keeps the forced colors and replaces the chromatic number $\\chi$ by about $\\log\\chi$, so about $\\log^*n$ blow-ups bring it down to $k$. We also show that deterministic lower bounds for different values of $k\\ge 3$ are polynomially equivalent, and that no adversary presenting such iterated blow-ups can force more than $n^{1/(\\log^*n-O(1))}$ colors. All numbered results are formalized in Lean 4.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27977",
-   "title": "No Polynomial-Time Algorithm For Tarski Fixed Points Unless Cryptographic Assumptions Fail",
-   "url": "https://arxiv.org/abs/2611.27977",
-   "authors": [
-    "Eleni Batziou",
-    "John Fearnley",
-    "Alexandros Hollender",
-    "Rahul Savani"
-   ],
-   "label": "arXiv:2611.27977v1",
-   "primary_category": "cs.CC",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Fixed point: an input that the rule maps back to itself.\n- Tarski fixed point: the guaranteed fixed point of a monotone map on a lattice (an ordered grid), which exists by Tarski's theorem but may be hard to locate.\n- Polynomial time vs. quasi-polynomial time: efficient algorithms grow polynomially with input size; quasi-polynomial time grows slightly faster but still far slower than exponential.\n- Reduction: a way of showing one problem is at least as hard as another by converting instances of one into instances of the other.\n- UEOPL (Unique End of Potential Line): a search problem in a class believed to be hard, used here as the source of hardness.\n- Cryptographic lower bounds: results that rest on widely believed assumptions about the difficulty of breaking cryptographic primitives.\n- Query lower bound: a limit on how many times an algorithm must query the input, as opposed to total running time.",
-    "difficulty": "research-level",
-    "one_liner": "The paper gives a subexponential-time reduction from UEOPL to Tarski fixed-point finding, yielding conditional quasi-polynomial running-time lower bounds that match known query lower bounds.",
-    "plain": "The paper studies how fast a computer can find a \"Tarski fixed point,\" a point that stays put when a rule that only ever pushes things in one consistent direction is applied to a grid of options. The authors show that solving this problem could be used to solve a different, known-hard search problem (UEOPL) with only a modest overhead. Their result is that, if certain cryptographic assumptions hold, no algorithm can solve Tarski fixed points in polynomial time.",
-    "why": "It moves the known query lower bounds for this problem to conditional running-time lower bounds, which is a stronger kind of hardness statement. The connection to cryptographic assumptions means the conclusion holds only if those assumptions are true, so it is a conditional result rather than an unconditional proof."
-   },
-   "abstract": "We study the time complexity of finding a Tarski fixed point. We provide a subexponential-time reduction from the Unique End of Potential Line (UEOPL) problem to the problem of finding a Tarski fixed point. Using a range of known cryptographic lower bounds for UEOPL, our reduction implies a range of conditional lower bounds on the running time of any algorithm that finds a Tarski fixed point. The strongest of these give quasi-polynomial-time lower bounds for the problem. We also obtain a similar quasi-polynomial-time lower bound for Tarski based instead on a weak exponential-time type hypothesis for UEOPL. These running time lower bounds match the recently discovered quasi-polynomial query lower bounds for the problem.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26869",
-   "title": "Compiling Existential-Positive Queries to Bounded-Variable Fragments",
-   "url": "https://arxiv.org/abs/2611.26869",
-   "authors": [
-    "Christoph Berkholz",
-    "Hubie Chen"
-   ],
-   "label": "arXiv:2611.26869v1",
-   "primary_category": "cs.LO",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- First-order logic: a formal language for statements about objects, using quantifiers such as \"for all\" and \"there exists\".\n- Existential-positive queries: queries built only from \"there exists\", \"and\", \"or\" and atomic conditions, with no negation or \"for all\".\n- Variable count: the number of distinct variable names a formula uses; bounded-variable fragments restrict this number.\n- Polynomial vs. exponential: polynomial growth is manageable; exponential growth means length can blow up very quickly with input size.\n- Formula size: the length or number of symbols in a formula, which the paper treats as the cost of rewriting.\n- Circuit complexity: the study of how large Boolean circuits (networks of logic gates) must be to compute functions; used here to prove the lower bound.\n- Unconditional lower bound: a proof that does not rely on an unproven assumption such as P not equal to NP.",
-    "difficulty": "research-level",
-    "one_liner": "The paper studies the formula-size cost of rewriting existential-positive first-order queries into the bounded-variable fragment of positive first-order logic, giving exponential upper bounds, polynomial bounds in some signature and variable regimes, and an unconditional exponential lower bound proved via circuit complexity.",
-    "plain": "Database-style queries can often be rewritten using fewer variable names, which makes them faster to evaluate. This paper asks what that rewriting costs: the rewritten query may become much longer. The authors show the growth in length is at most exponential, identify cases where it is only polynomial, and prove that in the remaining cases an exponential increase is unavoidable.",
-    "why": "The result gives a provable limit on a common preprocessing trade-off: fewer variables help evaluation, but the formula can grow sharply. The lower bound is described as the first unconditional one for this kind of compilation, and the circuit-complexity link is said to be of possible future interest; the text does not show further practical consequences."
-   },
-   "abstract": "A crucial property of bounded-variable fragments of first-order logic is that they can be evaluated in polynomial time. It is therefore a useful preprocessing step to rewrite, if possible, a first-order query to a logically equivalent one with a minimum number of variables. However, it may occur that reducing the number of variables causes an increase in formula size. We investigate this trade-off for the existential-positive fragment of first-order queries, where variable minimisation is decidable in general. In particular, we study the blow-up in the formula size when compiling existential-positive queries to the bounded variable fragment of positive first-order logic. While the increase of the formula size is always at most exponential, we identify situations (based on the signature and the number of variables) where only a polynomial blow-up is needed. In all other cases, we show that an exponential lower bound on the formula size of the compiled formula that matches the general upper bound. This exponential lower bound is unconditional, and is the first unconditional lower bound for formula size with respect to the studied compilation; it is proved via establishing a novel interface with circuit complexity which may be of future interest.",
    "source": "arxiv"
   }
  ]

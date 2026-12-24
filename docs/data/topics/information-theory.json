@@ -1,7 +1,53 @@
 {
  "slug": "information-theory",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.38916",
+   "title": "Capacity Region of 2-User Discrete Memoryless Permutation Multiple-Access Channels",
+   "url": "https://arxiv.org/abs/2612.38916",
+   "authors": [
+    "Pin-Hsun Lin",
+    "Marcel Andr\\'e Mross",
+    "Jyun-Sian Wu",
+    "Eduard Axel Jorswieck"
+   ],
+   "label": "arXiv:2612.38916v1",
+   "primary_category": "cs.IT",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "We characterize the capacity region of a strictly positive two-sender discrete memoryless permutation multiple-access channel with independent encoders, even when the channel matrix is rank deficient.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We characterize the capacity region of a strictly positive two-sender discrete memoryless permutation multiple-access channel with independent encoders, even when the channel matrix is rank deficient. Our main idea, inspired by vector interference alignment, is to design the independent encoders in the vector space of changes in the channel output distribution. We align the two senders' contributions along shared output directions while preserving their private directions. Mixed-radix coding distinguishes their contributions along each shared direction. Let $r$ denote the rank of the channel matrix and let $d_i$ denote the dimension of the linear span of differences between conditional output probability vectors for input pairs that differ only in sender~$i$'s symbol. If $d_1,d_2>0$, the maximal- and average-error capacity regions coincide. With rates normalized by the logarithm of the blocklength, the region consists of all nonnegative rate pairs satisfying $\\textsf{R}_i\\le d_i/2$ for $i=1,2$ and $\\textsf{R}_1+\\textsf{R}_2\\le(r-1)/2$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39092",
+   "title": "Char-$m$ Networks and the Inverse Function Method for Network Coding",
+   "url": "https://arxiv.org/abs/2612.39092",
+   "authors": [
+    "Victor Pe\\~na-Macias",
+    "Ross Mary Saenz Lesmes"
+   ],
+   "label": "arXiv:2612.39092v1",
+   "primary_category": "cs.IT",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "The Char-$m$ networks ($m\\geq2$) and the non-Char-$(m+1)$ networks ($m\\geq1$) are two families of networks whose linear coding capacities depend on the characteristic of the underlying finite field.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The Char-$m$ networks ($m\\geq2$) and the non-Char-$(m+1)$ networks ($m\\geq1$) are two families of networks whose linear coding capacities depend on the characteristic of the underlying finite field. The inverse function method is a technique for deriving characteristic-dependent linear rank inequalities by using the topology of a network to guide the construction of linear maps and subspaces. In this paper, we develop a unified construction of the auxiliary subspace required by the method, yielding a general inequality for subspace ranks whose validity is completely characterized in terms of the field characteristic and the parameters of the construction. The inequalities associated with the Char-$m$ and non-Char-$(m+1)$ networks are obtained as particular instances. We also determine the minimum ambient dimension admitting a counterexample in each excluded characteristic, establish implications among these inequalities and non-implication results involving the Fano-network inequality under specified classes of variable substitutions, and investigate their consequences for the linear coding capacities of the associated networks.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.36420",
    "title": "Sum-Rate of Two-Terminal Source Coding with Doubly Symmetric Binary Sources and Equal Hamming Distortion",
@@ -15,12 +61,12 @@
    "primary_category": "cs.IT",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "We study the minimum sum-rate for two-terminal source coding of a memoryless doubly symmetric binary source under equal Hamming distortion constraints.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study the minimum sum-rate for two-terminal source coding of a memoryless doubly symmetric binary source under equal Hamming distortion constraints.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study the minimum sum-rate for two-terminal source coding of a memoryless doubly symmetric binary source under equal Hamming distortion constraints. We derive an upper bound by time-sharing between two Berger-Tung coding constructions. In the binary symmetric channel (BSC) construction, both encoders use binary symmetric test channels with independent noises. In the one-encoder construction, only one encoder describes its source and the decoder uses that description for both reconstructions. For the lower bound, we specialize the Wagner-Anantharam sum-rate inequality to a one-parameter family of remote sources. For fixed remote-source and reference-measure parameters and a fixed supporting slope, we reduce the optimization over all local test channels and reconstruction functions to two scalar maximizations. We establish necessary and sufficient conditions for the two bounds to coincide, with one condition corresponding to each achievable construction. The BSC condition determines the operational sum rate for all sufficiently small distortions at each fixed crossover probability $0<p<1/2$, and for every distortion if $p\\geq 1/3$. The one-encoder condition determines the operational sum rate for $p<(9-\\sqrt{33})/12$ and distortions sufficiently close to $1/2$. When both conditions fail, we prove a strict gap between the stated bounds. The operational sum rate in that region remains open.",
    "source": "arxiv"
@@ -38,12 +84,12 @@
    "primary_category": "cs.NI",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "The variety of low latency applications in 6G makes the issue of maintaining data freshness increasingly important.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The variety of low latency applications in 6G makes the issue of maintaining data freshness increasingly important.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The variety of low latency applications in 6G makes the issue of maintaining data freshness increasingly important. However, due to battery life limitations, User Equipment (UE) should also apply power-saving procedures, such as Discontinuous Reception (DRX), which may result in additional latency. Therefore, this paper aims to study the relationship between data freshness and power-saving performance. To capture the information freshness, we use Age of Information (AoI) as the performance metric. To the best of our knowledge, unlike previous studies that primarily focus on the trade-off between power saving and delay, this is the first study to consider the impact of DRX on the Age of Information (AoI). We have derived the closed-form solutions for both the peak-average AoI (PAoI) and time-average AoI (TAoI) under the DRX mechanism, along with their respective parameter adjustment strategies. Based on our simulation validation, these proposed strategies enable the UE to maintain the average AoI close to the theoretical lower bound while simultaneously achieving high power-saving efficiency. This positions our approach at the forefront of balancing information freshness and energy conservation in mobile and IoT networks.",
    "source": "arxiv"
@@ -823,51 +869,6 @@
     "why": "Quantum differential privacy and quantum hypothesis testing both rely on this divergence, so bounds on how it behaves for combined systems matter for how privacy budgets compose and how fast errors shrink with more samples. The text states the bounds are tight and that the Chernoff prefactor and sample-complexity result hold under stated conditions; its practical impact beyond these theory settings is not discussed in the text."
    },
    "abstract": "The hockey-stick divergence is a fundamental distinguishability measure in quantum information theory. It characterizes quantum differential privacy and determines the optimal error probability of binary quantum hypothesis testing with arbitrary priors. We study how it behaves on tensor-product states. To this end, we consider the noncommutative minimum $m(A,B):=(\\mathrm{Tr}[A]+\\mathrm{Tr}[B]-\\|A-B\\|_1)/2$ of positive semidefinite operators, which reduces to $\\sum_x\\min\\{a_x,b_x\\}$ when $A$ and $B$ commute, and we prove that it is super-multiplicative, i.e., $m(A\\otimes C,B\\otimes D)\\ge m(A,B)\\,m(C,D)$. As a consequence, we establish a sub-additivity property of the hockey-stick divergence on product states, in which the parameters of the individual systems are multiplied, and no additional prefactor appears. We show that this bound is tight, also for noncommuting states, and that it is strict for faithful states whenever at least two of the divergences are positive. Using this, we obtain sub-additivity of the Datta-Leditzky divergences, a parallel composition theorem for quantum differentially private channels under product neighboring inputs with at most linear degradation of the privacy parameters, and a sharp sub-additivity property of the hypothesis-testing relative entropy normalized by the acceptance probability. Finally, we apply the same tools to symmetric binary quantum hypothesis testing. We determine the exact prefactor of the quantum Chernoff bound for every pair of noncommuting states satisfying mild conditions including a nonlattice condition and, under a quantitative version of this condition, the full asymptotic expansion to every fixed order in $1/n$, with explicitly computable coefficients. As a consequence, we determine the sample complexity of symmetric binary quantum hypothesis testing up to one sample, as the error probability tends to zero.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27694",
-   "title": "Coding Length and Optimal Power Allocation in Correlated Block Fading",
-   "url": "https://arxiv.org/abs/2611.27694",
-   "authors": [
-    "Haoran Xu",
-    "Huazhong Zhao"
-   ],
-   "label": "arXiv:2611.27694v1",
-   "primary_category": "cs.IT",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Block fading: the channel gain stays fixed within a block and changes between blocks.\n- Outage: the event that the channel is too weak to support a chosen rate; outage probability is its chance.\n- Error exponent: how fast the chance of decoding error shrinks as a parameter (here, the number of receive antennas) grows.\n- Dispersion: a measure of how much the achievable rate fluctuates around the capacity for finite-length codes.\n- Power allocation: how a fixed total energy is split across the blocks of a codeword.\n- Autoregressive (AR(1)) fading: a model where each block's gain is correlated with the previous one.",
-    "difficulty": "research-level",
-    "one_liner": "For a Gaussian block-fading channel with correlated fades, the paper studies when outage probability predicts the achievable rate under an exponential error-exponent requirement with many receive antennas, and it characterizes the optimal power allocation across blocks.",
-    "plain": "The paper looks at how to send a message reliably over a wireless link where signal strength varies in blocks of time that are correlated with each other. The transmitter knows only the statistical pattern of the fading, not the actual values, and the receiver has many antennas. The authors find when the simple \"outage\" measure (the chance the link is too weak to support a rate) correctly predicts the best rate, and when it overestimates it.",
-    "why": "It sharpens when a standard engineering shortcut for wireless links, outage, is accurate, and it gives explicit examples where power should be left off a block and then used again as reliability demands tighten. The text does not indicate links to specific applications beyond wireless communication."
-   },
-   "abstract": "A codeword spans a fixed number of correlated Gaussian fading blocks. The receiver knows the gains and the transmitter knows only their law. At fixed average signal-to-noise ratio, we require the decoding error probability to decay exponentially with the number of receive antennas. When does outage predict the achievable rate? If block length grows faster than the number of antennas, outage gives the limiting optimal rate. If both grow to infinity at a fixed positive ratio of block length to array size, outage strictly overestimates the limiting rate. We determine the critical ratio above which positive rates are possible. For sufficiently large finite ratios, we find the exact limiting rate over all codes satisfying a total energy constraint on each codeword. The leading rate loss is inversely proportional to the ratio. Its coefficient depends on Gaussian channel dispersion at the most likely fade causing outage and on how quickly the outage rate decreases as the required error exponent increases. In the long-block limit, equal power loses rate on every window of three or more blocks under stationary first-order autoregressive fading with positive lag-one correlation. In a different three-block channel with identical marginal gains, tightening the reliability requirement first makes it optimal to leave the middle block unused and later to use it again.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27790",
-   "title": "$L^1$ stability of the entropy power inequality in $\\mathbb{R}^d$ without moment assumptions",
-   "url": "https://arxiv.org/abs/2611.27790",
-   "authors": [
-    "Norman El Fartass",
-    "Lampros Gavalakis",
-    "Ioannis Kontoyiannis"
-   ],
-   "label": "arXiv:2611.27790v1",
-   "primary_category": "cs.IT",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Differential entropy: a measure of spread or uncertainty for a continuous random vector, with a density function.\n- Entropy power inequality: a bound saying the entropy power of a sum of independent random vectors is at least the sum of their entropy powers; equality holds for Gaussians.\n- Stability: if the inequality is almost an equality, the distributions are close to Gaussian-type extremizers in some measured distance.\n- L^1 distance: the total amount by which two probability densities differ, integrated over space.\n- Ruzsa distance: a distance between random variables that is used in additive combinatorics and probability.\n- Optimal transport: a way of moving one probability distribution into another at minimal cost, used here as a proof tool.\n- Young's inequality: a sharp inequality on convolutions of functions; its sharp form has known extremizers (Gaussians).\n- Moment assumptions: conditions that random variables have finite averages of powers of their size; the paper removes these.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves qualitative stability of Shannon's entropy power inequality in R^d in L^1 and Ruzsa distance without any moment assumptions, using an optimal transport argument, majorization of density rearrangements, and Christ's stability result for sharp Young's inequality.",
-    "plain": "The paper studies a basic inequality from information theory that bounds how the uncertainty (entropy) of a sum of independent random quantities relates to that of the parts. It asks what happens when that inequality is nearly tight, and shows the near-equality stays close in a precise sense, without requiring the random quantities to have finite moments (a technical condition on how spread out they can be). The authors also extend several earlier one-dimensional results to random vectors of any dimension.</plain>\n<parameter name=\"why\">Stability results say that near-optimal cases must look close to the extremal ones, which matters for proofs and for understanding when the bound is sharp. The text does not describe applications beyond this mathematical setting, so any wider connections are unclear from the abstract alone.",
-    "why": ""
-   },
-   "abstract": "We establish qualitative stability in $L^1$ and Ruzsa distance for Shannon's entropy power inequality in $\\mathbb{R}^d$, without any moment assumptions. The proof uses the optimal transport argument by Rioul (2017), majorization bounds of density rearrangements, and the stability of the sharp form of Young's inequality due to Christ (2019). Along the way we also extend recent one-dimensional results on de Bruijn's identity, the continuity of differential entropy, and the equality case of the entropy power inequality to random vectors of any dimension.",
    "source": "arxiv"
   }
  ]

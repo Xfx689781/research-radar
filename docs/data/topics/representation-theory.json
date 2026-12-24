@@ -1,7 +1,52 @@
 {
  "slug": "representation-theory",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.37901",
+   "title": "On the Homology of 2-Step Nilpotent Lie Algebras Indexed by Trees",
+   "url": "https://arxiv.org/abs/2612.37901",
+   "authors": [
+    "Philip Hanlon",
+    "Alex Moon",
+    "GaYee Park"
+   ],
+   "label": "arXiv:2612.37901v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "For a simple graph G, the associated 2-step nilpotent Lie algebra has a basis element for every vertex and edge, and the nonzero brackets are those that send a pair of vertices to the edge connecting them.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "For a simple graph G, the associated 2-step nilpotent Lie algebra has a basis element for every vertex and edge, and the nonzero brackets are those that send a pair of vertices to the edge connecting them. These Lie algebras were introduced by Dani and Mainkar, who showed that they uniquely determine their graph. We examine the Lie algebra homology of the Lie algebras for a tree. First, we introduce a weight decomposition of the homology for any graph. In the case of a spider graph, we show that each part of this decomposition has concentrated homology, and use this to compute the total homology of the chain complex associated to the path graph. Then, we look close at the case of the star graph, using the natural symmetric group action on the leaves to determine the $\\mathfrak{S}_{n-1}$-module structure of the homology.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.38672",
+   "title": "$g$-Rationality, $g$-regularity and $C_2$-cofiniteness of unitary vertex operator algebras of CFT type",
+   "url": "https://arxiv.org/abs/2612.38672",
+   "authors": [
+    "Jiancai Sun",
+    "Ruochen Yang"
+   ],
+   "label": "arXiv:2612.38672v1",
+   "primary_category": "math.QA",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "We prove that, for a unitary vertex operator algebra $V$ of CFT type and an arbitrary finite-order automorphism $g$, $g$-regularity is equivalent to the conjunction of $g$-rationality and $C_2$-cofiniteness, without requiring $g$ to preserve a prescribed unitary structure.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We prove that, for a unitary vertex operator algebra $V$ of CFT type and an arbitrary finite-order automorphism $g$, $g$-regularity is equivalent to the conjunction of $g$-rationality and $C_2$-cofiniteness, without requiring $g$ to preserve a prescribed unitary structure. As an application, we consider the triple tensor product of the Ising vertex operator algebra and a cyclic permutation of order three. A construction based on the universal Virasoro vertex operator algebra of central charge zero gives a nonsimple vertex operator algebra of CFT type that is $g$-regular for an automorphism $g$ of order two but is not $C_2$-cofinite. Thus CFT type alone does not suffice for the criterion.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.36096",
    "title": "Subregular tensor categories of type $G_2$",
@@ -13,12 +58,12 @@
    "primary_category": "math.QA",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "We prove Conjectures 6.1 and 6.2 of Ostrik and Utiralova on subregular tensor categories of type $G_2$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We prove Conjectures 6.1 and 6.2 of Ostrik and Utiralova on subregular tensor categories of type $G_2$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We prove Conjectures 6.1 and 6.2 of Ostrik and Utiralova on subregular tensor categories of type $G_2$. We extend their identification of the M\\\"uger center with Rep$(S_3)$ from level seven to every admissible level, including those divisible by three. As an application we calculate $76$ pairwise distinct Witt classes not admitting a fusion representative.",
    "source": "arxiv"
@@ -34,12 +79,12 @@
    "primary_category": "math.QA",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "By Kontsevich's formality theorem, every Poisson bracket on affine space admits a deformation quantization.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "By Kontsevich's formality theorem, every Poisson bracket on affine space admits a deformation quantization.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "By Kontsevich's formality theorem, every Poisson bracket on affine space admits a deformation quantization. We show that the chiral analogue of this formality statement fails. For $N\\ge6$, we construct a Poisson vertex bracket on the algebra $A_N$ of differential polynomials in $N$ variables which can be quantized to third order in $\\hbar$, but not to fourth order. Consequently, the dg Lie algebra of vertex algebra cochains of $A_N$ is not formal. In our example the obstruction arises because the normally ordered $\\mathfrak{sl}_2$ Casimir fails to be primary at the critical level. We reproduce the same obstruction as a two-loop anomaly in the Poisson vertex sigma model.",
    "source": "arxiv"
@@ -792,48 +837,6 @@
     "why": "The result turns a conjectured description from physics into a proven algebraic statement, and it links three areas: Seiberg-Witten-type gauge theory, Lie algebra cohomology, and the Satake category used in geometric representation theory. The text does not say more about broader consequences, so the wider significance is best judged by specialists."
    },
    "abstract": "We compute the algebra of perturbative holomorphic-topological local operators of pure $\\mathcal N=2$ gauge theory with gauge group $SU(2)$, proving a conjecture of the author: it is the Poisson vertex algebra generated by a Virasoro element $X$ of central charge zero and an odd primary $Y$ of weight three, subject only to $X^2=0$. Equivalently, we compute the relative Lie algebra cohomology $H^*(\\mathfrak{sl}_2[z,w]/(w^2),\\mathfrak{sl}_2)$ and the self-Ext groups of the unit in the coherent Satake category for $SL_2$ and $PGL_2$. The proof uses factorization on configuration spaces of points on the affine line, a depth argument, and two deformations of the coefficient algebra $\\mathbb C[z,w]/(w^2)$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27113",
-   "title": "The $n!$ theorem via quaternionic rotation of Cherednik algebras",
-   "url": "https://arxiv.org/abs/2611.27113",
-   "authors": [
-    "Stephen Griffeth"
-   ],
-   "label": "arXiv:2611.27113v1",
-   "primary_category": "math.RT",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Representation theory: studying abstract groups or algebras by how they act on vector spaces.\n- Symmetric group: the group of all rearrangements of n objects; it has n! elements.\n- Cherednik algebras: a family of algebras depending on parameters, built from reflection groups, used to study such representations.\n- The n! theorem: a known result in this area, which the paper re-proves; the text does not state its exact form.\n- Quaternions: an extension of the complex numbers with three imaginary units; \"rotating complex structures\" means changing which linear map plays the role of multiplication by i.\n- Background in abstract algebra at the graduate level is assumed.",
-    "difficulty": "research-level",
-    "one_liner": "The paper gives a new proof of the n! theorem (a result about the dimension of certain representations of Cherednik algebras, which are algebras attached to symmetric groups and related reflection groups), using an analogue of rotating complex structures coming from a quaternion action.",
-    "plain": "This is a mathematics paper about a known result called the \"n! theorem,\" which concerns a family of algebraic objects built from symmetric groups (the groups of ways to rearrange n items). The authors give a new proof of it. Their method uses a trick borrowed from geometry: rotating the structure that makes a space \"complex,\" using an action of the quaternions, a number system extending the complex numbers.",
-    "why": "The text is short, so it does not say what new consequences the new proof gives or how it compares to earlier proofs. Its value is mainly as an alternative route to a known theorem, which may connect representation theory with geometry, though the text does not spell out these links."
-   },
-   "abstract": "We give a proof of the $n!$ theorem based on the representation theory of Cherednik algebras and an analog of the rotation of complex structures arising from an action of the quaternions.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26750",
-   "title": "The weighted fundamental lemma for non-split groups",
-   "url": "https://arxiv.org/abs/2611.26750",
-   "authors": [
-    "Cass Halleck-Dub\\'e"
-   ],
-   "label": "arXiv:2611.26750v1",
-   "primary_category": "math.RT",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Reductive group: a continuous symmetry group of algebraic type, such as matrix groups.\n- Quasi-split and unramified: a special, relatively tame class of such groups over local number fields.\n- Orbital integral: an averaged quantity over conjugacy classes, used to compare different trace formulas.\n- Fundamental lemma: a identity comparing orbital integrals on a group and on an associated endoscopic group; the \"weighted\" and \"Lie algebra\" versions are refinements.\n- Higgs bundle and Hitchin base: geometric objects on a curve and their parameter space, used as a tool for counting.\n- Trace formula and endoscopy: frameworks in automorphic representation theory for classifying automorphic forms by comparing groups.\n- Frobenius point count: counting solutions over finite fields as a route to an identity.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves the Weighted Fundamental Lemma for Lie algebras over unramified quasi-split groups by adapting the Chaudouard–Laumon geometric method (via ξ-stable Higgs bundles and a Frobenius point count), and derives Waldspurger's nonstandard version and a twisted version in good characteristic.",
-    "plain": "This is a paper in pure mathematics about symmetry groups and the counting identities that link them, which underpin the study of automorphic forms (highly symmetric functions on number-theoretic spaces). The authors extend a known result, the Weighted Fundamental Lemma, from split groups to a wider class called quasi-split groups. They do this by adapting an existing geometric proof, building a suitable family of algebraic objects over a curve and counting points on them.",
-    "why": "The text says the result is a step needed to complete Moeglin–Waldspurger's stabilization of the twisted trace formula, and that it makes the endoscopic classification for classical groups unconditional. Its wider significance rests on those downstream consequences, which I have not checked and which the text only asserts."
-   },
-   "abstract": "In this work, we prove the Weighted Fundamental Lemma for Lie algebras for general (quasi-split) unramified $G$. The strategy is to adapt the proof of Chaudouard--Laumon from the split case. In particular, we define the notion of a $\\xi$-stable Higgs bundle for a quasi-split reductive group scheme $G$ on a curve, and prove that the stack of such form a proper, finite-type Deligne--Mumford stack over the Hitchin base when $G$ has anisotropic center. We then adapt the global cohomological theorem of Chaudouard--Laumon to the quasi-split setting, and perform the required Frobenius-point count to obtain an identity of adelic orbital integrals. A local-to-global argument deduces the WFL for Lie algebras. In the last chapter, we perform a parallel reduction to deduce Waldspurger's nonstandard WFL from a global version which follows from the same geometric theory. Our work implies the Twisted Weighted Fundamental Lemma in good characteristic, which completes Moeglin--Waldspurger's stabilization of the twisted Arthur--Selberg trace formula. We therefore render unconditional the endoscopic classification for classical groups and an array of downstream consequences in automorphic theory.",
    "source": "arxiv"
   }
  ]

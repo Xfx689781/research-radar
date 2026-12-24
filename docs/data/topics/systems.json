@@ -1,7 +1,56 @@
 {
  "slug": "systems",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.38674",
+   "title": "AI-Native Networks for the Intelligent Internet: Architecture, Key Technologies, and Future Directions",
+   "url": "https://arxiv.org/abs/2612.38674",
+   "authors": [
+    "Kexian Liu",
+    "Zhengjie Sun",
+    "Jiasen Wang",
+    "Shanqing Jiang",
+    "Shuo Wang",
+    "Tao Huang"
+   ],
+   "label": "arXiv:2612.38674v1",
+   "primary_category": "cs.NI",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "The development of the intelligent Internet and the Internet of Agents has created new requirements for network autonomy, deterministic transmission, and computing resource coordination in emerging workloads such as large-model training and inference and multi-agent collaboration.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The development of the intelligent Internet and the Internet of Agents has created new requirements for network autonomy, deterministic transmission, and computing resource coordination in emerging workloads such as large-model training and inference and multi-agent collaboration. To address the limited integration of artificial intelligence (AI) into existing network architectures, difficulties in cross-domain resource coordination, and inadequate quality-of-service assurance for intelligent workloads, this paper reviews emerging requirements, related research, industrial developments, and standardization efforts and proposes an AI-native network architecture jointly driven by AI for Networking and Networking for AI. The architecture comprises a heterogeneous resource layer, a data and knowledge plane, an intelligent function layer, and a service exposure layer, with a self-enhancement loop and performance gain evaluation mechanism to support the co-evolution of network autonomy and AI workload support. We elaborate its key technologies: AI-enhanced in-network computing, deterministic transport over converged optical and packet networks, network knowledge framework construction, large-model-based network reasoning and decision-making, simulation-based validation using network digital twins, multi-agent collaboration for network autonomy, integrated transmission, computing, and inference, and agent interconnection and service exposure. We discuss three representative applications: autonomous network operations and maintenance, device-network collaborative inference, and collaborative agent services. Finally, we outline future directions in agent-native networks, AI-native computing-network convergence, and cognitive digital twin networks.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.37892",
+   "title": "The Overlooked Potential of Memory Sharing in Serverless Computing",
+   "url": "https://arxiv.org/abs/2612.37892",
+   "authors": [
+    "Suraj Kumar Ojha",
+    "Rikesh Niroula",
+    "Xiaoning Ding"
+   ],
+   "label": "arXiv:2612.37892v1",
+   "primary_category": "cs.DC",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Retaining warm containers introduces a fundamental trade-off between memory efficiency and invocation performance in serverless computing.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Retaining warm containers introduces a fundamental trade-off between memory efficiency and invocation performance in serverless computing. The extensive commonality of runtimes, libraries, dependencies, and application state across containers suggests substantial potential for memory sharing. Modern operating systems already provide mechanisms for exploiting this commonality. Surprisingly, the potential of native memory sharing remains largely overlooked: serverless frameworks often treat container memory requirements as additive, implicitly assuming no sharing; meanwhile, considerable research effort has focused on specialized memory-saving mechanisms that introduce additional complexity or runtime overhead. To understand this overlooked opportunity and its significance, this paper investigates both the sources of memory commonality in serverless workloads and the factors governing its realization as physical memory sharing. It identifies that same-function concurrency, a major contributor to warm-container memory demand, creates particularly abundant and persistent sharing opportunities. However, even among nearly identical execution environments, much of the common state can remain unshared. We find that multiple system- and runtime-level factors can independently prevent otherwise identical memory pages from being shared, and jointly addressing these factors may increase memory sharing from below 4% to above 90%. Trace-driven simulations shows that accounting for memory sharing allows the platform to keep more containers warm under the same memory budget, reducing the cold-start rate from about 10% to nearly zero. These findings highlight the critical importance of explicitly exploiting native memory sharing in serverless resource management to improve both memory efficiency and invocation performance.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.37468",
    "title": "Conformal Packet Delay Budget Estimation for TSN-5G Networks",
@@ -13,12 +62,12 @@
    "primary_category": "cs.NI",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Integrating 5G into Time-Sensitive Networking (TSN) requires the wireless network to expose a packet delay budget (PDB) for TSN schedule computation.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Integrating 5G into Time-Sensitive Networking (TSN) requires the wireless network to expose a packet delay budget (PDB) for TSN schedule computation.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Integrating 5G into Time-Sensitive Networking (TSN) requires the wireless network to expose a packet delay budget (PDB) for TSN schedule computation. A static PDB either over-provisions the schedule or fails to stay reliable as wireless conditions change. We formulate PDB estimation for a mobile TSN-5G endpoint as an epoch-updated quantile estimation problem and propose a conformal prediction based estimator. We show that a condition-agnostic conformal estimator provides only marginal coverage and under-covers after the channel condition changes, and propose a localized variant that conditions its calibration window on the operating condition to restore per-condition coverage. On a 5G delay trace from a simulated warehouse scenario, the localized estimator is the only method meeting the 99.9\\% target in every operating condition, while also achieving a lower average delay budget than static allocation.",
    "source": "arxiv"
@@ -37,12 +86,12 @@
    "primary_category": "cs.AR",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "GPU applications can be limited by memory accesses while leaving substantial bandwidth unused, because the requests that could use this bandwidth are exposed too late.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "GPU applications can be limited by memory accesses while leaving substantial bandwidth unused, because the requests that could use this bandwidth are exposed too late.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "GPU applications can be limited by memory accesses while leaving substantial bandwidth unused, because the requests that could use this bandwidth are exposed too late. Idle ray tracing accelerators (RTAs) offer the concurrency to issue such requests earlier. However, exploiting this capacity is challenging. Traversal-oriented RTA reuse relies on an explicitly supplied structure that determines what to access and how to proceed, whereas speculative application accesses have no such input. Our key insight is that the execution structure an RTA needs can be constructed online from demand accesses. Learned successor rules describe likely future accesses, while per-stream contexts track progress. Together, they provide executable memory work without an application-defined traversal structure. We present RTA-SMA, an architecture that learns these rules and combines them with progression contexts to drive concurrent speculative memory streams on idle RTAs. RTA-SMA reuses RTA state storage and asynchronous execution resources, with event-driven control advancing requests ahead of shader execution while keeping speculative work subordinate to demand traffic. Useful requests thus reach the memory system before demand execution exposes them, using otherwise idle bandwidth and reducing demand stalls. Across 20 workloads, RTA-SMA achieves a 1.46x geometric-mean speedup over the baseline GPU without RTA-SMA, with 0.8% additional modeled RTA area.",
    "source": "arxiv"
@@ -959,53 +1008,6 @@
     "why": "It addresses a real tension between privacy, energy, and memory limits for on-device AI, and it suggests that hardware constraints might guide the design of smaller fine-tuning methods. The results are simulated only, so how well they hold on real photonic hardware is not shown in the text."
    },
    "abstract": "Although photonic accelerators have shown promise for energy-efficient machine learning inference, privately personalizing large models across multiple edge clients remains difficult under tight memory, precision, and hardware constraints. We present LIELLA, a weight-streaming architecture that enables multiple edge clients to personalize a shared model through compact private adapters. The two proposed photonic adapter architectures accommodate both backpropagation and forward-only optimization while substantially reducing modeled client-side electrical energy consumption compared with electronic adapters. Under simulated hardware noise, clients sharing the same streamed backbone achieve nearly clean accuracy on QNLI and SST-2, even with attojoule-scale optical energy per MAC at each receiver. The architecture also enables hardware-aware adaptation among clients performing the same task, allowing their individual private adapters to achieve further accuracy improvements. For a gigabyte-scale TinyLlama backbone, LIELLA maintains a megabyte-scale inference memory footprint and kilobyte-scale persistent adapter storage per client, while achieving strong performance through forward-only adaptation. These findings further highlight hardware-driven opportunities to develop smaller yet more effective parameter-efficient fine-tuning (PEFT) methods and more accurate, noise-robust forward-only optimization algorithms.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27320",
-   "title": "Bring Cloud-Native Networking to FreeBSD Jails: Porting Calico from Linux",
-   "url": "https://arxiv.org/abs/2611.27320",
-   "authors": [
-    "Soma Sakaguchi",
-    "Shintaro Suzuki",
-    "Yuki Nakata",
-    "Katsuya Matsubara"
-   ],
-   "label": "arXiv:2611.27320v1",
-   "primary_category": "cs.OS",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Container: a way to run an isolated program with its own view of files and network, sharing the host's operating system.\n- FreeBSD Jails: FreeBSD's built-in container-like isolation.\n- CNI (Container Network Interface) plugin: a standard add-on that handles networking for containers in orchestration systems such as Kubernetes.\n- Calico: a widely used networking plugin that also enforces rules about which containers may communicate.\n- iptables / ipfw: packet-filtering rule systems on Linux and FreeBSD respectively.\n- Netlink / routing sockets: the interfaces programs use to query and change network settings in the kernel.\n- Network namespace / vnet: a way to give each container its own separate network stack.",
-    "difficulty": "intermediate",
-    "one_liner": "The paper describes porting Calico, a widely used Kubernetes-style container networking plugin, to FreeBSD Jails by swapping Linux networking components for FreeBSD equivalents (ipfw for iptables, routing sockets for netlink, vnet for network namespaces).",
-    "plain": "Software that runs many isolated programs on one computer, called containers, needs a way to connect them to networks and set rules about who can talk to whom. On Linux, a popular tool called Calico does this, but FreeBSD (an operating system with its own style of containers called Jails) lacked an equivalent, so users set things up by hand. This paper describes adapting Calico to run on FreeBSD by replacing Linux-only pieces with FreeBSD's own built-in tools.",
-    "why": "It aims to let FreeBSD work with the same container orchestration systems that Linux users rely on, which could matter for anyone running FreeBSD servers at scale. The text is a short abstract only, so it does not report measured results, and how complete or well-tested the port is cannot be judged from it."
-   },
-   "abstract": "While Linux containers benefit from a rich ecosystem of Container Network Interface (CNI) plugins such as Calico and Cilium, FreeBSD Jails lacked native, standardized solutions for advanced networking. As a result, users have relied on manual, error-prone configurations, limiting scalability and integration with modern orchestration platforms. This paper introduces porting Calico, a widely adopted CNI plugin, to the FreeBSD operating system. Our approach replaced Linux-specific components with FreeBSD-native equivalents: iptables with ipfw, netlink sockets with routing sockets, and Linux network namespaces with FreeBSD's vnet. This work aims to bridge the gap between Linux and BSD container networking. By providing scalable, policy-driven capabilities that are compatible with existing Linux-centric infrastructure, FreeBSD can participate more fully in the broader container networking ecosystem.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26840",
-   "title": "Contention-Aware Flexible Execution for Machine Learning Workloads",
-   "url": "https://arxiv.org/abs/2611.26840",
-   "authors": [
-    "Marco Kurzynski",
-    "Shaizeen Aga",
-    "Di Wu"
-   ],
-   "label": "arXiv:2611.26840v1",
-   "primary_category": "cs.DC",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- GPU (graphics processing unit): a chip with many parallel cores, widely used to train and run AI models.\n- Kernel: a single compute job launched on a GPU, such as one matrix multiplication.\n- Concurrent execution: running several kernels at once so the chip is used more fully.\n- Contention: competition for shared resources like cache and memory bandwidth, which slows each job.\n- Memory-bound vs. compute-bound: whether a job is limited by how fast data moves or by how fast arithmetic can be done.\n- Training vs. inference (prefill and decode): training updates a model; inference uses it to generate output, with prefill and decode being its two phases.\n- End-to-end speedup: the improvement in total run time for a whole workload, not just one piece.",
-    "difficulty": "research-level",
-    "one_liner": "A characterization of how concurrently running GPU kernels slow each other down on AMD MI300X hardware, followed by CAFEML, a contention-aware scheduler that tunes operator overlap and resource allocation for ML training and inference, reporting up to 13% end-to-end speedup without kernel rewrites.",
-    "plain": "Modern AI software runs many small computing tasks (called kernels) at the same time on a graphics processor, and they compete for shared parts of the chip such as memory and cache, so each can run slower. This paper measures how much that slowdown happens on a current datacenter AI chip, and sorts the results by whether a task is limited by memory or by computation, and whether it is large or small. It then proposes simple scheduling rules for when to start overlapping tasks and how to split chip resources between them.",
-    "why": "Keeping expensive AI accelerators busy is a practical concern for anyone running large models, and the paper suggests that the default \"start whatever is ready first\" policy used by frameworks leaves performance on the table. The gain reported (up to 13% end-to-end) comes from scheduling changes alone, which is a modest but practically relevant result; the text does not show how well it generalizes beyond the scenarios tested."
-   },
-   "abstract": "Concurrent kernel execution is a ubiquitous paradigm in artificial intelligence (AI) and machine learning (ML) across both training and inference. That said, concurrency causes potential slowdown as concurrent kernels contend for limited GPU resources (cores, caches, memory bandwidth), which are shared between these kernels rather than exclusively available to one, as in isolated execution. This raises an important research question: to what extent does concurrency slow down kernel execution and how can it be mitigated. To answer this question, our work presents two studies. First, we characterize concurrent kernel execution extensively for the first time, to our knowledge. We conduct not just performance analysis of concurrent kernels but also memory behavior under concurrency on state-of-the-art AMD Instinct MI300X GPUs designed for datacenter AI, using the AMD-internal millisecond sampler. Based on the observations, we share insights on the slowdown along two dimensions (memory vs. compute bound, large vs. small kernels) to inform future optimizations. Second, we put the derived insights to use, aiming to deliver higher performance via targeted, flexible overlap of ML operators. Frameworks today make the simple decision of early-first for concurrent kernels, which is suboptimal. Noticing the opportunity that ML dataflow has inherent flexibility in which operators can be overlapped and how hardware resources can be allocated, we deduce simple heuristics to tune both overlap anchors and resource allocation for concurrent kernels to improve performance. We evaluate our proposed contention-aware flexible execution (termed CAFEML) across a variety of ML scenarios (inference decode, inference prefill, training) and demonstrate a speedup of up to 13% end-to-end with simple scheduling changes and no kernel rewrites.",
    "source": "arxiv"
   }
  ]

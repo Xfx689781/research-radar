@@ -1,7 +1,54 @@
 {
  "slug": "control-systems",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.38757",
+   "title": "Reachability-Based Approximation of Control Invariant Sets with Migrating Samples for Control Barrier Function Synthesis",
+   "url": "https://arxiv.org/abs/2612.38757",
+   "authors": [
+    "Yeongho Song",
+    "Hongro Jang",
+    "Hyondong Oh"
+   ],
+   "label": "arXiv:2612.38757v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Control barrier functions (CBFs) enforce safety in real time through a quadratic-program safety filter.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Control barrier functions (CBFs) enforce safety in real time through a quadratic-program safety filter. Under input saturation, however, the safety filter remains feasible only if the safe region of the CBF is a control invariant set. The largest such set, the maximal control invariant set (MCIS), is characterized by Hamilton-Jacobi (HJ) reachability through a value function, whose grid-based computation scales exponentially with the state dimension. This letter approximates the MCIS by running the reachability recursion over a few samples whose positions are part of the iteration. The samples migrate along the gradient of the value function estimate, obtained by Gaussian process regression, and come to rest where the HJ equation is satisfied. A CBF is then synthesized by subtracting a constant margin from the value function estimate, to keep its safe region inside the MCIS despite the estimation error. Because this safe region is not guaranteed to be control invariant, randomized verification bounds the fraction of its states that violate a finite-step return condition, with a number of test states independent of the dimension. Simulations on a Dubins vehicle show a more accurate estimate than fixed placements yield, and safe navigation under input saturation.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39465",
+   "title": "Rethinking Terminal Conditions in Model Predictive Control with Lean Verification",
+   "url": "https://arxiv.org/abs/2612.39465",
+   "authors": [
+    "Arash Bahari Kordabad",
+    "Rupak Majumdar",
+    "Sadegh Soudjani",
+    "Ali Taheri"
+   ],
+   "label": "arXiv:2612.39465v1",
+   "primary_category": "eess.SY",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Recursive feasibility and cost descent are basic guarantees of model predictive control (MPC).",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Recursive feasibility and cost descent are basic guarantees of model predictive control (MPC). The classical terminal condition, which requires a terminal control law, is sufficient but not necessary for these guarantees. We define the feasible descent property as recursive feasibility and cost descent from every admissible input sequence, up to an arbitrarily small cost margin. We introduce a family of horizon conditions, each sufficient for the feasible descent property. Each horizon condition requires that extending a given horizon by one step does not increase the optimal value at states reachable in a given number of steps. The classical terminal condition implies all the horizon conditions. The family includes a weak terminal condition that does not require a terminal control law. For standard MPC, we show which horizon condition is necessary and sufficient. If MPC commits to inputs of the previous plan and re-optimizes the other inputs, a stronger horizon condition is necessary and sufficient. We determine all implications between the horizon conditions. All theorems are proved in LeanMPC, the first library dedicated to MPC theory in the Lean 4 proof assistant.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.35951",
    "title": "Benchmarking Data-Driven Models for Feedback Control of a Soft Fabric-Based Pneumatic Elbow Actuator",
@@ -14,12 +61,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Soft pneumatic actuators are promising for wearable assistive devices, but their nonlinear dynamics and hysteresis make model-based control challenging.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Soft pneumatic actuators are promising for wearable assistive devices, but their nonlinear dynamics and hysteresis make model-based control challenging.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Soft pneumatic actuators are promising for wearable assistive devices, but their nonlinear dynamics and hysteresis make model-based control challenging. Data-driven models offer a practical alternative to analytical models, yet their predictive accuracy alone does not indicate how well they support feedback control. This work compares autoregressive models with exogenous input (ARX) and Koopman operator-based models within linear quadratic integral (LQI) and model predictive integral (MPCI) controllers, against a proportional-integral-derivative (PID) baseline. All controllers were tuned to a common closed-loop specification and evaluated in setpoint regulation, disturbance rejection, and step tracking experiments on an infant-scale elbow test rig with six fabric-based pneumatic actuators. At matched rise time and overshoot, the model-based controllers required up to $25\\%$ lower root-mean-square (RMS) pressure than PID during setpoint regulation and $7-15\\%$ lower during step tracking, consistent with their effort-penalizing costs. However, PID reached and held the target ($\\pm1.5^\\circ$) in the most tracking steps ($52.8\\%$ over $32.8-41.1\\%$), and no model-based controller recovered from disturbances faster than PID, with MPCI settling roughly three to four times more slowly. Although the ARX model predicted more accurately than the Koopman model over seven steps, neither model performed best across tests; their relative performance depended on the control formulation.",
    "source": "arxiv"
@@ -38,12 +85,12 @@
    "primary_category": "eess.SY",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Energy management of Fuel Cell (FC) plug-in hybrid electric vehicles involves long-term planning of battery utilization over a trip as well as short-term power allocation between the FC and the battery.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Energy management of Fuel Cell (FC) plug-in hybrid electric vehicles involves long-term planning of battery utilization over a trip as well as short-term power allocation between the FC and the battery.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Energy management of Fuel Cell (FC) plug-in hybrid electric vehicles involves long-term planning of battery utilization over a trip as well as short-term power allocation between the FC and the battery. At both time scales, existing approaches generally overlook the effects of fast FC air-supply dynamics on energy efficiency. Studies on dynamic FC control address these dynamics but typically treat the FC power demand as exogenous. To bridge this gap, this paper proposes a Nonlinear Model Predictive Control (NMPC)-based online trajectory planner that jointly optimizes short-term power allocation and FC air-supply operation while coordinating with long-term State-of-Charge (SOC) planning. To enable this coordination, a new scheme, termed Interval Discharge Coordination (IDC), is introduced, which allows the higher-level SOC planner to specify interval-level battery discharge budgets and obtain the corresponding transient-aware efficiency information. At the shorter time scale, the proposed joint optimization reduces hydrogen consumption at comparable battery utilization levels. For real-time execution of the proposed NMPC, a differential dynamic programming-based algorithm is developed by incorporating a non-uniformly spaced prediction horizon through variational-equation-based discretization, improving the trade-off between hydrogen consumption and power tracking accuracy while maintaining real-time computational feasibility.",
    "source": "arxiv"
@@ -842,53 +889,6 @@
     "why": "Reducing unwanted high-frequency excitation in precision motion systems is a practical concern for manufacturing and instrumentation, and the paper claims to be the first to apply control barrier functions to this performance goal. The text does not establish how broadly the approach would transfer beyond the integrator case studied, so its wider significance is uncertain."
    },
    "abstract": "Projection-based controllers (PBCs) have significant engineering success in industrial high-precision motion systems by restricting their input-output behavior to performance-enhancing sector-sets thereby overcoming fundamental limitations of linear control. The projection results in continuous control signals, but their vector fields are discontinuous, potentially causing unwanted excitation of higher-order dynamics in the plant. Inspired by these projected controllers and the recent interest in control barrier functions (CBFs), we propose a new class of CBF-based motion controllers that (i) can mimic and exceed the performance benefits demonstrated by PBCs and (ii) have continuous dynamics thereby resulting in smooth control signals. We specialize our novel CBF-based control design to integrator dynamics, essentially connecting to a projected integrator, called Hybrid Integrator-Gain System (HIGS), thereby introducing CBF-HIGS. We analyze the CBF-HIGS's behavior using a describing function analysis, which reveals improved phase characteristics and a favorable trade-off in higher-order harmonic distortion compared to HIGS. Simulation and experimental results demonstrate that CBF-HIGS enhances disturbance attenuation and reduces the excitation of higher-order harmonics compared to HIGS due to its continuous vector field, without compromising robustness properties. The paper provides the first use of CBFs for performance improvement of mechatronic motion systems.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27435",
-   "title": "Learned Network Dynamics for Model Predictive Traffic Signal Control under Incidents",
-   "url": "https://arxiv.org/abs/2611.27435",
-   "authors": [
-    "Dang Viet Anh Nguyen",
-    "Carlos Lima Azevedo",
-    "Tomer Toledo",
-    "Filipe Rodrigues"
-   ],
-   "label": "arXiv:2611.27435v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Model predictive control (MPC): at each time step, the controller simulates several future steps under a model, picks the best action sequence, applies only the first action, then repeats.\n- Graph neural network (GNN): a neural network that operates on a graph of nodes (here, intersections and lanes) and passes information between connected nodes.\n- Action-conditioned dynamics: a model that predicts how the system will evolve given the control action being considered.\n- Store-and-forward model: a simple queueing model where vehicles are held at a link and released downstream, used here as a baseline predictor.\n- MaxPressure: a known traffic-signal heuristic that favors phases that relieve the most congested movements.\n- Non-recurrent incident: an unexpected, temporary disruption such as a crash or closure.\n- Microscopic simulation: software that models each vehicle individually.",
-    "difficulty": "research-level",
-    "one_liner": "GNN-MPC is a receding-horizon traffic-signal controller that plans with action-conditioned graph-neural-network dynamics, coordinates phases across intersections via approximate best responses with an acceptance test, and is evaluated in microscopic simulation under non-recurrent incidents on a homogeneous grid and a heterogeneous 21-intersection network.",
-    "plain": "Cities use traffic lights to manage queues, and a crash or lane closure can make those queues behave in ways that are hard to predict. This paper proposes a controller that uses a learned model of how the whole road network responds to each light decision, rather than a hand-calibrated model. In computer traffic simulations with incidents, it reduced travel time and completed more trips than the controllers it was compared with.",
-    "why": "Traffic signals that adapt to incidents could reduce delays, and the paper's comparison suggests that both seeing queues that extend beyond short lanes and predicting how queues respond to control matter. The results come from simulation only, so it is unclear how they would transfer to real streets; the text does not address deployment."
-   },
-   "abstract": "Model predictive control (MPC) of urban traffic signals relies on a model of how queues respond to signal decisions, which is hard to specify and calibrate in heterogeneous networks, particularly when incidents change capacities and turning shares. Measurements add a second limitation: the controlled lanes at the stop line are often short, so queues extending upstream of them fall outside lane-level measurements. We propose GNN-MPC, a receding-horizon controller that plans with action-conditioned network dynamics learned by graph neural networks. Phase sequences are coordinated across intersections by approximate best responses, with an acceptance test that keeps the predicted cost no higher than that of the initial plan. In microscopic simulation under non-recurrent incidents, GNN-MPC reduces travel time and increases completed trips relative to all tested controllers, on a homogeneous grid and a heterogeneous 21-intersection network. Controlled comparisons on the heterogeneous network distinguish the roles of observation and prediction. With nearly as many vehicles entering the network, GNN-MPC reduces travel time by 13% relative to MaxPressure with the same upstream measurement, and GNN-MPC without the upstream representation does not reproduce its performance. Under the same traffic measurements, planner and objective, replacing the learned dynamics with calibrated store-and-forward predictors increases travel time by 31-34%. Observing hidden demand and predicting its response to control are thus complementary requirements of network-level predictive control.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26802",
-   "title": "Nonholonomic Event-Triggered Source Seeking",
-   "url": "https://arxiv.org/abs/2611.26802",
-   "authors": [
-    "Victor Hugo Pereira Rodrigues",
-    "Tiago Roux Oliveira",
-    "Miroslav Krstic"
-   ],
-   "label": "arXiv:2611.26802v1",
-   "primary_category": "math.OC",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Source seeking: steering a vehicle toward a hidden maximum (or minimum) of an unknown signal, using only measurements.\n- Nonholonomic unicycle: a wheeled vehicle that cannot move sideways directly and must steer by turning and moving forward.\n- Event-triggered control: updating the control only when a measured error crosses a threshold, instead of at fixed time steps.\n- Dither/probing signals: small periodic wiggles that let the vehicle estimate the local slope of the signal.\n- Washout, demodulation and low-pass filtering: standard signal-processing steps that extract the slope estimate from the wiggles.\n- Lyapunov function: a energy-like certificate used to prove a system settles toward a target.\n- Zeno behavior: an unphysical case where triggered updates pile up infinitely fast; the paper proves a positive minimum gap between updates to rule this out.\n- Lie-bracket / averaging analysis: mathematical tools that approximate the fast wiggling motion by its average effect.",
-    "difficulty": "research-level",
-    "one_liner": "An event-triggered source-seeking controller for nonholonomic unicycle vehicles that separates continuous probing motion from aperiodically updated correction, with practical exponential convergence proved via a time-periodic Lyapunov function and a positive minimum dwell time.",
-    "plain": "This paper looks at how a robot vehicle can find the strongest point of a signal, such as the peak of a field, without constantly recalculating its steering. The vehicle keeps wiggling in a steady probing pattern to sense which way the signal rises, but it only updates its course correction when a trigger condition is met. The authors show, using mathematical proof, that the vehicle still gets close to the source and that updates never happen so rapidly that they pile up.",
-    "why": "Reducing how often a vehicle must compute and send control updates can save computing and communication resources, which matters for battery-powered or networked machines. The text does not report experiments or hardware results, so its practical payoff is not yet shown."
-   },
-   "abstract": "This paper introduces an event-triggered source seeking control (ET-SSC) strategy for autonomous vehicles modeled as nonholonomic unicycles. The key feature of the proposed design is the separation between the continuous probing motion required for gradient extraction and the event-triggered update of the source-seeking correction. This separation enables aperiodic computation and transmission of the correction while the periodic probing signals remain continuously active. The triggering mechanism acts on a low-pass-filtered gradient estimate, obtained by high-pass (washout) filtering, demodulation, and low-pass filtering of the measured signal, and combines a relative and an absolute threshold. Stability is proved with a time-periodic Lyapunov function constructed along the exponentially stable periodic solution of the filtered closed loop, establishing practical exponential convergence of the vehicle to a neighborhood of the unknown source. The guaranteed minimum dwell time is strictly positive and independent of the probing frequency, which excludes Zeno behavior. Unlike available Lie-bracket analyses of the forward-velocity design, the proposed averaging-based analysis accommodates anisotropic quadratic source fields with distinct spatial curvatures. The resulting ET-SSC framework therefore provides a resource-aware implementation in which the source-seeking correction is updated aperiodically while the information-generating probing motion remains continuous.",
    "source": "arxiv"
   }
  ]

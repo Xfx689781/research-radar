@@ -1,7 +1,55 @@
 {
  "slug": "particle-physics",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.37808",
+   "title": "Pulsating stars as detectors of meV dark photon dark matter",
+   "url": "https://arxiv.org/abs/2612.37808",
+   "authors": [
+    "Jae Hyeok Chang",
+    "Kylar Greene",
+    "Taegyu Kang",
+    "Hyung Do Kim",
+    "Jaeyoung Park"
+   ],
+   "label": "arXiv:2612.37808v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "We investigate pulsating stars as probes of dark photon dark matter through resonant absorption in their envelopes.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We investigate pulsating stars as probes of dark photon dark matter through resonant absorption in their envelopes. For dark photon masses in the meV range, the resonance can lie in the partial ionization layers responsible for pulsation driving, allowing the dark photon mass to select the location of stellar heating. Using Modules for Experiments in Stellar Astrophysics (MESA) with time-dependent convection, we calculate the nonlinear pulsation response of classical Cepheids, RR Lyrae stars, and type II Cepheids, including both resonant absorption and dark photon emission. At a benchmark dark matter density of $10^5\\,\\mathrm{GeV/cm^3}$ and a kinetic mixing parameter of $\\varepsilon=10^{-9}$, the luminosity amplitude of the classical Cepheid model changes at the percent level, while its period and mean radius respond more weakly. The absorbed power scales with the ambient dark matter density, motivating searches with classical Cepheids near the Galactic center. $\\omega$ Centauri may have retained a centrally concentrated dark matter halo, making its RR Lyrae stars and type II Cepheids promising targets for testing this density dependence within a single stellar system. We estimate the observational precision and sample sizes required to detect changes in pulsation properties. An exploratory Mira envelope calculation also suggests that cooler variables with extended envelopes may offer greater sensitivity. Our projections indicate that pulsating stars in sufficiently dense dark matter environments could probe kinetic mixing below existing solar bounds in the meV mass range.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39021",
+   "title": "Pseudo-Goldstone Dark Matter from an O(N) multiplet",
+   "url": "https://arxiv.org/abs/2612.39021",
+   "authors": [
+    "Sarah Farzand",
+    "Matti Heikinheimo",
+    "Kimmo Tuominen"
+   ],
+   "label": "arXiv:2612.39021v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Pseudo-Goldstone dark matter is a well-motivated way to reconcile thermal freeze-out with the null results of direct detection experiments, since the derivative couplings of Goldstone bosons suppress dark matter--nucleon scattering at low momentum transfer.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Pseudo-Goldstone dark matter is a well-motivated way to reconcile thermal freeze-out with the null results of direct detection experiments, since the derivative couplings of Goldstone bosons suppress dark matter--nucleon scattering at low momentum transfer. We generalize the commonly studied U(1)-symmetric setup to a hidden sector with a global O($N$) symmetry, coupled to the Standard Model via the Higgs portal and spontaneously broken to O($N-1$). Small explicit breaking of the symmetry lifts the degeneracy of the resulting multiplet of pseudo-Goldstone bosons, the lightest of which is the dark matter candidate. Using O(3), with two pseudo-Goldstone states, as a benchmark, we carry out the standard analysis highlighting the essential features differing from the U(1) case: first, in the computation of the relic density coannihilations need to be taken into account and second, for very small mass splittings within the Goldstone multiplet inelastic scattering into the heavier state can contribute to the nuclear recoil rate in direct detection. We confront the benchmark model with constraints from relic density, colliders and direct and indirect detection results.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.36776",
    "title": "Bremsstrahlung Flashes from Captured Protons as a Probe of Compact Dark Stars",
@@ -14,12 +62,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Dissipative, self-interacting dark matter can collapse into compact dark stars, containing an extremely hot stellar core.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Dissipative, self-interacting dark matter can collapse into compact dark stars, containing an extremely hot stellar core.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Dissipative, self-interacting dark matter can collapse into compact dark stars, containing an extremely hot stellar core. We study the diffuse X-ray and $\\gamma$-ray emission from a cosmological population of dark stars, in which captured ambient protons are heated in the core and produce a bremsstrahlung flash. This emission competes with the loss of dark matter from the stellar envelope, which we treat as a parametrized, conduction-limited heat loss. The resulting constraints on the fraction of dark matter confined within compact dark stars are competitive with microlensing limits. For a dark matter mass of 100 MeV, we find this fraction is constrained to be below $3\\times10^{-5}$ from diffuse X-ray and soft $\\gamma$-ray measurements at HEAO-1, Swift/BAT, SMM and COMPTEL.",
    "source": "arxiv"
@@ -36,12 +84,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Neutrino masses and dark matter are two of the clearest indications of physics beyond the Standard Model.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Neutrino masses and dark matter are two of the clearest indications of physics beyond the Standard Model.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Neutrino masses and dark matter are two of the clearest indications of physics beyond the Standard Model. Scotogenic models account for both: neutrino masses are generated radiatively by new particles that are charged under a symmetry, which also stabilizes the dark matter. We classify one-loop scotogenic models for Majorana neutrino masses in which this symmetry is an unbroken $\\Z{N}$, with $3\\le N\\le8$, instead of the usual $\\Z2$, and the new fields are up to five $SU(2)$ singlets and doublets. We find 378 field contents with viable dark matter; with one copy of each field, 212 of them give at least two massive neutrinos. Unlike a $\\Z2$, a $\\Z{N}$ allows neutrino masses to arise from loops with Dirac fermions, in which the $\\Z{N}$ charge flows unbroken around the loop. For odd $N$ this is the only possibility, and with one copy of each field it leaves the lightest neutrino massless at one loop. The dark sector displays features that a single $\\Z2$ does not allow: in most models the dark matter necessarily contains a particle that does not take part in neutrino masses, many models have semi-annihilations that produce a monochromatic neutrino, and up to four dark matter particles can be stable. We give benchmark models for each $N$ and the complete catalog, with the main features of each model, also as an interactive file. To our knowledge, most of these models have not been studied before, so the catalog provides a starting point for exploring new scenarios that link neutrino masses and dark matter.",
    "source": "arxiv"
@@ -961,56 +1009,6 @@
     "why": "It offers a single framework that links two open problems, neutrino mass and dark matter, through a new gauge boson that could be tested in experiments. The text does not show how strongly the model is favored over alternatives, so its relevance to real data remains to be judged by further work."
    },
    "abstract": "In this work, we introduce the first scotogenic model based on a gauged $L_{\\mu} + L_{\\tau}$ symmetry whose spontaneous breaking by two units leaves a remnant matter parity $M_P$. The resulting light active neutrinos are of Majorana nature and the lightest electrically neutral state mediating the scotogenic loop is stabilized by $M_P$ and can be identified as a weakly interacting massive particle dark matter candidate. We analyze the phenomenology of a predominantly singlet-like CP-even scalar dark matter candidate and the representative regions of parameter space compatible with the observed thermal relic abundance. The $Z'$ boson is compatible with a broad range of parameters relevant for dark matter. In particular, electroweak precision constraints do not lead to significant tensions for kinetic mixing values up to $\\epsilon\\sim 10^{-2}$. We discuss the implications of existing searches for leptophilic gauge bosons and the conditions under which visible and invisible collider signatures become relevant.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27518",
-   "title": "Probing Compressed Dark Sectors at a Muon Collider through Dilepton Signatures and Machine Learning",
-   "url": "https://arxiv.org/abs/2611.27518",
-   "authors": [
-    "Mohamed Belfkir",
-    "Ayoub Hmissou",
-    "Larbi Rahili"
-   ],
-   "label": "arXiv:2611.27518v1",
-   "primary_category": "hep-ph",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Standard Model: the current theory of known particles and forces.\n- Inert doublet model: a simple extension adding a second Higgs-like field; its lightest neutral new particle can be dark matter.\n- Dark matter relic abundance: the amount of dark matter left over from the early universe; the model struggles to match the observed amount in some mass ranges.\n- Compressed spectrum: new particles with very similar masses, so their decay products are soft and hard to detect.\n- Muon collider: a proposed future machine colliding muons and antimuons, offering cleaner collisions than proton machines.\n- Dilepton signature: a pair of leptons (electron or muon pairs) used as the detectable trace of the event.\n- BDT / XGBoost: machine-learning methods that combine many decision rules to separate signal from background.\n- Off-shell Z* : a virtual Z boson, not on its mass shell, produced in the decay chain.",
-    "difficulty": "research-level",
-    "one_liner": "A study proposing that machine-learning classifiers (BDT and XGBoost) applied to dilepton final states at a future muon collider could help find inert-doublet scalar dark matter in compressed mass spectra via the process μ+μ− → AH, A → HZ*, Z* → ℓ+ℓ−.",
-    "plain": "The paper asks whether a possible dark matter particle, a hidden heavier cousin of the Higgs in a simple extension of the Standard Model, could be spotted at a future muon collider. The idea is that two heavy partner particles are made in muon collisions, one decays into the other plus a virtual Z boson, and that Z decays to a pair of leptons. Machine-learning tools are used to pick this signal out from ordinary background events.",
-    "why": "Dark matter that is only slightly heavier-or-lighter than its partner (\"compressed\" spectra) is hard to see at existing colliders, so a cleaner collider with machine-learning analysis is one proposed route to search for it. The text does not report sensitivity numbers or specific results, so how strong the claimed discovery potential is cannot be judged from this summary alone."
-   },
-   "abstract": "The inert doublet model (IDM), a minimal extension of the Standard Model (SM), provides a scalar dark matter (DM) candidate that belongs to the additional Higgs doublet. The model faces challenges in achieving the correct relic abundance for compressed spectra and DM masses in the high-mass range. In this work we investigate the prospects of detecting dark matter candidates at future high-energy muon colliders. Focusing on the process $\\mu^+ \\mu^- \\to AH$ with subsequent decay $A \\to H Z^*$ and $Z^* \\to \\ell^+\\ell^-$, we explore the sensitivity of machine learning techniques, specifically Boosted Decision Trees (BDT) and XGBoost, to distinguish the signal from Standard Model backgrounds. We demonstrate that the combination of advanced multivariate analysis with high-luminosity muon collisions enhances the discovery potential for inert scalars in compressed mass spectra scenarios.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27586",
-   "title": "From Resonance Properties to High-Energy Behavior: The $R$ Ratio from Lattice QCD",
-   "url": "https://arxiv.org/abs/2611.27586",
-   "authors": [
-    "Nan Wang",
-    "Long-cheng Gui",
-    "Jun Hua",
-    "Jian Liang",
-    "Keh-Fei Liu",
-    "Jun Shi",
-    "Gen Wang"
-   ],
-   "label": "arXiv:2611.27586v1",
-   "primary_category": "hep-lat",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- QCD (quantum chromodynamics) is the theory of the strong force binding quarks and gluons.\n- Lattice QCD simulates that theory on a discrete grid of space and time on computers.\n- The R-ratio is the ratio of hadron production to muon-pair production in electron-positron collisions; it probes the strong force across energies.\n- A resonance (here the rho meson) is a short-lived particle seen as a peak in the energy spectrum; f_rho is its decay constant, a measure of how strongly it couples to its decay channel.\n- Euclidean correlators are simulation outputs in imaginary time that must be mathematically converted (via Bayesian reconstruction) back to real-energy spectra.\n- Finite-volume effects are distortions caused by simulating in a box of finite size.\n- A Gaussian smearing with width sigma is a broadening applied to compare lattice and experimental spectra on equal footing.",
-    "difficulty": "research-level",
-    "one_liner": "A lattice QCD study that uses Bayesian spectral reconstruction of Euclidean correlators near the physical pion mass to extract the R-ratio, the rho-peak decay constant f_rho, and a Gaussian-smeared R-ratio compared against experiment, with finite-volume effects examined across ensembles.",
-    "plain": "This paper uses supercomputer simulations of the strong force that binds quarks into protons and pions to predict how often electrons and positrons colliding at high energy turn into hadrons, a quantity called the R-ratio. The authors reconstruct the particle-production spectrum from simulated data and compare it with experimental measurements. They report that the reconstruction matches the smooth high-energy trend seen in experiment, and that the rho resonance's decay constant comes out close to the experimental value.",
-    "why": "Computing this kind of inclusive quantity directly from the underlying theory is hard, so a method that reproduces both the resonance peak and the broad high-energy behavior is of interest to lattice QCD and hadron physics. The text does not establish how this compares with other lattice approaches, and its claimed applications to other channels and decay rates are stated as potential only."
-   },
-   "abstract": "We investigate resonance properties and inclusive spectral behavior through Bayesian reconstruction of the $R$-ratio from Euclidean lattice correlators near the physical pion mass. Without additional Gaussian smearing, the reconstructed spectrum already captures the smooth high-energy behavior observed in experiment. Direct integration of the $\\rho$ peak determines $f_\\rho$ with approximately $1\\%$ statistical precision and close agreement with the experimental reference, providing access to resonance properties without resolving individual finite-volume levels. With a common Gaussian width of $\\sigma=0.6$~GeV, the lattice and experimental $R$-ratios show good overall agreement over $0.25$--$2.50$~GeV. Comparisons among ensembles with spatial extents up to approximately $10$~fm demonstrate that finite-volume effects can be controlled across these complementary observables. These results demonstrate a unified framework for studying resonance and inclusive physics from lattice QCD, with potential applications to other hadronic channels, inclusive decay rates, and hadronic tensors.",
    "source": "arxiv"
   }
  ]

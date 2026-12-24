@@ -1,7 +1,54 @@
 {
  "slug": "ai4math",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.39160",
+   "title": "Mathformer: Controlled Agentic Reasoning for Real-world Autoformalization",
+   "url": "https://arxiv.org/abs/2612.39160",
+   "authors": [
+    "Danilo Gusicuma",
+    "Lan Zhang",
+    "Xin Quan",
+    "Andr\\'e Freitas"
+   ],
+   "label": "arXiv:2612.39160v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Mathematical proofs are mostly communicated in textbooks and papers, where a single argument can depend on definitions introduced several sections earlier, results cited from other work, and intermediate steps left to the reader.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Mathematical proofs are mostly communicated in textbooks and papers, where a single argument can depend on definitions introduced several sections earlier, results cited from other work, and intermediate steps left to the reader. Autoformalizing such a proof requires reconstructing those dependencies, deciding which formal objects capture the author's meaning, and establishing the claim under the intended assumptions. To address the problem of real-world autoformalization, we present Mathformer, a framework for controlled agentic reasoning targeting complex autoformalizations. Its 16 workflows specify 302 reasoning and control steps coordinating over 180 skills. The workflows communicate through the artifacts and judgments they exchange, from source-linked proof obligations and library bindings to checked derivations and critic findings. Across Wikipedia articles and ICML papers, Mathformer surpassed the same-model, single-call baseline by 44 percentage points in strict Lean compilation rate.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39040",
+   "title": "Proceedings 14th and 15th International Workshop on Theorem proving components for Educational software",
+   "url": "https://arxiv.org/abs/2612.39040",
+   "authors": [
+    "Walther Neuper (JKU University of Linz",
+    "Austria)",
+    "J{\\o}rgen Villadsen (Technical University of Denmark)"
+   ],
+   "label": "arXiv:2612.39040v1",
+   "primary_category": "cs.LO",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "The 14th International Workshop on Theorem Proving Components for Educational Software (ThEdu'25) took place on 2 August 2025 at the 30th International Conference on Automated Deduction (CADE-30) in Stuttgart, Germany.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The 14th International Workshop on Theorem Proving Components for Educational Software (ThEdu'25) took place on 2 August 2025 at the 30th International Conference on Automated Deduction (CADE-30) in Stuttgart, Germany. Its successor (ThEdu'26) took place on 19 July 2026 at the Federated Logic Conference (FLoC'26) in Lisbon, Portugal. Both workshops attracted more than a dozen participants each; however, there were too few submissions in 2025 to publish separate proceedings. Consequently, the contributions from both years have been compiled into this joint volume.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.36722",
    "title": "CS-OPD: On-Policy Distillation with Calibrated Set Supervision",
@@ -16,12 +63,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Sampled-token negative feedback in on-policy distillation (OPD) suppresses teacher-disfavored actions without specifying which alternatives should receive probability or how much they should receive.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Sampled-token negative feedback in on-policy distillation (OPD) suppresses teacher-disfavored actions without specifying which alternatives should receive probability or how much they should receive.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Sampled-token negative feedback in on-policy distillation (OPD) suppresses teacher-disfavored actions without specifying which alternatives should receive probability or how much they should receive. We introduce CS-OPD, which reformulates negative feedback as calibrated set supervision for directed probability redistribution. Our diagnostics reveal that uncalibrated mass targets are sensitive to teacher concentration, while adding within-set teacher matching improves conditional fit yet lowers task accuracy. CS-OPD adapts the teacher reference to the student's local score scale, selects under-supported teacher candidates, and matches their collective probability through a Bernoulli objective. The student retains freedom over within-set allocation, while positive feedback continues to reinforce sampled tokens. We establish an information-projection interpretation and derive an exact relationship between the local logit-gradient $L_1$ norm and the residual mass gap. Across two Qwen3 Base students and four mathematical reasoning benchmarks, CS-OPD outperforms Vanilla OPD on every benchmark for both students and achieves the highest four-benchmark average among the compared systems. Without supervised warm-start, absolute average-accuracy gains over Vanilla OPD reach 4.82% at 1.7B and 14.11% at 0.6B.",
    "source": "arxiv"
@@ -41,12 +88,12 @@
    "primary_category": "cs.AI",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Financial theories predict how changes in market rules affect prices and incentives.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Financial theories predict how changes in market rules affect prices and incentives.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Financial theories predict how changes in market rules affect prices and incentives. Automated theorem provers can help researchers explore these predictions and verify their derivations. Translating a financial claim into formal language can erase a distinction that determines the answer. A record may preserve every holding and every risk tolerance yet omit which investor holds which position. Two markets consistent with that record can then disagree on whether a short-sale ban raises the price above a threshold. We introduce FinLean, a framework for discovering and verifying the conditions under which financial claims hold. FinLean-Bench links tasks to their sources in financial economics and classifies them by what a solver must discover. The FinLean language makes information, payment dates and trading constraints explicit in Lean. FinLean-Agent selects tests that distinguish a proposed rule from competing explanations. Lean checks a proof of the rule or a counterexample that guides its revision. In a market with quadratic utility, we derive the minimum number of holdings needed to resolve the price question. The agent recovers the rule within a supplied grammar, yet we show that any finite sample admits a rival that fails in a larger market. In a separate experiment using calculations from FinQA, a dataset of financial report questions, the agent matches a greedy policy's accuracy while asking fewer questions under the same budget.",
    "source": "arxiv"
@@ -847,51 +894,6 @@
     "why": "Keeping a large formal math library tidy is a real maintenance problem, and the existing duplicate checker misses equivalences that need reordering or regrouping of arguments. The text does not go beyond this practical scope, so its wider impact on AI-for-math work is unclear from the excerpt alone."
    },
    "abstract": "Like all code, Lean libraries accumulate technical debt and structural deficiencies over the course of their development. A particular concern is duplicate theorems: different parts of a big library can unwittingly contain and prove the same theorem, duplicating maintenance efforts. Tools can help detect redundancy and clean up. For instance, Mathlib's duplicate-declarations linter compares theorem types syntactically after sorting top-level binders and erasing binder information and universe levels. If detecting an equivalence requires unfolding, reorientation, or logical transformations, it escapes this comparison. In this work, we present a method to detect theorems which are equivalent with regard to argument order and currying/uncurrying of dependent types. We implement our method for Lean. By applying it to Mathlib, a library of more than 200k theorems, we demonstrate that it is computationally cheap and scalable. We discuss how our work may enhance efforts to tackle the maintenance burden of Lean libraries.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26906",
-   "title": "Budget-Aware Predict-and-Verify Theorem Proving with Heterogeneous LLM Solvers",
-   "url": "https://arxiv.org/abs/2611.26906",
-   "authors": [
-    "Wei Jiang",
-    "Ziran Liu",
-    "Wei Wang"
-   ],
-   "label": "arXiv:2611.26906v1",
-   "primary_category": "cs.AI",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Theorem proving: a formal proof is checked by a computer; here the proof assistant is Lean.\n- Subgoal: a smaller statement that must be proved on the way to the full theorem.\n- LLM solver: a language model that tries to write a proof; solvers differ in skill and cost.\n- Predict-and-verify: a predictor guesses which solver is likely to succeed, and the proof checker confirms the result.\n- Cross-entropy: a standard training loss for classification; class weighting makes rare classes count more.\n- Calibrated probabilities: predicted probabilities that match how often the outcomes actually occur.\n- Benchmarks named: Lean Workbook, miniF2F, ProofNet, PutnamBench.",
-    "difficulty": "research-level",
-    "one_liner": "BudgetPV is an agentic predict-and-verify system that uses a cross-solver predictor, trained with two different loss objectives for early and late allocation stages, to route Lean subgoals across heterogeneous LLM provers under a compute budget.",
-    "plain": "Automatic theorem provers use AI language models to break math proofs into smaller pieces, but some models are costly and others are cheap. This paper describes a way to decide which model should try each piece, and how to spend more effort on pieces that are still unsolved. The authors report that their method used less model computation than giving every piece the same effort, while solving the same number of pieces on four math benchmarks.",
-    "why": "Running large models on every step of a formal proof is expensive, so a better way to split effort across models could make automated proving cheaper. The text does not say how large the savings are in absolute terms or how the approach compares with other budget-allocation methods, so its wider significance is uncertain."
-   },
-   "abstract": "Large language model (LLM) theorem solvers differ in both proving capability and inference cost. Applying an expensive solver to every subgoal wastes computation when cheaper models are sufficient, while always starting from the cheapest solver wastes attempts on subgoals that require stronger models. We present BudgetPV, an agentic budget-aware predict-and-verify system that allocates computation across unresolved subgoals and heterogeneous LLM solvers. BudgetPV uses a cross-solver predictor to guide solver selection for each subgoal and revises the allocation as verification feedback becomes available. The allocation problem changes as proving progresses. Early decisions mainly determine which solver should handle an untried subgoal, while later decisions determine which previously attempted subgoals should receive additional computation. We train the predictor with two objectives for these two stages. Class-weighted cross-entropy improves assignment to less frequent stronger solvers during the initial stage, while plain cross-entropy provides better calibrated probabilities for later allocation among previously attempted subgoals. We evaluate BudgetPV on Lean Workbook, miniF2F, ProofNet, and PutnamBench using three progressively expanded solver settings: a strong but expensive solver alone, adding a medium-cost solver with intermediate solving capability, and further adding a cheap solver with lower solving capability. BudgetPV requires less LLM generation computation than uniform allocation to solve the same number of subgoals across the evaluated settings. The experiments further show the computation savings obtained as medium- and lower-cost solvers are added.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27203",
-   "title": "Improved Accuracy Scaling with Problem Complexity in LLM Arithmetic Reasoning Using Executable Symbolic Representations",
-   "url": "https://arxiv.org/abs/2611.27203",
-   "authors": [
-    "Yu-Bin Liu",
-    "Shi-Ju Ran"
-   ],
-   "label": "arXiv:2611.27203v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- LLM: a large language model, an AI system trained on text that generates answers from patterns learned in data.\n- Natural-language reasoning: the model writes out its steps in ordinary sentences.\n- Executable symbolic representation: the model writes its reasoning as formal code or proof that a computer can run and check.\n- Lean: a proof assistant language used to write machine-checkable mathematics.\n- Program-of-thought (PoT): a method where the model writes a short program to compute the answer rather than doing the arithmetic in its head.\n- Operand digit length: how many digits the numbers in a problem have.\n- Operation count: how many calculation steps a problem requires.\n- Accuracy scaling: how accuracy changes as problems get harder.",
-    "difficulty": "intermediate",
-    "one_liner": "The paper introduces GSM-AB, a benchmark that separately varies operand digit length and operation count, and reports that executable symbolic representations (Lean, with a Python program-of-thought control) slow accuracy decline in LLM arithmetic reasoning compared with natural-language reasoning.",
-    "plain": "Large language models often score well on math tests, but that does not show whether they stay accurate when problems get harder. The authors built a controlled test where they could separately make numbers longer and make problems involve more steps. They report that having models write answers as runnable formal or code-based programs (Lean and Python) kept accuracy higher and made it fall more slowly than plain-language reasoning.",
-    "why": "Reliability on harder, multi-step calculations is a practical concern for using AI in math and science, so a method that makes accuracy degrade more gently is relevant. The text does not report how large the effects are or how broadly they hold beyond the tested models, so its significance should be treated as provisional."
-   },
-   "abstract": "High accuracy on mathematical benchmarks does not establish whether reasoning remains reliable as problem complexity increases. We examine how executable symbolic representations change accuracy scaling in large language models compared with natural-language reasoning. To address this limitation, we introduce the GSM Arithmetic Benchmark (GSM-AB), a controlled benchmark that independently varies operand digit length and operation count to probe numerical scale and compositional complexity. We find that executable representations can improve accuracy and slow its decline as complexity increases. Lean reduces average sensitivity to operand digit length at every tested model size. By contrast, slower degradation with increasing operation count emerges at the larger model sizes. A Python program-of-thought (Python-PoT) control shows a similar operation-axis pattern, suggesting that this finding is not specific to Lean. These findings show that reasoning representation shapes arithmetic accuracy scaling and support executable symbolic representations for more reliable reasoning on complex arithmetic tasks.",
    "source": "arxiv"
   }
  ]

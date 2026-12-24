@@ -1,7 +1,52 @@
 {
  "slug": "soft-matter",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2301.04621",
+   "title": "Entropy of different phases formed by soft rods",
+   "url": "https://arxiv.org/abs/2301.04621",
+   "authors": [
+    "Jayeeta Chattopadhyay",
+    "Shiang-Tai Lin",
+    "Prabal K. Maiti"
+   ],
+   "label": "arXiv:2301.04621v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Computation of entropy in liquids and liquid crystal phases is a big challenge in statistical physics.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Computation of entropy in liquids and liquid crystal phases is a big challenge in statistical physics. In this work, we extend the two-phase thermodynamic model (2PT) to shape anisotropic soft repulsive spherocylinders (SRSs) and report the absolute values of entropy for different liquid crystal (LC) phases for a range of aspect ratios L/D = 2-5. We calculate the density of states (DoS) for different LC phases and decompose it into contributions arising from translational and rotational degrees of freedom. The translational and rotational modes are further partitioned into diffusive, gas-like, and non-diffusive, solid-like components using a fluidicity factor. In the dilute limit, the entropy values obtained from the 2PT method match exactly those of an ideal rigid rotor. We find that, for a given packing fraction, the magnitude of the total entropy is roughly equal regardless of the different LC phases associated with different aspect ratios. We also compute the excess entropy (for L/D = 5) and compare those with the values obtained using the standard integration approach of molecular dynamics (MD) or Monte Carlo (MC) equation of state (EOS) of SRS. The values obtained using both approaches match very well. The rotational and translational fluidicity factors are further used to determine the phase boundaries of different liquid crystal phases for the respective aspect ratios.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.38948",
+   "title": "Structural transmutations in liquid-crystal colloids under an external electric field",
+   "url": "https://arxiv.org/abs/2612.38948",
+   "authors": [
+    "A. Rebesh",
+    "B. Lev"
+   ],
+   "label": "arXiv:2612.38948v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "We theoretically investigate the peculiarities of the behavior of solid particles dispersed in a liquid crystal and the formation of new structures induced by an external electric field.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We theoretically investigate the peculiarities of the behavior of solid particles dispersed in a liquid crystal and the formation of new structures induced by an external electric field. Spherical colloidal particles interact through the elastic deformation of the liquid-crystal director field, which can lead to nontrivial collective behavior manifested by the formation of spatial structures. An external electric field induces a dipole moment in each particle, and the resulting additional dipole-dipole interactions can lead to the formation of a three-dimensional crystalline structure in the isotropic phase. In the nematic phase, both cellular and chain-like structures can be observed. We propose a simple theoretical model to describe and explain the nontrivial collective behavior of liquid-crystal colloids and structural transformations under a static external electric field.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.37257",
    "title": "A network-based framework for inclusion-driven mechanical strengthening in particulate gels",
@@ -16,12 +61,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Adding a small amount of a second phase is one of the oldest routes to strengthening a material.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Adding a small amount of a second phase is one of the oldest routes to strengthening a material.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Adding a small amount of a second phase is one of the oldest routes to strengthening a material. In particulate gels, however, attractive inclusions can either stiffen or soften the network, and the network features that decide between the two remain unresolved. Here, we combine particle-resolved network analysis with rheology of bimodal depletion gels at a fixed total particle volume fraction of 0.20 and a small-to-large diameter ratio of approximately 1:2. Comparing the full contact network with the small-particle subgraph left behind when large particles are removed, we follow how edge-betweenness centrality (EBC) redistributes between the two. Large particles act as topological shortcuts and carry the highest EBC bonds. The difference lies in what is left without them. At low inclusion content, near the observed modulus maximum, the shortcuts are local: the small-particle matrix stays connected, high EBC bonds re-emerge within a few contacts of the removed inclusions, and connected pairs need only a few additional contacts. At equal small and large particle volume fractions, the shortcuts are global, the remaining matrix fragments, and paths between the surviving pairs grow by tens of contacts. Across all mixed compositions, the cycle structure of the small-particle matrix alone, quantified by its first Betti number, follows the measured elastic modulus. In other words, inclusions reinforce a gel when the matrix they bridge has redundant paths of its own. While static graph connectivity is not itself a measure of load sharing, these results provide a network-based framework for inclusion-driven strengthening in amorphous particulate materials.",
    "source": "arxiv"
@@ -41,12 +86,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Can a scalar landscape organize a vectorial ordered state without prescribing a local direction?",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Can a scalar landscape organize a vectorial ordered state without prescribing a local direction?",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Can a scalar landscape organize a vectorial ordered state without prescribing a local direction? We study polar active particles whose alignment strength varies in space and derive the corresponding effective hydrodynamic theory, in which the landscape modulates only scalar ordering and advection coefficients. In both particle and continuum models, a square lattice of alignment-free vacancies shifts the onset of flocking and supports a charge-neutral quadrupole of $\\pm1$ polarization defects without boundary anchoring. The critical vacancy radius for this topological transition grows linearly with the polarization healing length, revealing a competition between landscape geometry and the recovery of polar order. The landscape symmetry also selects the direction of collective motion: strip and lattice landscapes reduce the continuous rotational degeneracy to discrete, symmetry-related headings. Scalar heterogeneity thus provides a non-conjugate route to controlling the onset, topology, and direction of polar flocks.",
    "source": "arxiv"
@@ -870,53 +915,6 @@
     "why": "It suggests that a system's present mechanical arrangement, not only the outside conditions, can decide how it will later change, which matters for understanding rare transitions in driven systems. The text does not show how far this extends beyond this polymer model, so broader applications remain unclear."
    },
    "abstract": "Even under identical external conditions, a driven system can occupy distinct long-lived states with different susceptibilities to the same rare transition. We demonstrate this in a confined partially active polymer, where independent unknotted replicas occupy distinct mechanical states with different topological futures. Matched-control and event-resolved analyses reveal a susceptible reservoir and a short threading precursor. We test this state dependence prospectively by launching 2272 Langevin-noise branches from 71 preserved unknotted phase-space states using a classifier prespecified from independent data. Most strikingly, the same classifier strongly separates finite-time knotting at one pore radius, yet reverses its susceptibility ordering at a neighboring radius. Thus geometry does not merely shift an average knotting rate; it selects among long-lived nonequilibrium states and reorganizes the mapping between a pre-existing mechanical coordinate and future topological fate.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27259",
-   "title": "Decoupling Entropic and Enthalpic Elasticity in Crosslinked Polymer Nanocomposites",
-   "url": "https://arxiv.org/abs/2611.27259",
-   "authors": [
-    "Chiranjit Majhi",
-    "Sivasurender Chandran",
-    "Krishnacharya Khare"
-   ],
-   "label": "arXiv:2611.27259v1",
-   "primary_category": "cond-mat.soft",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Elastomer: a rubbery polymer network whose chains are joined at crosslinks, letting it stretch and snap back.\n- Crosslink density: how many chemical joins link the chains; more joins usually means a stiffer network.\n- Entropic elasticity: stiffness from chains resisting being stretched out of their disordered coiled state.\n- Enthalpic elasticity: stiffness from energy changes in bonds and chain interactions, which can be measured by how stress shifts with temperature.\n- Nanocomposite: a material with nanometre-scale filler particles (here silica and titania) dispersed in a polymer (here PDMS silicone).\n- Volume fraction: the share of the material's volume taken up by the particles.\n- Interparticle separation: the typical gap between neighbouring particles.",
-    "difficulty": "research-level",
-    "one_liner": "Temperature-dependent thermomechanical measurements separate the entropic and enthalpic parts of elasticity in crosslinked PDMS nanocomposites, finding that effective crosslink density rises with silica or titania loading and then saturates, with interfacial crosslink density dropping sharply below a critical interparticle spacing.",
-    "plain": "Rubbery materials stiffen when tiny particles are mixed into them, but it is unclear how much of that stiffening comes from energy stored in bonds versus the tendency of polymer chains to stretch into disordered shapes. This paper uses temperature-dependent tests on silicone rubber filled with silica or titania particles to split these two contributions apart. The authors report that at low particle loadings elasticity is mostly entropy-driven, while at higher loadings the energetic part matters more, and that particles packed close together limit the chains' stretching.",
-    "why": "Particle-filled elastomers are widely used, and the text suggests that the near-particle interface region, not just the bulk filler fraction, controls stiffness. The finding that particle clustering reduces entropic elasticity may help guide how nanocomposites are designed, though the text alone does not show how far the result transfers to other systems."
-   },
-   "abstract": "Nanoparticle-induced local interface regions significantly enhance the bulk mechanical behavior of polymer nanocomposites, yet their energetic contribution in crosslinked elastomer networks remains poorly understood. Here, we decouple the entropic and enthalpic contributions to the elasticity of crosslinked poly(dimethylsiloxane) nanocomposites using temperature-dependent thermomechanical measurements. While the measured bulk elastic modulus exhibits a monotonic increase with nanoparticle volume fraction $\\phi_{\\rm n}$, we observe that the effective crosslink density initially increases before saturating at larger $\\phi_{\\rm n}$. These results are independently validated across two nanoparticle systems (silica and titania) and directly confirmed by X-ray scattering experiments on silica-based composites, highlighting the generality of the observation. The trends in effective crosslink density indicate that the elastic response is predominantly entropy-driven at low nanoparticle concentrations, whereas enthalpic contributions become increasingly significant at higher loadings. Assuming a linear superposition of interface and bulk contributions, these results reveal that the effective crosslink density at the particle interface decreases by an order of magnitude below a critical mean interparticle separation, indicating that localized particle proximity and clustering constrain the entropic elasticity at higher loadings.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27577",
-   "title": "Lacrymaria-like dynamics: compression and length change in active slender bodies",
-   "url": "https://arxiv.org/abs/2611.27577",
-   "authors": [
-    "Cl\\'ement Moreau",
-    "Yukinori Nishigami",
-    "Johann H\\'erault",
-    "Kenta Ishimoto"
-   ],
-   "label": "arXiv:2611.27577v1",
-   "primary_category": "cond-mat.soft",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Active filament: a flexible thread that generates its own bending or length-changing motion, like cilia or flagella.\n- Elastohydrodynamics: the study of how elastic bodies deform and move through a viscous fluid such as water, where inertia is negligible.\n- Resistive force theory: an approximation that treats the water drag on each small segment as a simple function of its velocity.\n- N-link model: a thread represented as a chain of N rigid segments joined by hinges, here with adjustable lengths.\n- Compressibility: the ability of a body to shorten or lengthen under force.\n- Lacrymaria olor: a single-celled protist with a long, extensible neck used for hunting and exploring.\n- Follower force: a force that keeps turning with the body's orientation, used to drive the filament's oscillation.",
-    "difficulty": "research-level",
-    "one_liner": "A planar N-link model in which both bending angles and segment lengths are dynamical, coupled through resistive-force hydrodynamic drag, used to study how axial compression and extension alter the swimming and crawling of active slender filaments, including a Lacrymaria-inspired extensible neck.",
-    "plain": "This paper looks at tiny swimming or crawling threads, such as the neck of a single-celled organism called Lacrymaria olor, that can stretch and shorten as well as bend. The authors built a computer model where each piece of the thread can change length as well as angle, with water drag acting on it. They found that simply making the thread stretchy usually slowed it down, but when the length changes were driven in a timed rhythm, they could help, hinder, or change the direction of movement depending on timing and frequency.",
-    "why": "Most models of microscopic swimming treat filaments as unable to stretch, so this work tests whether length change matters, which the text suggests it can. Its link to Lacrymaria is a motivating example; the text does not show that the model explains that organism's behaviour in detail."
-   },
-   "abstract": "Length change is central to the behaviour of many active slender bodies, yet most elastohydrodynamic models of microscopic locomotion treat filaments as effectively inextensible. Here we introduce a compressible $N$-link formulation for planar active filaments, in which both bending angles and segment lengths are dynamical variables coupled through local hydrodynamic drag, modelled using resistive force theory. We first use the model to test whether passive extensibility can improve bending-driven swimming and crawling. Across the parameter ranges studied, passive compressibility usually reduces locomotion speed, indicating that axial compliance alone is not a robust mechanism for propulsion enhancement. We then prescribe active rest-length waves and show that compression can either enhance, suppress, or redirect locomotion depending on its phase, wavelength, and frequency relative to bending. Finally, motivated by the extensible neck dynamics of \\textit{Lacrymaria olor}, we apply the method to clamped and free filaments driven by oscillatory follower forces. These examples show that elastic compression-bending coupling can reorganise swimming, exploration, and locomotion in strongly deforming active filaments.",
    "source": "arxiv"
   }
  ]

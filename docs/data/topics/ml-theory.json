@@ -1,7 +1,53 @@
 {
  "slug": "ml-theory",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.38951",
+   "title": "Tilt and Hide: Instance-Optimal Identity Testing at Every Distance and Confidence Level",
+   "url": "https://arxiv.org/abs/2612.38951",
+   "authors": [
+    "Xiaochuan Zhang"
+   ],
+   "label": "arXiv:2612.38951v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "In identity testing, one observes samples from an unknown distribution $p$ on $[k]$ and must decide, with error probability at most $\\delta$, whether $p$ equals a known reference $q$ or is more than $\\varepsilon$ away from it in total variation.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In identity testing, one observes samples from an unknown distribution $p$ on $[k]$ and must decide, with error probability at most $\\delta$, whether $p$ equals a known reference $q$ or is more than $\\varepsilon$ away from it in total variation. We determine the sample complexity $n^*(q,\\varepsilon,\\delta)$ up to universal constant factors, for every $q$, every $\\varepsilon$ and every $\\delta\\le1/3$. For constant $\\delta$ this was an open problem of Canonne (COLT 2024), which several recent manuscripts solve. For small $\\delta$ a formula was known only for uniform references, for the worst case over $q$, and for one heavy atom with a flat tail. For $\\varepsilon<1/2$ the answer is explicit: the hiding capacity, a maximum of $k$ elementary expressions, measures how much total variation can be hidden from $n$ samples. It follows that the constant-confidence curve $\\varepsilon'\\mapsto n^*(q,\\varepsilon',1/3)$ determines $n^*$ up to constants at every confidence level. A single formula covers all distances: up to constants, the best way to fool a test is to replace $q$ by a fixed distribution (tilt), at a price given by the Bhattacharyya coefficient, and then to move mass at random among similar atoms (hide), at a price given by collisions. When $\\varepsilon$ equals the total mass of all atoms but the heaviest, $n^*$ can grow like $\\log^\\theta(1/\\delta)$, over an arbitrarily long range of $\\delta$, for every $\\theta\\in(3/5,1)$. For Zipf's law we obtain $n^*$ in closed form. The tester adds up one piecewise linear function of each count and comes from a minimax argument; the lower bound combines random groups, signed pairs and a small deterministic shift. For constant $\\delta$ we also give a direct proof with explicit constants.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.38617",
+   "title": "Conformal Prediction for Multivariate Time Series Forecasting Under Heterogeneous Distribution Shifts",
+   "url": "https://arxiv.org/abs/2612.38617",
+   "authors": [
+    "Songlin Du",
+    "Zhijian Zhou",
+    "Xinyu Su",
+    "Ling Luo",
+    "Uwe Aickelin"
+   ],
+   "label": "arXiv:2612.38617v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "$\\textit{Conformal prediction on multivariate time series forecasting}$ provides intervals that cover true values with high probability, supporting reliable decision-making under uncertainty.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "$\\textit{Conformal prediction on multivariate time series forecasting}$ provides intervals that cover true values with high probability, supporting reliable decision-making under uncertainty. Existing conformal methods typically target marginal coverage across all components and rely on the assumption that calibration and future forecast data have a joint distribution invariant under reordering. However, distribution shifts are common in time series, violating this invariance assumption, and can furthermore be heterogeneous across components in multivariate settings, leading to component-specific coverage failures. In this paper, we propose $\\textit{Boundary-aware Conformal Recalibration}$ (BaCR), which combines two complementary mechanisms: $\\textit{a unified recalibrator}$ that periodically adapts the quantile estimates used to construct prediction intervals, and $\\textit{component-wise trackers}$ that provide immediate online interval correction within the finite range supported by these quantile estimates and report a signal when additional expansion is needed. Theoretically, we derive an exact decomposition of component-wise empirical coverage error that characterizes tracker correction and the boundary limitations from the conditional quantile estimates. Experiments on a synthetic benchmark and four real-world datasets show that BaCR substantially reduces component-wise undercoverage, especially on large-shift components, and produces more efficient intervals compared to baselines. Here is the github link: https://github.com/sdu1998/BaCR.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.37053",
    "title": "Conformal Prediction for Time-Series Forecasting: A Large-Scale Empirical Study",
@@ -16,12 +62,12 @@
    "primary_category": "stat.AP",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Conformal prediction has become the most successful way to put prediction intervals around time-series forecasts.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Conformal prediction has become the most successful way to put prediction intervals around time-series forecasts.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Conformal prediction has become the most successful way to put prediction intervals around time-series forecasts. Many conformal methods for time series have appeared since 2021, but each was tested on a few datasets, against a few rivals, under its own protocol. We report the first large-scale study of them: 33 published methods in 58 configurations, plus eight non-conformal baselines, 66 configurations in all, run on 50,143 series from 158 public datasets at eleven interval levels under one rolling-origin protocol. Methods that wrap a point forecaster share the same one, so their differences come from the conformal layer. We introduce a metric for the comparison, the relative conformal weighted interval score (rcWIS). Like RMSSE in the M5 competition, it divides a method's error by that of a simple reference on the same series; here the reference is split conformal prediction on the same point forecasts. Its complement, the probabilistic forecast value added (PFVA = 1 - rcWIS), is the share by which a method improves on split conformal prediction. Missing, infinite or inverted forecasts and declined levels are scored as failures, not dropped. We find, first, that many methods of the last five years do not beat split (inductive) conformal prediction, which Papadopoulos et al. introduced in 2002 for data that are not time series: 18 configurations have a 95% bootstrap interval of rcWIS entirely below one, 8 have one that contains one, and 39 are worse. Second, 65 of 66 configurations cover less than they promise at the 90% level (median coverage 84%). Third, the scoring of failures decides rankings: widely used implementations leave failed cells out of their scores; when the series a method fails on are dropped, the adaptive method of the R package conformalForecast moves from 64th place to first. Fourth, a training-free method, Conformal Seasonal Pools, ranks first.",
    "source": "arxiv"
@@ -40,12 +86,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "We study online decision-making under conformal risk constraints, where decisions must remain safe despite potentially adversarial distribution shift.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study online decision-making under conformal risk constraints, where decisions must remain safe despite potentially adversarial distribution shift.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study online decision-making under conformal risk constraints, where decisions must remain safe despite potentially adversarial distribution shift. Existing online conformal prediction and online conformal risk control methods provide long-run guarantees on miscoverage or a safety loss, but generally do not account for the quality of the decisions used to achieve them. We introduce an explicit objective for decision quality and characterize performance by regret on this objective, which we call decision regret. Our key perspective is to optimize decision quality while treating risk control as a constraint, connecting online conformal risk control to constrained online optimization and yielding simultaneous sublinear decision regret and long-run safety guarantees for convex decision and safety losses. We further develop algorithms for monotone, potentially discontinuous safety losses, including indicator-type losses common in conformal prediction, and show that the resulting decision-regret and safety guarantees extend to optimized certainty equivalent risk measures such as conditional value-at-risk (CVaR). Experiments across several online decision-making tasks show that explicitly optimizing decision quality can substantially reduce cost while maintaining long-run risk control.",
    "source": "arxiv"
@@ -815,51 +861,6 @@
     "why": "Real data often has heavy tails, where a few extreme values break standard privacy guarantees that assume bounded inputs, so relaxing that assumption while keeping optimal accuracy is a meaningful theoretical step. The text presents the results as tight and optimal, and the mean-estimation byproducts improve on prior work by named authors; I cannot judge from the abstract alone how practical the algorithm is."
    },
    "abstract": "We study stochastic convex optimization with heavy-tailed stochastic gradients under $(\\varepsilon, \\delta)$-user-level differential privacy, which protects each user's entire collection of samples. Instead of assuming a uniformly bounded Lipschitz constant, we only assume bounds on the second- and $k$-th moments of the random sample Lipschitz parameters. This allows for unbounded, heavy-tailed stochastic gradient distributions and can lead to sharper excess risk bounds. We characterize the minimax optimal excess population risk up to logarithmic factors. Our algorithm achieves the optimal rate with only $\\widetilde{O}(1/\\varepsilon)$ users. As a byproduct of our algorithmic developments, we obtain tight bounds for user-level private mean estimation under norm-moment assumptions, improving over the guarantees of Esfandiari et al. (2022) and Zhao et al. (2024). Finally, for mean estimation under the directional-moment assumption of Agarwal et al. (2025), we close their remaining approximate-DP gap by removing the additional $d/\\varepsilon$ user requirement and attaining the optimal sample complexity up to logarithmic factors.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27889",
-   "title": "Renormalized Entropy from Symmetries: Simplicity Bias and Neural Heat Death",
-   "url": "https://arxiv.org/abs/2611.27889",
-   "authors": [
-    "Vasco Portilheiro",
-    "Samuel Liebana",
-    "Andrew Saxe",
-    "Peter Orbanz"
-   ],
-   "label": "arXiv:2611.27889v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Parameter symmetry: a change to a network's weights that leaves the computed function identical (for example, rescaling connected layers in a ReLU network).\n- Langevin dynamics: a noisy gradient-descent process whose long-run behavior settles into an equilibrium distribution over parameters.\n- Gaussian regularization: a penalty that pulls weights toward zero, here with a strength that is taken to zero.\n- Low-temperature limit: the regime where the noise is small, so the process concentrates near minima of the loss.\n- Entropy (in this context): a measure of how much parameter space corresponds to a given function; more volume means more probability.\n- Neural tangent kernel: a linearized approximation describing how a function changes as parameters change; the paper uses it to interpret the \"simplicity bias\".\n- Homogeneous activation: an activation such as ReLU where scaling the input scales the output by the same factor.",
-    "difficulty": "research-level",
-    "one_liner": "The paper derives the equilibrium distribution over functions learned by neural networks under Langevin dynamics with weak Gaussian regularization, showing how parameter symmetries induce a renormalized entropy that favors singular, low-rank functions in linear networks and inactive neurons in homogeneous-activation networks.",
-    "plain": "Neural networks can be reparameterized in many ways that leave the function they compute unchanged, and this paper asks whether those redundancies quietly steer which functions training tends to settle on. The authors study a noisy training process in the limit of vanishing regularization and find that, at nonzero noise, a renormalized \"entropy\" favors certain functions. In their examples, this pushes linear networks toward low-rank functions and pushes networks with homogeneous activations toward switched-off neurons, which can drive the output toward zero.",
-    "why": "It offers an explicit account of how symmetry alone can bias what a network learns, a question relevant to understanding generalization and implicit regularization. The text does not show how far these results extend beyond the linear and homogeneous-activation cases it treats, so broader impact is uncertain."
-   },
-   "abstract": "Neural networks have parameter symmetries: parameter transformations that do not affect the represented function. How do these symmetries affect the functions that neural networks ultimately learn? We study the implicit bias arising from these symmetries by calculating the equilibrium distribution over represented functions under Langevin dynamics with Gaussian regularization. To isolate the effect of symmetries on this distribution, we study the limit in which the strength of the regularization is taken to zero. In certain cases, we show that the zero-regularization and infinite-time limits commute. In the low temperature limit, we recover known effective regularizations. At positive temperature, a renormalization procedure allows us to derive a novel entropy which predicts symmetry-induced preference for certain functions. For linear networks, we obtain explicit entropy terms that favor singular and low-rank functions. For networks with homogeneous activations, we find entropy terms that favor inactive neurons, which can lead to neural \"heat death\" in which equilibrium mass concentrates on networks with vanishing output. We interpret these results through the neural tangent kernel, as a simplicity bias selecting for functions that vary slowly under variations in the parameters.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27487",
-   "title": "Verifying and Strengthening Neural Tangent Kernel Theory",
-   "url": "https://arxiv.org/abs/2611.27487",
-   "authors": [
-    "Hao Zhu"
-   ],
-   "label": "arXiv:2611.27487v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Neural network: a function built from layers of weighted sums and simple nonlinear functions, whose weights are tuned by training.\n- Gradient descent / gradient flow: repeatedly nudging weights downhill on an error measure; gradient flow is the continuous-time version.\n- Neural tangent kernel (NTK): a fixed similarity measure between inputs that describes how a very wide network changes during training.\n- Lazy training: a regime where weights move only slightly from their starting values, so the network acts almost like a fixed linear model.\n- Concentration inequalities: bounds stating that random quantities stay close to their average with high probability; the matrix-Bernstein bound is one such tool.\n- Operator norm and Hessian: a measure of the largest stretching a matrix or curvature matrix applies; the Hessian describes local curvature of the loss.\n- Lean 4: a proof assistant in which mathematical statements and proofs are checked by computer.\n- Width: the number of units in a hidden layer.",
-    "difficulty": "research-level",
-    "one_liner": "A Lean 4 machine-checked formalisation of the two-layer neural tangent kernel (NTK) convergence theorem for tanh networks, which also tightens the standard concentration-width bounds and flags a Hessian-norm obstacle to the usual linearisation argument.",
-    "plain": "Very wide neural networks trained by gradient descent are often claimed to behave in a simple, predictable way, and a known theory (neural tangent kernel theory) explains why. This paper rebuilds the main argument for a small two-layer network inside a computer proof assistant, so every step is checked by machine rather than by reading. The authors report that the checked proof holds with explicit width conditions and that the error shrinks exponentially over training time.",
-    "why": "Checking a standard theory line by line can catch hidden gaps, and the paper reports that its alternative variance bound gives concentration-width certificates 36 to 121 times smaller than the conventional one in the stated settings. The required widths remain far beyond practical sizes, and the text itself says this limits applicability, so the work is best read as a verification and sharpening exercise rather than a practical advance."
-   },
-   "abstract": "Writing Neural tangent kernel (NTK) theory explains why very wide neural networks trained by gradient methods converge in the lazy-training regime. Its standard proof combines matrix concentration, random Gram matrices, continuous-time dynamics, spectral perturbation, and a bootstrap argument, but has lacked machine-checked verification. We present a Lean\\~4 formalisation for two-layer networks, proving an end-to-end theorem: for a smooth bounded activation (instantiated with $\\sigma=\\tanh$), frozen biases, paired $\\pm 1$ initialisation, and explicit width conditions, gradient flow exists uniquely with probability at least $1-\\delta$, and $$ \\|r(t)\\|^2 \\leq \\|y\\|^2 e^{-\\lambda_0 t/2}. $$ The sole data assumption is population NTK non-degeneracy, $\\lambda_0>0$. Initial coercivity, kernel drift, the movement bootstrap, the residual ODE, and flow existence and uniqueness are formally proved. The formalisation also sharpens the standard analysis in two ways. First, replacing the conventional matrix-Bernstein variance proxy with the classical row-covariance proxy yields estimated concentration-width certificates for $\\tanh$ that are $36$--$53\\times$ smaller at $(m,d)=(16,8)$ and $94$--$121\\times$ smaller at $(32,16)$. Lean certifies the inequality; the ratios are numerical. Second, the network Hessian has operator norm $\\Theta(\\sqrt{p})$ on the sup-norm parameter ball (a paper calculation), preventing the expected $O(1/\\sqrt{p})$ linearisation bound via sup-norm Taylor estimates. An $L^2$ parameter geometry resolves this issue. Required widths remain polynomial but far beyond practical scales, limiting applicability.",
    "source": "arxiv"
   }
  ]

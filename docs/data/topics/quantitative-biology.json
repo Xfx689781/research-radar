@@ -1,7 +1,54 @@
 {
  "slug": "quantitative-biology",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.38794",
+   "title": "Individual-based control of kinetic SIR-type epidemic models: containing infection heterogeneity",
+   "url": "https://arxiv.org/abs/2612.38794",
+   "authors": [
+    "Giorgio Martal\\`o",
+    "Marco Menale",
+    "Giuseppe Toscani",
+    "Mattia Zanella"
+   ],
+   "label": "arXiv:2612.38794v1",
+   "primary_category": "q-bio.PE",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "We introduce a control framework for a recently developed kinetic model of SIR type epidemics.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We introduce a control framework for a recently developed kinetic model of SIR type epidemics. In this model, transitions between compartments follow from elementary stochastic interactions between agents. The control, acting directly on these interactions, is designed to reproduce, at the observable level, classes of feedback controls that have been recently derived. In suitable parameters' regime, the model reduces to a system of Fokker Planck equations whose moments up to second order evolve in closed form. We study two prototypical control strategies. We show that the control lowers the mean number of infectious individuals but changes the whole statistical distribution of the compartments. In particular, it reduces the variance and the skewness of the infectious population only when the control target is compatible with the available healthcare resources. We prove convergence of the solutions towards inverse Gamma equilibria. Finally, we calibrate the model on regional data from the first wave of COVID 19 in Italy.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39007",
+   "title": "An optimisation principle predicts the evolution of fire resistance in a phenotype-structured model of savanna trees under recurrent fires",
+   "url": "https://arxiv.org/abs/2612.39007",
+   "authors": [
+    "Amelie Sims",
+    "Lukas Eigentler",
+    "Mrinal Kanti Pal"
+   ],
+   "label": "arXiv:2612.39007v1",
+   "primary_category": "q-bio.PE",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Savannas are among the most frequently burnt ecosystems on Earth, and many savanna trees have adapted to recurrent fires by investing in fire resistance, such as thick bark, at the cost of reduced growth.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Savannas are among the most frequently burnt ecosystems on Earth, and many savanna trees have adapted to recurrent fires by investing in fire resistance, such as thick bark, at the cost of reduced growth. Moreover, savanna fires are fuelled by grasses, which compete with trees. How the fire regime, the growth costs of fire resistance and tree-grass competition jointly shape its evolution, however, remains unclear. Here, we develop a phenotype-structured model of trees and grasses in which a heritable fire-resistance trait increases the fraction of tree biomass surviving a fire but reduces growth rate and carrying capacity. Using numerical simulations and formal analysis, we show that fire resistance evolves if the fire frequency exceeds a threshold set by the ratio of the marginal growth cost of fire resistance to its marginal relative benefit for fire survival, although it can also evolve below this threshold under sigmoidal trade offs. The most common trait value at steady state maximises a fitness function that depends on the fire regime only through the long-term fire frequency, not on the timing of individual fires. This optimisation principle extends to randomly timed fires and to fires whose frequency increases with grass biomass and thus emerges from the eco evolutionary dynamics. If fires occur independently of the vegetation, evolution consequently maximises time-averaged tree biomass rather than fire resistance, such that lower evolved fire resistance need not imply lower tree biomass. Close to the threshold, changes in the cost or efficiency of fire resistance that increase tree biomass can also increase grass biomass, despite tree-grass competition, provided that fires are sufficiently infrequent. A tree population's level of fire resistance is therefore, on its own, an imperfect indicator of its ability to maintain biomass under recurrent fires.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.35883",
    "title": "A Distributed Parameter Identification Approach for Habitat-Modulated Population Dynamics via Physics-Informed Neural Networks",
@@ -17,12 +64,12 @@
    "primary_category": "q-bio.QM",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Identifying distributed-parameter models of population dynamics from sparse, noisy observations is a difficult inverse problem.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Identifying distributed-parameter models of population dynamics from sparse, noisy observations is a difficult inverse problem.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Identifying distributed-parameter models of population dynamics from sparse, noisy observations is a difficult inverse problem. The unknown coefficients interact with both the spatial structure of the state and the observation process. We study a habitat-modulated reaction--diffusion--advection model with Robin boundary conditions. Diffusivity, advective velocity, growth rate, and carrying capacity depend on a habitat-suitability index. We analyze the qualitative properties of its weak solutions and derive a persistence--extinction criterion. The inverse problem is solved for the reaction--diffusion case. A physics-informed neural network jointly reconstructs the population field and estimates the habitat-dependent coefficients. An adaptive observation model couples the latent state to single-visit counts, extending the framework to count prediction. We apply it to French Breeding Bird Survey data for the Yellowhammer (Emberiza citrinella), a passerine bird in France. The reconstructed field achieves a coefficient of determination of $R^2 = 0.716$ relative to the denoised reference. A diffusion-misfit profile leaves the diffusivity weakly constrained and favors a reaction-dominated regime. Count prediction is competitive with a Random Forest baseline. This comparison is conditional on habitat and initial-state maps built from the same data source.",
    "source": "arxiv"
@@ -41,12 +88,12 @@
    "primary_category": "q-bio.PE",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Social contact surveys have established that mixing patterns differ substantially between age groups, but systematic differences in contact rates also exist between individuals within the same age group.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Social contact surveys have established that mixing patterns differ substantially between age groups, but systematic differences in contact rates also exist between individuals within the same age group.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Social contact surveys have established that mixing patterns differ substantially between age groups, but systematic differences in contact rates also exist between individuals within the same age group. Both forms of heterogeneity influence the potential for infectious disease spread, yet standard age-structured contact matrices capture only the former. We analyse social contact survey data from France and Hong Kong with repeat measurements on the same participants. This enables us to partition the total variance in individual contact rates into three components: differences between age groups (5-10% of total variance), stable differences between individuals within the same age group (30-40%), and day-to-day variation within individuals (50-65%). We use this decomposition to parameterise an augmented contact matrix model in which individuals are assigned an activity level drawn from a lognormal distribution, in addition to their age class. We calculate the basic reproduction number $R_0$ and the final epidemic size under this model and show that these depend on both between-individual heterogeneity (after accounting for age) and an assortativity parameter governing the extent to which individuals preferentially contact others with a similar activity level. While between-individual heterogeneity can be estimated from repeat-measurement surveys, activity assortativity cannot be directly inferred from contact data, as the activity levels of contacts are not recorded. We quantify how uncertainty of the estimated between-individual heterogeneity scales with survey sample size, providing design guidance for future social contact studies. Our work offers: (1) a way to quantify the degree of heterogeneity between individuals in the same age group from contact survey data; and (2) a method for incorporating the effects of this heterogeneity into infectious disease transmission models.",
    "source": "arxiv"
@@ -847,58 +894,6 @@
     "why": "The paper's main claims are that screening only at departure cannot stop outbreaks in a receiving community whose reproduction number exceeds one, and that border triggers based on surveillance in the sending region act earlier than triggers based on local detections. These are model-based findings, and the text does not show how well they match real data, so they are best read as analytical guidance rather than established policy evidence."
    },
    "abstract": "Travel restrictions, border screening and quarantine were widely used during the COVID-19 pandemic to prevent or delay the spatial spread of SARS-CoV-2, yet their effectiveness varied greatly across jurisdictions. To investigate how the timing and combination of border control measures interact with pathogen introductions and local transmission, we formulate a coupled Exporter--Importer epidemic model in both deterministic (ordinary differential equations) and stochastic (continuous-time Markov chain and multitype branching process approximation) frameworks. The model distinguishes latently infected, detected infectious and undetected infectious individuals, and explicitly separates recently arrived travellers in an introduction layer from the destination community. We derive analytical expressions for the control and basic reproduction numbers, final epidemic sizes and probabilities of outbreak extinction, and complement them with stochastic simulations. We show that pre-departure screening in the Exporter alone cannot prevent outbreaks in an Importer community with reproduction number larger than unity because latently infected travellers cross borders undetected. Post-arrival quarantine and screening in the introduction layer, as well as travel interruptions, can substantially reduce the attack rate in the Importer, but only when implemented with high stringency and triggered early. Triggering border interventions based on local detections in the Importer almost always acts too late because silent introductions precede local case detection, whereas triggers informed by surveillance in the Exporter provide a wider window of action. Effective protection of the Importer ultimately requires combining proactive, Exporter-informed border measures with local public health interventions that keep the community reproduction number near or below one.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27422",
-   "title": "One-Step Self-Assembling Lipopolymer Coatings Enable Direct Longitudinal Biosensing in Native Biological Matrices",
-   "url": "https://arxiv.org/abs/2611.27422",
-   "authors": [
-    "Pascal R\\\"uedi",
-    "Sarina Seiter",
-    "Stephan Handschin",
-    "Chiara Lombardo",
-    "Jaime Ortega Arroyo",
-    "Romain Quidant"
-   ],
-   "label": "arXiv:2611.27422v1",
-   "primary_category": "q-bio.QM",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Biosensor: a device that detects a specific molecule or particle, often by using a capture probe on a surface.\n- Non-specific binding (fouling): unwanted sticking of proteins or other molecules to a surface, which creates false signals.\n- Lipid-based self-assembly: fat-like molecules that spontaneously organize into a layer on a surface without chemical reactions.\n- PEGylated lipids: fat molecules carrying a polyethylene glycol chain that repels proteins and helps surfaces resist sticking.\n- Microfluidics: handling tiny volumes of fluid in channels a fraction of a millimetre wide.\n- Digital in-line holography: a lens-free imaging method that records interference patterns to count and size particles.\n- Extracellular vesicles: small membrane bubbles that cells release, often studied as messengers or disease markers; tetraspanins are surface proteins used to identify them.",
-    "difficulty": "research-level",
-    "one_liner": "A one-step, self-assembling lipid-polymer coating for microfluidic channels that suppresses non-specific binding in undiluted serum and enables label-free digital holographic counting of tetraspanin-positive extracellular vesicles from lung cancer cell models.",
-    "plain": "Medical sensing devices often give false signals because proteins and other molecules in blood or serum stick to their surfaces. This paper describes a simple coating, built from fat-like molecules that assemble themselves within minutes, that makes the inside of tiny fluid channels resist this sticking and still lets test molecules attach where intended. The authors used it with a microscope-based imaging setup to track tiny cell-released particles (extracellular vesicles) over time from lung cancer cells, using 50 microlitres of sample without first purifying it.",
-    "why": "Real-time, continuous monitoring of biological samples would be more useful than one-off end-point tests, and this coating is presented as simple and compatible with both glass and PDMS plastic devices. The text does not give comparison benchmarks or independent validation, so its practical reach beyond these experiments is uncertain."
-   },
-   "abstract": "Sample-driven cross-reactivity remains a fundamental bottleneck for sensitive and selective biosensing in complex biological environments, particularly in microfluidic systems where high surface-to-volumes ratios amplify non-specific interactions. Here, we address this challenge with a one-step, biomimetic surface functionalization strategy based on engineered lipid-based nanocarriers that self-assemble within minutes into immunoassay-ready, antifouling interfaces that couple pegylated-lipid passivation with biorthogonal, site-specific probe conjugation. This approach enables rapid, tuneable, and reproducible surface functionalization, which suppresses sample-specific cross-reactivity even in undiluted serum, and supports direct, label-free digital biosensing assays directly in native biological environments. When integrated into an optofluidic platform combining digital in-line holography and microfluidics, this approach allows time-resolved quantification of tetraspanin-positive extracellular vesicle secretion dynamics from two-dimensional and three-dimensional lung cancer cell models using 50 {\\mu}L of sample within 10 min, without isolation or purification. Because the presented surface functionalization proceeds via self-assembly rather than covalent surface modification, this one-step modular-approach is intrinsically decoupled from device fabrication and applies to both glass and PDMS, coating the entire microfluidic channel, thereby establishing a general route for integrating biomimetic nanostructures into robust, high-performance immunoassays, advancing biosensing beyond end-point measurements, and towards rapid and continuous real-time monitoring.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27847",
-   "title": "Self-organized fractional silencing of pyramidal neurons under global depolarization in a spatial neuron-glial microcircuit model",
-   "url": "https://arxiv.org/abs/2611.27847",
-   "authors": [
-    "Stanislav V. Lagosha",
-    "Andrey Yu. Verisokin",
-    "Darya V. Verveyko",
-    "Alyona V. Berezhnaya",
-    "Nadezda A. Brazhe",
-    "Alexey R. Brazhe"
-   ],
-   "label": "arXiv:2611.27847v1",
-   "primary_category": "q-bio.NC",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Neurons communicate through electrical spikes; \"firing\" means producing spikes.\n- Hodgkin-Huxley model: a standard mathematical description of how neurons generate spikes from ion currents.\n- Depolarization block: a state where a neuron is pushed so far from its resting voltage that it can no longer fire.\n- Extracellular potassium: excess potassium outside cells raises neuronal excitability; astrocytes normally clear it.\n- Excitation vs. inhibition: pyramidal neurons excite the network, interneurons calm it; their balance governs stability.\n- Glutamate spillover: neurotransmitter leaking beyond synapses to affect neighboring cells.\n- Neuromodulation (noradrenergic): chemical signals from norepinephrine that tune neuron activity.\n- Microclusters: small, spatially separated groups of cells firing persistently.",
-    "difficulty": "research-level",
-    "one_liner": "A spatial computational model of a neuron–astrocyte–vascular unit shows how inhibitory interneurons lose firing first under high extracellular potassium, how stimulation can fragment a network into self-sustaining active microclusters, and how a damaged astrocyte region can destabilize surrounding healthy tissue once it exceeds a critical size.",
-    "plain": "This paper studies how brain tissue can slip into harmful patterns such as seizure-like bursts and spreading waves of depolarization, where cells become electrically stuck. Using a detailed computer simulation of a two-dimensional patch of neurons, support cells called astrocytes, and blood-vessel-linked units, the authors found that inhibitory cells switch off before excitatory pyramidal cells, and that strong stimulation breaks the network into small clusters of persistently overactive cells. They also report that a small area of faulty astrocyte potassium clearance is compensated by healthy neighbors, but a larger damaged area can tip surrounding tissue into lasting pathological activity.",
-    "why": "Epileptiform discharges and spreading depolarization are serious events in conditions such as seizures and stroke, and the model offers a testable account of how local astrocyte damage could spread into wider dysfunction. As a purely simulation study, its predictions depend on the chosen model parameters and would need experimental checking before any clinical relevance can be claimed."
-   },
-   "abstract": "Pathological transitions in nervous tissue, including epileptiform discharges and cortical spreading depolarization, depend on the interplay between cellular and interstitial mechanisms. We develop a biophysically detailed two-dimensional model of the neurogliovascular unit (NGVU) integrating neuronal populations in the Hodgkin-Huxley formalism, astrocyte-regulated extracellular potassium dynamics, extracellular neurotransmitter spillover, and noradrenergic neuromodulation. Numerical simulations show that inhibitory interneurons enter depolarization block (DB) at significantly lower extracellular potassium concentrations and stimulation intensities than pyramidal neurons. Early loss of inhibition shifts the local excitation-inhibition balance and triggers network hyperexcitability. In the spatially extended network, exceeding a critical stimulation threshold induces a transition from heterogeneous but spatially uniform firing to network fragmentation into stable active microclusters with self-sustained high-frequency firing. Pyramidal neurons with lower excitatory synaptic input receive less recurrent excitation, which protects them from DB. By continuously releasing potassium ions and glutamate into the extracellular space, pyramidal neurons drive strong depolarization in more densely connected neighbors and push them into deep DB. Simulations of localized astrocytic dysfunction predict a spatial limit for potassium clearance defects. Small damaged cores are fully compensated by diffusion and uptake by surrounding healthy astrocyte units. However, above a critical damage size, activity-dependent potassium buildup and firing positive feedback disrupt homeostasis in surrounding units, promoting persistent depolarized centers with self-sustained, spatially segregated pathological activity.",
    "source": "arxiv"
   }
  ]

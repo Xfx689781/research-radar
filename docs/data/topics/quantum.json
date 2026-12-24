@@ -1,7 +1,50 @@
 {
  "slug": "quantum",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.39191",
+   "title": "Strong converse exponent of quantum information decoupling",
+   "url": "https://arxiv.org/abs/2612.39191",
+   "authors": [
+    "Yongsheng Yao"
+   ],
+   "label": "arXiv:2612.39191v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Quantum information decoupling is a fundamental technique underlying a wide range of quantum information processing tasks.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Quantum information decoupling is a fundamental technique underlying a wide range of quantum information processing tasks. In this work, we establish the exact strong converse exponents of both quantum information decoupling and catalytic quantum information decoupling. We initially characterize these exponents in terms of a regularized R\\'enyi information quantity. We subsequently observe that this quantity coincides with the club-sandwiched R\\'enyi mutual information introduced in an independent and concurrent work by George et al., thereby obtaining a single-letter characterization of the strong converse exponents. To establish our main results, we also introduce a new family of club Log-Euclidean R\\'enyi mutual informations, which plays a key role in our analysis. These R\\'enyi information quantities appearing in our characterization are of independent interest and may find further applications in quantum information theory. We also leverage our main results to derive exact expressions for the strong converse exponents of partially smoothed mutual max-information and quantum state merging.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.38001",
+   "title": "Bound states, resonances and scattering phase shifts in real-time quantum simulations",
+   "url": "https://arxiv.org/abs/2612.38001",
+   "authors": [
+    "Peng Guo",
+    "Anto Shibu"
+   ],
+   "label": "arXiv:2612.38001v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "In the present work, we explore the cost and feasibility of extracting bound states, resonances and scattering phase shifts in real-time quantum simulations from the integrated correlation function approach.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In the present work, we explore the cost and feasibility of extracting bound states, resonances and scattering phase shifts in real-time quantum simulations from the integrated correlation function approach. A $1+1$D fermion field theory model is adopted to simulate the bound state and resonance effects. Numerical techniques for extracting scattering phase shifts, bound states and resonance peaks from integrated correlation functions are discussed. The synthetic real-time quantum simulation data used for numerical analysis are generated on classical computers with built-in $2\\%$ random noise.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.37740",
    "title": "Fast Quantum Algorithms for Collision Finding Require Exponential Memory",
@@ -18,12 +61,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "We prove that any quantum algorithm making \\(T\\) queries to a uniformly random function \\(H:[N]\\to[N]\\) and using \\(S\\) qubits of workspace finds a collision with probability at most \\(O(T^{5/2}S/N)\\).",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We prove that any quantum algorithm making \\(T\\) queries to a uniformly random function \\(H:[N]\\to[N]\\) and using \\(S\\) qubits of workspace finds a collision with probability at most \\(O(T^{5/2}S/N)\\).",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We prove that any quantum algorithm making \\(T\\) queries to a uniformly random function \\(H:[N]\\to[N]\\) and using \\(S\\) qubits of workspace finds a collision with probability at most \\(O(T^{5/2}S/N)\\). From a standard reduction, this also gives a quantum time-space lower bound of \\(T^{5/2}S=\\Omega(M^2)\\) for solving element distinctness with constant probability on functions $f:[M]\\rightarrow[M^2]$. Our work gives the first improvements in the space-bounded setting over the query-only lower bounds of $T=\\Omega(N^{1/3})$ and $T=\\Omega(M^{2/3})$, respectively, and the first time-space lower bounds against general quantum attacks for a natural short-output problem.",
    "source": "arxiv"
@@ -41,12 +84,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Repeated syndrome measurements are essential to fault-tolerant quantum error correction (QEC).",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Repeated syndrome measurements are essential to fault-tolerant quantum error correction (QEC).",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Repeated syndrome measurements are essential to fault-tolerant quantum error correction (QEC). However, the relatively long measurement durations on superconducting processors can lead to additional error accumulation on data qubits. This motivates the investigation of simplified QEC circuits that retain repeated parity-check interactions while omitting intermediate measurements and resets. Under matched local Pauli noise, we show that this circuit reduction preserves the terminal data-error distribution and spatial fault-correction radius. For repetition codes, we derive exact logical error probabilities and demonstrate that terminal decoding can outperform optimal decoding with intermediate syndrome records when measurement-induced idle errors are sufficiently large. The circuit reduction also extends to individual Pauli sectors of CSS codes. To facilitate QEC experiments on cloud quantum processors, we develop a QPU--HPC hybrid execution framework and a layout optimization algorithm that combines device calibration data with a geometric penalty to avoid densely folded qubit chains. Experiments on the Rigetti Cepheus-1-108Q processor with a distance-nine repetition code achieve a terminal logical bit-flip error rate of approximately $10^{-5}$ after executing 144 controlled-Z gates on 17 physical qubits. Our results provide a methodology for near-term QEC demonstrations with reduced measurement overhead while preserving selected error-correction properties.",
    "source": "arxiv"
@@ -1004,57 +1047,6 @@
     "why": "Work on the cost of approximating and integrating functions with quantum queries connects the theory of quantum algorithms to numerical analysis. The text given does not report specific results or bounds, so its significance beyond this extension cannot be judged from the excerpt."
    },
    "abstract": "We study the complexity of approximation and integration in Sobolev spaces in the quantum setting of information-based complexity theory (IBC). Previous results have been obtained under the assumption that the embedding condition holds. Here we drop this assumption and use a quantum version of a previously developed stochastic discretization technique.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27815",
-   "title": "Autonomous quantum machine learning via Riemannian gradient-based optimization",
-   "url": "https://arxiv.org/abs/2611.27815",
-   "authors": [
-    "Kasidit Srimahajariyapong",
-    "Thiparat Chotibut",
-    "Suwannachad Suwannajitt",
-    "Tithivich Paka",
-    "Ricard Puig",
-    "Yudai Suzuki",
-    "Marek Gluza",
-    "Zo\\\"e Holmes",
-    "Supanut Thanasilp"
-   ],
-   "label": "arXiv:2611.27815v1",
-   "primary_category": "quant-ph",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Quantum machine learning: training a parameterized quantum circuit to perform a learning task.\n- Measurement: reading out a quantum state yields classical numbers but disturbs the state and must be repeated many times.\n- Gradient-based optimization: adjusting parameters step by step in the direction that reduces a cost function.\n- Riemannian gradient: gradient descent constrained to a curved space of allowed quantum operations (e.g., unitary matrices), so updates stay valid.\n- Circuit depth: the number of sequential layers of quantum gates; a proxy for run time and noise exposure.\n- Unitary learning and phase classification: learning a quantum transformation, or sorting quantum states by their phase of matter.\n- Hidden symmetry: an invariance in the data (such as a transformation that leaves outcomes unchanged) not specified in advance.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes autonomous quantum machine learning, where Riemannian gradient-based training runs entirely inside a quantum circuit without quantum measurements or a classical optimization loop, with an exponential convergence guarantee for small step sizes and numerical tests on phase classification and hidden-symmetry unitary learning.",
-    "plain": "Most quantum machine learning today trains by repeatedly measuring a quantum device and sending the results to a classical computer to adjust settings. This paper proposes a way to let the quantum system update its own settings during training, so the classical feedback loop is removed. The authors state that under certain conditions this can be done autonomously, that training converges exponentially in the number of iterations for small steps, and that in their numerical tests the model could find a hidden symmetry in the data at low circuit depth using only a few training examples.",
-    "why": "Measurement and classical feedback are often named as a key bottleneck for scaling quantum machine learning, so a training method that avoids them addresses a real practical concern. The results are numerical and limited to the paper's chosen examples, so how far the approach extends to larger or noisy hardware is not established by the text."
-   },
-   "abstract": "Quantum machine learning models typically rely on repeated quantum measurements and classical optimization during training, making the quantum-to-classical information-extraction process a fundamental bottleneck for scalability. We propose a framework for autonomous self-training quantum machine learning, based on Riemannian gradient optimization, in which the optimization proceeds entirely within the quantum domain without requiring quantum measurements or classical feedback. We derive the Riemannian gradient update rules for a broad class of learning tasks and identify sufficient conditions under which the resulting training dynamics can be realized fully autonomously. Within this regime, we establish an exponential convergence guarantee, in the training iterations, for sufficiently small step sizes, and further analyze the training cost in terms of the growth of the circuit depth. Importantly, we further show that the trained model can automatically discover symmetries hidden in the training data without $\\textit{a priori}$ specification. For the canonical examples of quantum phase classification and unitary learning with a hidden symmetry, our numerical study indicates that learning can be achieved at low circuit depths with only a few distinct training examples. Our results thus establish autonomous quantum machine learning as a promising paradigm that removes the classical optimization loop while retaining strong theoretical guarantees and practical performances.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27486",
-   "title": "Practical insights into controlling exponential concentration in quantum machine learning",
-   "url": "https://arxiv.org/abs/2611.27486",
-   "authors": [
-    "Fernando Mondragon-Sampedro",
-    "Diego Alvarez-Estevez"
-   ],
-   "label": "arXiv:2611.27486v1",
-   "primary_category": "quant-ph",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Quantum machine learning: using quantum circuits as models that learn from data.\n- Quantum kernel: a similarity measure between data points computed from quantum states; fidelity kernels compare overlaps of states.\n- Exponential concentration: as the number of qubits (quantum bits) grows, outputs cluster around one value, so differences between inputs become tiny and hard to measure.\n- Observable and expectation value: a measurable quantity and its average result from repeated quantum measurements; variance measures how spread out those results are.\n- Measurement locality: whether a measurement involves a few qubits (local) or the whole system (global).\n- Entanglement and expressivity: entanglement is quantum correlation between qubits; expressivity is how broadly a circuit can explore possible quantum states.\n- Bandwidth scaling: a factor that controls how strongly input data is mapped into rotation angles in the circuit.",
-    "difficulty": "research-level",
-    "one_liner": "A comparative empirical study of exponential concentration (observables becoming insensitive to input changes as system size grows) across fidelity quantum kernels, projected quantum kernels, and quantum extreme learning, using an expectation-value variance framework and bandwidth scaling as a control knob.",
-    "plain": "Quantum machine learning models can fail when their measured outputs barely change as the input changes, and this gets worse as the quantum system grows. This paper compares three quantum model designs to see how strongly this happens and what factors influence it. It finds that some approaches suffer more than others, and that scaling the encoding \"bandwidth\" (how strongly inputs are stretched into the quantum circuit) can help in moderate cases but loses its benefit when the circuit is highly expressive.",
-    "why": "Exponential concentration is a known obstacle to scaling quantum machine learning, so practical guidance on which designs and settings reduce it is useful to researchers building these models. The text does not establish how far the findings extend beyond the systems studied, so their broader significance is uncertain."
-   },
-   "abstract": "Quantum Machine Learning (QML) models are often limited by exponential concentration, where quantum observables become insensitive to input variations as system size increases. In this work, we provide a comparative empirical study of this phenomenon across Fidelity Quantum Kernels (FQK), Projected Quantum Kernels (PQK), and Quantum Extreme Learning (QEL), within a unified observable-based framework based on expectation-value variance. We investigate how measurement locality, entanglement, and circuit expressivity shape concentration across different architectures. Global fidelity-based kernels exhibit strong concentration driven by Hilbert space dimensionality, whereas local-observable approaches reduce but do not eliminate this effect. In PQK and QEL, concentration is primarily governed by entanglement and quantum dynamical expressivity, with reservoir depth emerging as a key factor in QEL architectures. We further study bandwidth scaling as a general mechanism for controlling encoding expressivity across all models. Our results indicate that bandwidth scaling effectively reduces concentration in moderate regimes by restricting the effective expressivity of the encoding, though this protective effect diminishes in highly expressive structural settings.",
    "source": "arxiv"
   }
  ]

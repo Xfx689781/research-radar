@@ -1,7 +1,51 @@
 {
  "slug": "optimization-control",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.38799",
+   "title": "Optimal control problems with state constraints for quasi-linear parabolic equations and their linear approximations",
+   "url": "https://arxiv.org/abs/2612.38799",
+   "authors": [
+    "Xu Liu",
+    "Meisai Wang",
+    "Xu Zhang"
+   ],
+   "label": "arXiv:2612.38799v1",
+   "primary_category": "math.OC",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "This paper investigates a class of optimal control problems for quasi-linear parabolic equations with terminal state constraints and analyzes their quantitative relationship with linear-quadratic optimal control problems.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "This paper investigates a class of optimal control problems for quasi-linear parabolic equations with terminal state constraints and analyzes their quantitative relationship with linear-quadratic optimal control problems. Given a stationary solution to the nonlinear system, when the initial data, the state-tracking target in the cost functional, and the terminal state constraint target all deviate slightly from this stationary solution in appropriate Sobolev spaces, the nonlinear optimal control problem can be effectively approximated by a linear-quadratic optimal control problem; that is, the differences between the optimal controls and those between the optimal states are higher-order infinitesimals with respect to the prescribed small deviations. Moreover, when both optimal controls lie in the interior of the control set, a sharp second-order approximation for the optimal pairs is established.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.38529",
+   "title": "Disruptions in Supply Chains: Definition, Origins, and Assessment Measures",
+   "url": "https://arxiv.org/abs/2612.38529",
+   "authors": [
+    "Hossein Mirzaee"
+   ],
+   "label": "arXiv:2612.38529v1",
+   "primary_category": "math.OC",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Supply chain disruptions have evolved from an occasional phenomenon to an inherent feature of international business operations; however, research on this topic is marked by a lack of conceptual clarity.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Supply chain disruptions have evolved from an occasional phenomenon to an inherent feature of international business operations; however, research on this topic is marked by a lack of conceptual clarity. This chapter develops a unified perspective of supply chain disruptions, which is organized around four perspectives. First, it defines what a disruption is and discusses why disruption deserves special attention by managers, differentiating this concept from that of supply chain uncertainty. Second, it classifies disruptions by origin, spanning natural disasters, geopolitical and regulatory shocks, technological failures, supplier-side vulnerabilities, and demand-side volatility, using the COVID-19 pandemic, the 2021 Suez Canal blockage, and recent trade tensions as recurring illustrations. Third, it analyzes disruption consequences, differentiating the vertical depth of impact at a disrupted node from the horizontal propagation of impact across the network, the ripple effect. Fourth, and as its central contribution, the chapter critically reviews the metrics used to assess supply chain resilience against disruptions, presenting formal operations research formulations of time-to-recovery, performance loss, and resilience indices, and addressing whether disruption measurement and resilience assessment constitute analytically distinct exercises. The chapter closes by identifying implications for how performance benchmarks and recovery targets should be defined in practice.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.37292",
    "title": "Error analysis of PINNs for HJB equations via forward-backward splitting",
@@ -14,12 +58,12 @@
    "primary_category": "math.OC",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "We combine physics-informed neural networks (PINNs) with forward-backward (FB) splitting to solve Hamilton--Jacobi--Bellman (HJB) equations in stochastic optimal control.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We combine physics-informed neural networks (PINNs) with forward-backward (FB) splitting to solve Hamilton--Jacobi--Bellman (HJB) equations in stochastic optimal control.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We combine physics-informed neural networks (PINNs) with forward-backward (FB) splitting to solve Hamilton--Jacobi--Bellman (HJB) equations in stochastic optimal control. We establish consistency using universal approximation in weighted Sobolev spaces and derive quantitative rates assuming spectral Barron regularity. Under suitable ellipticity and regularity conditions, we obtain $L^2$-stability estimates bounding the approximation error by the PDE residual, terminal mismatch, and Hamiltonian minimization error. We extend consistency and stability to viscosity solutions via suitable recovery sequences. By analyzing stochastic gradient descent with inexact Hamiltonian minimization, we derive a total error bound accounting for network approximation, optimization, gradient bias, and generalization. Numerical experiments illustrate the accuracy of the method on three stochastic control problems.",
    "source": "arxiv"
@@ -35,12 +79,12 @@
    "primary_category": "math.OC",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Two-Sided L-BFGS improves standard L-BFGS on large-scale, ill-conditioned nonconvex problems by filtering secant pairs $(s_k, y_k)$ through a two-sided geometric envelope, $\\epsilon \\le y_k^T s_k / \\|s_k\\|^2$ and $\\|y_k\\|^2 / (y_k^T s_k) \\le M$, while preserving $O(mn)$ space and per-iteration time…",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Two-Sided L-BFGS improves standard L-BFGS on large-scale, ill-conditioned nonconvex problems by filtering secant pairs $(s_k, y_k)$ through a two-sided geometric envelope, $\\epsilon \\le y_k^T s_k / \\|s_k\\|^2$ and $\\|y_k\\|^2 / (y_k^T s_k) \\le M$, while preserving $O(mn)$ space and per-iteration time…",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Two-Sided L-BFGS improves standard L-BFGS on large-scale, ill-conditioned nonconvex problems by filtering secant pairs $(s_k, y_k)$ through a two-sided geometric envelope, $\\epsilon \\le y_k^T s_k / \\|s_k\\|^2$ and $\\|y_k\\|^2 / (y_k^T s_k) \\le M$, while preserving $O(mn)$ space and per-iteration time complexities and ensuring $\\kappa(H_k) \\le \\kappa_{\\max} < \\infty$ for all $k$. Building on prior trace-determinant analysis in the style of Byrd and Nocedal, we restrict the argument to the active low-rank subspace spanned by the stored curvature pairs. This yields a bound $\\kappa_{\\max}$ depending solely on the memory depth $m$ and envelope parameters $(\\epsilon, M)$, sidestepping the curse of dimensionality in full-space spectral bounds. Leveraging this dimension-independent conditioning guarantee under strong Wolfe line searches, we derive an explicit $O(1/\\sqrt{T})$ non-asymptotic ergodic convergence rate for general smooth nonconvex objectives, an $R$-linear rate of $O(\\rho^{T/2})$ with $\\rho \\in (0, 1)$ under local strong convexity, and an eventual envelope-acceptance guarantee near nondegenerate local minimizers. We evaluate Two-Sided L-BFGS on two scientific computing benchmarks: 2D Ginzburg--Landau superconducting vortex lattice minimization across refined meshes and 3D Lennard-Jones molecular cluster relaxation with $r^{-12}$ steric singularities. Empirical results demonstrate strong performance in preventing line-search stagnation, controlling inverse Hessian approximation conditioning, and achieving fast wall-clock convergence compared to L-BFGS with Oren-Spedicato scaling, Li-Fukushima cautious L-BFGS, and Hager-Zhang conjugate gradient (HZ-CG).",
    "source": "arxiv"
@@ -826,49 +870,6 @@
     "why": "Reliable guarantees on how quickly distributed averaging converges matter for sensor networks and decentralized learning, where communication is unreliable or asymmetric. The text does not say how far the results extend beyond the numerical examples it reports, so the practical reach is unclear from the abstract alone."
    },
    "abstract": "In this work we establish an upper bound on the almost sure convergence rate of a broad class of push-sum algorithms, more precisely for those where message passing events follow a Markovian dynamics, or a Hidden Markov Model. In this context, having a computationally accessible quantity at hand is of top priority; we thus formulate tools to cut down the complexity of obtaining the stated bound. Furthermore, we introduce a transformation to adjust a given push-sum scheme in a way that the bound on the rate provably improves -- and often so does the true convergence rate. Theoretical understanding is complemented by numerical results, where the quality of all three directions is demonstrated: for the bound on the rate, for the computational complexity and for the improvement strategy.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27695",
-   "title": "Small noise limit for Entropic Variational Mean-Field Games",
-   "url": "https://arxiv.org/abs/2611.27695",
-   "authors": [
-    "Alessandro Cosenza",
-    "Luca Nenna"
-   ],
-   "label": "arXiv:2611.27695v1",
-   "primary_category": "math.AP",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Mean-field game: a model of a very large population of agents, each optimizing a cost that depends on the population's overall distribution.\n- Second-order vs first-order: second-order models include random noise (diffusion); first-order models are deterministic.\n- Entropy: a measure of spread or randomness; entropy minimization here penalizes deviation from a reference random motion.\n- Schrödinger problem: a noisy, entropy-regularized version of optimal transport (finding the cheapest way to move one distribution of mass to another).\n- Optimal transport: the least-cost way to rearrange one distribution into another.\n- Γ-convergence: a notion of convergence for minimization problems, ensuring minimizers of approximating problems approach minimizers of the limit problem.\n- Eulerian vs Lagrangian: Eulerian tracks a density and velocity field at fixed points in space; Lagrangian tracks individual particle paths.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves that, as the random noise in second-order variational mean-field games shrinks to zero, the entropy-minimizing Lagrangian formulation Γ-converges to its deterministic first-order counterpart, and it derives a first-order energy expansion for the original Eulerian problem that selects among deterministic minimizers.",
-    "plain": "The paper studies large systems of many interacting agents that move under random noise and each try to optimize their own cost. It asks what happens when the noise is made very small, so the system approaches a deterministic model. The authors show that the noisy problem converges, in a precise variational sense, to the deterministic one, and that the noisy version also recovers a known result linking random transport (the Schrödinger problem) to optimal transport.",
-    "why": "The text indicates the work connects a noisy game-theoretic model with its noiseless limit and gives a new dynamical route to the Schrödinger-to-optimal-transport convergence. It also says a small-noise expansion selects particular minimizers of the deterministic problem; the broader significance beyond these claims is not stated in the text."
-   },
-   "abstract": "We study second order variational mean-field games with quadratic Hamiltonian. In analogy with entropic optimal transport, Benamou, Carlier, Di Marino and the second author recently proposed an entropy-minimization formulation of the problem, which could be interpreted as the Lagrangian counterpart of the classical Eulerian approach. We investigate the small-noise $\\Gamma$-limit for the Lagrangian entropy-minimization formulation and establish $\\Gamma$-convergence of second order mean-field games towards their deterministic first order counterpart. This also translates into another (dynamical) proof of the convergence of the Schr\\\"odinger problem to optimal transport. Moreover, we study the original Eulerian problem and prove a first order energy expansion, which establishes a selection principle for minimizers of the deterministic problem.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27520",
-   "title": "Approximating technique for the solution to the ${H}^{\\infty}$ -optimal control problem",
-   "url": "https://arxiv.org/abs/2611.27520",
-   "authors": [
-    "Gabriela Marinoschi"
-   ],
-   "label": "arXiv:2611.27520v1",
-   "primary_category": "math.AP",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Optimal control: choosing inputs over time to make a system behave well at minimal cost.\n- Robust stabilization: designing a controller that keeps a system stable despite uncertainty or disturbances.\n- H-infinity norm: a measure of how strongly disturbances can affect a system's output in the worst case.\n- Riccati equation: a nonlinear matrix equation whose solution gives the optimal feedback gain in many control problems.\n- Infinite-dimensional systems: models where the state is a function (e.g., of space), not a finite list of numbers, so they are approximated by finite or simpler systems.\n- Convergence: the approximate solutions get closer to the true solution as the approximation is refined.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes an approximation scheme that builds a sequence of infinite-dimensional systems to compute solutions of the H-infinity optimal control problem and its associated Riccati equation, and proves convergence of the approximate solutions to the original one.",
-    "plain": "The paper is about designing a feedback controller that keeps a system stable even when it is affected by unknown disturbances or modelling errors. Since the exact solution is hard to compute directly, the author builds a series of simpler approximating problems and shows that their solutions approach the true one. A worked example at the end shows how the method computes the controller and the related Riccati equation.",
-    "why": "Robust control of this kind is used in engineering settings where guarantees against disturbances matter, and a provable approximation method makes such designs more practical to compute. The text does not indicate specific applications or how the method performs beyond the single example, so its practical reach is uncertain. It continues earlier work by the same author cited in the text."
-   },
-   "abstract": "This paper continues the results published in [G. Marinoschi, Appl. Math. Optimiz. 94:44, 1-29, 2026], by presenting an approximating method of calculating the solution to the $H^{\\infty }$-optimal control problem, which solves the robust stabilization of a system by a feedback controller, and to the associated Riccati equation. This method generates a sequence of infinite dimensional systems approximating the original system and the solution to the approximating $H^{\\infty }$-optimal control problem is proved to converge to the solution of the original $H^{\\infty }$-optimal control problem. An example for calculating the solution to the Riccati equation and the feedback controller is provided at the end.",
    "source": "arxiv"
   }
  ]

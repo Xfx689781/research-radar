@@ -1,7 +1,52 @@
 {
  "slug": "programming-languages",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.38844",
+   "title": "Program Synthesis from Hidden Test Suites",
+   "url": "https://arxiv.org/abs/2612.38844",
+   "authors": [
+    "Zunchen Huang"
+   ],
+   "label": "arXiv:2612.38844v1",
+   "primary_category": "cs.PL",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "We propose a method for synthesizing programs from hidden test suites, such as the regression suite of a vendor or the tests of a programming contest.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We propose a method for synthesizing programs from hidden test suites, such as the regression suite of a vendor or the tests of a programming contest. Counterexample-guided inductive synthesis (CEGIS) is not suitable for this setting, because every counterexample reveals a hidden test. In our method, the owner of the suite answers each candidate program with a box of hole values, together with a zero-knowledge proof that some hidden test refutes every candidate in the box. We prove that all checked answers are consistent with one suite fixed in advance, and bound the information that they reveal about this suite. We have evaluated our tool, named \\tool, on both synthetic and real test suites. On sketches derived from CodeContests, boxes that contain only the candidate solve 184 of 206 runs, and reveal at most 13.3 bits about the hidden suite. Larger boxes reduce the median number of rounds from 51 to 10, at the cost of a larger bound on the revealed information. In both cases, a round takes only milliseconds.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39078",
+   "title": "It takes more than a good leader: What makes a software engineer great to lead?",
+   "url": "https://arxiv.org/abs/2612.39078",
+   "authors": [
+    "Lourdes Oshiro Igarashi",
+    "Vinicius Feitosa Gon\\c{c}alves",
+    "Wagner Rodrigues da Silva",
+    "Patr\\'icia Gomes Fernandes Matsubara"
+   ],
+   "label": "arXiv:2612.39078v1",
+   "primary_category": "cs.SE",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Background: Research on leadership in software engineering has primarily investigated the characteristics and behaviors of effective leaders, devoting less attention to those they lead.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background: Research on leadership in software engineering has primarily investigated the characteristics and behaviors of effective leaders, devoting less attention to those they lead. Yet, leadership is a relational process in which followers actively contribute to achieving collective goals. Understanding what leaders value in followers can therefore broaden our understanding of software team dynamics. Objective: This study investigates the behaviors that make a software engineer great to lead, from the perspective of leaders. Method: We interviewed 21 people in leadership positions in software engineering teams and conducted an inductive, reflexive thematic analysis to understand which follower behaviors they valued. Results: Our analysis yielded four overarching themes concerning followers' relationships with their own work, other people, uncomfortable situations, and the business and organization. For instance, they value software engineers who work autonomously and take initiative but know when to seek help, challenge decisions, or explore alternatives at different stages of software development; who speak up but remain open to others' perspectives and collaborate across interdependent specialties to enable collective delivery. Conclusions: Being great to lead requires neither blind compliance nor unrestricted autonomy, but the judgment to navigate individual responsibilities and collective goals. Our findings shift attention from leaders to followers in software engineering leadership research. They can help followers reflect on their behaviors and professional growth, help leaders clarify their expectations and support their teams, and inform software engineering education by extending leadership discussions to followers' roles and contributions.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.37070",
    "title": "Submodel Enumeration of Kripke Structures in Modal Logic",
@@ -14,12 +59,12 @@
    "primary_category": "cs.LO",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Enumeration complexity (Johnson et al.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Enumeration complexity (Johnson et al.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Enumeration complexity (Johnson et al. 1988) is about finding algorithms that produce all solutions to a given problem. Moreover, one strives for a stream of solutions that should be as uniform as possible without much waiting time in between two output solutions and avoiding duplicates. In this paper, we study the problem of model checking in modal logic from this point of view. We consider a particular submodel satisfaction relation that keeps the reference to the transition relation of the original model. Then, we distinguish between enumerating subtrees and subgraphs of Kripke structures that satisfy a modal logic formula. We devise enumeration algorithms for both problems that sort them into the class DelayP.",
    "source": "arxiv"
@@ -37,12 +82,12 @@
    "primary_category": "cs.PL",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x, yet finds fewer distinct valid bugs than standalone Claude Code because validity collapses from 68% to 22%. We show that this paradox arises because expensive LLMs write new generators dynamically while CPU execution remains an essential physical check whose feedback is sparse, delayed, and noisy with undefined behavior. We formulate this two-level orchestration problem and present FARM, a decoupled compiler-testing framework combining soft-doubling Thompson Sampling, validity-gated scheduling, event-triggered builder callbacks, and four-level lazy online deduplication. Across 28 paired dual-rater GCC runs, decoupled short-context execution consistently cuts per-run LLM cost by 42%-47% compared to standalone Claude Code. In our 16-run end-to-end comparison, 2-worker FARM leads every arm under exact single-commit bisection in mean yield, cross-run bug union, and cost per valid bug (\\$2.84 vs. \\$13.16 for standalone Claude Code), though small-sample variance remains wide. Across our project, our agents filed 218 real-world bug reports (156 confirmed, 68 fixed), including 107 GCC wrong-code reports (87 confirmed, 36 fixed), 71 LLVM reports (44 confirmed, 15 fixed), and 40 reports across Solidity compilers, SMT solvers, and the formally verified C compiler CompCert (2 fixed).",
    "source": "arxiv"
@@ -858,52 +903,6 @@
     "why": "Code generated by AI is only useful if it stays correct when people phrase their requests slightly differently, so measuring this sensitivity matters for trusting such tools. The text does not say how the method performs beyond the four models and tasks tested, so its broader reach is unclear."
    },
    "abstract": "It is now common practice in software development for large language models (LLMs) to be used to generate program code. It is desirable to evaluate the robustness of LLMs for this usage. This paper is concerned in particular with how sensitive LLMs are to variations in descriptions of the coding tasks. However, existing techniques for evaluating this robustness are unsuitable for code generation because the input data space of natural language (NL) descriptions is discrete and sparse. To address this problem, we propose a robustness evaluation method called scenario domain analysis, which aims to find the expected minimal change in the NL descriptions of coding tasks that would cause the LLMs to produce incorrect outputs. We have formally proved the theoretical properties of the method and also conducted extensive experiments to evaluate the robustness of four state-of-the-art LLMs: Gemini-pro, Codex, Llamma2 and Falcon 7B, and have found that we are able to rank these with confidence from best to worst. Moreover, we have also studied how robustness varies in different scenarios, including the variations with the topic of the coding task and with the complexity of its sample solution, and found that robustness is lower for more complex tasks and also lower for more advanced topics, such as multi-threading and data structures.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27947",
-   "title": "Perceived Differences in Activity and Experience Between Developing Software With and Without AI",
-   "url": "https://arxiv.org/abs/2611.27947",
-   "authors": [
-    "Rubash Mali",
-    "Juho Leinonen",
-    "John Edwards"
-   ],
-   "label": "arXiv:2611.27947v1",
-   "primary_category": "cs.SE",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Generative AI: software that produces text or code in response to prompts, such as coding assistants.\n- Software engineering \"craft\" activities: decomposing problems (breaking them into smaller parts), searching documentation, debugging, and refactoring (reorganizing code without changing what it does).\n- Self-reported survey data: the findings are based on what engineers say about their own work, not on direct observation.\n- Experience gradient: a pattern where the size of an effect grows with years of experience.",
-    "difficulty": "introductory",
-    "one_liner": "A study of how software engineers perceive their activities and experience differ when developing with generative AI tools versus traditional methods, and how those differences vary with years of programming experience.",
-    "plain": "This paper looks at how programmers feel their daily work has changed now that they use AI tools to write software. Based on what engineers report, they talk less with peers about technical problems, break work down less, search documentation less, and use debuggers less, while switching between tasks more and feeling less deep focus and less control over code and design. Core coding tasks like writing, refactoring, and fixing code show only small differences, and the changes are larger for engineers who started programming before generative AI existed.",
-    "why": "It matters for how the next generation of engineers is trained and whether experienced engineers will stay in the field and adapt. The text reports perceptions rather than measured performance, so it shows how people feel their work has changed, not whether the changes improve or harm software quality."
-   },
-   "abstract": "The fundamental changes in software engineering driven by generative AI will have profound effects not only on the number of available software engineering jobs but also on what software engineering itself looks like. As the career evolves, questions arise about what the skillset and interests of the next generation of software engineers will be and whether long-time engineers will continue to be attracted to the career. In this paper, we contribute to answering these questions by studying how software development with AI tools is perceived to differ from traditional development and how the differences are modulated by years of programming experience. We find that, in terms of programming activities, engineers report less talking with peers about technical problems, less decomposition, less searching of documentation, and less using a debugger, while they report more task switching. We also find experiential differences, including less deep focus and less sense of control over code and design. We call these the different craft results, in contrast to core code-production activities such as writing, refactoring, and fixing code, which show only small mean differences. We also find that these differences are amplified by years of programming experience (an experience gradient), with software engineers who started programming before the age of generative AI perceiving greater changes in both activity and developer experience. We discuss our findings and their implications on training of the next generation of engineers and on engineers who may have difficulty transitioning to the AI-infused world of software engineering.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27553",
-   "title": "Compositional Temporal Specifications for Interaction Trees",
-   "url": "https://arxiv.org/abs/2611.27553",
-   "authors": [
-    "Linyu Yang",
-    "Jianwei Yin",
-    "Mingshuai Chen"
-   ],
-   "label": "arXiv:2611.27553v1",
-   "primary_category": "cs.PL",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Formal verification: proving mathematically that a program meets a specification.\n- Interaction Trees: a data structure that represents a program's effects as a tree of possible interactions with its environment, possibly infinite.\n- Temporal properties: statements about how behaviour unfolds over time, such as \"a response always eventually follows a request.\"\n- Linear Temporal Logic (LTL): a notation for such time-based statements, with operators like \"always\" and \"eventually.\"\n- Hoare-style specifications: pre- and post-condition statements about what a program does.\n- Rocq (formerly Coq): a proof assistant used to write and machine-check proofs.\n- Shallow embedding: encoding a specification language directly within the host language rather than as a separate syntax tree.",
-    "difficulty": "research-level",
-    "one_liner": "The paper introduces iBuchi, a shallowly embedded temporal specification language over Choice Trees for reasoning about the ordering of observable interactions in Interaction Trees, with trace- and tree-level satisfaction relations, compositional principles, and integration into the Dijkstra Monads Forever framework, all mechanized in Rocq.",
-    "plain": "Programs often interact with their surroundings over time, such as reading input, writing output, or making requests, and the order of those interactions matters as much as the final answer. This paper gives a way to write down rules about the timing and order of such interactions and to check that a program follows them. The authors built the framework in the Rocq proof assistant and tested it on several non-trivial examples.",
-    "why": "Being able to state and verify how a program behaves over time, in modular pieces, matters for software that runs continuously or reacts to its environment. The text does not claim wider impact, so its practical reach beyond the Interaction Trees and Rocq setting is unclear from this summary alone."
-   },
-   "abstract": "The correctness of modern effectful programs depends not only on their final results but also on the temporal evolution of observable interactions with their environments. Interaction Trees (ITrees) provide a reusable denotational semantics for such programs by representing effectful computations as potentially infinite trees of observable interactions. However, reusable temporal reasoning over ITrees remains largely unexplored. This paper presents a compositional temporal specification framework for ITrees. We introduce iBuchi, a shallowly embedded temporal specification language based on Choice Trees, which represents finite and infinite interaction traces and supports expressive temporal operators, including sequencing, branching, conjunction, repetition, and Linear Temporal Logic modalities. We define trace- and tree-level satisfaction relations between iBuchi specifications and ITrees, together with compositional reasoning principles for modular verification of effectful programs. We integrate iBuchi into the Dijkstra Monads Forever framework, thereby enabling temporal specifications to compose with conventional Hoare-style specifications and supporting a generator-based encoding of future conditions. We have formally developed and verified our framework in Rocq and demonstrated its expressiveness and compositionality through several non-trivial case studies.",
    "source": "arxiv"
   }
  ]

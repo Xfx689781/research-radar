@@ -1,7 +1,63 @@
 {
  "slug": "cell-molecular-biology",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.21.775546",
+   "title": "Mechanistic insights into inducer peptide recognition by the transmembrane histidine kinase of the Sakacin P system",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775546v1",
+   "authors": [
+    "Scadden, W.",
+    "Zaker, M.",
+    "Sankaran, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.21.775546 v1",
+   "primary_category": "molecular biology",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Bacterial two-component systems enable bacteria to detect and respond to environmental signals, often through sensor histidine kinases and their cognate response regulators.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Bacterial two-component systems enable bacteria to detect and respond to environmental signals, often through sensor histidine kinases and their cognate response regulators. One such system, the Sakacin P quorum-sensing pathway (Spp) from Latilactobacillus sakei, has been widely adapted for inducible gene expression in Lactiplantibacillus plantarum and is increasingly being explored for applications in biosensing, disease detection, and engineered intercellular communication. Central to this pathway is the recognition of the peptide pheromone, SppIP, by the tranmembrane histidine kinase, SppK, which activates downstream gene expression through the response regulator, SppR. Despite its growing relevance in synthetic biology, the molecular basis of SppIP recognition by SppK remains poorly understood, limiting opportunities for rationally engineering their interaction. To address this gap, we combine computational protein modelling with experimental mutagenesis to investigate the SppK-SppIP interaction. AlphaFold 3 and HADDOCK were used to generate different structural models of the complex, followed by in silico mutagenesis to identify residues potentially involved in peptide recognition. Selected mutations in SppK and SppIP were subsequently characterized experimentally in L. plantarum to assess their effects on signal transduction. The results identified residues critical for SppK activation and revealed that none of the individual computational models adequately explained the experimental observations. Instead, our findings support a proposed structural model combining features of both approaches, in which the N-terminal tail of SppIP inserts into a pocket within SppK, while its helical region contacts extracellular regions of the transmembrane domain. These findings provide new mechanistic insights into peptide recognition by SppK and a foundation for rational engineering of this biotechnologically relevant signaling system.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.21.775793",
+   "title": "Development of functional OPA1-Halo plasmids for cell biology and structural studies",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775793v1",
+   "authors": [
+    "Faelber, K.",
+    "Dietrich, L.",
+    "Richter, M.",
+    "Sporbert, A.",
+    "Winkler, M.",
+    "Calabrese, L.",
+    "Schlegel, J.",
+    "Brand, A.",
+    "Kroll, J.",
+    "Stephan, T.",
+    "Jakobs, S.",
+    "von der Malsburg, A.",
+    "Daumke, O."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.21.775793 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Mitochondrial fusion and fission are important cellular responses to metabolic or environmental alterations.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Mitochondrial fusion and fission are important cellular responses to metabolic or environmental alterations. A key player of mitochondrial inner membrane (MIM) fusion is the dynamin-like optic atrophy protein 1 (OPA1). Despite recently published structural data on OPA1, its molecular mechanism of MIM fusion is still unclear. Here, we developed Halo-tagged OPA1 constructs for mammalian cell expression, which are suitable for high-resolution light microscopy studies and can be used for investigating OPA1 function in a cellular environment. In a structure-based approach, we found that insertion of the HaloTag after amino acid 209 yields a fusion-competent OPA1 construct, whereas the corresponding GTPase-deficient K301A variant was inactive. Deletion of the S1 protease cleavage site led to a constitutively long OPA1 isoform which showed efficient cellular mitochondrial fusion activity. In contrast, a constitutively short OPA1 version derived from isoform 5 failed to mediate mitochondrial fusion. Confocal and Stimulated Emission Depletion (STED) images of the OPA1 construct stained with the Halo-ligand JF646 showed small OPA1 assemblies at the periphery of mitochondrial tubes where MIM fusion occurs. Our OPA1 constructs provide a valuable toolset for exploring the mechanism of OPA1-mediated mitochondrial fusion in human cells.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.21.775801",
    "title": "A Suv420H2 Splice Variant regulates gene expression independent of methyltransferase activity",
@@ -15,12 +71,12 @@
    "primary_category": "cell biology",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "The KMT5C/Suv420H2 histone methyltransferase promotes trimethylation of lysine 20 on Histone H4, a repressive mark that is a hallmark of constitutive heterochromatin.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The KMT5C/Suv420H2 histone methyltransferase promotes trimethylation of lysine 20 on Histone H4, a repressive mark that is a hallmark of constitutive heterochromatin.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The KMT5C/Suv420H2 histone methyltransferase promotes trimethylation of lysine 20 on Histone H4, a repressive mark that is a hallmark of constitutive heterochromatin. Working alongside H3K9me3 and HP1, H4K20me3 promotes chromatin compaction and helps stabilize condensed chromatin structure that functions to silence repetitive DNA and transposable elements and has been implicated in lineage-specific gene silencing and cellular senescence. However, the extent to which Suv420H2 influences cellular pathways through its enzymatic activity or through protein- protein interactions remain unclear. Here, we describe an alternatively spliced KMT5C transcript that encodes for a Suv420H2 variant that retains its C terminal heterochromatin targeting module (HTM) but lacks methyltransferase activity. We demonstrate that overexpression of the canonical or alternatively spliced isoforms leads to similar gene expression changes, suggesting a methyltransferase- independent role for Suv420H2 in gene regulation.",
    "source": "biorxiv"
@@ -60,12 +116,12 @@
    "primary_category": "cell biology",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Paediatric dilated cardiomyopathy (pDCM) is the leading cause of heart failure in children.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Paediatric dilated cardiomyopathy (pDCM) is the leading cause of heart failure in children.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Paediatric dilated cardiomyopathy (pDCM) is the leading cause of heart failure in children. pDCM has few treatment options available, and its broad genetic diversity hampers therapeutic development. We hypothesized that despite this genetic heterogeneity, pDCM may converge on shared signalling networks amenable to targeted intervention. Here, we develop an integrated phosphoproteomic platform combining human heart tissue and patient-derived iPSC models, spanning diverse genetic aetiologies, to define perturbed signalling cascades in pDCM. We quantified 51,403 unique phosphosites across 133 phosphoproteomes, with 8,890 differentially phosphorylated sites captured among human myocardium, 2D iPSC-derived cardiac monolayers and 3D iPSC-derived cardiac organoids. These data sets uncover highly complex and temporally resolved signalling programmes during the development of pDCM in vitro and in vivo. Integrated kinase activity inference and pathway analysis revealed suppression of ERBB/PI3K/AKT and cyclic-nucleotide (PKA/PKG) kinase signalling as a convergent feature of pDCM. Treatment with Neuregulin-1B; (NRG1B) improved cardiac contractility across four independent iPSC genetic models of pDCM harbouring disease-causing variants in TTN, TPM1, TNNT2 and DSP. NRG1B treatment reactivated ERBB signalling and cell cycle activity, restoring contractile force toward isogenic control levels in an ERBB2-dependent manner. Thus, this work delineates signalling alterations underlying pDCM and identifies the NRG1/ERBB/PI3K/AKT signalling axis as a tractable therapeutic target in pDCM of diverse genetic origins.",
    "source": "biorxiv"
@@ -1820,69 +1876,6 @@
     "why": ""
    },
    "abstract": "Mitosis is associated with dramatic remodeling of intracellular organelles that supports their equal distribution between daughter cells. Recent investigations into membrane contact sites (MCS) show that they also remodel in mitosis with a significant loss of ER-plasma membrane CS (ERPMCS). However, the mechanisms governing this loss are unknown. Here we show that phosphorylation of the ERPMCS tether extended synaptotagmin 2 (E-Syt2) facilitates the loss of ERPMCS in mitosis. Preventing E-Syt2 phosphorylation in mitosis rescues the loss of ERPMCS. The persistence of ERPMCS is associated with delayed growth and progression through mitosis. This shows that E-Syt2 mitosis specific phosphorylation regulates its tethering potential and that the loss of ERPMCS is important for timely cell division.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.19.767488",
-   "title": "Palmitic acid overload does not promote full-blown dysfunction in SGBS adipocytes which is reflected in their secretome",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767488v1",
-   "authors": [
-    "Angelini, S.",
-    "Stifani, G.",
-    "La Runa, G.",
-    "Cosenza, L. C.",
-    "Lodi, G.",
-    "Voltan, R.",
-    "Secchiero, P.",
-    "Castaldo, F.",
-    "Gessi, S.",
-    "Merighi, S.",
-    "Fernandez, M.",
-    "Bigot, A.",
-    "Wabitsch, M.",
-    "Cervellati, C.",
-    "Sanz, J. M.",
-    "Passaro, A.",
-    "Sergi, D."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.19.767488 v1",
-   "primary_category": "molecular biology",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Adipocytes are fat-storing cells; SGBS is a human pre-adipocyte line that matures into fat cells in the lab.\n- Palmitic acid (PA) is a long-chain saturated fatty acid common in the diet; BSA (bovine serum albumin) is the carrier protein used for the control condition.\n- Insulin signalling works through proteins such as Akt and AS160; if it is impaired, cells take up less sugar, a feature of insulin resistance.\n- NF-kB is an inflammation-related signalling pathway; MCP-1, IL-6 and IL-8 are inflammatory messenger molecules; adiponectin is a hormone usually considered protective.\n- The secretome is the set of molecules a cell releases into its surroundings; it was tested by transferring it onto muscle cells (myotubes).\n- The stromal vascular fraction (immune and support cells found in fat tissue) was absent here, which the authors note limits how far the results apply to real tissue.",
-    "difficulty": "research-level",
-    "one_liner": "In cultured SGBS human adipocytes, a 96-hour palmitic acid (PA) exposure raised lipid droplet and cell size and shifted cytokine and adiponectin secretion, but did not impair insulin signalling in adipocytes or in co-cultured myotubes.",
-    "plain": "Eating too much saturated fat is thought to help drive obesity and poor metabolic health, but it is unclear how much it damages human fat cells directly. This study grew fat cells from a human cell line (SGBS) in palmitic acid, a common saturated fat, for four days and checked their fat storage, inflammation signals, and the chemicals they released. The fat cells stored more fat and released more of some inflammatory signals, yet they did not become clearly dysfunctional, and their released chemicals did not block insulin action in muscle cells.</plain>\n<parameter name=\"why\">It suggests that a saturated fat alone, acting directly on fat cells without other immune or support cells present, may not be enough to produce the full set of problems linked to obesity. This is relevant to how fat tissue contributes to insulin resistance, though the result comes from a single cell model and says little about whole bodies.",
-    "why": ""
-   },
-   "abstract": "Background: Energy excess, and particularly long-chain saturated fatty acid (SFA) overload, are instrumental in promoting obesity and hampering metabolic health. However, SFA contribution to human adipocyte metabolic and endocrine dysfunction remains elusive. Nonetheless, we have already provided evidence that a 48-hour palmitic acid (PA) exposure is not sufficient to hamper Simpson-Golabi Behmel Syndrome (SGBS) adipocytes insulin signalling. Objective: This study aims at evaluating whether a 96-hour exposure to PA is able to disrupt SGBS adipocyte metabolic health and induce the release of a secretome capable of hampering insulin signalling in skeletal muscle cells. Methods: SGBS adipocytes were treated with either 1000 uM PA or bovine serum albumin (BSA) for 96 hours followed by the assessment of the NFkB signalling and the expression of genes associate with inflammation and adipocyte metabolic stress. Furthermore, adipocytes were labelled with BODIPY and lipid droplet as well as cell size semi-quantified using ImageJ. Insulin-induced phosphorylation of Akt and Akt substrate of 160 kDa (AS160) was assessed by Western Blot. The effect of PA on SGBS secretome was assessed by both ELISA as well as MILLIPLEX. Finally, human immortalised myotubes were co-cultured with BSA or PA-treated SGBS adipocytes for 24 hours followed by the assessment of insulin signalling at the Akt level. Results: PA did not activate the NFkB signalling pathway, but induced the expression of MCP-1 while tending to upregulate IL-6 mRNA levels. Despite 96-hour PA exposure leading to an increase in lipid droplet and cell size, this was not coupled with an impairment in insulin signalling. Nevertheless, this SFA promoted an increase in IL-6 and IL-8 secretion while tending to enhance the release of adiponectin by SGBS adipocytes. Finally, the secretome from PA-treated SGBS adipocyte did not impair insulin-induced phosphorylation of Akt relative to controls in myotubes. Conclusions: Thus, in the absence of the stromal vascular fraction, direct exposure of SGBS adipocytes to PA overload is not sufficient to elicit overt dysfunction. The absence of full-blown adipocyte dysfunction is reflected in the secretome of these cells which failed to disrupt skeletal muscle insulin signalling.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.18.767615",
-   "title": "Extra-sheath transplantation of human retinal organoids (hROs): effects on visual recovery and retinal repair following optic nerve injury",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767615v1",
-   "authors": [
-    "Luo, Y.",
-    "Chen, X.",
-    "Kang, J.",
-    "Qin, H.",
-    "Kai, Y.",
-    "xu, H."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.18.767615 v1",
-   "primary_category": "developmental biology",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Retinal ganglion cells: the eye's output neurons whose long axons form the optic nerve to the brain.\n- Optic nerve crush: a standard lab injury model that mechanically damages this nerve.\n- Retinal organoids: three-dimensional tissue grown from stem cells that mimics parts of the retina.\n- Microelectrode array (MEA): a plate that records electrical activity from cells.\n- Electroretinography (ERG) and visual evoked potentials (VEP): recordings of electrical responses from the retina (ERG b-wave) and the visual cortex (VEP P2 peak) to light flashes.\n- Optomotor response: a mouse's reflex to turn its head with rotating stripes, used to gauge vision.\n- Immunostaining (RBPMS, TUJ1, IBA1): labelling that marks ganglion cells, their axons, and microglia (immune cells of the nervous system).\n- Mouse strain C57: a common inbred laboratory mouse line.",
-    "difficulty": "research-level",
-    "one_liner": "In C57 mice with optic nerve crush, transplanting day-30 human retinal organoids at the injury site was associated with preserved optic-disc appearance, ganglion cell layer thickness, and flash VEP P2 amplitude, with a b-wave showing no between-group difference, though donor-derived circuit integration was not demonstrated.",
-    "plain": "Damage to the optic nerve, the cable that carries vision signals from the eye to the brain, can cause lasting vision loss. In this study, researchers placed small lab-grown human \"mini-retinas\" (retinal organoids) at the site of a crushed optic nerve in mice and tracked the eyes and visual responses for up to 28 days. Transplanted mice kept more of their nerve-cell layer and showed stronger visual-brain signals and better responses to moving stripes than mice with the crush alone, though the authors say the results do not yet prove the graft wired into the visual circuit.",
-    "why": "Optic nerve injury has few treatments that protect the nerve cells and restore signalling at the same time, so a graft-based approach is of interest. The text is measured about its limits: the benefits were incomplete compared with uninjured mice, and the behavioural light-dark test is non-specific, so the work is an early preclinical signal rather than evidence of a therapy."
-   },
-   "abstract": "Traumatic optic nerve injury interrupts retinal ganglion cell output and can produce permanent visual disability, yet a therapeutic strategy that couples retinal protection with recovery of visual-pathway activity remains unavailable. Here, we evaluated human retinal organoid transplantation at the site of optic nerve crush in C57 mice. Human retinal organoids derived from embryonic stem cells were used at day 30 and showed retinal-lineage immunoreactivity together with spontaneous microelectrode-array activity. Across post-surgical days 7, 14, and 28, transplantation was associated with preservation of optic-disc appearance and ganglion cell layer thickness. The structural benefit became statistically distinguishable from the crush group at day 28 and remained incomplete relative to the uninjured or sham group. Serial RBPMS and TUJ1 immunostaining further supported attenuation of retinal ganglion cell body and neurite loss, while IBA1 staining indicated an altered microglial response. Full-field electroretinographic b-wave responses showed no detectable between-group differences, arguing against a major outer-retinal effect. In contrast, flash visual evoked potential P2 amplitude was higher in transplanted than in crush-only mice at all measured time points, consistent with improved visual-pathway responsiveness. Transplant recipients also showed enhanced optomotor responses across tested spatial-frequency and contrast conditions. Light-dark behavior shifted toward greater dark-compartment occupancy and activity, although this assay remains non-specific for visual recovery. Together, these findings support a model in which hROs transplantation at an optic nerve injury site promotes multi-level functional preservation after optic nerve crush. Definitive evidence for donor-derived circuit reconstruction will require graft tracing, synaptic validation, and prespecified electrophysiologic analyses.",
    "source": "biorxiv"
   }
  ]

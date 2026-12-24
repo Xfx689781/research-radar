@@ -1,7 +1,49 @@
 {
  "slug": "probability",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.39704",
+   "title": "Super-lumping Markov chains",
+   "url": "https://arxiv.org/abs/2612.39704",
+   "authors": [
+    "Andrew Lin"
+   ],
+   "label": "arXiv:2612.39704v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "We study sequences of Markov chains on product spaces $\\mathfrak{X}^n$ (with $\\mathfrak{X}$ countable), such that the chain on $\\mathfrak{X}^n$ restricts to the chain on $\\mathfrak{X}^m$ when lumped to any $m$-subset of coordinates.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study sequences of Markov chains on product spaces $\\mathfrak{X}^n$ (with $\\mathfrak{X}$ countable), such that the chain on $\\mathfrak{X}^n$ restricts to the chain on $\\mathfrak{X}^m$ when lumped to any $m$-subset of coordinates. Such constructions are closely related to Crane and Lalley's cut-and-paste partition chains, with the Burnside process on the hypertorus $C_k^n = \\{0, 1, \\cdots, k-1\\}^n$ providing a particularly natural example. We describe such \"super-lumping\" chains via a mixture representation and establish some structural consequences. In particular, we give a concrete characterization of reversible super-lumping chains on $C_2^n$, and we show that the spectral analysis previously performed for the $C_2^n$-Burnside process generalizes to this setting. This yields good rates of convergence for the reversible \"weighted Burnside process,\" along with a family of natural Markov chains with the two-parameter Hahn polynomials as eigenvectors.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39622",
+   "title": "Quantitative propagation of chaos for Kac's approximation of the Boltzmann equation with soft potentials",
+   "url": "https://arxiv.org/abs/2612.39622",
+   "authors": [
+    "Chenguang Liu"
+   ],
+   "label": "arXiv:2612.39622v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "We establish quantitative propagation of chaos for the conservative Kac particle system associated with the spatially homogeneous Boltzmann equation in dimension three, covering the full range of soft potentials $-3<\\gamma<0$ and a class of non-cutoff collision kernels.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We establish quantitative propagation of chaos for the conservative Kac particle system associated with the spatially homogeneous Boltzmann equation in dimension three, covering the full range of soft potentials $-3<\\gamma<0$ and a class of non-cutoff collision kernels. We first prove existence and uniqueness in law for the particle system with independent initial velocities having finite Fisher information. Assuming in addition a Gaussian upper bound on $f_0$, we establish the propagation of Gaussian moments uniformly in time and in the number of particles. We obtain a convergence rate of order $N^{-2/(11-\\gamma)}$ for the expected squared Wasserstein distance between the empirical measure and the solution of the Boltzmann equation, with a constant growing at most exponentially in time. Combining this estimate with the convergence to equilibrium of the Boltzmann equation, we obtain a uniform-in-time convergence rate of order $\\exp[-c(\\log N)^{2/(4-\\gamma)}]$. Under an additional Gaussian lower bound on $f_0$, the same rate holds for the relative entropy per particle of the joint law with respect to the tensorized solution of the Boltzmann equation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.36902",
    "title": "Continuous symmetry breaking in discrete interacting particle systems: a Mermin--Wagner theorem and massless correlation bounds",
@@ -13,12 +55,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "We consider interacting particle systems on $\\mathbb{Z}^d$ with finite local state space whose dynamics admits a stationary Gibbs measure for a quasilocal specification.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We consider interacting particle systems on $\\mathbb{Z}^d$ with finite local state space whose dynamics admits a stationary Gibbs measure for a quasilocal specification.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We consider interacting particle systems on $\\mathbb{Z}^d$ with finite local state space whose dynamics admits a stationary Gibbs measure for a quasilocal specification. Neither reversibility nor translation invariance is assumed. In this setting, we ask under which conditions the system can maintain sufficient spatial order to move coherently along a time-periodic orbit, thereby breaking the time-translation invariance of the underlying dynamical equation. The main findings are twofold. First, we prove a Mermin--Wagner-type theorem: in dimensions one and two, if the dependence of the rates and of the specification on distant spins decays at least like $\\lvert x\\rvert^{-2d}$, then every Gibbs measure for the specification is stationary. This excludes time-translation symmetry breaking, such as non-trivial time-periodic orbits, for translation-invariant, non-degenerate dynamics and translation-invariant initial distributions. Second, in dimensions $d\\geq3$, we show that if time-periodic behaviour occurs, then the system must exhibit strong spatial order, expressed in terms of an algebraic lower bound of the order $\\lvert x\\rvert^{2-d}$ on point-to-set correlations, as predicted via non-rigorous arguments in the physics literature. Our arguments in particular apply to the examples of time-periodic orbits constructed by Jahnel and K\\\"ulske.",
    "source": "arxiv"
@@ -35,12 +77,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "We study fixed-length windows around visits to a rare set in a finite trajectory of a Markov chain.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study fixed-length windows around visits to a rare set in a finite trajectory of a Markov chain.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study fixed-length windows around visits to a rare set in a finite trajectory of a Markov chain. The underlying chain is stationary and irreducible on a finite state space, and is conditioned on (i) its values at prescribed times and (ii) avoiding a second rare set on the rest of the horizon. We show that the windows are close in total variation to independent stationary windows of the chain, each conditioned on the state it visits at its center. The number of visits is approximately Poisson for each state in the rare set. The challenge is that the visits, the surrounding windows, and the conditioning all depend on the same trajectory. We disentangle them through mixing and visitation bounds for conditioned chains. The approximation's error is controlled by the $\\psi$-mixing coefficient and another quantifying the effect of conditioning at nearby times. This error is small when the mixing time and window length are short compared to a lower bound, uniform in the chain's values at nearby times, on the time it takes to reach the rare sets.",
    "source": "arxiv"
@@ -803,49 +845,6 @@
     "why": "Long-term behaviour of random systems with memory is hard to analyse because the usual Markov tools fail, so a workable reformulation is of interest to specialists in stochastic PDEs. The text does not discuss applications, so any connection to particular physical or engineering models is not stated here."
    },
    "abstract": "We are concerned with stochastic fractional partial differential equations involving memory and nonlinear multiplicative noise. Based on the well-known Dafermos method, a suitable variable defined by the integrated past history is introduced. This transformation not only overcomes the non-Markovianity of the original problem which prevents us from analyzing invariant measures for the associated Markov semigroup, but also facilitates the analysis of the well-posedness together with the Faedo-Galerkin approximations and Minty's technique. Moreover, we prove the existence of invariant measures by the classical Krylov-Bogoliubov approach, and further establish the regularity of invariant measures by virtue of a control argument.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27309",
-   "title": "Stochastic Differential Equations on the Simplex",
-   "url": "https://arxiv.org/abs/2611.27309",
-   "authors": [
-    "Paolo Guasoni",
-    "Eberhard Mayerhofer"
-   ],
-   "label": "arXiv:2611.27309v1",
-   "primary_category": "math.PR",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Simplex: the set of non-negative numbers that sum to one (e.g., proportions of a whole).\n- Brownian motion: the mathematical model of continuous random jiggling, as in pollen particles in water.\n- Stochastic differential equation (SDE): an equation describing how a quantity changes over time with both a steady push (drift) and random noise.\n- Diffusion process: a random process whose solution is described by such an SDE.\n- Weak vs. strong solution: a weak solution exists in some probabilistic sense; a strong solution is defined pathwise on a given noise source.\n- Pathwise uniqueness: for a given noise path, there is only one solution.\n- Jacobi process: a known diffusion living on an interval, here generalised to the simplex.",
-    "difficulty": "research-level",
-    "one_liner": "The paper builds a class of simplex-valued diffusion processes as solutions to stochastic differential equations driven by antisymmetric Brownian motion, covering multivariate Jacobi processes and general simplex polynomial diffusions, and proves weak existence plus global strong existence and pathwise uniqueness from strictly positive starting states under a boundary non-attainment condition.",
-    "plain": "This paper studies random processes that move around inside a simplex, meaning a set of numbers that are all non-negative and add up to one, like a split of a whole into shares. The authors describe such moving shares as solutions to a type of random-motion equation, using a specific kind of random noise that keeps the total fixed. They show that these processes exist and are uniquely determined when they start with every share strictly positive, under a stated condition that they never reach the edge of the simplex.",
-    "why": "Shares that evolve randomly over time, such as portfolio weights or population proportions, are a natural setting for these models, so a general, well-posed framework matters for that kind of modelling. The text does not discuss applications, so any link to specific fields is my inference rather than something the paper states."
-   },
-   "abstract": "We propose a framework for simplex-valued diffusion processes, formulated as solutions to stochastic differential equations driven by antisymmetric Brownian motion. Our edge-wise representation includes the multivariate Jacobi processes and the general class of continuous simplex-valued polynomial diffusions. Also, it allows bounded, locally Lipschitz state-dependent drift rates and edge weights. We establish weak solutions, as well as global strong existence and pathwise uniqueness for strictly positive initial states under a sufficient boundary non-attainment condition.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26781",
-   "title": "Isolation in Random Graphs",
-   "url": "https://arxiv.org/abs/2611.26781",
-   "authors": [
-    "Laurentiu Ploscaru"
-   ],
-   "label": "arXiv:2611.26781v1",
-   "primary_category": "math.CO",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- A random graph G(n,p): n vertices, each pair joined by an edge independently with probability p.\n- \"Asymptotic\" / \"with high probability\": statements about what happens as n grows large, holding with probability tending to 1.\n- Domination number γ(G): the fewest vertices that together touch or include every vertex (each vertex is chosen or adjacent to a chosen one).\n- Isolation number ι(G): the fewest vertices whose removal leaves a graph with no edges; the paper's F-isolation generalises this to leaving a graph with no copy of F, where F is a fixed forest (F = an edge gives ordinary isolation).\n- Two-point concentration: the value is, with high probability, one of two adjacent integers.\n- Minimum degree bound: a classical lower bound on domination in terms of the smallest number of neighbours any vertex has.\n- Probability asymptotics, including log and little-o notation.",
-    "difficulty": "research-level",
-    "one_liner": "Studies the isolation number, domination number and F-isolation of the binomial random graph G(n,p) for p = o(1) and np → ∞, giving two-point concentration results, a transition in the gap between domination and isolation, and asymptotic sharpness of the minimum-degree bound for regular hosts.",
-    "plain": "This paper looks at random networks where each possible link between n points appears independently with some small probability p. It asks how few \"chosen\" vertices are needed so that every other vertex is either chosen or next to a chosen one, and how that changes when the goal is weakened to leaving behind only vertices that do not contain a given shape (such as a tree-like pattern). The authors give fairly precise answers on how these numbers behave as the network grows, and show how the gap between two related counts depends on how sparse the network is.",
-    "why": "These are questions about how precisely typical large random networks can be covered or dominated, and the text reports sharp thresholds where the behaviour of this gap changes. The text does not say what applications it may have, so its wider relevance is unclear from the abstract alone."
-   },
-   "abstract": "We study isolation in the binomial random graph $G(n,p)$. When $p=o(1)$ and $np\\to\\infty$, allowing an $F$-free graph on the undominated vertices gives the same first-order asymptotics for every fixed forest $F$ as the domination number $\\gamma(G)$ in $G(n,p)$. For the ordinary isolation number $\\iota(G)$ ($F$ is an edge) we prove two-point concentration when $p$ is bounded away from $1$ and $np^2/(\\log n)^3\\to\\infty$. We also identify a transition in the gap $\\gamma(G)-\\iota(G)$ when $\\log(1/p)=o(\\log n)$. This gap tends to infinity in probability when $p$ is well below $(\\log\\log n/\\log n)^2$ and is at most one with high probability when $p$ is well above this scale. Finally, for every fixed graph $F$, we show that the classical minimum degree bound for domination is asymptotically sharp for $F$-isolation, even for regular host graphs.",
    "source": "arxiv"
   }
  ]

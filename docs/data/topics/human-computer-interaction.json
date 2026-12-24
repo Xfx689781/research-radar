@@ -1,7 +1,53 @@
 {
  "slug": "human-computer-interaction",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.38107",
+   "title": "Pursuing the Substance of Rigor: On Replicability, Reproducibility, and the Empirical Foundations of Visualization Research",
+   "url": "https://arxiv.org/abs/2612.38107",
+   "authors": [
+    "Arran Zeyu Wang",
+    "Sheng Long",
+    "Matthew Kay",
+    "Danielle Albers Szafir"
+   ],
+   "label": "arXiv:2612.38107v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Since Kosara's questioning of the soundness of visualization's scientific foundations a decade ago, researchers have paid increasing attention to reproducibility and replicability.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Since Kosara's questioning of the soundness of visualization's scientific foundations a decade ago, researchers have paid increasing attention to reproducibility and replicability. Yet we still see few instances of replication within visualization literature and lack consensus on actionable guidelines for employing these ideas to enhance scientific integrity. This paper presents interviews with 28 experienced visualization researchers, focusing on reproducibility, replicability, and their role in promoting rigorous empirical foundations in visualization research. Although experts agree on the importance of reproducibility and replicability, their opinions on how to make these ideas more actionable deviate significantly: the means by which replicability and reproducibility promote rigorous research varies, leading to varied perspectives on the role and importance of them. We argue for embracing methods of replicability, such as radical honesty in paper writing, that prioritize the substance of rigor, like building logical chains of inference for conclusions, instead of the performance of rigor, like or replicating for replication's sake. We call for acknowledgments of epistemological pluralism when defining best practices in replication and related open practices, making varied needs of rigor an epistemic practice in research training and execution.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39227",
+   "title": "Predicting Chess Puzzle Outcomes from Pre-Move EEG: Towards a Human Model of Multi-Step Problem Solving",
+   "url": "https://arxiv.org/abs/2612.39227",
+   "authors": [
+    "Vladislav Sukhorukov",
+    "Gang Li"
+   ],
+   "label": "arXiv:2612.39227v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Understanding and predicting human performance during complex multi-step tasks remains a challenge for human-computer interaction.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Understanding and predicting human performance during complex multi-step tasks remains a challenge for human-computer interaction. Chess provides a contained environment for investigating multi-step cognition, supported by prior theories of expertise and pattern recognition. Using pre-move EEG data from 21 participants completing 23 chess puzzles, our research extends previous chess expertise classification by developing an EEG-based model predicting individual puzzle outcomes, whilst incorporating intermediate-level players who blur separation boundaries, providing a more realistic analytical challenge. Two prediction models were developed: a Puzzle-agnostic model, achieving 70.7% accuracy, and a Puzzle-informed model incorporating encoded puzzle features, achieving 73.5%. The importance of specific EEG patterns was defined by the novel combination of minimum redundancy maximum relevance, generalized linear mixed models (GLMM), and SHAP contribution analysis. While GLMM identified F3 and F4 as individually significant, contribution-based analyses revealed a broader distribution of important features, with a strong preference for T7-alpha activity. Furthermore, our proposed Difference features, representing changes between resting and task states, consistently outperformed Task-only features. The identified EEG patterns were interpreted alongside established chess theories to create a two-stage human model of puzzle-solving success, providing the foundation for a generalisable human model of multi-step cognition. Thereby, supporting future adaptive human-computer interaction systems capable of anticipating errors, automatic skill assessment and neurofeedback-enhanced performance. Data and code are available at https://github.com/Vlversus/Predicting-Chess-Puzzle-Outcomes-from-Pre-Move-EEG",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.36533",
    "title": "When Cognitive Behavioural Therapy Becomes Interaction: A Scoping Review of CBT-based interactive systems",
@@ -19,12 +65,12 @@
    "primary_category": "cs.HC",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Cognitive behavioural therapy (CBT) helps patients adjust potentially distorted thinking and learn coping skills to reduce symptoms and support physical and mental recovery.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Cognitive behavioural therapy (CBT) helps patients adjust potentially distorted thinking and learn coping skills to reduce symptoms and support physical and mental recovery.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Cognitive behavioural therapy (CBT) helps patients adjust potentially distorted thinking and learn coping skills to reduce symptoms and support physical and mental recovery. We conducted a scoping review of 234 reports across human-computer interaction, psychology, and clinical research, identified through six databases searched in July 2026. We identified most commonly used CBT practices and contribute five interaction configurations to describe how systems support CBT practices through: guided progression, dialogic reflection, embodied rehearsal, human-mediated bridges, and situated practice. We translate CBT practices into a language of user actions, system responses, and human responsibilities and provide examples to show how evaluations of a whole programme can leave the contribution of individual interactions unresolved. Finally we provide discussion to guide HCI researchers in future design and evaluation of CBT interactive systems.",
    "source": "arxiv"
@@ -54,12 +100,12 @@
    "primary_category": "cs.HC",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "We present BioSET, a set-based visual analytics approach for exploring and analyzing terabyte-scale biological multi-volume tissue data at cellular resolution.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We present BioSET, a set-based visual analytics approach for exploring and analyzing terabyte-scale biological multi-volume tissue data at cellular resolution.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We present BioSET, a set-based visual analytics approach for exploring and analyzing terabyte-scale biological multi-volume tissue data at cellular resolution. Advances in 3D immunofluorescence microscopy enable detailed observation of protein biomarkers that reflect cellular functions. Regions where these biomarkers co-localize can reveal cellular interactions and mechanisms underlying diseases such as cancer. BioSET enables the analysis of these co-localizations through visual guidance methods integrated with scalable, interactive multi-volume visualization. Our workflow quantifies intersections of biomarkers across spatial scales, from direct overlap to broader neighborhoods, and presents them through two complementary approaches: UpSet plots summarize marker expressions and co-localizing marker sets, while spatial visual cues embedded in the volume guide users to the corresponding regions of interest (ROIs). A user-steered lens can display optimal viewing angles of an ROI, maximizing co-localization clarity. To enrich these regions with semantic context and assist users in interpretation, BioSET queries vision-language models (VLMs) that evaluate the scene to generate two forms of textual output: labels rendered directly into the volume, and reports for bookmarked ROIs. We validate our approach through hands-on user studies that evaluate the guidance functionality, case studies with domain experts on cancerous tissues, biological validation through comparison with published findings and a VLM ablation study.",
    "source": "arxiv"
@@ -907,57 +953,6 @@
     "why": "Local decisions about where to prioritise pharmacy support may hinge on modelling choices that are rarely reported, so the paper argues for stating stock assumptions and worst-case (low-end) outcomes. The relevance beyond Tokyo is plausible but the text covers only one city and one scenario."
    },
    "abstract": "Community pharmacies sustain access to medicines after an earthquake only while open, staffed and stocked. Accessibility models rarely represent stock depletion, and the assumptions this requires may change conclusions about recovery. We examine these assumptions for over-the-counter (OTC) medicines supplied by 4,748 registered pharmacies in Tokyo's 23 wards during the first week after a magnitude-7.3 scenario earthquake. A two-step floating catchment area model computes walking accessibility for 2,651 grid cells (500 m) under 10,000 sampled combinations of stock duration, staffing, operation and demand. Results are expressed as Retention: post-disaster accessibility divided by the same cell's pre-disaster accessibility. First, the assumed link between stock and service, the supply a pharmacy can still provide, determines the recovery verdict. If service falls in proportion to remaining stock, mean Retention declines from 0.479 (days 2-3) to 0.273 (days 4-7). If service is maintained until stock falls below one quarter, the mean rises instead, although low-end (10th-percentile) outcomes still decline. Measuring at the start of each period rather than averaging over it also reverses the trend. Second, a simple model that rescales a fixed map by citywide supply and demand reproduces citywide patterns but cannot evaluate where pharmacies close or where capacity is added; a spatial model run once on average inputs can. Third, four floating catchment methods agree on overall rankings (rank correlation 0.81), but their lowest-ranked 10% of cells overlap only partially (Jaccard index 0.56). Disaster assessments should report stock assumptions and low-end outcomes, and treat local priority areas as method-dependent.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26843",
-   "title": "AROMA: Understanding AI Support For Mental Well-being through Role Theory",
-   "url": "https://arxiv.org/abs/2611.26843",
-   "authors": [
-    "Issac Ting",
-    "Ethan Pan",
-    "Koustuv Saha",
-    "Hua Shen",
-    "Kevin Chow",
-    "Vedant Das Swain"
-   ],
-   "label": "arXiv:2611.26843v1",
-   "primary_category": "cs.HC",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Role theory: a social-science idea that people behave according to expected parts in a relationship, such as counselor or friend.\n- Relational harm: damage to trust or the relationship when one party behaves in unexpected ways.\n- Annotation: human labeling of data (here, conversation turns) to create a coded dataset.\n- Role States: the paper's term for eight behavior categories inferred from what speakers actually did, not from what they were told to do.\n- Prompting strategy: instructions written to steer a language model's behavior.\n- Structural and temporal characteristics: how conversation turns are organized and how roles shift over the course of a conversation.",
-    "difficulty": "intermediate",
-    "one_liner": "The paper proposes AROMA, a role-oriented framework that annotates over 7,515 conversations from 13 datasets to derive eight observed \"Role States\" for AI mental well-being supporters, and uses them to analyze support contexts, structural and temporal differences from humans, and a prompting strategy for better role alignment.",
-    "plain": "AI chatbots that offer emotional support sometimes act outside the role they were meant to play, and this can hurt the relationship with the user. Standard tests only check whether such bots work in narrow tasks, so they miss why these mismatches happen. The authors labeled thousands of real conversations from 13 datasets by the roles the speakers actually took, and identified eight recurring role patterns.",
-    "why": "The work offers a shared vocabulary for describing when and how AI supporters drift from their intended role, which may help explain failures that task-based evaluations overlook. The text does not report how much the proposed prompting strategy improves outcomes, so its practical impact is unclear from the abstract alone."
-   },
-   "abstract": "AI supporters for mental well-being are becoming more prevalent. When these AI supporters start acting in ways beyond their expected function it leads to relational harm. Standard approaches to evaluating such AI supporters are limited to inspecting their efficacy in narrow task-specific settings, which do not explain these discrepancies in expected and actual behavior. To address this gap, we propose the AROMA (A Role-Oriented Model of Analysis) framework to provide a common role taxonomy for different support contexts. We developed AROMA using a theory-informed annotation of over 7,515 conversations from 13 datasets and propose eight \"Role States\" based on observed-not prescribed-behavior. We show these Role States vary according to the context of support; depict unique structural and temporal characteristics of AI supporters vis-a-vis Humans; and inform novel AI support prompting strategy for better role alignment. This framework provides a new lens to understand AI support failures.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27189",
-   "title": "A Frugal AI Framework for India: Responsible and Right-sized AI",
-   "url": "https://arxiv.org/abs/2611.27189",
-   "authors": [
-    "Balaraman Ravindran",
-    "K. S. Venkataraghavan",
-    "Gokul S Krishnan",
-    "Balaji Srinivasan",
-    "Balkrishna C. Rao"
-   ],
-   "label": "arXiv:2611.27189v1",
-   "primary_category": "cs.CY",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Foundation model: a very large AI model trained on huge datasets, costly in computing power and money.\n- Compute: the processing power (and electricity) needed to train or run AI.\n- Responsible AI: designing AI to be fair, safe, transparent and accountable.\n- Digital public infrastructure: shared government-built digital systems (such as identity or payment platforms) that others can build on.\n- Sovereignty: a country's ability to control, inspect and adapt the technology it relies on.\n- Vernacular-first: designing for local languages before English.\n- Right-sized model: the smallest model that meets a defined requirement with a safety margin.",
-    "difficulty": "introductory",
-    "one_liner": "A CeRAI (IIT Madras) white paper proposing \"Responsible Frugal AI\" as a right-sized, resource-conscious policy and engineering framework for deploying AI at population scale in India, with seven levers, a seven-point checklist and eleven policy statements.",
-    "plain": "This white paper argues that India should not try to copy the huge, expensive AI models built in the US or China, nor simply use foreign AI with local tweaks. Instead it proposes a third approach: use the smallest AI system that does the job well enough, with careful checks, human oversight for serious decisions, and limits on total resource use. The authors frame this as a policy and design guide rather than a set of experimental results.",
-    "why": "India must serve a very large and varied population under tight budgets and uneven infrastructure, so a cost-aware approach to AI is a practical question for public services. The text is a position paper with a framework and checklist; it does not report measured outcomes, so its practical effect is untested from this text alone."
-   },
-   "abstract": "India's AI debate often swings between two insufficient options: replicating the compute-intensive, capital-heavy foundation-model programmes of the United States or China, or remaining a downstream adopter of foreign AI with localised interfaces and safeguards. Neither serves a country that must deliver AI to a very large, diverse population across uneven infrastructure and within constrained budgets. This white paper from the Centre for Responsible AI (CeRAI), IIT Madras, proposes a third path: Responsible Frugal AI, which applies principle-based frugal engineering alongside Responsible AI. Responsible Frugal AI is right-sized AI: it fixes the functional requirement first, asks whether AI is needed at all, and then chooses the smallest sufficient model, meeting the requirement with minimal resources while keeping a verified margin, robustness and responsible governance. The framework applies frugality across four dimensions (data, compute, model and operations) through seven levers spanning the AI lifecycle, each with practices and measures. It calls for public AI rails, vernacular-first design, measured resource use, human oversight for high-stakes decisions, and a cap on total resource consumption so that efficiency gains are not cancelled out by rising usage. We argue that India is resource-imbalanced rather than resource-poor, and that frugal principles offer the most viable route to population-scale deployment, fit naturally with India's digital public infrastructure, and make sovereignty operational by preserving India's capacity to specify, deploy, govern, inspect and adapt its AI systems. A seven-point adoption checklist and eleven policy statements translate the framework into practice, positioning AI in India as a responsible, frugal public-value system that maximises social value per rupee and per joule.",
    "source": "arxiv"
   }
  ]

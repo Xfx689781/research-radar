@@ -1,7 +1,53 @@
 {
  "slug": "financial-markets",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.39081",
+   "title": "Periodic Performance Evaluation, Rebalancing Costs, and Fund Risk Taking",
+   "url": "https://arxiv.org/abs/2612.39081",
+   "authors": [
+    "Shijie Bao",
+    "Xiaofei Shi",
+    "Chen Yang"
+   ],
+   "label": "arXiv:2612.39081v1",
+   "primary_category": "q-fin.PM",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Periodic benchmark-based evaluation can induce fund managers to shift risk, while costly portfolio adjustment links investment decisions across evaluation periods.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Periodic benchmark-based evaluation can induce fund managers to shift risk, while costly portfolio adjustment links investment decisions across evaluation periods. We study an infinite-horizon portfolio choice problem with nonconcave periodic rewards, portfolio bounds, superlinear rebalancing costs, performance-induced liquidation, and voluntary exit. Because the end-of-period portfolio weight is inherited across evaluation dates, the continuation value is an endogenous function of the carried-over weight rather than a scalar. We prove existence and uniqueness via a constrained viscosity characterization that accommodates degenerate liquidation boundaries without requiring boundary continuity. Near an evaluation date, managers either pre-position toward their preferred next-period starting weights or, under the baseline exit contract when the expected exit penalty grows over time, resign early, so managers with identical performance can make opposite decisions solely from their inherited weights. Numerically, rebalancing costs curb risk shifting when the fund underperforms, whereas portfolio inheritance pulls target exposure toward the next-period starting weight when the fund is ahead, reversing the effect of a higher performance hurdle even after moderate gains. Finally, more generous resignation contracts raise managerial value yet reshape the exit region nonmonotonically, shrinking distressed exit near liquidation while opening a gain-lock-in region above the benchmark.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.38058",
+   "title": "Online portfolio selection with regret $O(d \\log T)$ in memory and time per round independent of $T$",
+   "url": "https://arxiv.org/abs/2612.38058",
+   "authors": [
+    "Vincent Jouanne",
+    "Maria Laura Santoni",
+    "Matthew L. Scullin"
+   ],
+   "label": "arXiv:2612.38058v1",
+   "primary_category": "q-fin.ST",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "In online portfolio selection with $d$ assets and $T$ rounds, Cover's universal portfolio attains the regret $O(d \\log T)$ against the best constantly rebalanced portfolio, for arbitrary returns, and this order is optimal.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In online portfolio selection with $d$ assets and $T$ rounds, Cover's universal portfolio attains the regret $O(d \\log T)$ against the best constantly rebalanced portfolio, for arbitrary returns, and this order is optimal. In the algorithms known to attain it for arbitrary returns, the memory and the cost of a round grow with the number of rounds. We describe an algorithm whose regret is at most $(200 d + 9(d-1)) \\log T$ plus a term that does not depend on $T$, for every sequence of returns and every $T \\geq 2$, which does not need to know $T$, and whose memory and number of arithmetic operations per round are bounded by polynomials in $d$, whatever $T$. The algorithm replaces the loss of each past round by a convex function that is quadratic below a threshold and logarithmic above it, merges the rounds of small leverage into a matrix, keeps a bounded number of the other rounds individually, discounts the merged part by soft restarts, and moves by twelve steps of a scaled gradient iteration instead of solving a minimization problem. The main theorem has been checked with the proof assistant Lean 4, the memory and the operations being counted on a machine with real registers that runs one program and never divides by zero: at most $10^{20} (d-1)^{14}$ instructions and comparisons in a round, at most $2.5 \\cdot 10^{14} (d-1)^{10}$ on average, and at most $7 \\cdot 10^{6} (d-1)^{5}$ registers. These constants are very large; the statement is about orders of growth. Two variants keep this regret bound, checked in Lean with their numbers of rounds kept: one keeps at most $57\\,000\\,(d-1)^2$ rounds, the other a round only if an asset beat the portfolio played by more than $25\\,\\%$ in it. The first takes $O(d^5)$ operations per round. A simpler algorithm, with $d^2 + 2d$ numbers in memory and $O(d^3)$ operations per round, has regret $O(d^2 \\log T)$. The Lean development accompanies the paper.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.36754",
    "title": "Entropy and Randomness of Financial Time Series: Models, Tests, Applications",
@@ -15,12 +61,12 @@
    "primary_category": "q-fin.ST",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Entropy offers a quantitative way to study the uncertainty and temporal organization of financial time series.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Entropy offers a quantitative way to study the uncertainty and temporal organization of financial time series.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Entropy offers a quantitative way to study the uncertainty and temporal organization of financial time series. From the historical connection between information and capital growth, we introduce the principal entropy and complexity measures used in finance and examine what they reveal about price predictability, market efficiency and liquidity. Standard stochastic models illustrate how dependence, volatility and sampling affect the entropy of return signs. We then survey empirical evidence from daily to transaction-level data, with particular emphasis on microstructure and the emergence of randomness under temporal aggregation. Entropy-based statistical tests and methods developed for random-number generators provide complementary ways to detect regularities. Finally, we discuss the use of financial markets as sources of public randomness, where statistical uncertainty, the rate at which entropy is produced and resistance to adversarial manipulation become essential. The resulting perspective connects information theory, financial econometrics and cryptography through the study of randomness across time scales.",
    "source": "arxiv"
@@ -36,12 +82,12 @@
    "primary_category": "q-fin.TR",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "Liquidity is the first concern of any financial market and the last thing it can take for granted: it is supplied by a few specialized firms whose commitment evaporates when it is needed most, and nearly every crash is at heart a liquidity event.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Liquidity is the first concern of any financial market and the last thing it can take for granted: it is supplied by a few specialized firms whose commitment evaporates when it is needed most, and nearly every crash is at heart a liquidity event.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Liquidity is the first concern of any financial market and the last thing it can take for granted: it is supplied by a few specialized firms whose commitment evaporates when it is needed most, and nearly every crash is at heart a liquidity event. This document asks whether liquidity can instead be engineered as an intrinsic property of a market, guided by insights from complexity theory. We present a closed simulated market of 2n agents (n = 7,500 per side for the analysis, and the engine runs up to n = 100,000) with no memory, no strategy, no information, and no market maker. Each agent follows four simple mechanical rules, with no parameters tuned. The emergent limit order book is almost always two-sided, quotes a median spread of 0.03-0.04%, and reproduces the stylized facts of real markets and partial scaling laws. In other words, much of the structure and function of real-world currency pairs arises from order-book mechanics alone, with zero-intelligence agents. This null model's code is public, and its engine is deployed as a simulated trading terminal that runs in any browser. Furthermore, giving each agent its own event-driven clock at its own scale moves the scaling laws towards the exponents of real markets and yields a book that is two-sided in every snapshot, with a median spread of 0.0035%, a tenth of the null model's. The Liquidity Engine is a proof-of-concept of an agent-based market-maker able to supply liquidity to markets that have none.",
    "source": "arxiv"
@@ -819,51 +865,6 @@
     "why": "Biodiversity loss is becoming a financial concern, and this paper ties it to specific physical sites rather than whole companies, which may matter for how banks and regulators think about nature risk. The text does not show how much this changes actual lending behaviour, so its practical reach is uncertain."
    },
    "abstract": "Biodiversity risks are increasingly recognized by financial market participants, yet their measurement at the corporate-entity level obscures the locations and assets through which they arise. Project finance links identifiable physical assets to dedicated financing contracts, allowing us to examine this transmission more directly. By linking 9,037 project-loan pairs in 115 countries, we relate bank loan spreads to projects' proximity to protected areas, surrounding forest loss and lenders' nature policies. We find that lenders price proximity to protected areas only when they also have explicit nature risk policies and particularly within 1.5 km buffers from the project location. Realised forest loss around a project is priced more consistently than forest loss after the loan is signed, and risk pricing near protected areas strengthens after the Kunming-Montreal Global Biodiversity Framework. Listed company sponsors also experience negative, but short-lived, abnormal returns around loan signings for projects within 30 km of protected areas or in high-forest-loss landscapes. Our results suggest that while nature risk is partially priced in project finance, this is not a strong incentive to deter significant harm to nature.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27274",
-   "title": "Nonlinear Shrinkage for Higher Moments Estimation in Large Portfolios",
-   "url": "https://arxiv.org/abs/2611.27274",
-   "authors": [
-    "Paul Ruelloux",
-    "Christian Bongiorno",
-    "Damien Challet"
-   ],
-   "label": "arXiv:2611.27274v1",
-   "primary_category": "q-fin.PM",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Portfolio returns have a variance (volatility), which is the second moment, and a kurtosis, which is the fourth moment and reflects how heavy the tails are.\n- A covariance matrix records how pairs of assets move together; coskewness and cokurtosis extend this to three- and four-way co-movements, stored in tensors (multi-dimensional arrays).\n- \"Noisy\" estimates come from limited historical data; with many assets, sample estimates can be unreliable.\n- Shrinkage or filtering means adjusting raw estimates toward more stable values to reduce estimation error.\n- Out-of-sample testing evaluates a method on data not used to build it.\n- The Frobenius error is a standard way of measuring the overall size of the gap between an estimated matrix or tensor and the true one.",
-    "difficulty": "research-level",
-    "one_liner": "The paper extends covariance cleaning methods (cross-validated filtering and the Average Oracle approach) to even-order co-moment tensors, such as cokurtosis, and tests them on large portfolios of Russell 1000 stocks.",
-    "plain": "Investors care about more than how much a portfolio's returns vary; they also care about how often extreme gains and losses occur. Estimating these higher-order measures from historical data is very noisy when a portfolio holds many assets. The authors develop filtering methods that reduce this noise and test them on historical returns of Russell 1000 stocks.",
-    "why": "The text reports that the filtered estimates were more accurate out of sample than plain sample estimates, and that this carried over to portfolio volatility and kurtosis, including when the portfolio objective penalized the fourth moment. Its relevance beyond this dataset and setup is not shown in the text."
-   },
-   "abstract": "Portfolio risk is not limited to the variance of returns. The moments of portfolio returns depend directly on the covariance matrix and higher-order co-dependences (coskewness, cokurtosis, etc.). In practice, however, these objects are extremely noisy, especially for large portfolios. Here we introduce filtering methods based on tensor decompositions that extend cross-validated covariance cleaning and the Average Oracle methodology to even-order co-moment tensors. Using returns on historical Russell 1000 constituents, we find that the proposed filters improve out-of-sample estimation accuracy relative to sample estimators, both for correlation and cokurtosis tensors, as measured by relative squared Frobenius errors. These improvements translate into lower relative errors on portfolio volatility and kurtosis, and into lower out-of-sample volatility and kurtosis when the portfolio objective penalizes both variance and the fourth moment.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26716",
-   "title": "Are Calibrated Decision Models Calibrated on Markets? Geolocated News, Markov Switching and a System One Model for Nasdaq-100 Allocation",
-   "url": "https://arxiv.org/abs/2611.26716",
-   "authors": [
-    "Jakub Zaj\\k{a}c",
-    "Micha{\\l} Dyrek"
-   ],
-   "label": "arXiv:2611.26716v1",
-   "primary_category": "q-fin.ST",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Calibration: whether a stated probability matches how often the event actually happens (a forecast of 40% should come true about 40% of the time).\n- Expected calibration error (ECE): a single number summarising the average gap between stated probabilities and observed frequencies; lower is better.\n- Base rate: the long-run historical frequency of an event, here how often the index falls over four weeks.\n- Markov-switching model: a statistical model that assumes markets move between a small number of hidden regimes, such as calm and turbulent.\n- AUC: a score from 0 to 1 for how well a model ranks likely events above unlikely ones; 0.5 is no better than chance.\n- Platt scaling and isotonic regression: standard methods that adjust raw probabilities to better match outcomes, here reported as not helping.\n- Half-Kelly allocation: a position-sizing rule based on expected edge, scaled down by half to reduce risk.\n- Sharpe ratio: return earned per unit of volatility taken.\n- PostGIS: a geographic database extension used to tag news by location.\n- Knowledge probe: a check of what events a language model was trained on, so that test weeks are after its training cutoff.",
-    "difficulty": "research-level",
-    "one_liner": "A test of whether the Jev probability model, a Markov-switching regime model, and geolocated news features are calibrated against realised Nasdaq-100 outcomes over 88 out-of-sample weeks in 2025 onward, with half-Kelly position sizing.",
-    "plain": "The paper asks whether a tool that gives probabilities for yes/no market questions is accurate about how often the Nasdaq-100 index falls over the next four weeks. Each Friday, the authors compare several forecasting approaches with what the market actually did, and then see what each would have returned if used to size positions. The main finding is that the raw Jev model overstates the chance of a decline, and simply anchoring its forecasts to the long-run historical base rate makes them much better calibrated.",
-    "why": "It shows a specific, checkable failure mode: a probability model can look well calibrated on benchmarks yet be miscalibrated on real market outcomes, and that matters when probabilities are used to size positions. The authors' lesson, to anchor probabilities to base rates, is a narrow finding from one index and one test period of 88 weeks, so its wider applicability is uncertain."
-   },
-   "abstract": "Portfolio allocation is driven by probabilities of losses, not only by forecasts of the direction (up/down) of the market. A decision model such as Jev returns a probability for a yes/no question and has been reported to be well calibrated on a set of benchmarks. However, the model's calibration against realised market outcomes has not been tested. In this study, every Friday we ask whether the Nasdaq-100 will close lower four weeks later and compare a two-regime Markov-switching model estimated on data from 1990 to 2026, Jev reading weekly headlines and geolocated news features computed with spatial queries in PostGIS, and their combination. A knowledge probe shows that Jev knows events up to late 2024, so we evaluate it on 88 weeks from January 2025 onwards. None of the models predicts the direction better than the historical base rate. A key finding is that raw Jev overestimates the probability of a decline: its mean forecast is 0.48 against an observed frequency of 0.38, and its ECE is 0.10. A prior shift to the historical base rate, which uses no outcomes from the test period, lowers the ECE to 0.015. In contrast, Platt scaling, isotonic regression and the combination with the Markov model all make the forecasts worse. In a half-Kelly allocation, the raw Jev strategy returns 3.1% per year, whereas after the prior shift it returns 14.5%; a simple buy-and-hold strategy in QQQ returns 15.3% per year. The Markov model forecasts large declines (more than 10%) well, with an AUC of 0.81, and its strategy has the highest Sharpe ratio over 1999-2026. Asked about such a large decline (base rate 4%), raw Jev forecasts 16-24% on average, and the same prior shift removes this offset. The practical lesson is that decision-model probabilities must be anchored to the base rate of the market event before they are used to size positions.",
    "source": "arxiv"
   }
  ]

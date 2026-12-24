@@ -1,7 +1,50 @@
 {
  "slug": "combinatorics",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "papers": [
+  {
+   "uid": "arxiv:2612.39607",
+   "title": "Cycles through one part of a highly connected bipartite graph",
+   "url": "https://arxiv.org/abs/2612.39607",
+   "authors": [
+    "Yunshu Gao"
+   ],
+   "label": "arXiv:2612.39607v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "Let $G$ be a $k$-connected bipartite graph with bipartition $(X,Y)$, where $k\\ge3$ and every vertex of $X$ has degree at least $\\delta\\ge|X|$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Let $G$ be a $k$-connected bipartite graph with bipartition $(X,Y)$, where $k\\ge3$ and every vertex of $X$ has degree at least $\\delta\\ge|X|$. We prove that if no cycle of $G$ contains all the vertices of $X$, then $|Y|\\ge(k+1)\\delta-k^2$, and we characterise the graphs for which equality holds. This answers both parts of Question~5.2 posed by Kostochka, Lavrov, Luo and Zirlin [\\emph{J. Graph Theory} 99, 2022].",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.38189",
+   "title": "Improved upper bounds for $C_4$-free graphs",
+   "url": "https://arxiv.org/abs/2612.38189",
+   "authors": [
+    "Tianchi Yang",
+    "Xingxing Yu"
+   ],
+   "label": "arXiv:2612.38189v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-24",
+   "summary": {
+    "one_liner": "The study on the extremal problem for the 4-cycle dates back to Erd\\H{o}s's work in 1938.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The study on the extremal problem for the 4-cycle dates back to Erd\\H{o}s's work in 1938. We establish improved upper bounds for $ex(n,C_4)$. Our approach combines weighted quasirandomness estimates with degree-deficiency arguments. These new bounds are tight up to $O(n^{31/32})$ when $n=q^2-q+1+c$, $3q/2\\le c\\le 2q$, and $q$ is a prime power. We also observe that if certain combinatorial designs exist then these new bounds are tight up to $O(n^{31/32})$ for large $n$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.37713",
    "title": "A proof of the Hakimi-Schmeichel-Thomassen Conjecture on Hamiltonian cycles",
@@ -15,12 +58,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "We prove that every 4-connected planar triangulation on $n$ vertices has at least $2(n-2)(n-4)$ Hamiltonian cycles, with equality if and only if it is a double wheel.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We prove that every 4-connected planar triangulation on $n$ vertices has at least $2(n-2)(n-4)$ Hamiltonian cycles, with equality if and only if it is a double wheel.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We prove that every 4-connected planar triangulation on $n$ vertices has at least $2(n-2)(n-4)$ Hamiltonian cycles, with equality if and only if it is a double wheel. This settles a conjecture of Hakimi, Schmeichel, and Thomassen [J. Graph Theory, 1979].",
    "source": "arxiv"
@@ -38,12 +81,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-23",
    "summary": {
-    "one_liner": "We resolve three open problems in differentially private PAC learning.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We resolve three open problems in differentially private PAC learning.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We resolve three open problems in differentially private PAC learning. First, we construct a total multiclass concept class with an unbounded label space and Littlestone dimension two that is not approximately privately PAC learnable. In contrast, every total multiclass class of Littlestone dimension at most one is approximately privately PAC learnable, even with no bound on the label space. Second, we construct a partial binary concept class of Littlestone dimension one that is not approximately privately PAC learnable, whereas every such class of dimension zero is. These two results show that the equivalence between online and private learnability for total binary classes does not extend to either setting, resolving two questions left open by Fioravanti et al. (2024). Finally, we answer a question of Hanneke et al. (2025) by showing that finite $k$-Littlestone and $k$-monotone dimensions do not together suffice for private $k$-list learning. All three separations follow from a direct construction based on cliques in random graphs. We developed this construction to give a simpler proof of a theorem of Alon, Hanneke, Holzman, and Moran (2021): a partial binary class of VC dimension one can have no total disambiguation of finite VC dimension. Our construction achieves this with Littlestone dimension one as well.",
    "source": "arxiv"
@@ -805,50 +848,6 @@
     "why": ""
    },
    "abstract": "The infinitary Ramsey theorem says that in any finite partition {V^i;~i=1,2,\\cdots,n} of the the family of k-subsets of N, there exists V^i having an infinite subset M of N such that any k-set from M is in V^i. This property of V^i is called the Ramsey property. We characterize this property in term of ultrafilter.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.26879",
-   "title": "Small spherical 7-designs in prime dimensions",
-   "url": "https://arxiv.org/abs/2611.26879",
-   "authors": [
-    "Andriy Bondarenko",
-    "Dmytro Mitin"
-   ],
-   "label": "arXiv:2611.26879v1",
-   "primary_category": "math.CO",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Sphere S^{p-1}: the surface of a ball in p-dimensional space.\n- Spherical t-design: a finite point set whose average of any polynomial of degree at most t equals the average over the whole sphere; here t = 7.\n- Antipodal: the point set is symmetric, so for every point x its opposite -x is also included.\n- Prime dimension p: the construction works only when the dimension is prime and at least 29.\n- Weil operator / eigenline: a finite-field object from number theory whose special eigen-directions give the point set; the abstract does not explain the details.\n- Point count: the bound 42(p-1)(p+2)^2 is an upper bound on how many points are used.",
-    "difficulty": "research-level",
-    "one_liner": "The paper constructs antipodal spherical 7-designs on the unit sphere S^{p-1} for every prime p ≥ 29, using at most 42(p-1)(p+2)^2 points, via eigenlines of finite Weil operators.",
-    "plain": "The paper is about placing a finite set of points evenly over the surface of a high-dimensional sphere so that they average out the way a truly uniform spread would, at least for polynomial functions up to degree 7. The author builds such point sets for every prime dimension p at least 29, with a stated point count of 42(p-1)(p+2)^2. The construction draws on a mathematical tool called Weil operators, which are used to find special directions (eigenlines) that supply the points.",
-    "why": "Small, explicit designs of this kind matter for numerical integration, coding and quantum state sampling, where fewer well-spread points save work. The text does not state which applications, if any, this result affects, so its wider relevance is uncertain from the abstract alone."
-   },
-   "abstract": "For every prime $p\\ge 29$, we construct an antipodal spherical $7$-design on $S^{p-1}$ with $42(p-1)(p+2)^2$ points. The construction uses eigenlines of finite Weil operators.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27699",
-   "title": "Extremal problems for graphs with bounded $k$-th binding number",
-   "url": "https://arxiv.org/abs/2611.27699",
-   "authors": [
-    "Ao Fan",
-    "Ruifang Liu"
-   ],
-   "label": "arXiv:2611.27699v1",
-   "primary_category": "math.CO",
-   "date": "2026-11-23",
-   "summary": {
-    "ai": true,
-    "background": "- Graph: vertices (points) joined by edges (lines); order n means number of vertices, size means number of edges.\n- Perfect matching / k-factor: a way to pair up all vertices (or cover them by k-regular spanning subgraphs) using edges.\n- Binding number: a graph parameter (Woodall, 1973) measuring how much the neighborhoods of vertex sets expand; Anderson (1971) showed binding number at least 4/3 forces a perfect matching.\n- k-th binding number: a higher-order version introduced by Chen et al.; the text notes that score at least 1 guarantees a k-factor when kn is even.\n- Extremal problem (Turán-type): find the largest graph (by edges or spectral radius) that avoids a given property.\n- Spectral radius: the largest eigenvalue of the graph's adjacency matrix, a single number summarizing its structure.\n- Complement graph: the graph on the same vertices with exactly the missing edges.",
-    "difficulty": "research-level",
-    "one_liner": "The paper determines the maximum number of edges and the maximum spectral radius over n-vertex graphs with k-th binding number below r, and characterizes the extremal graphs, generalizing known k=1 results.",
-    "plain": "This paper is about graphs, which are networks of points joined by lines, and a score called the k-th binding number that measures how well every group of vertices is connected to the rest. The authors ask: if a graph's score is kept below a fixed value r, how many connections can it have at most, and what does the densest such graph look like? They answer this for both the number of edges and a matrix-based measure called the spectral radius, and identify the graphs that reach the maximum.",
-    "why": "Extremal questions like this show how a structural condition limits how dense a network can be, which is the core of Turán-type graph theory. The authors say the proof method, which links neighborhood inequalities to the complement of the graph, may carry over to other Turán-type problems, but the text does not show how far that reaches."
-   },
-   "abstract": "The binding number of a graph, introduced by Woodall [J. Combin. Theory, Ser. B, 1973], is a central topic in structural and extremal graph theory. Recently, Chen et al. introduced the $k$-th binding number $\\beta^k(G)$. Anderson [J. Combin. Theory, Ser. B, 1971] proved that every graph $G$ of even order with $\\beta^1(G)\\ge\\frac43$ contains a perfect matching, and that the bound $\\frac43$ is best possible. For $k\\ge2$, Chen et al. proved that $\\beta^k(G)\\ge1$ guarantees a $k$-factor whenever $kn$ is even, and that the bound $1$ is best possible. The above facts reveal a fundamental distinction between the higher-order binding number and the classical binding number. This distinction makes extremal problems for graphs with bounded $k$-th binding number particularly intriguing. For positive integers $n,$ $k$ and $r$, we in this paper determine the maximum size and spectral radius among all graphs $G$ of order $n$ satisfying $\\beta^k(G)<r$, and characterize the corresponding extremal graphs, respectively. In particular, when $k=1$, our results imply the corresponding extremal results of Fan and Lin [Electron. J. Combin., 2024] and Liu, Chen and Fan [Electron. J. Combin., 2026]. Our proofs develop a structural framework that relates higher-order neighborhood inequalities to the structure of the complements of graphs. This framework may provide an approach to Tur\\'{a}n-type problem involving the $k$-th binding number, and the approach may be of independent interest.",
    "source": "arxiv"
   }
  ]
