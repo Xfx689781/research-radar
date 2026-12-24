@@ -1456,6 +1456,17 @@ Single-cell DNA sequencing can resolve tumor heterogeneity and clonal structure,
 
 ## Cell and molecular biology
 
+### [Active DNA demethylation upon pluripotency exit is affected by chromatin context and maintains 5fC/5caC symmetry at CpG-dyads](https://www.biorxiv.org/content/10.64898/2026.12.22.776044v1)
+*Mueller, T.; Schwarz, S. D.; Waldvogel, J. et al.* · `molecular biology` · bioRxiv doi:10.64898/2026.12.22.776044 v1 · relevance 0.10
+
+- **In one sentence**: TET-dependent oxidation of 5-methylcytosine (5mC) is an established way to reshape a cell's DNA methylome, but the extreme scarcity of 5-formyl- (5fC) and 5-carboxylcytosine (5caC) has limited their investigation. (first sentence of the abstract; AI summaries are off)
+
+<details><summary>Original abstract</summary>
+
+TET-dependent oxidation of 5-methylcytosine (5mC) is an established way to reshape a cell's DNA methylome, but the extreme scarcity of 5-formyl- (5fC) and 5-carboxylcytosine (5caC) has limited their investigation. To better understand TET-TDG-dependent active DNA demethylation, we used pyridine borane treatment to map 5fC and 5caC at base resolution, in a non-discriminatory manner, in TDG-proficient and -deficient mouse embryonic stem cells (mESC) in naive pluripotency and across two cell-state transitions towards differentiation. TDG-dependent excision of 5fC/5caC occurs genome-wide in all genomic contexts, with strongest activity at enhancers, whereas CTCF-binding sites and bivalent promoters carry abundant, stable 5fC/5caC with little turnover. Both genotypes undergo similar 5fC/5caC changes across transitions, indicating that TET activity drives these directional changes; part of the 5fC/5caC loss is independent of both TDG and cell division. TDG activity limits asymmetric CpG-dyad modification, particularly at enhancers. Changes in gene expression correlate with altered 5fC/5caC dynamics at gene bodies and nearby enhancers, where they accompany changes in enhancer RNA levels. Our work provides deep insight into the global 5fC/5caC landscape and its association with gene expression in differentiating mESC, and advances our understanding of the role of TDG-dependent active DNA demethylation in controlling these modifications.
+
+</details>
+
 ### [Mechanistic insights into inducer peptide recognition by the transmembrane histidine kinase of the Sakacin P system](https://www.biorxiv.org/content/10.64898/2026.12.21.775546v1)
 *Scadden, W.; Zaker, M.; Sankaran, S.* · `molecular biology` · bioRxiv doi:10.64898/2026.12.21.775546 v1 · relevance 0.09
 
@@ -1467,21 +1478,10 @@ Bacterial two-component systems enable bacteria to detect and respond to environ
 
 </details>
 
-### [Development of functional OPA1-Halo plasmids for cell biology and structural studies](https://www.biorxiv.org/content/10.64898/2026.12.21.775793v1)
-*Faelber, K.; Dietrich, L.; Richter, M. et al.* · `cell biology` · bioRxiv doi:10.64898/2026.12.21.775793 v1 · relevance 0.08
-
-- **In one sentence**: Mitochondrial fusion and fission are important cellular responses to metabolic or environmental alterations. (first sentence of the abstract; AI summaries are off)
-
-<details><summary>Original abstract</summary>
-
-Mitochondrial fusion and fission are important cellular responses to metabolic or environmental alterations. A key player of mitochondrial inner membrane (MIM) fusion is the dynamin-like optic atrophy protein 1 (OPA1). Despite recently published structural data on OPA1, its molecular mechanism of MIM fusion is still unclear. Here, we developed Halo-tagged OPA1 constructs for mammalian cell expression, which are suitable for high-resolution light microscopy studies and can be used for investigating OPA1 function in a cellular environment. In a structure-based approach, we found that insertion of the HaloTag after amino acid 209 yields a fusion-competent OPA1 construct, whereas the corresponding GTPase-deficient K301A variant was inactive. Deletion of the S1 protease cleavage site led to a constitutively long OPA1 isoform which showed efficient cellular mitochondrial fusion activity. In contrast, a constitutively short OPA1 version derived from isoform 5 failed to mediate mitochondrial fusion. Confocal and Stimulated Emission Depletion (STED) images of the OPA1 construct stained with the Halo-ligand JF646 showed small OPA1 assemblies at the periphery of mitochondrial tubes where MIM fusion occurs. Our OPA1 constructs provide a valuable toolset for exploring the mechanism of OPA1-mediated mitochondrial fusion in human cells.
-
-</details>
-
 ## Immunology and microbiology
 
 ### [34-color full spectrum flow cytometry panel for deep phenotyping of the tumor immune cell landscape in syngeneic cancer mouse models](https://www.biorxiv.org/content/10.64898/2026.12.21.775771v1)
-*Hansen, A. S.; Jakobsen, M. R.; Jensen, L. S. et al.* · `immunology` · bioRxiv doi:10.64898/2026.12.21.775771 v1 · relevance 0.10
+*Hansen, A. S.; Jakobsen, M. R.; Jensen, L. S. et al.* · `immunology` · bioRxiv doi:10.64898/2026.12.21.775771 v1 · relevance 0.09
 
 - **In one sentence**: Sample availability is often limited for performing deep phenotyping of immune cell infiltration in syngeneic cancer mouse models using flow cytometry. (first sentence of the abstract; AI summaries are off)
 
@@ -1990,8 +1990,8 @@ Recursive feasibility and cost descent are basic guarantees of model predictive 
 | Computational and systems biology | 95 | 90 | 2 |
 | Neuroscience | 90 | 86 | 2 |
 | Genetics and genomics | 54 | 50 | 2 |
-| Cell and molecular biology | 50 | 46 | 2 |
-| Immunology and microbiology | 91 | 87 | 2 |
+| Cell and molecular biology | 53 | 49 | 2 |
+| Immunology and microbiology | 97 | 93 | 2 |
 | Cancer biology | 12 | 9 | 0 |
 | Ecology and evolution | 58 | 52 | 2 |
 | Plant biology | 37 | 32 | 2 |
