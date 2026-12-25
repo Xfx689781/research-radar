@@ -1948,7 +1948,7 @@ GPU-parallel controllers for contact-rich manipulation face three coupled failur
 | Optimization and control | 49 | 49 | 2 |
 | Statistics theory | 18 | 18 | 2 |
 | Statistical methods and applications | 37 | 37 | 2 |
-| AI industry news | 27 | 14 | 3 |
+| AI industry news | 25 | 14 | 3 |
 | Model architectures and training | 70 | 70 | 2 |
 | Machine learning theory | 12 | 12 | 2 |
 | Large language models | 79 | 79 | 2 |
