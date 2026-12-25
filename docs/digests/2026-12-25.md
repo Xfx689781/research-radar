@@ -480,17 +480,6 @@ Developers can now delegate coding tasks, review pull requests, and merge code w
 
 </details>
 
-### [Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/)
-*Sarah Perez* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.06
-
-- **In one sentence**: The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance. (first sentence of the abstract; AI summaries are off)
-
-<details><summary>Original abstract</summary>
-
-The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.
-
-</details>
-
 ### [AI in science: 5 existential questions, answered](https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/)
 *Daniel Grushkin* · `technologyreview.com` · Artificial intelligence – MIT Technology Review · relevance 0.05
 
@@ -1959,7 +1948,7 @@ GPU-parallel controllers for contact-rich manipulation face three coupled failur
 | Optimization and control | 49 | 49 | 2 |
 | Statistics theory | 18 | 18 | 2 |
 | Statistical methods and applications | 37 | 37 | 2 |
-| AI industry news | 30 | 16 | 4 |
+| AI industry news | 27 | 14 | 3 |
 | Model architectures and training | 70 | 70 | 2 |
 | Machine learning theory | 12 | 12 | 2 |
 | Large language models | 79 | 79 | 2 |
