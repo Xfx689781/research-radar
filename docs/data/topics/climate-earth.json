@@ -1,7 +1,51 @@
 {
  "slug": "climate-earth",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.41216",
+   "title": "Learning to Predict Subsurface Quantities of Interest from Their Own Histories",
+   "url": "https://arxiv.org/abs/2612.41216",
+   "authors": [
+    "Xuqi Zhang",
+    "Hannah Lu"
+   ],
+   "label": "arXiv:2612.41216v1",
+   "primary_category": "physics.geo-ph",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Many subsurface applications require predictions of only a few quantities of interest (QoIs), although the underlying systems involve high-dimensional states, coupled physical processes, and uncertain geological properties.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Many subsurface applications require predictions of only a few quantities of interest (QoIs), although the underlying systems involve high-dimensional states, coupled physical processes, and uncertain geological properties. Direct prediction of these QoIs is challenging because their evolution depends on information that is not contained in their instantaneous values. In this work, we learn to forecast QoIs from their own histories using a data-driven approach that requires no other state or geological property inputs to the surrogate. We treat geological properties and unobserved physical states as unresolved variables. Motivated by the Mori-Zwanzig formalism, we use memory-based flow map learning (FML) to approximate their influence through finite QoI histories. Prescribed operational controls are included when applicable. We evaluate the approach using numerical examples of well production rates, carbon dioxide plume-center migration, and maximum fault slip tendency, spanning flow, transport, and coupled geomechanics in reservoir simulation. Tests on geological realizations excluded from training show that the learned models capture the principal temporal behavior of the target QoI responses. Once an initial history is supplied, the surrogates provide forecasts at substantially lower online cost than full-order simulations. These results demonstrate that low-dimensional QoI response histories can support efficient forecasting in complex multiphysics subsurface systems without reconstructing the full state or identifying the uncertain geological properties.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.40624",
+   "title": "Identifying Tropical Cyclone Track Equations for the North Indian Ocean from Meteosat-7 Imagery and SINDy",
+   "url": "https://arxiv.org/abs/2612.40624",
+   "authors": [
+    "Naimish Mani B",
+    "Kappagantula Ram Narayan"
+   ],
+   "label": "arXiv:2612.40624v1",
+   "primary_category": "physics.ao-ph",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Tropical cyclones in the North Indian Ocean (NIO) often make landfall on densely populated coasts, and so predicting their tracks accurately is of great importance.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Tropical cyclones in the North Indian Ocean (NIO) often make landfall on densely populated coasts, and so predicting their tracks accurately is of great importance. In this work, we study if a small equation can predict the track of a cyclone 24 h ahead, using only geostationary satellite imagery and best-track history. We compute the motion of clouds in Meteosat-7 infrared and water vapour images from 2007 to 2016 using dense optical flow, and average it over concentric rings around the last known position of the storm. Along with a satellite shear proxy, the latitude of the storm and its previous 3 h motion, these form the inputs to Sparse Identification of Nonlinear Dynamics (SINDy). We evaluate our models on 26 NIO cyclones using leave-one-cyclone-out cross-validation. When SINDy is fitted on 3 h steps, it has a mean 24 h track error of 144 km. Fitting the same sparse model on the 24 h error through a differentiable rollout brings this down to 120 km (95% CI: 108 to 134 km), the lowest among the 32 models we tested. A dense linear model trained with the same rollout has a similar error, while all the models fitted on 3 h steps have significantly larger errors. From this, we can infer that the improvement comes from the training objective, and not from the model class. We also find that centring the rings on the future best-track position lowers the error of the 3 h models by up to 21 km, which is a look-ahead bias. All our results are hindcasts, in which the satellite inputs at later rollout steps come from images observed along the best track. Hence, they overstate the skill that can be expected in real time.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.38912",
    "title": "Multiscale atmospheric information improves high-resolution AI prediction of regional high-impact weather",
@@ -19,12 +63,12 @@
    "primary_category": "physics.ao-ph",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Accurate prediction of high-impact weather requires capturing both large-scale atmospheric conditions and the energy cascade processes that shape fine-scale atmospheric structures.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Accurate prediction of high-impact weather requires capturing both large-scale atmospheric conditions and the energy cascade processes that shape fine-scale atmospheric structures.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Accurate prediction of high-impact weather requires capturing both large-scale atmospheric conditions and the energy cascade processes that shape fine-scale atmospheric structures. This requirement challenges existing global AI weather forecasting models and motivates the development of high-resolution regional models. Here, we constructed a 0.1{\\deg} dataset through dynamical downscaling and developed Tianxing-RHRES, a regional AI model that efficiently integrates information associated with cross-scale energy transport to predict atmospheric states at 0.1{\\deg} spatial resolution and 6-h intervals. Compared with ERA5, the downscaled dataset better represents extreme weather events and fine-scale atmospheric structures. Tianxing-RHRES outperforms Aurora and IFS-HRES for most variables and lead times and better reproduces the intensity and structural evolution of typhoons, heatwaves, Meiyu fronts and Northeast China cold vortices. Background feature-replacement experiments reveal that Tianxing-RHRES adaptively captures the large-scale circulation features, fine-scale local signals and energy cascade processes linking them required for accurate prediction of extreme-event intensity. These findings demonstrate that high-quality data are a prerequisite for skillful AI weather prediction, while more appropriate modeling strategies can further enhance forecast skill.",
    "source": "arxiv"
@@ -46,12 +90,12 @@
    "primary_category": "physics.ao-ph",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Generative modeling approaches have shown success in emulating physical systems at high resolutions.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Generative modeling approaches have shown success in emulating physical systems at high resolutions.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Generative modeling approaches have shown success in emulating physical systems at high resolutions. The atmospheric sciences have particularly seen the successes of generative modeling for short-term weather predictions. With these computationally efficient generative models, large ensembles can be quickly generated, which has vast implications for accelerating ensemble-based data assimilation. In this work, we draw upon the successes of generative modeling approaches for weather prediction to build a diffusion-based generative model that constructs ensembles of 6-hourly forecasts for use in data assimilation. The present work is particularly focused on using the generated ensemble to estimate flow-dependent background error covariance required in hybrid ensemble-variational assimilation procedures. This work demonstrates that 1) our diffusion model can effectively emulate the atmospheric dynamics underlying NASA's GEOS-IT dataset at operational resolution (72 pressure levels on 0.5 $\\times$ 0.625 degree resolution for one surface and five vertically-varying fields), 2) the generated ensemble is able to construct reasonable analysis increments, compared against those from NASA's GEOS-FP ensemble backgrounds, and 3) flow-dependent background covariance constructed from our diffusion-based ensembles can effectively be used in a large-scale data assimilation setting when assimilating realistic, synthetically-generated observations. This work provides preliminary evidence towards successful integration of AI-based flow-dependent covariances in operational data assimilation systems.",
    "source": "arxiv"
@@ -895,55 +939,6 @@
     "why": "Whether the Atlantic circulation can recover or will tip into collapse matters for regional climate and sea level, so a physical marker of the tipping boundary is useful. The authors suggest the regional net surface buoyancy flux (a measure of how much the surface water is made lighter or denser) could serve as an early indicator, though the text does not test this as a forecasting tool."
    },
    "abstract": "The Atlantic Meridional Overturning Circulation (AMOC) is expected to weaken under global warming, but whether this signifies a transient response or a tipping transition remains unclear. Distinguishing between these cases requires a physical understanding of the boundary separating ocean states leading to AMOC recovery from those leading to collapse. In a global ocean model with 1{\\deg} resolution, we compute an AMOC edge state -- an unstable saddle equilibrium that anchors this instability boundary. The edge state maintains weak overturning sourced by marginal deep water formation in the Nordic Seas. Analyzing the North Atlantic freshwater and heat balances that govern the edge state dynamics, we show that near the edge state, thermal and haline components of the surface buoyancy flux approximately compensate. Surface buoyancy loss (gain) coincides with AMOC recovery (collapse). Our findings support using the regional net surface buoyancy flux as an indicator for the onset of AMOC tipping.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.28357",
-   "title": "Competing climates of the present-day Earth: from Snowball to Hothouse",
-   "url": "https://arxiv.org/abs/2611.28357",
-   "authors": [
-    "Laure Moinat",
-    "John Marshall",
-    "Maura Brunetti"
-   ],
-   "label": "arXiv:2611.28357v1",
-   "primary_category": "physics.ao-ph",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Climate \"state\": a long-lasting pattern of temperature, ice cover and ocean circulation that a system can stay in.\n- Feedback: a process where a change amplifies or dampens the original change; for example, ice reflects sunlight, so more ice cools the planet further.\n- Snowball Earth: a hypothesised episode in which ice covers the whole planet, pole to pole.\n- Last Glacial Maximum: the peak of the most recent ice age, about 20,000 years ago.\n- Ocean heat transport: the movement of heat from warm regions to cold ones by ocean currents.\n- Atlantic overturning circulation: a large-scale current system that carries warm water north in the Atlantic and cold water south at depth.\n- Coupled model: a computer model that links several parts of the Earth system (air, ocean, ice, plants) so they affect one another.\n- Pre-industrial CO2: the atmospheric carbon dioxide level before the industrial era, used as a fixed reference.",
-    "difficulty": "research-level",
-    "one_liner": "Using the BIG-MITgcm coupled climate model, which links atmosphere, ocean, ice sheets and vegetation over many millennia, the authors report five alternative stable climate states for present-day Earth's continents, solar output and pre-industrial CO2, and argue that ocean heat transport sets where the ice edge sits in each.",
-    "plain": "Earth's climate today is only one of several states it could settle into with the same continents, Sun output and carbon dioxide level. The authors ran a long-timescale computer model and found five such states, from a planet fully covered in ice (a \"Snowball\") to a much warmer one where the Atlantic's overturning ocean circulation has shut down. Each state is kept in place by its own balance of feedbacks, such as ice reflecting sunlight.",
-    "why": "If several climates are stable under today's conditions, the present one is not guaranteed, which bears on how past glacial-interglacial shifts happened and on the risk of crossing future tipping points. The text does not show how well the model captures real-world behaviour, so these links remain suggestions rather than established results."
-   },
-   "abstract": "Earth today has one climate, but it could have others. With the same continents, the same solar constant and the same pre-industrial CO2, our planet could settle into strikingly different ones. We explore this possibility with BIG-MITgcm, a model which couples atmosphere and ocean circulation with ice sheets and vegetation, and which can be integrated over many millennia. We find five different climates and describe them here. At one extreme is a Snowball, with ice from pole to pole. A Waterbelt also exists, in which sea ice reaches the tropics and only a thin equatorial ribbon of open ocean survives. There is a Cold world much like the Last Glacial Maximum, a Warm climate in which we live in today, and a Hot world in which the Atlantic overturning circulation has collapsed. Each state is held in place by its own balance of competing feedbacks. Ocean heat transport anchors each climate, holding the ice edge where that transport is weak. The familiar climate of the past 10 thousand years is perhaps just one of several possibilities. This has implications for glacial-interglacial transitions and the risk of crossing global tipping points in the future.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.28315",
-   "title": "Stochastic climate emulation at reduced cost with ACE2.5-ERA5",
-   "url": "https://arxiv.org/abs/2611.28315",
-   "authors": [
-    "Jeremy McGibbon",
-    "Troy Arcomano",
-    "Spencer K. Clark",
-    "James P. C. Duncan",
-    "Brian Henn",
-    "Oliver Watt-Meyer"
-   ],
-   "label": "arXiv:2611.28315v1",
-   "primary_category": "physics.ao-ph",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Emulator: a fast statistical or AI model trained to reproduce a slower physics-based simulation or observed data record.\n- ERA5: a widely used global reanalysis dataset that combines past observations with a weather model to give a consistent history of the atmosphere.\n- Autoregressive: the model predicts the next time step from the current state and repeats, producing long simulations.\n- Ensemble: a set of runs from slightly different starting conditions or noise, used to express uncertainty.\n- Calibrated: the ensemble spread matches how large the real errors actually are.\n- CRPS (continuous ranked probability score): a loss function that rewards probabilistic forecasts that are both sharp and accurate.\n- Spectral power / wavenumber: how much variation sits at each spatial scale; higher wavenumbers mean finer detail.\n- ENSO: El Niño–Southern Oscillation, a recurring tropical Pacific climate pattern that affects rainfall worldwide.\n- Spherical Fourier Neural Operator: a neural network design that works on the sphere of the Earth using spherical harmonics.",
-    "difficulty": "research-level",
-    "one_liner": "ACE2.5-ERA5 is a stochastic, autoregressive AI emulator of ERA5 reanalysis that adds noise conditioning, a spectrally bottlenecked Spherical Fourier Neural Operator backbone, and a daily time step, yielding calibrated ensembles, improved small-scale precipitation spectra, and cheaper training and inference than its predecessor ACE2-ERA5.",
-    "plain": "This paper presents a new AI model that imitates the global weather and climate record (ERA5) and can produce many possible future weather paths, not just one. The authors report that its spread of possible outcomes matches its actual forecast errors well from about day 3 onward, that it keeps finer-scale rain patterns more faithfully than the previous version, and that it runs stably for 1000 simulated years. It is also smaller, faster, and cheaper to train, and the team released model checkpoints.",
-    "why": "Ensembles that are well calibrated, meaning their spread honestly reflects uncertainty, are central to useful weather and climate prediction, and cheaper emulators could make such experiments accessible to more groups. The text also notes that year-to-year variability of global mean temperature is not calibrated in either model, so the approach has a known limit. Broader impact is not established by the text alone."
-   },
-   "abstract": "We introduce ACE2.5-ERA5 (Ai2 Climate Emulator of ERA5, version 2.5), a stochastic autoregressive weather-climate AI model that produces calibrated weather ensembles with realistic small-scale structure on timescales from days to centuries. Its deterministic predecessor, ACE2-ERA5, retains 36% of its ERA5 target's precipitation spectral power at total wavenumbers 100--179; ACE2.5-ERA5 retains 86%. In weather forecasts its ensemble spread matches its error to within 4% from day 3. Time-mean climate is on par with or better than ACE2-ERA5, the precipitation response to ENSO is improved, and the model is stable over 1000 years. Interannual variability of global mean surface temperature is shown not to be calibrated in either ACE2.5-ERA5 or its predecessor. ACE2.5-ERA5 differs from ACE2-ERA5 in three ways. Noise-conditioned layer normalization, trained with a combined CRPS and spectral energy score loss in place of mean squared error, makes it stochastic. Spectral bottlenecking with grouped convolutions cuts the Spherical Fourier Neural Operator's spectral filter parameters by more than two orders of magnitude and leaves a model a tenth the size of ACE2-ERA5. Its time step is daily rather than 6-hourly. ACE2.5-ERA5 has 3.2 times the inference throughput of ACE2-ERA5. A 6-hourly variant has weather prediction skill similar to ACE2-ERA5. A 4-degree variant reaches comparable climate skill at an order of magnitude lower training cost, enabling rapid iteration during development. We release 1-degree daily, 4-degree daily and 1-degree 6-hourly checkpoints.",
    "source": "arxiv"
   }
  ]

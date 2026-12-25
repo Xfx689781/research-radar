@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "language": "en",
  "fields": [
   "Mathematics",
@@ -240,7 +240,7 @@
    "description": "New AI models and releases, AI companies and labs, model launches, large language models, open-weight models, AI products and agents, research announcements, funding and partnerships, AI chips and compute, AI policy and regulation.",
    "source": "rss",
    "categories": [],
-   "new_today": 5
+   "new_today": 4
   },
   {
    "slug": "model-architectures",
@@ -743,7 +743,7 @@
    "categories": [
     "cancer biology"
    ],
-   "new_today": 2
+   "new_today": 1
   },
   {
    "slug": "ecology-evolution",
@@ -916,7 +916,7 @@
     "q-fin.CP",
     "q-fin.RM"
    ],
-   "new_today": 1
+   "new_today": 2
   },
   {
    "slug": "financial-markets",

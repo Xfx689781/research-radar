@@ -1,7 +1,50 @@
 {
  "slug": "ai4math",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.41388",
+   "title": "MiniHOL: A Minimal Object Logic for Teaching Practical Formalisation Work in Isabelle/HOL",
+   "url": "https://arxiv.org/abs/2612.41388",
+   "authors": [
+    "Terru St\\\"ubinger",
+    "Henriette F\\\"arber"
+   ],
+   "label": "arXiv:2612.41388v1",
+   "primary_category": "cs.LO",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Isabelle is a powerful generic proof assistant, usable with many different object logics but most commonly with Higher-Order Logic (HOL) as Isabelle/HOL.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Isabelle is a powerful generic proof assistant, usable with many different object logics but most commonly with Higher-Order Logic (HOL) as Isabelle/HOL. It offers powerful proof automation (among a plethora of other features). Ordinarily, this is a strong advantage of Isabelle in its use as a tool. However, at the same time it presents a challenge for teaching its use in formalising mathematics: powerful automation can easily obscure the basic underlying mechanics of a proof assistant, and thus lead a beginner's still-developing understanding astray. Likewise, Isabelle's version of HOL has evolved significantly compared to the original to the formulation it inherited from the formulations of Church's Simple Types through Gordon's HOL, so referring to standard literature when discussing the behaviour of Isabelle/HOL can sometimes raise more questions than it will answer. To address both these issues, we introduce MiniHOL, a smaller, readable-for-beginners version of the relevant low-level theory development in the actual object logic implemented in Isabelle/HOL's core theory HOL.thy, and report on its initial use in teaching and answering unexpected questions from students.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.41391",
+   "title": "CoreCalc: A Core Sequent Calculus Tool",
+   "url": "https://arxiv.org/abs/2612.41391",
+   "authors": [
+    "J{\\o}rgen Villadsen (Technical University of Denmark)"
+   ],
+   "label": "arXiv:2612.41391v1",
+   "primary_category": "cs.LO",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We present a tool for teaching classical propositional logic using the sequent calculus.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We present a tool for teaching classical propositional logic using the sequent calculus. The tool is a concise formalization in the Isabelle proof assistant. The formalization shows that the proof system is sound and complete. The tool has been used for several years as a gentle introduction to propositional logic and automated reasoning in courses for computer science students.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.39160",
    "title": "Mathformer: Controlled Agentic Reasoning for Real-world Autoformalization",
@@ -16,12 +59,12 @@
    "primary_category": "cs.AI",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Mathematical proofs are mostly communicated in textbooks and papers, where a single argument can depend on definitions introduced several sections earlier, results cited from other work, and intermediate steps left to the reader.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Mathematical proofs are mostly communicated in textbooks and papers, where a single argument can depend on definitions introduced several sections earlier, results cited from other work, and intermediate steps left to the reader.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Mathematical proofs are mostly communicated in textbooks and papers, where a single argument can depend on definitions introduced several sections earlier, results cited from other work, and intermediate steps left to the reader. Autoformalizing such a proof requires reconstructing those dependencies, deciding which formal objects capture the author's meaning, and establishing the claim under the intended assumptions. To address the problem of real-world autoformalization, we present Mathformer, a framework for controlled agentic reasoning targeting complex autoformalizations. Its 16 workflows specify 302 reasoning and control steps coordinating over 180 skills. The workflows communicate through the artifacts and judgments they exchange, from source-linked proof obligations and library bindings to checked derivations and critic findings. Across Wikipedia articles and ICML papers, Mathformer surpassed the same-model, single-call baseline by 44 percentage points in strict Lean compilation rate.",
    "source": "arxiv"
@@ -39,12 +82,12 @@
    "primary_category": "cs.LO",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "The 14th International Workshop on Theorem Proving Components for Educational Software (ThEdu'25) took place on 2 August 2025 at the 30th International Conference on Automated Deduction (CADE-30) in Stuttgart, Germany.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The 14th International Workshop on Theorem Proving Components for Educational Software (ThEdu'25) took place on 2 August 2025 at the 30th International Conference on Automated Deduction (CADE-30) in Stuttgart, Germany.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The 14th International Workshop on Theorem Proving Components for Educational Software (ThEdu'25) took place on 2 August 2025 at the 30th International Conference on Automated Deduction (CADE-30) in Stuttgart, Germany. Its successor (ThEdu'26) took place on 19 July 2026 at the Federated Logic Conference (FLoC'26) in Lisbon, Portugal. Both workshops attracted more than a dozen participants each; however, there were too few submissions in 2025 to publish separate proceedings. Consequently, the contributions from both years have been compiled into this joint volume.",
    "source": "arxiv"
@@ -848,52 +891,6 @@
     "why": "Checking whether AI-generated proofs are duplicates or truly new ideas is a practical problem as machine-generated mathematics grows, and the paper ties this to Hilbert's 24th problem on the theory of proofs. The text reports small test sets (5 proofs in one kernel, 3 theorems and 19 proofs in Lean), so the measures are better seen as a starting framework than as settled tools."
    },
    "abstract": "We now live in the age of machine-generated mathematics: AI systems produce research-level proofs faster than the human mathematical community can read them. Verification is only part of the challenge. We also need to know whether a \"new proof\" is indeed new, whether a thousand generated proofs contain one idea or many, and where each sits relative to human mathematics. All of these require measuring distances between proofs. Following Hilbert's 24th problem and the identity-of-proofs problem, we ask how far apart two proofs of one theorem are, and what shape the proof space they inhabit has. We define 19 dissimilarity measures in 6 families (syntactic, structural, dependency & resource, semantic, information-theoretic, higher-categorical) and 10 desirable properties, which we argue are the conditions for safely optimising a measure. In a Curry-Howard kernel, 5 machine-checked proofs that the primes are infinite show that raw syntax cannot tell a rewrite from a new argument, that dependency-based and structural measures reproduce the intuitive ordering (Euclid rewritten < Goldbach < Furstenberg), and that semantic measures invert it: Furstenberg's topological proof produces exactly Euclid's witness. A replication in Lean 4/Mathlib (3 theorems, 19 proofs, 18 measures) confirms that dependency-closure measures track intuition best, and shows that equality of normal forms never holds between differently written versions of the same argument, that proofs by citation look unlike the arguments they cite, and that proof irrelevance cannot distinguish any two proofs. We argue for reporting dissimilarity as a multi-level profile, extend the measures to proofs of different theorems, and discuss uses, from detecting duplicated AI proofs and orchestrating prover agents to interpreting AI proofs via their nearest human-understandable counterparts. Code, Lean sources and data are released.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.28430",
-   "title": "Lean Census: A Distributional Analysis of AI-Generated Lean Code",
-   "url": "https://arxiv.org/abs/2611.28430",
-   "authors": [
-    "Justin Asher",
-    "Pietro Pellegrino"
-   ],
-   "label": "arXiv:2611.28430v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Lean: a programming language and proof assistant in which mathematical statements and their proofs are checked by computer.\n- Mathlib: a large, community-maintained library of formalized mathematics in Lean.\n- Inline claims: intermediate statements a proof asserts along the way (in Lean, often written with keywords like \"have\").\n- Declarations: named pieces of code such as theorems, definitions, or lemmas.\n- Instances: Lean declarations that tell the system how to automatically apply structures or operations to a type.\n- Private declarations: declarations hidden from other modules.\n- Distributional analysis: comparing the spread or shape of a statistic across many items, not just its average.",
-    "difficulty": "intermediate",
-    "one_liner": "A distributional comparison of code statistics (inline claims, proof length, declaration reuse, instances, private declarations) across two human-written and four AI-generated Lean libraries, benchmarked against the variation within Mathlib.",
-    "plain": "This paper looks at computer code written in Lean, a language for writing mathematical proofs that a computer can check. The authors counted simple features of the code in several libraries: some written by people, and some generated by AI. They then compared these counts against the natural variation seen within Mathlib, the main shared Lean library.",
-    "why": "As AI systems begin producing formal proof code at scale, it helps to have measurable profiles of what that code looks like. The text reports that the AI-generated libraries differ from the human-written ones in several measured ways, but it does not say what those differences mean for proof quality or usefulness. The released analysis package may let others repeat the comparison."
-   },
-   "abstract": "We compare two human-written and four AI-generated Lean libraries with Mathlib through the distributions of simple statistics of their code. For each library we measure inline claims in proofs, proof length, how often each declaration is used, and design choices such as instances and private declarations, and we read each against the variation among Mathlib's own areas. The AI-generated libraries have more inline claims per theorem, longer proofs, fewer instances, and more private declarations than the human-written ones. We release the code for the analysis as a package, lean-census, at https://github.com/project-numina/lean-census.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29603",
-   "title": "Hashing Theorems Modulo Rewrites and Binder Permutation Enables Equivalence Search over 200k Mathlib Theorems",
-   "url": "https://arxiv.org/abs/2611.29603",
-   "authors": [
-    "Samuel Le{\\ss}mann",
-    "Simon Henniger",
-    "Gabriel Poesia",
-    "Nada Amin"
-   ],
-   "label": "arXiv:2611.29603v1",
-   "primary_category": "cs.LO",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Lean is a programming language and proof assistant in which mathematical theorems are written as checkable code.\n- Mathlib is the large, community-maintained Lean library of mathematics.\n- A theorem's \"type\" is its statement; two theorems can state the same thing in different notations.\n- \"Binders\" are the named inputs of a statement; permuting them means reordering those inputs.\n- Currying means turning a function of several inputs into a chain of single-input functions (and back).\n- Hashing means computing a short fingerprint of an object so that equal objects get equal fingerprints, allowing fast comparison.\n- The paper's scope is detecting equivalence up to argument order and currying, not deeper logical equivalence.",
-    "difficulty": "research-level",
-    "one_liner": "A hashing-based method that detects duplicate theorems in the Lean/Mathlib library when they differ only in argument order or in how dependent-type arguments are curried, and that scales to over 200k theorems.",
-    "plain": "Large collections of mathematical proofs, like the Lean library Mathlib, sometimes contain the same result written twice in different places, which wastes upkeep effort. This paper describes a way to automatically spot such repeats even when the statements are written with their inputs in a different order or grouped differently. The authors report that the method is cheap to run and works on Mathlib's more than 200,000 theorems.",
-    "why": "Keeping a large formal math library tidy is a real maintenance problem, and the existing duplicate checker misses equivalences that need reordering or regrouping of arguments. The text does not go beyond this practical scope, so its wider impact on AI-for-math work is unclear from the excerpt alone."
-   },
-   "abstract": "Like all code, Lean libraries accumulate technical debt and structural deficiencies over the course of their development. A particular concern is duplicate theorems: different parts of a big library can unwittingly contain and prove the same theorem, duplicating maintenance efforts. Tools can help detect redundancy and clean up. For instance, Mathlib's duplicate-declarations linter compares theorem types syntactically after sorting top-level binders and erasing binder information and universe levels. If detecting an equivalence requires unfolding, reorientation, or logical transformations, it escapes this comparison. In this work, we present a method to detect theorems which are equivalent with regard to argument order and currying/uncurrying of dependent types. We implement our method for Lean. By applying it to Mathlib, a library of more than 200k theorems, we demonstrate that it is computationally cheap and scalable. We discuss how our work may enhance efforts to tackle the maintenance burden of Lean libraries.",
    "source": "arxiv"
   }
  ]

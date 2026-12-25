@@ -1,7 +1,57 @@
 {
  "slug": "large-language-models",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.40836",
+   "title": "TailNLG: A Multilingual Benchmark Addressing Verbalization of Long-Tail Entities",
+   "url": "https://arxiv.org/abs/2612.40836",
+   "authors": [
+    "Lia Draetta",
+    "Michael Oliverio",
+    "Virginia Ram\\'on-Ferrer",
+    "Pier Felice Balestrucci",
+    "Flaviana Corallo",
+    "Carlos Badenes-Olmedo",
+    "Alessandro Mazzei",
+    "Marco Antonio Stranisci",
+    "Rossana Damiano"
+   ],
+   "label": "arXiv:2612.40836v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Automatic verbalization of structured knowledge is a key task for making knowledge graphs accessible to non-expert users and supporting Retrieval-Augmented Generation systems.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Automatic verbalization of structured knowledge is a key task for making knowledge graphs accessible to non-expert users and supporting Retrieval-Augmented Generation systems. Although recent advances in Data-to-Text generation have improved multilingual coverage, little attention has been paid to potential biases in the verbalization of rare entities, frequently known as long-tail entities. In this work, we present the first systematic study of long-tail entities in Data-to-Text generation. We introduce TailNLG, a new multilingual benchmark in English, Italian, and Spanish, built from Wikidata and covering entities with varying levels of popularity. We evaluated three different families of large language models in zero-shot and few-shot settings and compared their performance on rare versus common entities. Our results show that large language models (LLMs) tend to produce lower-quality verbalizations for data units containing long-tail entities, highlighting the need for benchmarks that cover entities across a diverse range of popularity levels.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.40754",
+   "title": "Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices",
+   "url": "https://arxiv.org/abs/2612.40754",
+   "authors": [
+    "Sneha Deshmukh"
+   ],
+   "label": "arXiv:2612.40754v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Reasoning models answer better when they spend more compute at inference: a larger model, a longer chain of thought, or several samples combined by voting.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Reasoning models answer better when they spend more compute at inference: a larger model, a longer chain of thought, or several samples combined by voting. Advice on how to split this compute comes from cost models built for large-batch serving, where reading the model weights is shared across many requests. Kinetics, a recent scaling law of this kind, notes that its conclusions may not hold for local use, where weight reads can dominate. We test this on Apple Silicon laptops. Across 11 configurations of Qwen3 and DeepSeek-R1-Distill (0.6B-14B parameters) on hard MATH problems, eight parallel samples cost 2.7-6.1x one sample rather than 8x. Yet for Qwen3, majority voting remains the weakest use of time: on the full MATH-500 and GPQA-Diamond, at equal wall-clock time, a larger model or longer reasoning answers more questions. To plan for a specific machine, we fit a three-term per-step cost model and transfer it with a two-minute hardware probe. Under rules fixed before data collection, the probe predicts decoding speed on three unseen Macs with 7.5-18.8% mean error, two to four times better than a bandwidth roofline. In a pre-registered test on held-out problems on an unseen 8 GB laptop, the planner's choices met every time limit on average, while choices from a Kinetics-style cost model overran the two main limits by 44-49%. Predicted times matched measured totals within 1.5%, partly because an over-prediction of decoding time (13-17%) offset the time for reading the prompt and forcing the answer, which the model omits.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.39538",
    "title": "Majstroj: Benchmarking Machine Translation from Classical Chinese into Esperanto with Limited Parallel Data",
@@ -14,12 +64,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Esperanto was designed as a neutral second language, and translation into it makes a text available to readers of many first languages on equal terms.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Esperanto was designed as a neutral second language, and translation into it makes a text available to readers of many first languages on equal terms.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Esperanto was designed as a neutral second language, and translation into it makes a text available to readers of many first languages on equal terms. Machine translation resources for Esperanto, however, pair it with European languages, and no public benchmark pairs it with Classical Chinese, a language that leaves implicit much of what Esperanto grammar must mark. We introduce Majstroj, a benchmark of 6,194 parallel sentence groups from four foundational works of early Chinese philosophy, the Mozi, Zhuangzi, Mengzi and Xunzi, with published Esperanto translations by Teruhiro Sasaki, used with permission. On held-out chapters we compare zero-shot translation, pivot languages, preceding context, few-shot prompting and fine-tuning. Examples retrieved by their similarity to the source help every model far more than random examples, pivots or context, and the best retrieval setting outperforms every zero-shot system. Fine-tuning on the full training pool raises chrF++ above retrieval for all five language models tested. Quality also varies with the kind of writing: technical passages are hardest, and where the source omits a subject, systems agree with the translator's choice in only about a quarter of the passages. Restoring the omitted subjects before translation does not help.",
    "source": "arxiv"
@@ -48,12 +98,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "We introduce the Multilingual Lingsoft Fluency Benchmark (LFBx), which tests whether models identify the most fluent continuation in context.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We introduce the Multilingual Lingsoft Fluency Benchmark (LFBx), which tests whether models identify the most fluent continuation in context.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We introduce the Multilingual Lingsoft Fluency Benchmark (LFBx), which tests whether models identify the most fluent continuation in context. It uses professional post-edits of machine-translated EU legal summaries in 23 European languages. We create a linguistically motivated definition of fluency and manually identify fluency-only post-edits in eight languages. We then extend coverage to the remaining 15 languages using LLMs with in-context learning. LFBx consists of two tasks: continuation-scored cloze for base models and round-robin pairwise preference for instruction-tuned models. Each test item contrasts the post-edit with the original machine translation and five synthetic distractors. The tasks separate models of similar sizes, with English-focused models being the weakest. Original machine translation is a challenging distractor even for strong models, while local reformulations and redundant insertions are the hardest synthetic distractors for several models. Native human annotators prefer post-edits over distractors in $92.5\\%$ of nearly 800 pairwise comparisons. In a separate comparison across 11 languages, monolingual models trained on machine-translated data underperform size- and training-budget-matched models trained on cleaned web data by 11.7 percentage points.",
    "source": "arxiv"
@@ -1072,64 +1122,6 @@
     "why": "The approach offers a way to train social skills without relying on judge models that can be fooled, which matters for building agents that work with people or other agents. Whether these gains reflect general social intelligence, rather than skill at these specific games, is not settled by the text, and the held-out gain is smaller (39% to 54%) than the in-game gain."
    },
    "abstract": "The training of socially intelligent language models often relies on large language model (LLM) judges, which are expensive, noisy, and vulnerable to reward hacking. Multi-player social games offer a natural alternative: they require open-ended communication to coordinate with teammates and infer hidden roles, while their rules provide an objective outcome which can serve as a verifiable reward for training. Using three social games, we explore how much social intelligence Qwen3 models can acquire through supervised fine-tuning (SFT) and reinforcement learning with verifiable rewards (RLVR). Results show that against a much stronger Gemma-3-27B model, SFT and RLVR raise the win rate of Qwen3-4B from 33% to 81% on the three trained games, and from 39% to 54% on three additional held-out games. In contrast, in-context strategies such as prompting improve the win rate of Qwen3-4B by only about 6 pp across the same games we train and evaluate on. Furthermore, we show that the gains from SFT and RLVR hold across the model sizes 1.7B, 4B, and 32B. Qualitative analyses of agent behavior show signs of stronger social intelligence; for example, trained agents tend to share information more openly, check each other's claims against public evidence, and coordinate their votes. More broadly, our results demonstrate that training LLMs on verifiable outcomes in social games can cultivate generalizable social behaviors, which offers a scalable path for building socially intelligent agents.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30181",
-   "title": "Retrieval-Augmented Generation in the Agentic Era: Tradition, Present, and Prospect",
-   "url": "https://arxiv.org/abs/2611.30181",
-   "authors": [
-    "Chenming Tang",
-    "Haolin Li",
-    "Yiran Li",
-    "Zixian Yang",
-    "Lizhu Zhai",
-    "Rui Sun",
-    "Qizhou Huang",
-    "Yunfang Wu"
-   ],
-   "label": "arXiv:2611.30181v1",
-   "primary_category": "cs.CL",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Language models generate text from patterns learned in training (their \"parametric memory\").\n- RAG adds a step that searches an outside collection of documents and feeds relevant passages to the model.\n- Indexing means preparing searchable representations of documents ahead of time.\n- Pre-retrieval and post-retrieval refer to steps before the search (e.g., rewriting the question) and after it (e.g., filtering or condensing results).\n- Orchestration means coordinating these steps, often with an agent that decides what to do next.\n- \"Agentic\" refers to systems that plan, take actions, and loop through tool use rather than producing a single answer.",
-    "difficulty": "intermediate",
-    "one_liner": "A survey that organizes retrieval-augmented generation (RAG) along one lifecycle axis, from offline indexing through pre-retrieval, retrieval, post-retrieval and orchestration, and treats agentic workflows as a paradigm of their own.",
-    "plain": "Language models answer questions from what they memorized during training, which can be outdated or wrong. This paper is a review of a common fix: letting the model look up material from an external, updatable source before it answers. It maps the whole process, from preparing the document store to deciding how the model uses what it finds, and it covers newer setups where the model acts as an agent that plans and repeats lookups.",
-    "why": "Retrieval is one of the main ways people try to make language model answers more current and checkable, so a structured overview is useful for anyone building or evaluating these systems. The text does not give evidence of new experimental results; its value is as a map of existing work, and its significance for the field is for readers to judge."
-   },
-   "abstract": "Retrieval-augmented generation (RAG) couples frozen language models with external, updatable knowledge, so that generation is grounded in retrieved evidence rather than in parametric memory alone. This work maps RAG in the agentic era by joining them on a single lifecycle axis, from offline indexing through pre-retrieval, retrieval, post-retrieval, and orchestration over these stages. It treats indexing and orchestration as first-class components and agentic workflows as a paradigm of their own, and it covers the agentic work that has appeared since those reviews. Beyond these components, it covers evaluation, applications, and the questions that remain open for future exploration. From tradition to present and beyond, this work systematically reviews RAG from a perspective of the agentic era.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30168",
-   "title": "FiRE: Fine-grained Ranking Evaluation for Machine Translation",
-   "url": "https://arxiv.org/abs/2611.30168",
-   "authors": [
-    "Wenyang Gao (Zhejiang University",
-    "School of Engineering",
-    "Westlake University)",
-    "Yinghao Yang (School of Engineering",
-    "Westlake University)",
-    "Xi Jin (Zhejiang University)",
-    "Jing Li (Sichuan Lan-bridge Information Technology Co.",
-    "Ltd)",
-    "Yue Zhang (School of Engineering",
-    "Westlake University)"
-   ],
-   "label": "arXiv:2611.30168v1",
-   "primary_category": "cs.CL",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Machine translation (MT): software that converts text from one language to another.\n- Reference-free evaluation: judging a translation using only the source and the output, with no human \"correct\" translation.\n- Pairwise comparison: showing a judge two outputs and asking which is better, instead of scoring each one.\n- Large language models (LLMs) as judges: using a general AI chat model to grade outputs.\n- Regression-based metrics: scoring methods trained to predict human ratings with a numeric formula.\n- MQM (Multidimensional Quality Metrics): a framework where human experts label and weight translation errors.\n- Inter-annotator agreement: how consistently different human raters give the same judgments; a measure of label reliability.\n- Position and self-enhancement bias: tendencies for a judge to favor an option based on its order or on the judge's own style of output.",
-    "difficulty": "intermediate",
-    "one_liner": "FiRE proposes reference-free, criterion-driven pairwise ranking of machine translations by off-the-shelf LLMs along faithfulness, fluency, and style consistency, plus a new human-annotated benchmark and an analysis of LLM evaluator biases.",
-    "plain": "Companies and researchers need a reliable way to tell which machine translation is better, without a human-written reference translation to compare against. This paper proposes asking a large language model to compare two translations side by side on three separate qualities (accuracy to the source, smoothness of the language, and consistent style), rather than giving one overall score. The authors also built a new set of translations ranked by human annotators to test the method, and report that it agrees with human comparisons better than the older scoring approaches they tested.",
-    "why": "Better evaluation is what lets translation systems be improved and compared fairly, and the paper's finding that LLM judges show position and self-preference biases is useful for anyone using LLMs as graders. The claimed gains are based on the authors' own benchmark and existing MQM datasets, so they should be checked by independent work."
-   },
-   "abstract": "Developing reliable machine translation (MT) systems hinges on our ability to distinguish superior translations from inferior ones. However, existing evaluation paradigms, whether limited to coarse overall rankings or misaligned with human preferences, fail to deliver interpretable, fine-grained feedback in reference-free settings. We present a Fine-Grained Ranking Evaluation method (FiRE) that leverages off-the-shelf large language models to perform criterion-driven pairwise comparison across three complementary dimensions: faithfulness, fluency, and consistency of style, instead of producing a single holistic judgment. To enable rigorous meta-evaluation of evaluation paradigms in the absence of any suitable testbed, we construct the first human-annotated, reference-free benchmark for fine-grained ranking evaluation, achieving substantial inter-annotator agreement. Through meta-evaluation on this benchmark and existing MQM datasets, FiRE demonstrably outperforms regression-based and error-analysis metrics in aligning with human comparative judgments, while providing more informative insights into translation quality. Finally, our examination of LLM evaluator biases (position and self-enhancement) and their handling of tied cases offers guidance for more nuanced MT evaluation. Code and benchmark resources are available at https://github.com/wygao8/FiRE-MT.",
    "source": "arxiv"
   }
  ]

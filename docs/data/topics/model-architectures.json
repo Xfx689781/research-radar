@@ -1,7 +1,58 @@
 {
  "slug": "model-architectures",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.39772",
+   "title": "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
+   "url": "https://arxiv.org/abs/2612.39772",
+   "authors": [
+    "Shaotong Sun"
+   ],
+   "label": "arXiv:2612.39772v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Linear attention replaces the softmax of a transformer with a dot product, so the whole past fits in a fixed-size state matrix.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Linear attention replaces the softmax of a transformer with a dot product, so the whole past fits in a fixed-size state matrix. Recent production models use it in most of their layers. We ask whether such a model can carry out any computation, and prove in Lean 4 that it can. For every partial recursive function f, there is one fixed transformer with a single layer that, given the prompt bos a^n and greedy chain-of-thought decoding over exact rational numbers, halts exactly when f(n) is defined and then outputs f(n) in unary. This holds for vanilla linear attention, normalized linear attention and the delta rule, and halting is undecidable for all three. The proof simulates counter machines one token per step: the last token carries the machine's label, and the attention state holds its counters. A Lean proof of Minsky's theorem links counter machines to the partial recursive functions, and all proofs use only Lean's standard axioms. With fixed precision the same models accept only regular languages, so precision is the resource that must grow. Our constructions need O(log t) bits after t tokens for vanilla and normalized attention, and O(t) bits for the delta rule. We compare the model part by part with deployed linear-attention models and with earlier proofs, and we read unbounded precision as an idealization of competence rather than a defect of the result.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.41283",
+   "title": "HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models",
+   "url": "https://arxiv.org/abs/2612.41283",
+   "authors": [
+    "Xuerui Qiu",
+    "FangZhi Zhong",
+    "Shaowei Gu",
+    "Jianing Liu",
+    "JiaKui Hu",
+    "Jiabo Tong",
+    "Anjie Hu",
+    "Yitong Duan",
+    "Bo XU",
+    "Guoqi Li"
+   ],
+   "label": "arXiv:2612.41283v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "While large vision-language models scale to ultra-long sequences, the quadratic complexity of softmax attention becomes a severe bottleneck for both multimodal understanding and video generation.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "While large vision-language models scale to ultra-long sequences, the quadratic complexity of softmax attention becomes a severe bottleneck for both multimodal understanding and video generation. Existing inter-layer hybrids retain expensive full-attention layers, uniform intra-layer hybrids ignore modality-specific structure, and sparse video methods often preserve the full KV cache. We argue that efficient attention must combine global context compression with exact token-level retrieval. Our analysis reveals substantial heterogeneity across modalities, heads, and depth: visual rows are often diffuse and compressible, whereas text rows motivate exact token-level retrieval, and heterogeneous cross-modal mass makes universal replacement unsafe. We therefore propose HyLin, a Hybrid Linear architecture centered on a modality-routed hybrid attention module, HLWA. In replaceable VLM layers, HLWA routes visual queries through a constant-state global Linear Attention stream and applies causal softmax attention over the full text prefix, and then restores multimodal row order. Theory-guided calibration and downstream sensitivity identify high-risk layers, with 25% retained as full attention. A four-stage curriculum performs operator alignment, layer selection, vision-language distillation, and supervised fine-tuning. For video DiTs, we instantiate the principle of combining global compression with exact retrieval with a distinct bidirectional operator. HyLin-7B closely tracks its full-attention teacher on numerous benchmarks while delivering $2.1\\times$ prefill and $3.6\\times$ decode speedup together with $3.4\\times$ memory reduction at 64K tokens; the video-DiT variant accelerates HunyuanVideo-13B by $1.94\\times$ with competitive VBench quality.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.38070",
    "title": "Understanding Transformer Training Dynamics via Decompilation",
@@ -13,12 +64,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Training data interventions, such as adding new datasets or changing data mixtures, are typically judged by loss curves, which show how quickly a model improves but not what changes inside the model.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Training data interventions, such as adding new datasets or changing data mixtures, are typically judged by loss curves, which show how quickly a model improves but not what changes inside the model.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Training data interventions, such as adding new datasets or changing data mixtures, are typically judged by loss curves, which show how quickly a model improves but not what changes inside the model. Comparing circuits across training runs, architectures, and model sizes is difficult because different parts of the models can perform the same computation. In this work, we decompile transformers into executable programs to track and compare learned mechanisms across training. We prune models into sparse RASP-like circuits and match their attention heads to a library of simple Python functions that specify the positions where each head attends. Across formal-language pre-pretraining, synthetic and natural-language data mixing, and five model sizes (70M-1.4B parameters), we find that the circuits we study are conserved up to attention head permutations and small program rewrites. Data interventions primarily change when and how strongly these circuits form, with earlier formation tracking the points where loss and accuracy diverge between runs. Decompiling weights into programs lets us compare training recipes by specific mechanisms arising in language models, not just the losses they reach.",
    "source": "arxiv"
@@ -37,12 +88,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Long-context inference on consumer and workstation GPUs is bottlenecked by KV-cache bandwidth during decoding.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Long-context inference on consumer and workstation GPUs is bottlenecked by KV-cache bandwidth during decoding.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Long-context inference on consumer and workstation GPUs is bottlenecked by KV-cache bandwidth during decoding. Natively trained sparse attention (NSA, MoBA) requires costly pretraining or fine-tuning, while datacenter distillation (D-LSA) targets multi-GPU BF16 serving at 1M-10M scale using hundreds of millions of tokens, leaving single-GPU quantized KV-cache deployment underexplored. We present KVQSA, a zero-backbone-training framework for retrofitting lightweight Query-Selective Attention (QSA) block-routing heads onto frozen dense and hybrid LLMs. KVQSA freezes 100% of base weights, adds compact routing projections (<0.2% params; +106 MiB FP16 for 30B), and distills them layer-wise via KL divergence in 20.2s on 8xA100 GPUs from 6 unlabeled 8K documents using LeakyReLU-to-ReLU annealing to prevent dead-ReLU collapse. We develop fused D in {128, 256} block-sparse CUDA kernels supporting FP16, Q8_0, and Q4_0 KV caches with Hadamard rotation alignment, O(1) incremental r=4 pooling (97% CUDA Graph reuse), and zero-copy PCIe host-KV offloading. On Muse-Glimmer-1.5-30B-UD-IQ4_XS (39 sliding-window + 13 global NoPE layers), KVQSA bounds main KV reads to O(1) per decode step with O(T/r) index scanning, sustaining 49.85->47.71 tok/s from 8K to 1M tokens, achieving 5.18x GPU-KV decode and 1.63x prefill speedups at 1M in 24.43 GB VRAM, and up to 48.89x speedup under PCIe host-KV offloading at 512K. Across 1,058 paired questions (260 long-context: LongBench-v2, InfiniteBench En.MC, RULER-128K; 798 reasoning/coding: GPQA Diamond, MMLU, LiveCodeBench), KVQSA stays closely aligned with dense attention (99.3%-99.5% relative retention), with small bidirectional trade-offs (-3.0 pp on GPQA Diamond to +2.0 pp on LongBench-v2 Code Repo and LiveCodeBench).",
    "source": "arxiv"
@@ -868,53 +919,6 @@
     "why": ""
    },
    "abstract": "Personal AI agents can carry out complex, multi-step tasks on users' behalf, but doing so often involves numerous permission requests. Manually reviewing each request is time-consuming, while indiscriminate approval poses privacy and security risks. Predicting users' authorization preferences offers a way to reduce this burden while preserving user control. However, authorization prediction is challenging because permission requests are often hierarchical and observed user decisions are sparse and potentially correlated. To address these challenges, We propose the Parent-gated Authorization Transformer for Hierarchies (PATH) to predict users' authorization preferences for personal AI agents. PATH is a novel neural network architecture that combines hierarchy-aware attention masks with a parent-gated probability formulation to ensure hierarchy-consistent predictions. Hierarchy-level embeddings further support learning from sparse observations and patterns shared within each authorization level. We establish finite-sample risk bounds and provide sufficient conditions for consistent authorization probability estimation and algorithmic convergence. Experiments on simulated data, AI-generated user profiles, and real user authorization data demonstrate strong predictive performance with zero hierarchy violations.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30785",
-   "title": "PVFormer: Proper Velocity Transformer for Stable and Scalable Hyperbolic Representation Learning",
-   "url": "https://arxiv.org/abs/2611.30785",
-   "authors": [
-    "Xianglong Shi",
-    "Nicu Sebe",
-    "Bernhard Sch\\\"olkopf",
-    "Ziheng Chen"
-   ],
-   "label": "arXiv:2611.30785v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Hyperbolic space: a curved geometry in which tree-like data can be embedded with less distortion than in flat space.\n- Transformer self-attention: a mechanism where each item compares itself with others (similarity) and then blends their information (aggregation), with a transformation step beforehand.\n- Models of hyperbolic space: Poincaré and Lorentz models are common coordinate systems; the paper argues their constraints cause trouble.\n- Proper velocity: an alternative, unconstrained coordinate system for the same hyperbolic geometry.\n- Busemann score and midpoint: geometric analogues of a dot-product score and an average, adapted to curved space.\n- Linear attention: a cheaper variant of attention whose cost grows more gently with data size, relevant for large graphs.",
-    "difficulty": "research-level",
-    "one_liner": "PVFormer is a Transformer that performs all three self-attention steps (transformation, similarity, aggregation) natively in the proper velocity model of hyperbolic space, aiming to keep the whole block intrinsic to that geometry and scalable to large graphs.",
-    "plain": "Many AI models store data as points in a curved space, which suits data with tree-like hierarchies, such as family trees or taxonomies. Building the standard Transformer (the attention-based architecture behind many language models) in this curved space has been awkward, so existing versions often rely on workarounds. This paper proposes PVFormer, which redesigns the Transformer's parts directly in a different coordinate system called proper velocity space, and reports that it works across graph, text, and vision tests.",
-    "why": "It addresses a real design gap: earlier hyperbolic Transformers used bounded coordinates or projection steps that can make them harder to keep stable and to scale. Whether this gives practical gains beyond the reported benchmarks is not something the summary text can establish."
-   },
-   "abstract": "Hyperbolic representations have shown remarkable success on hierarchical and tree-like data, and Transformers have become a central architecture for representation learning. However, a principled construction of hyperbolic Transformers remains challenging because the self-attention layer decomposes into three coupled primitives, transformation, similarity, and aggregation, that should all respect the underlying geometry. Existing hyperbolic Transformer designs are typically built in the Poincar\\'e or Lorentz models, where bounded domains, time-like constraints, tangent-space detours, or projection steps make it difficult to keep the full block intrinsic and scalable. To address this gap, we propose PVFormer, to the best of our knowledge, the first Transformer architecture that operates natively in proper velocity (PV) space. The proper velocity model provides an unconstrained representation of hyperbolic geometry, and PVFormer exploits this structure to redesign the Transformer block in PV space. On the transformation side, we use PV homomorphism transformations to update query and value representations. On the similarity side, we generalize Euclidean inner-product attention with a PV Busemann score inspired by Busemann-based hyperbolic learning and a PV point-to-hyperplane key transformation. On the aggregation side, we replace Euclidean averaging with PV midpoint aggregation and further derive a scalable PV linear attention variant for large graphs. Extensive experiments support the effectiveness of PVFormer across graph, text, and vision benchmarks.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31089",
-   "title": "Orthogonally Mixed Sign Coding with Progressive Residual Refinement for Transformer Weight Compression",
-   "url": "https://arxiv.org/abs/2611.31089",
-   "authors": [
-    "Anindya Roy Chowdhury",
-    "Atanu Barai",
-    "Nandakishore Santhi"
-   ],
-   "label": "arXiv:2611.31089v1",
-   "primary_category": "cs.AI",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Quantization: storing model weights with fewer bits to save memory.\n- Perplexity: a standard score for language models; lower means better prediction. Going from 29.89 to 32.16 is a measurable but modest loss.\n- Residual coding: storing an approximation, then storing the leftover error, and repeating to refine it.\n- Sign coding: keeping only whether a value is positive or negative, which costs about one bit per value.\n- Orthogonal mixing: a reversible rotation of values that spreads information out so they look more like a bell-curve (Gaussian) distribution.\n- Training-free: the method needs no gradient-based retraining of the model.",
-    "difficulty": "research-level",
-    "one_liner": "A training-free, residual sign-based weight quantization method for Transformers that uses randomized orthogonal mixing to make residuals more Gaussian-like, evaluated on GPT-2 Large and Llama-3-8B.",
-    "plain": "Large language models store huge numbers of weights, and compressing them usually hurts how well they predict text. This paper proposes a way to compress a model's weights by repeatedly storing only the sign (positive or negative) of the leftover error, after first shuffling the weights with a randomizing rotation. On GPT-2 Large and Llama-3-8B, the authors report perplexity (a measure of how surprised the model is by text, where lower is better) of 32.16 and 12.73 after five stages, versus 29.89 and 11.07 for the uncompressed models.",
-    "why": "Compressing models without any retraining or calibration data would make them cheaper to store and run, which matters for deploying them on modest hardware. The text reports the accuracy gap at five stages and says ablations support the design choices, but it does not show how the storage savings compare in practice with established quantizers beyond a general claim of trade-offs."
-   },
-   "abstract": "LLM quantization reduces storage but often degrades predictive fidelity at low bit rates. We propose a training-free, CDF-free, Gaussian-CLT-motivated progressive residual-sign quantization framework that uses randomized orthogonal mixing to promote Gaussian-like residual distributions and improve sign based reconstruction of Transformer weights. Each stage independently normalizes residuals and analytically calibrates reconstruction, progressively recovering quantization errors. The framework enables flexible storage-fidelity trade-offs without learned codebooks, empirical CDFs, or trellis optimization. We evaluate GPT-2 Large and Llama-3-8B across attention and MLP projections. At five residual stages, joint quantization preserves near-baseline predictive fidelity, achieving perplexities of 32.16 and 12.73, compared with full-precision values of 29.89 and 11.07, respectively. Ablations further demonstrate that orthogonal mixing substantially improves reconstruction over identity-based sign coding, while activation-aware scaling improves output fidelity and reduced-precision statistics lower storage overhead with negligible perplexity degradation. Comparisons with conventional quantizers establish the method's progressive fidelity recovery and characterize its storage-quality and runtime trade-offs. These results demonstrate the effectiveness of orthogonally mixed residual-sign coding for flexible, training-free Transformer weight compression.",
    "source": "arxiv"
   }
  ]

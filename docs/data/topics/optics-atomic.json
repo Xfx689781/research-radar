@@ -1,7 +1,56 @@
 {
  "slug": "optics-atomic",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.41370",
+   "title": "Complete photonic band gap in silica glass",
+   "url": "https://arxiv.org/abs/2612.41370",
+   "authors": [
+    "Hyoseok Park"
+   ],
+   "label": "arXiv:2612.41370v1",
+   "primary_category": "physics.optics",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "A complete photonic band gap forbids light propagation in all directions and for both polarizations.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A complete photonic band gap forbids light propagation in all directions and for both polarizations. So far the lowest refractive index for which such a gap has been calculated is 1.55. For a photonic crystal of silica glass (index 1.444) and air we calculate a complete gap of 0.31% in frequency. Even at index 1.40 a gap remains. Many weak Bragg gratings in the large unit cell together block all directions. We also show that at weak contrast the gap width of any structure with features on the scale of the wavelength is at most of order the square of the contrast, up to a logarithmic factor.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.40801",
+   "title": "Continuous twist engineering of moir\\'e photonic bilayers",
+   "url": "https://arxiv.org/abs/2612.40801",
+   "authors": [
+    "Rafael Luque Merino",
+    "Nicol\\`o Galizia",
+    "Juan J. Alvarez-Serrano",
+    "Thomas Pucher",
+    "Juan Ram\\'on Deop-Ruano",
+    "Alejandro Manjavacas",
+    "\\'Alvaro Blanco",
+    "Andres Castellanos-Gomez"
+   ],
+   "label": "arXiv:2612.40801v1",
+   "primary_category": "cond-mat.mes-hall",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Moir\\'e superlattices provide a powerful route to engineer photonic dispersions, but experiments have largely relied on static, fixed twist angles.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Moir\\'e superlattices provide a powerful route to engineer photonic dispersions, but experiments have largely relied on static, fixed twist angles. Here, we introduce a platform for continuous twist control of moir\\'e photonic crystals, in which two photonic crystal slabs are brought into contact and their relative twist angle is continuously varied while the optical response of the bilayer is monitored in situ. Reflection spectroscopy reveals a rich landscape of optical resonances that disperse, cross and reorganize with twist angle. A momentum-folding model links the measured resonance landscape to the underlying photonic dispersion and identifies contributions from multiple moir\\'e reciprocal shells, showing that the moir\\'e superlattice acts as a continuously tunable momentum coupler. Near alignment, the response becomes strongly registry-dependent, consistent with quasi-bound states in the continuum activated by lateral displacement. These results establish continuous twist control as a practical experimental degree of freedom for moir\\'e photonics and provide a versatile route to reconfigurable nanophotonic devices",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.39437",
    "title": "A Chip-Scale Quantum-Anchored Laser Powered by a MEMS Microcell",
@@ -22,12 +71,12 @@
    "primary_category": "physics.optics",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Compact quantum sensors require chip-scale lasers referenced to atomic transition frequencies.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Compact quantum sensors require chip-scale lasers referenced to atomic transition frequencies.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Compact quantum sensors require chip-scale lasers referenced to atomic transition frequencies. However, conventional integrated lasers lack intrinsic resonance seeking, compromising environmental robustness and permitting unconstrained frequency excursions. Here we demonstrate a chip-scale quantum-anchored laser that enables geometry-independent, atom-referenced frequency selection and autonomously aligns with the cesium D$_2$ line at 852 nm. To realize this, a purpose-designed cesium microcell, fabricated using microelectromechanical systems technology, forms an intracavity, sub-1 mL Faraday anomalous dispersion optical filter whose response is quantitatively optimized for spectrally confined, low-drift lasing at either $6S_{1/2}, F=4 \\rightarrow 6P_{3/2}, F'$ transitions or the D$_2$ line center. We further validate the laser as a local oscillator for a compact optical frequency standard using modulation transfer spectroscopy, achieving a state-of-the-art frequency stability of $2.30\\times10^{-13}/\\sqrt{\\tau}$. These results establish a practical route toward chip-scale, field-deployable laser sources for quantum sensing applications.",
    "source": "arxiv"
@@ -51,12 +100,12 @@
    "primary_category": "physics.atom-ph",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Tunneling ionization releases electron wavepackets that encode structural and dynamical information of atoms and molecules.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Tunneling ionization releases electron wavepackets that encode structural and dynamical information of atoms and molecules.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Tunneling ionization releases electron wavepackets that encode structural and dynamical information of atoms and molecules. A comprehensive characterization of the tunneling wavepackets is essential for understanding electron dynamics across a wide range of ultrafast processes. Conventional photoelectron spectroscopies predominantly measure intensity profiles and generally do not access their phase. Here, we demonstrate an ultrafast holographic photoelectron spectroscopy technique to characterize the phase distributions. We identify a transverse offset in the wavepacket launch position for aligned nitrogen molecules with picometer precision, providing unprecedented insight into tunneling dynamics. Our advanced multichannel theoretical calculations reproduce the previous experimental data and, importantly, reveal that this transverse offset serves as a sensitive probe of multi-orbital contributions. Our work provides new insight into multi-orbital effects in strong-field molecular tunneling ionization and offers a general framework to reconstruct the phase of the tunneling electron wavepacket, which is applicable to more complex molecules.",
    "source": "arxiv"
@@ -943,61 +992,6 @@
     "why": "Stable ultrashort light pulses are used in precision measurement, communications and materials processing, so a consolidated review of how they form and how they can be controlled is useful for people entering the field. The text does not indicate any single new result, and its claims about recent progress are only described at a general level."
    },
    "abstract": "This chapter provides a comprehensive survey of temporal soliton-wave in modern fiber systems. Temporal soliton waves constitute a broad class of nonlinear localized structures in modern fiber laser systems, arising from different balances among dispersion, nonlinearity, gain, loss, spectral filtering, and various forms of cavity coupling. We review the underlying theory, basic experimental findings, and practical methods for the generation, real-time characterization, and active control of soliton families, with a particular focus on recent progress reported for mode-locked fiber-laser platforms. The families covered in the chapter include dissipative solitons, soliton molecules (bound states), and dispersion-managed solitons. For each species, we focus on the pulse energy, duration, stationary and breathing states, and emerging intelligent (machine-learning-assisted) control strategies.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30257",
-   "title": "Stellar Temporal Intensity Interferometry with Adaptive Optics at the Palomar Observatory",
-   "url": "https://arxiv.org/abs/2611.30257",
-   "authors": [
-    "Darren Ming Zhi Koh",
-    "Xi Jie Yeo",
-    "Sam Halverson",
-    "Rebecca Oppenheimer",
-    "Gautam Vasisht",
-    "Christian Kurtsiefer",
-    "Peng Kian Tan"
-   ],
-   "label": "arXiv:2611.30257v1",
-   "primary_category": "astro-ph.IM",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Photon bunching: photons from thermal sources like stars tend to arrive in clumps; g^(2)(0) measures the strength of this clumping at zero time delay (1 means no correlation, higher means more bunching).\n- Intensity interferometry: combining light intensity fluctuations from two telescopes (rather than raw light waves) to measure a star's angular size; it is robust to air turbulence.\n- Temporal vs spatial correlation: spatial intensity interferometry compares light between separated telescopes; temporal version compares arrival times of photons at one detector.\n- Adaptive optics: deformable mirrors that cancel out atmospheric blurring in real time.\n- Narrowband spectral filtering: restricting light to a very narrow color band so the quantum correlation is not washed out.\n- Single-photon counting: detectors that register individual photons and their arrival times.\n- Red supergiant: a very large, cool, luminous star near the end of its life.",
-    "difficulty": "research-level",
-    "one_liner": "The paper reports the first detection of temporal photon bunching (a correlation in photon arrival times, quantified by g^(2)(0)) from a resolved star, α Her, using narrowband filtering, fast single-photon counters, and the adaptive optics system at Palomar Observatory.",
-    "plain": "Starlight arrives as a stream of individual light particles, and their arrival times can be correlated in a way that depends on the star's size and on quantum statistics. The authors looked for this timing pattern in light from the red supergiant α Her, using a very narrow color filter, fast photon detectors, and the telescope's adaptive optics, which corrects for air turbulence. They report a peak correlation value of 1.3 ± 0.1 for this star.",
-    "why": "The text claims this shows temporal intensity interferometry can be a practical observing method, linking quantum optics with stellar astronomy. Whether it will yield stellar measurements beyond this one target is not shown in the text, so its broader reach remains uncertain."
-   },
-   "abstract": "Spatial intensity interferometry has seen a major resurgence in astronomy due to its immunity to atmospheric phase turbulence, but its temporal counterpart - a cornerstone of quantum optics - has remained largely unexplored for astronomical sources. Here, we demonstrate that high-visibility temporal photon bunching signatures from stellar sources are now accessible by combining ultra-narrowband spectral filtering with high-speed single-photon counting detectors. Leveraging the adaptive optics architecture at the Palomar Observatory, we report the first observation of resolved stellar temporal photon bunching, with a peak of $g^{(2)}(\\tau=0) = 1.3 \\pm 0.1$, from the red supergiant $\\alpha$ Her. This advance establishes stellar temporal intensity interferometry as a viable observational modality, bridging quantum optics with high-resolution stellar astrophysics.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30501",
-   "title": "1.2 dB Insertion Loss in a Monolithically Integrated Silicon Mach-Zehnder Optical Isolator Using Stoichiometric Ce:YIG",
-   "url": "https://arxiv.org/abs/2611.30501",
-   "authors": [
-    "Zhenyuan Ren",
-    "Di Wu",
-    "Tianchi Zhang",
-    "Yizhi Chen",
-    "Junxian Wang",
-    "Zixuan Wei",
-    "Jun Qin",
-    "Lei Bi"
-   ],
-   "label": "arXiv:2611.30501v1",
-   "primary_category": "physics.optics",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Optical isolator: a one-way valve for light; it stops back-reflected light from disturbing a laser or circuit.\n- Photonic integrated circuit (PIC): a chip that guides light through tiny waveguides, analogous to an electronic chip for light.\n- Magneto-optical (MO) effect: a material rotates the polarization of light when a magnetic field is applied; this rotation is what enables one-way behavior.\n- Faraday rotation: the amount of polarization rotation per unit length; measured in degrees per centimeter.\n- Figure of merit (FoM) here: Faraday rotation divided by optical loss, in degrees per dB; higher means less loss for a given rotation.\n- Stoichiometry: the exact ratio of elements in a compound; deviations can form unwanted clusters.\n- Ce:YIG: cerium-substituted yttrium iron garnet, a magneto-optical garnet material.\n- Mach-Zehnder interferometer (MZI): a light-splitting and recombining layout used here to build the isolator.\n- Insertion loss (dB) and isolation ratio (dB): how much light is lost passing forward, and how strongly backward light is blocked.",
-    "difficulty": "research-level",
-    "one_liner": "Shows that making cerium-doped yttrium iron garnet (Ce:YIG) films closer to exact stoichiometry, via an iron-deficient sputtering target, removes nano-cluster defects and yields a silicon Mach-Zehnder optical isolator with 1.2 dB insertion loss at 1556 nm.",
-    "plain": "Optical isolators are devices that let light pass in one direction while blocking reflections going back, which keeps chip-based light circuits stable. This paper addresses why such isolators on silicon chips lose too much light, and traces the problem to the chemical makeup of the magnetic garnet film used in them. By adjusting the target material so the film has the intended chemical ratio, the authors removed small clusters of mismatched material and built an isolator that lost only 1.2 dB of light.",
-    "why": "Insertion loss is a main obstacle to putting isolators on photonic chips, so a lower loss figure matters for that goal. The text reports a figure of merit 1.7 times higher than non-stoichiometric films, but it describes a single device demonstration, so its broader practical impact is not yet shown."
-   },
-   "abstract": "Integrated optical isolators play a crucial role in photonic integrated circuits (PICs) by effectively stabilizing optical signals, making them indispensable components for advanced photonic systems. However, integrated magneto-optical (MO) isolators suffer from their high insertion loss, which is mainly caused by the relatively low FoM of Ce:YIG MO thin films deposited on silicon. Here, we show that film stoichiometry plays a key role in controlling the FoM of Ce:YIG. We observed garnet phase Fe-rich and Ce-rich nano-clusters in non-stoichiometric Ce:YIG. By using an iron-deficient target, we demonstrated that nearly stoichiometric Ce:YIG films on Si(100) could be fabricated, eliminating the nano-cluster defects. Consequently, the film exhibited a saturation Faraday rotation angle of -5523 deg/cm and a figure of merit of 72.7 deg/dB, which is 1.7 times higher compared to nonstoichiometric films. An MZI-type optical isolator on SiN fabricated by this method demonstrated a record low insertion loss of 1.2 dB and isolation ratio of 27.6 dB at 1556 nm wavelength. Our results provide an important step toward the practical application of integrated MO nonreciprocal photonic devices.",
    "source": "arxiv"
   }
  ]

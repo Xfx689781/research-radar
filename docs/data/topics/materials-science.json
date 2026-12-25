@@ -1,7 +1,60 @@
 {
  "slug": "materials-science",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.40647",
+   "title": "Magnetic Structures Database for Two-Dimensional Materials: Symmetry-Aided Magnetic Structure Generation and High-Throughput Calculations",
+   "url": "https://arxiv.org/abs/2612.40647",
+   "authors": [
+    "Dingwen Zhang",
+    "Hanjing Zhou",
+    "Yuxuan Mu",
+    "Erjun Kan",
+    "Chun-Gang Duan",
+    "Di Wang",
+    "Huimei Liu",
+    "Xin-Gao Gong",
+    "Xiangang Wan"
+   ],
+   "label": "arXiv:2612.40647v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Two-dimensional (2D) magnets offer a platform for exploring emergent quantum phenomena and developing atomically thin devices.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Two-dimensional (2D) magnets offer a platform for exploring emergent quantum phenomena and developing atomically thin devices. Many of these phenomena and functionalities depend on microscopic magnetic structures and the resulting magnetic symmetries, yet such structures have been experimentally established for only a few dozen 2D materials, hindering the systematic discovery of functional magnets. To address this limitation, we construct a magnetic structures database for 2D materials using our recently developed candidate generation method based on Landau phase-transition theory and irreducible representation analysis. The method uses maximal magnetic subgroups and the high-symmetry-direction approximation, achieving 90% coverage of experimental magnetic structures in a three-dimensional benchmark of four high-symmetry crystal systems. We apply this method to 19,815 crystal structures selected from five major 2D materials databases (C2DB, MC2D, 2DMatPedia, JARVIS, and BiDB), generating $\\sim 30$ candidate magnetic structures per material on average. Through high-throughput first-principles calculations at three Hubbard $U$ values ($U=0$, $U_{\\mathrm{lr}}/2$ and $U_{\\mathrm{lr}}$), with $U_{\\mathrm{lr}}$ determined for each material using the linear-response approach, we identify 5,855 magnetic materials and construct the Magnetic Structures Database for Two-Dimensional Materials (MSD2D). The database enables systematic searches for functional materials. We identify 526 magnetic topological materials, including 175 Chern insulator candidates, 16 of which have band gaps $>20$ meV. We also identify 507 unconventional magnets, including 171 altermagnets and 296 odd-parity magnets. These results establish MSD2D as a platform for investigating 2D magnetism and discovering functional magnetic materials.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.41067",
+   "title": "DiffraCSP: Asynchronous Dual-Stream Flows for Crystal Generation and Diffraction Inversion",
+   "url": "https://arxiv.org/abs/2612.41067",
+   "authors": [
+    "Hanyu Gao",
+    "Bin Cao",
+    "Chenlin Chai",
+    "Qiang Liu"
+   ],
+   "label": "arXiv:2612.41067v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "De novo crystal generation asks which structures could form, yet materials discovery often demands knowing which structure actually formed.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "De novo crystal generation asks which structures could form, yet materials discovery often demands knowing which structure actually formed. We present DiffraCSP, a continuous-flow framework that unifies de novo generation with diffraction-based structure determination. Its dual-stream Transformer reconstructs 3D crystal structures directly from full 1D powder X-ray diffraction (PXRD) profiles and compositional constraints, without prior indexing or space-group assignment. On PXRD-Bench profiles with known element counts and unseen structural prototypes, DiffraCSP recovers 51.46% of structures within 20 candidates, compared with 11.12% for a composition-only model and 35.89% for the strongest PXRD baseline. Without PXRD, the same model generates 1,000 crystals de novo on MP-20 in 6.4 seconds, with 42.68% satisfying all three criteria of stability, uniqueness, and novelty. DiffraCSP thus bridges predictive and experimental materials discovery by proposing novel structures before synthesis and revealing unknown structures after synthesis.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.38605",
    "title": "Magnetic structure prediction with E(3)-equivariant graph neural networks",
@@ -17,12 +70,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Atomic-scale spin arrangements in crystals underpin diverse emergent quantum phenomena and spintronic functionalities.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Atomic-scale spin arrangements in crystals underpin diverse emergent quantum phenomena and spintronic functionalities.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Atomic-scale spin arrangements in crystals underpin diverse emergent quantum phenomena and spintronic functionalities. Predicting magnetic configurations remains challenging owing to the vast space of possible spin orientations, while experimental constraints leave most magnetic structures undetermined. Recent approaches to magnetic structure prediction typically combine symmetry-guided candidate enumeration with first-principles energy screening, a strategy that remains computationally demanding and has limited applicability to low-symmetry systems. Here we present an E(3)-equivariant graph neural network that directly predicts atom-resolved magnetic configurations from crystal structures alone. The network learns local geometric representations through self-supervised pretraining on a large dataset of crystal structures from the Materials Project and is subsequently fine-tuned on approximately 2,500 magnetic structures from MAGNDATA to predict atomic magnetic moments as axial vectors. High-throughput density functional theory (DFT) calculations demonstrate the energetic viability and fidelity of the predicted magnetic configurations. The resulting DFT-converged states further enable iterative model refinement, improving predictive accuracy. Finally, large-scale predictions reveal a rich landscape of spin arrangements and facilitate the exploration of emergent physical properties. Our work establishes a scalable and iterative framework for predicting complex magnetic structures and accelerating the discovery of functional magnetic materials.",
    "source": "arxiv"
@@ -41,12 +94,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Ultrathin In layers formed on InP(110) by vacuum sublimation act as reservoirs that, during cooling and simultaneous exposure to ultraviolet (UV) photons, grow into different nanostructures depending on the conductivity type of the underlying semiconductor.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Ultrathin In layers formed on InP(110) by vacuum sublimation act as reservoirs that, during cooling and simultaneous exposure to ultraviolet (UV) photons, grow into different nanostructures depending on the conductivity type of the underlying semiconductor.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Ultrathin In layers formed on InP(110) by vacuum sublimation act as reservoirs that, during cooling and simultaneous exposure to ultraviolet (UV) photons, grow into different nanostructures depending on the conductivity type of the underlying semiconductor. In situ observation by synchrotron-based spectroscopic low-energy electron microscopy shows that on n-type InP(110), the ultrathin layers grow into two-dimensional (2D) islands or mounds only. On p-type InP(110), similar 2D mounds also exist, but they are decorated by nanoscale droplets, indicating a Stranski-Krastanow growth mode. The effects that UV exposure has on the ultrathin In layers are optomechanical in nature as induced quantum electronic stress results in partial decoupling of the layers from the semiconductor surface, driving the released atoms to minimize their energies by forming conductivity type-dependent stable configurations. Semiconductor surfaces with different conductivity types have different workfunctions or, equivalently, different chemical potentials for adatoms which is the physical origin of the observed different morphologies of In on InP. The results provide an experimental proof that the conductivity type of substrates/supports could influence the final morphologies and thus properties of the overgrown metal structures. Consequently, strategies could be devised to ensure flat, ultrathin metallic or even superconducting films of technological and fundamental interests.",
    "source": "arxiv"
@@ -948,56 +1001,6 @@
     "why": "Magnetic two-dimensional materials are a active research area for spintronics and low-power information technology, and a method that can tune their composition is potentially useful. The text does not show device performance or how widely the approach extends beyond the representative composition, so its practical impact remains to be tested."
    },
    "abstract": "As silicon-based electronics approach their physical limits, low-dimensional magnetic materials have attracted increasing attention for next-generation electronic and information technologies. Realizing these opportunities requires two-dimensional (2D) materials with robust and tunable room-temperature magnetism. Here, we report a two-step synthesis strategy for fabricating 2D high-entropy transition metal dichalcogenides (HE-TMDs) incorporating magnetic elements beyond conventional groups 4-6. High-entropy layered double hydroxides (HE-LDHs) are first synthesized via hydrothermal coprecipitation, enabling atomic-level mixing of diverse transition metals across groups 4-12. Subsequent chalcogenization yields 2D HE-TMDs while preserving homogeneous elemental distribution. This approach circumvents the constraints of solid-state reaction, chemical vapor transport methods, enabling the synthesis of compositionally complex and structurally controlled 2D magnets. Representative (VCrFeCoNi)S2-x exhibits robust magnetism above room temperature, demonstrating the potential of this high-entropy design strategy for expanding the compositional and functional diversity of 2D magnetic materials.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29889",
-   "title": "Unveiling the Complex high-pressure phases of Sodium at the Melting Curve Minimum via Data-Drive Crystal Structure Prediction",
-   "url": "https://arxiv.org/abs/2611.29889",
-   "authors": [
-    "Zhenyu Wang",
-    "Chengqian Zhang",
-    "Xiaoyang Wang",
-    "Haiyang Niu",
-    "Jian Lv",
-    "Han Wang"
-   ],
-   "label": "arXiv:2611.29889v1",
-   "primary_category": "cond-mat.mtrl-sci",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Crystal structure: the repeating three-dimensional arrangement of atoms in a solid; phases are different such arrangements of the same material.\n- Melting curve: the line on a pressure-temperature plot showing where a solid melts; its minimum is where melting temperature is lowest.\n- Enthalpy and Gibbs free energy: energy-like measures used to judge which structure is most stable at given pressure and temperature (the lower, the more favored).\n- Crystal structure prediction: computer searches that generate and rank possible atomic arrangements without prior experimental structure.\n- Deep Potential models: machine-learned interatomic potentials that approximate quantum-mechanical forces much faster than direct calculation; concurrent learning means the training set is expanded iteratively during the search.\n- First-principles calculations: energy calculations from quantum mechanics without fitted parameters.\n- Solid-liquid coexistence simulations: simulations that find the temperature at which solid and liquid are in equilibrium.\n- Labels such as tI50 or oC120 denote crystal lattice type (tetragonal, orthorhombic, etc.) and the number of atoms in the unit cell.",
-    "difficulty": "research-level",
-    "one_liner": "Combines CALYPSO structure prediction with concurrent-learning Deep Potential models to search for candidate crystal structures of high-pressure sodium phases near its melting-curve minimum, and compares their enthalpy, Gibbs free energy, and solid-liquid coexistence behavior.",
-    "plain": "Sodium, a simple metal, forms many complicated crystal arrangements under pressure, and several of these observed in experiments have never had their atomic layouts worked out. The authors used computer searches over more than 1.6 million candidate configurations, guided by machine-learned interaction models, to propose atomic arrangements for these phases. They report that one known structure is recovered, and that several candidate structures are energetically close to one another and to established sodium phases near the melting minimum.",
-    "why": "Sodium's unusually many high-pressure phases are a known puzzle, and the paper offers specific structural models that experimentalists could test against measured diffraction data. The text reports that the candidates are close in stability and that the ranking depends on model accuracy, so the conclusions are provisional rather than settled."
-   },
-   "abstract": "Sodium exhibits a remarkable concentration of complex crystalline phases near its melting-curve minimum, yet the atomic arrangements of several experimentally observed phases remain unresolved. Here, we combine CALYPSO crystal structure prediction with Deep Potential models developed through concurrent learning to explore this structural landscape. Searches over more than 1.6 million configurations recover the previously reported $I4/m$ structure of $tI50$ and identify candidate atomic arrangements for $oC120$ and $aP90$, together with three additional low-enthalpy structures, $tI52$, $oP72$, and $oP92$. The proposed candidates reproduce key features of the experimentally indexed cell geometries. First-principles enthalpy calculations, Gibbs free-energy comparisons, and solid--liquid coexistence simulations reveal close competition among these structures and established sodium phases. Near the calculated reference melting minimum, $tI50$ is favored over $cI16$ and $oP8$, whereas $oC120$ and $aP90$ remain closely competitive, with their relative stability sensitive to model accuracy. These results provide testable structural models for unresolved experimental phases and reveal multiple closely competing low-enthalpy configurations near sodium's melting minimum",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.28201",
-   "title": "Defect Engineering of the Water-Carbon Interface: Insights from First-Principles Calculations",
-   "url": "https://arxiv.org/abs/2611.28201",
-   "authors": [
-    "Peikun Zhang",
-    "Hongbo Zhang",
-    "Ying Xu",
-    "Zhuhua Zhang"
-   ],
-   "label": "arXiv:2611.28201v1",
-   "primary_category": "cond-mat.mtrl-sci",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Solid-liquid interfaces: the boundary where a solid surface meets water, where chemical reactions happen.\n- Hydrovoltaics: devices that generate electricity from water moving or evaporating across a material.\n- First-principles calculations: simulations that compute material behavior directly from the laws of quantum physics, without fitted experimental inputs.\n- Defects: imperfections in a material's atomic structure, such as missing atoms (vacancies), edges, or swapped-in foreign atoms (doping).\n- Energy barrier: the energy hill a reaction must climb; lower barriers mean faster reactions.\n- Gibbs free energy near zero for hydrogen evolution: a sign that a surface can bind and release hydrogen efficiently, which is favorable for making hydrogen.\n- Dangling bonds: unpaired chemical bonds at a broken edge that tend to be chemically reactive.\n- Charge transfer: movement of electrons between the material and water molecules, linked to electricity generation.",
-    "difficulty": "research-level",
-    "one_liner": "Using first-principles (quantum-mechanical, computer-based) calculations, this paper maps how topological, point, line, edge and doping defects in carbon materials change water-carbon interactions relevant to water splitting, evaporation-driven electricity, and catalysis.",
-    "plain": "Carbon materials that touch water are central to devices that turn evaporating water into electricity or split water to make hydrogen. Real carbon is full of small flaws, but how those flaws affect water has been poorly understood. The authors used computer simulations to test many kinds of flaws and reported how each one changes water splitting, charge transfer to evaporating water, and hydrogen formation.",
-    "why": "The text reports specific effects, such as edge defects lowering the water-dissociation energy barrier by up to 30 times and mono-vacancies boosting charge transfer by up to 12.4 times, which could guide the design of hydrovoltaic and catalytic devices. These are computed predictions from the abstract alone, so they still need experimental confirmation before any practical significance is clear."
-   },
-   "abstract": "Interactions at solid-liquid interfaces are fundamental to hydrovoltaic and catalytic technologies. While carbon nanomaterials have been extensively studied, the role of abundant defects in amorphous carbon remains poorly understood. Here, using first-principles calculations, we systematically investigate how various defects (topological, point, line, edge, and doping defects) modulate water-carbon interactions. We find that armchair-edge defects with dangling bonds reduce the energy barrier for water dissociation by up to 30 times compared with pristine carbon, while di-vacancies exhibit a near-zero Gibbs free energy for hydrogen evolution, enabling potential hydrogen evolution reaction activity on a purely carbon-based interface. Moreover, mono-vacancy defects, characterized by reduced electronic localization, enhance charge transfer to evaporating water molecules by up to 12.4 times, a key factor in evaporation-induced electricity generation. Crucially, we demonstrate that coupling distinct defects produces synergistic effects that outperform individual defects, revealing a promising strategy for designing multifunctional interfaces. These insights establish a defect-engineering framework for the rational design of high-efficiency hydrovoltaic and catalytic devices.",
    "source": "arxiv"
   }
  ]

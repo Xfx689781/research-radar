@@ -1,7 +1,52 @@
 {
  "slug": "algebra",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.40999",
+   "title": "A cyclic trace formula and the classification of Hopf algebras of prime dimension",
+   "url": "https://arxiv.org/abs/2612.40999",
+   "authors": [
+    "Xiangqian Guo",
+    "Yunnan Li",
+    "Weizhao Lu"
+   ],
+   "label": "arXiv:2612.40999v1",
+   "primary_category": "math.RA",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Let $p$ and $q$ be distinct primes.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Let $p$ and $q$ be distinct primes. We prove that every Hopf algebra of dimension $p$ over an algebraically closed field of characteristic $q$ is isomorphic to the group algebra of the cyclic group of order $p$. Our argument also recovers Zhu's theorem in characteristic zero by specialization. Together with the classification of Ng and Wang in characteristic $p$, these results imply that every Hopf algebra of prime dimension over any field is commutative and cocommutative. The proof uses a trace formula for Hopf algebras $H$ of dimension $N$ over $\\overline{\\mathbb F}_q$ with $q\\nmid N$. Let $e\\in H$ be the normalized regular character of $H^*$. For every finite-dimensional $H$-module $X$ and every positive integer $n$ prime to $q$, the Brauer trace of the $n$-th power of the canonical tensor acting on $X\\otimes H^*$ equals $N$ times the Brauer trace of the left cyclic shift on $e(X^{\\otimes n})$. The formula requires no semisimplicity assumption on $H$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39823",
+   "title": "Quadratic homogeneous dependence problem and simple commutative Engel algebras",
+   "url": "https://arxiv.org/abs/2612.39823",
+   "authors": [
+    "Altyngul Naurazbekova",
+    "Ualbai Umirbaev"
+   ],
+   "label": "arXiv:2612.39823v1",
+   "primary_category": "math.RA",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Let $K$ be a field of characteristic zero.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Let $K$ be a field of characteristic zero. We construct a quadratic homogeneous polynomial map $F\\colon K^{15}\\to K^{15}$ whose Jacobian matrix is nilpotent and whose components are linearly independent over $K$. This gives a negative answer to the homogeneous dependence problem in degree two, the only degree in which it remained open. The commutative algebra $A_F$ with the multiplication $z\\cdot z=F(z)$ is a simple finite-dimensional Engel algebra; hence finite-dimensional commutative Engel algebras need not be solvable. The algebra $A_F$ is not a nilalgebra. Moreover, no iterate $F^{\\circ m}$ is zero, and there is an integer point whose orbit under $F$ never reaches zero.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.38287",
    "title": "The isomorphism problem for one-relator groups",
@@ -14,12 +59,12 @@
    "primary_category": "math.GR",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "We give an algorithm which decides whether two finite one-relator presentations define isomorphic groups and constructs an isomorphism whenever one exists.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We give an algorithm which decides whether two finite one-relator presentations define isomorphic groups and constructs an isomorphism whenever one exists.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We give an algorithm which decides whether two finite one-relator presentations define isomorphic groups and constructs an isomorphism whenever one exists.",
    "source": "arxiv"
@@ -35,12 +80,12 @@
    "primary_category": "math.GR",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "For a finite group G, its Harada number is the product of its conjugacy class sizes divided by the product of its irreducible complex character degrees.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "For a finite group G, its Harada number is the product of its conjugacy class sizes divided by the product of its irreducible complex character degrees.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "For a finite group G, its Harada number is the product of its conjugacy class sizes divided by the product of its irreducible complex character degrees. We prove that every nonabelian group of order 512 has Harada number at least 2 14 , and that this bound is attained by the dihedral group of order 512. In particular, Harada's conjecture II holds for every group of this order. The proof combines the class equation and the character degree-sum formula with column orthogonality. These yield two possible numerical distributions for a counterexample, both of which are excluded by a fixedpoint argument on an abelian normal subgroup.",
    "source": "arxiv"
@@ -798,50 +843,6 @@
     "why": "It settles the exact best constant in a known theorem of Babai, Goodman and Pyber, so the question of how sharp that theorem is now has a definite answer. The text does not say what wider applications it has, so any connection beyond group theory is unclear from the text alone."
    },
    "abstract": "Babai, Goodman and Pyber proved that there exists an absolute constant $c$ such that $[X:\\operatorname{Rad}(X)]\\le [X:H]^c$ for every finite group $X$ and every soluble subgroup $H\\le X$, where $\\operatorname{Rad}(X)$ denotes the largest soluble normal subgroup of $X$. We prove that the least possible value of $c$ is $b_0=1+\\log_9(168\\cdot 24^{1/3})\\approx3.8141$. For nonsoluble $X$, we obtain the stronger inequality $[X:\\operatorname{Rad}(X)]\\le 24^{-1/3}[X:H]^{b_0}$, and the coefficient $24^{-1/3}$ is optimal for this exponent. We reduce the problem to bounds on soluble subgroups of automorphism groups of finite simple groups. Examples based on $\\operatorname{PSL}_2(8)$ establish sharpness.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30340",
-   "title": "The Fourth-Power Formula for the Antipode in AS-Gorenstein Hopf Algebras",
-   "url": "https://arxiv.org/abs/2611.30340",
-   "authors": [
-    "Quanshui Wu",
-    "Ruipeng Zhu"
-   ],
-   "label": "arXiv:2611.30340v1",
-   "primary_category": "math.RA",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Hopf algebra: an algebraic structure combining multiplication, comultiplication and an antipode (a kind of inverse-like map), used to describe symmetries.\n- Antipode S: a linear map generalizing inversion; its fourth power S^4 is the object of the formula.\n- Radford's S^4 formula: a known result for finite-dimensional Hopf algebras expressing S^4 as conjugation by a group-like element.\n- AS-Gorenstein property: a homological regularity condition (from Artin–Schelter) that allows homological integrals to be defined.\n- Homological integrals and Yetter–Drinfeld modules: advanced tools from homological algebra and representation theory used to carry out the argument.\n- Coradical, noetherian, faithfully flat: standard technical conditions under which the main results hold.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves an S^4 formula for the antipode of left AS-Gorenstein Hopf algebras (infinite-dimensional generalization of Radford's finite-dimensional result), via a twisted Yetter–Drinfeld structure on the space of left homological integrals, and applies it to antipode bijectivity and finite-order bounds.</one_liner>\n<parameter name=\"plain\">The paper studies a class of algebraic structures called Hopf algebras, which carry a built-in \"reversal\" map called the antipode. It shows that applying this reversal four times returns to the start up to a controlled twist, extending a known result that was previously proved only for finite-dimensional cases. The authors also use this formula to say when the reversal map is a bijection and to give explicit bounds on how many repetitions are needed in certain settings.",
-    "plain": "",
-    "why": "The result extends a known formula (Radford's S^4 formula) to a much broader, infinite-dimensional class, and refines an earlier formula by Brown and Zhang by identifying a specific conjugating element. The text does not indicate wider applications beyond algebra, so its significance is mainly within this area of research."
-   },
-   "abstract": "AS-Gorenstein Hopf algebras, for which homological integrals are defined, form a broad class of (infinite-dimensional) Hopf algebras. We establish an $S^4$ formula for left AS-Gorenstein Hopf algebras, thereby generalizing Radford's $S^4$ formula for finite-dimensional Hopf algebras and refining the formula of Brown and Zhang by identifying a group-like conjugating element in the Hopf algebra $H$. Our approach is to endow the space of left homological integrals $\\int^{\\ell}_H$ with a canonical right $H^*$-module structure compatible with its natural right $H$-action. If the $H^*$-action is rational, then $\\int^{\\ell}_H$ carries a canonical $(\\mathrm{id}_H,S^4)$-twisted right-left Yetter--Drinfeld module structure. The right $H$-action and left $H$-coaction on this one-dimensional space determine a character and a group-like element in $H$, respectively; the twisted Yetter--Drinfeld compatibility condition then yields the $S^4$ formula. The $H^*$-action on $\\int^{\\ell}_H$ is rational if either the coradical of $H$ is coreflexive or the trivial left module $\\Bbbk$ admits a finitely generated projective resolution. In particular, the latter condition holds when $H$ is left noetherian. We also establish a corresponding result for right AS-co-Gorenstein Hopf algebras with coreflexive coradical. As applications, we use the $S^4$ formula to study the bijectivity of the antipode and derive explicit finite-order bounds when $H$ is module-finite and faithfully flat over a central right coideal subalgebra, or finitely cogenerated and faithfully coflat over a cocentral quotient.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29591",
-   "title": "Products of supersoluble groups",
-   "url": "https://arxiv.org/abs/2611.29591",
-   "authors": [
-    "Jinbao Li",
-    "Yong Yang"
-   ],
-   "label": "arXiv:2611.29591v1",
-   "primary_category": "math.GR",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Finite group: a group with finitely many elements, such as the symmetries of a shape.\n- Product of subgroups G = AB: every element of G can be written as a times b, with a in A and b in B.\n- Supersoluble group: a group whose structure breaks into a chain of cyclic pieces, a fairly restricted kind of solvable group.\n- Soluble (solvable) group: a group that can be built step by step from abelian (commutative) pieces.\n- Composition factor: the simple building blocks that a finite group is assembled from.\n- PSL_2(p): a specific simple non-abelian group, defined for each prime p.\n- Nonsoluble length: how many layers of non-solvable structure the group has, counted in stages.",
-    "difficulty": "research-level",
-    "one_liner": "If a finite group is a product of two supersoluble subgroups, then its nonabelian composition factors are all PSL_2(p) with p at least 5, and its nonsoluble length is at most one.",
-    "plain": "This paper is about finite groups, which are collections of symmetries that can be combined, and how they can be built from smaller pieces. It asks what happens when a group can be written as the product of two \"supersoluble\" subgroups, which are groups that are especially simple in structure. The author shows that any non-abelian building blocks of such a group must be one specific family of groups, and that the group is only mildly complicated in how it stacks non-solvable layers.",
-    "why": "This is a structural classification result within group theory: it narrows down exactly what the pieces of a factorised group can look like. The text does not say what wider applications it has, so any connection beyond pure algebra is unclear from the summary alone."
-   },
-   "abstract": "Let $G=AB$ be a finite group, where $A$ and $B$ are supersoluble. We prove that every nonabelian composition factor of $G$ is isomorphic to $\\PSL_2(p)$ for some prime $p\\ge5$ and that the nonsoluble length of $G$ is at most one.",
    "source": "arxiv"
   }
  ]

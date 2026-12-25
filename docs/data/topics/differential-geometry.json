@@ -1,7 +1,51 @@
 {
  "slug": "differential-geometry",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.40737",
+   "title": "Pointwise taut metrics and biinvariance on compact simple Lie groups",
+   "url": "https://arxiv.org/abs/2612.40737",
+   "authors": [
+    "Stephan Wiesendorf"
+   ],
+   "label": "arXiv:2612.40737v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Let $G$ be a compact simply connected Lie group with simple Lie algebra and let $g$ be a pointwise taut left invariant metric on $G$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Let $G$ be a compact simply connected Lie group with simple Lie algebra and let $g$ be a pointwise taut left invariant metric on $G$. We show that $g$ is biinvariant if right translation by the midpoint of a single shortest nonconstant geodesic loop based at the identity is an isometry. For compact connected Lie groups with simple Lie algebra of rank at most three, we prove that pointwise tautness alone forces a left invariant metric to be biinvariant.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.41231",
+   "title": "Quasi Einstein metrics with constant scalar curvature in low dimensions",
+   "url": "https://arxiv.org/abs/2612.41231",
+   "authors": [
+    "Eric Cochran",
+    "Nazia Valiyakath",
+    "William Wylie"
+   ],
+   "label": "arXiv:2612.41231v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We classify non-Einstein $4$-dimensional compact $m$-quasi Einstein metrics with constant scalar curvature.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We classify non-Einstein $4$-dimensional compact $m$-quasi Einstein metrics with constant scalar curvature. They are locally homogeneous quotients of either product geometries or the solvable Lie group $Sol_1^4$. The classification is new even in the locally homogeneous and near horizon geometry ($m=2$) cases. A consequence is that all non-Einstein $4$-dimensional compact $m$-quasi Einstein metrics with constant scalar curvature are locally homogeneous. In $3$-dimensions this was previously proven by the first author. The result is optimal in the sense that it is no longer true in dimension 5, as $\\eta$-Einstein Sasakian metrics give examples that are constant scalar curvature but not locally homogeneous. In dimension 5 we show that any left-invariant $m$-quasi Einstein metric on a non-solvable simply connected unimodular Lie group is isometric to a product metric on $SU(2) \\times \\mathbb{R}^2$. When combined with work of the second author and Araujo, this gives a classification of all $5$-dimensional left-invariant $m$-quasi Einstein metrics on simply connected unimodular Lie groups. We also construct homogeneous non-Einstein, non-Sasakian, $m$-quasi Einstein metrics on $S^2\\times S^3$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.39757",
    "title": "Four-dimensional ancient solutions to the Ricci flow with nonnegative isotropic curvature",
@@ -14,12 +58,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "We prove that, in dimension four, every complete ancient solution to the Ricci flow with nonnegative isotropic curvature has nonnegative curvature operator.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We prove that, in dimension four, every complete ancient solution to the Ricci flow with nonnegative isotropic curvature has nonnegative curvature operator.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We prove that, in dimension four, every complete ancient solution to the Ricci flow with nonnegative isotropic curvature has nonnegative curvature operator.",
    "source": "arxiv"
@@ -37,12 +81,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "We show that every four-dimensional homogeneous manifold of neutral signature is locally symmetric or locally isometric to a Lie group with a left-invariant metric, with exactly three families of exceptions.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We show that every four-dimensional homogeneous manifold of neutral signature is locally symmetric or locally isometric to a Lie group with a left-invariant metric, with exactly three families of exceptions.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We show that every four-dimensional homogeneous manifold of neutral signature is locally symmetric or locally isometric to a Lie group with a left-invariant metric, with exactly three families of exceptions. Two of them have Lorentzian counterparts, namely a family of singular homogeneous plane waves and, up to homothety, a one-parameter family of non-reductive homogeneous spaces. The third one consists of three spaces up to homothety and has no Lorentzian counterpart.",
    "source": "arxiv"
@@ -801,49 +845,6 @@
     "why": "Pansu differentiation is a central tool for understanding maps between sub-Riemannian and metric spaces, so a clean test for when the approximation is a true homomorphism is useful to specialists. The text does not claim wider applications, and I am not certain how far the criterion extends beyond the setting described."
    },
    "abstract": "By Pansu's theorem, Lipschitz maps between Carnot groups are differentiable almost everywhere, and their differentials are group homomorphisms. When the domain is instead a nilpotent Lie group with a bracket-generating left-invariant distribution, the Pansu differential is a homomorphism of an osculating Carnot group, which depends on an auxiliary choice of grading, and it need not be a homomorphism of the original group. We give an intrinsic criterion for when it is one, for a suitable choice of grading: the differential must vanish on an ideal that depends only on the group and its distribution, and comes from a universal quotient onto a Carnot group. The criterion holds automatically when the step of the target is small enough, and an explicit example shows that this threshold is sharp. Along the way, we determine exactly how the obstruction depends on the choice of grading.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29246",
-   "title": "Cylindrical Ricci flows and the PDE-ODI principle",
-   "url": "https://arxiv.org/abs/2611.29246",
-   "authors": [
-    "Richard H. Bamler",
-    "Yi Lai"
-   ],
-   "label": "arXiv:2611.29246v1",
-   "primary_category": "math.DG",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Ricci flow: a process that deforms a geometric space over time, shrinking regions of high curvature; it is a central tool in the proof of the Poincaré conjecture.\n- Ancient flow: a flow defined for all negative times, i.e. one studied looking backward into the far past.\n- Asymptotically cylindrical: the shape looks more and more like a cylinder (a round tube times a line) as one goes back in time.\n- Soliton: a special self-similar shape that evolves in a predictable way; a Bryant soliton is a particular steady-type example.\n- Asymptotics: precise description of how a quantity behaves in a limit, here the leading correction terms.\n- Mean curvature flow: a related geometric evolution of surfaces, whose cylindrical case the authors treated earlier.\n- Harmonic map heat flow: a standard PDE tool used here as a coordinate (gauge) choice.\n- Ricci flow with surgery: a method of continuing the flow past singularities by cutting and capping; the paper says these tools are aimed at this in dimension 4.",
-    "difficulty": "research-level",
-    "one_liner": "The paper derives precise asymptotics for ancient asymptotically cylindrical Ricci flows, showing a linear-or-quadratic dichotomy in the leading deviation from the cylinder, and uses a PDE-ODI principle and a harmonic map heat flow gauge that works without a curvature sign assumption.",
-    "plain": "This paper studies how a curved shape evolving over time (a Ricci flow, which smooths out a geometric space much like heat spreads through metal) behaves when it looks like a long cylinder in the far past. The authors show that the first correction away from a perfect cylinder is either linear or quadratic in the stretched-out directions. In the linear case, the flow closely matches a known special shape (a Bryant soliton) times a flat Euclidean factor.",
-    "why": "The results are technical but structural: they give a unified treatment of Ricci flow and mean curvature flow via one shared principle, and the tools are said to be part of a program toward Ricci flow with surgery in dimension 4. The text does not claim wider consequences beyond this."
-   },
-   "abstract": "We derive precise asymptotics for ancient asymptotically cylindrical Ricci flows. We establish a dichotomy in which the leading deviation from the cylinder is either linear or quadratic in the axial variables. In the linear case, we show that the flow is exponentially asymptotic to a Bryant soliton times a Euclidean factor. For $\\kappa$-solutions, we further show that the flow is isometric to such a product, up to parabolic rescaling. In the quadratic case, we obtain higher-order asymptotics governed by a finite-dimensional invariant. We also establish propagation of cylindrical regions and uniqueness of cylindrical tangent flows. These results closely parallel those in our earlier work on cylindrical mean curvature flows. Both analyses use the same PDE-ODI principle and yield a unified treatment of cylindrical Ricci flow and mean curvature flow. The essential new ingredient in the Ricci flow setting is a coherent harmonic map heat flow gauge, which allows us to apply this principle without assuming a sign for the curvature. The local analytic tools developed here also form part of a program aimed at constructing Ricci flow with surgery in dimension 4.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30311",
-   "title": "Scaling limits for equivariant Szeg\\H{o} kernels near a singular point of the moment map and applications to K\\\"ahler reduction",
-   "url": "https://arxiv.org/abs/2611.30311",
-   "authors": [
-    "Andrea Galasso"
-   ],
-   "label": "arXiv:2611.30311v1",
-   "primary_category": "math.SG",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Hodge manifold: a complex geometric space with a line bundle whose curvature is positive, so holomorphic sections are well behaved.\n- Compact Lie group action: a compact symmetry group acting holomorphically on the space.\n- Moment map: a function that encodes the group action; zero being a singular value means the reduction at zero is singular.\n- Kähler (symplectic) reduction: forming a quotient space by fixing the moment map level and dividing out the symmetry.\n- Szegő kernel: the reproducing kernel for holomorphic sections, which acts as a density-type object in quantization.\n- Guillemin–Sternberg map: a map relating quantization before and after reduction.\n- Asymptotic unitarity and scaling limits: statements about behaviour as a power of the line bundle grows large, examined after rescaling near a point.",
-    "difficulty": "research-level",
-    "one_liner": "Studies scaling limits of equivariant Szegő kernels near a singular point of the moment map for a compact group action on a Hodge manifold, and applies them to the quantization of the singular Kähler reduced space.",
-    "plain": "This paper looks at a symmetry-based construction in geometry: when a group of symmetries acts on a space, one can build a smaller \"reduced\" space by keeping only the symmetric parts. The authors study what happens near a special point where this reduction becomes singular (the reduced space is no longer smooth). They use a rescaling technique that zooms in on that point to describe the behaviour of the relevant kernels there.",
-    "why": "The text describes how the method applies to several questions about invariant sections near singular strata, including whether the Guillemin–Sternberg map stays asymptotically unitary there. Its wider significance beyond this specialist setting is not stated in the text, so I cannot say more about it."
-   },
-   "abstract": "Suppose that a compact and connected Lie group acts holomorphically on a Hodge manifold, and that the action linearises to the associated Hermitian ample line bundle. Assume that zero is a singular value of the associated moment map. The spaces of global holomorphic sections of powers of the line bundle decompose over the finite dimensional irreducible representations of the group. The main goal of this paper is to study the scaling limits for equivariant Szeg\\H{o} kernels near a singular point of the moment map. As an application, we discuss the quantization of the singular reduced space: the behaviour of invariant sections along the singular strata, the failure of the asymptotic unitarity of the Guillemin--Sternberg map near the singular strata, and the number of invariant sections concentrated near a singular orbit.",
    "source": "arxiv"
   }
  ]

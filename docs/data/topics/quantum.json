@@ -1,7 +1,52 @@
 {
  "slug": "quantum",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.40908",
+   "title": "Investigation of Quantum Fluid Transition and its potential in Quantum Sensing",
+   "url": "https://arxiv.org/abs/2612.40908",
+   "authors": [
+    "Shivam Singh",
+    "Poulomi Sadhukhan",
+    "Ayan Khan"
+   ],
+   "label": "arXiv:2612.40908v1",
+   "primary_category": "cond-mat.quant-gas",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "In this article, we study the droplet solution in Q1D and analyze its transition to the localized state.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In this article, we study the droplet solution in Q1D and analyze its transition to the localized state. The fundamental motivation is to comment on the nature of transitions and evaluate their potential role in quantum sensing. In this context, we calculate physically relevant quantities and observe their variation against a fixed Hamiltonian parameter (scaled chemical potential jn this case). Further we calculate the quantities which are relevant from the quantum information perspective, such as Shannon entropy, Fisher information, Fidelity susceptibility, and Wigner function. We observe distinct minima in fidelity susceptibility in the vicinity of the critical chemical potential as the boundary between the droplet and the soliton state. Later, we calculate the Wigner function to extract information about the non classicality of these quantum states.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.41299",
+   "title": "A Superquadratic Quantum Speedup in the Random Oracle Model",
+   "url": "https://arxiv.org/abs/2612.41299",
+   "authors": [
+    "Andrew M. Childs",
+    "Amin Shiraz Gilani"
+   ],
+   "label": "arXiv:2612.41299v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We study classical simulation of quantum query algorithms in the random oracle model, where the input is a uniformly random bit string.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study classical simulation of quantum query algorithms in the random oracle model, where the input is a uniformly random bit string. Aaronson and Ambainis conjectured that such a simulation is possible on most inputs with only polynomial query overhead. Their conjecture has since been proved, leaving open the question of how large a polynomial speedup is possible. The TRIBES function gives a quadratic separation between quantum and classical query complexity in this setting. Do $O(T^2)$ classical queries always suffice to simulate a $T$-query quantum algorithm? We show that classical simulation can require $\\Omega(T^{2+\\delta})$ queries in expectation for an absolute constant $\\delta>0$. This holds for any fixed additive error below $1/2$ and any fixed success probability above $1/2$. The same lower bound holds for evaluating a Boolean function with any fixed advantage over random guessing, even when the quantum algorithm succeeds with probability arbitrarily close to $1$. We also show that, for suitable fixed error parameters, the optimal separation exponent is the same for classical simulation, evaluation of Boolean functions on most inputs, and evaluation of partial Boolean functions defined on a constant fraction of inputs.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.39191",
    "title": "Strong converse exponent of quantum information decoupling",
@@ -13,12 +58,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Quantum information decoupling is a fundamental technique underlying a wide range of quantum information processing tasks.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Quantum information decoupling is a fundamental technique underlying a wide range of quantum information processing tasks.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Quantum information decoupling is a fundamental technique underlying a wide range of quantum information processing tasks. In this work, we establish the exact strong converse exponents of both quantum information decoupling and catalytic quantum information decoupling. We initially characterize these exponents in terms of a regularized R\\'enyi information quantity. We subsequently observe that this quantity coincides with the club-sandwiched R\\'enyi mutual information introduced in an independent and concurrent work by George et al., thereby obtaining a single-letter characterization of the strong converse exponents. To establish our main results, we also introduce a new family of club Log-Euclidean R\\'enyi mutual informations, which plays a key role in our analysis. These R\\'enyi information quantities appearing in our characterization are of independent interest and may find further applications in quantum information theory. We also leverage our main results to derive exact expressions for the strong converse exponents of partially smoothed mutual max-information and quantum state merging.",
    "source": "arxiv"
@@ -35,12 +80,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "In the present work, we explore the cost and feasibility of extracting bound states, resonances and scattering phase shifts in real-time quantum simulations from the integrated correlation function approach.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In the present work, we explore the cost and feasibility of extracting bound states, resonances and scattering phase shifts in real-time quantum simulations from the integrated correlation function approach.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In the present work, we explore the cost and feasibility of extracting bound states, resonances and scattering phase shifts in real-time quantum simulations from the integrated correlation function approach. A $1+1$D fermion field theory model is adopted to simulate the bound state and resonance effects. Numerical techniques for extracting scattering phase shifts, bound states and resonance peaks from integrated correlation functions are discussed. The synthetic real-time quantum simulation data used for numerical analysis are generated on classical computers with built-in $2\\%$ random noise.",
    "source": "arxiv"
@@ -994,59 +1039,6 @@
     "why": "Quantum machine learning is being proposed for infrastructure security, so claims of advantage need careful testing. The paper's main point is methodological: small changes in evaluation design shifted results, which may matter for any benchmark claim in this area; the text does not show how widely these findings generalize beyond the datasets used."
    },
    "abstract": "Quantum machine learning is proposed to detect grid cyberattacks, but no study we could read tests quantum and classical detectors under white-box, transfer, and black-box attacks and random label flips in one protocol. We compare two quantum and six classical detectors on public grid-attack data under equal tuning budgets. Our main finding: evaluation choices can decide the outcome. On these data, seven choices each changed a reported result with model families fixed. Row-level splits inflate our best score by 0.31 macro-averaged F1 over held-out files, where matched-dimensionality classical and quantum models barely clear chance. Under its own white-box attack the quantum kernel's score falls from 0.56 to 0.01 (chance 0.50), while a transferred attack in the same run leaves 0.52. Trees admit no gradient-based white-box attack, so their attacked scores are upper bounds. These attack results use eight-dimension detectors under row-level splits. On gas-pipeline and simulated-grid data, neither quantum detector is more accurate or consistently more robust; three of the seven choices reproduce fully on gas data with one pressure feature log-scaled (two within noise), and none of the four checked on the grids does. Benchmarks should hold out whole files and give every model its own attack where possible. We release code and checklist.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30303",
-   "title": "Impact of structured noise on bosonic quantum error correction",
-   "url": "https://arxiv.org/abs/2611.30303",
-   "authors": [
-    "Guoyu Shu",
-    "Ling Hu",
-    "Hongbo Wu",
-    "Zhongchu Ni",
-    "Yanyan Cai",
-    "Xiaowei Deng",
-    "Pan Zheng",
-    "Pengbo Li",
-    "Fei Yan",
-    "Song Liu",
-    "Dapeng Yu",
-    "Yuan Xu"
-   ],
-   "label": "arXiv:2611.30303v1",
-   "primary_category": "quant-ph",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Bosonic mode: a resonator (here a microwave cavity) whose excitations are photons, counted by the number of photons, or Fock state.\n- Photon loss: photons leaking out of the cavity into its environment, the main error in these devices.\n- Quantum error correction: encoding information redundantly so that certain errors can be detected and undone.\n- Binomial code: a specific encoding of a logical qubit across several photon-number states.\n- Markovian vs non-Markovian: Markovian means the environment forgets quickly, so loss rates are constant; non-Markovian means memory effects shape the early dynamics.\n- Time-convolutionless theory: a mathematical method for describing open quantum systems with memory.\n- Circuit QED: superconducting circuits coupled to microwave resonators, used to build and probe such oscillators.",
-    "difficulty": "research-level",
-    "one_liner": "Experiments in a 3D superconducting circuit show that structured environmental noise makes single-photon loss depend on the photon-number state of a weakly nonlinear oscillator, deforming the error space assumed by bosonic quantum error correction, with transient dynamics matched by a second-order time-convolutionless theory.",
-    "plain": "Quantum computers can store information in microwave resonators, where photons are the carriers and sometimes leak out. The standard models assume every stored state leaks in the same simple way. This paper shows that when the surrounding environment is not flat in frequency, the leak rate can depend on how many photons are present, and that this changes which errors a correction scheme must handle.",
-    "why": "Bosonic error-correction schemes are designed around an idealized loss model, so a state-dependent leak could make them less effective than their design assumes. The text reports agreement between measurements and a theory for the transient behavior, and a demonstration with a logical qubit; its broader implications for hardware design are for the authors and readers to judge."
-   },
-   "abstract": "Bosonic quantum error correction relies on an accurate description of single-photon loss dissipation using an ideal annihilation operator, under which correctable loss errors act equivalently on different logical code states. In realistic weakly nonlinear bosonic modes, however, coupling to a structured environment can render photon loss Fock-state dependent, thereby modifying the effective dissipation operator and deforming the associated error space. Here, we experimentally investigate this effect in a three-dimensional circuit quantum electrodynamics system. By injecting spectrally engineered environmental noise into a weakly nonlinear oscillator, we observe pronounced frequency selectivity in the measured Fock-state dynamics. While the long-time transition rates converge to the Markovian limit, the transient dynamics display distinctly non-Markovian behavior, in quantitative agreement with a second-order time-convolutionless theory. By applying narrowband noise to a binomially encoded logical qubit, we further demonstrate Fock-state-dependent dissipation channels that drive logical states beyond the nominally correctable error space. These results establish structured environmental noise as a mechanism for deforming photon-loss errors in weakly nonlinear bosonic systems and highlight the need to incorporate realistic, state-dependent dissipation into the design and characterization of bosonic quantum error correction.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31000",
-   "title": "Quantum Approximation and Integration in Sobolev Spaces -- Low Smoothness",
-   "url": "https://arxiv.org/abs/2611.31000",
-   "authors": [
-    "Stefan Heinrich"
-   ],
-   "label": "arXiv:2611.31000v1",
-   "primary_category": "quant-ph",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Sobolev space: a family of functions with limited smoothness, measured by how many derivatives are square-integrable.\n- Information-based complexity (IBC): a field that asks how much information (number of function evaluations or queries) is needed to solve a continuous math problem to a target accuracy.\n- Quantum setting: the algorithm can query the function through quantum operations, which can allow different cost scaling than classical sampling.\n- Approximation vs. integration: approximation reconstructs the whole function; integration estimates its average value.\n- Embedding condition: a technical assumption relating the smoothness space to a function space with weaker requirements; the paper drops it.\n- Discretization: replacing a continuous function with a finite set of sampled or computed values.\n- Only the abstract-level description is available; no formulas or numerical results are included in the text.",
-    "difficulty": "research-level",
-    "one_liner": "The paper studies the query complexity of approximation and integration over Sobolev spaces in the quantum setting of information-based complexity, dropping a previously assumed embedding condition and using a quantum version of a stochastic discretization technique.",
-    "plain": "This paper is about how many questions a quantum computer needs to ask about a smooth function in order to estimate it or to compute its average (integral) to a given accuracy. The authors extend earlier results to functions with low smoothness, where a previously used condition no longer applies. They do this by adapting a random-sampling-based discretization method to the quantum setting.",
-    "why": "Work on the cost of approximating and integrating functions with quantum queries connects the theory of quantum algorithms to numerical analysis. The text given does not report specific results or bounds, so its significance beyond this extension cannot be judged from the excerpt."
-   },
-   "abstract": "We study the complexity of approximation and integration in Sobolev spaces in the quantum setting of information-based complexity theory (IBC). Previous results have been obtained under the assumption that the embedding condition holds. Here we drop this assumption and use a quantum version of a previously developed stochastic discretization technique.",
    "source": "arxiv"
   }
  ]

@@ -1,7 +1,55 @@
 {
  "slug": "biological-physics",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.40091",
+   "title": "Reading and routing chemical waves with tissue order",
+   "url": "https://arxiv.org/abs/2612.40091",
+   "authors": [
+    "Bennett C. Sessa",
+    "Aparna Baskaran",
+    "Hannah G. Yevick"
+   ],
+   "label": "arXiv:2612.40091v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Chemical waves relayed from cell to cell coordinate how tissues heal, migrate, and develop.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Chemical waves relayed from cell to cell coordinate how tissues heal, migrate, and develop. Combining theory with numerical simulations, we show that nematic alignment in a cell monolayer can steer chemical waves in the same way as an optical medium steers light. The shape of the wavefront in turn records the alignment. In some aligned epithelial monolayers, where chemical messengers travel between cells through gap junctions, calcium waves travel about twice as fast across elongated cells as along them. We model tissues in which the nematic director and scalar order parameter vary in space. With uniform activation kinetics, local alignment sets a direction-dependent effective refractive index. Boundaries between misaligned domains refract rays, sometimes negatively; gradual changes in alignment guide waves along curved paths, as in a graded-index optical fiber; and isotropic patches act as lenses that focus or defocus waves. We also study the inverse problem and demonstrate how to infer cell alignment from wave arrival times. Once the speeds along and across the cells are known, one arrival-time map generally gives two possible cell axes, reflected about the front normal. A second wave resolves the ambiguity where the wavefronts cross obliquely. In simulations of uniform alignment and a smooth bend distortion, we recover the cell axes from two waves with median errors of a few degrees.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.41444",
+   "title": "Nonlinearity-induced active cooling",
+   "url": "https://arxiv.org/abs/2612.41444",
+   "authors": [
+    "Ruicheng Bao",
+    "Yijia Cheng",
+    "Jing-Bo Zeng",
+    "Mengkai Feng",
+    "Zhonghuai Hou"
+   ],
+   "label": "arXiv:2612.41444v1",
+   "primary_category": "cond-mat.stat-mech",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Self-propelled particles stir their surroundings, so one expects a probe in an active bath of such particles to heat up.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Self-propelled particles stir their surroundings, so one expects a probe in an active bath of such particles to heat up. We prove that this intuition holds for linear dynamics but that nonlinear forces can overturn it. When a fixed structure breaks translation symmetry, the probe's fluctuations shift the bath between configurations that push it differently, and activity makes the resulting drag outweigh the random kicks that balance it in equilibrium. The result is autonomous active cooling: without feedback, the bath holds the probe below the solvent temperature by steadily pumping heat out through the same contact that ordinarily heats it. The mechanism is general, working with attractive or purely repulsive contacts, single or interacting swimmers with overdamped or inertial dynamics, and potentials or curvature as the fixed structure.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.39118",
    "title": "Bridging-Induced Phase Separation Creates a Physical Memory of Transcriptional States",
@@ -15,12 +63,12 @@
    "primary_category": "physics.bio-ph",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Cellular differentiation transforms genetically identical cells into distinct cell types through coordinated changes in gene activity and three-dimensional chromosome organisation.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Cellular differentiation transforms genetically identical cells into distinct cell types through coordinated changes in gene activity and three-dimensional chromosome organisation.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Cellular differentiation transforms genetically identical cells into distinct cell types through coordinated changes in gene activity and three-dimensional chromosome organisation. But how these changes are related to each other remains unclear. Here, we simulate differentiating stem cells using a chromatin polymer model with switching transcription factors that drive bridging-induced phase separation (BIPS). We find that, as cells differentiate, transcriptional clusters (or factories) form and reorganise, creating a three-dimensional network of contacts between transcriptional units. As this network forms, silenced genes are rarely reactivated and cells progressively lose plasticity, a process we call transcriptional fossilisation. Thus, this network provides a physical basis for transcriptional memory, and suggests that disrupting transcriptional clusters could restore plasticity.",
    "source": "arxiv"
@@ -36,12 +84,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "A multicomponent Helfrich energy acquires physical meaning through its constraints, transport law, and boundary conditions.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "A multicomponent Helfrich energy acquires physical meaning through its constraints, transport law, and boundary conditions.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "A multicomponent Helfrich energy acquires physical meaning through its constraints, transport law, and boundary conditions. We formulate these elements in one constitutive-independent variational framework. Conserved surface density gives the dilution law $\\delta\\rho=-\\rho(\\nabla_i\\xi^i-J\\psi)$, the normal coefficient $\\mathcal E_{n,\\rho}+J\\rho\\mathcal E_\\rho$, and the tangential chemical force $-\\rho\\nabla_s\\mu_{\\rm chem}$. This separates material dilution from a fixed composition fraction and global area control from local incompressibility. Joint normal, tangential, and composition variations on a free edge produce four natural conditions for edge moment, normal force, composition flux, and conormal force. The polynomial cofactor retains Gaussian-rigidity contributions at cylindrical and other singular-curvature edges. For an open patch, the pressure-volume variation contains explicit edge terms associated with fixed caps or movable auxiliary surfaces. Uniform sphere and cylinder reductions, composition-multiplier elimination, fixed-total chain rules, and a uniform-dilation identity provide exact algebraic consequences of the augmented energy. A composition-dependent gradient matrix and the internal cofactor line flux connect this boundary mechanics to multicomponent interfaces and domain models.",
    "source": "arxiv"
@@ -816,51 +864,6 @@
     "why": "Chiral random motion appears in biology, active matter and magnetic transport, and lattice models are simple enough to solve exactly, so a common framework could help researchers in several fields see related work. The text does not report new experimental results, and its practical reach beyond these communities is not stated."
    },
    "abstract": "Chirality, a systematic rotational bias, is ubiquitous in many random motion patterns, from bacteria cells, that swim in circles near surfaces and spinning colloids, to charged particles diffusing under the influence of magnetic fields. In two dimensions, chirality renders random transport \\textit{odd}: the diffusion tensor acquires an antisymmetric part that leaves the mean-squared displacement invariant but modifies fluxes and boundary currents. Lattice models for random motion are a natural setting to study chirality, since they are exactly solvable, connect directly to heterogeneous media, cellular automata, and programmable robots, and in discrete time admit fully chiral limits with a localised bulk and edge transport. Lattice walks with a rotational bias have been introduced in different communities several times since 1960, yet without a common language or conceptual connection between them. Here we review these models from the perspective that on the lattice, chirality requires memory. Taking the recently introduced chiral random walk model as a template, we describe the walker with an internal degree of freedom. With a chiral biased updating rule, the full diffusion tensor of this chiral walker turns odd. Within this picture, we can unite persistent and chiral walks, run-and-tumble motion, and cyclic random motions in one framework. We discuss how the memory is followed into the environment; in Lorentz lattice gases, kinetic and rotor walks, and random odd environments; and into the path; in spiral self-avoiding walks.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30336",
-   "title": "Impact of Topology and Sequence Length on the Pressure-Dependent Collapsibility of Proteins",
-   "url": "https://arxiv.org/abs/2611.30336",
-   "authors": [
-    "Jiayi Wang",
-    "D. Thirumalai",
-    "Margaret S. Cheung",
-    "Andrei G. Gasic"
-   ],
-   "label": "arXiv:2611.30336v1",
-   "primary_category": "physics.bio-ph",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Protein folding: a chain of amino acids settles into a specific 3D shape, the \"native state.\"\n- Collapsibility: how strongly a sequence tends to pull into a compact blob, which is distinct from reaching the right final shape (foldability).\n- Hydrostatic pressure: uniform squeezing from all sides, such as at great ocean depths.\n- Desolvation: the cost or gain of stripping water away from chain surfaces when they come together.\n- Native contacts: pairs of amino acids that touch in the folded structure; non-local ones are far apart along the chain sequence.\n- Topology: the overall arrangement of secondary (local helices and sheets) and tertiary (global packing) structure.\n- The work is computational/theoretical; the abstract does not describe the specific model details or quantitative results.",
-    "difficulty": "research-level",
-    "one_liner": "A theoretical study extending the protein \"collapsibility\" framework with a pressure-dependent desolvation (water-release) term, showing that pressure-induced changes in water-mediated collapse depend on native-state topology and especially on the share of non-local contacts.",
-    "plain": "This paper asks how squeezing a protein with hydrostatic pressure, the same kind of uniform pressure felt deep in the ocean, changes how readily its chain folds into a compact ball. The authors add a pressure-dependent term for how water interacts with the chain to a simple model, and find that higher pressure destabilizes the fully folded shape while still favoring compact, water-mediated conformations. How strongly pressure shifts this tendency depends on the protein's overall structure, and proteins or domains with more non-local contacts (amino acids far apart in the chain that touch in the folded shape) tend to show a larger pressure-induced effect.",
-    "why": "Pressure is a physical perturbation that helps separate the forces holding proteins together, and linking it to native-state structure may clarify why different proteins respond differently to environmental stress. The text does not show direct experimental tests or practical applications, so the wider significance remains uncertain."
-   },
-   "abstract": "Several physical and evolutionary factors, including temperature, pressure, solvent quality, and natural selection, influence how amino acid sequences adopt their native structures. Although protein folding has been extensively studied, the physical determinants of protein collapse and their relationship to native-state folding remain less understood. In particular, \"collapsibility\", the intrinsic propensity of a protein sequence to form compact conformations, is distinct from but closely related to \"foldability\", the ability to reach the native structure. Previous theoretical studies suggested that collapsibility is encoded in native-state topology, potentially reflecting evolutionary selection. However, the roles of solvent-mediated interactions and hydrostatic pressure remain unclear. Here, we extend the theoretical framework of protein collapsibility by incorporating a pressure-dependent desolvation potential to investigate how hydrostatic pressure influences protein collapse. We find that increasing pressure destabilizes the fully folded native state, but can still favor the compact, water-mediated conformations. Furthermore, the magnitude and direction of pressure-induced changes in collapsibility depend strongly on native-state topology, including secondary and tertiary structures. Proteins and domains with a higher proportion of non-local native contacts generally exhibit greater pressure-induced water-mediated collapsibility. These findings highlight the role of native-state topology in determining the pressure sensitivity of protein collapse and provide insights into the interplay among protein structure, solvent-mediated interactions, and environmental perturbations.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29880",
-   "title": "Infrared Relaxation Modes and the Emergence of Collective Order in Neural Dynamics",
-   "url": "https://arxiv.org/abs/2611.29880",
-   "authors": [
-    "Byung Gyu Chae"
-   ],
-   "label": "arXiv:2611.29880v1",
-   "primary_category": "physics.bio-ph",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Effective action: a compact mathematical function that summarizes a system after its individual parts have been averaged out.\n- Quadratic kernel: the simplest (second-order) part of that function; its sign or value indicates when a uniform state becomes unstable.\n- Landau expansion: a general way to describe an ordering transition (like a magnet forming or a liquid freezing) as a polynomial in an order parameter.\n- Critical coupling: the strength of interaction at which collective order first appears.\n- Spectral decomposition / relaxation rates: splitting a system's response into modes that decay at different speeds; slow modes dominate long-time memory.\n- Infrared spectral weight: in this context, the share of response carried by slow, long-wavelength or low-frequency modes.\n- Jacobian: a matrix of how small input changes propagate through a network; its spectrum describes how stable or sensitive the network's responses are.\n- Critical-like response: behavior resembling systems poised near a phase transition, where responses are unusually long-lived.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes a microscopic field theory in which the quadratic kernel of an effective action, after integrating out individual neural degrees of freedom, sets the threshold for collective ordering, with spectral weight and relaxation rates linked to instability and memory, and checks this with numerical constructions and Transformer Jacobian spectra.",
-    "plain": "The paper asks when a network of interacting nonlinear units, such as neurons, starts to act together in a coordinated way, and how that coordination relates to how long the network keeps a memory. The authors build a mathematical framework that averages out the individual units to get a single effective description, then study how the timescales of the system's responses control when order appears. They report that stronger low-frequency (slow-timescale) spectral content lowers the coupling needed for order and produces longer-lasting memory, and they add some numerical and Transformer-model checks.",
-    "why": "Understanding the link between collective order and persistent memory in neural-like systems could matter for both neuroscience and the study of learning in artificial networks. The text, however, gives only an abstract-level account without the detailed derivations, data, or comparisons needed to judge how general the claims are, so their significance remains unclear."
-   },
-   "abstract": "We develop a microscopic field theory of collective order formation in interacting nonlinear neural systems. Integrating out microscopic neural degrees of freedom yields an effective action whose quadratic kernel determines the ordering threshold, while higher-order connected responses govern nonlinear stabilization. Spectral decomposition reveals that relaxation rates and collective-mode overlaps control collective instability and memory dynamics. Enhanced infrared spectral weight lowers the critical coupling and generates long-time memory, revealing a common spectral origin of collective ordering and persistent dynamics. Controlled numerical constructions verify the spectral dependence of collective instability and response, while nonlinear mean-field scaling follows from the microscopic Landau expansion. Transformer Jacobian spectra further reveal learning-induced infrared organization and transient memory enhancement consistent with critical-like response. Our results establish a microscopic framework linking neural interactions, collective order, and long-time memory.",
    "source": "arxiv"
   }
  ]

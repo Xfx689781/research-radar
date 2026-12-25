@@ -1,7 +1,52 @@
 {
  "slug": "chemistry",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.41360",
+   "title": "A Unified Framework for Efficient Simulation of Linear and Nonlinear Vibronic Spectra",
+   "url": "https://arxiv.org/abs/2612.41360",
+   "authors": [
+    "Andrea Bianchi",
+    "Julien Bloino"
+   ],
+   "label": "arXiv:2612.41360v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Computational spectroscopy generally relies on theoretical models and computational protocols developed for specific experimental techniques.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Computational spectroscopy generally relies on theoretical models and computational protocols developed for specific experimental techniques. Extending simulations to new experimental setups may therefore require dedicated theoretical derivations and implementations, even when the underlying physical processes are similar. Here, we present a unified time-dependent framework for the simulation of linear and nonlinear vibronic spectra within the harmonic approximation. Optical responses, transition amplitudes, and multi-time correlations are described using a common representation of molecular operators and their time evolution. By separating the molecular contributions from the experimental conditions, different spectroscopies can be simulated without deriving and implementing dedicated response expressions. Nuclear contributions are evaluated analytically using Gaussian generating functions and moments, accounting for vibrational frequency changes, equilibrium displacements, Duschinsky mixing, and Herzberg--Teller effects without explicit summation over intermediate vibronic states. The framework is implemented in an open-source package, ARIES, where calculations are defined by providing electronic-structure data, specifying the sequence of light--matter interactions, the experimental conditions, and the desired spectroscopic quantity. The formulation is validated against independent numerical calculations and applied to rhodamine 6G, retaining all 186 vibrational modes and simulating one-photon absorption (OPA), resonance Raman (RR), coherent anti-Stokes Raman scattering (CARS), stimulated Raman scattering (SRS), and two-dimensional electronic spectroscopy (2DES) from the same molecular description. These results demonstrate how different spectroscopic experiments can be investigated within a single theoretical and computational framework.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39970",
+   "title": "Dynamic catalysis is the opposite of kinetic proofreading",
+   "url": "https://arxiv.org/abs/2612.39970",
+   "authors": [
+    "James B Wang",
+    "Akshit Goyal",
+    "Avi I. Flamholz"
+   ],
+   "label": "arXiv:2612.39970v1",
+   "primary_category": "q-bio.MN",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Whether applied to enzymes or electrochemistry, catalysts must allocate their active sites between substrate binding and product release.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Whether applied to enzymes or electrochemistry, catalysts must allocate their active sites between substrate binding and product release. In chemical engineering, the Sabatier principle describes limits to reaction rates that arise because of tradeoffs between accumulating bound intermediates and releasing bound products. Recent research showed that driving catalysts out of steady-state, e.g., via an oscillating voltage at a reactive surface, can greatly increase turnover, but models of this 'dynamic catalysis'' typically describe bulk chemical reactors. Drawing inspiration from stochastic models of kinetic proofreading by enzymes, we show that microscopic catalysts can also perform dynamic catalysis. We develop a model of a stochastic catalyst that achieves turnover enhancement without external oscillatory drive. Turnover enhancement is instead linked to random, uncoordinated conformational transitions of the catalyst. Such catalysts can expend biochemical energy, e.g., as ATP, to improve turnover well above steady-state limits. We further observe a speed-energy tradeoff whereby dynamic operation increases turnover, but at the inevitable cost of increased dissipation via ''futile cycling.'' Such linkage of turnover enhancement to futile cycling could explain the loose coupling between energy expenditure and mechanical work that has been observed for some motor proteins. Since kinetic proofreading couples energy expenditure to improved catalytic selectivity, we investigated the selectivity of dynamic catalysts. We show that dynamic catalysts expend energy to gain speed but cannot exceed equilibrium limits on selectivity, which is the opposite of kinetic proofreading.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.38193",
    "title": "Water-Oxide Interfaces: The Role of Surface Chemistry, pH Environments and Density Functionals from \\emph{Ab initio} Molecular Dynamics",
@@ -13,12 +58,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Water-oxide interfaces are central to a wide range of physicochemical processes, including heterogeneous catalysis, electrochemistry, and corrosion.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Water-oxide interfaces are central to a wide range of physicochemical processes, including heterogeneous catalysis, electrochemistry, and corrosion.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Water-oxide interfaces are central to a wide range of physicochemical processes, including heterogeneous catalysis, electrochemistry, and corrosion. Computational modellings plays a critical role in understanding the atomistic mechanisms of these processes, particularly in light of recent advances in machine-learned interatomic potentials and atomistic foundation models. However, most existing foundation models focus predominantly on bulk inorganic materials, molecular systems, and solid surfaces \\emph{in vacuo}. Because water-oxide interfaces lie at the intersection of quantum chemistry and condensed matter physics, their complexity has left them underrepresented in existing training sets. Here, we present the initial release of a consistently curated \\emph{ab initio} molecular dynamics database of water-oxide interfaces. It encompasses diverse oxide chemistries, aqueous environments, and two exchange-correlation approximations. We combine the database with unsupervised machine-learning approaches to systematically identify how these factors jointly affect interfacial water structure. Continued expansion of the database will help bridge the configurational and chemical gaps between existing inorganic and molecular datasets, supporting the development of foundation models for materials chemistry.",
    "source": "arxiv"
@@ -39,12 +84,12 @@
    "primary_category": "physics.chem-ph",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Machine learning force fields (MLFFs) are evolving from system-specific to broadly transferable, general-purpose models for molecular dynamics simulations.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Machine learning force fields (MLFFs) are evolving from system-specific to broadly transferable, general-purpose models for molecular dynamics simulations.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Machine learning force fields (MLFFs) are evolving from system-specific to broadly transferable, general-purpose models for molecular dynamics simulations. Learning from increasingly diverse chemical environments requires greater model capacity. The resulting increase in inference cost, however, limits the system sizes and simulation times accessible to molecular dynamics. We address the architectural origin of this trade-off and reconsider how model capacity is allocated within equivariant architectures. Our analysis identifies atom-wise transformations as a particularly effective target for scaling, leading us to develop the tensor-attention stack (TAS) as a general mechanism for efficiently increasing the representational capacity of equivariant architectures. Across four representative state-of-the-art MLFFs, TAS substantially shifts the accuracy--cost frontier, enabling 2--10 times faster force evaluations than conventional message-width scaling at equal or better accuracy. These gains extend beyond the molecular environments encountered during training and translate into improved predictions of vibrational frequencies and intermolecular interaction energies. Models incorporating TAS further reproduce emergent condensed-phase properties and enable nanosecond-scale simulations of water transport in an aquaporin membrane system.",
    "source": "arxiv"
@@ -882,56 +927,6 @@
     "why": "Preparing the initial state is a major fault-tolerant cost for phase estimation on strongly correlated molecules, so cheaper preparation bears directly on whether such calculations become practical. The results are resource estimates from the paper's own circuit designs, not hardware demonstrations, so the size of the practical gain remains to be tested."
    },
    "abstract": "Quantum phase estimation for strongly-correlated molecules requires an initial state of high overlap with the true ground state, and preparing one is a significant fault-tolerant cost. Matrix product states (MPS) produced by the density matrix renormalisation group (DMRG) are a leading choice, yet existing circuits treat their tensors as dense or do not use the full symmetries present in molecular electronic Hamiltonians. In quantum chemistry, DMRG also exploits total spin, a non-abelian symmetry, storing one amplitude per spin multiplet instead of one per state. We show that the reduced tensors of such a spin-adapted MPS, labelled by the steps of the unitary group approach, form an abelian-symmetric MPS, which existing block-sparse preparation protocols can load at a cost set by the multiplet count. One state-independent rotation per site, determined by a Clebsch-Gordan coefficient, then returns the state to the occupation basis. We provide resource estimates for our circuits on singlet ground states of active space models of iron-sulphur clusters, finding improvements in Toffoli count up to $135\\times$ compared to dense methods and $4.9\\times$ compared to block-sparse methods applied to the same states, with up to $3.7\\times$ fewer ancilla qubits required.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29414",
-   "title": "Nonempirical Determination of the Optimal TAO-DFT Fictitious Temperature for Molecular Systems in the Lowest Singlet State",
-   "url": "https://arxiv.org/abs/2611.29414",
-   "authors": [
-    "Bing-Ying Li",
-    "Jeng-Da Chai"
-   ],
-   "label": "arXiv:2611.29414v1",
-   "primary_category": "physics.chem-ph",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Density functional theory (DFT): a common computer method for estimating molecular electron distributions and energies, usually cheap but not always accurate.\n- Single-reference vs. multi-reference systems: some molecules are well described by one simple electron arrangement; others need a mix of several, which standard DFT handles poorly.\n- Static correlation: the electron effect that appears when several arrangements have similar energy, typical of bond breaking.\n- Fictitious temperature (TAO-DFT): a mathematical smearing parameter that lets electrons occupy several orbitals partially; higher values capture more multi-reference character but can overcorrect simple molecules.\n- Spin-symmetry restoration: enforcing the correct spin pattern of electrons as a physical consistency check used here to pick the temperature.\n- Singlet state: a molecular state in which all electron spins are paired.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes a nonempirical, system-dependent way to choose the fictitious temperature in TAO-DFT, based on restoring spin symmetry, for molecules in their lowest singlet state.",
-    "plain": "Computer models of molecules often struggle when electrons are strongly tangled up, as happens when chemical bonds are stretched or broken. This paper tunes a built-in \"fictitious temperature\" in a particular method (TAO-DFT) so that it is chosen for each molecule rather than fixed in advance. The authors report that this per-molecule choice works better overall than a single fixed setting on the test cases they chose.",
-    "why": "Better handling of strongly tangled electrons matters for predicting how molecules break apart and react, which underlies chemistry and materials design. The text reports benchmarks only on a small set of diatomic molecules and one twisted ethylene case, so its wider usefulness is not yet shown."
-   },
-   "abstract": "Thermally-assisted-occupation density functional theory (TAO-DFT) [J.-D. Chai, J. Chem. Phys., 2012, ${\\bf 136}$, 154104] has been developed to investigate the ground-state properties of large electronic systems exhibiting varying multi-reference (MR) character. As a central parameter in TAO-DFT, the fictitious temperature $\\theta$ is closely linked to the degree of static correlation in an electronic system. While the conventional system-independent $\\theta$-scheme is computationally efficient and broadly applicable, a fixed, preassigned $\\theta$ can be overly large for single-reference (SR) systems yet too small for strongly MR systems. To overcome this limitation, we propose a nonempirical scheme based on spin-symmetry restoration to determine the optimal system-dependent fictitious temperature $\\theta^{*}$ for molecular systems in their lowest singlet states. Across benchmark tests encompassing both MR systems (the bond dissociation of H$_{2}$, N$_{2}$, Li$_{2}$, and LiH, as well as the torsional rotation of twisted ethylene) and pure SR systems (the dissociation of He$_{2}$ and Ne$_{2}$), our nonempirical approach demonstrates superior overall accuracy compared with the conventional fixed-$\\theta$ scheme. Furthermore, relative to standard Kohn-Sham density functional theory (TAO-DFT with $\\theta = 0$), TAO-DFT employing $\\theta^{*}$ yields substantial improvements for MR systems while preserving comparable accuracy in SR systems.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29902",
-   "title": "Autonomous Multireference Quantum Chemistry with Artificial Intelligence Agents",
-   "url": "https://arxiv.org/abs/2611.29902",
-   "authors": [
-    "Younghwan Kim",
-    "Ming-Hsiu Hsieh",
-    "Ankit Mathanker",
-    "Arpan Choudhury",
-    "Joshua Zhou",
-    "Qiaohong Wang",
-    "Matthew R. Hermes",
-    "Laura Gagliardi"
-   ],
-   "label": "arXiv:2611.29902v1",
-   "primary_category": "physics.chem-ph",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Electronic structure: the quantum-mechanical description of electrons in molecules, used to predict energies and reaction paths.\n- Strongly correlated electrons: electrons whose behavior cannot be captured by a single simple picture, common in bond breaking and transition-metal chemistry.\n- Multireference methods: calculations that combine several electronic configurations; they need a chosen \"active space\" of orbitals and electrons.\n- Active space: the subset of orbitals and electrons treated in detail; choosing it well is the hard, expert-driven step.\n- Potential energy profile: how a molecule's energy changes as a reaction proceeds, used to find barriers and intermediates.\n- Electronic-state crossing: where two electronic states swap in energy, which can change the reaction pathway.\n- AI agent / language model workflow: a system where a large language model plans and runs calculations in steps, with checks at each stage.",
-    "difficulty": "research-level",
-    "one_liner": "CASPER is an AI-agent workflow that automates the choice of active orbital spaces for multireference quantum chemistry calculations along transition-metal reaction pathways, with independent assessment checks.",
-    "plain": "Computer simulations of chemical reactions can go wrong when electrons are tangled together, as happens when bonds are breaking and forming, especially with metal atoms. Getting these simulations right normally takes expert judgment about which electrons and orbitals to include. The authors built an AI-agent workflow, called CASPER, that makes these choices itself, checks its own results, and tracks the same setup along a reaction path.",
-    "why": "Reliable calculations of hard reaction chemistry are slow and expert-dependent, so automating them could help generate high-quality data at scale. The paper's main evidence is a demonstration on five transition-metal reactions, and it reports that in two cases CASPER caught problems that a separate, unstructured Claude session missed; the broader claim about future value is the authors' outlook rather than something the text establishes."
-   },
-   "abstract": "Accurately describing chemical reactions that involve strongly correlated electrons remains a major challenge in computational chemistry. Multireference electronic structure methods can address this challenge, but their application requires expert decisions that are di!cult to automate, particularly when the electronic structure changes as chemical bonds form and break. Here we introduce CASPER, an autonomously agentic workflow that performs multireference calculations along chemical reaction pathways. CASPER combines chemical knowledge, electronic structure calculations, and iterative assessment to identify chemically meaningful active spaces and maintain their consistency as bonds form and break. We demonstrate its capabilities on five transition-metal reactions, for which CASPER generates consistent multireference potential energy profiles with minimal human intervention. Importantly, in two reactions, CASPER identifies critical electronic-structure problems that an independent Claude session fails to recognize without the structured workflow. These include an electronic-state crossing and the exclusion of an orbital involved in bond breaking. Our results show the importance of combining language models with chemical knowledge and independent assessment of computational results. Beyond automating calculations, such agents have the potential to help researchers better understand the underlying physics and chemistry and open new opportunities for investigating complex chemical reactivity and generating high-quality quantum chemical data at scale.",
    "source": "arxiv"
   }
  ]

@@ -1,7 +1,52 @@
 {
  "slug": "representation-theory",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.41383",
+   "title": "Twisted endoscopy and triality",
+   "url": "https://arxiv.org/abs/2612.41383",
+   "authors": [
+    "Wee Teck Gan",
+    "Sug Woo Shin",
+    "Yugo Takanashi"
+   ],
+   "label": "arXiv:2612.41383v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We generalize Arthur's local and global vanishing theorems to twisted endoscopy for quasi-split connected reductive groups.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We generalize Arthur's local and global vanishing theorems to twisted endoscopy for quasi-split connected reductive groups. As an application, we establish the weak functorial transfer of discrete automorphic representations of elliptic endoscopic groups of the twisted space $\\mathrm{PGSO}_8 \\rtimes \\theta$, where $\\theta$ is a triality automorphism, to inner forms of $\\mathrm{PGSO}_8$. In particular, we obtain the weak transfer of discrete automorphic representations of $\\mathrm{G}_2$ to $\\mathrm{GL}_8$ and the weak adjoint lift of cuspidal automorphic representations of $\\mathrm{GL}_3$ to $\\mathrm{GL}_8$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39934",
+   "title": "Automorphic Sup Norms and Rigidity",
+   "url": "https://arxiv.org/abs/2612.39934",
+   "authors": [
+    "Bernhard Kr\\\"otz",
+    "Eitan Sayag"
+   ],
+   "label": "arXiv:2612.39934v1",
+   "primary_category": "math.RT",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We compare two automorphic realizations of a single nontrivial irreducible unitary representation of a simple real Lie group.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We compare two automorphic realizations of a single nontrivial irreducible unitary representation of a simple real Lie group. If one automorphic sup norm dominates the other on the Harish-Chandra module, and smooth vectors in the dominating realization vanish at infinity, then the two lattices are commensurable up to conjugacy.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.37901",
    "title": "On the Homology of 2-Step Nilpotent Lie Algebras Indexed by Trees",
@@ -15,12 +60,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "For a simple graph G, the associated 2-step nilpotent Lie algebra has a basis element for every vertex and edge, and the nonzero brackets are those that send a pair of vertices to the edge connecting them.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "For a simple graph G, the associated 2-step nilpotent Lie algebra has a basis element for every vertex and edge, and the nonzero brackets are those that send a pair of vertices to the edge connecting them.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "For a simple graph G, the associated 2-step nilpotent Lie algebra has a basis element for every vertex and edge, and the nonzero brackets are those that send a pair of vertices to the edge connecting them. These Lie algebras were introduced by Dani and Mainkar, who showed that they uniquely determine their graph. We examine the Lie algebra homology of the Lie algebras for a tree. First, we introduce a weight decomposition of the homology for any graph. In the case of a spider graph, we show that each part of this decomposition has concentrated homology, and use this to compute the total homology of the chain complex associated to the path graph. Then, we look close at the case of the star graph, using the natural symmetric group action on the leaves to determine the $\\mathfrak{S}_{n-1}$-module structure of the homology.",
    "source": "arxiv"
@@ -37,12 +82,12 @@
    "primary_category": "math.QA",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "We prove that, for a unitary vertex operator algebra $V$ of CFT type and an arbitrary finite-order automorphism $g$, $g$-regularity is equivalent to the conjunction of $g$-rationality and $C_2$-cofiniteness, without requiring $g$ to preserve a prescribed unitary structure.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We prove that, for a unitary vertex operator algebra $V$ of CFT type and an arbitrary finite-order automorphism $g$, $g$-regularity is equivalent to the conjunction of $g$-rationality and $C_2$-cofiniteness, without requiring $g$ to preserve a prescribed unitary structure.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We prove that, for a unitary vertex operator algebra $V$ of CFT type and an arbitrary finite-order automorphism $g$, $g$-regularity is equivalent to the conjunction of $g$-rationality and $C_2$-cofiniteness, without requiring $g$ to preserve a prescribed unitary structure. As an application, we consider the triple tensor product of the Ising vertex operator algebra and a cyclic permutation of order three. A construction based on the universal Virasoro vertex operator algebra of central charge zero gives a nonsimple vertex operator algebra of CFT type that is $g$-regular for an automorphism $g$ of order two but is not $C_2$-cofinite. Thus CFT type alone does not suffice for the criterion.",
    "source": "arxiv"
@@ -794,49 +839,6 @@
     "why": "The text presents a general obstruction to formality that works in all dimensions, extending an earlier two-dimensional result. Its wider significance beyond this specialist setting is not discussed in the text, so I cannot say more about its impact."
    },
    "abstract": "We construct a Poisson bracket on the cohomology of locally constant prefactorization algebras on $\\mathbb{R}^m$ that provides an obstruction to formality in every dimension $m\\geqslant 2$. Our construction combines colored obstruction sequences to formality with linking spheres and generalizes the two-dimensional bracket of Bruinsma, Schenkel, and Vicedo. We use it to extend their non-formality theorem for Lie algebra factorization envelopes to all higher dimensions. We also establish new non-formality results for factorization envelopes of Lie algebras, their compactifications and generalizations to $L_\\infty$-algebras, free BF-type theories, higher abelian Chern-Simons theories and their compactifications.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29412",
-   "title": "Principal subspaces of affine vertex algebras at admissible levels",
-   "url": "https://arxiv.org/abs/2611.29412",
-   "authors": [
-    "Hao Li",
-    "Antun Milas"
-   ],
-   "label": "arXiv:2611.29412v1",
-   "primary_category": "math.QA",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Lie algebra: a mathematical object describing continuous symmetries, such as rotations in space; types (A, B, C, D, G_2, F_4, and so on) label the families.\n- Affine vertex algebra: an infinite-dimensional algebraic structure built from a Lie algebra with a parameter called the level, used in conformal field theory in physics.\n- Admissible level: a special family of values of that parameter where the structure is well behaved.\n- Principal subspace: a particular subspace of the vertex algebra, built from the highest-weight part of the symmetry.\n- Null vector: an element that must be set to zero in the quotient; it encodes the relations the structure satisfies.\n- Character formula: a generating function that counts the dimensions of the pieces of the structure by degree.\n- C_2-algebra and arc algebra: finite-type and infinite-jet versions of the structure, used to test its size; classical freeness means the structure is as large as the generic case predicts.\n- Denominator: a number in the admissible-level formula that determines which levels are exceptional.",
-    "difficulty": "research-level",
-    "one_liner": "The paper classifies generic principal subspaces of admissible affine vertex algebras across all simple Lie algebras, and studies the exceptional (nongeneric) cases through their C_2-algebras and arc algebras, proving classical freeness and product character formulas in some of them.",
-    "plain": "The paper studies a family of algebraic structures built from symmetry groups (Lie algebras) at special \"admissible\" settings of a parameter called the level. It sorts out which cases behave generically and which are exceptional, and then looks closely at the exceptional ones. For a few specific cases, the author(s) prove a tidy counting formula for the structure's size, and for one more case the counting formula is proved but a related freeness property is only conjectured.",
-    "why": "The text gives a complete classification of generic cases, and it notes that the null vectors needed for this were already known in the literature. The exceptional cases are the main new results, but the text does not say what applications they have beyond this area, so the wider significance is unclear from the text alone."
-   },
-   "abstract": "We classify generic principal subspaces of admissible affine vertex algebras for all simple Lie algebras. The nongeneric cases occur precisely at denominator two in types $B,C,F_4$ and at denominator three in type $G_2$. The proof uses geometry of nilpotent orbits combined with positive root null vectors. Surprisingly, null vectors needed for our classification are explicitly known and already studied in the literature. We then study the exceptional principal subspaces at the level of their $C_2$-algebras and arc algebras. For $\\mathfrak{sp}_4$ at level $-\\frac12$ and $G_2$ at level $-\\frac53$, we prove classical freeness and obtain product character formulas. In type $C_n$ at level $-\\frac12$, classical freeness fails for $n\\ge4$. For $n=3$, we combine the functional model method of Feigin and Stoyanovsky, and a flat degeneration of the explicit realization of $L_{-3/2}(\\mathfrak{sl}_3)$ to prove a product character formula, while classical freeness in this case remains conjectural. The principal subspace of $L_{-5/2}(F_4)$ is also conjecturally classically free.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29713",
-   "title": "Lie Algebra Cohomology and Seiberg-Witten Theory",
-   "url": "https://arxiv.org/abs/2611.29713",
-   "authors": [
-    "Ahsan Z. Khan"
-   ],
-   "label": "arXiv:2611.29713v1",
-   "primary_category": "hep-th",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Gauge theory: a physical theory built from symmetry groups such as SU(2); \"pure\" means no matter fields.\n- Supersymmetry (N=2): an extra symmetry relating particles of different spin; it is what makes the Seiberg-Witten framework possible.\n- Local operators: observables attached to single points of spacetime; their algebra records how they combine.\n- Vertex algebras and Poisson vertex algebras: algebraic structures modelling local operators in two-dimensional conformal field theory and its classical limits; a Virasoro element is a generator obeying the Virasoro algebra, the symmetry algebra of conformal transformations.\n- Lie algebra cohomology: a way of extracting invariants of a Lie algebra (a linear structure encoding continuous symmetries, here sl_2) relative to a subalgebra; sl_2[z,w]/(w^2) is the sl_2 Lie algebra with coefficients in a ring of \"dual numbers.\"\n- Ext groups: measure how an object fails to be projective or how it deforms, in a category.\n- Factorization: a rule for how local observables on configurations of points combine as the points collide or separate.",
-    "difficulty": "research-level",
-    "one_liner": "The paper computes the perturbative holomorphic-topological local operator algebra of pure N=2 SU(2) gauge theory, identifying it as a Poisson vertex algebra with a central-charge-zero Virasoro generator X (with X^2=0) and an odd weight-three primary Y, and equivalently the relative Lie algebra cohomology of sl_2[z,w]/(w^2) and self-Ext groups of the unit in the coherent Satake category.",
-    "plain": "This paper is about a precise algebraic answer to a question coming from physics: which local observables exist in a particular four-dimensional gauge theory (pure SU(2) theory with extended supersymmetry) when one looks at its perturbative, holomorphic-topological part. The author proves a previously stated conjecture, showing the answer is a specific algebraic structure built from two generators, and shows the same answer can be phrased as a cohomology computation for a Lie algebra. The proof relies on tools such as factorization over configurations of points on a line and two deformations of a coefficient algebra.",
-    "why": "The result turns a conjectured description from physics into a proven algebraic statement, and it links three areas: Seiberg-Witten-type gauge theory, Lie algebra cohomology, and the Satake category used in geometric representation theory. The text does not say more about broader consequences, so the wider significance is best judged by specialists."
-   },
-   "abstract": "We compute the algebra of perturbative holomorphic-topological local operators of pure $\\mathcal N=2$ gauge theory with gauge group $SU(2)$, proving a conjecture of the author: it is the Poisson vertex algebra generated by a Virasoro element $X$ of central charge zero and an odd primary $Y$ of weight three, subject only to $X^2=0$. Equivalently, we compute the relative Lie algebra cohomology $H^*(\\mathfrak{sl}_2[z,w]/(w^2),\\mathfrak{sl}_2)$ and the self-Ext groups of the unit in the coherent Satake category for $SL_2$ and $PGL_2$. The proof uses factorization on configuration spaces of points on the affine line, a depth argument, and two deformations of the coefficient algebra $\\mathbb C[z,w]/(w^2)$.",
    "source": "arxiv"
   }
  ]

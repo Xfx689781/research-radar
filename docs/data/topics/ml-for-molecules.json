@@ -1,7 +1,62 @@
 {
  "slug": "ml-for-molecules",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.41086",
+   "title": "DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces",
+   "url": "https://arxiv.org/abs/2612.41086",
+   "authors": [
+    "Neel Misciasci",
+    "Lars van Dorf",
+    "Andreas Triantafyllopoulos",
+    "Ioannis Kouroudis"
+   ],
+   "label": "arXiv:2612.41086v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Machine learning has driven much of the recent progress in materials science, from experimental characterization to in silico property prediction.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Machine learning has driven much of the recent progress in materials science, from experimental characterization to in silico property prediction. A key limitation, however, is poor extrapolation beyond the training distribution. Most models are trained for a single task on a single dataset, while the few truly general models are highly complex and require vast training datasets. This strategy works for well-established materials but breaks down for novel ones, where data are scarce and behaviour may differ substantially from known systems. Here we present DAIMON (Domain Adapted Invariant Molecular Observables Network), a data-efficient framework that uses domain adaptation to learn domain-invariant molecular representations, enabling generalization to unseen molecules. We demonstrate DAIMON on two distinct tasks: charge transfer integral prediction and molecular energy and force prediction. In both, DAIMON significantly outperforms the equivalent unadapted network. Notably, the unadapted MACE baseline fails to generalize to unseen molecules, whereas DAIMON reduces its energy errors on them by up to an order of magnitude. This is of high significance because machine-learned interatomic potentials (MLIPs) are central to materials discovery, yet typically must be retrained for each new material family",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.40956",
+   "title": "DFT-level continuum solvation from small molecules to proteins with an equivariant neural network",
+   "url": "https://arxiv.org/abs/2612.40956",
+   "authors": [
+    "Yue Yang (Department of Chemical Engineering",
+    "National Taiwan University",
+    "Taipei",
+    "Taiwan)",
+    "Hsuan-Hao Hsu (Max Planck Institute for Polymer Research",
+    "Mainz",
+    "Germany)",
+    "Shiang-Tai Lin (Department of Chemical Engineering",
+    "National Taiwan University",
+    "Taipei",
+    "Taiwan)"
+   ],
+   "label": "arXiv:2612.40956v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Quantum-chemical solvation models such as COSMO-SAC predict liquid-mixture thermodynamics from molecular structure, but their need for DFT calculations limits the number and size of molecules.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Quantum-chemical solvation models such as COSMO-SAC predict liquid-mixture thermodynamics from molecular structure, but their need for DFT calculations limits the number and size of molecules. We present CosMACE, an equivariant neural network that learns only the electrostatic potential on the solute cavity from frozen MACE-OMol features; an exact solve then gives the screening charges, $\\sigma$-profile and dielectric energy. For a 104-atom peptide, CosMACE is 86 times faster than its $\\omega$B97M-V/def2-TZVP reference, and on one GPU it has been demonstrated for proteins of up to 10,357 atoms. For held-out molecules of up to 580 atoms, $\\sigma$-profiles differ from the reference by 1-3% (median), closer than cheaper DFT levels. COSMO-SAC predicts nearly the same phase equilibria on CosMACE and DFT surfaces, also with a model trained without these compounds. Octanol/water partition coefficients of 8,984 molecules reveal a size-dependent error of COSMO-SAC, shared by DFT surfaces, that one empirical parameter substantially reduces.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.39413",
    "title": "Multiparameter Persistent Topological Laplacians for Drug Discovery",
@@ -15,12 +70,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Drug discovery benefits from computational methods that connect molecular structure with target binding, biological activity, and safety-related properties to support compound screening and prioritization.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Drug discovery benefits from computational methods that connect molecular structure with target binding, biological activity, and safety-related properties to support compound screening and prioritization.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Drug discovery benefits from computational methods that connect molecular structure with target binding, biological activity, and safety-related properties to support compound screening and prioritization. Topological methods have demonstrated utility for these tasks. However, many existing approaches rely on single-parameter filtrations, which impose a single ordering on the data and can limit the joint exploration of complementary molecular attributes. We develop a multiparameter persistent topological Laplacian (MPTL) framework that integrates complementary attributes through a multiparameter filtration to construct molecular fingerprints. These fingerprints combine harmonic information with non-harmonic spectral summaries and can be paired with conventional machine learning models. We evaluate MPTL on protein--ligand binding-affinity prediction using CASF-2007, CASF-2013, and CASF-2016 and on molecular classification tasks relevant to drug discovery using six Open Graph Benchmark (OGB) datasets. MPTL achieves Pearson correlations of 0.826, 0.788, and 0.834 on the three CASF benchmarks, respectively. Among the selected external baselines, it achieves the highest mean ROC-AUC on three of six classification datasets, the lowest average deviation from the best result per dataset, and the lowest average rank. Ablation studies show consistent benefits from multiparameter filtrations and additional gains from non-harmonic features on most evaluated datasets.",
    "source": "arxiv"
@@ -43,12 +98,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Antimonene, a 2D allotrope of antimony has gained popularity as a 2D material for its ideal bandgap, good stability, high carrier mobility, and strong spin-orbit coupling.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Antimonene, a 2D allotrope of antimony has gained popularity as a 2D material for its ideal bandgap, good stability, high carrier mobility, and strong spin-orbit coupling.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Antimonene, a 2D allotrope of antimony has gained popularity as a 2D material for its ideal bandgap, good stability, high carrier mobility, and strong spin-orbit coupling. Understanding the structure and dynamics of antimonene polymorphs is of broad interest for diverse applications, including sensing, optoelectronics and energy storage. But despite the potential applications, there is scarcity of interatomic potentials to describe its nanoscale interactions and simulate its behavior in molecular dynamics (MD) studies. Here, in this study, we employed a hierarchical multi-reward reinforcement learning approach based on continuous action Monte Carlo tree search (c-MCTS) to find the optimal Tersoff potential parameters for modeling antimonene. These parameters were fitted to an ab-intio derived training data set comprising of crystal lattice structure, cohesive energy, equation of state, elastic constants, and phonon dispersion curves of two polymorphs of antimonene: $\\beta$-antimonene and $\\alpha$-antimonene, which served as the training dataset. The performance of our potentials was evaluated by predicting the thermal conductivity and its temperature dependence, with comparisons made to reference DFT calculations to assess their accuracy. We also conducted mechanical fracture simulations along the armchair (AC) and zigzag (ZZ) directions, analyzing the temperature-dependent variations in fracture behavior. Using our c-MCTS workflow, we identify two best performing Tersoff potential candidates and perform a detailed analysis of their pairwise interactions, angular terms, and bond order terms to understand the differences in their performance and property predictions. This study establishes a foundation for reliable interatomic potentials for antimonene, facilitating the simulation of its various mechanical and thermal applications.",
    "source": "arxiv"
@@ -929,51 +984,6 @@
     "why": "Faster screening could narrow down which molecules are worth synthesising and testing for applications such as imaging or light-harvesting materials. The text claims accuracy \"approaching\" TD-DFT (a standard but costly quantum method), but the abstract alone does not give the size of that error, so the practical reliability should be checked in the full paper."
    },
    "abstract": "Computational photochemistry supports the design and understanding of new materials. However, the high cost of excited-state quantum-mechanical (QM) calculations makes screening large molecular libraries prohibitively expensive. To address this limitation, we introduce OMNI-P3x, a universal machine-learned interatomic potential (MLIP) for singlet ground- and excited-state simulations of neutral and charged organic molecules. Trained on both ground- and excited-state conformations, it performs complete computational photochemistry workflows with accuracy approaching TD-DFT. We demonstrate its practical applicability by screening a combinatorial library of 234,375 flavylium derivatives, where the pretrained model performs ground-state geometry optimization and predicts absorption properties without additional QM calculations. Following fine-tuning, we further screen 162,960 xanthene-based dyes, identifying new candidates for red, near-infrared and short-wavelength infrared emission. Furthermore, state-dependent neural charges, learned without reference atomic charges, provide an interpretable picture of intramolecular charge redistribution upon excitation.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29858",
-   "title": "Electric polarizabilities with phaseless auxiliary-field quantum Monte Carlo",
-   "url": "https://arxiv.org/abs/2611.29858",
-   "authors": [
-    "Leon Otis",
-    "Jo Kurian",
-    "James Shee"
-   ],
-   "label": "arXiv:2611.29858v1",
-   "primary_category": "physics.chem-ph",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Polarizability: how much a molecule's charge distribution distorts in an applied electric field; the static tensor is the second derivative of energy with respect to field strength.\n- Quantum Monte Carlo: stochastic (random-sampling) methods for solving the electronic Schrödinger equation.\n- Phaseless auxiliary-field QMC: a variant that avoids the sign problem by constraining the sampled walkers using a trial wave function.\n- Trial wave function: an approximate guess of the electronic state that guides the sampling; here a simple Hartree-Fock state.\n- Finite-difference: estimating a derivative by computing energies at slightly different field strengths; correlated sampling reuses random samples so the small differences are less noisy.\n- Density functionals and semi-empirical methods: cheaper approximate quantum chemistry methods used as points of comparison.",
-    "difficulty": "research-level",
-    "one_liner": "The paper shows that electric (static) polarizability tensors can be computed with phaseless auxiliary-field quantum Monte Carlo using a correlated-sampling finite-difference scheme, with Hartree-Fock trial wave functions, for small molecules, polyacenes, ferrocene and stretched N2.",
-    "plain": "Quantum Monte Carlo is a family of computer methods that estimate how electrons in a molecule behave by sampling many random configurations. This paper asks whether such methods, which are good at predicting a molecule's energy, can also predict how strongly its electron cloud shifts when placed in an electric field. The authors report that they can, and they test the approach on small molecules, a series of polyacenes (chains of fused rings), and ferrocene, a metal-containing compound.",
-    "why": "Polarizability controls how molecules respond to light and electric fields, and it is useful for building training data for cheaper approximate models. The text claims the method scales to molecules with thousands of basis functions and stays reliable for a strongly correlated case (stretched N2), but it gives no comparison numbers here, so the accuracy relative to other methods cannot be judged from this text alone."
-   },
-   "abstract": "While projector quantum Monte Carlo methods are known for producing accurate ground-state energies, the prediction of other properties that encode the electronic response to applied electric and magnetic fields has historically been challenging. In this work we demonstrate that the electric (static) polarizability tensor, which is formally a second-derivative of the energy with respect to electric fields, can be efficiently computed with phaseless auxiliary-field quantum Monte Carlo using a correlated sampling finite-difference strategy. With simple Hartree-Fock trial wave functions, we investigate a series of small molecules (some of which are difficult for approximate density functionals), polyacenes of increasing size, and ferrocene as a representative organometallic complex. The methodology is scalable to relatively large molecules involving thousands of basis functions, and with appropriate trial wave functions remains robust for strongly correlated electronic states, as we show for the stretched dinitrogen molecule. This work opens the door to the computation of a host of other second-order molecular properties with auxiliary-field quantum Monte Carlo, which will inform the ongoing search for optimal trial wave functions and extend benchmark-quality training data sets for the refinement of semi-empirical and machine learning models for quantum chemistry and molecular simulation.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30509",
-   "title": "De Novo Generation of Odorant Molecules with Targeted Olfactory Receptor Activation Patterns",
-   "url": "https://arxiv.org/abs/2611.30509",
-   "authors": [
-    "Kexin Zhang",
-    "Manhao Guan"
-   ],
-   "label": "arXiv:2611.30509v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Olfactory receptors (ORs): proteins in the nose that bind odor molecules; many receptors respond to each odor, and the overall pattern encodes the smell.\n- Binding matrix: a table of predicted strengths of how each molecule binds each receptor.\n- De novo generation: designing new molecules from scratch, rather than picking from a list.\n- Reinforcement learning: training a generator by rewarding outputs that score well on a goal, here a predicted receptor pattern.\n- Oracle calls: the number of times the scoring model is queried during the search; a measure of computational cost.\n- Selectivity: how specifically a molecule activates the intended receptors and not others.\n- Prior: the distribution of molecules the generator starts from before steering.",
-    "difficulty": "research-level",
-    "one_liner": "A reinforcement-learning framework that generates new candidate odorant molecules tuned to hit target activation patterns across a panel of 20 olfactory receptors, using a clustered binding matrix and a structured selectivity loss.",
-    "plain": "Smell works by a pattern: each odor molecule switches on a particular set of receptors in the nose, and the brain reads that combination as a scent. This paper proposes a computer method that designs new molecules aimed at a chosen receptor pattern, rather than screening existing ones. The authors report that it reaches high predicted selectivity on nine target patterns within 18,000 model evaluations, with the biggest gains on patterns that are uncommon among starting molecules.",
-    "why": "Designing molecules from a desired receptor response, instead of searching a fixed library, could matter for fragrance and flavor work and for studying how the nose encodes smell. The text does not show experimental validation, so the results are predictions from models, and their real-world odor relevance is unclear."
-   },
-   "abstract": "Odor perception arises from a combinatorial code in which each molecule activates a specific subset of olfactory receptors (ORs), and the resulting activation pattern determines the perceived smell. We present a framework for de novo generation of molecules predicted to match target multi-receptor activation profiles. We first construct a panoramic binding matrix over 20 ORs, then cluster it to discover representative activation patterns, and finally formulate a structured selectivity loss, combining pairwise ranking, distribution matching, and complexity constraints, to steer a molecular generator via reinforcement learning. Across nine target profiles of varying complexity, our method achieves high predicted selectivity within 18000 oracle calls and provides the largest gains on profiles that are rare under the prior, especially broad-spectrum and sparse-activator targets.",
    "source": "arxiv"
   }
  ]

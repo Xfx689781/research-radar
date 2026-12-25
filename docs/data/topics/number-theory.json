@@ -1,7 +1,52 @@
 {
  "slug": "number-theory",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.40125",
+   "title": "Agentic $q$-Series and Modular Forms",
+   "url": "https://arxiv.org/abs/2612.40125",
+   "authors": [
+    "Chris Jennings-Shaffer",
+    "Ali K. Uncu"
+   ],
+   "label": "arXiv:2612.40125v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We demonstrate just how easily AI agents find, verify, and prove both known and new results for $q$-series and modular forms.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We demonstrate just how easily AI agents find, verify, and prove both known and new results for $q$-series and modular forms. This covers modular equations, partition congruences, dissections of generating functions, Nahm sums, tails of colored Jones polynomials, truncated theta series, and the circle method. All results are found and proved by AI agents when gently prompted. Further, the agents write the human-readable proofs as well as the Lean formalizations.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.40794",
+   "title": "Lower-order bias in the vertical Sato-Tate distribution and murmurtaions",
+   "url": "https://arxiv.org/abs/2612.40794",
+   "authors": [
+    "Keunyoung Jeong",
+    "Gyeongwon Oh",
+    "Minseog Yang"
+   ],
+   "label": "arXiv:2612.40794v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We study the vertical Sato-Tate distribution of elliptic curves, with particular emphasis on the distribution weighted by the root number.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study the vertical Sato-Tate distribution of elliptic curves, with particular emphasis on the distribution weighted by the root number. We first conjecture that the weighted vertical Sato-Tate distribution converges to the classical Sato-Tate distribution when the prime grows sufficiently slowly relative to the size of the family. We define the asymmetry function as the signed difference between the two tails of the distribution. Our main conjecture is that the asymmetry function of the weighted vertical Sato-Tate distribution, divided by the corresponding murmuration function, converges to the universal shape $\\Psi(t)=-\\frac{8}{3\\pi}(1-t^2)^{\\frac{3}{2}}$. This conjecture describes the asymmetric component of the lower-order bias and separates its arithmetic amplitude from its universal shape. We further conjecture that the same universal shape appears in the unweighted distribution. We provide a heuristic and numerical evidence for the universal shape conjecture in both conductor and naive-height orderings. We also establish a vertical Sato-Tate theorem in the height aspect and obtain partial results toward its weighted analogue.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.39526",
    "title": "Machine learning holomorphic modular forms via eta products",
@@ -15,12 +60,12 @@
    "primary_category": "math.NT",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "We address the question of whether machines can learn to reconstruct holomorphic modular forms from a finite set of sequential Fourier coefficients.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We address the question of whether machines can learn to reconstruct holomorphic modular forms from a finite set of sequential Fourier coefficients.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We address the question of whether machines can learn to reconstruct holomorphic modular forms from a finite set of sequential Fourier coefficients. Under the assumption of modularity, we show that a transformer architecture that we trained on a suitable dataset can reliably reproduce and predict eta products and sums of eta products. We discuss applications and extensions of our methods. We also provide explanations of classical arguments and algorithms for how one can do this exactly in simple cases, although the applicability of this method is soon overtaken by ML methods.",
    "source": "arxiv"
@@ -36,12 +81,12 @@
    "primary_category": "math.NT",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Let $g$ be a holomorphic modular form of half-integral weight on $\\Gamma_0(N)$ with even real character and integral Fourier coefficients.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Let $g$ be a holomorphic modular form of half-integral weight on $\\Gamma_0(N)$ with even real character and integral Fourier coefficients.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Let $g$ be a holomorphic modular form of half-integral weight on $\\Gamma_0(N)$ with even real character and integral Fourier coefficients. We prove that, for every positive integer $\\ell$, almost all Fourier coefficients of $g$ are divisible by $2^\\ell$. More precisely, for fixed weight, level and character, there is a finite union of arithmetic progressions, of density arbitrarily close to one, on which the divisibility holds simultaneously for all such forms. The proof combines a theorem of Serre on Hecke operators in integral weight with an induction on $\\ell$; at each step the theta series is dilated so that multiplication by it preserves the residue classes obtained at the preceding step. As a consequence, we prove Mahlburg's conjecture on the overpartition function. Moreover, for each $\\ell$, a single set of indices of density one serves simultaneously for all overpartition tuples and for the representations of an integer as a sum of any positive number of squares.",
    "source": "arxiv"
@@ -784,51 +829,6 @@
     "why": "Counting elliptic curves is a central question in arithmetic geometry, and an error term with a power saving is a much sharper statement than a bare asymptotic. The text does not say how these results compare with earlier work or what further applications they have, so the wider significance is unclear from this abstract alone."
    },
    "abstract": "We prove an asymptotic formula with a power saving for the number of $\\mathbb{Q}$-isomorphism classes of elliptic curves $E/\\mathbb{Q}$ ordered by minimal discriminant, assuming the $abc$ conjecture. Unconditionally, we obtain the same asymptotic for the curves with $|\\Delta_{\\min}(E)| \\le X$ and $c_4(E) \\le X^{8/3 - \\delta}$ for any fixed $\\delta > 0$, by obtaining new bounds for the number of integral points $(c_4, c_6)$ near the cusp $c_4^3 = c_6^2$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29641",
-   "title": "The Birch and Swinnerton-Dyer formula for CM elliptic curves of analytic rank one",
-   "url": "https://arxiv.org/abs/2611.29641",
-   "authors": [
-    "Xin Wan",
-    "Zerui Xiang",
-    "Ruichen Xu"
-   ],
-   "label": "arXiv:2611.29641v1",
-   "primary_category": "math.NT",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Elliptic curve: the set of solutions to a cubic equation in two variables, with a natural group structure.\n- Rational numbers: fractions; the paper considers solutions in rationals.\n- Rank: how many independent rational solutions a curve has, in a loose sense.\n- Complex multiplication: a special symmetry of a curve, tied to imaginary quadratic number fields.\n- Analytic rank: a rank-like number read off from an analytic function (an infinite sum or product), which is conjectured to equal the algebraic rank.\n- L-function: the analytic function attached to a curve whose behaviour at a specific point encodes the rank.\n- Birch and Swinnerton-Dyer conjecture: the claim that the algebraic and analytic ranks agree and that a specific leading constant matches arithmetic data.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves the Birch and Swinnerton-Dyer formula for elliptic curves over the rationals that have complex multiplication and analytic rank one.",
-    "plain": "The paper is about a family of equations of the form y² = cubic in x, called elliptic curves, which have a special symmetry called complex multiplication. These curves have a count of rational solutions, the \"rank,\" and the paper concerns a conjectured formula linking that rank to a value computed from an analytic (infinite-sum) function attached to the curve. For the special case where that analytic count equals one, the author(s) prove the formula holds.",
-    "why": "The Birch and Swinnerton-Dyer conjecture is one of the Clay Millennium Prize problems, so a proof for a well-defined class of curves is a notable partial result. The text does not say how far the result extends beyond this class, so its wider significance is unclear from the abstract alone."
-   },
-   "abstract": "In this article, we prove the Birch and Swinnerton-Dyer formula for elliptic curves over the field of rational numbers with complex multiplication and analytic rank one.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.28977",
-   "title": "Elliptic curves with torsion Z/5: exact rank four over Q(k) and rank at least five infinitely often",
-   "url": "https://arxiv.org/abs/2611.28977",
-   "authors": [
-    "Andrej Dujella",
-    "Juan Carlos Peral"
-   ],
-   "label": "arXiv:2611.28977v1",
-   "primary_category": "math.NT",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Elliptic curve: a smooth cubic curve with a group law on its rational points.\n- Rational points: solutions whose coordinates are rational numbers; their group is finitely generated, with a finite torsion part and a free part of rank r.\n- Rank: the number of independent points of infinite order; higher rank means more independent rational solutions.\n- Torsion Z/5Z: the finite part of the group has five elements.\n- Q(k): the curves depend on a parameter k, so this is a one-parameter family over the rationals.\n- Elliptic surface and reduction modulo primes: a way to bound the rank from above by counting points over finite fields.\n- Quadratic twist: a related curve obtained by a square-root-type modification, used here to add a condition.\n- Genus-one curve: a curve of genus 1 with its own rank, here of rank two.",
-    "difficulty": "research-level",
-    "one_liner": "The paper constructs two elliptic curves over Q(k) with torsion Z/5Z and generic rank exactly 4 (with unconditional upper bounds via reduction of elliptic surfaces modulo primes), and uses a further quadratic-twist condition to obtain a fifth independent point, giving infinitely many rational elliptic curves with torsion Z/5Z and rank at least 5.",
-    "plain": "This paper is about elliptic curves, a family of smooth curves defined by cubic equations that carry a group structure, and specifically about how many independent \"rational points\" (solutions with rational coordinates) they can have. The authors write down two explicit families whose number of independent points is exactly four in general, and they check that no more exist using a modular-arithmetic argument. By adding one extra condition to one family, they find a fifth independent point and conclude there are infinitely many rational curves with at least five.",
-    "why": "Rank records for curves with a fixed small torsion group are a standard benchmark in arithmetic geometry, and this moves the known lower bound for that torsion from 4 to 5. The text does not discuss wider applications, so its connections beyond this area are unclear."
-   },
-   "abstract": "We give two elliptic curves over $\\mathbb{Q}(k)$ with torsion group $\\mathbb{Z}/5\\mathbb{Z}$ and rank exactly $4$, with four explicit independent points. The upper bounds come from reducing the relevant elliptic surfaces modulo suitable primes and are unconditional. They match the known lower bound for the generic rank with this torsion, due to Eroshkin, and are not isomorphic to Eroshkin's curve or to each other: their parametrising maps to $X_1(5)$ have degree $8$ instead of $12$, the constructions are dihedral rather than biquadratic, and their branch loci differ. In each case, two of the points come from a ``doubling'' step in the spirit of Jaswal. Adding one further condition to the second curve, coming from a quadratic twist over an intermediate conic, gives a fifth independent point over a genus-one curve of rank two. Hence there are infinitely many elliptic curves over $\\mathbb{Q}$ with torsion $\\mathbb{Z}/5\\mathbb{Z}$ and rank at least $5$, improving the known bound $C(\\mathbb{Z}/5\\mathbb{Z})\\ge 4$ to $C(\\mathbb{Z}/5\\mathbb{Z})\\ge 5$.",
    "source": "arxiv"
   }
  ]

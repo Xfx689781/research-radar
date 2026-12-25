@@ -1,7 +1,58 @@
 {
  "slug": "computer-vision",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.40296",
+   "title": "MedScissor: Towards General and Efficient Medical Image Understanding with Vision-Language Models",
+   "url": "https://arxiv.org/abs/2612.40296",
+   "authors": [
+    "Junxi Wang",
+    "Te Sun",
+    "Xuyang Liu",
+    "Feng Wu",
+    "Hao Yang",
+    "Chishui Chen",
+    "Siyuan Li",
+    "Xinhua Zeng"
+   ],
+   "label": "arXiv:2612.40296v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Medical vision-language models have shown substantial promise across various medical tasks.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Medical vision-language models have shown substantial promise across various medical tasks. However, the large number of visual tokens generated from medical images introduces significant computational and inference overhead. Existing approaches either rely on internal attention signals, complicating their direct compatibility with efficient attention mechanisms such as FlashAttention, or are primarily designed for 3D medical imaging, limiting their applicability to broader medical imaging scenarios. To address these limitations, we propose MedScissor, a general and efficient visual token compression framework for medical vision-language models. Specifically, MedScissor first combines the semantic similarity score and neighborhood consistency score of medical visual tokens to identify redundant relationships among tokens, and then progressively merges related groups until the target compression budget is reached. Finally, MedScissor jointly considers local centrality score and global deviation score to retain one representative token with complementary information from each group. Extensive experiments demonstrate the effectiveness of MedScissor across diverse scenarios. On six representative 2D medical imaging benchmarks, MedScissor reduces the number of visual tokens by 50% while retaining 98.6% of the original performance, achieving a 1.4X prefill speedup and a 49.2% reduction in KV cache usage. On two representative 3D medical imaging benchmarks, MedScissor reduces the number of visual tokens by 70% while retaining 99.0% of the original performance, achieving a 2.1X prefill speedup and a 65.6% reduction in KV cache usage. Our code is available at [https://github.com/Celina-love-sweet/MedScissor](https://github.com/Celina-love-sweet/MedScissor?utm_source=chatgpt.com).",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.40792",
+   "title": "Reference-guided Video Camouflaged Object Detection",
+   "url": "https://arxiv.org/abs/2612.40792",
+   "authors": [
+    "Xin Zhang",
+    "Keren Fu",
+    "Qijun Zhao"
+   ],
+   "label": "arXiv:2612.40792v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Video camouflaged object detection (VCOD) is severely challenged by the extreme similarity between targets and background, where existing methods relying solely on appearance and motion cues often suffer from ambiguous target definition and limited discriminability.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Video camouflaged object detection (VCOD) is severely challenged by the extreme similarity between targets and background, where existing methods relying solely on appearance and motion cues often suffer from ambiguous target definition and limited discriminability. To explicitly address this issue, we formulate a new task termed Reference-guided Video Camouflaged Object Detection (Ref-VCOD), which aims to segment a specified camouflaged object with the aid of a small set of referring images providing explicit target semantics. To support this task, we construct a large-scale benchmark dataset RVC5K, comprising 129 video sequences across 42 object categories in real-world scenes. Moreover, we propose a unified and efficient framework, named RMNet, which tightly integrates referring information, motion modeling, and appearance segmentation. Specifically, a referring information generation module produces target-aware guidance features, a reference-guided motion modeling module captures cross-frame motion dependencies under referring supervision, and a reference-motion guided appearance segmentation module jointly exploits both cues for accurate segmentation. Extensive experiments demonstrate that the proposed Ref-VCOD framework consistently outperforms existing VCOD methods in segmenting specified camouflaged objects and preserving complete target structures, proving that reference information may still be needed beyond existing VCOD methods. Meanwhile, our method maintains fast inference speed, making it well-suited for real-world deployment. The dataset and source code will be publicly available at https://github.com/zhangxin06/RefVCOD.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.38729",
    "title": "Event-ReHead: Event-Aware Head Retrieval and Memory-Augmented Streaming Video Understanding",
@@ -19,12 +70,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Vision Language Models (VLMs) have achieved strong performance in video understanding, while streaming video question answering remains challenging due to the need for accurate retrieval under strict memory and latency constraints.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Vision Language Models (VLMs) have achieved strong performance in video understanding, while streaming video question answering remains challenging due to the need for accurate retrieval under strict memory and latency constraints.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Vision Language Models (VLMs) have achieved strong performance in video understanding, while streaming video question answering remains challenging due to the need for accurate retrieval under strict memory and latency constraints. Existing KV-cache-based methods mainly organize video memory as independent visual tokens, which ignores underlying temporal semantics of videos and leads to fragmented retrieval, failing to capture continuous evidence . We propose Event-ReHead, a training-free framework that improves streaming video understanding by introducing event semantics into KV-cache retrieval. Our method preserves the efficiency of frame-level retrieval while reorganizing retrieved evidence into an \\emph{event skeleton}, a compact and coherent representation capturing the underlying temporal structure. Building on this, we introduce a query-specific attention head selection strategy to construct more discriminative retrieval representations, enabling precise alignment with question-relevant visual signals. We further incorporate a lightweight interaction memory that selectively reuses prior question-answer context, providing useful temporal priors without introducing noise. We evaluate Event-ReHead on four streaming and three offline benchmarks, demonstrating consistent improvements across diverse VLM backbones. In streaming settings, it achieves up to +4.1\\% gains, while also yielding consistent improvements in offline scenarios, with an average gain of around +2--3\\%.",
    "source": "arxiv"
@@ -45,12 +96,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Streaming video understanding is crucial for AI systems to interpret dynamic environments, yet providing accurate, real-time responses remains challenging.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Streaming video understanding is crucial for AI systems to interpret dynamic environments, yet providing accurate, real-time responses remains challenging.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Streaming video understanding is crucial for AI systems to interpret dynamic environments, yet providing accurate, real-time responses remains challenging. Models must process a growing visual history within limited context and memory budgets. Existing methods reduce this pressure through visual-token compression or key-value (KV) cache management, but they often fix what to retain at frame arrival, before considering earlier and later evidence together. Such early decisions can discard evidence needed by future questions, and later retrieval cannot recover it. To address this mismatch, we introduce StreamingReTAKE, a training-free framework for causal evidence budgeting that allocates visual-token and KV capacity over time. Visual-token capacity is directed toward informative frames to build a compact evidence pool, from which shared evidence is selected jointly after more frames arrive. Then retrieval combines evidence importance with question relevance to build the answer context. The framework bounds visual-history storage and answer contexts as the stream grows. Extensive experiments show that our proposed method achieves state-of-the-art accuracy of 75.52% and 81.80% on OVO-Bench Real-Time and StreamingBench Real-Time, respectively.",
    "source": "arxiv"
@@ -934,64 +985,6 @@
     "why": "Estimating object pose from a plain camera matters for robotics and spacecraft or warehouse tasks where depth sensors are not available. The text claims state-of-the-art detection accuracy and real-time speed, but the summary alone does not show how these compare to other methods in detail."
    },
    "abstract": "We present DOPER, an RGB pose estimation framework that shares a visual backbone across object detection, segmentation, and keypoint prediction to recover the 6D pose of known objects through Perspective-n-Point. Starting from synthetic training, DOPER adapts to real observations using partial supervision while retaining synthetic keypoint labels. Calibrated multi-view observations provide geometric constraints for keypoint supervision. During inference, optional heatmap refinement fits a rigid pose directly to the predicted keypoint distributions, resolving ambiguous correspondences without depth input or a learned pose refiner. Starting from underspecified CAD models, DOPER progressively refines the object representation and pose estimator. Results on SPEED+ and SHIRT further demonstrate effective adaptation to illumination changes and accurate temporal pose estimation. Across the evaluated single-view and multi-view configurations, DOPER achieves state-of-the-art detection AP results on HANDAL, HOPEv2, HOT3D, and T-LESS while using only RGB and running in real time (35 Hz per object model on one GB300). These results demonstrate the effectiveness of jointly learning detection and pose keypoints, with real observations and geometric constraints.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29934",
-   "title": "Benchmarking VLM Medical Hallucination across 5 Modalities",
-   "url": "https://arxiv.org/abs/2611.29934",
-   "authors": [
-    "Zhixing Cao",
-    "Yusen Peng"
-   ],
-   "label": "arXiv:2611.29934v1",
-   "primary_category": "cs.CV",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Vision-language model (VLM): an AI system that takes both an image and a text question and produces a text answer.\n- Hallucination: when an AI states something confidently that is not supported by its input, such as describing a finding that is absent from a scan.\n- Benchmark: a standard set of test questions used to compare systems fairly.\n- Imaging modality: the type of medical image, such as X-ray, MRI, CT, or ultrasound.\n- Statistical significance: whether a difference in scores is likely real rather than due to chance in a limited test.\n- The abstract does not name the five modalities or the four question categories, so those details are not covered here.",
-    "difficulty": "intermediate",
-    "one_liner": "Introduces Multi-Med, a 1,000-item medical hallucination benchmark spanning five imaging modalities, and uses it to evaluate 10 vision-language models across four question categories.",
-    "plain": "Vision-language models are AI systems that answer questions about images, and they sometimes make up details that the picture does not show. This paper builds a test set of 1,000 medical image and question pairs covering five kinds of medical imaging, then checks how 10 popular models perform. The authors report that accuracy varies a lot by imaging type and question type, while the top models are not clearly different from one another statistically.",
-    "why": "Medical AI tools that describe scans can be wrong in ways that matter, so knowing where they fail is useful for deciding where they can be trusted. The text does not say how the benchmark will be used beyond this study, so its wider impact is unclear."
-   },
-   "abstract": "Hallucinations in Vision-Language Models (VLMs) within the medical domain remain a difficult and not well-understood problem, and it is still unclear where these models break down. Although several benchmarks targeting medical hallucination have been introduced, they often lack broad coverage across different medical imaging modalities. We introduce Multi-Med, a medical hallucination benchmark containing 1,000 image-question pairs spanning five distinct modalities. Using this benchmark, we perform an in-depth experimental study of 10 widely used VLMs across five modalities and four question categories. Our findings indicate that model performance differs substantially depending on the imaging modality and question type, and that the differences among the best-performing models are not statistically significant.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30541",
-   "title": "SVUBench: A Comprehensive Benchmark for Proactive Streaming Video Understanding",
-   "url": "https://arxiv.org/abs/2611.30541",
-   "authors": [
-    "Yuxuan Liang",
-    "Bohan Zhang",
-    "Haiyang Yu",
-    "Bocheng Hu",
-    "Ke Niu",
-    "Xu Li",
-    "Zhengtao Yao",
-    "Yan Wen",
-    "Haotian Chen",
-    "Xiaolei Chen",
-    "Jiacong Wang",
-    "Zhe Liu",
-    "Jingqun Tang",
-    "Benlei Cui",
-    "Fan Shi",
-    "Xiangyang Xue"
-   ],
-   "label": "arXiv:2611.30541v1",
-   "primary_category": "cs.CV",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Streaming video: video that arrives continuously, so the model sees only the past and present, not the full clip.\n- Proactive response: the model decides on its own when to answer, rather than waiting for a question.\n- Benchmark: a standardized test set used to compare models fairly.\n- Answer window: the time span during which an answer counts as on time.\n- Historical recovery: recalling relevant earlier moments in the video to answer correctly.\n- Duration tiers: the test groups videos by length to see how performance changes as videos get longer.",
-    "difficulty": "intermediate",
-    "one_liner": "SVUBench is a benchmark of about 12,000 questions across ten tasks for testing whether video models can proactively respond to unfolding streaming video, using a new Proactive Response Score that accounts for correctness, timeliness, historical consistency, and content quality.",
-    "plain": "This paper introduces a test set for AI systems that watch live or streaming video and must speak up at the right moment, rather than only answering questions after a clip has finished. The benchmark has over 12,000 questions and about 63,000 answer points, built with help from AI models and checked by humans. The authors also propose a scoring method that judges not just whether answers are right, but whether they arrive on time and stay consistent with earlier events.",
-    "why": "Streaming video assistants, such as those that monitor a camera feed and alert a user, need to act in real time, and standard benchmarks do not measure that well. The paper reports that extensive experiments reveal strengths and limitations of existing models, but the text does not give specific results, so its practical impact is not yet clear from this summary alone."
-   },
-   "abstract": "Proactive streaming video understanding requires models to interpret unfolding events, respond timely, and retrieve relevant historical evidence. To systematically evaluate these capabilities, we introduce SVUBench, a comprehensive proactive streaming video benchmark comprising 12,131 questions and 62,881 answer points across ten proactive tasks spanning Perception, Understanding, and Reasoning. Constructed through model-assisted annotation and human verification, SVUBench introduces two complementary interaction modes. Basic evaluates sustained proactive responses from video onset, while Trajectory requires historical recovery and continuous response updates following task activation during streaming. A Duration-Scaled Challenge further evaluates these capabilities across four video duration tiers. We develop the Proactive Response Score (PRS) with task-adaptive answer windows to jointly assess answer correctness, response timeliness, historical consistency, and content quality. Extensive experiments and analysis reveal the strengths and limitations of existing models, highlighting directions for advancing proactive streaming video understanding.",
    "source": "arxiv"
   }
  ]

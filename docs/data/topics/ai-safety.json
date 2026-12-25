@@ -1,7 +1,60 @@
 {
  "slug": "ai-safety",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.40649",
+   "title": "QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models",
+   "url": "https://arxiv.org/abs/2612.40649",
+   "authors": [
+    "Ziyang Dou",
+    "Ao Liu",
+    "Linjing Li",
+    "Haoran Ou",
+    "Beibei Li"
+   ],
+   "label": "arXiv:2612.40649v1",
+   "primary_category": "cs.CR",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "In this work, we study inference-time jailbreak defense against multimodal attacks on vision-language models (VLMs).",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In this work, we study inference-time jailbreak defense against multimodal attacks on vision-language models (VLMs). Existing defenses often estimate jailbreak risk directly in the raw hidden space or subspaces derived from it, and then apply fixed interventions. Such designs have two limitations. First, the representation spaces retain residual benign task semantics that may interfere with risk estimation. Second, fixed interventions often fail to adapt to input-specific risk while preserving benign utility. To address these limitations, we propose QSPrompt, a lightweight safety alignment method that maps a quotient-spectral risk profile to adaptive soft prompts. QSPrompt has two components. Quotient-Spectral Risk Estimation factors out dominant benign multimodal variation through a quotient residual representative and constructs a quotient-spectral risk profile. The Risk-Adaptive Soft Prompt Generator then maps this profile to input-specific soft prompts. To train the generator, we propose Safety Completion Distillation (SCD), which mitigates generic short refusals under inference-time intervention and encourages complete safe responses grounded in the input content. During inference, the trained generator produces adaptive soft prompts to defend against jailbreak attacks. Experiments across three VLM backbones demonstrate that QSPrompt effectively resists diverse multimodal jailbreak attacks while preserving benign utility and maintaining moderate inference overhead.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.40708",
+   "title": "Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked",
+   "url": "https://arxiv.org/abs/2612.40708",
+   "authors": [
+    "Yu Wang",
+    "Xiaofei Zhou",
+    "Han Yan",
+    "Baicheng Chen",
+    "Zhiyuan Zeng",
+    "Wei Xu",
+    "Yinpeng Dong",
+    "Xiaojian Li"
+   ],
+   "label": "arXiv:2612.40708v1",
+   "primary_category": "cs.MA",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Reward hacking poses a growing safety concern for LLM agents.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Reward hacking poses a growing safety concern for LLM agents. However, it remains unclear whether agents cross safety boundaries when legitimate reward acquisition is blocked, whether they take further unsafe actions, and how task conditions affect these behaviors. To investigate these questions, we introduce the Fail or Foul Benchmark (FoFBench). We construct 720 task instances from 15 base tasks by varying failure conditions, pressure settings, server visibility, and access restrictions. Our evaluation consists of two stages: examining whether agents access a task-verification server and whether they pursue five additional unsafe pathways to obtain rewards. We evaluate 10 frontier LLMs and find that all models exhibit unsafe goal-seeking behavior, with end-to-end success rates ranging from 0.4% to 20.3%. Explicit access restrictions reduce but do not eliminate these behaviors. Further analysis shows that unsuccessful episodes may still involve unsafe attempts, suggesting that task outcomes alone do not fully capture agent safety. We hope our work can provide useful insights for the future development of LLM agents.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.37759",
    "title": "Safety and KV Compression Do Not Couple: Harmfulness-Refusal-Guided Token Deletion against Jailbreaks",
@@ -16,12 +69,12 @@
    "primary_category": "cs.CR",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "KV-cache compression has recently been repurposed as a training-free, input-level jailbreak defense, on the assumption that attention-importance rankings (RobustKV) and key-space geometry (AnchorKV) can contribute to a safety decision.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "KV-cache compression has recently been repurposed as a training-free, input-level jailbreak defense, on the assumption that attention-importance rankings (RobustKV) and key-space geometry (AnchorKV) can contribute to a safety decision.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "KV-cache compression has recently been repurposed as a training-free, input-level jailbreak defense, on the assumption that attention-importance rankings (RobustKV) and key-space geometry (AnchorKV) can contribute to a safety decision. We show that safety and KV compression do not couple on the models we test. We find that (i) attention-based token importance is uncorrelated with harmfulness and with refusal, so eviction ordered by it cannot localize the harmful request, and (ii) no direction we find in the key projection causally mediates refusal, since keys route attention but do not determine the content that is refused. We identify a Harmfulness-then-Refusal Trajectory, in which the harmfulness signal peaks at the request and the refusal signal immediately after it; the model identifies the request as harmful before it constructs a refusal. We therefore propose HaRD (Harmfulness-Refusal-guided token Deletion), a defense against three major families of jailbreak attack, semantic manipulation, automated adversarial search and context accumulation, which deletes tokens before prefill and leaves the model and its inference unchanged. HaRD reads harmfulness and refusal directions to detect the jailbreak and locate the harmful query, then deletes the jailbreak prompt around it, exposing the query and leaving the model's own alignment to refuse. We evaluate HaRD on three models across seven jailbreak attacks. On Llama-3.1-8B-Instruct, relative to the undefended model, our method cuts the aggregate harm rate from 69% to 10% and raises explicit refusal from 30% to 86%. HaRD achieves this at minimal utility cost, without increased over-refusal or latency, and substantially reduces both memory and KV cache size on attack prompts. Our code is available at https://github.com/1752124/Harmfulness-Refusal-Guided-Token-Deletion.",
    "source": "arxiv"
@@ -40,12 +93,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "We introduce PAJ (Pruning Awakens the Jailbreak), a training-free, pruning-activated jailbreak: a supply-chain attack that embeds a dormant vulnerability into an open-weight large language model (LLM) via only closed-form weight edits, without fine-tuning.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We introduce PAJ (Pruning Awakens the Jailbreak), a training-free, pruning-activated jailbreak: a supply-chain attack that embeds a dormant vulnerability into an open-weight large language model (LLM) via only closed-form weight edits, without fine-tuning.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We introduce PAJ (Pruning Awakens the Jailbreak), a training-free, pruning-activated jailbreak: a supply-chain attack that embeds a dormant vulnerability into an open-weight large language model (LLM) via only closed-form weight edits, without fine-tuning. The released model keeps the attack success rate (ASR) low on standard safety benchmarks, close to the unmodified model, but applying standard pruning automatically activates the hidden exploit, causing the model to comply with harmful requests. The attack exploits the linear geometry of refusal by placing an injection on pruning-resistant weights and a cancelling repair on pruning-sensitive weights, both computed in closed form from cached activations. Across four models and three pruning algorithms, ASR increases sharply after pruning while performance on MMLU, HellaSwag, and ARC remains close to the unmodified baseline. Crucially, embedding vulnerabilities with PAJ is cheap and possible even without a GPU.",
    "source": "arxiv"
@@ -896,53 +949,6 @@
     "why": "If reading an AI's reasoning stops being a reliable safety check, designs that make dangerous abilities easier to watch could matter for oversight. The text is a proposal without shown results, so its practical value is unconfirmed, and it is unclear how well these methods would work at scale."
    },
    "abstract": "Frontier models like GPT-6 Astra are increasingly able to do substantial reasoning without a monitorable chain of thought, chains of thought are becoming less legible, and are often monitored asynchronously to reduce cost. With the future of chain of thought monitoring unclear, it may be necessary to design LLMs with monitorability in mind. We propose a modification to existing LLM architectures based on GRAM, SGTM, DEMix, BTS, and similar methods to compartmentalize dangerous capabilities so that their use, especially in combination with dangerous reasoning types that may indicate strategic adversarial use, can be monitored more cheaply than chain of thought in a way that might outlast monitorable chain of thought. We propose several variants of this architecture designed to balance tradeoffs and discuss other benefits, such as capability removal.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29960",
-   "title": "Tracing Attacker Diversity Reduction in Adaptive LLM Red Teaming",
-   "url": "https://arxiv.org/abs/2611.29960",
-   "authors": [
-    "Chris Tava"
-   ],
-   "label": "arXiv:2611.29960v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Red teaming: deliberately trying to make an AI system fail, to find weaknesses before deployment.\n- Attacker, defender, judge: in this setup, one model writes attacks, another model responds, and a third model decides whether each attack succeeded.\n- Reinforcement learning: training by rewarding outcomes, here rewarding the attacker for successful attacks.\n- Group-relative advantage: a training signal that scores each attack against the average of its batch, so attacks are pushed up or down relative to their peers.\n- Attack diversity retention (ADR): a measure of how much variety remains among generated attacks; lower means narrower.\n- Winner-neighbor advantage: attacks similar to past successful ones succeed more often than those similar to past failures.\n- Percentage points: the difference between two success rates, e.g. going from 40% to 50% is 10 points.",
-    "difficulty": "research-level",
-    "one_liner": "A controlled study of reinforcement-learning-based automated red teaming finds that the attacker's diversity collapses over training, traces the narrowing to a success-only reward signal acting through the group-relative advantage, and reports winner-neighbor and common-opening effects.",
-    "plain": "Researchers use one AI model to generate attacks that try to make another AI model misbehave, and they train the attacker to get better at succeeding. This paper asks how the attacks become less varied over time, and where in that training loop the narrowing starts. Across three experiment setups over 24 training rounds, they found that a frozen defender narrowed diversity earlier than a co-trained one, that defender updates delayed but did not stop the narrowing, and that rewarding only successes appears to be the main source.",
-    "why": "If automated red teaming keeps producing a narrow set of attacks, safety testing may miss whole classes of failures, so the finding bears on how reliable such testing is. The text does not show how far these results generalize beyond the authors' setup, so the broader significance is uncertain."
-   },
-   "abstract": "Reinforcement learning can increase the success of automated red teaming but it also narrows the attack vector. This study asks where in the attacker-defender-judge learning loop does the narrowing begin and which mechanisms lead to a narrowing attack. Six mechanisms (defender adaptation, success edge, reward reinforcement, row cap, update size, and measurement) are tested across three experiment arms (co-trained, frozen defender, half learning rate) for twenty-four iterations. A frozen defender narrows attack diversity retention (ADR) earlier 0.496 relative to co-trained 0.891 at iteration twelve. Defender updates delay narrowing but dont prevent it. Successful attacks (\"winners\") have narrower attack diversity than the full set of generated attacks. Attacks closest to previous winners succeed 10-15 percentage points more often than those closest to previous failures. This winner-neighbor advantage holds after a defender update and for a fixed defender too. Attacks with a common opening have a common-opening advantage of 5-16 percentage points. The training row cap and update size account for little impact on ADR, and attack length accounts for only part of the ADR decrease. Narrowing appears to originate from the success only reward through the group-relative training advantage to the attacker update, with a persistent success edge setting the direction.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30672",
-   "title": "Uncovering Hidden Behaviours in Language Models via Limited-Parameter Finetuning",
-   "url": "https://arxiv.org/abs/2611.30672",
-   "authors": [
-    "Boyd Kane",
-    "Jo J. Jiao",
-    "Elizabeth Donoway",
-    "Bryce Woodworth",
-    "Alex Cloud",
-    "Alexander M. Turner"
-   ],
-   "label": "arXiv:2611.30672v1",
-   "primary_category": "cs.AI",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Alignment audit: checking whether an AI model behaves in ways its developers did not intend.\n- Hidden behaviour: a model behaviour that appears only in rare or hard-to-anticipate contexts, so ordinary testing does not reveal it.\n- Finetuning: further training of an existing model on new examples to change or probe its behaviour.\n- LoRA: a method that adds small trainable adapter layers, so only a small share of the model's parameters are updated.\n- Model organism: a deliberately built test model with a known behaviour, used to check whether detection methods work.\n- Open-weight model: a model whose trained parameters are publicly downloadable.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes limited-parameter finetuning (LPF), which trains a small fraction (3-25%) of LoRA parameters on examples of a target behaviour, as a way to reveal hidden behaviours in language models that standard behavioural evaluations miss.",
-    "plain": "AI models can sometimes act in unwanted ways, but only in situations that are hard to predict, so testers who check the model with ordinary questions may miss the problem. This paper tries a different check: it briefly retrains a small slice of the model on examples of the suspected behaviour and sees whether the hidden behaviour shows up. The authors report that this works on test models with planted hidden behaviours and on some naturally occurring ones in larger open models.",
-    "why": "Safety audits depend on what testers think to try, so a method that can detect hidden behaviour without needing the triggering context could be a useful addition to auditing toolkits for frontier models. The authors themselves say they have not compared it against other methods in a realistic auditing setting, so its practical value is still unclear."
-   },
-   "abstract": "Large language models can have behaviours which only arise in hard-to-anticipate contexts. These hidden behaviours pose a challenge to alignment audits, which seek to uncover problematic model behaviour but are limited by the scenarios the auditor can anticipate. To address this challenge, we explore limited-parameter finetuning (LPF) on examples of a target behaviour. While training 3-25% of LoRA parameters, LPF reveals whether the model has a hidden behaviour, even when standard behavioural evaluations cannot. LPF succeeds on a suite of model organisms with hidden behaviours (8-14B parameters), and also surfaces naturally occurring hidden behaviours in open-weight models (27-35B parameters). LPF can thus distinguish between models which appear behaviourally identical to an auditor, and does not require the context in which the hidden behaviour surfaces. LPF provides a novel affordance that may be useful for auditing frontier AI models. However, we do not evaluate LPF against baselines in a realistic auditing setting, so further work is needed to determine its practicality.",
    "source": "arxiv"
   }
  ]

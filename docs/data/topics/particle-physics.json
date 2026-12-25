@@ -1,7 +1,57 @@
 {
  "slug": "particle-physics",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.39898",
+   "title": "The Core-Cusp Problem and the Cascading Dark Matter Tower",
+   "url": "https://arxiv.org/abs/2612.39898",
+   "authors": [
+    "David Fulcher",
+    "Georges Obied",
+    "Cumrun Vafa",
+    "David H. Wu",
+    "Oliver Zier"
+   ],
+   "label": "arXiv:2612.39898v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "The Dark Dimension scenario unifies the dark sector and predicts that dark matter may consist of a tower of Kaluza-Klein (KK) modes that decay into lighter particles, imparting velocity kicks to the decay products.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The Dark Dimension scenario unifies the dark sector and predicts that dark matter may consist of a tower of Kaluza-Klein (KK) modes that decay into lighter particles, imparting velocity kicks to the decay products. In this paper, we show that such cascading dark matter can alleviate the core-cusp problem in dwarf galaxies. Since the decay rate of a KK mode of mass $m$ scales as $m^{7/2}$, we find that the present-day dark matter lifetime is $\\tau_0 = 7t_0/2 \\approx 48\\;{\\rm Gyr}$, where $t_0$ is the age of the Universe. The resulting velocity kicks flatten the inner density profiles of dark matter halos, producing cores in place of the central cusps characteristic of the Navarro-Frenk-White (NFW) profile for stable cold dark matter. Fitting the rotation curves of seven halos from the LITTLE THINGS catalog, we find that these cored profiles provide a substantially better fit than NFW profiles, with an interpolated best-fit $\\Delta\\chi^2 = -187$ and a present-day kick velocity of $v_{\\rm kick,0} \\approx 55 \\pm 5\\;{\\rm km/s}$. The inferred kick velocity yields a prediction for the radius of the Dark Dimension, $R = (11 \\pm 3\\,\\mu{\\rm m})\\,\\beta^{2/3}\\delta^{5/3}$, where $\\beta$ and $\\delta$ are parameters of order unity. This prediction is consistent with theoretical expectations.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.41149",
+   "title": "Ultra-stable cavity coupled with a dark matter scalar field with quadratic, quartic and sombrero potentials",
+   "url": "https://arxiv.org/abs/2612.41149",
+   "authors": [
+    "Yara Hariri",
+    "Pierre Roset",
+    "Jacques Millo",
+    "David Viennot",
+    "Jonathan Gillot"
+   ],
+   "label": "arXiv:2612.41149v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Astronomical observations indicate the presence of an unknown form of matter in the Universe within the framework of the $\\varLambda$CDM model.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Astronomical observations indicate the presence of an unknown form of matter in the Universe within the framework of the $\\varLambda$CDM model. Dark matter research spans a broad range of energy scales, from massive compact objects to ultra-light scalar fields, the latter forming the focus of this work. Ultra-light scalar fields are hypothesized to induce variations in the length of material objects while leaving the speed of light unaffected. Consequently, Fabry-Perot cavities provide particularly suitable instruments for detecting ultra-light dark matter, as length fluctuations of the cavity translate into measurable frequency shifts of a laser stabilized to it. Dark matter scalar fields are usually modeled with a harmonic potential, however, the only detected scalar field yet - the Higgs field - presents a ``sombrero'' potential which is a combination of harmonic and quartic terms. In this work, we explore the consequences of dealing with different types of potentials (quadratic, quartic and sombrero) and we emphasize that the anharmonicity of the potential increases the sensitivity of the ultra-stable cavity. We apply these findings to an ultra-stable silicon cavity in development at FEMTO-ST, designed to probe ultra-light dark matter in the $10^{-10}$~eV energy range.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.37808",
    "title": "Pulsating stars as detectors of meV dark photon dark matter",
@@ -17,12 +67,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "We investigate pulsating stars as probes of dark photon dark matter through resonant absorption in their envelopes.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We investigate pulsating stars as probes of dark photon dark matter through resonant absorption in their envelopes.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We investigate pulsating stars as probes of dark photon dark matter through resonant absorption in their envelopes. For dark photon masses in the meV range, the resonance can lie in the partial ionization layers responsible for pulsation driving, allowing the dark photon mass to select the location of stellar heating. Using Modules for Experiments in Stellar Astrophysics (MESA) with time-dependent convection, we calculate the nonlinear pulsation response of classical Cepheids, RR Lyrae stars, and type II Cepheids, including both resonant absorption and dark photon emission. At a benchmark dark matter density of $10^5\\,\\mathrm{GeV/cm^3}$ and a kinetic mixing parameter of $\\varepsilon=10^{-9}$, the luminosity amplitude of the classical Cepheid model changes at the percent level, while its period and mean radius respond more weakly. The absorbed power scales with the ambient dark matter density, motivating searches with classical Cepheids near the Galactic center. $\\omega$ Centauri may have retained a centrally concentrated dark matter halo, making its RR Lyrae stars and type II Cepheids promising targets for testing this density dependence within a single stellar system. We estimate the observational precision and sample sizes required to detect changes in pulsation properties. An exploratory Mira envelope calculation also suggests that cooler variables with extended envelopes may offer greater sensitivity. Our projections indicate that pulsating stars in sufficiently dense dark matter environments could probe kinetic mixing below existing solar bounds in the meV mass range.",
    "source": "arxiv"
@@ -40,12 +90,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Pseudo-Goldstone dark matter is a well-motivated way to reconcile thermal freeze-out with the null results of direct detection experiments, since the derivative couplings of Goldstone bosons suppress dark matter--nucleon scattering at low momentum transfer.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Pseudo-Goldstone dark matter is a well-motivated way to reconcile thermal freeze-out with the null results of direct detection experiments, since the derivative couplings of Goldstone bosons suppress dark matter--nucleon scattering at low momentum transfer.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Pseudo-Goldstone dark matter is a well-motivated way to reconcile thermal freeze-out with the null results of direct detection experiments, since the derivative couplings of Goldstone bosons suppress dark matter--nucleon scattering at low momentum transfer. We generalize the commonly studied U(1)-symmetric setup to a hidden sector with a global O($N$) symmetry, coupled to the Standard Model via the Higgs portal and spontaneously broken to O($N-1$). Small explicit breaking of the symmetry lifts the degeneracy of the resulting multiplet of pseudo-Goldstone bosons, the lightest of which is the dark matter candidate. Using O(3), with two pseudo-Goldstone states, as a benchmark, we carry out the standard analysis highlighting the essential features differing from the U(1) case: first, in the computation of the relic density coannihilations need to be taken into account and second, for very small mass splittings within the Goldstone multiplet inelastic scattering into the heavier state can contribute to the nuclear recoil rate in direct detection. We confront the benchmark model with constraints from relic density, colliders and direct and indirect detection results.",
    "source": "arxiv"
@@ -959,56 +1009,6 @@
     "why": "If the mechanism is right, it could raise the expected X-ray signal by a factor of roughly 100 in some axion mass ranges where ordinary conversion is weak, tightening limits on how strongly axions couple to photons. The text reports only a moderate preference over the background-only model that is still consistent with statistical fluctuations, so the result is suggestive rather than a detection."
    },
    "abstract": "An oscillating axion dark matter (DM) background can enhance the conversion of another relativistic axion into photons when traversing a magnetic field. The DM background rotates photon polarization relative the magnetic orientation, which compensates the photon's and the propagating axion's dispersion relation mismatch. We relate this mechanism to Axion Magnetic Resonance (AMR) and apply it to stellar axions in the starburst galaxy M82. We analyze its enhancement to the resulting X-ray signals while accounting for the finite magnetic domain size, dark matter coherence length, DM density morphology, plasma profiles, and the detector response. We derive strong constraints using existing X-ray data from NuSTAR. We show that this resonant conversion can lead to $\\mathcal O(10^2)$ enhancement in the photon-axion conversion probability, improving the upper limits on axion's photon coupling over part of the mass range where ordinary conversion is suppressed. We also show that this type of resonance predicts distinctive features in the hard X-ray spectrum, which is moderately favored by the data over the background only model, yet it is currently still consistent with statistical fluctuations.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30321",
-   "title": "Dark matter mass fraction in axion stars",
-   "url": "https://arxiv.org/abs/2611.30321",
-   "authors": [
-    "A. S. Dmitriev",
-    "D. G. Levkov",
-    "A. G. Panin",
-    "I. I. Tkachev"
-   ],
-   "label": "arXiv:2611.30321v1",
-   "primary_category": "astro-ph.CO",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Dark matter: unseen matter that makes up most of the mass of galaxies, detected only through gravity.\n- QCD axion: a hypothetical very light particle proposed to solve a puzzle in the strong nuclear force; a candidate for dark matter.\n- Minicluster: a small, dense clump of axion dark matter formed early in the universe.\n- Bose-Einstein condensation: a state where many identical light particles all occupy the same quantum state, acting like one big wave.\n- Bose star: a gravitationally bound, self-gravitating blob of such a condensate.\n- Mass fraction and mass function: the share of total dark matter in these stars, and how many stars exist at each mass.",
-    "difficulty": "research-level",
-    "one_liner": "Using an recently derived analytic solution for how Bose stars grow inside QCD axion miniclusters, this paper estimates the present-day fraction of dark matter bound in Bose stars and their resulting mass function.",
-    "plain": "The paper looks at a proposed form of dark matter made of very light particles called axions. In this picture, the dark matter clumps into small, dense blobs, and inside those blobs it may condense into compact \"Bose stars,\" which are like giant quantum clouds. The authors use a previously published mathematical solution for how these stars grow to work out how much of today's dark matter ends up locked in them and how their sizes are distributed.",
-    "why": "If dark matter is largely in these compact stars, that would change predictions for how it clusters and for any signals from detectors or astrophysical observations. The text does not state the actual fraction or mass values, so the size of the effect is not clear from the abstract alone, and its link to observations is not described here."
-   },
-   "abstract": "QCD axion dark matter is fragmented into small mass miniclusters of high density. With the natural parameters of miniclusters, the time for Bose-Einstein condensation is less than the age of the Universe, which leads to the formation of Bose stars inside these structures. Recently, the problem of the subsequent growth of Bose stars was solved analytically (Dmitriev et al, Phys. Rev. Lett. 132, 091001 (2024)). We use this solution to determine present day mass fraction of dark matter in Bose stars and their mass function.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.28223",
-   "title": "Scotogenic dark matter from gauged $L_\\mu+L_\\tau$",
-   "url": "https://arxiv.org/abs/2611.28223",
-   "authors": [
-    "J. Echeverria-Puentes",
-    "Sergey Kovalenko",
-    "Pablo San Martin Sartori",
-    "Carlos A. Vaquera-Araujo",
-    "Yoxara Villamizar",
-    "Jilberto Zamora Saa"
-   ],
-   "label": "arXiv:2611.28223v1",
-   "primary_category": "hep-ph",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Standard Model: the established theory of known particles and forces.\n- Neutrino mass: neutrinos have very small masses; Majorana nature means a neutrino is its own antiparticle.\n- Scotogenic model: a scheme where neutrino masses arise from a loop of new particles, with a dark matter candidate in that loop.\n- Gauged symmetry: a conserved quantity promoted to a force carrier, here L_mu + L_tau (muon and tau lepton numbers), whose boson is the Z'.\n- Matter parity: a leftover symmetry (like a sign ±1 for particles) that makes the lightest odd particle stable.\n- WIMP: weakly interacting massive particle, a common dark matter candidate with a thermal relic abundance.\n- Kinetic mixing: a small coupling between the new force's field and the ordinary photon field, parameterized by epsilon.\n- Electroweak precision constraints: high-precision measurements of W, Z and related quantities that limit new physics.\n- Leptophilic: a particle that couples mainly to leptons.",
-    "difficulty": "research-level",
-    "one_liner": "A proposed \"scotogenic\" extension of the Standard Model, built on a gauged L_mu + L_tau lepton-number symmetry, that generates small Majorana neutrino masses at one loop and provides a weakly interacting dark matter candidate stabilized by a remnant matter parity, with analysis of its scalar dark matter, Z' boson, and collider constraints.",
-    "plain": "The paper proposes a theoretical model in which the tiny masses of neutrinos and the invisible dark matter in the universe share a common origin. A new force carrier (Z') linked to the difference between muon-type and tau-type lepton numbers is introduced, and its symmetry breaking leaves behind a leftover \"parity\" that keeps the lightest new particle from decaying. The authors study which parameter choices give a dark matter abundance matching observations, and check the model against precision electroweak measurements, existing searches for leptophilic gauge bosons, and possible collider signals.",
-    "why": "It offers a single framework that links two open problems, neutrino mass and dark matter, through a new gauge boson that could be tested in experiments. The text does not show how strongly the model is favored over alternatives, so its relevance to real data remains to be judged by further work."
-   },
-   "abstract": "In this work, we introduce the first scotogenic model based on a gauged $L_{\\mu} + L_{\\tau}$ symmetry whose spontaneous breaking by two units leaves a remnant matter parity $M_P$. The resulting light active neutrinos are of Majorana nature and the lightest electrically neutral state mediating the scotogenic loop is stabilized by $M_P$ and can be identified as a weakly interacting massive particle dark matter candidate. We analyze the phenomenology of a predominantly singlet-like CP-even scalar dark matter candidate and the representative regions of parameter space compatible with the observed thermal relic abundance. The $Z'$ boson is compatible with a broad range of parameters relevant for dark matter. In particular, electroweak precision constraints do not lead to significant tensions for kinetic mixing values up to $\\epsilon\\sim 10^{-2}$. We discuss the implications of existing searches for leptophilic gauge bosons and the conditions under which visible and invisible collider signatures become relevant.",
    "source": "arxiv"
   }
  ]

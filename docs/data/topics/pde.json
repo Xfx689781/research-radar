@@ -1,7 +1,53 @@
 {
  "slug": "pde",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.41147",
+   "title": "Skeleton Evolution Equations in Critical Spaces",
+   "url": "https://arxiv.org/abs/2612.41147",
+   "authors": [
+    "Esm\\'ee Theewis",
+    "Mark Veraar"
+   ],
+   "label": "arXiv:2612.41147v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We develop a local well-posedness theory in an $L^p$-setting for nonlinear parabolic evolution equations with lower-order terms that are singular in time.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We develop a local well-posedness theory in an $L^p$-setting for nonlinear parabolic evolution equations with lower-order terms that are singular in time. The initial value problem takes the form \\[ u'+A(\\cdot, u)u + B(\\cdot, u)u=F(\\cdot, u)+G(\\cdot, u)+f, \\ \\ u(0) = u_0. \\] The terms $B$ and $G$ satisfy critical time integrability conditions motivated by deterministic skeleton equations arising in large deviation theory for SPDEs. The nonlinearities $F$ and $G$ may have critical polynomial-type growth, and the initial data may be critical. Using maximal $L^p$-regularity theory for singular perturbations, we prove local existence, uniqueness, and regularity. We further construct maximal solutions and derive blow-up criteria and temporal regularization. Applications to large deviations are treated in a companion paper.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2101.05038",
+   "title": "Summation by Parts and Truncation Error Matching on Hyperboloidal Slices",
+   "url": "https://arxiv.org/abs/2101.05038",
+   "authors": [
+    "Shalabh Gautam",
+    "Alex Va\\~n\\'o-Vi\\~nuales",
+    "David Hilditch",
+    "Sukanta Bose"
+   ],
+   "label": "arXiv:2101.05038v1",
+   "primary_category": "gr-qc",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We examine stability of summation by parts (SBP) numerical schemes that use hyperboloidal slices to include future null infinity in the computational domain.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We examine stability of summation by parts (SBP) numerical schemes that use hyperboloidal slices to include future null infinity in the computational domain. This inclusion serves to mitigate outer boundary effects and, in the future, will help reduce systematic errors in gravitational waveform extraction. We also study a setup with truncation error matching. Our SBP-Stable scheme guarantees energy-balance for a class of linear wave equations at the semidiscrete level. We develop also specialized dissipation operators. The whole construction is made at second order accuracy in spherical symmetry, but could be straightforwardly generalized to higher order or spectral accuracy without symmetry. In a practical implementation we evolve first a scalar field obeying the linear wave equation and observe, as expected, long term stability and norm convergence. We obtain similar results with a potential term. To examine the limitations of the approach we consider a massive field, whose equations of motion do not regularize, and whose dynamics near null infinity, which involve excited incoming pulses that can not be resolved by the code, is very different to that in the massless setting. We still observe excellent energy conservation, but convergence is not satisfactory. Overall our results suggest that compactified hyperboloidal slices are likely to be provably effective whenever the asymptotic solution space is close to that of the wave equation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.39069",
    "title": "When Waves Meet Free Boundaries: Obstacle and Bernoulli Problems in Scattering",
@@ -15,12 +61,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "What does it mean for an object to be invisible to a wave?",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "What does it mean for an object to be invisible to a wave?",
+    "plain": "",
+    "why": ""
    },
    "abstract": "What does it mean for an object to be invisible to a wave? We explain how this question in inverse scattering leads naturally to free boundary problems. If an inhomogeneity produces no scattered wave for some incident field, then the scattered field vanishes outside the inhomogeneity together with its gradient, and it solves a free boundary problem of obstacle or Bernoulli type. We illustrate this with explicit examples, including invisible domains with cusps and invisible corners whose angles are rational multiples of $\\pi$. We then describe the blow-up method from free boundary regularity theory and show how it explains why corners typically scatter. This is an expository article written for a general mathematical audience.",
    "source": "arxiv"
@@ -36,12 +82,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "This paper studies a two-phase free boundary problem motivated by the steady motion of a compressible-incompressible, inviscid, irrotational fluid governed by the Euler equations in two dimensions.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "This paper studies a two-phase free boundary problem motivated by the steady motion of a compressible-incompressible, inviscid, irrotational fluid governed by the Euler equations in two dimensions.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "This paper studies a two-phase free boundary problem motivated by the steady motion of a compressible-incompressible, inviscid, irrotational fluid governed by the Euler equations in two dimensions. The model leads to a quasilinear-linear variational functional, and the regularity theory for minimizers and their free boundaries is developed. The quasilinear term prevents direct application of the classical ACF monotonicity formula and Weiss monotonicity formula. A dichotomy argument based on the rule of ``flatness implies $C^{1,\\gamma}$\"--whose proof relies on partial boundary Harnack inequalities and linearization techniques--yields the local Lipschitz regularity of the minimizer without relying on the ACF monotonicity formula. By a planar translation argument, the author proves that every blow-up limit at a two-phase point is a two-plane solution, without assuming one-homogeneity derived from Weiss monotonicity formula or imposing a density condition on the zero phase. This classification supplies the flatness need to obtain $C^{1,\\gamma}$ regularity of each phase boundary even at branch points. These results provide a foundation for further study of regular and singular free boundary behavior in compressible-incompressible flows.",
    "source": "arxiv"
@@ -793,49 +839,6 @@
     "why": "Knowing how long water-wave models stay valid is central to coastal and ocean modelling, so a guaranteed time span is a useful mathematical result. The text does not discuss applications or numerical comparisons, so its practical reach beyond the mathematics is unclear."
    },
    "abstract": "We provide a new well-posedness result on the gravity water-waves equations, i.e. the free-surface, incompressible and irrotational Euler equations, in the absence of surface tension. Our main contribution is to provide the existence of solutions, in high enough but finite Sobolev regularity, on a timescale that grows like the inverse of the non-linearity parameter. Our result is also uniform in the shallow-water parameter. The main difficulty is that we allow for the presence of a large (though not emerging) bathymetry.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.28530",
-   "title": "Global well-posedness and scattering for the fractional inhomogeneous nonlinear Schrodinger equation with time-dependent damping",
-   "url": "https://arxiv.org/abs/2611.28530",
-   "authors": [
-    "Boyu Jiang",
-    "Kexue Li"
-   ],
-   "label": "arXiv:2611.28530v1",
-   "primary_category": "math.AP",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Nonlinear Schrödinger equation: a model for waves whose evolution depends on their own strength, used in quantum physics and optics.\n- Fractional Laplacian: a generalized spreading operator that replaces the usual second-derivative term with a fractional power.\n- Inhomogeneous nonlinearity: the nonlinear term has a spatially varying or power-type coefficient, not a single uniform form.\n- Time-dependent damping: a friction-like term that drains energy at a rate that changes over time.\n- Global well-posedness: solutions exist, are unique, and depend continuously on the starting data, for all times.\n- Scattering: for large times, the solution looks like a free wave with no nonlinear effects.\n- Strichartz estimates: inequalities that control how dispersing waves decay in space and time.\n- Mixed-norm spaces: function spaces that measure size using different norms in space and time.\n- Radial data: starting conditions that depend only on distance from a center.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves global well-posedness and scattering for a fractional, inhomogeneous nonlinear Schrödinger equation with time-dependent damping, for radial initial data, using Strichartz estimates and mixed-norm bounds on the nonlinear term.",
-    "plain": "The paper studies a wave-type equation that describes how a quantum-style wave spreads out and can lose energy over time. It asks whether solutions exist for all time and eventually behave like free waves that no longer interact. The authors show this holds for solutions that are symmetric around a center (radial data), using a fairly direct argument.",
-    "why": "The result gives a rigorous guarantee that these damped equations are well behaved over infinite time, which matters for the mathematical theory of dispersive equations. The text does not say how the result might be applied outside pure mathematics, so its wider significance is uncertain."
-   },
-   "abstract": "In this paper, we prove the global well-posedness and scattering of solutions for a nonlinear Schrodinger type equation with fractional Laplacian, inhomogeneous nonlinearity and time-dependent damping.We give an elementary proof based on Strichartz estimates combined with estimates of the nonlinear term in mixed-norm spaces. To avoid the loss of regularity in the Strichartz estimates, we consider the radial data.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30302",
-   "title": "Sharp global well-posedness for the defocusing nonlinear wave equation outside a ball with radial data",
-   "url": "https://arxiv.org/abs/2611.30302",
-   "authors": [
-    "Guixiang Xu"
-   ],
-   "label": "arXiv:2611.30302v1",
-   "primary_category": "math.AP",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Wave equation: a PDE describing propagating disturbances, such as vibrations or waves.\n- Nonlinear term: the equation's behavior depends on the solution's size in a non-proportional way, which makes it harder to analyze.\n- Defocusing: the nonlinearity tends to spread energy out rather than concentrate it, which helps prevent blow-up.\n- Dirichlet boundary condition: the solution is fixed (here, zero) on the boundary of the region, here the sphere of radius 1.\n- Radial data: initial conditions depend only on distance from the center.\n- Global well-posedness: for any starting data in the class, a unique solution exists for all time and depends continuously on the data.\n- Critical space: a function space scaling-matched to the equation, where the problem is at the borderline between easy and hard.\n- Distorted Fourier transform: a generalized Fourier analysis adapted to a region with a boundary, rather than all of space.\n- Energy–Morawetz estimates: integral inequalities that control energy and spread of waves, used to rule out blow-up.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves sharp global well-posedness for the defocusing nonlinear wave equation with Dirichlet boundary conditions outside a unit ball in R^3, for radial data in the critical homogeneous Sobolev space, for 3<p<5, improving a prior result by Xu, Yang and You (2025).",
-    "plain": "The paper studies how a wave-type equation that includes a nonlinear term evolves over all time, in the region of three-dimensional space outside a fixed sphere, with the boundary held at zero. It considers only initial conditions that are symmetric around the center, and the starting size of the data is set at the \"critical\" level where the equation is scale-balanced. The authors state they prove that solutions exist and are unique for all time in this setting, which they describe as sharp.",
-    "why": "The text itself is a short abstract, so its main value is as a sharpened result in a specialized area of PDE theory: it claims to extend a previous theorem to a sharper range of data. It is not clear from the text what wider applications, if any, it has; I cannot say how it connects to physical or engineering problems."
-   },
-   "abstract": "Let $\\Omega=\\mathbb{R}^3\\setminus\\overline{B(0,1)}$ and $3<p<5$. We prove sharp global well-posedness of the defocusing Dirichlet boundary value problem of nonlinear wave equation with radial data in the critical space $\\dot H^{s_c}_{D,\\mathrm{rad}}(\\Omega)\\times \\dot H^{s_c-1}_{D,\\mathrm{rad}}(\\Omega)$, where $s_c=\\frac32-\\frac{2}{p-1}$, thereby improve the result in \\cite{XuYangYou2025}. The proof combines the distorted Fourier transform in \\cite{LiSZ:NLS,XuYang2024} with the energy--Morawetz estimate by Dodson in \\cite{DodsonCubic2018,Dodson2018}.",
    "source": "arxiv"
   }
  ]

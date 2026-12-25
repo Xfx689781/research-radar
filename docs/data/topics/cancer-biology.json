@@ -1,7 +1,37 @@
 {
  "slug": "cancer-biology",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.20.775529",
+   "title": "RNA m6A Methylation at the Mutant Codon Regulates Drug Resistance of Missense p53 Proteins via YTHDF2 over CCAR2",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775529v1",
+   "authors": [
+    "Amin, M. N.",
+    "Mostaq, M. S.",
+    "Shen, X.",
+    "Gu, X.",
+    "Zhao, Y.",
+    "Mohyeldin, M. M.",
+    "Sayed, K. E.",
+    "Liu, Z.",
+    "Kang, L.",
+    "Liu, Y.-Y."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.20.775529 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Mutations of tumor suppressor genes, such as TP53 gene, highly express oncogenic mutant proteins and promote tumor progression and treatment failure.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Mutations of tumor suppressor genes, such as TP53 gene, highly express oncogenic mutant proteins and promote tumor progression and treatment failure. Understanding how cancer cells maintain the expression of mutant proteins with stress is highly demanded for control cancer. We report herewith N6-methyladenosine (m6A) at the mutant codon of p53 RNA (p53R273H or p53R248Q) regulates the expression of missense proteins so as promoting cancer drug resistance. In cancer cells carrying TP53 R273H mutation, silencing METTL3 or inhibition of RNA methylation sensitized cancer cells to anticancer drugs. Suppressing m6A methylation of p53-mutant cancer cells diminished cancer stem cells, tumor sphere formation and sensitized tumor responsiveness to chemotherapy. Further mechanistic study in m6A-RNA methylation and m6A-RNA binding proteomics and the interactions of m6A readers with RNA codons revealed that m6A methylation at the mutant codon of transcripts maintained the expression of missense proteins via YTHDF2 over CCAR2. The present study for the first time, showed that the RNA-m6A methylation at the mutant codon (R273H as well as R248Q) of TP53 mutations can selectively modulate mutant protein expression forward to cancer drug resistance. Conversely, inhibition of m6A methylation or YTHDF2 can overcome drug resistance of p53-mutant cancer cells.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.21.775690",
    "title": "Epigenomic modifications enable cell fate adaptation post tumor suppressor loss",
@@ -29,12 +59,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Cancer-driving mutations can persist in normal tissues for extended periods without leading to tumour formation, yet the molecular adaptations that enable mutant cells to survive and evolve under oncogenic stress remain poorly understood.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Cancer-driving mutations can persist in normal tissues for extended periods without leading to tumour formation, yet the molecular adaptations that enable mutant cells to survive and evolve under oncogenic stress remain poorly understood.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Cancer-driving mutations can persist in normal tissues for extended periods without leading to tumour formation, yet the molecular adaptations that enable mutant cells to survive and evolve under oncogenic stress remain poorly understood. Here, we combine in vivo lineage tracing with ultra-low-input multi-omic profiling to reconstruct clonal, transcriptional and epigenomic trajectories of rare Brca1/Trp53-deficient mammary epithelial cells before tumour formation. We identify a reproducible sequence of pre-tumoural phases, beginning with an acute interferon-associated stress response and followed by progressive acquisition of cancer-associated transcriptional programs. Rather than converging on a single pre-tumoural state, expanding clones progressively broaden their functional repertoire by giving rise to transcriptionally and epigenomically heterogeneous cells that simultaneously activate multiple adaptive programs. This functional diversification is accompanied by epigenomic relaxation of cell identity constraints, enabling mutant luminal cells to generate progeny with alternative epithelial identities and providing direct evidence of in vivo cellular plasticity. Multi-omic reconstruction further reveals that basal-like cells arise through incomplete epithelial reprogramming, occupying hybrid luminal-basal states that emerge early along the pre-tumoural trajectory and retain restricted functional repertoires. Together, our findings reveal that adaptation to oncogenic stress proceeds through progressive functional diversification, cellular plasticity and exploration of alternative epithelial identities, rather than convergence on a single pre-tumoural state.",
    "source": "biorxiv"
@@ -67,12 +97,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Dubermatinib (TP-0903) is a clinical-stage inhibitor developed against AXL.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Dubermatinib (TP-0903) is a clinical-stage inhibitor developed against AXL.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Dubermatinib (TP-0903) is a clinical-stage inhibitor developed against AXL. Whether it modifies the cellular response to ionising radiation, and through which target, is unknown. Here we show that dubermatinib is a potent radiosensitiser whose activity tracks with TP53 status rather than tumour type. Dubermatinib reduced the surviving fraction at 2 Gy from 0.76 to 0.43 in TP53 wild-type colorectal HCT 116 cells and from 0.66 to 0.39 in lung A549 cells, while leaving TP53-mutant HT-29 and TP53-null H1299 cells, of the same two tissue origins, unaffected. shRNA-mediated AXL depletion did not abolish radiosensitisation, and neither the early DNA damage response nor the candidate off-target CDK7 was involved. Instead, dubermatinib produced an Aurora kinase B (AURKB) phenotype: G2/M arrest with polyploidy, loss of histone H3 phosphorylation with preserved phosphorylation of the AURKA substrate Merlin, and radiosensitisation quantitatively indistinguishable from the selective AURKB inhibitor barasertib. Using isogenic HCT 116 p53+/+ and p53-/- cells and TP53 silencing in A549, we establish that functional p53 is required. Dubermatinib raised p53 protein without altering TP53 mRNA, consistent with relief of AURKB-dependent p53 turnover. Activity was retained in an HCT 116 model of acquired radioresistance, in three-dimensional culture and in patient-derived colorectal organoids, where radiosensitisation was confined to the TP53 wild-type lines. Dubermatinib therefore behaves as an AURKB-directed rather than an AXL-directed radiosensitiser, and TP53 status is a candidate biomarker for selecting patients for its combination with radiotherapy.",
    "source": "biorxiv"
@@ -1939,66 +1969,6 @@
     "why": "Oral antibodies would be a new route for cancer drugs, and the paper suggests the gut's mucosal immune system could be used to treat distant tumors. The results come only from animal models described in this summary, so it is not yet clear whether they will hold in people; the text does not report any human testing."
    },
    "abstract": "Monoclonal antibody therapies have revolutionized cancer treatment but are almost exclusively based on intravenously administered IgG antibodies. Here, we developed and evaluated the first orally delivered anti-CEACAM5 secretory IgA (SIgA) for colorectal cancer. The pharmacokinetics, biodistribution, antitumor efficacy and immune effects of oral anti-CEACAM5 SIgA (ABC-101) were evaluated in an orthotopic metastatic human colorectal cancer model. Its therapeutic activity was compared with cetuximab, as monotherapy and in combination with irinotecan- or FOLFIRI-based chemotherapy along with that of an anti-CEACAM5 IgG1 sharing the same antigen-binding domain. Tumor-associated FcRI (CD89)-expressing myeloid populations were characterized at primary and metastatic sites. ABC-101 activity was evaluated on a second human cancer cell line, in vivo in an orthotopic human gastric cancer model. Oral anti-CEACAM5 SIgA (ABC-101) exhibited a unique pharmacokinetic profile, selectively accumulating in CEACAM5-positive primary tumors and metastases while maintaining minimal systemic exposure. Compared with the anti-CEACAM5 IgG1 and cetuximab, oral SIgA achieved superior inhibition of primary tumor growth and metastatic dissemination. It also enhanced the efficacy of irinotecan- and FOLFIRI-based chemotherapy, outperforming the FOLFIRI/cetuximab standard-of-care comparator. Mechanistically, ABC-101 remodeled the tumor immune microenvironment by promoting the recruitment of FcRI (CD89)-expressing neutrophils, monocytes, macrophages, and dendritic cells at both primary and metastatic sites, consistent with enhanced innate antitumor activity. Oral ABC-101 shows targeted activity against CEAhigh MKN-45 cells, reducing markers of cell proliferation and migration. These findings establish therapeutic SIgA as a first-in-class oral antibody immunotherapy combining selective tumor targeting, innate immune activation, and enhanced chemotherapy efficacy. More broadly, this work establishes mucosal immunity as a promising therapeutic frontier, demonstrating that orally delivered antibodies can enable systemic control of metastatic digestive cancers.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.18.767665",
-   "title": "Media matters: A resource for understanding the determinants of migratory potential of malignant and non-malignant cells",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767665v1",
-   "authors": [
-    "Kim, B.",
-    "Lopez, A.",
-    "Osuna, M. F.",
-    "Thevarajan, I.",
-    "Lewey, S. F.",
-    "Sauceda, E.",
-    "Mundy, D.",
-    "Cole, N.",
-    "Minna-Choe, K.",
-    "Sanchez, I.",
-    "Yang, C.",
-    "Nadeem, U.",
-    "Gao, B.",
-    "Minna, J. D.",
-    "Wight-Carter, M.",
-    "Zaganjor, E.",
-    "DeBerardinis, R. J.",
-    "Wang, L.",
-    "Osborne, J. K."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.18.767665 v1",
-   "primary_category": "cancer biology",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Migration/invasion assay: a lab test where cells close a scratch or gap in a dish, or push through a barrier, and researchers measure how fast they do so.\n- Malignant vs non-malignant cells: cancerous cells versus normal cells taken from the same kind of tissue.\n- Glycolysis and oxidative phosphorylation: two ways cells turn sugar into energy, one without oxygen and one using the mitochondria.\n- Metastasis: the spread of cancer from its original site to other organs.\n- Migrastatic/antimetastatic therapy: drugs meant to slow cell movement or spread rather than kill the tumour cells directly.\n- Culture media: the nutrient liquid cells grow in; this paper varied serum, calcium and glucose levels.",
-    "difficulty": "research-level",
-    "one_liner": "A high-throughput wound-healing/invasion screen of more than 60 malignant and non-malignant cell lines from six tissues, probing how glycolysis, oxidative phosphorylation, and culture media affect migration and metastatic potential.",
-    "plain": "Cells move around the body to heal wounds, and cancer cells move to spread tumours to new organs. This paper tested dozens of normal and cancer cell lines from the pancreas, colon, skin, breast, prostate and lung to see how fast each kind moves and invades. It found that normal lung, skin and pancreas cells often moved faster than their cancer counterparts, and that the nutrient mix in the culture liquid changed how cancer cells behaved.",
-    "why": "Cell movement is central to both cancer spread and wound healing, and the authors argue that few migration-targeting drugs have reached clinical trials. The screen is offered as a reference resource, and the link to new drug targets is a proposal in the text rather than a demonstrated result."
-   },
-   "abstract": "Cell mobility is critical for homeostatic processes such as wound repair and diseases like cancer metastasis. While the advent of migrastatic and antimetastatic therapies has promise, the identification and translation of pathways important for migratory plasticity into druggable targets approved in clinical trials are considerably lacking. To better understand why, we developed an unbiased high-throughput wound-healing/invasion assay to screen for the migratory potential of >60 non-malignant and malignant cell lines derived from the pancreas, colon, skin, breast, prostate, and lung. The goal of this phenotypic screen was to provide a resource of migration/invasion potential and insight into the differential properties not only between malignant and non-malignant cells but also the various carcinomas. Surprisingly, we found non-malignant epithelial cells of the lung, skin, and pancreas migrated/invaded faster than their malignant counterparts. We observed perturbation of glucose metabolism, via inhibition of glycolysis, restricted the migration of non-malignant but not cancer cells, whereas inhibition of oxidative phosphorylation limited the mobility of malignant more than normal cells of the lung, skin, and pancreas. Short-term acclimation of cancer cells in low-nutrient media, containing low/no serum, low calcium, and physiological concentrations of glucose, increased in vitro migration/invasion and in vivo metastatic potential of lung but not pancreatic carcinomas. Phenotypic and metabolic screens presented here could identify prospective therapeutics not only for cancer metastasis, but also diseases driven by the dysregulation of wound-healing/regeneration.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.13.766410",
-   "title": "Metabolic priming recruits tumour cells across a mitochondrial vulnerability threshold and sensitizes them to chemotherapy",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.13.766410v1",
-   "authors": [
-    "Iborra, F. J."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.13.766410 v1",
-   "primary_category": "cancer biology",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Intratumour heterogeneity: cancer cells within one tumour differ, so some survive treatment.\n- Mitochondria: small structures that produce cell energy; their membrane voltage matters for cell survival.\n- TMRM: a fluorescent dye that accumulates in mitochondria depending on membrane voltage and can act as a photosensitizer (light-activated damage agent) producing reactive oxygen species.\n- Photodynamic damage: killing cells with light plus a light-sensitive agent.\n- PKM2 and TEPP46: PKM2 is an enzyme in energy metabolism; TEPP46 is a drug that activates it.\n- Camptothecin and TRAIL: an anticancer drug and a cell-death signalling protein, used here in combination tests.\n- Bliss independence: a standard expected-effect model for combined treatments; survival below this expectation suggests synergy.\n- AUC (area under the ROC curve): a 0.5 score is chance and 1.0 is perfect prediction.",
-    "difficulty": "research-level",
-    "one_liner": "Single-cell study showing that metabolic priming (TEPP46, ethyl pyruvate, camptothecin) can push a subset of cancer cells into a transient mitochondrial state that responds to TMRM-based photodynamic damage, with descriptors of the fluorescence response predicting cell fate.",
-    "plain": "Cancer tumours contain mixed populations of cells, and some survive treatments that kill most of the others. This paper asks whether drugs that shift cells' energy metabolism can move a fraction of them into a fragile state in their mitochondria (the cell's energy-producing parts) that is more easily damaged by light-activated dye. The authors tracked the dye's glow in individual cells and found that a measure relative to each cell's own resting level predicted whether the cell would die.",
-    "why": "It proposes a way to find and follow tumour cells that resist treatment one cell at a time, and suggests a timing window for combining drugs. The authors state it is only a proof of concept in cultured cells and human tissue sections, with no in vivo testing, and that the combination results are descriptive and need independent replication."
-   },
-   "abstract": "Intratumour heterogeneity allows a fraction of cancer cells to escape otherwise effective treatment. Here we ask whether metabolic priming can recruit heterogeneous tumour cells into a transient mitochondrial state that is selectively vulnerable to photodynamic damage. Tetramethylrhodamine methyl ester (TMRM) has previously been shown to act as a mitochondria targeted photosensitizer; we exploit its voltage-dependent accumulation and dynamic fluorescence during pulsed illumination to quantify vulnerability in single cells. The response is a reproducible fluorescence excursion, a rise to a maximum followed by a decay, accompanied by reactive oxygen species production. Comparing seventeen descriptors of this excursion against subsequent fate in 195 cells across four arms shows that quantities referenced to each cell's own resting value outperform static intensity. The simple difference Fmax F0 predicts death with held-out areas under the curve of approximately 0.75 to 0.79, whereas resting intensity alone carries little transferable information and time to peak does not discriminate fate in the datasets tested. Metabolic priming with the PKM2 activator TEPP46 or with ethyl pyruvate increases the fraction of responding cells; under TEPP46 almost the whole population enters the responding state. PKM2 abundance is associated with faster entry into that state, and PKM2 is heterogeneous in human skin tumour sections. Four hours of camptothecin shifts the response distribution, increasing the fraction of cells above the untreated median from 50% to 76%, identifying a candidate intervention window. In combination experiments, TMRM photodynamic treatment produced survival below the Bliss-independence expectation with camptothecin or TRAIL, in both treatment orders and across three cell lines; these combination measurements are descriptive and require independent replication. The study therefore identifies a perturbation-revealed mitochondrial vulnerability that can be pharmacologically recruited and followed dynamically at single-cell resolution. It is a proof of concept in cultured cells and human tumour sections and has not been tested in vivo.",
    "source": "biorxiv"
   }
  ]

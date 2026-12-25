@@ -1,7 +1,58 @@
 {
  "slug": "soft-matter",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.40136",
+   "title": "Dynamics of Symmetry Breaking: Evolution of the Order Parameter in a Liquid Crystal",
+   "url": "https://arxiv.org/abs/2612.40136",
+   "authors": [
+    "John Bowlan",
+    "Oleg D. Lavrentovich",
+    "Fumika Suzuki",
+    "Wojciech H. Zurek"
+   ],
+   "label": "arXiv:2612.40136v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Evolution of the order parameter is central for the Kibble-Zurek mechanism (KZM): It is responsible for the scaling of defect density with quench rate, main KZM prediction.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Evolution of the order parameter is central for the Kibble-Zurek mechanism (KZM): It is responsible for the scaling of defect density with quench rate, main KZM prediction. We study the evolution of the nematic director field during the Freedericksz transition in a liquid crystal. We show that it follows the analytical expression for the dynamics of the order-parameter in the course of a second order phase transition recently obtained by Suzuki and Zurek [Proc. Natl. Acad. Sci. U.S.A. 122, e2523903122 (2025)], providing a direct probe of the symmetry breaking process including attenuation, instantiation, and amplification (aia) of fluctuations responsible for the success of the adiabatic-impulse-adiabatic (AIA) scenario underlying KZM. Our results shed new light on the origin of the power-law scaling of topological defect density and elucidate the symmetry-breaking dynamics at the foundation of KZM.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39966",
+   "title": "Confinement-Dependent Photodimerization and Cleavage of Coumarin in Bulk Polymer Networks",
+   "url": "https://arxiv.org/abs/2612.39966",
+   "authors": [
+    "Surbhi Punhani-Schillinger",
+    "Grant VanWoert",
+    "M. Reed Blocksome",
+    "Charlie Burton",
+    "Michelle M. Driscoll",
+    "Robert C. Ferrier Jr.",
+    "Caroline Szczepanski"
+   ],
+   "label": "arXiv:2612.39966v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Photo-responsive groups within a bulk polymer network are attractive for materials encountering diverse and dynamic environments such as separation systems, medical devices and smart coatings.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Photo-responsive groups within a bulk polymer network are attractive for materials encountering diverse and dynamic environments such as separation systems, medical devices and smart coatings. However, the influence of network constraints, particularly on photo-mediated events and switchable behavior are not fully understood, as prior works have largely focused on thin films and/or dilute systems. Here, we investigate the dimerization and cleavage of a coumarin functionalized acrylate integrated into a soft polymer network based in poly(ethylene glycol) acrylate. Dynamic mechanical analysis (DMA) shows post-cure irradiation with 365 nm induces the dimerization of coumarin groups; this process is significantly slower than the free-radical polymerization of the base acrylic network. The rate and efficiency of coumarin dimerization is influenced by the network architecture and composition: higher coumarin content correlates to slower photo-mediated cross-linking events within the network. Additionally, gradients in network cross-linking were observed in samples with high coumarin content as a result of light attenuation. Our analysis highlights how the extent of coumarin dimerization impacts key surface properties such as morphology evolution during swelling and surface wettability. Overall, this investigation into the kinetics of photo-switchable coumarin within a bulk network establishes design principles needed for designing soft materials with complex patterning, responsive behavior, and dynamic wettability.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2301.04621",
    "title": "Entropy of different phases formed by soft rods",
@@ -15,12 +66,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Computation of entropy in liquids and liquid crystal phases is a big challenge in statistical physics.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Computation of entropy in liquids and liquid crystal phases is a big challenge in statistical physics.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Computation of entropy in liquids and liquid crystal phases is a big challenge in statistical physics. In this work, we extend the two-phase thermodynamic model (2PT) to shape anisotropic soft repulsive spherocylinders (SRSs) and report the absolute values of entropy for different liquid crystal (LC) phases for a range of aspect ratios L/D = 2-5. We calculate the density of states (DoS) for different LC phases and decompose it into contributions arising from translational and rotational degrees of freedom. The translational and rotational modes are further partitioned into diffusive, gas-like, and non-diffusive, solid-like components using a fluidicity factor. In the dilute limit, the entropy values obtained from the 2PT method match exactly those of an ideal rigid rotor. We find that, for a given packing fraction, the magnitude of the total entropy is roughly equal regardless of the different LC phases associated with different aspect ratios. We also compute the excess entropy (for L/D = 5) and compare those with the values obtained using the standard integration approach of molecular dynamics (MD) or Monte Carlo (MC) equation of state (EOS) of SRS. The values obtained using both approaches match very well. The rotational and translational fluidicity factors are further used to determine the phase boundaries of different liquid crystal phases for the respective aspect ratios.",
    "source": "arxiv"
@@ -37,12 +88,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "We theoretically investigate the peculiarities of the behavior of solid particles dispersed in a liquid crystal and the formation of new structures induced by an external electric field.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We theoretically investigate the peculiarities of the behavior of solid particles dispersed in a liquid crystal and the formation of new structures induced by an external electric field.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We theoretically investigate the peculiarities of the behavior of solid particles dispersed in a liquid crystal and the formation of new structures induced by an external electric field. Spherical colloidal particles interact through the elastic deformation of the liquid-crystal director field, which can lead to nontrivial collective behavior manifested by the formation of spatial structures. An external electric field induces a dipole moment in each particle, and the resulting additional dipole-dipole interactions can lead to the formation of a three-dimensional crystalline structure in the isotropic phase. In the nematic phase, both cellular and chain-like structures can be observed. We propose a simple theoretical model to describe and explain the nontrivial collective behavior of liquid-crystal colloids and structural transformations under a static external electric field.",
    "source": "arxiv"
@@ -872,49 +923,6 @@
     "why": "It suggests that the complex molecular structure of real materials is not required to form these ordered patterns, which matters for understanding how such patterns arise. The suggested link to topology-governed metamaterials is a proposal in the text, and its practical value is not demonstrated here."
    },
    "abstract": "Competing interactions can generate frustration which suppresses macroscopic-scale phase separation, superseding it with separation patterns on the microscopic scale. This phenomenon, referred to as microphase separation, produces thermodynamically stable mesoscopic-scale periodic patterns in systems of different physical nature. The studies of this effect follow two paradigms. First, in block copolymers, the macroscopic-scale separation of chemically distinct components is prevented by the covalent bonds between them. In the other, the microscopic-scale separation is produced in simple single-component liquids by the competition between a short-range attraction and a long-range repulsion (SALR) in the pair potential, the separation occurring between a dense phase and a gas. The interest in the simple liquid models with SALR interaction was inspired by the apparent universality of the modulated structures generated by competing interactions in different systems. Simple particle models are tractable by theory and thereby make it possible to discern the microscopic mechanisms of pattern formation; particle-based simulations give access to systems beyond the reach of experiments. In this Perspective we review the recent advances in the molecular-dynamics simulation of microphase separation in single-component simple liquids using SALR potentials. We show that these simulations reproduce the mesophases typical of block copolymers and liquid crystals, which demonstrates that the complexity of the constituent particles of real liquids is not a necessary condition for their formation, and that they produce novel periodic morphologies of both conceptual interest and technological relevance; we discuss how simulated mesophases can serve as templates for metamaterials whose properties are governed by topology.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30245",
-   "title": "Growing Knot Embeddings into Spherical Graphs",
-   "url": "https://arxiv.org/abs/2611.30245",
-   "authors": [
-    "Eren G\\\"ulmez",
-    "Joost de Graaf"
-   ],
-   "label": "arXiv:2611.30245v1",
-   "primary_category": "cond-mat.soft",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Knot: a closed loop in 3D space that cannot be untangled without cutting it.\n- Knot diagram: a 2D drawing of a knot showing where strands cross over or under each other.\n- Crossings: the points where the drawing overlaps itself; the count is a rough measure of complexity.\n- Prime knot: a knot that cannot be split into simpler knots joined together; a connected sum is the join of two knots.\n- Tait graph: a standard graph built from a knot diagram's regions, used in knot theory.\n- Knot invariant: a property that stays the same under any smooth deformation of the knot (isotopy).\n- Interfacial energy: the surface-tension-like energy that drives soft materials such as films and droplets toward smooth shapes.\n- Graph embedded on the sphere: a network of nodes and edges drawn on the surface of a ball without crossings.",
-    "difficulty": "research-level",
-    "one_liner": "The paper introduces a growth-and-relaxation construction that turns a 3D knot embedding into a graph on the sphere, compares these growth graphs with standard Tait graphs for prime knots up to seven crossings, and tests whether they are knot invariants using non-minimal diagrams and connected sums.",
-    "plain": "The paper looks at knots, the tangled loops familiar from string, and asks whether a knot's shape can be captured as a network drawn on a sphere. The authors grow the knot outward and let the surface settle under interfacial energy, which is the same force that makes soap films and droplets smooth, and read a graph from the resulting regions. For simple prime knots with at most seven crossings, the resulting graphs generally differ from the standard Tait graphs, and the authors describe an empirical rule for building them.",
-    "why": "Knotted structures matter in soft matter and biology, where tangles can affect how polymers relax and organize, so a way to encode knot shape as a graph could be a useful tool. The text shows that these graphs are not knot invariants, and that some prime-factor features may survive in connected sums, but it leaves open whether they reveal anything invariant under isotopy (smooth deformation without cutting), so their long-term value is uncertain."
-   },
-   "abstract": "Knotted structures occur throughout soft matter and biology, where topological constraints can shape relaxation and spatial organization. Here, we introduce a computational construction that maps a specific 3D knot embedding to a graph embedded on the sphere through growth and interfacial-energy relaxation. For standard 3D embeddings of prime knots with at most seven crossings, we obtain a family of growth-based graphs that generally differ from the corresponding Tait graphs. We further identify an empirical growth-graph reconstruction rule based on polygonal regions with alternating crossing structure in a knot diagram. Non-minimal diagrams demonstrate that these graphs are not knot invariants, while selected connected sums suggest that graph features associated with their prime factors can remain recognizable. Determining how these graphs transform under isotopy may reveal invariant features, which we leave for future study.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29649",
-   "title": "Geometry Reorganizes Nonequilibrium States that Gate Topological Switching in an Active Polymer",
-   "url": "https://arxiv.org/abs/2611.29649",
-   "authors": [
-    "Shiqi Zhou"
-   ],
-   "label": "arXiv:2611.29649v1",
-   "primary_category": "cond-mat.soft",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Polymer: a long chain of repeated units, here simulated on a computer.\n- Knot (topological state): a tangle that cannot be undone by moving the chain without cutting it; \"unknotted\" means no such tangle yet.\n- Confinement and pore: the chain is pushed through a narrow opening whose radius is a controllable parameter.\n- Partially active polymer: some segments are driven by a self-propelled, out-of-equilibrium force, so the system is not in thermal equilibrium.\n- Langevin noise: random thermal kicks used in simulations to model molecular jiggling.\n- Replicas and branches: independent copies of the simulation, and new simulated runs launched from saved configurations to test their future.\n- Classifier: a rule that predicts which starting states are more susceptible to knotting; here it was fixed on separate data before the test.\n- Susceptibility ordering: which group is more likely to knot; \"reversal\" means the ranking flips.",
-    "difficulty": "research-level",
-    "one_liner": "In a confined, partially active polymer, the same unknotted starting configurations are shown to differ in their later chance of knotting, and a pore-radius change can reverse which starting states are more susceptible.",
-    "plain": "The paper studies when a long chain-like molecule that is pushed around and squeezed through a narrow opening will tie itself into a knot. Starting from configurations that all look unknotted, the authors find that some are more likely than others to knot later, and that changing the size of the opening can flip which group is more likely to knot.",
-    "why": "It suggests that a system's present mechanical arrangement, not only the outside conditions, can decide how it will later change, which matters for understanding rare transitions in driven systems. The text does not show how far this extends beyond this polymer model, so broader applications remain unclear."
-   },
-   "abstract": "Even under identical external conditions, a driven system can occupy distinct long-lived states with different susceptibilities to the same rare transition. We demonstrate this in a confined partially active polymer, where independent unknotted replicas occupy distinct mechanical states with different topological futures. Matched-control and event-resolved analyses reveal a susceptible reservoir and a short threading precursor. We test this state dependence prospectively by launching 2272 Langevin-noise branches from 71 preserved unknotted phase-space states using a classifier prespecified from independent data. Most strikingly, the same classifier strongly separates finite-time knotting at one pore radius, yet reverses its susceptibility ordering at a neighboring radius. Thus geometry does not merely shift an average knotting rate; it selects among long-lived nonequilibrium states and reorganizes the mapping between a pre-existing mechanical coordinate and future topological fate.",
    "source": "arxiv"
   }
  ]

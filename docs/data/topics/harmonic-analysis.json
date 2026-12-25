@@ -1,7 +1,67 @@
 {
  "slug": "harmonic-analysis",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.40281",
+   "title": "$H^1$-$L^1$ Boundedness of a New Class of Maximal Singular Integrals and Its Applications",
+   "url": "https://arxiv.org/abs/2612.40281",
+   "authors": [
+    "Xin Cheng (College of Mathematics",
+    "System Sciences",
+    "Xinjiang University",
+    "Urumqi 830017",
+    "Xinjiang",
+    "China",
+    "School of Mathematics",
+    "Statistics",
+    "Ankang University",
+    "Ankang 725000",
+    "Shaanxi",
+    "China)",
+    "Baode Li (College of Mathematics",
+    "System Sciences",
+    "Xinjiang University",
+    "Urumqi 830017",
+    "Xinjiang",
+    "China)"
+   ],
+   "label": "arXiv:2612.40281v1",
+   "primary_category": "math.CA",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We study the boundedness of maximal singular integral operators associated with radial cutoffs.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study the boundedness of maximal singular integral operators associated with radial cutoffs. Let angular kernel $\\Omega$ be a measurable function on $\\Sph$ and satisfies the spherical cancellation condition. First, when $\\Omega\\in L^\\infty(\\Sph;\\C)$, we establish the $L^p$ boundedness, $1<p<\\infty$, and a weak-type $(1,1)$ estimate for maximal singular integrals associated with standard radial cutoffs. Furthermore, when $\\Omega$ is nonzero and satisfies the Dini condition, we show that, for every nondecreasing standard radial cutoff $\\psi$, the maximal singular integral operator $T^{\\psi}_{\\Omega,*}$ is bounded from $H^1$ to $L^1$ if and only if $\\psi$ satisfies the Dini condition; this is also equivalent to the existence of a $(1,\\infty)$-atom $a_\\Omega$ such that $T^{\\psi}_{\\Omega,*}a_\\Omega\\in L^1(\\R^d)$. In addition, if $\\Omega$ is continuous and nonzero and $\\psi$ is a standard radial cutoff with a jump discontinuity, then $T^{\\psi}_{\\Omega,*}:H^1\\to L^{1,q}$ is bounded for $1\\le q \\le \\infty$ if and only if $q=\\infty$. Finally, we apply these results to the Poisson equation: when $f\\in H^1$, radial truncation approximations of the second weak derivatives of the solution to $-\\Delta u=f$ are uniformly controlled in $L^1$ over all truncation scales, and the approximations converge stably.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.40130",
+   "title": "A sharp $L^{4/3}$ estimate for the maximal Bochner--Riesz operator in the plane",
+   "url": "https://arxiv.org/abs/2612.40130",
+   "authors": [
+    "Feilong Guo",
+    "Xiangyu Wang"
+   ],
+   "label": "arXiv:2612.40130v1",
+   "primary_category": "math.CA",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We prove that the maximal Bochner--Riesz operator $T^\\lambda_*$ is bounded on $L^{4/3}(\\mathbb{R}^2)$ whenever $\\lambda>1/8$, settling a conjecture of Tao for $1<p\\le\\frac43$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We prove that the maximal Bochner--Riesz operator $T^\\lambda_*$ is bounded on $L^{4/3}(\\mathbb{R}^2)$ whenever $\\lambda>1/8$, settling a conjecture of Tao for $1<p\\le\\frac43$. The key ingredient is a radial local constancy principle that allows us to merge nearby radii. We combine this with C\\'ordoba's geometric argument for the planar Nikodym maximal function.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.38713",
    "title": "A noncommutative Ionescu-Wainger multiplier theorem",
@@ -14,12 +74,12 @@
    "primary_category": "math.FA",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "By establishing acceptable $L_p$ bounds for Fourier multipliers with symbols localized to major arcs, the Ionescu-Wainger multiplier theorem has become an indispensable tool in discrete Fourier analysis.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "By establishing acceptable $L_p$ bounds for Fourier multipliers with symbols localized to major arcs, the Ionescu-Wainger multiplier theorem has become an indispensable tool in discrete Fourier analysis.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "By establishing acceptable $L_p$ bounds for Fourier multipliers with symbols localized to major arcs, the Ionescu-Wainger multiplier theorem has become an indispensable tool in discrete Fourier analysis. In the present paper, motivated by a program on noncommutative discrete harmonic analysis and its applications to noncommutative ergodic theory, we establish a matrix-valued (or more generally a von Neumann algebra-valued) Ionescu-Wainger multiplier theorem. On the other hand, we show the failure of the signed Ionescu-Wainger multiplier estimate by constructing a counterexample. This reveals new phenomena in the noncommutative setting, {}{which is related to the long-standing study of} the correct formulation of noncommutative square functions.",
    "source": "arxiv"
@@ -36,12 +96,12 @@
    "primary_category": "math.CA",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "We present a simple proof of the sharp $\\ell^{2}$ decoupling inequality for the paraboloid in $\\mathbb{R}^{3}$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We present a simple proof of the sharp $\\ell^{2}$ decoupling inequality for the paraboloid in $\\mathbb{R}^{3}$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We present a simple proof of the sharp $\\ell^{2}$ decoupling inequality for the paraboloid in $\\mathbb{R}^{3}$. The argument requires very little beyond basic calculus and linear algebra.",
    "source": "arxiv"
@@ -797,48 +857,6 @@
     "why": "The text presents this as a systematic extension of classical harmonic analysis tools (Calderón–Zygmund theory and the T1 theorem) to a new, symmetry-twisted setting. The text does not state specific applications, so its wider significance is uncertain from the abstract alone."
    },
    "abstract": "In this paper, we establish heat and Poisson kernel estimates for $\\mathfrak L=\\|x\\|^{2-a}\\Delta_k$ in the $(k,a)$-generalized Laguerre setting, where $\\Delta_k$ is the Dunkl Laplacian associated with a finite reflection group. The heat kernel is nonnegative, symmetric, and conservative, and satisfies a Gaussian bound in the orbit distance together with polynomial decay in the distance between the transformed coordinates. The Poisson kernel, obtained by subordination, satisfies corresponding size and time-derivative estimates, while $-t\\partial_t p_t$ has integral zero in each variable. Motivated by these estimates, we introduce a class of $(k,a)$-Calder\\'{o}n-Zygmund singular integral operators and show that $L^2_{k,a}$-boundedness implies $L^p_{k,a}$-boundedness for $1<p<\\infty$, together with weak type $(1,1)$ and $L^\\infty$-to-$\\BMO$ estimates. Finally, we establish a $T1$ theorem characterizing the $L^2$-boundedness of such operators by the conditions $T1\\in BMO$, $T^*1\\in BMO$, and the weak boundedness property.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29806",
-   "title": "On the Bourgain-Rudnick eigenfunction restriction conjecture in four dimensions",
-   "url": "https://arxiv.org/abs/2611.29806",
-   "authors": [
-    "Ciprian Demeter"
-   ],
-   "label": "arXiv:2611.29806v1",
-   "primary_category": "math.CA",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Flat torus: a space with no curvature that wraps around like a video game screen, in which opposite edges are glued together.\n- Eigenfunction: a wave-like pattern that keeps its shape under the Laplace operator, roughly a standing wave with fixed frequency.\n- L^2 norm: a way of measuring the overall size of a function; bounds on it limit how strongly waves can focus.\n- Paraboloid: a curved bowl-shaped surface; here, a compact piece of it.\n- Lattice point statistics: how integer grid points are distributed on a sphere, which relates to eigenfunction sizes.\n- Fourier restriction: the study of how Fourier transforms behave when restricted to curved surfaces.\n- Fractal restriction theorem: a result (by Du and Zhang) about how restriction estimates hold for sets with fractal-like spread.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves a uniform L^2 upper bound for eigenfunctions of the four-dimensional flat torus restricted to the compact paraboloid, using Fourier restriction estimates and the Du–Zhang fractal restriction theorem applied on two-dimensional slices.",
-    "plain": "The paper studies the standing-wave patterns (eigenfunctions) that live on a four-dimensional flat, repeating space, and how much they can concentrate when measured on a curved surface inside that space. The authors prove an upper limit on that concentration, which is a version of a conjecture by Bourgain and Rudnick. Their method reinterprets counts of lattice points on spheres as a measure of how spread out certain points are, and then uses a known theorem about that spread.",
-    "why": "Bounds of this type control how large wave-like functions can get on a surface, a question that links number theory (lattice point counts) with analysis of waves. The text does not discuss applications beyond this setting, and it only mentions that further extensions are possible without specifying them."
-   },
-   "abstract": "We prove a uniform upper $L^2$ bound for eigenfunctions of the four-dimensional flat torus on the compact paraboloid $\\mathbb{P}^3$. The main novelty is the use of Fourier restriction estimates. We interpret spherical lattice point statistics as non-concentration inequalities of the strength needed to apply the Du--Zhang fractal restriction theorem. We apply their result on two-dimensional slices of $\\mathbb{P}^3$. Further possible extensions are also discussed.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30870",
-   "title": "The $T1$ theorem under Dini regularity",
-   "url": "https://arxiv.org/abs/2611.30870",
-   "authors": [
-    "Kangwei Li"
-   ],
-   "label": "arXiv:2611.30870v1",
-   "primary_category": "math.CA",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Harmonic analysis: the study of how functions decompose into waves or frequencies and how operators act on them.\n- Singular integral operator: an averaging operator whose kernel blows up near the diagonal, so it needs careful treatment.\n- Calderón-Zygmund operator: a major class of singular integral operators with kernel size and smoothness estimates.\n- T1 theorem: a criterion saying such an operator is bounded if it is bounded on a test function like the constant 1 (plus related conditions).\n- Dini regularity: a slightly weaker-than-Hölder smoothness condition on a function, measured by an integral condition on its modulus of continuity.\n- Operator boundedness: the operator does not blow up the size of inputs beyond a fixed constant factor.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves the T1 theorem for Calderón-Zygmund operators assuming only the classical Dini regularity condition on the kernel, which the authors describe as resolving a long-standing open problem in singular integral theory.",
-    "plain": "The paper is about a standard test in harmonic analysis: a rule for deciding when an operator that smooths and rearranges functions stays well-behaved (bounded) when measured in standard size norms. The authors show this test works under the Dini condition, a classical smoothness requirement on the operator's kernel. The text states that this answers a question that had been open for a long time.",
-    "why": "The T1 theorem is a central tool for checking boundedness of singular integrals, which underlie much of modern analysis and partial differential equations. The provided text gives only the abstract, so its precise scope and how it compares with earlier results cannot be judged from it."
-   },
-   "abstract": "We prove the $T1$ theorem for Calder\\'on-Zygmund operators under the classical Dini regularity condition on the kernel, solving a longstanding open problem in singular integral theory.",
    "source": "arxiv"
   }
  ]

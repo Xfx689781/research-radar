@@ -1,7 +1,77 @@
 {
  "slug": "infectious-diseases",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.21.26371096",
+   "title": "Subnational risk of Bundibugyo virus disease from the Democratic Republic of the Congo into neighbouring countries: A modelling study",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371096v1",
+   "authors": [
+    "Nthiwa, J. K.",
+    "Ouma, P.",
+    "Mercy, K.",
+    "Njuguna, B.",
+    "Laraj, O.",
+    "Kimani, N.",
+    "Nyaikamba, P. W.",
+    "Bangelesa, F.",
+    "Kanku, J.",
+    "Yalungu, H.",
+    "Okunga, E.",
+    "Mbala, A.",
+    "Kuissi, V.",
+    "Mtike, G.",
+    "Luc, E.",
+    "Thumbi, S. M.",
+    "Mutono, N."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.21.26371096 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Background The 2026 Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of Congo (DRC), a Public Health Emergency of International Concern, has spread across borders.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background The 2026 Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of Congo (DRC), a Public Health Emergency of International Concern, has spread across borders. Neighbouring countries must decide where to focus surveillance and preparedness, but conventional importation models assign near certain risk to every connected destination. We aimed to estimate subnational risk of BVD importation from the DRC into its contiguous countries. Methods In this modelling study, we estimated the prevalence of potentially infected individuals across DRC health zones (cases reported 15 May to 2 October 2026) and linked it to mobile-phone derived mobility data and 73 land and lake corridors connecting to 56 destination areas. Border-zone prevalence was weighted by the relative numbers of residents and visitors from affected zones. We estimated mean daily probabilities of at least one imported infection for 5-11 October 2026 compared with a conventional-connectivity-based approach, and varied travel assumptions in sensitivity analyses. Findings Uganda had the highest mean daily importation probability (0.107, 95% simulation interval [SI] 0.005-1.000), equivalent to about one introduction every 9 days, and about 26 times that of Rwanda (0.004, 95% SI <0.001-0.242). All other countries were at 0.003 or lower. Only five of 56 destination areas (26 districts and 30 towns), all in western Uganda, had a daily probability of at least 0.01. The conventional approach gave probabilities of at least 0.89 for all nine countries. Uganda remained the highest-risk country across all sensitivity analyses. Conclusions BVD importation risk was concentrated in a few highly connected western Ugandan districts and depended on infection prevalence among people available to travel. Despite wide simulation intervals, accounting for who is present in border areas turned near certain, undifferentiated estimates into a robust ranked set of countries and districts that can guide where to target surveillance, diagnostics and cross-border coordination.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.20.26371067",
+   "title": "Frequent, asymptomatic sampling and sensitive sequencing assays required to infer infection dynamics from P. falciparum genetic data",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.20.26371067v1",
+   "authors": [
+    "Wagner, C.",
+    "Honeycutt, J.",
+    "Maxfield, S. H.",
+    "Takahashi, S.",
+    "Nankabirwa, J. I.",
+    "Rek, J.",
+    "Briggs, J.",
+    "Kamya, M.",
+    "Dorsey, G.",
+    "Jagannathan, P.",
+    "Bedford, T.",
+    "Rodriguez-Barraquer, I.",
+    "Greenhouse, B."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.20.26371067 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "falciparum infections inferred from pathogen sequence data are used to measure transmission dynamics, assess therapeutic and vaccine efficacy, and characterize the development of naturally acquired immunity to malaria, which provides near complete protection from symptomatic disease.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "falciparum infections inferred from pathogen sequence data are used to measure transmission dynamics, assess therapeutic and vaccine efficacy, and characterize the development of naturally acquired immunity to malaria, which provides near complete protection from symptomatic disease. However, best practices for reconstructing accurate infection histories from amplicon sequencing remain unclear. Here, we report results of longitudinal DNA sequencing of a highly polymorphic region of the apical membrane antigen 1 (AMA1) gene in 1065 P. falciparum infected blood samples from 83 individuals in a birth cohort in Uganda, followed for 4 years on average and spanning a range of transmission intensities. Using these data to infer infection histories and antigen-specific exposure, we found little evidence of immunity accumulating with infection number or antigen-specific exposures, contrary to what epidemiological patterns would predict. To understand whether study design could account for this null result, we built a multi-locus, multi-allele, longitudinal model of blood-stage P. falciparum infections. Simulations demonstrated that incident infections can only be accurately inferred with frequent, active, asymptomatic case detection, and/or using sequencing assays which have low limits of detection. Evidence of anti-parasite immunity increasing with infection number can be recovered when either of these criteria are present. These results highlight key constraints on the use of pathogen sequencing to study malaria immunity and provide guidance for designing genomic epidemiology studies capable of resolving infection histories.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.22.26371298",
    "title": "Explainable machine learning to predict delayed detection of infectious disease outbreaks in Uganda: a retrospective analysis of the national public health emergency compendium, 2000-2020",
@@ -13,12 +83,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Background Detecting an outbreak quickly is the first step in limiting its impact, and the 7-1-7 target asks that every outbreak be detected within 7 days of emergence.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background Detecting an outbreak quickly is the first step in limiting its impact, and the 7-1-7 target asks that every outbreak be detected within 7 days of emergence.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background Detecting an outbreak quickly is the first step in limiting its impact, and the 7-1-7 target asks that every outbreak be detected within 7 days of emergence. Whether information available when an outbreak begins can identify outbreaks likely to miss this target has not been assessed in Uganda. We developed and evaluated explainable machine learning models for this purpose. Results Of 438 outbreaks in 127 districts, 55 (12.6%) were detected more than 7 days after onset (median interval 2 days, interquartile range 1-5). Delayed detection occurred in 50.0% of viral haemorrhagic fever (VHF) outbreaks, compared with 9.7% of measles and 9.5% of rubella outbreaks. Cross-validated areas under the ROC curve (AUROC) were 0.55 for disease group alone, 0.58 for penalised logistic regression, 0.63 for random forest and 0.65 for XGBoost, against an outcome prevalence of 0.13. The random forest was best calibrated (calibration slope 0.88). In temporal validation, no model discriminated better than chance (AUROC 0.41-0.53). SHAP identified disease group and year of onset as the most influential predictors; the year effect reflected 11 outbreaks before 2015, all VHFs, of which 8 were detected late. Conclusions Beyond the high risk of delayed detection for VHFs, characteristics known at outbreak onset carried little information about which outbreaks would miss the 7-day detection target. Machine learning improved discrimination modestly over regression within the data but did not generalise to later years. Predicting detection delay is likely to require data on surveillance processes, such as reporting completeness and laboratory access, rather than more complex algorithms.",
    "source": "medrxiv"
@@ -52,12 +122,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Traditional Sabin oral polio vaccines (OPV) have played a crucial role in polio eradication, contributing to the dramatic decline of poliomyelitis cases globally.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Traditional Sabin oral polio vaccines (OPV) have played a crucial role in polio eradication, contributing to the dramatic decline of poliomyelitis cases globally.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Traditional Sabin oral polio vaccines (OPV) have played a crucial role in polio eradication, contributing to the dramatic decline of poliomyelitis cases globally. However, challenges with continued use of OPV have become evident, due to the genetic instability of Sabin OPV strains. This instability can lead to loss of key attenuating features during intestinal replication, which in rare instances can progress to disease in recipients or susceptible contacts. In under-immunized populations, continued evolution of these mutated strains can lead to circulating vaccine-derived polioviruses. Achieving complete eradication may be facilitated by the development of new OPV strains with less inherent risk. Novel oral poliovirus vaccine (nOPV) strains have been designed to improve genetic stability while retaining similar safety and immunogenicity profiles to Sabin OPV. A first-in-human Phase 1 study of type 1 and 3 nOPV (nOPV1 and nOPV3) in adults demonstrated both vaccines are safe and immunogenic relative to Sabin OPV1 and OPV3. Here, we evaluated the genetic stability of shed nOPV and Sabin OPV vaccine viruses from that trial using next-generation sequencing and a mouse neurovirulence model. The Sabin OPV strains reverted rapidly during replication in the gut, mainly at the primary attenuation sites in domain V, with shed virus showing key genetic reversions soon after vaccination and high paralysis rates in a mouse neurovirulence model. In comparison, shed nOPV1 and nOPV3 had no equivalent mutations in domain V and no loss of engineered nOPV features, resulting in significantly lower mean paralysis rates in the mouse model versus the shed Sabin counterparts, providing strong support for improved genetic and phenotypic stability of nOPV1 and nOPV3.",
    "source": "medrxiv"
@@ -1729,48 +1799,6 @@
     "why": "Understanding how fast a vector-borne virus spreads in both endemic and non-endemic areas can inform surveillance and control planning. The text does not describe any public-health intervention or validation against field case counts, so its practical impact is not established from this text alone."
    },
    "abstract": "Oropouche virus caused an unprecedented epidemic across the Americas during 2023-2025, associated with the expansion of the reassortant M1L2S2 lineage. To investigate its dissemination, we develop the Birth-Death Exposed-Infectious Vector-Human (BDEIVH) model within a deep-learning framework that explicitly represents alternating human-vector transmission and incubation periods. The model defines two directional reproduction numbers, RVH and RHV, whose product, RHH, quantifies the expected number of secondary human infections generated by a single infectious human through one complete transmission cycle. In simulations, BDEIVH provides more accurate RHH estimates than conventional birth-death models, with predictive accuracy improving with phylogeny size and remaining robust under reduced phylogenetic resolution. Across three major Brazilian OROV genomic clusters, estimated durations of infection range from 15.4 to 18.5 days in vectors and from 9.42 to 12.3 days in humans, whereas whole-cluster RHH estimates range from 1.15 to 1.81. RHH estimates reached a peak of 4.4 in the endemic Amazon region and 3.0 in the non-endemic Atlantic Forest region. These findings show that explicitly modelling vector-mediated transmission improves phylodynamic inference and reveals substantial OROV transmission in both endemic and non-endemic regions.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.19.26368501",
-   "title": "Pre-conception PfSPZ Vaccine administration to Malian women prevents malaria in their offspring during infancy",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.19.26368501v1",
-   "authors": [
-    "Diawara, H.",
-    "Healy, S. A.",
-    "Wang, J.",
-    "Hu, Z.",
-    "Issiaka, D.",
-    "Traore, S.",
-    "Soumbounou, I. H.",
-    "Gaoussou, S.",
-    "Mahamar, A.",
-    "Attaher, O.",
-    "Diarra, I.",
-    "KC, N.",
-    "Murshedkar, T.",
-    "Doan, V.",
-    "Diallo, A.",
-    "Morrison, R. D.",
-    "Doritchamou, J. Y. A.",
-    "Lee Sim, B. K.",
-    "Richie, T. L.",
-    "Hoffman, S. L.",
-    "Dicko, A.",
-    "Duffy, P. E."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.19.26368501 v1",
-   "primary_category": "infectious diseases",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Malaria is caused by Plasmodium parasites, spread by mosquitoes; Plasmodium falciparum is the most dangerous species.\n- PfSPZ Vaccine is made of live but attenuated (weakened) parasite sporozoites, the stage that enters the body from a mosquito bite.\n- \"Pre-conception\" means given before pregnancy begins.\n- \"Parasitemia\" means malaria parasites detected in the blood, often via a blood smear under a microscope.\n- \"Vaccine efficacy (VE)\" is the percentage reduction in cases among vaccinated versus control groups; a wide confidence interval (CI) means the estimate is uncertain.\n- Placebo-controlled and double-blind means neither participants nor researchers knew who got the real vaccine.\n- PfCSP antibodies are immune proteins against the parasite's circumsporozoite protein, measured as a sign of immune response.",
-    "difficulty": "intermediate",
-    "one_liner": "A randomized, placebo-controlled trial in Mali testing whether pre-conception PfSPZ malaria vaccination of women reduces parasitemia and clinical malaria in their infants during the first year of life.",
-    "plain": "Malaria is especially dangerous for babies and pregnant women, and protecting infants is hard. In this trial in Mali, healthy women were given either a malaria vaccine (at one of two doses) or saline before they became pregnant, and their babies were then tracked for malaria during the first year of life. In the lower-dose vaccine group, far fewer infants had malaria parasites in their blood or clinical malaria than in the saline group, while the higher-dose group did not show a significant effect.",
-    "why": "Protecting infants through a vaccine given to mothers before pregnancy would be a new approach if it holds up, which is why it merits attention. The sample is small (104 infants, with wide confidence intervals), and the higher-dose group did not show a significant benefit, so the result should be read as promising rather than settled."
-   },
-   "abstract": "Background: Preconception administration of Plasmodium falciparum sporozoite (PfSPZ) Vaccine is safe and prevents malaria during pregnancies identified within 21 months post-vaccination. We evaluated pre-conception PfSPZ Vaccine effects on malaria risk in offspring during the first year of life. Methods: In a randomized, double-blind, placebo-controlled trial in Ouelessebougou, Mali, 300 healthy 18-38-year-old women were allocated 1:1:1 to receive 9x10^5 PfSPZ or 1.8x10^6 PfSPZ of PfSPZ Vaccine or normal saline on days 1-8-29, and followed up to 21 months for malaria endpoints and pregnancies. 104 infants from 103 pregnancies identified first year post-vaccination [9x10^5 PfSPZ (n=38); 1.8x10^6 PfSPZ (n=40); normal saline (n=26)] were seen every two months and during illnesses. Primary endpoints were blood-smear parasitemia and clinical malaria. Safety outcomes included newborn baseline characteristics and infant adverse events (AEs). Findings: Newborn baseline characteristics and infant AEs did not differ between arms; AEs were common but predominantly mild (91.9-96% Grade 1). Vaccine efficacy of 9x10^5 PfSPZ was 75.1% (95% CI 20.6-92.2) against parasitemia (10.5% parasitemic infants versus 38.5% of placebo) and 94.2% (54.9-99.3) against clinical malaria (2.6% malarious infants versus 38.5% of placebo). VE of 1.8x10^6 PfSPZ group was 40.3% (-43.6-75.2) against parasitemia and 36.3% (-50.3-73.0) against clinical malaria, both non-significant. At 6 and 12 months of age, PfCSP antibodies were similar in offspring of vaccinated and control mothers. Interpretation: Pre-conception PfSPZ Vaccine was safe and reduced Pf infection and clinical malaria during infancy in 9x10^5 PfSPZ group. Further development of preconception PfSPZ vaccines is warranted to protect mother-infant dyads.",
    "source": "medrxiv"
   }
  ]

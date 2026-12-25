@@ -1,7 +1,61 @@
 {
  "slug": "public-health",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.22.26371244",
+   "title": "Joint associations of planetary health diet and active commuting with metabolic health: A cross-sectional analysis of the Healthy Finland Study",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371244v1",
+   "authors": [
+    "Joensuu, L.",
+    "Suikki, T.",
+    "Tiittanen, P.",
+    "Abu-Omar, K.",
+    "Männistö, S.",
+    "Halonen, J. I."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.22.26371244 v1",
+   "primary_category": "public and global health",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Background: Dietary and physical activity patterns that promote both human and planetary health are of increasing public health interest.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background: Dietary and physical activity patterns that promote both human and planetary health are of increasing public health interest. We examined the independent and joint associations of adherence to the planetary health diet (PHD) and active commuting with metabolic syndrome (MetS) and its components. Methods: This cross-sectional population-based study included 2,095 adults from the Healthy Finland Study 2022-2023 (mean age 44 years; 50% women). Adherence to the PHD was assessed using a 13-component planetary health diet score (PHDS) derived from a validated Food Frequency Questionnaire. We estimated annual active commuting in metabolic equivalent hours per week (MET-h/week) from self-reported walking and cycling frequency and distance to work or school. MetS was defined according to the 2009 Joint Interim Statement criteria and clinical measures of metabolic health. Joint associations were examined using nine exposure categories combining low (0-3 points), medium (4-5 p), or high (>5 p) PHDS with low (0 MET-h/week), medium (>0-7.5 MET-h/week) or high (>7.5 MET-h/week) active commuting in logistic regression models. Associations of continuous PHDS and active commuting with individual metabolic components were assessed using linear regression. Survey weights accounted for sampling and non-response. Results: MetS prevalence was 33%, mean PHDS was 4.0, and 67% reported no active commuting. Only 4% adhered to both high PHD and high active commuting. Compared with low adherence to both behaviors, high adherence to both was associated with lower odds of MetS (OR 0.31 [95% CI 0.14, 0.69]). Higher PHDS and active commuting were both associated with lower waist circumference ({beta} ; -0.90 [-1.33, -0.46]; {beta} ; -0.25 [-0.36, -0.14], respectively). Higher PHDS was associated with lower triglycerides (log-transformed {beta} ; -0.02 [-0.03, -0.01]), systolic ({beta} ; -0.63 [-1.04, -0.21]) and diastolic ({beta} ; -0.51, [-0.77, -0.26]) blood pressure, while active commuting was associated with higher high-density lipoprotein ({beta} ; 0.004 [0.001, 0.007]). Conclusions: Sustainable dietary and physical activity behaviors may contribute to both metabolic and planetary health. Efforts to develop a planetary health physical activity index are needed to gain further insights into sustainable health behaviours.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.22.26371264",
+   "title": "Costs of a Digital Community Engagement Strategy to Identify and Vaccinate Zero-Dose (ZD) Children Under Five in Kano State, Nigeria",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371264v1",
+   "authors": [
+    "Ahmad K.U Nagogo, A.",
+    "Nass, N. S.",
+    "Saad, S.",
+    "Muhammad, A.",
+    "Abubakar, R.",
+    "Sani, S.",
+    "Ibrahim, S. A.",
+    "Brenzel, L."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.22.26371264 v1",
+   "primary_category": "health economics",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Background: The persistent high number of zero-dose (ZD) children in Kano State, Nigeria necessitates strategies that go beyond conventional routine immunization services.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background: The persistent high number of zero-dose (ZD) children in Kano State, Nigeria necessitates strategies that go beyond conventional routine immunization services. Therefore, a digital community engagement platform was implemented. We determined the cost and efficiency of the digital community engagement strategy (DCES) in reaching unvaccinated children. Methods: We conducted a retrospective, bottom-up ingredients-based costing study to estimate the cost of integrating a DCES to the current routine immunization programme in Ungogo, Gabasawa and Kiru Local Government Areas (LGAs) of Kano State. This was done by identification, quantification and valuation of resources during four implementation phases from March 2024 to November 2025. We collected data from Datharm (implementing partner), government managers, immunization providers in four sampled health facilities, and caregivers through interviews and document review to estimate the economic, financial and government costs. Result: The total economic and financial cost of implementing the DCES is USD129,805 and USD68,930 respectively. The economic cost per ZD child identified was USD40.81 while the economic and financial cost per ZD child vaccinated with first dose of Pentavalent vaccine is USD72.06 and USD25.08 respectively. Of these children, 1.6% were aged 24months-5years. Sustaining the platform post-handover would cost the government USD732 per PHC annually. Conclusion: This study addresses a critical gap in global routine immunization and ZD-costing evidence, producing novel metrics such as cost per ZD and other unvaccinated under-five children vaccinated via DCES. These provides information for scale-up and programme considerations for Low- and Middle-Income Countries (LMICs) with demand-side barriers in reaching unvaccinated children.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.21.26371090",
    "title": "Uneven progress in survival across high-income Asia: a comparative analysis of age, cause, and geographic inequalities",
@@ -16,12 +70,12 @@
    "primary_category": "public and global health",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Background: Taiwan has near-universal health insurance, yet its life expectancy has risen more slowly than in neighbouring high-income Asian countries.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background: Taiwan has near-universal health insurance, yet its life expectancy has risen more slowly than in neighbouring high-income Asian countries.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background: Taiwan has near-universal health insurance, yet its life expectancy has risen more slowly than in neighbouring high-income Asian countries. We aimed to identify the age groups and causes of death underlying this slower progress and to compare geographic inequalities with neighbouring countries. Methods: We analysed cause-specific mortality for 2000-2019 from World Health Organization Global Health Estimates for Japan, the Republic of Korea, and Singapore, and from the national death registry for Taiwan, harmonised to a common classification. Arriaga decomposition quantified age- and cause-specific contributions to life expectancy change by sex. Subnational life expectancy in 2019 was compared across 20 Taiwanese counties, 47 Japanese prefectures and 17 Korean provinces. Results: Taiwan gained less life expectancy (males: 3.6 years; females: 4.3 years) than Korea (8.1; 6.9) and Singapore (5.7; 5.6). Reductions in cardiovascular and cancer mortality were the leading contributors in most country-sex groups but contributed less in Taiwan, where unintentional injuries were the largest single contributor among males. Gains were particularly limited among Taiwanese men aged 40-59 years. Among males, the subnational range of life expectancy in Taiwan was 9.4 years (95% confidence interval: 8.4, 10.3) versus 4.0 years in Japan and 3.1 years in Korea; among females, Taiwan's interquartile range was about twice that in both countries. Conclusions: Near-universal financial coverage has not by itself translated into sustained and equitable survival gains in Taiwan. Stronger prevention and long-term management of chronic disease, suicide prevention, and attention to disadvantaged areas are needed, particularly for midlife men.",
    "source": "medrxiv"
@@ -55,12 +109,12 @@
    "primary_category": "public and global health",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Introduction: Madagascar has high maternal mortality; in 2014, the Ministry of Public Health (MoPH) committed to reducing from an estimated 478/100,000 live births.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Introduction: Madagascar has high maternal mortality; in 2014, the Ministry of Public Health (MoPH) committed to reducing from an estimated 478/100,000 live births.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Introduction: Madagascar has high maternal mortality; in 2014, the Ministry of Public Health (MoPH) committed to reducing from an estimated 478/100,000 live births. That year, MoPH and a health care NGO partnered to strengthen the health system (HSS) of a rural district at hospital, health center, and community levels. Existing evidence on maternal mortality relies on descriptive country-level trends, lacking a true baseline and unable to evaluate district-level interventions. Here, we estimate changes in maternal mortality across the district over the first 9 years (2014-2023) of this HSS initiative, using a true baseline. Methods: We estimated maternal mortality ratios from two population-representative household surveys (2014, 2023) in Ifanadiana District, modeled on Demographic and Health Surveys. Face-to-face interviews with women (15-49) and men (15-59) used standardized DHS-style questionnaires. Using the direct sisterhood method, we calculated weighted estimates of maternal mortality (deaths during pregnancy, intrapartum, or within 42 days postpartum), and percentile bootstrap confidence intervals of these and their differences. Intervals of the difference excluding zero were considered statistically significant. We estimated the contribution of fertility changes to maternal mortality ratio (MMR) change using counterfactual decomposition. Results: In the 2014 survey, 1573 women reported 3122 sisters aged 15-49 at interview or, if deceased, at death. In 2023, 1594 women reported 3124 sisters by the same criteria. Estimated maternal mortality ratios fell between 2014-2023 from 1413/100,000 live births (95% CI 918-1818) to 606/100,000 (305-945); a statistically significant decline (807; 201-1280). Decomposition analysis showed that 96.5% of the decline was due to non-fertility factors. Maternal mortality rates (per 1000 reproductive-age women) fell from 2.62 to 1.02. Conclusion: A rural, low-resource district of Madagascar saw statistically significant declines in maternal mortality at the population level over 9 years, following deployment of an integrated, multilevel HSS collaboration between a healthcare NGO and the MoPH.",
    "source": "medrxiv"
@@ -1576,53 +1630,6 @@
     "why": "The paper addresses a neglected disease that spreads between animals and people, and it shows how gaps between national policy and district-level practice can leave frontline workers isolated. The authors suggest the framework could also apply to other zoonoses such as brucellosis, anthrax and rabies, but the text does not test this, so that claim remains untested."
    },
    "abstract": "Background: Bovine tuberculosis, caused by Mycobacterium bovis, is a neglected zoonosis at the human-animal interface in Zambia, particularly affecting cattle-dependent rural communities in Eastern and Southern Provinces, where cattle are central to livelihoods, nutrition, and cultural identity. While Zambia has a One Health Strategic Plan 2022-2026 and a One Health Secretariat under Zambia National Public Health Institute, operational collaboration between veterinary and medical sectors at district level remains fragmented, contributing to diagnostic gaps, under-reporting, and continued transmission through consumption of raw milk, undercooked meat, and occupational exposure during slaughter and handling of infected carcasses. The disconnect between national policy and district implementation has created a vacuum where frontline workers operate in isolation despite sharing the same disease burden. Methods: This qualitative exploratory study was conducted in Lundazi District (Eastern Province) and Monze District (Southern Province), Zambia, from February to June 2022. Ten Focus Group Discussions were conducted with 104 participants, including cattle farmers, cattle businessmen, abattoir workers, veterinary and para-veterinary professionals, and medical doctors, and ten Key Informant Interviews were conducted with District Veterinary Officers, District Medical Officers, Ministry of Health officials, and Ministry of Fisheries and Livestock officials. Participants were purposively selected based on their role, experience, and knowledge of bovine tuberculosis and One Health collaboration. Discussions were held in local languages (Tumbuka, Tonga, Chewa), audio-recorded with consent, transcribed verbatim, translated into English, and imported into NVivo 12 (QSR International, Melbourne, Australia) for thematic analysis following Braun and Clarke's six-step approach, with framework matrices for triangulation and trustworthiness. This methodological rigor ensured that diverse voices from community to policy level were systematically captured and compared. Results: Five themes emerged: (1) awareness of bovine tuberculosis, (2) socio-economic impacts, (3) public health impacts, (4) cultural practices and transmission, and (5) collaboration gaps and proposed framework. Medical and veterinary professionals demonstrated excellent awareness, while cattle farmers and abattoir workers showed poor awareness. Socio-economic impacts included reduced milk yield and carcass condemnation. Key barriers to collaboration included lack of diagnostic capacity at district hospitals to differentiate Mycobacterium bovis from Mycobacterium tuberculosis, siloed training curricula, absence of formal round-table coordination mechanisms, and limited funding. An existing enabler was informal collaboration in meat inspection between veterinary assistants and environmental health officers. Based on these findings, a five-pillar One Health Collaboration Framework is proposed. This framework was co-constructed from participant recommendations, making it contextually grounded and acceptable to end-users. Conclusion: Effective control of bovine tuberculosis in Zambia requires institutionalized One Health collaboration, moving from informal ad hoc interactions to formal governance structures. The proposed framework provides a practical, low-cost and contextually grounded roadmap for district-level implementation and is applicable to other zoonoses such as brucellosis, anthrax and rabies. Its implementation can help break the cycle of under-reporting and under-funding that currently sustains zoonotic transmission in rural Zambia",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.22.26368689",
-   "title": "Partitioning lifespan inequality in hierarchical study designs with an application to global healthy longevity",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.22.26368689v1",
-   "authors": [
-    "Caswell, H."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.22.26368689 v1",
-   "primary_category": "public and global health",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Lifespan inequality: how much individuals' ages at death vary around the average.\n- Variance: a standard measure of spread; larger variance means more variation.\n- Mixture distribution: a population made of subgroups, each with its own rate, combined into one overall distribution.\n- Hierarchical design: data nested in layers, such as people within countries within regions.\n- Variance partitioning: splitting the total variance into parts attributable to each layer and to chance.\n- Global Burden of Disease (GBD): a large international database of health measures.\n- Healthy longevity: years lived in good health, as estimated in that database.\n- Flat vs. population-weighted mixing: whether each country counts equally or in proportion to its population when combining them.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes a variance-partitioning method for hierarchical study designs, splitting lifespan inequality into between-region, between-country-within-region, and within-country components, and applies it to healthy longevity data for 194 countries from the Global Burden of Disease study.",
-    "plain": "Some people die at very different ages, and part of that spread comes from differences between groups (such as countries) and part from pure chance among people who face the same risks. This paper offers a way to split the total spread in lifespans into layers: differences between large regions, differences between countries within those regions, and chance variation within each country. The authors apply it to healthy-life data for 194 countries grouped by World Bank income category.",
-    "why": "It gives researchers a systematic way to say how much of global inequality in healthy longevity lies in regional gaps versus chance, which matters for judging where health policy can reduce differences. The text does not show how the method performs against alternatives, so its practical reach is best treated as a methods contribution pending further use."
-   },
-   "abstract": "Background: Demographic inequality arises from two sources: heterogeneity among individuals subject to different rates, and stochastic variation among individuals subject to identical rates. Partitioning lifespan inequality into these components has been limited to heterogeneity in single factors or, very recently, factorial study designs with multiple factors. Methods for hierarchical designs have been lacking. Objectives: The goal of this paper is to present a generally applicable method to partition inequality of lifespan (and other demographic outcomes) into components within and between levels in a hierarchical study design. Methods: The analysis treats a heterogeneous population as a mixture distribution. Inequality is measured by the variance and partitioned into components between groups (e.g., geographical or economic regions), between sub-groups within groups (e.g., countries within regions), and stochasticity within sub-groups. The method is applied to global inequality in healthy longevity, using data for 194 countries from the Global Burden of Disease study, divided into four regions according to the World Bank income categories and into countries within each region. Results are compared for flat and population-weighted mixing distributions. Results: The protocol for variance partitioning in hierarchical study designs provides variance among regions, among countries within regions, and within countries. It extends naturally to multiple levels (e.g., states within countries) and to factorial components (e.g., regions defined by combinations of income and education). When applied to global healthy longevity, the dominant source of inequality is stochastic variation within countries, which accounts for 85\\%-95\\% of the overall inequality. The population-weighted mixing distribution reduces the contribution of between-group variance. Contribution: Some of the largest demographic data sets have a hierarchical organization. The methods presented here make it possible to partition inequality, measured by variance, in such studies.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.21.26368630",
-   "title": "Knowledge of antimicrobial Resistance in Bangladeshi Caregivers of School-going Children: A Cross-sectional study.",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.21.26368630v1",
-   "authors": [
-    "Chowdhury, R. T.",
-    "Asamoni, U. H.",
-    "Raiyan, R.",
-    "Hafsa, S.",
-    "Sajeeb, S. A. S. A.",
-    "Bhattacharjee, U."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.21.26368630 v1",
-   "primary_category": "public and global health",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Antibiotics kill bacteria but do not work against viruses (such as colds or flu).\n- Antimicrobial resistance (AMR): bacteria become able to survive drugs meant to kill them, so infections become harder to treat.\n- Self-medication: taking medicine without a doctor's prescription, often on a pharmacist's advice or from an old prescription.\n- Cross-sectional study: a one-time survey of a group at a single point in time; it shows associations, not cause and effect.\n- Socio-demographic factors: characteristics such as education, location (urban or rural), and household wealth.\n- p<0.05: a statistical threshold suggesting a difference is unlikely to be due to chance alone.\n- The text gives no details on how caregivers were chosen, the questionnaire itself, or the exact size of the group differences.",
-    "difficulty": "introductory",
-    "one_liner": "A cross-sectional survey of 225 Bangladeshi caregivers of school-going children examining their knowledge of antimicrobial resistance, antibiotic use habits, and information sources, with socio-demographic differences in knowledge.",
-    "plain": "Antibiotics are medicines that fight bacteria, and overusing them lets bacteria evolve so the drugs stop working; this is called antimicrobial resistance (AMR). In this study, researchers asked 225 caregivers of school-age children in Bangladesh what they knew about AMR and how they use antibiotics. They found many gaps: for example, only 35% knew antibiotics do not work against viral infections, and 30% stopped antibiotic courses early.",
-    "why": "Misuse of antibiotics is one of the main drivers of drug resistance, which makes common infections harder to treat worldwide. The paper gives a snapshot of one group in one country, so it is best read as a local picture that may help shape education and prescribing policy rather than as a general measure of the problem."
-   },
-   "abstract": "Antimicrobial resistance (AMR) is a critical global health threat exacerbated by inappropriate antibiotic use, yet evidence on caregivers' awareness and practices in Bangladesh remains limited. This cross-sectional study assessed AMR awareness, antibiotic use practices, and information sources among 225 caregivers using a structured questionnaire that also captured socio-demographic characteristics. Understanding of AMR was poor: although 78% recognized that antibiotics are effective against bacterial infections, only 35% acknowledged that they are ineffective against viral infections. Regarding practices, 30% discontinued antibiotic courses prematurely and 40% reported self-medication, primarily guided by pharmacy advice (45%) or previous prescriptions (30%). Healthcare professionals were the leading source of information (55%), followed by media (30%) and community programs (15%). Knowledge differed significantly across socio-demographic groups, with higher awareness among caregivers who were more educated, urban-dwelling, and from wealthier households (p<0.05). These findings reveal a substantial gap between AMR knowledge and antibiotic practices, particularly regarding misuse for viral infections, premature cessation, and self-medication. Targeted educational interventions, stronger enforcement of prescription regulations, and improved healthcare access are urgently needed, and behavioral interventions should address both knowledge deficits and practical barriers to help curb AMR in Bangladesh.",
    "source": "medrxiv"
   }
  ]

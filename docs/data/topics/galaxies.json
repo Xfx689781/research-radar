@@ -1,7 +1,58 @@
 {
  "slug": "galaxies",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.40508",
+   "title": "Accurate stellar properties of early galaxies with JWST/NIRCam and MIRI photometry",
+   "url": "https://arxiv.org/abs/2612.40508",
+   "authors": [
+    "Rashi Jain",
+    "Christopher N. A. Willmer",
+    "Yogesh Wadadekar",
+    "Pralay Biswas",
+    "Andrew J. Bunker"
+   ],
+   "label": "arXiv:2612.40508v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We present a comprehensive analysis of the effects of adding MIRI filters on derived galaxy properties by spectral energy distribution (SED) modeling via stellar population synthesis (SPS).",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We present a comprehensive analysis of the effects of adding MIRI filters on derived galaxy properties by spectral energy distribution (SED) modeling via stellar population synthesis (SPS). We combine data from the JADES and SMILES surveys, which provide photometry across 27 HST and NIRCam filters and 8 MIRI filters. We identify 3063 NIRCam sources with counterparts in MIRI within a match radius of 0.5 arcsec. We calculate photometric redshifts of this sample using EAZY but use spectroscopic redshifts when available from JADES DR4. We carry out SED modeling of galaxies using the BAGPIPES software with and without including MIRI photometry. We find that MIRI data enable breaking the age-dust degeneracy in SED modeling by directly probing the rest-frame near-infrared (NIR) bands at redshifts of $z>3$ and provide accurate rest-frame colors. We compare galaxy properties derived from both approaches and find that the stellar mass estimates are not affected by the addition of MIRI photometry to SED modeling, except for very high-mass galaxies. Star formation rates and specific star formation rates and $A_{V}$ i.e., dust content are systematically reduced, and galaxies turn out to be redder and older by the inclusion of MIRI photometry in the SED modeling due to the improved modeling of the low mass stellar population.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39803",
+   "title": "Little Red Dots Reside in Low-Mass Dark-Matter Halos",
+   "url": "https://arxiv.org/abs/2612.39803",
+   "authors": [
+    "Fangzhou Jiang (KIAA",
+    "Peking University)",
+    "Zixiang Jia (Peking University)",
+    "Luis C. Ho (KIAA",
+    "Peking University)",
+    "Zihao Wang (Peking University)"
+   ],
+   "label": "arXiv:2612.39803v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We estimate the dark-matter halo masses of Little Red Dots (LRDs) from their compact sizes and inferred stellar masses.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We estimate the dark-matter halo masses of Little Red Dots (LRDs) from their compact sizes and inferred stellar masses. To this end, we develop a simple physical model connecting galaxy sizes and stellar masses to halo properties, in which the gas in Toomre-unstable disk annuli forms stars. With halo spins and concentrations drawn from cosmological distributions, the model closely reproduces the observed high-redshift size--stellar mass relations and also broadly agrees with the stellar--halo mass relation from hydrodynamical simulations and empirical galaxy--halo models. We apply the model to a literature compilation of LRDs, inferring stellar masses from UV-derived star formation rates and gas-phase metallicities by inverting the star-forming main sequence and the high-redshift metallicity--mass relation, respectively. At $5<z<10$, the resulting stellar-mass distributions have medians and 16th--84th percentiles of $\\log(M_\\star/M_\\odot)=7.8_{-0.5}^{+0.5}$ and $6.8_{-1.8}^{+0.9}$, respectively, both favoring lower masses than stellar-dominated SED interpretations. The difference between the two estimates suggests that LRDs may lie slightly above the star-forming main sequence, in light of the fundamental metallicity relation. Reweighting model realizations that satisfy the LRD compactness criterion of $<0.1$ kpc to match these distributions yields halo masses of $\\log(M_{\\rm vir}/M_\\odot)=10.1_{-0.4}^{+0.5}$ and $9.2_{-0.75}^{+0.75}$, respectively. These halo masses fall below those inferred for low-luminosity active galactic nuclei and those typical of galaxy compaction, leaving room for LRD formation scenarios including direct gas collapse and self-interaction-dark-matter halo collapse. Merger-tree calculations place possible present-day descendants in halos of roughly Milky Way mass or less, raising the possibility that the Galactic nucleus preserves a relic of an early LRD phase.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.39677",
    "title": "Supermassive Black Hole--Fuzzy Dark Matter Soliton Binary System",
@@ -13,12 +64,12 @@
    "primary_category": "astro-ph.CO",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Fuzzy dark matter (FDM) solitons, as the only stable solution of the Schr\\\"odinger-Poisson (SP) equations, are a kind of diffuse and extended astrophysical object.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Fuzzy dark matter (FDM) solitons, as the only stable solution of the Schr\\\"odinger-Poisson (SP) equations, are a kind of diffuse and extended astrophysical object.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Fuzzy dark matter (FDM) solitons, as the only stable solution of the Schr\\\"odinger-Poisson (SP) equations, are a kind of diffuse and extended astrophysical object. By incorporating the evolution of supermassive black hole (SMBH) into the SP system, this SP system extension can be used to study the SMBH--FDM soliton binary system. In this paper, we simulate the evolution of an equal-mass SMBH--FDM soliton binary system using a pseudospectral algorithm within a modified $\\mathtt{PyUltraLight}$. We find that both SMBH and FDM soliton peak well follow the Keplerian orbit when SMBH merely grazes the soliton, while SMBH can ``peel the onion\" of the FDM soliton and eventually disrupt the soliton when SMBH's orbit penetrates sufficiently deep inside the soliton. For comparison with future observations, we also compute gravitational waves (GWs) throughout the binary evolution.",
    "source": "arxiv"
@@ -49,12 +100,12 @@
    "primary_category": "astro-ph.GA",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Star clusters, stellar streams, and associations are a cornerstone of stellar and galactic astrophysics.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Star clusters, stellar streams, and associations are a cornerstone of stellar and galactic astrophysics.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Star clusters, stellar streams, and associations are a cornerstone of stellar and galactic astrophysics. From tracing galaxy structure to calibrating stellar physics, accurate cluster catalogues are essential to underpin a multitude of core science. In this work, we present a catalogue of 12495 star clusters and streams created from Gaia DR4. We introduce and apply a novel clustering algorithm with significantly improved noise rejection statistics to a billion stars, including applying a new parallax scaling technique that dramatically improves our detection of distant clusters. Within the local kpc, our catalogue contains a wealth of associations, open clusters, and disk streams. At greater distances, we recover 167 Milky Way globular clusters with membership lists down to G=20, and discover 3705 candidate new open clusters, 1060 of which are in our recommended high-quality sample. Combined with the astrometric precision of Gaia DR4, our catalogue is particularly well-suited to tracing Galactic structure. Further out across the void, and despite our original target only being the Milky Way, we recover 356 clusters in the LMC and SMC, 74 of which are likely globular clusters. We recover seven globular clusters associated with the Sagittarius dwarf, 25 Local Group dwarf galaxies, and 21 galaxies in Gaia data. All membership lists and basic cluster parameters are public and ready for use by the community. Our catalogue presents a new, homogeneous, Gaia-era view of the stellar populations not just in the Milky Way, but across the Local Group. This paper is the first in a planned Catalogue of Clusters, Associations, and Tidal Streams (CCATS) paper series that will utilise upcoming datasets to expand and solidify the local cluster, stream, and association populations.",
    "source": "arxiv"
@@ -1123,66 +1174,6 @@
     "why": "The authors suggest the two-flare pattern, with a delay of months for a black hole of about a million solar masses, could be a distinctive signature for identifying these small disruption events. They estimate rates of a few to about 100 per year within 40 gigaparsecs, but the text does not show how well these rates would hold up against observations."
    },
    "abstract": "Dense stellar environments surrounding massive black holes (MBHs) provide a natural setting for dynamical interactions that can produce transient electromagnetic and gravitational-wave sources. In particular, the tidal field of an MBH can strongly perturb binaries undergoing close encounters with it, driving their internal orbits to extreme eccentricities. Here, we investigate the outcomes of such interactions for binaries composed of a stellar-mass black hole (BH) and a star. Using direct few-body scattering experiments with the code SpaceHub, we explore hyperbolic encounters between BH-star binaries and MBHs. We systematically quantify the probabilities of different dynamical outcomes as functions of the binary orbital parameters and MBH mass, with particular emphasis on a channel in which the tidally induced eccentricity triggers a micro-tidal disruption event ($\\mu$TDE), as the star is disrupted by its BH companion, followed by accretion of the stellar debris onto the MBH. We derive fitting formulae for the $\\mu$TDE cross section and for the time delay between the two resulting flares, finding that the latter can be a few months for an MBH of $10^6\\,M_\\odot$. These double transients offer a distinctive observational signature of $\\mu$TDEs. We estimate event rates ranging from a few to $\\sim 100\\,{\\rm yr}^{-1}$ within a luminosity distance of $40\\,{\\rm Gpc}$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31130",
-   "title": "The Sensitivity of Gamma-Ray Searches for Dark Matter Annihilation in Milky Way Dwarf Galaxies: the LSST Era and Beyond",
-   "url": "https://arxiv.org/abs/2611.31130",
-   "authors": [
-    "Ilumi Chavez",
-    "Aditya Ghosh",
-    "Chris Kelso",
-    "Dan Hooper",
-    "Alex Drlica-Wagner",
-    "Ethan O. Nadler"
-   ],
-   "label": "arXiv:2611.31130v1",
-   "primary_category": "astro-ph.HE",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Dark matter: unseen matter whose gravity holds galaxies together; some models say pairs of its particles can annihilate and emit gamma rays.\n- Dwarf galaxies: small, faint galaxies orbiting the Milky Way, which contain a lot of dark matter and little else that emits gamma rays, making them good targets.\n- J-factor: a measure of how much dark matter lies along the line of sight toward a galaxy; a high J-factor means a brighter expected signal.\n- LSST: the Vera C. Rubin Observatory's Legacy Survey of Space and Time, a large sky survey expected to find many new faint satellites.\n- Fermi-LAT: NASA's space gamma-ray telescope now in operation; APT is a proposed future instrument.\n- Monte Carlo pipeline: a computer method that runs many random simulated realizations to estimate the spread of possible outcomes.",
-    "difficulty": "research-level",
-    "one_liner": "A forecast of how well gamma-ray telescopes (Fermi-LAT and the proposed APT) can constrain dark matter annihilation using Milky Way dwarf satellite galaxies, including the effect of the many satellites expected from LSST, via the BabyBison Monte Carlo pipeline.",
-    "plain": "Dark matter is thought to make up most of the mass in galaxies but cannot be seen directly. This paper asks how well gamma-ray telescopes could detect signs of dark matter particles destroying each other inside the small galaxies orbiting the Milky Way, and how much new galaxies found by the upcoming LSST survey would help. The authors' main finding is that the new discoveries would give only modest improvements, typically below 20%, while rare cases with undiscovered, very dense satellites could give much larger gains.",
-    "why": "Dwarf galaxies are among the cleanest places to search for dark matter annihilation signals, so knowing what future surveys can and cannot deliver helps plan observations. The finding that a few high-density satellites dominate the results, rather than the total count, is a useful point for planning, though the text alone does not show how robust it is to modeling assumptions."
-   },
-   "abstract": "We forecast the sensitivity of gamma-ray searches to dark matter annihilation in Milky Way satellite dwarf galaxies using BabyBison, a Monte Carlo pipeline combining cosmological satellite simulations and observational selection functions with a joint likelihood analysis of gamma-ray data. Although LSST is expected to substantially expand the catalog of known satellite galaxies, we find that these discoveries are likely to produce only modest improvements in the resulting dark matter annihilation constraints, typically below 20\\%. Much more substantial gains are possible, however, in relatively rare realizations that contain yet-to-be-discovered satellites with large $J$-factors. These results reinforce the fact that indirect detection analyses using the population of dwarf galaxies are typically driven in large part by a small number of high-$J$-factor systems rather than by the total satellite count. We present projections for the sensitivity of Fermi-LAT and the proposed Advanced Particle-astrophysics Telescope (APT) to dark matter annihilation, finding that a complete census of the Milky Way dwarf sample could enable such instruments to probe dark matter with masses up to the TeV scale. We also investigate the dark matter discovery potential of these instruments and project their ability to measure the properties of an annihilating dark matter particle.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29706",
-   "title": "Multiphase Gas in the Ram-Pressure-Stripped Elliptical Galaxy NGC 1404",
-   "url": "https://arxiv.org/abs/2611.29706",
-   "authors": [
-    "Ryan Eskenasy",
-    "Yuanyuan Su",
-    "Qinnan Zhu",
-    "Charles Romero",
-    "Junjie Mao",
-    "Yuan Li",
-    "Tirso Marin-Gilabert",
-    "Romana Grossov\\'a",
-    "Valeria Olivares",
-    "Ming Sun",
-    "Elke Roediger",
-    "Ralph P. Kraft",
-    "Sheng-Chieh Lin",
-    "Aaron Burke"
-   ],
-   "label": "arXiv:2611.29706v1",
-   "primary_category": "astro-ph.GA",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Elliptical galaxy: a smooth, mostly old star population with little new star formation.\n- Fornax Cluster: a nearby group of galaxies that holds a large volume of hot X-ray gas.\n- Ram pressure stripping: gas is pushed out of a galaxy as it moves through surrounding gas, like rain blown off a moving car.\n- Intracluster medium: the hot, thin gas between galaxies in a cluster.\n- Warm ionized gas: gas heated to about ten thousand degrees, seen through its glow of hydrogen-alpha light.\n- Mach number: the ratio of turbulent speed to the speed of sound in the gas; about 0.5 means turbulence is moderate.\n- Kolmogorov turbulence: a standard statistical pattern for how energy cascades across scales in a turbulent fluid.\n- Velocity structure function: a measure of how much gas velocity differs between points separated by a given distance.\n- Power spectrum: a way of splitting brightness or velocity variations into their different sized components.\n- Resonant scattering and line broadening: X-ray spectral effects used to infer gas motion.",
-    "difficulty": "research-level",
-    "one_liner": "Multi-instrument study (MUSE optical, Chandra and XMM-Newton X-ray) of gas motions in the hot and warm phases of the ram-pressure-stripped elliptical galaxy NGC 1404 falling through the Fornax Cluster, finding a Mach number of about 0.48 and warm-gas velocity structure consistent with Kolmogorov turbulence.",
-    "plain": "This paper looks at NGC 1404, an elliptical galaxy moving through the hot gas filling the Fornax Cluster. The wind of that gas pushes on the galaxy's own gas, a process called ram pressure stripping. The authors combined optical and X-ray observations to measure how fast and how turbulently the gas moves, in both its hot and warm forms.",
-    "why": "It gives a measured case of how an outside environment can stir up a galaxy's gas and may help explain how cooling produces off-center warm gas. The text reports these measurements for one galaxy, so it is unclear how far the result applies to other galaxies or clusters."
-   },
-   "abstract": "Galaxy groups and low-mass galaxy clusters are major sites of environment-driven galaxy evolution. NGC 1404 is an X-ray-bright early-type galaxy traveling through the intracluster medium of the nearby low-mass Fornax Cluster, and it hosts off-center warm ionized gas. With minimal ongoing stellar feedback and negligible active galactic nucleus feedback, NGC 1404 provides an ideal laboratory for constraining the impact of environmental processes on the thermodynamics of the interstellar medium. We analyzed VLT/MUSE, 506 ks Chandra ACIS, and 119 ks XMM-Newton RGS observations to quantify gas motions in both the hot and warm phases of NGC 1404. We probed the kinematics of the warm gas by deriving the velocity structure function (VSF) from MUSE H$\\alpha$ integral-field spectroscopy. To measure the kinematics of the hot gas, we derived the power spectrum of X-ray surface brightness fluctuations from the Chandra data, and independently constrained galaxy-scale hot gas motions by measuring Fe XVII resonant scattering and turbulent line broadening with RGS. Our RGS spectral analysis gives a three-dimensional Mach number of $0.48^{+0.22}_{-0.14}$, consistent with the power-spectrum results from Chandra for the same extraction region, and corresponding to a turbulent-to-thermal energy density ratio of $\\sim0.13$. The warm-gas VSF follows the expectation for Kolmogorov turbulence and is broadly consistent with the hot-gas kinematics. The off-center warm gas in NGC 1404 may have formed through radiative cooling of the hot interstellar medium, triggered by the uplift of low-entropy hot gas during ram pressure stripping. Our study suggests that ram pressure stripping can drive substantial gas motions and reshape the thermodynamic state of the interstellar medium of cluster member galaxies.",
    "source": "arxiv"
   }
  ]

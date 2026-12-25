@@ -1,7 +1,60 @@
 {
  "slug": "audio-speech",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.40614",
+   "title": "RoboHEARD: An Audio-Visual Dataset for Multi-Speaker Speech Recognition in Real-World Human-Robot Interaction",
+   "url": "https://arxiv.org/abs/2612.40614",
+   "authors": [
+    "Wang Xiang",
+    "Fei Su",
+    "Peijun Yang",
+    "Dong Liu",
+    "Guoqing Wang",
+    "Youde Liu",
+    "Hui Bu",
+    "Xiaoyi Qin",
+    "Ruyi Gan",
+    "Hao Wang",
+    "Ming Li"
+   ],
+   "label": "arXiv:2612.40614v1",
+   "primary_category": "cs.SD",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "As service robots gain wider use as home companions and guides, natural human-robot interaction places greater demands on their multimodal perception.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "As service robots gain wider use as home companions and guides, natural human-robot interaction places greater demands on their multimodal perception. However, in real-world interactions, changes in the relative positions of humans and robots, overlapping speech, the robot's own acoustic echoes and motion noise, and visual occlusion pose significant challenges for multi-speaker speech recognition. Few existing corpora capture the combined effects of these factors. To address this gap, we introduce RoboHEARD, a multi-speaker audio-visual speech recognition dataset for real-world service robot scenarios. Using a six-microphone array and six cameras mounted on a physical robot, we collected 62.75 hours of multimodal Mandarin data involving 91 participants across 314 sessions in two scenarios: home companionship and navigation and shopping assistance. The dataset provides speaker identities, utterance-level start and end timestamps, and transcripts. We further establish a unified evaluation protocol and baseline systems for both offline and streaming settings to jointly assess recognition accuracy, speaker attribution, and real-time responsiveness.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.40611",
+   "title": "Detecting Alzheimer's Disease from Speech with Whisper: Dual Acoustic-Linguistic Analysis and Contextual Coherence via Full-Transcript Prompting",
+   "url": "https://arxiv.org/abs/2612.40611",
+   "authors": [
+    "Jinpeng Li",
+    "Wei-Qiang Zhang"
+   ],
+   "label": "arXiv:2612.40611v1",
+   "primary_category": "eess.AS",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Alzheimer's disease (AD), a progressive neurodegenerative disorder exhibiting accelerating prevalence in aging societies, necessitates innovative early detection methods to enable timely clinical interventions.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Alzheimer's disease (AD), a progressive neurodegenerative disorder exhibiting accelerating prevalence in aging societies, necessitates innovative early detection methods to enable timely clinical interventions. This study presents a novel framework leveraging Whisper---a state-of-the-art multilingual speech recognition model---for comprehensive AD detection through dual acoustic-linguistic analysis and systematic transfer learning optimization. To overcome Whisper's contextual fragmentation in segmented speech processing, we develop a Full-Transcript Prompting (FTP) strategy that establishes cross-segment contextual coherence using complete dialogue transcripts as semantic anchors. The framework introduces three key innovations: 1) Dual-mode feature extraction combining Whisper's acoustic embeddings with linguistically informed text analysis, 2) Architecture-preserving transfer learning that fully utilizes Whisper's pretrained parameters without structural modification, and 3) Multilingual extension through joint training and enhanced fine-tuning strategies. Our approach achieves relative performance improvements of 1.8%-11% across multiple parameter configurations, yielding benchmark results of 85.92\\% accuracy and 86.11% F1-score on the ADReSSo dataset. On the low-resource ADReSS-M dataset, the aggregated vote result is treated as the primary metric and achieves 60.87% accuracy, while the best-seed result reaches 67.39% accuracy.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.39586",
    "title": "Improving Speech Recognition with Deep Cross-Layer Attention and Encoder Looping",
@@ -15,12 +68,12 @@
    "primary_category": "eess.AS",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "In Transformer- and Conformer-based speech recognition models, each encoder block processes the output of the preceding block.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In Transformer- and Conformer-based speech recognition models, each encoder block processes the output of the preceding block.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In Transformer- and Conformer-based speech recognition models, each encoder block processes the output of the preceding block. When a speaker is far from the microphone, or speaking in a noisy environment, subtle acoustic features are important for recognizing the speech. We show that these frame-level acoustic features are, on average, harder to predict from the last encoder block than from the first. To address this, we propose Deep Cross-Layer Attention (DCA) to give later blocks access to speech features from earlier blocks. We also introduce Looping to repeat the last few encoder blocks when the model is uncertain about its predictions. We apply our method to eight open-weight speech recognition models: Whisper-v3-Turbo, Distil-Whisper-3.5, Parakeet-TDT-0.6B, Qwen3-ASR-0.6B, Cohere-Transcribe-2.0, Musci-Qwen-2B, TheStageAI's Whisper-Turbo and Oruk-Fourier-2B. We evaluate these models on ten public test sets from the Hugging Face OpenASR benchmark. On the seven standard test sets, our selected configurations reduce the average word error rate (WER) by 0.14 to 2.66 percentage points for six of the eight models. On far-field speech from Treble10 with added background noise at a signal-to-noise ratio of 5 dB, WER decreases for all eight models, with an average reduction of 2.72 percentage points.",
    "source": "arxiv"
@@ -38,12 +91,12 @@
    "primary_category": "eess.AS",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Intracortical brain-computer interfaces that transcribe text from neural activity were first introduced by cascading a phoneme decoder with a language model converting phonemes to words.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Intracortical brain-computer interfaces that transcribe text from neural activity were first introduced by cascading a phoneme decoder with a language model converting phonemes to words.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Intracortical brain-computer interfaces that transcribe text from neural activity were first introduced by cascading a phoneme decoder with a language model converting phonemes to words. However, in the field of automatic speech recognition (ASR), many decoders transcribe audio using an end-to-end encoder-decoder architecture, in which the encoder produces flexible latent representations that the decoder converts into words. We introduce Whisper-NEURAL, which adapts Whisper, an encoder-decoder ASR model pretrained on 680k hours of audio/text data, using domain adaptation and auxiliary objectives. On two public datasets (T15 and T12), Whisper-NEURAL performed comparably to previously introduced high-performing cascaded architectures. We also show that Whisper-NEURAL can be used as a language model to re-rank sentences to achieve a lower word-error rate (WER). These preliminary results, presented at Neuroscience 2026, support Whisper-NEURAL as a computationally efficient decoding pipeline that does not depend on an intermediate phoneme latent layer.",
    "source": "arxiv"
@@ -908,54 +961,6 @@
     "why": "Cutting the number of model evaluations needed per clip matters for making generative audio practical in real-time or large-scale serving. The idea of reusing acoustic structure across requests, rather than treating each generation independently, may be of interest to people working on efficient inference and caching for generative models, though the text alone does not show how well it holds up outside the reported benchmarks."
    },
    "abstract": "Text-to-audio (T2A) diffusion models generate high-quality audio but require tens of neural function evaluations (NFEs), resulting in substantial inference latency. Existing acceleration methods primarily optimize each generation trajectory independently, even when reusable acoustic structure exists in prior examples. We introduce SoundWeaver, the first training-free framework for compositional cross example acoustic reuse. Rather than generating from pure noise, SoundWeaver constructs a prompt-conditioned acoustic prior from segments distributed across cached audios and warm-starts diffusion from an intermediate noise level. We introduce an Acoustic Composition Graph (ACG), which uses neural codec representations and segment-level identification to identify candidate cross-cache transitions and structured path search to jointly optimize prompt relevance and acoustic continuity. We further establish a warm-start error bound showing how prior quality and diffusion SNR jointly govern the admissible skip depth, motivating an adaptive contextual-bandit Skip Gater that selects the warm-start level for each request. Across T2A diffusion backbones, SoundWeaver achieves 1.48-3.74x generation speedup with only a 1K-clip cache while improving generation quality.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.28290",
-   "title": "Preserving Prosody in Speaker Anonymization",
-   "url": "https://arxiv.org/abs/2611.28290",
-   "authors": [
-    "Kevin Everson",
-    "Mari Ostendorf"
-   ],
-   "label": "arXiv:2611.28290v1",
-   "primary_category": "eess.AS",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Speaker anonymization: altering recorded speech so a listener or machine cannot tell who the speaker is, while keeping the words understandable.\n- Prosody: the melody, rhythm, stress and pacing of speech, which signal emotion, questions, and emphasis.\n- Prosody encoder: a neural network that turns prosody into a compact numerical representation.\n- Speech synthesis model: a system that generates audio from a representation such as text or features.\n- Privacy-preserving encoder: one trained so the representation keeps useful prosody but drops identity-revealing information.\n- Tradeoff: improving privacy often costs some naturalness or expressiveness, and the paper aims to reduce that cost.",
-    "difficulty": "research-level",
-    "one_liner": "This paper plugs a pretrained, privacy-preserving prosody encoder into a speech synthesis model so that speaker anonymization keeps intended prosody (rhythm, pitch, emphasis) while hiding the speaker's identity.",
-    "plain": "Voice anonymization tries to hide who is speaking by changing the voice, but the way someone's pitch and timing carry meaning is also tied to their identity, so changing the voice can also scramble that meaning. This work conditions the synthesized speech on prosody features taken from a privacy-preserving encoder, and reports that listeners more reliably perceive the intended prosodic meaning while anonymization stays competitive with earlier methods.",
-    "why": "Speech tools that hide identity are useful for privacy in voice assistants and recordings, and losing emotional or emphasis cues would make them less usable. The text reports only a modest, competitive comparison with prior work rather than a clear leap, so its practical impact is best judged from the full results."
-   },
-   "abstract": "Effective prosody modeling is essential in natural speech generation applications, but complications arise in speaker anonymization, since speaker attributes are present in acoustic correlates of prosody. Our work aims to improve previous reported tradeoffs between effective speaker obfuscation and preservation of prosodic content. To this end, we integrate an existing pretrained privacy-preserving prosody encoder into a speech synthesis model, enabling prosody-preserving speaker anonymization. By conditioning speech generation on prosody features, we find that human subjects more reliably perceive intended prosodic meaning, while anonymization performance is competitive with previous work.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29040",
-   "title": "Speech Emotion Recognition Across Languages: Prosodic Patterns and Self-Supervised Learning",
-   "url": "https://arxiv.org/abs/2611.29040",
-   "authors": [
-    "Tianqi Geng",
-    "Zhichen Han",
-    "Hui Feng",
-    "Jiahong Yuan",
-    "Korin Richmond",
-    "Yuanchao Li"
-   ],
-   "label": "arXiv:2611.29040v1",
-   "primary_category": "eess.AS",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Prosody: the rhythm, pitch, loudness and timing of speech, separate from the words themselves.\n- ANOVA and mixed-effects models: standard statistical tests for comparing group differences while accounting for repeated measurements from the same speakers or items.\n- Self-supervised learning (SSL): AI models pretrained on large amounts of unlabeled audio, which can then be adapted to specific tasks.\n- Fine-tuning: a short extra round of training on labeled data to adapt a pretrained model to a new task.\n- Speech emotion recognition (SER): labeling the emotion of an utterance as a whole.\n- Speech emotion diarization (SED): labeling when emotions change within a longer recording, analogous to speaker diarization (\"who spoke when\").\n- Transfer learning: using knowledge learned in one setting (here, mostly one language) in another.",
-    "difficulty": "intermediate",
-    "one_liner": "A cross-language study of prosody (pitch, intensity, timing) in emotional speech in Chinese, German and English, comparing human listeners with self-supervised speech models on emotion recognition and emotion diarization.",
-    "plain": "This paper asks how emotion shows up in the voice across three languages: Chinese, German and English. The authors measured features like loudness and pitch, and compared how well people and AI speech models could recognize the emotion being expressed. They report that humans did better than the AI models on cross-language tasks, but that the models improved considerably after a targeted adjustment (fine-tuning) and came close to native human listeners.",
-    "why": "Emotion recognition that works across languages matters for voice assistants, call-center analysis and health tools that listen to speech. The text suggests that certain features, such as intensity and pitch, may be shared across languages, but the abstract alone does not show how far these findings generalize, so this is best read as a preliminary result."
-   },
-   "abstract": "This study investigates the prosodic patterns of emotional speech across Chinese (CN), German (DE), and English (EN), with a focus on acoustic characteristics. Using ANOVA and mixed-effects modeling, we reveal cross-linguistic and emotion-specific prosodic patterns. A comparative analysis of Speech Emotion Recognition (SER) performance demonstrates that humans outperform Self-Supervised Learning (SSL) models in cross-lingual tasks, while SSL models show significant improvement in cross-lingual SER through an efficient fine-tuning process, achieving performance competitive with native human speakers. The study also analyzes the performance of Speech Emotion Diarization (SED) between models and humans, highlighting the effectiveness of SSL models in transfer learning scenarios. These findings emphasize the interplay between universal prosodic features (e.g., intensity, pitch) and language-specific factors. Moreover, the SSL model's outstanding performance indicates the potential value of these acoustic features in emotion processing, implying possible advancements in cross-lingual emotion recognition through refined training techniques.",
    "source": "arxiv"
   }
  ]

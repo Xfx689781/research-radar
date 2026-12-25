@@ -1,7 +1,63 @@
 {
  "slug": "numerical-analysis",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.40342",
+   "title": "Dynamic Stochastic Finite Elements for Multivariate Material and Loading Uncertainty Using Time-Dependent Polynomial Chaos in Tensor-Train Format",
+   "url": "https://arxiv.org/abs/2612.40342",
+   "authors": [
+    "Maxime Lacour",
+    "Guillaume Bal",
+    "Camilo I. Pinilla-Ramos",
+    "Norman A. Abrahamson"
+   ],
+   "label": "arXiv:2612.40342v1",
+   "primary_category": "cs.CE",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We present an intrusive formulation of the Dynamic Stochastic Finite Element Method (DSFEM) that propagates uncertainty from multiple independent random variables in material properties and loading through time-domain finite element systems.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We present an intrusive formulation of the Dynamic Stochastic Finite Element Method (DSFEM) that propagates uncertainty from multiple independent random variables in material properties and loading through time-domain finite element systems. A fixed generalized polynomial chaos (gPC) basis loses accuracy in dynamic problems, because the solution's dependence on the inputs grows more complex over time. To capture this increasing complexity, we update the basis regularly on the fly with the Karhunen-Lo\\`eve modes of the displacement-velocity field, which optimally represent the solution at the time of the update. We represent the basis over a multidimensional grid in compact form via tensor trains, which preserve the mapping between the input random variables and the finite element solutions. In postprocessing, we evaluate this mapping at any input sample and efficiently reconstruct the time series of the solution at every degree of freedom. We illustrate the method on a three-dimensional soil volume with spatially varying material properties under seismic loading of random frequency content. In this example, a fixed degree-four gPC loses accuracy, whereas the DSFEM stays accurate throughout the time integration with a basis nearly three times smaller. The DSFEM also reproduces the 99th percentile of the peak displacement across the surface with a median error below 2% and reaches the tails at a cost up to two orders of magnitude lower than Monte Carlo sampling. The method therefore makes reliability and risk analysis practical for large-scale time-domain simulations, wherever thousands of Monte Carlo runs are unaffordable.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.40221",
+   "title": "A montage of mixed precision methods",
+   "url": "https://arxiv.org/abs/2612.40221",
+   "authors": [
+    "Harun Bayraktar",
+    "Akashi Dhruv",
+    "Al Geist",
+    "Jens Glaser",
+    "Hatem Ltaief",
+    "Piotr Luszczek",
+    "Phani Motamarri",
+    "Katsuhisa Ozaki",
+    "Aditya Kashi",
+    "Paul Lin",
+    "Hao Lu",
+    "Feiyi Wang"
+   ],
+   "label": "arXiv:2612.40221v1",
+   "primary_category": "math.NA",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "New and upcoming high performance computing (HPC) platforms are incorporating increasingly larger capacities for low-precision arithmetic, while their double-precision throughput is almost stagnant.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "New and upcoming high performance computing (HPC) platforms are incorporating increasingly larger capacities for low-precision arithmetic, while their double-precision throughput is almost stagnant. Meanwhile, the resource needs of computational science continue to rise due to the increases in simulated model sizes and resolution. For many scientific domains, the high levels of low-precision compute throughput on modern hardware is not directly usable because of accuracy or stability requirements of first-principles simulations. There are also several types of data-driven methods in scientific studies that do not use neural networks nor gradient descent, and thus do not automatically benefit from low-precision compute throughput. Furthermore, a majority of scientific applications running at HPC centers are not compute-limited but rather constrained by memory bandwidth. Can low-precision formats meaningfully accelerate such applications? With this question, we open a debate with an eventual goal to formulate guidelines for computational scientists in different domains how they should utilize low-precision capabilities of modern hardware, while understanding the impact on accuracy, time to solution, storage footprint, and energy efficiency. The Mixed and Adaptive-Precision Methods for Science (MxP4S) workshop series serves as a forum to make connections between computational science researchers, numerical analysts and computer scientists. We expect these meetings to inform domain scientists of the capabilities of mixed-precision algorithms, while challenging numerical algorithm developers to provide solutions that address the needs of the various scientific domains. Such discussions are also expected to be of high value to hardware vendors, system integrators, and HPC facility stewards to guide the development and procurement of HPC infrastructure for scientific computing.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.38973",
    "title": "Derivative-based dimension reduction for uncertainty quantification",
@@ -14,12 +70,12 @@
    "primary_category": "math.NA",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Over the past two decades, uncertainty quantification has developed into a discipline for assessing the reliability of predictions made by computer models.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Over the past two decades, uncertainty quantification has developed into a discipline for assessing the reliability of predictions made by computer models.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Over the past two decades, uncertainty quantification has developed into a discipline for assessing the reliability of predictions made by computer models. It involves two fundamental tasks: propagating uncertainty in the model parameters to quantities of interest, and solving inverse problems to reduce this uncertainty using observational data. In large-scale applications, the high parameter dimension makes both tasks computationally challenging. In many cases, however, the quantities of interest and the observations depend mostly on low-dimensional parameter features, owing to the smoothing properties of the underlying models and the limited information carried by the data. This article provides a unified analysis of such low-dimensional structure. Derivative information is used to identify the features, and functional inequalities, such as the Poincar\\'e and logarithmic Sobolev inequalities, yield error certificates for the reduced problem formulated on these features. These certificates determine the features and their dimension for a prescribed accuracy. For forward uncertainty quantification, the analysis recovers derivative-based global sensitivity measures and the active subspace method; for Bayesian inverse problems, it yields the likelihood-informed subspace method, including data-free feature identification and accelerated posterior sampling; and for experimental design, it provides computable bounds on mutual information that guide the selection and compression of data, as well as the joint reduction of data and parameter dimensions.",
    "source": "arxiv"
@@ -37,12 +93,12 @@
    "primary_category": "math.NA",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "We present a cut finite element method for fourth-order geometric flows of closed surfaces, namely surface diffusion and Willmore flow with and without spontaneous curvature.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We present a cut finite element method for fourth-order geometric flows of closed surfaces, namely surface diffusion and Willmore flow with and without spontaneous curvature.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We present a cut finite element method for fourth-order geometric flows of closed surfaces, namely surface diffusion and Willmore flow with and without spontaneous curvature. The surface is the zero level set of a finite element function and cuts a fixed background mesh arbitrarily. We discretize an evolution equation for the scalar mean curvature, which is computed together with the normal velocity from one linear system per time step. Continuous finite elements suffice, and no surface mesh is needed. A normal-gradient stabilization controls the discrete functions independently of the cut position and extends the curvature to a neighborhood of the moving surface. For a circle under Willmore flow, we observe first-order convergence of the radius and the curvature. In three dimensions, ellipsoids relax to spheres, a perturbed torus approaches the Clifford torus, and capsules form pearls under Willmore flow with spontaneous curvature. Under surface diffusion, we follow a rod through its pinch-off until the two parts become spheres.",
    "source": "arxiv"
@@ -811,51 +867,6 @@
     "why": "Getting the timing of a singularity right is hard for numerical methods, since small errors in a steep slope can shift the predicted event. The work gives rigorous error guarantees for this kind of problem rather than only plots, though the text does not say how it compares with other schemes or applications."
    },
    "abstract": "We analyze an upwind finite element method with piecewise linear elements for a viscous Hamilton--Jacobi equation with a superquadratic gradient source term, subject to homogeneous Dirichlet boundary conditions. On polytopal inner approximations of smooth bounded domains in dimensions $N=1,2,3$, we prove maximum-norm convergence of the numerical solution to the exact solution before gradient blow-up and convergence of gradient-threshold times to the blow-up time under explicit mesh and regularity assumptions. We also verify the regularity assumption and finite-time gradient blow-up for an example on the disk, to which the main theorem therefore applies. Numerical experiments illustrate this gradient blow-up.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29379",
-   "title": "On mesh transfers and time error estimation in adaptive finite element methods for parabolic problems",
-   "url": "https://arxiv.org/abs/2611.29379",
-   "authors": [
-    "Stefan Karch"
-   ],
-   "label": "arXiv:2611.29379v1",
-   "primary_category": "math.NA",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Finite element method: a standard way to approximate solutions of partial differential equations by splitting space into a mesh of small cells.\n- Parabolic problem / heat equation: a model of how a quantity such as temperature spreads over space and time.\n- Implicit Euler method: a basic time-stepping scheme that advances the solution in small time steps.\n- Adaptive mesh refinement: automatically making the mesh finer where the error is large, and coarser elsewhere, which requires transferring the solution between meshes.\n- A posteriori error estimator: a computable quantity that estimates the size of the numerical error during the calculation, used to guide adaptivity.\n- Elliptic reconstruction: an auxiliary smooth approximation of the discrete solution, used here as the basis of the new transfer.\n- Residual: the amount by which an approximate solution fails to satisfy the governing equation.",
-    "difficulty": "research-level",
-    "one_liner": "The paper shows that transferring the discrete solution and its time derivative to a new spatial mesh in space-time adaptive finite element solvers for the heat equation (implicit Euler) can break the discrete equation, causing the time error estimator to overestimate local error by a factor inversely proportional to the time step, and proposes elliptic-reconstruction-based transfers to reduce or remove this residual.",
-    "plain": "Computer simulations of heat spreading often change the grid of points they use as they go, and each change requires copying the current solution onto the new grid. The paper points out that this copying, even when the grid is only refined, can leave a mismatch that makes the software's own error check too pessimistic for small time steps. The authors propose a different copying method, based on an elliptic reconstruction, that greatly reduces or removes this mismatch, and they test it on an adaptive example.",
-    "why": "Adaptive solvers rely on error estimates to decide where to refine and how large each time step can be, so a systematic overestimate can make them waste effort. The text only covers the implicit Euler method applied to the heat equation and a single adaptive example, so how far the findings extend to other methods or problems is not established here."
-   },
-   "abstract": "In space and time adaptive finite element methods, the discrete solution is transferred onto a different mesh whenever the spatial mesh changes. Refinement is commonly regarded as harmless, since nodal interpolation then reproduces the discrete solution exactly. However, we show that for the implicit Euler method applied to the heat equation, the transferred solution and time derivative, in general, violate the discrete equation on the new mesh. Unless the resulting transfer residual vanishes, the corresponding time error estimator overestimates the local error, for small time steps, by a factor inversely proportional to the time step size. To address this issue, we propose transfers based on the elliptic reconstruction, which significantly reduce the transfer residual or even remove it. In numerical experiments, we confirm the analysis and demonstrate the advantages of the proposed transfers in a space and time adaptive example.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30169",
-   "title": "A High-Order Geometry-Conforming Selective Discontinuous Galerkin Method and Its Error Analysis for Elliptic Interface Problems on Curved Domains",
-   "url": "https://arxiv.org/abs/2611.30169",
-   "authors": [
-    "Fang Liu",
-    "Yuanhui Liu",
-    "Tao Lin",
-    "Xu Zhang"
-   ],
-   "label": "arXiv:2611.30169v1",
-   "primary_category": "math.NA",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "",
-    "one_liner": "A high-order immersed finite element method on curved domains with interfaces, using a boundary-conforming triangular mesh, Frenet–Serret coordinates, and a symmetric selective discontinuous Galerkin formulation, with a priori error analysis giving O(h^m) energy and O(h^(m+1)) L2 bounds.",
-    "plain": "The paper studies how to compute approximate solutions to physics-style equations (elliptic partial differential equations) where the material has an internal boundary, called an interface, inside a curved region. The mesh only has to match the outer curved edge, not the internal interface, which avoids costly remeshing. The authors build a high-order version of this method, prove how accurate it is, and report numerical tests that match the predicted convergence rates and show fewer unknowns than a fully discontinuous method.</plain>\n<parameter name=\"why\">Interface problems on curved domains appear in many engineering and science models, and a method that avoids meshing around interfaces while keeping accuracy and reducing unknowns may be useful there. The text itself only supports these modest claims about accuracy and degrees of freedom; its practical impact beyond the reported tests is not established here.</plain>\n<parameter name=\"background\">- Partial differential equation (PDE): an equation describing how a quantity such as heat or stress varies over space.\n- Interface problem: a PDE where material properties jump across an internal boundary.\n- Finite element method: approximating a solution with simple piecewise polynomial pieces on a mesh of small triangles.\n- Mesh and degrees of freedom: the mesh is the set of small cells; degrees of freedom are the unknown values the computer solves for.\n- Immersed finite element: a method whose elements need not align with the interface, so the interface can cut through them.\n- Discontinuous Galerkin: a method that allows the approximate solution to jump between cells, weakly enforced through penalty terms.\n- Error bound O(h^m): the error shrinks roughly like the mesh size h raised to power m; higher m means faster convergence.\n- Energy norm and L2 norm: two ways of measuring the size of the error.\n- Frenet–Serret coordinates: a local coordinate system that follows a curve, used to describe curved boundaries.\n- Trace inequality: a bound relating a function's size on an element's boundary to its size inside.</background>\n<parameter name=\"difficulty\">research-level",
-    "why": ""
-   },
-   "abstract": "We develop and analyze a high-order geometry-conforming immersed finite element (GC-IFE) method for elliptic interface problems on curved domains. The method uses a triangular mesh that conforms to the outer boundary but need not fit the internal interface. Using Frenet--Serret coordinates, the method combines GC-IFE spaces on interface elements, geometry-conforming finite element spaces on curved boundary elements, and standard Lagrange spaces elsewhere. The global degrees of freedom of the proposed method are asymptotically the same as that of the standard continuous finite element method on the same mesh. The main analytical contributions are approximation estimates and trace inequalities for triangular GC-IFE functions. These estimates are used to establish stability and an optimal $O(h^m)$ error bound in an energy norm for the proposed method, which is based on a symmetric selective discontinuous Galerkin formulation. An optimal $O(h^{m+1})$ error bound in the $L^2$ norm is also obtained under the standard regularity assumption on the dual problem. Numerical experiments confirm theoretical convergence rates and demonstrate a reduction in global degrees of freedom to a fully discontinuous Galerkin method.",
    "source": "arxiv"
   }
  ]

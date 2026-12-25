@@ -1,7 +1,66 @@
 {
  "slug": "condensed-matter",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.40748",
+   "title": "Spectroscopic study on the relation between the $c-f$ hybridization and Planckian metallicity in Ni-substituted CeCoIn$_5$",
+   "url": "https://arxiv.org/abs/2612.40748",
+   "authors": [
+    "Reo Miyagawa",
+    "Kaito Nishihara",
+    "Yitong Chen",
+    "Rentaro Okamoto",
+    "Ryunosuke Takahashi",
+    "Takuto Nakamura",
+    "Yoshiyuki Ohtsubo",
+    "Miho Kitamura",
+    "Hideaki Iwasawa",
+    "Koji Horiba",
+    "Tatsuhiko Kanda",
+    "Akira Yasui",
+    "Kenichi Ozawa",
+    "Kiyohisa Tanaka",
+    "Ryosuke Koizumi",
+    "Teppei Takahashi",
+    "Makoto Yokoyama",
+    "Shin-ichi Kimura"
+   ],
+   "label": "arXiv:2612.40748v1",
+   "primary_category": "cond-mat.str-el",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "The relationship among superconductivity, Planckian metallicity, and the underlying electronic structure is an important question in quantum-critical systems.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The relationship among superconductivity, Planckian metallicity, and the underlying electronic structure is an important question in quantum-critical systems. In the heavy-fermion superconductor CeCoIn$_5$, Ni substitution progressively suppresses superconductivity, which disappears at $x=0.25$, while the Planckian metallicity persists throughout the substitution range. To clarify how the electronic structure evolves with Ni substitution, we performed optical conductivity, Ce~$3d$ hard X-ray photoemission spectroscopy (HAXPES), and Ce~$4d-4f$ resonant angle-resolved photoemission spectroscopy (ARPES) measurements. The results reveal enhanced $c-f$ hybridization, accompanied by an expansion of the Fermi surface and a shift in the band dispersion. Taken together, these changes suggest an enhancement of the dimensionless Kondo coupling intensity, $J_{cf} D_c$($E_{\\rm F}), through the combined effects of $c-$ hybridization and the conduction-electron density of states, potentially driving the system toward the itinerant regime. Our findings show that superconductivity can be suppressed despite persistent Planckian metallicity, highlighting the importance of the evolving electronic structure in understanding superconductivity in quantum-critical metals.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39930",
+   "title": "Strain-tuned topological phase transitions in a magnetic Kane-Mele-Haldane ferromagnet: from quantum spin Hall to a higher-Chern quantum anomalous Hall phase",
+   "url": "https://arxiv.org/abs/2612.39930",
+   "authors": [
+    "Masoud Javan (Golestan University)"
+   ],
+   "label": "arXiv:2612.39930v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Elastic strain is a contact-free control knob for quantum materials, but its use in magnetically driven topological phases remains largely unexplored.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Elastic strain is a contact-free control knob for quantum materials, but its use in magnetically driven topological phases remains largely unexplored. We show that uniaxial strain acting on a magnetic Kane-Mele-Haldane-Rashba ferromagnet on the honeycomb lattice drives a complete sequence of topological phase transitions at fixed magnetization. The strain displaces the Dirac points, renormalizes their Berry-curvature mass by a factor g(eta) = (2 eta + 1) sqrt(4 eta^2 - 1)/(3 sqrt(3) eta^2), and annihilates them in a quadratic band touching at eta = 1/2. For vanishing Rashba coupling the quantum spin Hall to quantum anomalous Hall transition line is M_c(eta) = 3 sqrt(3) lambda_SO g(eta). At finite Rashba coupling the gap closes at the two valleys, an inversion-related pair, while the rest of the exchange-induced crossing contour is gapped by Rashba mixing. Each Dirac-type valley closing transfers one unit of Chern number; inversion preserves momentum-space orientation, so the two transfers have the same sign, producing a higher-Chern QAH phase with C = -2 sgn(M) and two co-propagating chiral edge channels. All Chern numbers are verified by mesh-converged Fukui-Hatsugai-Suzuki calculations and independent Kubo-formula Berry-curvature integration. Where the Haldane term breaks time-reversal symmetry, phases are classified by the spin Chern number (exact at lambda_R = 0) rather than by a Z2 index. A quadratic-band-touching point at eta = 1/2 preserves the spin-Chern parity while reshaping the Chern landscape. Anderson-disorder spectral-flow and density-of-states calculations establish the robustness window of the strain-tuned QAH phase. Elastic strain is thus a quantitative handle on magnetic Chern insulators on the honeycomb lattice.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.38504",
    "title": "Hyperbolic Quantum Hall Effect and Lowest Landau Level Geometry",
@@ -13,12 +72,12 @@
    "primary_category": "cond-mat.str-el",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Based on the noncompact Hopf map, we develop a systematic formulation of the quantum Hall effect on a hyperboloid.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Based on the noncompact Hopf map, we develop a systematic formulation of the quantum Hall effect on a hyperboloid.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Based on the noncompact Hopf map, we develop a systematic formulation of the quantum Hall effect on a hyperboloid. We derive a holomorphic expression of the lowest Landau level eigenstates in terms of the noncompact Hopf spinor and construct hyperbolic counterparts of the Laughlin-Haldane, Moore-Read, and supersymmetric many-body wavefunctions. The corresponding pseudopotential Hamiltonian and fractionally charged excitations are presented. A relativistic hyperbolic Landau model is explored as well. Using the lowest Landau level eigenstates, we derive the quantum geometric tensor that encodes the geometry of the Bloch hyperboloid. In the lowest Landau level, the hyperboloid coordinates are realized as spinor-derivative operators satisfying the noncommutative algebra of a fuzzy hyperboloid. We also explicitly derive the matrix coordinates of the hyperboloid. Our results demonstrate the applicability of the quantum matrix geometry framework to noncompact manifolds.",
    "source": "arxiv"
@@ -39,12 +98,12 @@
    "primary_category": "cond-mat.mes-hall",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "The ability to measure light-matter interactions at ultrafast time scales has granted access to Floquet-Bloch states, the Higgs mode in superconductors, and potential light-induced superconductivity.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The ability to measure light-matter interactions at ultrafast time scales has granted access to Floquet-Bloch states, the Higgs mode in superconductors, and potential light-induced superconductivity.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The ability to measure light-matter interactions at ultrafast time scales has granted access to Floquet-Bloch states, the Higgs mode in superconductors, and potential light-induced superconductivity. However, very little is known about the effects of light on 1D-boundary modes of topological phases. In this work, we use ultrafast scanning tunneling microscopy (USTM) to study the response of edge modes in the topological crystalline insulator (TCI) Pb$_{1-x}$Sn$_x$Se to near-infrared light. Pb$_{1-x}$Sn$_x$Se undergoes a trivial to topological phase transition at $x_c$ ~ 0.18. Previous work has shown that odd step-edges in topological phase display topological 1D states at energies close to the Dirac point, which are absent in the trivial compounds. Local USTM measurements on step edges of the non-trivial x=0.3 compounds show an edge-enhanced transient current which decays within a picosecond. The edge-enhanced current is most prominent for biases near the Dirac point and is completely absent in the topologically trivial (x=0.1) compound, indicating that that it is related to the presence of the edge states. Based on the band structure, we propose bulk-to-boundary photo-excited carrier diffusion as a possible mechanism of enhancement. Our work demonstrates the capability to measure light-matter interaction in topological materials with spatial, temporal and energy resolution, and paves the way for visualizing light-induced topological phases such as Floquet-Chern insulator at the atomic-scale.",
    "source": "arxiv"
@@ -948,58 +1007,6 @@
     "why": "Being able to measure the quantum contribution without the much larger classical background would give a cleaner test of how electron band structure produces transport signals. The text presents this as a theoretical proposal supported by first-principles calculations; it does not report an experiment, so the practical payoff is still to be shown."
    },
    "abstract": "The low-field Hall resistivity of non-magnetic metals has an intrinsic quantum contribution that derives from the field-corrected Berry curvature and intrinsic magnetic moment of the Bloch states near the Fermi surface. However, its effect is usually overshadowed by the classical Lorentz-force contribution. Here we show that for the longitudinal Hall effect, which occurs in ferroaxial crystals when the applied magnetic field lies in the Hall plane, the Lorentz force contribution vanishes for the eight ferroaxial groups with a 3,4 or 6-fold rotation axis. This provides an opportunity to measure the quantum correction in isolation, but so far all measured instances of the effect fall in the remaining five ferroaxial groups of lower symmetry, where the Lorentz force dominates the signal. We compile a list of candidate ferroaxial metals with such high-order rotation axis and compute the Hall effect from first principles for representative candidates, identifying Ni$_3$P with $\\sigma^{\\rm H}_{xzx} = 28.4$ S/m/T as a promising material to unambiguously measure the intrinsic longitudinal Hall effect.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.28751",
-   "title": "Quantum Hall Effect in a 3D Cross-Dimensional Quantum Anomalous Hall System",
-   "url": "https://arxiv.org/abs/2611.28751",
-   "authors": [
-    "Liang-Liang Cheng",
-    "Ao-Long Li",
-    "Zhi-Qiang Zhang",
-    "Hua Jiang"
-   ],
-   "label": "arXiv:2611.28751v1",
-   "primary_category": "cond-mat.mes-hall",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Quantum Hall effect: quantized electrical resistance in a material under a magnetic field, carried by one-way edge currents.\n- Chern number: an integer that counts topological twist in a material's electronic bands; it predicts how many one-way edge channels exist.\n- Bulk-boundary correspondence: the principle that the interior topology determines what happens at a material's surface or edge.\n- Weyl semimetal: a 3D material whose electrons behave like massless particles at points in momentum space, the building block here.\n- Quantum anomalous Hall effect: a quantized Hall response produced without an external magnetic field, through internal magnetism.\n- Multi-terminal transport: measuring currents and voltages at several electrical contacts to map how current flows.",
-    "difficulty": "research-level",
-    "one_liner": "A theoretical study of how magnetic fields along three high-symmetry directions change Chern numbers, chiral edge-like modes, and multi-terminal Hall responses in a 3D system built by coupling two Weyl-semimetal Hamiltonians, reporting a breakdown of conventional Chern-number-based bulk-boundary correspondence.",
-    "plain": "This paper studies a three-dimensional material model that shows the quantum Hall effect, a precisely quantized electrical response usually seen in flat two-dimensional systems. The authors apply magnetic fields along three special directions and track how the topological counts (Chern numbers) and the paths electrons can travel along the surfaces change. They report that the usual rule linking the bulk count to the surface behavior does not fully hold here, and they check this with computer simulations of Hall transport.",
-    "why": "It challenges a standard rule that topological physicists use to predict edge behavior, which matters for interpreting Hall measurements in 3D materials. The text does not show experimental realization or applications, so its practical reach is unclear."
-   },
-   "abstract": "We systematically investigate cross-dimensional transport and the resulting quantum Hall effect in 3D quantum anomalous Hall effect systems, which are constructed by coupling two Weyl-semimetal Hamiltonians. Our study unveils that the system hosts highly anisotropic surface states and chiral modes, leading to rich quantum Hall responses. Crucially, we clarify how magnetic fields applied along three high-symmetry directions dictate the evolution of the Chern numbers, chiral modes, and Hall responses. We discover that chiral modes along different directions can originate from distinct mechanisms, giving rise to various magnetic modulation characteristics. Furthermore, we unveil the breakdown of the conventional Chern-number-based bulk-boundary correspondence under magnetic fields, where the Chern numbers alone fail to fully characterize the evolution of the chiral states. This anomalous behavior is attributed to the unique momentum-space distributions of surface bands. These insights are further validated numerically through multi-terminal Hall transport simulations. Our findings expand the understanding of magnetic-field-driven mechanisms in 3D topological systems and provide deeper insights into the interplay between quantized Hall effects and Chern numbers in 3D systems.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.28797",
-   "title": "Floquet-Induced Valley Polarization and Topological Phases in Twisted Bilayer Graphene Heterostructures",
-   "url": "https://arxiv.org/abs/2611.28797",
-   "authors": [
-    "A. Belayadi",
-    "I. A. Assi",
-    "A. Johansson",
-    "C. I. Osuala",
-    "H. Bahlouli",
-    "Udo Schwingenschl\\\"ogl",
-    "J. P. F. LeBlanc",
-    "A. Abbout"
-   ],
-   "label": "arXiv:2611.28797v1",
-   "primary_category": "cond-mat.mes-hall",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Graphene: a one-atom-thick sheet of carbon; stacking two sheets with a small twist angle creates a \"moiré\" pattern that changes how electrons behave.\n- Valley: a distinct low-energy momentum point in the electron band structure; \"valley degree of freedom\" means electrons can carry information in which valley they occupy.\n- Dirac-like dispersion: electrons behaving like massless particles, with energy rising linearly with momentum; this gives conducting behavior.\n- Band gap: an energy range with no allowed electron states; a gapped valley is effectively switched off.\n- Floquet driving: treating a periodically oscillating light field as creating an effective, modified material during illumination.\n- Inversion symmetry: a symmetry where the structure looks the same when flipped through a central point; breaking it is needed for the valley effects.\n- Chern number: an integer describing the topological character of electron bands; changes signal topological phase transitions.\n- Domain-wall channel: a boundary between differently ordered regions that conducts electrons along it.\n- Spin-valley filtering: selecting electrons by spin and valley type.",
-    "difficulty": "research-level",
-    "one_liner": "A theoretical study of twisted bilayer graphene under circularly polarized light, with broken inversion symmetry from an out-of-plane electric field and insulating substrates, reporting Floquet-induced valley polarization, Chern-number phase transitions (C = -2, -1, 0), valley-polarized domain-wall channels, and spin-valley filtering via adjacent 2D ferromagnetic contacts.",
-    "plain": "This paper is a computer-based theory study of a stack of two sheets of carbon atoms (graphene) twisted relative to each other. Shining circularly polarized light on the stack, and tilting its symmetry with an electric field and surrounding materials, the authors find conditions where one of the two \"valleys\" (electron energy-momentum sites) stays conducting while the other opens an energy gap and goes quiet. The text reports that this setup can produce topological phase changes and channels that carry only one valley's electrons, and that nearby magnetic layers may allow filtering by spin and valley.",
-    "why": "It is a proposal for controlling electron valley and spin with light and fields in a tunable material, which may matter for future electronics concepts. The text is theoretical only and gives no experimental confirmation, so the practical relevance is uncertain."
-   },
-   "abstract": "We theoretically investigate twisted bilayer graphene (tTBG) heterostructures subjected to circularly polarized light. Inversion symmetry is broken through the combined application of an out-of-plane electric field and the incorporation of insulating substrates, enabling precise control of the valley degrees of freedom and associated topological phases. We identify a regime in which the valley degeneracy is lifted: one valley retains a gapless, linear Dirac-like dispersion, whereas the other develops a finite band gap and becomes electronically inactive. The interplay between Floquet driving and inversion-symmetry breaking induces topological phase transitions characterized by Chern numbers C = -2, C = -1, and C = 0, together with the emergence of perfectly valley-polarized domain-wall channels. Furthermore, magnetic asymmetry arising from proximity to adjacent two-dimensional ferromagnetic contacts enables spin-valley filtering. These findings establish the potential of graphene-based heterostructures as highly tunable systems for controlling spin and valley degrees of freedom.",
    "source": "arxiv"
   }
  ]

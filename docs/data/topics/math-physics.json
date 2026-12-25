@@ -1,7 +1,55 @@
 {
  "slug": "math-physics",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.40936",
+   "title": "Four-Dimensional $\\mathcal{N}=2$ Gauge Theories and the Cotangent Yangian",
+   "url": "https://arxiv.org/abs/2612.40936",
+   "authors": [
+    "Masahito Yamazaki",
+    "Dongao Zhou"
+   ],
+   "label": "arXiv:2612.40936v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "The holomorphic-topological twist of a pure four-dimensional $\\mathcal{N}=2$ gauge theory is perturbatively equivalent to a holomorphic-topological BF theory, which is 4d Chern-Simons theory for the cotangent Lie algebra $T^*\\mathfrak{g}$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The holomorphic-topological twist of a pure four-dimensional $\\mathcal{N}=2$ gauge theory is perturbatively equivalent to a holomorphic-topological BF theory, which is 4d Chern-Simons theory for the cotangent Lie algebra $T^*\\mathfrak{g}$. Using Feynman diagrams, we show that its Wilson lines are governed by the cotangent Yangian. Reflecting the non-semisimplicity of $T^*\\mathfrak{g}$, the framing anomaly shifts the spectral parameter along a nilpotent direction, and such shifts also cancel the anomaly of a class of junctions. A rescaling symmetry truncates the perturbative expansion. For $\\mathfrak{gl}_N$ we derive an exact rational $R$-matrix, construct an exact trigonometric solution of the Yang-Baxter equation, propose an RTT presentation, and find integrable spin chains with trivial spectra but non-trivial Jordan blocks. With hypermultiplets, $T^*\\mathfrak{g}$ is replaced by a Lie superalgebra, whose Killing form gives a framing-anomaly coefficient proportional to the beta function coefficient. For $\\mathcal{N}=2$ SQED, the tree-level $R$-matrix is that of $Y(\\mathfrak{gl}(1|1))$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.41012",
+   "title": "Supergravity and Its Twists from the Double Copy",
+   "url": "https://arxiv.org/abs/2612.41012",
+   "authors": [
+    "Leron Borsten",
+    "Mehran Jalali Farahani",
+    "Branislav Jurco",
+    "Hyungrok Kim",
+    "Christian Saemann",
+    "Martin Wolf"
+   ],
+   "label": "arXiv:2612.41012v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We show that the double copy relates the twists of supersymmetric gauge theories to those of supergravity.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We show that the double copy relates the twists of supersymmetric gauge theories to those of supergravity. Concretely, we construct a manifestly local derived double copy that commutes with twisting. Ten-dimensional super Yang-Mills theory yields type IIB supergravity plus Ramond-Ramond zero modes, and its holomorphic twist yields Bershadsky-Cecotti-Ooguri-Vafa (BCOV) theory, the closed string field theory of the topological B-model. This proves the classical Costello-Li conjecture on twisted type IIB supergravity in flat space for all holomorphic supercharges twisting both factors.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.38145",
    "title": "Surface Integrals in Parametrized Gauge Theories",
@@ -13,12 +61,12 @@
    "primary_category": "physics.class-ph",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "We consider algebra of Hamiltonians in parametrized gauge field theories based on Poisson brackets modified by surface terms.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We consider algebra of Hamiltonians in parametrized gauge field theories based on Poisson brackets modified by surface terms.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We consider algebra of Hamiltonians in parametrized gauge field theories based on Poisson brackets modified by surface terms. The Jacobi identity holds exactly for these brackets. Closure of the algebra is demonstrated, which implies that the evolution is independent of the choice of path, that is, of the intermediate family of spacelike hypersurfaces. Previously, a similar result has been obtained only without taking into account contributions from surface integrals. Sufficient boundary conditions for closure of the algebra are finitness of the integral of Lagrangian density. All calculations are given in detail.",
    "source": "arxiv"
@@ -37,12 +85,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Conformal field theories in $d$ dimensions can be placed on a large family of conformally flat manifolds, obtained by gluing three-holed spheres along a trivalent graph.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Conformal field theories in $d$ dimensions can be placed on a large family of conformally flat manifolds, obtained by gluing three-holed spheres along a trivalent graph.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Conformal field theories in $d$ dimensions can be placed on a large family of conformally flat manifolds, obtained by gluing three-holed spheres along a trivalent graph. The family includes the sphere $S^d$, the thermal manifold $S^1\\times S^{d-1}$ and the genus-two geometry of Benjamin et al. Correlation functions on these manifolds contain the same dynamical data as on the sphere, but their partial wave expansions involve new and considerably more intricate conformal blocks. We show that these blocks are governed by quantum Hitchin integrable systems. More precisely, the Casimir differential equations for $N$-point blocks on a genus-$g$ manifold arise from the Hitchin system on an auxiliary Riemann surface of genus $g$ with $N$ punctures, taken to a maximal degeneration limit that is selected by the OPE channel. We derive this through the critical-level limit of auxiliary WZNW models for the complexified conformal group. At genus zero, we recover the known relation between multipoint blocks and Gaudin models. At genus one, thermal blocks are described by degenerate elliptic Hitchin systems: integrability does not melt. Since Hitchin systems also describe the Coulomb branches of four-dimensional $\\mathcal{N}=2$ theories of class $\\mathcal{S}$, we obtain a dictionary between conformal blocks and supersymmetric gauge theories.",
    "source": "arxiv"
@@ -794,52 +842,6 @@
     "why": "Deriving the standard mathematics of quantum theory from a few plain, physically motivated principles is an active foundational question, and this work tightens the step that handles composite systems. The text does not show whether the weaker axioms lead to new results; the authors only say they believe the reformulation could be useful for future axiomatizations."
    },
    "abstract": "Local discriminability and purification are two key axioms in an information-theoretic axiomatization of quantum mechanics as proposed by G. M. D'Ariano et al. (Quantum Theory from First Principles, 2017). Both of them refer to compound systems, the theory of which is rather directly assumed to be given by the tensor product structure. This structure, though well understood, should, however, be based on a more careful study of formal composition rules describing how local effects can be embedded into the compound effect space and how to reduce joint states onto subsystems. In that we follow the earlier work of T. Matolcsi, (Acta Sci. Math., 1975), and D. Aerts and I. Daubechies, (Helvetica Physica Acta, 1978), as summarized, e.g., in The Logic of Quantum Mechanics, 1981, by E. Beltrametti and G. Cassinelli. We also establish axioms of local discrimination stating that compound states can be told apart by local measurements the notion of which we also formally define. The purification axioms first introduced as axioms of quantum mechanics by D'Ariano et al. are also rewritten in a weaker form which we believe could be fruitful for future axiomatizations. These reformulations bring us closer to proper tensor product structures for joint state and effect spaces, so that the embedding map for states factors through the projective tensor product of the local state spaces and the embedding map for effects factors through the injective tensor product of the local effect spaces. We also discuss the case of multipartite composition axioms and associativity properties required in these settings.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31050",
-   "title": "Gradient formula from the sphere for perturbative RG flows near critical dimensions",
-   "url": "https://arxiv.org/abs/2611.31050",
-   "authors": [
-    "Marten Reehorst"
-   ],
-   "label": "arXiv:2611.31050v1",
-   "primary_category": "hep-th",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Renormalisation group (RG): the systematic way physicists track how a theory's couplings change with energy or length scale.\n- Beta function: the rate of change of a coupling along the RG flow; fixed points are where it vanishes.\n- Critical dimension d_c and ε: the paper works in a spacetime dimension d = d_c − ε, expanding in the small number ε.\n- Weyl anomaly: a scaling symmetry that fails to hold exactly once quantum effects are included.\n- Sphere free energy F̃: a scheme-independent number attached to a conformal theory placed on a sphere; it is used as a measure of degrees of freedom.\n- Gradient flow: a flow that follows the downhill direction of a scalar potential under a metric.\n- Two-point function: the correlation between field values at two points, here on the sphere.",
-    "difficulty": "research-level",
-    "one_liner": "The paper derives a gradient formula for perturbative renormalisation group flows near critical dimensions, built from a renormalised functional on the sphere S^d, and checks its properties in several specific field theories in d = d_c − ε.",
-    "plain": "Physicists describe how a quantum field theory changes with the scale at which you look at it, and this flow is often described by a \"beta function\". The paper studies when such flows behave like the downhill motion of a ball on a landscape, which is the gradient property. The authors put the theory on a round sphere, derive a formula of this kind, and show that its potential at fixed points is related to the sphere free energy, for several example theories in dimensions just below a critical value.",
-    "why": "A gradient structure would give a general way to organise which scale-dependent theories can flow to which fixed points, and it links the flow to a sphere free energy that is a known quantity. The text does not show how far these results reach beyond the listed theories; for interacting gauge theories the authors state the properties only as assumptions."
-   },
-   "abstract": "We study the gradient property of perturbative renormalisation group flows in $d=d_c-\\varepsilon$, with a potential and a metric regular at $\\varepsilon=0$ up to logarithms of gauge couplings. We state properties of the renormalised functional with local couplings on the sphere $S^d$: finiteness, a local Weyl anomaly, the Ward identity of a conformal Killing vector, rotation properties and statements on the free theory. From them we derive a Ward identity without anomaly for a combination of the functional and its anomaly. Its first variation is a gradient formula whose symmetric metric contains the two-point function on the sphere and whose potential at fixed points is, in an extended form of the properties, proportional to the sphere free energy $\\tilde F$ up to a constant. Sources of relevant operators enter through their Weyl variation, and in a scheme which we construct the gradient formula persists, with a nondegenerate metric if a matrix of the free theory is invertible. For multiscalar $\\phi^4$ theory and for scalars and Dirac fermions with Yukawa and quartic couplings in $d=4-\\varepsilon$, for sextic scalars in $d=3-\\varepsilon$ and for cubic scalars in $d=6-\\varepsilon$, we derive all these properties from a finiteness hypothesis. The gradient formula then holds to all orders for the beta function defined on the sphere. For interacting gauge theories the properties remain assumptions.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29543",
-   "title": "$\\mu$- and $q$-extension of special functions in quantum field theory",
-   "url": "https://arxiv.org/abs/2611.29543",
-   "authors": [
-    "J. Bl\\\"umlein",
-    "A. M. Gavrilik",
-    "U. Y. Lunha",
-    "O. Mykhailiv",
-    "C. Schneider"
-   ],
-   "label": "arXiv:2611.29543v1",
-   "primary_category": "math-ph",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Perturbative quantum field theory: approximating particle interactions as a series of terms, each computed as a loop integral.\n- Polylogarithms and harmonic sums: standard families of special functions and sums that appear in these integrals.\n- Mellin transform: a mathematical change of variables that links integrals to sums.\n- q- and μ-extensions: deformations of ordinary algebra (q-numbers, or commutation rules modified by a parameter) used to generalize these functions.\n- Transcendental functions: functions that cannot be expressed as roots of polynomials with simple coefficients; \"higher\" means more complex in this classification.",
-    "difficulty": "research-level",
-    "one_liner": "The paper constructs μ- and q-extended versions of the special functions and nested sums (harmonic sums, polylogarithms, cyclotomic and root-valued objects) that arise in perturbative quantum field theory loop calculations.",
-    "plain": "Calculations in particle physics often produce a family of named mathematical functions and sums. This paper builds generalized versions of these functions, each with an extra parameter (called μ or q) that deforms the usual algebra. The abstract reports that the μ-versions mostly keep the same classes of functions, except for the case involving roots, while the q-versions produce new, higher-level functions.",
-    "why": "These deformed functions are said to be expected in loop calculations in theories modified by changed commutation rules, so the work is a mathematical groundwork for that possibility. Whether it connects to physical predictions is not shown in the text provided, so that link remains unclear."
-   },
-   "abstract": "Analytic calculations up to single-scale quantities in perturbative quantum field theory result into special numbers and functions, which are generalizations as iterative integrals over special alphabets. In this way one obtains polylogarithms, Nielsen integrals, the iterated integrals over linear denominator terms, cyclotomic letters, letters induced by quadratic forms, and square-root valued letters. The inverse Mellin transform relates special nested sums to these quantities, which are harmonic sums, generalized harmonic sums, nested sums implied by quadratic forms, cyclotomic harmonic sums, and nested sums containing central binomials. We construct the $\\mu$- and $q$-extensions of all these special functions. They are expected to occur in loop calculations within $\\mu$- and $q$-extended quantum field theories via modified (anti)commutation relations. The $\\mu$-extended special functions are quite different form the corresponding $q$-extended functions. While in the former case one observes class-preservation characterized by the polynomial $\\mu$-parameter, except for the case of root-valued letters. In the latter case new higher transcendental functions are obtained.",
    "source": "arxiv"
   }
  ]

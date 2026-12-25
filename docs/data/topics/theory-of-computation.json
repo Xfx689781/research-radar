@@ -1,7 +1,58 @@
 {
  "slug": "theory-of-computation",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.41261",
+   "title": "Improved Worst-Case Comparison Bounds for Deterministic Median Selection",
+   "url": "https://arxiv.org/abs/2612.41261",
+   "authors": [
+    "Chaoyang Qin",
+    "Xiaoming Sun"
+   ],
+   "label": "arXiv:2612.41261v1",
+   "primary_category": "cs.DS",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "For odd $n$, let $M(n)$ denote the minimum worst-case number of comparisons required by a deterministic comparison-based algorithm to find the median of $n$ distinct keys.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "For odd $n$, let $M(n)$ denote the minimum worst-case number of comparisons required by a deterministic comparison-based algorithm to find the median of $n$ distinct keys. For more than two decades, the best known asymptotic bounds were a $(2+\\varepsilon)n$ lower bound and an upper bound below $2.95n$, with a refined construction achieving roughly $2.942n$. In this note, we prove that $$ 2.32\\,n \\ <\\ M(n)\\ \\le\\ 2.87520\\,n + O(1) $$ for all sufficiently large odd $n$. More precisely, the upper bound holds for every odd $n$, while the lower bound sharpens to $2.320004\\,n - O(\\sqrt{n}\\ln^2(2n))$. These bounds also apply to the problem of partitioning an even number of keys into two equal halves, and our upper bound follows from a uniform bound for selecting any prescribed rank $k$. For the lower bound, we maximize a penalized entropy over log-supermodular distributions on monotone binary labelings of the current partial order; a single trial inequality controls both active comparisons and the activation of small pending trees. Our lower bound is obtained by maximizing a penalized entropy over log-supermodular distributions on monotone binary labelings of partial orders; a single trial inequality jointly controls active comparisons and the activation of small pending trees. For the upper bound, we define an asymptotic single-center stage value, extract an additive supporting functional, and establish a strengthened recursive savings inequality that preserves forests of representatives. Both proofs reduce finite-case analyses to exact integer and rational inequalities, which are certified by accompanying verification scripts.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.40044",
+   "title": "A Competitive Algorithm for Generalized k-Server",
+   "url": "https://arxiv.org/abs/2612.40044",
+   "authors": [
+    "Andrea Celli",
+    "Valerio Cini",
+    "Nemanja Dragani\\'c",
+    "Marek Eli\\'a\\v{s}",
+    "Yichen Huang",
+    "Paul Lou",
+    "Giulio Malavolta",
+    "Emmanuela Orsini",
+    "Laura Sanit\\`a"
+   ],
+   "label": "arXiv:2612.40044v1",
+   "primary_category": "cs.DS",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "In the generalized $k$-server problem, server $i$ moves in its own metric space.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In the generalized $k$-server problem, server $i$ moves in its own metric space. At time $t$, a request $r_t=(r_t(1),\\ldots,r_t(k))$ is served by placing some server $i$ at $r_t(i)$. We prove that, on arbitrary finite coordinate metrics, there is a deterministic online algorithm whose competitive ratio is a tower function with height proportional to $k$. We give a lower bound showing that such a dependence on $k$ is necessary.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.39761",
    "title": "A Tight Cell-Probe Lower Bound for Dynamic 2D Range Parity",
@@ -13,12 +64,12 @@
    "primary_category": "cs.DS",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "In dynamic two-dimensional range parity, a set of points in $[n]^2$ is maintained under insertions, and a query asks whether an axis-parallel rectangle contains an odd number of points.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In dynamic two-dimensional range parity, a set of points in $[n]^2$ is maintained under insertions, and a query asks whether an axis-parallel rectangle contains an odd number of points.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In dynamic two-dimensional range parity, a set of points in $[n]^2$ is maintained under insertions, and a query asks whether an axis-parallel rectangle contains an odd number of points. We prove that every zero-error randomized data structure with word size $\\Theta(\\log n)$ and polylogarithmic amortized insertion time needs $\\Omega((\\log n/\\log\\log n)^2)$ expected query time in the cell-probe model. This is tight. The bound comes from a lower bound for dynamic path parity on butterfly graphs, a variant of a problem from Larsen, Weinstein, and Yu [SICOMP'20]. Consequently, the same lower bound also holds for rectangle stabbing parity, range selection and range median. In seminal work, Larsen [STOC'12 Best Paper] proved a lower bound of this order for weighted range counting, where every point carries a $\\Theta(\\log n)$-bit weight and a query returns a sum of weights. For parity the answer is a single bit, and the best previous lower bound was $\\widetilde{\\Omega}(\\log^{3/2}n)$, due to Larsen, Weinstein, and Yu [SICOMP'20]. Our bound matches the upper bound of He and Munro [CGTA'14] for counting, and resolves Problem 4 in Thorup's obituary of Mihai P\\u{a}tra\\c{s}cu [SIGACT News'13].",
    "source": "arxiv"
@@ -38,12 +89,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "We prove that ancilla-free circuits of continuous one- and two-qudit gates on n qudits form multiplicative-error approximate unitary t-designs with simultaneously optimal gate count and circuit depth for all $t=n^{\\Omega(1)}$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We prove that ancilla-free circuits of continuous one- and two-qudit gates on n qudits form multiplicative-error approximate unitary t-designs with simultaneously optimal gate count and circuit depth for all $t=n^{\\Omega(1)}$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We prove that ancilla-free circuits of continuous one- and two-qudit gates on n qudits form multiplicative-error approximate unitary t-designs with simultaneously optimal gate count and circuit depth for all $t=n^{\\Omega(1)}$. In particular, our construction achieves $\\Theta(nt/\\log n)$ gates and $\\Theta(t/\\log n)$ depth at polynomial orders, and $\\Theta(t)$ gates and $\\Theta(t/n)$ depth at exponential orders before complexity saturation. Under independent Haar-random local gates, high moments can be dominated by rare weakly entangling unitaries; our circuits instead couple multi-qudit blocks through correlated distributions that exclude them. Rather than relying on a single uniform spectral gap, we use quadratic Casimir operators on subsystems to obtain faster decay on irreducible representations with larger Casimir eigenvalues, overcoming the exponential dimension of the t-th moment space. Our results have strong implications for quantum circuit complexity and the fundamental cost of quantum circuit compilation.",
    "source": "arxiv"
@@ -809,49 +860,6 @@
     "why": "Approximation ratios for a classic network design problem are a measure of how close a fast algorithm can get to the true optimum, and this paper narrows the gap for one specific technique. The text does not say how it compares to the other known 2-approximation methods, so its wider practical or theoretical reach is unclear."
    },
    "abstract": "In the $2$-edge-connected spanning subgraph problem (2ECSS), we are given an undirected multigraph whose edges have nonnegative costs, and the goal is to find a $2$-edge-connected spanning subgraph with minimum total cost. Two distinct approaches yield $2$-approximation algorithms: a reduction to the minimum-cost rooted $2$-arborescence problem and iterative rounding. Despite significant efforts, the best known approximation ratio using the primal-dual method has remained at $3$. Our main result in this work is a primal-dual algorithm for 2ECSS that achieves an approximation ratio of $\\sqrt{3}+1 (\\leq 2.74)$. The algorithm runs in a single phase and the approximation guarantee is relative to the natural linear relaxation, which requires the sum of the edge variables across every cut to be at least $2$. The algorithm follows the standard template of growing dual variables corresponding to minimal violated sets, albeit at non-uniform rates, until the dual constraint for an edge becomes tight, at which point the edge is temporarily purchased. Once feasibility is attained, redundant edges are dropped in the reverse order in which they were purchased. Our choice of dual growth rates is inspired by the single-phase $3$-approximation algorithm of Beyer, Chimani, and Spoerhase (COCOON 2020). As in their work, our algorithm maintains a forest of purchased edges by repeatedly contracting $2$-edge-connected subgraphs, and dual variables corresponding to leaves and isolated vertices of this forest are grown at a rate of $1$. Our main modification is to additionally grow dual variables corresponding to nontrivial connected components at rate $(\\sqrt{3}-1)/2 \\approx 0.37$, when the forest is disconnected.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30887",
-   "title": "A $(17/7-o(1))n$ Circuit Lower Bound for Binary-Encoded 3-SAT",
-   "url": "https://arxiv.org/abs/2611.30887",
-   "authors": [
-    "Theodoros Yianni",
-    "Sahibzada Allahyar"
-   ],
-   "label": "arXiv:2611.30887v1",
-   "primary_category": "cs.CC",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Boolean circuit: a network of logic gates (AND, OR, XOR and similar) that computes a yes/no answer from input bits.\n- Circuit size / gate count: how many gates are needed; a lower bound says no circuit can do better than a given count.\n- 3-SAT: a standard hard problem asking whether a set of 3-literal clauses can all be satisfied by some true/false assignment.\n- Encoding: a fixed rule for writing a formula as a bit string; here the bound depends on this encoding.\n- Gate elimination: a proof method that shows each gate removed under a restriction eliminates a set number of gates, giving a total lower bound.\n- Algebraic degree over F_2: a measure of how complex a Boolean function is as a polynomial over the two-element field; nonlinear functions need more than trivial gates.\n- Lean: a proof assistant that machine-checks mathematical proofs.",
-    "difficulty": "research-level",
-    "one_liner": "The paper improves the circuit-size lower bound for a specific binary encoding of 3-SAT to (17/7)n minus lower-order terms over the full two-input Boolean basis, using weighted gate elimination and a nonlinear-degree argument, with Lean-verified proofs of the key inequality and asymptotic bound.",
-    "plain": "This paper is about how many logic gates a computer circuit needs to solve a standard hard logic puzzle (3-SAT) when the puzzle's input is written as a string of bits in one particular encoding. The authors prove that such circuits need at least about 17/7 times the input length, which is a modest improvement over the previous known bound of roughly n minus 1. They also checked key parts of the argument with the Lean proof assistant, a software tool that verifies mathematical proofs.",
-    "why": "Proving lower bounds on circuit size is a central open problem in theoretical computer science, and even small improvements are technically hard to obtain. The result is limited to one specific encoding of one problem, so its reach beyond that case is unclear from the text alone."
-   },
-   "abstract": "We strengthen the elementary $n-1$ circuit lower bound for a specified binary encoding of 3-SAT to $(17/7)n-O(n\\log\\log n/\\log n)$ gates over the full two-input Boolean basis, with unrestricted depth and sharing. For each integer $w\\ge5$, we encode 3-CNF formulas with exactly $m=2^w-1$ clauses over $m$ available variables using $n=3m(w+1)$ bits. The proof embeds Boolean tests in variable identifiers while retaining $n-o(n)$ free bits, and combines weighted gate elimination with a nonlinear-gate lower bound from the tests' full algebraic degree over $\\mathbb F_2$. We provide Lean proofs of the finite inequality and the asymptotic bound for arbitrary acyclic binary circuits.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29672",
-   "title": "An $n^{1/O(\\log^* n)}$ Lower Bound for Online Coloring of $k$-Colorable Graphs",
-   "url": "https://arxiv.org/abs/2611.29672",
-   "authors": [
-    "Sajad Faghfoor Maghrebi"
-   ],
-   "label": "arXiv:2611.29672v1",
-   "primary_category": "cs.DS",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Graph coloring: assigning labels (colors) to vertices so that adjacent vertices differ; a k-colorable graph can be colored with k colors.\n- Online algorithm: must make each decision on arrival, with no knowledge of future input and no revisions.\n- Competitive/lower-bound reasoning: an adversary chooses the arrival order to force an algorithm to waste colors.\n- Deterministic vs. randomized algorithms: the second uses random choices; the paper gives bounds for both.\n- Blow-up of a graph: replacing each vertex with a set of independent copies, which keeps some structure while changing others.\n- Iterated logarithm (log*): the number of times you must take the logarithm before the value drops below 1; it grows extremely slowly.\n- Lean 4: a computer proof assistant used to machine-check mathematical proofs.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves that deterministic and randomized online algorithms for coloring k-colorable graphs (k≥3) must sometimes use n^{1/(log* n+3)} colors, via iterated clique blow-up instances, and shows a matching-type upper limit on such adversaries.",
-    "plain": "The paper studies a graph-coloring task where vertices of a network show up one at a time and each must be given a color right away, without changing it later. The question is how many colors such a procedure is forced to use when the network could be split into a small number of color classes. The authors show the number of colors needed grows almost as fast as a small power of the network size n, which is much more than the older logarithmic bound.",
-    "why": "This narrows a long-standing gap between the best known online algorithms and lower bounds for coloring k-colorable graphs, a classic problem in theoretical computer science. The paper also reports that all numbered results were checked in the Lean 4 proof assistant, which is a notable feature for a theory result; the broader practical significance is limited to the theory itself."
-   },
-   "abstract": "In online coloring, the vertices of a graph arrive one at a time with their edges to earlier vertices, and each vertex must be colored irrevocably on arrival. For graphs promised to be $k$-colorable, with $k\\ge 3$ fixed, the best deterministic algorithms use $n^{1-\\Theta(1/k^2)}$ colors, while the best lower bound was Vishwanathan's $\\Omega(\\log^{k-1}n)$ from 1990 until Li recently proved $2^{\\Omega((\\log n)^{1/3}(\\log\\log n)^{2/3})}$. For every fixed $k\\ge 3$ and all sufficiently large $n$, we prove a lower bound of $n^{1/(\\log^*n+3)}$ colors for deterministic online algorithms on $n$-vertex $k$-colorable graphs, and the same lower bound in expectation for randomized online algorithms. Both bounds hold on a single triangle-free $3$-colorable graph: even an algorithm that is shown this graph in advance, but is not told which of its vertices each arriving vertex is, can be forced to use this many colors by a suitable arrival order. The hard instances are iterated blow-ups of a clique, in which every vertex becomes a block of independent vertices and every edge a private server in the earlier block; each blow-up keeps the forced colors and replaces the chromatic number $\\chi$ by about $\\log\\chi$, so about $\\log^*n$ blow-ups bring it down to $k$. We also show that deterministic lower bounds for different values of $k\\ge 3$ are polynomially equivalent, and that no adversary presenting such iterated blow-ups can force more than $n^{1/(\\log^*n-O(1))}$ colors. All numbered results are formalized in Lean 4.",
    "source": "arxiv"
   }
  ]

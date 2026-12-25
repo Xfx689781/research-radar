@@ -1,7 +1,63 @@
 {
  "slug": "embodied-ai",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.39849",
+   "title": "Decision-Guided Adaptive Data Sampling for Autonomous Driving Model Training",
+   "url": "https://arxiv.org/abs/2612.39849",
+   "authors": [
+    "Masaki Nambata",
+    "Shota Yamazaki",
+    "Jo Nishiyama",
+    "Takuya Nanri"
+   ],
+   "label": "arXiv:2612.39849v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Large-scale driving datasets are widely used to expose autonomous driving models to diverse scenes.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Large-scale driving datasets are widely used to expose autonomous driving models to diverse scenes. However, real-world datasets often contains redundant scenes, creating biased distributions in which safety-critical scenarios are highly rare. This limits models' exposure to safety-relevant scenarios and degrades their performance on safety-critical scenarios. Moreover, the optimal balance between the long tail and common driving scenes cannot be determined in advance because it depends on the definition of rarity, training stability, and model characteristics. To address this problem, we propose a training framework that dynamically optimizes model experience through ontology-based data sampling. The ontology represents driving decisions and their causal factors, allowing scenes to be evaluated not only by model performance but also by driving-relevant events. Using this representation, the framework updates the training dataset according to the learning status of the models. Our experiments show that our method improves the data-efficiency of training and performance in rare driving scenarios.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.40879",
+   "title": "Applications of world models in autonomous driving",
+   "url": "https://arxiv.org/abs/2612.40879",
+   "authors": [
+    "Zhengxian Chen",
+    "Pengyi Xiao",
+    "Boqi Li",
+    "Jiwei Yang",
+    "Lechen Hu",
+    "Wenfeng Guo",
+    "Jiapeng Li",
+    "Qizhang Wu",
+    "Yikai Zhang",
+    "Yanbiao Ma",
+    "Xiaoshuai Hao",
+    "Chaosheng Huang"
+   ],
+   "label": "arXiv:2612.40879v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "World models for autonomous driving predict how traffic scenes evolve and are increasingly used for data generation, representation learning, simulation and planning.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "World models for autonomous driving predict how traffic scenes evolve and are increasingly used for data generation, representation learning, simulation and planning. The requirements for these applications vary considerably. A simulated driving sequence may provide useful training data yet offer little insight into how surrounding traffic would respond to an alternative manoeuvre. In this Review, we examine driving world models in terms of their future-state representations, rollout mechanisms and roles in the driving system. The choice between sensor observations, structured scene states and latent states affects which prediction errors are observable and how readily they can be assessed. How these errors accumulate depends in part on the rollout mechanism, whereas their consequences depend on the intended application. We examine the evidence for action-conditioned prediction and recursive rollout, two capabilities that require separate evaluation. Existing benchmarks reveal discrepancies between visual fidelity, trajectory adherence and closed-loop performance. To assess how long predictions remain useful for a particular task, we propose reporting the credible rollout horizon. We also consider how computational constraints and prediction reliability affect the use of world models in real-time driving systems.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.39252",
    "title": "Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents",
@@ -22,12 +78,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Collecting robot demonstrations for dexterous manipulation at scale is costly.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Collecting robot demonstrations for dexterous manipulation at scale is costly.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Collecting robot demonstrations for dexterous manipulation at scale is costly. Egocentric human demonstrations capture diverse hand-object interactions and provide scalable supervision for policy pretraining. However, transferring human hand-motion supervision to multiple robot hands requires an action interface that connects human poses with robot-specific control spaces. We present Ego2Dex, a framework that preserves human hand-pose supervision during pretraining while enabling adaptation to multiple dexterous robot hands through a shared hand latent space. Hand-specific Transformer encoders and decoders learn this space from human hand poses and native robot joint configurations using self-reconstruction and paired cross-hand supervision. We train a world-action model to jointly predict future visual latents and action chunks composed of relative wrist motion and hand latents. Our method achieves state-of-the-art performance across multiple dexterous manipulation benchmarks, with further validation in real-world manipulation. Ablation studies show the advantages of hand latents over the fixed-slot action representation and the benefits of a dedicated human-hand branch for cross-hand decoding.",
    "source": "arxiv"
@@ -45,12 +101,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Camera-based perception in autonomous driving is a cyber-physical interface whose outputs are consumed by downstream planning and control.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Camera-based perception in autonomous driving is a cyber-physical interface whose outputs are consumed by downstream planning and control.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Camera-based perception in autonomous driving is a cyber-physical interface whose outputs are consumed by downstream planning and control. The relevance of a perception error to these consumers depends on its magnitude, direction, and operating context. Although existing diagnostics characterize errors in specific settings, it remains unclear how consistently defense gains persist across perception tasks, attacks, defenses, and environmental conditions, and where substantial residual errors concentrate within each task. This paper presents an empirical robustness study of camera perception in autonomous driving from a cyber-physical systems (CPS) perspective, organized by reusable principles for selecting error diagnostics, conditioning variables, and baseline comparisons. We apply them to traffic sign detection, lead vehicle distance estimation, and lane line prediction under stochastic, digital, and physical attacks and four defense families, using real driving data and weather-controlled simulation. We report distance error by range bin, signed distance bias, lane error by prediction horizon, and interaction residuals for weather and attacks. Short-range distance MAE under APGD is 3.7 times the overall value, and fog combined with APGD or CAP produces distance errors beyond the additive baseline. Defense gains vary across attacks and operating conditions, while preprocessing and restoration can introduce systematic distance bias. These findings provide an empirical basis for comparing perception defenses by their residual error profiles and prioritizing operating conditions for downstream controller validation.",
    "source": "arxiv"
@@ -985,78 +1041,6 @@
     "why": "Robots that learn from human demonstration need better data about physical contact, which is the hard part of dexterous work. The approach may matter for scaling robot skill learning, but the text gives no details on the size of the gains, the tasks, or how it compares with other methods, so its wider significance is uncertain."
    },
    "abstract": "Learning dexterous manipulation from egocentric human demonstrations offers a scalable path toward robot skill acquisition. Vision alone, however, provides limited information about physical contacts and the demonstrator's force intent, leading to ambiguities in interpreting hand-object interactions. Capturing human touch via tactile sensing is therefore crucial for reliable human-to-robot dexterous skill transfer. We present Ego2Real, a framework that leverages egocentric demonstrations and tactile gloves to transfer bimanual dexterous manipulation skills to robotic hands. Ego2Real incorporates tactile supervision at two complementary stages: (1) tactile-guided hand-object interaction reconstruction, which uses measured tactile signals to refine hand poses and contact geometry; and (2) contact-informed reinforcement learning, which translates human contact patterns into robotic contact rewards. By combining refined motion references with physical contact rewards during training, Ego2Real guides anthropomorphic robotic hands to emulate demonstrated contact behaviors while adapting to their own morphology and actuation. Experiments show that incorporating tactile supervision into both reconstruction and policy learning yields higher manipulation success rates, underscoring the importance of enriching egocentric demonstrations with tactile observations to improve their quality and transferability.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.28779",
-   "title": "Imagine Smarter, Drive Faster: Efficient World Modeling for Decision-Aware Autonomous Driving",
-   "url": "https://arxiv.org/abs/2611.28779",
-   "authors": [
-    "Feiyang Jia",
-    "Lin Liu",
-    "Zhicheng Bao",
-    "Caiyan Jia",
-    "Ziying Song",
-    "Shengkai Zhang",
-    "Lina Han",
-    "Yan Zhao",
-    "Xiaoshuai Hao"
-   ],
-   "label": "arXiv:2611.28779v1",
-   "primary_category": "cs.CV",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- World model: a learned model that predicts how an environment will change, used here to forecast the road ahead.\n- Planning in autonomous driving: choosing a trajectory for the car from several candidates.\n- Knowledge distillation: training a small model to copy a large \"teacher\" model, which the paper says it avoids.\n- Action-conditioned prediction: forecasting future scenes given the specific action (driving move) taken.\n- Benchmarks: NAVSIMv1 and v2 use PDMS and EPDMS scores (higher is better) for driving quality; nuScenes uses L2 error, the distance from the planned path to the human-driven path (lower is better).\n- FPS: frames per second, a measure of speed; 132 FPS on one RTX 4090 GPU is the reported figure.",
-    "difficulty": "research-level",
-    "one_liner": "FastWorld is a lightweight world-model planner for autonomous driving that imagines short-horizon, action-conditioned futures over compact scene representations and selectively verifies candidate trajectories, without teacher distillation or extra domain-specific pre-training.",
-    "plain": "Self-driving planners can be made to \"imagine\" how the road will look after each possible move, but that imagining is usually expensive to run. This paper describes FastWorld, a version designed to be cheap from the start: it uses compact summaries of the scene, looks only a short way ahead, and checks and rescores only a selected set of candidate driving plans. The authors report that it scores well on standard driving benchmarks while running quickly on a single consumer GPU.",
-    "why": "Making future-aware planning fast enough for real vehicles is a practical bottleneck, and the paper's claim is that efficiency can come from the model design itself rather than from large teacher models or costly pre-training. Its relevance beyond the reported benchmarks (NAVSIM and nuScenes) is not established by the text."
-   },
-   "abstract": "World models hold great promise for autonomous driving planning, yet their ability to imagine the future often comes at a formidable computational cost. Efficiency efforts, such as knowledge distillation and domain-specific pre-training, often shift this burden to costly teachers or training pipelines, leaving lightweight world modeling an open challenge. We introduce FastWorld, a natively lightweight world-model framework for efficient autonomous driving planning. FastWorld reduces computation through compact scene representations, short-horizon action-conditioned prediction, and selective candidate verification and score refinement. These designs support efficient future-informed planning without teacher distillation or additional domain-specific pre-training. On NAVSIMv1, FastWorld achieves 92.2 PDMS at 132 FPS on a single 4090 GPU. It also achieves 89.4 EPDMS on NAVSIMv2 and an average L2 of 0.40 over 3 seconds at 17 FPS on nuScenes. Code and models can be found at https://github.com/MoyangSensei/FastWorld.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30511",
-   "title": "AXE: AlpaSim E2E Closed Loop Challenge Technical Report",
-   "url": "https://arxiv.org/abs/2611.30511",
-   "authors": [
-    "Joonhee Lim",
-    "Seonmyeong Lee",
-    "Sihwan Hwang",
-    "Hanbin Jang",
-    "Hiwon Shin",
-    "Dogun Kim",
-    "Hyelin Jo",
-    "Hyeonjun Jeong",
-    "Yongjae Lee",
-    "Junseong Kwak",
-    "Junhyeok Park",
-    "Satyam Mishra",
-    "Juyeb Shin",
-    "Uisung Kim",
-    "Hyeonseo Kim",
-    "Saparkhan Kassymbekov",
-    "Hailemichael Molla Gashaw",
-    "Abi Rahman Syamil",
-    "Mingyu Kim",
-    "Hyeongjun Kim",
-    "Yeina Lee",
-    "Moogeun Park",
-    "Dongsuk Kum"
-   ],
-   "label": "arXiv:2611.30511v1",
-   "primary_category": "cs.RO",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- End-to-end driving: a single learned model maps camera or sensor input to driving actions, rather than using separate hand-built modules.\n- Imitation learning: the model learns by copying recorded human driving.\n- Reinforcement learning: the model improves by trial and error, here using rollouts in a simulator.\n- Closed-loop evaluation: the simulated car's own actions shape later inputs, which makes testing stricter than replaying fixed recordings.\n- BEV (bird's-eye view) segmentation: labeling a top-down map of the road, such as drivable areas.\n- Trajectory candidates: a fixed list of possible short paths the car can follow; the system scores each one.\n- HD map: a detailed, high-precision map of roads, here generated by automatic labeling.",
-    "difficulty": "research-level",
-    "one_liner": "A technical report describing an end-to-end autonomous driving pipeline for a closed-loop challenge, which pairs imitation learning and simulator-based reinforcement learning with a perception-based filter that rejects trajectory candidates likely to collide or leave the drivable area.",
-    "plain": "This report describes a system for teaching a self-driving car to plan its own path directly from sensor data, and tests it in a simulator where the car's actions affect what happens next. The team's main idea is to generate a fixed set of possible driving paths, score them for safety and progress, and pick the best one that passes a safety check based on object detection and a top-down map of the road. The text presents the design; it does not report detailed benchmark results.",
-    "why": "Closed-loop testing, where a driving model's choices change the scenes it sees next, is harder to get right than offline tests, so a safety filter layered on a learned planner is a practical design question for the field. The text gives only the approach and not measured outcomes, so its real-world value is uncertain from this report alone."
-   },
-   "abstract": "This report presents a comprehensive pipeline for developing an end-to-end (E2E) autonomous driving model for the Physical AI AV Track. The framework consists of data curation, HD map auto-labelling, data-driven imitation learning, and simulator-based reinforcement learning. To ensure safety in the closed-loop setting, we introduce a selection-based E2E planning approach that leverages object detection and BEV segmentation to filter out trajectory candidates likely to cause collisions or off-road driving. Trained on NVIDIA NuRec and the NVIDIA PAI-AV dataset, our method scores a fixed vocabulary of trajectory candidates for collision, drivable-area compliance, and progress learned from simulated rollouts, and selects the best candidate that passes the filter. This design highlights the effectiveness of combining E2E planning with perception-based trajectory filtering for safe and reliable closed-loop autonomous driving.",
    "source": "arxiv"
   }
  ]

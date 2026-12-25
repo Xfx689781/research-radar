@@ -1,7 +1,70 @@
 {
  "slug": "ecology-evolution",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.776075",
+   "title": "Plastic and evolutionary responses of plants to sea level rise alter marsh ecosystem processes: Lessons from an eco-evolutionary model",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776075v1",
+   "authors": [
+    "Vahsen, M. L.",
+    "Ashander, J.",
+    "Briggs, S. D.",
+    "Blum, M. J.",
+    "Megonigal, J. P.",
+    "McLachlan, J. S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.776075 v1",
+   "primary_category": "ecology",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Plastic responses to environmental change are increasingly integrated into predictive ecosystem models, whereas evolutionary responses remain largely absent despite evidence that rapid evolution of organismal traits can influence ecosystems at magnitudes large enough to generate eco-evolutionary fee…",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Plastic responses to environmental change are increasingly integrated into predictive ecosystem models, whereas evolutionary responses remain largely absent despite evidence that rapid evolution of organismal traits can influence ecosystems at magnitudes large enough to generate eco-evolutionary feedbacks. Here, we present an eco-evolutionary model of coastal marsh accretion and examine how plasticity and evolution may alter ecosystem function by jointly determining plant root-to-shoot ratio responses to sea level rise. We parameterized the model using phenotypic data from \"resurrected\" ancestral Schoenoplectus americanus genotypes and validated predictions using data from their descendants. Our simulations indicate that failing to account for plasticity and evolution results in overpredictions of marsh resiliency. Our reconstructive \"plastic-only\" projection of root-to-shoot ratio most aligned with descendant phenotypic data, suggesting that plasticity has been a dominant mechanism of trait change over the past century. This work illustrates how to account for plastic and nearly universally overlooked evolutionary processes in a tractable modeling framework.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.776043",
+   "title": "Exploring the accessibility of adaptive pathways of the SARS-CoV-2 spike protein",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776043v1",
+   "authors": [
+    "Marques, M. C.",
+    "Grau, B.",
+    "Zulaica, J.",
+    "Forcadell-Nadal, A.",
+    "Franco, M. L.",
+    "Hernandez-Sierra, M. P.",
+    "Ruiz-Partida, R.",
+    "The IBV-COVID19-Pipeline,",
+    "Shilina, N.",
+    "Ruiz, P.",
+    "Bracho, M. A.",
+    "Forte, A.",
+    "Coscolla, M.",
+    "Vilar, M.",
+    "Llacer, J. L.",
+    "Geller, R.",
+    "Elena, S. F."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.776043 v1",
+   "primary_category": "evolutionary biology",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "The early diversification of SARS-CoV-2 involved repeated changes in the Spike (S) glycoprotein, but the extent to which the resulting phenotypes tracked ancestry, covaried across assays, and were associated with viral fitness remains incompletely understood.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The early diversification of SARS-CoV-2 involved repeated changes in the Spike (S) glycoprotein, but the extent to which the resulting phenotypes tracked ancestry, covaried across assays, and were associated with viral fitness remains incompletely understood. Here, we applied phylogenetic comparative methods to 15 pre-Omicron S variants, including Wuhan-Hu1, major variants of concern and interest, and five reconstructed intermediate variants. We analyzed 19 traits describing ACE2 binding, protein stability, viral spread, syncytium formation, serum neutralization, and relative fitness. Phylogenetic signal was generally weak, with thermal stability, cell-based ACE2 availability, and fitness showing the strongest descriptive signals. Phylogenetically independent contrasts organized the non-fitness traits into five modules that cut across experimental assays, revealing coordinated evolution among binding and neutralization parameters. In an exploratory phylogenetic generalized least-squares model, fitness was positively associated with maximum neutralization by vaccinee sera and negatively associated with maximum neutralization by sera from naive individuals. Evolutionary-model comparisons further supported lineage-specific phenotypic optima for nine traits, including fitness, stability, ACE2 binding, syncytium formation, and viral spread. Together, these results indicate that pre-Omicron S evolution was phenotypically modular and lineage dependent, but only weakly predictable from shared ancestry alone.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.18.775239",
    "title": "Microbial antagonism constrains the evolution of antibiotic resistance but amplifies the advantage of resistant mutants",
@@ -18,12 +81,12 @@
    "primary_category": "evolutionary biology",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Antibiotic resistance typically emerges within microbial communities, yet the rules of its evolution come almost entirely from bacteria grown alone.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Antibiotic resistance typically emerges within microbial communities, yet the rules of its evolution come almost entirely from bacteria grown alone.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Antibiotic resistance typically emerges within microbial communities, yet the rules of its evolution come almost entirely from bacteria grown alone. Here we show that microbial antagonism acts on resistance in two opposing directions, limiting how far it evolves and amplifying the advantage of each mutant that arises. To separate them, we built an evolution platform that tracks a focal population by bioluminescence and tunes each culture's dose to hold that population at the same size while it coexists with a partner. We evolved an Escherichia coli strain alone and with each of 69 urinary tract infection isolates. Antagonistic partners constrained resistance evolution, almost completely under nitrofurantoin, partially under ciprofloxacin. Yet the more strongly a partner suppressed the ancestor, the greater the mutant's advantage. Most Pseudomonas isolates broke this pattern, giving mutants no advantage. Alongside Pseudomonas lurida, a hundred-fold more independent populations still failed to evolve resistance, whereas connecting them by migration succeeded, so the partner blocks spread, not emergence. Sequencing found the same canonical resistance genes in both contexts but different alleles, including a clinically common gyrA variant absent from monoculture. Whether resistance evolves, and which allele prevails, therefore depends as much on the neighborhood as on the drug.",
    "source": "biorxiv"
@@ -44,12 +107,12 @@
    "primary_category": "animal behavior and cognition",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "The ability of animals to extract information from their environment is likely to differ between individuals within populations.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The ability of animals to extract information from their environment is likely to differ between individuals within populations.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The ability of animals to extract information from their environment is likely to differ between individuals within populations. In turn, differences in perceptual performance may shape repeatable differences in individuals behaviour, such as their tendencies to explore novel environments or interact with others. Measuring if individual differences in visual performance are related to differences in behaviour, therefore, allows us to explore the mechanisms shaping intraspecific behavioural variation. Here we investigate relationships between intraspecific variation in visual performance and the behaviour of three-spined sticklebacks (Gasterosteus aculeatus). Using optomotor tests, we first detected consistent differences in individuals responses to visual stimuli (optic flow and contrast), suggesting that individuals differ in their visual performance. Individuals that scored higher in proxies for visual performance were more exploratory in a novel environment, increasing their speed and spending less time stationary, compared to individuals which scored lower in their visual performance. However, there was no relationship between individuals visual performance and their sociability, measured by their tendency to shoal with others. These results identify a link between the visual performance of individuals and repeatable differences in their exploratory behaviour. We discuss these findings in relation to the interdependencies between visual performance and behavioural actions.",
    "source": "biorxiv"
@@ -1593,58 +1656,6 @@
     "why": "The authors argue that climate studies of boreal drought tolerance should include nitrogen availability, which they say may be falling in remote forests because of rising atmospheric CO2 and can be shifted locally by land use. The text does not show how far these branch-level results apply to whole forests or over longer periods."
    },
    "abstract": "Transition from cold limitation to drought limitation due to climate change is widespread in boreal forests. We explored in the scope of the Dry Boreal Forest Long-Term Nitrogen Fertilization Experiment (DryBoreal-LTNE) in southern boreal forests of Mongolia how N supply interacts with tree water and C relations in forests of Larix sibirica, which are naturally drought-limited. Using branches of mature L. sibirica subjected to N fertilization of 6.25-25 kg N ha-1 a-1, we conducted CO2/H2O gas exchange measurements to examine how N availability interferes with the climatic control of stomatal conductance (gs) in L. sibirica. We tested the hypotheses that gs increases with increasing N availability and that this increase can be translated into increased net photosynthesis (A) in L. sibirica even under the dry continental climate of Mongolia. We could confirm the first hypothesis and found that A decreased at low fertilization (6.25 kg N ha-1 a-1) probably caused by increases in respiration due to metabolic costs of intensified N uptake. A attained the highest values at 12.5 kg N ha-1 a-1, but declined at the highest fertilization level of 25 kg N ha-1 a-1. Our results demonstrate that research on the drought tolerance of boreal forests under climate change should not only focus on changes in temperature, vapor pressure deficit, and precipitation, but should take N availability into account, especially as N availability is thought to decrease in remote boreal forests due to elevated atmospheric CO2 concentrations and can be locally influenced by land use.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.19.766513",
-   "title": "From individual movement to ecosystem response: how landscape structure shapes herbivore impacts",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.766513v1",
-   "authors": [
-    "Suarez, D. L.",
-    "Guisoni, N.",
-    "Laguna, M. F."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.19.766513 v1",
-   "primary_category": "ecology",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Consumer-resource interaction: herbivores (consumers) eating plants (resources) that regrow over time.\n- Individual-based model: each animal is simulated separately with its own movement and feeding rules, and large-scale patterns emerge from these.\n- Stochastic model and Monte Carlo simulation: the model includes random elements, and many randomized runs are averaged to see typical outcomes.\n- Landscape heterogeneity: resources are unevenly distributed in space, so where animals go matters.\n- Refuges and predation: prey can escape to safe areas, which affects where they feed.\n- Resource biomass vs. vegetation occupancy: total plant mass can fall well before the area covered by plants shrinks.",
-    "difficulty": "research-level",
-    "one_liner": "A spatially explicit stochastic individual-based model of two herbivore populations with different movement and foraging strategies, sharing renewable resources across heterogeneous landscapes, examined with Monte Carlo simulations to show how movement and landscape structure shape resource depletion and population dynamics.",
-    "plain": "This paper asks how the way individual animals move and feed shapes what happens to plant resources across a whole landscape. The authors built a computer simulation of two grazing animal groups that share regrowing vegetation, with patchy resources, predators and places to hide, and ran many randomized runs. They report that movement largely determines where plants get depleted, and that more productive land can sometimes lead to a larger relative loss of resources.",
-    "why": "The text suggests that local behaviour can produce landscape-scale outcomes that simple abundance counts would miss, which matters for managing grazed ecosystems. Because the results come from a simulation model described only in this abstract, their relevance to real ecosystems is not established here."
-   },
-   "abstract": "Understanding how local interactions generate large-scale ecological dynamics is a central challenge in ecology. In heterogeneous environments, consumer movement links resource distribution with exploitation, producing responses that may not be predicted from consumer abundance or resource availability alone. Here, we develop a spatially explicit stochastic individual-based model of two herbivore populations with contrasting movement and foraging strategies that share renewable resources. The model incorporates heterogeneous resources, consumer movement and feeding, resource regeneration, predation, and refuge availability. Using Monte Carlo simulations, we examine how herbivore pressure and landscape structure shape population dynamics and resource depletion. Movement strongly determines the spatial pattern of depletion, while resource vulnerability depends on the overlap between resource distribution and consumer activity. Counterintuitively, increasing the extent of a productive region increases initial resource biomass but can also increase relative resource loss. Additional resources sustain consumer activity where herbivores concentrate, showing that greater resource availability does not necessarily buffer ecosystems against herbivory. Resource biomass can also decline substantially before major reductions in vegetation occupancy become apparent. These results demonstrate how individual behaviour and landscape structure jointly shape ecosystem responses. The model provides a framework for investigating how spatially coupled consumer-resource interactions generate ecological dynamics.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.20.768101",
-   "title": "ADTSIM2.0: An updated simulation of American dog tick (Dermacentor variabilis Acari: Ixodidae) population dynamics",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.20.768101v1",
-   "authors": [
-    "Sanderson, S.",
-    "Zettle, M.",
-    "Dubovyk, O.",
-    "Wei, C.",
-    "Cumbie, A.",
-    "Benoit, J. B.",
-    "Ryan, S. J.",
-    "James, A.",
-    "Gaff, H."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.20.768101 v1",
-   "primary_category": "ecology",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Dermacentor variabilis (American dog tick): a hard-bodied tick found across central and eastern North America that can transmit pathogens to people and pets.\n- Life stages: egg, larva, nymph, and adult; each stage must find a host to feed on.\n- Questing: ticks climb vegetation and wait with their legs out to grab passing hosts.\n- Simulation model: a computer program that uses rules and inputs (weather, host numbers) to project population change over time; a weekly time step means it updates once per week.\n- Trade-off: a tick that quests more may find more hosts but may dry out or die sooner.",
-    "difficulty": "intermediate",
-    "one_liner": "ADTSIM 2.0 is an updated weekly-time-step simulation of the American dog tick's life cycle, covering questing, host-seeking, survival, and temperature effects on development, with the aim of explaining variable local tick densities.",
-    "plain": "American dog ticks carry diseases that affect people and animals, but it is unclear why their numbers rise and fall so much from year to year. The authors updated an existing computer model that simulates the tick's life stages week by week, including how hosts such as small and medium mammals and local weather affect the ticks. The abstract reports that accurate data on host numbers and weather are critical for predicting local tick densities.",
-    "why": "A working model of tick populations could support public health information and help compare tick control measures. The authors say it could later be extended to track tick-borne pathogens, but the abstract does not show that this has been done."
-   },
-   "abstract": "The American dog tick, Dermacentor variabilis (Say), is found across most of the central and eastern portions of North America, and is a known vector of human and veterinary pathogens. While this tick has been found throughout this region for decades, there is still little understanding of the drivers for the highly variable annual densities. To explore the relative effects of hosts, environmental conditions, and tick biology, we introduce ADTSIM 2.0, an upgraded version of the ADTSIM model that simulates the lifecycle of D. variabilis. The model uses a weekly time step and follows the life stages (egg, larvae, nymph, and adult), questing behavior, host-seeking dynamics, and survival rates under varying environmental conditions. The model includes calculations for tick interactions with small- and medium-sized mammal hosts and factors in critical environmental influences such as temperature on tick development and questing activity. It addresses the effect of questing behavior on tick longevity, emphasizing the trade off between survival and host-seeking. The results show that accurate estimates of both host densities and weather information are critical to predict local D. variabilis densities. This model provides the first step to building a tool for public health information, offering a framework for assessing tick control measures and is adaptable to add tick-borne pathogen dynamics for both human and animal diseases.",
    "source": "biorxiv"
   }
  ]

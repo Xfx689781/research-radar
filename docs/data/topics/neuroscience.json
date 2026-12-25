@@ -1,7 +1,61 @@
 {
  "slug": "neuroscience",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.18.775229",
+   "title": "Operational configurations link neural information dynamics to behavior",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775229v1",
+   "authors": [
+    "Oderbolz, C.",
+    "Meyer, M.",
+    "Orpella, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.775229 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "How the brain generates successful behavior depends not only on what information it represents, but also the operations that act on this information.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "How the brain generates successful behavior depends not only on what information it represents, but also the operations that act on this information. Here, we combined magnetoencephalography (MEG) with information decomposition to characterize the computational architecture of the cortex and how it is deployed during active cognition. We show that the cortex exhibits an intrinsic computational architecture that tightly follows its structural, functional and temporal organization, with synergistic and redundant information systematically distributed along the sensorimotor-association axis. Using speech perception as a model system for active cognition, we reveal that information processing is dynamically reconfigured along the right superior temporal gyrus, with gamma and alpha activity supporting complementary modes of information transformation and transfer. These frequency-specific dynamics are organized into low-dimensional configurations of coordinated information-processing operations that are highly consistent across individuals. Importantly, the fidelity of these configurations is associated with perceptual and decision-making performance. Together, these findings establish coordinated operational configurations as a fundamental level of organization in neural information processing, providing a framework for understanding the computational principles that link neural activity to cognition and behavior.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.19.775480",
+   "title": "Return to Childhood Memories? Hippocampal-vmPFC Reorganization Accompanies the Loss of Autobiographical Memory Recency in Alzheimer's Disease",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775480v1",
+   "authors": [
+    "Taube, J.",
+    "Dommes, M. M.",
+    "Kindler, C.",
+    "Leelaarporn, P.",
+    "Fischer, H.",
+    "Reinecke, C.",
+    "Huber, H.",
+    "Spottke, A.",
+    "Stirnberg, R.",
+    "Schneider, A.",
+    "McCormick, C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.19.775480 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "INTRODUCTION.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "INTRODUCTION. Autobiographical memory (AM) impairment is a hallmark of Alzheimer's disease (AD); however, it remains unclear whether impairments are uniform across the lifespan or disproportionately affect memories from particular periods of life. We examined the behavioural and neural correlates of memory remoteness in the early AD spectrum. METHODS. Twenty biomarker-confirmed patients on the AD spectrum (hereafter referred to as AD) and 25 healthy older adults completed two complementary AM paradigms: the Autobiographical Memory Sampling task and the Autobiographical Interview. Participants also underwent ultra-high-field 7T fMRI, structural MRI, and diffusion-weighted imaging. Functional analyses focused on the hippocampal and ventromedial prefrontal cortex (vmPFC) regions implicated in recent and remote AM retrieval. RESULTS. Across both paradigms, AM in AD was both less accessible and reconstructed with less depth than in controls, with the greatest group difference in recent memories. Healthy older adults showed the expected recency gradient, producing increasingly rich episodic memories toward the present day, whereas this gradient was absent in AD. Reduced recollection was accompanied by broad reductions in internal details and phenomenological richness. Neurally, AD was associated with anterior hippocampal atrophy, reduced hippocampal recruitment, and loss of memory-age effects. In contrast, healthy older adults showed coordinated anterior-posterior gradients across the hippocampus-vmPFC network, with anterior regions preferentially engaged during recent memories and posterior regions during remote memories. In AD, this temporal organization was largely absent, and neural effects converged on the posterior vmPFC, a region selectively involved in remote-memory retrieval in healthy ageing. DISCUSSION. Early AD is characterized by a loss of AM recency. Our findings suggest that degeneration of anterior hippocampal systems may disrupt the temporal organization of AM, shifting retrieval away from recent memories and toward remote memories supported by posterior vmPFC networks.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.19.775442",
    "title": "Inhibitory weights creep under symmetric inhibitory STDP in recurrent spiking networks",
@@ -16,12 +70,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Synaptic plasticity at excitatory-to-excitatory synapses is commonly thought to be the basis for learning and memory.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Synaptic plasticity at excitatory-to-excitatory synapses is commonly thought to be the basis for learning and memory.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Synaptic plasticity at excitatory-to-excitatory synapses is commonly thought to be the basis for learning and memory. In a complementary role, plasticity at inhibitory-to-excitatory (I-to-E) synapses can stabilize and decorrelate excitatory activity in recurrent spiking networks. Here, we show that over long timescales (hours to days), a widely used symmetric Hebbian inhibitory rule causes a slow but consistent increase of a subset of I-to-E weights long after the network activity has stabilized, which we call weight creep. The main analytical tool to study plasticity in spiking networks, mean-field theory, does not capture this phenomenon, as it assumes homogeneous neural populations with independent, asynchronous and irregular spike trains. Weight creep is absent with weak recurrence and in a feedforward network with matched inputs. It also vanishes when every neuron receives the same number of connections, even though this network has the same mean connectivity, and thus the same mean-field description, as the network with weight creep. The creeping inhibitory synapses are strong, target excitatory neurons that receive few inhibitory spikes, and show an excess of post-before-pre spike pairs. Most of their potentiation comes from post-before-pre pairs, which cannot reduce postsynaptic firing, and total potentiation exceeds depression by a few percent, a small imbalance that accumulates over long periods. Removing this post-before-pre potentiation, with the other parameters of the rule adjusted to leave the mean-field prediction unchanged, largely removes the weight creep, at the cost of higher excitatory rates. Overall, our results show that choices that are equivalent in mean-field theory, such as how sparse connectivity is drawn or the exact shape of the plasticity rule, can determine the stability of inhibitory weights over long timescales.",
    "source": "biorxiv"
@@ -39,12 +93,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Although speech lacks the temporal regularity typically associated with rhythmic entrainment, its quasi-rhythmic structure may nevertheless provide useful information for auditory-motor coordination (Poeppel & Assaneo 2020).",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Although speech lacks the temporal regularity typically associated with rhythmic entrainment, its quasi-rhythmic structure may nevertheless provide useful information for auditory-motor coordination (Poeppel & Assaneo 2020).",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Although speech lacks the temporal regularity typically associated with rhythmic entrainment, its quasi-rhythmic structure may nevertheless provide useful information for auditory-motor coordination (Poeppel & Assaneo 2020). This study explored how much of the temporal information in speech-derived rhythms was utilized by listeners' motor behavior through a tapping task. Sixteen participants tapped along to beat sequences derived from vowel onsets in natural English sentences and to rate-matched, quasi-rhythmic control sequences, in first-exposure (Only) and Repeat conditions. We adapted information-theoretic methods from neural coding (Strong et al.1998, Repp 2005) and used cross-validated predictive models to quantify two things: the source information each stimulus type encodes, and the information that this stimulus timing adds to tap prediction beyond participants' own motor history. Control sequences carried about three times more predictive information than speech (2.61 vs. 0.88 bits/onset), even while onset rates were nearly identical. In absolute terms, this stimulus timing improved tap prediction for both speech (0.125 bits/tap) and control (0.210 bits/tap). For both, the main predictor was the phase elapsed since the most recent onset, rather than interval-to-interval transitions. Relative to the information available in each source, however, participants used a larger share of speech timing than control timing (11.8% vs. 6.6%; in repeated condition: 12.4% vs. 4.7%). Across repetitions, taps to control rhythms also became more predictable from motor history and less dependent on the stimulus, while reliance on speech timing stayed stable. These findings suggest that speech-derived rhythms are not just more irregular, but altogether utilized differently, and demonstrate that vowel-onset timing alone, without segmental content, is enough to influence motor behavior.",
    "source": "biorxiv"
@@ -1604,52 +1658,6 @@
     "why": "As connectomic datasets grow to hundreds of thousands of cells, checking automated labels becomes a bottleneck, so tools that lower that barrier could matter for many labs. The text does not report measured gains in accuracy or speed, so the practical impact is still to be shown by use over time."
    },
    "abstract": "Large-scale connectomic resources generated from volumetric electron microscopy (EM) have transformed neuroscience by enabling detailed 3D reconstructions of cellular and subcellular morphology and connectivity across hundreds of thousands of cells in diverse tissues and organisms. Recent advances in machine learning-based cell classification and automated segmentation have enabled large-scale annotation of these datasets, yet barriers remain in validating automated classifications and extracting biological insights. To address these challenges, we developed Jump, a suite of user-friendly web-based platforms generated using Claude. These platforms support interactive exploration, expert-guided community review, and quantitative analysis of multiple publicly available EM datasets, while building a growing repository of community-generated annotations. Using uJump, which hosts data from the MICrONS mouse visual cortex dataset, as an example, we demonstrate rapid retrieval of specific cell populations, region-of-interest filtering, biological inspection of cells, and extraction of quantitative morphological and spatial metrics. We showcase analytical features including cell abundance and spatial organisation, connectivity, local cellular neighbourhoods, and volumetric measurements. Using pericytes and endothelial cells as a case study on the cortical vasculature, we further demonstrate how manual review and reclassification can generate accurately identified cell populations for downstream analyses. Consistent with the open-science principles underpinning many large-scale EM resources, Jump is designed to enable broad community participation. By lowering technical barriers to the use of EM datasets, Jump increases analytical efficiency and promotes collaborative efforts to accurately classify cells and structures. Expert-reviewed annotations can be shared across the community, allowing users to build on existing work rather than repeatedly validating the same automated classifications. Collectively, Jump will help researchers to accelerate biological discovery from connectomic datasets.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.20.768209",
-   "title": "Cross-domain competition for memory reactivation resources during sleep",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.20.768209v1",
-   "authors": [
-    "Temudo, A.",
-    "Nicolas, J.",
-    "King, B. R.",
-    "Albouy, G."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.20.768209 v1",
-   "primary_category": "neuroscience",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Targeted memory reactivation (TMR): pairing a learned task with a sound or smell cue, then replaying the cue during sleep to re-activate that memory.\n- NREM sleep: the deeper, non-dream stages of sleep, when memory consolidation is thought to happen.\n- Slow oscillations (0.5–2 Hz): slow, large brain-wave rhythms during deep sleep, thought to coordinate memory processing.\n- Sleep spindles (12–16 Hz): short bursts of faster brain activity during light-to-deep sleep, linked to memory stabilization.\n- EEG: electrodes on the scalp that record the brain's electrical activity.\n- Within-subject design: every participant takes part in all conditions, so each person serves as their own comparison.\n- Consolidation: the process by which a newly learned memory becomes more stable over time.",
-    "difficulty": "research-level",
-    "one_liner": "In a within-subject nap study (n=24), cueing object-task memories during NREM sleep with targeted memory reactivation did not indirectly strengthen a linked motor memory, and sleep EEG slow oscillation and spindle activity appeared to favor the motor trace over the object trace.",
-    "plain": "Sleep helps the brain strengthen what we learned during the day, and researchers can nudge this by playing a sound cue that was paired with a memory while people sleep. This study asked whether cueing one task (an object sequence) could also reactivate a second, related task (a motor sequence) that shared a similar underlying order. The cue did not help the linked motor skill; instead it seemed to hurt the object memory, and brain-wave patterns suggested the motor memory got the sleep processing resources.",
-    "why": "It suggests that memories from different skill areas may compete for limited sleep-related reactivation, which matters for how cueing methods are designed. The text alone does not show how robust or general this competition is, so it should be treated as a finding from one small study."
-   },
-   "abstract": "Targeted Memory Reactivation (TMR) enhances the consolidation of both declarative and procedural memories. As previous research highlights the importance of cross-domain interactions in shaping memory consolidation, we investigated here whether interacting memories from different domains can be co-reactivated by TMR during post-learning sleep, and in turn enhance consolidation. In a fully within-subject design, twenty-four young, healthy participants learned both a motor and an object sequence learning task that were linked or not by a shared ordinal structure. TMR cues associated only with the object task were presented during post-learning non-rapid eye movement (NREM) sleep which was monitored with electroencephalography (EEG) during a 90-minute nap. We tested whether reactivating object memories would indirectly reactivate the linked motor memory. Behavioral results showed no overall effect of association but indicated that TMR disrupted object memory consolidation without indirectly affecting performance on the linked motor task. Sleep EEG data point to a competition for reactivation resources whereby slow oscillation (SO; 0.5-2 Hz) and spindle activity (12-16 Hz) involved in both memory protection and potentiation during sleep were preferentially allocated to the covert consolidation of the motor trace at the expense of object memory. These findings suggest that cross-domain memories sharing a common learning structure compete for consolidation resources during post-learning sleep.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.21.768331",
-   "title": "Reduced bushy cell firing limits binaural coding after cochlear synaptopathy",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.21.768331v1",
-   "authors": [
-    "Ashida, G.",
-    "Tollin, D. J."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.21.768331 v1",
-   "primary_category": "neuroscience",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Cochlear synaptopathy: loss of connections between inner hair cells in the ear and auditory nerve fibres, which can occur without raising the hearing threshold.\n- Bushy cells: neurons in the cochlear nucleus (first brainstem hub for hearing) that receive auditory nerve input and relay timing information.\n- Lateral superior olive (LSO): a brainstem nucleus that compares loudness between the two ears.\n- Binaural processing: using differences between the two ears' signals to locate sounds and separate them from background noise.\n- Phase locking: neurons firing in step with the timing of a sound wave; temporal jitter is random timing error that blurs this.\n- Myelin: the insulating sheath on nerve fibres that helps signals travel with precise timing.",
-    "difficulty": "research-level",
-    "one_liner": "A computational model of the auditory brainstem tests how cochlear synaptopathy (loss of auditory nerve inputs to bushy cells) and increased spike-timing jitter from myelin dysfunction separately and jointly degrade binaural tuning in the lateral superior olive.",
-    "plain": "Some people have trouble following speech in noisy rooms even though their ordinary hearing tests look normal. This paper uses a computer model of the hearing pathway to test one possible cause: losing some of the nerve connections from the ear, plus nerve signals arriving with less precise timing. The model found that losing connections cut how often brain cells fire and hurt the comparison of sounds between the two ears, while timing jitter kept firing rates up but blurred the timing and also hurt that comparison.",
-    "why": "It offers a mechanistic account of why hearing problems can occur with normal thresholds, and it suggests that fixing timing problems alone may not be enough if nerve input stays reduced. The text is a modeling study, so its predictions would need testing in real listeners or animals before any clinical conclusions."
-   },
-   "abstract": "Listeners can experience difficulties with spatial hearing and speech understanding in complex acoustic environments despite near-normal hearing thresholds. Cochlear synaptopathy, which reduces auditory nerve input without elevating thresholds, is one candidate mechanism, but how this peripheral deafferentation disrupts binaural processing remains unclear. We adapted a physiologically constrained computational model incorporating the auditory periphery, spherical and globular bushy cells of the cochlear nucleus and the lateral superior olive (LSO) to examine the separate and combined effects of reduced afferent input and degraded spike timing. Synaptopathy was modeled as loss of auditory nerve inputs to bushy cells, whereas central myelin dysfunction was modeled as increased temporal jitter in bushy cell outputs. Loss of auditory nerve input substantially reduced bushy cell firing rates without degrading phase locking. Despite this preserved temporal precision, binaural tuning in the LSO declined disproportionately, where moderate afferent loss produced substantial reductions in sensitivity to interaural envelope phase differences. In contrast, temporal jitter preserved bushy cell firing rates but degraded phase locking and binaural tuning. Selective loss of input to excitatory versus inhibitory pathways produced opposite changes in overall LSO firing rate, yet both reduced binaural interaction. These results identify two mechanistically distinct routes to impaired binaural coding: too few precisely timed spikes, and a sufficient number of spikes arriving with inadequate temporal precision. These results predict that correcting myelin-related timing deficits alone would leave substantial binaural coding impairment when cochlear deafferentation persists, motivating interventions that address both diminished afferent drive and impaired transmission.",
    "source": "biorxiv"
   }
  ]

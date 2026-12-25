@@ -1,7 +1,50 @@
 {
  "slug": "biology",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.16.774381",
+   "title": "DynaVista: stochastic modeling of discrete dynamical systems in Python",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774381v1",
+   "authors": [
+    "Plaugher, D. R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.16.774381 v1",
+   "primary_category": "systems biology",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Motivation: Faithfully modeling cellular signaling pathways is a central challenge in systems biology.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Motivation: Faithfully modeling cellular signaling pathways is a central challenge in systems biology. Real networks are inherently noisy, multiscale, and stochastic, which is where static and deterministic models fall short. The Stochastic Discrete Dynamical System (SDDS) framework provides an approach that allows gene regulatory network (GRN) dynamics to be studied under adjustable stochastic update schedules. SDDS has been applied to a range of published cancer and immune-signaling models, but to date has had limited availability (MATLAB/Octave). Further, its components were disconnected, limiting its accessibility to the largely Python-based systems biology community. Results: DynaVista is a pure-Python implementation of SDDS, presented as a modular toolkit that can be readily extended. DynaVista builds SDDS models from networks written in several common discrete and polynomial formats, simulates stochastic dynamics, and screens the effects of node mutations and therapeutic controls. DynaVista also computes the propensity-weighted stationary distribution for small networks, with a sampled ranking estimate for larger ones. DynaVista was benchmarked against its MATLAB parent using five biological networks (6-69 nodes) and synthetic networks (5-2000 nodes) on equivalent hardware. Model construction was faster across all five networks (up to 44x faster) and runtime improvement scaled with network size (23x faster on largest network). Using a fixed model, throughput was approximately 2.3-fold higher across ensemble sizes. As implemented, it is the first open-source Python implementation of the SDDS framework, bringing the approach into an ecosystem widely used for systems biology modeling.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.13.773641",
+   "title": "SenSeeQ reveals the heterogeneity of cellular senescence via cell-type-specific machine learning",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773641v1",
+   "authors": [
+    "Krizhanovsky, V.",
+    "Akiva, H."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.13.773641 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Cellular senescence contributes to aging and age-related disease, supports tissue regeneration, and suppresses tumorigenesis.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Cellular senescence contributes to aging and age-related disease, supports tissue regeneration, and suppresses tumorigenesis. However, accurate identification of senescent cells in complex tissues remains challenging due to the heterogeneity of their molecular signatures. Existing approaches often rely on predefined senescence-associated gene signatures, limiting their ability to capture context-dependent senescence states. Here, we introduce SenSeeQ, a machine learning-based computational framework for identifying and characterizing cell-type-specific senescence signatures in single-cell and single-nucleus RNA sequencing datasets. SenSeeQ integrates biologically informed senescence scoring with support vector machine-based feature selection and classification to derive predictive molecular signatures within individual cell populations. Applying SenSeeQ to human lung and brain transcriptomic datasets reveal substantial heterogeneity of senescence-associated transcriptional signatures, with limited overlap in predictive features across cell types. Our analyses identify cell types that contribute to the senescence-associated cellular burden in lung diseases and in Alzheimer's disease in humans and in mouse models. Together, our findings reveal the cell-type-dependent nature of senotypes and demonstrate the potential of SenSeeQ to dissect the molecular heterogeneity of cellular senescence across tissues and disease contexts.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.15.772956",
    "title": "Efficient exact stochastic simulation of large biochemical networks and rule-based models on CPUs and GPUs",
@@ -15,12 +58,12 @@
    "primary_category": "systems biology",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Gillespie's stochastic simulation algorithm (SSA) models cell signalling at low copy numbers, where molecular noise matters.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Gillespie's stochastic simulation algorithm (SSA) models cell signalling at low copy numbers, where molecular noise matters.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Gillespie's stochastic simulation algorithm (SSA) models cell signalling at low copy numbers, where molecular noise matters. Fitting single-cell data and sampling rare events require large trajectory ensembles whose cost grows with network size. Combinatorial complex formation in rule-based models often generates tens of thousands of reactions or networks too large to enumerate. Network-based simulators keep per-trajectory states growing with network size, limiting graphics processing unit (GPU) concurrency, whereas network-free simulators perform graph operations at every event. We present ezgillespz, an engine that accelerates exact network-based and network-free simulation through three core elements. First, a compact state stores partial propensities only for present species, so memory and work follow present species. Second, 64-bit fixed-point arithmetic exceeds double-precision choice accuracy at consumer-GPU speed without hardware double precision, running natively on NVIDIA CUDA and Apple Metal GPUs while reproducing CPU trajectories identically across platforms. Third, for rule-based models, including ungeneratable networks, a rule-level kernel computes rates over species counts and fills a shared dictionary on the fly, restricting graph operations to unseen species and reactant pairs. Past the gel point of aggregating systems, a graph store tracks molecules and bonds directly. Across BioNetGen and Systems Biology Markup Language (SBML) networks, CPU throughput stays nearly flat with network size, outpacing pSSAlib, bngsim, COPASI, libRoadRunner and JumpProcesses over tenfold on the largest networks. GPUs multiply that throughput 2 to 5 times on Apple Silicon and 3 to 71 times on NVIDIA GPUs, exceeding 10 billion events per second on both platforms. On network-free BioNetGen and Kappa benchmarks, the rule-level kernel beats NFsim, KaSim and RuleMonkey by geometric means of 36 to 224 times on CPU and 237 to 1,015 times on GPU. In aggregating systems, the graph store outperforms NFsim on CPU and by 7 to 48 times on GPU. Large exact ensembles thus become practical for large networks and combinatorially complex models.",
    "source": "biorxiv"
@@ -41,12 +84,12 @@
    "primary_category": "systems biology",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Psoriasis lesions can recur at previously affected sites even after months of remission.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Psoriasis lesions can recur at previously affected sites even after months of remission.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Psoriasis lesions can recur at previously affected sites even after months of remission. Tissue-resident memory T (TRM) cells can persist in resolved skin, but their potential to drive delayed relapse without new external triggers remains incompletely understood. By developing a mechanistic model incorporating TRM cells, we show that clinically resolved skin can remain dynamically committed to relapse. In our simulations, the IL-23 inhibitor guselkumab cleared psoriatic plaques, but TRM cell numbers remained elevated. Guselkumab withdrawal was followed by about three months of apparent remission and then rapid relapse without a new trigger. After longer treatment, the plaque no longer recurred spontaneously. A brief immune stimulus was sufficient to induce relapse, but only in the presence of elevated TRM cell numbers. TRM cells may therefore increase susceptibility to triggers even when they no longer drive spontaneous recurrence. Our mathematical model demonstrates that the proposed mechanism can indeed generate delayed spontaneous relapse.",
    "source": "biorxiv"
@@ -1560,56 +1603,6 @@
     "why": "Gut microbes are known to influence the immune system, bile acid handling and liver function, so tracing how their complexity tunes gene activity in the gut could help explain gut-liver links. The available text does not report results, so its significance beyond the stated aim cannot yet be judged."
    },
    "abstract": "The microbiome plays an increasingly recognised role in development, metabolism and immunity across all segments of the small and large intestine, as well as more distant organs such as the liver. In the terminal ileum - a key site of nutrient absorption - the presence of microbes dictates the development of secondary lymphoid structures (Peyers patches), mediates bile acid metabolism, and impacts absorption. In part, coordinated regulatory networks in the gut impact liver function and immunity through gut-liver connectivity and the movement of immune cells and bioactive small molecules that includes bile acids and other bacterial metabolites. We aimed to examine the extent of microbiome involvement in ileal transcription, where subtle changes in co-expression networks can be tuned by microbiome diversity, composition and function. We surveyed ileal transcriptomes across mouse models which vary in microbiome complexity ranging from germ-free (GF, n = 15), the Oligo-Mouse-Microbiota-12 (MM12, n = 15), and specific pathogen free (SPF, n = 15).",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.23.768576",
-   "title": "APEs: Agentic Prediction of Epitopes to Guide Antibody-Antigen Structure Prediction",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768576v1",
-   "authors": [
-    "Kang, M.",
-    "Yoon, M. S.",
-    "Park, J.",
-    "Moon, B.",
-    "Baek, M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.23.768576 v1",
-   "primary_category": "bioinformatics",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Antibody: an immune protein that binds a specific target molecule (antigen).\n- Epitope: the patch of residues (amino acids) on the antigen that the antibody contacts.\n- Antibody-antigen complex: the 3D structure formed when the two proteins bind.\n- CASP: a community blind contest in which groups predict protein structures before experimental results are published.\n- DockQ: a 0-1 score for how accurately a predicted complex matches the true one.\n- ipSAE: a confidence score for interface quality, used here to pick among models.\n- Protenix-v1: a structure-prediction model; \"sampling\" means generating many candidate poses.\n- Retrospective evaluation: testing on past targets while restricting searches to information available before each target's release date.",
-    "difficulty": "research-level",
-    "one_liner": "APEs is an LLM-agent system that retrieves pre-target public evidence to propose ranked residue-level epitope patches, which are then used to steer Protenix-v1 sampling and select antibody-antigen complex models evaluated on CASP16 and CASP17 targets.",
-    "plain": "Antibodies stick to specific spots on a target protein, called the epitope, and computer models often struggle to predict where those spots are and how the two proteins fit together. This paper describes a system that searches public sources for clues about the target, uses them to suggest likely contact spots, and then uses those suggestions to guide a structure-prediction model's sampling and choice of final models. On retrospective CASP test targets, the top suggested spot was at least 50% correct for nine of 14 targets, and the best selected models scored higher on average than the unguided top-ranked models.",
-    "why": "Predicting antibody-antigen structures is a hard, practically important problem for drug and vaccine design, and the paper shows that public, target-specific evidence can be used at inference time to guide predictions. The gains are reported on a small set of targets, and the prospective CASP17 release is still untested in the text, so the broader value is unclear."
-   },
-   "abstract": "Antibody-antigen complex prediction remains difficult because the surface recognized by a specific antibody is often uncertain, and model confidence may not distinguish alternative poses. We developed APEs (Agentic Prediction of Epitopes for Structure Prediction), an agentic system that retrieves public evidence, interprets predicted antibody and antigen structures, and produces ranked residue-level epitope hypotheses. For retrospective evaluation, web retrieval was restricted to sources released before each CASP target entry date. Across eight CASP16 and six released CASP17 targets, the top-ranked patch reached residue precision of at least 0.5 for nine of 14 targets. We then used the predicted epitopes to steer additional Protenix-v1 sampling and to compare steered finalists with the highest ipSAE unsteered model. The retrospective best selection across three independent router calls increased mean DockQ from 0.306 to 0.375; DockQ increased from 0.089 to 0.679 for H2321 and from 0.005 to 0.379 for H2346. These results show that publicly available evidence specific to the target antibody-antigen complex can serve as an inference-time signal for epitope localization, guided complex sampling, and model selection. We also release predictions for CASP17 targets whose experimental structures had not been released when the predictions were finalized, providing a prospective test of APEs (https://github.com/CSSB-SNU/ape).",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.18.767672",
-   "title": "Koopman Analysis Reveals Collective Modes Governing Cellular Dynamics",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767672v1",
-   "authors": [
-    "Dutta, S.",
-    "Yu, W.",
-    "Zheng, Z.",
-    "Giri, A.",
-    "Xing, J."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.18.767672 v1",
-   "primary_category": "biophysics",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Nonlinear system: outputs do not scale simply with inputs, so small changes can have large or unexpected effects.\n- Linearization: approximating a complicated system with simpler linear rules; most standard versions only work near one reference state.\n- Koopman operator: a method that tracks how measurements of a system evolve, allowing a nonlinear system to be described linearly over its whole state space.\n- Normal modes: independent patterns of collective motion in a system, familiar from vibrating molecules and crystals.\n- Slow manifold: the lower-dimensional set of states that a system settles onto over long times.\n- Gene regulatory network: the web of interactions by which genes switch each other on or off.\n- Whole-cell model: a computer simulation that represents many cellular processes together.",
-    "difficulty": "research-level",
-    "one_liner": "The paper applies Koopman operator theory to whole-cell dynamical models to extract globally defined collective modes, which separate into slow modes forming a low-dimensional manifold and are linked to cell-cycle and cell-state transition processes.",
-    "plain": "Living cells are very complicated systems whose behavior is hard to predict, especially when they are far from a steady state. This paper uses a mathematical tool called Koopman analysis to re-describe whole-cell computer models in a simpler form, looking for patterns that act across the whole system. The authors report that these patterns relate to specific cell-cycle processes such as mitosis and DNA replication.",
-    "why": "The approach aims to give a global, rather than only local, simplification of nonlinear biological dynamics, which is a long-standing difficulty. Its value depends on whether the reported links to biology hold up in other models and in experiments; the text alone does not show that."
-   },
-   "abstract": "Living systems are complex nonlinear systems that operate far from thermodynamic equilibrium, and this nonlinearity makes their dynamics difficult to analyze. Several linearization techniques have been developed to address this problem, but most are local. Koopman operator theory is a powerful alternative that linearizes a system globally. Here we show that it not only achieves global linearization but also reveals collective modes that govern the dynamics of complex, out-of-equilibrium nonlinear systems. Applying the approach to whole-cell dynamical models, we find that these collective modes have physical and biological significance and relate to distinct processes in the cell cycle and in cell-state transitions. Collective and normal modes are widespread in many-body systems, particularly in condensed matter (e.g., magnons, phonons, hydrodynamic modes) and in macromolecular dynamics (e.g., normal mode analysis). By demonstrating that such modes also exist in cell-state transition dynamics, and in non-equilibrium nonlinear systems more generally, we offer a new theoretical-physics perspective on these systems. The collective modes separate into slow and fast modes. Long-term dynamics are governed by a few dominant slow modes that form a slow manifold of much lower dimension than the original state space. Thus, although the cell is a very high-dimensional system, its cell-cycle dynamics ultimately reduce to a low-dimensional space. Each mode comprises the coordinated behavior of groups of genes and reflects the structure of the underlying gene regulatory network. The modes can also be decomposed into terms that behave like damped harmonic oscillators, drawing an analogy between the modes of a nonlinear system and the normal modes of many-body systems. Finally, our analysis suggests that the dominant modes are closely associated with biological processes in the cell cycle, including mitosis, spindle checkpoint signaling, and DNA replication and repair.",
    "source": "biorxiv"
   }
  ]

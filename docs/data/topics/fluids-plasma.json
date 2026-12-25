@@ -1,7 +1,52 @@
 {
  "slug": "fluids-plasma",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.39968",
+   "title": "Sub-Grid Integration of Narrow Edge Current Profiles for Free-Boundary Tokamak Equilibrium Calculations",
+   "url": "https://arxiv.org/abs/2612.39968",
+   "authors": [
+    "Cosmas Hei{\\ss}",
+    "Francesco Carpanese",
+    "Antoine Merle"
+   ],
+   "label": "arXiv:2612.39968v1",
+   "primary_category": "physics.plasm-ph",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Narrow current profile features in the plasma edge associated with H-mode pedestals pose a challenge for free-boundary tokamak equilibrium solvers operating on Cartesian grids.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Narrow current profile features in the plasma edge associated with H-mode pedestals pose a challenge for free-boundary tokamak equilibrium solvers operating on Cartesian grids. Barycentric evaluation of the toroidal current density or simple quadrature rules can lead to convergence problems and a dependence of the predicted dynamic plasma response on grid alignment. Traditionally, these cases require finer grids or adaptive refinement, often at the cost of computational speed. Exploiting the spatial smoothness of the poloidal flux, we present a sub-grid profile integration method to accurately account for sharp features in plasma profiles. We show that while cell-wise integration of the toroidal current density significantly improves solver performance and handling of non-zero edge currents, the resulting dynamic plasma response can remain sensitive to the position of the plasma relative to the computational grid. To address this, we additionally introduce a cloud-in-cell formulation that preserves the first-order spatial moments of the current distribution. Both methods are implemented in the MEQ equilibrium code suite. We demonstrate reduced grid sensitivity of vertical instability growth rate predictions for a synthetic TCV plasma and illustrate the impact of localized edge currents on the plasma boundary in ITER-like equilibria.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.41369",
+   "title": "Flame-Wall Interaction of Lean Hydrogen Flames in Laminar Boundary Layers at Elevated Pressures",
+   "url": "https://arxiv.org/abs/2612.41369",
+   "authors": [
+    "Umair Ahmed",
+    "Robert Stewart Cant"
+   ],
+   "label": "arXiv:2612.41369v1",
+   "primary_category": "physics.flu-dyn",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "The flame-wall interaction (FWI) of thermodiffusively unstable lean hydrogen-air flames in laminar boundary layers is investigated using pointwise adaptive mesh refinement (AMR) based direct numerical simulations at an equivalence ratio of 0.4, pressures of 1--40 bar and reactant temperatures of 300…",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The flame-wall interaction (FWI) of thermodiffusively unstable lean hydrogen-air flames in laminar boundary layers is investigated using pointwise adaptive mesh refinement (AMR) based direct numerical simulations at an equivalence ratio of 0.4, pressures of 1--40 bar and reactant temperatures of 300--700 K. To establish the dependence of quenching characteristics on pressure and reactant temperature in the absence of intrinsic flame instabilities and boundary-layer flow, corresponding one-dimensional head-on quenching (HOQ) simulations are also performed. These simulations reveal that the minimum quenching P\\'eclet number increases with pressure despite a marginal reduction in the peak normalised wall heat flux. This behaviour reflects increased flame susceptibility to wall heat losses as $\\mathrm{HO_2}$ formation becomes increasingly competitive with chain branching at elevated pressures. In the 2D simulations, however, the local enhancement of flame reactivity associated with preferential diffusion counteracts this chemical weakening. Consequently, the enhancement of wall heat flux relative to 1D HOQ increases with pressure and decreases with reactant temperature. The interaction between thermodiffusively unstable flame structures and the boundary-layer flow gives rise to asymmetric cellular structures, local flow reversal and flashback. Substantial modifications of the momentum boundary layer precede appreciable wall heating. At 40 bar and 700 K, local wall heat fluxes exceed five times the corresponding 1D HOQ maximum, while wall shear stress magnitudes approach 20 times the non-reacting reference value.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.39395",
    "title": "Predictive approach for Energetic particle transport in burning plasmas",
@@ -23,12 +68,12 @@
    "primary_category": "physics.plasm-ph",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Predicting energetic-particle transport on the energy confinement time scale is a fundamental challenge in burning plasma physics, owing to the self-consistent interplay between resonant wave-particle interactions, the nonlinear evolution of fluctuation spectra, and the resulting modifications of pa…",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Predicting energetic-particle transport on the energy confinement time scale is a fundamental challenge in burning plasma physics, owing to the self-consistent interplay between resonant wave-particle interactions, the nonlinear evolution of fluctuation spectra, and the resulting modifications of pa…",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Predicting energetic-particle transport on the energy confinement time scale is a fundamental challenge in burning plasma physics, owing to the self-consistent interplay between resonant wave-particle interactions, the nonlinear evolution of fluctuation spectra, and the resulting modifications of particle distribution functions. Building on the phase-space zonal structure transport theory and the concept of Zonal State as a renormalized nonlinear plasma equilibrium, we formulate a unified approach to energetic-particle transport in which the essential physics of this interplay can be retained at different levels of approximation. The resulting hierarchy encompasses fully nonlinear gyrokinetics, the Dyson-Schr\\\"odinger description of coherent mesoscopic dynamics, and reduced statistical transport models, including the quasilinear limit. Numerical diagnostics of phase-space zonal structures and the corresponding phase-space fluxes are presented for HMGC, ORB5 and GTC, while the EPCoM infrastructure provides a common representation of particle distributions for coupling different numerical descriptions. Within this theoretical framework, the ATEP transport solver enables the evolution of phase-space zonal structures using different closures for fluctuation-induced transport in the presence of sources and collisions. The present approach provides a systematic basis for assessing the applicability of reduced transport descriptions and for developing predictive models of the self-consistent evolution of burning plasmas on long time scales.",
    "source": "arxiv"
@@ -46,12 +91,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "The interplay between active chemical reactions, phase separation, and hydrodynamics drives rich nonequilibrium dynamics in active emulsions.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The interplay between active chemical reactions, phase separation, and hydrodynamics drives rich nonequilibrium dynamics in active emulsions.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The interplay between active chemical reactions, phase separation, and hydrodynamics drives rich nonequilibrium dynamics in active emulsions. Using simulations of a reactive Cahn--Hilliard--Navier--Stokes model, we investigate how these dynamics emerge and are energetically organized across inertial regimes. In three dimensions, we find chemically sustained turbulence with higher flow speeds and distinct droplet morphologies compared with two dimensions, while increasing inertia reorganizes interfacial flow topology. Energy budgets identify capillary work as the energetic bridge linking chemical reactions to fluid motion. Most of the energy is dissipated by diffusivity, and little is transferred to the flow, yet their scale-by-scale organization changes qualitatively: capillary work balances viscous dissipation at weak inertia, whereas stronger inertia induces bidirectional capillary energy exchange and predominantly forward advective transfer accompanied by a weak inverse-cascade branch. The spectral overlap of energy exchange, redistribution, and dissipation distinguishes these flows from classic Kolmogorov turbulence, revealing how reaction--interface--hydrodynamics coupling sustains active turbulence.",
    "source": "arxiv"
@@ -880,60 +925,6 @@
     "why": "Knowing how much energy goes into ions versus electrons matters for explaining the temperatures observed in the solar wind, but the text suggests that results from this fluid model may depend on a modelling choice rather than on physics alone. The text does not say how well the model matches spacecraft observations, so its relevance to real plasmas is not established here."
    },
    "abstract": "Simulations of plasmas such as the solar wind require an accurate representation of kinetic physics given the lack of frequent collisions. Fully kinetic treatments are computationally expensive and necessarily confine simulations to small domain sizes. A good compromise is to utilise higher-order fluid-moment models such as the 10-moment model. This model retains all physics up to the second moment, with the moment hierarchy closed by approximating the heat flux. One choice is to use a model for the divergence of the heat flux, $\\partial_m q_{ijm} \\approx v_t |k_0|(\\mathbf{P}_{ij}-p\\delta_{ij})$, with a free parameter $k_0$, called the ``closure parameter''. We study the effects of this closure parameter on the properties of turbulence, combined with artificial ion-electron mass ratios. We show that the heating of the two plasma species is affected by the choice of the closure parameter. For all combinations of closure parameters, the relative compressive and incompressive heating rates are affected even for realistic mass ratios. The effects are more prominent for lower mass ratios and diminish when approaching realistic mass ratios.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.28546",
-   "title": "Statistical Signatures of Velocity-Space Turbulence in the Earth's Magnetosheath",
-   "url": "https://arxiv.org/abs/2611.28546",
-   "authors": [
-    "Tien Vo",
-    "Robert Ergun",
-    "Alexandros Chasapis",
-    "Oreste Pezzi",
-    "Andrea Larosa",
-    "Sergio Servidio",
-    "Luca Sorriso-Valvo",
-    "Viet Doan",
-    "Paul Cassak",
-    "Trevor Bowen",
-    "Yi Qi"
-   ],
-   "label": "arXiv:2611.28546v1",
-   "primary_category": "physics.plasm-ph",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Plasma: a gas of charged particles, common in space and stars.\n- Magnetosheath: the turbulent region of plasma between Earth's bow shock and magnetopause.\n- Velocity space: a map of how particles are distributed by their speed and direction, rather than by position.\n- Power-law spectrum: a pattern where signal strength falls off as a fixed power of scale; the index (such as -3/2 or -2) describes how steep that fall-off is.\n- Isotropic vs anisotropic: the same in all directions versus stronger in some directions than others.\n- Ion beta: the ratio of particle pressure to magnetic pressure, describing which dominates.\n- Energy cascade: energy moving from large scales to small scales, a standard idea in turbulence.\n- Magnetospheric Multiscale (MMS): a NASA mission of four spacecraft measuring near-Earth plasma.",
-    "difficulty": "research-level",
-    "one_liner": "Statistical study of MMS magnetosheath ion velocity-space spectra, reporting isotropic -3/2 and anisotropic -2 populations organized by ion beta and bulk flow, with velocity-space spectral index correlated with estimated real-space energy transfer rates.",
-    "plain": "Space plasmas, the hot electrically charged gas around Earth, often have particles whose speeds are far from a settled, evenly mixed state, which stores energy that can be passed around. This paper uses spacecraft data from NASA's Magnetospheric Multiscale mission, taken in the magnetosheath (the turbulent region just outside Earth's magnetic boundary), to look for signs of energy being passed between particle speeds, not just between locations in space. The authors report two main patterns in how ion speeds are spread out, and that these patterns follow plasma conditions.",
-    "why": "If energy cascades through velocity space as well as through physical space, it could help explain how turbulence heats plasmas and divides energy between thermal and non-thermal particles. The text presents this as observational evidence and notes broad implications for space and astrophysical plasmas, but the scope of those implications is not established in the abstract."
-   },
-   "abstract": "In collisionless plasmas, the particle distributions are often far from local thermodynamic equilibrium, providing a significant source of free energy that leads to complex velocity-space dynamics. In turbulent plasmas, the possibility of a cascade of the free energy in velocity space, analogous to the spatial cascade of fluid and electromagnetic field energies, has been suggested. However, observational evidence of plasma turbulence throughout phase space remains limited. Using measurements from the Magnetospheric Multiscale mission in a special campaign in the Earth's magnetosheath, we present the first statistical study of signatures consistent with velocity-space turbulence across a wide range of plasma conditions. We observe two main populations in the ion velocity-space spectrum -- an isotropic $-3/2$ spectrum and an anisotropic $-2$ spectrum organized by the ion $\\beta$ and bulk flow. In addition, the spectral power laws in the spatial and velocity domains are uncorrelated, while the velocity-space spectral index is correlated with estimated real-space energy transfer rates. These results reveal how the ion spectral properties are systematically organized by plasma conditions and related to real-space turbulence. This connection has broad implications for turbulence and the energy partition between thermal and non-thermal particles in space and astrophysical plasmas.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29228",
-   "title": "Generation and characterization of unsteady inflows in a fan-vane wind tunnel",
-   "url": "https://arxiv.org/abs/2611.29228",
-   "authors": [
-    "Yutong Liu",
-    "Gang Hu",
-    "Hongwei Zhang"
-   ],
-   "label": "arXiv:2611.29228v1",
-   "primary_category": "physics.flu-dyn",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Turbulence intensity: the size of random air speed fluctuations relative to the average speed, given as a percentage.\n- Integral length scale: a rough measure of the typical size of the swirling eddies in the flow.\n- Fan-vane wind tunnel: a grid of fans whose output is steered by downstream vanes that can be tilted.\n- Pseudorandom signal: a control signal that looks random but is generated by a fixed rule, so it can be repeated exactly.\n- Power spectrum: a chart showing how much of the fluctuation energy sits at each frequency; low frequencies correspond to large, slow swirls.\n- Hot-wire measurement: a very thin heated wire whose cooling by passing air is used to measure air speed.",
-    "difficulty": "intermediate",
-    "one_liner": "The paper shows that pseudorandom angle commands to downstream vanes in a 768-fan wind tunnel can tune turbulence intensity and integral length scale, with measured spectra and downstream evolution reported for a 60% duty-cycle case.",
-    "plain": "Wind tunnels are used to test objects in moving air, and tests often need gusty air with a specific strength and size of swirls. This paper describes a fan-driven tunnel where rows of movable vanes are tilted by a control signal to create such gusts. The authors found that bigger vane tilts made the air much more turbulent, and changing the shape of the control signal changed how large the swirls were, while the strength stayed similar.",
-    "why": "Being able to set both how strong and how large the gusts are, independently, could make wind-tunnel tests more representative of real conditions such as wind over buildings or vehicles. The text does not establish how far these results transfer to other facilities or to real-world flows, so that link is uncertain."
-   },
-   "abstract": "Wind-tunnel experiments often require inflows with specific combinations of turbulence intensity and integral length scale because both can influence the measured response. To broaden the range of attainable inflows, this study uses pseudorandom vane excitation to generate large-scale turbulence and examines how both quantities vary with the amplitude and spectral shape of the vane-angle command. In each test, the 15 servo-driven vanes downstream of a 768-fan array received the same angle command, and all fans operated at a common, constant duty cycle. Hot-wire measurements covered twenty heights and selected spanwise and downstream positions. At a fan-control duty cycle of 60%, increasing vane angular amplitude raised profile-mean turbulence intensity from 7.3% to 31.8% under periodic forcing and from 6.2% to 23.0% under pseudorandom forcing. With the normalized pseudorandom command spectrum held fixed, larger angular amplitudes increased the low-frequency share of velocity variance, accompanied by longer correlation times and larger integral scales. At a root-mean-square angular amplitude of 15 degrees, changing the command spectrum yielded profile-mean integral length scales of 0.88-1.67 m at similar turbulence intensities. The principal features of the velocity spectra persisted between 2 and 4 m downstream, while integral scales continued to change. Both forcing types exhibited middle-region minima in turbulence intensity and integral scale. Regional analysis of a representative pseudorandom case linked these minima to weaker low-frequency fluctuations and shorter correlation times. These findings provide a basis for selecting vane inputs according to the turbulence-intensity and integral-scale requirements of the intended test region.",
    "source": "arxiv"
   }
  ]

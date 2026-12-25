@@ -1,7 +1,56 @@
 {
  "slug": "stars-sun",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.39865",
+   "title": "Making a case for Case B: Dissecting the long-period WR + Be binary WR 143 with HERMES and Gaia",
+   "url": "https://arxiv.org/abs/2612.39865",
+   "authors": [
+    "N. Van den put",
+    "D. Pauli",
+    "K. Deshmukh",
+    "H. Sana",
+    "K. Dsilva",
+    "T. Shenar"
+   ],
+   "label": "arXiv:2612.39865v1",
+   "primary_category": "astro-ph.SR",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Long-period Wolf-Rayet binaries can serve as benchmark systems to calibrate Case B mass transfer in massive binary stars.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Long-period Wolf-Rayet binaries can serve as benchmark systems to calibrate Case B mass transfer in massive binary stars. While binary evolution models predict a considerable population descending from such a mass transfer phase, observed systems supporting it remain scarce. We aim to constrain the orbital parameters of WR 143, a newly identified long-period WR + Be binary, based on spectroscopy from the Mercator telescope and astrometry from Gaia Data Release 4. We also investigate whether a past episode of Case B mass transfer can account for the present-day orbital and stellar parameters of the system. We analyzed high-resolution optical spectra obtained with the HERMES spectrograph on the Mercator telescope. We derived radial velocities (RVs) for the binary components and combined them with the astrometric observations to constrain the orbital parameters of the system. We also fitted stellar atmosphere models to the observed spectrum to determine the stellar parameters, including mass estimates, of both components. Finally, we compared stellar parameters with detailed single and binary stellar evolution models to test possible formation scenarios. We determine dynamical masses for the binary components $M_{\\rm WR} = 8.8^{+2.0}_{-2.1}\\,M_\\odot$ and $M_{\\rm Be} = 8.4^{+1.4}_{-1.6}\\,M_\\odot$, and report individual luminosities of $\\log(L_{\\rm WR}/L_\\odot)=5.3\\pm0.2$ and $\\log(L_{\\rm Be}/L_\\odot)=4.1\\pm0.2$ for the WR and Be components, respectively. Based on a best-fit orbital period of 887 days, eccentricity of 0.25, and the rapid rotation of the Be star, we find the binary formation channel most plausible for WR 143. We propose WR 143 as a candidate post-Case-B massive binary. It highlights the occurrence of post-interaction systems that retain non-zero eccentricities, and will serve as a key system to calibrate eccentric mass transfer in massive binaries.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.41303",
+   "title": "Reassessing the Secular Period Change of {\\delta} Cephei: Rotation and Numerical Resolution in Stellar Evolution Models",
+   "url": "https://arxiv.org/abs/2612.41303",
+   "authors": [
+    "Wafa Gull",
+    "Zuhoor Elahi",
+    "Christopher Sirola"
+   ],
+   "label": "arXiv:2612.41303v1",
+   "primary_category": "astro-ph.SR",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We investigate the numerical robustness of evolutionary period-change predictions for the classical Cepheid Delta Cephei using rotating MESA stellar structures and GYRE fundamental radial-mode periods.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We investigate the numerical robustness of evolutionary period-change predictions for the classical Cepheid Delta Cephei using rotating MESA stellar structures and GYRE fundamental radial-mode periods. In a controlled, wind-free model family of 5.23 solar masses, initial rotation fractions of 0.150 and 0.155 bracket the observed period-change rate of -0.1006 seconds per year. However, an independently evolved model at the interpolated rotation fraction of 0.1522 fails to reproduce this estimate. Full-track refinement of the MESA timestep coefficient from 1.0 to 0.5 changes the blueward period derivative from -0.126409 to -0.254749 seconds per year, substantially exceeding the effect of mesh-only refinement (-0.134093 seconds per year). Stronger combined refinement yields -0.322280 seconds per year. Despite similar radii of 44.755-44.776 solar radii at the observed-period crossing, the models exhibit markedly different contraction rates. Stellar contraction accounts for approximately 87 percent of the logarithmic period decrease, with the remainder associated with changes in the effective pulsation constant. Independent tests comprising 292 GYRE solutions on 73 fixed stellar structures reveal GL4-GL6 period differences below 0.0053 seconds, indicating that the tested pulsation integration schemes contribute comparatively little to the evolutionary numerical sensitivity. Additional diagnostics examine evolutionary trajectories, internal stellar properties, and derivative-fitting sensitivity. Full evolutionary numerical convergence and a unique initial rotation constraint remain unestablished. These findings highlight the importance of numerical validation before interpreting agreement between theoretical and observed Cepheid period-change rates as a reliable constraint on stellar rotation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.37897",
    "title": "Gaia Exoplanet Orbits, Demographics, and Evolution Survey (GEODES) III: Twin Binaries Are Rare Among Gaia's G Dwarf Planet Candidates and Common Among M Dwarfs",
@@ -31,12 +80,12 @@
    "primary_category": "astro-ph.EP",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Gaia Data Release 4 (DR4) contains thousands of planet candidates, which promise to yield new insights into the properties and formation of planets, provided they can be confirmed or statistically validated.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Gaia Data Release 4 (DR4) contains thousands of planet candidates, which promise to yield new insights into the properties and formation of planets, provided they can be confirmed or statistically validated.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Gaia Data Release 4 (DR4) contains thousands of planet candidates, which promise to yield new insights into the properties and formation of planets, provided they can be confirmed or statistically validated. The dominant false positive is a binary of two nearly equal brightness stars that results in a small photocenter motion. DR4 includes an estimate of each candidate's false positive probability. We tested these predictions by obtaining Keck/HIRES spectra of 72 planet candidate hosts. We chose targets where the astrometric orbit predicts well-separated spectral lines for the twin binary scenario. Among 24 cool stars (M1.5-M4), we found 16 double-lined binaries (SB2s), compared to 9-14 predicted by the Gaia team (1$\\sigma$). Among 32 hot stars below the Kraft break (F8-G9), we found none, compared to 2-6 predicted. Stars above the Kraft break have broad lines, often rendering SB2 searches inconclusive. In this sample, the measured rates of SB2s are consistent with the Gaia team's predictions at the $\\sim$2$\\sigma$ level, although our measured SB2 rates are lower than expected for G stars and higher than expected for M stars. For F8-G9 hosts, candidates with a high published probability of having a dark companion ($p_{\\rm dark} > 0.85$) are at least as pure against near-twin binaries as the Gaia team predicts and demographic studies could proceed with these candidates alone, factoring in the published FP rates. Cool hosts suffer significant contamination ($\\gtrsim$50%), and demographic studies should remove these false positives first.",
    "source": "arxiv"
@@ -54,12 +103,12 @@
    "primary_category": "astro-ph.SR",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Tomographic reconstructions of the global coronal electron density using white-light coronagraph observations from a single viewpoint have been extensively developed, whereas applications using simultaneous observations from multiple viewpoints remain relatively limited.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Tomographic reconstructions of the global coronal electron density using white-light coronagraph observations from a single viewpoint have been extensively developed, whereas applications using simultaneous observations from multiple viewpoints remain relatively limited.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Tomographic reconstructions of the global coronal electron density using white-light coronagraph observations from a single viewpoint have been extensively developed, whereas applications using simultaneous observations from multiple viewpoints remain relatively limited. Here we develop a log-density tomography technique for reconstructing the three-dimensional coronal electron density from single-view and multiview polarized-brightness (pB) observations. The new method avoids unphysical negative-density artifacts and recovers more compact and fine-scale density structures while preserving globally averaged radial density profiles consistent with previous approaches. Applied to coordinated observations from STEREO/COR1-A, STEREO/COR1-B, and SOHO/LASCO-C2, the technique enables static multiview tomographic reconstructions of the global corona at a cadence of approximately four days, substantially reducing the data-acquisition interval compared with single-view tomography. The resulting three-dimensional density distributions provide valuable quantitative constraints for evaluating global coronal magnetic and thermodynamic models, demonstrating the potential of multiview tomography for studying the structure and evolution of the global corona.",
    "source": "arxiv"
@@ -993,54 +1042,6 @@
     "why": "Systems like these are useful test cases for how stars evolve when they exchange mass, and the text says some of the companions may be hard to detect directly, so the findings point to where future infrared observations could help. The text itself does not claim wider consequences beyond these three systems."
    },
    "abstract": "The properties of the eclipsing binaries SMC004701.39-732645.8, SMC005609.41-722809.2 and PW Pup are examined using archival photometric and spectroscopic observations. These systems have orbital periods of hundreds of days, and contain highly evolved components with temperature differences of at least 1000 - 2000K. The SMC systems are among the brightest eclipsing binaries in that galaxy at visible wavelengths, and show excess thermal emission that appears to be typical for luminous K and M giants in that galaxy. A preliminary mass function for SMC004701 suggests a minimum mass for the secondary of 3.8 +/- 0.8 Msolar, whereas the PW Pup mass function indicates a minimum mass for the secondary of 3.2 +/- 0.3 Msolar. Light curve elements are examined for a range of mass ratios using observations at visible and mid-infrared (MIR) wavelengths. The results suggest that SMC004701 may prove to be a double line spectroscopic binary at visible wavelengths. However, with the possible exception of emission from a circumstellar disk, infrared observations will likely be required to detect light from the secondary in the other two systems. All three systems have likely experienced mass transfer, and had components with initial masses that correspond to B spectral types on the main sequence. The light associated with the secondary likely originates from a shell or disk that obscures a hotter central star.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29181",
-   "title": "Identifying Distant and Highly Reddened Star Clusters: 486 Open Clusters and Candidates in the Dusty Galactic Disk",
-   "url": "https://arxiv.org/abs/2611.29181",
-   "authors": [
-    "Zhihong He",
-    "Xiaoping Wang",
-    "Qian Cui",
-    "Yangping Luo",
-    "Kun Wang"
-   ],
-   "label": "arXiv:2611.29181v1",
-   "primary_category": "astro-ph.GA",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Open cluster: a loose group of stars formed together, typically a few hundred to a few thousand stars.\n- Gaia: an ESA satellite that measures positions, motions (proper motion) and distances (parallax) of over a billion stars.\n- 2MASS: an earlier near-infrared sky survey; infrared light passes through dust more easily than visible light.\n- Extinction (Av): how much starlight is dimmed by dust, measured in magnitudes; Av of 5 means roughly 100 times fainter in visible light.\n- Kiloparsec (kpc): about 3,260 light-years; 6.9 kpc is roughly 22,000 light-years away.\n- Galactic warp: a bending of the Milky Way's outer disk, with one side tilted up and the other down.\n- DBSCAN: a standard computer algorithm that groups nearby points in data.",
-    "difficulty": "research-level",
-    "one_liner": "Using Gaia DR3 astrometry with 2MASS near-infrared photometry and a Bayesian membership scheme, the authors report 486 clusters and candidates in the dust-obscured Galactic disk, 450 of them without a literature counterpart.",
-    "plain": "Star clusters are groups of stars born together and moving together through the Milky Way. Many distant clusters are hidden behind interstellar dust, which blocks visible light, so astronomers have found fewer of them. This paper searches for such groups by combining a European space telescope's motion and brightness catalogue with infrared measurements, which see through dust better.",
-    "why": "The sample adds hundreds of mostly distant, heavily dust-covered clusters to a region that has been poorly mapped, and the authors suggest it may serve as a baseline for the next Gaia data release. The text also reports that the new objects show the north-south tilt of the Galactic warp, though the strength of that link is for readers to judge from the full paper."
-   },
-   "abstract": "The Gaia mission has transformed the census of Galactic star clusters. Most discoveries were based on Gaia DR2 and EDR3, and the rate of new large cluster catalogues has declined since 2023. The distant and dusty part of the disk is still poorly sampled because optical data are strongly affected by extinction. We search for star clusters in the Galactic disk using Gaia DR3 astrometry and photometry, together with 2MASS near-infrared photometry. We scan trial cluster centers in Galactic position, proper motion, and parallax space, assign a Bayesian membership probability to each star, construct a relative density map, and use DBSCAN solely to separate neighboring peaks. We identify 486 clusters and candidates with astrometric quality comparable to that of previously reported clusters. Of these, 450 have no literature counterpart, while 36 are known clusters that were not recovered in earlier Gaia cluster searches. The median distance is 6.9 kpc, and 39% of the objects lie beyond 8 kpc. The median extinction is Av = 5.10 mag, and 16% of the objects have Av > 8mag. The new objects fill a sparsely sampled region of the distance--extinction plane. Their distribution reveals the north--south displacement of the Galactic warp, and high-latitude objects are on average farther, older, and less extincted. Gaia DR3 still offers room for distant, dust-obscured clusters, and this sample provides a baseline for Gaia DR4. All cluster parameters, member star information, spatial distribution maps, and color-magnitude diagrams can be downloaded from https://zenodo.org/records/24431850.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.28343",
-   "title": "Multiplicity of Normal A-Type Field Stars of Low Projected Rotational Velocity",
-   "url": "https://arxiv.org/abs/2611.28343",
-   "authors": [
-    "Daryl W. Willmarth",
-    "Francis C. Fekel",
-    "Helmut A. Abt"
-   ],
-   "label": "arXiv:2611.28343v1",
-   "primary_category": "astro-ph.SR",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- A-type stars: hot, white-ish stars somewhat more massive than the Sun.\n- Projected rotational velocity (vsini): how fast a star spins, measured only along our line of sight, so it is a lower limit.\n- Radial velocity: the star's speed toward or away from us, measured from Doppler shifts in its light; periodic changes reveal an unseen companion.\n- Orbital elements: numbers describing a companion's orbit (period, size, shape, orientation).\n- Multiplicity fraction: the share of stars that have one or more companions.\n- Tidal interaction: gravitational pull between close companions that can slow a star's spin, mainly when the orbit is tight.\n- Main sequence: the long stable core-hydrogen-burning phase of a star's life.\n- Peculiar spectra: unusual chemical patterns in a star's light.",
-    "difficulty": "research-level",
-    "one_liner": "A 30-year radial-velocity survey of 119 slowly rotating, non-peculiar A-type dwarf and subgiant stars finds a multiplicity fraction of 0.64 and argues that tidal braking in short-period binaries is unlikely to explain their slow spins.",
-    "plain": "Astronomers wanted to know how many of the moderately hot, ordinary \"A-type\" stars that spin slowly have companion stars. Over more than 30 years they tracked the back-and-forth motion of 119 such stars toward and away from us, which reveals hidden partners. They worked out the orbits for 43 of them and, adding other known companions, found that about 64% of these stars have at least one companion.",
-    "why": "The result bears on why some stars spin slowly while most fast spinners look normal, a question that connects star formation and binary evolution. The authors report that only 6 of the 80 companion-bearing stars have orbits shorter than 10 days, so tides are probably not the main reason for their slow spin; the text does not establish a single cause."
-   },
-   "abstract": "While nearly all rapidly rotating (vsini > 120 km/s) A stars are observed to have normal spectra, a significant fraction (~43%) of slow rotators have peculiar spectra although many do not. For over 30 years, we conducted a radial velocity survey of 119 non-peculiar, slowly rotating dwarf or subgiant A stars. We determined orbital elements and related parameters for 43 systems and along with known visual binaries, common proper motion companions and stars with proper motion anomalies, find a multiplicity fraction of 0.64. We compared our results to recent findings concerning similar stars. We also examined whether the slow rotation of our sample of could have been caused by tidal interactions in short-period binaries. Of the 80 stars that we determined to be at least binary in nature or to show other evidence of having companions, only 6 have periods < 10 days. Thus, a large majority have periods that are much too long for tidal forces to have reduced their rotation rates while they are on the main-sequence. We also observed a small sample of rapid rotators (vsini = 125-230 km/s) over a shorter time interval to judge the accuracy of our measuring techniques on A stars with very broad lines. Orbital elements for 5 non-survey A-type stars, also with low vsini, are listed with our results, but are not included in the statistical discussion.",
    "source": "arxiv"
   }
  ]

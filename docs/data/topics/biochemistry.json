@@ -1,7 +1,66 @@
 {
  "slug": "biochemistry",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.776042",
+   "title": "Oxysterols suppress NK cell cytotoxicity and are associated with rapid membrane disruption and delayed metabolic inhibition",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776042v1",
+   "authors": [
+    "Choi, C.",
+    "Keane, C.",
+    "Alharbi, M. S.",
+    "Baier, D.",
+    "Rogerson, E.",
+    "Fergus, C.",
+    "Sankhla, S.",
+    "Wang, X.",
+    "Tsalkitzis, I.",
+    "Plunket, K.",
+    "Ahmed, A.",
+    "Drotleff, B.",
+    "Aguiar, C.",
+    "Kelly, V.",
+    "Gardiner, C. M.",
+    "Finlay, D. K."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.776042 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Oxysterols are immunomodulatory lipids with emerging roles in tumour microenvironments, but their impact on natural killer (NK) cell function remains unclear.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Oxysterols are immunomodulatory lipids with emerging roles in tumour microenvironments, but their impact on natural killer (NK) cell function remains unclear. Here we show that multiple side-chain-oxidised oxysterols, including 24-hydroxycholesterol (24-HC), 25-HC and 27-HC, suppress NK cell cytotoxicity, granzyme B and perforin expression, and interferon-{gamma} production. Mechanistically, oxysterols suppress SREBP-dependent metabolic reprogramming during NK cell activation. However, cytotoxicity is impaired within hours of exposure, before major metabolic changes become apparent. This early functional defect is accompanied by alterations in membrane order, motility and cell polarisation. Acute oxysterol exposure disrupts plasma membrane order, reduces NK cell motility, and impairs cell polarisation. In human NK-92 cells, oxysterols similarly suppress cytotoxicity and membrane organisation, while enforced expression of the oxysterol-metabolising enzyme CYP7B1 restores function despite persistent membrane alterations. Together, these data reveal temporally distinct early and late cellular responses to oxysterol exposure, with rapid alterations in membrane organisation accompanying early functional impairment and broader metabolic suppression emerging at later timepoints.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.19.775441",
+   "title": "Zn2+-dependent substrate expansion of a Klebsiella pneumoniae Inositol monophosphatase reveals tyrosine phosphatase like activity",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775441v1",
+   "authors": [
+    "Jena, A. K.",
+    "Yadav, V. K.",
+    "Bhattacharyya, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.19.775441 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Inositol monophosphatases (IMPases) are a family of metal ion-dependent phosphatases with a conserved catalytic core.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Inositol monophosphatases (IMPases) are a family of metal ion-dependent phosphatases with a conserved catalytic core. However, the extent to which the catalytic metal influences substrate specificity is not clear. Here, we describe the biochemical and structural characterization of KpnIMPase II of Klebsiella pneumoniae. This enzyme shows the expected features of a canonical IMPase, including Mg2+-dependent hydrolysis of D-myo-inositol-1-phosphate (IPD), sensitivity to Li+, and a conserved IMPase catalytic centre. In addition to its canonical activity, KpnIMPase II displayed broader phosphatase activity in the presence of Zn2+, with the ability to hydrolyze IPD, L-tyrosine phosphate (Tyr-p), and p-nitrophenyl phosphate (pNPP). The kinetic and Zn2+-dependence profiles of IPD and Tyr-p hydrolysis were completely different, which suggests that the effect of Zn2+ is not limited to simple replacement of Mg2+ at the catalytic site but is associated with changes in substrate utilization. To understand the structural basis of this activity, we determined crystal structures of KpnIMPase II in complex with IPD (PDB ID: 44LX), Tyr-p (PDB IDs: 26ZP, 27DO), and pNPP (PDB ID: 27DJ). Despite their chemical differences, all three phosphomonoester substrates occupy the same conserved metal-associated phosphate-binding region of the active site. Tyr-p was consistently observed within the catalytic cleft in two independent crystal forms. In addition, an extended PEG molecule positioned near the Tyr-p-binding region in PDB 26ZP indicated an open route from the active site toward the protein surface, raising the possibility that the cleft can accommodate larger phosphotyrosine-containing substrates. Overall, our biochemical and structural results show that Zn2+ can broaden the substrate profile of KpnIMPase II beyond its conventional IMPase activity and provide a structural explanation for its Tyr-p phosphatase-like activity.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.18.775215",
    "title": "Limited proteolysis mass spectrometry guides the biochemical interpretation of AI-generated protein conformational ensembles",
@@ -17,12 +76,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Proteins are dynamic molecules whose functions depend on their ability to adopt alternative conformations.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Proteins are dynamic molecules whose functions depend on their ability to adopt alternative conformations.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Proteins are dynamic molecules whose functions depend on their ability to adopt alternative conformations. While artificial intelligence (AI) is transforming our ability to explore protein conformational landscapes, assigning biochemical meaning to individual conformations remains a fundamental challenge. Here, we show that limited proteolysis coupled with mass spectrometry (LiP-MS) provides experimental signatures that can guide the interpretation of these landscapes. By mapping ATP- and staurosporine-responsive peptides onto experimentally determined structures of 41 proteins, we identified recurring ligand-associated structural trends involving reduced solvent accessibility, increased residue depth and increased local packing. These trends were most apparent in regions covered by fully tryptic LiP-responsive peptides and enabled discrimination of experimental conformational states with 72% accuracy across 25 structural comparisons. Exploiting these structural signatures to rank AI-generated conformations of six proteins, we achieved balanced accuracies of 79% and 85% when prioritizing 20% and 14% of the analyzed models, respectively. Our findings establish a proof of principle for using proteome-scale experimental probing to assign biochemical relevance to AI-generated protein conformations, providing a route toward condition-specific interpretation of protein conformational landscapes.",
    "source": "biorxiv"
@@ -41,12 +100,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Glycoside hydrolase family 186 (GH186) contains anomer-inverting transglycosylases that close linear beta-(1,2)-glucans through an alpha-(1,6) linkage.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Glycoside hydrolase family 186 (GH186) contains anomer-inverting transglycosylases that close linear beta-(1,2)-glucans through an alpha-(1,6) linkage.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Glycoside hydrolase family 186 (GH186) contains anomer-inverting transglycosylases that close linear beta-(1,2)-glucans through an alpha-(1,6) linkage. How these enzymes promote intramolecular substitution without a covalent glycosyl-enzyme intermediate, and why turnover decreases as the preferred ring expands, remain open questions. Here, we investigate the DP21-producing enzyme from Pseudoalteromonas espejiana (PeOpgD) using ab initio quantum mechanics/molecular mechanics (QM/MM) enhanced sampling with QM_eMMa. The reactive complex features a distorted glucosyl donor whose geometry already resembles the oxocarbenium-ion-like transition region, positioning the nucleophile for attack. A chemical activation free energy of 13.0 +/- 0.5 kcal/mol characterizes a dissociative, asynchronous substitution with early acid-assisted cleavage and late nucleophilic bond formation coupled to a water- and substrate-mediated relay terminating at D304. Conformational preparation of the Michaelis complex costs approximately 6.1 kcal/mol, yielding an effective activation free energy of approximately 19.1 kcal/mol, consistent with the turnover inferred from homolog activities. The overall reaction is exergonic (Delta G0 = -7.9 kcal/mol), consistent with experimental product formation. Exploratory Monte Carlo estimates suggest that the decreasing accessibility of near-attack conformations with glucan length contributes to the family-wide activity trend. Together, these findings link the local stereoelectronic mechanism of anomer inversion to the conformational cost of assembling a cyclization-competent complex.",
    "source": "biorxiv"
@@ -1593,52 +1652,6 @@
     "why": "Low albumin is already linked to worse outcomes in heart failure, so this work tests whether albumin is a cause rather than just a marker, and suggests a possible treatment direction. The evidence comes from mice and cultured heart cells only, so it does not show that albumin would work in patients; the abstract also gives no detail on dosing or clinical testing."
    },
    "abstract": "Aims Heart failure (HF) is a global health challenge due to its high incidence, mortality, and socioeconomic burden. Despite medical advancements, HF prognosis remains poor, highlighting the need for enhanced understanding and treatment strategies. Serum albumin, a key circulatory protein, has gained attention as a biomarker in cardiovascular diseases. Low serum albumin levels are linked to HF incidence, progression, and prognosis, suggesting its regulatory role, though mechanisms remain unclear. This study aimed to elucidate the role of serum albumin in HF pathogenesis and investigate its potential therapeutic effects. Methods and results A mouse model of pressure overload-induced HF was established via transverse aortic constriction (TAC). Serum albumin levels were significantly decreased in HF mice. Administration of recombinant mouse serum albumin (rMSA) effectively restored serum albumin concentrations, improved cardiac systolic function, alleviated cardiac hypertrophy and fibrosis, and reduced inflammatory responses, collectively attenuating disease progression. In contrast, albumin-knockout (Alb-/-, AKO) HF mice displayed aggravated pathological manifestations compared with wild-type (WT) controls, whereas rMSA supplementation markedly ameliorated these impairments. In vitro experiments demonstrated that rMSA protected against phenylephrine (PE)-induced hypertrophy in cardiomyocytes. To elucidate the underlying mechanism, transcriptomic analyses of cardiac tissues revealed that albumin played a critical role in improving mitochondrial homeostasis. Experimental validation further demonstrated that albumin activated the PKA-LKB1-AMPK signaling axis, leading to improved mitochondrial respiratory function and oxidative phosphorylation, as well as enhanced mitochondrial quality control. These changes promoted fatty acid oxidation and optimized energy metabolism, thereby reversing the energy imbalance underlying cardiac dysfunction. Conclusion Our study suggests that serum albumin exerts a protective effect in HF by improving mitochondrial dysfunction and energy metabolism disorders, thus reversing energy imbalance and mitigating disease progression. These results support recombinant serum albumin as a promising therapeutic for HF, with its mechanism involving the critical improvement of mitochondrial homeostasis.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.18.767499",
-   "title": "Synthesis of Cellulose Nanofiber Hydrogel Beads from Typha angustifolia for the Immobilization of Protease",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767499v1",
-   "authors": [
-    "Ameh, B. E.",
-    "Egwim, E. C.",
-    "Ossamulu, F. i."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.18.767499 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Cellulose: the structural fiber of plant cell walls; cellulose nanofibers are very thin strands of it.\n- Hydrogel: a water-filled, soft, net-like material; here the beads absorb about four times their weight in water.\n- Immobilization: fixing an enzyme onto a solid support so it stays in place and can be reused.\n- Protease: an enzyme that cuts proteins into smaller pieces.\n- Covalent binding: attaching the enzyme by strong chemical bonds rather than loose contact.\n- Specific activity: enzyme activity per milligram of protein; higher means more active.\n- Half-life: how long the enzyme keeps half its activity under operating conditions.\n- Glutaraldehyde and sodium periodate: chemicals used to crosslink and to introduce reactive groups.",
-    "difficulty": "intermediate",
-    "one_liner": "Cellulose nanofibers extracted from the invasive aquatic plant Typha angustifolia were oxidized, blended with polyvinyl alcohol, and crosslinked into hydrogel beads that serve as a covalent support for immobilizing crude protease.",
-    "plain": "Typha angustifolia is an invasive water plant that causes trouble for wetlands and irrigation channels. This study turned its fibrous cellulose into small water-swollen gel beads, then attached a crude protease (a enzyme that breaks down proteins) to them. The enzyme on the beads kept more activity over time and worked across a somewhat wider range of temperature and pH than the free enzyme.</plain>\n<parameter name=\"why\">It offers one way to put an invasive plant to use while making enzyme catalysts easier to reuse, which matters for industrial processes. The text reports only laboratory measurements, so practical or industrial value is not yet shown.",
-    "why": ""
-   },
-   "abstract": "Typha angustifolia, an invasive aquatic macrophyte, poses a persistent challenge to wetland and irrigation management, yet its cellulose-rich biomass represents an underexploited feedstock for value-added biomaterials. This study reports the synthesis of cellulose nanofiber (CNF) hydrogel beads from T. angustifolia and evaluates their performance as a support matrix for protease immobilization. Cellulose was isolated by chlorite delignification and alkaline treatment, oxidized with sodium periodate to introduce aldehyde functional groups, blended with polyvinyl alcohol (PVA), and crosslinked with glutaraldehyde to form hydrogel beads. The beads exhibited a high water-absorption capacity of 399.67 {plus minus} 0.53% and a mechanical strength of 1.27 MPa. Covalent immobilization of crude protease onto the beads increased specific activity nearly threefold, from 24.56 {plus minus} 0.39 U/mg for the free enzyme to 59.20 {plus minus} 1.06 U/mg for the immobilized enzyme, corresponding to a loading efficiency of 50.61%. The immobilized enzyme also displayed broadened thermal and pH optima, shifting from 40 {degree sign}C to 50 {degree sign}C and from pH 8.0 to 9.0, respectively, and an extended operational half-life from 4.40 h to 11.37 h. These findings support the valorization of invasive Typha biomass into a robust, biodegradable support system with potential application in industrial biocatalysis.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.20.768189",
-   "title": "AlphaFold-assisted design of a modular Laminin E8 Fragment Panel",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.20.768189v1",
-   "authors": [
-    "Litzau, L. A.",
-    "Kruse, A. C.",
-    "Blacklow, S. C."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.20.768189 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Laminins: large three-chain proteins (α, β, γ) that form a major part of basement membranes, the thin sheets that support tissues.\n- Recombinant: made in engineered cells rather than extracted from animal tissue.\n- E8 fragment: a shortened, functional piece of laminin that keeps its cell-adhesion activity.\n- Integrins: cell-surface receptors that attach cells to the extracellular matrix.\n- AlphaFold: an AI tool that predicts the 3D shape of proteins from their sequence, used here to guide the design of fragments.\n- Isoform: a variant of the same protein built from a different combination of chains.",
-    "difficulty": "research-level",
-    "one_liner": "Using AlphaFold structure predictions, the authors optimize recombinant laminin E8 fragments and build a modular panel of interchangeable α, β and γ chains that can be combined to make all laminin isoforms, with the fragments shown to support adhesion of cells expressing their matching integrins.",
-    "plain": "Laminins are large protein assemblies that form part of the scaffolding around cells in tissues, but they are too big to make easily in the lab. This work uses an AI protein-structure tool, AlphaFold, to design smaller working pieces of laminin, called E8 fragments, that can be produced in cells in culture. The authors built a set of interchangeable pieces that can be mixed to form the different laminin versions, and reported that these pieces help cells stick to them when those cells carry the matching receptors.",
-    "why": "Having a readily made, mix-and-match set of laminin fragments could make it easier to study stem cells, organoids and the cell receptors (integrins) that grip laminin. The text does not report how widely these tools have been adopted or how they compare with existing laminin preparations, so their practical impact is still to be seen."
-   },
-   "abstract": "Laminins are large, heterotrimeric glycoproteins that are a major structural component of basement membranes and the extracellular matrix. Although they are difficult to produce recombinantly because of their large size, a smaller fragment of the laminin heterotrimer that supports cell adhesion and cell migration, termed E8, can be recombinantly expressed. Here, we use AlphaFold to optimize laminin E8 fragments and design a panel of interchangeable laminin , {beta}, and {gamma} chains that can be combined to produce all isoforms recombinantly. These recombinant E8 fragments support adhesion of cells bearing their cognate integrins, and will be useful tools for stem-cell, organoid, and laminin-binding integrin biology research.",
    "source": "biorxiv"
   }
  ]

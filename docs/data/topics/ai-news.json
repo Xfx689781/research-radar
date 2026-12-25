@@ -1,7 +1,91 @@
 {
  "slug": "ai-news",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "news:8100670d07e30f71",
+   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "authors": [
+    "Sarah Perez"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:b0e7b232a28ff2cf",
+   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "authors": [
+    "Sarah Perez"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:454545459dcac2b5",
+   "title": "AI in science: 5 existential questions, answered",
+   "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+   "authors": [
+    "Daniel Grushkin"
+   ],
+   "label": "Artificial intelligence – MIT Technology Review",
+   "primary_category": "technologyreview.com",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "The first robot designed to perform scientific research all on its own was called Adam.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
+   "source": "rss"
+  },
+  {
+   "uid": "news:394918179be14404",
+   "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+   "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+   "authors": [
+    "Lillian Perlmutter, James O'Donnell"
+   ],
+   "label": "Artificial intelligence – MIT Technology Review",
+   "primary_category": "technologyreview.com",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
+   "source": "rss"
+  },
   {
    "uid": "news:c556a47a1de8ae24",
    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -13,12 +97,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
    "source": "rss"
@@ -32,12 +116,12 @@
    "primary_category": "openai.com",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
    "source": "rss"
@@ -51,12 +135,12 @@
    "primary_category": "openai.com",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
    "source": "rss"
@@ -70,12 +154,12 @@
    "primary_category": "openai.com",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "OpenAI is opening an office in Toronto and hiring locally.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "OpenAI is opening an office in Toronto and hiring locally.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
    "source": "rss"
@@ -91,12 +175,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
    "source": "rss"
@@ -2873,107 +2957,6 @@
     "why": "Companies running AI tools across thousands of software projects at once is a practical question for engineering teams, but the article's content is unknown here, so its significance cannot be judged from what is provided. It may connect to wider efforts to bring AI assistants into large software organizations."
    },
    "abstract": "",
-   "source": "rss"
-  },
-  {
-   "uid": "news:724878a26e68ea5b",
-   "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-   "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-   "authors": [
-    "Sarah Perez"
-   ],
-   "label": "AI News & Artificial Intelligence | TechCrunch",
-   "primary_category": "techcrunch.com",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- AI products often send user data to company servers to process it.\n- \"Encrypted\" means data is scrambled so only holders of a secret key can read it.\n- Some privacy designs aim for \"zero-knowledge\" setups, where a service can run without seeing the content, but the article does not say whether Maple uses one.\n- Venture funding of $5.3 million is a modest seed-stage round.\n- The article is a brief company announcement with little technical detail.",
-    "difficulty": "introductory",
-    "one_liner": "A funding announcement for Maple, a startup that says its encrypted AI architecture is built so the company itself cannot read users' private data.",
-    "plain": "A startup called Maple has raised $5.3 million to build AI products. The company says its design keeps users' private information locked up so that even Maple cannot see it. The article is short and gives only this high-level description, so the details of how it works are not clear from the text.",
-    "why": "Many AI tools require users to share personal data with the company running them, so a design that avoids this is of interest to people concerned about privacy. The text does not show how well the approach works in practice, so its value is still unproven."
-   },
-   "abstract": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:6e5f032fb046721a",
-   "title": "Even the best AI agents struggle with everyday life",
-   "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-   "authors": [
-    "Rebecca Bellan"
-   ],
-   "label": "AI News & Artificial Intelligence | TechCrunch",
-   "primary_category": "techcrunch.com",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- AI agent: an AI system that does multi-step tasks for a user, such as booking, emailing, or browsing, rather than only answering questions.\n- Benchmark: a standard test set used to measure and compare how well AI systems perform.\n- Reliability and safety: whether the assistant gets tasks right consistently and avoids side effects, such as sending the wrong message or making an unwanted change.\n- The article is short and gives no specific figures, named tests, or named models, so it should be read as a summary of a claim rather than a full account.",
-    "difficulty": "introductory",
-    "one_liner": "A news piece reporting that a new benchmark finds even leading AI models often fail to complete everyday tasks reliably and safely, sometimes creating new problems while trying.",
-    "plain": "Millions of people now use personal AI assistants, the kind that can act on your behalf. The article describes a new test, called a benchmark, which found that even the most advanced AI models often fail to finish ordinary tasks dependably and safely, and can cause new problems along the way.",
-    "why": "It points to a gap between how widely these assistants are being adopted and how reliable they are in routine use. The text does not give details of the tasks, scores, or the test design, so its broader significance is hard to judge from this piece alone."
-   },
-   "abstract": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new problems.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:16565a3f5dc091b0",
-   "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
-   "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-   "authors": [],
-   "label": "Hugging Face - Blog",
-   "primary_category": "huggingface.co",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Simulation (sim): a computer model of a robot and its surroundings where it can practice safely and quickly.\n- Sim2Real (\"sim to real\"): the step of transferring a skill learned in simulation to a physical robot, which often behaves differently than the model predicted.\n- Obstacle avoidance: a robot sensing and steering around objects in its path.\n- Isaac Lab and Newton: software tools for robot simulation and training; the item's text does not explain their roles in detail.\n- Microduck: the name of the small robot in the title; no further details are given in the provided text.",
-    "difficulty": "intermediate",
-    "one_liner": "A news item titled \"Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton\" describes a simulation-to-real-robot workflow for obstacle avoidance, but the body text is unavailable, so its specific methods and results cannot be confirmed.",
-    "plain": "This item is about teaching a small robot, called Microduck, to avoid obstacles by first training it in a computer simulation and then moving that training onto a real machine. The text provided is empty, so I cannot say what was built, how well it worked, or what results were reached.",
-    "why": "Moving robot skills from simulated training to physical hardware is a known challenge in robotics, so the topic may be of interest to people following robot learning. Beyond the title, I cannot judge its significance or what it connects to."
-   },
-   "abstract": "",
-   "source": "rss"
-  },
-  {
-   "uid": "news:42cb577d7e7884cb",
-   "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-   "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-   "authors": [
-    "Lauren Forristal"
-   ],
-   "label": "AI News & Artificial Intelligence | TechCrunch",
-   "primary_category": "techcrunch.com",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- An AI agent is a chatbot-style program that can carry out tasks for a user, such as searching for or buying products, not just answering questions.\n- Muse is described here as Meta's AI agent; the text does not explain its features or how widely it is available.\n- Black Friday is the November shopping day in the US when many retailers run large discounts.\n- Partnerships like this one usually mean a store's product listings are connected to an AI platform, but the text does not describe the terms or data arrangements.\n- The source is a brief news item, so the details of the deal are thin.",
-    "difficulty": "introductory",
-    "one_liner": "Walmart says customers can now shop its Black Friday deals through Muse, an AI agent built by Meta.",
-    "plain": "Walmart has added its Black Friday sale items to Muse, a Meta AI assistant. Shoppers can use the assistant to look for and buy these deals without leaving the chat. The text is a short announcement and does not say how the feature works in detail.",
-    "why": "It is a small example of retailers putting their products inside AI assistants, a trend that could change how people find and buy things online. The text gives no sales figures or user numbers, so its wider impact is uncertain."
-   },
-   "abstract": "Walmart now lets customers shop Black Friday deals through Muse, Meta’s AI agent.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:3c6728c1bfd19879",
-   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-   "authors": [],
-   "label": "OpenAI News",
-   "primary_category": "openai.com",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Proteins are chains of molecules that do most of the work in living cells; their shape determines their job.\n- \"Protein design\" means creating new protein sequences or shapes for a purpose, such as treating disease.\n- \"Binding\" means one molecule sticking to another, often a key step in how drugs act.\n- A \"target\" is the specific molecule a designed protein is meant to bind to.\n- \"Lab tests\" usually mean experiments in a physical lab, but the article gives no details of them.\n- \"GPT\" refers to a family of large language models; the article does not explain what GPT-6 is or who built it.",
-    "difficulty": "intermediate",
-    "one_liner": "A news item reports that GPT-6 models can design protein structures and sequences through reasoning and code, with lab tests reportedly finding evidence of binding across five targets.",
-    "plain": "The article says a new AI model called GPT-6 can help design proteins, the small molecular machines that make up much of living cells. According to the text, the AI reasoned its way to designs and wrote code to produce them, and lab tests found signs that these designs attached to five chosen targets. The text is very short, so it gives no details on how the tests were run or how strong the binding was.",
-    "why": "If accurate, AI that designs working proteins could speed up drug and biotech research, which is why it draws attention. The article is too brief to show how significant the result is, and it does not name a source, paper, or independent check, so the claim should be treated cautiously until more detail appears."
-   },
-   "abstract": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
    "source": "rss"
   }
  ]

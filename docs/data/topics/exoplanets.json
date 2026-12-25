@@ -1,7 +1,64 @@
 {
  "slug": "exoplanets",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.40685",
+   "title": "GUIBRUSHR - A comprehensive tool to characterize exoplanet atmospheres at different spectroscopic resolutions and with a multi-instrument approach",
+   "url": "https://arxiv.org/abs/2612.40685",
+   "authors": [
+    "Francesco Amadori",
+    "Paolo Giacobbe",
+    "Matteo Brogi",
+    "Patricio E. Cubillos",
+    "Alessia di Paola",
+    "Mario Basilicata",
+    "Federico Biassoni",
+    "Aldo Stefano Bonomo",
+    "Francesco Borsa",
+    "Mattia Claudio D'Arpa",
+    "Gloria Guilluy",
+    "Michael R. Line",
+    "Monica Rainer",
+    "Peter C. B. Smith",
+    "Alessandro Sozzetti",
+    "Tiziano Zingales"
+   ],
+   "label": "arXiv:2612.40685v1",
+   "primary_category": "astro-ph.EP",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "The composition of exoplanetary atmospheres contains important clues about planet formation, evolution, and potential habitability.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The composition of exoplanetary atmospheres contains important clues about planet formation, evolution, and potential habitability. By observing these atmospheres at different wavelengths and orbital phases, we can reveal the chemical composition, thermal structure, and physical processes occurring in these distant worlds. The ability to retrieve atmospheric properties from spectroscopic data has rapidly developed with the advancement of observational capabilities and data analysis techniques. Ground-based high-resolution spectroscopy with optical and NIR echelle spectrographs and space-based low-resolution spectrophotometry provide complementary information thanks to their sensitivity to different atmospheric depths. Atmospheric characterization requires multiple, separate, sophisticated numerical tools that rely on common frameworks such as spectral processing pipelines for handling telluric and stellar contamination on HR datasets, radiative transfer codes, and Bayesian inference methods. However, retrieval frameworks that account for the different spectral content and analysis steps of space- and ground-based observations are still scarce. Here we present and validate GUIBRUSHR (Graphic User Interface for Bayesian Retrieval Using Spectroscopy at High Resolution), a module-based tool aimed at unifying data analysis and atmospheric retrievals, including HR-specific steps such as telluric line removal and cross-correlation function analysis. GUIBRUSHR is designed with a modular architecture intended to facilitate extension to current and upcoming instruments such as ANDES@ELT and ARIEL.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.40184",
+   "title": "A reliability score for Gaia DR4 asteroid rotation periods: period doubling and scanning-law aliases",
+   "url": "https://arxiv.org/abs/2612.40184",
+   "authors": [
+    "Sehaj Hitesh Chawla"
+   ],
+   "label": "arXiv:2612.40184v1",
+   "primary_category": "astro-ph.EP",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Gaia Data Release 4 (DR4) gives rotation periods for about 55,500 asteroids from sparse photometry fitted with a triaxial ellipsoid, but no probability that a period is correct.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Gaia Data Release 4 (DR4) gives rotation periods for about 55,500 asteroids from sparse photometry fitted with a triaxial ellipsoid, but no probability that a period is correct. We derive one from a comparison with the Asteroid Lightcurve Database (LCDB). For the 3696 asteroids with the most reliable LCDB periods (quality U=3), 76% of the DR4 periods are correct: 88% for amplitudes above 0.5 mag but less than 35% below 0.15 mag. Two errors are systematic. An ellipsoid has two maxima per rotation, so a single-peaked lightcurve is fitted at twice the true period. Of the periods that are correct or doubled, 7.5% are doubled at amplitudes below 0.2 mag and 0.3% above 0.3 mag; all nine tidally locked satellites have doubled periods. Aliases of the 6 h spin period of Gaia affect 11% of the asteroids with periods of 2.4-4 h. For every period we publish a reliability score, the calibrated probability that it agrees with the LCDB, from a classifier trained on DR4 catalog columns for the 15,568 asteroids with LCDB periods of quality U>=2 (area under the ROC curve 0.90 for U=3). A score of at least 0.8 keeps 59% of the U=3 asteroids, 95% of them with correct periods; the unflagged solutions are 60%, of which 85% are correct. The score rejects almost all DR4 periods above 200 h, although about a fifth of them are correct. For the other 39,920 DR4 periods it predicts a success rate of about 50%, an estimate that may be biased in either direction.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.39263",
    "title": "TESSting the relation between inner transiting planets and outer astrometric giants using Gaia DR4",
@@ -13,12 +70,12 @@
    "primary_category": "astro-ph.EP",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "The correlation between inner small planets and outer giant planets provides a key constraint on models of planet formation and evolution, but its strength has been debated.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The correlation between inner small planets and outer giant planets provides a key constraint on models of planet formation and evolution, but its strength has been debated.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The correlation between inner small planets and outer giant planets provides a key constraint on models of planet formation and evolution, but its strength has been debated. Here, we investigate the correlation using two homogeneous datasets: transiting planets from TESS and astrometric planets from Gaia DR4, compared with matched control stars. We find that TESS objects of interest are twice as likely ($2.1^{+0.6}_{-0.6}$, $2.4\\sigma$) to host outer giant planets as the control sample. Vice versa, Gaia astrometric giant planet candidates are twice as likely to host a TOI as the control ($2.2^{+0.5}_{-0.5}$, $3.0\\sigma$). These correlations persist for the more reliable candidates, and show no significant dependence on stellar metallicity or stellar mass. The enhancement around brown-dwarf companions ($3.0^{+3.1}_{-1.6}$) is consistent with that around planetary mass companions (ratio $1.0^{+0.9}_{-0.5}$), but is not detected around stellar-mass companions. The distributions of inner planet size and period and of outer companion mass, period, semi-major axis, and eccentricity do not differ significantly from the controls, and inner and outer planets are uncorrelated in size, period and mass-period slope, consistent with a random pairing. The only, tentative, exception is a lack of giants ($R\\geq6 R_\\oplus$) with short ($<$8 d) orbital periods around astrometric exoplanet hosts. An elegant interpretation of these results is that the formation of inner and outer planets is not connected, as if they were drawn independently from their respective occurrence rate distributions, with the apparent correlation arising because $53^{+10}_{-13}\\%$ of stars do not form any detectable planets.",
    "source": "arxiv"
@@ -34,12 +91,12 @@
    "primary_category": "astro-ph.EP",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Planet formation begins with the growth of micron-sized dust grains to pebbles that decouple from the gas, concentrate into dense clumps, and collapse into planetesimals.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Planet formation begins with the growth of micron-sized dust grains to pebbles that decouple from the gas, concentrate into dense clumps, and collapse into planetesimals.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Planet formation begins with the growth of micron-sized dust grains to pebbles that decouple from the gas, concentrate into dense clumps, and collapse into planetesimals. Following the evolution of the solid content is critical to understanding the relevant physical processes and for interpreting ALMA observations which are essentially blind to particles with sizes greater than about a millimeter. We create a one-dimensional model that forms a disk from a collapsing core and track the mass budget as it evolves through viscous and wind-driven surface accretion, grain growth and fragmentation, vertical settling and radial drift, ice sublimation and condensation, and planetesimal formation by the streaming instability. We confirm previous results on pebble pileup at the water snowline and subsequent planetesimal formation if grains are robust to fragmentation and dust diffusion is low. We also show that planetesimal formation can occur over a much wider range of radii and with more fragile grains in pressure bumps, reaching ~200 Earth masses within 1 Myr and dominating the solid mass budget. If icy grains are not stickier than rocky grains, however, no planetesimals form. We show that millimeter continuum observations underestimate the dust mass by as much as an order of magnitude throughout the Class I and early Class II disk evolutionary stages, up to about 1 Myr, due to high optical depth. The observations are more reliable measures of the dust mass in older Class II sources, > 2 Myr, but not of the total (gas dominated) disk mass. High resolution, high fidelity observations coupled with disk population synthesis are a promising way to study the hidden mass budget in planet-forming disks.",
    "source": "arxiv"
@@ -2531,53 +2588,6 @@
     "why": ""
    },
    "abstract": "According to the current understanding of planet formation and evolution, (near)-resonant systems should be a common occurrence in nature. However, pairs of planets with period ratios close to commensurability are rarely observed. In this paper, we discuss how observational bias caused by transit timing variations (TTVs) can affect the detection of low signal-to-noise ratio (S/N) planets in transit surveys, playing a role in the lack of representation of these systems. We present an alternative detection method, RIVERS.radon, which overcomes the effect of TTVs on planet detectability by not relying on an exact periodic solution for the transit signal. It leverages 2D representations of the light curve and approximates the transits with a set of local periodic solutions with the use of 2D cross-correlation. We present an application of RIVERS.radon to the near-resonant system Kepler-404, showing that the signal of the false-positive candidate KOI-2768.03 belongs to the planet Kepler-404b and that it is in a near 5:4 resonance with its companion Kepler-404c, causing TTVs of amplitudes 117.64 and 110.09 minutes, respectively. With a photodynamical fit, we retrieve a pair of similar planets, respectively of radii $1.68^{+0.09}_{-0.09}$ and $1.69^{+0.10}_{-0.10}\\,R_\\oplus$ and of masses $1.91^{+0.41}_{-0.33}$ and $2.34^{+0.47}_{-0.40}\\,M_\\oplus$. We find that these planets exhibit typical (near)-resonant features: their densities are lower than the bulk population of exoplanets, and their orbits are nearly coplanar. Interestingly, the planets are found outside the resonance but at a significant distance from the equilibrium point of the $(X_{\\rm res}, \\delta)$ plane of the Hamiltonian, which is consistent with post-disk instability but somewhat at odds with the observed coplanarity.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30158",
-   "title": "Shifting the snow line in protoplanetary disks by planet-induced multiple spiral shocks",
-   "url": "https://arxiv.org/abs/2611.30158",
-   "authors": [
-    "Shizu Shimizu",
-    "Ryosuke T. Tominaga",
-    "Satoshi Okuzumi",
-    "Takayuki Muto"
-   ],
-   "label": "arXiv:2611.30158v1",
-   "primary_category": "astro-ph.EP",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Snow line: the distance from a star where water vapor condenses into ice; it marks where icy solids become abundant.\n- Protoplanetary disk: the rotating disk of gas and dust around a young star from which planets form.\n- Accretion heating (Joule heating): warming of gas as it falls inward; recent magnetized simulations found this is weak, so the snow line may lie inside 1 au.\n- Spiral shock: a shock wave in the gas, launched by a planet's gravity, that heats gas as it passes.\n- Optical depth and opacity: how well the disk traps heat; higher opacity means heat escapes less easily.\n- Hydrodynamical simulation: a computer model of gas flow that ignores magnetic fields.\n- Entropy jump: a measure of how much a shock irreversibly heats gas.\n- Jupiter-mass units: the planet here is about one-third of Jupiter's current mass.",
-    "difficulty": "research-level",
-    "one_liner": "Two-dimensional hydrodynamical simulations and a thermal-balance model show that spiral shocks driven by a giant planet can heat the inner disk enough to move the snow line (the radius where water ice forms) beyond 1 au, for a planet of about one-third Jupiter's mass at 5 au and an assumed opacity of 1 cm²/g.",
-    "plain": "Young planets form in thin disks of gas and dust around newborn stars. The \"snow line\" is the distance from the star inside which water is too warm to freeze, and where it sits affects whether rocky planets like Earth can form and keep their water. This paper asks whether shock waves in the disk, created by a growing giant planet's spiral arms, can heat the inner disk enough to push that line outward. The authors find that they can, when the planet is massive enough and the disk is dense enough to trap heat.",
-    "why": "Recent simulations had suggested the snow line might sit inside 1 au, which would make it hard to build Earth-like planets in place. If shock heating from a giant planet keeps the snow line farther out, it offers a physical route to forming rocky planets with water without special water-removal steps; the text suggests this may apply to the early formation of Jupiter in our solar system, though this is a model-based result."
-   },
-   "abstract": "The snow line location provides important constraints on rocky planet formation. Recent magnetohydrodynamical simulations suggest that Joule heating associated with gas accretion is so inefficient that the snow line can be located inside 1 au around a solar-type star. This challenges in-situ formation of the terrestrial planets in the solar system unless other internal heating processes are present. Previous studies have proposed that spiral shocks induced by an embedded planet potentially shift the snow line outward. In this study, we investigate the impact of shock heating induced by a giant planet on the location of the snow line in two steps. First, we perform two-dimensional hydrodynamical simulations of a disk with a giant planet to model shock heating rates. We construct an empirical formula for total entropy jumps due to multiple spiral shocks interior to the planetary orbit. Second, we calculate the radial temperature profile based on the thermal balance with the modeled shock heating rates. We find that shock heating can substantially increase the disk temperature in inner regions far from the planet when the planetary mass and disk optical depth are sufficiently high. For example, assuming a fixed surface density profile and an opacity of $\\kappa = 1~\\rm cm^2\\,g^{-1}$, a planet with one-third of Jupiter's current mass at 5 au can shift the snow line outward beyond 1 au. Our results suggest that the early formation of proto-Jupiter in the solar nebula may have enabled rocky planetesimals and protoplanets to form in the present-day terrestrial planet region without invoking additional water removal processes.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.28471",
-   "title": "Constraining Planet Nine with Pulsar Timing: Orbit Determination Method from the Acceleration, Jerk, and Snap of the Solar System Barycenter",
-   "url": "https://arxiv.org/abs/2611.28471",
-   "authors": [
-    "Jackson D. Taylor",
-    "Emmanuel Fonseca",
-    "Joseph Glaser"
-   ],
-   "label": "arXiv:2611.28471v1",
-   "primary_category": "astro-ph.EP",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Planet Nine: a hypothesized planet far beyond Neptune, proposed to explain clustered orbits of distant trans-Neptunian objects.\n- Solar system barycenter: the center of mass of the Sun and planets; it wobbles as planets orbit.\n- Millisecond pulsar: a rapidly spinning neutron star whose radio pulses arrive with extremely steady timing.\n- Pulse times of arrival and timing residuals: measured differences between when pulses are expected and when they actually arrive.\n- Acceleration, jerk, snap: the first, second, and third time-derivatives of position (rate of change of acceleration and higher orders), which appear as progressively finer timing signatures.\n- Orbit determination: inferring an object's orbit and mass from its gravitational effects.",
-    "difficulty": "research-level",
-    "one_liner": "A method for using timing variations of millisecond pulsars to constrain the mass and orbit of a hypothesized distant Planet Nine via the acceleration, jerk, and snap of the solar system barycenter, with a check against Uranus and Neptune.",
-    "plain": "The paper asks whether a possible large, unseen planet beyond Neptune, called Planet Nine, could be detected by how it tugs the solar system's center of mass. The idea is to watch very regular radio pulses from spinning neutron stars (millisecond pulsars) and look for tiny, systematic shifts in their arrival times. The authors show which kinds of timing changes are needed to pin down the planet's orbit, and they test the method by estimating the masses of Uranus and Neptune.",
-    "why": "Planet Nine is proposed to explain why several distant small icy bodies cluster in their orbits, but it has not been observed, so a independent detection route would be valuable. The text says the method could be used after an optical detection to weigh such a planet, but it does not show that pulsar data are currently precise enough to find one."
-   },
-   "abstract": "Planet Nine is hypothesized to exist in the outer solar system in order to explain the physical orbital clustering of several trans-Neptunian objects. A Planet Nine would systematically change the location of the solar system barycenter (SSB). Therefore, the precise timing properties of millisecond radio pulsars would measure the acceleration, jerk, and snap of the currently-perceived SSB under the gravitational influence of a Planet Nine. We present a method on how to use pulsar spin frequency derivatives and binary pulsar orbital period derivatives to constrain the Planet Nine parameter space. We find that searches for unidentified massive objects in the solar system require at least cubic and quartic variations in the pulse times of arrival (corresponding to jerk and snap, respectively) in order to uniquely constrain an orbit. Otherwise, additional assumptions are required to fully constrain the mass and orbital parameters of the object. We use our method to weigh the ice giants Uranus and Neptune and obtain results consistent with the literature. This method could be used to weigh a Planet Nine after a putative optical detection. Future work will use updated pulsar timing datasets that benefit from longer observational baselines and advances in statistical modeling and noise characterization.",
    "source": "arxiv"
   }
  ]

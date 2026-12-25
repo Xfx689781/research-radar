@@ -1,7 +1,55 @@
 {
  "slug": "interpretability",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.41246",
+   "title": "Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interpretation",
+   "url": "https://arxiv.org/abs/2612.41246",
+   "authors": [
+    "Jan Chen",
+    "Manuel Cherep",
+    "Pattie Maes",
+    "Nikhil Singh"
+   ],
+   "label": "arXiv:2612.41246v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "For decades, philosophers and musicologists have debated which features of a performance are constitutive of the work and which express how it is being interpreted.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "For decades, philosophers and musicologists have debated which features of a performance are constitutive of the work and which express how it is being interpreted. Computational evidence has been hard to assemble: audio embedding models conflate work identity with performance style, and existing interpretability tools for music generators recover flat dictionaries that mix the two. We address this gap with the dual-contrastive sparse autoencoder (DC-SAE), a two-branch sparse autoencoder that uses coarse work-level metadata to factor a frozen music transformer's residual stream into work-identity and performance-variation subspaces. Across jazz-standard, classical-work, and pop-cover corpora of Western art and popular music, and two generative music transformers (MusicGen and Magenta RealTime 2), the resulting decomposition is supported by probes and a feature gallery that surfaces musically interpretable concepts. Without performer supervision, the variation branch predicts performer labels, which on these corpora entangle musicianship with instrumentation, venue, and production. Steering generation along single variation-branch features shifts outputs toward the features' descriptions, which listeners rate as a better fit than alternatives. Together, these results indicate that generative music transformers contain a model-internal representation of musical interpretation that can be recovered, interpreted, and steered.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39928",
+   "title": "Learning Instance-Specific Neural Decision Trees with Hypernetworks",
+   "url": "https://arxiv.org/abs/2612.39928",
+   "authors": [
+    "Simone Piaggesi",
+    "Francesco Spinnato",
+    "Martina Cinquini",
+    "Riccardo Guidotti"
+   ],
+   "label": "arXiv:2612.39928v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Decision trees are widely used for their conceptual simplicity and inherently interpretable rule-based structure.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Decision trees are widely used for their conceptual simplicity and inherently interpretable rule-based structure. However, their interpretability is typically achieved through a single global model, which can limit predictive performance on complex tabular tasks, compared with modern black-box methods. Moreover, many decision-support applications primarily require explanations of individual predictions, rather than global model understanding. Motivated by this, we introduce Hypernetwork-based Neural Decision Trees (HNDT), an end-to-end framework for learning instance-specific decision trees with hypernetworks. By combining the expressive power of deep neural networks with the interpretability of decision trees, HNDT derives its predictive capacity from a continuum of locally adapted trees rather than a single global tree. Each generated tree operates directly in the original feature space, providing human-readable if--then rules that explain its prediction. Unlike post-hoc explanation methods, HNDT produces intrinsic, rule-based explanations directly from its predictive mechanism, without relying on external approximations. Experiments on diverse tabular benchmarks show that HNDT outperforms linear models and conventional decision trees, while achieving predictive performance comparable to multilayer perceptrons, instance-specific linear predictors, and explainable boosting machines. These results demonstrate the potential of HNDT for accurate and intrinsically interpretable tabular learning.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.39152",
    "title": "Investigating Shared Safety Representations Across Languages and Modalities via Mechanistic Interpretability",
@@ -16,12 +64,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Preference alignment techniques enhance language model safety, yet the internal representational mechanics governing zero-shot cross-lingual and cross-modal safety transfer remain poorly understood.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Preference alignment techniques enhance language model safety, yet the internal representational mechanics governing zero-shot cross-lingual and cross-modal safety transfer remain poorly understood.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Preference alignment techniques enhance language model safety, yet the internal representational mechanics governing zero-shot cross-lingual and cross-modal safety transfer remain poorly understood. In this work, we investigate whether preference alignment executed on high-resource English text produces a shared safety representation in multimodal models, an internal subspace that transfers across languages and speech modalities without explicit multilingual safety supervision (though exploiting partial cross-lingual alignment from multilingual pre-training). We study two architecturally distinct multimodal architectures (SeamlessM4T-v2 2.3B and Qwen2-Audio 7B), first localizing this shared subspace in a standard Direct Preference Optimization (DPO) aligned model before employing a topology-regularized variant (TUR-DPO) to stabilize these representations for mechanistic analysis. Using activation patching, Sparse Autoencoder (SAE) feature dictionaries, and cross-modal linear probing, we observe that refusal-associated representations localize predominantly within intermediate decoder layers (Layers 16-22). Bidirectional interventions (full subspace ablation and steering, validated against Activation Addition and DAS baselines) provide empirical evidence supporting the hypothesis that this subspace strongly modulates zero-shot refusal behavior across English, Central Kurdish, Arabic, and Kurdish speech under targeted causal interventions, while largely preserving general model capability.",
    "source": "arxiv"
@@ -44,12 +92,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Time series foundation models (TSFMs) achieve strong zero-shot and transfer performance across diverse tasks, yet their internal representations remain poorly understood.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Time series foundation models (TSFMs) achieve strong zero-shot and transfer performance across diverse tasks, yet their internal representations remain poorly understood.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Time series foundation models (TSFMs) achieve strong zero-shot and transfer performance across diverse tasks, yet their internal representations remain poorly understood. Although sparse autoencoders (SAEs) have emerged as a powerful tool for mechanistic interpretability in language and vision models, this has not yet been established with TSFMs. We conduct the first large-scale exploration of their internal representations using SAEs, uncovering sparse features that align with interpretable temporal patterns. Moving beyond only probing for hypothesized concepts, SAEs cast opaque model internals into disentangled, often monosemantic features. To structure their large latent space, we establish Zeitgeist, an unsupervised method for fully automated characterization of individual latent features. Zeitgeist enables creating a characterizing atlas of activating geometries, captions, frequency, locality, and positional affinity, describing the inner workings of TSFMs. We demonstrate Zeitgeist's generality across 9 TSFMs, spanning 3 architectural families, and provide new insights into their systematic differences in representation structure. Moreover, we show that Zeitgeist's internal representations are not only a tool for interpretability but can also be leveraged for targeted interventions on a TSFM's activations, providing a strong foundation for steering downstream applications.",
    "source": "arxiv"
@@ -849,54 +897,6 @@
     "why": "Language often follows recurring structures, so understanding how a model represents and switches between rules may help explain its behavior, though the text does not show how far these toy results carry over to real language. The work uses standard interpretability tools, which makes its findings checkable in principle."
    },
    "abstract": "Transformers are widely used in various language tasks, with limited understanding of their internal mechanisms. Motivated by the recurrent structure of many linguistic rules, we study the capability and interpretability of Transformers through a controlled family of linear recurrence tasks over finite cyclic groups. These tasks range from executing a single fixed rule to identifying a latent rule from context and switching between explicitly specified rules, with and without input masking. Through extensive experiments across different configurations, we find that switching specified rules is simpler than identifying latent rules for Transformers in general. We also identify how several key factors affect the generalization capability of Transformers, including the depth, width, and the algebraic structure of the linear recurrence. Curriculum training is extremely useful when the number of rules is large. With standard tools in mechanistic interpretability like linear probing and input patching, our study reveals how Transformers represent, identify, and execute multiple rules.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30939",
-   "title": "Beyond Patching: Consistent Circuit Discovery via Gradient Spectral Analysis",
-   "url": "https://arxiv.org/abs/2611.30939",
-   "authors": [
-    "Yujie Zhang",
-    "Tianyi Zhao",
-    "Guanghui Min",
-    "Chen Chen"
-   ],
-   "label": "arXiv:2611.30939v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Mechanistic interpretability: reverse-engineering neural networks to find the parts responsible for a behavior.\n- Circuit: a small subgraph of units (such as attention heads) that implements a behavior.\n- Activation patching / attribution patching: methods that test a unit's importance by swapping in activations from a corrupted prompt.\n- Gradients: how much each output changes when a unit's value is nudged; here, gradients are collected over paraphrases of a task.\n- SVD (singular value decomposition): a way to split a matrix into directions ranked by how much variation they capture.\n- Recovery score and Precision@K: standard measures of how well a found circuit reproduces behavior and how many known important units appear in a top-K list.\n- GPT-2 Small, Pythia-160M: small open language models used as test subjects.\n- IOI (indirect object identification): a well-studied task with known \"canonical\" attention heads.",
-    "difficulty": "research-level",
-    "one_liner": "Proposes Spectral Circuit Analysis (SCA), a counterfactual-free method that finds circuits in GPT-2 Small and Pythia-160M from the singular-value structure of gradients across paraphrased prompts, and reports results compared against EAP-family attribution-patching baselines.",
-    "plain": "Researchers studying how language models work often look for small sub-networks, called circuits, that carry out a specific behavior. The usual method requires carefully built pairs of prompts, one normal and one altered, and the result can depend on how those prompts were written. This paper proposes a way to find these sub-networks by looking at patterns across several rewordings of the same task, without building the altered prompts.",
-    "why": "If the method holds up, it could make circuit discovery less dependent on hand-built prompt pairs and let researchers compare circuits shared across tasks. The text reports comparable or better scores than baselines on twelve tasks, but these are the authors' own claims and I have not verified them."
-   },
-   "abstract": "Mechanistic interpretability seeks to reverse-engineer neural networks by identifying small, faithful subgraphs--circuits--that implement specific behaviors. The dominant paradigm scores each unit by replacing its clean activation with a corrupted counterpart as causal intervention. While effective, this approach rests on a brittle prerequisite: the structure prompt pairs are task-specific, expensive to engineer, and silently couple the discovered circuit to prompt-design choices. In this work, we propose Spectral Circuit Analysis (SCA), a gradient-spectral pipeline that achieves consistent circuit discovery along both axes: stable across input formulations of the same task, and natively exposing structure shared across tasks. Our contributions are threefold. First, we provide a counterfactual-free reframing of circuit discovery: causally relevant directions are recoverable from the spectral structure of forward gradients across paraphrases, with leading directions concentrating task signal and trailing ones absorbing paraphrase noise, yielding circuits tied to the task rather than the prompt. Second, we introduce SCA, a block-wise SVD pipeline that extracts a task subspace per architectural block and redistributes spectral energy onto constituent units via a consistency-weighted share, producing per-unit rankings competitive with attribution-patching baselines under strictly less supervision. Finally, on twelve circuit-discovery tasks in GPT-2 Small and Pythia-160M, SCA performs comparably or exceeds EAP-family methods under the standard recovery-score protocol and recovers IOI canonical heads with Precision@K = 1.0 in top-10 slices on GPT-2 Small; the same machinery extends to a unified cross-task analysis classifying units as universal, family-shared, or task-specific and exposing compositional structure invisible to per-task analyses.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.28833",
-   "title": "Self-WSP: Can Language Models Improve Themselves Through Weight-Space Programming?",
-   "url": "https://arxiv.org/abs/2611.28833",
-   "authors": [
-    "Guoming Ling",
-    "Shanshan Zhong",
-    "Kaixuan Zhang",
-    "Zhongzhan Huang"
-   ],
-   "label": "arXiv:2611.28833v1",
-   "primary_category": "cs.CL",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Weights: the numerical settings inside a neural network that determine its behavior; editing them changes what the model does.\n- Weight-Space Programming (WSP): treating those weights like code that a strong model reads and modifies to improve a smaller model.\n- Self-WSP: the variant in this paper, where the model edits itself rather than another model.\n- Benchmarks used: GSM8K (grade-school math word problems) and MATH500 (harder competition-style math problems).\n- Random search: trying edits at random as a baseline; if it matches the proposed method, the method's advantage is unclear.\n- Interpretability: understanding why a model behaves as it does; the paper argues its gains lack this.\n- Recursive self-improvement: a system repeatedly improving its own ability to improve.",
-    "difficulty": "research-level",
-    "one_liner": "The paper tests Self-WSP, where a small language model (Qwen3.5-0.8B) reads and edits its own weights and then keeps working with the edited version, reporting large benchmark gains from sometimes very small edits but finding that the gains are hard to interpret and that random search can perform comparably.",
-    "plain": "Researchers asked whether a language model could improve itself by reading its own internal settings (its weights), proposing a small change, and then using the changed version to solve problems and make further changes. On math tests, the reported accuracy rose sharply in some cases, sometimes from changing only 16 parameters. However, the authors also found that the model seemed to understand little about why its edits helped, and that a random search over edits sometimes did about as well.",
-    "why": "It bears on whether AI systems can improve themselves in a loop, a long-discussed idea called recursive self-improvement. The text's own caveats mean the gains should not be read as evidence that this works reliably or for understood reasons."
-   },
-   "abstract": "Frontier language models can now read and edit the weights of a neural network much like code and thereby improve a small model, an approach known as Weight-Space Programming (WSP). We further explore applying WSP to a language model itself, which we call Self-WSP. Specifically, Qwen3.5-0.8B reads its own weights, proposes an edit, and then continues with the edited weights as both problem solver and editor. We find many cases of genuine self-improvement. Self-edits can raise GSM8K accuracy from 11.8% to 62.2% and MATH500 accuracy from 7.0% to 32.2%, sometimes by changing only 16 parameters, and in some cases repeated self-editing keeps improving the model. A closer look, however, reveals that these gains lack interpretability. The model shows little understanding of the edits it makes, and WSP driven by random search sometimes performs comparably. Self-WSP thus holds promise as a path toward recursive self-improvement (RSI), but realizing this promise requires further exploration.",
    "source": "arxiv"
   }
  ]

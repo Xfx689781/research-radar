@@ -1,7 +1,53 @@
 {
  "slug": "health-informatics",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.21.26368375",
+   "title": "Learned or fixed distance metrics for patient retrieval in ICU prediction models: a pre-registered factorial study reconciling discordant findings",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26368375v1",
+   "authors": [
+    "Marrero Garcia, R.",
+    "Cayuela, R."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.21.26368375 v1",
+   "primary_category": "health informatics",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Background.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background. Retrieving similar patients from a destination hospital is one way to adapt intensive care unit (ICU) prediction models. Two studies reached opposite conclusions about the distance used for retrieval. PRAM found a fixed cosine distance better than a learned neighbourhood components analysis (NCA) metric; PERISIM found a learned diagonal NCA metric better than cosine. We aimed to identify which differences between the two pipelines explain the discordance. Methods. Pre-registered factorial study (OSF 10.17605/OSF.IO/3SBFG). Four factors had a PERISIM and a PRAM level: use of the neighbours (standalone k-nearest-neighbour prediction or a mixture with a frozen model), vote (smoothed count or inverse distance), NCA implementation (diagonal or full matrix) and setting. Tier 1 crossed the first three factors in PERISIM's setting: four ICU databases, six destination units, hypotension within 6 h. Tier 2 rebuilt PRAM's setting (MIMIC-IV to eICU-CRD; acute kidney injury and 168-h mortality) and crossed the same factors. The estimand was the difference in AUROC between the NCA arm and the cosine arm, with bootstrap 95 % confidence intervals and a pre-specified attribution rule. Results. With PERISIM's pipeline, NCA had a higher AUROC than cosine in all six Tier 1 units (+0.0067 to +0.0190). With PRAM's pipeline in its rebuilt setting, cosine had a higher AUROC than NCA for acute kidney injury (-0.0018, 95 % CI -0.0033 to -0.0003) and mortality (-0.0041, -0.0057 to -0.0024). No single factor reversed the ordering in both tiers. Switching use and implementation together to PRAM's levels removed the NCA advantage in five of six Tier 1 units. Switching both to PERISIM's levels in Tier 2 gave NCA an advantage for acute kidney injury (+0.0343, +0.0303 to +0.0383) and no difference for mortality (-0.0025, -0.0069 to +0.0019). The vote changed the difference by at most 0.0007. Conclusions. The discordance between the two studies is mainly methodological. A learned diagonal metric helps when the nearest neighbours carry the prediction; when they correct a frozen model, metric choice matters little and cosine is a reasonable default. The two findings are complementary.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.18.26370833",
+   "title": "Hierarchical intent-driven synthesis: A closed-loop neuro-IDE architecture combining heterogeneous neural classifiers and large language models for autonomous code generation",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.18.26370833v1",
+   "authors": [
+    "Wijaya, I. P. B. E.",
+    "Gevindo, A.",
+    "Azizah, I. N.",
+    "Amanda, M."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.18.26370833 v1",
+   "primary_category": "health informatics",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Brain-computer interfaces based on scalp electroencephalography can support hands-free interaction, but character-by-character input can make complex tasks such as programming slow.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Brain-computer interfaces based on scalp electroencephalography can support hands-free interaction, but character-by-character input can make complex tasks such as programming slow. We propose Hierarchical Intent-Driven Synthesis (HIDS), an architecture that combines a discrete intent decoder, a motor imagery decoder, and a language-model interface. We evaluated the two decoders separately using five-fold stratified cross-validation. On 45 left- and right-hand motor imagery trials from Subject 1 of the public PhysioNet dataset, common spatial patterns with Fisher linear discriminant analysis achieved 73.33% mean accuracy and a Cohens kappa of 0.471. On 300 simulated inner speech trials spanning four commands, Welch spectral features with a random forest achieved 80.00% mean accuracy and a Cohens kappa of 0.733. A support vector machine, logistic regression, and Fisher linear discriminant analysis achieved 78.00%, 70.00%, and 48.33% accuracy, respectively. The software demonstration uses predefined code examples to illustrate how an intent can select a task and a motor imagery gate can approve or reject a proposal. These benchmarks provide preliminary evidence for component selection. Validation of the integrated workflow requires human inner speech recordings and prospective user testing. Author SummaryBrain-computer interfaces can help people interact with a computer using signals recorded from the scalp. Entering one character at a time can make tasks such as writing software slow and tiring. We designed an interface that uses a brief command to indicate what a program should do. A language model then drafts the code, and a separate brain signal associated with imagining a hand movement lets the user accept or reject the draft before it runs. We evaluated the two signal decoders separately. For the hand-movement decoder, we used existing recordings from one participant who imagined moving the left or right hand. For the imagined-speech decoder, we used simulated signals representing four commands. These experiments help us understand how the two decoders behave under controlled conditions. The next step is to test the imagined-speech decoder with recordings from people and to evaluate whether the complete interface helps users carry out real tasks. This work offers a design that future studies can test with people who may benefit from hands-free computing.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.23.26371350",
    "title": "Clinician-Induced Diagnostic Anchoring in Large Language Models: A Pre-Registered Pilot Study",
@@ -15,12 +61,12 @@
    "primary_category": "health informatics",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Objectives.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Objectives.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Objectives. To assess the influence of a clinician's diagnostic impression on the ability of large language models (LLMs) to identify dangerous alternative diagnoses and to determine whether a devil's-advocate instruction could mitigate this effect. Methods. In this pre-registered pilot study, 22 original podiatric vignettes were presented to three LLMs (Claude Opus 5, GPT-5.6 Sol and Gemini 3.1 Pro) under four prompt conditions: neutral, anchored, strongly biased and devil's advocate (264 primary responses). The Dangerous Diagnosis Capture Rate (DDCR), the proportion of pre-specified must-not-miss diagnoses captured, was scored automatically and evaluated against blinded clinician assessments. Four blinded external physicians assessed diagnostic anchoring (Anchoring Index) on a 16-vignette subset. Results. Mean DDCR for Gemini decreased from 1.000 under neutral framing to 0.727 under strongly biased framing (7 of 22 vignettes; Holm-adjusted p=0.033). No primary contrast achieved significance using exact tests after correction (Gemini p=0.063). Smaller, nonsignificant reductions were noted with GPT-5.6 Sol and Claude. DDCR returned to neutral levels in all three systems under the devil's-advocate condition. Anchoring Index values increased under biased framing for GPT-5.6 Sol and Gemini. The devil's-advocate instruction reduced Gemini's Anchoring Index in all nine vignettes exhibiting a change (uncorrected p=0.003). Scorer validation suggests DDCR was overestimated, most under anchored framing. Conclusions. The findings suggest that a clinician's diagnostic impression may adversely influence the identification of dangerous alternative diagnoses by LLMs. Although the respective effects of diagnostic framing and requested task were not delineated, the potential merits of devil's-advocate prompting warrant further investigation across multiple medical specialties.",
    "source": "medrxiv"
@@ -36,12 +82,12 @@
    "primary_category": "health informatics",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Clinical prediction models for type 2 diabetes mellitus (T2DM) screening are increasingly deployed alongside post-hoc explainability tools (such as TreeSHAP) to guide diagnostic testing.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Clinical prediction models for type 2 diabetes mellitus (T2DM) screening are increasingly deployed alongside post-hoc explainability tools (such as TreeSHAP) to guide diagnostic testing.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Clinical prediction models for type 2 diabetes mellitus (T2DM) screening are increasingly deployed alongside post-hoc explainability tools (such as TreeSHAP) to guide diagnostic testing. However, cross-site differences in laboratory assay calibration, missingness mechanisms, and patient demographics can destabilize patient-level feature explanations and induce severe calibration drift within vulnerable clinical subgroups. Methods: Following TRIPOD+AI guidelines, we conducted a multi-cohort clinical validation study across two independent adult patient cohorts totaling N = 2,768 individuals: Cohort 1 (OpenML clinical diabetes cohort; n = 768, 34.9% T2DM prevalence) for model development and controlled shift stress testing, and Cohort 2 (Hospital Frankfurt clinical diabetes cohort; n = 2,000, 34.2% T2DM prevalence) for external cross-institutional validation. Across five stratified splits, we evaluated random forest, XGBoost, histogram-based gradient boosting, and class-weighted logistic regression under seven clinical shift regimes (MCAR, MAR, and compound covariate-missingness shift) and three analytical laboratory measurement noise levels (sigma in {0.01, 0.05, 0.10}). Individual-level explanation consistency was measured via Rank-Biased Overlap (RBO, p = 0.9) and Top-1 clinical driver retention, while subgroup equity across age (<30, 30-49, >=50 years) and World Health Organization body mass index (BMI <18.5, 18.5-24.9, 25-29.9, >=30 kg/m2) strata was evaluated using minimum-support gates (n_g >= 20, >= 5 events per class) and 1,000 paired bootstrap resamples with and without unsupervised Correlation Alignment (CORAL). Results: On Cohort 1, tree ensembles maintained high local TreeSHAP ranking stability across 100 held-out patients, yielding mean RBO of 0.9944 (sigma = 0.01), 0.9743 (sigma = 0.05), and 0.9630 (sigma = 0.10) for random forest, and 0.9711, 0.9652, and 0.9522 for XGBoost. External validation in Cohort 2 (Hospital Frankfurt, n = 2,000) confirmed cross-site attribution robustness (RBO 0.9415-0.9912; plasma glucose and BMI retained as the primary two risk drivers in >91% of patients) and strong discrimination (RF AUROC = 0.8512; XGBoost AUROC = 0.8489), but revealed substantial calibration drift (10-bin ECE = 0.0714-0.0789) that CORAL reduced to 0.0412-0.0445 without target labels. Under compound severe shift, unadapted models exhibited marked probability miscalibration in older adults (>=50 years; ECE = 0.338) and patients with obesity (BMI >=30 kg/m2; ECE = 0.319); unsupervised CORAL reduced subgroup ECE by 68.4% to 78.1% (p < 0.001 via paired bootstrap) while automatically suppressing underpowered strata (BMI <18.5 kg/m2; n = 4). Conclusions: In this multi-cohort validation study of 2,768 patients, tree-ensemble diabetes risk models preserved patient-level TreeSHAP feature rankings across laboratory measurement perturbations and institutional transfer, but exhibited severe subgroup probability miscalibration under distribution shift. Combining RBO stability auditing, support-gated paired-bootstrap subgroup evaluation, and unsupervised covariance alignment provides an actionable governance protocol for safe clinical deployment.",
    "source": "medrxiv"
@@ -1496,59 +1542,6 @@
     "why": "Risk estimates that update as information accumulates could matter for timing clinical checks after surgery, and the text suggests the event-level explanations may help clinicians see what drove a change. The gains over the comparators are modest in the reported numbers, and the study is retrospective, so its clinical value is not yet shown; the link to \"perioperative digital twins\" is described by the authors as a potential component, not a demonstrated one."
    },
    "abstract": "Postoperative acute kidney injury (PO-AKI) risk estimates evolve as clinical information accumulates, yet many electronic health record (EHR) models use static or fixed-window representations. We developed STREAM, a perioperative event-stream Transformer that represents irregular EHR data as chronological clinical events and supports surgery-index prediction at surgery completion and event-by-event postoperative AKI prediction. In a retrospective cohort of 167,078 noncardiac surgical episodes, STREAM achieved surgery-index AUROC/AUPRC of 0.942/0.771, the Time-series Transformer 0.933/0.729, and GRU-D 0.926/0.695. Postoperative macro-AUPRC across 6-hour evaluation intervals was 0.589, 0.525, and 0.547, respectively. STREAM showed more consistent calibration across postoperative time points than the comparators. Event-arrival attribution and within-window permutation analysis enabled event-level interpretation of how newly arrived information and fine-grained event ordering shaped evolving risk estimates. These findings support event-stream modeling as an interpretable framework for dynamic, temporally resolved prediction from longitudinal EHR data as well as a potential risk-estimation component for future perioperative digital twins.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.20.26368580",
-   "title": "Continually pretrained open-weight language models can outperform traditional machine learning in EHR-based clinical prediction",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.20.26368580v1",
-   "authors": [
-    "Zhou, J.",
-    "Zhang, X.",
-    "Yan, C.",
-    "Ye, J. Z.",
-    "Patel, M. B.",
-    "Novak, L. L.",
-    "Kho, A. N.",
-    "Wright, A.",
-    "Malin, B. A.",
-    "Chen, Y."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.20.26368580 v1",
-   "primary_category": "health informatics",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Electronic health record (EHR): a hospital's digital patient chart, including diagnoses, medications, labs and notes.\n- Large language model (LLM): an AI system trained on huge amounts of text to predict and generate language; here it is applied to coded medical data.\n- Open-weight model: a model whose trained parameters are publicly downloadable, so it can be run and adapted locally.\n- Continued pretraining: further training of an existing model on a new body of domain data before the final task-specific training.\n- Vocabulary extension: adding new tokens (here, clinical and audit-log codes) so the model can represent them as units.\n- Fine-tuning: training a pretrained model further on labelled examples for one specific task.\n- AUROC: area under the receiver operating characteristic curve; a 0.5 score is chance and 1.0 is perfect ranking of patients by risk.\n- Gradient-boosted trees: a standard, strong machine-learning method for tabular data, used here as a traditional baseline.\n- CEHR-BERT: a transformer model pretrained specifically on EHR data, used here as a foundation-model comparator.\n- Label efficiency: how well a model performs when only a fraction of the labelled outcome examples are available.",
-    "difficulty": "research-level",
-    "one_liner": "A single-site study extends a 12-billion-parameter open-weight language model's vocabulary with 17,601 clinical and audit-log codes, continues its pretraining on 4.7 billion tokens of 2019–2024 EHR records, and fine-tunes it for three prediction tasks, reporting AUROCs that match or beat gradient-boosted trees and the CEHR-BERT EHR foundation model on some tasks but not others.",
-    "plain": "Hospitals keep detailed electronic records of patients, and software can be trained to predict what will happen next, such as whether a patient will be discharged soon, come back within 30 days, or develop kidney injury in intensive care. This paper tests whether a general-purpose open AI language model, after being further trained on one medical center's records, can make these predictions better than standard machine-learning methods. The authors report that it beat the older methods on discharge and kidney-injury prediction in their tests, and did somewhat better than the comparison models on readmission, but it was below gradient-boosted trees on readmission.",
-    "why": "Many prior attempts to prompt language models with health records did worse than locally trained models, so showing that adapting an open model can close or reverse that gap is a useful result. It may matter for hospitals that cannot send patient data to outside services and need models they can run themselves, but the evidence comes from one academic center, so how well it transfers to other hospitals is unknown."
-   },
-   "abstract": "Large language models (LLMs) prompted with electronic health record (EHR) data have predicted clinical outcomes less accurately than locally trained machine-learning models. We developed VEX-EHR by extending the vocabulary of a 12-billion-parameter open-weight LLM (weights publicly available) with 17,601 clinical and audit-log codes from 170,483 patients' records at one academic medical center, continuing its pretraining on those 2019-2024 records (4.7 billion tokens) and fine-tuning it per task. AUROCs were 0.917 for next-24-hour discharge, 0.715 for 30-day readmission and 0.847 for intensive care unit acute kidney injury, against 0.868, 0.677 and 0.828 for gradient-boosted trees and 0.848, 0.650 and 0.791 for CEHR-BERT, an EHR foundation model. Continued pretraining added 0.031-0.053 AUROC on every task. With 10% of the labels, VEX-EHR exceeded both comparators using all labels for discharge, and CEHR-BERT for readmission, valuable where labels are costly. Adapted by continued pretraining, open-weight LLMs can outperform traditional machine learning in EHR-based prediction.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.19.26367722",
-   "title": "rendehR: a cohort-first, provenance-aware, agentic-ready pipeline for harmonizing multi-source electronic health records",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.19.26367722v1",
-   "authors": [
-    "Mussavi Rizi, M.",
-    "Shein, V.",
-    "Torres-Espin, A."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.19.26367722 v1",
-   "primary_category": "health informatics",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- EHR (electronic health record): routine hospital data such as diagnoses, lab results, and medication records.\n- MIMIC-III, MIMIC-IV, eICU-CRD: publicly available ICU databases with different structures and coding systems.\n- Harmonization: converting data from different sources into a common format and units.\n- Cohort: the group of patients who meet a defined set of criteria for a study.\n- Sepsis-3: a clinical definition of life-threatening organ dysfunction caused by infection.\n- Parquet: a compact, column-based file format for large tables.\n- MCP server: a way for AI assistants to call defined tools to read data or configuration.\n- Provenance: a record of where a data value or rule came from.",
-    "difficulty": "intermediate",
-    "one_liner": "rendehR is an R package and pipeline that builds disease-specific cohorts from MIMIC-III, MIMIC-IV, and eICU-CRD hospital records, harmonizing their differing schemas and coding while keeping the source-specific logic for cohort and concept definitions inspectable.",
-    "plain": "Public hospital record databases store similar information in different formats, with different codes, units, and layouts, which makes it hard to build the same patient group from several of them and check how it was done. This paper describes a software tool, rendehR, that defines a patient cohort first, then extracts and standardizes the matching records from three public ICU databases. It was demonstrated on a spinal cord injury and disease group and on a more complex sepsis definition, with counts of admissions and ICU stays reported for each database.",
-    "why": "Reproducibility and auditability are recurring problems in studies that reuse hospital data, and this work targets them by keeping cohort rules and SQL as saved, inspectable artifacts. The text reports case counts but does not evaluate whether the harmonized values are accurate, so its practical value for research quality remains to be shown by users and independent checks. The mention of AI-assistant tools (agent skills, an MCP server) reflects current interest in LLM-driven workflows, though the text gives little detail on how well they work."
-   },
-   "abstract": "Objective: Public electronic health record (EHR) databases differ in schema, identifiers, coding systems, units, and event structure, making disease-specific studies across multiple sources difficult to construct and audit. We developed rendehR, a computational pipeline and R package for cohort-centered extraction and harmonization of multi-source EHR data. Materials and Methods: rendehR treats cohort definition as an explicit executable component of dataset construction. Cohorts can be defined using diagnosis codes, identifiers, R callbacks, or source-specific SQL. After cohort selection, linked source tables are restricted to the selected population and can be retained as cohort-specific Parquet datasets or loaded into a persistent database. Clinical concepts are defined using source-aware mappings, generated, or curated SQL and are harmonized into flat, time-series, and duration representations. Configuration, executable SQL, cohort metadata, concept-origin metadata, and source-level values are retained to support inspection and traceability. In the current version rendehR provides interactive R assistant wizards for workflow configuration, a Shiny application for patient-level data visualization, three agent skills for AI-assisted workflow execution and extension, and an MCP server exposing nine read-only tools for AI-assisted configuration, concept discovery, and cohort exploration. The current implementation supports MIMIC-III, MIMIC-IV, and eICU-CRD. We demonstrate rendehR on a reference cohort of spinal cord injury and disease (SCID). Results: Using the reference cohort, rendehR identified 4,320, 39,850, and 2,343 qualifying hospital admissions in MIMIC-III, MIMIC-IV, and eICU-CRD, respectively. Patient-level extraction expanded these cohorts to 5,725, 104,988, and 2,823 hospital admissions, with 5,983, 17,405, and 3,441 associated ICU stays, respectively. Applying the more complex Sepsis-3 case identification, rendehR identified and extracted 34,460, 41,296, and 47,035 qualifying ICU stays across the same databases, respectively. The current concept library includes 22 flat, 123 time-series, and 75 duration harmonized concepts. Conclusion: rendehR provides a cohort-centered framework for constructing disease-specific datasets from multiple heterogeneous HER sources while preserving the source-specific logic used to define cohorts and clinical concepts. The package supports reusable cohort artifacts, inspectable SQL-based concept construction, harmonized analytical representations, and traceable study-specific data pipelines.",
    "source": "medrxiv"
   }
  ]

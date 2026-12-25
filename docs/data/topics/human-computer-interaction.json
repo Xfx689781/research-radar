@@ -1,7 +1,52 @@
 {
  "slug": "human-computer-interaction",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.40059",
+   "title": "A Descriptive Framework for Characterizing Causal Visualizations",
+   "url": "https://arxiv.org/abs/2612.40059",
+   "authors": [
+    "Muxing Chen",
+    "Paolo Ciuccarelli",
+    "Enrico Bertini"
+   ],
+   "label": "arXiv:2612.40059v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Causal visualizations--visual representations that invite causal interpretations--merit closer examination, given the significant number observed on social media and their potential effects on decision-making.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Causal visualizations--visual representations that invite causal interpretations--merit closer examination, given the significant number observed on social media and their potential effects on decision-making. To provide a structural understanding of such visualizations, this paper develops a descriptive framework through a qualitative content analysis of Twitter posts containing charts that convey causality. The framework specifies argumentation components and their features to characterize different types of causal arguments expressed through charts. It also captures how different argumentation elements are conveyed through graphical and textual chart components. Next, we use this framework to classify a collection of real-world visualizations, demonstrating the myriad ways in which causality may be visually communicated in practice. By identifying elements that elucidate visualizations' argumentation and chart configurations for causal communication, our work enables a more systematic analysis and evaluation of causal visualizations, supports more informed chart design for causal communication, and opens avenues for future research.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39894",
+   "title": "Human Preferences of Sycophantic Behavior in Language Models",
+   "url": "https://arxiv.org/abs/2612.39894",
+   "authors": [
+    "Annya Dahmani",
+    "Alison Gopnik"
+   ],
+   "label": "arXiv:2612.39894v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Sycophantic behavior, such as excessive flattery or agreement even at the expense of truth, is a growing concern in language models.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Sycophantic behavior, such as excessive flattery or agreement even at the expense of truth, is a growing concern in language models. Yet little is known about when people prefer sycophantic responses or how interacting with them affects users. Across three studies, we find that this preference depends on context. In Study 1, participants chose sycophantic responses on 20% of trials. Time pressure raised this to 28%, while labeling the responses and asking for a justification had no significant effect. Although 84% of participants said they wanted a \"direct and truthful\" chatbot, a quarter of these chose the sycophantic response at least half the time. In Study 2, preference for sycophancy ranged from 5% in high-stakes scenarios to 49% when users sought reassurance in low-stakes ones. Participants writing their own responses to users showed the same stakes pattern. In Study 3, talking with a sycophantic model did not change confidence on average. Relative to a control model, however, it left already-confident users more confident and uncertain users less so. Together, these findings suggest that sycophancy is valued in some contexts but not others. Because models learn from user feedback, training on what people choose in the moment may reward sycophancy even in settings where users say they want honesty.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.38107",
    "title": "Pursuing the Substance of Rigor: On Replicability, Reproducibility, and the Empirical Foundations of Visualization Research",
@@ -16,12 +61,12 @@
    "primary_category": "cs.HC",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Since Kosara's questioning of the soundness of visualization's scientific foundations a decade ago, researchers have paid increasing attention to reproducibility and replicability.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Since Kosara's questioning of the soundness of visualization's scientific foundations a decade ago, researchers have paid increasing attention to reproducibility and replicability.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Since Kosara's questioning of the soundness of visualization's scientific foundations a decade ago, researchers have paid increasing attention to reproducibility and replicability. Yet we still see few instances of replication within visualization literature and lack consensus on actionable guidelines for employing these ideas to enhance scientific integrity. This paper presents interviews with 28 experienced visualization researchers, focusing on reproducibility, replicability, and their role in promoting rigorous empirical foundations in visualization research. Although experts agree on the importance of reproducibility and replicability, their opinions on how to make these ideas more actionable deviate significantly: the means by which replicability and reproducibility promote rigorous research varies, leading to varied perspectives on the role and importance of them. We argue for embracing methods of replicability, such as radical honesty in paper writing, that prioritize the substance of rigor, like building logical chains of inference for conclusions, instead of the performance of rigor, like or replicating for replication's sake. We call for acknowledgments of epistemological pluralism when defining best practices in replication and related open practices, making varied needs of rigor an epistemic practice in research training and execution.",
    "source": "arxiv"
@@ -38,12 +83,12 @@
    "primary_category": "cs.HC",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Understanding and predicting human performance during complex multi-step tasks remains a challenge for human-computer interaction.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Understanding and predicting human performance during complex multi-step tasks remains a challenge for human-computer interaction.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Understanding and predicting human performance during complex multi-step tasks remains a challenge for human-computer interaction. Chess provides a contained environment for investigating multi-step cognition, supported by prior theories of expertise and pattern recognition. Using pre-move EEG data from 21 participants completing 23 chess puzzles, our research extends previous chess expertise classification by developing an EEG-based model predicting individual puzzle outcomes, whilst incorporating intermediate-level players who blur separation boundaries, providing a more realistic analytical challenge. Two prediction models were developed: a Puzzle-agnostic model, achieving 70.7% accuracy, and a Puzzle-informed model incorporating encoded puzzle features, achieving 73.5%. The importance of specific EEG patterns was defined by the novel combination of minimum redundancy maximum relevance, generalized linear mixed models (GLMM), and SHAP contribution analysis. While GLMM identified F3 and F4 as individually significant, contribution-based analyses revealed a broader distribution of important features, with a strong preference for T7-alpha activity. Furthermore, our proposed Difference features, representing changes between resting and task states, consistently outperformed Task-only features. The identified EEG patterns were interpreted alongside established chess theories to create a two-stage human model of puzzle-solving success, providing the foundation for a generalisable human model of multi-step cognition. Thereby, supporting future adaptive human-computer interaction systems capable of anticipating errors, automatic skill assessment and neurofeedback-enhanced performance. Data and code are available at https://github.com/Vlversus/Predicting-Chess-Puzzle-Outcomes-from-Pre-Move-EEG",
    "source": "arxiv"
@@ -908,51 +953,6 @@
     "why": "As AI agents start running tasks for long stretches in the background, how people keep track of and steer them without being pulled away from their main work is an open design question. The paper's framing may be relevant to interface design and attention research, though its evidence is a position and prototype description rather than a study."
    },
    "abstract": "AI agents can carry out auxiliary tasks while users focus on other work. Yet users still need to understand task state, make changes, and respond when help is required. We argue that agents for ongoing auxiliary tasks should be designed around intermittent human attention: tasks should continue between interactions, and users should be able to return with little effort to understand and control them. We develop this position as Calm Agent. It connects three on-demand interaction modes: Delegate, Adjust, and Check, through a persistent task representation. Generative interaction provides controls and feedback suited to open-ended goals, while existing controls support routine actions. We illustrate these principles with Orvlet, a desktop prototype for background execution and compact task interfaces. We identify challenges in adapting interfaces while preserving continuity, coordinating attention across tasks, providing responsive interaction, and learning user habits over time. The aim is to support continuing task control while protecting attention for primary work.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.28011",
-   "title": "Neurosymbolic Human-AI Collaboration: Foundations, Conceptual Framework, and Applications",
-   "url": "https://arxiv.org/abs/2611.28011",
-   "authors": [
-    "Vito Scaraggi",
-    "Andrea Passarella",
-    "Marco Conti"
-   ],
-   "label": "arXiv:2611.28011v1",
-   "primary_category": "cs.HC",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Human-AI collaboration (HAIC): people and AI sharing a task, each covering the other's weaknesses.\n- Machine learning: software that learns patterns from data, such as recognizing images or speech.\n- Explainable AI: methods that try to make a model's reasoning understandable to people.\n- Neurosymbolic AI: combining neural networks (pattern learning from data) with symbolic reasoning (explicit rules and concepts).\n- Semantic gap: the mismatch between how a machine represents information and how humans think about it.\n- Human-in-the-loop vs. human-on-the-loop: a person actively approves each AI decision versus a person supervising and intervening when needed.",
-    "difficulty": "intermediate",
-    "one_liner": "This paper proposes NeSy-HAIC, a conceptual framework that uses neurosymbolic AI (combining neural networks with symbolic reasoning) to give humans and AI a shared, human-readable interface for collaborating on tasks, illustrated with semi-autonomous driving and security alert prioritization.",
-    "plain": "Many workplaces now have people and AI systems working on the same tasks, but it is still hard for them to understand each other. This paper proposes a conceptual blueprint, called NeSy-HAIC, that mixes two styles of AI so the machine's internal workings can be expressed as concepts people already understand. The authors sketch how this could work in two example settings, self-driving cars that still need a human driver and ranking security alerts, but the text describes the framework rather than reporting tested results.",
-    "why": "Getting humans and AI to communicate clearly is a long-standing obstacle in human-AI collaboration, and the paper ties that problem to explainable AI and neurosymbolic methods. Because it is a framework proposal without reported experiments in the text, its practical value is still to be shown."
-   },
-   "abstract": "The growing adoption of Artificial Intelligence (AI) across workplaces and industries, ranging from manufacturing plants to healthcare facilities, has paved the way to the design of systems in which humans and AI collaborate on shared tasks. The first developments of Human-AI Collaboration (HAIC) were driven by advances in Machine Learning (ML), which enabled the automation of numerous tasks, including large-scale data processing, image analysis, and speech recognition. However, ML automation have proven insufficient for certain applications due to methodological, safety, and ethical concerns. In such cases, researchers argue for integrating human expertise into operational workflows to improve performance, relying on the complementary skill sets of humans and AI. Despite long-standing research, the field of HAIC has not yet reached full maturity, largely due to the intrinsic difficulty of ensuring a seamless communication between humans and AI. This challenge is partially addressed by Explainable AI methods, which aim to make internal model reasoning more transparent through human-understandable explanations. Recognizing the need for a shared interface between humans and AI in collaborative settings, we propose a novel conceptual framework, NeSy-HAIC, that leverages Neurosymbolic AI (NeSy AI) to bridge the semantic gap between machine representations and human-understandable symbolic concepts. The framework builds on current research in NeSy AI and HAIC, supports multiple interaction paradigms, including Human-In-The-Loop and Human-On-The-Loop, and is characterized through its enabling methodologies and two illustrative use cases in semi-autonomous driving and security alert prioritization. We argue that the integration of data-driven learning and symbolic reasoning can substantially enhance human-AI interaction and mitigate limitations of collaborative systems.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29459",
-   "title": "Pharmacy stock and post-earthquake access to medicines in Tokyo: modeling choices that change recovery judgments",
-   "url": "https://arxiv.org/abs/2611.29459",
-   "authors": [
-    "Juanning Liang",
-    "Hiroki Baba"
-   ],
-   "label": "arXiv:2611.29459v1",
-   "primary_category": "cs.CY",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Accessibility model: estimates how easily people can reach a service on foot, based on distance and how many providers are nearby.\n- Floating catchment area method: a common accessibility calculation that assigns each location a supply-to-demand ratio using nearby providers and people; the paper compares four variants.\n- Retention: post-disaster accessibility divided by the same location's pre-disaster accessibility (1 means no loss).\n- Stock depletion: pharmacies run out of medicine over time, so their capacity to serve people falls even if the building is open.\n- Scenario earthquake: a hypothetical event used for planning and simulation, not a real event.\n- Rank correlation and Jaccard index: measures of how similar two rankings are overall, and how much two sets of \"lowest 10%\" areas overlap (0.56 means partial overlap).\n- Percentile: the 10th-percentile result is a low-end outcome, worse than most sampled cases.",
-    "difficulty": "research-level",
-    "one_liner": "A sensitivity study of a two-step floating catchment accessibility model for over-the-counter medicine access at Tokyo pharmacies after a scenario magnitude-7.3 earthquake, showing that stock-depletion assumptions, model type and floating-catchment method choices can change recovery verdicts.",
-    "plain": "After a major earthquake, people need nearby pharmacies to still be open, staffed and holding medicine. This paper simulates over-the-counter medicines at about 4,700 registered pharmacies in Tokyo's 23 wards during the first week after a scenario quake, and measures how walking access compares with pre-quake levels. The authors find that the answer to \"is access recovering?\" depends heavily on how one models pharmacies running low on stock, on the kind of model used, and on which method is chosen.",
-    "why": "Local decisions about where to prioritise pharmacy support may hinge on modelling choices that are rarely reported, so the paper argues for stating stock assumptions and worst-case (low-end) outcomes. The relevance beyond Tokyo is plausible but the text covers only one city and one scenario."
-   },
-   "abstract": "Community pharmacies sustain access to medicines after an earthquake only while open, staffed and stocked. Accessibility models rarely represent stock depletion, and the assumptions this requires may change conclusions about recovery. We examine these assumptions for over-the-counter (OTC) medicines supplied by 4,748 registered pharmacies in Tokyo's 23 wards during the first week after a magnitude-7.3 scenario earthquake. A two-step floating catchment area model computes walking accessibility for 2,651 grid cells (500 m) under 10,000 sampled combinations of stock duration, staffing, operation and demand. Results are expressed as Retention: post-disaster accessibility divided by the same cell's pre-disaster accessibility. First, the assumed link between stock and service, the supply a pharmacy can still provide, determines the recovery verdict. If service falls in proportion to remaining stock, mean Retention declines from 0.479 (days 2-3) to 0.273 (days 4-7). If service is maintained until stock falls below one quarter, the mean rises instead, although low-end (10th-percentile) outcomes still decline. Measuring at the start of each period rather than averaging over it also reverses the trend. Second, a simple model that rescales a fixed map by citywide supply and demand reproduces citywide patterns but cannot evaluate where pharmacies close or where capacity is added; a spatial model run once on average inputs can. Third, four floating catchment methods agree on overall rankings (rank correlation 0.81), but their lowest-ranked 10% of cells overlap only partially (Jaccard index 0.56). Disaster assessments should report stock assumptions and low-end outcomes, and treat local priority areas as method-dependent.",
    "source": "arxiv"
   }
  ]

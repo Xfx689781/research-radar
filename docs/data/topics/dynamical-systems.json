@@ -1,7 +1,53 @@
 {
  "slug": "dynamical-systems",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.41103",
+   "title": "Ivrii's conjecture for three-periodic outer symplectic billiards",
+   "url": "https://arxiv.org/abs/2612.41103",
+   "authors": [
+    "Shuaipeng Liu",
+    "Qinglong Zhou"
+   ],
+   "label": "arXiv:2612.41103v1",
+   "primary_category": "math.DS",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We obtain a Hausdorff dimension estimate for the set of three-periodic points of the outer symplectic billiard associated with a smooth strictly convex closed hypersurface in $\\mathbb R^{2d}$, which then shows that this set has zero symplectic measure.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We obtain a Hausdorff dimension estimate for the set of three-periodic points of the outer symplectic billiard associated with a smooth strictly convex closed hypersurface in $\\mathbb R^{2d}$, which then shows that this set has zero symplectic measure. This gives an affirmative answer, in every even dimension, to the open problem posed in \\cite[p.~19]{OpenProblems26} concerning Ivrii's conjecture for three-periodic multidimensional outer symplectic billiards. The proof uses the midpoint variational formulation and a sharp bound on the nullity of its constrained Hessian. The sphere realizes both the nullity bound and the resulting Hausdorff dimension bound.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.40415",
+   "title": "Dynamics of algebraic correspondences: harmonic measure and its characteristic exponent",
+   "url": "https://arxiv.org/abs/2612.40415",
+   "authors": [
+    "Nils Hemmingsson",
+    "Mikhail Lyubich",
+    "Vanessa Matus de la Parra",
+    "Sabyasachi Mukherjee"
+   ],
+   "label": "arXiv:2612.40415v1",
+   "primary_category": "math.DS",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We develop elements of the dynamical potential theory for certain algebraic correspondences of unequal bi-degree on $\\mathbb{C}$, paralleling classical polynomial dynamics.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We develop elements of the dynamical potential theory for certain algebraic correspondences of unequal bi-degree on $\\mathbb{C}$, paralleling classical polynomial dynamics. To account for the multivalued nature of these dynamical systems, we work on the space of bi-infinite orbits. By viewing this orbit space $\\mathcal{O}$ as an inverse limit of algebraic curves parametrizing finite-length orbit spaces, we obtain a natural framework for defining subharmonic functions and their Laplacians as positive measures on the orbit space. We show that Ingram's escape rate function is subharmonic in this sense, so it can be viewed as the dynamical Green function on $\\mathcal{O}$. We prove that its Laplacian is a probability measure whose pushforward to the correspondence plane coincides with Dinh's equidistribution measure. We show that on the orbit space, this measure has maximal entropy for the shift map, is supported in the boundary of the basin of infinity, and that its projection to the one-sided orbit space describes the distribution of iterated pre-images of non-exceptional points. Finally, we define the characteristic exponent of the shift map with respect to this measure on the orbit space, and derive an explicit formula for it in terms of the Green function evaluated at critical orbits.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.39685",
    "title": "Contact structures that force entropy",
@@ -15,12 +61,12 @@
    "primary_category": "math.SG",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "A recent result of Cristofaro-Gardiner and Edtmair on the existence of Birkhoff sections for Reeb flows in dimension three implies that contact structures on non-graph manifolds force positive topological entropy.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "A recent result of Cristofaro-Gardiner and Edtmair on the existence of Birkhoff sections for Reeb flows in dimension three implies that contact structures on non-graph manifolds force positive topological entropy.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "A recent result of Cristofaro-Gardiner and Edtmair on the existence of Birkhoff sections for Reeb flows in dimension three implies that contact structures on non-graph manifolds force positive topological entropy. We relate their result to our previous work on Bott-integrable contact structures and extend it to graph manifolds, subject to a homological condition on the contact structure. We also establish this dichotomy: An overtwisted contact structure on a closed $3$-manifold is either Bott integrable or it forces topological entropy.",
    "source": "arxiv"
@@ -40,12 +86,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Abrupt regime shifts, often called tipping points or critical transitions, occur across physical, biological, and engineered dynamical systems, yet the mathematical theory used to define and analyze them remains fragmented across subdisciplines.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Abrupt regime shifts, often called tipping points or critical transitions, occur across physical, biological, and engineered dynamical systems, yet the mathematical theory used to define and analyze them remains fragmented across subdisciplines.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Abrupt regime shifts, often called tipping points or critical transitions, occur across physical, biological, and engineered dynamical systems, yet the mathematical theory used to define and analyze them remains fragmented across subdisciplines. Conflating distinct dynamical mechanisms obscures both risk assessment and the design of reliable diagnostics. This review bridges these gaps by establishing a unified framework for the five principal drivers of critical transitions: bifurcation, rate, noise, phase, and frequency. We integrate tools from dynamical systems, including normal forms, perturbation theory, and large deviation theory, to emphasize that tipping risk is governed not only by local linear stability but by basin geometry, transient pathways, and forcing time scales, which also determine when classical early warning signals are expected to fail, particularly in high-dimensional or rate-dependent systems, and address the diagnostic challenge of distinguishing genuine stable states from \"long transients\" (e.g., ghost attractors) that mimic stability. We propose complementary machine learning strategies to resolve these ambiguities. Through selected case studies, we illustrate the practical implications of basin geometry and transient mimicry. We conclude with open mathematical and computational problems, providing applied mathematicians and domain researchers with a coherent foundation for linking observed transitions to their underlying mechanisms.",
    "source": "arxiv"
@@ -806,49 +852,6 @@
     "why": "It links a fine-grained change in the mathematical structure of a system (a saddle-focus turning into a saddle) to a visible change in the shape of a physical wave, which is useful for understanding undular bores. The text does not indicate its wider impact beyond this model class, so the broader significance is uncertain."
    },
    "abstract": "Oscillatory and regularized shock waves have long been studied to understand the formation and dynamics of undular bores in shallow waters, phenomena that typically arise from the interplay between dispersion, nonlinearity, and dissipation. In this work, we investigate and describe the nature and shape of traveling wave solutions that resemble oscillatory and regularized shock waves of some Boussinesq-type water wave models known as Bona--Smith systems in the presence of dissipation. The associated traveling wave equations are solutions of four-dimensional dynamical systems, leading to both computational challenges and rich structural behavior. In particular, to describe the properties of these traveling waves, we analyze heteroclinic orbits that connect two distinct equilibria, one of which undergoes a transition in the four-dimensional phase space from a saddle-focus to a saddle point as the dissipation parameter increases. This transition governs the nature of the wave profile, which evolves smoothly from an oscillatory shock wave to a regularized (non-oscillatory) shock wave. To compute such solutions, we introduce a finite-difference-based numerical method tailored for this class of problems.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29387",
-   "title": "A transitive $C^{1+\\alpha}$ surface diffeomorphism with positive entropy has at most one measure of maximal entropy",
-   "url": "https://arxiv.org/abs/2611.29387",
-   "authors": [
-    "Wanshan Lin",
-    "Xueting Tian"
-   ],
-   "label": "arXiv:2611.29387v1",
-   "primary_category": "math.DS",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Diffeomorphism: a smooth, invertible map of a surface onto itself, with a smooth inverse.\n- C^{1+α}: the map and its derivative are smooth enough, with a mild Hölder-type regularity condition (α between 0 and 1).\n- Topological entropy: a number measuring how fast the orbits of a map become complicated; positive means genuinely chaotic.\n- Topologically transitive: some orbit eventually comes arbitrarily close to every point of the space.\n- Invariant measure: a way of assigning probabilities to regions that the map leaves unchanged.\n- Measure of maximal entropy: an invariant measure whose entropy equals the topological entropy of the map.",
-    "difficulty": "research-level",
-    "one_liner": "For a topologically transitive C^{1+α} diffeomorphism of a closed surface with positive topological entropy, the measure of maximal entropy is shown to be unique (at most one exists).",
-    "plain": "This paper studies smooth rules for moving points around a closed surface, such as a sphere or torus, in a way that is chaotic but still follows a pattern. Such a rule can be described by many probability distributions over its long-run behaviour, and some are \"most chaotic\" in a precise sense. The paper shows that, under these conditions, there is at most one such most-chaotic distribution.",
-    "why": "Uniqueness of the maximal-entropy measure is a standard question in dynamical systems, because it tells you that the system's chaos has one canonical statistical description. The text itself gives only the statement, so its wider significance and links to other results are not established here."
-   },
-   "abstract": "Let $0<\\alpha\\le 1$. On a closed surface, every topologically transitive $C^{1+\\alpha}$ diffeomorphism with positive topological entropy has at most one measure of maximal entropy.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30510",
-   "title": "Algorithms and topological invariants for dynamic systems. IV. Topological Equivalence of Functions and Hamiltonian Dynamical Systems",
-   "url": "https://arxiv.org/abs/2611.30510",
-   "authors": [
-    "Alexandr Prishlyak"
-   ],
-   "label": "arXiv:2611.30510v1",
-   "primary_category": "math.DS",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Topological equivalence: two systems are considered the same if one can be continuously deformed into the other without tearing, ignoring exact shape and speed.\n- Structural stability: a system whose overall behaviour survives small perturbations.\n- Morse function: a smooth height function whose critical points (peaks, pits, saddles) are non-degenerate.\n- Saddle point: a point where a surface is flat but rises in one direction and falls in another.\n- Reeb graph: a graph built by collapsing each level set of a function to a point, recording how components merge and split.\n- Cell decomposition: splitting a surface into simple pieces (points, edges, faces) for combinatorial bookkeeping.\n- Hamiltonian flow: the motion generated by an energy function in classical mechanics.\n- Generating function: a formal series whose coefficients are the counts of interest.\n- This is part IV of a series; earlier parts cover differential topology, discrete structures and manifold recognition algorithms.",
-    "difficulty": "research-level",
-    "one_liner": "This fourth part of a series classifies smooth functions and Hamiltonian flows on surfaces up to topological equivalence using Reeb graphs and cell decompositions, with recursive counts and generating functions for simple cases on the disc and sphere.",
-    "plain": "The paper asks when two ways of describing motion or height on a curved surface, such as a landscape or a sphere, count as \"the same\" once you ignore smooth stretching and only keep the overall shape of how things rise, fall and flow. The authors use simple tree-like diagrams (Reeb graphs) and grid-like cell decompositions as fingerprints that capture this shape. They then count how many essentially different cases exist for a given number of saddle points.",
-    "why": "Counting topologically distinct flows and height functions gives a concrete, checkable way to organize a classical area of dynamical systems. The text does not say how these counts will be used beyond the paper itself, so its wider impact is unclear from this excerpt."
-   },
-   "abstract": "This is the fourth part of a series on algorithms and topological invariants for dynamical systems. We study the topological equivalence of smooth functions and of Hamiltonian flows on surfaces, and the discrete invariants, Reeb graphs and cell decompositions, that classify them. We recall the notions of topological equivalence and structural stability, introduce two equivalences of functions (with and without the order of the critical values) and show that simple Morse functions on closed orientable surfaces are classified by their Reeb graphs with vertex odering, while simple Hamiltonian flows are classified by Reeb graphs with marked edges. For the disc and for the sphere we obtain a recursive description and a generating function for the numbers of such trees, and compute the numbers of topologically non-equivalent simple Morse functions and Hamiltonian flows with a given number of saddles. We also describe functions with isolated, possibly degenerate, critical points by cell decompositions, and give an algorithm and computational results for functions with three critical points. In the first part (arXiv:2501.15657) we discussed the basic concepts of differential topology. In the second part (arXiv:2502.00506) we discussed the discrete topological structures used in the topological theory of dynamical systems. In the third part (arXiv:2502.09958) we constructed algorithms that recognize $2$- and $3$-manifolds in simplicial complexes and regular CW-complexes and determine the topological type of a $2$-manifold (connectivity, orientability, genus, number of boundary components).",
    "source": "arxiv"
   }
  ]

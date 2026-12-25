@@ -1,7 +1,51 @@
 {
  "slug": "complex-analysis",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.41371",
+   "title": "Nonuniqueness of Simply Connected Quadrature Domains",
+   "url": "https://arxiv.org/abs/2612.41371",
+   "authors": [
+    "Kirill Lazebnik",
+    "Erik Lundberg"
+   ],
+   "label": "arXiv:2612.41371v1",
+   "primary_category": "math.CV",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We construct two distinct, simply connected quadrature domains satisfying the same quadrature identity supported at a single point.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We construct two distinct, simply connected quadrature domains satisfying the same quadrature identity supported at a single point. This answers a uniqueness question going back to Aharonov and Shapiro (1976). Our construction also provides two distinct, solid domains whose logarithmic potentials coincide in their common exterior. This answers the well-known exterior inverse problem in potential theory in the plane. The idea of the proof is to first construct, guided by Hele-Shaw flow, a smooth Jordan domain $A$ whose harmonic moments possess a symmetry that the domain itself lacks. This produces a non-uniqueness pair for the inverse moment problem consisting of the domain $A$ and its image $-A$ under a half-turn about the origin. We arrange that the pair $A$, $-A$ has connected common exterior, which allows us to approximate the original domain by a polynomial image of the unit disk while preserving the symmetry of the moments.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.40098",
+   "title": "Failure of rational dilation on the symmetrized $d$-disc for $d \\geq 3$ and generalization",
+   "url": "https://arxiv.org/abs/2612.40098",
+   "authors": [
+    "Sourav Pal",
+    "Nitin Tomar"
+   ],
+   "label": "arXiv:2612.40098v1",
+   "primary_category": "math.FA",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "One of the most difficult problems in operator theory is to determine the success or failure of rational dilation on the closure of a bounded domain $\\Omega \\subset \\mathbb C^d$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "One of the most difficult problems in operator theory is to determine the success or failure of rational dilation on the closure of a bounded domain $\\Omega \\subset \\mathbb C^d$. It questions if every commuting $d$-tuple of bounded Hilbert space operators $T=(T_1, \\dots, T_d)$, for which $\\overline \\Omega$ is a spectral set, admits a normal $b\\overline{\\Omega}$-dilation, which is equivalent to asking if $\\overline \\Omega$ also a complete spectral set for $T$. In this article, we show by a family of counter examples that rational dilation fails on the closure of the symmetrized polydisc $\\mathbb G_d$ for every $d\\geq3$. Capitalizing on the methods developed for $\\mathbb G_d$, we prove that rational dilation fails on the family of domains $\\{\\Theta(m,p,d): m, p, d \\in \\mathbb N, \\ d\\geq 3,\\ p \\ \\text{divides} \\ m\\}$, which generalizes the family of symmetrized polydiscs $\\{\\mathbb G_d: d \\geq 3\\}$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.39512",
    "title": "Algebraic Dependence of Meromorphic Functions Sharing Four Values",
@@ -15,12 +59,12 @@
    "primary_category": "math.CV",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Let $f$ and $g$ be nonconstant meromorphic functions on $\\C$ that share four distinct values ignoring multiplicities.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Let $f$ and $g$ be nonconstant meromorphic functions on $\\C$ that share four distinct values ignoring multiplicities.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Let $f$ and $g$ be nonconstant meromorphic functions on $\\C$ that share four distinct values ignoring multiplicities. We prove that $f$ and $g$ are algebraically dependent over $\\C$. Moreover, we determine all possible irreducible polynomial relations between $f$ and $g$ up to a common M\\\"obius transformation. In particular, this settles a question of Gundersen: if one of the four values is shared counting multiplicities, then so are the other three.",
    "source": "arxiv"
@@ -36,12 +80,12 @@
    "primary_category": "math.CV",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Let $f:D\\to D'$ be a proper holomorphic mapping between bounded domains in $\\mathbb C^n$ with real-analytic boundaries.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Let $f:D\\to D'$ be a proper holomorphic mapping between bounded domains in $\\mathbb C^n$ with real-analytic boundaries.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Let $f:D\\to D'$ be a proper holomorphic mapping between bounded domains in $\\mathbb C^n$ with real-analytic boundaries. We prove that $f$ extends holomorphically to a neighborhood of $\\overline D$.",
    "source": "arxiv"
@@ -790,51 +834,6 @@
     "why": "Smale's mean value conjecture is a well-known open question in complex analysis, so the paper's result that one tool cannot settle it is informative about which approaches are dead ends. The link to Fekete points suggests a new research direction, though the text does not show how far that connection will carry."
    },
    "abstract": "We prove that, for every integer $d>2$ and every $L>0$, there exists a polynomial of degree $d$ whose geometric mean value exceeds $L$. This result demonstrates that the geometric mean value alone is insufficient to establish the smallest upper bound for the minimum of Smale's mean values. Under certain additional assumptions, we derive upper bounds for the geometric mean value, thereby verifying Smale's mean value conjecture for several subclasses of polynomials. Furthermore, we connect Smale's mean values to Fekete points. Motivated by this connection, we formulate a new problem concerning Fekete points in the spirit of Smale's mean values.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30403",
-   "title": "Quantum walks and conformal mappings",
-   "url": "https://arxiv.org/abs/2611.30403",
-   "authors": [
-    "Fedor Kuyanov",
-    "Michael Drmota",
-    "Mikhail Skopenkov",
-    "Alexey Ustinov"
-   ],
-   "label": "arXiv:2611.30403v1",
-   "primary_category": "math-ph",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Quantum walk: the discrete, step-by-step analogue of a quantum particle moving randomly, with amplitudes rather than probabilities.\n- Wave function: a complex-valued function whose squared size gives the probability of finding the particle at a position.\n- Asymptotic formula: an approximation that becomes accurate for large distances or times.\n- Airy function: a special function describing the boundary between oscillating and exponentially decaying behaviour.\n- Gamma function: a standard special function generalising factorials, here governing behaviour near the maximal speed.\n- Conformal mapping: a smooth change of variables in the complex plane that preserves angles, used to simplify integrals.\n- Six-vertex model: a lattice model from statistical physics, here with special complex weights.",
-    "difficulty": "research-level",
-    "one_liner": "The paper derives uniform asymptotic formulas for the wave function of the discrete quantum walk (Feynman checkers, six-vertex model with special complex weights) across the whole space-time plane, using conformal mappings to handle Airy- and gamma-function transitions.",
-    "plain": "The paper studies a simple discrete model of a quantum particle, an electron hopping step by step along a line, and asks how its wave function behaves at every position and time. It finds the expected change between wavy and fading behaviour, described by the Airy function, and a second change near the speed of light, described by the gamma function. The authors prove two general theorems giving single formulas valid across these transitions, using a change of coordinates in the complex plane.",
-    "why": "Exact, uniform formulas that work across transition regions are useful tools for quantum walks, which appear in quantum computing and physics models, and the authors say the methods apply to other situations. The text does not establish wider impact beyond this, so its reach outside this setting is uncertain."
-   },
-   "abstract": "We study the most elementary discrete model of an electron moving along a line, known as Feynman checkers, quantum walk, or the six-vertex model with special complex weights, and provide a uniform asymptotic formula for the wave function in the whole xt-plane. In addition to the well-known appearance of the Airy function that describes the transition between the oscillating and exponentially decaying regimes, we observe a second transition governed by the gamma function when the electron speed approaches the speed of light. We prove two general theorems producing uniform asymptotic formulae involving the Airy and gamma functions, using conformal mappings associated with the underlying integral representations. They are applicable in several other situations as well.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31229",
-   "title": "Central limit theorem for energies of determinantal point processes on complex manifolds I",
-   "url": "https://arxiv.org/abs/2611.31229",
-   "authors": [
-    "Hao Wu"
-   ],
-   "label": "arXiv:2611.31229v1",
-   "primary_category": "math.CV",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Point process: a random collection of points, here N points on a surface.\n- Determinantal point process: a random point model where correlations are governed by a kernel (a function describing how strongly points relate), which tends to spread points apart.\n- Bergman kernel and positive line bundle: geometric objects on complex surfaces that define the point model.\n- Riemann surface: a one-dimensional complex surface, such as a sphere or torus.\n- Green function and energy: the Green function measures influence between two points; the energy sums this over all pairs of points.\n- U-statistic: an average over all pairs of sample points.\n- Cumulants: summary quantities of a random variable; a central limit theorem is shown by controlling them.\n- Central limit theorem: the statement that suitably normalized sums of random quantities approach a bell curve.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves a central limit theorem for the Green energy, and for the logarithmic energy, of Bergman determinantal point processes on compact Riemann surfaces and complex manifolds, using local Bergman kernel asymptotics and a cumulant expansion.",
-    "plain": "The paper studies random arrangements of N points on a curved complex surface, where the points are shaped by a probabilistic rule that discourages them from clustering. For a measure of how the points interact, called the Green energy, it gives the typical size of that quantity and its spread. It then shows that, once N is large, the fluctuations of this energy behave like the familiar bell-shaped (Gaussian) curve.",
-    "why": "Central limit theorems tell us when random fluctuations become predictable, which matters for understanding how well such random point models can be tested or simulated. The text does not say what wider applications it has, so its broader significance is uncertain from this excerpt alone."
-   },
-   "abstract": "We study the Bergman determinantal point process associated with a positive line bundle on a compact Riemann surface. Consider the U-statistic given by the Green function, called the Green energy. For a configuration of $N$ points, the expectation of Green energy is $\\frac12 N\\log N+O(N)$, and the variance is $(\\log 2-\\pi^2/24)N+O(\\log^2 N)$. We prove a central limit theorem for the Green energy by combining local Bergman kernel asymptotics with an expansion for the cumulants. A central limit theorem also holds for the logarithmic energy of Bergman determinantal point process on complex manifolds.",
    "source": "arxiv"
   }
  ]

@@ -1,7 +1,51 @@
 {
  "slug": "topology",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.41263",
+   "title": "Mapping class groups of simply connected 6-manifolds with torsion-free homology",
+   "url": "https://arxiv.org/abs/2612.41263",
+   "authors": [
+    "Tenglin Hu",
+    "Wancheng Liu"
+   ],
+   "label": "arXiv:2612.41263v1",
+   "primary_category": "math.GT",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "In this article, we determine the disk fixing mapping class group MCG(M,D).",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In this article, we determine the disk fixing mapping class group MCG(M,D). For M a closed simply connected 6-manifold with torsion free homology. Our main theorem describes MCG(M,D) by exact sequences whose terms are computed from the cohomology ring and characteristic classes of M.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.40720",
+   "title": "Mapping spaces from Stein manifolds to Oka manifolds",
+   "url": "https://arxiv.org/abs/2612.40720",
+   "authors": [
+    "Taichi Miyazaki",
+    "Ryo Uchimoto"
+   ],
+   "label": "arXiv:2612.40720v1",
+   "primary_category": "math.CV",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We prove that for every Stein manifold $X$ and every Oka manifold $Y$ the inclusion of the space $\\mathcal{O}(X,Y)$ of holomorphic maps into the space $\\mathcal{C}(X,Y)$ of continuous maps, both endowed with the compact-open topology, is a cofibration that is homotopic to a homeomorphism.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We prove that for every Stein manifold $X$ and every Oka manifold $Y$ the inclusion of the space $\\mathcal{O}(X,Y)$ of holomorphic maps into the space $\\mathcal{C}(X,Y)$ of continuous maps, both endowed with the compact-open topology, is a cofibration that is homotopic to a homeomorphism. Hence the two spaces are homeomorphic, and $\\mathcal{O}(X,Y)$ is a strong deformation retract of $\\mathcal{C}(X,Y)$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.38100",
    "title": "The first cohomology of the monochromatic comodule $M^1_{n-1}$ for an odd prime and $n\\ge 4$",
@@ -14,12 +58,12 @@
    "primary_category": "math.AT",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "From the view point of chromatic stable homotopy theory, it is interesting to know the structure of the cohomology of the monochromatic comodules $M^s_n$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "From the view point of chromatic stable homotopy theory, it is interesting to know the structure of the cohomology of the monochromatic comodules $M^s_n$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "From the view point of chromatic stable homotopy theory, it is interesting to know the structure of the cohomology of the monochromatic comodules $M^s_n$. In the previous paper in Nagoya Mathematical Journal, R.~Kato and the first author tried to determine $H^1M^1_n$ for $n\\ge 3$, and now we find an error in the computation of it. In this paper, we make an elementary computation on the cobar complex, and determine $H^1M^1_{n}$ for an odd prime and $n\\ge 3$.",
    "source": "arxiv"
@@ -35,12 +79,12 @@
    "primary_category": "math.GT",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "For a knot K, let s(K) be the number of equivalence classes of strong inversions of K realizable by alternating transvergent diagrams.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "For a knot K, let s(K) be the number of equivalence classes of strong inversions of K realizable by alternating transvergent diagrams.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "For a knot K, let s(K) be the number of equivalence classes of strong inversions of K realizable by alternating transvergent diagrams. We prove that each of the values 0, 1 and 2 is attained by infinitely many hyperbolic two-bridge knots. In particular, we exhibit a family of knots with two inequivalent strong inversions, exactly one of which can be realized by an alternating transvergent diagram. For an explicit two-parameter family with s(K)=0, we also determine the equivariant crossing number, showing that it exceeds the ordinary crossing number by one and verifying infinitely many instances of a conjecture of Lamm. The proofs rely on the flyping theorem, the structure of the associated Tait graphs and Sakuma's classification of the strong inversions of two-bridge knots.",
    "source": "arxiv"
@@ -791,48 +835,6 @@
     "why": "The text gives no results or claims of novelty, so its importance cannot be judged from it. Such notes are usually used as a textbook entry point, and o-minimal geometry is known to connect to real algebraic geometry and model theory, though the text itself does not say this."
    },
    "abstract": "These lecture notes on o-minimal geometry comprise six chapters: 1 - O minimal Structures. 2 - Cell Decomposition. 3 - Connected Components and Dimension. 4 - Definable Triangulation. 5 - Generic Fibers for Definable Families. 6 - Smoothness.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31031",
-   "title": "Tame homotopy theory and the Goodwillie tower of the identity",
-   "url": "https://arxiv.org/abs/2611.31031",
-   "authors": [
-    "Nicolas Gu\\`es"
-   ],
-   "label": "arXiv:2611.31031v1",
-   "primary_category": "math.AT",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Homotopy theory: classifies spaces by when continuous deformations can be considered equivalent, ignoring rigid geometry.\n- Simply connected space: a space in which every loop can be shrunk to a point; the paper extends beyond this case.\n- Lie algebra: an algebraic structure (with a bracket operation) used here as a algebraic model of a space.\n- Goodwillie tower: a sequence of successively finer polynomial approximations to a functor, here applied to the identity functor on spaces.\n- Model (in this context): an algebraic object that encodes the homotopy type of a space, so that topology can be studied by algebra.\n- Spectral: refers to objects from stable homotopy theory (spectra), a more linear, additive setting.",
-    "difficulty": "research-level",
-    "one_liner": "The paper modernizes Dwyer's tame homotopy theory, extends it to non-simply connected spaces using Heuts's work on the Goodwillie tower of the identity, and builds spectral Lie algebraic models for Hess's r-mild homotopy theory.",
-    "plain": "This paper is about a way of describing the shape of spaces (such as surfaces or more abstract higher-dimensional objects) using algebraic structures, so that questions about shape become questions about algebra. The author revisits an existing approach by Dwyer, extends it to spaces that have loops which cannot be shrunk to a point, and links it to a series of increasingly refined approximations of shape called the Goodwillie tower. The text summarizes this as a set of constructions, and does not report further findings beyond these.",
-    "why": "The work tries to connect two existing lines of research, Dwyer's tame homotopy theory and Heuts's study of the Goodwillie tower, and to extend the first beyond simply connected spaces. Its significance for wider mathematics is not stated in the text, so readers should treat the value as provisional and check the full paper."
-   },
-   "abstract": "The purpose of this note is to provide a modern treatment of Dwyer's tame homotopy theory and extend it to non-simply connected spaces, exploiting a connection with the work of Heuts on the Goodwillie tower of the identity. As an application, we construct spectral Lie algebraic models for Hess's $r$-mild homotopy theory.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.28292",
-   "title": "The M\\\"obius Homology Laplacian for Persistence Modules",
-   "url": "https://arxiv.org/abs/2611.28292",
-   "authors": [
-    "Tatum Rask"
-   ],
-   "label": "arXiv:2611.28292v1",
-   "primary_category": "math.AT",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Persistent homology: tracking holes and loops in a growing family of spaces, summarized by a persistence diagram of birth and death times.\n- Persistence module: the algebraic object (vector spaces with maps linking stages of the filtration) that persistent homology studies.\n- Chain complex: a sequence of vector spaces with boundary maps, used to compute homology (cycles modulo boundaries).\n- Möbius inversion: a combinatorial rule for recovering values from cumulative data over a partially ordered set; \"categorifying\" it means replacing numbers with vector spaces and maps.\n- Laplace operator and spectrum: a matrix-like operator whose eigenvalues and kernel describe structure; its kernel gives harmonic representatives.\n- Simplicial complex and filtration: spaces built from vertices, edges, triangles, etc., added in stages.",
-    "difficulty": "research-level",
-    "one_liner": "The paper defines a Laplace operator on the Möbius chain complex of persistence modules (the \"Möbius homology Laplacian\"), whose kernel gives canonical cycle representatives, and analyzes its spectrum for one-parameter modules and birth-death modules from simplicial filtrations.",
-    "plain": "The paper studies how shapes in data change as a parameter grows, a setting called persistent homology, which tracks when loops and holes appear and disappear. The authors build a matrix-style operator, analogous to the Laplacian used in graph and spectral analysis, on a structure that categorifies Möbius inversion, a counting tool from combinatorics. They report that for one-parameter modules they fully determine the eigenvalues of the degree-one version, and for birth-death modules the trace and determinant of the degree-zero version reflect the structure of the persistence diagram.",
-    "why": "It offers a way to attach analytic, spectral information to persistence modules, which standard persistence diagrams do not directly encode. Its connection to applications is not established in the text, so its practical reach is uncertain."
-   },
-   "abstract": "Persistent homology provides a framework for studying the evolution of topological features across filtered spaces. While persistence diagrams give discrete invariants that record the birth and death of homological features, they do not directly encode analytic or geometric structure associated to persistence modules. This paper develops a spectral framework for persistent homology by introducing and studying a Laplace operator on the M\\\"obius chain complex, called the M\\\"obius homology Laplacian. M\\\"obius homology categorifies M\\\"obius inversion for persistence modules by replacing integer-valued data with vector-space-valued chain complexes. By equipping these chain complexes with inner products, we define a Laplace operator on the M\\\"obius chain complex whose kernel provides canonical cycle representatives for the associated M\\\"obius homology space. We analyze the spectral properties of this operator in two primary settings: one-parameter persistence modules and birth-death modules arising from filtrations of simplicial complexes. For one-parameter modules, we completely characterize the eigenvalues of the degree-one M\\\"obius homology Laplacian. For birth-death modules, we show that the trace and determinant of the degree-zero M\\\"obius homology Laplacian reflect the combinatorial structure of the persistence diagram.",
    "source": "arxiv"
   }
  ]

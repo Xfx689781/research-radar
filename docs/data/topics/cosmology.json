@@ -1,7 +1,51 @@
 {
  "slug": "cosmology",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.40305",
+   "title": "Multi-Tracer Analysis of Galaxy Clustering and the Kinetic Sunyaev-Zel'dovich Effect for Future Cosmological Surveys",
+   "url": "https://arxiv.org/abs/2612.40305",
+   "authors": [
+    "Zhuoyang Li",
+    "Yi Zheng"
+   ],
+   "label": "arXiv:2612.40305v1",
+   "primary_category": "astro-ph.CO",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We study the synergy of galaxy clustering (GC) and kinetic Sunyaev-Zel'dovich (kSZ) effect from future cosmological surveys in this paper.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study the synergy of galaxy clustering (GC) and kinetic Sunyaev-Zel'dovich (kSZ) effect from future cosmological surveys in this paper. The next generation of galaxy and CMB surveys are considered, and we compare the behaviors of the traditional slit-based spectroscopic galaxy survey (e.g. DESI) and the slitless spectroscopic galaxy survey (CSST as an example). For a more realistic forecast, non-linear models of redshift-space distortions (RSD) and kSZ effect are utilized in the Fisher matrix analyses. The results show that this synergy not only improves our constraints on dark energy and gravity, but also enhances our understanding of the gas distribution in and around dark matter halos.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.41196",
+   "title": "Exothermic Scalar Dark Matter from $A_4\\times U(1)_D$ Symmetry Breaking",
+   "url": "https://arxiv.org/abs/2612.41196",
+   "authors": [
+    "An Liu",
+    "Hong-Hao Zhang"
+   ],
+   "label": "arXiv:2612.41196v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Motivated by the $248\\,\\mathrm{keV}$ nuclear recoil candidate reported by LUX-ZEPLIN, we study exothermic scalar dark matter in an extension of the Standard Model with $A_4\\times U(1)_D$ symmetry.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Motivated by the $248\\,\\mathrm{keV}$ nuclear recoil candidate reported by LUX-ZEPLIN, we study exothermic scalar dark matter in an extension of the Standard Model with $A_4\\times U(1)_D$ symmetry. The vacuum alignment of a single complex scalar triplet generates the dark photon mass and preserves two independent $Z_2$ parities that stabilize two distinct dark matter components. The $A_4$ scalar sector generates a symmetry-protected mass splitting that sets the characteristic recoil energy, while the weakly gauged $U(1)_D$ sector controls the nuclear scattering strength through dark photon kinetic mixing. Higgs portal couplings of order $10^{-3}$ or smaller suppress elastic scattering while retaining appreciable exothermic signals. The thermal relic abundance is mainly determined by $\\chi\\chi\\to VV$ and $\\chi\\chi\\to h_2h_2$ in the region of interest, while annihilation into Standard Model particles is strongly suppressed. We combine the relic abundance requirement with ATLAS Higgs measurements, LZ recoil constraints, BaBar dark photon searches and approximate INTEGRAL/SPI limits on the photon signal from $s_j\\to a_j+3\\gamma$. For an assumed high-energy sideband acceptance of 0.96, the largest expected event count $N_C^{\\max}$ in the $225$--$271~\\mathrm{keV}$ window is 0.804 among the scanned points. Those yielding $N_C^{\\max}\\geq0.5$ span dark matter masses $m_\\chi\\simeq71$--$106~\\mathrm{GeV}$ and mass splittings $\\delta\\simeq783$--$865~\\mathrm{keV}$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.37779",
    "title": "Rise of the Lepto-axion: Dark Matter and Baryogenesis with Lepton Flavor Instantons, Monopoles and Sphalerons",
@@ -14,12 +58,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "With three right-handed neutrinos, the leptons of the Standard Model can enjoy their own $SU(N_c=3)$ gauge interactions with $N_f=2$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "With three right-handed neutrinos, the leptons of the Standard Model can enjoy their own $SU(N_c=3)$ gauge interactions with $N_f=2$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "With three right-handed neutrinos, the leptons of the Standard Model can enjoy their own $SU(N_c=3)$ gauge interactions with $N_f=2$. It seems only fair that they should have an axion too. The lepto-axion controls the relative phase between two contributions to the Dirac neutrino mass, from a Type II Seesaw built into the DFSZ structure and from lepton flavor instantons. Their interference generates a potential for the lepto-axion, which can constitute the dark matter via misalignment. We find examples both in the ultralight regime and, thanks to dilution following a transient epoch of lepton flavor monopole domination, around 100 keV. For even heavier lepto-axions, we explore spontaneous Dirac leptogenesis through lepton flavor sphalerons or through the same four-fermion interaction that enters the instanton potential. Entropy release from confined monopole annihilation or lepto-axion decay can reconcile three thermalized right-handed neutrinos with bounds on dark radiation. In the former case, the Universe can undergo an isothermal transition from matter to radiation domination. We also give a pedagogical construction of the field space of a multi-axion effective theory directly from the geometry of the ultraviolet theory.",
    "source": "arxiv"
@@ -41,12 +85,12 @@
    "primary_category": "astro-ph.CO",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "We investigate the cosmological viability of a light sterile neutrino mixed with the active states in scenarios with a very low reheating temperature.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We investigate the cosmological viability of a light sterile neutrino mixed with the active states in scenarios with a very low reheating temperature.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We investigate the cosmological viability of a light sterile neutrino mixed with the active states in scenarios with a very low reheating temperature. Using {\\tt FortEPiaNO}, {\\tt PArthENoPE} and {\\tt CLASS}, we track the momentum-dependent thermalisation of the 3+1 neutrino ensemble in a low reheating scenario and derive constraints from Big Bang Nucleosynthesis (BBN), cosmic microwave background (CMB) and baryon acoustic oscillation (BAO) observations. We find that low reheating suppresses sterile-neutrino production, substantially relaxing the conventional cosmological bounds on extra radiation. At very low reheating temperatures, sizeable sterile mixing can compensate the deficit of active neutrino radiation to reconcile CMB observations. However, including measurements of the primordial abundances of light elements breaks the degeneracy and disfavors this possibility, because the depletion of electron neutrinos modifies the neutron-proton conversion rates and increases the primordial helium abundance. Therefore, recovering the standard value of $N_{\\rm eff}$ is not enough to reconcile the 3+1 scenario with cosmology. We also present forecasts for future CMB observatories and update the bound over the reheating temperature in the standard three-neutrino scenario to $T_{\\rm RH}>5.13\\,\\mathrm{MeV}$ at 95\\% CL.",
    "source": "arxiv"
@@ -970,50 +1014,6 @@
     "why": "The Hubble tension is one of the most discussed open problems in cosmology, and the paper ties it to new JWST observations of early galaxies and to the settings of the primordial matter spectrum. It is worth watching because the result depends on modelling choices, so it is an interesting proposal rather than a settled resolution; whether it holds up will depend on independent data and reanalyses."
    },
    "abstract": "We show that the Hubble tension can be resolved at the $0.1\\sigma$ level within the early dark energy (EDE) framework, with the highest-redshift galaxies from the JWST observations playing a key role. By accounting for the reference cosmologies of the JWST ultraviolet luminosity function measurements and combining them with cosmic microwave background (CMB) and DESI baryon acoustic oscillation data, we obtain $H_0=72.76\\pm1.00~\\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$ in the axion EDE model, in excellent agreement with SH0ES at the $0.1\\sigma$ level. We find that the enhanced galaxy abundances at $z=11$ and $12.5$ play a key role in driving this result. These observations favor stronger small-scale matter power, which can be accommodated by increasing the primordial scalar spectral index $n_{\\rm s}$. Under the CMB constraints, the positive correlations among $n_{\\rm s}$, $f_{\\rm EDE}$, and $H_0$ lead to a higher inferred $H_0$. Allowing additional scale dependence in the primordial power spectrum through $\\alpha_{\\rm s}$ yields a positive running at more than $4\\sigma$, further increasing $H_0$ to $73.75\\pm1.04~\\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$, with its value even exceeding the SH0ES measurement. These results reveal how high-redshift small-scale structure observations influence the inferred $H_0$ through the interplay between the primordial power spectrum and EDE parameter degeneracies.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29776",
-   "title": "$w_0$ Is All You Need: Field-Level Matching of General Dark Energy Models to $w_0$CDM Simulations",
-   "url": "https://arxiv.org/abs/2611.29776",
-   "authors": [
-    "Pavel Demidov",
-    "Carolina Cuesta-Lazaro",
-    "Peter L. Taylor"
-   ],
-   "label": "arXiv:2611.29776v1",
-   "primary_category": "astro-ph.CO",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Dark energy: an unknown component thought to drive the accelerating expansion of the universe; its equation of state w describes how its pressure relates to its energy density.\n- w0CDM: a standard model where w is a single constant value today (w0).\n- w(z): a dark energy equation of state that changes with redshift (z, a measure of look-back time).\n- CPL parametrization: a common two-parameter form w0 + wa(1-a) for time-varying dark energy.\n- N-body simulation: a computer simulation that tracks many particles under gravity to model how cosmic structure forms.\n- Power spectrum and bispectrum: statistics measuring how strongly matter clusters at different scales (two-point and three-point correlations).\n- Wavelet scattering transform: a summary statistic for non-Gaussian patterns in a field.\n- Spectral equivalence: the idea that two models give nearly identical matter fields under a specific matching rule.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes that clustering of matter in general dynamical dark energy models w(z) can be reproduced by a constant-w0 CDM simulation via spectral equivalence, matching comoving distance to the last scattering surface, and tests this with N-body runs including spline-based w(z).",
-    "plain": "Cosmologists simulate how matter clumps together in the universe, and the outcome depends on the unknown \"dark energy\" that drives cosmic expansion. This paper asks whether a simpler, constant-strength dark energy simulation can stand in for many more complicated versions. The authors report that, in their simulations, matter patterns from the more complicated models match the simple reference case closely, within a fraction of a percent for the measured statistics.",
-    "why": "If the matching holds, researchers could test many dark energy models against survey data without running a new set of expensive simulations for each one, which matters for upcoming large sky surveys. The text does not show how well this generalizes beyond the models and statistics tested, so the broader claim remains to be checked by others."
-   },
-   "abstract": "We show that clustering in general dynamical dark energy models $w(z)$ can be predicted with constant dark energy $w_0\\text{CDM}$ models at the field level via spectral equivalence. The prescription of this method requires equating comoving distances to the last scattering surface between predictor and target models, which is equivalent to requiring equal recent background expansion history averages. Dark energy models with the same distance thus form approximate equivalence classes, with nearly identical matter fields. To test the precision of spectral equivalence beyond the CPL parametrization, we run $N$-body simulations with various dynamical dark energy models, including spline-based $w(z)$, all matched to a single $w_0\\text{CDM}$ run. Our measurements show that the power spectra of all matched dark energies agree with the predictor within $0.2\\%$ up to $k = 0.5\\,h\\,{\\rm Mpc}^{-1}$ and within $0.6\\%$ up to $k = 1\\,h\\,{\\rm Mpc}^{-1}$. We also compare the non-Gaussian information contained in the simulated fields. Bispectra differ by at most $0.26\\%$ across all runs up to $k = 0.5\\,h\\,{\\rm Mpc}^{-1}$ and $1.75\\%$ up to $k = 1\\,h\\,{\\rm Mpc}^{-1}$, while wavelet scattering transform coefficients are all within $0.05\\%$. The decorrelation, $1 - r^2$, between each matched field and the predictor stays below $0.006\\%$ up to $k = 1\\,h\\,{\\rm Mpc}^{-1}$. We run a toy power spectrum analysis in the CPL parametrization demonstrating that a $w_0$-only emulator could produce the same posterior without any knowledge of the full $w_0w_a$ model. This matching prescription thus offers a new tool to constrain dynamical dark energy models with arbitrary equations of state at the field level, without running additional simulation suites.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30846",
-   "title": "Analytic $k$-essence Inflation",
-   "url": "https://arxiv.org/abs/2611.30846",
-   "authors": [
-    "V. K. Oikonomou"
-   ],
-   "label": "arXiv:2611.30846v1",
-   "primary_category": "gr-qc",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Inflation: a brief period of very rapid, accelerating expansion of the early universe, thought to seed the large-scale structure we observe.\n- Scalar field: a hypothetical field whose value varies in space and time; inflation is often modeled with one.\n- k-essence: a generalization in which the field's energy depends on a kinetic term X (roughly, how fast the field changes) in a non-standard, nonlinear way.\n- Slow-roll assumption: the common approximation that the field changes slowly, used to simplify inflation equations.\n- Hubble rate: the expansion rate of the universe; e-folding: a factor of e (about 2.7) growth in the scale factor.\n- Sound speed of perturbations: the speed at which small density ripples propagate; if it is wrong, instabilities can arise.\n- Pressure singularity: a point where pressure blows up in the model's equations, a sign the model breaks down there.",
-    "difficulty": "research-level",
-    "one_liner": "The paper derives a fully analytic k-essence inflation model with kinetic term K(X)=X^n/X_s^(n-1) and a tracking condition, where constant sound speed avoids gradient instabilities and a pressure singularity after inflation is argued to be classically avoided once radiation and cold dark matter are included.",
-    "plain": "The paper studies a model of the very early universe in which a rapid expansion (inflation) is driven by a field whose energy depends on its motion in an unusual way, called k-essence. Earlier versions of such models needed approximations built into the equations; here the authors find solutions that can be written in closed form as functions of cosmic time. They report that the model fits the observational limits on inflation, but that its expansion develops a mathematical pressure singularity a few e-foldings after inflation ends. Using numerical arguments, they claim this singularity is avoided once ordinary matter (radiation and cold dark matter) is included.",
-    "why": "Analytic solutions are useful because they let researchers check predictions and stability without relying on numerical simulation or the slow-roll shortcut. The reported singularity and its possible resolution by ordinary matter are the points that a reader would need to weigh, since the claim rests on numerical arguments given in the text. Its connection to observations is limited to the statement that the inflation indices depend only on n and m."
-   },
-   "abstract": "In this work we develop a fully analytic $k$-essence inflation solution which is compatible with the observational constraints on inflation, without the need for the slow-roll assumption being imposed dynamically in the field equations. The analytic solution is obtained for a kinetic scalar sector of the form $K(X)= \\frac{X^n}{X_s^{n-1}}$ and for the scalar field satisfying a tracking condition $\\dot{\\phi}^2=\\gamma H^{-m}$. For this class of theories, the sound speed of the primordial curvature perturbations is constant, so no gradient instabilities occur in the theory. The Hubble rate, the scale factor and the scalar field can be analytically expressed as functions of the cosmic time, and the observational indices of inflation depend solely on the parameters $n$ and $m$. The resulting evolution is inflationary and it develops a pressure singularity a few $e$-foldings after the end of inflation. However, using qualitative and quantitative numerical arguments, we show that the pressure singularity is classically avoided when the matter fluids of radiation and cold dark matter are taken into account.",
    "source": "arxiv"
   }
  ]

@@ -1,7 +1,62 @@
 {
  "slug": "immunology-microbiology",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.16.774349",
+   "title": "The humoral immune response to Fusobacterium animalis and Fusobacterium nucleatum",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774349v1",
+   "authors": [
+    "Jozsa, P.",
+    "Despins, C. A.",
+    "Lee, T. S.",
+    "Viegas, N. J. P.",
+    "Negri, G. L.",
+    "Tan, W.",
+    "Brais, L. K.",
+    "Ng, K.",
+    "Giannakis, M.",
+    "Schaeffer, D.",
+    "Morin, G. B.",
+    "Brown, S. D.",
+    "Holt, R. A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.16.774349 v1",
+   "primary_category": "immunology",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Fusobacterium spp.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Fusobacterium spp. are emerging co-factors in colorectal cancer (CRC) pathogenesis. This study characterized antibody responses to Fusobacterium animalis 7-1 (Fa 7-1) and Fusobacterium nucleatum 23726 (Fn 23726) in mice vaccinated with whole-cell O2-killed Fa 7-1 or Fn 23726, and in human subjects naturally exposed to Fusobacterium spp. In ELISA assays, vaccinated mice exhibited stronger responses to Fa 7-1 than Fn 23726, with little cross-reactivity. Human plasma reacted to both strains, consistent with prior exposure to Fa and Fn, but reactivity to Fa 7-1 was higher. We used mouse sera and human plasma to immunoprecipitate antibody-bound proteins from Fa 7-1 and Fn 23726 lysate and identified them by mass spectrometry. Autotransporters were the most enriched class of antibody targets in mice and humans, including the well-characterized Fusobacterium virulence factors Fap2 and RadD. The immunodominant antigens identified in this study may inform the development of serological biomarkers and subunit vaccines against Fusobacterium.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.21.775716",
+   "title": "Antibody-Epitope-Masking May Explain How Germinal Centre Selection Can Be Stringent Yet Permissive",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775716v1",
+   "authors": [
+    "Garg, A. K.",
+    "Meyer-Hermann, M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.21.775716 v1",
+   "primary_category": "immunology",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "The generation of B cells and associated antibodies targeting diverse or conserved antigenic epitopes can provide broad immunity against fast-evolving viruses such as HIV, influenza and SARS-CoV-2.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The generation of B cells and associated antibodies targeting diverse or conserved antigenic epitopes can provide broad immunity against fast-evolving viruses such as HIV, influenza and SARS-CoV-2. However, such immune responses can exhibit weaker antigen binding, causing them to be outcompeted in germinal centres (GCs), which are microanatomical sites where, through Darwinian-like selection, high affinity antigen-specific B cells are generated. Paradoxically, GCs support low affinity B cells, exemplified by the survival and clonal expansion of naive B cells that invade GCs a few days after their onset. In this work, using mathematical modelling, we show that stringent selection of GC B cells and antibody-epitope-masking can explain this contradiction. Based on this, our simulations recapitulate observations from multiple independent experiments and predict scenarios that can enable robust subdominant GC B cell responses, including those belonging to rare broadly neutralizing antibody lineages, thus having implications for designing vaccines with broad reactivity.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.21.775771",
    "title": "34-color full spectrum flow cytometry panel for deep phenotyping of the tumor immune cell landscape in syngeneic cancer mouse models",
@@ -17,12 +72,12 @@
    "primary_category": "immunology",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Sample availability is often limited for performing deep phenotyping of immune cell infiltration in syngeneic cancer mouse models using flow cytometry.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Sample availability is often limited for performing deep phenotyping of immune cell infiltration in syngeneic cancer mouse models using flow cytometry.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Sample availability is often limited for performing deep phenotyping of immune cell infiltration in syngeneic cancer mouse models using flow cytometry. Therefore, we developed a 34-color full spectrum flow cytometry panel for in-depth characterization of the major immune cell populations, their subpopulations and level of activation and exhaustion, from a single tumor sample. The panel can identify the main subsets of T cells, including cytotoxic T cells, T helper cells, regulatory T cells, and {gamma}{delta} T cells, as well as natural killer/innate lymphoid cells (NK/ILCs), NKT-like cells, B cells, granulocytes, tumor-associated macrophages, monocytes, and dendritic cells. For broader characterization of the functional immune cell subsets, the panel includes markers for cellular differentiation, activation, and checkpoint inhibition. These markers have been chosen based on their relevance in tumor biology. The panel is intended for studies aimed at investigating in-depth immune phenotypic changes in different cancer models across genetic mouse strains. Flow cytometry analysis on tumor tissue can be challenging, as the high degree of autofluorescence and debris in these samples can negatively affect the resolution of the panel. Consequently, to overcome these challenges, development and optimization of the panel was performed on murine tumor tissue. The performance of the full panel was evaluated on both tumor and spleen tissue from two different mouse strains, demonstrating its broad applicability for immune phenotyping of murine tissue.",
    "source": "biorxiv"
@@ -54,12 +109,12 @@
    "primary_category": "microbiology",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Background Next-generation sequencing is currently the primary approach for profiling the gut microbiome.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background Next-generation sequencing is currently the primary approach for profiling the gut microbiome.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background Next-generation sequencing is currently the primary approach for profiling the gut microbiome. However, methodological variation between laboratories and compositionality of sequencing data (percentages) limit comparisons across studies. Furthermore, established core taxa are inconsistently reported, complicating the definition of a core microbiome. Independent validation of results using targeted assays is rarely performed in microbiome studies. Quantitative PCR (qPCR) offers a complementary approach by independently quantifying selected bacteria. The study aim was to compare detection rates for core bacteria by qPCR, 16S rRNA gene sequencing, and shallow and deep shotgun metagenomics across canine and feline cohorts from five countries. The cohorts included research colonies of healthy cats and dogs undergoing nutrition interventions under controlled conditions and healthy pet dogs and pet dogs with spontaneous acute and chronic enteropathies. We further evaluated the potential for targeted taxa to predict shifts in the total metagenome and changes in important microbial metabolites. Results Overall, taxa abundances correlated between methods (Spearman, p-adj < 0.05), but sequencing inconsistently detected core bacteria. For example, across all healthy samples, sequencing reported Enterobacteriaceae in 56% (71/127) and Faecalibacterium in 77% (98/127). Detection rates varied according to sequencing method. In contrast, qPCR performed on the same DNA aliquots detected all targets in all samples, except pathobiont C. perfringens. Taxa like Streptococcus dominated relative abundance profiles, ranging from 0% to 93% across healthy dogs, potentially distorting relative abundance profiles. A previously established composite dysbiosis index (DI) based on 7 targeted qPCRs correlated with shifts observed by metagenomics. Across 193 samples from healthy dogs and dogs with chronic enteropathy, an abnormal DI (>0) was associated with altered abundance or prevalence in 86% of species detected by metagenomics, and associated with lower Shannon diversity, fecal short-chain fatty acids, and secondary bile acids. Conclusions Sequencing inconsistently detected core bacteria, while qPCR detected all targets, except some pathobionts. qPCR allows independent quantification of core bacteria that can be compared against laboratory-specific reference intervals. A panel of core bacteria, assessed through the DI, was associated with clear sequencing-based microbiome shifts and altered functional metabolites. Use of qPCR improves cross-study comparability and allows for clinically interpretable measurements.",
    "source": "biorxiv"
@@ -1921,73 +1976,6 @@
     "why": "Samples taken before HIV infection are rare, so a paired before-and-after view of the same people is unusual and can show which changes come from the infection itself. The small number of participants (five) limits how far the findings can be generalized, and the text does not say how these changes relate to HIV cure strategies beyond framing them as relevant to that field."
    },
    "abstract": "A comprehensive understanding of cellular immunity is essential for controlling viral infections, yet individual and coordinated immune responses continue to pose significant challenges in HIV cure research. Recent advances in single-cell and multiomics technologies provide powerful tools to dissect intricate multicellular behaviors and identify novel therapeutic targets. Direct characterization of HIV-induced immune alterations is challenging because matched samples obtained before HIV acquisition are rare. To better understand individual and coordinated cellular immune responses relevant to HIV cure research, we integrated single-nucleus chromatin-accessibility and transcriptomic profiling of 150,060 PBMCs with plasma metabolome, lipidome and soluble immune-profiling from five individuals before HIV acquisition, during early infection and after at least six months of suppressive antiretroviral therapy (ART). HIV acquisition expanded activated CD8 T and proliferating NK/CD8 T cells and induced cell-type-specific chromatin and transcriptional changes enriched for interferon, inflammatory and TNF-NF-{kappa}B programs, many persisting during ART. Multiome sequencing detected 32 HIV-positive cells which were associated with increased expression of IFI44L during early infection and ATAD3A after ART. Plasma IP-10 increased transiently, whereas eight energy- or amino-acid-related metabolites showed nominal decreases persisting after ART. These paired observations distinguish transient inflammatory responses from persistent molecular and metabolic perturbations after HIV acquisition.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.23.768517",
-   "title": "Intradermal and intranasal vaccination with microparticulated ASFV proteins induces distinct immune profiles in pigs",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768517v1",
-   "authors": [
-    "Coatu, E.",
-    "Pina-Pedrero, S.",
-    "Tort, A.",
-    "Ezcurra, E.",
-    "Monleon, P.",
-    "Munoz, M.",
-    "Navas, M. J.",
-    "Gonzalez-Oliver, J.",
-    "Cobos, A.",
-    "Nofrarias, M.",
-    "Lopez-Laguna, H.",
-    "Villaverde, A.",
-    "Vazquez, E.",
-    "Aris, A.",
-    "Garcia-Fruitos, E.",
-    "Rodriguez, F.",
-    "Accensi, F.",
-    "Argilaguet, J.",
-    "Montaner-Tarbes, S."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.23.768517 v1",
-   "primary_category": "immunology",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- African swine fever (ASF) is a severe viral disease of pigs with large economic impact on the pig industry.\n- Live attenuated vaccines (weakened live virus) work but raise biosafety concerns, so subunit vaccines (made from selected viral parts) are being explored.\n- Vaccines can be given by different routes (intradermal = into the skin; intranasal = into the nose), which can shape the immune response.\n- Two main immune arms: antibodies (proteins that b",
-    "difficulty": "",
-    "one_liner": "In pigs, intradermal and intranasal vaccination with the same nanoparticle-delivered ASFV protein cocktail produced distinct immune profiles, but no group was protected against a virulent challenge.",
-    "plain": "African swine fever is a deadly virus that infects pigs and has no safe, widely approved vaccine. This study tested whether giving the same set of viral proteins by different routes, under the skin or into the nose, changes the kind of immune response pigs make. Skin injection produced antibodies in the blood but only modest cell-based immunity, while nasal delivery alone produced no detectable blood antibodies or cell responses before challenge.",
-    "why": "Vaccine research for this disease is limited by safety concerns with live vaccines, so comparing delivery routes helps show which immune responses matter. The authors report that antibodies alone did not protect, which supports the view that cell-mediated immunity is important; the text does not establish how this would translate to field vaccines."
-   },
-   "abstract": "African Swine Fever (ASF) is a major threat to the swine industry due to its severe socioeconomic impact and the lack of safe and effective vaccines. Although live attenuated vaccines (LAVs) can induce robust immunity, biosafety concerns restrict their use, making subunit vaccines the preferred alternative. In this context, understanding how vaccination routes modulate immunity is critical. A previous study using a viral vector-based vaccine, encoding for the ASFV antigens p30, p54, p72, p72c and CD2v, induced protection when combining intranasal (IN) and parenteral administrations. However, the relative contribution of each administration route to vaccine-induced immunity remains unclear. Here we investigated how independent and combined vaccination routes influence the immune responses induced by the same ASFV protein cocktail delivered as nanoparticle-based secretory granules. Following a prime-boost regime, pigs vaccinated via intradermal (ID) route seroconverted and developed strong systemic ASFV-specific IgG responses, despite inducing only modest ASFV-specific cellular responses. In contrast, IN administration alone failed to elicit detectable systemic humoral or cellular responses and did not improve the vaccine-induced immunogenicity when combined with the ID route. Following a challenge with a virulent ASFV strain, no protection was achieved in any of the immunized groups. Interestingly, intranasally vaccinated pigs exhibited an accelerated post-challenge ASFV-specific antibody boost in serum compared to controls, suggesting that vaccination through this mucosal route induced immune priming despite the absence of detectable systemic humoral responses before challenge. Overall, these findings reveal distinct route-dependent immune profiles elicited by the same ASFV antigen cocktail and highlight again that robust humoral responses alone are insufficient for protection, further supporting the importance of cellular immunity in vaccine-induced protection.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.20.768016",
-   "title": "A multi-scale forecasting framework to prioritize clinically-relevant antibiotic resistance alleles",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.20.768016v1",
-   "authors": [
-    "Obeng, N.",
-    "Rodoni, A.",
-    "Niggli, Q.",
-    "Dylus, D.",
-    "Bradley, K. A.",
-    "Mueller-Breckenridge, A. J.",
-    "Trauner, A.",
-    "Pritchard, J. R."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.20.768016 v1",
-   "primary_category": "microbiology",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Antibiotic resistance: bacteria evolve changes that let them survive drugs that would normally kill them.\n- Allele: a variant form of a gene; here, a specific DNA change in a gene.\n- gyrA: a bacterial gene for an enzyme (DNA gyrase) that fluoroquinolone antibiotics like ciprofloxacin target.\n- S81L: a specific single amino-acid change at position 81 of the GyrA protein, swapping serine for leucine.\n- Nucleotide substitution likelihood: how readily a given DNA letter change happens by chance.\n- Pharmacokinetics: how the body absorbs, distributes and clears a drug over time, which sets how drug levels fluctuate.\n- Stochastic modeling: simulation that includes random chance in births, deaths and mutations.\n- Virtual twin cohort: a simulated group of patients with varied characteristics, used to test scenarios.",
-    "difficulty": "research-level",
-    "one_liner": "A computational framework combining mutation likelihoods, continuous-time stochastic modeling and population pharmacokinetics that prioritizes clinically common fluoroquinolone-resistance alleles (gyrA S81L) in Acinetobacter baumannii, with virtual-twin cohort simulations of drug penetration and immunity.",
-    "plain": "Bacteria can become resistant to antibiotics through specific genetic changes, but lab tests do not always predict which changes will spread once a drug is widely used. This paper builds a computer model that combines how likely each DNA change is to occur with how drug levels rise and fall in patients. Using the antibiotic ciprofloxacin and the bacterium Acinetobacter baumannii as a test case, the model ranks the common gyrA mutation S81L above rarer ones, matching what is seen in hospitals.",
-    "why": "Antibiotic resistance is a major global health threat, and better ways to anticipate which resistance mutations will take hold could inform drug development and risk checks. The authors also report limits: the same approach did not explain success in the pmrB and adeS genes, so it is a proof of concept rather than a general predictor."
-   },
-   "abstract": "Established in vitro measures for the emergence of antimicrobial resistance, a critical global threat, can fail to predict which in vitro discovered mutations will dominate in the real world following widespread antibiotic use. Here, we introduce a multi-scale computational framework integrating genetic constraints and population pharmacokinetics and apply it to explain resistance allele success in Acinetobacter baumannii for the historic case of resistance to the fluoroquinolone antibiotic ciprofloxacin. By coupling intrinsic nucleotide substitution likelihoods with continuous-time stochastic modeling under fluctuating drug exposures, our framework clearly prioritizes the most common real world gyrA fluoroquinolone resistance allele S81L over rarer alleles, reflecting its clinical success. While gyrA serves as a proof-of-concept case study for direct, active-site drug-target interactions where the target space is constrained, we observe that the nucleotide substitution likelihoods are not explaining allele success in resistance-determining genes pmrB and adeS. Furthermore, \"virtual twin\" cohort simulations reveal that restricted drug penetration or compromised immunity expands selective windows, rescuing rare, low-fitness alleles. This advances our understanding of prospective, model-informed risk prediction during antibiotic development.",
    "source": "biorxiv"
   }
  ]

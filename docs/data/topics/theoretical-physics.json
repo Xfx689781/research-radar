@@ -1,7 +1,50 @@
 {
  "slug": "theoretical-physics",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.40662",
+   "title": "Dynamical Systems Approach of Type 1 Newer General Relativity with Matter",
+   "url": "https://arxiv.org/abs/2612.40662",
+   "authors": [
+    "Manuel Hohmann",
+    "Vasiliki Karanasou"
+   ],
+   "label": "arXiv:2612.40662v1",
+   "primary_category": "gr-qc",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "In this paper, we study the cosmological dynamics of a nonmetricity-based theory, the so-called Newer General Relativity, using dynamical systems methods for a spatially flat Friedmann-Lema\\^itre-Robertson-Walker spacetime.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In this paper, we study the cosmological dynamics of a nonmetricity-based theory, the so-called Newer General Relativity, using dynamical systems methods for a spatially flat Friedmann-Lema\\^itre-Robertson-Walker spacetime. In previous work, the dynamical behavior of the vacuum solutions was studied across the full parameter space. Here, we extend the analysis to solutions with matter and we consider two models in particular: one involving a single fluid and one with dust and radiation. We focus our study on a physically motivated one-parameter subclass of theories, known as Type 1, for which the post-Newtonian parameters have the same values as in General Relativity. We determine the fixed points, the occurrence of bounces and turnarounds, potential singularities and the emergence of effective dark energy. Finally, we construct the phase diagrams and we discuss the possible cosmological scenarios.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.41294",
+   "title": "A Sharp Threshold for Extremal Characteristic Gluing",
+   "url": "https://arxiv.org/abs/2612.41294",
+   "authors": [
+    "Junwoo Lee"
+   ],
+   "label": "arXiv:2612.41294v1",
+   "primary_category": "gr-qc",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Characteristic gluing to extremal Reissner-Nordstr\\\"om black holes has been an active area of research, particularly in connection with the third law of black hole mechanics.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Characteristic gluing to extremal Reissner-Nordstr\\\"om black holes has been an active area of research, particularly in connection with the third law of black hole mechanics. In this paper, we establish a sharp threshold for characteristic gluing in the spherically symmetric Einstein-Maxwell-charged Klein-Gordon system. We prove that characteristic gluing from a prescribed sphere in the Schwarzschild exterior to the horizon of an extremal Reissner-Nordstr\\\"om black hole is possible at every finite order of regularity if and only if \\( (e^2-m^2)M^2>1/4 \\), where \\( M \\) is the mass of the extremal black hole and \\( e \\) and \\( m \\) are the charge and mass parameters of the scalar field, respectively. This threshold agrees with the bound conjectured by Hod and Piran for dynamical formation of extremal black holes and coincides with the condition for violation of the Breitenlohner-Freedman bound in the near-horizon geometry of extremal Reissner-Nordstr\\\"om.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.39171",
    "title": "Second law of horizon thermodynamics",
@@ -13,12 +56,12 @@
    "primary_category": "gr-qc",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "In the Page approach, a black hole starts in a pure quantum state and evaporates by the Hawking radiation in a unitary process.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In the Page approach, a black hole starts in a pure quantum state and evaporates by the Hawking radiation in a unitary process.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In the Page approach, a black hole starts in a pure quantum state and evaporates by the Hawking radiation in a unitary process. In our approach, the black hole is a mixed state. The quantum tunneling process of Hawking radiation represents the quantum fluctuation, which is similar to the thermal fluctuation. This quantum fluctuation transforms the black hole into the less mixed state with the smaller entropy. However, the second law of thermodynamics is not violated. The further thermodynamic process either restores the initial entropy of the black hole or produces the state with the total entropy exceeding the initial entropy. This is illustrated on example of the energy exchange between two black holes and on example of the energy exchange between the black hole horizon and the cosmological horizons in the Schwarzschild-de Sitter black hole.",
    "source": "arxiv"
@@ -37,12 +80,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Recently, the existence of a novel ten-derivative coupling between the dilaton and the ten-dimensional Euler density in the one-loop effective action of Type II string theory has been established by Ashoke Sen using worldsheet methods [arXiv:2607.12031].",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Recently, the existence of a novel ten-derivative coupling between the dilaton and the ten-dimensional Euler density in the one-loop effective action of Type II string theory has been established by Ashoke Sen using worldsheet methods [arXiv:2607.12031].",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Recently, the existence of a novel ten-derivative coupling between the dilaton and the ten-dimensional Euler density in the one-loop effective action of Type II string theory has been established by Ashoke Sen using worldsheet methods [arXiv:2607.12031]. Its explicit logarithmic dependence on the string coupling, though, appears puzzling from the perspective of the soft-dilaton theorem. We provide a spacetime derivation of this interaction in Type IIA string theory by a one-loop computation in eleven-dimensional supergravity compactified on a circle, and identify its origin with a logarithmic threshold associated with the Kaluza-Klein tower. By evaluating the one-loop effective action on Calabi-Yau fivefolds and employing a local version of the index theorem, we reproduce both the functional dependence and the precise numerical coefficient of the expected coupling. We comment on the implications of our findings for the corresponding interaction in Type IIB string theory.",
    "source": "arxiv"
@@ -817,49 +860,6 @@
     "why": "The black hole/string transition is a long-standing topic linking gravity and string theory, so the work matters to specialists studying that connection. The provided text only gives the aims and setup, not the specific results, so its broader significance is unclear from this summary alone."
    },
    "abstract": "Near to the onset of BTZ black hole formation in string theory is a large ensemble of 6d BPS supergravity solutions sourced by slightly separated fundamental strings and Neveu-Schwarz fivebranes. We extend the construction of these geometries to include gauge excitations of the fivebranes, and then study the energetics of D-string solitons in relation to the deconfinement transition of little strings, which are the natural non-abelian degrees of freedom that deconfine in the transition to the black hole phase.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30616",
-   "title": "Constraining Regular Black Hole Models with the Effective Field Theory treatment of General Relativity",
-   "url": "https://arxiv.org/abs/2611.30616",
-   "authors": [
-    "Sami Viollet"
-   ],
-   "label": "arXiv:2611.30616v1",
-   "primary_category": "gr-qc",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- General relativity: Einstein's theory of gravity, in which mass bends spacetime; the Schwarzschild metric describes a non-rotating black hole.\n- Singularity: a point where the classical equations break down, with curvature becoming infinite at the centre of a standard black hole.\n- Regular black hole: a modified metric in which the centre is smooth and free of singularity, often proposed as a stand-in for quantum gravity effects.\n- Metric: the mathematical rule giving distances and time intervals in spacetime.\n- Effective field theory: treating a theory as valid only up to some energy scale, using corrections organised in powers of that scale; here it gives small, calculable quantum corrections.\n- Perturbative vs non-perturbative: perturbative calculations expand in a small parameter; non-perturbative approaches aim to capture effects beyond such expansions.",
-    "difficulty": "research-level",
-    "one_liner": "The paper uses the known perturbative quantum correction to the static-particle interaction energy near a black hole, derived from treating general relativity as an effective field theory, as a test that non-perturbative \"regular\" (modified Schwarzschild) black hole metrics must satisfy, and applies it to the Hayward metric.",
-    "plain": "Physicists want to know what happens inside black holes once quantum effects of gravity are included, and one family of proposed answers is \"regular\" black holes, which replace the central singularity with a smooth core. This paper offers a way to check such proposals against a quantum correction that can be calculated with the well-established perturbative approach to gravity. The authors find that the Hayward model does not match this check, and they identify the most general modified metric that would reproduce the expected result.",
-    "why": "Regular black hole models are widely studied as possible outcomes of quantum gravity, but they are often hard to compare with anything firm. A concrete consistency test tied to a perturbative calculation gives a way to rule models in or out, though the text does not show how far this test reaches beyond the Hayward case."
-   },
-   "abstract": "In this paper, we present a method for using perturbative predictions from treating general relativity as an effective field theory to constrain non-perturbative approaches to quantum gravity in black hole contexts. We start by reviewing a known result from this framework, which estimates the first quantum corrections to the interaction energy of a static particle near a black hole. We then propose a way to test non-perturbative quantum black hole models - specifically those formulated as modified Schwarzschild metrics, also known as regular black holes - against this perturbative result. To illustrate, we apply our method to the Hayward metric, showing that it does not align with the perturbative prediction, and we identify the most general metric that can reproduce the expected result.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30468",
-   "title": "For whom the Bell tolls: joint measurements and state updates in quantum field theory",
-   "url": "https://arxiv.org/abs/2611.30468",
-   "authors": [
-    "Christopher J. Fewster",
-    "Christiane K. M. Klein"
-   ],
-   "label": "arXiv:2611.30468v1",
-   "primary_category": "math-ph",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Quantum field theory: a description where particles are excitations of fields spread through spacetime.\n- Smeared field operator A(f): a field measured with a weighting function f over a region, rather than at a single point.\n- Fewster-Verch framework: a rigorous way to describe measurements and state updates in curved spacetime quantum field theory.\n- Bell inequality and CHSH: a test of whether measurement correlations can be explained by local hidden variables; quantum mechanics can exceed the classical limit, up to Tsirelson's bound.\n- Fock space: the standard mathematical space of states containing variable numbers of particles.\n- Normal and commuting operators: technical conditions meaning the measurements can be performed together and their outcomes are well defined jointly.\n- Moment generating functional: a tool that encodes all the statistics (averages, spreads) of a distribution in one object.\n- Proca field: a massive vector (spin-1) field, used here to model polarization.",
-    "difficulty": "research-level",
-    "one_liner": "The paper derives the joint probability distribution of commuting, normal smeared-field observables of the form A(f_i)*A(f_i) in the Fewster-Verch measurement framework (under assumed Fock-space representability), and uses it to build a CHSH Bell-test model with a coupled Proca-scalar polarization setup that violates the CHSH inequality up to Tsirelson's bound in the limit of perfect vacuum-effect rejection.",
-    "plain": "This paper asks how measurements in quantum field theory, the framework describing particles and fields, update the quantum state and whether those updates can produce the strong, \"quantum\" correlations seen in Bell tests. The authors compute the full joint statistics of several measurements of a field at once, under stated technical assumptions. They then build a simple Bell-test model based on a previously developed polarization model and report that it can exceed the CHSH limit, approaching the maximum allowed by quantum mechanics when background vacuum effects are removed.",
-    "why": "It shows that the state-update rules of a rigorous measurement framework for quantum fields are compatible with strongly nonclassical correlations, which matters for foundations of quantum field theory and quantum information. The reach beyond this model is unclear from the abstract alone, and the result depends on the stated assumptions and on the idealisation of perfect vacuum rejection."
-   },
-   "abstract": "State update rules and their behaviour in Bell tests play an important role in the study of measurement schemes and quantum information. We consider the state updates of the Fewster-Verch measurement framework for quantum field theory using their connection to the probability distribution of measurement outcomes. We focus on a set of observables of the form $A(f_i)^*A(f_i)$, where $A(f)$ is the (complex) smeared field operator for any theory induced by a formally hermitian, Green hyperbolic differential operator, and where the $(A(f_i))_{i=1, \\dots, m}$ are assumed to be normal and mutually commuting. Under the assumption that these operators have a sufficiently nice representation on a bosonic Fock space, we derive the joint moment generating functional and the unique joint probability distribution for the observables $(A(f_i)^*A(f_i))_{i=1,\\dots,m}$. As an application of these results, we construct a model of a Bell inequality test within quantum field theory using a recently developed coupled Proca-scalar model for polarization measurements. We show that our Bell test model can violate the CHSH inequality, approaching Tsirelson's bound for maximally entangled states in the limit where vacuum effects are perfectly rejected. These results show that the state update rules derived in the Fewster-Verch framework are compatible with strongly quantum correlations. They also support a viewpoint in which state updates should be understood in relation to available information.",
    "source": "arxiv"
   }
  ]

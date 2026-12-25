@@ -1,7 +1,55 @@
 {
  "slug": "ml-theory",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.40461",
+   "title": "Beyond Exchangeability: A Comprehensive Benchmark of Conformal Prediction Under Covariate Shifts",
+   "url": "https://arxiv.org/abs/2612.40461",
+   "authors": [
+    "Yimin Zhao",
+    "Rui Wang",
+    "Jiuyao Lu",
+    "Kevin Z. Lin",
+    "Michael C. Wu"
+   ],
+   "label": "arXiv:2612.40461v1",
+   "primary_category": "stat.ML",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Conformal prediction provides distribution-free uncertainty quantification under exchangeability, but adapting to covariate shift introduces additional assumptions and estimation challenges.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Conformal prediction provides distribution-free uncertainty quantification under exchangeability, but adapting to covariate shift introduces additional assumptions and estimation challenges. Existing methods are typically evaluated in isolated, favorable regimes and rely on distinct theoretical guarantees, making it difficult for practitioners to identify appropriate strategies without a systematic comparison. Accordingly, we benchmark several methods for conformal prediction under covariate shift against standard split conformal prediction (SCP) as a baseline. The methods generally fall into four major classes: weight-based methods (WCP and entropy balancing), estimating-equation calibration (DRP), conditional and shift-class guarantee methods (CPCG), and distributionally robust methods (DRO-CP, iso-DRL, and WRCP). We compare these methods across four low-dimensional and three high-dimensional simulation settings and one real-world dataset, evaluating target coverage, predictive efficiency, and computational cost using ridge regression predictors and absolute residuals as nonconformity scores. We further examine sensitivity to the choice of propensity score models for density-ratio methods and to radii for distributionally robust methods. In the low-dimensional settings, entropy balancing and WCP under a correctly specified propensity score model achieve near-nominal coverage with finite intervals throughout, whereas propensity score model choice and radius selection substantially affect coverage and interval width. Across the high-dimensional and real-data settings, no method consistently combines near-nominal coverage with informative intervals, highlighting persistent challenges under high dimensionality and poor overlap. We release a unified Python package implementing all evaluated methods, enabling practitioners to apply them to their own data.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39885",
+   "title": "Learning with Erasures",
+   "url": "https://arxiv.org/abs/2612.39885",
+   "authors": [
+    "Yiwen Kou",
+    "Yimeng Wang",
+    "Raghu Meka"
+   ],
+   "label": "arXiv:2612.39885v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We study learning with erasures, where each training sample reveals its label and a random subset of its input coordinates.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study learning with erasures, where each training sample reveals its label and a random subset of its input coordinates. Each coordinate is retained independently with probability $q$, and the goal is to predict on fully observed inputs. Which concept classes can be learned from polynomially many such samples, and which admit polynomial-time algorithms? We answer these questions for halfspaces with margin $\\gamma$ on the unit ball in $\\mathbb{R}^d$. For fixed $q\\in(0,1)$ and constant accuracy and confidence, we show that the distribution-free sample complexity is $\\exp(\\Theta_q(\\min\\{d,1/\\sqrt{\\gamma}\\}))$. We give a proper learner with running time polynomial in the dimension and sample size, and prove a matching statistical lower bound against computationally unrestricted, possibly improper learners. The algorithm uses a low-degree convex polynomial loss with unbiased gradient estimates from erased samples. The lower bound combines moment matching with contraction of Hermite components under coordinate erasure. In contrast, we show that access to independent, fully observed unlabeled samples from the same input distribution removes this exponential cost. Our algorithm uses $O_q(1/\\gamma^2)$ erased labeled samples and the same number of clean unlabeled samples.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.38951",
    "title": "Tilt and Hide: Instance-Optimal Identity Testing at Every Distance and Confidence Level",
@@ -13,12 +61,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "In identity testing, one observes samples from an unknown distribution $p$ on $[k]$ and must decide, with error probability at most $\\delta$, whether $p$ equals a known reference $q$ or is more than $\\varepsilon$ away from it in total variation.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In identity testing, one observes samples from an unknown distribution $p$ on $[k]$ and must decide, with error probability at most $\\delta$, whether $p$ equals a known reference $q$ or is more than $\\varepsilon$ away from it in total variation.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In identity testing, one observes samples from an unknown distribution $p$ on $[k]$ and must decide, with error probability at most $\\delta$, whether $p$ equals a known reference $q$ or is more than $\\varepsilon$ away from it in total variation. We determine the sample complexity $n^*(q,\\varepsilon,\\delta)$ up to universal constant factors, for every $q$, every $\\varepsilon$ and every $\\delta\\le1/3$. For constant $\\delta$ this was an open problem of Canonne (COLT 2024), which several recent manuscripts solve. For small $\\delta$ a formula was known only for uniform references, for the worst case over $q$, and for one heavy atom with a flat tail. For $\\varepsilon<1/2$ the answer is explicit: the hiding capacity, a maximum of $k$ elementary expressions, measures how much total variation can be hidden from $n$ samples. It follows that the constant-confidence curve $\\varepsilon'\\mapsto n^*(q,\\varepsilon',1/3)$ determines $n^*$ up to constants at every confidence level. A single formula covers all distances: up to constants, the best way to fool a test is to replace $q$ by a fixed distribution (tilt), at a price given by the Bhattacharyya coefficient, and then to move mass at random among similar atoms (hide), at a price given by collisions. When $\\varepsilon$ equals the total mass of all atoms but the heaviest, $n^*$ can grow like $\\log^\\theta(1/\\delta)$, over an arbitrarily long range of $\\delta$, for every $\\theta\\in(3/5,1)$. For Zipf's law we obtain $n^*$ in closed form. The tester adds up one piecewise linear function of each count and comes from a minimax argument; the lower bound combines random groups, signed pairs and a small deterministic shift. For constant $\\delta$ we also give a direct proof with explicit constants.",
    "source": "arxiv"
@@ -38,12 +86,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "$\\textit{Conformal prediction on multivariate time series forecasting}$ provides intervals that cover true values with high probability, supporting reliable decision-making under uncertainty.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "$\\textit{Conformal prediction on multivariate time series forecasting}$ provides intervals that cover true values with high probability, supporting reliable decision-making under uncertainty.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "$\\textit{Conformal prediction on multivariate time series forecasting}$ provides intervals that cover true values with high probability, supporting reliable decision-making under uncertainty. Existing conformal methods typically target marginal coverage across all components and rely on the assumption that calibration and future forecast data have a joint distribution invariant under reordering. However, distribution shifts are common in time series, violating this invariance assumption, and can furthermore be heterogeneous across components in multivariate settings, leading to component-specific coverage failures. In this paper, we propose $\\textit{Boundary-aware Conformal Recalibration}$ (BaCR), which combines two complementary mechanisms: $\\textit{a unified recalibrator}$ that periodically adapts the quantile estimates used to construct prediction intervals, and $\\textit{component-wise trackers}$ that provide immediate online interval correction within the finite range supported by these quantile estimates and report a signal when additional expansion is needed. Theoretically, we derive an exact decomposition of component-wise empirical coverage error that characterizes tracker correction and the boundary limitations from the conditional quantile estimates. Experiments on a synthetic benchmark and four real-world datasets show that BaCR substantially reduces component-wise undercoverage, especially on large-shift components, and produces more efficient intervals compared to baselines. Here is the github link: https://github.com/sdu1998/BaCR.",
    "source": "arxiv"
@@ -818,49 +866,6 @@
     "why": "Guarantees that hold for specific subgroups or individual inputs matter in settings such as medical or safety decisions, where average success can hide failures. The text suggests the variance of conditional coverage could serve as a practical check of this, but the abstract alone does not show how well this works in practice."
    },
    "abstract": "Conformal prediction sets are guaranteed to be marginally valid over the attribute space, but local coverage can diverge from the user-defined target $1-\\alpha$. Constructing conditionally valid prediction sets with finite calibration data is impossible for a general data-generating distribution. We derive PAC-type probabilistic lower bounds on the input-conditional coverage of any conformal predictor, without assumptions on the data distribution. They are based on the Markov and Cantelli inequalities and adapt to both calibration-marginal and calibration-conditional setups. A tighter, model-dependent Cantelli bound depends on the variance of the conditional coverage and is estimable from data using a fully non-asymptotic Hoeffding argument. The results suggest conditional-coverage variance as a scalable and theoretically motivated empirical measure of conditional validity.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.28628",
-   "title": "Nearly Minimax-Optimal Sample Complexity of Natural Policy Gradient with a Matching Information-Theoretic Lower Bound",
-   "url": "https://arxiv.org/abs/2611.28628",
-   "authors": [
-    "Asha Barua",
-    "Sajad Khodadadian"
-   ],
-   "label": "arXiv:2611.28628v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Markov decision process (MDP): a model of sequential decisions where outcomes depend on the current state and chosen action.\n- Policy: a rule for choosing actions in each state.\n- Horizon H: the number of time steps in an episode; transition kernel: the probabilities of moving between states.\n- Generative model: an oracle that lets the learner query any state-action pair for a sampled next state.\n- Natural policy gradient: a policy update that takes gradient steps adjusted for the geometry of the policy space.\n- Sample complexity: how many samples are needed to reach error ε; minimax/lower bound: a worst-case limit no method can beat.\n- Last-iterate guarantee: a performance bound on the final policy, not an average over iterations.",
-    "difficulty": "research-level",
-    "one_liner": "This paper gives last-iterate sample-complexity guarantees for sample-based natural policy gradient in tabular finite-horizon MDPs with a generative model, showing an O~(SAH^4/ε^2) upper bound that matches a stated information-theoretic lower bound up to logarithmic factors, plus an iteration lower bound for exact NPG with step size 1/H.",
-    "plain": "The paper asks how many sampled experiences a learning agent needs to find a nearly optimal decision policy, and whether a particular method that adjusts the policy directly (natural policy gradient) can reach that minimum. The authors build sample-based versions of this method that update the policy by sweeping backward through the time steps, without estimating the transition probabilities. They report that the number of samples needed matches a lower bound on what any method must use in the worst case, up to logarithmic factors.",
-    "why": "It addresses whether a widely used policy-optimization method can be statistically optimal, which bears on the theory of reinforcement learning. The claim of matching a lower bound is the central point, but the text alone does not let me verify the proofs or compare against the wider literature, so readers should check the technical details."
-   },
-   "abstract": "A fundamental question in reinforcement learning is how many sampled transitions are needed to learn a near-optimal policy, and whether direct policy optimization can attain this statistical limit. To answer this question, we consider natural policy gradient (NPG), a widely used policy optimization method. We study tabular finite-horizon Markov decision processes (MDPs) with known rewards and unknown horizon-dependent transition kernels, accessed through a generative model. Our sample-based NPG algorithms update the policy by backward sweeps and do not estimate transition probabilities. Under three different batch-size and step size schedules, we establish last-iterate guarantees with sample complexity $\\widetilde O(SAH^4/\\varepsilon^2)$, where $S$, $A$, and $H$ denote the number of states, the number of actions, and the horizon length, respectively. In this setting, horizon-dependent transition kernels contribute a factor of $H$ to our transition-query bound. Our information-theoretic lower bound of $\\Omega(SAH^4/\\varepsilon^2)$ shows that the resulting $H^4$ dependence is unavoidable in the worst case, even for agents that select their queries adaptively. To the best of our knowledge, these are the first last-iterate guarantees for NPG whose sample complexity matches an information-theoretic lower bound up to logarithmic factors. Consequently, our results demonstrate that direct policy-space optimization through NPG can achieve the fundamental statistical limits of reinforcement learning while guaranteeing the performance of the final policy. Furthermore, for known kernels, we prove that exact NPG with a constant step size $\\eta=1/H$ requires $\\Omega(H^2/\\varepsilon)$ iterations in the worst case, matching the known upper bound for that step size.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.28460",
-   "title": "Optimal User-Level Private Stochastic Convex Optimization and Mean Estimation with Heavy Tails",
-   "url": "https://arxiv.org/abs/2611.28460",
-   "authors": [
-    "Andrew Lowy"
-   ],
-   "label": "arXiv:2611.28460v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Differential privacy: a guarantee that an algorithm's output barely changes if one person's data is swapped out; (ε, δ) is the standard parameterization, with δ a small failure allowance.\n- User-level privacy: protects all samples belonging to one user, not just a single record, which is stronger than item-level privacy.\n- Stochastic convex optimization: minimizing a convex loss function using noisy gradient samples drawn from an unknown distribution; \"excess population risk\" measures how far the result is from the best possible model.\n- Lipschitz constant: a bound on how fast a function can change; here it is allowed to be random and unbounded.\n- Heavy tails: distributions where extreme values occur more often than in a bell curve, so higher moments may be infinite or hard to bound.\n- Moments: summary measures of how large values get (second moment relates to variance, k-th moment to higher tail behavior).\n- Mean estimation: estimating the average of a distribution from samples.\n- Minimax optimal: the best worst-case rate any algorithm could achieve.",
-    "difficulty": "research-level",
-    "one_liner": "This paper gives minimax-optimal excess risk bounds for user-level (ε, δ)-differentially private stochastic convex optimization and mean estimation when per-sample Lipschitz parameters are heavy-tailed, requiring only bounded second and k-th moments, and it closes an approximate-DP gap in directional-moment mean estimation.",
-    "plain": "The paper studies how to learn a good model from data held by many different users while protecting each user's whole set of records from being revealed. It allows the gradients used in learning to be extremely variable, with occasional very large values, instead of assuming they are capped. The authors report matching upper and lower bounds (up to logarithmic factors) on how accurate the learned result can be, and an algorithm that reaches this with about 1/ε users.",
-    "why": "Real data often has heavy tails, where a few extreme values break standard privacy guarantees that assume bounded inputs, so relaxing that assumption while keeping optimal accuracy is a meaningful theoretical step. The text presents the results as tight and optimal, and the mean-estimation byproducts improve on prior work by named authors; I cannot judge from the abstract alone how practical the algorithm is."
-   },
-   "abstract": "We study stochastic convex optimization with heavy-tailed stochastic gradients under $(\\varepsilon, \\delta)$-user-level differential privacy, which protects each user's entire collection of samples. Instead of assuming a uniformly bounded Lipschitz constant, we only assume bounds on the second- and $k$-th moments of the random sample Lipschitz parameters. This allows for unbounded, heavy-tailed stochastic gradient distributions and can lead to sharper excess risk bounds. We characterize the minimax optimal excess population risk up to logarithmic factors. Our algorithm achieves the optimal rate with only $\\widetilde{O}(1/\\varepsilon)$ users. As a byproduct of our algorithmic developments, we obtain tight bounds for user-level private mean estimation under norm-moment assumptions, improving over the guarantees of Esfandiari et al. (2022) and Zhao et al. (2024). Finally, for mean estimation under the directional-moment assumption of Agarwal et al. (2025), we close their remaining approximate-DP gap by removing the additional $d/\\varepsilon$ user requirement and attaining the optimal sample complexity up to logarithmic factors.",
    "source": "arxiv"
   }
  ]

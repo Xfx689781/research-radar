@@ -1,7 +1,53 @@
 {
  "slug": "probability",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.40992",
+   "title": "Mean Field Limits for Stochastic Hilbert-Space-Valued Particle Systems on Digraph Measures",
+   "url": "https://arxiv.org/abs/2612.40992",
+   "authors": [
+    "Christian Kuehn",
+    "Giacomo Landi",
+    "Alejandro Morera Alvarez"
+   ],
+   "label": "arXiv:2612.40992v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We develop a mean-field theory for stochastic interacting particle systems on separable Hilbert spaces with heterogeneous interactions described by digraph measures.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We develop a mean-field theory for stochastic interacting particle systems on separable Hilbert spaces with heterogeneous interactions described by digraph measures. Extending recent finite-dimensional digraph-measure results to systems with quasi-contractive semigroup generators, we introduce a label-dependent limiting object, the independent process, and prove its well-posedness, label regularity, and quantitative coupling estimates. These results yield a mean-field convergence theorem for the finite particle system, including continuous label-weighted observables, and a weak Fokker-Planck equation for the limiting marginals. We further show that the Lipschitz conditions governing label regularity are sharp.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.40963",
+   "title": "Graph bootstrap percolation on the hypercube",
+   "url": "https://arxiv.org/abs/2612.40963",
+   "authors": [
+    "Pavel Zakharov",
+    "Fengxing Zhu",
+    "Maksim Zhukovskii"
+   ],
+   "label": "arXiv:2612.40963v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Let $F$ be a fixed subgraph of a hypercube with minimum degree $\\delta(F)$ at least $2$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Let $F$ be a fixed subgraph of a hypercube with minimum degree $\\delta(F)$ at least $2$. We prove that the critical probability for a $p$-random subgraph of $Q_n$ to percolate in $Q_n$ under $F$-bootstrap percolation is $1/2+o(1)$. Moreover, we establish a hitting-time version of this result. In the random graph process on $Q_n$, with high probability, the first time at which the graph percolates coincides with the first time at which its minimum degree reaches $\\delta(F)-1$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.39704",
    "title": "Super-lumping Markov chains",
@@ -13,12 +59,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "We study sequences of Markov chains on product spaces $\\mathfrak{X}^n$ (with $\\mathfrak{X}$ countable), such that the chain on $\\mathfrak{X}^n$ restricts to the chain on $\\mathfrak{X}^m$ when lumped to any $m$-subset of coordinates.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study sequences of Markov chains on product spaces $\\mathfrak{X}^n$ (with $\\mathfrak{X}$ countable), such that the chain on $\\mathfrak{X}^n$ restricts to the chain on $\\mathfrak{X}^m$ when lumped to any $m$-subset of coordinates.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study sequences of Markov chains on product spaces $\\mathfrak{X}^n$ (with $\\mathfrak{X}$ countable), such that the chain on $\\mathfrak{X}^n$ restricts to the chain on $\\mathfrak{X}^m$ when lumped to any $m$-subset of coordinates. Such constructions are closely related to Crane and Lalley's cut-and-paste partition chains, with the Burnside process on the hypertorus $C_k^n = \\{0, 1, \\cdots, k-1\\}^n$ providing a particularly natural example. We describe such \"super-lumping\" chains via a mixture representation and establish some structural consequences. In particular, we give a concrete characterization of reversible super-lumping chains on $C_2^n$, and we show that the spectral analysis previously performed for the $C_2^n$-Burnside process generalizes to this setting. This yields good rates of convergence for the reversible \"weighted Burnside process,\" along with a family of natural Markov chains with the two-parameter Hahn polynomials as eigenvectors.",
    "source": "arxiv"
@@ -34,12 +80,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "We establish quantitative propagation of chaos for the conservative Kac particle system associated with the spatially homogeneous Boltzmann equation in dimension three, covering the full range of soft potentials $-3<\\gamma<0$ and a class of non-cutoff collision kernels.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We establish quantitative propagation of chaos for the conservative Kac particle system associated with the spatially homogeneous Boltzmann equation in dimension three, covering the full range of soft potentials $-3<\\gamma<0$ and a class of non-cutoff collision kernels.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We establish quantitative propagation of chaos for the conservative Kac particle system associated with the spatially homogeneous Boltzmann equation in dimension three, covering the full range of soft potentials $-3<\\gamma<0$ and a class of non-cutoff collision kernels. We first prove existence and uniqueness in law for the particle system with independent initial velocities having finite Fisher information. Assuming in addition a Gaussian upper bound on $f_0$, we establish the propagation of Gaussian moments uniformly in time and in the number of particles. We obtain a convergence rate of order $N^{-2/(11-\\gamma)}$ for the expected squared Wasserstein distance between the empirical measure and the solution of the Boltzmann equation, with a constant growing at most exponentially in time. Combining this estimate with the convergence to equilibrium of the Boltzmann equation, we obtain a uniform-in-time convergence rate of order $\\exp[-c(\\log N)^{2/(4-\\gamma)}]$. Under an additional Gaussian lower bound on $f_0$, the same rate holds for the relative entropy per particle of the joint law with respect to the tensorized solution of the Boltzmann equation.",
    "source": "arxiv"
@@ -798,53 +844,6 @@
     "why": ""
    },
    "abstract": "Motivated by the study of time-dependent propagation processes in inhomogeneous populations, we extend Burova, Lugosi and Perarnau's results on the temporal stochastic block model to graphon-based random graphs with a continuous and strictly positive kernel. We consider such a graph in the regime where connection probabilities are of the order of $\\log n/n$, and equip its edges with a uniformly random ordering, interpreted as timestamps. We study the size of reachable sets via increasing paths (that is, paths whose edge timestamps are strictly increasing). We establish tight first-order asymptotics for the size of the reachable set from a fixed vertex, and also determine the first-order asymptotics of the lengths of the longest and shortest increasing paths with one or two fixed endpoints.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.28254",
-   "title": "Epidemic random model under vaccination regime and non-permanent immunity driven by time-changed Levy noise",
-   "url": "https://arxiv.org/abs/2611.28254",
-   "authors": [
-    "Giulia Di Nunno",
-    "Jasmina Djordjevic",
-    "Nenad Suvak"
-   ],
-   "label": "arXiv:2611.28254v1",
-   "primary_category": "math.PR",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Compartmental epidemic models: populations split into Susceptible, Infected, Recovered, Vaccinated groups, linked by differential equations.\n- Basic reproduction number: the average number of new infections caused by one case in a fully susceptible population; above a threshold the disease can spread.\n- Non-permanent immunity: recovered or vaccinated people can become susceptible again after immunity wears off.\n- Stochastic differential equations: equations with a random noise term, used for quantities that fluctuate unpredictably.\n- Lévy noise: random fluctuations that can include both smooth wiggles (Brownian motion) and sudden jumps (Poisson-type events).\n- Time change: running the randomness on a random clock, so activity can speed up or slow down.\n- Extinction vs. persistence in mean: whether the disease dies out, or its average level stays above zero over the long run.",
-    "difficulty": "research-level",
-    "one_liner": "A stochastic SIRV epidemic model with waning (non-permanent) immunity and variable population size, where the contact rate is a random process driven by time-changed Lévy noise, is shown to have a unique positive global solution, a random basic reproduction number, and sufficient conditions for disease extinction and persistence in mean.",
-    "plain": "This paper studies how a contagious disease might spread in a population when the rate of contact between people fluctuates unpredictably over time. The model splits people into groups (susceptible, infected, recovered, and vaccinated), and immunity from infection or vaccination can wear off. The authors prove the model has a sensible, always-nonnegative solution and give conditions under which the disease dies out or lingers on average, expressed in terms of the model's parameters and two long-run measures.",
-    "why": "Real contact rates are rarely constant, so models that let them fluctuate randomly are a more realistic way to ask whether an outbreak will fade out. The text does not say how the results compare with data or other models, so their practical use is unclear from the summary alone."
-   },
-   "abstract": "A random version of the Susceptible-Infected-Recovered-Vaccinated (SIRV) epidemic model with non-permanent immunity and a population of non-constant size is studied. The compartments satisfy a system of differential equations in which the contact rate is a random coefficient, and the contact rate itself is driven by a stochastic differential equation with time-changed Levy noise. This noise is constructed from a conditional Brownian motion and a doubly stochastic Poisson random field, both governed by a stochastic clock. When the clock is independent of the Brownian and Poisson components, the two parts of the noise are a time-changed Brownian motion and a time-changed Poisson random measure. The equation for the contact rate decouples from the compartment equations and enters them as a random parameter, which allows the compartments to be treated pathwise. The existence, uniqueness, and positivity of the global solution are proven, and the basic reproduction number of the model is shown to be random. Furthermore, sufficient conditions for extinction and persistence in mean of the disease are derived. The conditions are expressed in terms of the parameters of the model and two long-run characteristics.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29406",
-   "title": "Regularity of invariant measures of solutions for fractional stochastic partial differential equations with memory and nonlinear noise",
-   "url": "https://arxiv.org/abs/2611.29406",
-   "authors": [
-    "Ran Li",
-    "Jiaohui Xu",
-    "Dingshi Li",
-    "Tomas Caraballo"
-   ],
-   "label": "arXiv:2611.29406v1",
-   "primary_category": "math.PR",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Stochastic PDE: a partial differential equation driven by random noise.\n- Fractional operator: a generalised derivative of non-integer order, used to model nonlocal or anomalous behaviour.\n- Memory (non-Markovian) effect: the current evolution depends on the whole past, not just the present state.\n- Multiplicative noise: the random disturbance's strength depends on the current state.\n- Markov semigroup and invariant measure: the probability distribution a random system settles into and keeps over time.\n- Dafermos method: a standard trick that replaces the past history with an auxiliary variable to remove memory.\n- Galerkin approximation and Minty's technique: standard tools for proving well-posedness of nonlinear equations.\n- Krylov-Bogoliubov approach: a classical way to construct invariant measures from time averages.",
-    "difficulty": "research-level",
-    "one_liner": "Proves existence and regularity of invariant measures for stochastic fractional PDEs with memory and nonlinear multiplicative noise, using a Dafermos-type past-history variable to restore a Markov structure.",
-    "plain": "This paper studies random evolution equations that depend on both their past and random disturbances, the kind used to model materials or processes with memory. The authors recast the problem using a new variable that sums up the past history, which makes the system behave Markov-style, meaning the future depends only on the present state. Using that device, they show that long-run statistical equilibria (invariant measures) exist and that these equilibria have additional smoothness.",
-    "why": "Long-term behaviour of random systems with memory is hard to analyse because the usual Markov tools fail, so a workable reformulation is of interest to specialists in stochastic PDEs. The text does not discuss applications, so any connection to particular physical or engineering models is not stated here."
-   },
-   "abstract": "We are concerned with stochastic fractional partial differential equations involving memory and nonlinear multiplicative noise. Based on the well-known Dafermos method, a suitable variable defined by the integrated past history is introduced. This transformation not only overcomes the non-Markovianity of the original problem which prevents us from analyzing invariant measures for the associated Markov semigroup, but also facilitates the analysis of the well-posedness together with the Faedo-Galerkin approximations and Minty's technique. Moreover, we prove the existence of invariant measures by the classical Krylov-Bogoliubov approach, and further establish the regularity of invariant measures by virtue of a control argument.",
    "source": "arxiv"
   }
  ]

@@ -1,7 +1,51 @@
 {
  "slug": "game-theory",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.40813",
+   "title": "Logarithmic Subsidies Suffice for Envy-Freeness with Monotone Valuations",
+   "url": "https://arxiv.org/abs/2612.40813",
+   "authors": [
+    "Max Dupr\\'e la Tour",
+    "Simon Mackenzie",
+    "Mashbat Suzuki"
+   ],
+   "label": "arXiv:2612.40813v1",
+   "primary_category": "cs.GT",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We study fair division with subsidies for $n$ agents with monotone valuations over indivisible goods and marginal values bounded by one.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study fair division with subsidies for $n$ agents with monotone valuations over indivisible goods and marginal values bounded by one. We give a deterministic polynomial-time algorithm that achieves envy-freeness with a subsidy of $O(\\log n)$ per agent. This improves the previous best upper bound of $O(\\sqrt{n\\log n})$ per agent. Whether a constant subsidy per agent suffices remains open.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.40623",
+   "title": "Fully Online Decentralized Learning in Markov $\\alpha$-Potential Games with High-Probability Nash Regret and Last-Iterate Guarantees",
+   "url": "https://arxiv.org/abs/2612.40623",
+   "authors": [
+    "S. Rasoul Etesami"
+   ],
+   "label": "arXiv:2612.40623v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We study decentralized learning of Nash equilibria (NE) in infinite-horizon discounted Markov games under bandit feedback, focusing on Markov $\\alpha$-potential games.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study decentralized learning of Nash equilibria (NE) in infinite-horizon discounted Markov games under bandit feedback, focusing on Markov $\\alpha$-potential games. We develop an algorithm for a fully online setting in which each player receives a single realized cost sample per time step and updates its policy only at the visited state along a continuing trajectory, without any coordination. In this setting, we address the challenges of online state visitation, drifting occupancy measures, simultaneous policy adaptation, and one-sample estimation through novel stopping-time, coupling, charging, and dynamic-tracking arguments. Our algorithm achieves a high-probability $\\widetilde O(T^{-1/5})$ time-averaged Nash-gap (NE-regret) bound, together with residual terms capturing the potential approximation error $\\alpha$, estimation-oracle bias $L_{\\widehat A}$, and transition sensitivity $\\delta_P$, thereby accommodating multiple sources of approximation error within a unified finite-time analysis. With a different choice of parameters, we also show that the same algorithm achieves a high-probability $\\widetilde O(T^{-1/9})$ last-iterate NE-gap bound with slightly worse residual terms. Crucially, neither bound depends on a distribution-mismatch coefficient, which can scale prohibitively with the size of the state space. To our knowledge, this work provides the first fully online, decentralized learning framework that establishes both finite-time NE-regret and last-iterate NE-gap guarantees for Markov $\\alpha$-potential games, thereby closing an important gap in the literature.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.39522",
    "title": "Uniform-Price Mechanism Design for AMMs with Optimal Volume Guarantees",
@@ -14,12 +58,12 @@
    "primary_category": "cs.GT",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "A uniform-price batch auction can match buyers and sellers directly and clear the remaining imbalance against an automated market maker (AMM).",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "A uniform-price batch auction can match buyers and sellers directly and clear the remaining imbalance against an automated market maker (AMM).",
+    "plain": "",
+    "why": ""
    },
    "abstract": "A uniform-price batch auction can match buyers and sellers directly and clear the remaining imbalance against an automated market maker (AMM). We study how much feasible volume the auction must forgo to limit price manipulation and discourage quantity withholding. The pool's reserve product must not decrease after clearing. Users have private unit values or costs and private target quantities. Trading volume is the sum of users' executed quantities. Let $V^*$ denote the maximum feasible volume on submitted orders. We construct a randomized uniform-price mechanism using consensus and certification. It computes prices from orders outside each potential trade and retains a trade only when its price is certified to agree with the uniform clearing price. The mechanism is feasible and satisfies ex-post individual rationality under truthful reporting and ex-post weak quantity incentive compatibility (WQIC) for every realization of its random seed. Under WQIC, at any fixed quantity report, misreporting one's limit price cannot beat the better of truthful limit-price reporting and zero utility; with a truthful unit value or cost, understating quantity cannot help. The mechanism's expected volume loss is $V^*-\\mathbb{E} V=O(\\sqrt{\\bar q V^*}+\\bar q)$, where $V$ is its executed volume and $\\bar q$ is the public upper bound on users' quantities. We prove a matching lower bound: every uniform-price mechanism with these per-seed incentive and feasibility guarantees incurs expected loss $\\Omega(\\sqrt{\\bar q V^*})$ on worst-case profiles chosen independently of the random seed as $V^*/\\bar q$ grows. Thus our mechanism achieves the optimal worst-case order of volume loss in large markets. Reusing market data across price calculations yields the same guarantees in $O(N\\log(N+1))$ exact arithmetic operations and comparisons for $N$ users.",
    "source": "arxiv"
@@ -36,12 +80,12 @@
    "primary_category": "econ.TH",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "We study how steady-state learning in finite games selects among Nash equilibria as agents become patient and long-lived.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study how steady-state learning in finite games selects among Nash equilibria as agents become patient and long-lived.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study how steady-state learning in finite games selects among Nash equilibria as agents become patient and long-lived. Call a learning limit balanced if it can arise while the planning horizon remains at least a fixed positive fraction of expected lifetime. In perfect-information games where no one moves multiple times on any path, balanced learning selects the unique subgame-perfect outcome under a no-ties payoff condition. This conclusion can fail if the same player can act multiple times. In signaling games with independent prior beliefs, balanced learning limits are outcome-equivalent to experimentation-consistent equilibria for almost all payoffs. In these equilibria, every off-path signal is strictly unprofitable for every type. If some types could gain under a different receiver response to an off-path signal, the receiver's off-path belief is determined by the Kullback-Leibler divergences from the actual response to the sets of responses that make the signal profitable for different types.",
    "source": "arxiv"
@@ -842,52 +886,6 @@
     "why": "The result suggests that differences in risk attitude alone, with no difference in payoffs, can lock a population into an inefficient outcome, which is relevant to questions of polarization and coordination failure. The text is limited to the abstract and does not show empirical tests or applications, so its relevance to real-world settings is an open question."
    },
    "abstract": "We study evolutionary learning in coordination games in a finite population of agents with heterogeneous risk attitudes, modeled using the entropic risk measure (ERM). The population consists of two subpopulations, each with a fixed risk attitude. Under risk-sensitive best response with mutations (BRM), we characterize the long-run outcomes of the learning process. In particular, we characterize when a polarized state, in which the two subpopulations choose different actions, is uniquely stochastically stable in terms of agents' risk attitudes and the subpopulation sizes. Notably, this polarized state is strictly Pareto dominated by the payoff-dominant equilibrium under both expected payoffs and agents' own ERM-adjusted payoffs. Moreover, its welfare, measured by average expected payoff, is always lower than that of the payoff-dominant equilibrium and can also be lower than that of the risk-dominant equilibrium. Thus, heterogeneity of risk attitudes in learning alone can lead to an inefficient long-run outcome. To mitigate such inefficiency, we propose intervention mechanisms to modify agents' risk attitudes in learning. We show that a sufficiently large intervention share (the fraction of agents modified) and sufficiently high intervention intensity (the increase in their risk parameter) ensure that the payoff-dominant equilibrium is uniquely stochastically stable. However, greater intervention intensity cannot compensate for an insufficient intervention share, and a larger intervention share cannot compensate for insufficient intervention intensity.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.28447",
-   "title": "Reimbursement as a Revenue Instrument in Costly Clock Auctions",
-   "url": "https://arxiv.org/abs/2611.28447",
-   "authors": [
-    "Miriam Nelson (Independent Researcher)",
-    "Jack Stanick (Boston College)",
-    "Edwin Lock (King's College London)",
-    "Francisco Marmolejo-Coss\\'{\\i}o (Boston College",
-    "IOG)"
-   ],
-   "label": "arXiv:2611.28447v1",
-   "primary_category": "cs.GT",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Ascending (clock) auction: the price rises over rounds, and bidders drop out when it gets too high.\n- Participation cost: a small fee a bidder pays each time they confirm they are still bidding.\n- Reimbursement: the seller paying part or all of those fees back, which can encourage bidders to stay longer.\n- Net revenue: what the seller receives from the sale minus what the seller pays out in reimbursements.\n- Incentive compatibility: a design where bidders' best strategy is to bid honestly, so their behavior can be predicted.\n- Linear program: a standard optimization method for finding the cheapest payments that meet such constraints.\n- Learning bidders: simulated bidders that adjust their behavior from experience rather than solving the game in advance.",
-    "difficulty": "research-level",
-    "one_liner": "The paper studies whether a seller in a clock (ascending-price) auction can raise net revenue by reimbursing bidders' per-round participation costs, such as blockchain transaction fees, and how those reimbursements should be timed, using a linear program for incentive-compatible payments plus two-bidder and four-bidder examples and learning-agent experiments.",
-    "plain": "In an auction where prices climb and bidders must actively confirm they are still in, each confirmation can cost the bidder something, such as a blockchain transaction fee. The paper asks whether the seller should pay some of these costs back, and when in the auction those payments should happen. In a two-bidder example, paying back only the final confirmation earned the seller the most net revenue among the schedules the authors checked, and in a four-bidder example, partial payments in earlier rounds did better.</plain>\n<parameter name=\"why\">Auctions that run on blockchains make per-bid fees a real design issue, so the question of whether a seller should subsidize them has practical weight. The findings are limited to the specific examples and schedules analyzed, so they show that the best timing can depend on the auction setting rather than giving a general rule.",
-    "why": ""
-   },
-   "abstract": "Bidders in an ascending auction may incur a cost each time they choose to continue, for example when bidding requires a blockchain transaction. We therefore investigate whether a seller can increase net revenue by reimbursing these costs, and how reimbursements should be distributed across auction rounds. We study auctions in which bidders must actively confirm their participation as prices rise and the seller commits to reimbursements before bidding begins. We first show how a linear program can find the cheapest payments that keep bidders' strategies optimal when participation costs are introduced. Maximizing net revenue, however, can require changing those strategies. In a two-bidder example, we identify conditions under which reimbursing only the last scheduled decision earns the most net revenue among the schedules we analyze. This policy outperforms no reimbursement, full reimbursement, and the cheapest policy that maintains the original strategies. Some auctions end earlier than under full reimbursement, but the seller's savings exceed the resulting loss in sale receipts. Experiments with learning bidders reproduce these revenue comparisons. In a four-bidder example, they also identify a policy with partial reimbursements in earlier rounds that earns more than reimbursing only the final decision. These results show how the seller's preferred reimbursement timing can change across auction environments. Finally, we explain how requiring bidders to confirm continued participation limits the prices they can be charged when messages are missing, and discuss the requirements for implementing these auctions on a blockchain.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.28974",
-   "title": "Stackelberg Games with Convex Risk Measures",
-   "url": "https://arxiv.org/abs/2611.28974",
-   "authors": [
-    "Arunesh Sinha"
-   ],
-   "label": "arXiv:2611.28974v1",
-   "primary_category": "cs.GT",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Stackelberg game: a leader commits to a strategy first, and a follower best-responds after seeing it.\n- Mixed strategy: a randomized choice over actions, described by probabilities.\n- Convex risk measure: a function that scores an uncertain reward, penalizing downside risk, with properties such as monotonicity and translation equivariance (adding a fixed amount to outcomes adds it to the score).\n- Optimistic equilibrium: a solution concept where the follower breaks ties in the leader's favor.\n- NP-hard: a class of problems believed to lack efficient exact algorithms in the worst case.\n- Mathematical program with equilibrium constraints (MPEC): an optimization problem whose constraints include another player's best-response condition.\n- Implicit gradient: a way to compute how a solution changes as parameters change, without solving the full inner problem explicitly.",
-    "difficulty": "research-level",
-    "one_liner": "Studies finite Stackelberg (leader-follower) games where payoffs are random due to environmental uncertainty and each player scores outcomes with a convex monetary risk measure, covering follower response uniqueness, hardness, an MPEC reformulation, and a smoothed implicit-gradient method with an additive approximation guarantee.",
-    "plain": "This paper looks at a two-player \"leader and follower\" game where the outcome is uncertain because of the environment, and each player judges that uncertain outcome with a cautious, risk-aware scoring rule rather than a simple average. The authors give conditions under which the follower's best response is unique and well-behaved, show that even finding an approximate equilibrium is computationally hard, and propose a mathematical reformulation together with a practical iterative method. They report experiments on synthetic and real data.",
-    "why": "Leader-follower commitments under uncertainty, such as security or pricing decisions, are a natural setting for risk-aware evaluation, so the work connects game theory with risk management. The text does not indicate how the results would be used in practice, and the approximation guarantee is conditional on the gradient method reaching global optimality."
-   },
-   "abstract": "Stackelberg games have important real-world applications in which reliable commitments require accounting for multiple sources of uncertainty. We study finite Stackelberg games in which environmental uncertainty makes each mixed strategy profile induce a random reward, and each player evaluates that reward with a convex monetary risk criterion. In reward form, it is a concave, monotone, translation-equivariant utility and also represented as penalized expected reward over distributions of environmental outcomes. We provide two conditions under which the follower has a unique continuous mixed response, which leads to inducible optimistic equilibrium. We show that even approximate equilibrium computation is NP Hard. We then derive an exact mathematical program with equilibrium constraints for the problem. We also develop an action entropy smoothed implicit-gradient method and prove an end-to-end additive approximation guarantee under the assumption that the gradient method reaches global optimality. We validate our scalability and other results with experiments on synthetic and real data.",
    "source": "arxiv"
   }
  ]

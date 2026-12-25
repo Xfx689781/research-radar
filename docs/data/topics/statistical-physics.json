@@ -1,7 +1,52 @@
 {
  "slug": "statistical-physics",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.41110",
+   "title": "Triangular-lattice Toom's rule and the phase transition where it loses bistability",
+   "url": "https://arxiv.org/abs/2612.41110",
+   "authors": [
+    "Chinmay Panchariya",
+    "David A. Huse"
+   ],
+   "label": "arXiv:2612.41110v1",
+   "primary_category": "cond-mat.stat-mech",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We present and study a nonequilibrium ferromagnetic Ising model on the triangular lattice that is an analog of noisy Toom's rule dynamics.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We present and study a nonequilibrium ferromagnetic Ising model on the triangular lattice that is an analog of noisy Toom's rule dynamics. At low temperatures and applied fields, the ordered phase is fully bistable: the nonequilibrium dynamics removes finite domains of the other phase. We study the first-order phase transition that occurs as the field is increased, where one of the two ordered phases becomes unstable. Large domains of the phase favored by the applied field have Kardar-Parisi-Zhang (KPZ) dynamics at this phase transition. At this transition, the probability $P$ that an initially small domain spontaneously grows to large linear size $L$ scales as $\\log{P}\\sim -L^{1/2}$. Such a domain of large linear size $L$ fluctuates around its triangular shape with a shape relaxation time $\\sim L^{3/2}$, while it also typically shrinks away and vanishes on a longer time scale $\\sim L^2$. We expect the same scalings at this transition also in noisy Toom's rule dynamics.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.41185",
+   "title": "Exact realization of all seven fundamental localization spectra in quasiperiodic lattices",
+   "url": "https://arxiv.org/abs/2612.41185",
+   "authors": [
+    "Yudong Wei",
+    "Bing-chen Yao",
+    "Xiong-jun Liu"
+   ],
+   "label": "arXiv:2612.41185v1",
+   "primary_category": "cond-mat.dis-nn",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Quasiperiodic (QP) lattices host extended, localized, and critical states, which define seven fundamental localization spectra: three pure spectra without mobility edges (MEs) and four mixed spectra characterized by normal and anomalous MEs.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Quasiperiodic (QP) lattices host extended, localized, and critical states, which define seven fundamental localization spectra: three pure spectra without mobility edges (MEs) and four mixed spectra characterized by normal and anomalous MEs. We propose an exactly solvable one-dimensional multifrequency QP lattice comprising nearest-neighbor QP hopping, a doubled-frequency onsite QP potential, and a uniform next-nearest-neighbor hopping term. Using a renormalization-group analysis, we show that a nontrivial quantum-interference effect emerges in this QP system, for which the critical states arise beyond the conventional phase fine-tuning condition. A metric transformation connects the parameter regimes of the three pure and four mixed spectra, yielding the exact phase diagram for all seven spectra and their MEs. We propose and discuss an experimental implementation of the current prediction. Our work provides a unified, exactly solvable framework for all QP localization and a benchmark for future many-body studies.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.39320",
    "title": "Hidden Probabilistic Structures in Depth-2 Neural Networks",
@@ -15,12 +60,12 @@
    "primary_category": "stat.ML",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "We reveal hidden probabilistic structures in depth-2 neural networks with the hyperbolic tangent activation function.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We reveal hidden probabilistic structures in depth-2 neural networks with the hyperbolic tangent activation function.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We reveal hidden probabilistic structures in depth-2 neural networks with the hyperbolic tangent activation function. Inspired by the ensemble description in statistical mechanics, we represent deterministic target functions through ensemble averages of neural network outputs. The target function spaces are Gaussian-weighted $L^2$ spaces in arbitrary dimensions and the standard $L^2$ space in one dimension. We construct families of exact representations for their Gaussian-weighted Hermite and generalized Fourier bases, respectively. The hidden parameters and the output parameter are explicitly expressed as functions of finitely many independent Gaussian coordinates on a common Gaussian product probability space. Equivalent representations are obtained in terms of classical probability distributions. Numerical comparisons with independently trained neural networks support the realization of the theoretically derived probabilistic structures in actual neural network implementations. The present results suggest that learning in depth-2 neural networks can be understood as a mechanism for selecting Wiener chaos components to reproduce a prescribed target function.",
    "source": "arxiv"
@@ -39,12 +84,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "We show that stabilizer code quantum weight enumerator polynomials can be mapped to classical statistical mechanics partition functions.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We show that stabilizer code quantum weight enumerator polynomials can be mapped to classical statistical mechanics partition functions.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We show that stabilizer code quantum weight enumerator polynomials can be mapped to classical statistical mechanics partition functions. We provide a general procedure for mapping the Shor-Laflamme, double, and complete weight enumerators based on the tensor enumerator formalism which converts the enumerators to partition functions of classical spin Hamiltonians with local gauge constraints. Using the mapping, enumerators of one dimensional systems can be computed efficiently and analytically using transfer matrix methods. As examples, we show that enumerators of the GHZ state and the Choi-Jamiolkowski dual of iceberg codes can be written as 1d Ising models. The 1d cluster state is mapped to the 1d $\\mathbb{Z}_2$ gauge theory where the Wilson line can be identified with Pauli flow in the corresponding tensor network. In two dimensional systems, we determine the precise spin models of the toric/surface code double, Shor-Laflamme, and complete enumerators. The first corresponds to two decoupled 2d Ising models while the last two map to the symmetric eight-vertex models where the 2d Ising models are coupled. Building on the well-known analytic solutions of these spin models, we provide the analytic solution of the toric code double enumerator and its low weight expansion series. We then examine the 2d cluster states and find that their enumerators can be mapped to (coupled) plaquette models with external fields. We provide the low weight series expansion for up to size $20\\times 20$ using tensor networks. Finally, we show that coset enumerators of Pauli errors with non-trivial syndromes map to Hamiltonians with disorder, completing the connection with the other well-known statistical mechanics mappings for quantum error correcting codes.",
    "source": "arxiv"
@@ -824,53 +869,6 @@
     "why": "The paper proposes that flocking and clustering can work together rather than only compete, and that nematic order (alignment without a preferred direction, like rods lying side by side) can shape flocks, which the standard Toner-Tu flocking equations do not include. Its wider relevance to natural or engineered swarms is suggested by the authors as a generic mechanism, but the text itself does not test that beyond this system."
    },
    "abstract": "Two of the most paradigmatic phenomena in active matter are flocking, where particles align to move collectively, and motility-induced phase separation, where self-propulsion causes particles to condense even without attractive interactions. Here, using experiments on self-propelled Janus colloid dimers, we show that flocks can phase separate to form polar streams. These structures are elongated dense clusters of particles that flock along the stream's long axis, in contrast to the well-known transverse bands that form close to the flocking transition. We use particle-based simulations and hydrodynamic theory obtained through coarse-graining to identify the underlying mechanism, which we call active nematic condensation: Denser regions of the flock develop stronger polar and hence nematic order, which leads to further particle fluxes into the dense region. These results reveal a generic mechanism whereby flocks can condense into streams. Our findings uncover that flocks can be shaped by nematic order, which is usually not accounted for in the standard Toner-Tu equations. More broadly, our work shows that collective motion and phase separation can not only coexist but also cooperate in active matter.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30910",
-   "title": "Statistical mechanics of noisy collisions in active matter: Dyson-Landau theory",
-   "url": "https://arxiv.org/abs/2611.30910",
-   "authors": [
-    "Horst-Holger Boltz",
-    "Max-Robin Schultz",
-    "Thomas Ihle"
-   ],
-   "label": "arXiv:2611.30910v1",
-   "primary_category": "cond-mat.stat-mech",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Kinetic theory: describes many-particle systems by a distribution function evolving under collisions.\n- Landau collision integral: the standard kinetic equation for weakly interacting particles.\n- Fokker–Planck equation: describes diffusion driven by random noise.\n- Dyson expansion: a perturbative series for corrections to a propagator (the evolution operator of a system), here applied to noisy dynamics.\n- Active matter: systems whose components consume energy to self-propel, such as flocks or motile cells.\n- Dry aligning active matter: self-propelled particles that align their directions without a surrounding fluid.\n- Weak noise / high activity: the limit where the random forcing is small relative to the deterministic dynamics.\n- Non-analytic and logarithmic corrections: terms that cannot be written as simple power series in the noise strength, indicating subtle long-time interaction effects.",
-    "difficulty": "research-level",
-    "one_liner": "The paper extends the Landau kinetic equation for weakly interacting particles to include microscopic noise, via a Dyson expansion of the noisy free propagator, and examines how noise and collisions interact in active matter models.",
-    "plain": "Many models of self-propelled or \"active\" particles, such as flocking animals or motile cells, describe motion with random jitter at the smallest scale, which standard physics derivations do not naturally produce. The authors ask how to build this kind of random noise properly into the kinetic theory that describes how particles collide and exchange momentum. They find that a common shortcut is correct at leading order in one case, but that for aligning particles and for noise acting only during collisions, the corrections are unusual: they are non-analytic, odd in the coupling strength, and their sign depends on the direction of alignment, which agent-based simulations support.",
-    "why": "The work addresses a foundational question about whether common modelling shortcuts for active matter are justified from microscopic dynamics. It may matter for the theory of flocking and active fluids, but the text alone does not show how broadly the results apply beyond the minimal models studied."
-   },
-   "abstract": "Active systems and other coarse-grained descriptions are often modeled by generalized dynamics, effective equations of motion that are not bound by the constraints of genuinely microscopic physics. In particular, these equations are generally stochastic on the smallest resolved scale. This poses a challenge to first-principles statistical physics, which usually derives emergent noise on larger scales from deterministic interactions. Here, we show how to systematically incorporate microscopic noise into kinetic theory in the limit of weak noise, i.e., high activity. By means of a Dyson expansion of the noisy free propagator, we derive the leading correction to the Landau kinetic equation for weakly interacting systems. We find that the common practice of combining a deterministic collision integral with the diffusive terms of the Fokker--Planck equation is the correct leading order. For dry aligning active matter, however, the corrections are non-analytic in the noise strength, as nearly parallel particles interact for arbitrarily long times. For noise that acts only during interactions, a minimal model of stochastic interactions, noise and collisions do not decouple: the leading corrections are odd in the coupling strength, partly logarithmically enhanced, and amount to an orientation-dependent effective noise strength. Agent-based simulations confirm the predicted dependence on the sign of the coupling. Even in this minimal model, the effect of noise on collisions can thus not be inferred from symmetry alone.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30053",
-   "title": "Trajectory arclength reveals thermodynamic criticality",
-   "url": "https://arxiv.org/abs/2611.30053",
-   "authors": [
-    "Jim\\'enez-L\\'opez",
-    "Javier",
-    "Garc\\'ia-Garrido",
-    "V. J"
-   ],
-   "label": "arXiv:2611.30053v1",
-   "primary_category": "cond-mat.stat-mech",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Phase transition: a qualitative change in a system's collective state, such as magnetization appearing below a critical temperature.\n- Thermodynamic limit: the idealized case of infinitely many particles; sharp non-smooth features (non-analyticity) appear only there.\n- Hamiltonian: the function giving a system's energy, which determines how its particles move over time.\n- Mean-field model: a simplified model in which each particle interacts equally with all others, making it analytically tractable.\n- Arclength: the total length of a path traced through the system's state space.\n- Lagrangian descriptor: a diagnostic computed by integrating a quantity along trajectories, used to probe dynamical behavior.\n- Finite-size correction: the deviation from the infinite-system limit that appears in finite systems, here scaling as N^(-1/2) with N the number of particles.",
-    "difficulty": "research-level",
-    "one_liner": "For the attractive Hamiltonian mean-field model, the equilibrium-averaged arclength of microscopic Hamiltonian trajectories, written as a normalized Lagrangian descriptor, develops a kink at the phase transition, with a leading finite-size correction scaling as N^(-1/2) and an analytically derived prefactor.",
-    "plain": "The paper asks whether a phase transition, the sudden change a system undergoes such as water freezing, leaves a visible trace in how far its tiny constituent particles travel along their paths of motion. The authors measure the length of those microscopic paths in a simple model of many interacting spins and find a sharp corner (a kink) right at the transition. They also derive how the difference from the infinite-system limit shrinks as the system grows, and report that simulations with up to 10^5 degrees of freedom match these predictions.",
-    "why": "The appeal is that the signal is computed from trajectories alone, without tangent-space evolution or a pre-chosen order parameter, which the text presents as a simpler route to detecting criticality. Whether this generalizes beyond the mean-field model studied here is not addressed in the text."
-   },
-   "abstract": "Thermodynamic criticality arises at continuous phase transitions, where collective interactions produce non-analytic behavior in equilibrium thermodynamic quantities in the thermodynamic limit. We show that this criticality also leaves an analytically predictable signature in the arclength of microscopic Hamiltonian trajectories. For the attractive Hamiltonian mean-field model, we derive the thermodynamic limit of the equilibrium-averaged arclength, formulated as a normalized Lagrangian descriptor, and demonstrate that it develops a kink precisely at the phase transition. We trace this non-analyticity to spontaneous magnetization and derive the leading critical finite-size correction, scaling as $N^{-1/2}$ with an explicit analytical prefactor. Simulations with up to $10^5$ degrees of freedom confirm both predictions without adjustable parameters. Requiring neither tangent-space evolution nor prior specification of an order parameter for its computation, trajectory arclength provides a simple, quantitative link between microscopic Hamiltonian motion and collective thermodynamic criticality.",
    "source": "arxiv"
   }
  ]

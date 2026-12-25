@@ -1,7 +1,49 @@
 {
  "slug": "control-systems",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.40082",
+   "title": "A Hidden Path: Stabilising MPPI via Warm Starts",
+   "url": "https://arxiv.org/abs/2612.40082",
+   "authors": [
+    "Yunda Yan"
+   ],
+   "label": "arXiv:2612.40082v1",
+   "primary_category": "eess.SY",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "In model predictive path integral control (MPPI), the warm start maps the updated control plan to the next sampling mean.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In model predictive path integral control (MPPI), the warm start maps the updated control plan to the next sampling mean. We show how to stabilise the closed loop by designing the gain on this hidden feedback path while keeping the prediction horizon, sampling covariance and temperature fixed. For unconstrained linear quadratic problems, we derive the joint dynamics of the plant state and the sampling mean in the infinite-sample limit. This yields a static output-feedback formulation and a linear matrix inequality for synthesising stabilising gains. For finite samples, we bound the probability of leaving a prescribed Lyapunov sublevel set over a fixed horizon. The bound scales inversely with the number of samples per step. In two numerical examples, warm-start design alone stabilises the nominal closed loop even when all five conventional initialisation strategies fail.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.41052",
+   "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+   "url": "https://arxiv.org/abs/2612.41052",
+   "authors": [
+    "Lngel Kyo"
+   ],
+   "label": "arXiv:2612.41052v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when contact wrenches shift. We present PhysBarrier-WM, a three-layer control and safety-shield architecture. Stateless subtractive antithetic dithering removes 4-bit bias without mutable RNG state. A division-free Primal-KKT polytope discrete control barrier filter (DCBF) runs in one Triton kernel with zero divisions and zero FP64 false negatives across 400,000 HiGHS-audited polytopes. It runs 15.03x-15.19x faster than torch.compile PGD-64, 11.3x faster than GPU IPM QP, 47.7x-171.0x faster than 8-core C OSQP, and 835.4x-3,329.8x faster than 8-core HiGHS. Across ROCm and CUDA, 1 kHz graphs hold 0.075-0.115 ms p99 (B=1); R=1 FP32 controls confirm 0.0 MiB Layer 2+3 VRAM. A causal compliant world model adapts contact residuals while keeping the one-step object-control Jacobian identically zero (B_obj = 0). On 3D ManiSkill3 holdouts, PhysBarrier-WM hits 82.3% OOD safe success (0.39% penetration). A 10-seed audit confirms 76.6% bore entry and 67.3% safe success on OOD peg insertion (10/10 wins vs. 10.3% without adaptation). Disturbance-consistent ISSf and 4-DoF SE(3) coupling resolve 3D epilogue lockup, cutting 6.5-12.0 N penetration up to 78.3% and rescuing 1.5 mm clearance 20.6x (0.94% to 19.27%). Across 150 GPUDrive_mini scenes, it cuts reactive failures 3.0x (32.00% to 10.67%, 0.4781 ms p99). It shields frozen Diffusion and Flow-Matching policies without retraining (matching 30.47%/30.63% nominal expert rates), winning 3/3 Diffusion OOD loads via geometric DCBF while exposing bilateral rigid-wall DOB chatter. 1 kHz MuJoCo and pydrake loops hold 0.000 mm overshoot (+1.952 mm margin) via velocity lookahead.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.38757",
    "title": "Reachability-Based Approximation of Control Invariant Sets with Migrating Samples for Control Barrier Function Synthesis",
@@ -15,12 +57,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Control barrier functions (CBFs) enforce safety in real time through a quadratic-program safety filter.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Control barrier functions (CBFs) enforce safety in real time through a quadratic-program safety filter.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Control barrier functions (CBFs) enforce safety in real time through a quadratic-program safety filter. Under input saturation, however, the safety filter remains feasible only if the safe region of the CBF is a control invariant set. The largest such set, the maximal control invariant set (MCIS), is characterized by Hamilton-Jacobi (HJ) reachability through a value function, whose grid-based computation scales exponentially with the state dimension. This letter approximates the MCIS by running the reachability recursion over a few samples whose positions are part of the iteration. The samples migrate along the gradient of the value function estimate, obtained by Gaussian process regression, and come to rest where the HJ equation is satisfied. A CBF is then synthesized by subtracting a constant margin from the value function estimate, to keep its safe region inside the MCIS despite the estimation error. Because this safe region is not guaranteed to be control invariant, randomized verification bounds the fraction of its states that violate a finite-step return condition, with a number of test states independent of the dimension. Simulations on a Dubins vehicle show a more accurate estimate than fixed placements yield, and safe navigation under input saturation.",
    "source": "arxiv"
@@ -39,12 +81,12 @@
    "primary_category": "eess.SY",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Recursive feasibility and cost descent are basic guarantees of model predictive control (MPC).",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Recursive feasibility and cost descent are basic guarantees of model predictive control (MPC).",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Recursive feasibility and cost descent are basic guarantees of model predictive control (MPC). The classical terminal condition, which requires a terminal control law, is sufficient but not necessary for these guarantees. We define the feasible descent property as recursive feasibility and cost descent from every admissible input sequence, up to an arbitrarily small cost margin. We introduce a family of horizon conditions, each sufficient for the feasible descent property. Each horizon condition requires that extending a given horizon by one step does not increase the optimal value at states reachable in a given number of steps. The classical terminal condition implies all the horizon conditions. The family includes a weak terminal condition that does not require a terminal control law. For standard MPC, we show which horizon condition is necessary and sufficient. If MPC commits to inputs of the previous plan and re-optimizes the other inputs, a stronger horizon condition is necessary and sufficient. We determine all implications between the horizon conditions. All theorems are proved in LeanMPC, the first library dedicated to MPC theory in the Lean 4 proof assistant.",
    "source": "arxiv"
@@ -839,56 +881,6 @@
     "why": "Cost and validation effort are becoming central concerns as self-driving vehicles move toward mass production, so a structured way to tie design choices to operating conditions could be useful to engineers. The results depend on an illustrative cost model and synthetic parameters, so they show what the method can do rather than what a real vehicle would save."
    },
    "abstract": "Level 4 autonomous vehicles require fault-tolerant architectures that preserve critical driving functions under sensing, computing, communication, power, and actuation failures. As these systems progress toward industrial scalability, architectural complexity, validation burden, integration effort, and lifecycle cost become increasingly relevant. This study proposes an Operational Design Domain (ODD)-based, safety-constrained systems-engineering framework for architecture rationalization. ODD-specific capabilities, physical fault assumptions, post-fault operational policies, and spatial sensing requirements are propagated through an integrated safety-feasibility gate. Architecture transformations, including removal, relocation, functional reassignment, and consolidation, are evaluated only within the resulting safety-feasible design space, followed by lifecycle-cost sensitivity and robust multiobjective Pareto analysis. A generic, synthetically parameterized Level 4 architecture is used as a demonstrative computational case study. Within this modeled design space, direct ablation showed limited rationalization potential, whereas directional redistribution and functional consolidation generated a broader set of safety-feasible candidates. Under the illustrative lifecycle-cost model, the best nominal candidate achieved a 5.55% normalized cost reduction and remained cost-reducing across all 5,000 sampled points in the prescribed uncertainty domain. The analysis identified 15 non-dominated architecture-policy solutions representing seven physical transformations. The results support capability-based, policy-conditioned, and lifecycle-aware architecture rationalization under the stated assumptions, with safety retained as a non-compensatory feasibility constraint. The reported transformations are design candidates rather than validated production architectures.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29857",
-   "title": "Context-Aware Proactive Self-Adaptation: A Two-Layer Model Predictive Control Approach",
-   "url": "https://arxiv.org/abs/2611.29857",
-   "authors": [
-    "Zhengyin Chen",
-    "Jialong Li",
-    "Nianyu Li",
-    "Wenpin Jiao",
-    "Eunsuk Kang"
-   ],
-   "label": "arXiv:2611.29857v1",
-   "primary_category": "cs.SE",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Self-adaptive software: systems that monitor themselves and change their behaviour at run time.\n- Context: the conditions around the system, such as workload or environment.\n- Goal model: a diagram of what a system is meant to achieve and how goals relate.\n- Model predictive control (MPC): a control method that uses a model of the system to forecast its future and choose actions over a short horizon, repeating this at each step.\n- Proactive adaptation: acting on predicted future conditions rather than only reacting to current ones.\n- Two-layer control: one layer adapts the system, another adapts the controller itself, here by updating the controller's objective and constraints.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes a two-layer control scheme for self-adaptive software that uses a context-aware goal model to set priorities and feeds that into a model predictive controller, which plans adaptations ahead of time.",
-    "plain": "Software systems often need to change how they behave as their surroundings change, such as shifting load or conditions. This paper argues that the surrounding context should also change which goals the system treats as most important, and it builds a method that does this. The authors report that experiments in two scenarios showed better system performance, though the text gives no specific figures.",
-    "why": "It connects control theory with self-adaptive software engineering by treating goal priorities as part of the controller's objective, which may matter for systems that must anticipate change. The abstract does not show how large the gains were or how general the approach is, so its wider significance is uncertain."
-   },
-   "abstract": "In self-adaptive software systems, the role of context is paramount, especially for proactive self-adaptation. Current research, however, does not fully explore context's impact, for example on priorities of the requirements. To address this gap, we introduce a novel contextual goal model to capture these factors and their influence on the system. Using this, we propose a two-layer control mechanism with a context-aware model predictive control to achieve proactive adaptation for the software system and adaptation for the controller itself. By contextual prediction and a more accurate system model, our approach utilizes model predictive control to facilitate timely and efficient system adaptations, improving both performance and adaptability. Meanwhile, we perform requirement adaptation to update the contextual goal model, which in turn updates the objective function and constraints of the controller. Our experimental evaluations across two scenarios demonstrate the significant benefits of our approach in enhancing system performance.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.28200",
-   "title": "Control Barrier Functions in Motion Control",
-   "url": "https://arxiv.org/abs/2611.28200",
-   "authors": [
-    "Stijn Hanegraaf (Maurice)",
-    "Giannis Delimpaltadakis (Maurice)",
-    "Hoang Chu (Maurice)",
-    "W. P. M. H. (Maurice)",
-    "Heemels"
-   ],
-   "label": "arXiv:2611.28200v1",
-   "primary_category": "eess.SY",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Control system: a feedback rule that adjusts an input (e.g. a motor force) based on measured output, to make a machine follow a desired motion.\n- Integrator: a basic dynamic element whose output accumulates its input over time; used here as a simple model of a motion plant.\n- Projection-based controller: a controller that forces its response into a specified sector (a bounded range of input-output behaviour); the projection makes its rules discontinuous.\n- Control barrier function (CBF): a mathematical tool, originating in safety-critical control, that keeps a system inside a safe set by enforcing a constraint on how its state evolves.\n- Describing function analysis: an approximation that treats a nonlinear element as a gain depending on signal amplitude, used to estimate phase lag and harmonic (overtone) distortion.\n- Harmonics: extra frequency components generated by nonlinearity; higher-order ones can excite unmodelled dynamics in hardware.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes control-barrier-function (CBF)-based motion controllers with continuous dynamics, specialized to integrator plants as CBF-HIGS, and compares them against projection-based controllers and the HIGS design via describing function analysis, simulations and experiments.",
-    "plain": "Precision machines such as positioning stages often use controllers that keep their response inside a chosen range, which helps them beat the limits of simple linear control. The catch is that the method used to do this makes the controller's underlying rules jump abruptly, which can stir up unwanted vibration-like behaviour in the machine. This paper borrows a safety-constraint idea from robotics and proposes a version whose rules change smoothly, and reports that in analysis, simulation and experiments it reduces this unwanted excitation while still improving disturbance rejection.",
-    "why": "Reducing unwanted high-frequency excitation in precision motion systems is a practical concern for manufacturing and instrumentation, and the paper claims to be the first to apply control barrier functions to this performance goal. The text does not establish how broadly the approach would transfer beyond the integrator case studied, so its wider significance is uncertain."
-   },
-   "abstract": "Projection-based controllers (PBCs) have significant engineering success in industrial high-precision motion systems by restricting their input-output behavior to performance-enhancing sector-sets thereby overcoming fundamental limitations of linear control. The projection results in continuous control signals, but their vector fields are discontinuous, potentially causing unwanted excitation of higher-order dynamics in the plant. Inspired by these projected controllers and the recent interest in control barrier functions (CBFs), we propose a new class of CBF-based motion controllers that (i) can mimic and exceed the performance benefits demonstrated by PBCs and (ii) have continuous dynamics thereby resulting in smooth control signals. We specialize our novel CBF-based control design to integrator dynamics, essentially connecting to a projected integrator, called Hybrid Integrator-Gain System (HIGS), thereby introducing CBF-HIGS. We analyze the CBF-HIGS's behavior using a describing function analysis, which reveals improved phase characteristics and a favorable trade-off in higher-order harmonic distortion compared to HIGS. Simulation and experimental results demonstrate that CBF-HIGS enhances disturbance attenuation and reduces the excitation of higher-order harmonics compared to HIGS due to its continuous vector field, without compromising robustness properties. The paper provides the first use of CBFs for performance improvement of mechatronic motion systems.",
    "source": "arxiv"
   }
  ]

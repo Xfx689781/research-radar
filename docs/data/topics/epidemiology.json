@@ -1,7 +1,59 @@
 {
  "slug": "epidemiology",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.21.26371057",
+   "title": "Validation of a Population-Based Laboratory Case-Finding Algorithm to Identify Incident Syphilis Cases in Manitoba, Canada",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371057v1",
+   "authors": [
+    "Shaw, S. Y.",
+    "Friesen, K. J.",
+    "Everton, A.",
+    "Melnychuk, S.",
+    "Nickel, N. C.",
+    "Stein, D. R."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.21.26371057 v1",
+   "primary_category": "epidemiology",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Background: Administrative health data are frequently used to identify sexually transmitted infections (STIs), but their validity for syphilis remains poorly established.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background: Administrative health data are frequently used to identify sexually transmitted infections (STIs), but their validity for syphilis remains poorly established. Laboratory-based approaches may provide improved case ascertainment. Methods: We developed a population-based algorithm using serologic testing data from Cadham Provincial Laboratory in Manitoba, Canada, the lone public health laboratory responsible for syphilis testing in Manitoba. Incident syphilis cases were defined using treponemal and non-treponemal test results, titre dynamics, and longitudinal testing history. Algorithm validity was assessed through comparison of estimated incidence with published surveillance data. Analyses were performed at the Manitoba Centre for Health Policy. Results: The algorithm reproduced known temporal trends, including marked increases beginning in the mid-2010s and peak incidence in 2019. Estimated incidence aligned closely with provincial and national surveillance data. Epidemiologic patterns, including increasing burden among females, were also captured. Conclusions: Laboratory-based algorithms provide a valid and scalable approach to identifying incident syphilis cases. Validation using external epidemiologic consistency is a robust strategy when gold-standard data are unavailable.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.21.26371135",
+   "title": "Optimal post-pandemic COVID-19 vaccine allocation by age and medical risk due to chronic diseases",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371135v1",
+   "authors": [
+    "Boldea, O.",
+    "Canfora, B.",
+    "Westerhof, I.",
+    "Vos, E. R. A.",
+    "Backer, J. A.",
+    "Rozhnova, G."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.21.26371135 v1",
+   "primary_category": "epidemiology",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We identify the optimal post-pandemic COVID-19 vaccine distribution by age and risk of severe COVID-19 disease due to chronic conditions, where optimality is defined as the vaccine distribution that minimizes hospitalization burden over a season for a fixed population-wide vaccination coverage.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We identify the optimal post-pandemic COVID-19 vaccine distribution by age and risk of severe COVID-19 disease due to chronic conditions, where optimality is defined as the vaccine distribution that minimizes hospitalization burden over a season for a fixed population-wide vaccination coverage. To that end, we model the transmission dynamics of SARS-CoV-2 among different age groups by risk for severe disease. Unlike extant literature on optimal COVID-19 vaccine allocation, our model allows for waning of infection-induced immunity and reinfection, and for waning of vaccine protection against infection and hospitalization. We fit it to Dutch administrative hospitalization data and repeated large seroprevalence and contact surveys by age and risk. Adapting the model post-pandemic, we find that, given our model assumptions, to avert 99% of hospitalizations relative to the no vaccination scenario, (1) it does not suffice to vaccinate only high and medium risk groups in all ages, or only individuals aged 70+, unless these groups attain currently infeasible vaccination rates; (2) a vaccination coverage of at least 50% is optimal in all individuals aged 60+; (3) a more modest vaccination coverage is still needed in younger age groups; (4) a vaccination coverage of 25% in the population is sufficient if optimally distributed across age-risk groups and if reached before a large wave starts. Our results provide a vaccine coverage that health authorities can target, and age-risk forecasts of COVID-19 hospitalizations that support proactive hospital capacity planning.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.21.26371104",
    "title": "The use of antifilarial antibodies to guide lymphatic filariasis post-validation surveillance in the Dominican Republic",
@@ -21,12 +73,12 @@
    "primary_category": "epidemiology",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "In December 2026, the Dominican Republic (DR) submitted its dossier to the World Health Organization (WHO) for validation of elimination of lymphatic filariasis (LF) as a public health problem.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In December 2026, the Dominican Republic (DR) submitted its dossier to the World Health Organization (WHO) for validation of elimination of lymphatic filariasis (LF) as a public health problem.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In December 2026, the Dominican Republic (DR) submitted its dossier to the World Health Organization (WHO) for validation of elimination of lymphatic filariasis (LF) as a public health problem. Compared to current antigen (Ag)-based diagnostic methods, antifilarial antibodies (Abs) may have higher sensitivity to detect potential signals of ongoing transmission. This study aimed to evaluate the utility of antifilarial Abs for identifying potential geographic locations and populations to prioritise during post-validation surveillance (PVS). Methods: We tested serum samples from a 2021 nationwide community survey of individuals [&ge;]5 years for antifilarial Abs (Bm14 and Wb123) using multiplex bead assays. Seroprevalence was adjusted for study design, post-stratified by age and gender, and calculated for age groups and provinces. Differences in seroprevalence across demographic groups were investigated using Pearson's chi-square test or Fisher exact test. Risk factors associated with Abs seropositivity were investigated using multivariable mixed-effects logistic regression. Results: Among 6,660 participants, 510 (6.6%;95%CI 5.3-8.0%) and 269 (4.3%;3.2-5.4%) were seropositive for Bm14 and Wb123, respectively. Bm14 seroprevalence was higher in older age groups, peaking at 65 years and above (9.4%;4.1-18.0%), and Wb123 seroprevalence at 15-64 years (5.5%;3.0-9.0%). At the province level, there was no significant correlation between the two Abs. However, the highest seroprevalence for Bm14 (12.7%; 95%CI 5.8-23.1%) and for Wb123 (8.0%; 95%CI 0.0-97.9) were observed outside historical LF-endemic areas. Antifilarial Abs seropositivity were significantly associated with older age groups for Bm14 (OR1.7; 95%CI 1.3-2.2), and with indigenous ethnicity for Wb123 (OR 1.5; 95%CI 1.1-2.2). Conclusions: Our findings support the use of antifilarial Abs to inform the development of targeted PVS strategies in the Dominican context.",
    "source": "medrxiv"
@@ -43,12 +95,12 @@
    "primary_category": "epidemiology",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Environmental health studies are increasingly using specialized statistical methods to estimate the joint effects of correlated environmental exposure mixtures.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Environmental health studies are increasingly using specialized statistical methods to estimate the joint effects of correlated environmental exposure mixtures.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Environmental health studies are increasingly using specialized statistical methods to estimate the joint effects of correlated environmental exposure mixtures. Quantile g-computation (Q-gcomp) is a widely used method with several advantages, but categorizes continuous exposures into quantiles, potentially discarding useful exposure information. We propose z-score-based g-computation (Z-gcomp), which preserves continuous exposure information while standardizing mixture components to a common scale. Using realistic simulated mixtures of four correlated per- and polyfluoroalkyl substances (PFAS) in serum, we compared the statistical power of continuous (C-gcomp), quantile (Q-gcomp), and z-score-based (Z-gcomp) g-computation using standard Wald tests, as well as corresponding likelihood ratio tests (LRTs), across varying exposure-response relationships, sample sizes, mixture effect sizes, and exposure-specific weight configurations. Under linear and attenuated exposure-response relationships, continuous-exposure or z-score-based LRTs (C/Z-LRT) usually provided more statistical power than the other methods, followed by Z-gcomp and Q-gcomp. Q-gcomp and Q-LRT performed better than the other methods under stepwise exposure-response relationships, and C-gcomp consistently exhibited the lowest power across all three exposure-response relationships. Both the Wald-based and LRT-based approaches produced Type I rates near the nominal 5\\% at sample sizes of at least 200, but Type I error rates were inflated for LRT at smaller sample sizes. The relative performance of Q-gcomp vs. Q-LRT under stepwise relationships depended on the exposure-specific weight configuration, with the latter generally exhibiting greater power in the presence of negatively weighted exposures. In a sensitivity analysis assuming equal exposure means and standard deviations, which is not realistic for serum PFAS or other common areas of application, C-gcomp exhibited improved power relative to the primary simulations. Overall, C/Z-LRT and Z-gcomp are promising alternatives to Q-gcomp, particularly under linear or attenuated exposure-response relationships, but Z-gcomp and Q-gcomp are preferable when the sample size is small, due to inflated type I error rates for the LRT-based methods. The relative performance of these methods depends on the underlying exposure-response relationship, exposure distribution, and subtle differences in the null hypothesis for the Wald tests vs. LRTs.",
    "source": "medrxiv"
@@ -1628,62 +1680,6 @@
     "why": "The approach aims to make organ-level risk estimates possible from routine blood tests rather than specialised proteomics, which could matter for screening. The text reports that the frozen clocks kept organ correspondence in a second country's cohort, predicted own-organ disease in a third, and added information beyond current organ clocks to clinical risk scores; whether this improves care is not shown in the text."
    },
    "abstract": "Organ clocks estimate the biological age of organs from blood, but current clocks assign tissue-enriched proteins to organs and train on chronological age, which requires proteomics and does not yield organ-specific disease risk. In the UK Biobank, we trained organ clocks on first onset of disease of each organ using routine laboratory tests and froze the coefficients. Under an age label, organ-clock readouts arose equally in size-matched random protein panels; with a disease label, clocks selected their own organ's proteins and predicted their own organ's diseases. Defining extreme aging by multiples of disease risk concentrated flags on own-organ disease. Frozen clocks kept organ correspondence in the US NHANES cohort, predicted first onset of own-organ disease in the Japanese JMDC cohort and added more information to clinical risk scores than current organ clocks. Trained once where disease follow-up exists, organ clocks can be used wherever routine laboratory tests are measured.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.18.26368418",
-   "title": "Epidemiology of Cardiac Structure and Function Among African Caribbeans in Tobago: A Population-based Cohort Study",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.18.26368418v1",
-   "authors": [
-    "Deb Nath, N.",
-    "Miljkovic, I.",
-    "Katz, R.",
-    "Hosner, J.",
-    "Mallugari, R. R.",
-    "Cvejkus, R. K.",
-    "Cruz, L. A.",
-    "Wheeler, V.",
-    "Thomas, C. N.",
-    "Gupta, D. K.",
-    "Kuipers, A. L."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.18.26368418 v1",
-   "primary_category": "epidemiology",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Heart failure: the heart does not pump or fill well enough to meet the body's needs.\n- Echocardiography: an ultrasound scan of the heart.\n- Left ventricle: the main pumping chamber; \"LV mass index\" measures how much muscle it has, relative to body size.\n- Concentric remodeling: the heart wall thickens without the chamber enlarging, a common early change linked to high blood pressure.\n- Diastolic dysfunction: stiffness that makes the heart fill poorly between beats.\n- Ejection fraction (LVEF): the share of blood pumped out each beat; below 50% is generally considered reduced.\n- Global longitudinal strain (GLS): a measure of how much the heart muscle stretches and squeezes; less negative values indicate weaker function.\n- E/e' ratio and E/A ratio: ultrasound-based estimates of filling pressure and filling pattern.\n- Stages A–C of heart failure: A is at risk without symptoms, B has structural changes without symptoms, C has symptoms.\n- Population-based cohort: a study drawing a general community sample rather than hospital patients.",
-    "difficulty": "intermediate",
-    "one_liner": "A population-based echocardiography study of 924 African Caribbean adults in Tobago describing the prevalence of left ventricular structural abnormalities, diastolic dysfunction, and reduced systolic and strain measures, stratified by sex, age, and heart failure stage.",
-    "plain": "Heart failure often develops after the heart's walls thicken or its filling and pumping function start to change, and people of African ancestry are at higher risk for it. This study scanned the hearts of 924 adults in Tobago using ultrasound (echocardiography) to see how common these early changes are. It found that most participants had an abnormal heart shape or thickened walls, and that women and older adults had more of these structural problems and filling difficulties than men and younger adults.",
-    "why": "Little was previously known about heart structure and function in people of African Caribbean descent in Tobago, so these prevalence figures give local health planners a baseline. The sex and age patterns may help guide cardiovascular prevention priorities, though the text does not show whether these findings change outcomes or care."
-   },
-   "abstract": "BackgroundIndividuals of African genetic ancestry are at high risk for heart failure (HF), which is often preceded by cardiac structural and functional abnormalities. Nevertheless, little is known about cardiac structure and function among Afro-Caribbeans residing in Tobago. This study aimed to investigate the epidemiology of cardiac structure and function among African Caribbeans in Tobago. MethodsA total of 924 participants (41-83 years) underwent clinical evaluation and transthoracic echocardiography. Images were analyzed for left ventricular (LV) mass index (MI), left atrial volume index, diastolic dysfunction (DD), LV ejection fraction (LVEF), global longitudinal strain (GLS), E/e' ratio, E/A ratio, and other echocardiographic measures. Cardiac structure and function were evaluated by age, sex, and HF stage. ResultsThe mean age was 61.7 years, with 61.4% women, 47.8% obesity, and 20.2% diabetes. Average systolic blood pressure was approximately 140 mmHg, and 76.7% had hypertension. Abnormal LV geometry was present in 77.1% of participants, predominantly concentric remodeling (69.5%). The prevalence of DD was 13.4%, LVEF <50% was 1.5%, and abnormal GLS ([&le;]-18%) was 5.2%. Women had significantly higher E/e' ratios and a higher prevalence of Stage A and Stage B HF, whereas men had a higher prevalence of symptomatic (Stage C) HF. Participants aged 65-83 years had significantly higher E/e' ratio, concentric remodeling, and LV hypertrophy than those aged 41-57 years. ConclusionsWomen and older adults have higher LV structural abnormalities and DD than men and younger adults. These results will be helpful to inform public health priorities related to cardiovascular health in Tobago.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.18.26368409",
-   "title": "Improving UK Biobank algorithms for Parkinson's disease ascertainment using drug claims",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.18.26368409v1",
-   "authors": [
-    "Kimmerling, V.",
-    "Jaber, E.",
-    "Proust-Lima, C.",
-    "TRUONG, T.",
-    "Elbaz, A."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.18.26368409 v1",
-   "primary_category": "epidemiology",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- UK Biobank: a large research database of health records and measurements from roughly half a million UK volunteers.\n- Ascertainment: working out who has a condition, based on the records available.\n- Misclassification: counting people with the wrong status, e.g. missing true cases or including people with similar conditions.\n- Incidence: the rate of new cases over time.\n- Parkinsonism: a group of movement symptoms that can have causes other than Parkinson's disease.\n- Primary care data: records from family doctor (general practitioner) visits, available for only about 45% of participants here.\n- Anti-PD drugs: medications such as levodopa commonly prescribed for Parkinson's; prescription records can hint at a diagnosis earlier than hospital records do.",
-    "difficulty": "intermediate",
-    "one_liner": "Compares three ways of identifying Parkinson's disease cases in UK Biobank (hospital/death records, GP diagnoses, and a new drug-prescription-based algorithm) and how each choice changes incidence estimates and associations with sex, walking speed and mortality.",
-    "plain": "Researchers using a large UK health database often need to know which people have Parkinson's disease, but the database does not record this cleanly. This paper tests three ways of spotting cases: using hospital and death records, using family doctor diagnoses, and using a new method based on anti-Parkinson drug prescriptions. The authors found that the hospital-and-death-records approach missed about 20% of cases compared with the drug-based method and underestimated incidence by 36% against UK reference rates.",
-    "why": "Choices about how cases are identified can change study results, so this matters for anyone analysing Parkinson's risk factors in UK Biobank. The text does not show how far the drug-based method will hold up in other datasets, and it reports only the comparisons summarised in the abstract."
-   },
-   "abstract": "Background: Accurate ascertainment of Parkinson's disease (PD) is a major challenge in large-scale epidemiological studies. The UK Biobank (UKB) is widely used for PD research, but ascertainment based on hospital and death records may result in misclassification and delayed PD diagnoses. Objectives: We compared different strategies for ascertaining PD in the UKB, and examined their impact on incidence and associations with risk factors and mortality. Methods: We compared PD ascertained through hospital and death records (ADO-PD) to two approaches that rely on primary care data available for ~45% of participants: diagnoses from general practitioner consultations (Clinical-PD); a novel drug-based algorithm (Drug-PD). We compared incidence, age at diagnosis, and associations with sex, walking speed, and mortality across all algorithms. Results: ADO-PD identified ~20% fewer prevalent and incident cases than Drug-PD over 15y of follow-up, and estimated age at diagnosis to be 4.2y (median) later than age at anti-PD drugs initiation. ADO-PD identified never treated participants or with other causes of parkinsonism as PD patients. While Drug-PD yielded incidence rates consistent with UK reference rates, ADO-PD underestimated incidence by 36% compared to reference rates. Associations with sex, walking speed, and mortality were significantly different for ADO-PD compared to Drug-PD. Clinical-PD and Drug-PD yielded similar findings, although Clinical-PD included patients with other causes of parkinsonism. Conclusions: We draw attention to methodological issues regarding PD ascertainment in the UKB and their consequences. These results can help inform strategies for PD ascertainment by combining multiple data sources, thereby improving the validity of epidemiological analyses.",
    "source": "medrxiv"
   }
  ]

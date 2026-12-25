@@ -1,7 +1,51 @@
 {
  "slug": "nuclear-physics",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.39785",
+   "title": "Connecting Nuclear Tomography to Jet Transport",
+   "url": "https://arxiv.org/abs/2612.39785",
+   "authors": [
+    "John Terry",
+    "Ivan Vitev"
+   ],
+   "label": "arXiv:2612.39785v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "How the jet transport coefficient $\\hat q$ varies across nuclear matter remains an open question in QCD.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "How the jet transport coefficient $\\hat q$ varies across nuclear matter remains an open question in QCD. In the quark-gluon plasma it is taken to follow the local density, but in cold nuclei it is constrained only through geometric averages, leaving its spatial dependence untested. We relate $\\hat q$ to coherent deeply virtual Compton scattering (DVCS) on nuclei, where rescattering of the struck quark generates nuclear-enhanced power corrections. We find that the spatial distribution of jet transport leaves an imprint on the nuclear diffraction pattern. We show that the Electron-Ion Collider can test whether it follows the local density.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2310.18580",
+   "title": "Shift of nuclear clock transition frequency in $^{229}$Th ions due to hyperfine interaction",
+   "url": "https://arxiv.org/abs/2310.18580",
+   "authors": [
+    "V. A. Dzuba",
+    "V. V. Flambaum"
+   ],
+   "label": "arXiv:2310.18580v1",
+   "primary_category": "physics.atom-ph",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We calculate hyperfine structure of $^{229}$Th and its ions (Th~IV, Th~III, Th~II, Th~I) to reveal the dependence of the nuclear clock frequency on the hyperfine interaction (hfi).",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We calculate hyperfine structure of $^{229}$Th and its ions (Th~IV, Th~III, Th~II, Th~I) to reveal the dependence of the nuclear clock frequency on the hyperfine interaction (hfi). We calculate first and second-order hfi shifts and demonstrate that due to the differences in the hyperfine structure for different ions and for the ground and isomeric nuclear states, the nuclear frequencies in Th~IV, Th~III, Th~II and Th~I are also different. The first-order shift of frequency is large for a particular hyperfine component, but it vanishes after averaging over all hyperfine states. The second-order shift is small but it does not vanish after averaging. It is three to six orders of magnitude smaller than the shift of the nuclear frequencies due to the Coulomb electron-nucleus interaction considered in our previous work (V. A. Dzuba and V. V. Flambaum, arXiv:2309.11176 (2023)). However, it is six to eight orders of magnitude larger than the projected accuracy of the nuclear clock ($10^{-19}$).",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.37996",
    "title": "Quark Matter Phase Boundary Propagation in Neutron Star Mergers",
@@ -16,12 +60,12 @@
    "primary_category": "nucl-th",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "We study the propagation of a phase boundary between metastable nuclear matter and quark matter under the conditions found in neutron stars, neutron star mergers, and supernovae.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study the propagation of a phase boundary between metastable nuclear matter and quark matter under the conditions found in neutron stars, neutron star mergers, and supernovae.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study the propagation of a phase boundary between metastable nuclear matter and quark matter under the conditions found in neutron stars, neutron star mergers, and supernovae. Existing studies of the observable signatures of a first-order deconfinement transition in post-merger dynamics generally assume this conversion is instantaneous, while studies focusing on interface modes during inspiral assume the composition is frozen. Since the transition requires a change in flavor composition, the actual rate is set by weak interactions and diffusion. To clarify the conversion timescale, and delineate its dependence on density and temperature, we analyze the pressure-driven propagation of a nuclear/quark phase boundary. We apply the steady-state hydrodynamic equations in the isothermal and adiabatic limits and solve the equations numerically. We also derive analytic expressions that approximate the numerical results well. We find that in typical merger and supernova conditions, the phase boundary moves at a maximum speed of roughly $10^2$-$10^3$ m/s, which disfavors the instantaneous treatment: the conversion is slow compared with characteristic hydrodynamic timescales, but may proceed over the lifetime of a long-lived remnant. We also find that in the inspiral phase of a neutron star merger, depending on the amplitude of the density oscillation, a frozen approximation might be suitable for the calculation of interface modes. Our results motivate the explicit inclusion of finite phase conversion rates in simulations that feature a first-order transition to quark matter.",
    "source": "arxiv"
@@ -37,12 +81,12 @@
    "primary_category": "astro-ph.HE",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "The unbound neutrons in the inner crust of a neutron star form a superfluid that has to flow through a crystal lattice of nuclear clusters.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The unbound neutrons in the inner crust of a neutron star form a superfluid that has to flow through a crystal lattice of nuclear clusters.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The unbound neutrons in the inner crust of a neutron star form a superfluid that has to flow through a crystal lattice of nuclear clusters. Bragg scattering by the lattice reduces the superfluid density, which enters the angular momentum budget of pulsar glitches and the thermal evolution of the star. It was recently realized that the interband response of the paired neutrons raises the superfluid fraction from less than 10% to more than 90% of the unbound neutrons. These calculations are all at zero temperature. Here we extend them to finite temperature for two layers of the inner crust, $n_b = 0.030$ and $0.055~\\mathrm{fm}^{-3}$, using the mean field of the Oyamatsu model and BCS pairing with a uniform gap. We derive the finite-temperature superfluid density in the band basis, in a form that is regular at the band degeneracies of the cubic lattice, and take the gap from the gap equation on the lattice. The intraband contribution is evaluated with the Gilat-Raubenheimer method, which removes the sampling error of a point sum at small gaps. The superfluid fraction of a layer stays within 1% of its zero-temperature value up to about a quarter of the critical temperature and vanishes linearly at $T_c$. The intraband part follows the Yosida function of a uniform BCS superfluid, whereas the interband part decays more slowly, since it involves band separations measured against both the gap and the temperature. At crust temperatures of $10^8$-$10^9$ K thermal effects matter only near the edges of the paired region, where the gap is small. Integrated over the inner crust, the thermal loss of the superfluid moment of inertia is below $10^{-4}$ at $10^8$ K and up to 16% at $10^9$ K, depending on the critical temperature at the bottom of the crust.",
    "source": "arxiv"
@@ -834,49 +878,6 @@
     "why": "If the collision region is larger at the same particle count, the particles should spread out less in momentum, which connects the observed shape to the geometry of the collision. This is a careful reanalysis of published ATLAS data; the text does not establish the cause beyond the proposed area explanation, and the significance depends on how systematic uncertainties are treated."
    },
    "abstract": "Charged-hadron spectra measured by the ATLAS Collaboration in O+O and Ne+Ne collisions at $\\sqrt{s_{\\rm NN}} = 5.36$ TeV are compared at the same charged-particle multiplicity instead of at the same centrality, to test whether the shape of the transverse-momentum spectrum at a given multiplicity depends on the size of the colliding system. At equal multiplicity, Ne+Ne collisions have a lower mean transverse momentum $\\langle p_{\\rm T}\\rangle$ than O+O collisions. Without any spectral fit, the published $\\langle p_{\\rm T}\\rangle$ values give a Ne+Ne/O+O ratio of 0.9822 at 3-4% centrality, 6.6 standard deviations below unity even if the O+O systematic uncertainties are taken as uncorrelated between centrality classes. At $0.4 < p_{\\rm T} < 2$ GeV the Ne+Ne spectrum is described by the O+O spectrum with the transverse-momentum axis compressed by a single stretch factor, $\\lambda_{\\rm Ne/O} = 0.969$ in the 3-4% class. It lies 9.5 or 3.3 standard deviations below unity, depending on whether the common part of the O+O systematic uncertainties cancels between centrality classes. This ordering is expected if Ne+Ne collisions have a larger transverse area at the same multiplicity and a larger area gives a softer spectrum. The softening decreases towards peripheral collisions and is the same at forward pseudorapidity. In central collisions the spectral shape follows the centrality class more closely than the multiplicity. The same procedure is tested in Xe+Xe and Pb+Pb collisions.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.28688",
-   "title": "Emerging Topics for Hard Probes",
-   "url": "https://arxiv.org/abs/2611.28688",
-   "authors": [
-    "Carlota Andres"
-   ],
-   "label": "arXiv:2611.28688v1",
-   "primary_category": "hep-ph",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Heavy-ion collisions recreate, for a tiny moment, a hot dense state of matter called the quark-gluon plasma.\n- \"Hard probes\" are high-energy particles or jets produced early in a collision that travel through this matter and get altered by it.\n- A \"jet\" is a narrow spray of particles left by an energetic quark or gluon.\n- \"Heavy flavor\" refers to charm and bottom quarks, which are heavy enough to be produced early and track the matter's effects.\n- Proceedings are written summaries of talks given at a scientific conference.",
-    "difficulty": "research-level",
-    "one_liner": "A conference proceedings that gives a personal overview of emerging topics in jet and heavy-flavor physics in relativistic heavy-ion collisions, based on a plenary talk at Hard Probes 2026.",
-    "plain": "This is a short write-up of a survey talk given at a major nuclear physics conference on \"hard probes,\" which are very energetic particles produced in collisions of heavy atomic nuclei at near light speed. The text is a brief preface-style summary, so it does not itself report specific measurements or results. It only says the author chose a personal selection of newer research directions in jets and heavy quarks.",
-    "why": "Reviews like this help researchers see which topics are gaining attention in the field. The provided text is too brief to say what specific findings or connections to other areas are made."
-   },
-   "abstract": "These proceedings present a personal selection of emerging topics in jet and heavy-flavor physics in relativistic heavy-ion collisions, based on a plenary talk delivered at Hard Probes 2026 in Nashville (USA).",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30370",
-   "title": "Non-Equilibrium Steady States in Nucleosynthesis",
-   "url": "https://arxiv.org/abs/2611.30370",
-   "authors": [
-    "Zewei Xiong",
-    "Gabriel Mart\\'inez-Pinedo"
-   ],
-   "label": "arXiv:2611.30370v1",
-   "primary_category": "astro-ph.HE",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Nucleosynthesis: the formation of atomic nuclei (elements) through nuclear reactions, here mainly in stellar or explosive environments.\n- Nuclear reaction network: a set of nuclei linked by reactions that convert one into another, often modeled as coupled equations for abundances.\n- Chemical/nuclear equilibrium: a state where forward and reverse reactions balance; NSE and QSE are standard approximations of this.\n- Steady state: abundances stay nearly constant over time because production and destruction balance, even though reactions continue; this need not be full equilibrium.\n- r-process: rapid neutron capture that builds many heavy elements; beta-flow and fission cycling are specific regimes of it.\n- Eigenvalues: characteristic numbers of a linear system that set its relaxation timescales.",
-    "difficulty": "research-level",
-    "one_liner": "The paper develops a general framework that treats non-equilibrium steady states in nuclear reaction networks as a balance of reaction flows in a reduced linear system, and applies it to four nucleosynthesis scenarios including alpha-rich freeze-out, classical beta-flow r-process, neutrino-assisted r-process, and fission cycling.",
-    "plain": "The paper looks at how heavy elements are built in violent astrophysical settings, where the number of each type of nucleus stays roughly constant even though nuclear reactions are happening quickly. Instead of assuming the system has settled into full chemical balance, the authors describe these \"steady\" states directly, as a balance of flows between nuclei. They test this approach on four cases and report that it reproduces the expected abundance pattern in each, with an eigenvalue analysis (a standard way of finding the characteristic rates of a system) giving information about network structure and how quickly abundances settle.",
-    "why": "Many models of element formation rely on equilibrium shortcuts that may not hold in every setting, so a general way to handle steady states beyond equilibrium could make such calculations more transparent. The text suggests it could also support graph-based methods for large reaction networks, but the extent of that benefit is not shown in the excerpt."
-   },
-   "abstract": "Steady-state behavior underlies many nucleosynthesis processes in which the population number of nuclei can remain nearly constant despite the rapid nuclear reactions. While existing theoretical descriptions largely focus on established chemical equilibrium, as in nuclear statistical equilibrium (NSE) and quasi equilibrium (QSE), non-equilibrium steady states (NESSs) can form in process-specific approximations such as classical $\\beta$-flow $r$-process. We develop a general framework for describing NESSs in nuclear reaction networks by formulating the steady-state condition as a balance of reaction flows within a reduced linear description of the relevant network subset. We apply the framework to four representative nucleosynthesis scenarios spanning different steady-state regimes: disequilibrium between nucleons and $\\alpha$ particles during $\\alpha$-rich freeze-out, the classical $\\beta$-flow steady state, the neutrino-assisted $\\nu r$-process, and the fission-cycling phase of the $r$-process. In particular, the fission-cycling scenario is described by a quasi-steady-state (QSS) approximation maintaining the population ratios between two nuclei while not conserving the total number of nuclei. The framework reproduces the characteristic abundance pattern for each case while providing a unified interpretation of the underlying steady-state behavior. The eigenvalue spectrum reveals network structure and characterizes the relaxation timescales of abundance distributions. These results establish a general approach for analyzing nucleosynthesis beyond the condition of chemical equilibrium and provide a foundation for extending graph-based methods to complicated nuclear reaction networks.",
    "source": "arxiv"
   }
  ]

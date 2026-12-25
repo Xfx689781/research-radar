@@ -1,7 +1,53 @@
 {
  "slug": "plant-biology",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.21.775840",
+   "title": "Re-evaluating hyperspectral water-stress classification in sweet cherry (Prunus avium) and pear (Pyrus) seedlings",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775840v1",
+   "authors": [
+    "An, Y.",
+    "Wang, R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.21.775840 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Hyperspectral time-courses are increasingly used to detect water stress in seedlings, yet small, repeatedly imaged cohorts are prone to optimistic evaluation.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Hyperspectral time-courses are increasingly used to detect water stress in seedlings, yet small, repeatedly imaged cohorts are prone to optimistic evaluation. We re-evaluated classification of normal, drought and over-watered seedlings in sweet cherry (Prunus avium; 70 plants, days 212) and pear (Pyrus sp.; 47 plants, days 1, 3 and 7) using one auditable sample table and fixed, plant-grouped five-fold splits across three seeds. A causally masked Transformer supervised at every date prefix achieved 88.1 {+/-} 2.2% full-sequence accuracy in cherry and 85.1 {+/-} 9.3% in pear, versus 81.9 {+/-} 2.2% and 95.7 {+/-} 2.1% for final-date supervision alone; loss-scaled and epoch-scaled controls gave 83.383.8% (cherry) and 94.395.7% (pear). Adding the cherry pre-treatment date reversed this ordering (79.0% versus 84.3%). Single-date spectral PCA+XGBoost reached 67.676.1% balanced accuracy in cherry and 60.184.4% in pear, whereas a local-descriptor network on spectrally derived visible images remained near chance on most dates. Multimodal fusion chosen on inner validation changed accuracy by -2.9 to +1.0 points (cherry) and -7.8 to -3.5 points (pear) relative to spectra alone. Supplementary controls showed pre-treatment group separability and calendar-date confounding in pear over-watering, indicating that post-treatment accuracy alone cannot quantify water stress.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.776095",
+   "title": "Transfer mulching modifies soil-plant water relations and crop resource-use efficiency",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776095v1",
+   "authors": [
+    "George, L.",
+    "Suomi, M.",
+    "Geilfus, C.-M.",
+    "Zinkernagel, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.776095 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Mulch effects on hydraulic relations within the soil-plant-atmosphere continuum depend on mulch type, climate, and soil properties.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Mulch effects on hydraulic relations within the soil-plant-atmosphere continuum depend on mulch type, climate, and soil properties. Transfer mulches differ from conventional mulches in nutrient inputs and degradation rates. This study examined grass-clover in pointed cabbage (2025; C:N 29.2; Ntotal 1.45%) and rye-vetch in leek (2026; C:N 19.7; Ntotal 2.29%) in a lysimeter trial. Lysimeters tracked water fluxes and microclimate (matrix potential [{psi}m], volumetric water content [VWC], soil temperature, and crop evapotranspiration [ETc]), while soil chemistry, hydraulic conductivity (Ku) and leaf gas exchange were assessed in surrounding field plots. Biomass and total N were measured across both setups. Mulched and unmulched treatments were compared in a randomized complete block design (n = 5). Mulch effects on ETc varied within and across seasons, depending on evaporative demand and mulch material. Effects were strongest shortly after application and weakest towards harvest, likely reflecting mulch degradation. Crop water-use efficiency (WUEc) increased through higher yield under grass-clover in 2025 and lower ETc under rye-vetch in 2026. Despite higher soil moisture and stomatal conductance, photosynthesis remained largely Rubisco-limited, as indicated by significantly higher ci under mulch. Mulching increased plant-available water through higher Ku, lower Tsoil and presumably reduced soil evaporation, while leaf-level transpiration showed no evidence of suppression. Higher nitrogen use efficiency and crop water productivity were observed under grass-clover in 2025 compared to rye-vetch in 2026. Transfer mulch application alone may have limited long-term effects on soil water relations, whereas incorporation may improve water retention through enhanced soil structure",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.15.774149",
    "title": "Nutrient stress-driven astaxanthin accumulation and antioxidant response dynamics in Haematococcus lacustris.",
@@ -16,12 +62,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Haematococcus lacustris (Gir.-Chantr.) Rostaf.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Haematococcus lacustris (Gir.-Chantr.) Rostaf.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Haematococcus lacustris (Gir.-Chantr.) Rostaf. (syn. H. pluvialis Flot.) is a leading natural source of astaxanthin, a high-value ketocarotenoid with strong antioxidant activity. Nutrient stress is a classic trigger of astaxanthin accumulation, but severe limitation often sacrifices biomass for pigment. Here we examined how graded nutrient limitation balances growth, pigment accumulation, and antioxidant defense in H. lacustris. Cultures were grown for 14 days in Bold's Basal Medium diluted to 1/2, 1/3, 1/4, and 1/5 of its standard nitrogen and phosphorus concentration. Increasing stress progressively shifted resources from growth toward photoprotection and secondary metabolism. Under severe limitation, cell numbers continued to rise while biomass accumulation was constrained, indicating a population-level survival response. Moderate stress instead drove substantial pigment remodeling, with chlorophyll b decreasing by 49% and total carotenoids approaching 10 mg g-1 fresh weight (FW) in 1/4-strength medium. CAT and APX activities exhibited transient increases, whereas SOD and POD activities remained elevated under nutrient stress. Concurrently, carotenoid and astaxanthin accumulation increased, suggesting the involvement of both enzymatic and non-enzymatic antioxidant defenses in the response to nutrient stress. By day 14, astaxanthin in nutrient-diluted cultures exceeded the control by up to 2.7-fold, with the 1/5 and 1/4 treatments giving the highest contents. The 1/2 dilution offered the best compromise, combining substantial astaxanthin accumulation with the highest biomass retention among the stressed cultures. These findings show that mild-to-moderate nutrient dilution is a simple, cost-effective route to enhanced astaxanthin production and a practical, scalable strategy for industrial cultivation that avoids energy-intensive stressors.",
    "source": "biorxiv"
@@ -40,12 +86,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Background: High-frequency longitudinal phenotyping datasets combining multi-view RGB imaging with reconstructed three-dimensional (3D) plant architecture remain limited, especially those spanning vegetative through reproductive development.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background: High-frequency longitudinal phenotyping datasets combining multi-view RGB imaging with reconstructed three-dimensional (3D) plant architecture remain limited, especially those spanning vegetative through reproductive development.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background: High-frequency longitudinal phenotyping datasets combining multi-view RGB imaging with reconstructed three-dimensional (3D) plant architecture remain limited, especially those spanning vegetative through reproductive development. Findings: We generated a near-life-cycle phenotyping dataset for 20 representative maize genotypes using the Greenhouse Innovation Center high-throughput phenotyping facility at the University of Nebraska-Lincoln. Plants were imaged at one- to two-day intervals, with ten side-view images and one top-view RGB image acquired per imaging session. The multi-view images were used to computationally reconstruct 3D voxel representations via a voxel-carving approach. From the RGB images and reconstructed 3D models, we derived longitudinal phenotypes, including plant height, leaf number, voxel-based geometric traits, and skeleton-derived architectural traits such as leaf angle, phyllotaxy, and leaf internode distance. The dataset also includes anthesis timing and endpoint dry biomass measurements. Conclusions: This dataset provides longitudinal multi-view RGB images, reconstructed 3D plant representations, and derived phenotypic measurements for 20 representative maize genotypes, supporting the development and benchmarking of methods for plant image analysis, 3D reconstruction, temporal phenotyping, and plant architecture quantification.",
    "source": "biorxiv"
@@ -1640,59 +1686,6 @@
     "why": "Controlled, microbe-free growth makes it easier to tell which effects come from specific microbes rather than from background noise, which matters for future work on crop productivity. The text does not report any measured benefit to crop yield, so the link to agriculture is a stated goal rather than a shown result."
    },
    "abstract": "Plants and their microbial communities form a symbiotic system, where microbial communities play a key role in plant growth, development and stress resilience. However, the molecular mechanisms underlying plant-microbiota interactions remain poorly understood. A practical challenge is maintaining axenic conditions during prolonged plant growth while providing adequate space, ventilation, water, and nutrients. To advance research on plant-microbiome interactions, we developed the \"GnotoBag\" system, a bag-based extension of a previously established peat-based gnotobiotic plant growth platform. Key improvements of this GnotoBag system include enhanced ventilation and an integrated nutrient and water delivery system that sustains plant growth. These modifications support prolonged cultivation beyond the previously described 6.5-week workflow, enabling studies of microbiome effects on Arabidopsis thaliana growth and development under controlled microbial conditions, including the transition from vegetative to reproductive growth. Additionally, the expanded headspace of the GnotoBag provides sufficient space for cultivating larger plants, including rice and tomato, for at least four weeks. The increased headspace and the ability to add nutrients and water support research on larger crop plants, laying a foundation for future studies of microbiome functions in agricultural production.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.19.767983",
-   "title": "High-throughput phenotyping reveals natural variation in tomato pollen responses to heat stress",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767983v1",
-   "authors": [
-    "Warman, C.",
-    "Perkins, C. J.",
-    "McKinley, S.",
-    "Gonzalez, B.",
-    "Tsurho, K.",
-    "Smith, S. E.",
-    "Pease, J.",
-    "Palanivelu, R."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.19.767983 v1",
-   "primary_category": "plant biology",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Pollen grains are the male cells that must germinate and grow a tube to reach the ovule; if this fails, the flower does not set fruit.\n- Heat stress (here 34 °C versus 26 °C) can damage pollen; the paper measures this in a lab dish, not in whole plants.\n- \"Accessions\" are distinct stored varieties or seed lines of a crop, and \"wild relatives\" are non-domesticated species related to it.\n- Bright-field microscopy is ordinary light microscopy; automated \"object detection\" means software locates and labels each grain in the images.\n- R² measures how closely automatic counts match manual counts (values near 1 mean close agreement).\n- \"Time to 50% germination\" is how long it takes half the grains to start growing a tube.\n- The \"burst integral\" is a combined score of how many grains burst and how early.",
-    "difficulty": "research-level",
-    "one_liner": "A high-throughput microscopy pipeline with automated pollen classification and single-tube tracking was used to measure heat responses of pollen from 218 tomato accessions and wild relatives at 26 and 34 °C.",
-    "plain": "Heat during flowering can make pollen fail, which can reduce fruit set in crops. This study built an automated system that photographs pollen grains growing in a dish and uses software to sort them into categories (dead, germinated, burst, growing tubes) and track individual tubes over time. The team applied it to hundreds of tomato types and found that heat sped up early germination but caused far more pollen to burst, with large differences between types.",
-    "why": "Pollen heat tolerance is a plausible link to yield loss in warming climates, and a method that can score hundreds of lines quickly makes it practical to look for the genes behind tolerance. The text does not show that any specific gene or breeding outcome was found, so the practical value is still to be tested."
-   },
-   "abstract": "Scalable measurements of pollen function are needed to investigate genetic variation in reproductive responses to heat. We developed a high-throughput phenotyping framework integrating automated bright-field microscopy, object detection, individual-tube tracking, and temporal analysis. We quantified pollen performance at 26 and 34 C across 218 tomato accessions and wild relatives by analyzing approximately 300,000 images collected over two-hour growth periods. Automated counts of pollen classes - aborted pollen grains, ungerminated, germinated, and burst pollen grains, and pollen tube tips - agreed closely with manual counts (R2 = 0.915-0.967). Heat stress shortened the mean time to 50% germination from 24.0 to 20.5 minutes but increased mean percent bursting at 2 hours from 14.9% to 83.1%. A burst integral metric combined the extent and timing of bursting and revealed apparently substantial variation among accessions. Mean pollen tube length was shorter at 34 C than at 26 C in 72% of accessions and was equal or greater at 34 C in the remaining 28%. Individual-tube tracking revealed contrasting growth-speed distributions in representative thermosensitive and thermotolerant accessions, including persistence of faster-growing tubes in the thermotolerant Tamaulipas variety. This framework enables population-scale analysis of dynamic pollen traits and provides quantitative phenotypes for investigating the genetic basis of pollen thermotolerance.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.20.768174",
-   "title": "Mitochondrial H2S and cytochrome c coordinate guard cell redox dynamics during stomatal immunity",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.20.768174v1",
-   "authors": [
-    "Pantaleno, R.",
-    "Scuffi, D.",
-    "Coronel, F.",
-    "Welchen, E.",
-    "Garcia-Mata, C."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.20.768174 v1",
-   "primary_category": "plant biology",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Stomata: microscopic leaf pores, each flanked by two guard cells, that open and close to control gas exchange and block pathogen entry.\n- flg22: a short piece of a bacterial protein that plants recognise as a warning sign (a PAMP, pathogen-associated molecular pattern).\n- Mitochondria: the cell's energy-producing organelles; they maintain a membrane voltage (membrane potential) and transfer electrons along a chain.\n- Cytochrome c: a small mobile protein that carries electrons between two steps of that chain.\n- H2S (hydrogen sulfide) and H2O2 (hydrogen peroxide): small signalling molecules; H2S can modify proteins by adding sulfur groups (persulfidation).\n- Redox biosensors: genetically encoded reporters that glow or change signal when the local oxidation state changes.\n- Pseudomonas syringae: a bacterium that infects plants; hrcC- is a mutant strain lacking a working type III secretion system.</background>\n<parameter name=\"difficulty\">research-level",
-    "difficulty": "",
-    "one_liner": "In Arabidopsis guard cells, the mitochondrial H2S source CAS-C1 and the electron carrier cytochrome c are shown to link H2S signalling and mitochondrial H2O2 to flg22-triggered stomatal closure, with CYTc persulfidated in vivo and cytc plants more susceptible to P. syringae pv. tomato hrcC- at early infection.",
-    "plain": "Plants defend themselves partly by closing tiny pores on their leaves, called stomata, to keep out microbes. This paper studies how the power plants inside those guard cells (mitochondria) help trigger that closure when the plant detects a bacterial signal. The authors found that a mitochondrial H2S-releasing compound and the bacterial signal flg22 both raised mitochondrial H2O2 within minutes, and that plants lacking cytochrome c did not close their pores properly and were more vulnerable to a bacterium in early infection.</plain>\n<parameter name=\"why\">It connects a gas-signalling molecule (H2S), energy-producing mitochondria and plant immunity in one pathway, which may matter for crop disease resistance. The text reports these as laboratory findings in one plant species and one bacterial strain, so how far they generalise to crops is not established here.",
-    "why": ""
-   },
-   "abstract": "Stomatal pores modulate gas exchange between plants and the environment and are the first layer of defense against pathogens entry. Hydrogen sulfide (H2S) is a recognized component of the signalling network in guard cells that control stomatal responses. We previously showed that the mitochondrial H2S source {beta}-cyanoalanine synthase (CAS-C1) is required for flg22-induced stomatal closure. Using genetically encoded redox biosensors in Arabidopsis thaliana guard cells, we found that the mitochondrially-targeted H2S donor AP39 and the pathogen-associated molecular pattern (PAMP) flg22 both increased mitochondrial H2O2 within 5 min, while the flg22-triggered rise was attenuated in cas-c1 mutants. Dissipating the mitochondrial membrane potential ({Delta}{psi}m) with the uncoupler 2,4-dinitrophenol prevented both mitochondrial oxidation and stomatal closure. Cytochrome c (CYTc), the mobile electron carrier between complexes III and IV, proved essential for this pathway. CYTc-deficient lines showed a stomatal response similar than wild-type (wt) to ABA and light but failed to trigger stomatal closure upon exposure to different PAMPs. In these plants, neither AP39 nor flg22 induced guard cell mitochondrial hyperpolarization or an increase in cytosolic H2O2. By the dimedone-switch method, we show that CYTc is persulfidated in vivo, identifying this respiratory protein as a target of H2S-mediated posttranslational modification. At the whole-plant level, cytc plants were more susceptible to spray inoculation with Pseudomonas syringae pv. tomato hrcC- at early stages of infection. Together, these results position CYTc as a mitochondrial node that links H2S signalling to guard cell redox dynamics during stomatal immunity.",
    "source": "biorxiv"
   }
  ]

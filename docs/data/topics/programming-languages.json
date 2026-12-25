@@ -1,7 +1,50 @@
 {
  "slug": "programming-languages",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.40337",
+   "title": "Expecto: Extracting Formal Specifications from Natural Language Description for Trustworthy Oracles",
+   "url": "https://arxiv.org/abs/2612.40337",
+   "authors": [
+    "Dongjae Lee",
+    "Kihong Heo"
+   ],
+   "label": "arXiv:2612.40337v1",
+   "primary_category": "cs.SE",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Specification-Driven Development (SDD) has emerged as a promising paradigm in software development.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Specification-Driven Development (SDD) has emerged as a promising paradigm in software development. This trend is fueled by recent advances in large language models (LLMs) to generate code from user intents expressed in natural language. However, the reliance on natural language specifications introduces ambiguity and challenges in ensuring correctness. To address these problems, we present Expecto, a system that automatically extracts trustworthy formal specifications from natural language intents. Expecto employs a neuro-symbolic approach, combining the strengths of LLMs and program synthesis techniques. Our key idea is to adopt a top-down, modular specification synthesis algorithm that breaks down the complex task of specification extraction into manageable units. The specifications are written in a domain-specific language (DSL) designed to succinctly express formal specifications of functional requirements. This modular synthesis with a concise DSL reduces the reasoning complexity for LLMs and enhances the accuracy of the extracted specifications. Our results demonstrate that Expecto significantly improves the accuracy and reliability of extracted specifications compared to a monolithic, purely LLM-based approach. Furthermore, when applied to real-world buggy programs in Defects4J, Expecto successfully generates formal specifications that detect more bugs than the baselines.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.39998",
+   "title": "A Formal Semantics of Mojo 1.2 and Its Ownership Checker",
+   "url": "https://arxiv.org/abs/2612.39998",
+   "authors": [
+    "Mark Utting"
+   ],
+   "label": "arXiv:2612.39998v1",
+   "primary_category": "cs.PL",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Mojo is a new systems programming language that combines Python-like syntax with value ownership, argument conventions, first-class origins and as-soon-as-possible (ASAP) destruction of values.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Mojo is a new systems programming language that combines Python-like syntax with value ownership, argument conventions, first-class origins and as-soon-as-possible (ASAP) destruction of values. Its memory-safety rules are described in prose and by the behaviour of a rapidly evolving compiler; there is no formal specification. We report on a formalisation in Isabelle/HOL of the ownership system plus a subset of the Mojo language, micro-Mojo, that is large enough to exhibit the interesting ownership phenomena but small enough to be tractable: a big-step semantics (a clocked definitional interpreter with explicit errors), a flow-sensitive ownership and type checker, an ASAP destructor-insertion pass, and a machine-checked proof that checked programs never fail with an ownership or type error. A formal model proves facts about itself, so we also validate it against the real compiler. We built a translator from Mojo source to the Isabelle/HOL syntax that rejects programs outside the micro-Mojo subset with an explanation, and used it to generate an Isabelle/HOL theory that evaluates 76 Mojo programs together with the behaviour (output, compile error or run-time error) that Mojo 1.2.0 showed. The model agrees with the compiler on all of them, apart from two that expose a documented gap; differential testing also exposed two further differences that were closed, one by changing the model and one by narrowing the subset.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.38844",
    "title": "Program Synthesis from Hidden Test Suites",
@@ -13,12 +56,12 @@
    "primary_category": "cs.PL",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "We propose a method for synthesizing programs from hidden test suites, such as the regression suite of a vendor or the tests of a programming contest.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We propose a method for synthesizing programs from hidden test suites, such as the regression suite of a vendor or the tests of a programming contest.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We propose a method for synthesizing programs from hidden test suites, such as the regression suite of a vendor or the tests of a programming contest. Counterexample-guided inductive synthesis (CEGIS) is not suitable for this setting, because every counterexample reveals a hidden test. In our method, the owner of the suite answers each candidate program with a box of hole values, together with a zero-knowledge proof that some hidden test refutes every candidate in the box. We prove that all checked answers are consistent with one suite fixed in advance, and bound the information that they reveal about this suite. We have evaluated our tool, named \\tool, on both synthetic and real test suites. On sketches derived from CodeContests, boxes that contain only the candidate solve 184 of 206 runs, and reveal at most 13.3 bits about the hidden suite. Larger boxes reduce the median number of rounds from 51 to 10, at the cost of a larger bound on the revealed information. In both cases, a round takes only milliseconds.",
    "source": "arxiv"
@@ -37,12 +80,12 @@
    "primary_category": "cs.SE",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Background: Research on leadership in software engineering has primarily investigated the characteristics and behaviors of effective leaders, devoting less attention to those they lead.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background: Research on leadership in software engineering has primarily investigated the characteristics and behaviors of effective leaders, devoting less attention to those they lead.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background: Research on leadership in software engineering has primarily investigated the characteristics and behaviors of effective leaders, devoting less attention to those they lead. Yet, leadership is a relational process in which followers actively contribute to achieving collective goals. Understanding what leaders value in followers can therefore broaden our understanding of software team dynamics. Objective: This study investigates the behaviors that make a software engineer great to lead, from the perspective of leaders. Method: We interviewed 21 people in leadership positions in software engineering teams and conducted an inductive, reflexive thematic analysis to understand which follower behaviors they valued. Results: Our analysis yielded four overarching themes concerning followers' relationships with their own work, other people, uncomfortable situations, and the business and organization. For instance, they value software engineers who work autonomously and take initiative but know when to seek help, challenge decisions, or explore alternatives at different stages of software development; who speak up but remain open to others' perspectives and collaborate across interdependent specialties to enable collective delivery. Conclusions: Being great to lead requires neither blind compliance nor unrestricted autonomy, but the judgment to navigate individual responsibilities and collective goals. Our findings shift attention from leaders to followers in software engineering leadership research. They can help followers reflect on their behaviors and professional growth, help leaders clarify their expectations and support their teams, and inform software engineering education by extending leadership discussions to followers' roles and contributions.",
    "source": "arxiv"
@@ -852,57 +895,6 @@
     "why": "Correctness proofs for compilers are costly, and the choice of semantic style affects how hard they are. The text reports that no single style was best for every pass, and that proof size depends on how different the source and target runs are (operational) or whether a pass needs a logical relation (denotational). This is a measured comparison of tradeoffs rather than a claim that one approach wins."
    },
    "abstract": "Anyone setting out to prove a compiler correct must choose a style of semantics. The CakeML and CompCert projects, among others, show that operational semantics such as abstract machines and interpreters are viable choices. In this paper we explore whether denotational semantics can also be used in proofs of compiler correctness and evaluate the tradeoffs. We focus on a compiler from FPC, a language with lexically scoped functions and recursive types, to a first-order low-level intermediate language. This compiler includes closure conversion, but no prior proof of correctness with respect to denotational semantics covers closure conversion for a Turing-complete language. Compiler correctness requires that the denotation of a program be both preserved and reflected by the compiler. For closure conversion, reflection is the hard direction. We present the first denotational proofs of semantic reflection for closure conversion applied to a Turing-complete language, one proof with respect to a graph model and one with respect to Scott domains. For the graph-model proof we develop a new logical relation, the approximant logical relation, and for the Scott-domain proof we adapt a logical relation of Reynolds. As a first step in evaluating the tradeoffs, we compare mechanized correctness proofs of an eight-pass compiler, from FPC down to a typed low-level intermediate language, in five semantic styles. Two of the styles are denotational and three are operational. We find that no one semantics yields the shortest proofs for every compiler pass. We identify two factors that influence proof size. For operational semantics, proof size tends to grow with how much the runs of the source and target differ. For denotational semantics, the proofs are succinct when the correctness of a pass is an equation between meanings, and lengthy when a pass needs a logical relation.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.28996",
-   "title": "\"What Should I Do?\" Guidelines for Responsibly Integrating AI in Software Engineering",
-   "url": "https://arxiv.org/abs/2611.28996",
-   "authors": [
-    "Rudrajit Choudhuri",
-    "Fatima A. Moussaoui",
-    "Carmen Badea",
-    "Christian Bird",
-    "Jenna L. Butler",
-    "Brian Houck",
-    "Margaret Burnett",
-    "Anita Sarma"
-   ],
-   "label": "arXiv:2611.28996v1",
-   "primary_category": "cs.SE",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Software engineering (SE): the work of designing, building, testing and maintaining software.\n- Generative AI coding assistants: tools that suggest or write code from natural-language prompts.\n- Survey study: collecting self-reported experiences from many people; results reflect what respondents say, not measured performance.\n- Validation phase: a second round where a new group rates whether the derived guidelines are clear and useful.\n- Delegation vs. judgment: the paper's framing of handing checkable tasks to AI while keeping decisions and responsibility with the human.\n- Relationship-centric work: SE tasks that depend on collaboration and interpersonal communication, where the paper reports more variation in endorsement.",
-    "difficulty": "intermediate",
-    "one_liner": "A two-phase survey study of 1,118 developers at Microsoft, GitHub, and Pfizer that derives and then validates 35 guidelines for how software engineers should responsibly integrate AI into their work.",
-    "plain": "Software developers are now using AI tools in their daily work, but the advice on how to use them well is thin and sometimes contradictory. The researchers first surveyed 860 Microsoft developers about where they did and did not want AI help, and turned their answers into 35 practical guidelines. A year later, they checked those guidelines with 258 developers at Microsoft, GitHub, and the drug company Pfizer, and most said the guidelines were clear, relevant, and something they wanted to follow.",
-    "why": "As AI tools spread into software that people depend on, the question of who is accountable for AI-assisted code matters, and this paper offers practitioner-sourced guidance and shared terms teams could adopt. The text does not show how much the guidelines change actual outcomes, so their practical effect is still unclear."
-   },
-   "abstract": "Speculations abound about the \"right\" ways for developers to integrate AI into their software engineering (SE) work, but the evidence that exists is sparse and contradictory. Yet, developers are held responsible for the products they ship with (or without) AI's help, so they need to integrate AI in responsible ways. To address this gap, we conducted a two-phase, large-scale investigation with 1,118 developers at Microsoft, GitHub, and Pfizer. In Phase 1, we surveyed 860 developers at Microsoft on where they sought and resisted AI support in their daily work, and from their accounts, synthesized 35 developer-facing guidelines: 29 across five categories of SE work and 6 cross-cutting ones. A year later, as AI capabilities and developers' experiences co-evolved, we validated them in Phase 2 with 258 developers in technology (Microsoft, GitHub) and biopharmaceutical (Pfizer) domains. Developers in our study found the guidelines clearly worded (92%) and relevant to their work (91%), and most wanted to adopt them in their own work (89%). We also report how developers described operationalizing these guidelines in practice: using AI to refine their craft and delegate verifiable work, while keeping judgment and accountability for themselves. For relationship-centric work, endorsement varied with developers' domain and their SE and AI experience. Overall, we offer concrete advice from in-the-trenches developers to other in-the-trenches developers, and a shared vocabulary that engineering teams can adopt to integrate AI well in their work.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.28957",
-   "title": "Micro Operational Robustness of LLMs on Code Generation",
-   "url": "https://arxiv.org/abs/2611.28957",
-   "authors": [
-    "Debalina Ghosh Paul",
-    "Hong Zhu",
-    "Ian Bayley"
-   ],
-   "label": "arXiv:2611.28957v1",
-   "primary_category": "cs.SE",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Large language model (LLM): an AI system trained on large amounts of text, here used to write code from instructions.\n- Robustness: how much a system's output stays correct when its input is changed a little.\n- Natural-language (NL) description: the plain-English statement of what a program should do.\n- Discrete and sparse input space: the possible wordings are separate, countable options with large gaps between them, so ordinary tests for smooth changes do not apply.\n- Multi-threading: running several parts of a program at the same time.\n- Formal proof: a mathematical argument that a property always holds, which the authors say they provided for their method.",
-    "difficulty": "intermediate",
-    "one_liner": "The paper proposes \"scenario domain analysis,\" a method that searches for the smallest expected change in natural-language coding-task descriptions that causes an LLM to generate incorrect code, and uses it to compare four LLMs and several task types.",
-    "plain": "Developers increasingly ask AI language models to write program code from a short written description of a task. This paper asks how sensitive those models are to small changes in the wording of that description, and it introduces a way to measure that sensitivity. The authors report that they could rank four models from most to least robust, and that the models did worse on more complex tasks and on advanced topics such as multi-threading and data structures.",
-    "why": "Code generated by AI is only useful if it stays correct when people phrase their requests slightly differently, so measuring this sensitivity matters for trusting such tools. The text does not say how the method performs beyond the four models and tasks tested, so its broader reach is unclear."
-   },
-   "abstract": "It is now common practice in software development for large language models (LLMs) to be used to generate program code. It is desirable to evaluate the robustness of LLMs for this usage. This paper is concerned in particular with how sensitive LLMs are to variations in descriptions of the coding tasks. However, existing techniques for evaluating this robustness are unsuitable for code generation because the input data space of natural language (NL) descriptions is discrete and sparse. To address this problem, we propose a robustness evaluation method called scenario domain analysis, which aims to find the expected minimal change in the NL descriptions of coding tasks that would cause the LLMs to produce incorrect outputs. We have formally proved the theoretical properties of the method and also conducted extensive experiments to evaluate the robustness of four state-of-the-art LLMs: Gemini-pro, Codex, Llamma2 and Falcon 7B, and have found that we are able to rank these with confidence from best to worst. Moreover, we have also studied how robustness varies in different scenarios, including the variations with the topic of the coding task and with the complexity of its sample solution, and found that robustness is lower for more complex tasks and also lower for more advanced topics, such as multi-threading and data structures.",
    "source": "arxiv"
   }
  ]

@@ -1,7 +1,51 @@
 {
  "slug": "quantitative-finance",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.41262",
+   "title": "Thermodynamics of Asset Allocation",
+   "url": "https://arxiv.org/abs/2612.41262",
+   "authors": [
+    "Revant Nayar",
+    "Ravindra Koneru"
+   ],
+   "label": "arXiv:2612.41262v1",
+   "primary_category": "q-fin.PM",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Going beyond conventional mean variance optimization, we develop a thermodynamically motivated framework for portfolio allocation.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Going beyond conventional mean variance optimization, we develop a thermodynamically motivated framework for portfolio allocation. Portfolio free energy incorporates two distinct temperatures: an allocation temperature, linked to economic policy uncertainty, controls diversification; a return temperature, linked to financial stress, governs the penalty on higher moments of returns. Together, they allow allocations to respond separately to forecast uncertainty and fat-tailed return risk, with applications including the Wealth Allocation Framework.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.40368",
+   "title": "Which Covariance Errors Matter for Interest Rate Hedging? Evidence from Yield Curve Reconstruction",
+   "url": "https://arxiv.org/abs/2612.40368",
+   "authors": [
+    "Yifan He",
+    "Svetlozar T. Rachev"
+   ],
+   "label": "arXiv:2612.40368v1",
+   "primary_category": "q-fin.RM",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Which covariance estimation errors change a constrained bond hedge?",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Which covariance estimation errors change a constrained bond hedge? The relevant discrepancy is the change in instrument covariances with the portfolio remaining after a reference hedge. We characterize exact invariance under convex constraints, bound the position response in the candidate risk metric, and give a candidate-side regret certificate with exact slack. Under training orthogonality, these errors depend on reconstruction residuals alone; reconstruction-only hedges cannot reduce their own projected training residual risk relative to the reference position. Monthly hedges for three portfolios in the United States, Germany and Japan (1994--2023) show that exposure weighting improves reconstruction in all nine unhedged portfolios but only one at model-specific positions after output refitting. Selection by past constrained losses rather than curve reconstruction lowers volatility in seven of nine cells; none survives multiplicity adjustment, and the exercise is exploratory. When direct covariance estimates are included, loss-based selection improves on the fixed sample covariance in only three cells and increases turnover. Controlled experiments show when instrument dimension, estimation history and existing regularization make compression valuable.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.37911",
    "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
@@ -20,12 +64,12 @@
    "primary_category": "cs.AI",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways: spatially, it routes through a hierarchy of pricing agents which look at trades from bonds in progressively broader cohorts, stopping when an agent's elicited confidence crosses a threshold; temporally, each agent selects its lookback window and time-decay profile based on trade density and market conditions. Each SHARP agent has the following features: a structured chain-of-thought (CoT) schema that forces it to declare numerical intermediates before committing to a final prediction, joint yield-spread predictions that provide a complementary reasoning signal, and inputs of past prediction errors that are used for online calibration. We evaluate SHARP on TRACE corporate bond trades from February to May 2026---all beyond the training cutoffs of LLMs that we use. SHARP generally outperforms LightGBM, Chronos-2, a single-agent CoT-LLM, and Last Trade across liquidity tiers and market regimes. Relative to Chronos-2 and the same-backbone CoT-LLM, the largest improvements occur for the least-liquid bonds; relative to LightGBM, the improvement is larger in the volatile period; and relative to Last Trade, SHARP has higher prediction coverage, especially for the least-liquid bonds. In addition to improved predictive accuracy and coverage, SHARP produces a trace of structured evidence, intermediate calculations, adjustments, and rationales underlying each prediction, enabling systematic analysis of the pricing process.",
    "source": "arxiv"
@@ -771,61 +815,6 @@
     "why": "Hedging volatility risk is costly and is a practical concern for option desks, so an approach that holds up on real market data under transaction costs is relevant to derivatives practice. The paper reports that its advantage appears mainly in high-volatility periods and at higher costs; how far these results generalise beyond the tested data is not established by the text."
    },
    "abstract": "Hedging an option portfolio with the underlying asset alone leaves the position exposed to changes in volatility, which can be managed by trading another derivative, at higher transaction costs. We propose a deep reinforcement learning approach to hedge both price and volatility risk under discrete-time trading and transaction costs, by trading the underlying asset and a second, longer-dated option. We train the agent with Proximal Policy Optimization (PPO) on synthetic data from a stochastic volatility model, and restrict its state to quantities observable in the market, so that the policy learned in simulation applies directly to market data. In simulation, we validate the policy against semi-analytical Delta and Delta-Vega hedging benchmarks. PPO matches Delta-Vega's objective at baseline transaction costs and increasingly outperforms it as costs rise, with both two-instrument strategies consistently outperforming the single-instrument Delta hedge. On historical S&P 500 index option data, we benchmark our approach against practitioner Black-Scholes Delta and Delta-Vega hedging strategies. The two-instrument strategies roughly halve the profit-and-loss dispersion of the Delta hedge, and PPO attains a lower profit-and-loss volatility than Delta-Vega at comparable transaction costs. PPO holds more of the hedging option than Delta-Vega, in line with the stochastic-volatility model hedge, and its advantage is concentrated in high-volatility episodes.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.27990",
-   "title": "Quantum-Inspired Risk Portfolio Optimization via Exponential Tilting",
-   "url": "https://arxiv.org/abs/2611.27990",
-   "authors": [
-    "Fabio Vitale",
-    "Francesca Cibrario",
-    "Davide Veronelli",
-    "Chiara Vercellino",
-    "Valeria Zaffaroni",
-    "Giacomo Vitali",
-    "Gregorio Antonio Polito",
-    "Emanuele Dri",
-    "Carla Monferrato",
-    "Olivier Terzo",
-    "Davide Corbelletto",
-    "Marco Bianchetti"
-   ],
-   "label": "arXiv:2611.27990v1",
-   "primary_category": "q-fin.PM",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Portfolio optimisation: choosing asset weights to balance expected return against risk.\n- Mean-variance framework: the classic approach that measures risk by standard deviation and assumes roughly bell-shaped returns.\n- Profit-and-loss (P&L) scenarios: a discrete list of possible gains and losses, each with a probability.\n- Exponential tilting: reweighting outcomes by an exponential factor, controlled by a tilt parameter.\n- Certainty equivalent under constant absolute risk aversion: a single number expressing the sure amount an investor would value equal to a risky outcome, given a fixed attitude to risk.\n- Value at Risk (VaR) and Conditional Value at Risk (CVaR): measures of how bad losses get in the worst fraction of cases.\n- Second-order approximation: replacing a complicated function with a quadratic (parabola-like) one that is accurate near a point.\n- MIQP and QUBO: standard formulations for optimisation problems with integer choices; QUBO problems use binary 0/1 variables and can run on quantum-inspired or quantum hardware.\n- Lagrangian relaxation and slack variables: techniques for folding constraints into the objective function.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes an exponential-tilting, constant-absolute-risk-aversion certainty-equivalent objective for portfolio selection, reduces it via a second-order approximation to a quadratic problem solved with MIQP and QUBO (with constraints handled by Lagrangian relaxation and slack variables), and compares classical and quantum-inspired solvers on a trading portfolio.",
-    "plain": "Investment portfolios are often chosen using a simple rule that assumes gains and losses follow a smooth bell-shaped curve, but real profit-and-loss outcomes are lumpy and skewed. This paper uses a mathematical \"tilt\" that reweights the possible outcomes to emphasise different parts of the distribution, then turns the resulting problem into a form that standard optimisation software or quantum-style hardware can solve. The authors report that tuning the tilt shifts the balance between average return, spread of returns, and tail losses, and that their approach stays competitive with other methods on a realistic trading portfolio.",
-    "why": "Portfolio selection under realistic, non-Gaussian loss distributions is a practical concern for risk managers, and the paper ties a tunable risk parameter to standard tail-risk measures. The claim that the QUBO formulation scales better than MIQP is a relevant comparison, though the text only says this is based on performance analysis with classical solvers, so its generality is unclear."
-   },
-   "abstract": "Financial portfolio optimization is often framed through mean-variance objectives, yet real profit-and-loss (P&L) scenario distributions are typically discrete and non-Gaussian. To explore realistic P&L distributions, we propose an objective function based on exponential tilting and certainty equivalent under constant absolute risk aversion. We then derive a second-order approximation, recovering a quadratic optimization problem solvable through mixed integer quadratic programming (MIQP) and quadratic unconstrained binary optimization (QUBO). Constraints in the QUBO formulation are incorporated via Lagrangian relaxation and slack variable approaches, enabling a direct comparison between classical constrained MIQP and quantum-inspired methods. In order to study how exponential tilting affects mean, standard deviation, and tail-risk measures such as Value at Risk and Conditional Value at Risk, we design an experimental protocol based on scanning a grid of tilt parameters and solving the associated optimization problems. The results on a realistic trading portfolio show how the tilts can be tuned to optimize different risk-return profiles while remaining competitive with those found using other state-of-the-art approaches. Moreover, performance analysis suggests that, even using classical solvers, the QUBO formulation with Lagrangian relaxation scales better than the MIQP approach, providing the best constraint encoding strategy.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29565",
-   "title": "Marked INAR model and the rough Hawkes--Heston limit",
-   "url": "https://arxiv.org/abs/2611.29565",
-   "authors": [
-    "Xiaoyu Wang",
-    "Yingli Wang",
-    "Lingjiong Zhu"
-   ],
-   "label": "arXiv:2611.29565v1",
-   "primary_category": "q-fin.CP",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Stochastic volatility: asset volatility itself is modelled as a random process that changes over time.\n- Heston model: a standard, widely used stochastic volatility model with closed-form-style analysis.\n- Rough volatility: volatility paths that are far more jagged than classical models, with roughness measured by a parameter (here, four roughness levels are tested).\n- Hawkes process: a self-exciting random event process in which each event raises the chance of further events.\n- Integer-valued autoregression (INAR): a discrete-time model for counts, here used to approximate the Hawkes-type event process.\n- Monte Carlo simulation: estimating prices by averaging many simulated random paths.\n- Fast Fourier transform (FFT): a fast algorithm for computing convolutions, used here to cut the cost of the memory-dependent sum.\n- Convergence in law: the simulated distributions approach the limiting model's distributions as the grid is refined.\n- Implied volatility: the volatility value that makes a model's option price match the market-style price; smiles show how it varies with strike.",
-    "difficulty": "research-level",
-    "one_liner": "The paper builds a discrete-time Monte Carlo scheme for the rough Hawkes-Heston stochastic volatility model using a nearly unstable marked integer-valued autoregressive process, proves its convergence to the continuous-time limit for several option payoffs, and reports FFT-based implementation and efficiency results.",
-    "plain": "Financial prices often move in bursts, and models of how volatility (the size of price swings) behaves try to capture this. This paper proposes a way to simulate such a model on a computer using a simple discrete counting process, where random \"events\" trigger further events. The authors prove that as the time steps get finer, the simulated prices, volatility and event records converge to the intended continuous model, and they test how accurately option prices come out.",
-    "why": "Simulating rough volatility models accurately and quickly is a practical problem for pricing options, since Monte Carlo methods are costly. The paper offers both a convergence proof and a computational speed-up claim, though the text does not establish how it compares with other existing simulation methods."
-   },
-   "abstract": "We develop a discrete-time Monte Carlo algorithm for the rough Hawkes-Heston model based on a nearly unstable marked integer-valued autoregressive (INAR) process. We implement the algorithm with a block fast Fourier transform (FFT) scheme that evaluates the excitation convolution in $O(N\\log^2 N)$ operations per path on an $N$-bin grid. We prove joint convergence in law of the spot variance, log price and common marked point measure to their rough Hawkes-Heston limits. We prove convergence of European call and put option prices, as well as convergence of arithmetic Asian and down-and-out put option prices to their continuously monitored values. For European options, the one-year implied volatility smiles computed from the grid transform approach the continuous affine reference across four roughness levels. Monte Carlo experiments on the same three grids compare arithmetic Asian and down-and-out put option prices with a finer-grid reference and demonstrate the efficiency of the proposed algorithm.",
    "source": "arxiv"
   }
  ]

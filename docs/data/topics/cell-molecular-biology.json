@@ -1,7 +1,53 @@
 {
  "slug": "cell-molecular-biology",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.21.775546",
+   "title": "Mechanistic insights into inducer peptide recognition by the transmembrane histidine kinase of the Sakacin P system",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775546v1",
+   "authors": [
+    "Scadden, W.",
+    "Zaker, M.",
+    "Sankaran, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.21.775546 v1",
+   "primary_category": "molecular biology",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Bacterial two-component systems enable bacteria to detect and respond to environmental signals, often through sensor histidine kinases and their cognate response regulators.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Bacterial two-component systems enable bacteria to detect and respond to environmental signals, often through sensor histidine kinases and their cognate response regulators. One such system, the Sakacin P quorum-sensing pathway (Spp) from Latilactobacillus sakei, has been widely adapted for inducible gene expression in Lactiplantibacillus plantarum and is increasingly being explored for applications in biosensing, disease detection, and engineered intercellular communication. Central to this pathway is the recognition of the peptide pheromone, SppIP, by the tranmembrane histidine kinase, SppK, which activates downstream gene expression through the response regulator, SppR. Despite its growing relevance in synthetic biology, the molecular basis of SppIP recognition by SppK remains poorly understood, limiting opportunities for rationally engineering their interaction. To address this gap, we combine computational protein modelling with experimental mutagenesis to investigate the SppK-SppIP interaction. AlphaFold 3 and HADDOCK were used to generate different structural models of the complex, followed by in silico mutagenesis to identify residues potentially involved in peptide recognition. Selected mutations in SppK and SppIP were subsequently characterized experimentally in L. plantarum to assess their effects on signal transduction. The results identified residues critical for SppK activation and revealed that none of the individual computational models adequately explained the experimental observations. Instead, our findings support a proposed structural model combining features of both approaches, in which the N-terminal tail of SppIP inserts into a pocket within SppK, while its helical region contacts extracellular regions of the transmembrane domain. These findings provide new mechanistic insights into peptide recognition by SppK and a foundation for rational engineering of this biotechnologically relevant signaling system.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.776031",
+   "title": "Bombyx mori builds holocentric centromeres every cell cycle",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776031v1",
+   "authors": [
+    "Leiva, P.",
+    "Cornilleau, G.",
+    "Drinnenberg, I. A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.776031 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Although centromeres are essential for accurate chromosome segregation in all organisms, eukaryotes have evolved remarkably different solutions for specifying these chromosomal regions.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Although centromeres are essential for accurate chromosome segregation in all organisms, eukaryotes have evolved remarkably different solutions for specifying these chromosomal regions. In monocentric organisms, CENP-A chromatin maintains a single centromere at a fixed chromosomal locus across cell divisions through self-propagating epigenetic inheritance. In contrast, holocentric chromosomes lack a single localized centromere, with centromeric activity distributed along their length. Lepidoptera represent a striking example of this alternative architecture and have, remarkably, lost CENP-A and other canonical centromere components. This raises the question of whether centromere identity is specified and propagated in the absence of a constitutive centromere mark. Using genomic profiling in the silkmoth Bombyx mori, we demonstrate that centromere domains are dynamic and vary between cell lines concurrent with differences in gene expression. The inner kinetochore network (CCAN) is not constitutively bound to chromatin but assembles during G2 and disassembles after mitosis. This is in stark contrast with the persistent kinetochore architecture characteristic of monocentric species. We identify transcriptional regulation of CENP-T as an important determinant of centromere profiles in B. mori and show that Caenorhabditis elegans CENP-A expressed from the endogenous CENP-T promoter is correctly incorporated at B. mori centromeres. Our findings argue that centromere identity in Lepidoptera is re-established from permissive chromatin during each cell cycle rather than maintained epigenetically. These results reveal an unexpected plasticity in the mechanisms that define centromere identity, from epigenetically maintained monocentric centromeres to dynamically re-established holocentric centromeres.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.16.774389",
    "title": "Stimulus-dependent hypertrophic induction of induced pluripotent stem cell derived cardiomyocytes to mimic human health and disease",
@@ -21,12 +67,12 @@
    "primary_category": "cell biology",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Hypertrophy of cardiomyocytes (CM) is a fundamental response to increased cardiac load, both under physiological and pathological conditions.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Hypertrophy of cardiomyocytes (CM) is a fundamental response to increased cardiac load, both under physiological and pathological conditions.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Hypertrophy of cardiomyocytes (CM) is a fundamental response to increased cardiac load, both under physiological and pathological conditions. Prolonged pathological hypertrophy leads to decompensation, and ultimately, progression to heart failure (HF). Modeling this process in vitro using human induced pluripotent stem cell derived cardiomyocytes (iPSC-CMs) can offer improved translatability and relevance to human patients over preclinical animal models, yet a systematic comparison of different hypertrophic stimuli in these models has not yet been performed. To evoke different modes of cardiac hypertrophy, iPSC-CMs and cardiac spheroids were exposed to various neurohumoral and growth-factor stimuli, including endothelin-1 (ET-1), phenylephrine (PE), insulin-like growth factor 1 (IGF-1), norepinephrine (NOR) and transforming growth factor beta-1 (TGF-{beta}1) for 24 or 48 hours. Cellular hypertrophy, ROS generation, and actin organization were measured by high-content imaging and linked to the cellular transcriptome using RNA sequencing (RNAseq). The stimuli induced comparable cell enlargement, but divergent oxidative stress, actin alignment, chronotropic, secretory, and transcriptional responses. Using RNA sequencing to identify conserved and divergent molecular fingerprints of hypertrophy, we identified the differentially expressed gene Follistatin-like 3 (FSTL3), a known mediator of cardiac hypertrophy and myocardial fibrosis. Further mechanistic investigation using siRNA-mediated knockdown demonstrated that FSTL3 suppression significantly attenuated the hypertrophic phenotype. These findings highlight the utility of iPSC-CMs and cardiac spheroids as robust in vitro models for studying cardiac hypertrophy and identify FSTL3 as a potential biomarker and important mediator of maladaptive cardiac remodeling.",
    "source": "biorxiv"
@@ -45,12 +91,12 @@
    "primary_category": "molecular biology",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "TET-dependent oxidation of 5-methylcytosine (5mC) is an established way to reshape a cell's DNA methylome, but the extreme scarcity of 5-formyl- (5fC) and 5-carboxylcytosine (5caC) has limited their investigation.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "TET-dependent oxidation of 5-methylcytosine (5mC) is an established way to reshape a cell's DNA methylome, but the extreme scarcity of 5-formyl- (5fC) and 5-carboxylcytosine (5caC) has limited their investigation.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "TET-dependent oxidation of 5-methylcytosine (5mC) is an established way to reshape a cell's DNA methylome, but the extreme scarcity of 5-formyl- (5fC) and 5-carboxylcytosine (5caC) has limited their investigation. To better understand TET-TDG-dependent active DNA demethylation, we used pyridine borane treatment to map 5fC and 5caC at base resolution, in a non-discriminatory manner, in TDG-proficient and -deficient mouse embryonic stem cells (mESC) in naive pluripotency and across two cell-state transitions towards differentiation. TDG-dependent excision of 5fC/5caC occurs genome-wide in all genomic contexts, with strongest activity at enhancers, whereas CTCF-binding sites and bivalent promoters carry abundant, stable 5fC/5caC with little turnover. Both genotypes undergo similar 5fC/5caC changes across transitions, indicating that TET activity drives these directional changes; part of the 5fC/5caC loss is independent of both TDG and cell division. TDG activity limits asymmetric CpG-dyad modification, particularly at enhancers. Changes in gene expression correlate with altered 5fC/5caC dynamics at gene bodies and nearby enhancers, where they accompany changes in enhancer RNA levels. Our work provides deep insight into the global 5fC/5caC landscape and its association with gene expression in differentiating mESC, and advances our understanding of the role of TDG-dependent active DNA demethylation in controlling these modifications.",
    "source": "biorxiv"
@@ -1821,58 +1867,6 @@
     "why": "Failure of this vessel to close is a known cause of heart defects in newborns, so a map of how its wall cells change over time may be useful background for that problem. The text does not show clinical applications, so any link to treatment is speculative."
    },
    "abstract": "Background: The transition from fetal to postnatal circulation requires closure of the ductus arteriosus (DA), involving smooth muscle cell contraction followed by anatomical remodeling. However, the spatial organization and developmental transcriptional dynamics of vascular wall cells during this transition remain poorly understood. Methods: We analyzed vascular morphology and spatial transcript profiles of the mouse DA and aorta at five stages from embryonic day 14.5 (E14.5) to postnatal day 2.5 (P2.5), enabling paired comparisons within tissue sections. Selected findings were compared with an independent mouse single-cell RNA-sequencing dataset. Histological and spatial transcript analyses were also performed on human DA tissue and the adjacent pulmonary artery. Results: The DA exhibited transiently higher cell-cycle-associated transcription across multiple vascular wall populations at E16.5, preceding medial thickening at E18.5 and postnatal luminal closure. Prenatally, DA mural cells exhibited greater contractile-associated gene expression than aortic mural cells. This difference diminished after birth, accompanied by a marked shift toward synthetic-like transcriptional programs associated with extracellular matrix remodeling and proteolysis. Ductal endothelial cells exhibited postnatal divergence from aortic endothelial cells in matrix- and adhesion-associated gene expression. Adventitial fibroblasts displayed distinct extracellular matrix- and insulin-like growth factor-associated expression profiles. In a human postnatal DA specimen, synthetic-like mural cells were enriched in regions of disrupted elastic lamellae and prominent collagen staining and shared selected remodeling-associated markers with postnatal mouse DA mural cells. Conclusions: DA development and closure involve temporally organized transcriptional changes across vascular wall populations, characterized by prenatal cell-cycle-associated activity and rapid postnatal reorganization of mural transcriptional programs. These findings provide a spatial framework for understanding vascular cell plasticity and multicellular remodeling during DA closure.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.20.768195",
-   "title": "Monolayer, Spheroid, and Organoid Formats Elicit Proteomic States that Couple Organelle Organization to Metabolic Vulnerabilities",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.20.768195v1",
-   "authors": [
-    "Lum, K. K.",
-    "Pundel, O. J.",
-    "Hofstadter, W. A.",
-    "Muroski, J. M.",
-    "Johnson, I. A.",
-    "Neel, B. G.",
-    "Cristea, I. M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.20.768195 v1",
-   "primary_category": "molecular biology",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Monolayer: cells grown as a flat sheet on a dish, the conventional lab format.\n- Spheroid and organoid: 3D cell clusters; organoids are derived from tissue and better preserve tissue structure.\n- Proteomics: large-scale measurement of the proteins present in cells.\n- High-grade serous tubo-ovarian cancer (HGSC): the most common and aggressive type of ovarian cancer.\n- Genotypes (PPN, PBM, P): mouse cell lines carrying specific gene losses or changes, named by the genes affected.\n- Mitochondria and endoplasmic reticulum (ER): energy-producing compartments and a membrane network; their physical contacts help exchange lipids and calcium.\n- Lipid droplets: storage units for fats inside cells.\n- Cytomegalovirus: a herpes-family virus; here studied in mouse cells.",
-    "difficulty": "research-level",
-    "one_liner": "Proteomic comparison of matched monolayer, spheroid, and organoid cultures of mouse high-grade serous tubo-ovarian cancer models, showing that 3D architecture and media shape cell state, and linking the PPN genotype's mitochondria-ER contacts and lipid droplet clustering to higher murine cytomegalovirus permissiveness.",
-    "plain": "Scientists grow cells in flat dishes or in 3D clumps (spheroids and organoids) to better mimic tissue, but it is not well known how these forms differ at the molecular level. This study measured thousands of proteins in ovarian cancer models grown each way and found that both the shape of the culture and the growth medium change the cells' protein makeup. One genetic variant, with loss of Trp53, Pten and Nf1, showed more changes in fat droplets, energy-producing structures and their contacts with other cell parts, and these cells were more easily infected by mouse cytomegalovirus.",
-    "why": "The paper offers a protein dataset that researchers may use when choosing between flat and 3D culture systems, which matters for experimental design. The link between a cancer genotype, organelle contacts and viral infection is an interesting hypothesis, but the text alone does not show that these connections cause one another or that they apply to human disease."
-   },
-   "abstract": "Three-dimensional (3D) cell culture systems are becoming more widely applied to model tissue organization, disease progression, and therapeutic response. Yet, the molecular characteristics that distinguish organoids and spheroids from conventional monolayer culture are incompletely defined. Here, using tumorigenic organoid models of high-grade serous tubo-ovarian cancer (HGSC), we establish a quantitative proteomic resource that reveals how cell architecture and media independently but jointly shape the cellular state in organoids, spheroids, and monolayers. We further pursue HGSC subtype-enriched features within this framework and identify that a poor prognosis-associated genotype with reported paclitaxel hypersensitivity, Trp53-/-;Pten-/-;Nf1-/- (PPN), is marked by increased microtubule-associated proteins, lipid-associated factors, and mitochondrial remodeling. PPN cells displayed clustered lipid droplets, whereby mitochondria-ER tethering increased. Relative to Trp53-/- (P) and a frequent HGSC genotype, Trp53-/-;Brca1+/-;MycOE (PBM), live-cell imaging showed that PPN exhibits the highest degree of stable mitochondria-ER encapsulations, coincident with fission-biased mitochondria and a high-flux respiratory state. Disruption of the mitochondria-ER contact protein PTPIP51 reduced lipid droplet clustering in the PPN state. Because cytomegalovirus is known to exploit host mitochondria remodeling, mitochondria-ER contacts, and metabolic output during infection, we tested whether this pre-existing host configuration is associated with cytomegalovirus permissiveness. PPN organoids exhibited greater murine cytomegalovirus infection and infectious output than matched monolayers or PBM. Together, these data define a resource of distinct protein characteristics between matched monolayer, spheroid, and organoid systems that should be considered for experimental design. We also uncover a mechanistic axis connecting 3D architecture, organelle contacts, metabolism, drug response, and viral permissiveness.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.21.768271",
-   "title": "Phosphorylation of the ER-plasma membrane tether E-Syt2 facilitates the loss of contact sites in mitosis",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.21.768271v1",
-   "authors": [
-    "Machaca, K.",
-    "Al Hamaq, J.",
-    "Keyan, K. S.",
-    "Yu, F.",
-    "Zarif, L."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.21.768271 v1",
-   "primary_category": "cell biology",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Mitosis: the stage of cell division in which a cell's chromosomes are separated into two daughter cells.\n- Organelles: compartments inside a cell (such as the ER) that carry out specific jobs.\n- Endoplasmic reticulum (ER): an internal membrane network involved in making and transporting proteins and lipids.\n- Membrane contact sites: places where two different membranes are held very close together by tethering proteins, allowing exchange of molecules and signals.\n- Tether (E-Syt2): a protein that physically links the ER to the outer cell membrane.\n- Phosphorylation: the addition of a phosphate chemical group to a protein, often a switch that changes how the protein behaves.",
-    "difficulty": "research-level",
-    "one_liner": "Phosphorylation of the ER-plasma membrane tether E-Syt2 during mitosis is shown to promote the loss of ER-plasma membrane contact sites, and preventing that phosphorylation preserves the contacts and is linked to delayed growth and mitotic progression.",
-    "plain": "When a cell divides, its internal structures are reorganized so they can be shared between the two daughter cells. This paper looks at places where the cell's endoplasmic reticulum (an internal membrane network) touches the outer cell membrane, and at how those touching points disappear during division. The authors report that adding a chemical tag (phosphorylation) to a protein called E-Syt2 helps cause these contacts to break apart, and that stopping this tagging keeps the contacts in place.</plain>\n<parameter name=\"why>The work offers a specific molecular mechanism for a known but poorly explained loss of membrane contacts during cell division. The text also links persistent contacts to slower growth and slower passage through mitosis, suggesting the contacts' removal matters for timely division. The text does not say how broadly this applies beyond the cells studied.",
-    "why": ""
-   },
-   "abstract": "Mitosis is associated with dramatic remodeling of intracellular organelles that supports their equal distribution between daughter cells. Recent investigations into membrane contact sites (MCS) show that they also remodel in mitosis with a significant loss of ER-plasma membrane CS (ERPMCS). However, the mechanisms governing this loss are unknown. Here we show that phosphorylation of the ERPMCS tether extended synaptotagmin 2 (E-Syt2) facilitates the loss of ERPMCS in mitosis. Preventing E-Syt2 phosphorylation in mitosis rescues the loss of ERPMCS. The persistence of ERPMCS is associated with delayed growth and progression through mitosis. This shows that E-Syt2 mitosis specific phosphorylation regulates its tethering potential and that the loss of ERPMCS is important for timely cell division.",
    "source": "biorxiv"
   }
  ]

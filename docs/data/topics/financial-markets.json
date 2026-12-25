@@ -1,7 +1,50 @@
 {
  "slug": "financial-markets",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.39833",
+   "title": "Predicting ESG scores from economic factors: A cross-market analysis",
+   "url": "https://arxiv.org/abs/2612.39833",
+   "authors": [
+    "Alessandro Fulci",
+    "Veronica Vinciotti"
+   ],
+   "label": "arXiv:2612.39833v1",
+   "primary_category": "q-fin.ST",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "ESG ratings are widely used by investors and regulators.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "ESG ratings are widely used by investors and regulators. Yet it is unclear how tightly they are associated with observable firm characteristics and whether this anchoring is stable across markets and across the E, S and G pillars. We study the empirical scoring function behind LSEG ESG ratings using firms from five major equity indices: STOXX Europe 600, S&P 500, CSI 300, Refinitiv Brazil Price Return Index and JALSH. We use random forests to predict overall and pillar scores from a common set of 17 financial-statement, market and sector variables. We evaluate predictive performance by cross-validation and investigate the contribution of each predictor to the score via variable-importance measures and Shapley values. We find that environmental is the most predictable pillar, while governance is the least predictable on average. Firm size is an important predictor in most markets, while the relative importance of other financial, market and sector characteristics varies across regions. These differences call for caution in cross-market screening and benchmarking of ESG scores.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.40219",
+   "title": "Maximum-Likelihood Value: A Currency-Independent Standard of Value from Relative Market Prices",
+   "url": "https://arxiv.org/abs/2612.40219",
+   "authors": [
+    "Tomonori Kanno"
+   ],
+   "label": "arXiv:2612.40219v1",
+   "primary_category": "q-fin.ST",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We propose a neutral measure of value derived from market prices as a candidate financial anchor for international valuation.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We propose a neutral measure of value derived from market prices as a candidate financial anchor for international valuation. Market prices reveal exchange ratios but leave open how to compare values across dates. We model changes in exchange value and select the most likely changes consistent with observed prices. Starting from geometric normalization, we derive Maximum-Likelihood Value (MLV) by successively incorporating differences in scale and dependence across assets. For a fixed asset selection and estimation procedure, the estimated value changes are invariant to the currency of quotation. We illustrate the calculation using currencies and global equities. While practical validation as a financial anchor remains an open task, the framework provides a way to update a common index from market prices without fixing the value of any currency or asset.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.39081",
    "title": "Periodic Performance Evaluation, Rebalancing Costs, and Fund Risk Taking",
@@ -15,12 +58,12 @@
    "primary_category": "q-fin.PM",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Periodic benchmark-based evaluation can induce fund managers to shift risk, while costly portfolio adjustment links investment decisions across evaluation periods.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Periodic benchmark-based evaluation can induce fund managers to shift risk, while costly portfolio adjustment links investment decisions across evaluation periods.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Periodic benchmark-based evaluation can induce fund managers to shift risk, while costly portfolio adjustment links investment decisions across evaluation periods. We study an infinite-horizon portfolio choice problem with nonconcave periodic rewards, portfolio bounds, superlinear rebalancing costs, performance-induced liquidation, and voluntary exit. Because the end-of-period portfolio weight is inherited across evaluation dates, the continuation value is an endogenous function of the carried-over weight rather than a scalar. We prove existence and uniqueness via a constrained viscosity characterization that accommodates degenerate liquidation boundaries without requiring boundary continuity. Near an evaluation date, managers either pre-position toward their preferred next-period starting weights or, under the baseline exit contract when the expected exit penalty grows over time, resign early, so managers with identical performance can make opposite decisions solely from their inherited weights. Numerically, rebalancing costs curb risk shifting when the fund underperforms, whereas portfolio inheritance pulls target exposure toward the next-period starting weight when the fund is ahead, reversing the effect of a higher performance hurdle even after moderate gains. Finally, more generous resignation contracts raise managerial value yet reshape the exit region nonmonotonically, shrinking distressed exit near liquidation while opening a gain-lock-in region above the benchmark.",
    "source": "arxiv"
@@ -38,12 +81,12 @@
    "primary_category": "q-fin.ST",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "In online portfolio selection with $d$ assets and $T$ rounds, Cover's universal portfolio attains the regret $O(d \\log T)$ against the best constantly rebalanced portfolio, for arbitrary returns, and this order is optimal.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In online portfolio selection with $d$ assets and $T$ rounds, Cover's universal portfolio attains the regret $O(d \\log T)$ against the best constantly rebalanced portfolio, for arbitrary returns, and this order is optimal.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In online portfolio selection with $d$ assets and $T$ rounds, Cover's universal portfolio attains the regret $O(d \\log T)$ against the best constantly rebalanced portfolio, for arbitrary returns, and this order is optimal. In the algorithms known to attain it for arbitrary returns, the memory and the cost of a round grow with the number of rounds. We describe an algorithm whose regret is at most $(200 d + 9(d-1)) \\log T$ plus a term that does not depend on $T$, for every sequence of returns and every $T \\geq 2$, which does not need to know $T$, and whose memory and number of arithmetic operations per round are bounded by polynomials in $d$, whatever $T$. The algorithm replaces the loss of each past round by a convex function that is quadratic below a threshold and logarithmic above it, merges the rounds of small leverage into a matrix, keeps a bounded number of the other rounds individually, discounts the merged part by soft restarts, and moves by twelve steps of a scaled gradient iteration instead of solving a minimization problem. The main theorem has been checked with the proof assistant Lean 4, the memory and the operations being counted on a machine with real registers that runs one program and never divides by zero: at most $10^{20} (d-1)^{14}$ instructions and comparisons in a round, at most $2.5 \\cdot 10^{14} (d-1)^{10}$ on average, and at most $7 \\cdot 10^{6} (d-1)^{5}$ registers. These constants are very large; the statement is about orders of growth. Two variants keep this regret bound, checked in Lean with their numbers of rounds kept: one keeps at most $57\\,000\\,(d-1)^2$ rounds, the other a round only if an asset beat the portfolio played by more than $25\\,\\%$ in it. The first takes $O(d^5)$ operations per round. A simpler algorithm, with $d^2 + 2d$ numbers in memory and $O(d^3)$ operations per round, has regret $O(d^2 \\log T)$. The Lean development accompanies the paper.",
    "source": "arxiv"
@@ -817,54 +860,6 @@
     "why": "Portfolio selection over thousands of assets is a practical problem for asset managers, and the paper checks a promising method against repeated rebalancing rather than a single snapshot. Its relevance to real quantum hardware is not established by the text, which describes the method as using far fewer qubits than assets but does not show results on actual quantum devices."
    },
    "abstract": "Classical portfolio construction over large asset universes is a combinatorial selection problem that existing heuristics do not solve well at scale. Pauli Correlation Encoding (PCE) addresses this by representing the underlying clustering problem with far fewer qubits than one per asset, and a prior study showed it is competitive with classical methods on a single historical snapshot. This paper moves beyond that static test to a streaming deployment, in which the correlation structure and the portfolio are both re-estimated on a rolling basis, as a live rebalancing system would actually operate. We introduce two streaming variants -- PCE itself and a joint multi-cut variant, dPCE -- and evaluate both against a Buy & Hold baseline across window lengths, portfolio sizes up to several thousand assets, risk-aversion and transaction-cost settings, and measurement-shot budgets. Streaming PCE and dPCE consistently outperform the passive baseline, including during a market downturn where both lose money but PCE loses markedly less -- evidence that the method's value is not confined to rising markets. PCE also proves the more practical choice at scale, since dPCE's resource requirements and its sensitivity to rebalancing frequency both grow faster with portfolio size. We further report which operational choices -- rebalancing cadence, shot budget, and transaction-cost awareness -- matter most for a real deployment, and which matter less than commonly assumed.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30584",
-   "title": "Do Candlestick Charts Suffice? The Incremental Economic Value of Technical Indicators in Stock Return Prediction",
-   "url": "https://arxiv.org/abs/2611.30584",
-   "authors": [
-    "Peng Liu",
-    "Yanyan Zheng"
-   ],
-   "label": "arXiv:2611.30584v1",
-   "primary_category": "econ.GN",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Candlestick chart (OHLC): daily open, high, low and close prices, drawn as bars.\n- Technical indicator: a formula computed from past prices or volume, such as a moving average, used to signal trades.\n- Convolutional neural network (CNN): a model that learns patterns from images; here the inputs are rendered as multi-channel images.\n- Decile portfolio: ranking stocks by predicted return and grouping them into ten bins; \"high-minus-low\" compares the top and bottom bins.\n- Sharpe ratio: return earned per unit of risk.\n- Fama–French alpha: the return left over after adjusting for common market risk factors.\n- Out-of-sample: testing on a later period (here 2021–2025) that the model did not see during training.",
-    "difficulty": "intermediate",
-    "one_liner": "Using 1,707 Chinese A-share stocks (2013–2025), the paper tests whether volume and seven manually built technical-indicator groups add economic value beyond raw OHLC candlestick charts for predicting returns, using a 2D CNN plus simpler models as checks.",
-    "plain": "Traders often use chart patterns and formulas (called technical indicators) to guess where stock prices are heading. This paper asks whether those hand-made formulas still help when a deep learning model can read the raw daily price bars (open, high, low, close) directly. The authors found that each kind of input on its own, including the price bars alone, showed positive returns in out-of-sample tests, but adding the indicators to the price bars did not consistently improve results.",
-    "why": "It speaks to a live question in finance and machine learning: whether engineered features are still needed once neural networks can learn from raw data. The evidence comes from one large market (China's A-share stocks), so whether it generalizes to other markets is not established by the text."
-   },
-   "abstract": "Although technical analysis remains widely used in practice, the need for manually constructed indicators is increasingly questioned as deep learning models can extract features directly from OHLC price data. This paper examines the standalone economic value of trading volume and manually constructed technical-indicator groups and whether adding these groups to OHLC candlestick charts provides incremental economic value. Using daily data for 1,707 Chinese A-share stocks from 2013 to 2025, we construct approximately 3.36 million stock-window samples and encode them as multi-channel images containing candlestick charts, trading volume, and seven widely used manually constructed technical indicators. The primary analysis uses a 2D CNN on these images; complementary tests apply a logistic regression, a 1D CNN, and an LSTM to numerical representations of the same samples. Out-of-sample performance from 2021 to 2025 is evaluated using decile portfolios, Sharpe ratios, Fama--French alphas, and formal pairwise tests. Our empirical results yield two central findings. First, specifications based separately on OHLC, trading volume, and each technical-indicator group produce significantly positive high-minus-low returns and factor-adjusted alphas, together with economically meaningful Sharpe ratios; the OHLC-only specifications generally perform best under the nonlinear models. Second, adding these technical-indicator groups to OHLC does not systematically improve any of these performance measures in our setting. Together, these results provide the first large-scale evidence from the Chinese A-share market on the standalone and incremental economic value of these technical-indicator groups across multiple representations and model architectures.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29281",
-   "title": "Project financing in vanishing forests: Do investors care about nature protection?",
-   "url": "https://arxiv.org/abs/2611.29281",
-   "authors": [
-    "Theodor Cojoianu",
-    "Mohammad Faour",
-    "Andreas Hoepner",
-    "Matthew Purslow",
-    "Khaladdin Rzayev",
-    "Ruoran Zhao"
-   ],
-   "label": "arXiv:2611.29281v1",
-   "primary_category": "q-fin.GN",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Project finance: loans repaid from the cash flow of one specific asset (for example, a plant or road), not the whole company.\n- Loan spread: the extra interest a borrower pays above a benchmark rate; a higher spread means the lender sees more risk.\n- Protected areas and forest loss: measures of how close a site is to legally protected land and how much forest has been cleared nearby.\n- Kunming-Montreal Global Biodiversity Framework: a 2022 international agreement setting nature-protection targets.\n- Abnormal returns: stock price moves beyond what would normally be expected, used here to see whether markets react to loan announcements.\n- Buffer zone: a distance band (here 1.5 km or 30 km) around a project used to define \"nearby\".",
-    "difficulty": "intermediate",
-    "one_liner": "Using 9,037 project-loan pairs in 115 countries, the paper tests whether bank loan spreads and sponsor stock returns reflect a project's proximity to protected areas, nearby forest loss, and lenders' nature policies.",
-    "plain": "Large construction and energy projects, such as dams, mines or power plants, are often paid for with loans tied to one specific site. This study checks whether lenders charge higher interest when a project sits near protected nature or in areas where forest is disappearing. It finds that lenders charge more for protected-area proximity mainly when they also have explicit nature-risk policies, and the authors conclude that this pricing is not a strong push to stop serious harm to nature.",
-    "why": "Biodiversity loss is becoming a financial concern, and this paper ties it to specific physical sites rather than whole companies, which may matter for how banks and regulators think about nature risk. The text does not show how much this changes actual lending behaviour, so its practical reach is uncertain."
-   },
-   "abstract": "Biodiversity risks are increasingly recognized by financial market participants, yet their measurement at the corporate-entity level obscures the locations and assets through which they arise. Project finance links identifiable physical assets to dedicated financing contracts, allowing us to examine this transmission more directly. By linking 9,037 project-loan pairs in 115 countries, we relate bank loan spreads to projects' proximity to protected areas, surrounding forest loss and lenders' nature policies. We find that lenders price proximity to protected areas only when they also have explicit nature risk policies and particularly within 1.5 km buffers from the project location. Realised forest loss around a project is priced more consistently than forest loss after the loan is signed, and risk pricing near protected areas strengthens after the Kunming-Montreal Global Biodiversity Framework. Listed company sponsors also experience negative, but short-lived, abnormal returns around loan signings for projects within 30 km of protected areas or in high-forest-loss landscapes. Our results suggest that while nature risk is partially priced in project finance, this is not a strong incentive to deter significant harm to nature.",
    "source": "arxiv"
   }
  ]

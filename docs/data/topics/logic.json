@@ -1,7 +1,51 @@
 {
  "slug": "logic",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.40888",
+   "title": "The Ziegler spectrum of a discrete valuation ring",
+   "url": "https://arxiv.org/abs/2612.40888",
+   "authors": [
+    "Pablo S. Ocal"
+   ],
+   "label": "arXiv:2612.40888v1",
+   "primary_category": "math.RT",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "In this expository note we describe the Ziegler spectrum of a discrete valuation ring, culminating with its quasi-compactness.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In this expository note we describe the Ziegler spectrum of a discrete valuation ring, culminating with its quasi-compactness. We emphasize the interconnection between model theory and representation theory.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.40705",
+   "title": "A proof of the density Hales-Jewett theorem",
+   "url": "https://arxiv.org/abs/2612.40705",
+   "authors": [
+    "Jan Hubi\\v{c}ka",
+    "Mat\\v{e}j Kone\\v{c}n\\'y",
+    "Stevo Todor\\v{c}evi\\'c"
+   ],
+   "label": "arXiv:2612.40705v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "We give a fully self-contained combinatorial proof of the density Hales-Jewett theorem by induction on the alphabet size, packing subspaces in individual sections of insensitive sets and using double counting of substitutions.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We give a fully self-contained combinatorial proof of the density Hales-Jewett theorem by induction on the alphabet size, packing subspaces in individual sections of insensitive sets and using double counting of substitutions.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.38244",
    "title": "A constructive completeness proof for the ${FiC}^n$-logics",
@@ -14,12 +58,12 @@
    "primary_category": "math.LO",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "In this paper we give a sound and complete axiomatics for every logic of the family $\\bf{FiC}^n$:=$\\{FiC^n\\}_{n \\in \\omega}$, defined in \\cite{fer:eis:25} by means of finite matrices.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In this paper we give a sound and complete axiomatics for every logic of the family $\\bf{FiC}^n$:=$\\{FiC^n\\}_{n \\in \\omega}$, defined in \\cite{fer:eis:25} by means of finite matrices.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In this paper we give a sound and complete axiomatics for every logic of the family $\\bf{FiC}^n$:=$\\{FiC^n\\}_{n \\in \\omega}$, defined in \\cite{fer:eis:25} by means of finite matrices. More specifically, the technique used to prove (in a general way) completeness is an adaptation of L.Kalm\\'ar's constructive method. As an additional result, we will demonstrate soundness and completeness of the proposed axiomatics, with respect to a bivaluated, non-homomorphical semantics for the mentioned logics.",
    "source": "arxiv"
@@ -35,12 +79,12 @@
    "primary_category": "math.LO",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "For a group $G$, we prove the following dichotomy.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "For a group $G$, we prove the following dichotomy.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "For a group $G$, we prove the following dichotomy. There exists a $\\ast$-saturated pseudo-existentially closed (p.e.c.) $G$-field if and only if $G$ is locally free or locally finite. Here $\\ast$-saturation means realizing every parameter-free universal type in finitely many variables. Using this dichotomy, we show that the theory of $G$-fields has a model companion if and only if there is a $\\ast$-saturated bounded p.e.c. $G$-field. Equivalently, either $G$ is locally free or $G$ is locally finite and satisfies $\\mathsf{B}(G)$. The condition $\\mathsf{B}(G)$ means that, for each prime $p$, the number of continuous homomorphisms from the kernel of the universal Frattini cover of $H$ to $\\mathbb{F}_p$ is bounded as $H$ ranges over the finite subgroups of $G$. All these results also hold in every fixed characteristic.",
    "source": "arxiv"
@@ -780,52 +824,6 @@
     "why": "It offers a compositional, formally verified way to express a foundational AI search algorithm inside functional programming, which may matter for building and checking game-playing software. The text reports only a single Tic-Tac-Toe test, so how well the approach scales to larger games is not shown here."
    },
    "abstract": "Alpha-beta pruning is a fundamental technique in game-playing AI, enabling efficient minimax search by avoiding the exploration of branches that cannot affect the optimal decision. We present a monadic formulation of alpha-beta pruning based on the combination of the continuation monad and the reader monad. Unlike previous approaches that encode alpha-beta bounds into the types of available moves, our construction records these bounds within monadic outcomes, leaving the move types unchanged. We further show that the ordinary continuation monad suffices to compute not only optimal outcomes but also optimal plays, by extending the outcome type to include the corresponding sequences of moves. This provides an alternative to generalisations of the continuation monad proposed to address the inefficiencies associated with the selection monad in alpha-beta search. We illustrate our approach with an implementation of Tic-Tac-Toe, observing a 39-fold reduction in the number of plays evaluated, compared with exhaustive search, in computing an optimal play. Finally, we formally establish the correctness of our construction by proving that the monadic alpha-beta search computes the same optimal outcomes and plays as exhaustive minimax search. Our results demonstrate how a foundational algorithm in AI can be expressed and verified using standard monadic abstractions, providing a basis for further development of compositional approaches to adversarial search.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29432",
-   "title": "$\\Sigma^1_3$ Gandy-Harrington Forcing",
-   "url": "https://arxiv.org/abs/2611.29432",
-   "authors": [
-    "William Chan",
-    "Sandra M\\\"uller",
-    "Farmer Schlutzenberg",
-    "Benjamin Siskind"
-   ],
-   "label": "arXiv:2611.29432v1",
-   "primary_category": "math.LO",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Descriptive set theory: the study of definable sets of reals (infinite binary sequences) and their complexity, organised in the projective hierarchy (Σ, Π, Δ levels).\n- Forcing: a technique for building new models of set theory by adding generic objects; Gandy-Harrington forcing is a specific forcing that builds sets with prescribed definability.\n- Silver's dichotomy: a theorem saying that analytic equivalence relations have either countably many classes or a perfect set of inequivalent elements; Harrington's proof used this forcing.\n- Determinacy: the assertion that certain two-player infinite games have a winning strategy for one player; its strength is measured by level in the projective hierarchy.\n- Reverse mathematics: determining which axioms are logically necessary to prove a given theorem.\n- Inner models and basis theorems: results saying that definable sets have members constructible in a suitable inner model (a restricted universe of sets).",
-    "difficulty": "research-level",
-    "one_liner": "The paper builds a higher-level version of Gandy-Harrington forcing for the projective hierarchy under a local determinacy hypothesis, and uses it for a reverse mathematics result at the Δ^1_2-Determinacy level and an inner-model basis theorem for Σ^1_3 sets.",
-    "plain": "This is a paper in mathematical logic about the structure of \"definable\" sets of infinite sequences of whole numbers, which are the objects studied in descriptive set theory. The authors adapt a known proof technique, Gandy-Harrington forcing, to a more complex level of that hierarchy. The text says this new version lets them prove a result about which axioms are needed for certain determinacy statements, and a new basis theorem for a class of sets.",
-    "why": "The abstract points to two concrete outcomes: a reverse mathematics result (identifying the exact axioms needed for a statement) and a basis theorem for Σ^1_3 sets. Its significance rests on how well the new forcing generalises, which the short text does not show; the connections to wider logic are the authors' claims and I have not checked them."
-   },
-   "abstract": "Gandy-Harrington forcing is an important tool in descriptive set theory, first developed by Gandy and later used by Harrington to give a simple proof of Silver's dichotomy theorem. In this paper, we develop a new version of Gandy-Harrington forcing higher up in the projective hierarchy, under an appropriate local determinacy hypothesis. Using this new forcing, we prove a reverse mathematics result at the level of $\\Delta^1_2$-Determinacy as well as new inner-model-theoretic basis theorem for $\\Sigma^1_3$ sets.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30821",
-   "title": "On Cohen Generic Sets in Supercompact Prikry Extensions",
-   "url": "https://arxiv.org/abs/2611.30821",
-   "authors": [
-    "Tom Benhamou",
-    "Gabriel Goldberg"
-   ],
-   "label": "arXiv:2611.30821v1",
-   "primary_category": "math.LO",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Forcing: a method for adding new sets to a model of set theory, using a partially ordered set of finite approximations.\n- Cardinals and cofinality: the size of infinite sets and the length of cofinal sequences; \"singular\" cardinals are those that are not regular.\n- Large cardinals: κ being λ-supercompact is a strong infinity axiom about embeddings of the universe; it is a very strong consequence of set theory.\n- Prikry-type forcing: a forcing that changes the cofinality of a measurable-type cardinal without collapsing cardinals.\n- Projection: a map between forcings that preserves generic extensions, so one forcing is essentially a quotient of another.\n- Diamond principle (◇) on stationary sets: a combinatorial guessing principle that holds in some models and fails in others.\n- Strategic closure and distributivity: closure properties of forcings that limit the new sets they add.\n- Independence: a statement neither provable nor refutable from the standard axioms.",
-    "difficulty": "research-level",
-    "one_liner": "Under a supercompactness assumption on κ and a diamond-type principle on stationary subsets of λ, the paper shows that small strategically closed forcings are projections of λ-supercompact Prikry forcing, and it studies limits on κ-distributive projections, including size-λ examples that fail to be projections.",
-    "plain": "This is set theory work on the forcing method, a way of extending the universe of sets by adding new objects. The paper asks which kinds of forcing notions can be reproduced, in a precise \"projection\" sense, by one particular forcing called supercompact Prikry forcing. The text reports that, under a set-theoretic guessing principle and a cardinal-size condition, the answer is yes for a broad class, while in some other cases the answer is shown to be independent of the usual axioms, and some specific examples are shown not to fit.",
-    "why": "It maps which forcing notions can be realized inside a single canonical model-building tool, which clarifies the structure of large-cardinal forcing extensions. The abstract gives no wider applications, so its significance beyond this area is unclear from the text alone."
-   },
-   "abstract": "Let $\\kappa$ be $\\lambda$-supercompact for a regular $\\lambda>\\kappa$. We show that if $\\lambda$ is not the successor of a singular of cofinality below $\\kappa$, $\\diamondsuit(S^\\lambda_{\\geq\\kappa})$ implies that every ${<}\\kappa$-strategically closed forcing of size at most $\\lambda$ is a projection of the $\\lambda$-supercompact Prikry forcing. We show that the situation for successors of singulars of small cofinality is independent. Finally, we provide more limitations about the class of $\\kappa$-distributive projections of the $\\lambda$-supercompact Prikry forcing and give examples of $\\kappa$-distributive forcings of size $\\lambda$ which cannot be projections of this forcing.",
    "source": "arxiv"
   }
  ]

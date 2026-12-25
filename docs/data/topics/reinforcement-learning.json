@@ -1,7 +1,57 @@
 {
  "slug": "reinforcement-learning",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.41298",
+   "title": "Leveraging Generative Uncertainty Modeling for Distributionally Robust Offline Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2612.41298",
+   "authors": [
+    "Jiaqi Wen",
+    "Xi Chen",
+    "Laixi Shi",
+    "Jianyi Yang"
+   ],
+   "label": "arXiv:2612.41298v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Distributionally robust offline RL addresses the challenge of distribution shift of deployment environment by optimizing policies against an uncertainty set of environment dynamics.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Distributionally robust offline RL addresses the challenge of distribution shift of deployment environment by optimizing policies against an uncertainty set of environment dynamics. The uncertainty-set design is critical: it should capture diverse distribution shifts for robustness while excluding unrealistic shifts that lead to overly pessimistic policies. Existing methods often assume rectangular uncertainty, which can combine locally worst-case transitions that cannot coexist in a single environment. Many also rely on standard distribution discrepancy measures:{\\Phi}-divergences ignore support-space geometry, while Wasserstein sets can be computationally challenging in high-dimensional continuous settings. To capture non-rectangular, diverse yet plausible shifts, we construct a generative uncertainty set using flow models which can generate diverse and plausible trajectories. The proposed set captures temporally coupled dynamics shifts through shared model parameters while maintaining consistency with offline data via a tractable flow-matching constraint that implies a Wasserstein bound. Building on this uncertainty model, we develop Generative Uncertainty-Augmented Robust Offline RL (GURO-RL), which addresses value evaluation and adversarial optimization under flow-based uncertainty and finite offline data. Experiments across multiple applications demonstrate that GURO-RL improves policy robustness under diverse distribution shifts.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.40318",
+   "title": "Data-Centric Reward Model Debiasing via Annotation Auditing",
+   "url": "https://arxiv.org/abs/2612.40318",
+   "authors": [
+    "Lijinghua Zhang",
+    "Sixing Lu",
+    "Ge Li",
+    "Tian Xie",
+    "Hengrui Cai",
+    "Rui Song"
+   ],
+   "label": "arXiv:2612.40318v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Reinforcement learning from human feedback relies on reward models trained on annotated responses to capture preferences, but the annotations may systematically overemphasize superficial attributes such as response length or formatting.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Reinforcement learning from human feedback relies on reward models trained on annotated responses to capture preferences, but the annotations may systematically overemphasize superficial attributes such as response length or formatting. Such biases can propagate into learned rewards and contribute to reward hacking. While multi-aspect feedback offers finer-grained supervision and has been shown to improve reward-model robustness, it does not by itself eliminate biases in the annotation process. We further exploit the structure of multi-aspect feedback to audit annotation faithfulness using \\textbf{Annotation Predictive Contrast} (AP-Contrast), the reduction in label prediction loss achieved by conditioning on the evaluation rubric. We calibrate and convert these contrasts into normalized weights for reward-model training. Extensive experiments show that reweighting weakens associations between learned rewards and multiple superficial response attributes, with aspect-dependent reductions that suggest sensitivity to the evaluation criterion. The resulting reward models also show improved robustness to misleading response cues while maintaining or improving general judging accuracy.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.38754",
    "title": "Generalizable Racing at the Limit Directly from Hardware Interaction via Reinforcement Learning",
@@ -16,12 +66,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Reinforcement learning (RL) is a popular method for pushing agile robots to their performance limits.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Reinforcement learning (RL) is a popular method for pushing agile robots to their performance limits.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Reinforcement learning (RL) is a popular method for pushing agile robots to their performance limits. Most RL approaches train policies in randomized simulation and deploy them on hardware. However, doing so requires substantial engineering to design accurate simulators and domain randomization strategies that capture complex near-limit dynamics. In this work, we instead learn aggressive, generalizable racing directly from hardware interaction on a challenging, unstable platform, the Mini Wheelbot. Central to our approach is Infoprop Dyna, a recent model-based RL algorithm whose principled uncertainty quantification yields reliable long-horizon rollouts. This enables us to treat the learned dynamics model as a trusted simulator. Therefore, we can readily adopt strategies from the sim-to-real playbook, such as task context randomization and large-scale parallelization. We introduce a model-based data augmentation scheme that exploits the system's dynamics invariances to generalize beyond the strict support of real-world data. From just nine minutes of hardware interaction on a single track, we achieve more than three times the average speed of a joystick-driven nonlinear model predictive controller. The learned policy generalizes to tracks never seen in the real world, discovering aggressive corner-braking strategies absent from this operator-driven controller. It also outperforms model-based and model-free RL baselines given the same amount of hardware interaction. We release our large-scale parallel training pipeline as an open-source, robot-agnostic library, along with training and evaluation videos: https://github.com/dsubhasish09/Infoprop-JAX.",
    "source": "arxiv"
@@ -43,12 +93,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "Reinforcement Learning with Verifiable Rewards (RLVR), exemplified by Group Relative Policy Optimization (GRPO), is widely used for post-training of modern generative models.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Reinforcement Learning with Verifiable Rewards (RLVR), exemplified by Group Relative Policy Optimization (GRPO), is widely used for post-training of modern generative models.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Reinforcement Learning with Verifiable Rewards (RLVR), exemplified by Group Relative Policy Optimization (GRPO), is widely used for post-training of modern generative models. Although GRPO improves reasoning accuracy, it can also over-sharpen model output distributions, suppressing alternative correct responses and reducing solution diversity. We mitigate this issue through information projection, seeking the policy that best preserves the response diversity of the base model at a target expected reward. Divergence from the base policy serves as a proxy for diversity loss. To this end, we propose $\\beta$-Bregman Policy Optimization ($\\beta$BPO), a family of representation-based policy updates derived from information-projection dynamics under $\\beta$-Bregman divergences. In a tabular model, we characterize the resulting projection flow and prove that it minimizes the corresponding divergence from the base policy at every attained reward level. Experiments on the Hyper-Grid task and HypoSpace benchmark illustrate that $\\beta$BPO attains a reward-maximizing policy while preserving diversity among high-reward actions. Extensive experiments on mathematical reasoning further show that $\\beta$BPO maintains competitive Pass@1 while improving Pass@$k$ at large sampling budgets, and achieves the $KL$-divergence-accuracy Pareto frontier, supporting information projection as a principled framework for mitigating over-sharpening during RLVR.",
    "source": "arxiv"
@@ -870,52 +920,6 @@
     "why": "Premature guessing is a practical failure for agents that work through long tasks, and the paper's point that a final-answer-only reward cannot teach timing is a clear, testable claim. The approach's reliance on a simulator that can compute the exact answer probability during training limits where it applies, so its wider relevance is uncertain."
    },
    "abstract": "AI agents working on long tasks often commit to an answer before they have enough evidence, a behavior called laziness. In our evaluations, they frequently commit even while their stated belief still names several possible answers. An outcome reward at the end of the episode scores only the final answer, so it cannot teach the agent when to commit, because a lucky guess receives the same reward as an answer backed by evidence. During training, however, the simulator can compute the exact posterior over the answer at every step and tell whether the evidence is already enough. We propose Reinforcement Learning with Verifiable Beliefs (RLVB), which rewards the agent for taking further steps while this posterior still allows several answers and for committing once the evidence is sufficient. The reward needs no judge, critic or reward model, and it never reads the belief line the agent writes before each action. We also introduce Pro Worlds, a benchmark of visual puzzles where the agent views a large world through a small window. We evaluate three vision-language models on three benchmarks, two of which are never seen in training. RLVB improves the base model in all nine settings, by 17.1% on average. Under the outcome reward, GRPO and PPO fall below the base model on average. RLVB also outperforms PPO with a process reward from an LLM judge by 9.3% on average while using 1.6 times fewer GPU-hours. The trained agent answers with sufficient evidence in 51%, 12% and 74% of the episodes on the three benchmarks, against 8%, 0.4% and 36% for the base model. Its accuracy gain therefore comes from answering more often at high levels of evidence. The belief line shows how the agent reaches this evidence: it acts on its own belief. It commits at only 0.1 to 2.2% of the turns at which the evidence is insufficient and its line still names several answers, against 3 to 68% for the base model.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30200",
-   "title": "Adopting AI Technologies without Traps: A Multi-Agent Reinforcement Learning Framework",
-   "url": "https://arxiv.org/abs/2611.30200",
-   "authors": [
-    "Jitong Yang",
-    "Avinash Reddy Mudireddy",
-    "Ziqing Lu",
-    "Huan Cai",
-    "Weiyu Xu"
-   ],
-   "label": "arXiv:2611.30200v1",
-   "primary_category": "cs.AI",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Markov decision process (MDP): a standard way to model decisions over time, where an agent picks actions, the world moves to a new state, and the agent receives a reward.\n- Reinforcement learning (RL): a method where an agent learns which choices lead to the best long-term reward through trial and feedback.\n- Multi-agent RL (MARL): several learning agents interacting in the same environment, here both human and AI agents.\n- State transition: a change in the situation (for example, a worker's skill level) caused by an action.\n- Economic equilibrium: a stable point where no participant gains by changing behavior on their own.\n- Skill erosion: losing a capability through disuse, such as when a task is always done by a machine.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes a general multi-agent Markov decision process (MARL) framework, covering human and AI agents, for finding long-term optimal strategies for adopting AI, and applies it to skill erosion from AI offloading, firm workforce structure, and labor/trading equilibria.",
-    "plain": "The paper asks how people and firms can adopt AI tools without falling into long-term traps, such as losing skills, losing jobs, or losing training opportunities. It builds a modeling framework in which human and AI agents make decisions over time, and negative effects appear as bad state changes or negative rewards. The authors apply this framework to three cases: skill erosion from handing tasks to AI, the best mix of human staff for a firm using AI, and the economic balance of trading and employment between humans and AI.",
-    "why": "Concerns about AI reducing human skills and jobs are widely discussed, and this paper offers a formal way to model those long-term effects using decision-making tools. The text is a framework description and does not show what the optimal strategies turn out to be in concrete numbers, so its practical value is not yet established from this excerpt alone."
-   },
-   "abstract": "AI technologies and AI agents play increasingly important roles in human society, including in education, economics, and research. Adopting AI technologies can bring immediate, and sometimes tremendous, rewards such as through productivity boost, but they can also bring negative effects including but not limited to losses of job and training opportunities, and cognitive capability declines. Thus, it is important to investigate the optimal ways of adopting AI technologies without different traps. In this paper, we develop a general multi-agent Markov decision process (MDP) based reinforcement learning (RL or MARL) modeling framework for determining and analyzing optimal adoption of AI technologies. This framework can model the long-term dynamic effects of AI adoption, and lead to finding the optimal AI adoption strategies. In our modeling framework, the negative effects of AI adoption are modeled by undesirable state transitions or negative rewards in the MDPs. The proposed multi-agent RL MDPs incorporate both human agents and AI agents. The key idea of our models is that incorporating AI technologies may not only increase the immediate rewards for AI agents but also alter the states of the involved human and AI agents. In particular, we apply this framework to analyzing AI offloading leading to skill erosion, to analyzing optimal human resource structures for a firm adopting AI, and to analyzing the economic equilibria in the trading/employment among human and AI agents. Since the multi-agent MDP based RL technique is from control, machine learning and AI, this research is essentially using an AI technique to determine the optimal ways of adopting or co-existing with AI without traps.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.29303",
-   "title": "From Vanishing Gradients to Recursive Self-Improvement: Evaluating the Most Influential Papers in Large Language Model Evolution (1997-2026)",
-   "url": "https://arxiv.org/abs/2611.29303",
-   "authors": [
-    "Saadh Jawwadh"
-   ],
-   "label": "arXiv:2611.29303v1",
-   "primary_category": "cs.CL",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Recurrent neural network (RNN): a model that reads text one word at a time and carries a running memory; it tends to lose early context.\n- Long Short-Term Memory (LSTM): an RNN variant with gates that control what is kept, updated, or output.\n- Word2Vec: a method that represents words as numerical vectors so that meaning relationships become arithmetic.\n- Transformer and attention: an architecture where every word can look at every other word; powerful but costly as text grows.\n- Scaling laws (Chinchilla): the finding that model size and training data should grow together.\n- RLHF: training a model using human preference ratings to make it behave more helpfully and safely.\n- Jailbreak: a crafted prompt that gets a model to ignore its safety training.\n- Model collapse: quality degradation when models are trained on output generated by other models.",
-    "difficulty": "introductory",
-    "one_liner": "A review that walks through 22 influential publications on large language models (1997 to 2026), organized as a chronological cause-and-effect taxonomy, covering RNNs, LSTMs, Word2Vec, Transformers, scaling laws, RLHF, jailbreaks, and recent work on model collapse and self-improving agents.",
-    "plain": "This is a survey that tries to sort out which AI research results were real turning points and which were small refinements, by following one line of work from older neural networks through today's chatbots. It explains each step in everyday terms, such as a memory mechanism that decides what to keep, and then covers newer concerns like safety guardrails being easy to bypass and AI systems being trained on AI output. The text provided is a short abstract-style description, so it does not show the detailed evidence behind each claim.",
-    "why": "It offers a single narrative connecting early sequence models to current safety problems, which may help non-specialists see how the pieces relate. The abstract gives only the outline, though, so readers should check the cited papers themselves before relying on its judgments of which work mattered most."
-   },
-   "abstract": "The rapid proliferation of Large Language Model (LLM) research makes it increasingly difficult to distinguish incremental refinements from true paradigm shifts. This review evaluates 22 of the most influential publications spanning nearly three decades (1997-2026), organized through a causal, chronologically anchored taxonomy centered on the author's birth year (1999). Beginning \"before 1999\" with how recurrent neural networks (RNNs) forgot earlier context (much like forgetting Chapter 1 by the time a reader reaches Chapter 9), we trace how Long Short-Term Memory (LSTM) networks introduced a \"bouncer\" mechanism of forget, input, and output gates to selectively preserve long-term memory. We then examine how Word2Vec turned language into vector mathematics (king - male + female ~ queen), why sequential RNNs hit a parallelization wall, and how the Transformer's all-to-all attention weights launched the modern LLM era alongside a quadratic bottleneck. Next, we analyze why scaling parameters alone leaves capacity under-trained unless data scales equally (Chinchilla), how Reinforcement Learning from Human Feedback (RLHF) left alignment superficial, and how that gap compounded into adversarial jailbreaks and single-direction refusal subspaces (J-space), where instructing a model not to think of a restricted concept surfaces it much like the human \"red ball\" paradox. Finally, we synthesize the current state of AI (2024-2026), encompassing recursive model collapse, autonomous reasoning-model jailbreak agents, machine-speed agentic intrusions, and closed-loop recursive self-improvement (AIDE^2).",
    "source": "arxiv"
   }
  ]

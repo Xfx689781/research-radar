@@ -1,7 +1,50 @@
 {
  "slug": "information-theory",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "papers": [
+  {
+   "uid": "arxiv:2612.40124",
+   "title": "A $\\Theta(\\log k)$ Worst-Case Gap Between Network Coding and Fractional Routing in Undirected Multiple-Unicast Networks",
+   "url": "https://arxiv.org/abs/2612.40124",
+   "authors": [
+    "Charles Cao"
+   ],
+   "label": "arXiv:2612.40124v1",
+   "primary_category": "cs.IT",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "In 2004, Li and Li conjectured that network coding cannot outperform fractional routing for multiple unicast in undirected networks.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In 2004, Li and Li conjectured that network coding cannot outperform fractional routing for multiple unicast in undirected networks. Zhang, Li and Li recently refuted the conjecture, as did Braverman and He independently. Together with an earlier amplification theorem of Braverman, Garg and Schvartzman, these results show that the advantage can exceed any constant. How large can it be for $k$ independent unicast pairs? We show that the worst-case ratio of coding capacity to fractional routing rate is $\\Theta(\\log k)$, matching the classical upper bound from multicommodity flow-cut theory. For every sufficiently large $k$, we construct a simple connected undirected network with shared unit edge capacities and $2k$ distinct terminal leaves. On this network, the cut bound and the zero-error linear coding capacity over $\\mathbb{F}_{4096}$ are both one, whereas the maximum common rate of fractional routing is $O(1/\\log k)$. A fixed field and linear operations therefore suffice to achieve the largest order of advantage possible even for nonlinear codes. An end-to-end, unconditional formal proof of the main theorem has also been verified in Lean 4 using only the three standard logical axioms.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.40581",
+   "title": "Adaptive Sison-Glaz Confidence Intervals for Multinomial Proportions",
+   "url": "https://arxiv.org/abs/2612.40581",
+   "authors": [
+    "Amichai Painsky",
+    "Ariel Gilberg"
+   ],
+   "label": "arXiv:2612.40581v1",
+   "primary_category": "stat.ME",
+   "date": "2026-12-25",
+   "summary": {
+    "one_liner": "Consider a finite sample from an unknown discrete distribution.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Consider a finite sample from an unknown discrete distribution. Inferring the underlying multinomial parameters is a fundamental problem in statistics, information theory, and related fields. A common approach is to construct simultaneous confidence intervals for all parameters. The popular Sison--Glaz (SG) scheme assigns intervals of equal length to all symbols, regardless of their empirical frequencies. In this work, we introduce adaptive SG, a generalization in which the interval length of each symbol is proportional to its estimated standard error. We establish asymptotically exact coverage and show that, under mild conditions, adaptive SG achieves a smaller asymptotic expected volume than SG and the classical Goodman and Quesenberry--Hurst schemes. We further show that adaptive SG is nearly optimal compared to an oracle that knows the underlying distribution, with the performance gap vanishing as the alphabet size increases. Finally, our experiments demonstrate substantial finite-sample improvements over SG, particularly for long-tailed distributions.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.38916",
    "title": "Capacity Region of 2-User Discrete Memoryless Permutation Multiple-Access Channels",
@@ -16,12 +59,12 @@
    "primary_category": "cs.IT",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "We characterize the capacity region of a strictly positive two-sender discrete memoryless permutation multiple-access channel with independent encoders, even when the channel matrix is rank deficient.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We characterize the capacity region of a strictly positive two-sender discrete memoryless permutation multiple-access channel with independent encoders, even when the channel matrix is rank deficient.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We characterize the capacity region of a strictly positive two-sender discrete memoryless permutation multiple-access channel with independent encoders, even when the channel matrix is rank deficient. Our main idea, inspired by vector interference alignment, is to design the independent encoders in the vector space of changes in the channel output distribution. We align the two senders' contributions along shared output directions while preserving their private directions. Mixed-radix coding distinguishes their contributions along each shared direction. Let $r$ denote the rank of the channel matrix and let $d_i$ denote the dimension of the linear span of differences between conditional output probability vectors for input pairs that differ only in sender~$i$'s symbol. If $d_1,d_2>0$, the maximal- and average-error capacity regions coincide. With rates normalized by the logarithm of the blocklength, the region consists of all nonnegative rate pairs satisfying $\\textsf{R}_i\\le d_i/2$ for $i=1,2$ and $\\textsf{R}_1+\\textsf{R}_2\\le(r-1)/2$.",
    "source": "arxiv"
@@ -38,12 +81,12 @@
    "primary_category": "cs.IT",
    "date": "2026-12-24",
    "summary": {
-    "one_liner": "The Char-$m$ networks ($m\\geq2$) and the non-Char-$(m+1)$ networks ($m\\geq1$) are two families of networks whose linear coding capacities depend on the characteristic of the underlying finite field.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The Char-$m$ networks ($m\\geq2$) and the non-Char-$(m+1)$ networks ($m\\geq1$) are two families of networks whose linear coding capacities depend on the characteristic of the underlying finite field.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The Char-$m$ networks ($m\\geq2$) and the non-Char-$(m+1)$ networks ($m\\geq1$) are two families of networks whose linear coding capacities depend on the characteristic of the underlying finite field. The inverse function method is a technique for deriving characteristic-dependent linear rank inequalities by using the topology of a network to guide the construction of linear maps and subspaces. In this paper, we develop a unified construction of the auxiliary subspace required by the method, yielding a general inequality for subspace ranks whose validity is completely characterized in terms of the field characteristic and the parameters of the construction. The inequalities associated with the Char-$m$ and non-Char-$(m+1)$ networks are obtained as particular instances. We also determine the minimum ambient dimension admitting a counterexample in each excluded characteristic, establish implications among these inequalities and non-implication results involving the Fano-network inequality under specified classes of variable substitutions, and investigate their consequences for the linear coding capacities of the associated networks.",
    "source": "arxiv"
@@ -821,54 +864,6 @@
     "why": "The codes are claimed to be both self-orthogonal, which is the property used in building quantum error-correcting codes, and minimal, which is the property used in secret-sharing schemes, so one family could serve both purposes. The text does not say how these codes would perform in practice, so the practical significance is unclear from this text alone."
    },
    "abstract": "Self-orthogonal codes are central to the construction of quantum error-correcting codes, and minimal codes yield secret-sharing schemes whose access structures are read off from the supports of their codewords. A code that is both self-orthogonal and minimal therefore serves both purposes at once, so that a single family of codes can produce a quantum code and a secret-sharing scheme simultaneously. Linear codes arising from n-to-1 mappings over finite fields are a natural source of such codes and have attracted considerable attention recently, yet their parameters and weight distributions remain difficult to determine: for most high-degree functions the Walsh spectra cannot be computed directly, and it is precisely these weights on which the analysis of minimality and self-orthogonality rests. We address this difficulty through the algebraic theory of skew polynomial rings. Using the right greatest common divisor of skew polynomials, we determine the dimensions of the kernel spaces of the linearized polynomials associated with the n-to-1 mappings, which in turn yield the weight distributions of the corresponding codes. With this method we treat two newly constructed families of n-to-1 functions together with one known family, and obtain the exact weight distributions of the resulting codes; we further prove that all of these codes are minimal and self-orthogonal. Each family therefore simultaneously yields a quantum error-correcting code and a secret-sharing scheme, with explicitly determined parameters and access structures. This work offers a new perspective for determining the parameters of linear codes derived from n-to-1 mappings.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30902",
-   "title": "Optimal fidelity over zero-capacity erasure channels",
-   "url": "https://arxiv.org/abs/2611.30902",
-   "authors": [
-    "Camilo Castro-Landolt",
-    "Rabsan Galib Ahmed",
-    "Graeme Smith"
-   ],
-   "label": "arXiv:2611.30902v1",
-   "primary_category": "quant-ph",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Quantum channel: a physical process that sends quantum states (such as qubits) from sender to receiver, possibly adding noise.\n- Erasure channel: a noise model where each transmitted piece either arrives intact (with probability γ) or is lost and flagged as missing.\n- Channel capacity: the maximum rate at which reliable communication is possible; zero capacity means no reliable communication.\n- Antidegradable channel: a channel where the environment can obtain at least as much information as the receiver, so the receiver cannot get reliable quantum information.\n- Entanglement fidelity: a score from 0 to 1 measuring how well entanglement with a reference system is preserved; the formula γ + (1−γ)/d is the value found here, where d is the dimension of the logical message.\n- Fractional extendibility: a mathematical tool used to derive the upper bound on achievable fidelity.\n- Asymptotic: referring to the limit of long block lengths.",
-    "difficulty": "research-level",
-    "one_liner": "The paper exactly finds the optimal asymptotic entanglement fidelity of quantum erasure channels in the antidegradable regime (transmission probability at most 1/2), matching an upper bound from fractional extendibility with a permutation-invariant code family.",
-    "plain": "The paper asks how well a quantum message can survive a noisy channel that is too noisy to carry any reliable information at all, yet still preserves some of it. For a common noise model, where each piece of the message is either passed through or lost, the authors work out the best achievable fidelity (how closely the received quantum state matches the original). They find it equals a simple formula, and they show that codes can reach this value.",
-    "why": "It gives a precise answer to a question about what is possible in the regime where reliable quantum communication is impossible, which is a useful boundary for the theory. The text does not say how widely the result applies beyond erasure channels, so its broader significance is uncertain."
-   },
-   "abstract": "Antidegradable quantum channels have zero capacity for reliable quantum communication. However, they can nevertheless transmit quantum information with nontrivial fidelity. This raises the question: how well can quantum information be preserved through such channels? In this work, we exactly characterize the optimal asymptotic entanglement fidelity of quantum erasure channels throughout the antidegradable regime. Specifically, we show that it equals $\\gamma+\\frac{1-\\gamma}{d}$ for transmission probabilities $0<\\gamma\\le \\frac{1}{2}$ and logical dimension $d$. We use fractional extendibility to establish an upper bound on the entanglement fidelity achievable by arbitrary error-correcting protocols. Furthermore, we construct a family of permutation-invariant codes that asymptotically saturates this bound.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30038",
-   "title": "Super-Multiplicativity of the Noncommutative Minimum and Applications to Quantum Privacy and Hypothesis Testing",
-   "url": "https://arxiv.org/abs/2611.30038",
-   "authors": [
-    "Theshani Nuradha",
-    "Sujeet Bhalerao",
-    "Christoph Hirche",
-    "Mark M. Wilde",
-    "Mingze Xu"
-   ],
-   "label": "arXiv:2611.30038v1",
-   "primary_category": "quant-ph",
-   "date": "2026-11-24",
-   "summary": {
-    "ai": true,
-    "background": "- Quantum states: mathematical descriptions of quantum systems, represented by positive semidefinite operators (matrices) with trace.\n- Trace and trace norm: sum of diagonal entries; the trace norm measures how different two operators are.\n- Hockey-stick divergence: a measure of distinguishability between two states, tied to differential privacy guarantees.\n- Differential privacy: a guarantee that outputs barely change when one input record is swapped for a neighboring one.\n- Binary hypothesis testing: deciding which of two states a system is in, given copies of it; error probabilities are the key quantity.\n- Chernoff bound: the exponential rate at which the error probability of such tests decays with the number of copies; the paper finds its exact prefactor (the constant multiplying the exponential).\n- Sub-additivity and super-multiplicativity: inequalities relating a quantity on combined systems to the same quantity on each part.\n- Commuting vs. noncommuting states: classical (commuting) states behave like ordinary probability distributions; quantum (noncommuting) ones do not, which makes the analysis harder.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves that a noncommutative generalization of the minimum of two positive operators is super-multiplicative, and uses this to derive sub-additivity bounds for the quantum hockey-stick divergence on product states, with applications to quantum differential privacy and symmetric binary quantum hypothesis testing (including the exact Chernoff prefactor).",
-    "plain": "The paper studies how well two quantum states can be told apart when they are combined from separate parts, using a standard measure called the hockey-stick divergence. The authors prove an inequality for a quantity they call the noncommutative minimum, and show it implies that the divergence for combined systems is bounded in a clean way. They then apply this to privacy guarantees for quantum channels and to the error rate of distinguishing two quantum states from many copies.",
-    "why": "Quantum differential privacy and quantum hypothesis testing both rely on this divergence, so bounds on how it behaves for combined systems matter for how privacy budgets compose and how fast errors shrink with more samples. The text states the bounds are tight and that the Chernoff prefactor and sample-complexity result hold under stated conditions; its practical impact beyond these theory settings is not discussed in the text."
-   },
-   "abstract": "The hockey-stick divergence is a fundamental distinguishability measure in quantum information theory. It characterizes quantum differential privacy and determines the optimal error probability of binary quantum hypothesis testing with arbitrary priors. We study how it behaves on tensor-product states. To this end, we consider the noncommutative minimum $m(A,B):=(\\mathrm{Tr}[A]+\\mathrm{Tr}[B]-\\|A-B\\|_1)/2$ of positive semidefinite operators, which reduces to $\\sum_x\\min\\{a_x,b_x\\}$ when $A$ and $B$ commute, and we prove that it is super-multiplicative, i.e., $m(A\\otimes C,B\\otimes D)\\ge m(A,B)\\,m(C,D)$. As a consequence, we establish a sub-additivity property of the hockey-stick divergence on product states, in which the parameters of the individual systems are multiplied, and no additional prefactor appears. We show that this bound is tight, also for noncommuting states, and that it is strict for faithful states whenever at least two of the divergences are positive. Using this, we obtain sub-additivity of the Datta-Leditzky divergences, a parallel composition theorem for quantum differentially private channels under product neighboring inputs with at most linear degradation of the privacy parameters, and a sharp sub-additivity property of the hypothesis-testing relative entropy normalized by the acceptance probability. Finally, we apply the same tools to symmetric binary quantum hypothesis testing. We determine the exact prefactor of the quantum Chernoff bound for every pair of noncommuting states satisfying mild conditions including a nonlattice condition and, under a quantitative version of this condition, the full asymptotic expansion to every fixed order in $1/n$, with explicitly computable coefficients. As a consequence, we determine the sample complexity of symmetric binary quantum hypothesis testing up to one sample, as the error probability tends to zero.",
    "source": "arxiv"
   }
  ]
