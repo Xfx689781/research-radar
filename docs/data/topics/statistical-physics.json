@@ -1,6 +1,6 @@
 {
  "slug": "statistical-physics",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.41110",
@@ -14,12 +14,12 @@
    "primary_category": "cond-mat.stat-mech",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "We present and study a nonequilibrium ferromagnetic Ising model on the triangular lattice that is an analog of noisy Toom's rule dynamics.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We present and study a nonequilibrium ferromagnetic Ising model on the triangular lattice that is an analog of noisy Toom's rule dynamics.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We present and study a nonequilibrium ferromagnetic Ising model on the triangular lattice that is an analog of noisy Toom's rule dynamics. At low temperatures and applied fields, the ordered phase is fully bistable: the nonequilibrium dynamics removes finite domains of the other phase. We study the first-order phase transition that occurs as the field is increased, where one of the two ordered phases becomes unstable. Large domains of the phase favored by the applied field have Kardar-Parisi-Zhang (KPZ) dynamics at this phase transition. At this transition, the probability $P$ that an initially small domain spontaneously grows to large linear size $L$ scales as $\\log{P}\\sim -L^{1/2}$. Such a domain of large linear size $L$ fluctuates around its triangular shape with a shape relaxation time $\\sim L^{3/2}$, while it also typically shrinks away and vanishes on a longer time scale $\\sim L^2$. We expect the same scalings at this transition also in noisy Toom's rule dynamics.",
    "source": "arxiv"
@@ -37,12 +37,12 @@
    "primary_category": "cond-mat.dis-nn",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Quasiperiodic (QP) lattices host extended, localized, and critical states, which define seven fundamental localization spectra: three pure spectra without mobility edges (MEs) and four mixed spectra characterized by normal and anomalous MEs.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Quasiperiodic (QP) lattices host extended, localized, and critical states, which define seven fundamental localization spectra: three pure spectra without mobility edges (MEs) and four mixed spectra characterized by normal and anomalous MEs.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Quasiperiodic (QP) lattices host extended, localized, and critical states, which define seven fundamental localization spectra: three pure spectra without mobility edges (MEs) and four mixed spectra characterized by normal and anomalous MEs. We propose an exactly solvable one-dimensional multifrequency QP lattice comprising nearest-neighbor QP hopping, a doubled-frequency onsite QP potential, and a uniform next-nearest-neighbor hopping term. Using a renormalization-group analysis, we show that a nontrivial quantum-interference effect emerges in this QP system, for which the critical states arise beyond the conventional phase fine-tuning condition. A metric transformation connects the parameter regimes of the three pure and four mixed spectra, yielding the exact phase diagram for all seven spectra and their MEs. We propose and discuss an experimental implementation of the current prediction. Our work provides a unified, exactly solvable framework for all QP localization and a benchmark for future many-body studies.",
    "source": "arxiv"
@@ -820,55 +820,6 @@
     "why": "The chapter links a body of physics theory to practical questions about why some optimization and learning problems are hard and others are easy to solve. Its link to neural network training is of current interest, though the provided text only outlines these connections and does not give specific quantitative findings."
    },
    "abstract": "This chapter pays tribute to Giorgio Parisi by reviewing the influence of his work on spin glasses and replica symmetry breaking (RSB) on combinatorial optimization and artificial neural networks. We first introduce replica and cavity methods through the matching and traveling salesman problems, before discussing random satisfiability and the development of survey propagation. We then examine applications to neural networks, emphasizing the connections between the geometry of solution spaces, computational hardness, and learning. Particular attention is given to rare regions of high local entropy and their role in algorithmic accessibility. Examples involving overparameterized models and asymmetric recurrent networks illustrate how these ideas connect constrained optimization and inference with concepts developed in spin-glass theory.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33150",
-   "title": "Parametric neural-network wavefunctions across a bosonic phase transition",
-   "url": "https://arxiv.org/abs/2611.33150",
-   "authors": [
-    "Daniil S. Antonenko",
-    "Liang Fu",
-    "Leonid I. Glazman"
-   ],
-   "label": "arXiv:2611.33150v1",
-   "primary_category": "cond-mat.quant-gas",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Bosons: particles (such as some atoms) that can share the same quantum state, unlike electrons.\n- Wavefunction: the mathematical function that gives the full quantum description of a system.\n- Phase transition: an abrupt change in a material's state, such as melting or freezing, here between flowing (superfluid) and ordered (crystal) forms.\n- Hamiltonian parameter: a tunable setting in the system's energy rules, here the strength of interactions.\n- Variational Monte Carlo: a method that tunes an approximate wavefunction using random sampling to lower its energy.\n- Neural-network wavefunction: using a neural network as a flexible, trainable guess for the wavefunction.\n- Attention: a neural-network mechanism that lets each part of the input weigh other parts, widely used in modern AI models.",
-    "difficulty": "research-level",
-    "one_liner": "The paper introduces Boseformer, an attention-based neural-network ansatz that is trained over a Hamiltonian parameter to represent bosonic wavefunctions across a superfluid-to-crystal quantum phase transition in 2D bosons with 1/r^3 repulsion.",
-    "plain": "The paper looks at how a gas of particles that follow bosonic quantum rules behaves as it shifts between a flowing superfluid state and an ordered crystal state. The authors build a single neural network that describes the quantum wavefunction (the mathematical object encoding the system's state) for many strength settings of the interaction at once. Once trained, it can be used across the transition without retraining for each setting.",
-    "why": "Describing phase transitions in quantum matter is computationally hard, and a model that works across a range of parameters without retraining could reduce that cost. The text is a short abstract, so it does not show how accurate the results are or how the method compares with existing approaches, and its wider significance is not yet established."
-   },
-   "abstract": "We propose Boseformer, a universal attention-based neural-network architecture for representing the wavefunctions of particles with bosonic quantum statistics, including superfluid and crystal phases. The model is trained to generate the wavefunction as a function of a Hamiltonian parameter across the quantum phase transition between these phases. Once trained with variational Monte Carlo optimization, it can serve as a foundation model describing the phase transition without the need to retrain it for individual parameter values. We demonstrate our method on a system of two-dimensional bosons with $1/r^3$ repulsive interaction.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33007",
-   "title": "Polar Streams through Active Condensation in Flocks",
-   "url": "https://arxiv.org/abs/2611.33007",
-   "authors": [
-    "Lauritz Hahn",
-    "Xinyu Dou",
-    "Ziqi Zhou",
-    "Jie Zhang",
-    "Marin Bukov",
-    "Ricard Alert"
-   ],
-   "label": "arXiv:2611.33007v1",
-   "primary_category": "cond-mat.soft",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Active matter: systems whose units consume energy to move on their own, such as colloids, cells or animals.\n- Janus colloid dimers: pairs of micron-scale particles with two faces of different chemistry, which self-propel when driven (here, the experimental model).\n- Flocking: particles aligning their directions so the group moves coherently; the Toner-Tu equations are the standard continuum description.\n- Motility-induced phase separation: self-propelled particles bunch together into dense clusters even without attraction between them.\n- Polar vs. nematic order: polar order means all particles point the same way; nematic order means they share an axis but may point either way.\n- Coarse-graining: replacing individual particles with smooth density and orientation fields to derive a hydrodynamic theory.",
-    "difficulty": "research-level",
-    "one_liner": "Experiments on self-propelled Janus colloid dimers, backed by simulations and coarse-grained hydrodynamic theory, show that flocks can phase-separate into elongated polar streams via an \"active nematic condensation\" mechanism in which denser regions gain stronger polar and nematic order that draws in more particle flux.",
-    "plain": "Researchers studied tiny self-propelled particles that move together as a group, called a flock. They found that the flock can split into dense, elongated streams that move along their long axis, instead of the sideways bands usually seen near the point where flocking begins. The text attributes this to a feedback loop: denser parts of the flock align more strongly, which pulls in even more particles.",
-    "why": "The paper proposes that flocking and clustering can work together rather than only compete, and that nematic order (alignment without a preferred direction, like rods lying side by side) can shape flocks, which the standard Toner-Tu flocking equations do not include. Its wider relevance to natural or engineered swarms is suggested by the authors as a generic mechanism, but the text itself does not test that beyond this system."
-   },
-   "abstract": "Two of the most paradigmatic phenomena in active matter are flocking, where particles align to move collectively, and motility-induced phase separation, where self-propulsion causes particles to condense even without attractive interactions. Here, using experiments on self-propelled Janus colloid dimers, we show that flocks can phase separate to form polar streams. These structures are elongated dense clusters of particles that flock along the stream's long axis, in contrast to the well-known transverse bands that form close to the flocking transition. We use particle-based simulations and hydrodynamic theory obtained through coarse-graining to identify the underlying mechanism, which we call active nematic condensation: Denser regions of the flock develop stronger polar and hence nematic order, which leads to further particle fluxes into the dense region. These results reveal a generic mechanism whereby flocks can condense into streams. Our findings uncover that flocks can be shaped by nematic order, which is usually not accounted for in the standard Toner-Tu equations. More broadly, our work shows that collective motion and phase separation can not only coexist but also cooperate in active matter.",
    "source": "arxiv"
   }
  ]

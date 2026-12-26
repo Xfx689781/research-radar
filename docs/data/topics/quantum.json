@@ -1,6 +1,6 @@
 {
  "slug": "quantum",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.40908",
@@ -15,12 +15,12 @@
    "primary_category": "cond-mat.quant-gas",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "In this article, we study the droplet solution in Q1D and analyze its transition to the localized state.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In this article, we study the droplet solution in Q1D and analyze its transition to the localized state.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In this article, we study the droplet solution in Q1D and analyze its transition to the localized state. The fundamental motivation is to comment on the nature of transitions and evaluate their potential role in quantum sensing. In this context, we calculate physically relevant quantities and observe their variation against a fixed Hamiltonian parameter (scaled chemical potential jn this case). Further we calculate the quantities which are relevant from the quantum information perspective, such as Shannon entropy, Fisher information, Fidelity susceptibility, and Wigner function. We observe distinct minima in fidelity susceptibility in the vicinity of the critical chemical potential as the boundary between the droplet and the soliton state. Later, we calculate the Wigner function to extract information about the non classicality of these quantum states.",
    "source": "arxiv"
@@ -37,12 +37,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "We study classical simulation of quantum query algorithms in the random oracle model, where the input is a uniformly random bit string.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study classical simulation of quantum query algorithms in the random oracle model, where the input is a uniformly random bit string.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study classical simulation of quantum query algorithms in the random oracle model, where the input is a uniformly random bit string. Aaronson and Ambainis conjectured that such a simulation is possible on most inputs with only polynomial query overhead. Their conjecture has since been proved, leaving open the question of how large a polynomial speedup is possible. The TRIBES function gives a quadratic separation between quantum and classical query complexity in this setting. Do $O(T^2)$ classical queries always suffice to simulate a $T$-query quantum algorithm? We show that classical simulation can require $\\Omega(T^{2+\\delta})$ queries in expectation for an absolute constant $\\delta>0$. This holds for any fixed additive error below $1/2$ and any fixed success probability above $1/2$. The same lower bound holds for evaluating a Boolean function with any fixed advantage over random guessing, even when the quantum algorithm succeeds with probability arbitrarily close to $1$. We also show that, for suitable fixed error parameters, the optimal separation exponent is the same for classical simulation, evaluation of Boolean functions on most inputs, and evaluation of partial Boolean functions defined on a constant fraction of inputs.",
    "source": "arxiv"
@@ -996,49 +996,6 @@
     "why": "The existence of bound entangled states with negative partial transpose had been a long-standing open problem in quantum information theory, so a concrete example would settle a question about which entanglement tests can and cannot detect useful entanglement. The text itself does not discuss applications beyond the stated consequences for distillable entanglement being non-additive and non-convex."
    },
    "abstract": "We show that the Werner state $\\rho = (23 I - 3\\,\\mathrm{SWAP})/1448$ on $\\mathbb{C}^8 \\otimes \\mathbb{C}^8$ has a negative partial transpose and is bound entangled: no LOCC protocol can distill entanglement from any number of copies of $\\rho$, and even with separable operations the fidelity of a two-qubit output with a Bell state never exceeds $(1+\\sqrt{2})/4 \\approx 0.604$. It follows that distillable entanglement is neither additive nor convex.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31326",
-   "title": "On the concentration of the ambiguity function on centered balls",
-   "url": "https://arxiv.org/abs/2611.31326",
-   "authors": [
-    "Fabio Nicola"
-   ],
-   "label": "arXiv:2611.31326v1",
-   "primary_category": "math.FA",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- The ambiguity function: a two-variable function of time shift and frequency shift that encodes a signal's time-frequency structure.\n- L^2 concentration: the fraction of a function's total energy (squared size) that lies inside a given region.\n- Centered ball: a disk-like region around the origin in the time-frequency plane.\n- Gaussian: the bell-shaped function, which is the usual extremal example in uncertainty-type inequalities.\n- Time-frequency shifts and unimodular constants: moving a signal in time or frequency, and multiplying by a complex phase of size one; these do not change the concentration, so they are ignored in the statement.\n- Quantum information theory: the field that studies information in quantum systems; the paper says its ideas were used in the proof.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves that Gaussian functions maximize the L^2 concentration of the ambiguity function on every centered ball, up to time-frequency shifts and unimodular phase factors, using tools from quantum information theory.",
-    "plain": "The paper studies a mathematical tool that describes a signal's time and frequency content at once. It asks how much of that tool's energy can be squeezed into a small region centered at the origin, and it shows that the bell-shaped Gaussian signal does this best. The argument borrows ideas from quantum information theory.",
-    "why": "The result sharpens a known kind of limit on how tightly a signal can be localized in time and frequency together, which matters for signal processing and harmonic analysis. The text does not say what further applications it has, so its wider importance is uncertain from this summary alone."
-   },
-   "abstract": "We show that the Gaussian uniquely maximizes the $L^2$ concentration of the ambiguity function on every centered ball, up to time-frequency shifts and multiplication by a unimodular constant. The proof relies on ideas from quantum information theory.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2608.15617",
-   "title": "Benchmarking Quantum Machine Learning for Power-System Attack Detection: Evaluation Choices Can Decide the Outcome",
-   "url": "https://arxiv.org/abs/2608.15617",
-   "authors": [
-    "Md Rezwanul Islam",
-    "ASM Shihavuddin"
-   ],
-   "label": "arXiv:2608.15617v2",
-   "primary_category": "cs.LG",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Machine learning detector: a program trained on labeled examples to flag attacks.\n- Quantum machine learning: methods that run parts of a model on quantum hardware or simulated quantum circuits.\n- Macro-averaged F1: a score balancing precision and recall across classes; chance is 0.50 for the binary task described.\n- White-box attack: an attacker who knows the model's internals and can craft inputs against it; black-box and transfer attacks use a substitute model instead.\n- Row-level vs file-level split: whether test rows can come from the same recordings as training rows (which inflates scores) or whether whole files are held out.\n- Random label flips: deliberately corrupting some training labels to test robustness.\n- Gradient-based attack: an attack that uses the model's gradients; tree models do not admit this, so their attacked scores are only upper bounds.",
-    "difficulty": "research-level",
-    "one_liner": "A benchmark comparing two quantum and six classical machine-learning detectors for power-grid cyberattacks finds that evaluation choices such as row-level versus whole-file splits, and per-model attack design, can change the reported outcome.",
-    "plain": "The paper looks at whether quantum computing methods can spot cyberattacks on electric grids and gas pipelines better than ordinary computer methods. The authors ran two quantum and six classical detectors on public attack data under the same tuning effort. They found that how the test is set up, for example splitting data by individual rows instead of by whole files, can make a method look much better than it is, and that neither quantum detector was more accurate or consistently more robust on the grid and pipeline data.",
-    "why": "Quantum machine learning is being proposed for infrastructure security, so claims of advantage need careful testing. The paper's main point is methodological: small changes in evaluation design shifted results, which may matter for any benchmark claim in this area; the text does not show how widely these findings generalize beyond the datasets used."
-   },
-   "abstract": "Quantum machine learning is proposed to detect grid cyberattacks, but no study we could read tests quantum and classical detectors under white-box, transfer, and black-box attacks and random label flips in one protocol. We compare two quantum and six classical detectors on public grid-attack data under equal tuning budgets. Our main finding: evaluation choices can decide the outcome. On these data, seven choices each changed a reported result with model families fixed. Row-level splits inflate our best score by 0.31 macro-averaged F1 over held-out files, where matched-dimensionality classical and quantum models barely clear chance. Under its own white-box attack the quantum kernel's score falls from 0.56 to 0.01 (chance 0.50), while a transferred attack in the same run leaves 0.52. Trees admit no gradient-based white-box attack, so their attacked scores are upper bounds. These attack results use eight-dimension detectors under row-level splits. On gas-pipeline and simulated-grid data, neither quantum detector is more accurate or consistently more robust; three of the seven choices reproduce fully on gas data with one pressure feature log-scaled (two within noise), and none of the four checked on the grids does. Benchmarks should hold out whole files and give every model its own attack where possible. We release code and checklist.",
    "source": "arxiv"
   }
  ]

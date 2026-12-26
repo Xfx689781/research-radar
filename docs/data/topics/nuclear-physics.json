@@ -1,6 +1,6 @@
 {
  "slug": "nuclear-physics",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.39785",
@@ -14,12 +14,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "How the jet transport coefficient $\\hat q$ varies across nuclear matter remains an open question in QCD.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "How the jet transport coefficient $\\hat q$ varies across nuclear matter remains an open question in QCD.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "How the jet transport coefficient $\\hat q$ varies across nuclear matter remains an open question in QCD. In the quark-gluon plasma it is taken to follow the local density, but in cold nuclei it is constrained only through geometric averages, leaving its spatial dependence untested. We relate $\\hat q$ to coherent deeply virtual Compton scattering (DVCS) on nuclei, where rescattering of the struck quark generates nuclear-enhanced power corrections. We find that the spatial distribution of jet transport leaves an imprint on the nuclear diffraction pattern. We show that the Electron-Ion Collider can test whether it follows the local density.",
    "source": "arxiv"
@@ -36,12 +36,12 @@
    "primary_category": "physics.atom-ph",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "We calculate hyperfine structure of $^{229}$Th and its ions (Th~IV, Th~III, Th~II, Th~I) to reveal the dependence of the nuclear clock frequency on the hyperfine interaction (hfi).",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We calculate hyperfine structure of $^{229}$Th and its ions (Th~IV, Th~III, Th~II, Th~I) to reveal the dependence of the nuclear clock frequency on the hyperfine interaction (hfi).",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We calculate hyperfine structure of $^{229}$Th and its ions (Th~IV, Th~III, Th~II, Th~I) to reveal the dependence of the nuclear clock frequency on the hyperfine interaction (hfi). We calculate first and second-order hfi shifts and demonstrate that due to the differences in the hyperfine structure for different ions and for the ground and isomeric nuclear states, the nuclear frequencies in Th~IV, Th~III, Th~II and Th~I are also different. The first-order shift of frequency is large for a particular hyperfine component, but it vanishes after averaging over all hyperfine states. The second-order shift is small but it does not vanish after averaging. It is three to six orders of magnitude smaller than the shift of the nuclear frequencies due to the Coulomb electron-nucleus interaction considered in our previous work (V. A. Dzuba and V. V. Flambaum, arXiv:2309.11176 (2023)). However, it is six to eight orders of magnitude larger than the projected accuracy of the nuclear clock ($10^{-19}$).",
    "source": "arxiv"
@@ -836,48 +836,6 @@
     "why": "Fission rates for very heavy and unstable nuclei are needed for modelling nuclear reactions and the rapid neutron-capture process that may form heavy elements in stars. The paper says its dataset has been added to the TALYS reaction code and the BRUSLIB repository, so it may feed into those applications, though the text does not show how much it changes those models."
    },
    "abstract": "We present our first large-scale analysis of nuclear fission properties based on the BSkG3 energy density functional. Building on the model's unprecedented agreement with ground state observables and fission data in the actinide region, we survey nearly 3300 nuclei with $80\\leq Z\\leq118$, spanning the region between the predicted proton and neutron drip lines. We calculate thousands of potential energy surfaces that explicitly account for triaxial and octupole deformations. We determine the corresponding least-action fission paths using microscopic collective inertias derived consistently from BSkG3 and calculate spontaneous fission (SF) half-lives within the semiclassical WKB approximation. Our results reveal a rich diversity of fission path topologies, extending well beyond the conventional two-humped picture commonly adopted in reaction codes, and a wide variety of nuclear shapes along these paths, highlighting the limitations of exploring only one collective degree of freedom. In particular, triaxiality affects not only inner barriers in the actinide region but also outer barriers and single barriers in several regions of the superheavy nuclei. Our predicted SF half-lives follow trends similar to those of previous large-scale studies, although significant differences emerge near the neutron drip line. The resulting dataset, including fission barriers, SF half-lives, and saddle-point nuclear level densities, is available has been incorporated into the TALYS reaction code and the BRUSLIB repository. It provides a microscopic foundation for nuclear reaction calculations and astrophysical applications, particularly rapid neutron-capture simulations, which require reliable fission properties of nuclei far from the valley of stability.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31819",
-   "title": "Elastic polar oscillations and nuclear parameters",
-   "url": "https://arxiv.org/abs/2611.31819",
-   "authors": [
-    "Hajime Sotani"
-   ],
-   "label": "arXiv:2611.31819v1",
-   "primary_category": "astro-ph.HE",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Neutron star: a collapsed star roughly 1.4 times the Sun's mass packed into about 20 km across, with a solid crust over a fluid core.\n- Oscillation modes: patterns in which the star vibrates, like the notes of a struck bell. Named families include fundamental, pressure, gravity, shear, and interface modes; s- and i-modes involve the crust's elasticity.\n- Short gamma-ray burst: a brief, intense flash of gamma rays, here thought possibly to be preceded by signals from a binary neutron star merger.\n- Asteroseismology: inferring a star's interior structure from its oscillation frequencies, as seismologists do with earthquakes.\n- Equation of state (EOS): the relation between pressure and density of dense matter.\n- Nuclear saturation parameters: properties of ordinary nuclear matter, here the incompressibility K0 (resistance to squeezing) and the slope L of nuclear symmetry energy.\n- Compactness: the ratio of a star's mass to its radius (a dimensionless measure of how strongly gravity compresses it).",
-    "difficulty": "research-level",
-    "one_liner": "A review of how crustal elasticity shapes neutron-star polar oscillation modes (s- and i-modes), and how their frequencies, if observed in short gamma-ray burst precursors, could constrain nuclear saturation parameters K0 and L via fitting formulas that depend on stellar compactness.",
-    "plain": "Neutron stars are extremely dense stellar remnants, and they can ring like a bell with several vibration patterns. This paper summarizes earlier work on the vibrations that depend on the star's solid crust, and suggests that if such vibrations were detected (possibly in the bursts of gamma rays that come just before a merger of two neutron stars), their frequencies could reveal properties of the dense matter. The authors report that, for a given set of nuclear properties, certain scaled frequencies follow a formula depending mainly on how compact the star is.",
-    "why": "Reading a neutron star's vibrations is one of the few proposed ways to learn about nuclear matter under conditions that cannot be recreated in laboratories, so it links astrophysics and nuclear physics. The text is a summary of previous studies and says observations are still challenging, so the practical payoff is uncertain and depends on future detections."
-   },
-   "abstract": "Owing to the elasticity of a neutron star, the shear and interface modes are excited, in addition to the fundamental, pressure, and gravity modes. While direct observations of the oscillation spectrum remain challenging, potential resonance signatures from these modes could be manifested in the precursors of short gamma-ray bursts from binary neutron star mergers. If the oscillation spectrum is observed, this is a good opportunity to extract the physical properties through the technique of asteroseismology. In particular, we focus on the crustal elasticity and examine the $s$- and $i$-mode frequencies. We find that, for a given EOS specified by the nuclear saturation parameters, the radius-scaled $s$-mode frequencies and the mass-scaled $i$-mode frequencies can be expressed as a function of the stellar compactness, independently of the stiffness of the core EOS, at least when the EOS in a higher-density region can be characterized only by the specific constant sound velocity. Then, we could derive the fitting formula for the $s_i$-mode for $i=1-4$ and $i_1$-mode frequencies as a function of the stellar compactness and the combination of the incompressibility of symmetric nuclear matter, $K_0$, and the slope parameter for the nuclear symmetry energy, $L$. If the $s$- and/or $i$-mode oscillation frequencies were observed, one may get the relation between these properties by identifying the observed frequencies with specific modes, using our fitting formula, which offers useful insights into the nuclear saturation parameters and stellar properties. By combining the other observational data, it may be possible to narrow the parameter space of EOS parameters and stellar properties. We emphasize that this article summarizes the results presented in our previous studies and discusses their implications for neutron star seismology.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32516",
-   "title": "Softer charged-hadron spectra in Ne+Ne than in O+O collisions at the same multiplicity at $\\sqrt{s_{\\rm NN}} = 5.36$ TeV",
-   "url": "https://arxiv.org/abs/2611.32516",
-   "authors": [
-    "Kishora Nayak"
-   ],
-   "label": "arXiv:2611.32516v1",
-   "primary_category": "nucl-ex",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Heavy-ion collisions: nuclei collided at very high energy (5.36 TeV per nucleon pair here) to create a hot, dense state of matter.\n- Centrality: how head-on a collision is; 3-4% centrality means very central (near head-on) events.\n- Charged-particle multiplicity: the number of electrically charged particles produced in one collision, used as a proxy for collision size.\n- Transverse momentum (pT): the sideways momentum of a particle relative to the beam; its spectrum is the distribution of pT values.\n- Mean pT and \"stretch factor\": a summary average, and a single scaling of the pT axis that makes one spectrum match another.\n- Pseudorapidity: a measure of angle from the beam direction; \"forward\" means closer to the beam.\n- Standard deviations (sigma): how many uncertainty widths a difference lies from zero.",
-    "difficulty": "research-level",
-    "one_liner": "Compares ATLAS charged-hadron transverse-momentum spectra in O+O and Ne+Ne collisions at equal charged-particle multiplicity (rather than equal centrality), finding Ne+Ne spectra softer, and tests the same procedure on Xe+Xe and Pb+Pb.",
-    "plain": "Heavy-ion collisions at the Large Hadron Collider smash nuclei together and spray out many particles. This paper asks whether the energy spread of those particles depends on how big the colliding nuclei are, once you compare collisions that produce the same number of particles. The authors find that neon-on-neon collisions give slightly gentler (softer) particle energy distributions than oxygen-on-oxygen collisions at the same particle count, and that this difference is modest and statistically significant under the stated uncertainties.",
-    "why": "If the collision region is larger at the same particle count, the particles should spread out less in momentum, which connects the observed shape to the geometry of the collision. This is a careful reanalysis of published ATLAS data; the text does not establish the cause beyond the proposed area explanation, and the significance depends on how systematic uncertainties are treated."
-   },
-   "abstract": "Charged-hadron spectra measured by the ATLAS Collaboration in O+O and Ne+Ne collisions at $\\sqrt{s_{\\rm NN}} = 5.36$ TeV are compared at the same charged-particle multiplicity instead of at the same centrality, to test whether the shape of the transverse-momentum spectrum at a given multiplicity depends on the size of the colliding system. At equal multiplicity, Ne+Ne collisions have a lower mean transverse momentum $\\langle p_{\\rm T}\\rangle$ than O+O collisions. Without any spectral fit, the published $\\langle p_{\\rm T}\\rangle$ values give a Ne+Ne/O+O ratio of 0.9822 at 3-4% centrality, 6.6 standard deviations below unity even if the O+O systematic uncertainties are taken as uncorrelated between centrality classes. At $0.4 < p_{\\rm T} < 2$ GeV the Ne+Ne spectrum is described by the O+O spectrum with the transverse-momentum axis compressed by a single stretch factor, $\\lambda_{\\rm Ne/O} = 0.969$ in the 3-4% class. It lies 9.5 or 3.3 standard deviations below unity, depending on whether the common part of the O+O systematic uncertainties cancels between centrality classes. This ordering is expected if Ne+Ne collisions have a larger transverse area at the same multiplicity and a larger area gives a softer spectrum. The softening decreases towards peripheral collisions and is the same at forward pseudorapidity. In central collisions the spectral shape follows the centrality class more closely than the multiplicity. The same procedure is tested in Xe+Xe and Pb+Pb collisions.",
    "source": "arxiv"
   }
  ]

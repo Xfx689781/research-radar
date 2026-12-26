@@ -1,7 +1,71 @@
 {
  "slug": "infectious-diseases",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.23.26371387",
+   "title": "Transferring Wastewater-Based Prediction Models Across Regions: Application to Confirmed and Hospitalized COVID-19 Cases",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371387v1",
+   "authors": [
+    "Murakami, M.",
+    "Kitajima, M.",
+    "Sakon, N.",
+    "Higashida, Y.",
+    "Sakurai, A.",
+    "Yamaguchi, H.",
+    "Watanabe, R.",
+    "Chung, U.-i.",
+    "Yoo, B.-K."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.23.26371387 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-26",
+   "summary": {
+    "one_liner": "Wastewater surveillance enables timely estimation of infectious disease incidence, but differences in viral measurement methods and limited historical data challenge the transferability of prediction models across regions.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Wastewater surveillance enables timely estimation of infectious disease incidence, but differences in viral measurement methods and limited historical data challenge the transferability of prediction models across regions. This study evaluated a common model structure and developed transfer-based models for predicting confirmed and hospitalized COVID-19 cases using wastewater surveillance data from three regions in Japan: Hokkaido, Kanagawa, and Osaka. Multi-group simultaneous regression analyses were conducted using weekly data on confirmed cases (2023-W19 to 2026-W13) and hospitalized cases (2023-W39 to 2026-W13), wastewater SARS-CoV-2 RNA indicators from three consecutive weeks, and epidemic-wave dummy variables. Site-specific and transfer-based sequential models were then evaluated for near-real-time prediction. The regression models achieved R^2 values of 0.73-0.82 (root mean square error, 0.15-0.19) for confirmed cases and 0.56-0.75 (0.13-0.21) for hospitalized cases. Despite differences in viral measurement methods and indicators, regression coefficients for wastewater SARS-CoV-2 RNA indicators were generally similar across regions, whereas intercepts and epidemic-wave effects differed significantly. Sequential models enabled prediction before the corresponding clinical surveillance data were published. Transfer-based models, incorporating wastewater indicator coefficients from other regions and locally estimated wave-specific adjustments, outperformed models trained solely on local data in Hokkaido and Kanagawa during the early prediction period, but not in Osaka. These findings suggest that wastewater-based prediction models can be transferred across regions, potentially supporting and justifying the expansion of wastewater surveillance to additional regions where local training data are limited. Conceptually, this approach may also be applicable to emerging infectious disease outbreaks.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.23.26371380",
+   "title": "Inversion of the therapeutic ladder in Escherichia coli: falling extended-spectrum cephalosporin non-susceptibility with rising carbapenem non-susceptibility and difficult-to-treat resistance across 13 years at a Saudi tertiary hospital",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371380v1",
+   "authors": [
+    "Alqahtani, A. J.",
+    "Shabi, Y.",
+    "Somily, A.",
+    "Binkhamis, K.",
+    "Alharbi, N. A.",
+    "Alsaeed, T. S.",
+    "Tahtouh, E.",
+    "Asiri, N. y. A.",
+    "ALObaidi, A.",
+    "Al-Beshri, W. A.",
+    "Al-Sharman, N. M.",
+    "Al-qahtani, W. S.",
+    "Jaber, D. A. A.",
+    "Al-Qahtani, A. B.",
+    "Tawhari, I."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.23.26371380 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-26",
+   "summary": {
+    "one_liner": "Introduction Aggregate multidrug-resistance metrics summarize local resistance but weight every antimicrobial category equally and can move in the opposite direction to resistance among last-line agents.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Introduction Aggregate multidrug-resistance metrics summarize local resistance but weight every antimicrobial category equally and can move in the opposite direction to resistance among last-line agents. We examined whether the resistance burden in Escherichia coli shifted between antimicrobial classes over 13 years at a Saudi tertiary hospital. Methods We retrospectively analyzed 8,437 deduplicated E. coli isolate-episodes from 5,794 patients at Aseer Central Hospital between 12 August 2012 and 15 August 2024. Three co-primary phenotypes were analyzed: extended-spectrum cephalosporin non-susceptibility (ESC-NS), carbapenem non-susceptibility, and difficult-to-treat resistance (DTR), each operationalized from published case definitions. Annual proportions carried Wilson score 95% confidence intervals (CI). Trends were estimated by segmented binomial regression with up to two joinpoints, patient-clustered robust standard errors and delta-method average annual percentage change (AAPC). Adjusted estimates came from segmented modified-Poisson models. All values were derived independently three times and reconciled. Analyses were complete-case; evaluability was 76.9% for ESC-NS, 99.3% for carbapenems and 74.8% for DTR. Results ESC-NS fell from 64.1% in 2012 to 2014 to 37.1% in 2022 to 2024 (AAPC -4.95%; 95% CI -5.84 to -4.05; adjusted risk ratio [aRR] 0.66; 0.60 to 0.72). Over the same interval carbapenem non-susceptibility rose from 5.4% to 11.5% (AAPC +7.21%; +4.21 to +10.31; aRR 2.24; 1.70 to 2.94) and DTR rose from 1.1% to 2.1% (AAPC +15.57%; +6.84 to +25.02; aRR 2.00; 1.05 to 3.78). In post hoc analyses restricted to 2018 to 2024, when carbapenem testing was near-universal, carbapenem non-susceptibility rose by +17.8% per year (+12.4 to +23.5), reproduced at +19.7% per year in a fixed-panel cohort and, for meropenem alone across 2017 to 2024, +15.0% per year. Multidrug resistance fell over the same period (AAPC -2.70%; -3.33 to -2.07), while non-susceptibility rose for every carbapenem but fell for the cephalosporins, aminoglycosides and fluoroquinolones. Conclusion Resistance in E. coli did not simply decline. It moved up the therapeutic ladder. The class clinicians escalate to deteriorate while the class they escalate from improved, a divergence that a falling aggregate multidrug-resistance figure conceals. Local antibiograms and stewardship dashboards that report multidrug resistance alone will misrepresent the direction of travel.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.21.26371096",
    "title": "Subnational risk of Bundibugyo virus disease from the Democratic Republic of the Congo into neighbouring countries: A modelling study",
@@ -29,12 +93,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Background The 2026 Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of Congo (DRC), a Public Health Emergency of International Concern, has spread across borders.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background The 2026 Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of Congo (DRC), a Public Health Emergency of International Concern, has spread across borders.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background The 2026 Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of Congo (DRC), a Public Health Emergency of International Concern, has spread across borders. Neighbouring countries must decide where to focus surveillance and preparedness, but conventional importation models assign near certain risk to every connected destination. We aimed to estimate subnational risk of BVD importation from the DRC into its contiguous countries. Methods In this modelling study, we estimated the prevalence of potentially infected individuals across DRC health zones (cases reported 15 May to 2 October 2026) and linked it to mobile-phone derived mobility data and 73 land and lake corridors connecting to 56 destination areas. Border-zone prevalence was weighted by the relative numbers of residents and visitors from affected zones. We estimated mean daily probabilities of at least one imported infection for 5-11 October 2026 compared with a conventional-connectivity-based approach, and varied travel assumptions in sensitivity analyses. Findings Uganda had the highest mean daily importation probability (0.107, 95% simulation interval [SI] 0.005-1.000), equivalent to about one introduction every 9 days, and about 26 times that of Rwanda (0.004, 95% SI <0.001-0.242). All other countries were at 0.003 or lower. Only five of 56 destination areas (26 districts and 30 towns), all in western Uganda, had a daily probability of at least 0.01. The conventional approach gave probabilities of at least 0.89 for all nine countries. Uganda remained the highest-risk country across all sensitivity analyses. Conclusions BVD importation risk was concentrated in a few highly connected western Ugandan districts and depended on infection prevalence among people available to travel. Despite wide simulation intervals, accounting for who is present in border areas turned near certain, undifferentiated estimates into a robust ranked set of countries and districts that can guide where to target surveillance, diagnostics and cross-border coordination.",
    "source": "medrxiv"
@@ -62,12 +126,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "falciparum infections inferred from pathogen sequence data are used to measure transmission dynamics, assess therapeutic and vaccine efficacy, and characterize the development of naturally acquired immunity to malaria, which provides near complete protection from symptomatic disease.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "falciparum infections inferred from pathogen sequence data are used to measure transmission dynamics, assess therapeutic and vaccine efficacy, and characterize the development of naturally acquired immunity to malaria, which provides near complete protection from symptomatic disease.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "falciparum infections inferred from pathogen sequence data are used to measure transmission dynamics, assess therapeutic and vaccine efficacy, and characterize the development of naturally acquired immunity to malaria, which provides near complete protection from symptomatic disease. However, best practices for reconstructing accurate infection histories from amplicon sequencing remain unclear. Here, we report results of longitudinal DNA sequencing of a highly polymorphic region of the apical membrane antigen 1 (AMA1) gene in 1065 P. falciparum infected blood samples from 83 individuals in a birth cohort in Uganda, followed for 4 years on average and spanning a range of transmission intensities. Using these data to infer infection histories and antigen-specific exposure, we found little evidence of immunity accumulating with infection number or antigen-specific exposures, contrary to what epidemiological patterns would predict. To understand whether study design could account for this null result, we built a multi-locus, multi-allele, longitudinal model of blood-stage P. falciparum infections. Simulations demonstrated that incident infections can only be accurately inferred with frequent, active, asymptomatic case detection, and/or using sequencing assays which have low limits of detection. Evidence of anti-parasite immunity increasing with infection number can be recovered when either of these criteria are present. These results highlight key constraints on the use of pathogen sequencing to study malaria immunity and provide guidance for designing genomic epidemiology studies capable of resolving infection histories.",
    "source": "medrxiv"
@@ -1717,88 +1781,6 @@
     "why": "It addresses whether it is better to measure RNA or proteins when looking for the body's immune response to infection, which matters for designing future diagnostic tests. The findings are from a single study of 105 children, so how far they generalise to other settings is not established by the text."
    },
    "abstract": "Lower respiratory tract infection (LRTI) is a leading cause of acute respiratory illness, yet distinguishing it from noninfectious conditions remains a clinical challenge. Measuring the host immune response in the blood or lower airways, rather than exclusively detecting pathogens, has emerged as an alternative diagnostic strategy. However, it remains unclear whether RNA or protein measurements yield greater diagnostic information, or whether the two capture the same underlying biology. To address this, we performed paired transcriptomics and proteomics on tracheal aspirate specimens from 105 critically ill children with respiratory failure, 72 with microbiologically confirmed LRTI and 33 with noninfectious causes. Both approaches detected a clear host signature of LRTI which converged on similar core immune pathways including interferon signaling, inflammation, and complement activation. Despite this, agreement between individual genes and their corresponding proteins was largely poor. Diagnostic classifiers built from either RNA or protein data identified LRTI with similarly high accuracy (AUC>0.90), but selected different top biomarkers, and yielded discordant classifications for 12% of patients. Taken together, we find that lower airway transcriptomics and proteomics capture similar global biological features of LRTI despite poor correlation between gene and protein expression, providing fresh insight into approaches for biomarker discovery and clinical translation.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.23.26368796",
-   "title": "Efficacy, Immunogenicity, and Safety of an Inactivated Bivalent EV-A71-CVA16 Vaccine in Children: A Randomized Phase 3 Trial",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368796v1",
-   "authors": [
-    "Tong, Y.",
-    "Liang, H.",
-    "Tang, J.",
-    "Wang, C.",
-    "Wang, Z.",
-    "Xiao, J.",
-    "Zeng, G.",
-    "Wu, R.",
-    "Wang, L.",
-    "Cheng, C.",
-    "Sun, R.",
-    "Li, M.",
-    "He, J.",
-    "Huang, Z.",
-    "Liao, Y.",
-    "Xuan, K.",
-    "Li, T.",
-    "Luo, X.",
-    "Huang, L.",
-    "Li, J.",
-    "Wang, W.",
-    "Gao, F.",
-    "Wang, Q.",
-    "Wu, X.",
-    "Han, W.",
-    "Chen, J.",
-    "Han, X.",
-    "Yang, J.",
-    "Qian, J.",
-    "Wu, J.",
-    "Zhang, D.",
-    "Zhang, J.",
-    "Ma, X.",
-    "Liu, X.",
-    "Li, J."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.23.26368796 v1",
-   "primary_category": "infectious diseases",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Hand, foot and mouth disease (HFMD): a viral infection causing fever, blisters on hands, feet and mouth, mostly in young children.\n- Enterovirus A71 (EV-A71) and coxsackievirus A16 (CVA16): two viruses that are major causes of HFMD.\n- Inactivated vaccine: a vaccine made from virus particles killed so they cannot replicate, but still able to trigger immunity.\n- Bivalent vaccine: a single vaccine containing two strains or types of target.\n- Randomized, double-blind trial: participants are assigned to groups by chance and neither they nor the researchers know which vaccine is given.\n- Vaccine efficacy: the percentage reduction in cases among vaccinated versus control participants.\n- Seroconversion and geometric mean titer (GMT): measures of antibody response; seroconversion is the share of people who develop detectable antibodies, and GMT is the average antibody level on a log scale.\n- Noninferiority: showing a new vaccine is not meaningfully worse than an existing one.\n- RT-PCR: a lab test that detects viral genetic material.",
-    "difficulty": "intermediate",
-    "one_liner": "A randomized, double-blind phase 3 trial in 8,000 children aged 6-71 months reports that a bivalent inactivated EV-A71/CVA16 vaccine met its prespecified efficacy endpoint against CVA16-associated hand, foot and mouth disease and its noninferiority endpoint for EV-A71 immunogenicity versus a licensed EV-A71 vaccine.",
-    "plain": "Hand, foot and mouth disease is a common illness in young children, caused mainly by two viruses, EV-A71 and CVA16. This trial gave a new vaccine that targets both viruses at once to thousands of children, and compared it with a vaccine already licensed against EV-A71 alone. The reported results suggest the two-dose vaccine protected against CVA16 illness and produced antibody responses against EV-A71 that were at least as good as the licensed vaccine.",
-    "why": "Currently licensed vaccines cover only EV-A71, so CVA16 has been a gap in protection; a single product covering both viruses could address that. The text reports only the trial's own results, and the efficacy estimate rests on a small number of cases (4 versus 44), so the findings should be seen as preliminary until independent confirmation and longer follow-up are available."
-   },
-   "abstract": "Background Enterovirus A71 (EVA71) and coxsackievirus A16 (CVA16) cause hand, foot, and mouth disease (HFMD). We evaluated the efficacy, immunogenicity, and safety of a bivalent EVA71-CVA16 vaccine. Methods In this multicenter, double-blind, phase 3 trial, 8,000 healthy children aged 6-71 months were randomly assigned (1:1) to two doses of the bivalent or a licensed EVA71 vaccine, 1 month apart. The primary efficacy endpoint was RT-PCR-confirmed CVA16-associated HFMD with onset at least 14 days after dose 2. EVA71 immunogenicity noninferiority was assessed among baseline-seronegative participants without previous EVA71 vaccination. Results Of 7,975 participants receiving at least one dose, 7,419 underwent the primary efficacy analysis. CVA16-associated HFMD occurred in 4 bivalent-group versus 44 EVA71-group participants (vaccine efficacy, 90.91%; 95% CI, 75.03-97.63). At 30 days after dose 2, the EVA71 geometric mean titer (GMT) ratio was 2.04 (95% CI, 1.71-2.44) among baseline-seronegative participants without previous EVA71 vaccination. In the humoral immunogenicity population at this time point, CVA16 seroconversion rates were 96.94% versus 8.68%, and GMTs were 918.96 versus 3.88 U/mL. Adverse reactions within 30 days after either dose occurred in 46.73% versus 36.07% of reactogenicity-subgroup participants. In the overall safety population, serious adverse events occurred in 6.22% versus 7.55% from dose 1 through 6 months after dose 2; one bivalent-group event was considered possibly vaccine-related. No deaths occurred. Conclusions The bivalent EVA71-CVA16 vaccine met the prespecified efficacy criterion against CVA16-associated HFMD and the EVA71 immunogenicity noninferiority criterion in children aged 6-71 months (ClinicalTrials.gov: NCT06734832).",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.24.26368826",
-   "title": "Deep Learning-based Phylodynamic Inference of Oropouche Virus Transmission Dynamics in Brazil Between 2023 and 2025",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.24.26368826v1",
-   "authors": [
-    "Arantes, I.",
-    "Bello, G.",
-    "Naveca, F.",
-    "Delatorre, E.",
-    "Lima Neto, A. S.",
-    "Duchene, S.",
-    "ZHUKOVA, A."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.24.26368826 v1",
-   "primary_category": "infectious diseases",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Phylodynamics: inferring how an epidemic spreads by analysing the family tree (phylogeny) of viral genome sequences.\n- Birth-death model: a standard statistical model of how lineages branch and die out over time, used here as a baseline.\n- Reproduction number (R): the average number of new infections caused by one infected individual; here R_HH is the human-to-human value over one full human-vector-human cycle.\n- Vector: an organism, such as a midge or mosquito, that carries the pathogen between hosts.\n- Incubation period (exposed stage): the time between being infected and becoming able to transmit.\n- Reassortant lineage: a virus strain formed when segments of its genome mix with another strain.\n- Endemic vs non-endemic: whether a disease is regularly present in a region versus newly appearing there.\n- Deep learning: machine-learning methods using layered neural networks, here used to make the inference.",
-    "difficulty": "research-level",
-    "one_liner": "A deep-learning phylodynamic model (BDEIVH) that explicitly represents alternating human-vector transmission and incubation is applied to Oropouche virus genomic clusters in Brazil (2023–2025), estimating vector and human infection durations and reproduction numbers.",
-    "plain": "Oropouche virus, spread by biting midges and mosquitoes, caused a large outbreak across the Americas from 2023 to 2025. The authors built a computer model that tracks how the virus passes back and forth between people and insects, and used it to read the family trees of viral genomes collected in Brazil. They report that the model estimates the virus spread more accurately than standard models in simulated tests, and that each infected person typically passed it on to about 1.15 to 1.81 others across the three main Brazilian clusters.",
-    "why": "Understanding how fast a vector-borne virus spreads in both endemic and non-endemic areas can inform surveillance and control planning. The text does not describe any public-health intervention or validation against field case counts, so its practical impact is not established from this text alone."
-   },
-   "abstract": "Oropouche virus caused an unprecedented epidemic across the Americas during 2023-2025, associated with the expansion of the reassortant M1L2S2 lineage. To investigate its dissemination, we develop the Birth-Death Exposed-Infectious Vector-Human (BDEIVH) model within a deep-learning framework that explicitly represents alternating human-vector transmission and incubation periods. The model defines two directional reproduction numbers, RVH and RHV, whose product, RHH, quantifies the expected number of secondary human infections generated by a single infectious human through one complete transmission cycle. In simulations, BDEIVH provides more accurate RHH estimates than conventional birth-death models, with predictive accuracy improving with phylogeny size and remaining robust under reduced phylogenetic resolution. Across three major Brazilian OROV genomic clusters, estimated durations of infection range from 15.4 to 18.5 days in vectors and from 9.42 to 12.3 days in humans, whereas whole-cluster RHH estimates range from 1.15 to 1.81. RHH estimates reached a peak of 4.4 in the endemic Amazon region and 3.0 in the non-endemic Atlantic Forest region. These findings show that explicitly modelling vector-mediated transmission improves phylodynamic inference and reveals substantial OROV transmission in both endemic and non-endemic regions.",
    "source": "medrxiv"
   }
  ]

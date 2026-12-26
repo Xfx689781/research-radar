@@ -1,6 +1,6 @@
 {
  "slug": "climate-earth",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.41216",
@@ -14,12 +14,12 @@
    "primary_category": "physics.geo-ph",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Many subsurface applications require predictions of only a few quantities of interest (QoIs), although the underlying systems involve high-dimensional states, coupled physical processes, and uncertain geological properties.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Many subsurface applications require predictions of only a few quantities of interest (QoIs), although the underlying systems involve high-dimensional states, coupled physical processes, and uncertain geological properties.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Many subsurface applications require predictions of only a few quantities of interest (QoIs), although the underlying systems involve high-dimensional states, coupled physical processes, and uncertain geological properties. Direct prediction of these QoIs is challenging because their evolution depends on information that is not contained in their instantaneous values. In this work, we learn to forecast QoIs from their own histories using a data-driven approach that requires no other state or geological property inputs to the surrogate. We treat geological properties and unobserved physical states as unresolved variables. Motivated by the Mori-Zwanzig formalism, we use memory-based flow map learning (FML) to approximate their influence through finite QoI histories. Prescribed operational controls are included when applicable. We evaluate the approach using numerical examples of well production rates, carbon dioxide plume-center migration, and maximum fault slip tendency, spanning flow, transport, and coupled geomechanics in reservoir simulation. Tests on geological realizations excluded from training show that the learned models capture the principal temporal behavior of the target QoI responses. Once an initial history is supplied, the surrogates provide forecasts at substantially lower online cost than full-order simulations. These results demonstrate that low-dimensional QoI response histories can support efficient forecasting in complex multiphysics subsurface systems without reconstructing the full state or identifying the uncertain geological properties.",
    "source": "arxiv"
@@ -36,12 +36,12 @@
    "primary_category": "physics.ao-ph",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Tropical cyclones in the North Indian Ocean (NIO) often make landfall on densely populated coasts, and so predicting their tracks accurately is of great importance.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Tropical cyclones in the North Indian Ocean (NIO) often make landfall on densely populated coasts, and so predicting their tracks accurately is of great importance.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Tropical cyclones in the North Indian Ocean (NIO) often make landfall on densely populated coasts, and so predicting their tracks accurately is of great importance. In this work, we study if a small equation can predict the track of a cyclone 24 h ahead, using only geostationary satellite imagery and best-track history. We compute the motion of clouds in Meteosat-7 infrared and water vapour images from 2007 to 2016 using dense optical flow, and average it over concentric rings around the last known position of the storm. Along with a satellite shear proxy, the latitude of the storm and its previous 3 h motion, these form the inputs to Sparse Identification of Nonlinear Dynamics (SINDy). We evaluate our models on 26 NIO cyclones using leave-one-cyclone-out cross-validation. When SINDy is fitted on 3 h steps, it has a mean 24 h track error of 144 km. Fitting the same sparse model on the 24 h error through a differentiable rollout brings this down to 120 km (95% CI: 108 to 134 km), the lowest among the 32 models we tested. A dense linear model trained with the same rollout has a similar error, while all the models fitted on 3 h steps have significantly larger errors. From this, we can infer that the improvement comes from the training objective, and not from the model class. We also find that centring the rings on the future best-track position lowers the error of the 3 h models by up to 21 km, which is a look-ahead bias. All our results are hindcasts, in which the satellite inputs at later rollout steps come from images observed along the best track. Hence, they overstate the skill that can be expected in real time.",
    "source": "arxiv"
@@ -890,55 +890,6 @@
     "why": "Storm energy in the two sub-basins affects coastal risk in India, Pakistan, Oman, and Bangladesh, so a redistribution rather than a simple increase or decrease matters for planning. The text reports that the relationship changed between 1982–2003 and 2004–2025, which suggests that short records may give misleading conclusions; the link to future climate change is not addressed in the text."
    },
    "abstract": "Tropical cyclones in the North Indian Ocean (NIO) form in two sub-basins, the Arabian Sea (AS) and the Bay of Bengal (BoB), which are usually studied separately, with their relationship to the El Ni\\~no-Southern Oscillation (ENSO) treated as stationary. We develop a joint inter-basin statistical framework and apply it to 416 disturbances from quality-controlled IBTrACS best tracks for 1982--2025, with harmonised IMD and JTWC intensities, ERA5 and ERSSTv5. The framework tests whether ENSO changes the basin total or redistributes energy between the sub-basins, separates its effect on formation from that on intensification, attributes each sub-basin's response to environmental terms along individual tracks, and tests stationarity and the record length needed to detect trends. In October-December, ENSO redistributes rather than changes the total: for a one-standard-deviation increase in Ni\\~no-3.4 (about 1 $^\\circ$C), accumulated cyclone energy (ACE) is multiplied by 1.89 in the AS and by 0.63 in the BoB, while the NIO total shows no detectable change (factor 0.99 [0.74, 1.32]). ENSO acts on intensification, with no detectable effect on formation: the odds that a cyclonic storm becomes very severe rise about fourfold in the AS and halve in the BoB, through lower vertical wind shear (VWS) over the AS and weaker low-level vorticity over the BoB. The relationship has changed: El Ni\\~no lowered total NIO energy in 1982--2003, but in 2004-2025 AS gains balanced BoB losses (change p = 0.016). Very severe storms and rapid intensification increased in the AS only, and no 15-year window detects this increase, so about three decades of data are needed. The post-monsoon IOD signal can hardly be separated from ENSO, and August Ni\\~no-3.4 gives modest skill for the AS-BoB partition but none for the basin total.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31564",
-   "title": "Evaluation of Machine-Learning Weather Models in Reproducing Mesoscale Tornado-Favorable Convective Environments",
-   "url": "https://arxiv.org/abs/2611.31564",
-   "authors": [
-    "Yiding Luo (University of Washington)",
-    "Rui Yuan (University of Washington)",
-    "Shetian Xia (University of Washington)",
-    "Royce Lee (University of Washington)",
-    "Alexandra Anderson-Frey (University of Washington)"
-   ],
-   "label": "arXiv:2611.31564v1",
-   "primary_category": "physics.ao-ph",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "",
-    "one_liner": "This paper benchmarks three machine-learning weather models (Pangu-Weather, FengWu v1/v2, FuXi Weather) against reanalysis data on eight tornado-relevant parameters across ten Oklahoma tornado events and lead times of 24 to 168 hours.",
-    "plain": "Tornadoes form when specific atmospheric conditions line up, such as wind shear and warm, moist air near the ground. This study asks whether newer AI-based weather forecasting models can reproduce those conditions for ten past severe-tornado events in Oklahoma. It finds that performance varies by model, variable, and event: one model does better on a rotation-related measure, another on temperature and moisture measures, though it tends to exaggerate their strength, and forecasts lose accuracy for extremes and fine spatial detail as lead time grows.",
-    "why": "Machine-learning forecasts are being used operationally and are much cheaper to run than traditional models, but most were trained on coarse global data that may miss the small-scale conditions behind tornadoes. The paper suggests that headline forecast scores alone can hide model-specific biases and errors in extreme values, which matters for anyone relying on these tools for severe-weather guidance.</why>\n<parameter name=\"background\">- Numerical weather prediction (NWP): forecasting by solving physics equations on a grid of the atmosphere.\n- Machine-learning (ML) weather models: systems trained on past data to predict the next atmospheric state; much faster to run than NWP.\n- Reanalysis: a gridded reconstruction of past weather combining observations with a model, used here as both input and \"truth.\"\n- Grid spacing (0.25 degrees): roughly 25 km between grid points, too coarse to resolve many small storm features.\n- Lead time: how far ahead the forecast goes (here 24 to 168 hours, i.e., 1 to 7 days).\n- Storm-relative helicity: a measure of how much the wind rotates with height, linked to storm rotation.\n- Cold pool: a pocket of cool air spreading out from a thunderstorm, often at the surface.\n- Overprediction/extreme-value fidelity: whether a model gets the strength of the largest values right, not just the average pattern.</background>\n<parameter name=\"difficulty\">intermediate"
-   },
-   "abstract": "Machine-learning (ML)-based weather prediction models have developed rapidly in recent years and are already being used in operational weather forecasting. These ML-based models' performance has exceeded that of traditional numerical weather prediction (NWP) methods in certain implementations, with substantially lower computational cost. However, most ML-based models were trained on global data at a horizontal grid spacing of 0.25 degrees, which may be too coarse to capture tornado-favorable parameters. The ability of these ML-based models to predict the parameters relevant for tornado-favorable convection remains unclear. Here, we compare the performance of three ML-based models, Pangu-Weather, FengWu (versions 1 and 2), and FuXi Weather, in forecasting ten distinct convective events associated with strong tornadoes that occurred in Oklahoma, USA. The proposed methodology incorporates five lead times, ranging from 24 to 168 h, for each event and uses reanalysis data as both model input and ground truth. We evaluate the models by forecasting eight tornado-relevant parameters and by conducting spatial and value-consistency checks between model outputs and ground truth. Performance varies across parameters, models, and events. Pangu-Weather performs well for positive storm-relative helicity, while FuXi Weather performs well for several thermodynamic parameters, albeit with some overprediction of magnitude. Increasing lead time is associated with loss of extreme-value and spatial-structure fidelity. In the Global Forecast System (GFS) case study, ML-based models retain convective signals at longer lead times but poorly represent fine-scale structures such as cold pool-like features. These findings indicate that model-specific biases and spatial extremes should be assessed alongside domain-wide forecast scores.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31448",
-   "title": "Critical ocean physics on the edge of AMOC instability",
-   "url": "https://arxiv.org/abs/2611.31448",
-   "authors": [
-    "Reyk B\\\"orner",
-    "Anna S. von der Heydt",
-    "Robbin Bastiaansen",
-    "Henk A. Dijkstra"
-   ],
-   "label": "arXiv:2611.31448v1",
-   "primary_category": "physics.ao-ph",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- AMOC: the Atlantic Meridional Overturning Circulation, a conveyor-like system of ocean currents that moves heat northward in the Atlantic.\n- Deep water formation: surface water in cold regions (here the Nordic Seas) becomes dense enough to sink, driving the circulation.\n- Buoyancy flux: the rate at which surface water is made lighter or denser by heat exchange (thermal) and by salt or freshwater exchange (haline).\n- Tipping transition vs. transient response: a tipping transition is a shift to a different state that does not reverse when conditions return; a transient response reverses once forcing eases.\n- Saddle equilibrium: a steady state that is unstable; small nudges push the system toward either recovery or collapse, so it marks the boundary between them.\n- Edge state: the unstable state lying on the boundary between the two basins of attraction.\n- Global ocean model at 1-degree resolution: a simulation whose grid cells are about 1 degree across.",
-    "difficulty": "research-level",
-    "one_liner": "In a 1-degree global ocean model, the authors compute an unstable saddle equilibrium (an \"AMOC edge state\") that sits on the boundary between AMOC recovery and collapse, and analyze North Atlantic freshwater and heat balances near it.",
-    "plain": "The Atlantic overturning circulation is a large system of ocean currents that carries warm water north and cold, dense water south, and climate models suggest it may weaken as the planet warms. This paper asks whether that weakening would be temporary or would tip into a collapse that does not reverse. The authors used a global ocean model to find a special, unstable state that marks the dividing line between the circulation recovering and collapsing. They report that near this state, warming and saltiness effects on surface water density roughly cancel out, and that surface density loss lines up with recovery while density gain lines up with collapse.",
-    "why": "Whether the Atlantic circulation can recover or will tip into collapse matters for regional climate and sea level, so a physical marker of the tipping boundary is useful. The authors suggest the regional net surface buoyancy flux (a measure of how much the surface water is made lighter or denser) could serve as an early indicator, though the text does not test this as a forecasting tool."
-   },
-   "abstract": "The Atlantic Meridional Overturning Circulation (AMOC) is expected to weaken under global warming, but whether this signifies a transient response or a tipping transition remains unclear. Distinguishing between these cases requires a physical understanding of the boundary separating ocean states leading to AMOC recovery from those leading to collapse. In a global ocean model with 1{\\deg} resolution, we compute an AMOC edge state -- an unstable saddle equilibrium that anchors this instability boundary. The edge state maintains weak overturning sourced by marginal deep water formation in the Nordic Seas. Analyzing the North Atlantic freshwater and heat balances that govern the edge state dynamics, we show that near the edge state, thermal and haline components of the surface buoyancy flux approximately compensate. Surface buoyancy loss (gain) coincides with AMOC recovery (collapse). Our findings support using the regional net surface buoyancy flux as an indicator for the onset of AMOC tipping.",
    "source": "arxiv"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "slug": "computer-vision",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.40296",
@@ -20,12 +20,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Medical vision-language models have shown substantial promise across various medical tasks.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Medical vision-language models have shown substantial promise across various medical tasks.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Medical vision-language models have shown substantial promise across various medical tasks. However, the large number of visual tokens generated from medical images introduces significant computational and inference overhead. Existing approaches either rely on internal attention signals, complicating their direct compatibility with efficient attention mechanisms such as FlashAttention, or are primarily designed for 3D medical imaging, limiting their applicability to broader medical imaging scenarios. To address these limitations, we propose MedScissor, a general and efficient visual token compression framework for medical vision-language models. Specifically, MedScissor first combines the semantic similarity score and neighborhood consistency score of medical visual tokens to identify redundant relationships among tokens, and then progressively merges related groups until the target compression budget is reached. Finally, MedScissor jointly considers local centrality score and global deviation score to retain one representative token with complementary information from each group. Extensive experiments demonstrate the effectiveness of MedScissor across diverse scenarios. On six representative 2D medical imaging benchmarks, MedScissor reduces the number of visual tokens by 50% while retaining 98.6% of the original performance, achieving a 1.4X prefill speedup and a 49.2% reduction in KV cache usage. On two representative 3D medical imaging benchmarks, MedScissor reduces the number of visual tokens by 70% while retaining 99.0% of the original performance, achieving a 2.1X prefill speedup and a 65.6% reduction in KV cache usage. Our code is available at [https://github.com/Celina-love-sweet/MedScissor](https://github.com/Celina-love-sweet/MedScissor?utm_source=chatgpt.com).",
    "source": "arxiv"
@@ -43,12 +43,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Video camouflaged object detection (VCOD) is severely challenged by the extreme similarity between targets and background, where existing methods relying solely on appearance and motion cues often suffer from ambiguous target definition and limited discriminability.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Video camouflaged object detection (VCOD) is severely challenged by the extreme similarity between targets and background, where existing methods relying solely on appearance and motion cues often suffer from ambiguous target definition and limited discriminability.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Video camouflaged object detection (VCOD) is severely challenged by the extreme similarity between targets and background, where existing methods relying solely on appearance and motion cues often suffer from ambiguous target definition and limited discriminability. To explicitly address this issue, we formulate a new task termed Reference-guided Video Camouflaged Object Detection (Ref-VCOD), which aims to segment a specified camouflaged object with the aid of a small set of referring images providing explicit target semantics. To support this task, we construct a large-scale benchmark dataset RVC5K, comprising 129 video sequences across 42 object categories in real-world scenes. Moreover, we propose a unified and efficient framework, named RMNet, which tightly integrates referring information, motion modeling, and appearance segmentation. Specifically, a referring information generation module produces target-aware guidance features, a reference-guided motion modeling module captures cross-frame motion dependencies under referring supervision, and a reference-motion guided appearance segmentation module jointly exploits both cues for accurate segmentation. Extensive experiments demonstrate that the proposed Ref-VCOD framework consistently outperforms existing VCOD methods in segmenting specified camouflaged objects and preserving complete target structures, proving that reference information may still be needed beyond existing VCOD methods. Meanwhile, our method maintains fast inference speed, making it well-suited for real-world deployment. The dataset and source code will be publicly available at https://github.com/zhangxin06/RefVCOD.",
    "source": "arxiv"
@@ -938,53 +938,6 @@
     "why": "Pediatric scrotal emergencies are hard to diagnose from symptoms alone, and there were few public datasets for this problem, so a shared labeled resource could let other groups build and compare automated tools. The text does not report how these models would perform in clinical use, so its practical value remains to be tested."
    },
    "abstract": "Background: Testicular appendage torsion (TAT) is the leading cause of acute scrotal pain in prepubertal children. Yet, its diagnosis remains challenging due to nonspecific clinical manifestations and the absence of standardized datasets for pediatric acute scrotal emergencies. Results: We present TAT-Det, an expert-annotated ultrasound dataset specifically designed for TAT. TAT-Det comprises 2,600 ultrasound images from 1,203 patients collected at the Children's Hospital, Zhejiang University School of Medicine. Each TAT-positive image is accompanied by lesion-level bounding boxes for detection and pixel-level segmentation masks for fine-grained delineation. Annotations were produced through a multi-stage workflow involving independent annotation by board-certified pediatric sonographers, consensus review, and refinement. Baseline benchmarks for object detection and semantic segmentation using representative deep learning models are further provided, with YOLO11m achieving the best detection performance and RWKV-UNet the best segmentation performance. Conclusions: TAT-Det addresses the lack of publicly available resources for pediatric emergency ultrasound and establishes a foundation for developing and evaluating artificial intelligence methods for automated TAT analysis.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32369",
-   "title": "Visual-State Graph Memory for Streaming Video Understanding",
-   "url": "https://arxiv.org/abs/2611.32369",
-   "authors": [
-    "Ailar Mahdizadeh",
-    "Pritam Sarkar",
-    "Xiangteng He",
-    "Leonid Sigal"
-   ],
-   "label": "arXiv:2611.32369v1",
-   "primary_category": "cs.CV",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Vision-language model (VLM): an AI system that answers questions about images or video given as input.\n- Streaming video: video that arrives continuously, so the model sees it frame by frame and cannot look ahead.\n- Scene graph: a structured description of a scene as nodes (objects) connected by edges (relations such as \"holding\" or \"next to\").\n- Training-free: the method is added on top of existing models without retraining them.\n- Input budget: a fixed limit on how much information (e.g., number of frames or tokens) the model can take in at once.\n- Retrieval: selecting only the stored items relevant to the current question.",
-    "difficulty": "intermediate",
-    "one_liner": "Proposes Visual-State Graph (VSG), a training-free memory for streaming video that stores objects, their relations, and an event log as a persistent, dynamically updated scene graph, and retrieves from it alongside recent frames under a fixed input budget.",
-    "plain": "Video models often need to answer questions about something that happened earlier in a long live video, but the important moment may have scrolled out of their short window of recent frames. This paper proposes a memory that keeps a running summary of the scene instead of every frame: each object gets one lasting entry with a dated history of how it changed, plus a log of events. When a question arrives, the system pulls out the relevant objects and events together with the latest frames.",
-    "why": "Streaming video applications such as monitoring or assistive devices need to recall the past without storing unlimited footage, so a compact memory of scene state is a practical design question. The text reports that, across four benchmarks and seven open-source vision-language models (7B to 32B parameters), VSG improved reasoning about the past under matched input budgets while keeping real-time operation; the size and consistency of these gains beyond the abstract are not described here."
-   },
-   "abstract": "In streaming video understanding, the evidence needed to answer a question may have already left the recent-frame window. Keeping all frames does not scale with video length, while dropping older frames limits the model's ability to reason about the past. We propose Visual-State Graph (VSG), a training-free memory that stores the state of a stream rather than the raw sequence of frames. VSG represents the stream as a graph of objects and their relations, together with a log of events; similar to a dynamically evolving scene graph. An object observed repeatedly is represented by one persistent node, with a timestamped history of how its state changes. To determine whether a newly mentioned object already exists in the graph, we compare the relations it takes part in with those of stored objects. We build this memory as the video arrives, before the questions are known. When a question arrives, we retrieve relevant objects and events alongside recent frames under a fixed input budget. Our evaluation spans four streaming-video benchmarks and seven open-source vision-language models ranging from 7B to 32B parameters. Under matched input budgets, VSG improves reasoning about the past while preserving real-time understanding.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32846",
-   "title": "DOPER: Deep Object Pose Estimation Revisited",
-   "url": "https://arxiv.org/abs/2611.32846",
-   "authors": [
-    "Hugo Hadfield",
-    "Alperen Degirmenci",
-    "Jonathan Tremblay"
-   ],
-   "label": "arXiv:2611.32846v1",
-   "primary_category": "cs.CV",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Pose estimation: finding an object's 3D position and rotation (6D pose) relative to the camera.\n- Keypoints and heatmaps: a few marked points on the object, and a map of how likely each point is to be at each pixel.\n- Perspective-n-Point (PnP): a standard calculation that turns matched 2D image points and known 3D model points into a pose.\n- Synthetic training: learning from computer-rendered images rather than real photos, then adapting to real ones.\n- CAD model: a digital 3D design of the object.\n- Multi-view and calibration: using several cameras whose positions are precisely known.\n- Average precision (AP): a standard score for how well detections match the true objects.",
-    "difficulty": "research-level",
-    "one_liner": "DOPER is an RGB-only framework that shares one visual backbone across detection, segmentation, and keypoint prediction to estimate 6D object poses via Perspective-n-Point, trained from synthetic data and adapted to real images with partial supervision and multi-view geometric constraints.",
-    "plain": "This paper is about working out where a known object is and how it is turned in 3D, using only ordinary color camera images. The method first learns from computer-generated images, then adapts to real photos, and it locates points on the object to compute its position and orientation. The authors report state-of-the-art detection scores on four benchmark datasets and real-time speed (about 35 times per second per object).",
-    "why": "Estimating object pose from a plain camera matters for robotics and spacecraft or warehouse tasks where depth sensors are not available. The text claims state-of-the-art detection accuracy and real-time speed, but the summary alone does not show how these compare to other methods in detail."
-   },
-   "abstract": "We present DOPER, an RGB pose estimation framework that shares a visual backbone across object detection, segmentation, and keypoint prediction to recover the 6D pose of known objects through Perspective-n-Point. Starting from synthetic training, DOPER adapts to real observations using partial supervision while retaining synthetic keypoint labels. Calibrated multi-view observations provide geometric constraints for keypoint supervision. During inference, optional heatmap refinement fits a rigid pose directly to the predicted keypoint distributions, resolving ambiguous correspondences without depth input or a learned pose refiner. Starting from underspecified CAD models, DOPER progressively refines the object representation and pose estimator. Results on SPEED+ and SHIRT further demonstrate effective adaptation to illumination changes and accurate temporal pose estimation. Across the evaluated single-view and multi-view configurations, DOPER achieves state-of-the-art detection AP results on HANDAL, HOPEv2, HOT3D, and T-LESS while using only RGB and running in real time (35 Hz per object model on one GB300). These results demonstrate the effectiveness of jointly learning detection and pose keypoints, with real observations and geometric constraints.",
    "source": "arxiv"
   }
  ]

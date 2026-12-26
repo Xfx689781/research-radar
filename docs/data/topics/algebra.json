@@ -1,6 +1,6 @@
 {
  "slug": "algebra",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.40999",
@@ -15,12 +15,12 @@
    "primary_category": "math.RA",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Let $p$ and $q$ be distinct primes.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Let $p$ and $q$ be distinct primes.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Let $p$ and $q$ be distinct primes. We prove that every Hopf algebra of dimension $p$ over an algebraically closed field of characteristic $q$ is isomorphic to the group algebra of the cyclic group of order $p$. Our argument also recovers Zhu's theorem in characteristic zero by specialization. Together with the classification of Ng and Wang in characteristic $p$, these results imply that every Hopf algebra of prime dimension over any field is commutative and cocommutative. The proof uses a trace formula for Hopf algebras $H$ of dimension $N$ over $\\overline{\\mathbb F}_q$ with $q\\nmid N$. Let $e\\in H$ be the normalized regular character of $H^*$. For every finite-dimensional $H$-module $X$ and every positive integer $n$ prime to $q$, the Brauer trace of the $n$-th power of the canonical tensor acting on $X\\otimes H^*$ equals $N$ times the Brauer trace of the left cyclic shift on $e(X^{\\otimes n})$. The formula requires no semisimplicity assumption on $H$.",
    "source": "arxiv"
@@ -37,12 +37,12 @@
    "primary_category": "math.RA",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Let $K$ be a field of characteristic zero.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Let $K$ be a field of characteristic zero.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Let $K$ be a field of characteristic zero. We construct a quadratic homogeneous polynomial map $F\\colon K^{15}\\to K^{15}$ whose Jacobian matrix is nilpotent and whose components are linearly independent over $K$. This gives a negative answer to the homogeneous dependence problem in degree two, the only degree in which it remained open. The commutative algebra $A_F$ with the multiplication $z\\cdot z=F(z)$ is a simple finite-dimensional Engel algebra; hence finite-dimensional commutative Engel algebras need not be solvable. The algebra $A_F$ is not a nilalgebra. Moreover, no iterate $F^{\\circ m}$ is zero, and there is an integer point whose orbit under $F$ never reaches zero.",
    "source": "arxiv"
@@ -801,48 +801,6 @@
     "why": "It closes a listed open problem from a well-known problem collection, and together with earlier results it fixes exactly which sizes the statement holds for. The text does not indicate wider applications beyond group theory."
    },
    "abstract": "A finite 5-group containing an abelian subgroup of order 5^6 has a normal abelian subgroup of that order. If the given subgroup is elementary abelian, the normal subgroup can be chosen elementary abelian. This resolves n=6, the last open case of both parts of Problem~21.51 of the Kourovka Notebook for p=5. Together with earlier results, it follows that 1\\le n\\le 6 is the exact range in which each assertion holds for every finite 5-group at subgroup order 5^n. In a minimal counterexample, five conjugate abelian subgroups generate a group of class at most three. In class two we construct invariant isotropic subgroups for the commutator pairing. In class three the Jacobi identity produces a nonzero plane cubic over the field of five elements. The five conjugate subgroups give five distinct singular points spanning the plane, which forces the cubic to vanish.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32871",
-   "title": "Gorenstein symmetry can fail for noetherian rings",
-   "url": "https://arxiv.org/abs/2611.32871",
-   "authors": [
-    "Liran Shaul"
-   ],
-   "label": "arXiv:2611.32871v1",
-   "primary_category": "math.RA",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Ring: a set with addition and multiplication, where multiplication need not commute.\n- Left and right modules: ways the ring's elements act on other objects from the left or the right; a ring can behave differently on each side.\n- Noetherian ring: a ring in which every chain of ideals eventually stops growing, a common finiteness condition.\n- Injective dimension: a number measuring how far a module is from being \"injective\" (a strong extension property); small is nicer, infinite means it never settles.\n- Gorenstein symmetry: the expectation that the left and right injective dimensions of a ring agree when both are finite.\n- Dualizing complex and Rickard-Keller injective generation: more technical structures in the derived category used to study these modules.",
-    "difficulty": "research-level",
-    "one_liner": "The paper constructs a two-sided noetherian ring whose injective dimension is 1 on the left and infinite on the right, showing that Gorenstein symmetry can fail for such rings, and it also studies dualizing complexes and injective generation over a field of characteristic not 2.",
-    "plain": "This is a pure-mathematics paper about algebraic structures called rings, which are sets of numbers or objects that can be added and multiplied. The question is whether a certain measure of how \"well-behaved\" a ring is comes out the same whether you look at the ring from the left or from the right. The authors build an example where the two sides give very different answers, so the expected symmetry does not hold.",
-    "why": "Gorenstein symmetry is a long-standing expected property in ring theory, and the paper shows that it can fail even for rings that are noetherian, a fairly tame and well-studied class. The text does not say what wider applications it has, so its importance beyond this area is unclear."
-   },
-   "abstract": "We construct a two-sided noetherian ring $A$ which has injective dimension $1$ as a left module over itself and infinite injective dimension as a right module over itself. This shows that Gorenstein symmetry can fail for two-sided noetherian rings. It is further shown that there is such an example over any field of characteristic different than $2$, that it has a dualizing complex, and that its derived category of right modules does not satisfy injective-generation in the sense of Rickard-Keller.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32149",
-   "title": "The optimal exponent in the Babai-Goodman-Pyber theorem",
-   "url": "https://arxiv.org/abs/2611.32149",
-   "authors": [
-    "Shaowu Zheng"
-   ],
-   "label": "arXiv:2611.32149v1",
-   "primary_category": "math.GR",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Finite group: a set of symmetries (or permutations) with finitely many elements, combined by composition.\n- Subgroup: a smaller group sitting inside a larger one; [X:H] is the index, roughly how many copies of H fill X.\n- Soluble (solvable) group: one that can be built from abelian (commutative) pieces in successive layers; it is the \"simple-ish\" end of group structure.\n- Normal subgroup: one that is preserved under conjugation (relabeling by group elements); the radical Rad(X) is the largest soluble normal subgroup.\n- Finite simple group: a finite group with no nontrivial normal subgroups; these are the building blocks of all finite groups.\n- Automorphism group: the group of structure-preserving relabelings of a group.\n- Exponent and coefficient: c is the power to which the index is raised; 24^{-1/3} is a multiplicative constant.\n- PSL_2(8): a specific finite simple group used as the extremal example.",
-    "difficulty": "research-level",
-    "one_liner": "The paper determines the optimal exponent c in the Babai-Goodman-Pyber bound [X:Rad(X)] ≤ [X:H]^c for finite groups, showing the least possible c is 1+log_9(168·24^{1/3}) ≈ 3.8141, with a sharper coefficient 24^{-1/3} for nonsoluble groups, and reduces the question to soluble subgroups of automorphism groups of finite simple groups.",
-    "plain": "This is about finite groups, which are collections of symmetries that can be combined, and how large their non-solvable core is compared with a solvable subgroup (a subgroup whose structure is built up in simple layered steps). The paper gives the smallest exponent for which a known size-comparison inequality holds, and it shows the answer is about 3.81. For groups that are not solvable, it also gives a tighter version of the inequality with a specific constant, and it uses examples based on the group PSL_2(8) to show these values cannot be improved.",
-    "why": "It settles the exact best constant in a known theorem of Babai, Goodman and Pyber, so the question of how sharp that theorem is now has a definite answer. The text does not say what wider applications it has, so any connection beyond group theory is unclear from the text alone."
-   },
-   "abstract": "Babai, Goodman and Pyber proved that there exists an absolute constant $c$ such that $[X:\\operatorname{Rad}(X)]\\le [X:H]^c$ for every finite group $X$ and every soluble subgroup $H\\le X$, where $\\operatorname{Rad}(X)$ denotes the largest soluble normal subgroup of $X$. We prove that the least possible value of $c$ is $b_0=1+\\log_9(168\\cdot 24^{1/3})\\approx3.8141$. For nonsoluble $X$, we obtain the stronger inequality $[X:\\operatorname{Rad}(X)]\\le 24^{-1/3}[X:H]^{b_0}$, and the coefficient $24^{-1/3}$ is optimal for this exponent. We reduce the problem to bounds on soluble subgroups of automorphism groups of finite simple groups. Examples based on $\\operatorname{PSL}_2(8)$ establish sharpness.",
    "source": "arxiv"
   }
  ]

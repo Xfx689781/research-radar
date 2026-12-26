@@ -1,7 +1,75 @@
 {
  "slug": "bioengineering",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776533",
+   "title": "Cas12a-mediated gene drive targeting doublesex for population suppression of the malaria mosquito Anopheles gambiae",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776533v1",
+   "authors": [
+    "Sharma, A.",
+    "Marston, L.",
+    "Phillimore, L.",
+    "Willis, K.",
+    "Burt, A.",
+    "Bernardini, F.",
+    "Crisanti, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776533 v1",
+   "primary_category": "synthetic biology",
+   "date": "2026-12-26",
+   "summary": {
+    "one_liner": "Gene drive systems engineered to bias their own inheritance in target populations offer a promising strategy for reducing the vectorial capacity and population size of disease vectors.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Gene drive systems engineered to bias their own inheritance in target populations offer a promising strategy for reducing the vectorial capacity and population size of disease vectors. While CRISPR/Cas9-based gene drives have shown substantial potential, expanding the molecular toolkit with alternative endonucleases is critical to mitigating target-site resistance and broadening the range of accessible genomic targets. Here, we report the development and characterisation of the first Cas12a-mediated homing suppression gene drive in the major African malaria vector, Anopheles gambiae, targeting a highly conserved sequence within the female-specific exon of the sex-determining gene doublesex (dsx). We demonstrate that Cas12a-mediated gene drive exhibits temperature-dependent super-Mendelian inheritance, with no significant reduction in egg production, larval output or hatching efficiency among heterozygous females carrying the drive allele. Our findings highlight the potential of Cas12a nuclease for developing gene drive systems to control disease vectors and pests.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.20.775570",
+   "title": "Single in vivo treatment with an RBM20 binder for nuclear localization rescues dilated cardiomyopathy",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775570v1",
+   "authors": [
+    "Fenzl, K.",
+    "Geilenkeuser, J.",
+    "Kornienko, J.",
+    "Truong, D.-J. J.",
+    "Schraft, L.",
+    "Armbrust, N.",
+    "Konrad, L.",
+    "Alfonso-Gonzalez, C.",
+    "Grosshauser, M.",
+    "Li, X.",
+    "Menendez Kury, L. B.",
+    "Widenmeyer, F.",
+    "Bachmaier, M.",
+    "Geyer, P. E.",
+    "Reichart, L.",
+    "Rapti, K.",
+    "Kraemer, C.",
+    "Grimm, D.",
+    "van den Hoogenhof, M. M.",
+    "Westmeyer, G.",
+    "Steinmetz, L. M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.20.775570 v1",
+   "primary_category": "bioengineering",
+   "date": "2026-12-26",
+   "summary": {
+    "one_liner": "Genetic variants causing aberrant protein localization often cause pathological phase separation and underlie diverse diseases, yet current therapies remain incomplete.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Genetic variants causing aberrant protein localization often cause pathological phase separation and underlie diverse diseases, yet current therapies remain incomplete. Here, we demonstrate for the first time the therapeutic potential of a de novo-designed binder fused to a nuclear localisation signal, which restores nuclear localisation in vivo of a disease-associated protein. Using RBM20-associated dilated cardiomyopathy (DCM) as a test case, we show that AAV-mediated cardiomyocyte-specific NLS-fused RBM20 binder expression via a single systemic injection fully rescues cardiac dysfunction in both juvenile and adult mice. Adult mice with an advanced disease state showed full ejection fraction rescue within 4 weeks post treatment, rescuing established heart failure, and not merely preventing it. Single-nucleus RNA-sequencing revealed a reduced cardiomyocyte stress signature, restored contractile gene expression and partial normalisation of the ventricular cardiomyocyte transcriptome toward wild-type. These results establish a mutation-agnostic therapeutic framework with the potential to reverse the pathomechanism for diseases driven by protein mislocalization and aberrant phase separation.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.21.775828",
    "title": "Tonic signaling in CAR T cells drives NF-κB-dependent downregulation of cytokine receptors",
@@ -21,12 +89,12 @@
    "primary_category": "bioengineering",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Chimeric antigen receptor (CAR) T cells are an established immunotherapy, with seven approved products.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Chimeric antigen receptor (CAR) T cells are an established immunotherapy, with seven approved products.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Chimeric antigen receptor (CAR) T cells are an established immunotherapy, with seven approved products. A key engineering challenge is balancing tonic signaling, antigen-independent receptor activity,which supports survival at low levels but drives dysfunction and premature exhaustion when excessive. Here, we characterize its underexplored effect on cytokine receptor expression. CAR engineering consistently downregulated CCR5 at both protein and RNA levels, independent of engineering methods. Downregulation correlated with the fraction of CAR-expressing cells and affected both transduced and non-transduced cells. RNA sequencing, surface proteomics, and next-generation ELISA identified broad expression changes and significant antigen-independent activation of NF-{kappa}B signaling in CAR-engineered cells, accompanied by increased pro-inflammatory cytokine and chemokine production. NF-{kappa}B activation and chemokine induction preceded time-dependent changes in cytokine receptor expression. These findings suggest that cytokine overproduction drives receptor desensitization through G protein-coupled receptor feedback. Reducing tonic signaling restored receptor expression, implicating tonic signaling in NF-{kappa}B activation. Together, these results reveal an additional consequence of tonic signaling and may inform the design of safer, more effective cell therapies.",
    "source": "biorxiv"
@@ -49,12 +117,12 @@
    "primary_category": "bioengineering",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Immunotherapy has improved outcomes in triple-negative breast cancer (TNBC), yet many tumors remain refractory due to immunosuppressive mechanisms that limit effective T cell responses.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Immunotherapy has improved outcomes in triple-negative breast cancer (TNBC), yet many tumors remain refractory due to immunosuppressive mechanisms that limit effective T cell responses.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Immunotherapy has improved outcomes in triple-negative breast cancer (TNBC), yet many tumors remain refractory due to immunosuppressive mechanisms that limit effective T cell responses. Building on previous evidence that ethyl cellulose ethanol (ECE) ablation can modulate the tumor immune environment, we investigated whether this injectable, polymer-assisted platform could complement systemic therapies to alter residual-tumor immune composition and improve metastatic disease outcomes. In the aggressive, immunotherapy-resistant 4T1 TNBC model, we first evaluated ECE combined with systemic cyclophosphamide, with or without PD-1 blockade, and subsequently examined selected regimens in a neoadjuvant surgical resection study. Both ECE-containing regimens were associated with favorable outcomes, without a consistent additional benefit from PD-1 blockade. ECE combined with Sys CP alone also increased T cell infiltration and improved outcomes, suggesting that immune activation can be achieved, in part, independent of checkpoint blockade. The incorporation of surgical resection enabled evaluation of residual-tumor immune composition and subsequent metastatic outcomes in a perioperative setting. These outcomes were accompanied by increased proportions of CD4 and CD8 T cells among viable cells recovered from residual tumors, supported by histological evidence of lymphocyte infiltration. Taken together, these findings demonstrate that systemic treatment regimens coupled with ECE ablation are associated with a T-cell-enriched residual tumor microenvironment and improved disease outcomes, supporting further investigation of ECE as a complementary neoadjuvant intervention.",
    "source": "biorxiv"
@@ -1686,60 +1754,6 @@
     "why": "It shows a way to link living cells across distance using ordinary internet infrastructure, which could matter for distributed biosensing or biological control in remote or hard-to-reach settings. The text does not show how robust or scalable the approach is beyond these demonstrations, so its broader usefulness remains to be tested."
    },
    "abstract": "The Internet of Things (IoT) exchanges information and coordinates functions among geographically separated electronic devices. However, establishing analogous long-distance networks between genetically engineered living systems remains a challenge because synthetic genetic intercellular communication largely relies on local molecular signal transport. Here, we introduced a cybergenetic framework named the Internet of Genetic Things (IoGT) that autonomously regulated long-distance gene expression between geographically separated bacterial populations by integrating IoT, bacterial gene expression, and optogenetics. We engineered interconnected IoT nodes containing genetically engineered Escherichia coli, in which colour signals arising from reporter gene expression were detected using optical sensors interfaced with a Raspberry Pi. When gene expressions reached predefined thresholds and patterns, data were transmitted over the internet to a remote node, triggering blue light illumination to induce target gene expression in an optogenetically engineered E. coli population. Using this genetic, electronic, genetic communication architecture, we demonstrated cybergenetic BUFFER and OR gates between bacterial populations distributed across nodes separated by 100 m, as well as a cybergenetic AND gate coordinated among three locations. To demonstrate geographically extended operation, we constructed a cybergenetic NOT gate connecting a surface laboratory with a deep-subsurface laboratory located 555 m underground and more than 200 km away. To our knowledge, this was Indias first deep-subsurface biology experiment. IoGT was programmable. It reconfigured the same engineered bacterial populations into diverse Boolean logic gates BUFFER, OR, AND, and NOT gates. These results established IoGT as a programmable cybergenetic architecture capable of remote, multi-node intercellular gene expression control, having significant promise for distributed synthetic biology systems operating across remote or extreme environments.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.23.768121",
-   "title": "Extracellular matrix-enriched human induced chondrocyte organoids as living building blocks for scalable cartilage tissue engineering",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768121v1",
-   "authors": [
-    "Menssen, D. M. A.",
-    "Mazzini, G.",
-    "Abinzano, F.",
-    "van Doeselaar, M.",
-    "Ramos, Y. F. M.",
-    "Callens, S. J. P.",
-    "Meulenbelt, I.",
-    "Ito, K."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.23.768121 v1",
-   "primary_category": "bioengineering",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Articular cartilage: the smooth tissue covering joint ends; it heals poorly, and damage can progress to osteoarthritis.\n- Tissue engineering: growing tissue in the lab to repair or replace damaged body parts.\n- Induced pluripotent or progenitor cells: adult cells reprogrammed into a stem-like state, then guided to become a target cell type (here, chondrocytes, the cartilage-making cells).\n- Organoid: a small 3D cell cluster that self-organizes and mimics aspects of a tissue.\n- Spinner flask: a stirred culture vessel that keeps cells suspended and moving, allowing larger batches.\n- Extracellular matrix: the protein-and-sugar scaffolding cells secrete; here, a tissue-derived supplement is added to support it.\n- Autologous: taken from the patient themselves; off-the-shelf means a ready-made, donor-independent supply.",
-    "difficulty": "research-level",
-    "one_liner": "Human induced chondrocytes (hiCHOs), matured in spinner flasks and then reaggregated with a tissue-derived matrix supplement, self-assemble into matrix-rich cartilage organoids that can fuse into larger constructs.",
-    "plain": "Cartilage damage in joints often leads to painful arthritis, and current repair methods need many of a patient's own cells and scale poorly. This paper describes growing cartilage-like clusters, called organoids, from stem-cell-derived cartilage cells in a spinning culture flask, with a natural matrix supplement added to help them form. The authors report that one million cells gave over 27,000 organoids in two weeks, and that these organoids could join together into larger pieces of cartilage.",
-    "why": "The main claim is about scalability: making many cartilage building blocks from an off-the-shelf cell source could matter for future joint repair. The text does not show clinical testing, so its relevance to patients is still a possibility to be tested rather than a demonstrated result."
-   },
-   "abstract": "Articular cartilage defects are common and often develop into painful and debilitating osteoarthritis due to the low innate healing capacity of cartilage. However, current regenerative treatments are limited as they depend on large autologous cell numbers and poor scalability. Here, a novel approach for rapid and plentiful cartilage organoid production is introduced for modular and scalable cartilage tissue engineering, by combining an off-the-shelf cell source with a natural matrix supplement in spinner flask cultures. First, human induced chondroprogenitor cell (hiCPC) colonies are matured towards human induced chondrocytes (hiCHO) aggregates in spinner flasks. Although maturation is achieved, resulting hiCHO aggregates show some phenotypic heterogeneity between clones. Nevertheless, subsequent dissociation and culture with a tissue-derived matrix supplement results in rapid and homogeneous organoid self-assembly, generating large numbers of hiCHO-derived cartilage organoids. This matrix-supplemented culture generates consistent pericellular and extracellular matrix-rich organoids without detected off-target cells, limiting the need of labor-intensive selections steps and enhancing scalability. Impressively, 1 million hiCHOs produce over 27,000 organoids within two weeks, with an approximately 30-fold increase in cell number. Finally, hiCHO-derived organoids fuse together to assemble large cartilage constructs, demonstrating their potential as scalable, off-the-shelf building blocks and addressing an unmet need in regenerative cartilage tissue engineering.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.22.768432",
-   "title": "Plasma-Polymerized Polyurethane/Reduced Graphene Oxide Electrospun Patch for Cardiac Tissue Engineering",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.22.768432v1",
-   "authors": [
-    "Jugie, C.",
-    "Mousavi, A.",
-    "Nemati, A.",
-    "Wertheimer, M.",
-    "Ajji, A.",
-    "Savoji, H."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.22.768432 v1",
-   "primary_category": "bioengineering",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Cardiac patch: a sheet placed on damaged heart tissue to provide support and help regrowth.\n- Electrospinning: a method that uses an electric field to draw polymer solutions into very fine fibers, forming a mesh.\n- Polyurethane (PU): a flexible, durable plastic often used in medical devices.\n- Graphene oxide and reduced graphene oxide (rGO): sheets of carbon atoms; the reduced form conducts electricity better.\n- Low-pressure plasma polymerization: treating a surface with ionized gas to deposit a thin coating; here nitrogen-rich, meant to help cells stick.\n- Cytotoxicity assay: a lab test checking whether a material harms cells.\n- Primary cardiac fibroblasts: connective-tissue cells taken directly from heart tissue.\n- X-ray photoelectron spectroscopy and tensile testing: surface chemistry analysis and stretch-to-break strength testing.",
-    "difficulty": "intermediate",
-    "one_liner": "Electrospun polyurethane fiber patches containing reduced graphene oxide, surface-coated with a nitrogen-rich plasma polymer, are characterized for structure, strength, conductivity, and cytotoxicity toward primary cardiac fibroblasts as a candidate cardiac tissue engineering scaffold.",
-    "plain": "Heart disease is a leading cause of death, and heart transplants are limited by few donors and lifelong immune-suppressing drugs. This paper describes a thin, flexible mesh-like patch meant to support heart tissue and conduct electrical signals, made from a plastic-like polymer mixed with a conductive carbon material. The authors report physical, electrical, and mechanical measurements and show the patch was not toxic to heart fibroblast cells in lab tests.",
-    "why": "Cardiac patches that are both strong and electrically conductive could matter for repairing damaged heart muscle, which must contract in coordinated electrical waves. The text reports only material characterization and a single cytotoxicity assay, so it does not show whether the patch helps heart tissue repair or works in living animals."
-   },
-   "abstract": "Cardiovascular diseases remain the leading cause of mortality worldwide. Traditional treatments, including heart transplantation, are limited by the scarcity of donor organs and the need for lifelong immunosuppression, highlighting the urgent need for alternative therapies. Cardiac patches represent a promising approach to restoring heart function by providing structural support and promoting cardiac tissue regeneration. Here, we developed biocompatible and conductive electrospun cardiac patches, aiming to mimic the structural, mechanical, and electrical properties of the native myocardium. polyurethane (PU) was selected as the base material due to its favorable mechanical properties and biocompatibility. Reduced graphene oxide (rGO) was incorporated into the electrospun PU fibers to enhance electrical conductivity, and a low-pressure plasma-polymerized nitrogen-rich (LPPE:N) coating was applied to improve cell adhesion. The fabricated patches were characterized through various techniques, including scanning electron microscopy, X-ray photoelectron spectroscopy, tensile testing, and conductivity measurements. Also, in vitro cytotoxicity assay using primary cardiac fibroblasts confirmed the biocompatibility of the patches. These physicochemical, electromechanical, and biological characterizations suggest that the rGO/LPPE:N-functionalized PU patches demonstrate promising potential for cardiac tissue engineering applications.",
    "source": "biorxiv"
   }
  ]

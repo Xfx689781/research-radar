@@ -1,7 +1,66 @@
 {
  "slug": "plant-biology",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.776177",
+   "title": "Non-viability of YY genotypes in Cannabis sativa: the X chromosome is essential for female gametophyte function",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776177v1",
+   "authors": [
+    "Riera-Begue, A.",
+    "Murray, C.",
+    "Schilling, S.",
+    "Melzer, R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.776177 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-26",
+   "summary": {
+    "one_liner": "Dioecy, the development of distinct male and female individuals, occurs in 6 % of the angiosperms.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Dioecy, the development of distinct male and female individuals, occurs in 6 % of the angiosperms. In Cannabis sativa, sexual identity is primarily governed by an X/Y sex chromosome system, one of the oldest known sex determination systems in plants. It therefore offers an ideal opportunity to study the developmental genetic and evolutionary changes associated with ancient sex determination systems as well as the extent to which the X chromosome is essential for gametophytic and sporophytic development. Here, we leveraged the phenotypical plasticity of sex expression in C. sativa by inducing functional female flowers on genotypically male (XY) plants to perform an XY XY cross and evaluate the occurrence and viability of YY supermales. The XX:XY ratio of the offspring was statistically indistinguishable from a standard XX XY control cross, revealing a complete absence of YY individuals. These findings strongly indicate that functional female flowers on XY plants fail to produce viable Y-bearing female gametophytes. To investigate the underlying molecular mechanisms, we identified C. sativa orthologs of Arabidopsis thaliana genes located on the non-recombining region (NRR) of the X chromosome lacking a functional Y-chromosome counterpart. These candidates were then functionally annotated using Mercator4 and Gene Ontology (GO) terms transferred by homology from A. thaliana, allowing us to pinpoint genes with putative roles in female gametophyte development and fertilization. We propose that even though the ancestral sex determination system in C. sativa likely was restricted to the sporophyte, over evolutionary timescales this extended into a gametophytic sex determination system.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.20.775374",
+   "title": "A synthetic feedforward circuit enhances the spatially-regulated drought-induced suberin barrier in the rice root system",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775374v1",
+   "authors": [
+    "Borowsky, A. T.",
+    "Zafar, S. A.",
+    "Givens, E. K.",
+    "Nguyen, E. L.",
+    "Bhatia, A.",
+    "Kumaravelu, V.",
+    "Busch Castro, A.",
+    "Chow, M.",
+    "Char, S. N.",
+    "Zhang, Z.",
+    "Liu, B.",
+    "Canto-Pastor, A.",
+    "Yang, B.",
+    "Brady, S. M.",
+    "Bailey-Serres, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.20.775374 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-26",
+   "summary": {
+    "one_liner": "Drought limits crop yields, but plant roots adjust to changes in water availability in part by deposition of suberin, a hydrophobic heteropolymer, in the specialized endodermis and exodermis cell layers to serve as an intercellular barrier.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Drought limits crop yields, but plant roots adjust to changes in water availability in part by deposition of suberin, a hydrophobic heteropolymer, in the specialized endodermis and exodermis cell layers to serve as an intercellular barrier. However, soil dries unevenly. Shallow soil dries first while deeper layers stay moist, and thus shallow and deeper parts of the root system experience different environments. While many root cell type responses to drought stress are known, these studies have yet to evaluate how these responses vary across a heterogeneous soil environment. Here we combine whole-root-system imaging, depth-resolved transcriptomics and modulation of local soil water potential to define spatial dynamics and genetic control of root suberization under drought. We show that suberization is defined by local water availability and root developmental stage, with shallow roots showing earlier and stronger suberin deposition and abscisic acid responsive gene activation than deep roots. Loss-of-function mutations in the enzyme ALIPHATIC SUBERIN FERULOYL TRANSFERASE or transcription factor MYB92a reduces drought-induced suberization of both barrier layers. To accelerate suberin deposition towards younger (apical) regions of deep roots, we built a synthetic feedforward circuit that increases drought-responsive suberin biosynthesis and deposition. In a soil drydown experiment, suberin-deficient mutants show a decline in photosynthetic efficiency earlier than wild type, whereas feedforward lines maintain efficiency for longer than wild type. These findings demonstrate that rice root suberization is locally tuned and conditionally engineered root barriers is a promising strategy to engineer drought-resilient crops.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.21.775840",
    "title": "Re-evaluating hyperspectral water-stress classification in sweet cherry (Prunus avium) and pear (Pyrus) seedlings",
@@ -14,12 +73,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Hyperspectral time-courses are increasingly used to detect water stress in seedlings, yet small, repeatedly imaged cohorts are prone to optimistic evaluation.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Hyperspectral time-courses are increasingly used to detect water stress in seedlings, yet small, repeatedly imaged cohorts are prone to optimistic evaluation.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Hyperspectral time-courses are increasingly used to detect water stress in seedlings, yet small, repeatedly imaged cohorts are prone to optimistic evaluation. We re-evaluated classification of normal, drought and over-watered seedlings in sweet cherry (Prunus avium; 70 plants, days 212) and pear (Pyrus sp.; 47 plants, days 1, 3 and 7) using one auditable sample table and fixed, plant-grouped five-fold splits across three seeds. A causally masked Transformer supervised at every date prefix achieved 88.1 {+/-} 2.2% full-sequence accuracy in cherry and 85.1 {+/-} 9.3% in pear, versus 81.9 {+/-} 2.2% and 95.7 {+/-} 2.1% for final-date supervision alone; loss-scaled and epoch-scaled controls gave 83.383.8% (cherry) and 94.395.7% (pear). Adding the cherry pre-treatment date reversed this ordering (79.0% versus 84.3%). Single-date spectral PCA+XGBoost reached 67.676.1% balanced accuracy in cherry and 60.184.4% in pear, whereas a local-descriptor network on spectrally derived visible images remained near chance on most dates. Multimodal fusion chosen on inner validation changed accuracy by -2.9 to +1.0 points (cherry) and -7.8 to -3.5 points (pear) relative to spectra alone. Supplementary controls showed pre-treatment group separability and calendar-date confounding in pear over-watering, indicating that post-treatment accuracy alone cannot quantify water stress.",
    "source": "biorxiv"
@@ -38,12 +97,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Mulch effects on hydraulic relations within the soil-plant-atmosphere continuum depend on mulch type, climate, and soil properties.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Mulch effects on hydraulic relations within the soil-plant-atmosphere continuum depend on mulch type, climate, and soil properties.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Mulch effects on hydraulic relations within the soil-plant-atmosphere continuum depend on mulch type, climate, and soil properties. Transfer mulches differ from conventional mulches in nutrient inputs and degradation rates. This study examined grass-clover in pointed cabbage (2025; C:N 29.2; Ntotal 1.45%) and rye-vetch in leek (2026; C:N 19.7; Ntotal 2.29%) in a lysimeter trial. Lysimeters tracked water fluxes and microclimate (matrix potential [{psi}m], volumetric water content [VWC], soil temperature, and crop evapotranspiration [ETc]), while soil chemistry, hydraulic conductivity (Ku) and leaf gas exchange were assessed in surrounding field plots. Biomass and total N were measured across both setups. Mulched and unmulched treatments were compared in a randomized complete block design (n = 5). Mulch effects on ETc varied within and across seasons, depending on evaporative demand and mulch material. Effects were strongest shortly after application and weakest towards harvest, likely reflecting mulch degradation. Crop water-use efficiency (WUEc) increased through higher yield under grass-clover in 2025 and lower ETc under rye-vetch in 2026. Despite higher soil moisture and stomatal conductance, photosynthesis remained largely Rubisco-limited, as indicated by significantly higher ci under mulch. Mulching increased plant-available water through higher Ku, lower Tsoil and presumably reduced soil evaporation, while leaf-level transpiration showed no evidence of suppression. Higher nitrogen use efficiency and crop water productivity were observed under grass-clover in 2025 compared to rye-vetch in 2026. Transfer mulch application alone may have limited long-term effects on soil water relations, whereas incorporation may improve water retention through enhanced soil structure",
    "source": "biorxiv"
@@ -1618,74 +1677,6 @@
     "why": "Plants have expanded their cell-cycle gene families over evolution, and this work tests what that expansion means in a non-vascular land plant, which helps show how division control was organized early in plant evolution. The text also reports that overexpressing the B-type cyclin stopped gametophore (leafy moss shoot) development, suggesting complex tissues are especially sensitive to errors in mitotic control; the broader significance for other plants is not established by this text alone."
    },
    "abstract": "Cyclins and cyclin-dependent kinases (CDKs) are central cell-cycle regulators that have undergone diversification in land plants; however, the functional implications of this divergence remain incompletely understood, particularly in non-vascular lineages. Here, we systematically dissected the roles of the three principal cyclin classes--D, A, and B--in the model moss Physcomitrium patens. We show that CYCD2 exhibits constitutive expression throughout the cell cycle, CYCA2 is degraded during mitosis and transcriptionally activated post-mitotically, whereas CYCB1 is M-phase-specific and rapidly depleted at anaphase. Overexpression and loss-of-function analyses revealed functional divergence among these classes: cyclin D primarily governs cell cycle entry and vegetative growth; cyclin B regulates mitotic progression with its overexpression causing division failure and arresting gametophore development; cyclin A regulates S-to-G2/M transition and exhibits overlapping functions with both D- and B-type cyclins, contributing to vegetative growth, mitotic fidelity, and gametophore development. Yeast two-hybrid assays showed that CYCB2 associates broadly with both CDKAs and CDKBs, CYCA2 preferentially interacts with CDKAs, and CYCD1 binds CDKAs along with a subset of CDKBs. Collectively, our results reveal both overlapping and class-specific contributions of D-, A-, and B-type cyclins to cell-cycle progression and development in P. patens, and suggest that complex tissues (gametophores) are particularly vulnerable to mitotic cyclin dysfunction. These findings provide a foundation for understanding how cyclin diversification underpins developmental plasticity across different contexts in non-vascular land plants.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.22.768253",
-   "title": "Restoring beneficial ancestral genomic sites enhances broad disease resistance in rice",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.22.768253v1",
-   "authors": [
-    "Wang, J.",
-    "Liu, S.",
-    "Duan, Y.",
-    "Li, T.",
-    "Liu, H.",
-    "Shi, D.",
-    "Mou, B.",
-    "Yang, J.",
-    "Shan, D.",
-    "Zheng, X.",
-    "Zhao, G.",
-    "Wang, S.",
-    "Zhu, L.",
-    "Wu, Q.",
-    "Qu, M.",
-    "Yang, C.",
-    "Zhao, M.",
-    "Li, X.",
-    "Liu, S.",
-    "Xue, F.",
-    "Zhang, S.",
-    "Wang, H.",
-    "He, S.-Y.",
-    "Sun, W."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.22.768253 v1",
-   "primary_category": "plant biology",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Proteins are chains of amino acids; some amino acids can have a phosphate group attached (phosphorylation), which can switch a protein's activity on or off.\n- Acidic residues carry a negative charge and can sometimes mimic a phosphate group at these sites.\n- NADPH oxidases (Rboh enzymes) produce reactive oxygen molecules that plants use as part of their immune response.\n- Growth-defense tradeoff: resources spent on defense can reduce growth or yield, and the paper tests competing models of this tradeoff in the field.\n- Ancestral sequence reconstruction: inferring what a gene looked like in ancient ancestors, which is the source of the \"ancestral\" sites here.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes \"Beneficial Ancestral Genomic Sites,\" restoring ancestral acidic residues at phosphorylatable sites in plant proteins, and reports that doing so in the rice NADPH oxidases OsRbohB and OsRbohI raised broad-spectrum disease resistance, with field tests of growth-defense tradeoff models.",
-    "plain": "Crop breeders usually work only with the genetic variation already present in farmed plants and their wild relatives. This paper proposes going back further in evolutionary history: restoring an older, ancestral version of specific chemical sites in plant proteins. The authors tested this in rice by changing two immune-related enzymes so they resemble their ancestral form, and report that this raised resistance to several diseases.",
-    "why": ""
-   },
-   "abstract": "Crop improvement has long been constrained to genetic variations within cultivated germplasms and their wild relatives, which capture only a small fraction of historical protein diversity accumulated over evolutionary processes. Here, we propose the Beneficial Ancestral Genomic Sites concept, hypothesizing that restoring conserved ancestral acidic residues at phosphorylatable sites in plant proteins could substantially improve plant performance. We experimentally validate this concept with key immune-associated NADPH oxidases OsRbohB and OsRbohI to elevate broad-spectrum disease resistance in rice. Field-level testing of two competing models for growth-defense tradeoffs in plants strongly supports mitigating tradeoffs in modern agricultural settings. Our work unlocks a hidden, untapped reservoir of elite molecular variations inaccessible from conventional breeding resources, establishing a potentially transformative strategy for next-generation crop improvement under modern agriculture contexts.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.22.768464",
-   "title": "GnotoBag: A versatile peat-based gnotobiotic system for plant microbiome research beyond model species",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.22.768464v1",
-   "authors": [
-    "Wu, N.",
-    "Cheng, Y. T.",
-    "Paasch, B. C.",
-    "He, S. Y."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.22.768464 v1",
-   "primary_category": "plant biology",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Gnotobiotic means growing organisms in a setting where the microbial community is fully known, usually by starting from sterile conditions and adding back chosen microbes.\n- Axenic means free of all other organisms; keeping it that way is hard over weeks or months.\n- The plant microbiome is the community of bacteria, fungi and other microbes living on and inside plants, especially in the roots.\n- Arabidopsis thaliana is a small flowering plant widely used as a laboratory model.\n- The previous platform had a 6.5-week workflow; GnotoBag aims to go beyond that.\n- Peat is an organic growing medium; the \"headspace\" is the air space above the growing material.",
-    "difficulty": "intermediate",
-    "one_liner": "The paper presents GnotoBag, a bag-based, peat-substrate gnotobiotic (germ-controlled) growth system that extends a prior platform to allow longer, sterile-condition cultivation of Arabidopsis and larger crops such as rice and tomato.",
-    "plain": "Scientists who study how microbes living around plant roots affect plant growth need plants that can be grown without unwanted microbes for long periods. This paper describes a modified growing setup, made from bags filled with peat, that improves airflow and adds a built-in way to supply water and nutrients. The authors report that it keeps small model plants growing through flowering and gives bigger plants like rice and tomato room to grow for at least four weeks.",
-    "why": "Controlled, microbe-free growth makes it easier to tell which effects come from specific microbes rather than from background noise, which matters for future work on crop productivity. The text does not report any measured benefit to crop yield, so the link to agriculture is a stated goal rather than a shown result."
-   },
-   "abstract": "Plants and their microbial communities form a symbiotic system, where microbial communities play a key role in plant growth, development and stress resilience. However, the molecular mechanisms underlying plant-microbiota interactions remain poorly understood. A practical challenge is maintaining axenic conditions during prolonged plant growth while providing adequate space, ventilation, water, and nutrients. To advance research on plant-microbiome interactions, we developed the \"GnotoBag\" system, a bag-based extension of a previously established peat-based gnotobiotic plant growth platform. Key improvements of this GnotoBag system include enhanced ventilation and an integrated nutrient and water delivery system that sustains plant growth. These modifications support prolonged cultivation beyond the previously described 6.5-week workflow, enabling studies of microbiome effects on Arabidopsis thaliana growth and development under controlled microbial conditions, including the transition from vegetative to reproductive growth. Additionally, the expanded headspace of the GnotoBag provides sufficient space for cultivating larger plants, including rice and tomato, for at least four weeks. The increased headspace and the ability to add nutrients and water support research on larger crop plants, laying a foundation for future studies of microbiome functions in agricultural production.",
    "source": "biorxiv"
   }
  ]

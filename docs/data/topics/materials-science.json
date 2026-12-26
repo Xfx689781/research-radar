@@ -1,6 +1,6 @@
 {
  "slug": "materials-science",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.40647",
@@ -21,12 +21,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Two-dimensional (2D) magnets offer a platform for exploring emergent quantum phenomena and developing atomically thin devices.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Two-dimensional (2D) magnets offer a platform for exploring emergent quantum phenomena and developing atomically thin devices.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Two-dimensional (2D) magnets offer a platform for exploring emergent quantum phenomena and developing atomically thin devices. Many of these phenomena and functionalities depend on microscopic magnetic structures and the resulting magnetic symmetries, yet such structures have been experimentally established for only a few dozen 2D materials, hindering the systematic discovery of functional magnets. To address this limitation, we construct a magnetic structures database for 2D materials using our recently developed candidate generation method based on Landau phase-transition theory and irreducible representation analysis. The method uses maximal magnetic subgroups and the high-symmetry-direction approximation, achieving 90% coverage of experimental magnetic structures in a three-dimensional benchmark of four high-symmetry crystal systems. We apply this method to 19,815 crystal structures selected from five major 2D materials databases (C2DB, MC2D, 2DMatPedia, JARVIS, and BiDB), generating $\\sim 30$ candidate magnetic structures per material on average. Through high-throughput first-principles calculations at three Hubbard $U$ values ($U=0$, $U_{\\mathrm{lr}}/2$ and $U_{\\mathrm{lr}}$), with $U_{\\mathrm{lr}}$ determined for each material using the linear-response approach, we identify 5,855 magnetic materials and construct the Magnetic Structures Database for Two-Dimensional Materials (MSD2D). The database enables systematic searches for functional materials. We identify 526 magnetic topological materials, including 175 Chern insulator candidates, 16 of which have band gaps $>20$ meV. We also identify 507 unconventional magnets, including 171 altermagnets and 296 odd-parity magnets. These results establish MSD2D as a platform for investigating 2D magnetism and discovering functional magnetic materials.",
    "source": "arxiv"
@@ -45,12 +45,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "De novo crystal generation asks which structures could form, yet materials discovery often demands knowing which structure actually formed.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "De novo crystal generation asks which structures could form, yet materials discovery often demands knowing which structure actually formed.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "De novo crystal generation asks which structures could form, yet materials discovery often demands knowing which structure actually formed. We present DiffraCSP, a continuous-flow framework that unifies de novo generation with diffraction-based structure determination. Its dual-stream Transformer reconstructs 3D crystal structures directly from full 1D powder X-ray diffraction (PXRD) profiles and compositional constraints, without prior indexing or space-group assignment. On PXRD-Bench profiles with known element counts and unseen structural prototypes, DiffraCSP recovers 51.46% of structures within 20 candidates, compared with 11.12% for a composition-only model and 35.89% for the strongest PXRD baseline. Without PXRD, the same model generates 1,000 crystals de novo on MP-20 in 6.4 seconds, with 42.68% satisfying all three criteria of stability, uniqueness, and novelty. DiffraCSP thus bridges predictive and experimental materials discovery by proposing novel structures before synthesis and revealing unknown structures after synthesis.",
    "source": "arxiv"
@@ -942,65 +942,6 @@
     "why": "Chip makers need to check feature sizes as transistors get denser and more three-dimensional, so a measurement method that is both fast and reliable matters for production control. The text does not report how the AFM results compare with other measurement techniques, so its wider value is not established here."
    },
    "abstract": "Transistors have long been the foundation of the semiconductor industry, with continuous architectural innovations enabling the scaling of integrated circuits while maintaining high performance. Advancements in deposition and lithographic techniques have further expanded design possibilities, while increasing structural complexity demands stricter process control. Atomic force microscopy (AFM) offers a rapid and reliable metrology solution, providing high-resolution measurements and robust statistical analysis of critical parameters. In this work, we present clearly resolved individual profiles of lines and spaces in high aspect ratio (HAR) gate all around FET (GAAFET)-type structures on both the nanosheet (NS) region and in the isolation region between the nanosheets and we present a comprehensive statistical evaluation of their critical dimensions.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31748",
-   "title": "Magic-layer scenario for predicting non-van der Waals two-dimensional materials: The case of double-layer honeycomb structures",
-   "url": "https://arxiv.org/abs/2611.31748",
-   "authors": [
-    "Shota Ono"
-   ],
-   "label": "arXiv:2611.31748v1",
-   "primary_category": "cond-mat.mtrl-sci",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Van der Waals (vdW) bonding: weak attraction between layers, which lets sheets be peeled off (exfoliated), as with graphene.\n- Non-vdW 2D material: a sheet-like material whose layers are held by stronger chemical bonds, so it is hard to separate from its bulk crystal.\n- First-principles calculations: computer simulations of material energies starting from basic quantum mechanics, with no fitted experimental inputs.\n- Excess energy: how much higher in energy a thin film is than the bulk crystal; lower values indicate a more stable film.\n- Magic number: a size of a cluster that is unusually stable compared with neighbouring sizes.\n- Honeycomb structure: a hexagonal lattice pattern of atoms, like graphene's.\n- III-V, II-VI, I-VII: groups of compounds built from elements in those columns of the periodic table (e.g., GaAs, ZnS, NaCl-type salts).",
-    "difficulty": "research-level",
-    "one_liner": "Using first-principles calculations, the authors propose a \"magic-layer\" stability criterion, based on excess energies of thin films at different thicknesses, to predict which non-van der Waals compounds (III-V, II-VI, I-VII and Mn-based) can form stable double-layer honeycomb 2D structures.",
-    "plain": "Some flat, one-atom-or-few-atom-thick sheets can be peeled off a bulk crystal easily because their layers are held together weakly. Many other materials are not like this, and making their thin sheets is hard. This paper borrows an idea from cluster physics, where certain \"magic\" sizes are unusually stable, and checks which thicknesses of several compound crystals are energetically favoured.",
-    "why": "The text reports that the stability measure separates compounds that have been experimentally synthesized from those that have not, which suggests it could be a screening tool for finding new 2D materials. The text does not show how well this generalises beyond the studied families, so its predictive reach remains to be tested."
-   },
-   "abstract": "A magic number is a specific size of a van der Waals (vdW) cluster that shows pronounced stability compared to adjacent sizes, and therefore magic clusters are preferentially formed in experiments. We apply the ``magic-layer'' concept to identify non-vdW two-dimensional (2D) materials that are difficult to exfoliate from their parent 3D crystals. As a case, we study the stability of thin films in III-V, II-VI, I-VII, and Mn-based compounds using first-principles calculations. By calculating excess energies for various thicknesses, we find significant stabilization reflecting the formation of double-layer honeycomb structures at specific thicknesses. The stability measure based on the magic-layer concept can distinguish the experimentally synthesized systems from the experimentally unrealized systems, which serves as a key descriptor for predicting the realization of non-vdW 2D materials.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33115",
-   "title": "Compositionally Tunable Synthesis of High-Entropy Transition Metal Dichalcogenides Exhibiting Above-Room-Temperature Magnetism",
-   "url": "https://arxiv.org/abs/2611.33115",
-   "authors": [
-    "Chen Zhang",
-    "Xiahua Zhong",
-    "Dejia Kong",
-    "Wenhu Wang",
-    "Christopher T. Nelson",
-    "Mingfeng Chen",
-    "Xiaoqing He",
-    "Benjamin J. Lawrie",
-    "Hsin-Yun Chao",
-    "Alex L. Melendez",
-    "Peixin Liu",
-    "Benjamin G. Gibson",
-    "Xiaodong Yan",
-    "Xi Wang",
-    "Liangbo Liang",
-    "Zheng Gai",
-    "Huan Zhao",
-    "Yingchao Yang"
-   ],
-   "label": "arXiv:2611.33115v1",
-   "primary_category": "cond-mat.mtrl-sci",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Two-dimensional (2D) materials: crystals only a few atoms thick, arranged in sheets.\n- Transition metals: elements such as iron, cobalt, nickel, chromium and vanadium, whose electrons often give rise to magnetism.\n- Dichalcogenides: compounds of a metal with a chalcogen (sulfur, selenium or tellurium).\n- High-entropy materials: materials that mix five or more elements in roughly comparable amounts, often in one uniform structure.\n- Layered double hydroxides: layered mineral-like solids that can host mixed metal ions between their sheets; used here as a precursor.\n- Hydrothermal coprecipitation: making a solid by mixing dissolved salts in water in a heated, sealed container so the solid forms.\n- Chalcogenization: reacting a material with a chalcogen to convert it into the sulfide or similar compound.\n- Magnetism above room temperature: magnetic order that persists at roughly 20–25 °C, which matters for practical devices.",
-    "difficulty": "research-level",
-    "one_liner": "The paper reports a two-step, solution-based route to ultrathin high-entropy transition metal dichalcogenides, using a mixed-metal layered hydroxide precursor that is then chalcogenized, with a representative (VCrFeCoNi)S2-x composition showing magnetism above room temperature.",
-    "plain": "Researchers want very thin, flat magnetic materials that keep working at ordinary room temperature, since such materials could support future electronics and data-storage technologies. This paper describes a way to make thin layered sheets that mix five or more different metals at the atomic level. The team first builds a mixed-metal layered hydroxide precursor by chemical precipitation in a sealed heated vessel, then converts it into a sulfur-based layered compound, and reports that one example stays magnetic above room temperature.",
-    "why": "Magnetic two-dimensional materials are a active research area for spintronics and low-power information technology, and a method that can tune their composition is potentially useful. The text does not show device performance or how widely the approach extends beyond the representative composition, so its practical impact remains to be tested."
-   },
-   "abstract": "As silicon-based electronics approach their physical limits, low-dimensional magnetic materials have attracted increasing attention for next-generation electronic and information technologies. Realizing these opportunities requires two-dimensional (2D) materials with robust and tunable room-temperature magnetism. Here, we report a two-step synthesis strategy for fabricating 2D high-entropy transition metal dichalcogenides (HE-TMDs) incorporating magnetic elements beyond conventional groups 4-6. High-entropy layered double hydroxides (HE-LDHs) are first synthesized via hydrothermal coprecipitation, enabling atomic-level mixing of diverse transition metals across groups 4-12. Subsequent chalcogenization yields 2D HE-TMDs while preserving homogeneous elemental distribution. This approach circumvents the constraints of solid-state reaction, chemical vapor transport methods, enabling the synthesis of compositionally complex and structurally controlled 2D magnets. Representative (VCrFeCoNi)S2-x exhibits robust magnetism above room temperature, demonstrating the potential of this high-entropy design strategy for expanding the compositional and functional diversity of 2D magnetic materials.",
    "source": "arxiv"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "slug": "math-physics",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.40936",
@@ -14,12 +14,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "The holomorphic-topological twist of a pure four-dimensional $\\mathcal{N}=2$ gauge theory is perturbatively equivalent to a holomorphic-topological BF theory, which is 4d Chern-Simons theory for the cotangent Lie algebra $T^*\\mathfrak{g}$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The holomorphic-topological twist of a pure four-dimensional $\\mathcal{N}=2$ gauge theory is perturbatively equivalent to a holomorphic-topological BF theory, which is 4d Chern-Simons theory for the cotangent Lie algebra $T^*\\mathfrak{g}$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The holomorphic-topological twist of a pure four-dimensional $\\mathcal{N}=2$ gauge theory is perturbatively equivalent to a holomorphic-topological BF theory, which is 4d Chern-Simons theory for the cotangent Lie algebra $T^*\\mathfrak{g}$. Using Feynman diagrams, we show that its Wilson lines are governed by the cotangent Yangian. Reflecting the non-semisimplicity of $T^*\\mathfrak{g}$, the framing anomaly shifts the spectral parameter along a nilpotent direction, and such shifts also cancel the anomaly of a class of junctions. A rescaling symmetry truncates the perturbative expansion. For $\\mathfrak{gl}_N$ we derive an exact rational $R$-matrix, construct an exact trigonometric solution of the Yang-Baxter equation, propose an RTT presentation, and find integrable spin chains with trivial spectra but non-trivial Jordan blocks. With hypermultiplets, $T^*\\mathfrak{g}$ is replaced by a Lie superalgebra, whose Killing form gives a framing-anomaly coefficient proportional to the beta function coefficient. For $\\mathcal{N}=2$ SQED, the tree-level $R$-matrix is that of $Y(\\mathfrak{gl}(1|1))$.",
    "source": "arxiv"
@@ -40,12 +40,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "We show that the double copy relates the twists of supersymmetric gauge theories to those of supergravity.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We show that the double copy relates the twists of supersymmetric gauge theories to those of supergravity.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We show that the double copy relates the twists of supersymmetric gauge theories to those of supergravity. Concretely, we construct a manifestly local derived double copy that commutes with twisting. Ten-dimensional super Yang-Mills theory yields type IIB supergravity plus Ramond-Ramond zero modes, and its holomorphic twist yields Bershadsky-Cecotti-Ooguri-Vafa (BCOV) theory, the closed string field theory of the topological B-model. This proves the classical Costello-Li conjecture on twisted type IIB supergravity in flat space for all holomorphic supercharges twisting both factors.",
    "source": "arxiv"
@@ -796,52 +796,6 @@
     "why": "It corrects a widely held view that shaped decades of research, and it links older mechanics work to modern questions about gravity and quantum theory. The text itself says the status of ghosts in quantum 4D higher-derivative gravity has no definite answer yet, so that part remains unresolved."
    },
    "abstract": "We outline the history of the research of dynamic systems including higher derivatives in the Lagrangian, The story starts in 1744 when Euler published a book where the Euler--Lagrange differential equations for a HD system were first written. The next important landmarks were the papers of Ostrogradsky (1850) and of Pais and Uhlenbeck (1950). Many articles written in the second half of the last century were influenced by a misconception that was widespread at the time --- it was believed that higher derivatives necessarily bring about a violation of unitarity. We understand today that this is not the case and there are many systems with benign ghosts where HD are present but unitarity is not violated. In this review, we present and discuss several examples of such (quantum) mechanical systems and 2D field theories. Then we will briefly discuss higher-derivative gravity theories in 4 dimensions. In that case, the question whether the ghosts there are benign or not has a special status due to the absence of a nonperturbative Hamiltonian and does not have a definite answer yet. However, if one restricts oneself to classical theory, one can argue that the ghosts {\\it are} benign (benign classical ghostly system is a system that needs an infinite time to reach a singularity, and it seems to the case both in ordinary and in HD gravity: the cosmic censorship conjecture implies that the singularities are always surrounded by horizons, and it takes an infinite time on the clocks of a distant observer to reach a horizon). Finally, I discuss supersymmetric HD theories: conformal supergravity, where the ghosts are also probably benign, and then an interesting supersymmetric HD gauge theory in 6 dimensions. It involves a dimensionless coupling constant, is renormalizable and rather beautiful. Unfortunately, it is not unitary --- ghosts are not benign there.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31453",
-   "title": "Dynamical phase transition in Brownian motion via sharp large deviations",
-   "url": "https://arxiv.org/abs/2611.31453",
-   "authors": [
-    "Benjamin Budway",
-    "Makiko Sasada",
-    "Mykhaylo Shkolnikov"
-   ],
-   "label": "arXiv:2611.31453v1",
-   "primary_category": "math.PR",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Brownian motion: a continuous random path whose increments are independent Gaussian noise; the standard model of diffusing particles.\n- Drift: a steady push added to the random motion.\n- Occupation measure: the fraction of a time interval a path spends in each region; here, how much time it spends in [-1,1].\n- Large deviation: an event that is rare but whose probability decays at a known exponential rate; \"sharp\" means the rate is pinned down with precise constants.\n- Upper tail / near vs far: how far above the typical value the rare event sits; the paper distinguishes a near and a far regime.\n- Donsker-Varadhan variational formula: a standard recipe that gives the exponential rate for occupation-type averages and identifies the optimal modified process.\n- Langevin diffusion: a random process with a steady pull plus noise, here the modified process that the conditioned path converges to.\n- Gibbs conditioning principle: the idea that conditioning a random system on a rare macroscopic event makes it look like the most likely configuration consistent with that event.\n- Phase transition: an abrupt qualitative change in behaviour as a control parameter (here, the severity of the event) crosses a threshold.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves a dynamical phase transition for Brownian motion with drift conditioned on upper large deviations of its occupation measure on [-1,1], using a new sharp large deviation estimate for that occupation measure.",
-    "plain": "The paper studies a random path (Brownian motion, the jittery motion of a particle buffeted at random) that is forced, over a long stretch of time, to spend unusually much time inside a fixed window around zero. It shows that the way the path changes under this forcing depends on how unusual the event is: for a far-out event the path follows one specific modified random motion, while for a milder event it follows a different modified motion only for part of the time and then behaves normally. The authors establish this switch mathematically rather than by experiment.",
-    "why": "The behaviour was predicted in the physics literature, and this text presents a rigorous proof of it, which is the main contribution. The authors also state that the sharp large deviation result they needed is of independent interest and that the approach extends to other Markov processes and additive functionals; the text does not go further than that on applications."
-   },
-   "abstract": "We prove a dynamical phase transition in Brownian motion with drift, a phenomenon recently predicted in the physics literature. Specifically, when a Brownian motion with drift on a long time interval is conditioned on an upper large deviation event for the (normalized) occupation measure of the interval [-1,1], in the spirit of the Gibbs conditioning principle, a phase transition occurs. If one conditions on a large deviation event in the far upper tail, the conditioned process follows the Langevin diffusion suggested by the Donsker-Varadhan variational formula for additive functionals. In contrast, if one conditions on a large deviation event in the near upper tail, the conditioned process follows a different Langevin diffusion on a fraction of the time interval and subsequently behaves like the unconditioned process. We establish this phase transition via a new sharp large deviation result for the occupation measure, which is of independent interest. We also provide further corollaries of this result and discuss generalizations to other Markov processes and additive functionals.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32237",
-   "title": "The role of composition rules in an axiomatic derivation of quantum mechanics",
-   "url": "https://arxiv.org/abs/2611.32237",
-   "authors": [
-    "Erkka Haapasalo",
-    "Pekka Lahti",
-    "Juha-Pekka Pellonp\\\"a\\\"a"
-   ],
-   "label": "arXiv:2611.32237v1",
-   "primary_category": "quant-ph",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Quantum theory axiomatization: deriving the mathematical framework of quantum mechanics from a small set of stated principles, rather than taking it as given.\n- States and effects: a state describes what a system is like; an effect describes a measurement outcome (a yes/no test). Both live in mathematical spaces.\n- Compound system: a system made of several parts, such as two particles, whose joint state must be built from the parts.\n- Tensor product: the standard mathematical way to combine two spaces into one for a joint system; the paper refines this by specifying which versions (projective, injective) are needed for states and effects.\n- Local discriminability: the idea that different joint states can be distinguished by measuring each part separately.\n- Purification: the principle that a mixed (partly random) state of a system can be seen as part of a pure state of a larger system.",
-    "difficulty": "research-level",
-    "one_liner": "The paper revisits how local effects and states of subsystems are embedded into compound-system effect and state spaces within an information-theoretic axiomatization of quantum mechanics, building on earlier work by Matolcsi and by Aerts and Daubechies, and reformulates the local-discrimination and purification axioms of D'Ariano et al.",
-    "plain": "This paper looks at the mathematical rules that describe how a quantum system made of several parts is built from its individual parts. Quantum theory usually assumes this via a standard construction called the tensor product, and the authors ask how that construction should follow from more basic rules. They restate two of the principles used in a well-known set of axioms for quantum theory in a weaker form, and they propose rules for when different joint states can be told apart by measuring each part separately.",
-    "why": "Deriving the standard mathematics of quantum theory from a few plain, physically motivated principles is an active foundational question, and this work tightens the step that handles composite systems. The text does not show whether the weaker axioms lead to new results; the authors only say they believe the reformulation could be useful for future axiomatizations."
-   },
-   "abstract": "Local discriminability and purification are two key axioms in an information-theoretic axiomatization of quantum mechanics as proposed by G. M. D'Ariano et al. (Quantum Theory from First Principles, 2017). Both of them refer to compound systems, the theory of which is rather directly assumed to be given by the tensor product structure. This structure, though well understood, should, however, be based on a more careful study of formal composition rules describing how local effects can be embedded into the compound effect space and how to reduce joint states onto subsystems. In that we follow the earlier work of T. Matolcsi, (Acta Sci. Math., 1975), and D. Aerts and I. Daubechies, (Helvetica Physica Acta, 1978), as summarized, e.g., in The Logic of Quantum Mechanics, 1981, by E. Beltrametti and G. Cassinelli. We also establish axioms of local discrimination stating that compound states can be told apart by local measurements the notion of which we also formally define. The purification axioms first introduced as axioms of quantum mechanics by D'Ariano et al. are also rewritten in a weaker form which we believe could be fruitful for future axiomatizations. These reformulations bring us closer to proper tensor product structures for joint state and effect spaces, so that the embedding map for states factors through the projective tensor product of the local state spaces and the embedding map for effects factors through the injective tensor product of the local effect spaces. We also discuss the case of multipartite composition axioms and associativity properties required in these settings.",
    "source": "arxiv"
   }
  ]

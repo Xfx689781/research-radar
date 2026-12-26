@@ -1,7 +1,52 @@
 {
  "slug": "biochemistry",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.17.775023",
+   "title": "A consensus kinetic model for yeast alcohol dehydrogenase ADH1",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.775023v1",
+   "authors": [
+    "Olson, D. G."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.17.775023 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-26",
+   "summary": {
+    "one_liner": "Yeast alcohol dehydrogenase 1 (Saccharomyces cerevisiae ADH1, EC 1.1.1.1; UniProt P00330) is one of the most studied enzymes in biochemistry.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Yeast alcohol dehydrogenase 1 (Saccharomyces cerevisiae ADH1, EC 1.1.1.1; UniProt P00330) is one of the most studied enzymes in biochemistry. Yet its published kinetic data remain hard to combine because papers use different rate equations, different ways of counting active sites, poorly characterized commercial enzyme lots, and narrow assay conditions. Here, 57 primary and secondary yeast ADH1 studies (1954-2024) were synthesized into a thermodynamically consistent consensus kinetic model (ADH1_Sc). The model predicts forward and reverse reaction rates across pH 6.0-9.2 and 15-43 C (with temperature scaling anchored to pH 7.05 data and inhibition terms fitted at 25-30 C). Primary studies were graded for experimental quality, and a consensus equilibrium constant (Keq) and reaction enthalpy were reconciled against the NIST and eQuilibrator databases. Diagnostic checks combining the Haldane relation with Ordered Bi-Bi physical bounds were used to spot inconsistent parameter sets. Published kinetic constants and primary rate curves were converted into uniform Cleland notation and adjusted to common pH and temperature conditions. Existing kinetic models were then benchmarked, high-ethanol inhibition was refined, and the inhibition terms were globally refitted to digitized historical rate data. Near the standard assay conditions (neutral pH, 25-30 C, moderate ethanol), ADH1_Sc improves modestly on existing reversible models (~10% vs. 13-22% RMS fold error). Its largest gains appear outside that narrow window, across varying pH, temperature, equilibria, and high ethanol concentrations (23% overall RMS fold error vs. 67-108% for existing models). The Antimony and SBML models are provided alongside curated datasets. In addition, open experimental questions are identified, and practical guidelines for ADH assays, global fitting, and expected reproducibility are provided.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.776037",
+   "title": "Molecular mechanism of cyclomarin-sensing and transcriptional regulation by the mycobacterial proteostasis factor ClpC2",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776037v1",
+   "authors": [
+    "Gkogka, I.",
+    "Giese, C.",
+    "Rabl, J.",
+    "Weber-Ban, E."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.776037 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-26",
+   "summary": {
+    "one_liner": "The essential mycobacterial ClpC1P protease is a central proteostasis machine and a target of several antimycobacterial natural products, including cyclomarin A (CymA).",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The essential mycobacterial ClpC1P protease is a central proteostasis machine and a target of several antimycobacterial natural products, including cyclomarin A (CymA). ClpC2, a small partial homolog of the ClpC1 N-terminal domain, fulfills a dual role in the cellular response to CymA: it acts as a protective factor by sequestering CymA away from ClpC1, and as a transcriptional sensor that controls its own expression in response to CymA exposure. Here, we define the structural basis of this regulatory mechanism. Sedimentation-velocity analytical ultracentrifugation shows that ClpC2 exists in a monomer-dimer equilibrium in solution and stoichiometric analysis of operator complex formation is consistent with binding of a ClpC2 dimer to one operator duplex. Cryo-electron microscopy reveals a two-fold symmetric ClpC2 dimer in which the N-terminal domains and adjacent linker regions form the DNA-recognition module. Long N-terminal helices form the dimer interface above the duplex, whereas shorter helices engage the major groove and mediate both backbone and base-specific contacts. The ClpC1-like C-terminal domains are positioned away from the DNA, with the intervening linker traversing the CymA-binding surface identified in the previously determined CymA bound structure. This arrangement renders the operator-bound conformation of ClpC2 sterically incompatible with CymA occupancy. Together, our results reveal how ClpC2 couples operator recognition to ligand sensing and show that conformationally encoded mutual exclusion is the structural mechanism for CymA-induced relief of transcriptional autorepression.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.22.776042",
    "title": "Oxysterols suppress NK cell cytotoxicity and are associated with rapid membrane disruption and delayed metabolic inhibition",
@@ -28,12 +73,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Oxysterols are immunomodulatory lipids with emerging roles in tumour microenvironments, but their impact on natural killer (NK) cell function remains unclear.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Oxysterols are immunomodulatory lipids with emerging roles in tumour microenvironments, but their impact on natural killer (NK) cell function remains unclear.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Oxysterols are immunomodulatory lipids with emerging roles in tumour microenvironments, but their impact on natural killer (NK) cell function remains unclear. Here we show that multiple side-chain-oxidised oxysterols, including 24-hydroxycholesterol (24-HC), 25-HC and 27-HC, suppress NK cell cytotoxicity, granzyme B and perforin expression, and interferon-{gamma} production. Mechanistically, oxysterols suppress SREBP-dependent metabolic reprogramming during NK cell activation. However, cytotoxicity is impaired within hours of exposure, before major metabolic changes become apparent. This early functional defect is accompanied by alterations in membrane order, motility and cell polarisation. Acute oxysterol exposure disrupts plasma membrane order, reduces NK cell motility, and impairs cell polarisation. In human NK-92 cells, oxysterols similarly suppress cytotoxicity and membrane organisation, while enforced expression of the oxysterol-metabolising enzyme CYP7B1 restores function despite persistent membrane alterations. Together, these data reveal temporally distinct early and late cellular responses to oxysterol exposure, with rapid alterations in membrane organisation accompanying early functional impairment and broader metabolic suppression emerging at later timepoints.",
    "source": "biorxiv"
@@ -51,12 +96,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Inositol monophosphatases (IMPases) are a family of metal ion-dependent phosphatases with a conserved catalytic core.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Inositol monophosphatases (IMPases) are a family of metal ion-dependent phosphatases with a conserved catalytic core.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Inositol monophosphatases (IMPases) are a family of metal ion-dependent phosphatases with a conserved catalytic core. However, the extent to which the catalytic metal influences substrate specificity is not clear. Here, we describe the biochemical and structural characterization of KpnIMPase II of Klebsiella pneumoniae. This enzyme shows the expected features of a canonical IMPase, including Mg2+-dependent hydrolysis of D-myo-inositol-1-phosphate (IPD), sensitivity to Li+, and a conserved IMPase catalytic centre. In addition to its canonical activity, KpnIMPase II displayed broader phosphatase activity in the presence of Zn2+, with the ability to hydrolyze IPD, L-tyrosine phosphate (Tyr-p), and p-nitrophenyl phosphate (pNPP). The kinetic and Zn2+-dependence profiles of IPD and Tyr-p hydrolysis were completely different, which suggests that the effect of Zn2+ is not limited to simple replacement of Mg2+ at the catalytic site but is associated with changes in substrate utilization. To understand the structural basis of this activity, we determined crystal structures of KpnIMPase II in complex with IPD (PDB ID: 44LX), Tyr-p (PDB IDs: 26ZP, 27DO), and pNPP (PDB ID: 27DJ). Despite their chemical differences, all three phosphomonoester substrates occupy the same conserved metal-associated phosphate-binding region of the active site. Tyr-p was consistently observed within the catalytic cleft in two independent crystal forms. In addition, an extended PEG molecule positioned near the Tyr-p-binding region in PDB 26ZP indicated an open route from the active site toward the protein surface, raising the possibility that the cleft can accommodate larger phosphotyrosine-containing substrates. Overall, our biochemical and structural results show that Zn2+ can broaden the substrate profile of KpnIMPase II beyond its conventional IMPase activity and provide a structural explanation for its Tyr-p phosphatase-like activity.",
    "source": "biorxiv"
@@ -1602,56 +1647,6 @@
     "why": "The text reports that these motifs matter for regulating ATP-coupled transport and let the motor sense the protein being moved, which helps explain how chemical energy becomes mechanical movement in this machine. The text does not establish how far these findings apply beyond bacteria or to other motors, so that connection is uncertain."
    },
    "abstract": "The ubiquitous Sec translocon is a highly conserved machine specialised for polypeptide translocation through lipid bilayers. In the bacterial system, the cytoplasmic motor ATPase SecA associates with the core channel complex SecYEG, through which unfolded polypeptides are driven across the membrane by a Brownian ratchet mechanism. How the energy released during the ATP-hydrolytic cycle is transduced to the conformational changes required for preprotein secretion is not well understood. Here, we re-explore the known homology between SecA and the nucleic acid helicases to better understand the fundamentals of dynamic energy coupling during biopolymer transport: how ATP-turnover is regulated by the engaged polypeptide, and how the ensuing conformational changes bring about transport. Using bioinformatics and comparative structural analysis we identify several motifs within SecA equivalent to those required for helicase activity. We then probe their involvement in protein translocation experimentally by site specific amino acid substitution and the analysis of reconstituted variant activity. The results show that the pseudo-helicase translocation motifs are important for regulating ATP-coupled protein transport, enabling the motor to sense and respond to the translocating polypeptide.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.24.769061",
-   "title": "Resolving Hepatic Metabolic Flux During Ex Vivo Liver Perfusion Reveals Compartment-Specific Constraints",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.769061v1",
-   "authors": [
-    "Amin, A. M.",
-    "Mcleod, M.",
-    "Browder, N.",
-    "Inigo-Vollmer Massey, M.",
-    "Fletcher, J. M.",
-    "Burgess, S. C."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.24.769061 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Normothermic machine perfusion: keeping an organ warm and circulating fluid through it outside the body.\n- Metabolic flux: the rate at which molecules are converted through biochemical pathways.\n- 13C tracers: fuels (lactate, pyruvate, glucose) with heavy carbon atoms, so their path through cells can be followed.\n- Isotopomers: versions of a molecule that differ in where or how many heavy atoms they carry.\n- TCA cycle: the central energy-producing cycle in mitochondria; malate is one of its intermediates.\n- Gluconeogenesis: the liver making new glucose from non-sugar precursors.\n- Compartmentation: dividing a tissue into functional regions with different metabolic behaviour.\n- Lobectomy: surgical removal of a lobe of the liver.",
-    "difficulty": "research-level",
-    "one_liner": "Using 13C-labelled tracers in staged ex vivo perfused mouse livers and serial lobectomies, the authors test whether a simple glucose-fragment flux model holds and find that a two-compartment model (glycolytic plus gluconeogenic) fits intracellular isotopomer data better than a one-compartment model, with partial agreement between the two flux estimates.",
-    "plain": "Surgeons keep donor livers alive outside the body on a perfusion machine and currently judge them with broad measures. This study asks whether tracking how labelled sugars and fuels move inside liver cells can give a more detailed picture of how the liver is working. In mouse livers, a simple one-region model failed to fit most data, especially for TCA cycle intermediates such as malate, while a model split into two cell regions fit 41 of 45 datasets.",
-    "why": "Better intracellular measures could eventually help judge whether a donor liver is healthy enough to transplant, though the text is limited to mouse work and does not show any clinical use. The finding that liver compartmentation limits whole-liver flux estimates matters for how such tracer studies are interpreted, and the authors say simplified models still support quantitative assessment."
-   },
-   "abstract": "Normothermic machine perfusion (NMP) is used to preserve and assess donor livers, but current viability criteria rely on global measures that do not resolve intracellular metabolism, which would provide a more mechanistic measure of donor liver function. We combined staged ex vivo perfusion of mouse livers, serial lobectomy and 13C tracers ([U-13C3]lactate, [U-13C3]pyruvate and [U-13C6]glucose) to test whether glucose fragment-based flux models used in vivo describe intact hepatic metabolism. With intracellular metabolite isotopomers as constraints, a homogeneous one-compartment model failed to fit most datasets, and the lack of fit centered on TCA cycle intermediates such as malate. A two-compartment model, in which a glycolytic compartment takes up glucose from the sinusoidal pool, including glucose released by a gluconeogenic compartment, fitted 41 of 45 datasets. Flux partitioning between compartments depended on nutritional state, which influenced hepatic metabolism more than perfusate glucose. Nevertheless, glucose fragment and two-compartment flux estimates correlated (R2 = 0.68-0.89). Intracellular isotope tracing thus shows that hepatic compartmentation constrains whole-liver flux estimation, while supporting simplified models for quantitative assessment during perfusion.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.21.768247",
-   "title": "Albumin alleviates pressure overload-induced heart failure by improving mitochondrial homeostasis via PKA-LKB1-AMPK axis",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.21.768247v1",
-   "authors": [
-    "AN, Q.",
-    "Ma, B.",
-    "Fu, Y.",
-    "Luo, Y."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.21.768247 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Heart failure: the heart pumps too weakly to meet the body's needs; it is common, deadly and costly.\n- Serum albumin: the main protein in blood plasma, which carries molecules around the body and helps maintain fluid balance; low levels are a known warning sign in heart disease.\n- Transverse aortic constriction (TAC): a surgical method that narrows the main artery from the heart to create pressure overload, a standard way to model heart failure in mice.\n- Cardiac hypertrophy and fibrosis: enlargement of heart muscle cells and build-up of scar-like tissue, both signs of heart damage.\n- Mitochondria: the cell's energy-producing structures; \"mitochondrial homeostasis\" means keeping them healthy and balanced.\n- Fatty acid oxidation and oxidative phosphorylation: the processes by which cells burn fats and sugars to make energy.\n- AMPK and LKB1, PKA: cellular signaling proteins that sense energy status and coordinate responses; the paper proposes they form a chain activated by albumin.\n- Knockout mice (AKO): mice genetically engineered to lack the albumin gene, used to test whether the protein is needed.",
-    "difficulty": "research-level",
-    "one_liner": "In a mouse model of pressure-overload heart failure, recombinant mouse serum albumin improved cardiac function and mitochondrial energy metabolism, with the authors proposing a PKA-LKB1-AMPK signaling axis as the mechanism.",
-    "plain": "Heart failure is a condition where the heart cannot pump blood well, and patients with it often have low levels of albumin, the most common protein in blood. This study used mice whose hearts were put under extra pressure by constricting the aorta, and found that giving them recombinant (lab-made) mouse albumin improved heart function, reduced thickening and scarring of the heart muscle, and eased inflammation. Mice lacking albumin did worse, and the albumin treatment helped them too.",
-    "why": "Low albumin is already linked to worse outcomes in heart failure, so this work tests whether albumin is a cause rather than just a marker, and suggests a possible treatment direction. The evidence comes from mice and cultured heart cells only, so it does not show that albumin would work in patients; the abstract also gives no detail on dosing or clinical testing."
-   },
-   "abstract": "Aims Heart failure (HF) is a global health challenge due to its high incidence, mortality, and socioeconomic burden. Despite medical advancements, HF prognosis remains poor, highlighting the need for enhanced understanding and treatment strategies. Serum albumin, a key circulatory protein, has gained attention as a biomarker in cardiovascular diseases. Low serum albumin levels are linked to HF incidence, progression, and prognosis, suggesting its regulatory role, though mechanisms remain unclear. This study aimed to elucidate the role of serum albumin in HF pathogenesis and investigate its potential therapeutic effects. Methods and results A mouse model of pressure overload-induced HF was established via transverse aortic constriction (TAC). Serum albumin levels were significantly decreased in HF mice. Administration of recombinant mouse serum albumin (rMSA) effectively restored serum albumin concentrations, improved cardiac systolic function, alleviated cardiac hypertrophy and fibrosis, and reduced inflammatory responses, collectively attenuating disease progression. In contrast, albumin-knockout (Alb-/-, AKO) HF mice displayed aggravated pathological manifestations compared with wild-type (WT) controls, whereas rMSA supplementation markedly ameliorated these impairments. In vitro experiments demonstrated that rMSA protected against phenylephrine (PE)-induced hypertrophy in cardiomyocytes. To elucidate the underlying mechanism, transcriptomic analyses of cardiac tissues revealed that albumin played a critical role in improving mitochondrial homeostasis. Experimental validation further demonstrated that albumin activated the PKA-LKB1-AMPK signaling axis, leading to improved mitochondrial respiratory function and oxidative phosphorylation, as well as enhanced mitochondrial quality control. These changes promoted fatty acid oxidation and optimized energy metabolism, thereby reversing the energy imbalance underlying cardiac dysfunction. Conclusion Our study suggests that serum albumin exerts a protective effect in HF by improving mitochondrial dysfunction and energy metabolism disorders, thus reversing energy imbalance and mitigating disease progression. These results support recombinant serum albumin as a promising therapeutic for HF, with its mechanism involving the critical improvement of mitochondrial homeostasis.",
    "source": "biorxiv"
   }
  ]

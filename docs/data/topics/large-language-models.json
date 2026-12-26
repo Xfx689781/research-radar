@@ -1,6 +1,6 @@
 {
  "slug": "large-language-models",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.40836",
@@ -21,12 +21,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Automatic verbalization of structured knowledge is a key task for making knowledge graphs accessible to non-expert users and supporting Retrieval-Augmented Generation systems.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Automatic verbalization of structured knowledge is a key task for making knowledge graphs accessible to non-expert users and supporting Retrieval-Augmented Generation systems.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Automatic verbalization of structured knowledge is a key task for making knowledge graphs accessible to non-expert users and supporting Retrieval-Augmented Generation systems. Although recent advances in Data-to-Text generation have improved multilingual coverage, little attention has been paid to potential biases in the verbalization of rare entities, frequently known as long-tail entities. In this work, we present the first systematic study of long-tail entities in Data-to-Text generation. We introduce TailNLG, a new multilingual benchmark in English, Italian, and Spanish, built from Wikidata and covering entities with varying levels of popularity. We evaluated three different families of large language models in zero-shot and few-shot settings and compared their performance on rare versus common entities. Our results show that large language models (LLMs) tend to produce lower-quality verbalizations for data units containing long-tail entities, highlighting the need for benchmarks that cover entities across a diverse range of popularity levels.",
    "source": "arxiv"
@@ -42,12 +42,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Reasoning models answer better when they spend more compute at inference: a larger model, a longer chain of thought, or several samples combined by voting.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Reasoning models answer better when they spend more compute at inference: a larger model, a longer chain of thought, or several samples combined by voting.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Reasoning models answer better when they spend more compute at inference: a larger model, a longer chain of thought, or several samples combined by voting. Advice on how to split this compute comes from cost models built for large-batch serving, where reading the model weights is shared across many requests. Kinetics, a recent scaling law of this kind, notes that its conclusions may not hold for local use, where weight reads can dominate. We test this on Apple Silicon laptops. Across 11 configurations of Qwen3 and DeepSeek-R1-Distill (0.6B-14B parameters) on hard MATH problems, eight parallel samples cost 2.7-6.1x one sample rather than 8x. Yet for Qwen3, majority voting remains the weakest use of time: on the full MATH-500 and GPQA-Diamond, at equal wall-clock time, a larger model or longer reasoning answers more questions. To plan for a specific machine, we fit a three-term per-step cost model and transfer it with a two-minute hardware probe. Under rules fixed before data collection, the probe predicts decoding speed on three unseen Macs with 7.5-18.8% mean error, two to four times better than a bandwidth roofline. In a pre-registered test on held-out problems on an unseen 8 GB laptop, the planner's choices met every time limit on average, while choices from a Kinetics-style cost model overran the two main limits by 44-49%. Predicted times matched measured totals within 1.5%, partly because an over-prediction of decoding time (13-17%) offset the time for reading the prompt and forcing the answer, which the model omits.",
    "source": "arxiv"
@@ -1073,55 +1073,6 @@
     "why": "The work tries to separate presentation effects from task difficulty, which is a gap in how LLM performance is usually evaluated. If the score and the representation shift hold up, they could offer a way to diagnose and reduce presentation-driven errors without rewriting prompts, though the text alone does not show how broadly this transfers."
    },
    "abstract": "Cognitive Load Theory (CLT) shows that human problem-solving is affected by both intrinsic load, arising from task difficulty, and extraneous load, arising from how task information is presented. Large language models (LLMs) show analogous effects: presentation alone can affect model performance, but these effects have not yet been systematically isolated from task difficulty. To address this gap, we introduce CogLoadBench, a controlled benchmark that varies five CLT-inspired presentation factors across three reasoning task families. Across models, we find that higher extraneous load conditions often reduce accuracy by either adding competition or complicating the reasoning path. To support diagnosis and mitigation of load-related effects, we propose the Extraneous Load Score (ELS), a prompt-time metric computed from activations that estimates a model's extraneous load, and show that it generalizes across reasoning task types and load levels. We further show that shifting model representations toward lower-load directions at inference time can improve average model performance without changing prompt content.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32359",
-   "title": "Implementation of Machine Translation for the Uzbek Language Based on Transformer Models",
-   "url": "https://arxiv.org/abs/2611.32359",
-   "authors": [
-    "Mukhammadjon Musaev",
-    "Mannon Ochilov"
-   ],
-   "label": "arXiv:2611.32359v1",
-   "primary_category": "cs.CL",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Machine translation: software that converts text from one language to another automatically.\n- Transformer models: the neural network design behind most modern AI language tools; T5 and mT5 are published transformer models, with mT5 trained on many languages at once.\n- Fine-tuning: further training a pretrained model on a specific task or dataset to improve it there.\n- Parallel corpus: a collection of sentences paired with their translations in another language, used as training material.\n- Data augmentation: artificially expanding a dataset, for example by creating new variants of existing sentences.\n- BLEU score: a common automatic metric that compares machine translations to human reference translations; higher is better, but it is an imperfect proxy for quality.\n- Low-resource language: a language with little available digital text for training AI systems.",
-    "difficulty": "intermediate",
-    "one_liner": "The paper fine-tunes transformer models (T5 and mT5) on a roughly 3-million-pair Uzbek-English parallel corpus and evaluates translation quality with BLEU, claiming improvement over older methods.",
-    "plain": "This paper is about building an automatic translator between Uzbek, a language with relatively little digital text, and English. The authors gathered and cleaned up sentence pairs in both languages, expanded the collection, and then adjusted two existing AI language models to do the translation. They report that the result beats older translation approaches, measured by a standard scoring method.",
-    "why": "Low-resource languages are often poorly served by translation tools, so work that makes them better supported matters for the people who speak them. The text gives only a general claim of improvement and does not show detailed results, so how large the gain is and how well it holds up cannot be judged from this summary alone."
-   },
-   "abstract": "This research focuses on building a machine translation system for the Uzbek language using transformer models such as T5 and mT5. Because of the limited data and the complexity of the Uzbek language, we collect, preprocess and augment data to create a strong Uzbek-English parallel corpus of about 3 million sentence pairs. The models are fine-tuned for optimal translation performance, and we use the BLEU score to evaluate the results. This study shows that our approach significantly improves upon older methods and helps promote the Uzbek language in the digital world.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31821",
-   "title": "Exploring Multi-Player Social Games as Verifiable Training Grounds for Large Language Models",
-   "url": "https://arxiv.org/abs/2611.31821",
-   "authors": [
-    "Keyu He",
-    "Michael Li",
-    "Jiarui Liu",
-    "Mingqian Zheng",
-    "Koichi Onoue",
-    "Tongshuang Wu",
-    "Maarten Sap"
-   ],
-   "label": "arXiv:2611.31821v1",
-   "primary_category": "cs.CL",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Large language model (LLM): a text-predicting AI system such as Qwen3 or Gemma-3.\n- Supervised fine-tuning (SFT): further training a model on example responses that show the desired behavior.\n- Reinforcement learning with verifiable rewards (RLVR): training where the model is rewarded by an objective, checkable result (here, the game's outcome) rather than a judge's opinion.\n- Reward hacking: when a model finds a way to score well on the reward signal without actually doing the intended task.\n- Win rate: the share of games won against an opponent; \"pp\" means percentage points.\n- Held-out games: games not used during training, used to test whether skills transfer.\n- Multi-player social games: games like hidden-role party games that require talking, coordinating and inferring others' hidden roles.",
-    "difficulty": "intermediate",
-    "one_liner": "The paper tests whether training small Qwen3 language models with supervised fine-tuning and reinforcement learning on objective game outcomes from three multi-player social games improves their social play, with some held-out-game transfer.",
-    "plain": "Researchers want AI models that can communicate and cooperate socially, but grading that behavior usually needs expensive AI judges that can be gamed. They used multi-player social games, where the rules themselves decide who wins, as a training ground. Small Qwen3 models trained this way won far more often against a much larger Gemma-3-27B model, and the gains partly carried over to games they had not been trained on.",
-    "why": "The approach offers a way to train social skills without relying on judge models that can be fooled, which matters for building agents that work with people or other agents. Whether these gains reflect general social intelligence, rather than skill at these specific games, is not settled by the text, and the held-out gain is smaller (39% to 54%) than the in-game gain."
-   },
-   "abstract": "The training of socially intelligent language models often relies on large language model (LLM) judges, which are expensive, noisy, and vulnerable to reward hacking. Multi-player social games offer a natural alternative: they require open-ended communication to coordinate with teammates and infer hidden roles, while their rules provide an objective outcome which can serve as a verifiable reward for training. Using three social games, we explore how much social intelligence Qwen3 models can acquire through supervised fine-tuning (SFT) and reinforcement learning with verifiable rewards (RLVR). Results show that against a much stronger Gemma-3-27B model, SFT and RLVR raise the win rate of Qwen3-4B from 33% to 81% on the three trained games, and from 39% to 54% on three additional held-out games. In contrast, in-context strategies such as prompting improve the win rate of Qwen3-4B by only about 6 pp across the same games we train and evaluate on. Furthermore, we show that the gains from SFT and RLVR hold across the model sizes 1.7B, 4B, and 32B. Qualitative analyses of agent behavior show signs of stronger social intelligence; for example, trained agents tend to share information more openly, check each other's claims against public evidence, and coordinate their votes. More broadly, our results demonstrate that training LLMs on verifiable outcomes in social games can cultivate generalizable social behaviors, which offers a scalable path for building socially intelligent agents.",
    "source": "arxiv"
   }
  ]

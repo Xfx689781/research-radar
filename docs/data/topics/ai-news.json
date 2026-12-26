@@ -1,7 +1,28 @@
 {
  "slug": "ai-news",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
+  {
+   "uid": "news:a8120882957d1798",
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "authors": [
+    "Rebecca Bellan"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-26",
+   "summary": {
+    "one_liner": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+   "source": "rss"
+  },
   {
    "uid": "news:8100670d07e30f71",
    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
@@ -13,12 +34,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
    "source": "rss"
@@ -34,12 +55,12 @@
    "primary_category": "technologyreview.com",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "The first robot designed to perform scientific research all on its own was called Adam.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The first robot designed to perform scientific research all on its own was called Adam.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
    "source": "rss"
@@ -55,12 +76,12 @@
    "primary_category": "technologyreview.com",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
    "source": "rss"
@@ -2837,105 +2858,6 @@
     "why": "It is a customer-style example of AI tools being used to free staff for other work, which is a common theme in workplace AI adoption. The text gives no figures or independent evidence, so it shows one company's described use rather than proof of benefit."
    },
    "abstract": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:37b5c9ba93266751",
-   "title": "Where scientists draw the line on AI agents",
-   "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-   "authors": [],
-   "label": "Hugging Face - Blog",
-   "primary_category": "huggingface.co",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- An \"AI agent\" is an AI system that does multi-step tasks with little human input, such as booking, searching, or editing files.\n- \"Drawing the line\" here likely means deciding what such systems should and should not be allowed to do, or how they should be defined.\n- Debates in this area often involve safety, reliability, and who is responsible when an automated system makes a mistake.\n- The article's body text was not available, so the specifics must be checked against the original source.",
-    "difficulty": "introductory",
-    "one_liner": "A news article titled \"Where scientists draw the line on AI agents\" that, as provided, has no body text, so its content on how researchers define or limit AI agents cannot be verified.",
-    "plain": "This is a news piece about where researchers set boundaries for AI agents, which are AI systems that can take actions on their own, such as browsing the web or running tasks. The text provided is empty, so I cannot tell what specific view, study, or event it covers.",
-    "why": "The topic of limits on autonomous AI systems is an active area of public and research debate, so the subject is relevant. Beyond the title, however, I cannot say what the article claims or how strong its evidence is."
-   },
-   "abstract": "",
-   "source": "rss"
-  },
-  {
-   "uid": "news:00d3c793baf99b8f",
-   "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-   "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-   "authors": [
-    "Rebecca Bellan"
-   ],
-   "label": "AI News & Artificial Intelligence | TechCrunch",
-   "primary_category": "techcrunch.com",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Anthropic is an AI company that develops the Claude family of AI models.\n- \"Automating research\" means using AI systems to carry out parts of the work of designing and testing new AI, rather than only humans doing it.\n- \"Human agency\" or \"human control\" refers to people keeping the final say over important decisions, including those made by AI.\n- The article gives no details of the rivals' specific statements, so the exact nature of the accusation is only summarized.",
-    "difficulty": "intermediate",
-    "one_liner": "Anthropic CEO Dario Amodei publicly rejects rivals' claims that he favors handing human decision-making over to AI, as leading labs increasingly automate parts of their own research and model development.",
-    "plain": "The article reports on a public dispute between Anthropic's chief executive, Dario Amodei, and critics who say he wants to give up human control to AI systems. Amodei calls that charge \"absurd.\" The piece also notes that top AI companies are increasingly using AI to help build their own AI models and do research.",
-    "why": "The debate touches on a live question: if AI companies hand more of their own development work to AI, how much human oversight remains. The text is short and gives only Amodei's rejection of the accusation, so it does not show who the critics are or what specific plans are at issue."
-   },
-   "abstract": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:d0a3a7f662b58965",
-   "title": "An Indic Voice Agent with CUGA",
-   "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-   "authors": [],
-   "label": "Hugging Face - Blog",
-   "primary_category": "huggingface.co",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- A \"voice agent\" is an AI system that listens to speech, works out what is wanted, and replies or takes action by voice.\n- \"Indic\" refers to the languages of the Indian subcontinent, such as Hindi, Tamil, Bengali and others.\n- \"CUGA\" is named only in the title; I do not know what it is from this text.\n- Speech systems for less widely studied languages often need more data and testing than English systems do.",
-    "difficulty": "intermediate",
-    "one_liner": "A news item titled \"An Indic Voice Agent with CUGA\" that appears to concern a voice-based AI agent for Indian languages built with a system called CUGA, but the body text is unavailable, so details cannot be confirmed.",
-    "plain": "The item seems to be about a spoken-word AI assistant designed for languages used in India. The text provided is empty, so I cannot say what was built, how well it works, or what was tested. Only the title is available.",
-    "why": "Voice assistants that handle many Indian languages could matter for reaching users who do not read or speak English well. Beyond the title, I cannot tell whether this is a significant advance or a small project, so the reader should check the original source."
-   },
-   "abstract": "",
-   "source": "rss"
-  },
-  {
-   "uid": "news:4f0b7bfbd5a5d08e",
-   "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-   "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-   "authors": [
-    "Rebecca Bellan"
-   ],
-   "label": "AI News & Artificial Intelligence | TechCrunch",
-   "primary_category": "techcrunch.com",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- AI chatbot: a program that holds back-and-forth conversations in natural language, here built into a toy.\n- Common Sense Media: a US nonprofit that rates and reviews media and technology for families and children.\n- Emotional development: how children learn to understand and manage feelings and relationships.\n- The article is brief and reports the ban and the findings without the full details of either.",
-    "difficulty": "introductory",
-    "one_liner": "New York has reportedly banned AI chatbot toys for five years, citing safety failures found in new Common Sense Media research, including exposure to inappropriate content and risks to emotional development.",
-    "plain": "New York has put a five-year ban on AI chatbot toys, meaning toys that hold conversations using artificial intelligence. The article says this follows new research from Common Sense Media, a children's media advocacy group, which found safety problems. The research reportedly points to children being exposed to inappropriate content and to possible harm to their emotional development.",
-    "why": "Parents buying gifts and regulators deciding what children can use both depend on evidence like this. The short text does not say how the research was done or how many toys were tested, so the scale of the findings is unclear."
-   },
-   "abstract": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:7a6462e387eb267a",
-   "title": "How iFood scales coding agents across 15,000 repositories",
-   "url": "https://openai.com/business/customer-stories/ifood",
-   "authors": [],
-   "label": "OpenAI News",
-   "primary_category": "openai.com",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Coding agent: an AI system that can read code, make changes, and run tasks with limited human direction.\n- Repository (repo): a stored collection of a software project's code and its change history, often managed with tools like Git.\n- Scaling across many repos: applying the same tool or process to thousands of separate projects, which raises questions about reliability, review, and cost.\n- iFood: a large food-delivery platform based in Brazil.\n- Note: the article text was empty, so no details, figures, or claims from the piece are confirmed here.",
-    "difficulty": "intermediate",
-    "one_liner": "A news piece titled \"How iFood scales coding agents across 15,000 repositories,\" though the body text is missing, so only the headline's subject (scaling AI coding agents across a very large set of code repositories at the food-delivery company iFood) can be identified.",
-    "plain": "This item is about how the Brazilian food-delivery company iFood uses AI \"coding agents,\" programs that can write or change software on their own, across about 15,000 code repositories (storage spaces where a project's source code is kept). The text itself is not available, so I cannot say what approach was used or what results were reported.",
-    "why": "Companies running AI tools across thousands of software projects at once is a practical question for engineering teams, but the article's content is unknown here, so its significance cannot be judged from what is provided. It may connect to wider efforts to bring AI assistants into large software organizations."
-   },
-   "abstract": "",
    "source": "rss"
   }
  ]

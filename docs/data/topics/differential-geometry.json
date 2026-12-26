@@ -1,6 +1,6 @@
 {
  "slug": "differential-geometry",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.40737",
@@ -13,12 +13,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Let $G$ be a compact simply connected Lie group with simple Lie algebra and let $g$ be a pointwise taut left invariant metric on $G$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Let $G$ be a compact simply connected Lie group with simple Lie algebra and let $g$ be a pointwise taut left invariant metric on $G$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Let $G$ be a compact simply connected Lie group with simple Lie algebra and let $g$ be a pointwise taut left invariant metric on $G$. We show that $g$ is biinvariant if right translation by the midpoint of a single shortest nonconstant geodesic loop based at the identity is an isometry. For compact connected Lie groups with simple Lie algebra of rank at most three, we prove that pointwise tautness alone forces a left invariant metric to be biinvariant.",
    "source": "arxiv"
@@ -36,12 +36,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "We classify non-Einstein $4$-dimensional compact $m$-quasi Einstein metrics with constant scalar curvature.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We classify non-Einstein $4$-dimensional compact $m$-quasi Einstein metrics with constant scalar curvature.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We classify non-Einstein $4$-dimensional compact $m$-quasi Einstein metrics with constant scalar curvature. They are locally homogeneous quotients of either product geometries or the solvable Lie group $Sol_1^4$. The classification is new even in the locally homogeneous and near horizon geometry ($m=2$) cases. A consequence is that all non-Einstein $4$-dimensional compact $m$-quasi Einstein metrics with constant scalar curvature are locally homogeneous. In $3$-dimensions this was previously proven by the first author. The result is optimal in the sense that it is no longer true in dimension 5, as $\\eta$-Einstein Sasakian metrics give examples that are constant scalar curvature but not locally homogeneous. In dimension 5 we show that any left-invariant $m$-quasi Einstein metric on a non-solvable simply connected unimodular Lie group is isometric to a product metric on $SU(2) \\times \\mathbb{R}^2$. When combined with work of the second author and Araujo, this gives a classification of all $5$-dimensional left-invariant $m$-quasi Einstein metrics on simply connected unimodular Lie groups. We also construct homogeneous non-Einstein, non-Sasakian, $m$-quasi Einstein metrics on $S^2\\times S^3$.",
    "source": "arxiv"
@@ -800,51 +800,6 @@
     "why": "The work gives a well-defined way to measure symmetry-related topological information for stacks, which are increasingly used in geometry and mathematical physics. The text does not say how far the results reach beyond the toric symplectic examples it mentions, so the wider significance is uncertain."
    },
    "abstract": "In this work we introduce equivariant cohomology for Lie groupoids and differentiable stacks. For Lie groupoids equipped with a strict action of a Lie 2-group, we define the corresponding equivariant cohomology via the Borel model and establish its Morita invariance. We also construct a simplicial Cartan model and prove that, under standard compactness assumptions, it recovers the equivariant cohomology defined via the Borel model. In the framework of stacky Lie group actions, we show that if a connected and \\'etale stacky Lie group acts on a differentiable stack admitting an equivariant atlas, then the stacky action admits a strict presentation by a Lie 2-group action. Furthermore, we prove that different choices of equivariant atlases yield equivariantly Morita equivalent presenting actions, giving rise to a well-defined notion of equivariant cohomology for differentiable stacks. As an application, we compute the equivariant cohomology of toric symplectic stacks.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32252",
-   "title": "Rotationally symmetric fractional minimal surfaces",
-   "url": "https://arxiv.org/abs/2611.32252",
-   "authors": [
-    "Chiara Gambicchia",
-    "Matteo Novaga",
-    "Matteo Talluri"
-   ],
-   "label": "arXiv:2611.32252v1",
-   "primary_category": "math.DG",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Minimal surface: a surface whose mean curvature is zero, like a soap film spanning a wire frame.\n- Mean curvature: a local measure of how a surface bends on average.\n- Fractional (s-) version: replaces the local curvature with a nonlocal quantity, weighted by a parameter s between 0 and 1, so distant parts of the surface influence each point.\n- Radial set / concentric spheres: regions whose boundaries are nested spheres centered at one point, which makes the problem reduce to one radial variable.\n- Rotational symmetry: the shape looks the same when turned around an axis or center.\n- Locally finite hypersurface: a surface that, in every bounded region, is made of finitely many pieces.\n- Rescaling and limit: shrinking or enlarging a configuration so its innermost radius becomes fixed, then studying what shape the sequence approaches.",
-    "difficulty": "research-level",
-    "one_liner": "The paper constructs a rotationally symmetric s-minimal surface, built from alternating radial sets bounded by concentric spheres, in which the fractional mean curvature H_s vanishes at every free interface, and shows that a rescaled limit gives a properly embedded locally finite hypersurface with H_s = 0 on its boundary.",
-    "plain": "The paper studies a generalized version of a soap-film-like surface, where the usual curvature rule is replaced by a \"fractional\" rule that depends on the whole shape rather than only on nearby points. The authors build an example of such a surface that has rotational symmetry, made of alternating shells bounded by concentric spheres. They then rescale these shapes and take a limit, obtaining a rotationally symmetric surface that satisfies the fractional rule at every point of its boundary.",
-    "why": "Explicit non-trivial examples are rare for fractional minimal surfaces, so a concrete rotationally symmetric case gives the theory something to test against. The text does not say what wider applications it may have, so its broader significance is uncertain."
-   },
-   "abstract": "In this paper, we provide a non-trivial example of an $s$-minimal surface that is invariant under rotations. More precisely, we study alternating radial sets whose boundaries are finite or locally finite unions of concentric spheres and prove that, fixing the outer radius to $r=1$, there exists a radial configuration for which the fractional mean curvature $H_s$ vanishes at every free interface. We then show that rescaling radial maximizers by their innermost radius and passing to the limit yields a properly embedded, rotationally symmetric, locally finite hypersurface satisfying $H_s=0$ at every point of the boundary.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32893",
-   "title": "An intrinsic criterion for Pansu differentials to be homomorphisms of nilpotent Lie groups",
-   "url": "https://arxiv.org/abs/2611.32893",
-   "authors": [
-    "Cristian Sopio",
-    "Francesca Tripaldi"
-   ],
-   "label": "arXiv:2611.32893v1",
-   "primary_category": "math.DG",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Lie group: a continuous group of transformations, such as rotations and translations, with smooth structure.\n- Nilpotent group: a group whose repeated commutators eventually vanish, making it \"almost abelian\" in layers.\n- Carnot group: a nilpotent group with a graded structure, the model spaces for Pansu's theorem.\n- Bracket-generating distribution: a family of allowed directions of motion whose commutators span the whole tangent space, so any two points can be connected by paths along those directions.\n- Pansu differential: a limiting linear-like approximation of a Lipschitz map (a map with bounded stretching) at almost every point, which is a group homomorphism when the target is Carnot.\n- Grading and step: a decomposition of the Lie algebra into layers; the step is the number of layers needed.\n- Homomorphism: a map that preserves the group operation.",
-    "difficulty": "research-level",
-    "one_liner": "The paper gives an intrinsic criterion, for a suitable grading, for when the Pansu differential of a Lipschitz map from a nilpotent Lie group with bracket-generating distribution is a group homomorphism, and shows the threshold on target step is sharp.",
-    "plain": "The paper studies how \"smooth-like\" maps behave between curved, non-Euclidean spaces built from groups of motions. For a class of such spaces, the best local linear approximation of a map may fail to respect the group structure. The authors identify a condition, phrased using only the space itself, that decides when it does, and show with an example that a size threshold in that condition cannot be loosened.",
-    "why": "Pansu differentiation is a central tool for understanding maps between sub-Riemannian and metric spaces, so a clean test for when the approximation is a true homomorphism is useful to specialists. The text does not claim wider applications, and I am not certain how far the criterion extends beyond the setting described."
-   },
-   "abstract": "By Pansu's theorem, Lipschitz maps between Carnot groups are differentiable almost everywhere, and their differentials are group homomorphisms. When the domain is instead a nilpotent Lie group with a bracket-generating left-invariant distribution, the Pansu differential is a homomorphism of an osculating Carnot group, which depends on an auxiliary choice of grading, and it need not be a homomorphism of the original group. We give an intrinsic criterion for when it is one, for a suitable choice of grading: the differential must vanish on an ideal that depends only on the group and its distribution, and comes from a universal quotient onto a Carnot group. The criterion holds automatically when the step of the target is small enough, and an explicit example shows that this threshold is sharp. Along the way, we determine exactly how the obstruction depends on the choice of grading.",
    "source": "arxiv"
   }
  ]

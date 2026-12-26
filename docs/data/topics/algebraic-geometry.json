@@ -1,6 +1,6 @@
 {
  "slug": "algebraic-geometry",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.39869",
@@ -14,12 +14,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "In this paper, we construct a smooth projective complex surface $S$ with an ample divisor $A$ such that $K_S + 5A$ is not normally generated.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In this paper, we construct a smooth projective complex surface $S$ with an ample divisor $A$ such that $K_S + 5A$ is not normally generated.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In this paper, we construct a smooth projective complex surface $S$ with an ample divisor $A$ such that $K_S + 5A$ is not normally generated. For each $n \\geq 3$, we also show that there exists a smooth projective complex variety $Y$ of dimension $n$ with an ample divisor $H$ such that $K_Y + (n+2)H$ is not normally generated. These results provide counterexamples to Mukai's conjecture on syzygies of algebraic varieties in every dimension at least two.",
    "source": "arxiv"
@@ -36,12 +36,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Let $X$ be a smooth complex projective curve of genus at least two and let $D$ be a non-zero reduced effective divisor on $X$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Let $X$ be a smooth complex projective curve of genus at least two and let $D$ be a non-zero reduced effective divisor on $X$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Let $X$ be a smooth complex projective curve of genus at least two and let $D$ be a non-zero reduced effective divisor on $X$. We prove that, in any degree, the moduli space of stable $K_X(D)$-twisted Higgs bundles of rank $r\\geq2$ framed along $D$ determines $r$ and the pair $(X,D)$. We describe the affinisation in terms of the Hitchin map, the framed residues and the group of principal divisors supported on $D$.",
    "source": "arxiv"
@@ -778,50 +778,6 @@
     "why": "Klyachko varieties link toric geometry to representation theory, algebraic groups and graph theory, and the generalized del Pezzo special case already supports results on derived categories. The text does not claim wider consequences, so the value here is mainly as a structural description of a known family."
    },
    "abstract": "Klyachko introduced a family of $S_m\\times S_n$-invariant toric Gorenstein Fano varieties, $X_{mn}$, with connections to representation theory, algebraic groups, and graph theory. He focused on the case in which $m$ and $n$ are coprime, for which $X_{mn}$ are smooth, and hence Fano. Klyachko and Voskresenskii later proved that all forms of $X_{mn}$ are stably rational when $m, n$ are coprime, and that all forms of $X_{mn}$ are rational when $n$ is congruent to 1 modulo $m$. In the same paper, they classified centrally symmetric toric Fano varieties as products of projective lines and generalized del Pezzo varieties, $X_{2,2k+1}$. For this reason, the special case of generalized del Pezzo varieties are frequently studied. For example, Ballard, Duncan, and McFadden proved that the bounded derived category of generalized del Pezzo varieties has a full exceptional collection of line bundles. An understanding of the maximal cones and primitive collections of the fan associated to $X_{2,2k+1}$ is crucial in their construction. In this paper, we focus on the Klyachko varieties $X_{mn}$ in the case in which $n$ is congruent to 1 modulo $m$. We determine a description of the maximal cones and primitive collections for the associated fan. We also determine a description of their cohomology ring and some stability results on the $S_m\\times S_n$-orbits of maximal cones and primitive collections for $X_{mn}$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31551",
-   "title": "Flexible algebraic curves and fake vanishing cycles",
-   "url": "https://arxiv.org/abs/2611.31551",
-   "authors": [
-    "Joshua Lehman",
-    "Tudur Lewis"
-   ],
-   "label": "arXiv:2611.31551v1",
-   "primary_category": "math.GT",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Algebraic curves: solution sets of polynomial equations over the complex numbers; a complex curve is also a real surface.\n- Linear systems and ampleness: families of curves on a surface; \"sufficiently ample\" means the family is large enough to have good geometric properties.\n- Simply connected surface: a surface in which every loop can be shrunk to a point.\n- Mapping class: a way of moving a surface onto itself, considered up to continuous deformation.\n- Topological flexibility: the property that every such symmetry of the curve extends to a symmetry of the surrounding four-dimensional space.\n- Vanishing cycle: a loop on a surface that can be collapsed by a disk inside the surrounding space; a \"fake\" one bounds a disk in the complement but is not a true vanishing cycle.\n- Framing and spin structure: extra bookkeeping data attached to surfaces and disks, which the disk-bounding condition refers to.\n- Seifert surface, pushed-in surface, stabilization: standard objects and operations in knot theory in four dimensions.\n- Equivariant intersection form: an algebraic invariant that records how loops intersect, tracked in a setting with a symmetry action.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves that complex curves in sufficiently ample linear systems on simply connected projective surfaces (including smooth plane curves) are topologically (spin) flexible, which yields fake vanishing cycles and examples of pushed-in Seifert surfaces that need one stabilization to become spin-flexible.",
-    "plain": "The paper studies smooth curves drawn on surfaces in complex geometry, and how their shapes can be moved around inside the four-dimensional space they sit in. The authors show that for curves of this kind, any allowed rearrangement of the curve's underlying real surface can be extended to a rearrangement of the whole four-dimensional space. They use this to find simple loops on the curve that look like they could be shrunk away inside the space, but do not actually behave that way.",
-    "why": "The results sharpen what topology can and cannot see about algebraic curves, and they make precise the difference between loops that can be cancelled by a disk and loops that genuinely cannot. The text does not say how far the results reach beyond the cases stated, so the wider significance is unclear from this excerpt alone."
-   },
-   "abstract": "We prove that complex curves in sufficiently ample linear systems on simply connected projective surfaces are topologically (spin) flexible: any (spin) mapping class of the underlying real surface extends to a topological mapping class of the ambient 4-manifold. As a corollary, we prove that smooth curves in the complex projective plane are topologically (spin) flexible. A consequence of topological flexibility is the existence of fake vanishing cycles, that is, simple closed curves on the underlying real surface that are not vanishing cycles, yet still bound a topologically embedded $(\\pm1)$-framed disk in the surface exterior. We also give examples of pushed in Seifert surfaces in $D^4$ that are not topologically spin-flexible, but become spin-flexible after a single internal stabilization. Our methods utilize the equivariant intersection form on the surface exterior.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32752",
-   "title": "Line bundles on regular semisimple Hessenberg varieties",
-   "url": "https://arxiv.org/abs/2611.32752",
-   "authors": [
-    "Arkadev Ghosh",
-    "Pinakinath Saha"
-   ],
-   "label": "arXiv:2611.32752v1",
-   "primary_category": "math.AG",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Algebraic group: a group of symmetries described by polynomial equations over the complex numbers.\n- Borel subgroup and flag variety G/B: the space of complete nested flags that the group acts on.\n- Hessenberg variety: a subvariety of G/B cut out by a condition involving a linear operator and a \"Hessenberg\" shape constraint.\n- Regular semisimple: a generic, well-behaved case where the operator has distinct eigenvalues.\n- Picard group Pic: the group of line bundles (one-dimensional twisting structures) on a variety, up to isomorphism.\n- Restriction map: taking a line bundle on the big space and viewing it on the subvariety.",
-    "difficulty": "research-level",
-    "one_liner": "For a connected simply-connected simple complex group G with Borel subgroup B, the paper gives a necessary and sufficient condition for the restriction map Pic(G/B) → Pic(Y) to be an isomorphism, where Y is an irreducible regular semisimple Hessenberg variety inside G/B.",
-    "plain": "The paper studies a family of geometric shapes, called Hessenberg varieties, that sit inside a standard flag space built from a symmetry group. For one especially regular kind of these shapes, it asks when every way of assigning a \"line bundle\" (a smooth twisting structure over the shape) on the big space carries over exactly to the smaller shape. The text states that the author gives a complete yes-or-no test for when this carries over exactly.",
-    "why": "The result pins down exactly when the big space's line bundles fully determine those on a subvariety, which is a precise structural question about how these shapes sit inside flag spaces. The text does not say what applications it has, so I cannot say more about its wider importance."
-   },
-   "abstract": "Let $G$ be a connected simply-connected simple algebraic group over $\\mathbb{C}$ and $B$ be a Borel subgroup of $G$. Let $Y$ be an irreducible regular semisimple Hessenberg variety in $G/B$. In this article, we give a necessary and sufficient condition for the natural restriction map $\\mathrm{res}: \\mathrm{Pic}(G/B)\\longrightarrow \\mathrm{Pic}(Y)$ of Picard groups induced by the inclusion $Y\\subseteq G/B$ to be an isomorphism.",
    "source": "arxiv"
   }
  ]

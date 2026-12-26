@@ -1,7 +1,55 @@
 {
  "slug": "biology",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.776190",
+   "title": "Universal proteome-scale protein structure alignment with ICARUS2",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776190v1",
+   "authors": [
+    "Cretin, G.",
+    "Behbahani, Y. M.",
+    "Galochkina, T.",
+    "Gelly, J.-C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.776190 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-12-26",
+   "summary": {
+    "one_liner": "Databases such as the AlphaFold Database and ESM Atlas hold hundreds of millions of protein models, requiring fast structural comparison.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Databases such as the AlphaFold Database and ESM Atlas hold hundreds of millions of protein models, requiring fast structural comparison. Rapid search tools treat chains as rigid and collinear, missing conformational motions, circular permutations and domain swaps, whereas alternatives are task-specific. Here we present ICARUS2, a general method that splits proteins into compact rigid units and assembles them in any order when added bodies exceed chance. Without task-specific options, ICARUS2 matches or significantly outperforms specialized tools. Pairwise alignment takes 20 ms and recovers 85% of residue pairs on swapped domains (+20 percentage points over next best method). On 546,000 Swiss-Prot models, default indexed search reaches 72% sensitivity (+8.4 to +13.4 percentage points over LoL-align and Foldseek) with better calibrated E-values, and general sparse UPGMA tree reranking lifts every tested aligner (+2 to +18 percentage points across five benchmarks), bringing ICARUS2 to 91% on unseen folds (+1.8 to +13.9 percentage points over tree-reranked LoL-align, Foldseek and Reseek). Multiple alignment scales to 100,000 chains in <90 s (>8-fold faster, 21-33-fold less memory than FoldMason), and complex search recalls 99.8% across 239,000 assemblies in 10-fold less memory than Foldseek-Multimer.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.21.775735",
+   "title": "3D-SC-EG Profiler: integration of 3D chromatin and single-cell epigenomic profiles to define sub-population specific enhancer-gene regulatory interactions",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775735v1",
+   "authors": [
+    "Graziano, G.",
+    "Salviato, E.",
+    "Buffa, F.",
+    "Ferrari, F."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.21.775735 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-12-26",
+   "summary": {
+    "one_liner": "Enhancers are distal non-coding regulatory elements whose context-specific activation is essential for establishing cell identity.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Enhancers are distal non-coding regulatory elements whose context-specific activation is essential for establishing cell identity. Their activity is constrained by the three-dimensional (3D) organization of chromatin, which enables communication between enhancers and distant target genes. Although single-cell epigenomic technologies enable high-resolution mapping of enhancer activity across cellular sub-populations, two related challenges remain: robustly identifying which enhancer-gene pairs are functionally coupled and resolving the subpopulations in which these regulatory relationships are preferentially active. Here, we present 3D-SC-EG Profiler, a computational framework integrating 3D chromatin architecture with single-cell chromatin accessibility to address these complementary tasks. First, a supervised machine-learning model combines hierarchical chromatin contacts, genomic distance, and enhancer-promoter co-accessibility to learn generalizable principles of enhancer-gene pairing and identify functionally plausible interactions across cell types. Second, population-resolved accessibility patterns predicted interactions with preferential regulatory activity in specific cellular subpopulations. Benchmarking demonstrates improved enhancer-gene pairing across complementary sources of regulatory evidence, alongside recovering of biologically coherent patterns of chromatin organization and lineage-associated regulatory activity. Application of the framework across distinct cellular contexts illustrates how its cell-resolved component can leverage cell-to-cell variation in chromatin accessibility to reveal context-dependent patterns of enhancer activity and target-gene association, providing a finer-grained view of regulatory programs beyond population-level aggregation.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.16.774381",
    "title": "DynaVista: stochastic modeling of discrete dynamical systems in Python",
@@ -13,12 +61,12 @@
    "primary_category": "systems biology",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Motivation: Faithfully modeling cellular signaling pathways is a central challenge in systems biology.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Motivation: Faithfully modeling cellular signaling pathways is a central challenge in systems biology.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Motivation: Faithfully modeling cellular signaling pathways is a central challenge in systems biology. Real networks are inherently noisy, multiscale, and stochastic, which is where static and deterministic models fall short. The Stochastic Discrete Dynamical System (SDDS) framework provides an approach that allows gene regulatory network (GRN) dynamics to be studied under adjustable stochastic update schedules. SDDS has been applied to a range of published cancer and immune-signaling models, but to date has had limited availability (MATLAB/Octave). Further, its components were disconnected, limiting its accessibility to the largely Python-based systems biology community. Results: DynaVista is a pure-Python implementation of SDDS, presented as a modular toolkit that can be readily extended. DynaVista builds SDDS models from networks written in several common discrete and polynomial formats, simulates stochastic dynamics, and screens the effects of node mutations and therapeutic controls. DynaVista also computes the propensity-weighted stationary distribution for small networks, with a sampled ranking estimate for larger ones. DynaVista was benchmarked against its MATLAB parent using five biological networks (6-69 nodes) and synthetic networks (5-2000 nodes) on equivalent hardware. Model construction was faster across all five networks (up to 44x faster) and runtime improvement scaled with network size (23x faster on largest network). Using a fixed model, throughput was approximately 2.3-fold higher across ensemble sizes. As implemented, it is the first open-source Python implementation of the SDDS framework, bringing the approach into an ecosystem widely used for systems biology modeling.",
    "source": "biorxiv"
@@ -35,12 +83,12 @@
    "primary_category": "bioinformatics",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Cellular senescence contributes to aging and age-related disease, supports tissue regeneration, and suppresses tumorigenesis.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Cellular senescence contributes to aging and age-related disease, supports tissue regeneration, and suppresses tumorigenesis.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Cellular senescence contributes to aging and age-related disease, supports tissue regeneration, and suppresses tumorigenesis. However, accurate identification of senescent cells in complex tissues remains challenging due to the heterogeneity of their molecular signatures. Existing approaches often rely on predefined senescence-associated gene signatures, limiting their ability to capture context-dependent senescence states. Here, we introduce SenSeeQ, a machine learning-based computational framework for identifying and characterizing cell-type-specific senescence signatures in single-cell and single-nucleus RNA sequencing datasets. SenSeeQ integrates biologically informed senescence scoring with support vector machine-based feature selection and classification to derive predictive molecular signatures within individual cell populations. Applying SenSeeQ to human lung and brain transcriptomic datasets reveal substantial heterogeneity of senescence-associated transcriptional signatures, with limited overlap in predictive features across cell types. Our analyses identify cell types that contribute to the senescence-associated cellular burden in lung diseases and in Alzheimer's disease in humans and in mouse models. Together, our findings reveal the cell-type-dependent nature of senotypes and demonstrate the potential of SenSeeQ to dissect the molecular heterogeneity of cellular senescence across tissues and disease contexts.",
    "source": "biorxiv"
@@ -1550,59 +1598,6 @@
     "why": "Predicting which sugar chains a protein will grab is hard, and lab screening is slow and costly, so a tool that flags likely strong binders could help choose experiments. The text suggests possible uses in studying recognition mechanisms and designing glycan-targeted drugs, but these are stated as possibilities rather than demonstrated results."
    },
    "abstract": "Protein-glycan recognition controls immune responses, host-pathogen adhesion, cell signalling and the functional organization of the glycocalyx. Computational models can predict protein binding to monosaccharides or short oligosaccharides, but predicting binding to structurally diverse intact glycans remains challenging. Here we present GlycoBind, a general toolkit that accepts a protein structure in Protein Data Bank (PDB) format and an International Union of Pure and Applied Chemistry (IUPAC)-condensed glycan, and returns a binding score without requiring a protein-glycan complex or a docking pose. GlycoBind adopts the frozen residue-state representation of DeepGlycanSite, a carbohydrate-binding-site predictor, and combines this protein representation with frozen GlycanGT graph representations through a compact trainable classifier. Across five protein-grouped holdouts, GlycoBind achieved a mean area under the receiver operating characteristic curve (AUROC) of 0.767. On six external glycan-array datasets after exact protein and glycan cleaning for both models, GlycoBind showed higher aggregate binding-strength ranking performance and stronger recovery of high-intensity binding pairs than the existing models. By prioritizing high-intensity pairs for experimental follow-up, GlycoBind may support mechanistic studies of protein-glycan recognition and the rational development of glycan-targeted therapeutics.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.23.768656",
-   "title": "Tuning evolutionary information in MSAs shapes protein generation and folding",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768656v1",
-   "authors": [
-    "Richardson, G.",
-    "Colliandre, L."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.23.768656 v1",
-   "primary_category": "bioinformatics",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Multiple sequence alignment (MSA): a table lining up many related protein sequences so that matching positions sit in the same column.\n- Homologues: sequences related by shared evolutionary ancestry.\n- Information content (bits per site): a measure of how strongly a column is conserved; low values mean the position varies a lot across sequences.\n- Structure prediction confidence: the model's own score of how sure it is about a predicted 3D shape.\n- Generative protein models: systems that propose new amino acid sequences; \"decoder uncertainty\" refers to how unsure the generator is when choosing residues.\n- Matched-depth control: a comparison set with the same number of sequences but chosen at random, to separate the effect of selection from the effect of size.\n- The text is an abstract-level summary; methods and effect sizes are not given, so the findings should be read as preliminary.",
-    "difficulty": "research-level",
-    "one_liner": "The paper tests whether changing which homologous sequences are included in a protein multiple sequence alignment (MSA), and thereby its per-site information content, steers generative protein design and structure prediction outcomes.",
-    "plain": "Researchers who use computer models to design or predict protein shapes feed them a collection of related protein sequences from many species. This study asks whether deliberately choosing which sequences go into that collection, rather than treating the collection as fixed, changes what the models generate and how confidently they predict structures. The authors report that the coherence of the chosen sequences tracked both structure-prediction confidence and how novel the generated sequences were, with the strongest effects near a particular information level.",
-    "why": "It suggests that the input alignment, often treated as a fixed preprocessing step, is a lever that can change model behaviour, which matters for anyone relying on these tools for design. The text does not show how broadly the effects generalise beyond the 45-protein cohort and the benchmark named, so the scale of the practical impact is unclear."
-   },
-   "abstract": "Protein multiple sequence alignments are widely regarded as fixed artifacts of homologue retrieval. An alignment's row composition shapes the evolutionary context that is supplied to a protein model. In this study, we tested whether tuning row composition would steer protein generation and structure prediction outcomes. We tuned lower-tail alignment information by controlling row selection within a reference protein-projected coordinate frame. We paired each information-targeted alignment with a matched-depth random-row control alignment. Across a cohort of 45 diverse proteins, row coherence among the retained homologues is predictive of structural confidence readouts and generated sequence novelty. The strongest row-coherence states occur near an empirical lower-tail information reference point of 1 bit/site. Below this reference point, generated de novo sequences demonstrate more eager exploration, higher decoder uncertainty, and reduced structural confidence at mutated positions. Across an independent structure-prediction benchmark, controlling the fraction of low-information positions demonstrated that intermediate fractions of low-information positions were associated with improved structure prediction within a confidence-gated subset. These findings evince that evolutionary information in protein alignments can be tuned to shape protein generation and structure prediction results.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.16.767119",
-   "title": "Microbiome complexity shapes host transcriptional networks across the ileum-liver axis",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.16.767119v1",
-   "authors": [
-    "Halkhoree, A. C.",
-    "Grannell, A.",
-    "Pearson, C.",
-    "Araujo, E.",
-    "Jeffery, R.",
-    "Jones, K.",
-    "Rot, G.",
-    "Galvez, E.",
-    "Powrie, F.",
-    "Scepanovic, P.",
-    "Ilott, N. E."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.16.767119 v1",
-   "primary_category": "systems biology",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Microbiome: the community of bacteria and other microbes living in the gut.\n- Germ-free mouse: raised with no microbes at all, used as a baseline.\n- Oligo-Mouse-Microbiota-12 (MM12): a defined, simplified community of 12 bacterial strains.\n- Specific pathogen free (SPF): mice with a normal, diverse microbiome but free of known pathogens.\n- Terminal ileum: the last section of the small intestine, where nutrients and bile acids are absorbed.\n- Transcriptome: the full set of gene activity readings in a tissue sample.\n- Co-expression network: a map of genes whose activity rises and falls together, suggesting shared regulation.\n- Gut-liver axis: the two-way communication between the intestine and the liver, partly via bile acids and immune cells.",
-    "difficulty": "research-level",
-    "one_liner": "Transcriptomic survey of mouse terminal ileum across germ-free, defined 12-strain microbiota (MM12), and specific-pathogen-free conditions, examining how microbiome complexity shapes co-expression networks linked to the ileum-liver axis.",
-    "plain": "This paper asks how much the community of microbes living in the gut changes the genes that are switched on in the lower small intestine (the terminal ileum) of mice, and whether that reaches the liver. The researchers compared mice with no microbes (germ-free), mice with a simple set of 12 known bacterial strains, and mice with a normal, diverse microbiome, with 15 animals in each group. The text provided ends at the study design, so the actual findings are not described here.",
-    "why": "Gut microbes are known to influence the immune system, bile acid handling and liver function, so tracing how their complexity tunes gene activity in the gut could help explain gut-liver links. The available text does not report results, so its significance beyond the stated aim cannot yet be judged."
-   },
-   "abstract": "The microbiome plays an increasingly recognised role in development, metabolism and immunity across all segments of the small and large intestine, as well as more distant organs such as the liver. In the terminal ileum - a key site of nutrient absorption - the presence of microbes dictates the development of secondary lymphoid structures (Peyers patches), mediates bile acid metabolism, and impacts absorption. In part, coordinated regulatory networks in the gut impact liver function and immunity through gut-liver connectivity and the movement of immune cells and bioactive small molecules that includes bile acids and other bacterial metabolites. We aimed to examine the extent of microbiome involvement in ileal transcription, where subtle changes in co-expression networks can be tuned by microbiome diversity, composition and function. We surveyed ileal transcriptomes across mouse models which vary in microbiome complexity ranging from germ-free (GF, n = 15), the Oligo-Mouse-Microbiota-12 (MM12, n = 15), and specific pathogen free (SPF, n = 15).",
    "source": "biorxiv"
   }
  ]

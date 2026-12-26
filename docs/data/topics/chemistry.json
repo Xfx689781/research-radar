@@ -1,6 +1,6 @@
 {
  "slug": "chemistry",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.41360",
@@ -14,12 +14,12 @@
    "primary_category": "physics.chem-ph",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Computational spectroscopy generally relies on theoretical models and computational protocols developed for specific experimental techniques.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Computational spectroscopy generally relies on theoretical models and computational protocols developed for specific experimental techniques.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Computational spectroscopy generally relies on theoretical models and computational protocols developed for specific experimental techniques. Extending simulations to new experimental setups may therefore require dedicated theoretical derivations and implementations, even when the underlying physical processes are similar. Here, we present a unified time-dependent framework for the simulation of linear and nonlinear vibronic spectra within the harmonic approximation. Optical responses, transition amplitudes, and multi-time correlations are described using a common representation of molecular operators and their time evolution. By separating the molecular contributions from the experimental conditions, different spectroscopies can be simulated without deriving and implementing dedicated response expressions. Nuclear contributions are evaluated analytically using Gaussian generating functions and moments, accounting for vibrational frequency changes, equilibrium displacements, Duschinsky mixing, and Herzberg--Teller effects without explicit summation over intermediate vibronic states. The framework is implemented in an open-source package, ARIES, where calculations are defined by providing electronic-structure data, specifying the sequence of light--matter interactions, the experimental conditions, and the desired spectroscopic quantity. The formulation is validated against independent numerical calculations and applied to rhodamine 6G, retaining all 186 vibrational modes and simulating one-photon absorption (OPA), resonance Raman (RR), coherent anti-Stokes Raman scattering (CARS), stimulated Raman scattering (SRS), and two-dimensional electronic spectroscopy (2DES) from the same molecular description. These results demonstrate how different spectroscopic experiments can be investigated within a single theoretical and computational framework.",
    "source": "arxiv"
@@ -37,12 +37,12 @@
    "primary_category": "q-bio.MN",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Whether applied to enzymes or electrochemistry, catalysts must allocate their active sites between substrate binding and product release.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Whether applied to enzymes or electrochemistry, catalysts must allocate their active sites between substrate binding and product release.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Whether applied to enzymes or electrochemistry, catalysts must allocate their active sites between substrate binding and product release. In chemical engineering, the Sabatier principle describes limits to reaction rates that arise because of tradeoffs between accumulating bound intermediates and releasing bound products. Recent research showed that driving catalysts out of steady-state, e.g., via an oscillating voltage at a reactive surface, can greatly increase turnover, but models of this 'dynamic catalysis'' typically describe bulk chemical reactors. Drawing inspiration from stochastic models of kinetic proofreading by enzymes, we show that microscopic catalysts can also perform dynamic catalysis. We develop a model of a stochastic catalyst that achieves turnover enhancement without external oscillatory drive. Turnover enhancement is instead linked to random, uncoordinated conformational transitions of the catalyst. Such catalysts can expend biochemical energy, e.g., as ATP, to improve turnover well above steady-state limits. We further observe a speed-energy tradeoff whereby dynamic operation increases turnover, but at the inevitable cost of increased dissipation via ''futile cycling.'' Such linkage of turnover enhancement to futile cycling could explain the loose coupling between energy expenditure and mechanical work that has been observed for some motor proteins. Since kinetic proofreading couples energy expenditure to improved catalytic selectivity, we investigated the selectivity of dynamic catalysts. We show that dynamic catalysts expend energy to gain speed but cannot exceed equilibrium limits on selectivity, which is the opposite of kinetic proofreading.",
    "source": "arxiv"
@@ -882,51 +882,6 @@
     "why": "Electron density is usually obtained from slow quantum calculations, so a fast, transferable estimate could make reactivity analyses practical for much larger molecules such as proteins. The text claims accuracy close to density-functional theory for most properties, but the reach of that claim beyond the reported tests is not something the summary can confirm."
    },
    "abstract": "Universal machine-learning potentials predict molecular structure and stability at the accuracy of quantum mechanics, for a fraction of the cost. Properties derived instead from knowledge of the electronic structure give profound insights into chemical reactivity, but are not accessible with the same ease or transferability. We train PET-rho-OMol25, a model of the ground-state electron density and spin polarization of molecular systems on four million OMol25 structures in multiple charge and spin states. The model makes predictions for entire proteins in a few seconds on a single GPU, and enables estimation of important diagnostics of molecular structure and reactivity, such as vibrational Stark measurements, halogen $\\sigma$-holes, hydrogen-bond basicities and core-level shifts, as well as spin density for redox chemistry and magnetism. PET-rho-OMol25 has an accuracy close to density-functional theory, with its least reliable predictions flagged by its built-in uncertainty estimator, for most properties and classes of compounds. It can be used as a drop-in replacement for electronic-structure calculations of the density, making insightful analyses available for larger and more complex structures.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31432",
-   "title": "Current-Dependent Meta-GGA and Local Hybrid Functionals for Relativistic NMR Shifts",
-   "url": "https://arxiv.org/abs/2611.31432",
-   "authors": [
-    "Yannick J. Franzke",
-    "Christof Holzer"
-   ],
-   "label": "arXiv:2611.31432v1",
-   "primary_category": "physics.chem-ph",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "research-level",
-    "one_liner": "The paper derives and implements a two-component relativistic version of the current-dependent kinetic-energy density for meta-GGA and local hybrid density functionals in NMR shielding and shift calculations, using a Kramers-restricted Kohn-Sham reference and SAP-X2C relativistic treatment.",
-    "plain": "Chemists use computer models to predict NMR spectra, the fingerprint signals that show how atoms sit in a molecule. For compounds with heavy atoms, relativistic effects matter, and the standard software support for the more accurate modern calculation methods is limited. This paper presents a way to include a more gauge-consistent form of one such method in relativistic NMR calculations.</plain>\n<parameter name=\"why\">Predicting NMR shifts for heavy-element compounds is useful for checking and interpreting experiments, so a more reliable calculation method could help. The text presents the formulation and its gauge invariance, but it does not report benchmark accuracy numbers in the excerpt, so its practical gain is not established here.</plain>\n<parameter name=\"background\">- NMR chemical shift: the frequency at which a nucleus resonates, sensitive to its local electronic environment.\n- Density functional theory (DFT): a computational method that gets molecular energies and properties from electron density instead of full wavefunctions.\n- Meta-GGA and local hybrid functionals: refined DFT approximations that use extra density information (such as kinetic-energy density) to improve accuracy.\n- Gauge invariance: results do not depend on the arbitrary choice of reference origin for the magnetic vector potential; this is needed for reliable magnetic properties.\n- Relativistic effects and spin-orbit coupling: important for heavy atoms; they make electron currents and spin mix, so the calculation must treat current densities in the ground state.\n- Two-component (X2C) theory: a simplified relativistic framework that approximates the full four-component Dirac treatment.\n- Kramers-restricted Kohn-Sham: a reference-state formalism for systems with time-reversal symmetry in relativistic calculations.",
-    "why": ""
-   },
-   "abstract": "NMR chemical shifts are key for the characterization of novel compounds. Especially for molecules with heavy elements, the experimental data is often corroborated with computational studies in density functional theory (DFT). However, modern meta-generalized gradient approximations (meta-GGAs) and local hybrid functionals are not widely supported in relativistic calculations with quantum chemistry program suites. So far, their current-dependent generalization in the spirit of Dobson, Becke, and Tao was not presented at all. This generalization ensures gauge invariance and does not introduce artifacts--unlike the more popular field-dependent generalization of the kinetic-energy density. In non-relativistic and scalar-relativistic calculations, the first was shown to be superior but the current density only arises due to the magnetic field perturbation. In contrast, spin--orbit coupling also induces current densities in the preceding ground-state calculation and the DFT framework needs to be generalized to a current density functional theory (CDFT) for consistency with the current-dependent response equations. Herein, we present the two-component relativistic generalization of the current-dependent kinetic-energy density of a Kramers-restricted Kohn--Sham reference for meta-GGAs and local hybrid functionals in NMR calculations. The extension is invariant under a position-dependent phase and a position-dependent spin rotation of the spinors, or a local U(1)$\\times$SU(2) transformation. Relativistic effects are considered with exact two-component theory using a superposition of atomic potentials to include the two-electron picture-change correction (SAP-X2C).",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.30014",
-   "title": "Spin-adapted state preparation for quantum chemistry",
-   "url": "https://arxiv.org/abs/2611.30014",
-   "authors": [
-    "Matthew L. Sims-Goh",
-    "Fredrik Hasselgren",
-    "Hamza Jnane"
-   ],
-   "label": "arXiv:2611.30014v1",
-   "primary_category": "quant-ph",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Quantum phase estimation: a quantum algorithm for finding the energy of a molecule, which needs a good approximate starting state.\n- Fault-tolerant cost: the count of expensive error-corrected operations (such as Toffoli gates) and the number of ancilla (helper) qubits a circuit needs.\n- Matrix product state (MPS): a chain-like way of compactly writing a quantum state of many particles, built with the density matrix renormalisation group (DMRG) method.\n- Spin and symmetry: a molecule's total spin is conserved, and exploiting that conservation reduces the number of amplitudes to store; \"block-sparse\" means storing only the nonzero blocks that respect a symmetry.\n- Unitary group approach: a standard way of labelling electron configurations and spin states in quantum chemistry.\n- Clebsch-Gordan coefficient: a number from angular momentum theory that tells how spin states combine.\n- Active space model: a reduced set of orbitals and electrons chosen to capture the strongly correlated part of a molecule.",
-    "difficulty": "research-level",
-    "one_liner": "The paper shows that spin-adapted DMRG matrix product states, indexed by unitary group approach steps, form an abelian-symmetric MPS that block-sparse protocols can load at a cost set by the spin-multiplet count, followed by a per-site Clebsch-Gordan rotation, and gives Toffoli and ancilla resource estimates for singlet ground states of iron-sulphur active space models.",
-    "plain": "Quantum computers could in principle estimate the energy of molecules that are hard to model on ordinary computers, but they first need a good starting state, and building that state is expensive. This paper proposes a way to prepare a starting state that respects the total spin of the molecule, which lets the circuit store fewer amplitudes. The authors estimate the cost of their circuits for model iron-sulphur clusters and report lower Toffoli-gate counts and fewer ancilla qubits than the comparison methods they name.",
-    "why": "Preparing the initial state is a major fault-tolerant cost for phase estimation on strongly correlated molecules, so cheaper preparation bears directly on whether such calculations become practical. The results are resource estimates from the paper's own circuit designs, not hardware demonstrations, so the size of the practical gain remains to be tested."
-   },
-   "abstract": "Quantum phase estimation for strongly-correlated molecules requires an initial state of high overlap with the true ground state, and preparing one is a significant fault-tolerant cost. Matrix product states (MPS) produced by the density matrix renormalisation group (DMRG) are a leading choice, yet existing circuits treat their tensors as dense or do not use the full symmetries present in molecular electronic Hamiltonians. In quantum chemistry, DMRG also exploits total spin, a non-abelian symmetry, storing one amplitude per spin multiplet instead of one per state. We show that the reduced tensors of such a spin-adapted MPS, labelled by the steps of the unitary group approach, form an abelian-symmetric MPS, which existing block-sparse preparation protocols can load at a cost set by the multiplet count. One state-independent rotation per site, determined by a Clebsch-Gordan coefficient, then returns the state to the occupation basis. We provide resource estimates for our circuits on singlet ground states of active space models of iron-sulphur clusters, finding improvements in Toffoli count up to $135\\times$ compared to dense methods and $4.9\\times$ compared to block-sparse methods applied to the same states, with up to $3.7\\times$ fewer ancilla qubits required.",
    "source": "arxiv"
   }
  ]

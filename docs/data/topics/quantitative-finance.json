@@ -1,6 +1,6 @@
 {
  "slug": "quantitative-finance",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.41262",
@@ -14,12 +14,12 @@
    "primary_category": "q-fin.PM",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Going beyond conventional mean variance optimization, we develop a thermodynamically motivated framework for portfolio allocation.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Going beyond conventional mean variance optimization, we develop a thermodynamically motivated framework for portfolio allocation.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Going beyond conventional mean variance optimization, we develop a thermodynamically motivated framework for portfolio allocation. Portfolio free energy incorporates two distinct temperatures: an allocation temperature, linked to economic policy uncertainty, controls diversification; a return temperature, linked to financial stress, governs the penalty on higher moments of returns. Together, they allow allocations to respond separately to forecast uncertainty and fat-tailed return risk, with applications including the Wealth Allocation Framework.",
    "source": "arxiv"
@@ -36,12 +36,12 @@
    "primary_category": "q-fin.RM",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Which covariance estimation errors change a constrained bond hedge?",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Which covariance estimation errors change a constrained bond hedge?",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Which covariance estimation errors change a constrained bond hedge? The relevant discrepancy is the change in instrument covariances with the portfolio remaining after a reference hedge. We characterize exact invariance under convex constraints, bound the position response in the candidate risk metric, and give a candidate-side regret certificate with exact slack. Under training orthogonality, these errors depend on reconstruction residuals alone; reconstruction-only hedges cannot reduce their own projected training residual risk relative to the reference position. Monthly hedges for three portfolios in the United States, Germany and Japan (1994--2023) show that exposure weighting improves reconstruction in all nine unhedged portfolios but only one at model-specific positions after output refitting. Selection by past constrained losses rather than curve reconstruction lowers volatility in seven of nine cells; none survives multiplicity adjustment, and the exercise is exploratory. When direct covariance estimates are included, loss-based selection improves on the fixed sample covariance in only three cells and increases turnover. Controlled experiments show when instrument dimension, estimation history and existing regularization make compression valuable.",
    "source": "arxiv"
@@ -770,51 +770,6 @@
     "why": "Time-consistency is a basic requirement for dynamic risk measures used in finance and insurance, so a precise test for it is useful for the theory. The text also links the result to backward stochastic differential equations and to dynamic programming in stochastic control, which may make it relevant to those areas; the wider practical reach is not stated in the text."
    },
    "abstract": "We characterize the time-consistency of convex, cash-subadditive dynamic risk measures in terms of their minimal penalty. The dual variables are conditional sub-probability densities, which factorize across an intermediate date in many ways, according to how the discount is allocated to the two periods. We introduce an infimal cocycle property, in which the penalty is the infimum over all such factorizations, and show that it is equivalent to time-consistency, with the infimum attained. This holds on $L^\\infty$ under continuity from below, and on $L^p$, $p<\\infty$, without continuity assumptions. In the cash-additive case it reduces to the classical cocycle property. For risk measures induced by BSDEs, it represents the dynamic programming principle of a stochastic control problem whose value is the penalty.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32791",
-   "title": "Rough log-normal stochastic volatility with quadratic drift: second-moment stability and the martingale property under positive correlation",
-   "url": "https://arxiv.org/abs/2611.32791",
-   "authors": [
-    "Artur Sepp",
-    "Parviz Rakhmonov"
-   ],
-   "label": "arXiv:2611.32791v1",
-   "primary_category": "q-fin.MF",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Stochastic volatility: a model in which the size of price fluctuations is itself random and evolves over time.\n- Log-normal model: volatility is modelled as the exponential of a random process, so it stays positive.\n- Rough volatility and fractional kernels: a memory term with a fractional (Volterra) kernel, which makes volatility paths rougher than standard diffusions; the Hurst exponent sets the roughness.\n- Moments: the expected value of a power of a random quantity, e.g. the second moment is the expected squared value; boundedness of moments indicates stability.\n- Martingale: a process whose expected future value equals its current value, i.e. no predictable drift; a \"fair\" game.\n- Share measure: a change of probability viewpoint (numéraire) used in pricing, under which the asset price is a martingale.\n- VIX: a market index of expected short-term volatility derived from option prices.\n- Implied volatility smile: the pattern of option implied volatilities across strikes.",
-    "difficulty": "research-level",
-    "one_liner": "The paper extends a log-normal stochastic volatility model with quadratic drift to a rough (fractional Volterra) setting, derives second-moment stability thresholds and a martingale condition under the share measure, and reports calibration to Bitcoin and Ether option smiles under positive correlation.",
-    "plain": "The paper studies a mathematical model of how the price swings of an asset (here, the size of its fluctuations over time) evolve randomly. The authors show the model has a well-behaved, non-negative solution over any finite period, and they work out when its average squared size stays bounded and when a price built on it is a fair \"martingale\" (no expected drift). They also test the model against option prices for Bitcoin and Ether and link it to a simple model of trades pushing prices.",
-    "why": "Volatility models of this kind are used to price options and volatility indices such as the VIX, so exact conditions for stability and fairness matter for pricing and simulation. The text does not show how the results compare with existing rough-volatility models in practice, and the claim that the martingale condition is necessary is proved only for one class of kernels, with the singular-kernel case left open."
-   },
-   "abstract": "We extend the log-normal stochastic volatility model with quadratic drift to a fractional Volterra equation. The volatility has a unique global non-negative solution with finite moments on every finite horizon. With linear drift we derive the conditional first and second moments, expected integrated variance and conditional squared VIX. We give the exact threshold for a uniformly bounded second moment and the exponential growth rate above it. With positive quadratic damping the second moment is uniformly bounded for every admissible Hurst exponent and volatility of volatility. A separate bound on long-run expected integrated variance per unit time depends only on the drift parameters. Under the share measure the volatility beta offsets the quadratic damping. The price is a true martingale when damping covers beta. For a positive finite exponential mixture this condition is also necessary. The converse for a singular fractional kernel remains open. We illustrate calibration under positive correlation on observed Bitcoin and Ether option smiles and benchmark the simulation against exact moments. A marked order-flow construction relates multiplicative volatility noise to signed trade impacts arriving at a rate proportional to variance. A small state-dependent bias generates the quadratic drift. We establish a stopped diffusion limit for the constant kernel.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32790",
-   "title": "Delta-Vega Hedging with Deep Reinforcement Learning: From Simulation to Reality",
-   "url": "https://arxiv.org/abs/2611.32790",
-   "authors": [
-    "Michele Colombi",
-    "Marco Di Francesco",
-    "Pietro Rossi"
-   ],
-   "label": "arXiv:2611.32790v1",
-   "primary_category": "q-fin.CP",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Option: a contract giving the right to buy or sell an asset at a set price later; its value depends on the asset price and its volatility.\n- Hedging: taking offsetting positions so that a portfolio's losses from market moves are reduced.\n- Delta hedge: offsetting price risk by holding the underlying asset in proportion to the option's price sensitivity (delta).\n- Vega: an option's sensitivity to volatility; a delta-vega hedge also trades a second option to offset volatility risk.\n- Stochastic volatility model: a price model in which volatility itself changes randomly over time.\n- Transaction costs and discrete-time trading: trades cost money and happen at fixed intervals rather than continuously.\n- Reinforcement learning: an agent learns a trading rule by trial and error against a reward signal; PPO is a common training algorithm.\n- Profit-and-loss (P&L) dispersion: the spread of outcomes, used here as a measure of hedging risk.",
-    "difficulty": "research-level",
-    "one_liner": "The paper trains a PPO deep reinforcement learning agent to delta-vega hedge option portfolios under discrete trading and transaction costs, using the underlying asset and a longer-dated option, with simulation tests and an out-of-sample check on S&P 500 index option data.",
-    "plain": "Traders who sell options need to offset the risk that prices move, and also the risk that market volatility (how much prices swing) changes. This paper asks whether a learning-based trading agent can do that using the underlying asset plus a second, longer-dated option, while keeping trading costs in mind. The authors train the agent on simulated data, restrict it to inputs a trader could see in the market, and then test it on historical S&P 500 option data.",
-    "why": "Hedging volatility risk is costly and is a practical concern for option desks, so an approach that holds up on real market data under transaction costs is relevant to derivatives practice. The paper reports that its advantage appears mainly in high-volatility periods and at higher costs; how far these results generalise beyond the tested data is not established by the text."
-   },
-   "abstract": "Hedging an option portfolio with the underlying asset alone leaves the position exposed to changes in volatility, which can be managed by trading another derivative, at higher transaction costs. We propose a deep reinforcement learning approach to hedge both price and volatility risk under discrete-time trading and transaction costs, by trading the underlying asset and a second, longer-dated option. We train the agent with Proximal Policy Optimization (PPO) on synthetic data from a stochastic volatility model, and restrict its state to quantities observable in the market, so that the policy learned in simulation applies directly to market data. In simulation, we validate the policy against semi-analytical Delta and Delta-Vega hedging benchmarks. PPO matches Delta-Vega's objective at baseline transaction costs and increasingly outperforms it as costs rise, with both two-instrument strategies consistently outperforming the single-instrument Delta hedge. On historical S&P 500 index option data, we benchmark our approach against practitioner Black-Scholes Delta and Delta-Vega hedging strategies. The two-instrument strategies roughly halve the profit-and-loss dispersion of the Delta hedge, and PPO attains a lower profit-and-loss volatility than Delta-Vega at comparable transaction costs. PPO holds more of the hedging option than Delta-Vega, in line with the stochastic-volatility model hedge, and its advantage is concentrated in high-volatility episodes.",
    "source": "arxiv"
   }
  ]

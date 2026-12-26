@@ -1,6 +1,6 @@
 {
  "slug": "security-cryptography",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.39922",
@@ -14,12 +14,12 @@
    "primary_category": "cs.CR",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Physical layer security (PLS) exploits the characteristics of wireless propagation and antennas to provide security at the waveform level.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Physical layer security (PLS) exploits the characteristics of wireless propagation and antennas to provide security at the waveform level.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Physical layer security (PLS) exploits the characteristics of wireless propagation and antennas to provide security at the waveform level. This work addresses transmitted symbol privacy, namely an eavesdropper's ability to distinguish between transmitted symbols. Existing PLS techniques are assessed via metrics such as bit error rate (BER), secrecy capacity, mutual information leakage, and physical layer randomness (PLR). While these characterize reliability, secrecy, leakage and statistical randomness, they do not quantify symbol distinguishability at an eavesdropper. Differential privacy (DP) provides measurable privacy guarantees by limiting how much an observer can infer about an input from its output, and has been successfully used in statistical data release and machine learning. We therefore introduce DP as a novel privacy metric for directional modulation (DM) based PLS systems. Modeling the eavesdropper channel as a binary symmetric channel (BSC), we derive a closed-form relationship between the privacy budget and eavesdropper BER and study its analytical properties. Perfect differential privacy is achieved if and only if BER equals 0.5, challenging the common practice of reading a high eavesdropper BER as strong security without considering its proximity to 0.5. To bridge theoretical privacy with practical cryptographic security, physical layer randomness is further employed to derive DP bounds. Results based on NIST statistical randomness testing (STS) show that only BER values in the interval [0.49, 0.51] satisfy all randomness requirements, yielding an equivalent DP budget, i.e., an eavesdropper advantage of 1% over random guessing, or a normalized worst-case distinguishability of 2% from Eve's perspective. Finally, simulation and experimental results suggest that several high BER DM techniques reported in the literature correspond to weaker privacy guarantees.",
    "source": "arxiv"
@@ -35,12 +35,12 @@
    "primary_category": "cs.CR",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Fault-tolerant quantum computers running Shor's algorithm threaten widely deployed RSA and elliptic-curve cryptography.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Fault-tolerant quantum computers running Shor's algorithm threaten widely deployed RSA and elliptic-curve cryptography.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Fault-tolerant quantum computers running Shor's algorithm threaten widely deployed RSA and elliptic-curve cryptography. Migrating affected software to post-quantum cryptography requires identifying which source occurrences need modification and which can be dismissed. We propose SOVA-Q, a neuro-symbolic triage method that separates semantic review from dismissal authority: heuristics and large language model (LLM) roles propose interpretations, while source-based verification authorizes removal. On 602 historical occurrences in Python, Java, and JavaScript, SOVA-Q retains 297 of 298 reference positives. Relative to the single-LLM baseline, recall rises from 88.59% to 99.66% and F1 from 66.17% to 70.55%. Across four LLMs, replaying identical role judgments with source-obligation dismissal improves F1 by 3.96--4.66 percentage points. A separate C++ feasibility pilot comprises 36 component and 16 configuration questions. The symbolic layer requires no additional LLM requests over the multi-agent baseline. These emerging results support source-verified triage and motivate broader checking contracts and reviewed migration changes.",
    "source": "arxiv"
@@ -842,49 +842,6 @@
     "why": "Privacy-preserving data collection is increasingly used, and this work points out that its privacy guarantees do not protect the accuracy of results against malicious participants. The text does not say how these attacks would perform against deployed systems or what defenses exist, so its practical reach is uncertain."
    },
    "abstract": "With the increasing adoption of privacy-preserving techniques in dynamic graph analysis, local differential privacy (LDP) has become a fundamental paradigm for protecting user data in decentralized environments. However, despite its strong privacy guarantees, LDP-based dynamic graph protocols remain vulnerable to data poisoning attacks through malicious data injection. In this paper, we present the first systematic study of data poisoning attacks against privacy-preserving dynamic graphs under the LDP framework. Considering the temporal evolution of dynamic graphs, we identify key challenges in attack design and evaluation, including how to schedule attack resources across time and how to measure cumulative attack impact. To address these challenges, we introduce an absolute gain metric to quantify the overall deviation of graph statistical metrics before and after attacks across time. Based on this metric, we further propose a unified poisoning attack framework for dynamic graphs, which consists of target node selection, dynamic fake node scale scheduling, and fake edge injection. Within this framework, we design a temporal enhanced attack (TEA) strategy that dynamically schedules attack resources to maximize attack effectiveness, along with two baseline strategies, equal-scale attack (ESA) and random-scale attack (RSA), for comparison. Extensive experiments on real-world and synthetic datasets demonstrate that the proposed attacks can significantly degrade the accuracy of graph metric estimation for target nodes.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31331",
-   "title": "Trustworthy Edge AI: Security, Privacy, and Resilience for Distributed Intelligence",
-   "url": "https://arxiv.org/abs/2611.31331",
-   "authors": [
-    "Jaydip Sen",
-    "Subhasis Dasgupta"
-   ],
-   "label": "arXiv:2611.31331v1",
-   "primary_category": "cs.CR",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Edge AI: running AI models on or near the device that collects the data, instead of only in the cloud.\n- Attack surface: the number of points where an attacker could get in; more varied devices means more of these points.\n- Zero-trust: a model where no device or connection is trusted by default and each must be verified.\n- Attestation: a device proving to others that its software is genuine and unaltered.\n- Federated learning: several devices improve a shared model by sending back model updates instead of their raw data.\n- Differential privacy: adding controlled noise so that results reveal little about any single person's data.\n- Adversarial robustness: how well a model resists inputs deliberately crafted to fool it.",
-    "difficulty": "intermediate",
-    "one_liner": "A book chapter surveying security, privacy, and resilience mechanisms for Edge AI systems, with a call for cross-layer design, drawing on case studies from smart cities, autonomous vehicles, healthcare, and industrial IoT.",
-    "plain": "This is an overview chapter about keeping AI running on local devices (such as sensors, cars, and hospital equipment) rather than in distant data centers. It explains the ways such systems can be attacked or fail, and reviews protective methods like trusted hardware, checking device identity, and training AI on shared data without pooling the raw data in one place. The text is a survey and argument rather than a report of new experimental results.",
-    "why": "Edge AI is spreading into cities, vehicles, and healthcare, so how these systems protect data and keep working under attack matters to many fields. The text itself gives no measured findings, so it is best read as a guide to open questions and trade-offs rather than evidence for any specific method."
-   },
-   "abstract": "This chapter examines the principles and emerging research directions for building secure, privacy-preserving, and resilient Edge Artificial Intelligence (Edge AI) systems. As intelligence shifts from centralized clouds to distributed edge environments, challenges arise in ensuring data integrity, privacy, and reliable operation under adversarial and uncertain conditions. The chapter analyzes Edge AI architectures, emphasizing the expanded attack surface due to heterogeneous devices, resource constraints, and dynamic networks. It reviews core security mechanisms, including hardware-rooted trust, zero-trust models, secure communication, and attestation. Privacy-preserving approaches, such as federated learning, secure aggregation, and differential privacy, enable collaborative intelligence without centralized data sharing. Resilience strategies, including fault tolerance, adversarial robustness, and adaptive orchestration, are also explored. Case studies from smart cities, autonomous vehicles, healthcare, and industrial IoT illustrate practical trade-offs. The chapter advocates a holistic, cross-layer design integrating security, privacy, and resilience for trustworthy edge intelligence.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31681",
-   "title": "Your bids are showing: re-identifying power plants in anonymized market data, and a differentially private alternative",
-   "url": "https://arxiv.org/abs/2611.31681",
-   "authors": [
-    "Nikhil Ravi"
-   ],
-   "label": "arXiv:2611.31681v1",
-   "primary_category": "eess.SY",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Offer curve: a plant's stated willingness to sell power at each price level, by hour.\n- Merit order: ranking plants from cheapest to most expensive offer to build the market supply curve.\n- Clearing price: the price where supply meets demand in the market.\n- Masking/anonymization: replacing names with codes; the paper tests whether this hides identity.\n- Re-identification: linking anonymous records back to real plants using other public data.\n- Differential privacy: a guarantee that the published output barely changes whether any one unit's data is included; adds calibrated random noise. Zero-concentrated differential privacy (zCDP) is one formal way to measure this, and epsilon (ε) sets the strength (smaller is stronger).\n- Fuel group: a category such as gas, coal, wind or hydro.\n- Combined-cycle: a type of gas plant.",
-    "difficulty": "research-level",
-    "one_liner": "The paper shows that PJM-style masking of power-plant offer curves in anonymized electricity market data can be undone by matching against public plant data, and proposes a differentially private monthly aggregate release with stated accuracy trade-offs.",
-    "plain": "Electricity markets publish how much each power plant is willing to sell at each price, so analysts can study prices and spot possible manipulation. Some grid operators hide plant names with codes, assuming this keeps the offers private. Using Texas (ERCOT) data where the names are public as a test, the authors found that public fuel and emissions records could still match many coded units back to their plants.",
-    "why": "It matters for how grid regulators and market monitors decide what data to publish and how much privacy they can actually promise. The paper also offers a noisy aggregate release that keeps the main market measures usable, though its results come from one market and its own simulations, and the claim that PJM's feed would fail the same way is an expectation rather than a tested result."
-   },
-   "abstract": "ERCOT publishes every generator's hourly offer curve 60 days after the operating day. Market monitors, researchers and traders use these records to study the merit order and check for withholding. PJM publishes the same kind of data with unit names replaced by codes, on the view that masking keeps offers confidential. We test that view on ERCOT data from 2024 to 2026, where names are public and so provide ground truth, by masking the records under PJM's published rules. Public EIA and EPA data match 25% of the masked units we can score (32% of their capacity) to their plant, and 45% fall within the top five guesses. PJM's feed carries the same fields, so we expect masking to fail there too. Publishing exact fuel-group totals instead does not help. An attacker who knows the other units in a group recovers one unit's high-price offers exactly, and an outsider who knows only the target's outage dates reaches a correlation of 0.77, most of it from a few renewable and hydro units that offer at very high prices (0.32 over fossil units). We propose a differentially private release: monthly totals by fuel group and price bin, with Gaussian noise calibrated under zero-concentrated differential privacy so that each unit's whole year of offers is protected. It publishes an unbiased noisy layer and derives a monotone supply curve and shares from it at no extra privacy cost. At $\\varepsilon=10$ per unit-year the market supply curve stays within 11% of the truth, the implied clearing price within \\$3.0/MWh, and the attacker's correlation falls to 0.23. Whether an analysis still works depends on one ratio, how much the true quantity varies month to month against the noise, which predicts the accuracy of totals to within 0.05. The clearing price, supply slope and combined-cycle capacity remain usable, but no monthly release, private or exact, can answer questions about single hours or single units.",
    "source": "arxiv"
   }
  ]

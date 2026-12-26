@@ -1,6 +1,6 @@
 {
  "slug": "harmonic-analysis",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.40281",
@@ -30,12 +30,12 @@
    "primary_category": "math.CA",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "We study the boundedness of maximal singular integral operators associated with radial cutoffs.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study the boundedness of maximal singular integral operators associated with radial cutoffs.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study the boundedness of maximal singular integral operators associated with radial cutoffs. Let angular kernel $\\Omega$ be a measurable function on $\\Sph$ and satisfies the spherical cancellation condition. First, when $\\Omega\\in L^\\infty(\\Sph;\\C)$, we establish the $L^p$ boundedness, $1<p<\\infty$, and a weak-type $(1,1)$ estimate for maximal singular integrals associated with standard radial cutoffs. Furthermore, when $\\Omega$ is nonzero and satisfies the Dini condition, we show that, for every nondecreasing standard radial cutoff $\\psi$, the maximal singular integral operator $T^{\\psi}_{\\Omega,*}$ is bounded from $H^1$ to $L^1$ if and only if $\\psi$ satisfies the Dini condition; this is also equivalent to the existence of a $(1,\\infty)$-atom $a_\\Omega$ such that $T^{\\psi}_{\\Omega,*}a_\\Omega\\in L^1(\\R^d)$. In addition, if $\\Omega$ is continuous and nonzero and $\\psi$ is a standard radial cutoff with a jump discontinuity, then $T^{\\psi}_{\\Omega,*}:H^1\\to L^{1,q}$ is bounded for $1\\le q \\le \\infty$ if and only if $q=\\infty$. Finally, we apply these results to the Poisson equation: when $f\\in H^1$, radial truncation approximations of the second weak derivatives of the solution to $-\\Delta u=f$ are uniformly controlled in $L^1$ over all truncation scales, and the approximations converge stably.",
    "source": "arxiv"
@@ -52,12 +52,12 @@
    "primary_category": "math.CA",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "We prove that the maximal Bochner--Riesz operator $T^\\lambda_*$ is bounded on $L^{4/3}(\\mathbb{R}^2)$ whenever $\\lambda>1/8$, settling a conjecture of Tao for $1<p\\le\\frac43$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We prove that the maximal Bochner--Riesz operator $T^\\lambda_*$ is bounded on $L^{4/3}(\\mathbb{R}^2)$ whenever $\\lambda>1/8$, settling a conjecture of Tao for $1<p\\le\\frac43$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We prove that the maximal Bochner--Riesz operator $T^\\lambda_*$ is bounded on $L^{4/3}(\\mathbb{R}^2)$ whenever $\\lambda>1/8$, settling a conjecture of Tao for $1<p\\le\\frac43$. The key ingredient is a radial local constancy principle that allows us to merge nearby radii. We combine this with C\\'ordoba's geometric argument for the planar Nikodym maximal function.",
    "source": "arxiv"
@@ -812,51 +812,6 @@
     "why": "Inequalities of the Sobolev and Nash type are basic tools for judging how fast diffusions and random walks behave, so results that hold on graphs and on products of graphs may be useful to researchers in analysis and probability. The text does not indicate applications beyond this theory, so the wider significance is uncertain."
    },
    "abstract": "We study weak monotonicity of heat kernel and ball averaged functionals on weighted graphs, and the associated critical exponents. Under sub-Gaussian heat kernel estimates, weak Bakry-\\'Emery estimates for the semigroup are proved, with explicit values of the H\\\"older regularity exponent in the strongly recurrent case. Applications of the theory include Gagliardo-Nirenberg, Sobolev, Nash and isoperimetric inequalities on strongly recurrent graphs and their products.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31874",
-   "title": "Normal and Unitary Operators on Smooth Banach Spaces via the Duality Mapping",
-   "url": "https://arxiv.org/abs/2611.31874",
-   "authors": [
-    "Mohammed Shameem",
-    "Deepesh K. P"
-   ],
-   "label": "arXiv:2611.31874v1",
-   "primary_category": "math.FA",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Operator: a rule that maps vectors in a space to vectors in the same or another space.\n- Hilbert space: a space with an inner product (a way of measuring angles and lengths), the setting of classical quantum-style operator theory.\n- Banach space: a complete space where lengths are measured by a norm but angles need not be defined.\n- Smooth Banach space: a Banach space in which the norm has no sharp corners, so each vector has a unique supporting direction.\n- Duality mapping: a rule that assigns to each vector a set of matching functionals (linear measuring tools) of the same size, replacing the inner product.\n- Normal and unitary operators: classes of operators that commute with their own adjoint and preserve length, respectively, in Hilbert spaces.\n- Spectrum: the set of scalars for which an operator minus that scalar fails to be invertible.",
-    "difficulty": "research-level",
-    "one_liner": "The paper extends the notions of normal and unitary operators, and the spectral properties of normal operators, from Hilbert spaces to smooth Banach spaces by using the duality mapping.",
-    "plain": "Mathematicians have long studied a special class of operators (maps that transform vectors in a space) that behave nicely on Hilbert spaces, which are spaces where lengths and angles work as in ordinary geometry. This paper asks how much of that theory survives in a wider family of spaces called smooth Banach spaces, where a geometric tool called the duality mapping replaces the inner product. The text reports that the authors define normal and unitary operators in this setting, prove several characterisations of them, and find that many classical properties carry over.",
-    "why": "The work is a generalisation of a well-known part of functional analysis, so its value lies in showing which classical results depend on the inner product and which do not. The provided text does not say which specific applications, if any, it connects to, so the wider significance is uncertain."
-   },
-   "abstract": "This article extends the classical notions of normal and unitary operators from Hilbert spaces to smooth Banach spaces through the duality mapping. The class of normal operators introduced in this setting contains, as a special case, the self-adjoint operators on smooth Banach spaces defined via the duality mapping. We establish several characterisations of these operators and investigate their fundamental properties. In particular, we examine various spectral properties of normal operators on smooth Banach spaces. These results demonstrate that many fundamental aspects of the classical theory of normal and unitary operators on Hilbert spaces persist in the smooth Banach space setting.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31933",
-   "title": "Kernel Estimates and Calder\\'{o}n-Zygmund Theory in the $(k,a)$-generalized Laguerre setting",
-   "url": "https://arxiv.org/abs/2611.31933",
-   "authors": [
-    "Mingwei Shi",
-    "Yongsheng Han",
-    "Yu Liu"
-   ],
-   "label": "arXiv:2611.31933v1",
-   "primary_category": "math.FA",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Heat kernel: the function describing how heat (or a quantity) spreads from a point over time.\n- Poisson kernel: a related smoothing function, here obtained by \"subordination\" (averaging heat-type behavior over time).\n- Dunkl Laplacian: a generalized second-derivative operator that incorporates reflection symmetries of a finite group.\n- Laguerre setting: a framework built around Laguerre-type operators, here with an extra power weight parameter a.\n- Calderón–Zygmund operators: singular integral operators whose kernels obey size and smoothness conditions, which yield L^p bounds from L^2 bounds.\n- L^p spaces, weak type (1,1), BMO (functions of bounded mean oscillation): standard measures of size and of boundedness.\n- T1 theorem: a criterion that reduces L^2 boundedness of an operator to checking its action on the constant function 1 (and its adjoint), plus a weak boundedness condition.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves heat and Poisson kernel estimates for the operator ||x||^{2-a} Δ_k in the (k,a)-generalized Laguerre setting (Dunkl Laplacian over a finite reflection group), and builds a Calderón–Zygmund singular integral theory on it, including a T1 characterization of L^2 boundedness.",
-    "plain": "This is a piece of pure mathematics about how heat and diffusion spread under a specific, somewhat unusual rule of motion, one that mixes ordinary spatial change with symmetries given by mirror-like reflections. The authors pin down the size and smoothness of the \"spreading\" kernel that describes this process. From those estimates they develop a general toolkit for a family of averaging operators on this setting and give a test for when such operators behave well on signals.",
-    "why": "The text presents this as a systematic extension of classical harmonic analysis tools (Calderón–Zygmund theory and the T1 theorem) to a new, symmetry-twisted setting. The text does not state specific applications, so its wider significance is uncertain from the abstract alone."
-   },
-   "abstract": "In this paper, we establish heat and Poisson kernel estimates for $\\mathfrak L=\\|x\\|^{2-a}\\Delta_k$ in the $(k,a)$-generalized Laguerre setting, where $\\Delta_k$ is the Dunkl Laplacian associated with a finite reflection group. The heat kernel is nonnegative, symmetric, and conservative, and satisfies a Gaussian bound in the orbit distance together with polynomial decay in the distance between the transformed coordinates. The Poisson kernel, obtained by subordination, satisfies corresponding size and time-derivative estimates, while $-t\\partial_t p_t$ has integral zero in each variable. Motivated by these estimates, we introduce a class of $(k,a)$-Calder\\'{o}n-Zygmund singular integral operators and show that $L^2_{k,a}$-boundedness implies $L^p_{k,a}$-boundedness for $1<p<\\infty$, together with weak type $(1,1)$ and $L^\\infty$-to-$\\BMO$ estimates. Finally, we establish a $T1$ theorem characterizing the $L^2$-boundedness of such operators by the conditions $T1\\in BMO$, $T^*1\\in BMO$, and the weak boundedness property.",
    "source": "arxiv"
   }
  ]

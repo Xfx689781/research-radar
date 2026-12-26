@@ -1,6 +1,6 @@
 {
  "slug": "game-theory",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.40813",
@@ -15,12 +15,12 @@
    "primary_category": "cs.GT",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "We study fair division with subsidies for $n$ agents with monotone valuations over indivisible goods and marginal values bounded by one.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study fair division with subsidies for $n$ agents with monotone valuations over indivisible goods and marginal values bounded by one.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study fair division with subsidies for $n$ agents with monotone valuations over indivisible goods and marginal values bounded by one. We give a deterministic polynomial-time algorithm that achieves envy-freeness with a subsidy of $O(\\log n)$ per agent. This improves the previous best upper bound of $O(\\sqrt{n\\log n})$ per agent. Whether a constant subsidy per agent suffices remains open.",
    "source": "arxiv"
@@ -36,12 +36,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "We study decentralized learning of Nash equilibria (NE) in infinite-horizon discounted Markov games under bandit feedback, focusing on Markov $\\alpha$-potential games.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study decentralized learning of Nash equilibria (NE) in infinite-horizon discounted Markov games under bandit feedback, focusing on Markov $\\alpha$-potential games.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study decentralized learning of Nash equilibria (NE) in infinite-horizon discounted Markov games under bandit feedback, focusing on Markov $\\alpha$-potential games. We develop an algorithm for a fully online setting in which each player receives a single realized cost sample per time step and updates its policy only at the visited state along a continuing trajectory, without any coordination. In this setting, we address the challenges of online state visitation, drifting occupancy measures, simultaneous policy adaptation, and one-sample estimation through novel stopping-time, coupling, charging, and dynamic-tracking arguments. Our algorithm achieves a high-probability $\\widetilde O(T^{-1/5})$ time-averaged Nash-gap (NE-regret) bound, together with residual terms capturing the potential approximation error $\\alpha$, estimation-oracle bias $L_{\\widehat A}$, and transition sensitivity $\\delta_P$, thereby accommodating multiple sources of approximation error within a unified finite-time analysis. With a different choice of parameters, we also show that the same algorithm achieves a high-probability $\\widetilde O(T^{-1/9})$ last-iterate NE-gap bound with slightly worse residual terms. Crucially, neither bound depends on a distribution-mismatch coefficient, which can scale prohibitively with the size of the state space. To our knowledge, this work provides the first fully online, decentralized learning framework that establishes both finite-time NE-regret and last-iterate NE-gap guarantees for Markov $\\alpha$-potential games, thereby closing an important gap in the literature.",
    "source": "arxiv"
@@ -839,53 +839,6 @@
     "why": "It addresses a question likely to matter as AI agent marketplaces grow: how platforms should design rules so that competition for visibility does not degrade what users receive. The text does not show how the approach performs outside the authors' simulation, so its practical reach is uncertain."
    },
    "abstract": "The emerging Agentic Web forms a multi-agent ecosystem: a decentralized service market where the user agent selects which content agents to query from their submitted profiles, before seeing any documents. Profiles therefore become a new target of optimization. Existing Generative Engine Optimization studies how a single supplier rewrites documents the engine can already retrieve, to improve their citation. In the Agentic Web, multiple content agents optimize profiles to compete for limited opportunities to deliver documents. To study this repeated interaction, we build WildRegistry, a simulation framework and benchmark based on a real agentic-search request stream, and model it as a dynamic game under private monitoring. Long-horizon experiments show that this competition lowers website-selection quality and settles at a harmful stable point, which our empirical criterion identifies as an approximate rewriting equilibrium. We therefore design a welfare-enhancing mechanism, DEC (Delivery-Evidence Credit), a platform-side policy that uses recorded delivery outcomes to reallocate later opportunities and reduce information asymmetry. DEC improves this endpoint, raising website-selection quality while preserving most of providers' exposure gains, for a Welfare Gain of +2.01 points and a healthier long-horizon outcome. More broadly, our findings highlight the importance of mechanism design in agent ecosystems: turning recorded delivery outcomes into evidence that endogenously shapes later user-agent selection and content-agent adaptation can steer long-horizon adaptation toward delivered capabilities.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31517",
-   "title": "Optimal Signaling Mechanisms for One-round Matching Markets",
-   "url": "https://arxiv.org/abs/2611.31517",
-   "authors": [
-    "Varsha Dani",
-    "David G. Harris",
-    "Thomas P. Hayes",
-    "Seth Pettie"
-   ],
-   "label": "arXiv:2611.31517v1",
-   "primary_category": "cs.GT",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Matching markets: two sides (applicants and firms) are paired, such as jobs and workers or dating partners.\n- Signaling: a costly or limited way for one side to show real interest, so the other side can prioritize it.\n- Deterministic vs. randomized mechanisms: a fixed rule for assigning signals versus one that uses chance.\n- Limit as k goes to infinity: the result when each applicant may signal very many firms, used to state the best achievable rate.\n- Incentive compatibility: whether firms gain by following the prescribed mechanism rather than deviating.\n- The paper's key figures are stated as approximate percentages in the abstract; the full proofs are not in the given text.",
-    "difficulty": "research-level",
-    "one_liner": "The paper derives optimal deterministic and randomized signaling mechanisms for a one-round matching market with n applicants and n firms, where each applicant signals k firms, and characterizes their limiting efficiency as k grows.",
-    "plain": "The paper studies how job seekers can use signals, like a limited number of special \"I'm interested\" tokens, to show employers which firms they really want, so that matches are more likely to happen. The authors work out the best possible signaling rules for a simple market with equal numbers of applicants and firms. They report that, as the number of signals per applicant grows large, the best deterministic rule gets about 75.45% of applicants a job offer, and the best randomized rule gets about 78.20%.",
-    "why": "Signaling is used in real job and dating markets, and this work gives exact limits on how well such schemes can do in a stylized model, including a comparison between fixed and randomized rules. It is a theory result, so its relevance to real markets depends on how closely the simple model matches them."
-   },
-   "abstract": "Signaling mechanisms are used in various types of matching markets so that applicants may credibly signal interest in firms. They have been observed to improve outcomes in job markets and dating markets, and proven to improve outcomes in several stylized theoretical models. In this paper we develop optimal signaling mechanisms for a simple one-round matching market consisting of $n$ applicants and $n$ firms. We consider a much richer space of signals than have been used previously, in theory or practice, and also consider randomized signaling mechanisms, which have not been systematically studied. For each $k \\geq 1$, we determine the optimal deterministic and randomized signaling mechanisms in which applicants signal $k$ firms. In the limit as $k\\to \\infty$, our deterministic mechanism guarantees that in expectation, $\\approx 75.4504\\%$ of the applicants receive job offers, and this is optimal. Likewise, for $k \\to \\infty$, our randomized mechanism guarantees that $\\approx 78.197\\%$ of the applicants receive offers, which is also optimal. The optimal $k$-signal randomized mechanism is non-constructive, and has a rather complex description. We describe some simple randomized signaling mechanisms whose efficiency surpasses that of the limiting optimal deterministic mechanism. Finally, we also discuss incentive-compatibility for the firms to follow the mechanism.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31568",
-   "title": "Heterogeneous Risk-Sensitive Evolutionary Learning in Coordination Games: Polarization, Welfare Loss, and Intervention for Efficiency",
-   "url": "https://arxiv.org/abs/2611.31568",
-   "authors": [
-    "Solaleh Mohammadi",
-    "Yiman Fong",
-    "Kaiqing Zhang"
-   ],
-   "label": "arXiv:2611.31568v1",
-   "primary_category": "eess.SY",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Coordination game: each player gains most when they pick the same action as others, but there are several such matching outcomes with different payoffs.\n- Payoff-dominant vs. risk-dominant equilibrium: the first gives the highest payoff to everyone; the second is the safer choice when people are unsure what others will do.\n- Evolutionary learning with mutations: players repeatedly switch to best responses, with occasional random experimentation; the stochastically stable state is the one the process spends most time in over the long run.\n- Entropic risk measure: a way of valuing uncertain payoffs that penalizes or favors risk depending on a risk parameter; higher parameter means more risk-sensitive.\n- Pareto dominance: one outcome is Pareto dominated by another if every agent is at least as well off and some are strictly better off in the other.\n- Intervention share and intensity: the fraction of agents whose risk parameter is changed, and by how much.",
-    "difficulty": "research-level",
-    "one_liner": "In a finite population playing coordination games under risk-sensitive best response with mutations, the paper characterizes when a polarized state with heterogeneous risk attitudes (entropic risk measure) is uniquely stochastically stable, shows its welfare can fall below the risk-dominant equilibrium, and analyzes intervention shares and intensities that restore the payoff-dominant equilibrium.",
-    "plain": "The paper studies how a group of people who repeatedly learn from experience can end up split, with one subgroup choosing one option and the other subgroup choosing a different one, even when both would do better by coordinating on a single option. Each person's attitude toward risk is built into how they judge outcomes, and the two subgroups differ in that attitude. The authors identify when this split state is the one the learning process settles into in the long run, show it can leave everyone worse off, and test policies that nudge some agents' risk attitudes to steer the group back to the best coordinated outcome.",
-    "why": "The result suggests that differences in risk attitude alone, with no difference in payoffs, can lock a population into an inefficient outcome, which is relevant to questions of polarization and coordination failure. The text is limited to the abstract and does not show empirical tests or applications, so its relevance to real-world settings is an open question."
-   },
-   "abstract": "We study evolutionary learning in coordination games in a finite population of agents with heterogeneous risk attitudes, modeled using the entropic risk measure (ERM). The population consists of two subpopulations, each with a fixed risk attitude. Under risk-sensitive best response with mutations (BRM), we characterize the long-run outcomes of the learning process. In particular, we characterize when a polarized state, in which the two subpopulations choose different actions, is uniquely stochastically stable in terms of agents' risk attitudes and the subpopulation sizes. Notably, this polarized state is strictly Pareto dominated by the payoff-dominant equilibrium under both expected payoffs and agents' own ERM-adjusted payoffs. Moreover, its welfare, measured by average expected payoff, is always lower than that of the payoff-dominant equilibrium and can also be lower than that of the risk-dominant equilibrium. Thus, heterogeneity of risk attitudes in learning alone can lead to an inefficient long-run outcome. To mitigate such inefficiency, we propose intervention mechanisms to modify agents' risk attitudes in learning. We show that a sufficiently large intervention share (the fraction of agents modified) and sufficiently high intervention intensity (the increase in their risk parameter) ensure that the payoff-dominant equilibrium is uniquely stochastically stable. However, greater intervention intensity cannot compensate for an insufficient intervention share, and a larger intervention share cannot compensate for insufficient intervention intensity.",
    "source": "arxiv"
   }
  ]

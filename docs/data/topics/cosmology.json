@@ -1,6 +1,6 @@
 {
  "slug": "cosmology",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.40305",
@@ -14,12 +14,12 @@
    "primary_category": "astro-ph.CO",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "We study the synergy of galaxy clustering (GC) and kinetic Sunyaev-Zel'dovich (kSZ) effect from future cosmological surveys in this paper.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study the synergy of galaxy clustering (GC) and kinetic Sunyaev-Zel'dovich (kSZ) effect from future cosmological surveys in this paper.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study the synergy of galaxy clustering (GC) and kinetic Sunyaev-Zel'dovich (kSZ) effect from future cosmological surveys in this paper. The next generation of galaxy and CMB surveys are considered, and we compare the behaviors of the traditional slit-based spectroscopic galaxy survey (e.g. DESI) and the slitless spectroscopic galaxy survey (CSST as an example). For a more realistic forecast, non-linear models of redshift-space distortions (RSD) and kSZ effect are utilized in the Fisher matrix analyses. The results show that this synergy not only improves our constraints on dark energy and gravity, but also enhances our understanding of the gas distribution in and around dark matter halos.",
    "source": "arxiv"
@@ -36,12 +36,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Motivated by the $248\\,\\mathrm{keV}$ nuclear recoil candidate reported by LUX-ZEPLIN, we study exothermic scalar dark matter in an extension of the Standard Model with $A_4\\times U(1)_D$ symmetry.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Motivated by the $248\\,\\mathrm{keV}$ nuclear recoil candidate reported by LUX-ZEPLIN, we study exothermic scalar dark matter in an extension of the Standard Model with $A_4\\times U(1)_D$ symmetry.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Motivated by the $248\\,\\mathrm{keV}$ nuclear recoil candidate reported by LUX-ZEPLIN, we study exothermic scalar dark matter in an extension of the Standard Model with $A_4\\times U(1)_D$ symmetry. The vacuum alignment of a single complex scalar triplet generates the dark photon mass and preserves two independent $Z_2$ parities that stabilize two distinct dark matter components. The $A_4$ scalar sector generates a symmetry-protected mass splitting that sets the characteristic recoil energy, while the weakly gauged $U(1)_D$ sector controls the nuclear scattering strength through dark photon kinetic mixing. Higgs portal couplings of order $10^{-3}$ or smaller suppress elastic scattering while retaining appreciable exothermic signals. The thermal relic abundance is mainly determined by $\\chi\\chi\\to VV$ and $\\chi\\chi\\to h_2h_2$ in the region of interest, while annihilation into Standard Model particles is strongly suppressed. We combine the relic abundance requirement with ATLAS Higgs measurements, LZ recoil constraints, BaBar dark photon searches and approximate INTEGRAL/SPI limits on the photon signal from $s_j\\to a_j+3\\gamma$. For an assumed high-energy sideband acceptance of 0.96, the largest expected event count $N_C^{\\max}$ in the $225$--$271~\\mathrm{keV}$ window is 0.804 among the scanned points. Those yielding $N_C^{\\max}\\geq0.5$ span dark matter masses $m_\\chi\\simeq71$--$106~\\mathrm{GeV}$ and mass splittings $\\delta\\simeq783$--$865~\\mathrm{keV}$.",
    "source": "arxiv"
@@ -967,53 +967,6 @@
     "why": "If dark energy evolves, that would change our understanding of fundamental physics, so the result matters for judging the signal. The paper also reports that the weak-lensing measure of how clumpy matter is stays stable across the extended models, while the time-varying signal seems to come mainly from the distance measurements. The text does not establish how robust that hint is beyond this one dataset."
    },
    "abstract": "Recent measurements of baryon acoustic oscillations (BAO) and Type Ia Supernovae (SNe) have revealed a preference for a time-evolving dark energy equation of state. Because such dynamical behavior alters both the cosmic expansion history and the late-time growth of structure, weak gravitational lensing measurements can be used to test these extended models. We present an extended analysis of the real-space cosmic shear two-point correlation functions (2PCFs) from the Hyper Suprime-Cam Year 3 (HSC-Y3) survey. Using over 25 million galaxies across 416 deg$^2$, divided into four tomographic redshift bins ($0.3 < z \\le 1.5$), we constrain both a constant ($w$CDM) and a time-varying ($w_0w_a$CDM) dark energy equation of state. To break the geometric degeneracies inherent in cosmic shear, we combine the HSC-Y3 data with a CMB-independent suite of background distance probes: DESI DR2 BAO, the recalibrated DES five-year SN sample (DOVEKIE), and Big Bang Nucleosynthesis (BBN) priors. In the $w$CDM paradigm, our joint analysis yields $w =-0.936^{+0.074}_{-0.067}$, consistent with a cosmological constant. Within the $w_0w_a$CDM framework, we find $w_0 =-0.832^{+0.071}_{-0.059}$ and $w_a = -1.23^{+0.66}_{-0.44}$, representing a $2.4\\sigma$ preference for dynamical dark energy. Although the unconstrained dark energy parameters reduce the cosmic shear-only $S_8$ constraints to smaller values, our joint multi-probe analysis agrees with the baseline HSC-Y3 $\\Lambda$CDM structure growth amplitude. We obtain $S_8 = 0.774^{+0.027}_{-0.034}$ for $w$CDM and $S_8 = 0.772^{+0.031}_{-0.030}$ for $w_0w_a$CDM. Our results demonstrate that the weak lensing amplitude is robust to extended dark energy parameterizations, and that the dynamical dark energy signal is currently driven primarily by the geometric distance ladders, a critical consistency test for next-generation Stage-IV cosmological surveys.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31494",
-   "title": "Learning to find cosmic filaments with graph neural networks",
-   "url": "https://arxiv.org/abs/2611.31494",
-   "authors": [
-    "Alexis Tastet",
-    "Daniela Gal\\'arraga-Espinosa",
-    "Leander Thiele"
-   ],
-   "label": "arXiv:2611.31494v1",
-   "primary_category": "astro-ph.CO",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Cosmic web: the large-scale pattern of galaxies, filaments, walls and voids in the Universe.\n- Galaxy survey: a catalog of galaxy positions, which is incomplete and sparse.\n- Filament finding: algorithms that trace these threads through galaxy positions.\n- Generative model: a model that learns a distribution and can produce new samples from it, here giving many possible filament networks.\n- Flow matching: a training method that learns to transform random noise into samples resembling the target data.\n- Graph neural network: a neural network operating on nodes and connections, suited to networks of points.\n- Conditional model: one whose outputs depend on given inputs, here the observed tracers.",
-    "difficulty": "research-level",
-    "one_liner": "A generative model built from flow matching and graph neural networks learns to produce probabilistic samples of cosmic filament networks from sparse galaxy tracer positions.",
-    "plain": "Astronomers want to map the large-scale threads of matter, called cosmic filaments, that link galaxy clusters together. Galaxy catalogs give only scattered points, so the exact shape of these threads cannot be read off directly. This paper trains a machine-learning model to generate many plausible filament layouts consistent with the galaxies, and reports that the outputs match key statistics of the target filaments while varying across samples.",
-    "why": "Filaments are a major part of the cosmic web, and a method that reports uncertainty about them could matter for future galaxy surveys. The text describes this as a first step, so its practical value for real survey data is not yet shown."
-   },
-   "abstract": "Inferring the large-scale structure of the Universe from galaxy surveys is a fundamental challenge in cosmology. In particular, cosmic filaments form an extended and geometrically complex network whose underlying structure cannot be reconstructed from discrete galaxy catalogs without uncertainty. We investigate a generative approach to filament finding based on flow matching and graph neural networks. The learned model reproduces key statistical properties of the target filament distribution while generating a distribution over possible filament configurations, demonstrating its ability to model uncertainty. Our work provides a first step towards probabilistic inference of the cosmic web directly from galaxy surveys. More broadly, these results demonstrate the potential of conditional generative models for reconstructing filament-like structures from sparse observational tracers.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32552",
-   "title": "Resolving the Hubble Tension at $0.1\\sigma$ with Early Dark Energy: Key Role of the Highest-redshift Galaxies from JWST Observations",
-   "url": "https://arxiv.org/abs/2611.32552",
-   "authors": [
-    "Guo-Hong Du",
-    "Tian-Nuo Li",
-    "Jing-Fei Zhang",
-    "Xin Zhang"
-   ],
-   "label": "arXiv:2611.32552v1",
-   "primary_category": "astro-ph.CO",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Hubble constant (H0): the present expansion rate of the universe, in km/s per megaparsec.\n- Hubble tension: early-universe measurements (CMB) and local measurements (SH0ES, using nearby Cepheid stars and supernovae) give different H0 values.\n- Early dark energy (EDE): a hypothetical extra component active briefly before recombination, which changes the expansion history; the axion version is one specific model.\n- CMB: the cosmic microwave background, the afterglow of the early universe.\n- DESI baryon acoustic oscillations (BAO): a standard-ruler measurement of galaxy clustering from the DESI survey.\n- JWST UV luminosity function: counts of galaxies by ultraviolet brightness at high redshift (very distant, early galaxies); converting these counts to physical quantities requires assuming a reference cosmology.\n- Spectral index n_s and running α_s: describe how the primordial density fluctuations vary with physical scale; α_s measures the scale dependence of that tilt.\n- σ (sigma): the standard unit of statistical significance; 0.1σ means the two values agree very closely.",
-    "difficulty": "research-level",
-    "one_liner": "A cosmology paper arguing that early dark energy (axion EDE) combined with CMB, DESI BAO, and JWST high-redshift galaxy UV luminosity functions can bring the inferred Hubble constant to within 0.1σ of SH0ES, with a running of the spectral index (α_s) pushing H0 higher still.",
-    "plain": "The universe is expanding at a rate that different measurement methods disagree on: measurements from the early universe give a lower value than direct measurements from nearby stars and galaxies (SH0ES). This paper tests whether a modified model with an extra, short-lived \"early dark energy\" component, combined with new JWST counts of very distant galaxies, can close that gap. The authors report that it can, with the result depending strongly on how the most distant galaxies are counted and on how the model's power spectrum is allowed to vary with scale.",
-    "why": "The Hubble tension is one of the most discussed open problems in cosmology, and the paper ties it to new JWST observations of early galaxies and to the settings of the primordial matter spectrum. It is worth watching because the result depends on modelling choices, so it is an interesting proposal rather than a settled resolution; whether it holds up will depend on independent data and reanalyses."
-   },
-   "abstract": "We show that the Hubble tension can be resolved at the $0.1\\sigma$ level within the early dark energy (EDE) framework, with the highest-redshift galaxies from the JWST observations playing a key role. By accounting for the reference cosmologies of the JWST ultraviolet luminosity function measurements and combining them with cosmic microwave background (CMB) and DESI baryon acoustic oscillation data, we obtain $H_0=72.76\\pm1.00~\\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$ in the axion EDE model, in excellent agreement with SH0ES at the $0.1\\sigma$ level. We find that the enhanced galaxy abundances at $z=11$ and $12.5$ play a key role in driving this result. These observations favor stronger small-scale matter power, which can be accommodated by increasing the primordial scalar spectral index $n_{\\rm s}$. Under the CMB constraints, the positive correlations among $n_{\\rm s}$, $f_{\\rm EDE}$, and $H_0$ lead to a higher inferred $H_0$. Allowing additional scale dependence in the primordial power spectrum through $\\alpha_{\\rm s}$ yields a positive running at more than $4\\sigma$, further increasing $H_0$ to $73.75\\pm1.04~\\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$, with its value even exceeding the SH0ES measurement. These results reveal how high-redshift small-scale structure observations influence the inferred $H_0$ through the interplay between the primordial power spectrum and EDE parameter degeneracies.",
    "source": "arxiv"
   }
  ]

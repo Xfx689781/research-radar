@@ -1,6 +1,6 @@
 {
  "slug": "financial-markets",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.39833",
@@ -14,12 +14,12 @@
    "primary_category": "q-fin.ST",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "ESG ratings are widely used by investors and regulators.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "ESG ratings are widely used by investors and regulators.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "ESG ratings are widely used by investors and regulators. Yet it is unclear how tightly they are associated with observable firm characteristics and whether this anchoring is stable across markets and across the E, S and G pillars. We study the empirical scoring function behind LSEG ESG ratings using firms from five major equity indices: STOXX Europe 600, S&P 500, CSI 300, Refinitiv Brazil Price Return Index and JALSH. We use random forests to predict overall and pillar scores from a common set of 17 financial-statement, market and sector variables. We evaluate predictive performance by cross-validation and investigate the contribution of each predictor to the score via variable-importance measures and Shapley values. We find that environmental is the most predictable pillar, while governance is the least predictable on average. Firm size is an important predictor in most markets, while the relative importance of other financial, market and sector characteristics varies across regions. These differences call for caution in cross-market screening and benchmarking of ESG scores.",
    "source": "arxiv"
@@ -35,12 +35,12 @@
    "primary_category": "q-fin.ST",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "We propose a neutral measure of value derived from market prices as a candidate financial anchor for international valuation.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We propose a neutral measure of value derived from market prices as a candidate financial anchor for international valuation.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We propose a neutral measure of value derived from market prices as a candidate financial anchor for international valuation. Market prices reveal exchange ratios but leave open how to compare values across dates. We model changes in exchange value and select the most likely changes consistent with observed prices. Starting from geometric normalization, we derive Maximum-Likelihood Value (MLV) by successively incorporating differences in scale and dependence across assets. For a fixed asset selection and estimation procedure, the estimated value changes are invariant to the currency of quotation. We illustrate the calculation using currencies and global equities. While practical validation as a financial anchor remains an open task, the framework provides a way to update a common index from market prices without fixing the value of any currency or asset.",
    "source": "arxiv"
@@ -815,51 +815,6 @@
     "why": "Financial decisions such as risk checks and investment research depend on linked, current data, so how well agents manage that data matters for practice. The text is a survey and does not report new experimental results, so its claims rest on the studies it reviews, and it does not measure how well these systems work in real firms."
    },
    "abstract": "Financial knowledge graphs (KGs) link information across sources to support risk assessment, investment research, asset recommendations, and forecasting. Large language models (LLMs) help build these graphs by extracting relationships from text and matching entities across records. Yet a workflow may still prescribe which sources to consult and which checks to run. If the chosen sources lack relevant evidence, even accurate extraction can leave a financial question unanswered. LLM agents can adapt the workflow as evidence emerges. They use the graph and earlier findings to decide where to look next, which claims to verify, and whether to update a record for later use. This is the first survey devoted to how LLM agents reshape the construction, maintenance, and use of financial KGs. Our taxonomy covers Knowledge Graph Construction, Temporal Evolution, Verification, Reconciliation, and Admission, Adaptive Acquisition, and Knowledge Graph Usage. We examine how studies evaluate graph quality, agents' use of evidence, financial task outcomes, and reliability over time. These evaluations show that agents can recover evidence missed in an initial search and revise records as new information arrives. Three questions remain unresolved. How can an agent tell whether it has enough evidence for a financial decision? After a record is corrected, how can the agent identify which earlier conclusions need to change? Which relationships and rules can it reuse in a new graph or domain?",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32638",
-   "title": "Semivariance and Semivolatility in Portfolio Selection: A Unified Framework for Downside-Risk Portfolio Models",
-   "url": "https://arxiv.org/abs/2611.32638",
-   "authors": [
-    "Francesco Cesarone",
-    "Massimiliano Corradini",
-    "Nicol\\`o Giunta"
-   ],
-   "label": "arXiv:2611.32638v1",
-   "primary_category": "q-fin.PM",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Portfolio: a mix of investments with weights that add up to one.\n- Variance and volatility: standard ways to measure how much returns spread out; volatility is the square root of variance.\n- Downside risk: risk measured only through losses or returns below a threshold (here the mean, zero, or a market index return).\n- Semivariance / semivolatility: downside versions of variance and volatility.\n- Positive homogeneity of degree one: if all weights are doubled, risk doubles; this is what makes risk contributions add up to total risk.\n- Risk parity and risk budgeting: spreading risk evenly, or in prescribed shares, across holdings.\n- Most-diversified portfolio: maximizes diversification as a ratio of weighted volatilities to portfolio volatility.\n- Sortino ratio: a reward-to-risk measure using downside risk instead of total volatility.\n- Convex program: an optimization problem that can be solved reliably.\n- Rolling-window backtest and block bootstrap: testing a strategy on repeated past windows of data and using resampling to judge whether differences are statistically meaningful.",
-    "difficulty": "research-level",
-    "one_liner": "The paper classifies downside-risk portfolio models (semivariance and semivolatility) by the positive homogeneity degree of the risk measure, states a non-degeneracy condition under which risk-parity, most-diversified and Sortino-ratio problems are well posed, and runs a rolling-window out-of-sample comparison of seventeen long-only strategies on Dow Jones and Nasdaq-100 total returns.",
-    "plain": "This paper is about how investors measure risk when they care mainly about losses rather than all ups and downs. It looks at a risk measure called semivariance, which counts only returns that fall below a chosen threshold, and its square root, semivolatility. The authors argue these measures should be chosen according to the type of portfolio problem being solved, and they test many investment strategies on past stock index data.",
-    "why": "Many downside-risk models are presented as simple extensions of standard variance-based models, and this paper argues that the extension needs care for certain portfolio goals. The empirical comparison on two index datasets gives a practical check, though its results are limited to the periods and indexes studied and say little beyond them."
-   },
-   "abstract": "In this paper, we study downside risk in portfolio selection beyond minimum-risk models, where semivariance and its square root, semivolatility, yield the same portfolio. Downside-risk models are often presented as direct extensions of their variance-based counterparts, although different classes of portfolio problems require different properties of the risk measure. We classify these models by the degree of positive homogeneity of the risk measure in the weights: degree one makes risk contributions add up to the portfolio risk and keeps diversification and reward-to-risk ratios scale invariant. For three thresholds, the portfolio mean, zero and a market-index return, we state a non-degeneracy condition on long-only downside risk under which the risk-parity, most-diversified and Sortino-ratio problems are well posed. Under this condition, the two ratio problems reduce to convex programs, and the differentiability of semivolatility ensures that the risk-budgeting formulation attains the prescribed budgets. We also characterize when below-mean semivolatility is additive. Finally, we provide an out-of-sample analysis on two real-world datasets of total returns, the current constituents of the Dow Jones and Nasdaq-100 indexes. We compare seventeen long-only strategies, covering the minimum-risk, reward-to-risk, risk-parity and most-diversified families, in a rolling-window backtest, and test the differences within each family by block-bootstrap inference.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32769",
-   "title": "Large-Scale Streaming Portfolio Optimization with Pauli Correlation Encoding",
-   "url": "https://arxiv.org/abs/2611.32769",
-   "authors": [
-    "Vicente P. Soloviev",
-    "Josh Kirsopp"
-   ],
-   "label": "arXiv:2611.32769v1",
-   "primary_category": "quant-ph",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Portfolio optimization: choosing asset weights to balance expected return against risk (risk aversion) and trading costs.\n- Buy & Hold: a passive baseline that buys assets and keeps them without active rebalancing.\n- Rolling window / streaming: re-estimating correlations and the portfolio repeatedly as new price data arrives.\n- Clustering as selection: grouping correlated assets so that one representative per group can be chosen, shrinking the problem.\n- Qubit: the basic unit of quantum computing; PCE encodes many assets into fewer qubits than one per asset.\n- Measurement shots: the number of repeated quantum measurements used to estimate results; a shot budget is the cap on these repeats.\n- Rebalancing cadence: how often the portfolio is adjusted.",
-    "difficulty": "research-level",
-    "one_liner": "This paper extends Pauli Correlation Encoding (PCE), a qubit-efficient quantum-style clustering approach to portfolio selection, into a rolling-window streaming setting and compares PCE and a joint multi-cut variant (dPCE) against a Buy & Hold baseline on portfolios of up to several thousand assets.",
-    "plain": "Choosing which stocks to hold from a very large pool is a hard selection puzzle, and this paper tests a quantum-inspired method for it under conditions closer to real trading, where the data and the portfolio are updated repeatedly over time rather than set once. The authors report that both versions beat a simple buy-and-hold strategy, and that the main method, PCE, lost noticeably less than the baseline during a market downturn. They also say the joint variant, dPCE, becomes harder to run as the portfolio grows.",
-    "why": "Portfolio selection over thousands of assets is a practical problem for asset managers, and the paper checks a promising method against repeated rebalancing rather than a single snapshot. Its relevance to real quantum hardware is not established by the text, which describes the method as using far fewer qubits than assets but does not show results on actual quantum devices."
-   },
-   "abstract": "Classical portfolio construction over large asset universes is a combinatorial selection problem that existing heuristics do not solve well at scale. Pauli Correlation Encoding (PCE) addresses this by representing the underlying clustering problem with far fewer qubits than one per asset, and a prior study showed it is competitive with classical methods on a single historical snapshot. This paper moves beyond that static test to a streaming deployment, in which the correlation structure and the portfolio are both re-estimated on a rolling basis, as a live rebalancing system would actually operate. We introduce two streaming variants -- PCE itself and a joint multi-cut variant, dPCE -- and evaluate both against a Buy & Hold baseline across window lengths, portfolio sizes up to several thousand assets, risk-aversion and transaction-cost settings, and measurement-shot budgets. Streaming PCE and dPCE consistently outperform the passive baseline, including during a market downturn where both lose money but PCE loses markedly less -- evidence that the method's value is not confined to rising markets. PCE also proves the more practical choice at scale, since dPCE's resource requirements and its sensitivity to rebalancing frequency both grow faster with portfolio size. We further report which operational choices -- rebalancing cadence, shot budget, and transaction-cost awareness -- matter most for a real deployment, and which matter less than commonly assumed.",
    "source": "arxiv"
   }
  ]

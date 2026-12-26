@@ -1,6 +1,6 @@
 {
  "slug": "particle-physics",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.39898",
@@ -17,12 +17,12 @@
    "primary_category": "astro-ph.GA",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "The Dark Dimension scenario unifies the dark sector and predicts that dark matter may consist of a tower of Kaluza-Klein (KK) modes that decay into lighter particles, imparting velocity kicks to the decay products.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The Dark Dimension scenario unifies the dark sector and predicts that dark matter may consist of a tower of Kaluza-Klein (KK) modes that decay into lighter particles, imparting velocity kicks to the decay products.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The Dark Dimension scenario unifies the dark sector and predicts that dark matter may consist of a tower of Kaluza-Klein (KK) modes that decay into lighter particles, imparting velocity kicks to the decay products. In this paper, we show that such cascading dark matter can alleviate the core-cusp problem in dwarf galaxies. Since the decay rate of a KK mode of mass $m$ scales as $m^{7/2}$, we find that the present-day dark matter lifetime is $\\tau_0 = 7t_0/2 \\approx 48\\;{\\rm Gyr}$, where $t_0$ is the age of the Universe. The resulting velocity kicks flatten the inner density profiles of dark matter halos, producing cores in place of the central cusps characteristic of the Navarro-Frenk-White (NFW) profile for stable cold dark matter. Fitting the rotation curves of seven halos from the LITTLE THINGS catalog, we find that these cored profiles provide a substantially better fit than NFW profiles, with an interpolated best-fit $\\Delta\\chi^2 = -187$ and a present-day kick velocity of $v_{\\rm kick,0} \\approx 55 \\pm 5\\;{\\rm km/s}$. The inferred kick velocity yields a prediction for the radius of the Dark Dimension, $R = (11 \\pm 3\\,\\mu{\\rm m})\\,\\beta^{2/3}\\delta^{5/3}$, where $\\beta$ and $\\delta$ are parameters of order unity. This prediction is consistent with theoretical expectations.",
    "source": "arxiv"
@@ -42,12 +42,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Astronomical observations indicate the presence of an unknown form of matter in the Universe within the framework of the $\\varLambda$CDM model.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Astronomical observations indicate the presence of an unknown form of matter in the Universe within the framework of the $\\varLambda$CDM model.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Astronomical observations indicate the presence of an unknown form of matter in the Universe within the framework of the $\\varLambda$CDM model. Dark matter research spans a broad range of energy scales, from massive compact objects to ultra-light scalar fields, the latter forming the focus of this work. Ultra-light scalar fields are hypothesized to induce variations in the length of material objects while leaving the speed of light unaffected. Consequently, Fabry-Perot cavities provide particularly suitable instruments for detecting ultra-light dark matter, as length fluctuations of the cavity translate into measurable frequency shifts of a laser stabilized to it. Dark matter scalar fields are usually modeled with a harmonic potential, however, the only detected scalar field yet - the Higgs field - presents a ``sombrero'' potential which is a combination of harmonic and quartic terms. In this work, we explore the consequences of dealing with different types of potentials (quadratic, quartic and sombrero) and we emphasize that the anharmonicity of the potential increases the sensitivity of the ultra-stable cavity. We apply these findings to an ultra-stable silicon cavity in development at FEMTO-ST, designed to probe ultra-light dark matter in the $10^{-10}$~eV energy range.",
    "source": "arxiv"
@@ -962,53 +962,6 @@
     "why": "If these local effects are left out of the signal models, a detection could lead to wrong estimates of the dark matter's properties, so the modeling matters for interpreting any future signal. The text does not say whether any experiment has observed such a signal, so the practical payoff depends on future detections."
    },
    "abstract": "Ultralight dark matter can produce signals in experiments through its couplings with the Standard Model particles. The resulting signal spectrum is determined by the phase-space distribution of dark matter, which encodes information about its production mechanism and the history of the local universe. However, the local environmental effects can modify the observed spectrum and should be included in signal modeling to avoid biased parameter estimates. In this work, we investigate how the gravitational focusing by Sun and the Doppler effect due to the detector's motion modify the signal spectrum and affect inferring the underlying dark matter parameters. We analytically estimate the signal significance and perform Bayesian analysis on simulated data to demonstrate their impact.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31368",
-   "title": "Dark vector meson effects on composite dark matter",
-   "url": "https://arxiv.org/abs/2611.31368",
-   "authors": [
-    "Tomohiro Abe",
-    "Ryosuke Sato",
-    "Ozan Semin",
-    "Takumu Yamanaka"
-   ],
-   "label": "arXiv:2611.31368v1",
-   "primary_category": "hep-ph",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Dark matter: unseen matter whose gravity shapes galaxies; its \"relic abundance\" is the amount left over after the early universe cooled.\n- QCD-like gauge theory: a model of a strong force like the one binding quarks in protons, here assumed to exist in a hidden sector.\n- Pions and rho mesons: bound states of dark quarks; pions are the lightest, rho mesons are heavier vector (spin-1) partners.\n- G-parity: a symmetry-like label that determines which decays and interactions are allowed.\n- Resonant enhancement: a sharp increase in interaction rate when a particle's mass matches the energy of colliding particles.\n- Mixing with Standard Model gauge bosons: the dark rho can partly turn into ordinary W, Z or photon-like particles, opening decay routes.\n- Collider terms: ATLAS and CMS are LHC experiments; FCC-hh is a proposed future proton collider; muon colliders are a proposed lepton machine; \"recast\" means reinterpreting existing searches for a new model.",
-    "difficulty": "research-level",
-    "one_liner": "Extends studies of G-parity-odd dark pion dark matter in a QCD-like dark sector by adding dark rho vector mesons, examining their effects on relic abundance, their mixing with Standard Model gauge bosons, and collider reach at ATLAS/CMS recasts and future FCC-hh and muon colliders.",
-    "plain": "This paper looks at a hypothetical hidden sector, a dark version of the strong force with its own quarks, whose lightest particles could make up dark matter. It adds a heavier \"dark rho\" particle to earlier models and finds that it can change how much dark matter would be left over from the early universe, and that it can mix with ordinary force carriers so it decays in new ways. The authors also estimate how far future colliders could search for these particles, reporting that the FCC-hh could probe rho masses up to about 40 TeV.",
-    "why": "If dark matter is a composite particle from a hidden strong force, heavier partner particles can alter the cosmological calculation and the collider signals, so this sets concrete targets for future experiments. The connection to real dark matter remains a hypothesis; the text does not show that such a sector exists."
-   },
-   "abstract": "We extend previous studies of $\\mathcal{G}$-parity-odd dark pion dark matter in a QCD-like $\\mathrm{SU}(N_c)$ gauge theory with electroweakly interacting dark quarks to include the effects of $\\rho$ mesons. We show that vector mesons can substantially affect relic abundance calculations through resonant enhancement, significantly affecting the conditions required to reproduce the observed relic abundance. Electroweak interactions further induce mixing between the dark $\\rho$ mesons and Standard Model gauge bosons, opening new decay channels for the dark $\\rho$ and modifying the effective interactions of the dark pions. We recast existing ATLAS and CMS searches to constrain the model, and perform a collider phenomenology study targeting the future FCC-hh and muon colliders, focusing on the resonant enhancement of cross sections in the $e^+e^-$, $\\mu^+\\mu^-$, and $W^+W^-$ final states for the latter. We show that the FCC-hh could probe $\\rho$ mesons whose mass is up to 40 TeV.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32906",
-   "title": "Dark Matter Assisted Axion-Magnetic Resonance",
-   "url": "https://arxiv.org/abs/2611.32906",
-   "authors": [
-    "Chen Sun",
-    "Si-Yu Wu",
-    "Seokhoon Yun"
-   ],
-   "label": "arXiv:2611.32906v1",
-   "primary_category": "hep-ph",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Axions: hypothetical, very light particles proposed to solve a puzzle in particle physics and considered a dark matter candidate.\n- Dark matter: unseen matter that makes up most of the mass in galaxies; here it is modeled as an oscillating axion field.\n- Photon-axion conversion: the process by which an axion turns into a photon in a magnetic field, and the reverse.\n- Resonance: a condition where two effects match up so a signal is strongly amplified, similar to a swing pushed at the right rhythm.\n- Dispersion relation mismatch: photons and axions travel with different energy-momentum relations, so they normally convert poorly; the dark matter background is said to compensate for this difference.\n- Stellar axions: axions expected to be produced in the hot cores of stars, here those of M82.\n- NuSTAR: a NASA X-ray space telescope whose existing data are reanalyzed.\n- Coupling limits: upper bounds on how strongly axions interact with photons, given as constraints over a range of masses.",
-    "difficulty": "research-level",
-    "one_liner": "A proposed resonance in which an oscillating axion dark matter background boosts the conversion of stellar axions into X-ray photons in magnetic fields, tested against NuSTAR observations of the starburst galaxy M82.",
-    "plain": "The paper looks at a hypothetical particle called the axion, which might make up dark matter and might also be produced inside stars. The authors propose that the invisible dark matter background can help a stellar axion turn into a detectable X-ray photon when it passes through a magnetic field. They apply this idea to the starburst galaxy M82 and use existing X-ray data from the NuSTAR telescope to set limits.",
-    "why": "If the mechanism is right, it could raise the expected X-ray signal by a factor of roughly 100 in some axion mass ranges where ordinary conversion is weak, tightening limits on how strongly axions couple to photons. The text reports only a moderate preference over the background-only model that is still consistent with statistical fluctuations, so the result is suggestive rather than a detection."
-   },
-   "abstract": "An oscillating axion dark matter (DM) background can enhance the conversion of another relativistic axion into photons when traversing a magnetic field. The DM background rotates photon polarization relative the magnetic orientation, which compensates the photon's and the propagating axion's dispersion relation mismatch. We relate this mechanism to Axion Magnetic Resonance (AMR) and apply it to stellar axions in the starburst galaxy M82. We analyze its enhancement to the resulting X-ray signals while accounting for the finite magnetic domain size, dark matter coherence length, DM density morphology, plasma profiles, and the detector response. We derive strong constraints using existing X-ray data from NuSTAR. We show that this resonant conversion can lead to $\\mathcal O(10^2)$ enhancement in the photon-axion conversion probability, improving the upper limits on axion's photon coupling over part of the mass range where ordinary conversion is suppressed. We also show that this type of resonance predicts distinctive features in the hard X-ray spectrum, which is moderately favored by the data over the background only model, yet it is currently still consistent with statistical fluctuations.",
    "source": "arxiv"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "slug": "combinatorics",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.40602",
@@ -14,12 +14,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "We find the limiting probability that a random graph in $G(n, p)$ or a random (loopless) digraph $D(n, p)$ being asymmetric, unretractive, or rigid for $p = p_n$ in whole range $0 < p < 1$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We find the limiting probability that a random graph in $G(n, p)$ or a random (loopless) digraph $D(n, p)$ being asymmetric, unretractive, or rigid for $p = p_n$ in whole range $0 < p < 1$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We find the limiting probability that a random graph in $G(n, p)$ or a random (loopless) digraph $D(n, p)$ being asymmetric, unretractive, or rigid for $p = p_n$ in whole range $0 < p < 1$. It turns out the phenomenon of asymmetry and rigidity varying on edge/arc probability $p$ coincides for random graphs and random digraphs. However, the phenomenon of unretractiveness is different for random dense graphs and random dense digraphs.",
    "source": "arxiv"
@@ -37,12 +37,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "In 1975, Erd\\H{o}s conjectured that, for every fixed~$C>1/2$, the length of a longest cycle in the uniform random graph~$G(n,\\lfloor Cn\\rfloor)$ is asymptotic to~$f(C)n$ with probability tending to one, where~$f(C)\\to1$ as~$C\\to\\infty$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In 1975, Erd\\H{o}s conjectured that, for every fixed~$C>1/2$, the length of a longest cycle in the uniform random graph~$G(n,\\lfloor Cn\\rfloor)$ is asymptotic to~$f(C)n$ with probability tending to one, where~$f(C)\\to1$ as~$C\\to\\infty$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In 1975, Erd\\H{o}s conjectured that, for every fixed~$C>1/2$, the length of a longest cycle in the uniform random graph~$G(n,\\lfloor Cn\\rfloor)$ is asymptotic to~$f(C)n$ with probability tending to one, where~$f(C)\\to1$ as~$C\\to\\infty$. He also suggested that~$f$ is continuous and strictly increasing on~$[1/2,\\infty)$. We found the following result with assistance of ChatGPT, which settles the conjecture and confirms both suggestions. For every fixed~$c\\ge0$, the circumference (zero for an acyclic graph) and the order of a longest path, divided by~$n$, converge almost surely to the same deterministic limit~$\\phi(c)$ in both~$G(n,c/n)$ and~$G(n,\\lfloor cn/2\\rfloor)$. The function~$\\phi$ is continuous, vanishes on~$[0,1]$, is strictly increasing and locally bi-Lipschitz on~$(1,\\infty)$, and tends to one at infinity. Thus~$f(C)=\\phi(2C)$.",
    "source": "arxiv"
@@ -803,52 +803,6 @@
     "why": "The results give concrete growth rates for a combinatorial quantity on random graphs, which is a standard test case in the field. The text does not say how the results bear on applications beyond this area, so any wider significance is unclear from the text alone."
    },
    "abstract": "Given a vertex coloring $c:V(G)\\to [k]$, the graceful induced edge labeling is the induced edge coloring $c'(uv):=|c(u)-c(v)|$. A vertex coloring $c$ is a \\textbf{graceful coloring} if $c$ is a proper vertex coloring and $c'$ is a proper edge coloring. The graceful coloring number $\\chi_g(G)$ is the least $k$ such that there exists a graceful coloring $c:V(G)\\to [k]$. We study the graceful coloring number for the Erd\\H{o}s-Renyi random graph, $G_{n,p}$. In the diameter $2$ regime, we find the $\\chi_g(G_{n,p})=n^{1+o(1)}$ using a connection between graceful colorings and Salem-Spenser sets. In the regime where $G_{n,p}$ is connected, but not diameter 2, we find that $\\chi_g(G_{n,p})=\\Theta\\left(\\frac{n^2p^2}{\\log np}\\right)$, using the forbidden submatching method and a connection between graceful coloring and the chromatic number of the square of $G_{n,p}$. Finally, in the regime where $G_{n,p}$ has constant average degree, we find that $\\chi_g(G_{n,p})=\\Delta(G_{n,p})+1$, by exploring the cycle structure of $G_{n,p}$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32746",
-   "title": "The majority game chromatic number for dense random graphs",
-   "url": "https://arxiv.org/abs/2611.32746",
-   "authors": [
-    "Stijn Cambie",
-    "Annika Heckel",
-    "Brahadeesh Sankarnarayanan",
-    "Gabri\\\"elle Zwaneveld"
-   ],
-   "label": "arXiv:2611.32746v1",
-   "primary_category": "math.CO",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Graph: vertices joined by edges; a proper colouring gives adjacent vertices different colours.\n- Chromatic number: the fewest colours needed for a proper colouring.\n- Erdős–Rényi random graph G(n,p): n vertices, each pair joined independently with probability p.\n- \"With high probability\": the probability of the stated outcome tends to 1 as n grows.\n- Game chromatic number: a variant where two players alternately colour vertices; the \"majority\" version has a specific set of rules not described in the given text.",
-    "difficulty": "research-level",
-    "one_liner": "For fixed edge probability 2/3 < p < 1, the majority game chromatic number of the Erdős–Rényi random graph G(n,p) equals 3 with high probability.",
-    "plain": "The paper studies a two-player game on random networks: players take turns colouring the vertices of a graph so that no two neighbours share a colour, and the question is how many colours are needed. For random graphs that are fairly dense (each pair of vertices is joined with a fixed probability above two-thirds), the authors show that three colours are enough with high probability, meaning the chance of this failing goes to zero as the graph grows.",
-    "why": "It gives a sharp answer for a specific range of densities in a game-version of graph colouring, a classical topic. The text does not say how the result compares with other ranges of p or with related games, so its wider significance is uncertain."
-   },
-   "abstract": "We show that for every fixed $2/3<p<1$ the majority game chromatic number of the Erd\\H{o}s--R\\'enyi random graph $G_{n,p}$ is $3$ with high probability.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32594",
-   "title": "On some off-diagonal hypergraph Ramsey problems",
-   "url": "https://arxiv.org/abs/2611.32594",
-   "authors": [
-    "Eion Mulrenin",
-    "Cosmin Pohoata"
-   ],
-   "label": "arXiv:2611.32594v1",
-   "primary_category": "math.CO",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Ramsey number: the smallest size of a structure guaranteed to contain a given pattern when its elements are colored or split in every possible way.\n- Graph vs. hypergraph: a graph links pairs of vertices; a 3-uniform hypergraph links triples of vertices.\n- K_4^- and K_n: K_n is a complete graph on n vertices (every pair linked); K_4^- is four vertices with five of the six links, a small pattern to look for.\n- Off-diagonal: the two patterns searched for are different, so the problem is asymmetric.\n- Lower bound 2^{Ω(n log n)}: a rough growth rate saying the number grows roughly exponentially in n log n; it shows how large the number must be at least.\n- Sharp bound: a bound that matches the known answer up to constant factors.",
-    "difficulty": "research-level",
-    "one_liner": "A short new proof that the 3-uniform off-diagonal Ramsey number r_3(K_4^-, K_n) is at least 2^{Ω(n log n)}, using a construction linked to a directed graph from Bradač's work on off-diagonal graph Ramsey numbers, with sharp bounds claimed for higher-uniformity extensions.",
-    "plain": "This paper is about a question in combinatorics: how large a set must be before any way of coloring its groups of items is forced to contain a particular pattern. The authors give a shorter proof of an earlier result by Fox and He about one such case, and the proof uses a construction tied to a directed graph studied by Bradač. They also say the same idea extends to several related problems with more items per group, which answers questions posed by Mubayi and Suk.",
-    "why": "The work simplifies an existing lower-bound argument and, according to the abstract, yields sharp bounds for several generalizations that other researchers had asked about. It is a specialist result, and the text does not say how broadly it will matter beyond this area of Ramsey theory."
-   },
-   "abstract": "We give a new short proof of a theorem of Fox and He that the $3$-uniform Ramsey number $r_3(K_4^-, K_n)$ is at least $2^{\\Omega(n \\log n)}$. The construction exploits a new connection with a directed graph recently introduced by Brada\\v{c} in his work on off-diagonal graph Ramsey numbers. Moreover, it generalizes naturally to give sharp bounds for several extensions of this problem in higher uniformity, answering questions raised by Mubayi and Suk.",
    "source": "arxiv"
   }
  ]

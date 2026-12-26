@@ -1,7 +1,59 @@
 {
  "slug": "health-informatics",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.21.26368452",
+   "title": "Recalibrate, update or build: how a hospital that receives a prediction model should decide. A study in four ICU databases with two pre-registered confirmatory phases",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26368452v1",
+   "authors": [
+    "Cayuela Perez, R.",
+    "Brunet Villarejo, C.",
+    "Penafiel, P. A.",
+    "Marrero Garcia, R."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.21.26368452 v1",
+   "primary_category": "health informatics",
+   "date": "2026-12-26",
+   "summary": {
+    "one_liner": "Objective.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Objective. A hospital that receives a prediction model developed elsewhere can adopt and recalibrate it, update it with its own data, or build its own. The external model is known to be a good starting point, but not how the hospital should decide with its own sample. We studied which procedure it can use to choose, whether the usual dataset-shift diagnostics indicate when to build, how much each option gains, and whether the answers hold in single hospitals, over time and when the inputs are poorly harmonized. Materials and methods. Four public ICU databases from Korea and the United States (INSPIRE, MIMIC-IV, eICU-CRD and NWICU) and four outcomes: hypotension in the next 6 h, post-ICU length of stay and death (T2), vasopressor initiation in the next 6 h, and ICU discharge within 24 h. A LightGBM developed in other systems was transported to each target. With 100 to 4,000 local patients (8,000 in T2), in repeated samples, we compared adopting it (logistic recalibration), updating it (boosting that starts from its logit) and building an own model, with tuned variants, and four ways of choosing from the local sample. Hypotension and T2 are exploratory. The first confirmatory phase (OSF 10.17605/OSF.IO/YPBVH) used two new outcomes in 9 units. The second (OSF 10.17605/OSF.IO/SAJEX) used 15 single eICU-CRD hospitals, a temporal split of MIMIC-IV and four levels of input-harmonization error, with balanced options. Operational readings, deviations and sensitivity analyses were dated in a decision log before being run. Results. Choosing by cross-validation in the local sample had the lowest regret: with 1,000 or more patients, a median of 0.0007 nats in the first phase (closed testing, 0.0026; fixed rules, 0.0068 and 0.0087) and 0.0001 in the second (G4, a less demanding criterion than H2, which was not met). The shift diagnostic separated own-model wins when all scenarios were pooled (risk difference 0.37; 95 % CI 0.23 to 0.51; G2), but not without induced harmonization errors (0.10;0.01 to 0.20). A unit error in the external model inputs raised the share of samples in which the own model won from 24 % to 81 % (G3). With balanced options, building beat updating in 4 of 17 units: two with a relation shift and two by 0.002 nats or less. In 30 single-hospital units with up to 500 patients, building did not beat updating (G1). Conclusion. For a hospital that receives an external model, two pre-registered phases support a procedure: check that the model receives its inputs as it expects them, recalibrate it with a few hundred patients, update it with more, and choose among the options by cross-validation in the local sample. Building an own model clearly beat starting from the external model only when the relation between predictors and outcome changed, and the usual shift diagnostics were not enough to anticipate it.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.21.26371151",
+   "title": "A national platform for postoperative morbidity and mortality risk estimation",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371151v1",
+   "authors": [
+    "Roesler, M. W.",
+    "Wells, C.",
+    "Boyle, L.",
+    "Connor, M.",
+    "Bissett, I.",
+    "Campbell, D.",
+    "O'Grady, G.",
+    "Varghese, C."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.21.26371151 v1",
+   "primary_category": "health informatics",
+   "date": "2026-12-26",
+   "summary": {
+    "one_liner": "Background Preoperative risk stratification is an integral component of perioperative care.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background Preoperative risk stratification is an integral component of perioperative care. We introduce Aotearoa's Smart SUrgical Risk Estimator (ASSURE) to provide a machine-learning-based national postoperative risk-estimation platform. Methods Patients undergoing surgery were identified in the New Zealand National Minimum Dataset (January 2010 to December 2024). Eleven routinely available preoperative predictors were used to train histogram-gradient-boosted and ordinal-binning gradient-boosted models. Discrimination and calibration were assessed using area under the receiver operating characteristic curve (AUROC), integrated calibration index (ICI), mean absolute error (MAE), continuous ranked probability scores (CRPS), area under the marginal calibration curve (MCA), and probability integral transform (PIT) histogram alpha scores. Results The training, calibration, and test cohorts comprised 2,239,441, 177,395, and 168,750 patients, respectively. At geographic cross-validation, models demonstrated excellent discrimination (AUROC 0.70-0.95) and calibration (ICI less than 1.40%) across all outcomes. In temporal external validation, strong discrimination was maintained for mortality (AUROC 0.92-0.95), specific complications (AUROC 0.74-0.94), with moderate performance for readmission (AUROC 0.68-0.69). Calibration was excellent across the clinically relevant probability range (ICI less than 0.40%). Discrete outcomes showed good accuracy (MAE of 3.9 days and CRPS of 2.95 days) and calibration (MCA of 0.89 and PIT alpha of 0.06). Fairness analyses demonstrated minimal performance bias across ethnicity, sex, surgical acuity, and age groups. Conclusions ASSURE is a nationally validated machine learning platform that predicts 24 postoperative outcomes from 11 preoperative inputs. The model is freely accessible at app.assure.cloud.edu.au and supports individualised perioperative risk stratification.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.21.26368375",
    "title": "Learned or fixed distance metrics for patient retrieval in ICU prediction models: a pre-registered factorial study reconciling discordant findings",
@@ -14,12 +66,12 @@
    "primary_category": "health informatics",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Background.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background. Retrieving similar patients from a destination hospital is one way to adapt intensive care unit (ICU) prediction models. Two studies reached opposite conclusions about the distance used for retrieval. PRAM found a fixed cosine distance better than a learned neighbourhood components analysis (NCA) metric; PERISIM found a learned diagonal NCA metric better than cosine. We aimed to identify which differences between the two pipelines explain the discordance. Methods. Pre-registered factorial study (OSF 10.17605/OSF.IO/3SBFG). Four factors had a PERISIM and a PRAM level: use of the neighbours (standalone k-nearest-neighbour prediction or a mixture with a frozen model), vote (smoothed count or inverse distance), NCA implementation (diagonal or full matrix) and setting. Tier 1 crossed the first three factors in PERISIM's setting: four ICU databases, six destination units, hypotension within 6 h. Tier 2 rebuilt PRAM's setting (MIMIC-IV to eICU-CRD; acute kidney injury and 168-h mortality) and crossed the same factors. The estimand was the difference in AUROC between the NCA arm and the cosine arm, with bootstrap 95 % confidence intervals and a pre-specified attribution rule. Results. With PERISIM's pipeline, NCA had a higher AUROC than cosine in all six Tier 1 units (+0.0067 to +0.0190). With PRAM's pipeline in its rebuilt setting, cosine had a higher AUROC than NCA for acute kidney injury (-0.0018, 95 % CI -0.0033 to -0.0003) and mortality (-0.0041, -0.0057 to -0.0024). No single factor reversed the ordering in both tiers. Switching use and implementation together to PRAM's levels removed the NCA advantage in five of six Tier 1 units. Switching both to PERISIM's levels in Tier 2 gave NCA an advantage for acute kidney injury (+0.0343, +0.0303 to +0.0383) and no difference for mortality (-0.0025, -0.0069 to +0.0019). The vote changed the difference by at most 0.0007. Conclusions. The discordance between the two studies is mainly methodological. A learned diagonal metric helps when the nearest neighbours carry the prediction; when they correct a frozen model, metric choice matters little and cosine is a reasonable default. The two findings are complementary.",
    "source": "medrxiv"
@@ -38,12 +90,12 @@
    "primary_category": "health informatics",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Brain-computer interfaces based on scalp electroencephalography can support hands-free interaction, but character-by-character input can make complex tasks such as programming slow.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Brain-computer interfaces based on scalp electroencephalography can support hands-free interaction, but character-by-character input can make complex tasks such as programming slow.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Brain-computer interfaces based on scalp electroencephalography can support hands-free interaction, but character-by-character input can make complex tasks such as programming slow. We propose Hierarchical Intent-Driven Synthesis (HIDS), an architecture that combines a discrete intent decoder, a motor imagery decoder, and a language-model interface. We evaluated the two decoders separately using five-fold stratified cross-validation. On 45 left- and right-hand motor imagery trials from Subject 1 of the public PhysioNet dataset, common spatial patterns with Fisher linear discriminant analysis achieved 73.33% mean accuracy and a Cohens kappa of 0.471. On 300 simulated inner speech trials spanning four commands, Welch spectral features with a random forest achieved 80.00% mean accuracy and a Cohens kappa of 0.733. A support vector machine, logistic regression, and Fisher linear discriminant analysis achieved 78.00%, 70.00%, and 48.33% accuracy, respectively. The software demonstration uses predefined code examples to illustrate how an intent can select a task and a motor imagery gate can approve or reject a proposal. These benchmarks provide preliminary evidence for component selection. Validation of the integrated workflow requires human inner speech recordings and prospective user testing. Author SummaryBrain-computer interfaces can help people interact with a computer using signals recorded from the scalp. Entering one character at a time can make tasks such as writing software slow and tiring. We designed an interface that uses a brief command to indicate what a program should do. A language model then drafts the code, and a separate brain signal associated with imagining a hand movement lets the user accept or reject the draft before it runs. We evaluated the two signal decoders separately. For the hand-movement decoder, we used existing recordings from one participant who imagined moving the left or right hand. For the imagined-speech decoder, we used simulated signals representing four commands. These experiments help us understand how the two decoders behave under controlled conditions. The next step is to test the imagined-speech decoder with recordings from people and to evaluate whether the complete interface helps users carry out real tasks. This work offers a design that future studies can test with people who may benefit from hands-free computing.",
    "source": "medrxiv"
@@ -1488,60 +1540,6 @@
     "why": "It gives health services a documented, if preliminary, basis for choosing translation tools for a low-resource language in clinical settings, and it suggests that standard automated scores can understate the gap that human reviewers see. The text does not report clinical outcomes, so any effect on patient care is untested here."
    },
    "abstract": "Background Linguistic barriers between patients and providers cause diagnostic error, poor adherence, and adverse events, and disproportionately affect speakers of low-resource languages. Kinyarwanda, spoken by more than 20 million people, has a small digital footprint, and the quality of off-the-shelf machine translation (MT) for its clinical dialogue is poorly documented. Methods We evaluated six MT systems (GPT-5, GPT-4o-mini, Gemini 2.5 Flash, Azure Translate, Google Translate, and NLLB-200) for Kinyarwanda-to-English patient-provider conversations. Using a professional reference corpus of 600 conversations, stratified across three pandemic periods and collected in Rwanda via the WelTel platform, we assessed automated metrics (semantic similarity, BLEU, chrF, and translation edit rate [TER]) and 0-100 quality ratings from three professional Kinyarwanda-English translators, with reliability quantified by intraclass correlation (ICC). De-identified secondary data were approved by UBC (H20-01031) and the Rwanda National Ethics Committee (100/RNEC/2020). Findings On the full 600-conversation cohort, GPT-4o-mini, GPT-5, and Gemini 2.5 Flash had closely clustered semantic similarity (0.877, 0.874, 0.873), well above Azure Translate (0.809) and NLLB-200 (0.754); Gemini 2.5 Flash led on BLEU (43.13) and the lowest TER (68.15). Translators ranked GPT-5 and Gemini 2.5 Flash highest (means 81.55 and 81.51), then GPT-4o-mini (72.67), Azure Translate (55.16), and NLLB-200 (39.05); average-rater reliability was moderate (ICC 0.594, rising to 0.701 on a balanced 85-conversation subset). Automated n-gram metrics understated the quality gap human raters perceived between large language models and conventional systems. Interpretation GPT-5 and Gemini 2.5 Flash are the strongest off-the-shelf systems for Kinyarwanda-English clinical translation and primary choices for human-in-the-loop use, with GPT-4o-mini a cost-efficient alternative. NLLB-200 underperformed, showing that models built for low-resource languages are not automatically suited to specialised clinical domains without fine-tuning. Human evaluation should be prioritised over automated metrics alone when comparing LLM-based translation.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.23.26368745",
-   "title": "Effect of a feedback loop on clinical prediction model performance",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368745v1",
-   "authors": [
-    "Pacynko, S.",
-    "Sperrin, M.",
-    "Jenkins, D."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.23.26368745 v1",
-   "primary_category": "health informatics",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Clinical prediction model: a formula that estimates a patient's chance of a future event (here, a bad cardiovascular outcome) from measured details such as age or blood pressure.\n- Feedback loop: the model's own recommendations change who gets treated, so the data later used to update the model no longer reflect the original situation.\n- Calibration: whether predicted risks match observed event rates (calibration-in-the-large is the overall level; calibration slope is whether the spread of risks is right).\n- C-statistic: how well the model ranks patients who will have the event above those who will not.\n- Unmeasured confounding: a hidden factor that affects both treatment and outcome, which the model cannot see.\n- Simulation study: the researchers generate artificial patient data with known rules, so they can test the model under controlled conditions.\n- Causal inference: statistical methods for estimating the effect of a treatment rather than just associations.",
-    "difficulty": "intermediate",
-    "one_liner": "A simulation study of how updating a clinical prediction model with data generated by its own treatment recommendations (a feedback loop) degrades calibration and discrimination, and whether including treatment as a predictor or unmeasured confounding changes this.",
-    "plain": "Medical risk calculators can change the care patients receive, and that care then changes the outcomes the calculator learns from. This paper uses computer simulations, with settings based on cardiovascular disease, to see how much a model's accuracy drops when it is retrained on data from patients it helped treat. It also checks whether adding the treatment itself as an input to the model helps.",
-    "why": "Prediction tools that guide treatment may quietly lose accuracy after they are updated, which could affect patient outcomes without anyone noticing. The authors say the findings agree with earlier work and point to the need for monitoring methods after a model is deployed; the text does not report how widespread the problem is in real clinical use."
-   },
-   "abstract": "Clinical prediction models (CPMs) that guide treatment-initiation, and therefore affect patient outcomes, may create feedback loops when updated using data from patients whose care they influenced. Treatment can alter predictor-outcome relationships and outcome prevalence, potentially reducing model performance. This simulation study aims to quantify this effect using setting parameters based on cardiovascular disease prediction and intervention and assess if including a treatment variable in the model mitigates any performance degradation. In the simulation, models were developed to predict the probability of a binary adverse outcome, guide treatment allocation, and then updated using data containing patients in whom the model was applied. Scenarios varied treatment inclusion as a predictor in the model and the presence of unmeasured confounding. Performance was assessed with calibration-in-the-large, calibration slope, c-statistic, and correct risk assignment relative to treatment threshold. Without unmeasured confounding, excluding treatment as a predictor resulted in miscalibration, but including treatment solves this problem completely. With unmeasured confounding, performance deteriorated even when treatment was included. These results agree with previous findings and illustrate the likelihood that models that guide interventions may experience performance deterioration due to the difficulty of recording treatment and avoiding unmeasured confounders. Causal inference methods combined with risk prediction may help address this problem. Further research is needed on monitoring techniques to allow detection of this issue post-model implementation.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.21.26368665",
-   "title": "STREAM: Sequential Transformer for Risk Estimation from Asynchronous Medical Events for Dynamic Postoperative AKI Prediction",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.21.26368665v1",
-   "authors": [
-    "Lu, S.",
-    "Ruan, X.",
-    "Wang, L.",
-    "Ahn, J.",
-    "Liang, Y.",
-    "Wang, X.",
-    "Wen, A.",
-    "Jiang, J.",
-    "Hu, Y.",
-    "Li, X.",
-    "Liu, H."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.21.26368665 v1",
-   "primary_category": "health informatics",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Acute kidney injury (AKI): a sudden drop in kidney function, here studied after surgery.\n- Electronic health record (EHR): the digital hospital chart, including labs, medications, and notes, often recorded at irregular times.\n- Transformer: a neural network architecture that weighs relationships among items in a sequence; widely used in language models.\n- GRU-D: a recurrent neural network designed for data with gaps and irregular timing.\n- AUROC / AUPRC: measures of how well a model ranks patients who will and will not develop the outcome; AUPRC is more informative when the outcome is rare.\n- Calibration: whether predicted probabilities match observed frequencies.\n- Retrospective cohort: a study using past records rather than a prospective trial.\n- Digital twin: a computer model of a patient updated with their data over time.",
-    "difficulty": "research-level",
-    "one_liner": "STREAM is a Transformer model that treats irregular electronic health record data as a time-ordered stream of clinical events to predict postoperative acute kidney injury (PO-AKI) at surgery completion and after each new event, reporting AUROC/AUPRC and calibration against Time-series Transformer and GRU-D baselines in a 167,078-episode retrospective noncardiac surgery cohort.",
-    "plain": "Doctors need to know how likely a patient is to develop kidney injury after surgery, and that estimate should change as new test results and notes arrive. This paper describes a model, STREAM, that reads a patient's records as a chronological list of events rather than fixed time blocks, and updates its risk estimate as each new event comes in. In a retrospective set of about 167,000 non-heart surgeries, it scored somewhat higher than two comparison models, and the authors say its risk estimates were more consistent across the postoperative period.",
-    "why": "Risk estimates that update as information accumulates could matter for timing clinical checks after surgery, and the text suggests the event-level explanations may help clinicians see what drove a change. The gains over the comparators are modest in the reported numbers, and the study is retrospective, so its clinical value is not yet shown; the link to \"perioperative digital twins\" is described by the authors as a potential component, not a demonstrated one."
-   },
-   "abstract": "Postoperative acute kidney injury (PO-AKI) risk estimates evolve as clinical information accumulates, yet many electronic health record (EHR) models use static or fixed-window representations. We developed STREAM, a perioperative event-stream Transformer that represents irregular EHR data as chronological clinical events and supports surgery-index prediction at surgery completion and event-by-event postoperative AKI prediction. In a retrospective cohort of 167,078 noncardiac surgical episodes, STREAM achieved surgery-index AUROC/AUPRC of 0.942/0.771, the Time-series Transformer 0.933/0.729, and GRU-D 0.926/0.695. Postoperative macro-AUPRC across 6-hour evaluation intervals was 0.589, 0.525, and 0.547, respectively. STREAM showed more consistent calibration across postoperative time points than the comparators. Event-arrival attribution and within-window permutation analysis enabled event-level interpretation of how newly arrived information and fine-grained event ordering shaped evolving risk estimates. These findings support event-stream modeling as an interpretable framework for dynamic, temporally resolved prediction from longitudinal EHR data as well as a potential risk-estimation component for future perioperative digital twins.",
    "source": "medrxiv"
   }
  ]

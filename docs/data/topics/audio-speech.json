@@ -1,6 +1,6 @@
 {
  "slug": "audio-speech",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.40614",
@@ -23,12 +23,12 @@
    "primary_category": "cs.SD",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "As service robots gain wider use as home companions and guides, natural human-robot interaction places greater demands on their multimodal perception.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "As service robots gain wider use as home companions and guides, natural human-robot interaction places greater demands on their multimodal perception.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "As service robots gain wider use as home companions and guides, natural human-robot interaction places greater demands on their multimodal perception. However, in real-world interactions, changes in the relative positions of humans and robots, overlapping speech, the robot's own acoustic echoes and motion noise, and visual occlusion pose significant challenges for multi-speaker speech recognition. Few existing corpora capture the combined effects of these factors. To address this gap, we introduce RoboHEARD, a multi-speaker audio-visual speech recognition dataset for real-world service robot scenarios. Using a six-microphone array and six cameras mounted on a physical robot, we collected 62.75 hours of multimodal Mandarin data involving 91 participants across 314 sessions in two scenarios: home companionship and navigation and shopping assistance. The dataset provides speaker identities, utterance-level start and end timestamps, and transcripts. We further establish a unified evaluation protocol and baseline systems for both offline and streaming settings to jointly assess recognition accuracy, speaker attribution, and real-time responsiveness.",
    "source": "arxiv"
@@ -45,12 +45,12 @@
    "primary_category": "eess.AS",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Alzheimer's disease (AD), a progressive neurodegenerative disorder exhibiting accelerating prevalence in aging societies, necessitates innovative early detection methods to enable timely clinical interventions.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Alzheimer's disease (AD), a progressive neurodegenerative disorder exhibiting accelerating prevalence in aging societies, necessitates innovative early detection methods to enable timely clinical interventions.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Alzheimer's disease (AD), a progressive neurodegenerative disorder exhibiting accelerating prevalence in aging societies, necessitates innovative early detection methods to enable timely clinical interventions. This study presents a novel framework leveraging Whisper---a state-of-the-art multilingual speech recognition model---for comprehensive AD detection through dual acoustic-linguistic analysis and systematic transfer learning optimization. To overcome Whisper's contextual fragmentation in segmented speech processing, we develop a Full-Transcript Prompting (FTP) strategy that establishes cross-segment contextual coherence using complete dialogue transcripts as semantic anchors. The framework introduces three key innovations: 1) Dual-mode feature extraction combining Whisper's acoustic embeddings with linguistically informed text analysis, 2) Architecture-preserving transfer learning that fully utilizes Whisper's pretrained parameters without structural modification, and 3) Multilingual extension through joint training and enhanced fine-tuning strategies. Our approach achieves relative performance improvements of 1.8%-11% across multiple parameter configurations, yielding benchmark results of 85.92\\% accuracy and 86.11% F1-score on the ADReSSo dataset. On the low-resource ADReSS-M dataset, the aggregated vote result is treated as the primary metric and achieves 60.87% accuracy, while the best-seed result reaches 67.39% accuracy.",
    "source": "arxiv"
@@ -909,58 +909,6 @@
     "why": "Faster, more reliable speech generation matters for voice assistants and live applications where delay is noticeable. The reported results are the authors' own benchmark comparisons on specific datasets (SEED and LibriSpeech), so independent replication would be needed before relying on the figures."
    },
    "abstract": "Autoregressive speech-token language models enable high-quality TTS but suffer from latency growth with sequence length, word omission or repetition without explicit alignment, and fidelity limits from discrete codebooks. We present TigerTTS, a production-grade LLM TTS system built around a lightweight non-autoregressive NAR model. With explicit alignment, the NAR model drafts tokens for the entire utterance, which are refined frame-by-frame by a compact autoregressive LLM. The draft is aligned frame-for-frame with LLM targets and injected at the input, ensuring training-inference consistency. Leveraging its accuracy, the LLM predicts 12 tokens per step across 3 frames and 4 groups, while a conditional-total-correlation bound keeps parallel prediction nearly lossless. We use a codebook-free FSQ tokenizer with four parallel groups and about 1800 bps to avoid codebook collapse. The backbone keeps positional information only in input embeddings, enabling exact MLA weight absorption and a four-fold KV-cache reduction. Decoding uses CUDA Graphs with a graph-safe multinomial sampler. A Fast mode further reduces first-packet latency: the NAR generator acts as a prefix synthesizer with RTF 0.03, producing the first 500 ms before LLM decoding. With CUDA-Graph decoding, TigerTTS reaches RTF 0.05, about 20x real-time, on one GPU. Despite using a 0.15B backbone, it outperforms standard PyTorch inference of VoxCPM2 2B by 5x and CosyVoice 2 by 16x. TigerTTS achieves the lowest CER and WER on SEED, 1.09 and 1.67, and strong WER, NMOS, and speaker similarity on LibriSpeech test-clean, 2.22, 4.36, and 0.820. Fast-mode guided semantic tokens provide a well-aligned content prior, reducing dropped words, loops, and runaway generation without sacrificing speed.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32697",
-   "title": "Cif-query bridging for audio-native asr transfer to visual speech recognition",
-   "url": "https://arxiv.org/abs/2611.32697",
-   "authors": [
-    "Chang Sun",
-    "Dongliang Xie",
-    "Wanpeng Xie",
-    "Bo Qin",
-    "Hong Yang"
-   ],
-   "label": "arXiv:2611.32697v1",
-   "primary_category": "cs.SD",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Visual speech recognition (VSR): transcribing speech from video of lips, without audio.\n- Automatic speech recognition (ASR): converting speech to text; Qwen3-ASR is a pretrained audio model with a large language-model decoder.\n- Paraformer: a non-autoregressive speech recognition architecture; its CIF (continuous integrate-and-fire) predictor estimates how many text tokens each stretch of input corresponds to.\n- Cross-attention: a mechanism that lets one set of vectors look up and weigh information from another set.\n- Character error rate (CER): share of characters transcribed wrongly; lower is better.\n- CTC: a training loss that aligns input frames to output characters without explicit alignment labels.",
-    "difficulty": "research-level",
-    "one_liner": "A lightweight cross-attention bridge, driven by adaptive queries from a continuous integrate-and-fire predictor, connects a Paraformer visual speech recognition encoder to the pretrained Qwen3-ASR language decoder, reporting 7.97% CER on CMLR versus 11.78% for native Paraformer.",
-    "plain": "This paper is about reading speech from lip movements (video only, no sound) by reusing a model that was built for listening to audio. The lip-reading model produces many video frames, which do not fit neatly into the compact input the audio model expects, so the authors add a small connector that condenses the video into a shorter set of query points and refines them against the full frame sequence. On the CMLR test set, the reported character error rate drops from 11.78% for the original Paraformer system to 7.97% for the combined system.",
-    "why": "Transferring the strong language knowledge of audio speech models to silent lip reading is a practical route to better visual speech recognition, which matters for accessibility and noisy settings. The text reports ablations on bridge depth, projector initialization, adapter size and CTC supervision, but the evidence comes from one dataset (CMLR), so how far the gain generalizes is not established here."
-   },
-   "abstract": "Audio-native automatic speech recognition (ASR) models provide strong speech-language priors, but their compact acoustic interfaces are mismatched with long, frame-level visual features. We propose CIF-Query Bridge, a lightweight connection from a Paraformer visual speech recognition (VSR) encoder to Qwen3-ASR. The existing visual continuous integrate-and-fire (CIF) predictor produces an input-dependent number of token-rate queries; a two-layer cross-attention bridge refines them against the complete frame sequence, and a linear adapter feeds the pretrained ASR projector and decoder. This design preserves access to uncompressed visual context while avoiding direct autoregressive processing of hundreds of video frames. On CMLR, the complete visual-only transfer system achieves 7.97% character error rate, compared with 11.78% for native Paraformer under the same test split and scoring protocol---a 3.81-point absolute and 32.3% relative reduction. Controlled ablations characterize bridge depth, projector initialization, adapter capacity, and CTC supervision. The results show that CIF-derived adaptive queries provide a compact interface for transferring audio-native ASR capability to VSR.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2603.07865",
-   "title": "SoundWeaver: Compositional Warm-Starting for Text-to-Audio Diffusion Serving",
-   "url": "https://arxiv.org/abs/2603.07865",
-   "authors": [
-    "Ayush Barik",
-    "Sofia Stoica",
-    "Nikhil Sarda",
-    "Arnav Kethana",
-    "Abhinav Khanduja",
-    "Muchen Xu",
-    "Fan Lai"
-   ],
-   "label": "arXiv:2603.07865v2",
-   "primary_category": "cs.SD",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Diffusion models generate output by starting from random noise and removing it step by step; each step is a \"neural function evaluation\" (NFE), and fewer steps means faster generation.\n- \"Warm-starting\" means beginning the process from a partly denoised state instead of pure noise, so fewer steps remain.\n- Neural codecs are learned compressors that turn audio into compact numerical representations.\n- A contextual bandit is an adaptive method that picks among options (here, how deep to skip) based on feedback from past choices.\n- Training-free means the method works on existing pretrained models without any new training.",
-    "difficulty": "research-level",
-    "one_liner": "SoundWeaver is a training-free method that speeds up text-to-audio diffusion by warm-starting generation from a prompt-conditioned acoustic prior assembled from segments of cached audio clips, with an adaptive bandit choosing the skip depth per request.",
-    "plain": "Generating sound from a text description with modern diffusion models takes many slow refinement steps, which adds latency. This paper proposes reusing pieces of audio that were already generated earlier: it stitches segments from a small cache of about 1,000 clips into a starting point that matches the prompt, then begins the denoising process partway through instead of from pure static. The authors report speedups of 1.48 to 3.74 times across several backbone models, with quality said to improve.",
-    "why": "Cutting the number of model evaluations needed per clip matters for making generative audio practical in real-time or large-scale serving. The idea of reusing acoustic structure across requests, rather than treating each generation independently, may be of interest to people working on efficient inference and caching for generative models, though the text alone does not show how well it holds up outside the reported benchmarks."
-   },
-   "abstract": "Text-to-audio (T2A) diffusion models generate high-quality audio but require tens of neural function evaluations (NFEs), resulting in substantial inference latency. Existing acceleration methods primarily optimize each generation trajectory independently, even when reusable acoustic structure exists in prior examples. We introduce SoundWeaver, the first training-free framework for compositional cross example acoustic reuse. Rather than generating from pure noise, SoundWeaver constructs a prompt-conditioned acoustic prior from segments distributed across cached audios and warm-starts diffusion from an intermediate noise level. We introduce an Acoustic Composition Graph (ACG), which uses neural codec representations and segment-level identification to identify candidate cross-cache transitions and structured path search to jointly optimize prompt relevance and acoustic continuity. We further establish a warm-start error bound showing how prior quality and diffusion SNR jointly govern the admissible skip depth, motivating an adaptive contextual-bandit Skip Gater that selects the warm-start level for each request. Across T2A diffusion backbones, SoundWeaver achieves 1.48-3.74x generation speedup with only a 1K-clip cache while improving generation quality.",
    "source": "arxiv"
   }
  ]

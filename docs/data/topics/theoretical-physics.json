@@ -1,6 +1,6 @@
 {
  "slug": "theoretical-physics",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.40662",
@@ -14,12 +14,12 @@
    "primary_category": "gr-qc",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "In this paper, we study the cosmological dynamics of a nonmetricity-based theory, the so-called Newer General Relativity, using dynamical systems methods for a spatially flat Friedmann-Lema\\^itre-Robertson-Walker spacetime.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In this paper, we study the cosmological dynamics of a nonmetricity-based theory, the so-called Newer General Relativity, using dynamical systems methods for a spatially flat Friedmann-Lema\\^itre-Robertson-Walker spacetime.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In this paper, we study the cosmological dynamics of a nonmetricity-based theory, the so-called Newer General Relativity, using dynamical systems methods for a spatially flat Friedmann-Lema\\^itre-Robertson-Walker spacetime. In previous work, the dynamical behavior of the vacuum solutions was studied across the full parameter space. Here, we extend the analysis to solutions with matter and we consider two models in particular: one involving a single fluid and one with dust and radiation. We focus our study on a physically motivated one-parameter subclass of theories, known as Type 1, for which the post-Newtonian parameters have the same values as in General Relativity. We determine the fixed points, the occurrence of bounces and turnarounds, potential singularities and the emergence of effective dark energy. Finally, we construct the phase diagrams and we discuss the possible cosmological scenarios.",
    "source": "arxiv"
@@ -35,12 +35,12 @@
    "primary_category": "gr-qc",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Characteristic gluing to extremal Reissner-Nordstr\\\"om black holes has been an active area of research, particularly in connection with the third law of black hole mechanics.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Characteristic gluing to extremal Reissner-Nordstr\\\"om black holes has been an active area of research, particularly in connection with the third law of black hole mechanics.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Characteristic gluing to extremal Reissner-Nordstr\\\"om black holes has been an active area of research, particularly in connection with the third law of black hole mechanics. In this paper, we establish a sharp threshold for characteristic gluing in the spherically symmetric Einstein-Maxwell-charged Klein-Gordon system. We prove that characteristic gluing from a prescribed sphere in the Schwarzschild exterior to the horizon of an extremal Reissner-Nordstr\\\"om black hole is possible at every finite order of regularity if and only if \\( (e^2-m^2)M^2>1/4 \\), where \\( M \\) is the mass of the extremal black hole and \\( e \\) and \\( m \\) are the charge and mass parameters of the scalar field, respectively. This threshold agrees with the bound conjectured by Hod and Piran for dynamical formation of extremal black holes and coincides with the condition for violation of the Breitenlohner-Freedman bound in the near-horizon geometry of extremal Reissner-Nordstr\\\"om.",
    "source": "arxiv"
@@ -817,49 +817,6 @@
     "why": "It tests a conjecture by de Leeuw, Fontanella and Nieto-García (arXiv:2403.09563) about this limit, and it bears on the broader question of how exactly solvable the spectrum of strings in AdS/CFT is. The reliance on regularised Hurwitz series for the vanishing correction is a technical choice whose broader physical meaning is not explained in the text, so its wider significance is uncertain."
    },
    "abstract": "We study the non-perturbative spectrum of the non-relativistic limit of string theory in AdS$_5\\times$S$^5$, also known as GGK theory. In light-cone gauge, we show that the bosonic spectrum on a number of vacua is described at all-loops by free massive and massless scalar fields in AdS$_2$, confirming a conjecture by de Leeuw, Fontanella and Nieto-Garc\\'ia, arXiv:2403.09563. In static gauge, we obtain the same result for any classical string vacuum, and including fermions. We compute the quantum correction to the classical energy, and show that it vanishes once we adopt the regularised Hurwitz series. We conclude that the quantum energy spectrum built upon any GGK string consists solely of its classical vacuum energy.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31379",
-   "title": "Free hyperboloidal evolution in 3D: gauge waves and constraint-violating gravitational waves",
-   "url": "https://arxiv.org/abs/2611.31379",
-   "authors": [
-    "Alex Va\\~n\\'o-Vi\\~nuales"
-   ],
-   "label": "arXiv:2611.31379v1",
-   "primary_category": "gr-qc",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- General relativity describes gravity as the curvature of spacetime; numerical relativity solves its equations on computers.\n- Gravitational waves are ripples in spacetime produced by accelerating massive objects.\n- \"Minkowski spacetime\" is empty, flat spacetime, the simplest test background.\n- \"Future null infinity\" is the idealized far-away region where outgoing light and gravitational waves end up; hyperboloidal slices are time slices that reach it.\n- Conformal compactification maps infinite distance onto a finite boundary so the whole region can be simulated.\n- BSSN and Z4 are standard formulations of Einstein's equations used in simulations; \"free evolution\" means the constraint equations are not enforced exactly during the run, so small constraint violations can appear.\n- Gauge waves are coordinate-choice disturbances that do not carry physical energy.",
-    "difficulty": "research-level",
-    "one_liner": "This paper extends hyperboloidal (conformally compactified) evolution with the BSSN/Z4 formulation of general relativity from spherical symmetry to full 3D, demonstrating free evolution of gauge waves and constraint-violating gravitational waves on Minkowski spacetime with signal extraction at future null infinity.",
-    "plain": "Scientists who simulate gravity on computers usually have to cut off their simulated universe at a finite distance, which can distort the gravitational waves they want to study. This paper describes a way to carry the simulation all the way out to \"future null infinity,\" the far-away boundary where outgoing waves can be read off cleanly, and it does so for full three-dimensional simulations. The authors test it on simple disturbances in empty flat space and report that the code runs reliably and the signals can be extracted at that far boundary.",
-    "why": "Clean access to waves at infinity matters for predicting the gravitational-wave signals that detectors such as LIGO and Virgo are meant to catch, so a working 3D tool is a useful building block. The text only covers tests in flat spacetime with simple perturbations, so it does not yet show how the method performs for realistic sources such as merging black holes."
-   },
-   "abstract": "Hyperboloidal evolution allows to reach future null infinity within numerical relativity simulations. This work extends the conformal compactification approach with BSSN/Z4 from spherical symmetry to full 3D simulations. This is the first free numerical hyperboloidal evolution in 3D with a common formulation of general relativity. In this first step, gauge waves and constraint-violating gravitational waves perturbing Minkowski spacetime are evolved nonlinearly and show that the implementation is reliable and signals can be successfully extracted at future null infinity.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31945",
-   "title": "NS5-branes and the black hole/string transition",
-   "url": "https://arxiv.org/abs/2611.31945",
-   "authors": [
-    "Asad Fayiz",
-    "Emil J. Martinec"
-   ],
-   "label": "arXiv:2611.31945v1",
-   "primary_category": "hep-th",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- BTZ black hole: a simple black hole solution in three-dimensional spacetime, used as a toy model in gravity research.\n- Supergravity solution: a classical geometry of gravity that solves the equations of a supersymmetric theory, often used to model string theory objects.\n- BPS state: a special, highly symmetric configuration whose energy is fixed by its charges, making it easier to analyse.\n- Fundamental string and NS5-brane: basic extended objects in string theory; branes are higher-dimensional generalisations of points or strings.\n- Little strings: non-gravitational strings that live on NS5-branes and behave as the basic non-abelian degrees of freedom in the relevant theory.\n- Deconfinement transition: a phase change, analogous to melting, in which the constituents of a bound state become free.\n- D-string soliton: a stable, particle-like lump of energy built from D-strings, a class of branes that carry charge for open strings.",
-    "difficulty": "research-level",
-    "one_liner": "The paper extends a family of 6d BPS supergravity solutions (fundamental strings plus NS5-branes near the BTZ black hole threshold) to include gauge excitations of the fivebranes, and studies the energetics of D-string solitons relative to the deconfinement transition of little strings.",
-    "plain": "This paper is about a theoretical question in string theory: when does a tangle of strings turn into a black hole, and what happens at the tipping point between the two. The authors build more detailed model geometries that describe a set of strings and five-dimensional membranes (fivebranes) sitting very close to that tipping point. They then examine how much energy certain small objects called D-string solitons carry, and how that relates to the point where the little strings stop being confined.",
-    "why": "The black hole/string transition is a long-standing topic linking gravity and string theory, so the work matters to specialists studying that connection. The provided text only gives the aims and setup, not the specific results, so its broader significance is unclear from this summary alone."
-   },
-   "abstract": "Near to the onset of BTZ black hole formation in string theory is a large ensemble of 6d BPS supergravity solutions sourced by slightly separated fundamental strings and Neveu-Schwarz fivebranes. We extend the construction of these geometries to include gauge excitations of the fivebranes, and then study the energetics of D-string solitons in relation to the deconfinement transition of little strings, which are the natural non-abelian degrees of freedom that deconfine in the transition to the black hole phase.",
    "source": "arxiv"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "slug": "economics",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.40192",
@@ -13,12 +13,12 @@
    "primary_category": "stat.ME",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Tests of regression specification assess whether the residual from a prespecified model has mean zero conditional on the regressors.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Tests of regression specification assess whether the residual from a prespecified model has mean zero conditional on the regressors.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Tests of regression specification assess whether the residual from a prespecified model has mean zero conditional on the regressors. Conditioning on a single index in place of the full regressor vector can mitigate the curse of dimensionality. Under the null, however, the projection direction for the single index is not uniquely determined. This ``lack of identification'' can complicate inference when the direction is chosen adaptively, and a global search over directions can be computationally demanding. To address these difficulties, we propose a computationally simple test that updates the direction using a fixed number of gradient descent steps. Under the null, the updated direction remains close to its starting value, yielding a tractable asymptotic null distribution. Under the alternative, the updates adaptively seek directions that reveal misspecification. We also establish the asymptotic validity of a wild bootstrap for approximating the finite-sample null distribution. We illustrate how the proposed method can be used to test for treatment effect heterogeneity in a randomized controlled trial.",
    "source": "arxiv"
@@ -35,12 +35,12 @@
    "primary_category": "econ.GN",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "AI developers compete on the benchmarks that third-party composite indices reward.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "AI developers compete on the benchmarks that third-party composite indices reward.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "AI developers compete on the benchmarks that third-party composite indices reward. Using an archive of the Artificial Analysis leaderboard, we recover the composition of its Intelligence Index day by day and study the ten benchmarks that entered it in four revisions in 2025-26. The descriptive finding is robust: comparing models of the same general capability, those released after a benchmark enters score 0.37 standard deviations higher on it, relative to benchmarks whose index status did not change (95% interval 0.28-0.47 when the ten benchmark-revisions are the units of treatment). The rise is absent before inclusion, holds within models and model families and against controls from the same domain class, does not reflect AA's re-scoring, and is confined to reasoning models. Whether the index causes it is not identified. The main alternative is that new benchmarks improve quickly anyway, and the answer depends on the comparison: net of young benchmarks that no index rewards, the effect is small and insignificant; net of those that no developer reports, it is about 0.4, a contrast that rests on two frontier-mathematics benchmarks near their floor. A larger rise among models released longer after inclusion, and a relation with the index weight a benchmark gains, point the same way but are weaker.",
    "source": "arxiv"
@@ -831,51 +831,6 @@
     "why": "Forecast comparisons guide investment and policy, so spurious evidence of superiority has real costs. The approach connects econometric inference with locally robust (orthogonal) estimation from semiparametric statistics; the text supports the simulation claim but the scope of its practical impact beyond the examples given is not established."
    },
    "abstract": "Forecast comparisons inform investment and other economic decisions, but machine learning forecasts can be trained under objectives that differ from the relevant losses. Estimation error can then create spurious evidence of predictive superiority, even with out-of-sample evaluation. We establish feasible inference for differences in population evaluation risks in this setting. Building on locally robust estimation, we construct scores that preserve the risk target and remove first-order estimation sensitivity. Under geometric beta-mixing, moment conditions and simultaneous learning bounds, we establish Gaussian limits and consistent long-run covariance estimation for overlapping chronological training windows, allowing refitting at every evaluation date. Uniform extensions provide confidence coverage over classes of data-generating processes; Wald inference requires nondegenerate corrected-score covariance. For sparse linear forecasts and neural probability forecasts, we give explicit corrections and simultaneous learning bounds. Simulations with lasso and neural forecasts show substantial reductions in size distortion that bootstrapping uncorrected scores does not reproduce.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31613",
-   "title": "Training decision models for simulating human respondents",
-   "url": "https://arxiv.org/abs/2611.31613",
-   "authors": [
-    "Davood Wadi",
-    "Yu Ma"
-   ],
-   "label": "arXiv:2611.31613v1",
-   "primary_category": "cs.CL",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Synthetic respondents: AI models asked to answer survey or experiment questions as if they were people (\"silicon sampling\").\n- Discrete choice experiment: a study where participants pick one option from a set, used to measure preferences; conjoint analysis is a common version.\n- Treatment effect: the difference in outcomes caused by an intervention, such as a changed label or message.\n- Conditional maximum likelihood: a standard statistical method for fitting model weights so that observed choices become as probable as possible.\n- Cross-entropy: a measure of how well a model predicts observed outcomes; lower is better, but not the same as unbiased estimates.\n- Post-inference calibration: correcting estimates after the model has produced them.\n- Held-out studies: studies withheld from training and used only for testing.",
-    "difficulty": "research-level",
-    "one_liner": "The paper tests whether fine-tuning language-model \"decision models\" on historical respondent-level choice data, before any target-study data is seen, reduces the bias that off-the-shelf LLMs introduce when used as synthetic survey respondents for econometric inference.",
-    "plain": "Researchers are increasingly using AI language models in place of real people in surveys and experiments, but these stand-ins choose differently from humans and distort the conclusions drawn from them. This paper trains such models on past records of how real people made choices, so they start out closer to human behavior. Across four new held-out studies on topics like vaccines and nutrition labels, the trained models cut the error in estimated treatment effects by 22% to 89%.",
-    "why": "Synthetic respondents are cheap and fast, so whether they can be made to give unbiased estimates matters for market research and experimental economics. The paper also reports a caveat: training on a single study can lower prediction loss while worsening treatment-effect error, so the approach is not a simple fix, and the text does not show how well it generalizes beyond the studies tested."
-   },
-   "abstract": "Researchers increasingly use large language models (LLMs) as synthetic respondents in market research, conjoint analysis, and randomized experiments. However, synthetic choice data from off-the-shelf generative LLMs bias downstream econometric inference. Neither proprietary models nor higher reasoning effort reliably reduces this bias. We investigate decision models (System One architectures) for silicon sampling. Using choice training, we update KEV model weights on historical respondent-level choice microdata by conditional maximum likelihood, before inference and without target-study data. Across three model scales, training on two discrete choice experiments lowers treatment-effect error by 22% to 89% on four held-out studies from new domains (vaccines, nutrition labels, consumer rights, and AI) and new response formats. A small choice-trained model outperforms a much larger off-the-shelf model on three of the four studies. Although training on single studies lowers cross-entropy, it can exacerbate treatment-effect error. Choice training thus complements post-inference calibration by providing a stronger starting point for estimating human preferences.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33050",
-   "title": "Worth the Wait? How Response Time and Streaming Shape Judgments of Generative AI Answers and Chatbot Engagement",
-   "url": "https://arxiv.org/abs/2611.33050",
-   "authors": [
-    "Zihan Chen",
-    "Di Zhu",
-    "Lei Nico Zheng"
-   ],
-   "label": "arXiv:2611.33050v1",
-   "primary_category": "cs.CL",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Large language models (LLMs): AI systems that generate text in response to prompts.\n- Reasoning models: models that take extra time to work through a problem before answering.\n- Response cache: a stored earlier answer that can be sent back instantly instead of generating a new one.\n- Blind preference vote: a user compares two anonymous answers and picks the better one; these votes are used to rank models.\n- Decisive vote: a vote where one answer is clearly preferred (not a tie or both-bad judgment).\n- Labor illusion: the idea that people value outputs more when they can see effort going into them.\n- Streaming: showing text word by word as it is generated, rather than all at once.\n- Randomized comparison: assigning conditions by chance so differences can be attributed to the condition.",
-    "difficulty": "intermediate",
-    "one_liner": "Using a French government chatbot arena, WildChat logs, and congestion-driven latency variation, the paper finds that streaming a fresh answer as it is written wins more blind votes than replaying the same stored text at once, while waiting reduces users' follow-up questions.",
-    "plain": "AI chatbots now reply at very different speeds, from a long pause while the model \"thinks\" to an instant reply from a stored copy. This paper asks whether the speed or the way an answer appears changes how people judge it, which matters because public rankings of chatbots come from people voting blind on answers. The authors found that the same stored text won more votes when it was typed out live (57% of decisive votes) than when it was shown instantly (29%), and that slow replies made users less likely to ask a follow-up question.",
-    "why": "It suggests that preference leaderboards may partly reward how an answer is delivered rather than what it says, and that latency has a real cost in user engagement. The text reports observational and arena data only, so the scope of these effects across other services and tasks is unclear."
-   },
-   "abstract": "Answers from generative AI chatbots built on large language models (LLMs) now arrive at very different speeds: reasoning models deliberate before replying, while response caches can return a stored answer at once. Blind preference votes, which rank these models, are read as judgments of their text, and if delivery matters, faster answers are expected to gain. Research on the labor illusion and on how text appears on screen suggests instead that an answer which unfolds as it is written is credited over the same answer shown at once. We test these accounts with three sources of variation in natural use. First, compar:IA, a French government chatbot arena, answered repeated prompts, by a random draw, either with a fresh answer streamed as it was written or with a stored earlier answer from the same model, shown at once. Within the same prompt, a replay lowered an answer's chance of winning a decisive blind vote by 25.8 percentage points. The same stored text won 57% of its decisive votes when streamed and 29% when replayed, and voters called it less complete, more superficial and more often incorrect when replayed. Second, provider congestion slowed streamed answers. In 324,029 conversations, slower answers earned no detectable net credit in the vote, but a slower first exchange made visitors less likely to ask a follow-up question. Third, in 4,378,514 WildChat replies from everyday ChatGPT use, replies slowed by congestion made users less likely to continue. Delivery moved blind votes, in the direction opposite to the one the arena's designers expected, while waiting cost follow-up questions that a comparison between two answers cannot register when both are slow. The results bear on how AI services cache and stream answers, how they budget latency, and how preference leaderboards evaluate models.",
    "source": "arxiv"
   }
  ]

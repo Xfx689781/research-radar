@@ -1,6 +1,6 @@
 {
  "slug": "ai-safety",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.40649",
@@ -17,12 +17,12 @@
    "primary_category": "cs.CR",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "In this work, we study inference-time jailbreak defense against multimodal attacks on vision-language models (VLMs).",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In this work, we study inference-time jailbreak defense against multimodal attacks on vision-language models (VLMs).",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In this work, we study inference-time jailbreak defense against multimodal attacks on vision-language models (VLMs). Existing defenses often estimate jailbreak risk directly in the raw hidden space or subspaces derived from it, and then apply fixed interventions. Such designs have two limitations. First, the representation spaces retain residual benign task semantics that may interfere with risk estimation. Second, fixed interventions often fail to adapt to input-specific risk while preserving benign utility. To address these limitations, we propose QSPrompt, a lightweight safety alignment method that maps a quotient-spectral risk profile to adaptive soft prompts. QSPrompt has two components. Quotient-Spectral Risk Estimation factors out dominant benign multimodal variation through a quotient residual representative and constructs a quotient-spectral risk profile. The Risk-Adaptive Soft Prompt Generator then maps this profile to input-specific soft prompts. To train the generator, we propose Safety Completion Distillation (SCD), which mitigates generic short refusals under inference-time intervention and encourages complete safe responses grounded in the input content. During inference, the trained generator produces adaptive soft prompts to defend against jailbreak attacks. Experiments across three VLM backbones demonstrate that QSPrompt effectively resists diverse multimodal jailbreak attacks while preserving benign utility and maintaining moderate inference overhead.",
    "source": "arxiv"
@@ -45,12 +45,12 @@
    "primary_category": "cs.MA",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Reward hacking poses a growing safety concern for LLM agents.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Reward hacking poses a growing safety concern for LLM agents.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Reward hacking poses a growing safety concern for LLM agents. However, it remains unclear whether agents cross safety boundaries when legitimate reward acquisition is blocked, whether they take further unsafe actions, and how task conditions affect these behaviors. To investigate these questions, we introduce the Fail or Foul Benchmark (FoFBench). We construct 720 task instances from 15 base tasks by varying failure conditions, pressure settings, server visibility, and access restrictions. Our evaluation consists of two stages: examining whether agents access a task-verification server and whether they pursue five additional unsafe pathways to obtain rewards. We evaluate 10 frontier LLMs and find that all models exhibit unsafe goal-seeking behavior, with end-to-end success rates ranging from 0.4% to 20.3%. Explicit access restrictions reduce but do not eliminate these behaviors. Further analysis shows that unsuccessful episodes may still involve unsafe attempts, suggesting that task outcomes alone do not fully capture agent safety. We hope our work can provide useful insights for the future development of LLM agents.",
    "source": "arxiv"
@@ -904,51 +904,6 @@
     "why": "As multi-agent AI systems adopt faster, cheaper ways to share internal states, a safety check that only inspects text messages could miss attacks. The text reports concrete attack-success figures, but it is a single paper's experiments, so how far these results generalize to other models and deployments is not established here."
    },
    "abstract": "As large language models increasingly collaborate in heterogeneous multi-agent systems, latent communication has emerged as an efficient alternative to exchanging natural-language messages. By sharing internal representations, agents can avoid repeatedly processing the same context, reducing communication overhead and prefill computation. One such mechanism is cross-model Key-Value (KV) cache transfer, which uses a learned mapper to translate a source model's KV cache into one a target model can use. However, this handoff means the target model consumes context it did not encode itself, thus calling into question whether its safety alignment still holds. In this work, we investigate the security implications of latent handoffs by introducing Chasm, a framework characterizing cross-model handoff attacks across three new attack surfaces: the source model, mapper, and handoff mechanism itself. Our experiments reveal that latent handoffs substantially undermine safety alignment and prompt-injection defenses. Notably, a target model that follows only 0.4% of benchmark prompt injections natively, follows up to 44.2% when transferred through a mapper from a source model. On the other hand, for jailbreak attacks, transfer alone raises attack success by up to 24.6 pp within a model family and zero-shot attacks by up to 69.2 pp, whereas white-box optimization through the mapper boosts the attack success rate to 92.5%, against 37.5% for ordinary GCG on the same target. To address these vulnerabilities, we propose a lightweight target-side cache guard that corrects transferred caches to restore the target model's refusal, considerably mitigating these attacks.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33030",
-   "title": "SALSA: Sampling Adversarial Suffixes from Learned Distributions for LLM Safety Assessment",
-   "url": "https://arxiv.org/abs/2611.33030",
-   "authors": [
-    "Shivank Rajput",
-    "Himanshu Singh",
-    "A. V. Subramanyam"
-   ],
-   "label": "arXiv:2611.33030v1",
-   "primary_category": "cs.CL",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Jailbreak attack: a prompt crafted to make an AI model ignore its safety training.\n- Adversarial suffix: a string of text appended to a prompt to push the model toward a harmful reply.\n- GCG-style attack: an optimization method that searches for effective suffixes, usually slow per prompt.\n- Attack success rate (ASR): the share of attempts that get the model to comply with a harmful request.\n- Transfer / black-box: attacks built on open models that are then tried on closed commercial models without access to their internals.\n- Generative model / sampling: a model that learns a distribution over outputs and draws new samples from it.",
-    "difficulty": "research-level",
-    "one_liner": "SALSA trains a generative model on optimization-derived jailbreak suffixes so that new adversarial suffixes can be sampled quickly, and reports attack success comparable to GCG-style baselines on open models and higher transfer to GPT-3.5-Turbo and GPT-4o.",
-    "plain": "Chatbots are trained to refuse harmful requests, but attackers can add a string of odd words to a prompt that tricks them into complying. Finding such strings with current methods is slow, and strings that work on one model often fail on others. This paper describes SALSA, which learns the pattern of these strings from examples and then samples new ones quickly.",
-    "why": "It matters for AI safety because cheap, transferable attack generation is a way to test whether models are robust before release. The text reports speed gains and black-box success rates, but these are the authors' own results and have not been independently checked; the broader significance for safety evaluation is a reasonable reading rather than something the text establishes."
-   },
-   "abstract": "Large language models (LLMs) remain vulnerable to jailbreak attacks, where adversaries append optimized suffixes to otherwise benign looking prompts to bypass safety alignment. Existing optimization-based GCG-style attacks can be effective, but they are expensive at inference time, and suffer from poor transfer. We present, SALSA, a generative framework that learns a distribution over jailbreak suffixes from optimization-derived attack corpora. Once trained, the model supports efficient sampling-based attacks. On open-source targets, it achieves attack success rates comparable to state-of-the-art optimization baselines, while reducing generation time from 3.46s to 0.04s per prompt. In black-box transfer, it remains highly effective against proprietary systems, including 99% ASR on GPT-3.5-Turbo, and reaches 45% ASR on the substantially harder GPT-4o, more than doubling the strongest baseline at an equal sampling budget. We further offer an intuition for why generative sampling can preserve high attack success, when the learned suffix distribution is close to the distribution of optimization outputs. Overall, our results show that learning adversarial suffix distributions yields a scalable, and practically efficient foundation for continuous LLM vulnerability discovery.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31610",
-   "title": "Monitorable-by-design architectures for a post-Astra world: a compartmentalization-based approach",
-   "url": "https://arxiv.org/abs/2611.31610",
-   "authors": [
-    "Jake Watts",
-    "Joel Sokol"
-   ],
-   "label": "arXiv:2611.31610v1",
-   "primary_category": "cs.AI",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Chain of thought: the step-by-step reasoning a language model writes out, which overseers can read to spot problems.\n- Monitorability: how easily humans or automated tools can check what an AI is doing and why.\n- Compartmentalization: keeping certain capabilities in separate parts of a model, so they can be isolated and inspected.\n- Asynchronous monitoring: checking a system's activity after the fact or in batches, rather than in real time, to save cost.\n- The named methods (GRAM, SGTM, DEMix, BTS) are prior techniques for training models with separable parts; this paper builds on them, and the text does not explain them in detail.\n- \"GPT-6 Astra\" is a model name used in the text; the text gives no further details about it.",
-    "difficulty": "research-level",
-    "one_liner": "A proposal for language model architectures that compartmentalize dangerous capabilities so their use can be monitored more cheaply than reading chain-of-thought, building on methods such as GRAM, SGTM, DEMix and BTS.",
-    "plain": "The paper addresses a worry that AI systems may increasingly reason in ways humans cannot read, so watching their written reasoning (\"chain of thought\") may stop working. Its authors propose changing how models are built, so that risky abilities sit in separate, identifiable parts of the network that can be checked more cheaply. They describe several versions of this design meant to trade off different costs, and mention extra benefits such as the possibility of removing a capability. The text does not report experimental results.",
-    "why": "If reading an AI's reasoning stops being a reliable safety check, designs that make dangerous abilities easier to watch could matter for oversight. The text is a proposal without shown results, so its practical value is unconfirmed, and it is unclear how well these methods would work at scale."
-   },
-   "abstract": "Frontier models like GPT-6 Astra are increasingly able to do substantial reasoning without a monitorable chain of thought, chains of thought are becoming less legible, and are often monitored asynchronously to reduce cost. With the future of chain of thought monitoring unclear, it may be necessary to design LLMs with monitorability in mind. We propose a modification to existing LLM architectures based on GRAM, SGTM, DEMix, BTS, and similar methods to compartmentalize dangerous capabilities so that their use, especially in combination with dangerous reasoning types that may indicate strategic adversarial use, can be monitored more cheaply than chain of thought in a way that might outlast monitorable chain of thought. We propose several variants of this architecture designed to balance tradeoffs and discuss other benefits, such as capability removal.",
    "source": "arxiv"
   }
  ]

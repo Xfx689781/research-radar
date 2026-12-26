@@ -1,7 +1,61 @@
 {
  "slug": "cell-molecular-biology",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.776025",
+   "title": "Autoregulatory splicing of the SAFB homolog PHM-2 couples exon choice to organismal function in C. elegans",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776025v1",
+   "authors": [
+    "Ferdousy, S.",
+    "Siddiqui, M.",
+    "Barron, W. C.",
+    "Ashili, Y.",
+    "Zhu, L.",
+    "Chen, B."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.776025 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-26",
+   "summary": {
+    "one_liner": "Scaffold attachment factor B (SAFB) proteins are a family of evolutionarily conserved DNA- and RNA-binding proteins involved in diverse cellular processes.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Scaffold attachment factor B (SAFB) proteins are a family of evolutionarily conserved DNA- and RNA-binding proteins involved in diverse cellular processes. In the nematode Caenorhabditis elegans, mutations in phm-2, which encodes the sole SAFB ortholog in worms, cause pronounced morphological defects and an extended reproductive lifespan. However, the in vivo molecular functions of PHM-2 remain largely unclear. Here, through RNA-seq and functional analyses, we show that loss of phm-2 causes extensive changes in gene expression and alters alternative splicing in a subset of genes. Importantly, we identify an autoregulatory alternative splicing mechanism in which PHM-2 promotes skipping of a large alternative exon in its own transcript. This autoregulatory alternative splicing does not affect phm-2 transcript stability but instead modulates the production of functionally critical PHM-2 isoforms, likely through a negative feedback mechanism. Functional analyses further demonstrate that only the long isoform, PHM-2L, can rescue phm-2 mutant phenotypes. Moreover, overexpression of PHM-2L in either the pharynx or neurons causes deleterious phenotypes, underscoring the requirement for proper isoform dosage and tissue-specific control. Together, our findings establish PHM-2 as an important regulator of gene expression and alternative splicing and reveal a previously unrecognized autoregulatory mechanism that connects alternative exon choice to protein function and organismal physiology.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.21.775776",
+   "title": "Strand-specific Cas13 knockdown reveals regulatory roles of enhancer RNA transcripts in zebrafish development",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775776v1",
+   "authors": [
+    "Kess, S.",
+    "Pittroff, A.",
+    "Schwab, J.",
+    "Voigt, J. L.",
+    "Walther-Richter, P.",
+    "Cavalcanti-Adam, E. A.",
+    "Begemann, G.",
+    "Kuhn, C. D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.21.775776 v1",
+   "primary_category": "developmental biology",
+   "date": "2026-12-26",
+   "summary": {
+    "one_liner": "Enhancers control the spatial and temporal expression of genes throughout development and adult life.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Enhancers control the spatial and temporal expression of genes throughout development and adult life. Besides orchestrating target gene expression, enhancers are themselves transcribed into capped, non-polyadenylated and thus short-lived enhancer RNAs (eRNAs). Although eRNAs have been implicated in transcriptional regulation, direct evidence for a functional role in an organismal context remains scarce. Here, we profiled enhancer transcription at three stages of zebrafish embryogenesis using capped small RNA sequencing and integrated it with histone modifications to identify active enhancers. We then used CRISPR-RfxCas13d to deplete eRNAs from two uni-directionally transcribed tbxta enhancers and from the bidirectionally transcribed Lateral Stripe Element (LSE) of the proneural gene neurog1. Knockdown of tbxta-associated eRNA reduced tbxta expression without an overt phenotype. In contrast, depleting the LSE eRNAs individually or in combination had distinct effects on neurog1 expression and impaired Rohon-Beard neuron development. Last, using single-molecule fluorescence in situ hybridization to quantify neurog1 transcription at single cell level, we demonstrated that sustained neurog1 transcription depends on the presence of LSE eRNAs. Our findings establish CRISPR-RfxCas13d as a tool for the functional analysis of eRNAs in vivo, and they show that individual transcripts from the same enhancer might contribute unequally to target gene regulation.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.21.775546",
    "title": "Mechanistic insights into inducer peptide recognition by the transmembrane histidine kinase of the Sakacin P system",
@@ -15,12 +69,12 @@
    "primary_category": "molecular biology",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Bacterial two-component systems enable bacteria to detect and respond to environmental signals, often through sensor histidine kinases and their cognate response regulators.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Bacterial two-component systems enable bacteria to detect and respond to environmental signals, often through sensor histidine kinases and their cognate response regulators.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Bacterial two-component systems enable bacteria to detect and respond to environmental signals, often through sensor histidine kinases and their cognate response regulators. One such system, the Sakacin P quorum-sensing pathway (Spp) from Latilactobacillus sakei, has been widely adapted for inducible gene expression in Lactiplantibacillus plantarum and is increasingly being explored for applications in biosensing, disease detection, and engineered intercellular communication. Central to this pathway is the recognition of the peptide pheromone, SppIP, by the tranmembrane histidine kinase, SppK, which activates downstream gene expression through the response regulator, SppR. Despite its growing relevance in synthetic biology, the molecular basis of SppIP recognition by SppK remains poorly understood, limiting opportunities for rationally engineering their interaction. To address this gap, we combine computational protein modelling with experimental mutagenesis to investigate the SppK-SppIP interaction. AlphaFold 3 and HADDOCK were used to generate different structural models of the complex, followed by in silico mutagenesis to identify residues potentially involved in peptide recognition. Selected mutations in SppK and SppIP were subsequently characterized experimentally in L. plantarum to assess their effects on signal transduction. The results identified residues critical for SppK activation and revealed that none of the individual computational models adequately explained the experimental observations. Instead, our findings support a proposed structural model combining features of both approaches, in which the N-terminal tail of SppIP inserts into a pocket within SppK, while its helical region contacts extracellular regions of the transmembrane domain. These findings provide new mechanistic insights into peptide recognition by SppK and a foundation for rational engineering of this biotechnologically relevant signaling system.",
    "source": "biorxiv"
@@ -38,12 +92,12 @@
    "primary_category": "cell biology",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Although centromeres are essential for accurate chromosome segregation in all organisms, eukaryotes have evolved remarkably different solutions for specifying these chromosomal regions.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Although centromeres are essential for accurate chromosome segregation in all organisms, eukaryotes have evolved remarkably different solutions for specifying these chromosomal regions.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Although centromeres are essential for accurate chromosome segregation in all organisms, eukaryotes have evolved remarkably different solutions for specifying these chromosomal regions. In monocentric organisms, CENP-A chromatin maintains a single centromere at a fixed chromosomal locus across cell divisions through self-propagating epigenetic inheritance. In contrast, holocentric chromosomes lack a single localized centromere, with centromeric activity distributed along their length. Lepidoptera represent a striking example of this alternative architecture and have, remarkably, lost CENP-A and other canonical centromere components. This raises the question of whether centromere identity is specified and propagated in the absence of a constitutive centromere mark. Using genomic profiling in the silkmoth Bombyx mori, we demonstrate that centromere domains are dynamic and vary between cell lines concurrent with differences in gene expression. The inner kinetochore network (CCAN) is not constitutively bound to chromatin but assembles during G2 and disassembles after mitosis. This is in stark contrast with the persistent kinetochore architecture characteristic of monocentric species. We identify transcriptional regulation of CENP-T as an important determinant of centromere profiles in B. mori and show that Caenorhabditis elegans CENP-A expressed from the endogenous CENP-T promoter is correctly incorporated at B. mori centromeres. Our findings argue that centromere identity in Lepidoptera is re-established from permissive chromatin during each cell cycle rather than maintained epigenetically. These results reveal an unexpected plasticity in the mechanisms that define centromere identity, from epigenetically maintained monocentric centromeres to dynamically re-established holocentric centromeres.",
    "source": "biorxiv"
@@ -1805,68 +1859,6 @@
     "why": "Many essential proteins cannot be studied by simply deleting their genes, so a reliable way to switch them off in resting cells is a useful methods advance for the field. The paper is a practical check of tools rather than a new biological mechanism, and its broader value depends on how well the auxin system works across other proteins and organisms, which the summary text does not establish."
    },
    "abstract": "Quiescence is a reversible, non-proliferative cellular state in which cells can remain for extended periods of time while retaining the ability to re-enter the cell cycle upon exposure to favorable conditions. This physiological state is critical for a broad range of biological processes, from stress response in unicellular systems to differentiation and development in multicellular organisms. Surprisingly, despite its recognized roles in cell biology in diverse species, key aspects of the regulation of quiescence remain poorly understood. To investigate protein function specifically in quiescence, a conditional activation approach is critical, in particular for factors that are essential for cell viability. However, the efficacy of a number of such inactivation strategies in quiescent cells remained unknown. Using nitrogen-depleted fission yeast cells as a well-established model for quiescence, we probed two types of commonly-used approaches: a targeted method for the reversible inhibition of engineered kinases using non-hydrolyzable ATP analogs, and a more general system targeting protein depletion using an auxin-inducible degron. Here we show that the use of analog-sensitive kinases is unsuitable for quiescent fission yeast cells, as the ATP analog serves as a nitrogen source and induces cell cycle re-entry. We then demonstrate how coupling a degron tag with a specific auxin ligand allows for rapid, lasting and reversible protein depletion in quiescent cells, providing a powerful tool for investigating the regulation of this crucial and widespread cellular state.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.23.768544",
-   "title": "Allele-specific open chromatin analysis revealed allelic bias of alcohol-induced gene expression in human microglia",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768544v1",
-   "authors": [
-    "Li, X.",
-    "Green, N.",
-    "Messenger, J. S.",
-    "Govande, S.",
-    "Noel, H. D.",
-    "Soumine, T.",
-    "Wang, Y.",
-    "Duan, J.",
-    "Liu, Y.",
-    "Lai, D.",
-    "Hart, R. P.",
-    "Pang, Z. P."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.23.768544 v1",
-   "primary_category": "cell biology",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- GWAS (genome-wide association study): a scan of many people's genomes to find variants statistically linked to a trait or disease.\n- Non-coding variant: a DNA change outside protein-coding genes that can still affect how much a gene is switched on.\n- Allele: one of the alternative forms of a DNA letter at a given position; a person carries two copies, and the minor allele is the less common form.\n- Open chromatin / ATAC-seq: regions where DNA is loosely packed and accessible to regulatory proteins, often marking active control elements.\n- eQTL: a genetic variant associated with the level of expression of a nearby gene.\n- Transcription factor motif: a short DNA sequence that a regulatory protein binds; ETS-family factors such as FLI1 and ELF2 are examples.\n- Microglia: immune cells of the brain that clear debris and respond to injury; CD163 is a marker associated with some of their states.\n- iPSC-derived cells: cells made by reprogramming adult cells into stem-like cells and then coaxing them into a target cell type.\n- Phagocytosis: a cell engulfing and digesting particles or debris.",
-    "difficulty": "research-level",
-    "one_liner": "Integrating microglia-specific allele-specific open chromatin mapping with GWAS, eQTL, and expression data, the authors prioritize the AUD-associated non-coding variant rs7307261 and report that its minor allele is linked to higher ethanol-induced CD163 expression and altered phagocytosis in microglia-like cells.",
-    "plain": "Alcohol use disorder is influenced by many genetic variants, most of which sit in stretches of DNA that do not code for proteins, so it is unclear which ones actually matter. This study combined several datasets from human brain immune cells (microglia) and lab-grown microglia-like cells to narrow down candidates, then tested one variant, rs7307261, in experiments. The authors report that this variant's minor allele was tied to higher CD163 expression after alcohol exposure, and that changing the variant altered both that response and the cells' ability to engulf material.",
-    "why": "It offers a concrete example of moving from a genetic association found in population studies to a specific regulatory variant, target gene, and cell behavior, which is a hard step in psychiatric genetics. The text does not establish how these cellular changes relate to drinking behavior or disease in people, so its clinical relevance remains unclear."
-   },
-   "abstract": "Alcohol use disorder (AUD) is a polygenic disorder. Most AUD-associated variants identified by genome-wide association studies (GWAS) are located in non-coding regions, making it challenging to determine which variants are functional and how they contribute to disease-relevant cellular phenotypes. Here, we integrated microglia-specific allele-specific open chromatin (ASoC) mapping, GWAS, eQTLs, differentially expressed genes identified from postmortem human microglia and iPSC-derived microglial-like cells, and chromatin accessibility (ATAC-seq) data from postmortem microglia to prioritize regulatory variants, followed by functional validation using multiple assays. We identified a panel of AUD-associated non-coding variants, particularly rs7307261, as a candidate functional variant that showed regulatory potential. The minor allele (A) of rs7307261 showed higher predicted similarity to binding motifs for E26 transformation-specific (ETS)-family transcription factors, including FLI1 and ELF2, than the G allele. The A allele was also associated with increased CD163 expression in AUD postmortem microglia and in iPSC-derived microglial-like cells after ethanol exposure. Notably, the ethanol-induced CD163 expression was abolished by knocking out rs7307261 or converting rs7307261 A/A to G/G, accompanied by changes in ethanol-induced microglial phagocytic function. Together, our study provides a framework for translating AUD genetic associations into context-specific functional mechanisms by linking non-coding risk variants to target genes and ethanol-induced cellular phenotypes.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.23.768583",
-   "title": "Spatiotemporal Dynamics of Vascular Wall Cells during Ductus Arteriosus Development and Closure",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768583v1",
-   "authors": [
-    "Sanderson, C.",
-    "Dahal, I.",
-    "Sinha, A.",
-    "Zoccheddu, M.",
-    "Sharma, A.",
-    "Reese, J.",
-    "Shelton, E. L.",
-    "St. Louis, J. D.",
-    "Stansfield, B.",
-    "Saito, J."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.23.768583 v1",
-   "primary_category": "developmental biology",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Ductus arteriosus: a fetal blood vessel connecting the main artery from the heart (aorta) and the lung artery; it normally closes after birth.\n- Vascular wall cells: smooth muscle-like \"mural\" cells, endothelial cells lining the inside, and fibroblasts in the outer layer.\n- Contractile vs. synthetic cell states: contractile cells squeeze the vessel; synthetic cells make structural material and remodel tissue.\n- Extracellular matrix and elastic lamellae: the scaffolding and elastic sheets that give vessel walls strength and stretch.\n- Spatial transcriptomics: measuring which genes are active at specific locations in a tissue slice, so each result can be tied to a position.\n- Single-cell RNA sequencing: measuring gene activity in individual cells, used here as a comparison dataset.",
-    "difficulty": "research-level",
-    "one_liner": "Spatial transcriptomic profiling of mouse ductus arteriosus (DA) and aorta from E14.5 to P2.5, with a human DA comparison, mapping temporal changes in mural, endothelial and fibroblast gene programs during DA closure.",
-    "plain": "Before birth, a short blood vessel called the ductus arteriosus lets blood bypass the lungs; after birth it must close so that blood flows to the lungs. This study followed the mouse version of this vessel, and the nearby aorta, at five stages from late pregnancy to two days after birth, measuring which genes were active in different cell types within tissue slices. The authors also looked at a human postnatal ductus and an external mouse single-cell dataset to check selected findings.",
-    "why": "Failure of this vessel to close is a known cause of heart defects in newborns, so a map of how its wall cells change over time may be useful background for that problem. The text does not show clinical applications, so any link to treatment is speculative."
-   },
-   "abstract": "Background: The transition from fetal to postnatal circulation requires closure of the ductus arteriosus (DA), involving smooth muscle cell contraction followed by anatomical remodeling. However, the spatial organization and developmental transcriptional dynamics of vascular wall cells during this transition remain poorly understood. Methods: We analyzed vascular morphology and spatial transcript profiles of the mouse DA and aorta at five stages from embryonic day 14.5 (E14.5) to postnatal day 2.5 (P2.5), enabling paired comparisons within tissue sections. Selected findings were compared with an independent mouse single-cell RNA-sequencing dataset. Histological and spatial transcript analyses were also performed on human DA tissue and the adjacent pulmonary artery. Results: The DA exhibited transiently higher cell-cycle-associated transcription across multiple vascular wall populations at E16.5, preceding medial thickening at E18.5 and postnatal luminal closure. Prenatally, DA mural cells exhibited greater contractile-associated gene expression than aortic mural cells. This difference diminished after birth, accompanied by a marked shift toward synthetic-like transcriptional programs associated with extracellular matrix remodeling and proteolysis. Ductal endothelial cells exhibited postnatal divergence from aortic endothelial cells in matrix- and adhesion-associated gene expression. Adventitial fibroblasts displayed distinct extracellular matrix- and insulin-like growth factor-associated expression profiles. In a human postnatal DA specimen, synthetic-like mural cells were enriched in regions of disrupted elastic lamellae and prominent collagen staining and shared selected remodeling-associated markers with postnatal mouse DA mural cells. Conclusions: DA development and closure involve temporally organized transcriptional changes across vascular wall populations, characterized by prenatal cell-cycle-associated activity and rapid postnatal reorganization of mural transcriptional programs. These findings provide a spatial framework for understanding vascular cell plasticity and multicellular remodeling during DA closure.",
    "source": "biorxiv"
   }
  ]

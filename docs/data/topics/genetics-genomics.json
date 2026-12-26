@@ -1,7 +1,62 @@
 {
  "slug": "genetics-genomics",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.18.774453",
+   "title": "Haplotype-based relationships for genomic selection and association mapping: a case study in a commercial hybrid maize breeding program",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.774453v1",
+   "authors": [
+    "Kadoumi, R.",
+    "Heslot, N.",
+    "Henriot, F.",
+    "Murigneux, A.",
+    "Berton, M.",
+    "Moreau, L.",
+    "Charcosset, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.774453 v1",
+   "primary_category": "genetics",
+   "date": "2026-12-26",
+   "summary": {
+    "one_liner": "Continuous improvement of agronomic traits is a major goal of breeding programs.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Continuous improvement of agronomic traits is a major goal of breeding programs. Although genome-wide association studies (GWAS) are typically conducted in diversity panels or designed mapping populations, breeders primarily work with highly selected, related, and continuously renewed material. We tested whether routine breeding data can reveal useful polymorphisms and whether a different genomic covariance modeling would affect inference. We analyzed six phenotypic traits in 24,272 experimental maize hybrids from a commercial European breeding program, comparing haplotype-based genomic relationship matrices (GRMs) with conventional SNP-based GRMs for genomic selection and GWAS. Haplotype-based GRMs modified variance decomposition and genomic predictions across traits. On average 14.5% of the inbreds in the top 10% of selected candidates differed between GRM parameterizations. They also yielded 79 additional significant marker-trait associations, including signals in known flowering- and height-related regions. Haplotypes carrying favorable variants were relevant to modern breeding objectives: shorter plant architecture, stable flowering time, and increased grain yield. These results demonstrate that large, unbalanced routine breeding-data can support useful polymorphisms discovery within elite breeding germplasm. They further show that genotypes relatedness representation through GRM construction, notably with haplotype-based methods, affects genomic selection, association detection and interpretation.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776223",
+   "title": "Australia's endangered giant kelp forests face genetic erosion and rising climate exposure",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776223v1",
+   "authors": [
+    "Scharfenstein, H. J.",
+    "Schwoerbel, J.",
+    "Iha, C.",
+    "Jordan, R.",
+    "Carroll, A.",
+    "Layton, C.",
+    "Wang, Y.",
+    "Willis, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776223 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-26",
+   "summary": {
+    "one_liner": "Giant kelp (Macrocystis pyrifera) forests are declining worldwide and nowhere is this collapse more evident than in southeast Australia.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Giant kelp (Macrocystis pyrifera) forests are declining worldwide and nowhere is this collapse more evident than in southeast Australia. Yet, conservation and restoration of this endangered foundation species proceed without the genetic baseline needed to assess genetic risk and adaptive potential. We sequenced 632 giant kelp genomes spanning the Australian range and placed them in a global context with 363 published East Pacific genomes. Gene flow was strongly restricted in Australia, while the most imperilled populations were Tasmanian. Northern and western Tasmanian populations, and Port Arthur in the southeast, were most inbred, whereas eastern Tasmanian populations retained higher genetic diversity. Heat-stress assays identified southeast Tasmanian populations as the most heat-sensitive, with heat tolerance increasing in warmer, nutrient-poorer environments. A genome-wide association study identified two loci strongly associated with heat tolerance and 26 with weaker associations, mostly population-restricted, suggesting a polygenic and partly population-specific basis. Genotype-environment associations linked putatively adaptive variation to temperature, salinity and current gradients, and secondarily to nutrients, projecting the greatest genomic offset for southeast Tasmania. Preserving Australia's remnant giant kelp forests will require protecting genetically diverse, but heat-sensitive, reservoirs and rescuing genetically impoverished populations. Restoration should draw on source populations that balance genetic health against climate risk.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.16.774480",
    "title": "The bovine blood epigenome provides complementary information to the genome for predicting complex traits",
@@ -26,12 +81,12 @@
    "primary_category": "genetics",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Background DNA methylation is an important layer of biological regulation that may contribute to phenotypic variation beyond genetic differences.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background DNA methylation is an important layer of biological regulation that may contribute to phenotypic variation beyond genetic differences.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background DNA methylation is an important layer of biological regulation that may contribute to phenotypic variation beyond genetic differences. However, its contribution to complex traits and potential value as a complementary source of information for prediction remain poorly characterized in livestock. This study investigated the contribution of blood DNA methylation in explaining phenotypic variability and in predicting economically important traits in Holstein dairy cattle, and its added value beyond genomic information. Results Blood DNA methylation was measured with the RUMIGEN EpiChip for 4,484 Holstein cows, all genotyped and phenotyped for 35 traits related to milk production, fertility, udder health, type traits, and functional longevity. Bayesian RKHS models were used to partition phenotypic variance and evaluate prediction accuracy using genomic and methylation similarity matrices. A Bayesian variable selection model was further used to identify individual genomic and methylation markers with high posterior inclusion probabilities. When genomic and methylation information were jointly modelled, methylation profiles accounted on average for 10.1% of phenotypic variance (5.8% to 16.1% across traits), with its contribution generally higher for milk yields, fertility, and type traits. The proportion of phenotypic variance associated with methylation was substantially higher when this component was modelled alone, than with the full model for all traits, suggesting that part of the information captured by methylation profiles was shared with genomic information. The extent of this overlap was highly trait-dependent. Adding methylation information improved prediction accuracy for 19 of the 35 traits, with the largest improvements observed for several type traits and cow non-return rate. The number of informative methylation markers was not consistently associated with the additional percentage of variance provided by methylation. Several genomic regions contained both associated genetic and methylation markers and overlapped previously reported QTL for production and fertility traits. Conclusions Blood DNA methylation captures a measurable and trait-dependent component of phenotypic variation in dairy cattle. Although part of this information overlaps with genomic variation, methylation profiles can provide additional predictive information for specific traits. Further studies are needed to determine whether stable and heritable methylation features can improve the prediction of genetic merit and ultimately contribute to genomic selection.",
    "source": "biorxiv"
@@ -64,12 +119,12 @@
    "primary_category": "genomics",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "The evolutionary transition from predation to obligate haematophagy is one of the most extreme ecological shifts in insects - and the reduviid subfamily Triatominae (kissing bugs) made this leap, becoming the primary vectors of Trypanosoma cruzi, the causative agent of Chagas disease.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The evolutionary transition from predation to obligate haematophagy is one of the most extreme ecological shifts in insects - and the reduviid subfamily Triatominae (kissing bugs) made this leap, becoming the primary vectors of Trypanosoma cruzi, the causative agent of Chagas disease.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The evolutionary transition from predation to obligate haematophagy is one of the most extreme ecological shifts in insects - and the reduviid subfamily Triatominae (kissing bugs) made this leap, becoming the primary vectors of Trypanosoma cruzi, the causative agent of Chagas disease. However, it remains unknown whether these major vector lineages share a unified genomic basis for blood-feeding. Here, we generated eight new reduviid genome assemblies - including the first for several key taxa - to construct a 13-species comparative framework spanning strict predators, facultative blood-feeders, and the two major obligate blood-feeding tribes (Triatomini and Rhodniini). Using phylogenetically informed comparative genomic analyses, we investigated changes in gene family evolution, positive selection, and functional pathways associated with the transition to blood-feeding. We show that the origin of haematophagy was fundamentally marked by loss: adaptation to a homogeneous, nutrient-dense diet drove shedding of broad-spectrum digestive enzymes, trading generalist versatility for dietary specialisation. Following this shared ancestral shift, however, the two obligate tribes diverged sharply in their adaptive strategies. Triatomini underwent lineage-specific expansions of canonical detoxification networks alongside positive selection on oxidative stress machinery. In striking contrast, Rhodniini contracted several of these same pathways, shifting positive selection toward lipid metabolism and membrane-associated signalling while evolving a large repertoire of ~200 lineage-restricted, uncharacterised gene families. Together, these findings reveal that the evolution of haematophagy in kissing bugs involved both shared ancestral genomic changes and lineage specific adaptive trajectories, providing a foundational genomic resource for investigating the evolutionary biology and diversification of Chagas disease vectors.",
    "source": "biorxiv"
@@ -1655,68 +1710,6 @@
     "why": "The work bears on conserving crop diversity as climate change pushes interest in local, resilient varieties, and it suggests regional differences have persisted despite rye's cross-pollinating habit. The text does not report practical outcomes for breeding or conservation, so its wider significance is best treated as tentative."
    },
    "abstract": "Rye has been an important food crop and source of nutrition in Finland for centuries and remains so today. Rye landraces and old varieties are still grown on farmers' fields. Interest in local landraces and conservation varieties has grown during the last decade due to climate change and its negative effects on biodiversity and resilience. We explored genetic diversity and population structure in Nordic rye landraces, historic population varieties and reference materials using complementary SSR and SNP datasets. For comparative analysis of genetic diversity, the Finnish varieties 'Riihi' and 'Reetta', the German inbred line Lo7, a German hybrid variety, the Estonian variety 'Elvi', and the landrace 'Sangaste' were included as reference materials. Both SSR and SNP analyses revealed geographically associated genetic differentiation within an otherwise largely shared Nordic rye gene pool. Notably, the independently sampled Mustialan and NordGen accessions of the Norwegian 'Tvengsberg' landrace were each clearly differentiated from the remaining rye material in the SSR and SNP datasets, respectively. Finnish landraces ('Aunus', 'Hermanni', 'Iivo', 'Joppe', 'Paakkola', and 'Taavetti') showed broadly similar genetic profiles, although substantial admixture was evident. In the SSR analysis, the Estonian accessions 'Sangaste' and 'Elvi' clustered together with 'Reetta', 'Riihi', and the Finnish landrace 'Polvijarvi', suggesting a closer genetic relationship among these accessions, although 'Polvijarvi' has previously been considered a distinct Finnish landrace. The Finnish variety 'Hankkijan Jussi' formed a separate cluster; this variety originates from a selection derived from the 60Co-irradiated Russian variety 'Vjatka'. The modern inbred line Lo7 and an unnamed hybrid variety were included as outgroup controls and showed clear genetic divergence from the Fennoscandian landrace material. Although Nordic rye landraces are often assumed to share a common ancestry and may have been influenced by historical seed exchange among farming communities, both SSR and SNP analyses revealed geographically associated genetic differentiation. These results indicate that regional genetic differentiation has been maintained despite the outcrossing nature of rye and the potential for historical gene flow.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.23.768666",
-   "title": "Functional interrogation of osteoarthritis-associated regulatory variants and effector genes.",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768666v1",
-   "authors": [
-    "Piedade, A. P.",
-    "Stuppy, S. R.",
-    "Shine, J.",
-    "Klein, E. R.",
-    "Butler, J. E.",
-    "Frantzeskos, A.",
-    "Engelbert, J.",
-    "Rice, S. J.",
-    "Eyre, S.",
-    "Rosen, J. D.",
-    "Loeser, R. F.",
-    "Biant, L. C.",
-    "Phanstiel, D. H.",
-    "Diekman, B. O.",
-    "Orozco, G."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.23.768666 v1",
-   "primary_category": "genomics",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- GWAS (genome-wide association study): scans of many people's genomes to find DNA regions statistically linked to a disease; such regions rarely point to the exact causal change.\n- Regulatory variant: a DNA change that alters how much a gene is switched on, rather than changing the protein itself.\n- Chondrocyte: the cell type that makes and maintains cartilage.\n- MPRA (massively parallel reporter assay): a test that puts many DNA sequences into cells at once to measure which ones drive gene activity.\n- CRISPR activation/interference: tools that turn a target gene's regulatory region up or down, to see the effect on gene expression.\n- Chromatin accessibility, H3K27ac and chromatin conformation: markers of open, active DNA regions and of physical loops that bring distant DNA into contact with gene promoters.\n- PAPPA: a protease involved in growth-factor signalling and extracellular matrix remodelling.",
-    "difficulty": "research-level",
-    "one_liner": "Functional genomics in primary human chondrocytes (MPRA, CRISPR activation/interference, chromatin and conformation data) that links osteoarthritis GWAS loci to regulatory variants and target genes, centred on rs1895062 and PAPPA at 9q33.",
-    "plain": "Genetic studies have linked hundreds of spots in the human genome to osteoarthritis, a common joint disease, but in most cases it is unclear which DNA letter matters or which gene it affects. The authors tested candidate regions in cartilage cells grown in the lab, using methods that measure how strongly each DNA version switches genes on and off. They report that one variant, rs1895062, appears to raise activity of a nearby gene called PAPPA, with the risk version showing higher activity.",
-    "why": "It moves beyond association by combining several lines of evidence to suggest a likely causal variant and gene for one osteoarthritis risk locus, which could help prioritise follow-up work. The text does not show whether PAPPA is a viable drug target or how it affects joint health in people, so those links remain open."
-   },
-   "abstract": "Background: Genome-wide association studies (GWAS) have identified hundreds of loci associated with osteoarthritis (OA); however, the regulatory variants and effector genes underlying most associations remain unresolved. Results: We used complementary functional genomic approaches in chondrocytes to resolve prioritized OA risk loci. Massively parallel reporter assays (MPRAs) in primary human chondrocytes identified allele-specific regulatory activity at variants across multiple loci, two of which were independently validated using low-throughput reporter assays. In parallel, integration of OA GWAS signals with chromatin accessibility, H3K27ac CUT&Tag, and chromatin conformation data prioritised candidate regulatory elements for CRISPR based perturbation. CRISPR activation and interference supported functional regulatory relationships between OA risk regions and Pappalysin 1 (PAPPA) and Sprouty RTK signaling antagonist 4 (SPRY4) as target genes. At the 9q33 locus, multiple independent lines of evidence converged on rs1895062, which resides in an accessible region that loops to the PAPPA promoter. The OA risk G allele at rs1895062 results in higher regulatory activity by MPRA and low throughput reporter assay. Activation of this region by CRISPR increases PAPPA gene expression and induces widespread transcriptional changes involving extracellular matrix remodelling and other OA-relevant pathways. Conclusion: Integrating genetic association, genomic and epigenomic data, and functional perturbation in disease-relevant cells can resolve the regulatory mechanisms underlying OA risk loci. Using this multi-faceted approach, we provide convergent functional evidence for rs1895062 as a likely causal variant that controls PAPPA gene expression and OA risk.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.23.768689",
-   "title": "isoGS: A genomic method to navigate the breeder's dilemma of diversity versus eliteness",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768689v1",
-   "authors": [
-    "Monyak, T.",
-    "Fall, S. T.",
-    "Opare-Obuobi, K.",
-    "Esguerra, M. Q.",
-    "Fritz, A.",
-    "Cruet-Burgos, C.",
-    "Morris, G. P."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.23.768689 v1",
-   "primary_category": "genetics",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Crop breeding: developing new plant varieties by crossing and selecting lines with desired traits.\n- Elite germplasm: the best-performing breeding lines and seeds already in use.\n- Genomic selection (GS): predicting a plant's value from its DNA markers so that breeders can pick plants without growing every one to maturity.\n- Genetic gain: the improvement in a trait over successive breeding cycles.\n- QTL (quantitative trait loci): stretches of DNA linked to a trait that is controlled by many genes.\n- Epistasis and haplotypes: genes interacting with one another, and blocks of DNA inherited together; breaking up favorable combinations can reduce performance.\n- Transgressive segregation: offspring that show traits more extreme than either parent, which can be useful or undesirable.\n- Hamming distance: a count of positions where two DNA sequences differ, here weighted by how strongly each position affects the trait.",
-    "difficulty": "research-level",
-    "one_liner": "A simulation study proposing an isoeliteness score (an effect-size-weighted Hamming distance over QTL markers) between founder lines, and an isoeliteness-guided genomic selection (isoGS) method, to manage the diversity-versus-eliteness trade-off in admixed crop germplasm.",
-    "plain": "Public crop breeding programs swap seed lines with one another to add genetic variety, but mixing lines can break up gene combinations that already make a crop good. This paper uses computer simulations of a self-pollinating annual crop to test when such mixing hurts the gains that genomic selection (choosing plants by their DNA markers) can deliver. The authors score how genetically different founder lines are in the traits that matter most, and find that less compatible pairs gain less early on; a modified selection method, isoGS, recovers some of that loss.",
-    "why": "Breeders must balance adding new genetic diversity against keeping the traits that make elite varieties valuable, and this work offers a way to measure and manage that trade-off trait by trait. Because the results come only from simulations, how far they carry over to real breeding programs is not established by this text."
-   },
-   "abstract": "Global networks of public crop breeding programs exchange germplasm to share traits and increase diversity for genetic gain. There is a fundamental dilemma in crop breeding between the need to expand the genetic variation in elite gene pools while avoiding disruptions to essential traits required for eliteness. One particular challenge in admixed germplasm is the release of undesired transgressive segregation due to the disruption of favorable epistatic haplotypes of essential traits, which may stymie deployment of genomic selection (GS) In this study, we used breeding simulations to model recurrent population improvement for an annual crop species that can be selfed and crossed to examine the effectiveness of GS in admixed germplasm. We quantified the genetic heterogeneity between founder lines with an isoeliteness score, an effect size-weighted Hamming distance using quantitative trait loci markers. Populations with low founder isoeliteness (i.e. low genetic compatibility) had lower genetic gain with GS in early cycles than those with high founder isoeliteness (63% and 27% lower after 2 and 4 cycles). To mitigate this, we developed an isoeliteness-guided GS (isoGS) method to recover favorable epistatic haplotypes in a segregating population, which enabled 31% and 15% more genetic gain after 4 and 20 cycles. Our results suggest that founder isoeliteness scores and isoGS are valuable tools for overcoming the diversity vs. eliteness dilemma by managing the introduction of genetic diversity in a trait-specific manner.",
    "source": "biorxiv"
   }
  ]

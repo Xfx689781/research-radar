@@ -1,7 +1,28 @@
 {
  "slug": "cancer-biology",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.21.775811",
+   "title": "Analysis of retracted publications in cancer research 2000-2025",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775811v1",
+   "authors": [
+    "Grimes, D. R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.21.775811 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-26",
+   "summary": {
+    "one_liner": "Importance: Cancer research is vital to identify new therapies and improve survival.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Importance: Cancer research is vital to identify new therapies and improve survival. Recent years however had seen increased concerns that much published cancer research may be unreliable, including cases of outright fraud. Untrustworthy cancer science misguides scientific endeavour and ultimately harms patients, but the extent of the problem is currently unquantified. Objective: To systemically analyse trends in unreliable cancer publications over last 25 years. Design, Setting, and Participants: Using the Retraction Watch / Cross-Ref citation database, Scopus records, and OpenAlex data (accessed June 24th 2026), we analysed cancer papers originally published between 2000-2025 inclusive, extracting reasons for retraction, time to retraction, and origin. Contrasting these to a corpus of non-retracted cancer papers, we modelled trends in this cross-sectional analysis of retracted cancer works. A mixed-effect interrupted time series model was employed to interrogate citation dynamics. Results: Between 2000-2025, publications doubled every 12.1 years while retractions doubled every 5.5 years. Over the interim, approximately 1 in every 354 cancer papers were retracted, most (77.4%) for research misconduct, rising to 1 in every 147 papers retracted in 2022. Median time to retraction was 29 months. China had both the greatest proportion of retractions (66.2%) and disproportionate Relative Risk of Retraction (RRR = 4.57, 95% CI 4.45-4.69) with Saudi Arabia (RRR = 2.60, 95% CI: 2.23-3.04), Iran (RRR = 1.45, 95% CI 1.23-1.70), Egypt (RRR = 1.63, 95% CI 1.31-2.04), and India (RRR = 1.13, 95% CI 1.02-1.24) also disproportionately represented. Analysis of citations suggested that while retraction markedly reduced citation propensity, 23.1% of all citations accrued after retraction with 3.2% of retracted works garnering over 100 citations. Conclusions and relevance: Despite its critical role, unreliable cancer research is a growing problem with misconduct rather than scientific error accounting for most retractions.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.20.775529",
    "title": "RNA m6A Methylation at the Mutant Codon Regulates Drug Resistance of Missense p53 Proteins via YTHDF2 over CCAR2",
@@ -22,12 +43,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Mutations of tumor suppressor genes, such as TP53 gene, highly express oncogenic mutant proteins and promote tumor progression and treatment failure.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Mutations of tumor suppressor genes, such as TP53 gene, highly express oncogenic mutant proteins and promote tumor progression and treatment failure.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Mutations of tumor suppressor genes, such as TP53 gene, highly express oncogenic mutant proteins and promote tumor progression and treatment failure. Understanding how cancer cells maintain the expression of mutant proteins with stress is highly demanded for control cancer. We report herewith N6-methyladenosine (m6A) at the mutant codon of p53 RNA (p53R273H or p53R248Q) regulates the expression of missense proteins so as promoting cancer drug resistance. In cancer cells carrying TP53 R273H mutation, silencing METTL3 or inhibition of RNA methylation sensitized cancer cells to anticancer drugs. Suppressing m6A methylation of p53-mutant cancer cells diminished cancer stem cells, tumor sphere formation and sensitized tumor responsiveness to chemotherapy. Further mechanistic study in m6A-RNA methylation and m6A-RNA binding proteomics and the interactions of m6A readers with RNA codons revealed that m6A methylation at the mutant codon of transcripts maintained the expression of missense proteins via YTHDF2 over CCAR2. The present study for the first time, showed that the RNA-m6A methylation at the mutant codon (R273H as well as R248Q) of TP53 mutations can selectively modulate mutant protein expression forward to cancer drug resistance. Conversely, inhibition of m6A methylation or YTHDF2 can overcome drug resistance of p53-mutant cancer cells.",
    "source": "biorxiv"
@@ -1904,71 +1925,6 @@
     "why": "It suggests that tumour cells gain flexibility through early changes in gene regulation, which may help explain why tumours later resist treatment. The text reports links to human colorectal cancers, but the work is in mice and the abstract does not show how far the findings carry over to patients or to therapy."
    },
    "abstract": "Tumour cells are inherently plastic and develop clonal heterogeneity early, laying the foundation for future invasion, metastasis, and resistance to therapy. The molecular basis of these early adaptations remains incompletely defined. Using inducible Apc deletion in mouse intestinal stem cells to mimic the most common initiating event in sporadic colorectal cancer (CRC), we show that cellular heterogeneity and adaptability in early adenomas reflect tumour-specific transcription factor (TF) activities that establish dynamic epigenetic programs. Enhancer profiles and single-cell epigenomes and transcriptomes reveal cooperative partnering between SOX17, which is selectively induced in adenomas, and constitutively active {beta}-catenin. This cooperation activates adenoma-specific enhancers and generates clones with distinct gene-expression states that maintain stem cells in some populations and activate cell motility genes at the invasive front. These early epigenetic and cell states persist in distinct cellular clusters in advanced human CRCs. Loss of SOX17 attenuates target enhancers and associated genes, particularly those related to cell motility, and restricts adenoma growth. Accounting for incomplete adenoma eradication, however, other SOX17 target genes remain active by engaging alternative enhancers. Thus, epigenetic adaptability arises early in transformation, circumvents tumour cell vulnerability to TF perturbations, and supports cellular heterogeneity, plasticity, and malignant processes well into cancer progression. These findings have important implications for tumour evolution, treatment resistance, and approaches to develop new therapies.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.15.766748",
-   "title": "Fishing for new immunotherapy compounds to boost innate tumor rejection",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.15.766748v1",
-   "authors": [
-    "Machado, A. B.",
-    "Labao-Almeida, C.",
-    "Oliveira, I.",
-    "Leite, L.",
-    "Rebelo de Almeida, C.",
-    "Costa, B.",
-    "Xavier de Carvalho, J.",
-    "Sebo, B.",
-    "Calafato, D.",
-    "Povoa, V.",
-    "Couto, R.",
-    "Tang, C.",
-    "Rodrigues, T.",
-    "Bernardes, G. J. L.",
-    "Fior, R."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.15.766748 v1",
-   "primary_category": "cancer biology",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Innate immunity: the body's first-line immune defense, which does not need prior training; macrophages are a key cell type in it.\n- Xenograft: transplanting human tumor cells into another animal (here, zebrafish embryos or larvae).\n- Phenotypic screen: testing many compounds and looking for a visible outcome (here, tumor clearance) without knowing the target in advance.\n- Muscarinic/cholinergic: relating to receptors that respond to acetylcholine, a nerve signaling chemical; antagonists block these receptors.\n- Anti-PD-1: an immunotherapy antibody that releases a brake on T cells.\n- Syngeneic model: mice with a tumor from the same genetic background, so the immune system is intact; NSG mice lack much of their immune system and were used as a control.\n- Phagocytosis: immune cells engulfing debris or cancer cells.",
-    "difficulty": "research-level",
-    "one_liner": "In vivo phenotypic screen of over 500 FDA-approved drugs in zebrafish xenografts of human colorectal and breast tumors identifies tiotropium (a muscarinic antagonist) as a myeloid-reprogramming compound that synergizes with anti-PD-1 in a syngeneic CT26 mouse model.",
-    "plain": "Some tumors are cleared by the immune system when transplanted into zebrafish, while others take hold, and the researchers used this difference to test existing approved drugs for ones that help the body clear tumors. They screened over 500 drugs and found 23 hits, with drugs acting on the nerves that control involuntary body functions (especially cholinergic ones) overrepresented. The lead, tiotropium, appeared to shift tumor-associated macrophages (immune cells) toward an inflammatory, anti-tumor state, and in mice it worked better together with an anti-PD-1 checkpoint drug than either alone.",
-    "why": "It proposes a new route for drug discovery, using whole-animal screening to find innate immune targets, and points to the nerve-immune connection as a possible lever against immunotherapy resistance. The evidence so far comes from zebrafish and one mouse model, and the text does not establish that the effect carries over to patients."
-   },
-   "abstract": "Despite significant advances in cancer immunotherapy, tackling immunosuppression remains critical to achieve more effective responses. While developing the zebrafish xenograft model, we found that some human tumors engraft very efficiently (\"progressors\"), while others are cleared by the host (\"regressors\"). We showed that this was dependent on innate immunity, which recognizes and eliminates some cancer cells, while others are able to evade and suppress it. This opened an opportunity to perform an in vivo phenotypic drug screen to find compounds that induce clearance by boosting innate-tumor rejection. Zebrafish xenografts of human colorectal (CRC) and breast cancer (BC) that show a high engraftment/low clearance phenotype were used to screen over 500 FDA-approved small-molecule compounds, with tumor clearance serving as the phenotypic readout. The screen identified 23 hit compounds, of which six were effective across both cancer models. Mechanism-of-action enrichment analysis revealed a significant overrepresentation of autonomic nervous system-targeting drugs among the hits, particularly cholinergic ones. Immune profiling in myeloid reporter lines showed that the lead hit, Tiotropium bromide, a muscarinic receptor antagonist, reprograms tumor-associated macrophages toward a pro-inflammatory, anti-tumoral state. Tiotropium significantly increased macrophage phagocytosis, and macrophage depletion completely abolished its pro-clearance activity, establishing these myeloid cells as essential effectors. In a syngeneic CT26 colorectal mouse model, Tiotropium synergized with anti-PD-1 to control tumor growth and improve survival, outperforming all monotherapy arms. This effect was immune-dependent, as it was lost in immunodeficient NSG mice. Together, these findings demonstrate that in vivo phenotypic screening of FDA-approved compounds in zebrafish xenografts is a productive strategy for innate immune drug discovery in cancer. The identification of Tiotropium as a myeloid-reprogramming innate immune primer, together with the unbiased recovery of the neuro-immune axis as a druggable target, opens new avenues for overcoming immunotherapy resistance.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.23.768496",
-   "title": "Beyond IgG: Oral Secretory IgA as a new efficient modality for cancer immunotherapy",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768496v1",
-   "authors": [
-    "Brousse, M.",
-    "Pintat, A.",
-    "Favre-Bulle, O.",
-    "Chanut, B.",
-    "Paul, S.",
-    "Genevois, C.",
-    "Varon, C.",
-    "Lejeune, B.",
-    "Herbert, J.-M.",
-    "Cuvillier, A."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.23.768496 v1",
-   "primary_category": "cancer biology",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Antibodies (IgG) are Y-shaped immune proteins; many cancer drugs are built from them and given intravenously.\n- Secretory IgA (SIgA) is the main antibody type found in mucus and gut secretions, and it is normally resistant to digestion.\n- CEACAM5 is a protein found at high levels on many colorectal and gastric cancer cells; it is the drug's target.\n- Cetuximab is an approved antibody drug used against colorectal cancer; it serves here as a comparator.\n- Irinotecan and FOLFIRI are standard chemotherapy regimens for colorectal cancer.\n- CD89 (FcαRI) is a receptor on innate immune cells such as neutrophils and macrophages, which the antibody appears to recruit into tumors.\n- Orthotopic models place human tumor cells in the matching organ of a mouse, which better mimics real disease than tumors under the skin.",
-    "difficulty": "research-level",
-    "one_liner": "Preclinical study testing an orally delivered anti-CEACAM5 secretory IgA antibody (ABC-101) in human colorectal and gastric cancer mouse models, alone and with chemotherapy, compared with an IgG1 version and cetuximab.",
-    "plain": "Most cancer antibody drugs are given by injection into the bloodstream. This paper tests whether an antibody swallowed as a pill-like oral dose could reach and act on colorectal tumors in mice. The authors report that the oral antibody built up in CEACAM5-positive tumors and metastases while staying at low levels in the rest of the body, and that it slowed tumor growth and spread more than the comparison antibodies.",
-    "why": "Oral antibodies would be a new route for cancer drugs, and the paper suggests the gut's mucosal immune system could be used to treat distant tumors. The results come only from animal models described in this summary, so it is not yet clear whether they will hold in people; the text does not report any human testing."
-   },
-   "abstract": "Monoclonal antibody therapies have revolutionized cancer treatment but are almost exclusively based on intravenously administered IgG antibodies. Here, we developed and evaluated the first orally delivered anti-CEACAM5 secretory IgA (SIgA) for colorectal cancer. The pharmacokinetics, biodistribution, antitumor efficacy and immune effects of oral anti-CEACAM5 SIgA (ABC-101) were evaluated in an orthotopic metastatic human colorectal cancer model. Its therapeutic activity was compared with cetuximab, as monotherapy and in combination with irinotecan- or FOLFIRI-based chemotherapy along with that of an anti-CEACAM5 IgG1 sharing the same antigen-binding domain. Tumor-associated FcRI (CD89)-expressing myeloid populations were characterized at primary and metastatic sites. ABC-101 activity was evaluated on a second human cancer cell line, in vivo in an orthotopic human gastric cancer model. Oral anti-CEACAM5 SIgA (ABC-101) exhibited a unique pharmacokinetic profile, selectively accumulating in CEACAM5-positive primary tumors and metastases while maintaining minimal systemic exposure. Compared with the anti-CEACAM5 IgG1 and cetuximab, oral SIgA achieved superior inhibition of primary tumor growth and metastatic dissemination. It also enhanced the efficacy of irinotecan- and FOLFIRI-based chemotherapy, outperforming the FOLFIRI/cetuximab standard-of-care comparator. Mechanistically, ABC-101 remodeled the tumor immune microenvironment by promoting the recruitment of FcRI (CD89)-expressing neutrophils, monocytes, macrophages, and dendritic cells at both primary and metastatic sites, consistent with enhanced innate antitumor activity. Oral ABC-101 shows targeted activity against CEAhigh MKN-45 cells, reducing markers of cell proliferation and migration. These findings establish therapeutic SIgA as a first-in-class oral antibody immunotherapy combining selective tumor targeting, innate immune activation, and enhanced chemotherapy efficacy. More broadly, this work establishes mucosal immunity as a promising therapeutic frontier, demonstrating that orally delivered antibodies can enable systemic control of metastatic digestive cancers.",
    "source": "biorxiv"
   }
  ]

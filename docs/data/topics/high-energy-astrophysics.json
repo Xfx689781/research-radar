@@ -1,6 +1,6 @@
 {
  "slug": "high-energy-astrophysics",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.41144",
@@ -14,12 +14,12 @@
    "primary_category": "gr-qc",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Canfora and Maeda found an exact Einstein-Skyrme black hole, for massless pions, whose hedgehog profile is frozen on the equator of the target three-sphere.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Canfora and Maeda found an exact Einstein-Skyrme black hole, for massless pions, whose hedgehog profile is frozen on the equator of the target three-sphere.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Canfora and Maeda found an exact Einstein-Skyrme black hole, for massless pions, whose hedgehog profile is frozen on the equator of the target three-sphere. Its small black holes have positive heat capacity, which has been read as a sign of local thermodynamic stability. We show that, in unbounded space, these black holes are neither thermodynamically nor dynamically stable, for every coupling and horizon size. Linear radial pion perturbations decouple from the metric and see a potential that is negative everywhere outside the horizon, so a tilt of the profile off the equator grows in time. The same tilt lowers the mass at fixed horizon area, without bound as the tilted region grows. The instability does not rely on the asymptotic region: a reflecting wall at $2.305$ horizon radii, which holds the profile on the equator, already traps a growing mode, and no smaller constant serves the whole family. The heat capacity misses the instability because it measures the curvature of the Euclidean action only along the family of solutions. In a cavity, the Hessian of the reduced action splits into a family part, fixed by the cavity heat capacity $C_R$, and the radial pulsation operator. Hence, in the spherical hedgehog sector the number of static canonical negative modes equals the number of growing modes, plus one when $C_R<0$. A positive $C_R$ is thus necessary but not sufficient for canonical stability, and its sign does not decide dynamical stability. As the cavity grows, $C_R$ tends to the heat capacity $C=dE/dT$ used in the literature, while the growing modes multiply without bound. A positive $C$ therefore does not certify stability.",
    "source": "arxiv"
@@ -41,12 +41,12 @@
    "primary_category": "astro-ph.HE",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Strong pulsar kicks during supernova explosions in binary systems are thought to produce a fraction of retrograde-spinning neutron stars (NSs) in high-mass X-ray binaries (HMXBs) with wider orbital separations.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Strong pulsar kicks during supernova explosions in binary systems are thought to produce a fraction of retrograde-spinning neutron stars (NSs) in high-mass X-ray binaries (HMXBs) with wider orbital separations.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Strong pulsar kicks during supernova explosions in binary systems are thought to produce a fraction of retrograde-spinning neutron stars (NSs) in high-mass X-ray binaries (HMXBs) with wider orbital separations. However, it is usually difficult to measure the spin direction of an NS, prograde or retrograde, relative to the orbital motion. Here, we report clear evidence for a \"prograde\" spinning NS in the HMXB 4U1538-522. We performed spin- and orbital-phase-resolved spectral analyses using archival NuSTAR, NICER, and Suzaku data, deriving a spin-folded profile for the pulsating Fe K$\\alpha$ fluorescence emission line with a period of approximately 526.5 s. We then calculated the time lag of the Fe K$\\alpha$ line relative to the pulsed X-ray continuum using cross-correlation analysis as a function of the 3.7-day orbital phase. Assuming that the Fe K$\\alpha$ emission originates from material preferentially distributed toward the companion star, irradiated by the X-ray pulsar, the phase lag can be modeled analytically based on two factors: the light-crossing time within the binary system ($\\lesssim$57 sec) and the rotating NS lighthouse lag ($\\sim$0-520 sec). This comparison allows us to discriminate between prograde and retrograde scenarios, leading to the conclusion that the observed time delay is consistent with a prograde-spinning NS. This Fe K$\\alpha$ line methodology could provide a simple and effective new methodology for measuring the spin-orbital alignment of NSs in binary systems.",
    "source": "arxiv"
@@ -882,51 +882,6 @@
     "why": "Whether the centers of galaxies contain event horizons bears on the cosmic censorship conjecture, a central open question in black hole physics. The text gives only a theoretical forecast for a future space interferometer, so it is a proposal to test rather than a demonstration."
    },
    "abstract": "The images of the galactic centers, M87$^*$ and Sgr~A$^*$, obtained by the Event Horizon Telescope (EHT) provide hitherto unknown revelations on these supermassive objects. The key issue here is the presence or otherwise of an event horizon at these ultra-compact entities. We show here that distinguishing the central images generated by gravitational lensing of a Schwarzschild black hole and a Joshi--Malafarina--Narayan (JMN-1) central naked singularity provides important insights into the nature of these supermassive objects and would help test the cosmic censorship conjecture, central to black hole physics. For optically thin spherical accretion onto Sgr~A$^*$, their interferometric visibilities become separable, independently of the emission model, on three baseline ranges within 1.4--6.2 G$\\lambda$ at errors of $\\simeq36\\,\\mu$Jy, and at $L_\\star=2.64\\,$G$\\lambda$ at $\\simeq71\\,\\mu$Jy. This is about 28 times below the 2017 Event Horizon Telescope statistical uncertainty. We suggest that the widest detection window demands minutes-long coherent integrations, favoring a near-quantum-limited space interferometer.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32671",
-   "title": "Cosmic ray protons from 40 GeV to 10 EeV due to star formation?",
-   "url": "https://arxiv.org/abs/2611.32671",
-   "authors": [
-    "Timur Dzhatdoev",
-    "Ilya Kudryashov",
-    "Anatoly Semenov"
-   ],
-   "label": "arXiv:2611.32671v1",
-   "primary_category": "astro-ph.HE",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Cosmic rays: high-energy atomic nuclei (here protons) that travel through space and hit Earth's atmosphere.\n- Energy units: GeV is a billion electron-volts, EeV is a billion billion electron-volts.\n- Supernova remnant: the expanding debris and shock wave left after a massive star explodes; shocks can accelerate particles.\n- Hypernova: an especially energetic supernova, which the paper suggests can push particle energies to about 1 EeV.\n- Energy spectrum: the count of particles at each energy; its shape (breaks, slopes) is what models try to reproduce.\n- Diffusion in a magnetic field: particles wander randomly through magnetic structures before escaping; the paper's halo size H (1-20 Mpc) sets how far they wander.\n- Redshift: a measure of cosmic distance and age; z = 6 corresponds to sources existing very early in the universe.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes that cosmic-ray protons from about 40 GeV to 10 EeV could be described as a sum of three components from three distinct populations of supernova remnants, tested under a supergalactic diffusion scenario (halo size 1-20 Mpc) and a cosmological scenario (source redshift up to 6).",
-    "plain": "Cosmic rays are very fast charged particles that arrive at Earth from space, and their energy spectrum (how many arrive at each energy) has a shape that still needs explaining. This paper asks whether the particles at energies from about 40 billion electron-volts up to 10 billion billion electron-volts could come from exploding stars, and it tests two broad pictures of where they travel from. The text reports that a sum of three contributions, one for each of three groups of exploding-star remnants, reasonably matches the observed spectrum.",
-    "why": "Knowing where the highest-energy cosmic rays come from is an open question in astrophysics, and linking them to star formation would connect them to the life cycle of galaxies. The text gives only the framing and a summary claim of a reasonable fit; I cannot judge from it how strong or unique that fit is, so its significance remains uncertain."
-   },
-   "abstract": "The formation of massive stars eventually results in supernovae explosions. Typical supernova remnants (SNRs) accelerate cosmic ray (CR) protons up to $E_{max-p} \\sim 10$ TeV; the value of $E_{max-p}$ may reach $\\sim 1$ EeV for the case of the hypernovae and/or for a sub-relativistic velocity of the SNR's shock wave. We show that the observable CR proton spectrum in the energy range between 40 GeV and 10 EeV is reasonably well described with a sum of three components that correspond to three distinct SNR populations. We consider two basic scenarios of CR origin: I) the supergalactic scenario assuming diffusion of the protons inside a magnetic field structure with the characteristic radius $H = 1-20$ Mpc and II. the cosmological scenario with the maximum redshift of the sources $z_{max} = 6$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32865",
-   "title": "Super-Eddington Neutron Star Accretion Columns: Comparing GRRMHD Simulations with Spectral Models",
-   "url": "https://arxiv.org/abs/2611.32865",
-   "authors": [
-    "Fatemeh Kayanikhoo",
-    "Marios Kouzis"
-   ],
-   "label": "arXiv:2611.32865v1",
-   "primary_category": "astro-ph.HE",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Accretion: matter falling onto a compact object such as a neutron star, releasing energy as it falls.\n- Eddington limit: the rough brightness ceiling where outward radiation pressure balances gravity; \"super-Eddington\" means the inflow exceeds it.\n- Neutron star: an extremely dense stellar remnant with a very strong magnetic field that can channel infalling gas to its poles.\n- Accretion column: the narrow, funnel-shaped stream of gas hitting the magnetic pole.\n- Be/X-ray binary: a system pairing a rapidly spinning, gas-emitting Be star with a neutron star; outbursts occur when the neutron star pulls in extra gas.\n- General relativistic radiation magnetohydrodynamics (GRRMHD): simulations combining Einstein's gravity, magnetic fields, fluid flow and radiation transport.\n- Axisymmetric: simulated as symmetric around one axis, which simplifies the calculation.\n- Radiation shock: a boundary where fast infalling gas is abruptly slowed by radiation pressure.\n- Spectral modeling: fitting a model to the measured X-ray energy distribution to infer physical parameters.",
-    "difficulty": "research-level",
-    "one_liner": "Four axisymmetric general relativistic radiation magnetohydrodynamic simulations of super-Eddington accretion onto magnetized neutron stars (surface fields 3×10^10 to 1×10^11 G) measure accretion column width and estimated radiation shock height, and compare the resulting column radii with spectral fits from Be/X-ray binary outbursts using the bwcycl model.",
-    "plain": "A neutron star is a very dense, collapsed star, and when it pulls in gas faster than radiation pressure can comfortably balance, the gas lands on its magnetic poles in a narrow column that glows in X-rays. This paper uses computer simulations of that gas flow for four strengths of the star's magnetic field. It reports how wide the column is, how tall the braking region above the surface is, and how these compare with values inferred from X-ray observations of outbursts in Be/X-ray binaries.",
-    "why": "Understanding the shape of these columns matters for interpreting the X-ray light from bright outbursts, since the observed spectra are fit with models that assume a geometry. The paper finds that three of its four column radii fall in the upper part of the range the spectral fits suggest, which offers a rough cross-check between simulation and observation. The text does not show how strongly this agreement constrains the models, so it should be read as a consistency check rather than a settled answer."
-   },
-   "abstract": "The geometry and structure of neutron star accretion columns affect the X-ray emission in super-Eddington accreting systems. We perform four axisymmetric general relativistic radiation magnetohydrodynamic simulations of super-Eddington accretion onto magnetized neutron stars with the maximum surface magnetic fields ranging from $3\\times10^{10}$ to $1\\times10^{11}\\,\\mathrm{G}$. We measure the column width and estimate the characteristic radiation shock heights from the flow velocity and velocity gradient. Across the four models, the angular width decreases from approximately $0.14$ to $0.07\\,\\mathrm{rad}$, while the estimated shock height increases from $1.95$ to $3.89\\,\\mathrm{km}$. We then compare our solutions to the best-fit values derived from spectral modeling of super-Eddington Be/X-ray binary outbursts. We calculate area-equivalent column radii that vary between 5.2 and 3.2 km, three of which fall within the upper part of the range inferred from spectral results using the \\texttt{bwcycl} model.",
    "source": "arxiv"
   }
  ]

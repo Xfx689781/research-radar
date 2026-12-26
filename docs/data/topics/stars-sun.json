@@ -1,6 +1,6 @@
 {
  "slug": "stars-sun",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.39865",
@@ -18,12 +18,12 @@
    "primary_category": "astro-ph.SR",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Long-period Wolf-Rayet binaries can serve as benchmark systems to calibrate Case B mass transfer in massive binary stars.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Long-period Wolf-Rayet binaries can serve as benchmark systems to calibrate Case B mass transfer in massive binary stars.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Long-period Wolf-Rayet binaries can serve as benchmark systems to calibrate Case B mass transfer in massive binary stars. While binary evolution models predict a considerable population descending from such a mass transfer phase, observed systems supporting it remain scarce. We aim to constrain the orbital parameters of WR 143, a newly identified long-period WR + Be binary, based on spectroscopy from the Mercator telescope and astrometry from Gaia Data Release 4. We also investigate whether a past episode of Case B mass transfer can account for the present-day orbital and stellar parameters of the system. We analyzed high-resolution optical spectra obtained with the HERMES spectrograph on the Mercator telescope. We derived radial velocities (RVs) for the binary components and combined them with the astrometric observations to constrain the orbital parameters of the system. We also fitted stellar atmosphere models to the observed spectrum to determine the stellar parameters, including mass estimates, of both components. Finally, we compared stellar parameters with detailed single and binary stellar evolution models to test possible formation scenarios. We determine dynamical masses for the binary components $M_{\\rm WR} = 8.8^{+2.0}_{-2.1}\\,M_\\odot$ and $M_{\\rm Be} = 8.4^{+1.4}_{-1.6}\\,M_\\odot$, and report individual luminosities of $\\log(L_{\\rm WR}/L_\\odot)=5.3\\pm0.2$ and $\\log(L_{\\rm Be}/L_\\odot)=4.1\\pm0.2$ for the WR and Be components, respectively. Based on a best-fit orbital period of 887 days, eccentricity of 0.25, and the rapid rotation of the Be star, we find the binary formation channel most plausible for WR 143. We propose WR 143 as a candidate post-Case-B massive binary. It highlights the occurrence of post-interaction systems that retain non-zero eccentricities, and will serve as a key system to calibrate eccentric mass transfer in massive binaries.",
    "source": "arxiv"
@@ -41,12 +41,12 @@
    "primary_category": "astro-ph.SR",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "We investigate the numerical robustness of evolutionary period-change predictions for the classical Cepheid Delta Cephei using rotating MESA stellar structures and GYRE fundamental radial-mode periods.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We investigate the numerical robustness of evolutionary period-change predictions for the classical Cepheid Delta Cephei using rotating MESA stellar structures and GYRE fundamental radial-mode periods.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We investigate the numerical robustness of evolutionary period-change predictions for the classical Cepheid Delta Cephei using rotating MESA stellar structures and GYRE fundamental radial-mode periods. In a controlled, wind-free model family of 5.23 solar masses, initial rotation fractions of 0.150 and 0.155 bracket the observed period-change rate of -0.1006 seconds per year. However, an independently evolved model at the interpolated rotation fraction of 0.1522 fails to reproduce this estimate. Full-track refinement of the MESA timestep coefficient from 1.0 to 0.5 changes the blueward period derivative from -0.126409 to -0.254749 seconds per year, substantially exceeding the effect of mesh-only refinement (-0.134093 seconds per year). Stronger combined refinement yields -0.322280 seconds per year. Despite similar radii of 44.755-44.776 solar radii at the observed-period crossing, the models exhibit markedly different contraction rates. Stellar contraction accounts for approximately 87 percent of the logarithmic period decrease, with the remainder associated with changes in the effective pulsation constant. Independent tests comprising 292 GYRE solutions on 73 fixed stellar structures reveal GL4-GL6 period differences below 0.0053 seconds, indicating that the tested pulsation integration schemes contribute comparatively little to the evolutionary numerical sensitivity. Additional diagnostics examine evolutionary trajectories, internal stellar properties, and derivative-fitting sensitivity. Full evolutionary numerical convergence and a unique initial rotation constraint remain unestablished. These findings highlight the importance of numerical validation before interpreting agreement between theoretical and observed Cepheid period-change rates as a reliable constraint on stellar rotation.",
    "source": "arxiv"
@@ -994,54 +994,6 @@
     "why": "Radio frequencies below 20 MHz have been hard to observe from anywhere, so a working instrument there could test how solar wind affects space weather and reveal Uranus's radio emissions, which have not been observed since Voyager 2 in 1986. Whether the mission is ever funded and built is outside what this paper shows."
    },
    "abstract": "The universe below 20 MHz remains one of space science's last unexplored frontiers, inaccessible from Earth due to its ionosphere and terrestrial radio frequency interference (RFI). We present the mission concept for the Moon Radio Interferometer for Science and Exploration (MoonRISE), an all-sky imaging, low-frequency radio telescope operating from 100 kHz-30 MHz from the lunar farside, the quietest radio environment in the inner Solar System. If realized, MoonRISE would be the first radio interferometer on the Moon and the first connected-element radio interferometer in space. Its science objectives are to (1) determine how solar wind turbulence drives plasma heating, acceleration, and space weather evolution in the inner heliosphere, by measuring the scattering of type III solar radio bursts between 2-20 solar radii; (2) constrain the density, structure, and variability of the lunar ionosphere and its effects on surface communication; and (3) resolve the plasma sources and magnetospheric dynamics that power Uranian Kilometric Radiation, observable for the first time since Voyager 2 in 1986. The same observations would yield all-sky maps of the low-frequency sky, subsurface structure at the landing site, and a characterization of the farside RF environment. The Radio Interferometer concept consists of nine 3.5 m dipoles embedded in a 1.5 km optical-fiber tether deployed by a rover, with power- and RF-over-fiber enabling RFI-free mapping. A rover-mounted Ground Penetrating Radar (300-2000 MHz) would measure regolith dielectric properties and bedrock depth to characterize the dipoles' RF performance. We describe the science objectives, a reference landing site in Lacus Luxuriae, a notional concept of operations, and the payload design and technology maturity. The concept builds on SunRISE and OVRO-LWA heritage and could serve as a basis for a future selected mission.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32656",
-   "title": "Constraining the Binary Fraction and Mass-Ratio Distribution of FGK Dwarfs with Gaia XP Spectra: Metallicity, $\\alpha$-Element, and Age Dependencies",
-   "url": "https://arxiv.org/abs/2611.32656",
-   "authors": [
-    "Yinuo Zhang",
-    "Zexi Niu",
-    "Haibo Yuan",
-    "Ning-Chen Sun",
-    "Jia-Hui Wang",
-    "C\\'esar Rojas-Bravo",
-    "Jifeng Liu"
-   ],
-   "label": "arXiv:2611.32656v1",
-   "primary_category": "astro-ph.SR",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Binary fraction: the share of stars that have a companion star.\n- Mass ratio (q): the companion's mass divided by the primary's mass; the distribution describes how common different pairings are.\n- FGK dwarfs: main-sequence stars somewhat cooler or similar to the Sun, which are the most common stars nearby.\n- Gaia XP spectra: low-resolution light spectra from the Gaia space telescope, used here as synthetic colour photometry.\n- LAMOST DR9: a spectroscopic survey data release that supplies stellar parameters such as metallicity and element abundances.\n- Metallicity: how much of a star's mass is made of elements heavier than helium.\n- Alpha elements (Mg, Si, Ca): elements formed mainly in massive-star deaths; their ratios help trace stellar populations.\n- Thin and thick disk: two stellar populations of the Milky Way, with the thick disk generally older and more metal-poor.\n- Stellar locus: the main curve on a colour-colour plot where single stars lie; binaries appear as outliers displaced from it.",
-    "difficulty": "research-level",
-    "one_liner": "Using the Stellar Locus Outlier method on synthetic Gaia XP photometry plus LAMOST DR9 stellar parameters, this paper estimates the binary fraction and high-mass-ratio power-law slope for about 200,000 FGK dwarfs within 1 kpc and examines their dependence on metallicity, alpha-element abundances, and age.",
-    "plain": "The paper asks how often Sun-like stars have a companion star, and what kinds of companions they tend to have. The authors used colour measurements from the Gaia satellite's low-resolution spectra, for nearly 200,000 nearby stars, and looked for the tell-tale colour offset that a hidden companion adds to a star's light. They then compared the results with each star's chemical makeup and estimated age.",
-    "why": "Knowing how many stars come in pairs, and how their masses are matched, constrains how stars form and evolve. The text links the chemistry trends to possible dynamical or formation processes, but it does not establish a causal mechanism, so that link remains a suggestion."
-   },
-   "abstract": "We present a study of the binary fraction and mass-ratio distribution for near 200,000 FGK dwarf stars within 1 kpc, utilizing the Stellar Locus Outlier (SLOT) method applied to synthetic Gaia XP photometry and stellar parameters from LAMOST DR9. By modeling the asymmetric color residuals relative to a metallicity-dependent single-star locus, we measure the binary fraction $f_b$ and constrain the power-law slope $\\gamma_{\\rm large\\,q}$ of the mass-ratio distribution at high mass ratio $q$. Higher metallicity is associated with a steeper (more negative) $\\gamma_{{\\rm large}q}$, indicating a larger proportion of low-mass-ratio systems. For $\\alpha$-elements, [Mg/H] and [Si/H] are anticorrelated with $f_b$ in thin-disk-dominated subsamples; conversely, [Ca/H] shows a positive correlation with $f_b$ in thin-disk-dominated subsamples. No correlation is found between $f_b$ and $\\alpha$-element abundances in thick-disk-dominated subsamples. The binary fraction increases modestly toward older ages in the thin-disk population, a trend that likely reflects underlying correlations with chemistry. Our results shed light on how chemical composition and dynamical processes shape the binary properties of solar-type stars.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33002",
-   "title": "A Study of Three Intrinsically Luminous Long Period Interacting Eclipsing Binaries in the Galaxy and the Small Magellanic Cloud",
-   "url": "https://arxiv.org/abs/2611.33002",
-   "authors": [
-    "T. J. Davidge"
-   ],
-   "label": "arXiv:2611.33002v1",
-   "primary_category": "astro-ph.SR",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Eclipsing binary: two stars orbiting each other whose alignment with us makes them dim periodically; the dips reveal their sizes, temperatures and orbits.\n- Orbital period of hundreds of days: the stars circle each other slowly, so they are far apart compared with close binaries.\n- Giant (K and M type): cool, large, evolved stars that have swollen after using up core fuel.\n- Mass transfer: one star feeding material onto its partner, which changes both stars' evolution.\n- Mass function and minimum mass: an estimate, from orbital motion alone, of the least mass a hidden companion can have.\n- Mass ratio: the ratio of the two stars' masses, which light-curve models must assume or fit.\n- Mid-infrared (MIR): longer-wavelength light that is invisible to the eye and can reveal cooler dust or disks.\n- Main sequence and B spectral type: B-type stars are hot, massive stars burning hydrogen; the paper says the stars began as B-type stars.\n- Small Magellanic Cloud: a satellite galaxy of the Milky Way, with stars at a different chemical makeup than ours.",
-    "difficulty": "research-level",
-    "one_liner": "A study of three long-period (hundreds of days), interacting eclipsing binary stars with highly evolved giant components, two in the Small Magellanic Cloud and one (PW Pup) in the Galaxy, using archival visible and mid-infrared photometry and spectroscopy to constrain masses, mass ratios and mass transfer history.",
-    "plain": "This paper looks at three pairs of stars that orbit each other and periodically pass in front of one another, making their combined brightness dip. Two of the pairs are in the Small Magellanic Cloud, a neighbouring galaxy, and one is in our own Galaxy. Using old observations already in archives, the authors estimate how heavy the hidden companion stars must be and suggest that these systems have already passed material between them.",
-    "why": "Systems like these are useful test cases for how stars evolve when they exchange mass, and the text says some of the companions may be hard to detect directly, so the findings point to where future infrared observations could help. The text itself does not claim wider consequences beyond these three systems."
-   },
-   "abstract": "The properties of the eclipsing binaries SMC004701.39-732645.8, SMC005609.41-722809.2 and PW Pup are examined using archival photometric and spectroscopic observations. These systems have orbital periods of hundreds of days, and contain highly evolved components with temperature differences of at least 1000 - 2000K. The SMC systems are among the brightest eclipsing binaries in that galaxy at visible wavelengths, and show excess thermal emission that appears to be typical for luminous K and M giants in that galaxy. A preliminary mass function for SMC004701 suggests a minimum mass for the secondary of 3.8 +/- 0.8 Msolar, whereas the PW Pup mass function indicates a minimum mass for the secondary of 3.2 +/- 0.3 Msolar. Light curve elements are examined for a range of mass ratios using observations at visible and mid-infrared (MIR) wavelengths. The results suggest that SMC004701 may prove to be a double line spectroscopic binary at visible wavelengths. However, with the possible exception of emission from a circumstellar disk, infrared observations will likely be required to detect light from the secondary in the other two systems. All three systems have likely experienced mass transfer, and had components with initial masses that correspond to B spectral types on the main sequence. The light associated with the secondary likely originates from a shell or disk that obscures a hotter central star.",
    "source": "arxiv"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "slug": "model-architectures",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.39772",
@@ -13,12 +13,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Linear attention replaces the softmax of a transformer with a dot product, so the whole past fits in a fixed-size state matrix.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Linear attention replaces the softmax of a transformer with a dot product, so the whole past fits in a fixed-size state matrix.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Linear attention replaces the softmax of a transformer with a dot product, so the whole past fits in a fixed-size state matrix. Recent production models use it in most of their layers. We ask whether such a model can carry out any computation, and prove in Lean 4 that it can. For every partial recursive function f, there is one fixed transformer with a single layer that, given the prompt bos a^n and greedy chain-of-thought decoding over exact rational numbers, halts exactly when f(n) is defined and then outputs f(n) in unary. This holds for vanilla linear attention, normalized linear attention and the delta rule, and halting is undecidable for all three. The proof simulates counter machines one token per step: the last token carries the machine's label, and the attention state holds its counters. A Lean proof of Minsky's theorem links counter machines to the partial recursive functions, and all proofs use only Lean's standard axioms. With fixed precision the same models accept only regular languages, so precision is the resource that must grow. Our constructions need O(log t) bits after t tokens for vanilla and normalized attention, and O(t) bits for the delta rule. We compare the model part by part with deployed linear-attention models and with earlier proofs, and we read unbounded precision as an idealization of competence rather than a defect of the result.",
    "source": "arxiv"
@@ -43,12 +43,12 @@
    "primary_category": "cs.AI",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "While large vision-language models scale to ultra-long sequences, the quadratic complexity of softmax attention becomes a severe bottleneck for both multimodal understanding and video generation.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "While large vision-language models scale to ultra-long sequences, the quadratic complexity of softmax attention becomes a severe bottleneck for both multimodal understanding and video generation.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "While large vision-language models scale to ultra-long sequences, the quadratic complexity of softmax attention becomes a severe bottleneck for both multimodal understanding and video generation. Existing inter-layer hybrids retain expensive full-attention layers, uniform intra-layer hybrids ignore modality-specific structure, and sparse video methods often preserve the full KV cache. We argue that efficient attention must combine global context compression with exact token-level retrieval. Our analysis reveals substantial heterogeneity across modalities, heads, and depth: visual rows are often diffuse and compressible, whereas text rows motivate exact token-level retrieval, and heterogeneous cross-modal mass makes universal replacement unsafe. We therefore propose HyLin, a Hybrid Linear architecture centered on a modality-routed hybrid attention module, HLWA. In replaceable VLM layers, HLWA routes visual queries through a constant-state global Linear Attention stream and applies causal softmax attention over the full text prefix, and then restores multimodal row order. Theory-guided calibration and downstream sensitivity identify high-risk layers, with 25% retained as full attention. A four-stage curriculum performs operator alignment, layer selection, vision-language distillation, and supervised fine-tuning. For video DiTs, we instantiate the principle of combining global compression with exact retrieval with a distinct bidirectional operator. HyLin-7B closely tracks its full-attention teacher on numerous benchmarks while delivering $2.1\\times$ prefill and $3.6\\times$ decode speedup together with $3.4\\times$ memory reduction at 64K tokens; the video-DiT variant accelerates HunyuanVideo-13B by $1.94\\times$ with competitive VBench quality.",
    "source": "arxiv"
@@ -874,51 +874,6 @@
     "why": "Early warning could let growers target treatments and cut unnecessary pesticide use, which matters for food security and the environment. The text does not show how the model performs on new farms or seasons beyond its validation data, so its practical value is not yet established."
    },
    "abstract": "Resource-efficient artificial intelligence has become increasingly important for sustainable agriculture, where timely disease forecasting must be achieved under computational and energy constraints. Early estimation of rice blast can enhance food security by optimizing crop management practices while reducing excessive pesticide use. However, existing frameworks often suffer from high computational overhead and limited capability to model the complex spectral-temporal dependencies present in heterogeneous meteorological and remote sensing data. To address these challenges, this paper proposes a lightweight multimodal fusion framework comprising an attentive positional encoding-based Transformer and a convolutional neural network (CNN)-embedded gated recurrent unit (GRU) for efficient spectral-temporal representation learning. The attention-enhanced positional encoding assigns adaptive importance to sequential meteorological tokens, enabling effective modelling of temporal characteristics. In parallel, the lightweight CNN extracts discriminative spectral features, while the GRU captures temporal dynamics from remote sensing imagery acquired over two time-instances. A multimodal fusion layer integrates these heterogeneous representations to forecast rice blast risk 5-10 days before symptom manifestation across diverse agro-climatic zones. Extensive experiments demonstrate that the proposed framework outperforms state-of-the-art methods, achieving a validation accuracy of 96.93% and an F1-score of 95.79%. In addition to its predictive performance, the lightweight multimodal architecture substantially reduces computational complexity, inference latency, and carbon emissions, making it an energy-efficient solution for large-scale disease forecasting. The proposed framework provides a practical foundation for resource-efficient artificial intelligence in sustainable agriculture.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32969",
-   "title": "Eliciting the Recall Capacity of Linear Attention",
-   "url": "https://arxiv.org/abs/2611.32969",
-   "authors": [
-    "Johan Lindqvist",
-    "Antonio Orvieto"
-   ],
-   "label": "arXiv:2611.32969v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Attention: the mechanism in language models that lets each word look back at earlier words in the input.\n- Softmax attention: the standard form of attention, which is accurate at recall but its cost grows quickly with input length.\n- Linear attention: a cheaper approximation whose cost grows in a straight line with input length, but which keeps a fixed-size memory of past text.\n- Associative recall: a test where the model must output the value linked to a given key, such as a name and its number, seen earlier in the text.\n- State size: how much information the fixed memory can hold; the paper links it to how many items can be recalled.\n- Loss reweighting: changing how much each training prediction counts, so that recall-relevant predictions get more emphasis.",
-    "difficulty": "research-level",
-    "one_liner": "The paper studies why linear-attention language models recall information from context far worse than softmax attention, and shows that targeted training changes (in-context sentence repetition and context-sensitive loss reweighting) narrow that gap without changing the architecture.",
-    "plain": "Language models often need to look back at earlier text and pull out a specific detail, such as a name paired with a fact. Linear-attention models, which are cheaper to run than the standard kind, are noticeably worse at this. The paper tests this gap with synthetic tasks and natural text, and finds that the models can learn this skill when training is adjusted to reward it.",
-    "why": "Linear attention is an attempt to make language models cheaper on long inputs, so a recall deficit is a real cost of that efficiency. The result suggests the gap may be partly a training problem rather than a fixed limit of the design, though the text does not show how well this carries over to larger or different production models."
-   },
-   "abstract": "Linear attention models exhibit a disproportionate deficit relative to softmax attention in associative recall (AR) in language modeling. We investigate this gap through natural language evaluations, synthetic recall tasks, and targeted training interventions. Using a synthetic setting, we quantify the role of state-size in how many items can be recalled from memory and find a similar empirical scaling across the tested linear-attention architectures. Testing this relationship reveals that even a single layer at scale can learn to retrieve thousands of associations across long distances. Yet, standard language model training does not reliably teach a linear model to copy from context, whereas a comparable softmax model learns to do so. Considering this, we strengthen recall supervision during training through in-context sentence repetition and context-sensitive loss reweighting. Both methods improve recall-intensive benchmark performance and narrow the long-distance AR gap to the softmax baseline without changing the architecture, token budget, or number of optimization steps, at a slight cost to general language modeling. These targeted changes to training can thus elicit substantial but underutilized retrieval capacity in linear-attention models. These findings suggest that, although linear-attention architectures have substantial capacity for recall, their inductive biases and the demands of language model training make it difficult to develop this capability without dedicated incentives.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32018",
-   "title": "Structure-Aware Transformers for Hierarchical Authorization in Personal AI Agents",
-   "url": "https://arxiv.org/abs/2611.32018",
-   "authors": [
-    "Dongyu Cui",
-    "Jie Ding",
-    "Xuan Bi"
-   ],
-   "label": "arXiv:2611.32018v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Personal AI agent: software that performs multi-step tasks for a user, such as booking, messaging, or file access, and must ask permission for sensitive actions.\n- Authorization: a user's decision to allow or deny a given permission request.\n- Hierarchical requests: permissions organized in parent-child categories, where a child permission only makes sense if its parent is considered.\n- Transformer: a neural network architecture that uses attention to weigh relationships among items in a sequence; attention masks restrict which items can relate to each other.\n- Parent-gated probability: a prediction for a child category that is conditioned on its parent's prediction, so the two stay consistent.\n- Sparse observations: few recorded user decisions relative to the number of possible permissions.\n- Finite-sample risk bounds and convergence: theoretical guarantees on how prediction error shrinks with more data and whether the training procedure settles on a solution.",
-    "difficulty": "research-level",
-    "one_liner": "PATH is a transformer-based neural network that predicts users' permission decisions for hierarchically organized authorization requests from personal AI agents, using hierarchy-aware attention masks, a parent-gated probability formulation, and hierarchy-level embeddings, with reported finite-sample risk bounds and zero hierarchy violations in experiments.",
-    "plain": "Personal AI assistants that act for you often ask for many permissions, and approving each one by hand is tedious while approving everything is risky. This paper proposes a model that learns from a user's past yes-or-no decisions to predict how they would answer new permission requests, so they only need to step in where it matters. The authors report that the model predicts well on simulated data, AI-generated profiles, and real user data, and that its predictions never break the parent-child structure of the permission categories.",
-    "why": ""
-   },
-   "abstract": "Personal AI agents can carry out complex, multi-step tasks on users' behalf, but doing so often involves numerous permission requests. Manually reviewing each request is time-consuming, while indiscriminate approval poses privacy and security risks. Predicting users' authorization preferences offers a way to reduce this burden while preserving user control. However, authorization prediction is challenging because permission requests are often hierarchical and observed user decisions are sparse and potentially correlated. To address these challenges, We propose the Parent-gated Authorization Transformer for Hierarchies (PATH) to predict users' authorization preferences for personal AI agents. PATH is a novel neural network architecture that combines hierarchy-aware attention masks with a parent-gated probability formulation to ensure hierarchy-consistent predictions. Hierarchy-level embeddings further support learning from sparse observations and patterns shared within each authorization level. We establish finite-sample risk bounds and provide sufficient conditions for consistent authorization probability estimation and algorithmic convergence. Experiments on simulated data, AI-generated user profiles, and real user authorization data demonstrate strong predictive performance with zero hierarchy violations.",
    "source": "arxiv"
   }
  ]

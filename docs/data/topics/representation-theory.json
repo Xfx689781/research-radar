@@ -1,6 +1,6 @@
 {
  "slug": "representation-theory",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.41383",
@@ -15,12 +15,12 @@
    "primary_category": "math.NT",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "We generalize Arthur's local and global vanishing theorems to twisted endoscopy for quasi-split connected reductive groups.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We generalize Arthur's local and global vanishing theorems to twisted endoscopy for quasi-split connected reductive groups.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We generalize Arthur's local and global vanishing theorems to twisted endoscopy for quasi-split connected reductive groups. As an application, we establish the weak functorial transfer of discrete automorphic representations of elliptic endoscopic groups of the twisted space $\\mathrm{PGSO}_8 \\rtimes \\theta$, where $\\theta$ is a triality automorphism, to inner forms of $\\mathrm{PGSO}_8$. In particular, we obtain the weak transfer of discrete automorphic representations of $\\mathrm{G}_2$ to $\\mathrm{GL}_8$ and the weak adjoint lift of cuspidal automorphic representations of $\\mathrm{GL}_3$ to $\\mathrm{GL}_8$.",
    "source": "arxiv"
@@ -37,12 +37,12 @@
    "primary_category": "math.RT",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "We compare two automorphic realizations of a single nontrivial irreducible unitary representation of a simple real Lie group.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We compare two automorphic realizations of a single nontrivial irreducible unitary representation of a simple real Lie group.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We compare two automorphic realizations of a single nontrivial irreducible unitary representation of a simple real Lie group. If one automorphic sup norm dominates the other on the Harish-Chandra module, and smooth vectors in the dominating realization vanish at infinity, then the two lattices are commensurable up to conjugacy.",
    "source": "arxiv"
@@ -795,50 +795,6 @@
     "why": "The Galois-McKay conjecture links the representation theory of a finite group to that of its local subgroups, and proving the inductive version for a whole infinite family of groups is a concrete step toward that conjecture. The text does not say what wider applications it may have, so its significance beyond this area is unclear from the text alone."
    },
    "abstract": "We prove the inductive Galois-McKay conjecture for the symplectic groups. A key result is the determination of the character fields of the irreducible characters of the extensions of the symplectic group by field automorphisms. Two main ingredients for this are the theory of Brauer trees and the generalized Gelfand-Graev characters.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33152",
-   "title": "Abelian envelopes and quantum groups in Knop's interpolation categories",
-   "url": "https://arxiv.org/abs/2611.33152",
-   "authors": [
-    "Johannes Flake",
-    "Peter Mader"
-   ],
-   "label": "arXiv:2611.33152v1",
-   "primary_category": "math.CT",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Groups and their representations: a group is a set of symmetries with a combining rule; a representation lets it act on vector spaces.\n- Tensor categories: collections of objects that can be combined (tensored), with maps between them, used to encode symmetry.\n- Interpolation categories: categories in which the number of objects (like the size n of a symmetric group) is treated as a continuous-style parameter, in the sense of Deligne and Knop.\n- Abelian envelope: a larger abelian category (one where kernels and cokernels behave like ordinary linear algebra) that contains the original category.\n- Quantum groups and Hopf algebras: algebraic generalizations of groups, with coordinate algebras describing their functions.\n- Easy quantum groups: a classification of quantum symmetry groups via diagrams of pairings.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves that large classes of subcategories of Knop's tensor envelopes (interpolation categories) admit abelian envelopes, which correspond to quantum groups inside Deligne's interpolation category of symmetric groups, including interpolation categories of group-theoretical easy quantum groups, wreath products, finite general linear groups, and finite affine groups.",
-    "plain": "Mathematicians study symmetry through categories, which are collections of objects and maps between them that behave like sets of symmetries. This paper asks when such a category can be \"completed\" into a more structured setting where its symmetries behave like groups, and it shows this is possible for many important families. The authors build the needed pieces explicitly, using a calculus of diagrams (relations) that underlies these categories.",
-    "why": "The work extends a program that links symmetry groups of many kinds to a single unifying framework, which is of interest to specialists in quantum groups and representation theory. The text itself does not say how far the results reach beyond the listed cases, so the wider impact is uncertain."
-   },
-   "abstract": "We show the existence of abelian envelopes for large classes of subcategories of Knop's tensor envelopes. It follows that these abelian envelopes correspond to groups or more generally Hopf algebras (``quantum groups'') in their parent interpolation categories. As a special case, we obtain that the interpolation categories in the sense of Flake--Maassen (2022) of all so-called group-theoretical easy quantum groups have abelian envelopes given by quantum groups in Deligne's interpolation category of the symmetric groups. Similarly, we apply our theory to interpolation categories of wreath products, finite general linear groups, and finite affine groups. Our main technique is an explicit construction of objects corresponding to coordinate algebras using the calculus of relations that Knop's categories are based on.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33125",
-   "title": "Non-formality of prefactorization algebras",
-   "url": "https://arxiv.org/abs/2611.33125",
-   "authors": [
-    "Coline Emprin",
-    "Alex Takeda"
-   ],
-   "label": "arXiv:2611.33125v1",
-   "primary_category": "math.AT",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Prefactorization algebra: a structure assigning algebraic data to open subsets of a space, compatible with placing regions side by side.\n- Locally constant: the data depends only on the topology of the regions, not on fine geometry.\n- Cohomology: an invariant extracted from a chain complex, measuring the \"holes\" in the structure.\n- Formality: whether an algebraic structure is equivalent to its simplest version (its cohomology with trivial higher operations).\n- Non-formality: a structure that cannot be simplified this way; an obstruction is a computable invariant that proves this.\n- Poisson bracket: a bilinear operation with derivation and Jacobi-type properties, central to classical and quantum mechanics.\n- Lie algebra, L-infinity algebra, BF theory, Chern-Simons theory: standard algebraic and physical structures; only the basic idea is needed.\n- Linking spheres: spheres around a point used to define the construction; a geometric tool.",
-    "difficulty": "research-level",
-    "one_liner": "The paper builds a Poisson bracket on the cohomology of locally constant prefactorization algebras on R^m (for m ≥ 2) that obstructs formality, generalizing a two-dimensional bracket of Bruinsma, Schenkel and Vicedo and extending their non-formality result to higher dimensions.",
-    "plain": "This paper is about a mathematical structure that assigns algebra-like data to regions of space, and whether that data can be simplified to a standard form. The authors define a new kind of bracket (a way of multiplying cohomology classes that gives a Poisson structure) that detects when this simplification is impossible, in every dimension at least two. They use it to show that several families of algebras, including factorization envelopes of Lie algebras and certain physical gauge theories, are not formal.",
-    "why": "The text presents a general obstruction to formality that works in all dimensions, extending an earlier two-dimensional result. Its wider significance beyond this specialist setting is not discussed in the text, so I cannot say more about its impact."
-   },
-   "abstract": "We construct a Poisson bracket on the cohomology of locally constant prefactorization algebras on $\\mathbb{R}^m$ that provides an obstruction to formality in every dimension $m\\geqslant 2$. Our construction combines colored obstruction sequences to formality with linking spheres and generalizes the two-dimensional bracket of Bruinsma, Schenkel, and Vicedo. We use it to extend their non-formality theorem for Lie algebra factorization envelopes to all higher dimensions. We also establish new non-formality results for factorization envelopes of Lie algebras, their compactifications and generalizations to $L_\\infty$-algebras, free BF-type theories, higher abelian Chern-Simons theories and their compactifications.",
    "source": "arxiv"
   }
  ]

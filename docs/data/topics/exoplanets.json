@@ -1,6 +1,6 @@
 {
  "slug": "exoplanets",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.40685",
@@ -28,12 +28,12 @@
    "primary_category": "astro-ph.EP",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "The composition of exoplanetary atmospheres contains important clues about planet formation, evolution, and potential habitability.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The composition of exoplanetary atmospheres contains important clues about planet formation, evolution, and potential habitability.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The composition of exoplanetary atmospheres contains important clues about planet formation, evolution, and potential habitability. By observing these atmospheres at different wavelengths and orbital phases, we can reveal the chemical composition, thermal structure, and physical processes occurring in these distant worlds. The ability to retrieve atmospheric properties from spectroscopic data has rapidly developed with the advancement of observational capabilities and data analysis techniques. Ground-based high-resolution spectroscopy with optical and NIR echelle spectrographs and space-based low-resolution spectrophotometry provide complementary information thanks to their sensitivity to different atmospheric depths. Atmospheric characterization requires multiple, separate, sophisticated numerical tools that rely on common frameworks such as spectral processing pipelines for handling telluric and stellar contamination on HR datasets, radiative transfer codes, and Bayesian inference methods. However, retrieval frameworks that account for the different spectral content and analysis steps of space- and ground-based observations are still scarce. Here we present and validate GUIBRUSHR (Graphic User Interface for Bayesian Retrieval Using Spectroscopy at High Resolution), a module-based tool aimed at unifying data analysis and atmospheric retrievals, including HR-specific steps such as telluric line removal and cross-correlation function analysis. GUIBRUSHR is designed with a modular architecture intended to facilitate extension to current and upcoming instruments such as ANDES@ELT and ARIEL.",
    "source": "arxiv"
@@ -49,12 +49,12 @@
    "primary_category": "astro-ph.EP",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Gaia Data Release 4 (DR4) gives rotation periods for about 55,500 asteroids from sparse photometry fitted with a triaxial ellipsoid, but no probability that a period is correct.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Gaia Data Release 4 (DR4) gives rotation periods for about 55,500 asteroids from sparse photometry fitted with a triaxial ellipsoid, but no probability that a period is correct.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Gaia Data Release 4 (DR4) gives rotation periods for about 55,500 asteroids from sparse photometry fitted with a triaxial ellipsoid, but no probability that a period is correct. We derive one from a comparison with the Asteroid Lightcurve Database (LCDB). For the 3696 asteroids with the most reliable LCDB periods (quality U=3), 76% of the DR4 periods are correct: 88% for amplitudes above 0.5 mag but less than 35% below 0.15 mag. Two errors are systematic. An ellipsoid has two maxima per rotation, so a single-peaked lightcurve is fitted at twice the true period. Of the periods that are correct or doubled, 7.5% are doubled at amplitudes below 0.2 mag and 0.3% above 0.3 mag; all nine tidally locked satellites have doubled periods. Aliases of the 6 h spin period of Gaia affect 11% of the asteroids with periods of 2.4-4 h. For every period we publish a reliability score, the calibrated probability that it agrees with the LCDB, from a classifier trained on DR4 catalog columns for the 15,568 asteroids with LCDB periods of quality U>=2 (area under the ROC curve 0.90 for U=3). A score of at least 0.8 keeps 59% of the U=3 asteroids, 95% of them with correct periods; the unflagged solutions are 60%, of which 85% are correct. The score rejects almost all DR4 periods above 200 h, although about a fifth of them are correct. For the other 39,920 DR4 periods it predicts a success rate of about 50%, an estimate that may be biased in either direction.",
    "source": "arxiv"
@@ -2533,61 +2533,6 @@
     "why": "It gives a detailed, local view of a well-known event and shows how public interest in a comet can lead to lasting community science groups. The text does not say how these findings might connect to wider research, so its broader significance is unclear."
    },
    "abstract": "Halley's Comet (1P/Halley) returns to the inner Solar System approximately every 76 years. In 1910, the comet put on a particularly wonderful display, whereby the comet attained an apparent magnitude of 1 or brighter, and had a tail of up to 120{\\deg} in length. Many New Zealanders saw Comet 1P/Halley and submitted articles to newspapers across the land. Those articles were mostly from lay-people who reported their observations of this, the most famous of all comets. There were, however, numerous serious amateur and professional astronomers who made detailed observations and took world-class photographs of the comet. In this paper, we present the results of a thorough search through historical records and media publications in Aotearoa/New Zealand, to investigate how extensively Comet 1P/Halley was observed from this island nation. Where appropriate, we compare the observations described with international accounts, and find that those made from Aotearoa/New Zealand often echo what observers were witnessing around the world. We find that thousands of New Zealanders observed Comet 1P/Halley in 1910, and that the comet raised the interest in astronomy across the land resulting in the establishment of a number of astronomical societies that remain active to the current day.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31408",
-   "title": "From residuals to warps: Probing disk geometry with gas kinematics",
-   "url": "https://arxiv.org/abs/2611.31408",
-   "authors": [
-    "C. N. Kimmig",
-    "G. P. Rosotti",
-    "A. J. Winter",
-    "G. Lodato",
-    "E. Ragusa",
-    "S. Facchini",
-    "A. F. Izquierdo",
-    "F. Zagaria",
-    "M. Benisty",
-    "T. Birnstiel"
-   ],
-   "label": "arXiv:2611.31408v1",
-   "primary_category": "astro-ph.EP",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Protoplanetary disks: gas and dust disks around young stars, where planets may form.\n- Keplerian disk: a disk whose gas orbits in the simple pattern set by gravity; deviations from this pattern carry information about the disk's shape.\n- Inclination and position angle: how tilted the disk is to our line of sight and its orientation on the sky.\n- Warp: a change in tilt or orientation with distance from the star, so the disk is not flat.\n- Shadows: dark bands in scattered light caused by parts of a warped disk blocking starlight.\n- CO rotational line emission observed with ALMA: radio light from carbon monoxide molecules, used to trace gas motion via Doppler shifts.\n- Radiative transfer simulation: computing how light travels through and is emitted by a modeled object.\n- Spectral resolution: how finely velocities are resolved in the data.",
-    "difficulty": "research-level",
-    "one_liner": "Using CO line kinematics from synthetic radiative-transfer maps, this paper tests when residuals from a Keplerian disk model can recover the three-dimensional warp shape of protoplanetary disks, and where the method fails.",
-    "plain": "Young stars are often surrounded by spinning disks of gas and dust that may be bent out of flat, like a warped record. Measuring that bend from light is hard because a warp can look much like other features, such as shadows. The authors simulated disks with known bends, produced fake telescope maps of carbon monoxide gas, and checked how well a simple method could recover the bend from how the gas moves.",
-    "why": "Warps may shape how disks evolve and where planets form, and shadows cast by warped disks have been seen in observations, so a reliable way to measure warps matters. The text reports the method works for nearly face-on disks with small warps but breaks down at high inclinations, high emission heights, and sharp transitions, so its use on real disks is still limited."
-   },
-   "abstract": "Evidence of shadowing among protoplanetary disks suggests that warped protoplanetary disks are widespread, making it crucial to constrain their three-dimensional shape in order to understand their dynamical evolution and origin. Yet, inferring this warp shape from observations is challenging, as the typical signatures of a warp, especially shadows, are often degenerate with the warp shape. Kinematics of disks may provide a method to recover the shape by interpreting the residuals from a Keplerian disk model as local changes in inclination and position angle. In this work, we test its applicability and limitations. We perform radiative transfer simulations of disks with a parametrized warp shape to create synthetic maps of $^{12}\\mathrm{CO}$ rotational line emission at ALMA wavelengths and compare the fitted warp with the true warp shape. We find that the warp shape can be recovered for nearly face-on disks with small warp misalignments of a few degrees, even without knowledge about disk properties such as emission height. The overall warp shape remains traceable even at moderate spectral resolutions up to $0.8\\,\\mathrm{km/s}$. However, we identify regimes where the method breaks down, including disks with an inclination higher than $40^\\circ$, a high emission height of the tracer, and sharp warp transitions. In addition, radial and vertical motions can introduce apparent warps and twists, motivating extensions of the method to account for these effects.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32298",
-   "title": "Kepler-404: A near-resonant pair of sub-Neptunes. Reinterpreting a false-positive signal with the novel detection method RIVERS.radon",
-   "url": "https://arxiv.org/abs/2611.32298",
-   "authors": [
-    "Yannick Eyholzer",
-    "Marylyn Rosenqvist",
-    "Adrien Leleu",
-    "Vitaliy Kinakh",
-    "Slava Voloshynovskiy"
-   ],
-   "label": "arXiv:2611.32298v1",
-   "primary_category": "astro-ph.EP",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Transit method: a planet crossing its star dims the starlight slightly; the dips reveal the planet.\n- Transit timing variations (TTVs): when planets gravitationally perturb each other, their transits arrive earlier or later than a fixed schedule.\n- Resonance: two planets whose orbital periods form a simple whole-number ratio (here near 5:4), so they regularly tug on each other.\n- Signal-to-noise ratio: how strong a signal is relative to random noise; low values make detection hard.\n- Photodynamical fit: a model that simulates the gravitational dynamics and the light curve together to estimate planet masses and radii.\n- False positive: a signal flagged as a planet candidate that later turns out to come from something else.\n- Kepler mission: NASA telescope whose light curves are the data source here.",
-    "difficulty": "research-level",
-    "one_liner": "The paper shows that transit-timing variations can hide low-signal planets from standard transit searches, and uses a new 2D cross-correlation detector (RIVERS.radon) to recover Kepler-404b from a false-positive flag, finding it in a near 5:4 resonance with Kepler-404c and fitting both planets' radii and masses.",
-    "plain": "Planets that pass in front of their star cause tiny regular dips in its brightness, and a planet's own gravitational tugs on its neighbour can shift those dips in time, which makes standard searches miss faint signals. The authors built a new search method that does not assume the dips arrive on a strict schedule, and applied it to the star Kepler-404. They found that a signal previously labelled a false positive is a real planet, and that it and a companion planet orbit in a near-resonant pattern with similar size and mass.</plain>\n<parameter name=\"why\">Near-resonant planet pairs are expected to be common by planet-formation theory, yet few are observed, and this work suggests detection bias from timing shifts may partly explain the gap. The link to that broader population question is the paper's own argument; the text alone does not show how general the bias is.",
-    "why": ""
-   },
-   "abstract": "According to the current understanding of planet formation and evolution, (near)-resonant systems should be a common occurrence in nature. However, pairs of planets with period ratios close to commensurability are rarely observed. In this paper, we discuss how observational bias caused by transit timing variations (TTVs) can affect the detection of low signal-to-noise ratio (S/N) planets in transit surveys, playing a role in the lack of representation of these systems. We present an alternative detection method, RIVERS.radon, which overcomes the effect of TTVs on planet detectability by not relying on an exact periodic solution for the transit signal. It leverages 2D representations of the light curve and approximates the transits with a set of local periodic solutions with the use of 2D cross-correlation. We present an application of RIVERS.radon to the near-resonant system Kepler-404, showing that the signal of the false-positive candidate KOI-2768.03 belongs to the planet Kepler-404b and that it is in a near 5:4 resonance with its companion Kepler-404c, causing TTVs of amplitudes 117.64 and 110.09 minutes, respectively. With a photodynamical fit, we retrieve a pair of similar planets, respectively of radii $1.68^{+0.09}_{-0.09}$ and $1.69^{+0.10}_{-0.10}\\,R_\\oplus$ and of masses $1.91^{+0.41}_{-0.33}$ and $2.34^{+0.47}_{-0.40}\\,M_\\oplus$. We find that these planets exhibit typical (near)-resonant features: their densities are lower than the bulk population of exoplanets, and their orbits are nearly coplanar. Interestingly, the planets are found outside the resonance but at a significant distance from the equilibrium point of the $(X_{\\rm res}, \\delta)$ plane of the Hamiltonian, which is consistent with post-disk instability but somewhat at odds with the observed coplanarity.",
    "source": "arxiv"
   }
  ]

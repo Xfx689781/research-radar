@@ -1,7 +1,60 @@
 {
  "slug": "ecology-evolution",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.21.775767",
+   "title": "Parallel and convergent evolution of receptor-like kinases in green plant lineages",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775767v1",
+   "authors": [
+    "Jiang, Y.",
+    "Zhao, P.",
+    "Li, S.-X.",
+    "Wu, W.-S.",
+    "Zeng, Z.",
+    "Zhang, Y.-M.",
+    "Liu, Y.",
+    "Chen, J.-Q.",
+    "Shao, Z.-Q."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.21.775767 v1",
+   "primary_category": "evolutionary biology",
+   "date": "2026-12-26",
+   "summary": {
+    "one_liner": "Receptor-like kinases (RLKs) constitute a large family of transmembrane receptors in plants, characterized by diverse extracellular domains (ECDs) that sense self and external signaling molecules.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Receptor-like kinases (RLKs) constitute a large family of transmembrane receptors in plants, characterized by diverse extracellular domains (ECDs) that sense self and external signaling molecules. In this study, we characterized the landscape and evolutionary road maps of the RLK family across 916 green plant species. Our analysis reveals high RLK abundance in chlorophytes, reflected in both gene copy number and ECD diversity. Phylogenetic analysis reveals that the majority of RLKs in streptophytes and chlorophytes were independently amplified from two distinct ancestral lineages (designated RLK I and RLK II, respectively). Furthermore, RLK expansion coincided with the colonization of terrestrial environments and increased morphological complexity in streptophytes, as well as the evolution of multicellularity in chlorophytes, while independent RLK reduction in streptophytes occurred during lifestyle or habitat specialization. Comparative analysis of ECD profiles in streptophytes and chlorophytes revealed repeated convergent recruitment of a common suite of ECD types in these two anciently separated lineages. By mapping ECDs onto the phylogeny of RLK I genes, our results support that the leucine-rich repeats (LRRs) are the most ancient ECD type, with subsequent domain-shuffling events driving the diversification of ECD profiles in this lineage. These findings provide novel insights into the diversification and adaptive evolution of RLKs and their ECD repertoires in green plants.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.775897",
+   "title": "Can we detect a trade-off between social network quantity and quality across species?",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775897v1",
+   "authors": [
+    "Gould, C. J.",
+    "Silk, M. J.",
+    "Siracusa, E. R.",
+    "Wijayatilake, N."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.775897 v1",
+   "primary_category": "ecology",
+   "date": "2026-12-26",
+   "summary": {
+    "one_liner": "When time and energy are constrained, maintaining more social relationships is often assumed to require reduced investment in each, creating a trade-off between relationship quantity and quality.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "When time and energy are constrained, maintaining more social relationships is often assumed to require reduced investment in each, creating a trade-off between relationship quantity and quality. The Adaptive Relationships Framework (ARF) distinguishes between high-cost behaviours, such as grooming, which should favour quality, and low-cost behaviours, such as spatial proximity, which should favour quantity. However, little is known about the extent to which quantity and quality trade off, and whether the strength of this depends on behaviour type. Using 661 social networks across 63 species from the Animal Social Network Repository (ASNR), we conducted a cross-species test of whether the number of social connections (i.e.,degree; quantity) is associated with three measures of quality. We predicted that, under a strict trade-off, individuals with more partners would invest less in each, such that strength (summed edge weights) would remain constant as degree increased, reflecting a fixed social budget. We predicted the coefficient of variation in edge weights (CV) and the proportion of investment directed toward an individual's top three partners (TPP3) would decrease as degree increased. In all cases, we predicted that the trade-off would be strongest in high-cost behaviours. Among individuals, we found no simple quality-quantity trade-off, indicating a more complex pattern between partner number and investment. Strength increased with degree, although less than proportionally, suggesting a weak trade-off. Consistent with this, TPP3 decreased with increasing degree, although CV showed the opposite pattern, contrary to our expectations. The effect of degree on CV and TPP3 was stronger for high- than low-cost behaviours, offering clear evidence that, across taxa, the strength of the trade-off between quantity and quality can be shaped by the relative behavioural cost. However, we highlight that cross-sectional data cannot distinguish active reallocation of investment from among-individual differences in behaviour and constraints.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.22.776075",
    "title": "Plastic and evolutionary responses of plants to sea level rise alter marsh ecosystem processes: Lessons from an eco-evolutionary model",
@@ -18,12 +71,12 @@
    "primary_category": "ecology",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Plastic responses to environmental change are increasingly integrated into predictive ecosystem models, whereas evolutionary responses remain largely absent despite evidence that rapid evolution of organismal traits can influence ecosystems at magnitudes large enough to generate eco-evolutionary fee…",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Plastic responses to environmental change are increasingly integrated into predictive ecosystem models, whereas evolutionary responses remain largely absent despite evidence that rapid evolution of organismal traits can influence ecosystems at magnitudes large enough to generate eco-evolutionary fee…",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Plastic responses to environmental change are increasingly integrated into predictive ecosystem models, whereas evolutionary responses remain largely absent despite evidence that rapid evolution of organismal traits can influence ecosystems at magnitudes large enough to generate eco-evolutionary feedbacks. Here, we present an eco-evolutionary model of coastal marsh accretion and examine how plasticity and evolution may alter ecosystem function by jointly determining plant root-to-shoot ratio responses to sea level rise. We parameterized the model using phenotypic data from \"resurrected\" ancestral Schoenoplectus americanus genotypes and validated predictions using data from their descendants. Our simulations indicate that failing to account for plasticity and evolution results in overpredictions of marsh resiliency. Our reconstructive \"plastic-only\" projection of root-to-shoot ratio most aligned with descendant phenotypic data, suggesting that plasticity has been a dominant mechanism of trait change over the past century. This work illustrates how to account for plastic and nearly universally overlooked evolutionary processes in a tractable modeling framework.",
    "source": "biorxiv"
@@ -55,12 +108,12 @@
    "primary_category": "evolutionary biology",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "The early diversification of SARS-CoV-2 involved repeated changes in the Spike (S) glycoprotein, but the extent to which the resulting phenotypes tracked ancestry, covaried across assays, and were associated with viral fitness remains incompletely understood.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The early diversification of SARS-CoV-2 involved repeated changes in the Spike (S) glycoprotein, but the extent to which the resulting phenotypes tracked ancestry, covaried across assays, and were associated with viral fitness remains incompletely understood.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The early diversification of SARS-CoV-2 involved repeated changes in the Spike (S) glycoprotein, but the extent to which the resulting phenotypes tracked ancestry, covaried across assays, and were associated with viral fitness remains incompletely understood. Here, we applied phylogenetic comparative methods to 15 pre-Omicron S variants, including Wuhan-Hu1, major variants of concern and interest, and five reconstructed intermediate variants. We analyzed 19 traits describing ACE2 binding, protein stability, viral spread, syncytium formation, serum neutralization, and relative fitness. Phylogenetic signal was generally weak, with thermal stability, cell-based ACE2 availability, and fitness showing the strongest descriptive signals. Phylogenetically independent contrasts organized the non-fitness traits into five modules that cut across experimental assays, revealing coordinated evolution among binding and neutralization parameters. In an exploratory phylogenetic generalized least-squares model, fitness was positively associated with maximum neutralization by vaccinee sera and negatively associated with maximum neutralization by sera from naive individuals. Evolutionary-model comparisons further supported lineage-specific phenotypic optima for nine traits, including fitness, stability, ACE2 binding, syncytium formation, and viral spread. Together, these results indicate that pre-Omicron S evolution was phenotypically modular and lineage dependent, but only weakly predictable from shared ancestry alone.",
    "source": "biorxiv"
@@ -1601,61 +1654,6 @@
     "why": "Bee emergence timing matters because it has to line up with when flowers bloom for pollination to work, and climate change could pull these schedules apart. The text supports a modest claim about temperature and emergence, and suggests monitoring ground nests as a useful tool; how far the findings generalize beyond this bee and these sites is not shown in the summary."
    },
    "abstract": "Understanding the drivers of bee phenology is important for predicting how climate change may alter the temporal overlap between bee activity and plant flowering, with consequences for pollination. We documented unusually early emergence of Melissodes tepidus timberlakei Cockerell, 1926 at a perennial nesting site in spring 2026 and examined the relationship between emergence and climatic conditions with (1) five years of nesting observations at a single site, and (2) 119 years of M. tepidus occurrence records from across the western United States. We found that warming temperatures were associated with earlier emergence, whereas precipitation was not, and we emphasize the utility of monitoring ground nests to understand emergence drivers in bees during ongoing climate change.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.20.767538",
-   "title": "Social information use promotes breeding synchrony but constrains adaptation to rapid environmental changes",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.20.767538v1",
-   "authors": [
-    "Zheng, J.",
-    "Kuijper, B.",
-    "Aplin, L. M.",
-    "Sheldon, B.",
-    "Farine, D."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.20.767538 v1",
-   "primary_category": "animal behavior and cognition",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Phenology: the timing of seasonal events such as breeding or flowering.\n- Social information: cues gained by observing others, such as neighbours starting to breed.\n- Private information: cues an individual gathers itself, such as local temperature or food.\n- Individual-based model: a simulation where each animal is tracked separately and the population evolves through selection on traits.\n- Synchrony: many individuals acting at the same time, which can build through positive feedback when each copies the others.\n- Adaptive lag: the population's timing trails behind a moving environmental optimum.\n- Peaked resources: food availability that is highest at one point in the season and falls off either side.",
-    "difficulty": "intermediate",
-    "one_liner": "An evolutionary individual-based model shows that breeders using neighbours' timing cues synchronise their breeding, which speeds adaptation in stable or fluctuating conditions but lags behind under directional climate change.",
-    "plain": "The paper asks how animals that nest in territories decide when to breed, and whether watching their neighbours helps or hurts when the climate is shifting. Using a computer simulation of populations that evolve over time, the authors compare individuals that use only their own sensing with individuals that also copy cues from nearby neighbours. Copying neighbours makes breeding times line up across the population, which helps under stable conditions but makes the population slow to follow a steadily warming climate.",
-    "why": "Timing of breeding is shifting with climate in many species, and this work suggests that social learning, often assumed to be beneficial, can become a liability when conditions change quickly. It is a modelling study, so its conclusions depend on the assumptions built into the simulation and would need testing against field data."
-   },
-   "abstract": "Animals use social information to make decisions, yet how such processes influence predictions in reproductive timing and population adaptation under environmental change remains unclear. While social information can improve decision accuracy through information pooling, spatiotemporal heterogeneity in conditions and patterns of environmental changes creates noise that potentially limits the value of social information use among breeding individuals. Here, we established an evolutionary individual-based model to examine how social and private sensing interact to shape breeding phenology in species distributed across territories with peaked resources and facing annual fluctuations and rapid climate change. We show that when individuals incorporate social information from neighbours, behavioural responses become increasingly synchronised through positive feedback in decision-making. This emergent synchrony helps populations to adapt faster and can increase reproductive output under stable environmental conditions relative to relying only on private information. However, under directional climate change, the same mechanism reduces population responsiveness by constraining variation in individual responses, leading to systematic lag in tracking shifting environmental optima and reduced population reproductive output. Our results demonstrate that social information use can produce a general trade-off at the population level between synchronisation and adaptive flexibility across environmental contexts. Social interaction enhances population performance when environments are either consistent or changing drastically across both spatial and temporal scales. Rather than uniformly improving performance, social interaction may create conditions under which collective behaviour becomes maladaptive when environments change rapidly.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.23.768591",
-   "title": "Stomatal conductance and net photosynthesis depend on nitrogen supply in drought-limited boreal forest",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768591v1",
-   "authors": [
-    "Dulamsuren, C.",
-    "Amarjargal, D.",
-    "Bazar, D.",
-    "Uitumen, T.",
-    "Munkhzul, T.",
-    "Saindovdon, D.",
-    "Byambatsogt, B.",
-    "Naranbayar, E.",
-    "Batsaikhan, G.",
-    "Hauck, M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.23.768591 v1",
-   "primary_category": "ecology",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Boreal forest: cold-climate forest dominated by conifers such as larch; historically limited by cold, now increasingly by drought.\n- Nitrogen fertilization experiment: plots given measured doses of nitrogen, a nutrient plants need, to see how growth and physiology respond.\n- Stomata: tiny pores on leaves that let in CO2 and let out water vapor; stomatal conductance measures how open they are.\n- Net photosynthesis: the net rate at which a plant takes up CO2 to make sugars, after subtracting CO2 released by respiration.\n- Vapor pressure deficit: how strongly dry the air is, which pulls water out of leaves.\n- Gas exchange measurements: sensors clamped on branches that record CO2 and water vapor flows.",
-    "difficulty": "intermediate",
-    "one_liner": "In drought-limited Larix sibirica stands in Mongolia, branch gas-exchange measurements show stomatal conductance rises with nitrogen supply, while net photosynthesis peaks at a moderate fertilization rate and falls at the highest.",
-    "plain": "Boreal forests, the cold northern woodlands, are becoming drier as the climate warms, and this study asks whether soil nutrients change how trees cope with that dryness. Researchers fertilized larch trees in a dry Mongolian forest at three nitrogen levels and measured how the branches exchanged carbon dioxide and water vapor. They found that the pores on leaves opened wider with more nitrogen, but carbon gain was lowest at the lowest dose, highest at the middle dose, and dropped at the highest dose.",
-    "why": "The authors argue that climate studies of boreal drought tolerance should include nitrogen availability, which they say may be falling in remote forests because of rising atmospheric CO2 and can be shifted locally by land use. The text does not show how far these branch-level results apply to whole forests or over longer periods."
-   },
-   "abstract": "Transition from cold limitation to drought limitation due to climate change is widespread in boreal forests. We explored in the scope of the Dry Boreal Forest Long-Term Nitrogen Fertilization Experiment (DryBoreal-LTNE) in southern boreal forests of Mongolia how N supply interacts with tree water and C relations in forests of Larix sibirica, which are naturally drought-limited. Using branches of mature L. sibirica subjected to N fertilization of 6.25-25 kg N ha-1 a-1, we conducted CO2/H2O gas exchange measurements to examine how N availability interferes with the climatic control of stomatal conductance (gs) in L. sibirica. We tested the hypotheses that gs increases with increasing N availability and that this increase can be translated into increased net photosynthesis (A) in L. sibirica even under the dry continental climate of Mongolia. We could confirm the first hypothesis and found that A decreased at low fertilization (6.25 kg N ha-1 a-1) probably caused by increases in respiration due to metabolic costs of intensified N uptake. A attained the highest values at 12.5 kg N ha-1 a-1, but declined at the highest fertilization level of 25 kg N ha-1 a-1. Our results demonstrate that research on the drought tolerance of boreal forests under climate change should not only focus on changes in temperature, vapor pressure deficit, and precipitation, but should take N availability into account, especially as N availability is thought to decrease in remote boreal forests due to elevated atmospheric CO2 concentrations and can be locally influenced by land use.",
    "source": "biorxiv"
   }
  ]

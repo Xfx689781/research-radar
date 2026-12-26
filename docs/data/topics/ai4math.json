@@ -1,6 +1,6 @@
 {
  "slug": "ai4math",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.41388",
@@ -14,12 +14,12 @@
    "primary_category": "cs.LO",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Isabelle is a powerful generic proof assistant, usable with many different object logics but most commonly with Higher-Order Logic (HOL) as Isabelle/HOL.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Isabelle is a powerful generic proof assistant, usable with many different object logics but most commonly with Higher-Order Logic (HOL) as Isabelle/HOL.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Isabelle is a powerful generic proof assistant, usable with many different object logics but most commonly with Higher-Order Logic (HOL) as Isabelle/HOL. It offers powerful proof automation (among a plethora of other features). Ordinarily, this is a strong advantage of Isabelle in its use as a tool. However, at the same time it presents a challenge for teaching its use in formalising mathematics: powerful automation can easily obscure the basic underlying mechanics of a proof assistant, and thus lead a beginner's still-developing understanding astray. Likewise, Isabelle's version of HOL has evolved significantly compared to the original to the formulation it inherited from the formulations of Church's Simple Types through Gordon's HOL, so referring to standard literature when discussing the behaviour of Isabelle/HOL can sometimes raise more questions than it will answer. To address both these issues, we introduce MiniHOL, a smaller, readable-for-beginners version of the relevant low-level theory development in the actual object logic implemented in Isabelle/HOL's core theory HOL.thy, and report on its initial use in teaching and answering unexpected questions from students.",
    "source": "arxiv"
@@ -35,12 +35,12 @@
    "primary_category": "cs.LO",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "We present a tool for teaching classical propositional logic using the sequent calculus.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We present a tool for teaching classical propositional logic using the sequent calculus.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We present a tool for teaching classical propositional logic using the sequent calculus. The tool is a concise formalization in the Isabelle proof assistant. The formalization shows that the proof system is sound and complete. The tool has been used for several years as a gentle introduction to propositional logic and automated reasoning in courses for computer science students.",
    "source": "arxiv"
@@ -848,49 +848,6 @@
     "why": "Checkable evidence matters if AI is to be trusted with proofs or program verification, because a correct-looking answer alone can't be verified. The work's connection to interactive proof systems from complexity theory is a framing choice; the text does not show how far the benchmark will generalize beyond its 100 cases."
    },
    "abstract": "Recent advances in LLM-assisted theorem proving and program verification have attracted widespread attention. Beyond determining whether a proposition is true, LLM agents must produce evidence that can be independently checked by humans or formal verification tools. To evaluate the underlying, protocol-agnostic ability of LLM agents to construct verifiable proofs-rather than their proficiency with any particular proof language or verification tool, we introduce Merlin-Bench. Drawing on interactive proof systems from computational complexity theory, we cast an LLM agent as the prover: under a designated protocol, the agent interacts with a formal verifier to substantiate its claimed answer to a problem instance. We develop an automated framework for constructing test cases and use it to create 100 cases across 15 problem families, each formulated within this prover-verifier framework. Experiments with 10 frontier LLMs across multiple agent harnesses show that reliably producing verifiable proofs in accordance with specified protocols remains a substantial challenge. Our case studies further provide actionable insights into improving agents' ability to generate verifier-accepted proofs: tool use is essential for completing practical proof tasks; different forms of guidance, ranging from engineering instructions to problem-specific knowledge, substantially affect success rates on interactive-proof tasks; and proof-solving experience distilled from abstract tasks can transfer to concrete, real-world verification tasks.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31571",
-   "title": "Safe Autoformalization: Sufficiency and Necessity with Entailment Graphs",
-   "url": "https://arxiv.org/abs/2611.31571",
-   "authors": [
-    "Umut A. Acar",
-    "Eli Goldweber"
-   ],
-   "label": "arXiv:2611.31571v1",
-   "primary_category": "cs.AI",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Autoformalization: translating natural-language statements into formal logic.\n- Entailment: statement A entails B if whenever A holds, B must also hold.\n- Sufficient vs. necessary formula: a sufficient formula implies the intended meaning (safe to enforce); a necessary formula is implied by it (safe to rely on).\n- Entailment graph: nodes are candidate formulas, edges record logical strength; a solver (automated logic checker) decides the ordering.\n- Residual and co-residual: the two adjoint operations of an ordering, used here to define the local checks.\n- Sound vs. complete oracle: sound accepts only true entailments; complete accepts all true entailments.\n- Lean: a proof assistant used to machine-check the mathematical proofs.\n- AWS: Amazon Web Services; the security properties tested come from its setting.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes a graph-based method for autoformalization (turning natural-language statements into logic formulas) that uses LLM-generated candidate formulas, solver-checked entailment orderings, and LLM entailment oracles to certify one-sided logical adequacy, with soundness and completeness results and a Lean machine-checked proof.",
-    "plain": "The paper is about turning ordinary English statements, such as security requirements, into precise logical formulas that a computer can check. Language models produce such formulas, but with no guarantee they match what the statement means. The authors arrange candidate formulas in a graph ordered by how strong they are, and use checks to find formulas that safely bound the intended meaning from above and below.",
-    "why": "Formal checking is only as trustworthy as the translation it starts from, so a method that certifies when a translation is safe to rely on matters for AI-assisted verification. The text reports a small expert-adjudicated study on AWS security properties, where the graph method was safe in all 20 cases while two baselines were unsafe in 25% and 10%; the scale of that study is small, so the broader applicability is not established by the text."
-   },
-   "abstract": "Autoformalization translates a natural-language statement into a formula that captures its intent, which depends on the statement's context: the background that disambiguates it. LLMs make autoformalization practical, but their probabilistic output carries no formal guarantees. We propose techniques for safe autoformalization that certify one-sided logical adequacy: a formula sufficient for the intent is safe to enforce, and a formula necessary for it is safe to rely on. We use LLMs to generate candidate formulas and order them by logical strength in an Entailment Graph (EG), an ordering a solver decides. Each edge carries a residual and a co-residual, the two adjoints of the entailment order, all fixed by the candidate pool alone. In a context, two searches return the sufficient frontier, the weakest candidates that entail the statement, and the necessary frontier, the strongest candidates the statement entails; each step is one local check against an edge's residual or co-residual. The frontiers bracket the statement and yield the ambiguity residue, which holds exactly of the situations the candidates certify neither as satisfying nor as violating it; the statement is ambiguous precisely when the residue is satisfiable. For natural-language statements and contexts, an LLM entailment oracle decides the checks; it is sound if it accepts only checks that hold, and complete if it accepts every check that holds. We prove that a sound oracle makes the search safe regardless of pool quality, and that a complete one makes the frontiers tight. On security-critical AWS properties, EGs are safe in all 20 cases of an expert-adjudicated study, where majority vote over equivalence clusters and Universal Self-Consistency are unsafe in 25% and 10%. An ablation with the same oracle but no graph is unsafe in 25% and rejects every candidate in another 30%. We machine-checked our proofs in Lean.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31811",
-   "title": "How Far Apart Are Two Proofs? Measuring Proof Dissimilarity in a Proof Kernel and in Lean/Mathlib",
-   "url": "https://arxiv.org/abs/2611.31811",
-   "authors": [
-    "Nikolaos Nikolaou"
-   ],
-   "label": "arXiv:2611.31811v1",
-   "primary_category": "cs.LO",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- A proof is a step-by-step argument that a statement is true; in formal systems such as Lean, each step is checked by a computer.\n- Curry-Howard correspondence: a view in which proofs are treated as programs, which lets proof-checking systems be studied as type-theory kernels.\n- Lean 4 and Mathlib: a proof assistant and its large community library of formalised mathematics.\n- \"Proof irrelevance\": the idea that all proofs of the same statement count as equal in some logical systems.\n- Dissimilarity measure: a number saying how far apart two objects are; here, how different two proofs are, measured at several levels (text, structure, dependencies, meaning, information content).\n- The infinitude of primes: a classical result, proved by Euclid, with later proofs such as Goldbach's and Furstenberg's topological one.",
-    "difficulty": "research-level",
-    "one_liner": "The paper defines 19 measures of how different two formal proofs of the same theorem are, groups them into six families, and tests them on machine-checked proofs in a Curry-Howard kernel and in Lean 4/Mathlib.",
-    "plain": "As AI systems produce more mathematical proofs than people can read, the authors ask how to tell whether a proof is genuinely new or just a rewrite of an existing one. They define a set of ways to measure how far apart two proofs are, and test them on several computer-checked proofs that there are infinitely many primes. Their findings include that measures based on which earlier results a proof relies on tend to match intuition, while measures based on meaning can rank proofs in surprising ways.",
-    "why": "Checking whether AI-generated proofs are duplicates or truly new ideas is a practical problem as machine-generated mathematics grows, and the paper ties this to Hilbert's 24th problem on the theory of proofs. The text reports small test sets (5 proofs in one kernel, 3 theorems and 19 proofs in Lean), so the measures are better seen as a starting framework than as settled tools."
-   },
-   "abstract": "We now live in the age of machine-generated mathematics: AI systems produce research-level proofs faster than the human mathematical community can read them. Verification is only part of the challenge. We also need to know whether a \"new proof\" is indeed new, whether a thousand generated proofs contain one idea or many, and where each sits relative to human mathematics. All of these require measuring distances between proofs. Following Hilbert's 24th problem and the identity-of-proofs problem, we ask how far apart two proofs of one theorem are, and what shape the proof space they inhabit has. We define 19 dissimilarity measures in 6 families (syntactic, structural, dependency & resource, semantic, information-theoretic, higher-categorical) and 10 desirable properties, which we argue are the conditions for safely optimising a measure. In a Curry-Howard kernel, 5 machine-checked proofs that the primes are infinite show that raw syntax cannot tell a rewrite from a new argument, that dependency-based and structural measures reproduce the intuitive ordering (Euclid rewritten < Goldbach < Furstenberg), and that semantic measures invert it: Furstenberg's topological proof produces exactly Euclid's witness. A replication in Lean 4/Mathlib (3 theorems, 19 proofs, 18 measures) confirms that dependency-closure measures track intuition best, and shows that equality of normal forms never holds between differently written versions of the same argument, that proofs by citation look unlike the arguments they cite, and that proof irrelevance cannot distinguish any two proofs. We argue for reporting dissimilarity as a multi-level profile, extend the measures to proofs of different theorems, and discuss uses, from detecting duplicated AI proofs and orchestrating prover agents to interpreting AI proofs via their nearest human-understandable counterparts. Code, Lean sources and data are released.",
    "source": "arxiv"
   }
  ]

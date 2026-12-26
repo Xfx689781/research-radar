@@ -1,6 +1,6 @@
 {
  "slug": "dynamical-systems",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.41103",
@@ -14,12 +14,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "We obtain a Hausdorff dimension estimate for the set of three-periodic points of the outer symplectic billiard associated with a smooth strictly convex closed hypersurface in $\\mathbb R^{2d}$, which then shows that this set has zero symplectic measure.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We obtain a Hausdorff dimension estimate for the set of three-periodic points of the outer symplectic billiard associated with a smooth strictly convex closed hypersurface in $\\mathbb R^{2d}$, which then shows that this set has zero symplectic measure.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We obtain a Hausdorff dimension estimate for the set of three-periodic points of the outer symplectic billiard associated with a smooth strictly convex closed hypersurface in $\\mathbb R^{2d}$, which then shows that this set has zero symplectic measure. This gives an affirmative answer, in every even dimension, to the open problem posed in \\cite[p.~19]{OpenProblems26} concerning Ivrii's conjecture for three-periodic multidimensional outer symplectic billiards. The proof uses the midpoint variational formulation and a sharp bound on the nullity of its constrained Hessian. The sphere realizes both the nullity bound and the resulting Hausdorff dimension bound.",
    "source": "arxiv"
@@ -38,12 +38,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "We develop elements of the dynamical potential theory for certain algebraic correspondences of unequal bi-degree on $\\mathbb{C}$, paralleling classical polynomial dynamics.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We develop elements of the dynamical potential theory for certain algebraic correspondences of unequal bi-degree on $\\mathbb{C}$, paralleling classical polynomial dynamics.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We develop elements of the dynamical potential theory for certain algebraic correspondences of unequal bi-degree on $\\mathbb{C}$, paralleling classical polynomial dynamics. To account for the multivalued nature of these dynamical systems, we work on the space of bi-infinite orbits. By viewing this orbit space $\\mathcal{O}$ as an inverse limit of algebraic curves parametrizing finite-length orbit spaces, we obtain a natural framework for defining subharmonic functions and their Laplacians as positive measures on the orbit space. We show that Ingram's escape rate function is subharmonic in this sense, so it can be viewed as the dynamical Green function on $\\mathcal{O}$. We prove that its Laplacian is a probability measure whose pushforward to the correspondence plane coincides with Dinh's equidistribution measure. We show that on the orbit space, this measure has maximal entropy for the shift map, is supported in the boundary of the basin of infinity, and that its projection to the one-sided orbit space describes the distribution of iterated pre-images of non-exceptional points. Finally, we define the characteristic exponent of the shift map with respect to this measure on the orbit space, and derive an explicit formula for it in terms of the Green function evaluated at critical orbits.",
    "source": "arxiv"
@@ -807,51 +807,6 @@
     "why": "The text is short, so its scope is hard to judge beyond the abstract. Its value is mainly methodological: it shows the same upgrading result holds under weaker conditions, which may make the tool applicable to more systems."
    },
    "abstract": "Following the work of Gou\\\"ezel, we give an alternative proof, under weaker assumptions, of a result of Arana-Herrera and Forni, which provides a general method for upgrading limit theorems for cocycles over dynamical systems to mixing limit theorems.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31490",
-   "title": "Doubly Intermittent Singular Skew Products",
-   "url": "https://arxiv.org/abs/2611.31490",
-   "authors": [
-    "Stefano Luzzatto",
-    "Rizwan Rizwanullah"
-   ],
-   "label": "arXiv:2611.31490v1",
-   "primary_category": "math.DS",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Dynamical system: a rule that repeatedly moves points in a space, such as a map of a circle or interval.\n- Skew product: a coupled system where one component drives the evolution of another; equivalently, a random dynamical system.\n- Uniformly expanding map: a map that stretches distances by a fixed factor everywhere, so nearby points separate quickly.\n- Indifferent (neutral) fixed point: a point the map leaves nearly in place, so orbits linger near it. Intermittency maps are the standard example.\n- Invariant probability measure equivalent to Lebesgue: a long-run distribution of points that has the same null sets as ordinary length, so it is not concentrated on a small set.\n- Decay of correlations: how quickly the influence of the starting point on later observations fades.\n- Induced map: a simpler map obtained by recording the system only at return times to a chosen region.",
-    "difficulty": "research-level",
-    "one_liner": "The paper studies a class of skew product systems (an expanding circle map coupled with a full-branch interval map having two indifferent fixed points and unbounded derivatives), constructs an induced full-branch map, and proves an invariant probability measure equivalent to Lebesgue plus decay of correlations.",
-    "plain": "The paper looks at a mathematical model of a system that evolves step by step, where one part's motion drives another part's motion. Parts of the system move very slowly near a few special \"sticky\" points, which makes its long-term behaviour harder to analyse. The authors generalise earlier examples of such systems and show, by building a simpler related map, that the system has a stable long-run pattern and that its memory of the starting point fades over time.",
-    "why": "The text reports a generalisation of earlier skew-product results, namely the Gouëzel skew products, to a broader class of fibre maps with two sticky points and unbounded derivatives. It is a technical contribution to ergodic theory; the text does not say what applications it may have beyond that field."
-   },
-   "abstract": "We study a large class of skew product systems, which can also be thought of as random dynamical systems, coupling a uniformly expanding circle map with a full branch interval map with two indifferent fixed points and unbounded derivatives. This significantly generalizes the setting of several skew products considered in the literature, in particular the Gou\\\"ezel skew products [Gou\\\"ezel, Statistical properties of a skew product with a curve of neutral points, Erg. Th. & Dyn. Sys. (2007)], in which the fibre maps are intermittency maps with a single indifferent fixed point and bounded derivatives. Through the construction of an induced full branch map, we prove various statistical properties of the skew products, including existence of an invariant probability measure equivalent to Lebesgue and decay of correlations.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31934",
-   "title": "Saddle-focus to saddle transition of 4D heteroclinic orbits resembling oscillatory and regularized shock waves of some dissipative Boussinesq systems",
-   "url": "https://arxiv.org/abs/2611.31934",
-   "authors": [
-    "Rezwana Razzaque Angana",
-    "Brendan Harding",
-    "Dimitrios Mitsotakis"
-   ],
-   "label": "arXiv:2611.31934v1",
-   "primary_category": "math.DS",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Traveling wave: a wave that keeps its shape while moving at constant speed.\n- Shock wave / bore: a sharp front where water depth or height changes abruptly; an undular bore has a train of smaller waves behind it.\n- Boussinesq-type model: an approximate equation for water waves in shallow water that includes dispersion.\n- Dissipation: loss of energy, such as through friction, which damps waves.\n- Dynamical system and phase space: a way of describing evolution by a set of variables; here the traveling-wave equations become a system with four variables.\n- Equilibrium point, saddle, focus: fixed points of the system; a saddle attracts along some directions and repels along others, a focus spirals.\n- Heteroclinic orbit: a trajectory that leaves one equilibrium and arrives at another, corresponding to a wave profile connecting two states.\n- Finite-difference method: a numerical technique that approximates derivatives on a grid of points.",
-    "difficulty": "research-level",
-    "one_liner": "The paper computes traveling-wave solutions of dissipative Bona–Smith Boussinesq systems, modeled as heteroclinic orbits in a four-dimensional phase space, and tracks how an equilibrium changes from saddle-focus to saddle as dissipation increases, so the wave shifts from oscillatory to regularized shock-like profiles; it also introduces a finite-difference numerical method for these orbits.",
-    "plain": "The paper studies wave patterns that look like the step-like fronts (bores) seen when a tidal or river surge moves through shallow water. Such waves are shaped by a balance between dispersion (spreading), nonlinearity, and dissipation (energy loss). The authors find these waves as connecting paths in a four-variable mathematical system and show that a key feature changes smoothly as energy loss increases, going from a wavy front to a smooth one.",
-    "why": "It links a fine-grained change in the mathematical structure of a system (a saddle-focus turning into a saddle) to a visible change in the shape of a physical wave, which is useful for understanding undular bores. The text does not indicate its wider impact beyond this model class, so the broader significance is uncertain."
-   },
-   "abstract": "Oscillatory and regularized shock waves have long been studied to understand the formation and dynamics of undular bores in shallow waters, phenomena that typically arise from the interplay between dispersion, nonlinearity, and dissipation. In this work, we investigate and describe the nature and shape of traveling wave solutions that resemble oscillatory and regularized shock waves of some Boussinesq-type water wave models known as Bona--Smith systems in the presence of dissipation. The associated traveling wave equations are solutions of four-dimensional dynamical systems, leading to both computational challenges and rich structural behavior. In particular, to describe the properties of these traveling waves, we analyze heteroclinic orbits that connect two distinct equilibria, one of which undergoes a transition in the four-dimensional phase space from a saddle-focus to a saddle point as the dissipation parameter increases. This transition governs the nature of the wave profile, which evolves smoothly from an oscillatory shock wave to a regularized (non-oscillatory) shock wave. To compute such solutions, we introduce a finite-difference-based numerical method tailored for this class of problems.",
    "source": "arxiv"
   }
  ]

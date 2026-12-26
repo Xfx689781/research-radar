@@ -1,6 +1,6 @@
 {
  "slug": "interpretability",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.41246",
@@ -16,12 +16,12 @@
    "primary_category": "cs.AI",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "For decades, philosophers and musicologists have debated which features of a performance are constitutive of the work and which express how it is being interpreted.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "For decades, philosophers and musicologists have debated which features of a performance are constitutive of the work and which express how it is being interpreted.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "For decades, philosophers and musicologists have debated which features of a performance are constitutive of the work and which express how it is being interpreted. Computational evidence has been hard to assemble: audio embedding models conflate work identity with performance style, and existing interpretability tools for music generators recover flat dictionaries that mix the two. We address this gap with the dual-contrastive sparse autoencoder (DC-SAE), a two-branch sparse autoencoder that uses coarse work-level metadata to factor a frozen music transformer's residual stream into work-identity and performance-variation subspaces. Across jazz-standard, classical-work, and pop-cover corpora of Western art and popular music, and two generative music transformers (MusicGen and Magenta RealTime 2), the resulting decomposition is supported by probes and a feature gallery that surfaces musically interpretable concepts. Without performer supervision, the variation branch predicts performer labels, which on these corpora entangle musicianship with instrumentation, venue, and production. Steering generation along single variation-branch features shifts outputs toward the features' descriptions, which listeners rate as a better fit than alternatives. Together, these results indicate that generative music transformers contain a model-internal representation of musical interpretation that can be recovered, interpreted, and steered.",
    "source": "arxiv"
@@ -40,12 +40,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Decision trees are widely used for their conceptual simplicity and inherently interpretable rule-based structure.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Decision trees are widely used for their conceptual simplicity and inherently interpretable rule-based structure.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Decision trees are widely used for their conceptual simplicity and inherently interpretable rule-based structure. However, their interpretability is typically achieved through a single global model, which can limit predictive performance on complex tabular tasks, compared with modern black-box methods. Moreover, many decision-support applications primarily require explanations of individual predictions, rather than global model understanding. Motivated by this, we introduce Hypernetwork-based Neural Decision Trees (HNDT), an end-to-end framework for learning instance-specific decision trees with hypernetworks. By combining the expressive power of deep neural networks with the interpretability of decision trees, HNDT derives its predictive capacity from a continuum of locally adapted trees rather than a single global tree. Each generated tree operates directly in the original feature space, providing human-readable if--then rules that explain its prediction. Unlike post-hoc explanation methods, HNDT produces intrinsic, rule-based explanations directly from its predictive mechanism, without relying on external approximations. Experiments on diverse tabular benchmarks show that HNDT outperforms linear models and conventional decision trees, while achieving predictive performance comparable to multilayer perceptrons, instance-specific linear predictors, and explainable boosting machines. These results demonstrate the potential of HNDT for accurate and intrinsically interpretable tabular learning.",
    "source": "arxiv"
@@ -850,53 +850,6 @@
     "why": "It combines two approaches to AI-assisted mathematics, one based on text reasoning by large language models and one based on interpretable models over concrete data, which the text says each lacks alone. Its value rests on the new theorems it reports, and the text does not say how significant those results are to the field."
    },
    "abstract": "There are several approaches to AI-driven mathematical discovery. One of these involves the use of large language models (LLMs) to resolve well-specified conjectures via text-based reasoning, while another uses narrow models and interpretability for more open-ended, human-in-the-loop exploration using object-based mathematical data. The latter is limited in its ability to move beyond simple empirical pattern detection while the former is not well-designed for direct, open-ended exploration of large mathematical datasets. In this paper we introduce PatternMiner, a system that combines these two paradigms. In PatternMiner, an LLM agent generates mathematical datasets based on an initial broad question, trains narrow machine learning models on them, uses interpretability techniques to extract patterns from these trained models, and uses these patterns to formulate conjectures. Once an initial conjecture has been formulated, PatternMiner instructs the agent to search for counterexamples using calls to mathematical software. If a set of counterexamples can be found, these are used as feedback for conjecture refinement or another round of training and interpretability. The conjecture progressively evolves through this iterative sequence with the agent allowed to try to prove it at any point. We describe the results of applying PatternMiner to five well-known positivity problems in algebraic combinatorics. PatternMiner proves several new theorems related to Schubert positivity and projection, a character-row evaluation formula, a restricted version of the Kazhdan--Lusztig combinatorial invariance conjecture, and Schur positivity for a family of immanant coefficients. We end by analyzing the most common routes to conjecture generation that are used by PatternMiner in our case studies as well as documenting the most common failure modes.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32685",
-   "title": "Social Bias Neurons in Multilingual Language Models: A Mechanistic Interpretability Analysis",
-   "url": "https://arxiv.org/abs/2611.32685",
-   "authors": [
-    "Lance Calvin Lim Gamboa",
-    "Yue Feng",
-    "Mark Lee"
-   ],
-   "label": "arXiv:2611.32685v1",
-   "primary_category": "cs.CL",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Language models are AI systems trained on large amounts of text to predict and generate language.\n- \"Neurons\" here means individual numerical units inside the network whose activation levels can be measured.\n- Mechanistic interpretability is the effort to understand which internal parts of a model do which jobs.\n- Instruction-tuned models are models further trained to follow user instructions.\n- Multilingual means the model handles many languages; high-resource languages have far more training text than low-resource ones.\n- Activation probability entropy and integrated gap gradients are two scoring methods for ranking how strongly a neuron relates to bias; the text does not describe their details.\n- Suppressing a neuron means switching off or dampening its output to test whether bias drops.",
-    "difficulty": "research-level",
-    "one_liner": "This paper applies mechanistic interpretability methods to locate \"social bias neurons\" in three instruction-tuned multilingual language models across four languages and seven bias dimensions, comparing two identification methods.",
-    "plain": "AI language models can reflect social stereotypes, and this paper looks for the specific internal units inside these models that carry that bias. The authors tested two ways of finding such units across several languages and kinds of stereotypes. They report that one method, integrated gap gradients, found units whose suppression reduced bias more sharply, and that these units sit mostly in the model's deepest layers.",
-    "why": "Being able to point to the parts of a model that carry bias could support targeted fixes instead of retraining everything. The paper also reports that bias patterns differ between high- and low-resource languages and overlap most for gender, nationality, and social class, though the text gives no evidence on how far these findings generalize beyond the models tested."
-   },
-   "abstract": "Multilingual models exhibit social bias when processing inputs pertaining to societal stereotypes. We adapt emerging mechanistic interpretability methods to pinpoint and characterize model components that encode this bias. We conduct our analysis across three instruction-tuned models, four languages, and seven bias dimensions. Specifically, we leverage multilingual bias benchmarks in implementing two methods for identifying social bias neurons: activation probability entropy and integrated gap gradients. We find the latter method to be more effective, as the neurons it isolates (which are largely concentrated at the model's deepest layers) lead to sharper decreases in model bias when suppressed. Further analysis reveals neuron distribution patterns differ between high- and low-resourced languages, suggesting that a language's representation in pretraining data influences how its biases are represented within model internals. Our results also indicate that neurons linked to gender, nationality, and social class biases overlap the most with neurons related to other bias dimensions, pointing to the pivotal role these three dimensions play in how models learn and handle bias.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31260",
-   "title": "Capability and Interpretability of Transformers on Multi-task Recurrence",
-   "url": "https://arxiv.org/abs/2611.31260",
-   "authors": [
-    "Xiamin Chen",
-    "Linyu Liu",
-    "Jiachen Hu",
-    "Pinyan Lu"
-   ],
-   "label": "arXiv:2611.31260v1",
-   "primary_category": "cs.CL",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Transformer: the neural network architecture used in most modern language models.\n- Linear recurrence: a sequence where each new value is a fixed combination of earlier values, like a rule applied step by step.\n- Finite cyclic group: a set of numbers that wraps around (like clock arithmetic), used here as a clean testbed.\n- Latent rule: a rule that is not stated explicitly and must be inferred from context.\n- Input masking: hiding some of the input during training or testing.\n- Mechanistic interpretability: reverse-engineering what a network computes internally.\n- Linear probing: training a simple classifier on internal activations to test what information they contain.\n- Input patching: swapping internal activations between runs to see which parts causally affect the output.\n- Curriculum training: teaching the model easier examples or tasks first, then harder ones.",
-    "difficulty": "research-level",
-    "one_liner": "A controlled study of how Transformers learn, identify, and switch between linear recurrence rules over finite cyclic groups, probed with linear probes and input patching.",
-    "plain": "This paper asks how Transformer neural networks, the kind behind many language AI systems, handle rules that repeat in a sequence. The authors built a set of simple, controlled puzzles where each output depends on earlier items through a fixed arithmetic rule. They then tested which rule-handling tasks the models could learn and what internal representations they used.",
-    "why": "Language often follows recurring structures, so understanding how a model represents and switches between rules may help explain its behavior, though the text does not show how far these toy results carry over to real language. The work uses standard interpretability tools, which makes its findings checkable in principle."
-   },
-   "abstract": "Transformers are widely used in various language tasks, with limited understanding of their internal mechanisms. Motivated by the recurrent structure of many linguistic rules, we study the capability and interpretability of Transformers through a controlled family of linear recurrence tasks over finite cyclic groups. These tasks range from executing a single fixed rule to identifying a latent rule from context and switching between explicitly specified rules, with and without input masking. Through extensive experiments across different configurations, we find that switching specified rules is simpler than identifying latent rules for Transformers in general. We also identify how several key factors affect the generalization capability of Transformers, including the depth, width, and the algebraic structure of the linear recurrence. Curriculum training is extremely useful when the number of rules is large. With standard tools in mechanistic interpretability like linear probing and input patching, our study reveals how Transformers represent, identify, and execute multiple rules.",
    "source": "arxiv"
   }
  ]

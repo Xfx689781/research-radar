@@ -1,7 +1,54 @@
 {
  "slug": "epidemiology",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.23.26371407",
+   "title": "Daily step and resting heart-rate distributions are consistent markers of geographically varying diabetes and hypertension risk",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371407v1",
+   "authors": [
+    "Dey, D.",
+    "Ghosal, R.",
+    "Sahoo, I."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.23.26371407 v1",
+   "primary_category": "epidemiology",
+   "date": "2026-12-26",
+   "summary": {
+    "one_liner": "Wearable devices record daily steps and heart rate, yet cohort studies typically reduce a year of these records to a single average, ignoring how a person's days differ.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Wearable devices record daily steps and heart rate, yet cohort studies typically reduce a year of these records to a single average, ignoring how a person's days differ. We studied 26,658 adults in the All of Us Research Program with a year of Fitbit data and linked electronic health records. Cox models used each person's distributions of daily steps and daily resting heart rate, and accounted for spatial variation in baseline risk between states. During follow-up, 690 of 22,833 participants at risk developed type 2 diabetes, and 1,354 of 12,908 developed hypertension. Each 1,000 additional steps on every day was associated with a 10% lower hazard of type 2 diabetes and a 4% lower hazard of hypertension. For diabetes, the least active fifth of days carried most of this association. A resting heart rate 10 beats per minute higher was associated with a 60% higher hazard of type 2 diabetes and a 21% higher hazard of hypertension, and heart rate during sleep carried these associations. Baseline risk differed between states, and state deprivation and temperature accounted for 41% to 50% of this variation. Both associations were consistent across states and health systems, so step targets may transfer across US regions.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.21.26371175",
+   "title": "Spatiotemporal modeling of excess deaths attributable to underreporting adjusted SARS-CoV-2 infection among USA state-level older populations",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371175v1",
+   "authors": [
+    "Lei, J.",
+    "Bettinger, J. A.",
+    "Irvine, M. A.",
+    "MacNab, Y. C."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.21.26371175 v1",
+   "primary_category": "epidemiology",
+   "date": "2026-12-26",
+   "summary": {
+    "one_liner": "Estimating mortality burden of disease using population-level data is a challenging yet essential task in epidemiology, especially in a crisis situation when information is imperfect.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Estimating mortality burden of disease using population-level data is a challenging yet essential task in epidemiology, especially in a crisis situation when information is imperfect. Recent literature on modeling disease-attributable excess mortality address gaps in quantifying infection-associated deaths. We present an innovative application of a Bayesian regression model framework for spatiotemporal areal-data, from which time-varying effects of infection rates and death rates not coded to COVID-19 were estimated through a data-driven weight and a dynamic conditional autoregressive spatiotemporal random effects structure with time-varying scale parameters. Accounting for potential influences of areal-level demographic, socioeconomic, and health characteristics, the developed model enabled predictions of monthly state- and national-level excess COVID-19 deaths attributable to underreporting-adjusted SARS-CoV-2 infection among population aged 65+ in the USA from June 2020 to February 2022, unveiling spatial and temporal patterns and variations in excess death rates. An estimated 44,350 (95% Credible Interval: 25,754-63,142) excess deaths were attributable to SARS-CoV-2 infection, representing 6.6% (4.0%-9.2%) of the estimated total COVID-19 deaths (reported plus excess). The study adds new insights into the importance of in-depth sensitivity analyses with careful considerations and assessment of the data likelihood and random effects prior specifications and parameterisations under the proposed Bayesian model framework.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.21.26371057",
    "title": "Validation of a Population-Based Laboratory Case-Finding Algorithm to Identify Incident Syphilis Cases in Manitoba, Canada",
@@ -18,12 +65,12 @@
    "primary_category": "epidemiology",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Background: Administrative health data are frequently used to identify sexually transmitted infections (STIs), but their validity for syphilis remains poorly established.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background: Administrative health data are frequently used to identify sexually transmitted infections (STIs), but their validity for syphilis remains poorly established.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background: Administrative health data are frequently used to identify sexually transmitted infections (STIs), but their validity for syphilis remains poorly established. Laboratory-based approaches may provide improved case ascertainment. Methods: We developed a population-based algorithm using serologic testing data from Cadham Provincial Laboratory in Manitoba, Canada, the lone public health laboratory responsible for syphilis testing in Manitoba. Incident syphilis cases were defined using treponemal and non-treponemal test results, titre dynamics, and longitudinal testing history. Algorithm validity was assessed through comparison of estimated incidence with published surveillance data. Analyses were performed at the Manitoba Centre for Health Policy. Results: The algorithm reproduced known temporal trends, including marked increases beginning in the mid-2010s and peak incidence in 2019. Estimated incidence aligned closely with provincial and national surveillance data. Epidemiologic patterns, including increasing burden among females, were also captured. Conclusions: Laboratory-based algorithms provide a valid and scalable approach to identifying incident syphilis cases. Validation using external epidemiologic consistency is a robust strategy when gold-standard data are unavailable.",
    "source": "medrxiv"
@@ -44,12 +91,12 @@
    "primary_category": "epidemiology",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "We identify the optimal post-pandemic COVID-19 vaccine distribution by age and risk of severe COVID-19 disease due to chronic conditions, where optimality is defined as the vaccine distribution that minimizes hospitalization burden over a season for a fixed population-wide vaccination coverage.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We identify the optimal post-pandemic COVID-19 vaccine distribution by age and risk of severe COVID-19 disease due to chronic conditions, where optimality is defined as the vaccine distribution that minimizes hospitalization burden over a season for a fixed population-wide vaccination coverage.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We identify the optimal post-pandemic COVID-19 vaccine distribution by age and risk of severe COVID-19 disease due to chronic conditions, where optimality is defined as the vaccine distribution that minimizes hospitalization burden over a season for a fixed population-wide vaccination coverage. To that end, we model the transmission dynamics of SARS-CoV-2 among different age groups by risk for severe disease. Unlike extant literature on optimal COVID-19 vaccine allocation, our model allows for waning of infection-induced immunity and reinfection, and for waning of vaccine protection against infection and hospitalization. We fit it to Dutch administrative hospitalization data and repeated large seroprevalence and contact surveys by age and risk. Adapting the model post-pandemic, we find that, given our model assumptions, to avert 99% of hospitalizations relative to the no vaccination scenario, (1) it does not suffice to vaccinate only high and medium risk groups in all ages, or only individuals aged 70+, unless these groups attain currently infeasible vaccination rates; (2) a vaccination coverage of at least 50% is optimal in all individuals aged 60+; (3) a more modest vaccination coverage is still needed in younger age groups; (4) a vaccination coverage of 25% in the population is sufficient if optimally distributed across age-risk groups and if reached before a large wave starts. Our results provide a vaccine coverage that health authorities can target, and age-risk forecasts of COVID-19 hospitalizations that support proactive hospital capacity planning.",
    "source": "medrxiv"
@@ -1626,60 +1673,6 @@
     "why": "Identifying inherited risk genes could eventually help find people at higher risk for screening or counselling. The text itself frames the new genes as preliminary candidates that still need replication in other studies, so their clinical value is not yet established."
    },
    "abstract": "BackgroundEndometrial cancer is the most common gynaecological malignancy in high-income countries, yet its genetic architecture remains incompletely understood. While pathogenic variants in mismatch repair genes are well-established contributors, the role of rare variants in other genes has not been systematically characterized. MethodsWe evaluated associations between rare genetic variants and endometrial cancer risk based on 2,675 cases and 160,654 controls from the UK Biobank and the 100,000 Genomes Project. Gene-level associations were assessed using burden tests, with protein-truncating variants (PTVs) and missense variants (MSVs) predicted to be deleterious analysed separately. ResultsEndometrial cancer (EC) risk associations were observed for three established EC susceptibility genes in the rare PTV analysis: MSH6 (RR = 36.6, 95% CI 25.9-51.8), MLH1 (RR = 52.5, 95% CI 21.3-129.4) and MSH2 (RR = 13.0, 95% CI 6.0-28.2). In the rare MSV analysis, PTEN was also significantly associated with EC risk (RR = 9.7, 95% CI 4.0-23.7). Beyond these established susceptibility genes, exome-wide significance was observed for 19 additional genes in the PTV analysis, including PHKG2 (RR = 29.8, 95% CI 9.6-92.8), and eight additional genes in the MSV analysis. ConclusionThis study identifies novel candidate genes associated with endometrial cancer risk, providing a foundation for future replication studies.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.24.26368865",
-   "title": "Improving Prediction of Patient-Reported Health Outcomes Among Older Adults With Diabetes Across Diverse Populations Through Transfer Learning",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.24.26368865v1",
-   "authors": [
-    "Wang, X.",
-    "Chen, Y.",
-    "Shao, W.",
-    "Beasley, J. M.",
-    "Lee, T.-F."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.24.26368865 v1",
-   "primary_category": "epidemiology",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Diabetes: a long-term condition in which blood sugar regulation is impaired; common in older adults.\n- Prediction model: a statistical formula that estimates the chance of an outcome from risk factors such as age or clinical measures.\n- Transfer learning: reusing information from related datasets to improve a model built on a smaller target dataset.\n- Transportability: whether a model that works in one population still works in another.\n- AUC: a 0 to 1 score for how well a model separates people who will have an outcome from those who will not; higher is better.\n- Brier score: a measure of how close predicted probabilities are to what actually happened; lower is better.\n- Bootstrap resampling: repeatedly resampling the data to estimate how uncertain a result is.\n- Patient-reported outcomes: health measures reported by participants themselves rather than by clinicians.",
-    "difficulty": "research-level",
-    "one_liner": "A regression-based transfer learning approach was tested for predicting patient-reported health outcomes in older adults with diabetes, borrowing information from international aging cohorts (Gateway) and race/ethnicity groups in the RAND HRS, with gains evaluated by AUC and Brier score.",
-    "plain": "Prediction models built on one group of people often work less well on another group that differs in background or health setting. This paper tests whether a method called transfer learning, which borrows useful information from other related datasets, can make predictions for older adults with diabetes more accurate. The authors compared it with models built only on the target group and with models pooling all the data, across eight international cohorts and four race/ethnicity groups in a US study.",
-    "why": "Many prediction tools are developed on one population and may not transfer to others, which matters for fairness and for public health planning. The reported gains are small (about 0.1% to 3.1% in AUC), and the text itself describes them as modest, so the practical value is still an open question rather than a settled result."
-   },
-   "abstract": "Population heterogeneity challenges the transportability of prediction models. Transfer learning may improve prediction through information borrowing, but its utility across population settings remains unclear. We evaluated a regression-based transfer learning framework across international aging cohorts (Gateway) and race/ethnicity groups within the RAND Health and Retirement Study (RAND HRS). Gateway included 19,879 adults with diabetes from eight cohorts, while RAND HRS included 3,926 participants across four race/ethnicity groups. Prediction models for patient-reported health outcomes were developed using demographic and clinical risk factors. Transfer learning was compared with target-only and pooled models using AUC and Brier score, with bootstrap resampling to assess uncertainty. Transfer learning improved prediction in 75% (6/8) of Gateway cohorts, with AUC gains of 0.1%-0.6%, and in all four RAND HRS race/ethnicity groups, with gains of 0.8%-3.1%. Improvements were greater and more consistent across within-cohort groups. These findings demonstrate the potential of regression-based transfer learning to improve prediction across heterogeneous populations. Information borrowing from sufficiently transferable external data may enhance prediction performance and provide meaningful public health benefits, even when improvements are modest, particularly in large population-based cohorts.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.22.26368688",
-   "title": "Disease-anchored organ aging clocks enable multi-organ risk profiling from routine labs",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.22.26368688v1",
-   "authors": [
-    "Shi, C.",
-    "Sun, Y.",
-    "Ruan, X.",
-    "Shi, R.",
-    "Yao, C.",
-    "Zhou, H.",
-    "Xu, X.",
-    "Li, X.",
-    "Na, R."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.22.26368688 v1",
-   "primary_category": "epidemiology",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Biological age: an estimate of how well body systems are functioning, which can differ from chronological age.\n- Organ clocks: models that estimate the biological age of a specific organ (e.g., heart, kidney) from blood measurements.\n- Proteomics: measuring large numbers of proteins in blood; costly and not routine.\n- Routine laboratory tests: common blood tests (e.g., cholesterol, glucose, liver enzymes) done in standard clinical care.\n- Frozen coefficients: the model's fitted weights are fixed after training and then applied unchanged to new cohorts.\n- Negative control: random protein panels of matching size are used to check that results are not just due to panel size.\n- Cohorts: UK Biobank (training), NHANES (US) and JMDC (Japan) (external tests).\n- Clinical risk scores: standard tools that combine factors such as age and sex to estimate disease risk.",
-    "difficulty": "research-level",
-    "one_liner": "The paper trains organ-specific \"aging clocks\" on first onset of each organ's disease using routine blood lab tests from UK Biobank, freezes the coefficients, and tests whether they track own-organ disease risk in NHANES (US) and JMDC (Japan) cohorts.",
-    "plain": "Doctors can estimate how old a person's organs are behaving, not just their calendar age, by looking at blood markers. Existing methods of doing this need expensive protein measurements and are trained on age rather than disease. This paper builds organ \"clocks\" trained directly on when each organ's disease first appears, using ordinary lab tests, and then checks whether they flag the right organ's disease.",
-    "why": "The approach aims to make organ-level risk estimates possible from routine blood tests rather than specialised proteomics, which could matter for screening. The text reports that the frozen clocks kept organ correspondence in a second country's cohort, predicted own-organ disease in a third, and added information beyond current organ clocks to clinical risk scores; whether this improves care is not shown in the text."
-   },
-   "abstract": "Organ clocks estimate the biological age of organs from blood, but current clocks assign tissue-enriched proteins to organs and train on chronological age, which requires proteomics and does not yield organ-specific disease risk. In the UK Biobank, we trained organ clocks on first onset of disease of each organ using routine laboratory tests and froze the coefficients. Under an age label, organ-clock readouts arose equally in size-matched random protein panels; with a disease label, clocks selected their own organ's proteins and predicted their own organ's diseases. Defining extreme aging by multiples of disease risk concentrated flags on own-organ disease. Frozen clocks kept organ correspondence in the US NHANES cohort, predicted first onset of own-organ disease in the Japanese JMDC cohort and added more information to clinical risk scores than current organ clocks. Trained once where disease follow-up exists, organ clocks can be used wherever routine laboratory tests are measured.",
    "source": "medrxiv"
   }
  ]

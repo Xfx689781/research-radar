@@ -1,6 +1,6 @@
 {
  "slug": "economic-theory",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.40982",
@@ -14,12 +14,12 @@
    "primary_category": "econ.TH",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "We introduce the Hilbert elasticity as a generalization of the Hicks elasticity of substitution.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We introduce the Hilbert elasticity as a generalization of the Hicks elasticity of substitution.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We introduce the Hilbert elasticity as a generalization of the Hicks elasticity of substitution. We provide simple characterization and closed-form formulas for computing the Hilbert elasticity. Applying the contraction mapping theory on the Hilbert metric, we demonstrate that self-mappings on the strictly positive space with Hilbert elasticity below one admits a unique fixed-ray. For the CES exchange economy in general equilibrium, we obtain a uniqueness condition combining preference heterogeneity, endowment heterogeneity, and substitution strength. For the universal gravity model in international trade, we obtain a uniqueness condition combining geography kernel and the spectral radius of gravity constants matrix, addressing an open problem in this field.",
    "source": "arxiv"
@@ -38,12 +38,12 @@
    "primary_category": "econ.TH",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "This paper develops a dynamic model of firms' entry timing and market choice under demand shocks and strategic interaction.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "This paper develops a dynamic model of firms' entry timing and market choice under demand shocks and strategic interaction.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "This paper develops a dynamic model of firms' entry timing and market choice under demand shocks and strategic interaction. Competing firms decide whether to enter early or delay, and whether to produce domestically or abroad, before making output decisions. We derive closed-form quantity games for Cournot equilibrium output and the Stackelberg hierarchy. With minimal assumptions, the study establishes conditions for symmetric and asymmetric entry and location choices, as well as fully mixed symmetric equilibria. We identify the cost-demand shock (premium) threshold that determines firms' entry timing and location. The model also shows how firms may randomize over both entry timing and location when strategic incentives interact with demand shocks. Numerical examples are provided. Timing, location, and mixed-strategy choices determine market structure and firms' competitive position. By modeling firms' joint decisions about when and where to enter, the study offers a framework for understanding their behavior.",
    "source": "arxiv"
@@ -767,49 +767,6 @@
     "why": "Many data-driven firms use launch-based bonuses, so the question of how pay design interacts with experimental noise has practical stakes. The text presents the trade-off as the main result, but the abstract alone does not show how large the efficiency losses are in realistic settings."
    },
    "abstract": "In many data-driven organizations, employees propose product changes that are launched only after passing noisy online experiments, and their compensation is often tied to successful launches. Because even low-value features may appear successful by chance, such launch-based incentives can encourage agents to conduct experiments that reduce total surplus. We study this problem in a principal-agent model in which an agent with private knowledge about feature quality chooses whether to conduct a costly experiment and is compensated through an affine contract consisting of a launch-contingent bonus and a long-run value-sharing component, subject to limited liability. We evaluate each contract by the largest fraction of the principal's full-information payoff that it guarantees uniformly across the agent's private knowledge. Our analysis reveals a fundamental tension between experimental noise and limited liability in incentive design. Launch bonuses create incentives for false-positive experimentation by rewarding features that succeed by chance, whereas limited liability can render pure value sharing insufficient to implement socially efficient experimentation. Therefore, the optimal contract balances launch-contingent rewards and long-run value sharing according to the default feature quality, the degree of distributional uncertainty, and the severity of the limited-liability constraint.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31829",
-   "title": "Contests versus Contracts in Innovation Procurement",
-   "url": "https://arxiv.org/abs/2611.31829",
-   "authors": [
-    "Xiaoyun Qiu",
-    "Christopher Snyder"
-   ],
-   "label": "arXiv:2611.31829v1",
-   "primary_category": "econ.TH",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Mechanism design: designing payment rules so that self-interested firms reveal information or act as the buyer wants.\n- Contest: a setup where a prize goes to the best performer (for example, the first to succeed or the top-ranked finisher).\n- Contract: a payment agreement tied to specified outcomes, here breakthroughs (successes) and possibly breakdowns (confirmed failures).\n- Contractable: outcomes that can be verified and enforced in a contract.\n- Experimentation under uncertainty: firms learn whether an approach is feasible only by trying it, so stopping and continuing decisions matter.\n- Success cutoff and deadline: rules for stopping the whole process after a set number of successes or at a fixed time.\n- Rents: extra profit a firm earns above its costs, which a buyer tries to limit.",
-    "difficulty": "research-level",
-    "one_liner": "A mechanism-design study of how a funder should structure competition among firms pursuing uncertain technological approaches, comparing independent contracts, contests, and interdependent contracts under different contractability, heterogeneity, and payment-flexibility assumptions.",
-    "plain": "The paper asks how much competition a government or other buyer should create when it pays several teams to develop innovations whose feasibility is only learned by trying. It compares three kinds of arrangement: separate contracts for each team, prize contests, and a middle option where each team's reward also depends on how rivals are doing and whether experimentation continues. The authors report that the best arrangement depends on whether failures can be written into contracts, whether the approaches differ in difficulty, and whether payments can change over time.",
-    "why": "Innovation procurement is a real policy question for public agencies funding research, and the paper gives formal results on when a contest is cheaper than contracts. It is a theory paper, so its claims hold under its modeling assumptions and have not been tested against real procurement data in the text provided."
-   },
-   "abstract": "How much competition should a designer introduce when procuring innovation? We study a designer funding multiple technological approaches whose feasibility is learned through experimentation. Between independent contracts and contests, we introduce interdependent contracts, which combine approach-specific rewards with continuation decisions that depend on rivals' outcomes. When both breakthroughs and breakdowns are contractable, these contracts implement the optimum by extracting firms' rents and coordinating experimentation across approaches. When only breakthroughs are contractable, we compare simple mechanisms with constant contractual payments. Under technological symmetry, optimal interdependent contracts terminate experimentation at a success cutoff or deadline. Fixed-prize contests can implement the same innovation outcomes, but their relative expenditure depends on the experimentation horizon: for interior success cutoffs, contests are more expensive when the horizon is short and less expensive when it is sufficiently long. Rank-contingent contests can weakly outperform constant-payment interdependent contracts, but technological heterogeneity can reverse this ranking because individualized contracts better tailor incentives to different approaches. We further characterize optimal interdependent contracts with time-varying payments, extending the comparison beyond simple mechanisms. Our results show how outcome contractability, technological heterogeneity, and payment flexibility shape the desirable form of competition in innovation procurement.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32741",
-   "title": "What it is to Obey",
-   "url": "https://arxiv.org/abs/2611.32741",
-   "authors": [
-    "Mark Whitmeyer"
-   ],
-   "label": "arXiv:2611.32741v1",
-   "primary_category": "econ.TH",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Simultaneous-move game: players choose actions at the same time without seeing each other's choice.\n- Equilibrium: a set of actions where no player gains by switching alone.\n- Signaling device: a mechanism that sends each player a private message, often a suggested action.\n- Obedient device: one where following the recommendation is each player's best response, so players want to obey.\n- Incomplete vs. complete information: whether players lack or share knowledge of each other's payoffs.\n- Hausdorff continuity: a way of saying that small changes in the set of equilibria cause only small changes in the designer's evaluation.\n- Monotone evaluation: an evaluation that rises when the set of equilibria gets better in a consistent ordering sense; the maximally optimistic and pessimistic evaluations are special cases.",
-    "difficulty": "research-level",
-    "one_liner": "In simultaneous-move games, a designer who commits to a signaling device and evaluates the resulting equilibria with a Hausdorff-continuous function; the paper shows that restricting to direct obedient devices is without loss of optimality under incomplete information exactly when the designer assumes her preferred equilibrium is played, and characterizes monotone evaluations under complete information.",
-    "plain": "This paper studies a setting where a planner sends private hints to players who are about to act at the same time, such as a recommendation to each firm or driver about what to do. The question is when the planner can limit herself to a simple kind of hint, one that players want to follow, without losing anything in the best outcome she can reach. The text says this holds under incomplete information exactly when the planner assumes her preferred equilibrium (a stable pattern of play that no one wants to leave) will actually be played.",
-    "why": "Signaling devices that recommend actions are a central idea in the study of how outside coordination can shape strategic behavior, so the result clarifies when simple recommendations are enough. The text is brief and I cannot judge how the results relate to the wider literature beyond what is stated."
-   },
-   "abstract": "Prior to agents taking part in a simultaneous-move game, a designer commits a device that sends signals to each of the agents, evaluating the resulting set of equilibria according to a (Hausdorff-)continuous function. In games of incomplete information I show that it must be without loss of optimality for the designer to restrict attention to direct obedient devices if and only if she assumes her preferred equilibrium will be played. In games of complete information, I characterize the monotone evaluations, which include both the maximally optimistic one and the maximally pessimistic one.",
    "source": "arxiv"
   }
  ]

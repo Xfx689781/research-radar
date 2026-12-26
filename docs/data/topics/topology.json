@@ -1,6 +1,6 @@
 {
  "slug": "topology",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.41263",
@@ -14,12 +14,12 @@
    "primary_category": "math.GT",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "In this article, we determine the disk fixing mapping class group MCG(M,D).",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In this article, we determine the disk fixing mapping class group MCG(M,D).",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In this article, we determine the disk fixing mapping class group MCG(M,D). For M a closed simply connected 6-manifold with torsion free homology. Our main theorem describes MCG(M,D) by exact sequences whose terms are computed from the cohomology ring and characteristic classes of M.",
    "source": "arxiv"
@@ -36,12 +36,12 @@
    "primary_category": "math.CV",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "We prove that for every Stein manifold $X$ and every Oka manifold $Y$ the inclusion of the space $\\mathcal{O}(X,Y)$ of holomorphic maps into the space $\\mathcal{C}(X,Y)$ of continuous maps, both endowed with the compact-open topology, is a cofibration that is homotopic to a homeomorphism.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We prove that for every Stein manifold $X$ and every Oka manifold $Y$ the inclusion of the space $\\mathcal{O}(X,Y)$ of holomorphic maps into the space $\\mathcal{C}(X,Y)$ of continuous maps, both endowed with the compact-open topology, is a cofibration that is homotopic to a homeomorphism.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We prove that for every Stein manifold $X$ and every Oka manifold $Y$ the inclusion of the space $\\mathcal{O}(X,Y)$ of holomorphic maps into the space $\\mathcal{C}(X,Y)$ of continuous maps, both endowed with the compact-open topology, is a cofibration that is homotopic to a homeomorphism. Hence the two spaces are homeomorphic, and $\\mathcal{O}(X,Y)$ is a strong deformation retract of $\\mathcal{C}(X,Y)$.",
    "source": "arxiv"
@@ -793,48 +793,6 @@
     "why": "The result shows that combining two knots can make the simplest-untangling count drop, which is a notable and concrete fact about this measure. The text does not say how far the method reaches beyond the example, so its wider importance is unclear from the abstract alone."
    },
    "abstract": "We use number-theoretic tools to find an explicit and effective obstruction for a knot to have algebraic unknotting number equal to $1$. As an example, we show that the connected sum of $T(2,5)$ (the cinquefoil) and $-T(2,3)$ (the negative trefoil) has algebraic unknotting number $1$, even though $T(2,5)$ has algebraic unknotting number $2$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32655",
-   "title": "One monoid to realize them all: a master monoid for homotopy types",
-   "url": "https://arxiv.org/abs/2611.32655",
-   "authors": [
-    "Isaac Carcac\\'ia-Campos"
-   ],
-   "label": "arXiv:2611.32655v1",
-   "primary_category": "math.AT",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Homotopy type: a shape considered up to continuous deformation; CW complexes are a standard class of spaces built from cells.\n- Classifying space of a category: a topological space built from a category's objects and arrows, used to encode its homotopy information.\n- Semisimplicial category: a combinatorial category whose objects are ordered sets and whose maps include face operators (deleting an element).\n- Monoid and monoid action: a monoid is a set with an associative operation and identity; an action assigns to each element a map on a set.\n- Test category: a small category whose presheaves model homotopy types, in Grothendieck's sense.\n- Translation category (action groupoid analogue): the category with objects the set elements and arrows given by the monoid action.\n- Coreflective subcategory: a subcategory where each object has a best map into it from the larger category.",
-    "difficulty": "research-level",
-    "one_liner": "The paper shows that every homotopy type (CW complex up to homotopy) can be realized as the classifying space of the translation category of an action of a single monoid on a set, obtained by collapsing the objects of the semisimplicial category while keeping its face maps, and it situates this within weak test category theory.",
-    "plain": "The paper asks whether the shapes studied in homotopy theory, which are usually described using topological spaces or structured collections of sets, can instead be captured by the action of one algebraic object, a monoid (a set with an associative operation and an identity). The authors build such a monoid by merging all the objects of a standard combinatorial category while keeping its face maps, and they show every CW homotopy type arises this way. The text presents this as a general algebraic framework rather than a new computation.",
-    "why": "It offers an unusual algebraic route into homotopy theory, connecting it to the theory of test categories and to monoid actions. The abstract's claims about finite presentation and which dimensions are realized are stated in the text, but the wider significance for the field is for specialists to judge."
-   },
-   "abstract": "Homotopy theory has traditionally been approached either through topological spaces or through categories of presheaves on suitable combinatorial categories, a perspective subsumed by Grothendieck's theory of test categories. In this paper, we develop a more algebraic viewpoint: homotopy types can be represented by actions of a single monoid on sets. This monoid is obtained by identifying all the objects of the semisimplicial category while retaining its face operators. Every CW homotopy type is the classifying space of the translation category of one of its actions, and its truncation at dimension n is finitely presented and realizes exactly the homotopy types of dimension at most n. The construction rests on a general result: every set-valued functor on a small category freely generates an action of its universal monoid, and its category of elements is a full coreflective subcategory of the resulting translation category. Hence every weak test category gives rise to a monoid whose actions realize all homotopy types; when the category has more than one object, however, this monoid is not itself a weak test category, so that a single monoid may realize all homotopy types without modelling homotopy theory as a localization. The obstruction lies in identifying objects, not in having a single one: there are strict test categories with a single object, such as the monoid of all self-maps of an infinite set and a countable monoid of primitive recursive functions.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32426",
-   "title": "An Introduction to O-minimal Geometry",
-   "url": "https://arxiv.org/abs/2611.32426",
-   "authors": [
-    "Michel Coste"
-   ],
-   "label": "arXiv:2611.32426v1",
-   "primary_category": "math.AG",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Sets: a collection of points, such as a curve or a surface in space.\n- Dimension: the number of independent directions a shape has, such as 1 for a curve and 2 for a surface.\n- Triangulation: cutting a shape into small triangle-like pieces.\n- Smoothness: whether a shape has no sharp corners or cusps.\n- Model theory: the study of which properties can be stated in a formal logical language.",
-    "difficulty": "research-level",
-    "one_liner": "Lecture notes covering the foundations of o-minimal geometry, a tame setting for studying real geometric sets, through cell decomposition, dimension, triangulation, generic fibers, and smoothness.",
-    "plain": "These are lecture notes, not a report of new findings. They teach a branch of mathematics that studies shapes defined by simple rules in a way that keeps them well behaved, and they go through its main tools in six chapters. The text given is only the chapter list, so it does not show the details of any argument.",
-    "why": "The text gives no results or claims of novelty, so its importance cannot be judged from it. Such notes are usually used as a textbook entry point, and o-minimal geometry is known to connect to real algebraic geometry and model theory, though the text itself does not say this."
-   },
-   "abstract": "These lecture notes on o-minimal geometry comprise six chapters: 1 - O minimal Structures. 2 - Cell Decomposition. 3 - Connected Components and Dimension. 4 - Definable Triangulation. 5 - Generic Fibers for Definable Families. 6 - Smoothness.",
    "source": "arxiv"
   }
  ]

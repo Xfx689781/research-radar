@@ -1,6 +1,6 @@
 {
  "slug": "pde",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.41147",
@@ -14,12 +14,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "We develop a local well-posedness theory in an $L^p$-setting for nonlinear parabolic evolution equations with lower-order terms that are singular in time.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We develop a local well-posedness theory in an $L^p$-setting for nonlinear parabolic evolution equations with lower-order terms that are singular in time.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We develop a local well-posedness theory in an $L^p$-setting for nonlinear parabolic evolution equations with lower-order terms that are singular in time. The initial value problem takes the form \\[ u'+A(\\cdot, u)u + B(\\cdot, u)u=F(\\cdot, u)+G(\\cdot, u)+f, \\ \\ u(0) = u_0. \\] The terms $B$ and $G$ satisfy critical time integrability conditions motivated by deterministic skeleton equations arising in large deviation theory for SPDEs. The nonlinearities $F$ and $G$ may have critical polynomial-type growth, and the initial data may be critical. Using maximal $L^p$-regularity theory for singular perturbations, we prove local existence, uniqueness, and regularity. We further construct maximal solutions and derive blow-up criteria and temporal regularization. Applications to large deviations are treated in a companion paper.",
    "source": "arxiv"
@@ -38,12 +38,12 @@
    "primary_category": "gr-qc",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "We examine stability of summation by parts (SBP) numerical schemes that use hyperboloidal slices to include future null infinity in the computational domain.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We examine stability of summation by parts (SBP) numerical schemes that use hyperboloidal slices to include future null infinity in the computational domain.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We examine stability of summation by parts (SBP) numerical schemes that use hyperboloidal slices to include future null infinity in the computational domain. This inclusion serves to mitigate outer boundary effects and, in the future, will help reduce systematic errors in gravitational waveform extraction. We also study a setup with truncation error matching. Our SBP-Stable scheme guarantees energy-balance for a class of linear wave equations at the semidiscrete level. We develop also specialized dissipation operators. The whole construction is made at second order accuracy in spherical symmetry, but could be straightforwardly generalized to higher order or spectral accuracy without symmetry. In a practical implementation we evolve first a scalar field obeying the linear wave equation and observe, as expected, long term stability and norm convergence. We obtain similar results with a potential term. To examine the limitations of the approach we consider a massive field, whose equations of motion do not regularize, and whose dynamics near null infinity, which involve excited incoming pulses that can not be resolved by the code, is very different to that in the massless setting. We still observe excellent energy conservation, but convergence is not satisfactory. Overall our results suggest that compactified hyperboloidal slices are likely to be provably effective whenever the asymptotic solution space is close to that of the wave equation.",
    "source": "arxiv"
@@ -795,50 +795,6 @@
     "why": "Knowing exactly where the line falls between \"stays bounded\" and \"blows up\" is the kind of sharp answer that mathematicians look for in nonlinear wave models. The text does not say how it connects to applications beyond this class of equations, so any wider relevance is unclear from the text alone."
    },
    "abstract": "We study a system consisting of a semilinear damped wave equation coupled to a semilinear wave equation in three space dimensions. We determine the sharp condition on the exponents of nonlinear terms that separates global existence for sufficiently small initial data from finite-time blow-up even for arbitrarily small data satisfying suitable positivity assumptions. To prove global existence, we combine a weighted pointwise estimate for the damped wave equation, which we established in earlier work, with a new one for the wave equation. The new pointwise estimate for the wave equation uses a combination of a parabolic weight and a light-cone weight. For the proof of blow-up, pointwise lower bounds are compared with integral upper bounds obtained by test functions. In the main estimates, explicit physical-space representations reveal how forcing near the wave cone influences the damped component on parabolic spatial scales and, in turn, the wave component inside the cone.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31881",
-   "title": "Weighted pointwise estimates for the damped wave equation and global solutions to Nakao's problem in three dimensions",
-   "url": "https://arxiv.org/abs/2611.31881",
-   "authors": [
-    "Vladimir Georgiev",
-    "Kosuke Kita"
-   ],
-   "label": "arXiv:2611.31881v1",
-   "primary_category": "math.AP",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Partial differential equation (PDE): an equation relating a function to its rates of change in space and time; it describes physical processes such as waves and heat flow.\n- Wave equation: describes disturbances that travel at a fixed speed, like sound or ripples; in 3D they weaken as they spread out.\n- Damped wave equation: a wave equation with a friction-like term that drains energy, so over long times it behaves partly like heat diffusion (parabolic decay).\n- Duhamel term: the part of a solution produced by an outside forcing term, accumulated over time.\n- Pointwise estimate: a bound on the size of the solution at each location and time, not just on average.\n- Weighted L-infinity space: a set of functions whose maximum size, multiplied by a decay weight depending on position and time, is bounded.\n- Small-data global existence: if the initial data are small enough, the solution is guaranteed to persist for all time.\n- Contraction argument: a fixed-point method that builds the solution by repeatedly applying a map that shrinks distances.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves weighted pointwise estimates for the Duhamel term of the three-dimensional damped wave equation, and uses them to show small-data global existence and uniqueness of mild solutions for Nakao's coupled damped-wave/wave system in weighted L-infinity spaces.",
-    "plain": "This is a mathematical study of two coupled equations that describe how waves and damped (energy-losing) waves spread through space over time in three dimensions. The authors develop new size bounds on a term that captures how the damped system responds to an external push, combining a parabolic-type decay weight with a wave-type decay weight. Using these bounds, they show that if the starting disturbance is small, solutions exist for all time and are unique, under stated conditions on the powers in the nonlinear terms.",
-    "why": "The text supports only a technical contribution: sharper pointwise bounds for a damped wave Duhamel term, applied to a specific coupled system. It is a targeted result in the well-studied area of nonlinear wave and damped-wave equations, and the text does not claim wider consequences."
-   },
-   "abstract": "In this paper, we establish weighted pointwise estimates for the Duhamel term of the three-dimensional damped wave equation. The estimates combine the parabolic weight $\\langle t+|x|^2\\rangle$ with the wave-cone weight $\\langle t-|x|\\rangle$, and thereby account for both the diffusive part of the damped wave flow and source terms with wave-like decay. As an application, we study Nakao's problem, a weakly coupled system consisting of one semilinear damped wave equation and one semilinear wave equation. Under explicit conditions on the exponents of nonlinear terms, we prove small-data global existence and uniqueness of mild solutions in weighted $L^\\infty$ spaces. The result covers both the full parabolic decay and slower pointwise decay for the damped-wave component, and allows either the standard wave decay or slower pointwise decay for the wave component. The proof combines the new Duhamel estimate with weighted estimates for the free wave equation and a contraction argument.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32994",
-   "title": "Large-time existence for the gravity water waves equations",
-   "url": "https://arxiv.org/abs/2611.32994",
-   "authors": [
-    "Th\\'eo Fradin",
-    "Benjamin Melinand"
-   ],
-   "label": "arXiv:2611.32994v1",
-   "primary_category": "math.AP",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Water-waves equations: the standard model of a free water surface over a fluid that is incompressible (volume-preserving) and irrotational (no swirling).\n- Gravity versus surface tension: here only gravity acts to restore the surface; surface tension is dropped.\n- Well-posedness: a solution exists, is unique, and depends continuously on its starting data.\n- Sobolev regularity: a measure of how smooth the solution is; \"high but finite\" means many derivatives are controlled but not infinitely many.\n- Non-linearity parameter: a size measure of wave amplitude relative to depth; small values mean gentle waves.\n- Shallow-water parameter: the ratio of depth to wavelength; the result holds uniformly across it.\n- Bathymetry: the shape of the seabed.\n- Existence on a timescale: the solution is guaranteed only up to a certain time, here one that grows as the nonlinearity shrinks.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves local-in-time well-posedness for the gravity water-waves equations without surface tension, over a long timescale growing like the inverse of the nonlinearity parameter, uniformly in the shallow-water parameter and allowing a large but non-emerging bathymetry.",
-    "plain": "This paper is about the mathematics of waves on the surface of water, such as waves moving over a seabed. It shows that, for a finite but fairly smooth starting state, the equations that describe these waves have a solution that persists for a fairly long time. The authors say the time span grows as the wave-size parameter gets smaller, and that the result holds even when the seabed is deep in a varying way, though not so deep that it breaks through the surface.",
-    "why": "Knowing how long water-wave models stay valid is central to coastal and ocean modelling, so a guaranteed time span is a useful mathematical result. The text does not discuss applications or numerical comparisons, so its practical reach beyond the mathematics is unclear."
-   },
-   "abstract": "We provide a new well-posedness result on the gravity water-waves equations, i.e. the free-surface, incompressible and irrotational Euler equations, in the absence of surface tension. Our main contribution is to provide the existence of solutions, in high enough but finite Sobolev regularity, on a timescale that grows like the inverse of the non-linearity parameter. Our result is also uniform in the shallow-water parameter. The main difficulty is that we allow for the presence of a large (though not emerging) bathymetry.",
    "source": "arxiv"
   }
  ]

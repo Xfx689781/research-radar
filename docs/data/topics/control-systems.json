@@ -1,6 +1,6 @@
 {
  "slug": "control-systems",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.40082",
@@ -13,12 +13,12 @@
    "primary_category": "eess.SY",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "In model predictive path integral control (MPPI), the warm start maps the updated control plan to the next sampling mean.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In model predictive path integral control (MPPI), the warm start maps the updated control plan to the next sampling mean.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In model predictive path integral control (MPPI), the warm start maps the updated control plan to the next sampling mean. We show how to stabilise the closed loop by designing the gain on this hidden feedback path while keeping the prediction horizon, sampling covariance and temperature fixed. For unconstrained linear quadratic problems, we derive the joint dynamics of the plant state and the sampling mean in the infinite-sample limit. This yields a static output-feedback formulation and a linear matrix inequality for synthesising stabilising gains. For finite samples, we bound the probability of leaving a prescribed Lyapunov sublevel set over a fixed horizon. The bound scales inversely with the number of samples per step. In two numerical examples, warm-start design alone stabilises the nominal closed loop even when all five conventional initialisation strategies fail.",
    "source": "arxiv"
@@ -34,12 +34,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when contact wrenches shift. We present PhysBarrier-WM, a three-layer control and safety-shield architecture. Stateless subtractive antithetic dithering removes 4-bit bias without mutable RNG state. A division-free Primal-KKT polytope discrete control barrier filter (DCBF) runs in one Triton kernel with zero divisions and zero FP64 false negatives across 400,000 HiGHS-audited polytopes. It runs 15.03x-15.19x faster than torch.compile PGD-64, 11.3x faster than GPU IPM QP, 47.7x-171.0x faster than 8-core C OSQP, and 835.4x-3,329.8x faster than 8-core HiGHS. Across ROCm and CUDA, 1 kHz graphs hold 0.075-0.115 ms p99 (B=1); R=1 FP32 controls confirm 0.0 MiB Layer 2+3 VRAM. A causal compliant world model adapts contact residuals while keeping the one-step object-control Jacobian identically zero (B_obj = 0). On 3D ManiSkill3 holdouts, PhysBarrier-WM hits 82.3% OOD safe success (0.39% penetration). A 10-seed audit confirms 76.6% bore entry and 67.3% safe success on OOD peg insertion (10/10 wins vs. 10.3% without adaptation). Disturbance-consistent ISSf and 4-DoF SE(3) coupling resolve 3D epilogue lockup, cutting 6.5-12.0 N penetration up to 78.3% and rescuing 1.5 mm clearance 20.6x (0.94% to 19.27%). Across 150 GPUDrive_mini scenes, it cuts reactive failures 3.0x (32.00% to 10.67%, 0.4781 ms p99). It shields frozen Diffusion and Flow-Matching policies without retraining (matching 30.47%/30.63% nominal expert rates), winning 3/3 Diffusion OOD loads via geometric DCBF while exposing bilateral rigid-wall DOB chatter. 1 kHz MuJoCo and pydrake loops hold 0.000 mm overshoot (+1.952 mm margin) via velocity lookahead.",
    "source": "arxiv"
@@ -836,51 +836,6 @@
     "why": "Inverter-based resources are replacing synchronous generators, which weakens the grid's natural frequency support, so local, verifiable safety layers of this kind may matter for grid operation. The text reports bounds on how far the practical filter's behavior can drift from the ideal one, which is the main claim worth checking; its real-world impact beyond the simulated test system is not shown in the text."
    },
    "abstract": "This paper addresses the design of safety filters for grid-following (GFL) inverters in power transmission systems. The goal of the filters is to constrain frequency nadir and zenith following generation-demand imbalances, by supplementing primary frequency control. Using a reduced electromechanical model and control barrier functions (CBFs), we define an ideal filter through a convex quadratic program (QP). The ideal QP filter renders the set of admissible frequencies forward invariant; however, its direct implementation is impractical, as it requires centralized implementation and model-based computation. We then use a dual proximal formulation and a two-time-scale implementation to obtain decentralized dynamic filters that can be implemented at each inverter and use only local frequency and rate-of-change-of-frequency estimates. To assess the performance and the ability to regulate frequency, we derive bounds on the distance between state trajectories under the dynamic and ideal CBF filters. The bounds quantify the effects of the filter time constant, initialization, load variation, and frequency estimation errors, and provide estimates of possible frequency-limit violations. We validate the proposed method on the IEEE 39-bus system using a high-fidelity electromagnetic-transient (EMT) model.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32558",
-   "title": "Automated Design and Evaluation Pipeline for Optimal Control Transcriptions in Model Predictive Control",
-   "url": "https://arxiv.org/abs/2611.32558",
-   "authors": [
-    "Fabio Schneider",
-    "Peter K\\\"otting",
-    "Renato Loureiro"
-   ],
-   "label": "arXiv:2611.32558v1",
-   "primary_category": "eess.SY",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Model Predictive Control (MPC): at each time step, solve an optimization problem to pick control inputs over a short future horizon, then apply only the first step and repeat.\n- Transcription: converting a continuous control problem into a finite set of equations a solver can handle.\n- Pseudospectral / collocation methods: approximating a trajectory with polynomials evaluated at chosen points (the \"mesh\"); Legendre-Gauss-Radau is one such point pattern.\n- Forward Euler and implicit collocation: simple versus higher-accuracy ways of stepping a system forward in time.\n- Bayesian optimization: a strategy for tuning settings with expensive evaluations by building a model of how settings affect the outcome.\n- Closed-loop performance: how well the controller actually performs when it is running on the system.\n- On-orbit servicing: spacecraft performing tasks like inspecting, refueling, or repairing other spacecraft.",
-    "difficulty": "research-level",
-    "one_liner": "An automated pipeline that uses Bayesian optimization to search over pseudospectral Legendre-Gauss-Radau transcription settings, including mesh configurations, to minimize user-defined computation-time or closed-loop performance metrics for Model Predictive Control, demonstrated on spacecraft on-orbit servicing scenarios.",
-    "plain": "Model Predictive Control is a method where a computer repeatedly plans the best next moves for a machine, but the planning can be too slow for real-time use. This paper describes a semi-automatic way to choose how that planning problem is set up so it runs faster or performs better, instead of relying on expert trial and error. The authors test it on spacecraft that move and control themselves while servicing other satellites in orbit.",
-    "why": "Slow onboard computation is a practical limit on using advanced control in fast or resource-limited systems, such as spacecraft. The text reports improvements in MPC performance in the spacecraft scenarios, but it does not give the size of those gains in the provided excerpt, so the scale of the benefit is unclear from this text alone."
-   },
-   "abstract": "The computational burden of Model Predictive Control represents a bottleneck limiting its widespread deployment in real-time applications. The selection of the optimal control transcription strategy for a given MPC formulation is a key driver of computational efficiency. Identifying performant MPC transcriptions requires significant effort and domain knowledge. We propose an automated pipeline for the design and evaluation of performant optimal control transcriptions for a given MPC formulation. Custom multi-objective design metrics, such as computation time or closed-loop performance, can be specified and are minimized by the pipeline. As a transcription method, a pseudospectral Legendre-Gauss-Radau method is employed. We show that it incorporates forward Euler integration and implicit collocation methods of low and high order in one formulation, leveraging the pipeline to evaluate both numerical approaches. Furthermore, different mesh configurations can be parameterized. To identify the optimal configuration of the transcription, a Bayesian Optimization framework is applied. The pipelines improvements in MPC performance are demonstrated through On-Orbit Servicing scenarios involving spacecraft motion planning and closed-loop control.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32960",
-   "title": "From Safety-Driven Redundancy to Value-Driven Architecture: An ODD-Based Rationalization Framework for Level 4 Autonomous Vehicles",
-   "url": "https://arxiv.org/abs/2611.32960",
-   "authors": [
-    "Tiago Sim\\~ao Ferreira (Federal Institute of Minas Gerais - IFMG)",
-    "Farzad Fallahi (University of Luxembourg)"
-   ],
-   "label": "arXiv:2611.32960v1",
-   "primary_category": "eess.SY",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Level 4 autonomous vehicle: a car that drives itself without a human backup within a defined area or set of conditions.\n- Operational Design Domain (ODD): the specific roads, weather, speeds and situations a self-driving system is designed to handle.\n- Fault-tolerant architecture: a system layout that keeps essential functions running when some components fail.\n- Redundancy: duplicate components kept as backups.\n- Safety-feasibility gate: a check that rejects any design change that would break safety requirements; safety is treated as a hard pass/fail limit, not something to trade off against cost.\n- Lifecycle cost: total cost over the product's life, including design, validation, integration and maintenance.\n- Pareto analysis: finding designs where no option is better on one goal (e.g., cost) without being worse on another (e.g., performance); these are the \"non-dominated\" solutions.\n- Ablation: testing a design by removing one component at a time to see its effect.",
-    "difficulty": "research-level",
-    "one_liner": "An ODD-based, safety-constrained systems-engineering framework that screens and ranks architecture transformations (removal, relocation, reassignment, consolidation) for a generic synthetic Level 4 autonomous vehicle, using lifecycle-cost sensitivity and robust multiobjective Pareto analysis.",
-    "plain": "Self-driving cars need backup systems so they keep working safely when sensors, computers, power, or steering/braking parts fail, but those backups add cost and complexity. This paper proposes a method for trimming or rearranging a car's system design while first checking that every change still meets safety limits for the conditions the car is meant to operate in. The authors tested it on a made-up, generic car design, not a real product, and found that simply removing parts gave little room for savings, while moving and combining functions produced more safe options, with the best option cutting modeled lifecycle cost by 5.55%.",
-    "why": "Cost and validation effort are becoming central concerns as self-driving vehicles move toward mass production, so a structured way to tie design choices to operating conditions could be useful to engineers. The results depend on an illustrative cost model and synthetic parameters, so they show what the method can do rather than what a real vehicle would save."
-   },
-   "abstract": "Level 4 autonomous vehicles require fault-tolerant architectures that preserve critical driving functions under sensing, computing, communication, power, and actuation failures. As these systems progress toward industrial scalability, architectural complexity, validation burden, integration effort, and lifecycle cost become increasingly relevant. This study proposes an Operational Design Domain (ODD)-based, safety-constrained systems-engineering framework for architecture rationalization. ODD-specific capabilities, physical fault assumptions, post-fault operational policies, and spatial sensing requirements are propagated through an integrated safety-feasibility gate. Architecture transformations, including removal, relocation, functional reassignment, and consolidation, are evaluated only within the resulting safety-feasible design space, followed by lifecycle-cost sensitivity and robust multiobjective Pareto analysis. A generic, synthetically parameterized Level 4 architecture is used as a demonstrative computational case study. Within this modeled design space, direct ablation showed limited rationalization potential, whereas directional redistribution and functional consolidation generated a broader set of safety-feasible candidates. Under the illustrative lifecycle-cost model, the best nominal candidate achieved a 5.55% normalized cost reduction and remained cost-reducing across all 5,000 sampled points in the prescribed uncertainty domain. The analysis identified 15 non-dominated architecture-policy solutions representing seven physical transformations. The results support capability-based, policy-conditioned, and lifecycle-aware architecture rationalization under the stated assumptions, with safety retained as a non-compensatory feasibility constraint. The reported transformations are design candidates rather than validated production architectures.",
    "source": "arxiv"
   }
  ]

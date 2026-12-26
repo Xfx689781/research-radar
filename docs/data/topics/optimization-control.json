@@ -1,6 +1,6 @@
 {
  "slug": "optimization-control",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.39904",
@@ -13,12 +13,12 @@
    "primary_category": "math.OC",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "We study the optimal control of a three-species Wanner-Gujer biofilm model with three dissolved substrates, in the absence of attachment and detachment.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study the optimal control of a three-species Wanner-Gujer biofilm model with three dissolved substrates, in the absence of attachment and detachment.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study the optimal control of a three-species Wanner-Gujer biofilm model with three dissolved substrates, in the absence of attachment and detachment. The controls act through the dynamic boundary conditions and represent either the influent substrate concentrations or the reactor dilution rate. By transforming the free-boundary problem into a fixed-domain system, we establish well-posedness, bounds on the biofilm thickness, and existence of optimal controls. We derive the sensitivity and adjoint systems and obtain first-order optimality conditions, including the characterisation of bang-bang and singular arcs. We also investigate a quasi-steady-state reduction and two control scenarios involving harmful and beneficial species. These lead to extinction estimates, reachability results and controllability criteria, including a Kalman analysis of a thin-film ODE model. Finally, we present numerical simulations illustrating the theoretical results and the behaviour of the optimal controls.",
    "source": "arxiv"
@@ -37,12 +37,12 @@
    "primary_category": "math.OC",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "We study the convergence of policy iteration algorithm (PIA) for stochastic control problems over finite horizon under Kullback--Leibler divergence regularization, where the control enters both the drift and the diffusion coefficient.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study the convergence of policy iteration algorithm (PIA) for stochastic control problems over finite horizon under Kullback--Leibler divergence regularization, where the control enters both the drift and the diffusion coefficient.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study the convergence of policy iteration algorithm (PIA) for stochastic control problems over finite horizon under Kullback--Leibler divergence regularization, where the control enters both the drift and the diffusion coefficient. We employ a Bellman residual argument together with local parabolic estimates and viscosity comparison to establish the local uniform convergence of the iterated value functions to the unique bounded continuous viscosity solution of the regularized HJB equation. This allows us to avoid the strong Hessian convergence across iterations. Moreover, we prove that the limiting value function is a local classical H\\\"older solution as well as the local $L^p$ convergence of the iterated policies towards the optimal policy. The methodology and PIA convergence are also extended to stochastic control problems with absorption, illustrated by a numerical example in proportional reinsurance.",
    "source": "arxiv"
@@ -816,54 +816,6 @@
     "why": "Sparse optimization underlies many signal-recovery and data-compression tasks, so faster or more reliable solvers have practical value. The paper's main claimed contribution is convergence guarantees that avoid some restrictive conditions used in earlier work, though the text alone does not show how broadly these conditions are relaxed or how the method compares beyond the compressed sensing tests mentioned."
    },
    "abstract": "A non-Euclidean gradient projection Newton pursuit method is proposed for solving sparsity constrained optimization problem via the Bregman distance. The method is also denoted as BGPNP. The method firstly constructs a gradient projection step based on the Bregman distance to ensure that the iterates satisfy the sparsity constraint. Then, when the support set becomes stable or the gradient norm is sufficiently small, a Newton pursuit step is introduced to improve local convergence efficiency. The BGPNP is proved to possess a sufficient descent property and the non-increasing monotonicity of the objective function values. The full convergence and linear convergence rate of the BGPNP are established under appropriate conditions, which do not involve the symmetry coefficient of Bregman distance and the $\\theta$-uniform condition. Moreover, the locally quadratical convergence rate of the BGPNP is also obtained. This method provides an effective algorithmic framework for sparse optimization in non-Euclidean setting. Numerical experiments on sparsity-constrained compressed sensing problems validate the competitive performance of BGPNP compared with existing leading solvers.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32785",
-   "title": "Mirror flow for semimartingale optimal transport",
-   "url": "https://arxiv.org/abs/2611.32785",
-   "authors": [
-    "Francois Buet-Golfouse",
-    "Ana\\\"is Despr\\'es",
-    "Anna Kazeykina",
-    "Zhenjie Ren"
-   ],
-   "label": "arXiv:2611.32785v1",
-   "primary_category": "math.OC",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Optimal transport: finding the cheapest way to reshape one probability distribution into another.\n- Semimartingale: a broad class of random processes (including Brownian-motion-driven ones) used to model prices and paths.\n- Dual problem: an equivalent reformulation in terms of a \"potential\" function; here the potential is what gets optimized.\n- Gradient descent: iteratively nudging a solution downhill; slow when the landscape is badly scaled (poorly conditioned).\n- Mirror descent: a variant that updates in a transformed space, which can fix poor scaling.\n- Geometric convergence: error shrinks by a fixed factor each step, i.e., exponentially fast.\n- Linearization: replacing a nonlinear update with its first-order approximation to make it computable.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes a mirror flow (a preconditioned mirror-descent scheme) for the dual problem of semimartingale optimal transport, proves geometric convergence of the continuous-time sequence, and gives a discrete first-order linearized scheme with a uniform-in-time error bound on accumulated linearization error under a smallness condition on initial error.",
-    "plain": "The paper looks at a family of \"best way to move one random process into another\" problems, which arise in mathematical finance and in some AI image-generation models. Standard gradient-descent solvers for these problems are slow because the function being minimized is badly scaled. The authors use a mirror-descent approach that reshapes the problem so it is easier to optimize, and they build a practical step-by-step version of it.",
-    "why": "Slow solvers are a practical bottleneck for these problems, so a better-conditioned method could matter for finance and generative modelling. The text reports a substantial efficiency gain only for one specific problem (SEMOT), so its wider reach is not established here."
-   },
-   "abstract": "Semimartingale optimal transport arises in a wide range of applications, including mathematical finance and flow-based generative models. A recurring computational challenge is that the dual energy functional is often poorly conditioned with respect to the dual potential, leading to slow convergence of gradient descent algorithms. To address this issue, we investigate a mirror flow approach that effectively preconditions the dual energy functional. We establish the geometric convergence of the mirror descent sequence. To obtain a practical numerical algorithm, we introduce a feasible discrete-time scheme based on first-order linearization. We prove that the scheme is well-defined and establish a uniform-in-time error bound for the accumulated linearization error, under a suitable smallness condition on the initial error. Finally, we apply the proposed mirror flow scheme to the specific-entropic martingale optimal transport (SEMOT) problem \\cite{BuetGolfouseEtAl2026SEMOT} and observe a substantial improvement in computational efficiency.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32004",
-   "title": "Beyond Classical Minimax Rates: Quantum Sampling in Gradient-Based Simulation Optimization",
-   "url": "https://arxiv.org/abs/2611.32004",
-   "authors": [
-    "Hao Cao",
-    "Jian-Qiang Hu",
-    "Mingjie Hu",
-    "Qixin Wang"
-   ],
-   "label": "arXiv:2611.32004v1",
-   "primary_category": "quant-ph",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Simulation optimization: tuning inputs to a model that returns noisy outputs rather than exact values.\n- Gradient: the slope of the objective, telling you which direction to adjust inputs.\n- Finite differences: estimating a slope by running the system at two slightly different inputs and comparing.\n- Convex problem: one with a single bowl-shaped optimum, so local search can find it.\n- Convergence rate / query complexity: how fast the error shrinks as the number of simulation runs N grows; a larger exponent means faster improvement.\n- Minimax optimal: the best achievable worst-case rate, and no method can do better for that class of problems.\n- Quantum mean estimation: a quantum-computing method that estimates an average with fewer samples than classical averaging, under the assumption that quantum queries are available.",
-    "difficulty": "research-level",
-    "one_liner": "For convex simulation optimization with noisy gradient estimates, the paper shows quantum mean estimation applied to paired finite differences improves the query-complexity exponent from classical N^{-2/3} to N^{-4/3}, with coupling-dependent variants and claimed matching minimax lower bounds for fixed dimension.",
-    "plain": "The paper looks at how to find the best setting of a system when you can only learn about it through noisy simulations, and each simulation run is expensive. The authors estimate slopes (gradients) by comparing nearby simulation runs, and they use a quantum computing technique for averaging noisy results to get more accurate slopes from the same number of runs. They report that this speeds up how quickly the error shrinks as the budget of runs grows, and that the resulting rates cannot be beaten under the stated assumptions.",
-    "why": "It claims a concrete change in how query budget translates into accuracy, backed by lower bounds, which matters for anyone designing costly simulation-based optimization. Its practical relevance depends on whether quantum sampling hardware can actually supply the required queries; the text does not address that."
-   },
-   "abstract": "We study gradient-based search for a class of convex simulation optimization problems with gradients estimated from noisy outputs. With independent outputs, the optimal classical convergence rate for the expected objective gap is of order $O(N^{-2/3})$, where $N$ is the query budget. We apply quantum mean estimation to paired finite differences and progressively increase their estimation accuracy as the perturbations shrink, improving the convergence rate to $O(N^{-4/3})$. Furthermore, we show that coupling nearby evaluations improves the classical and quantum convergence rates to $O(N^{-2/(3-\\kappa)})$ and $O(N^{-4/(3-\\kappa)})$, respectively, where $\\kappa\\in[0,1]$ describes the variance reduction in paired outputs. Thus, quantum estimation halves the accuracy exponent in query complexity across coupling orders. Moreover, we establish matching lower bounds and show that these accuracy exponents are minimax optimal for fixed decision dimension, even when query locations and batch sizes are adaptive. Reconstruction from feasible differences retains the exponents when every simulation query must be feasible and accommodates boundary optima.",
    "source": "arxiv"
   }
  ]

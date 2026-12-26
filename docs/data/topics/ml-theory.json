@@ -1,6 +1,6 @@
 {
  "slug": "ml-theory",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.40461",
@@ -17,12 +17,12 @@
    "primary_category": "stat.ML",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Conformal prediction provides distribution-free uncertainty quantification under exchangeability, but adapting to covariate shift introduces additional assumptions and estimation challenges.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Conformal prediction provides distribution-free uncertainty quantification under exchangeability, but adapting to covariate shift introduces additional assumptions and estimation challenges.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Conformal prediction provides distribution-free uncertainty quantification under exchangeability, but adapting to covariate shift introduces additional assumptions and estimation challenges. Existing methods are typically evaluated in isolated, favorable regimes and rely on distinct theoretical guarantees, making it difficult for practitioners to identify appropriate strategies without a systematic comparison. Accordingly, we benchmark several methods for conformal prediction under covariate shift against standard split conformal prediction (SCP) as a baseline. The methods generally fall into four major classes: weight-based methods (WCP and entropy balancing), estimating-equation calibration (DRP), conditional and shift-class guarantee methods (CPCG), and distributionally robust methods (DRO-CP, iso-DRL, and WRCP). We compare these methods across four low-dimensional and three high-dimensional simulation settings and one real-world dataset, evaluating target coverage, predictive efficiency, and computational cost using ridge regression predictors and absolute residuals as nonconformity scores. We further examine sensitivity to the choice of propensity score models for density-ratio methods and to radii for distributionally robust methods. In the low-dimensional settings, entropy balancing and WCP under a correctly specified propensity score model achieve near-nominal coverage with finite intervals throughout, whereas propensity score model choice and radius selection substantially affect coverage and interval width. Across the high-dimensional and real-data settings, no method consistently combines near-nominal coverage with informative intervals, highlighting persistent challenges under high dimensionality and poor overlap. We release a unified Python package implementing all evaluated methods, enabling practitioners to apply them to their own data.",
    "source": "arxiv"
@@ -40,12 +40,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "We study learning with erasures, where each training sample reveals its label and a random subset of its input coordinates.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study learning with erasures, where each training sample reveals its label and a random subset of its input coordinates.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study learning with erasures, where each training sample reveals its label and a random subset of its input coordinates. Each coordinate is retained independently with probability $q$, and the goal is to predict on fully observed inputs. Which concept classes can be learned from polynomially many such samples, and which admit polynomial-time algorithms? We answer these questions for halfspaces with margin $\\gamma$ on the unit ball in $\\mathbb{R}^d$. For fixed $q\\in(0,1)$ and constant accuracy and confidence, we show that the distribution-free sample complexity is $\\exp(\\Theta_q(\\min\\{d,1/\\sqrt{\\gamma}\\}))$. We give a proper learner with running time polynomial in the dimension and sample size, and prove a matching statistical lower bound against computationally unrestricted, possibly improper learners. The algorithm uses a low-degree convex polynomial loss with unbiased gradient estimates from erased samples. The lower bound combines moment matching with contraction of Hermite components under coordinate erasure. In contrast, we show that access to independent, fully observed unlabeled samples from the same input distribution removes this exponential cost. Our algorithm uses $O_q(1/\\gamma^2)$ erased labeled samples and the same number of clean unlabeled samples.",
    "source": "arxiv"
@@ -822,50 +822,6 @@
     "why": "The work refines theoretical limits on how efficiently robust AI decision-making can be learned, which matters for making such methods reliable when deployed conditions shift. The text is limited to the abstract, so it does not show practical impact or experiments, and the significance beyond theory is unclear from this text alone."
    },
    "abstract": "In this paper, we study distributionally robust reinforcement learning with Kullback--Leibler (KL) divergence-defined uncertainty sets. The goal is to find a policy that maximizes the robust value function, defined as the worst-case value over all transition kernels in the uncertainty set. Assuming access to a generative model, we aim to understand the sample complexity of finding an $\\epsilon$-optimal robust policy. The best-known sample complexity results in the literature show a non-trivial gap of $\\mathcal{O}\\{\\max\\{p_\\wedge^{-1}(1-\\gamma)^{-1},(1-\\gamma)^{-2}\\}\\}$ between the upper and lower bounds, where $p_\\wedge$ denotes the minimum positive transition probability of the nominal transition kernel, and $\\gamma$ is the discount factor. More importantly, existing results on the lower bound only cover a limited range of the uncertainty level. In this paper, we develop tighter and complete upper and lower bounds for robust RL with KL-defined uncertainty sets. Our upper bound is the tightest among all existing studies, and it improves upon the best-known bound by at least the order of $\\mathcal{O}(\\min\\{p_\\wedge^{-1},(1-\\gamma)^{-1}\\})$ for uncertainty level $\\delta\\in(0,1)$. Furthermore, our lower bound holds for any uncertainty level. Our upper and lower bounds (nearly) match in various regimes, providing improved results for this problem.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31608",
-   "title": "Instance-Dependent Bandit Convex Optimization in One Dimension",
-   "url": "https://arxiv.org/abs/2611.31608",
-   "authors": [
-    "Felix Breuer",
-    "Alireza Bakhtiari",
-    "Kevin Jamieson"
-   ],
-   "label": "arXiv:2611.31608v1",
-   "primary_category": "stat.ML",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Multi-armed bandit: choosing where to sample next and learning from noisy rewards.\n- Fixed-confidence setting: the learner must stop with a guaranteed error level, and the goal is to minimize the number of samples used.\n- Convex function: a bowl-shaped curve with a single lowest point, the minimizer.\n- Sublevel set: the set of points where the curve lies below a given height.\n- Instance-dependent vs. minimax: instance-dependent bounds depend on the specific problem; minimax bounds are worst-case over all problems in a class.\n- Simple regret: how far the chosen point is from the best value.\n- Sample complexity: the number of measurements needed.",
-    "difficulty": "research-level",
-    "one_liner": "The paper studies instance-dependent sample complexity for one-dimensional stochastic bandit convex optimization in the fixed-confidence setting, showing a matching-rate result for minimizer localization but no comparable instance-dependent gain for simple regret.",
-    "plain": "The paper looks at how many noisy measurements are needed to find the lowest point of an unknown curve when each measurement is a costly test at a chosen spot. It asks whether the answer depends on how the specific curve is shaped, not just on worst-case bounds. The authors find that locating the minimizer can be done faster on easier curves, while merely finding a point that is nearly as good as the best one cannot be sped up in the same way.",
-    "why": "The result separates two goals that are often treated as one, which may matter for designing adaptive experiments and sequential testing. The text does not show broader impact beyond this one-dimensional theory, so its reach beyond that setting is unclear."
-   },
-   "abstract": "We study the instance-dependent sample complexity of one-dimensional stochastic bandit convex optimization in the fixed-confidence setting. First, we consider minimizer localization, where the learner seeks to identify a point within distance $\\varepsilon$ of the unique minimizer. We introduce a new instance-dependent quantity $\\Delta_\\varepsilon(f)$, corresponding to the threshold for which the sublevel set of $f-\\min f$ has length $2\\varepsilon$. We prove a lower bound of order $\\Delta_\\varepsilon(f)^{-2}$ and give a bisection-style algorithm that matches this rate up to logarithmic factors. We then revisit the simple-regret setting, where the goal is to identify an $\\varepsilon$-optimal point. Surprisingly, no comparable instance-dependent improvement is possible: every correct algorithm has sample complexity of order $\\varepsilon^{-2}$ on every instance, matching the minimax rate up to constants. Together, these results separate the statistical complexity of minimizer localization from that of simple-regret optimization in one-dimensional convex bandits.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33023",
-   "title": "PAC-style Bounds on the Conditional Validity of Conformal Predictors",
-   "url": "https://arxiv.org/abs/2611.33023",
-   "authors": [
-    "Nicolo Colombo"
-   ],
-   "label": "arXiv:2611.33023v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Prediction sets: instead of one predicted value, a model returns a range or set of plausible outcomes.\n- Coverage: the fraction of cases where the true outcome falls inside the set; the target here is 1 minus alpha (for example 90%).\n- Marginal vs. conditional validity: marginal means the rate holds averaged over all inputs; conditional means it holds for each kind of input.\n- Calibration data: a held-out sample used to set the size of the prediction sets.\n- PAC-style bound: a guarantee of the form \"with high probability, the true quantity is at least this large.\"\n- Markov and Cantelli inequalities: standard probability tools that bound how far a random quantity can stray from its average, using only its mean (and variance for Cantelli).\n- Hoeffding argument: a classic tool giving finite-sample confidence limits on an average.",
-    "difficulty": "research-level",
-    "one_liner": "The paper derives PAC-style probabilistic lower bounds on input-conditional coverage of conformal predictors, using Markov and Cantelli inequalities, and proposes conditional-coverage variance as an estimable measure of conditional validity.",
-    "plain": "Conformal prediction is a way to output a set of likely answers, rather than a single answer, with a promised long-run success rate. That promise holds on average across all inputs, but it can be off for particular kinds of inputs. This paper gives probability-based guarantees on how well the coverage holds for a given input, using only a finite amount of calibration data.",
-    "why": "Guarantees that hold for specific subgroups or individual inputs matter in settings such as medical or safety decisions, where average success can hide failures. The text suggests the variance of conditional coverage could serve as a practical check of this, but the abstract alone does not show how well this works in practice."
-   },
-   "abstract": "Conformal prediction sets are guaranteed to be marginally valid over the attribute space, but local coverage can diverge from the user-defined target $1-\\alpha$. Constructing conditionally valid prediction sets with finite calibration data is impossible for a general data-generating distribution. We derive PAC-type probabilistic lower bounds on the input-conditional coverage of any conformal predictor, without assumptions on the data distribution. They are based on the Markov and Cantelli inequalities and adapt to both calibration-marginal and calibration-conditional setups. A tighter, model-dependent Cantelli bound depends on the variance of the conditional coverage and is estimable from data using a fully non-asymptotic Hoeffding argument. The results suggest conditional-coverage variance as a scalable and theoretically motivated empirical measure of conditional validity.",
    "source": "arxiv"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "slug": "information-theory",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.40124",
@@ -13,12 +13,12 @@
    "primary_category": "cs.IT",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "In 2004, Li and Li conjectured that network coding cannot outperform fractional routing for multiple unicast in undirected networks.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In 2004, Li and Li conjectured that network coding cannot outperform fractional routing for multiple unicast in undirected networks.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In 2004, Li and Li conjectured that network coding cannot outperform fractional routing for multiple unicast in undirected networks. Zhang, Li and Li recently refuted the conjecture, as did Braverman and He independently. Together with an earlier amplification theorem of Braverman, Garg and Schvartzman, these results show that the advantage can exceed any constant. How large can it be for $k$ independent unicast pairs? We show that the worst-case ratio of coding capacity to fractional routing rate is $\\Theta(\\log k)$, matching the classical upper bound from multicommodity flow-cut theory. For every sufficiently large $k$, we construct a simple connected undirected network with shared unit edge capacities and $2k$ distinct terminal leaves. On this network, the cut bound and the zero-error linear coding capacity over $\\mathbb{F}_{4096}$ are both one, whereas the maximum common rate of fractional routing is $O(1/\\log k)$. A fixed field and linear operations therefore suffice to achieve the largest order of advantage possible even for nonlinear codes. An end-to-end, unconditional formal proof of the main theorem has also been verified in Lean 4 using only the three standard logical axioms.",
    "source": "arxiv"
@@ -35,12 +35,12 @@
    "primary_category": "stat.ME",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Consider a finite sample from an unknown discrete distribution.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Consider a finite sample from an unknown discrete distribution.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Consider a finite sample from an unknown discrete distribution. Inferring the underlying multinomial parameters is a fundamental problem in statistics, information theory, and related fields. A common approach is to construct simultaneous confidence intervals for all parameters. The popular Sison--Glaz (SG) scheme assigns intervals of equal length to all symbols, regardless of their empirical frequencies. In this work, we introduce adaptive SG, a generalization in which the interval length of each symbol is proportional to its estimated standard error. We establish asymptotically exact coverage and show that, under mild conditions, adaptive SG achieves a smaller asymptotic expected volume than SG and the classical Goodman and Quesenberry--Hurst schemes. We further show that adaptive SG is nearly optimal compared to an oracle that knows the underlying distribution, with the performance gap vanishing as the alphabet size increases. Finally, our experiments demonstrate substantial finite-sample improvements over SG, particularly for long-tailed distributions.",
    "source": "arxiv"
@@ -818,52 +818,6 @@
     "why": "Multi-agent LLM systems are increasingly used for joint reasoning, so knowing whether failures come from fundamental limits or from poor communication habits matters for designing them. The link to communication complexity and information loss gives the work a principled footing, though the text alone does not show how broadly the findings generalize beyond the authors' experiments."
    },
    "abstract": "When evidence is distributed across LLM agents, a team may collectively possess all the information needed for a decision yet fail to use it effectively. What must agents communicate for accurate joint predictions, and when does interaction help? We study three requirements for effective communication: sufficiency of the information conveyed, selection of relevant evidence, and utilization of received information. Drawing on information theory and communication complexity, we develop a framework that combines theoretical benchmarks with controlled experiments and message-level analyses. We find that local probability reports can discard essential information, with theoretical information loss closely matching observed performance penalties. Query-first interaction improves predictions when relevant evidence depends on a private query, but compact one-shot representations can eliminate this advantage. Even when sufficient information is communicated, agents may fail to select or use it correctly. Together, these findings distinguish fundamental communication limits from failures in how LLM agents communicate and use information.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31840",
-   "title": "Multi-User Linear Precoder Optimization for Obfuscation-Aided Mixed Regular and Wiretap Coding",
-   "url": "https://arxiv.org/abs/2611.31840",
-   "authors": [
-    "Bastian Loss",
-    "Ahmad Nimr",
-    "Gerhard Fettweis"
-   ],
-   "label": "arXiv:2611.31840v1",
-   "primary_category": "cs.IT",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Wiretap coding: a way to send data so an eavesdropper learns almost nothing, relying on the receiver having a better channel.\n- Regular (ordinary) channel coding: standard error-correction that maximizes data rate without secrecy.\n- Secrecy rate: the amount of data per use of the channel that stays hidden from the eavesdropper.\n- Obfuscation: scrambling the data with a secret key so it is unreadable without that key.\n- Linear precoding: the transmitter weights signals across multiple antennas to aim beams at chosen users.\n- Beampattern: a map of how signal strength varies with direction, used to see where a transmitter sends energy.\n- Line-of-sight (LoS) channel: a channel dominated by a direct path between transmitter and receiver, modeled from geometry.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes a generalized obfuscation-aided mixed wiretap/regular coding system built on multi-user linear precoding, formulates the precoder optimization with a minimum secrecy rate constraint, and studies it with simulations on a geometric two-user line-of-sight channel.",
-    "plain": "Wireless signals can be overheard by an eavesdropper, and a common defense is \"wiretap coding,\" which hides data by exploiting the fact that the intended receiver has a better channel than the eavesdropper. When that advantage is small, this defense sharply cuts how much data can be sent. This paper studies a mixed scheme: a short secret is protected with wiretap coding, and that secret is used to scramble the main data, which is then sent with ordinary error-correcting code. The authors design how the transmitter aims its signals for two users and report simulation results on how the scheme behaves.",
-    "why": "It addresses a practical limit of physical-layer security, where secrecy is provided by the channel itself rather than by encryption, and it may matter for future wireless systems. The text reports simulation results only, so its practical significance beyond the modeled geometric channel is not established."
-   },
-   "abstract": "Physical-layer security has attracted considerable research interest with the development of quantum computing. One prominent approach is wiretap coding, which exploits the channel advantage of a legitimate receiver over an eavesdropper to achieve secure communication. However, under unfavorable channel conditions, wiretap coding can significantly reduce the achievable rate compared to regular channel coding. Mixed coding alleviates this limitation by using wiretap coding to protect a short secret required for obfuscation, while the obfuscated payload is encoded using regular channel coding. In this work, we propose a generalized obfuscation-aided mixed-coding system based on the multi-user (MU)-linear precoding (LP) architecture that unifies existing approaches employing different obfuscation functions. We then formulate the corresponding precoder optimization problem, abstracting the obfuscation function through a minimum secrecy rate constraint. Numerical simulations using a geometric two-user line-of-sight (LoS) channel demonstrated how the minimum secrecy rate requirement determines the operating point of mixed coding between regular and wiretap coding. Subsequent beampattern analysis revealed a key synergy between mixed coding and precoding: Mixed coding enables individual beam shaping for the two coding layers. Finally, spatial analysis showed that mixed coding offers the largest sum-rate gains when users are positioned at similar angles.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32192",
-   "title": "Self-Orthogonal Minimal Codes from n-to-1 Mappings",
-   "url": "https://arxiv.org/abs/2611.32192",
-   "authors": [
-    "Qin Du",
-    "Ziling Heng",
-    "Jun Zhang"
-   ],
-   "label": "arXiv:2611.32192v1",
-   "primary_category": "cs.IT",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Linear code: a set of vectors over a finite field (a number system with finitely many elements) closed under addition and scaling; its weight is the count of nonzero entries in a codeword.\n- Weight distribution: how many codewords have each possible weight; it reveals a code's error-correcting behaviour.\n- Self-orthogonal code: a code whose codewords are orthogonal to one another, a property needed for quantum error-correcting codes.\n- Minimal code: a code where no codeword's support is contained in another's; this lets its supports define access rules for secret sharing.\n- n-to-1 mapping: a function where exactly n inputs share each output value; Walsh spectrum and linearized polynomials are standard tools for analysing such functions.\n- Skew polynomial ring: a generalisation of ordinary polynomials in which variables do not commute, with a \"right greatest common divisor\" used as the key computational tool.",
-    "difficulty": "research-level",
-    "one_liner": "Using right greatest common divisors of skew polynomials to find kernel dimensions of linearized polynomials, the paper derives exact weight distributions and proves minimality and self-orthogonality for linear codes from three families of n-to-1 mappings over finite fields.",
-    "plain": "This paper is about error-correcting codes, the mathematical recipes used to protect data from corruption. It studies codes built from certain functions that map many inputs to one output, and it is hard to count how often their codewords have each weight for complicated functions. The authors use an algebraic tool called skew polynomial rings to work out those counts for two new function families and one known family, and they show the resulting codes have two useful properties.",
-    "why": "The codes are claimed to be both self-orthogonal, which is the property used in building quantum error-correcting codes, and minimal, which is the property used in secret-sharing schemes, so one family could serve both purposes. The text does not say how these codes would perform in practice, so the practical significance is unclear from this text alone."
-   },
-   "abstract": "Self-orthogonal codes are central to the construction of quantum error-correcting codes, and minimal codes yield secret-sharing schemes whose access structures are read off from the supports of their codewords. A code that is both self-orthogonal and minimal therefore serves both purposes at once, so that a single family of codes can produce a quantum code and a secret-sharing scheme simultaneously. Linear codes arising from n-to-1 mappings over finite fields are a natural source of such codes and have attracted considerable attention recently, yet their parameters and weight distributions remain difficult to determine: for most high-degree functions the Walsh spectra cannot be computed directly, and it is precisely these weights on which the analysis of minimality and self-orthogonality rests. We address this difficulty through the algebraic theory of skew polynomial rings. Using the right greatest common divisor of skew polynomials, we determine the dimensions of the kernel spaces of the linearized polynomials associated with the n-to-1 mappings, which in turn yield the weight distributions of the corresponding codes. With this method we treat two newly constructed families of n-to-1 functions together with one known family, and obtain the exact weight distributions of the resulting codes; we further prove that all of these codes are minimal and self-orthogonal. Each family therefore simultaneously yields a quantum error-correcting code and a secret-sharing scheme, with explicitly determined parameters and access structures. This work offers a new perspective for determining the parameters of linear codes derived from n-to-1 mappings.",
    "source": "arxiv"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "slug": "reinforcement-learning",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.41298",
@@ -16,12 +16,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Distributionally robust offline RL addresses the challenge of distribution shift of deployment environment by optimizing policies against an uncertainty set of environment dynamics.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Distributionally robust offline RL addresses the challenge of distribution shift of deployment environment by optimizing policies against an uncertainty set of environment dynamics.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Distributionally robust offline RL addresses the challenge of distribution shift of deployment environment by optimizing policies against an uncertainty set of environment dynamics. The uncertainty-set design is critical: it should capture diverse distribution shifts for robustness while excluding unrealistic shifts that lead to overly pessimistic policies. Existing methods often assume rectangular uncertainty, which can combine locally worst-case transitions that cannot coexist in a single environment. Many also rely on standard distribution discrepancy measures:{\\Phi}-divergences ignore support-space geometry, while Wasserstein sets can be computationally challenging in high-dimensional continuous settings. To capture non-rectangular, diverse yet plausible shifts, we construct a generative uncertainty set using flow models which can generate diverse and plausible trajectories. The proposed set captures temporally coupled dynamics shifts through shared model parameters while maintaining consistency with offline data via a tractable flow-matching constraint that implies a Wasserstein bound. Building on this uncertainty model, we develop Generative Uncertainty-Augmented Robust Offline RL (GURO-RL), which addresses value evaluation and adversarial optimization under flow-based uncertainty and finite offline data. Experiments across multiple applications demonstrate that GURO-RL improves policy robustness under diverse distribution shifts.",
    "source": "arxiv"
@@ -42,12 +42,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Reinforcement learning from human feedback relies on reward models trained on annotated responses to capture preferences, but the annotations may systematically overemphasize superficial attributes such as response length or formatting.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Reinforcement learning from human feedback relies on reward models trained on annotated responses to capture preferences, but the annotations may systematically overemphasize superficial attributes such as response length or formatting.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Reinforcement learning from human feedback relies on reward models trained on annotated responses to capture preferences, but the annotations may systematically overemphasize superficial attributes such as response length or formatting. Such biases can propagate into learned rewards and contribute to reward hacking. While multi-aspect feedback offers finer-grained supervision and has been shown to improve reward-model robustness, it does not by itself eliminate biases in the annotation process. We further exploit the structure of multi-aspect feedback to audit annotation faithfulness using \\textbf{Annotation Predictive Contrast} (AP-Contrast), the reduction in label prediction loss achieved by conditioning on the evaluation rubric. We calibrate and convert these contrasts into normalized weights for reward-model training. Extensive experiments show that reweighting weakens associations between learned rewards and multiple superficial response attributes, with aspect-dependent reductions that suggest sensitivity to the evaluation criterion. The resulting reward models also show improved robustness to misleading response cues while maintaining or improving general judging accuracy.",
    "source": "arxiv"
@@ -871,55 +871,6 @@
     "why": "Choosing among a finite set of skills, instead of outputting continuous motor commands, could make long-horizon planning easier to structure. The paper's central idea, that skills should be defined by the states they lead to, is a clear conceptual point, though the text alone does not show how well it generalizes beyond the benchmarks tested."
    },
    "abstract": "We seek to learn discrete skill abstractions to facilitate long-horizon, goal-conditioned reinforcement-learning (RL) tasks. Recent approaches have shown success by quantizing actions via clustering or reconstruction. However, these objectives lead to skills that are not directly related to what the current state affords or what the goal requires. Instead, we argue that goal-directed skills should be driven by \\emph{how they affect the state} of the agent. To realize this, we introduce a novel quantization method for action chunks that optimizes next-state predictions conditioned on the current state and action. This objective encourages skills to be distinguished by the future states they lead to, resulting in a vocabulary that spans diverse outcomes reachable from a given state. Our framework can easily be paired with common offline RL methods by replacing their continuous actor head with a discrete one that selects among the learned skills. We can execute these skills in the environment by converting them back to continuous actions using a trained low-level controller. Experiments on benchmark navigation and manipulation tasks largely show substantial and consistent improvements over both the continuous-actor baselines and reconstruction-based discretizations. Our project page can be found at: https://burcukilic.github.io/projects/effect-driven-skill-abstractions/.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32013",
-   "title": "To Critic Or Not To Critic",
-   "url": "https://arxiv.org/abs/2611.32013",
-   "authors": [
-    "Jason Wei",
-    "George Pu",
-    "Jingxuan Fan",
-    "Yuan Emily Xue",
-    "Yuan Christy Li"
-   ],
-   "label": "arXiv:2611.32013v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Reinforcement learning (RL): training by rewards from trial and error.\n- Policy gradient: the direction in which to nudge a model so it earns more reward.\n- Critic / value function: a learned estimate of expected future reward, used to judge actions.\n- Advantage: how much better an action was than expected.\n- Bias vs. variance: a noisy estimate (high variance) versus one that is systematically off (bias). Critics reduce noise but can introduce bias when they are wrong.\n- Bootstrapping: updating estimates using other estimates, which can propagate errors.\n- Batch size: how many examples are used per update; larger batches give less noisy gradients.\n- PPO and GRPO: two popular RL algorithms; GRPO scores each attempt relative to its group, with no critic.",
-    "difficulty": "research-level",
-    "one_liner": "An empirical study of when a learned critic (PPO) beats critic-free group-based advantage estimation (GRPO) in RL, framed as a bias-variance tradeoff in gradient direction across batch sizes, horizons, and domains including LLM tasks.",
-    "plain": "Training AI systems with trial-and-error rewards often uses one of two methods: one trains a helper \"critic\" that estimates how good each step is, and the other skips the helper and compares a group of attempts instead. This paper asks when the helper is worth its cost. Across more than 1,200 training runs, the authors find that the helper-based method tends to win when batches of training data are small, while the simpler group method catches up as batches grow, and needs bigger batches on longer, harder tasks.",
-    "why": "Many recent language-model training results compare these two methods without a clear rule for which to use, so a set of conditions for the choice is useful to practitioners. The text reports the trends but does not show how far they generalize beyond the tasks tested."
-   },
-   "abstract": "As large language models tackle longer and more complex tasks, understanding when a critic improves the efficiency of reinforcement learning (RL) becomes increasingly important. Proximal Policy Optimization (PPO) trains a critic to reduce variance and provide fine-grained credit assignment, while Group Relative Policy Optimization (GRPO) drops the critic and avoids the bias of bootstrapping from the critic's value estimates. Although recent critic-based methods have reported strong performance relative to GRPO, it remains unclear when each approach is preferable. We argue that there is no universal answer; instead, the choice depends on several interacting factors, including batch size, critic reliance, and task complexity. We study the bias-variance tradeoff in terms of gradient direction, measuring how closely each method's gradient estimates align with the true policy gradient as batch size grows. Under a shared actor objective, we compare GRPO with PPO in control tasks, short-horizon math, and long-horizon terminal agents. Across more than 1,200 training runs, including 96 with LLMs, we find that PPO generally leads at small batch sizes, while GRPO often overtakes heavily bootstrapped PPO and reaches parity with lightly bootstrapped PPO at larger batches. At longer horizons and in more complex domains, GRPO needs larger batches to catch up to PPO's performance. Accounting for training compute, critics pay off at small budgets, but their returns diminish at larger budgets.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32884",
-   "title": "Lazy Agents Answer Against Their Own Beliefs: Reinforcement Learning with Verifiable Beliefs Teaches Them to Act on What They Believe",
-   "url": "https://arxiv.org/abs/2611.32884",
-   "authors": [
-    "Richmond Sin Jing Xuan",
-    "Peilin Feng",
-    "Wenbin Wang",
-    "Soujanya Poria"
-   ],
-   "label": "arXiv:2611.32884v1",
-   "primary_category": "cs.AI",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Reinforcement learning: training by rewarding actions that lead to good outcomes.\n- Reward signal: the score the agent gets; an end-of-episode reward only scores the final answer.\n- Posterior: the probability distribution over possible answers given the evidence seen so far.\n- Vision-language model: an AI model that takes both images and text as input.\n- GRPO and PPO: two common reinforcement learning training algorithms; the paper compares against them.\n- Process reward from an LLM judge: a score on intermediate steps given by another language model.\n- GPU-hours: a measure of computing cost.\n- Laziness here means committing to an answer before the evidence supports it.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes RLVB, a reinforcement learning reward that uses the simulator's exact posterior over the answer to teach vision-language agents when to stop gathering evidence and commit, and introduces the Pro Worlds visual-puzzle benchmark.",
-    "plain": "AI agents solving multi-step tasks often give an answer too early, before they have seen enough evidence. The authors train agents with a reward that checks, during training only, whether the evidence so far already settles the answer, and rewards the agent for exploring when it does not and for answering when it does. They report gains over the base model on nine test settings, with some of the tests using tasks not seen in training.",
-    "why": "Premature guessing is a practical failure for agents that work through long tasks, and the paper's point that a final-answer-only reward cannot teach timing is a clear, testable claim. The approach's reliance on a simulator that can compute the exact answer probability during training limits where it applies, so its wider relevance is uncertain."
-   },
-   "abstract": "AI agents working on long tasks often commit to an answer before they have enough evidence, a behavior called laziness. In our evaluations, they frequently commit even while their stated belief still names several possible answers. An outcome reward at the end of the episode scores only the final answer, so it cannot teach the agent when to commit, because a lucky guess receives the same reward as an answer backed by evidence. During training, however, the simulator can compute the exact posterior over the answer at every step and tell whether the evidence is already enough. We propose Reinforcement Learning with Verifiable Beliefs (RLVB), which rewards the agent for taking further steps while this posterior still allows several answers and for committing once the evidence is sufficient. The reward needs no judge, critic or reward model, and it never reads the belief line the agent writes before each action. We also introduce Pro Worlds, a benchmark of visual puzzles where the agent views a large world through a small window. We evaluate three vision-language models on three benchmarks, two of which are never seen in training. RLVB improves the base model in all nine settings, by 17.1% on average. Under the outcome reward, GRPO and PPO fall below the base model on average. RLVB also outperforms PPO with a process reward from an LLM judge by 9.3% on average while using 1.6 times fewer GPU-hours. The trained agent answers with sufficient evidence in 51%, 12% and 74% of the episodes on the three benchmarks, against 8%, 0.4% and 36% for the base model. Its accuracy gain therefore comes from answering more often at high levels of evidence. The belief line shows how the agent reaches this evidence: it acts on its own belief. It commits at only 0.1 to 2.2% of the turns at which the evidence is insufficient and its line still names several answers, against 3 to 68% for the base model.",
    "source": "arxiv"
   }
  ]

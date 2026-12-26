@@ -1,6 +1,6 @@
 {
  "slug": "oncology",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "medrxiv:10.64898/2026.12.22.26371252",
@@ -29,12 +29,12 @@
    "primary_category": "oncology",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Microsatellite instability is an important biomarker for DNA mismatch-repair deficiency that can be used to classify cancer and guide treatment.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Microsatellite instability is an important biomarker for DNA mismatch-repair deficiency that can be used to classify cancer and guide treatment.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Microsatellite instability is an important biomarker for DNA mismatch-repair deficiency that can be used to classify cancer and guide treatment. We previously described how partial bisulfite mutagenesis suppresses PCR slippage. Here we used this approach, which we call STORM, to compare molecular repeat lengths at 1,260 microsatellite loci (630 C and 630 AC repeats) in endometrial and ovarian biopsies from 97 patients with those in matched blood. The proportion of C loci with excess length changes separated the biopsies into two distinct nonoverlapping groups: 19 microsatellite instability-high (MSI-H) and 78 microsatellite stable (MSS) biopsies. At C repeats, MSS changes were mostly single-unit shifts at one allele, whereas MSI-H changes were larger and often involved both alleles. In simulated dilutions of biopsy DNA with matched blood DNA, median detection limits at the scale of the current assay were 0.50% tumor fraction for MSI-H and 8.3% for MSS. The share of the signal from multi-unit changes also supported classification as MSI-H or MSS. The MSI assignments agreed with mismatch-repair protein staining in 65 of 68 biopsies. On re-review, two of the three discordant staining calls were revised. In the remaining biopsy, whole-genome sequencing supported the STORM classification. Resolving changes as small as a single repeat unit reveals a measurable tumor signal even in cancers classified as microsatellite stable.",
    "source": "medrxiv"
@@ -61,12 +61,12 @@
    "primary_category": "oncology",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Background: Distinguishing low-grade and high-grade intraductal papillary mucinous neoplasms (IPMNs) from IPMN-derived and non-IPMN-derived pancreatic ductal adenocarcinoma (PDAC) remains challenging using clinical characteristics alone.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background: Distinguishing low-grade and high-grade intraductal papillary mucinous neoplasms (IPMNs) from IPMN-derived and non-IPMN-derived pancreatic ductal adenocarcinoma (PDAC) remains challenging using clinical characteristics alone.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background: Distinguishing low-grade and high-grade intraductal papillary mucinous neoplasms (IPMNs) from IPMN-derived and non-IPMN-derived pancreatic ductal adenocarcinoma (PDAC) remains challenging using clinical characteristics alone. We examined clinical classification first and then evaluated whether mutation profiling provides complementary information. Methods: We analyzed 34 tissue samples (12 low-grade IPMN, 7 high-grade IPMN, 7 IPMN-derived PDAC, and 8 non-IPMN-derived PDAC) with available clinical characteristics and targeted genomic profiling. Clinical-only classifiers, clinical classifiers with added binary gene-level mutation flags, and mutation-only and late-fusion classifiers were evaluated using repeated cross-validation and label permutation testing. In a secondary analysis, the same framework was used to predict high-risk stigmata, worrisome features, and main-duct communication. Mutation-based classification used all called variants, somatic and germline, and was repeated after removal of germline variants and of variants below 0.5% or 5% allele frequency. Mutation recurrence, variant allele frequencies, sample overlap, and SBS96 mutational signatures were characterized descriptively, with signatures extracted from germline-filtered variants at or above 5% allele frequency. Results: Clinical-only classifiers achieved moderate and variable discrimination across the four classes (per-class AUC 0.50-0.76); the nine-variable Kyoto model reached a macro one-versus-rest AUC of 0.663 (permutation p = 0.0198). Adding binary mutation flags for KRAS, GNAS, TP53, and RB1 did not improve the clinical models (macro AUC 0.668 with the Kyoto variables), and the flags alone did not discriminate the groups above chance (macro AUC 0.544). In the 31 patients with SBS96 data, mutation-only AUCs were 0.65, 0.81, 0.50, and 0.70 for low-grade IPMN, high-grade IPMN, IPMN-derived PDAC, and non-IPMN-derived PDAC, respectively. An equal-weight late-fusion model yielded corresponding AUCs of 0.70, 0.80, 0.64, and 0.73 (macro AUC 0.719, versus 0.667 for mutation-only and 0.646 for clinical-only). When germline variants were removed, the mutation-only macro AUC decreased to 0.608 with a 0.5% allele-frequency threshold and to 0.424 with a 5% threshold, and the fusion macro AUC decreased to 0.663 and 0.559, respectively. Neither clinical nor mutational features predicted high-risk stigmata or worrisome features (AUC 0.37-0.67; all p > 0.33), and main-duct communication was predicted only weakly (fusion AUC 0.610, p = 0.18). KRAS (24/34), GNAS (14/34), and TP53 (10/34) were the most frequently mutated genes. De novo SBS96 analysis of germline-filtered variants with an allele frequency of at least 5% identified four signatures, one of which matched DNA polymerase epsilon (POLE) proofreading deficiency and was carried by the single POLE-mutant, hypermutated IPMN-derived PDAC; the remaining signature assignments require caution since they may reflect technical rather than biological variation. Conclusions: Clinical and genomic features contained partly complementary discriminatory information, particularly for high-grade IPMN, that simple gene-level mutation status did not capture. Because this mutation-based signal decreased as germline and low-allele-frequency variants were removed, it cannot be attributed to somatic tumor biology, and the gains from fusion remain exploratory in this small cohort. The findings support further validation of clinically anchored molecular risk stratification rather than immediate application in clinical decision-making.",
    "source": "medrxiv"
@@ -1170,97 +1170,6 @@
     "why": "If confirmed, a feature that can be read on standard stained slides at no extra cost could help flag higher-risk throat cancers. The text is a small, single-hospital retrospective analysis, so it suggests a possible prognostic factor rather than establishing one."
    },
    "abstract": "IntroductionStroma areactive invasion front areas (SARIFA) are a histopathological phenomenon at the tumour invasion front characterised by direct tumour-adipocyte contact (TAC). It can be detected on histological Haematoxylin-Eosin (H&E) stained tumour slides. TAC/SARIFA has emerged as a strong negative prognostic factor in several tumour entities. In this monocentric retrospective study, we aim to elucidate the impact of TAC/SARIFA in oropharyngeal cancer. Materials and methods78 cases of pT3 - pT4 oropharyngeal squamous cell cancer from 2005 to 2023 and their corresponding lymph nodes were analysed for the occurrence of TAC/SARIFA. Besides, we compared overall survival rates, recurrence-free survival (RFS) and association with biological and pathological tumour characteristics. ResultsIn total, overall survival was significantly reduced in TAC/SARIFA-positive tumours (p=0.014). Moreover, TAC/SARIFA-positive primary tumours are associated with TAC/SARIFA-positive lymph nodes (p<0.001) and extranodal extension (ENE) (p=0.032). Finally, RFS in TAC/SARIFA-positive tumours was reduced, but not significantly (p=0.072). No significant difference was found between p16-positive and p16-negative tumours and prevalence of TAC/SARIFA. ConclusionTAC/SARIFA is a possible prognostically relevant risk factor in oropharyngeal cancer. When detected in the primary tumour or lymph nodes, it is associated with reduced overall survival rates and tendency towards shorter RFS. TAC/SARIFA-positive lymph nodes almost always show ENE.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.24.26368523",
-   "title": "The cellular neighbourhoods of adult gliomas and their clinical associations",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.24.26368523v1",
-   "authors": [
-    "Mathioudaki, A.",
-    "Rutz, S.",
-    "Seferbekova, Z.",
-    "Rukhovich, G.",
-    "Ritter, M.",
-    "Popova, E.",
-    "Calafato, D.",
-    "Schinkewitsch, S.",
-    "Hinz, F. E.",
-    "Mahlknecht, P. D.",
-    "Ippen, F. M.",
-    "Luo, H.",
-    "Koeberer, N. R.",
-    "Wilhelm, N.",
-    "Bortolomeazzi, M.",
-    "Tang, Y.",
-    "Patel, A.",
-    "Sant, P.",
-    "Mallm, J.-P.",
-    "Odom, D. T.",
-    "Herold-Mende, C.",
-    "Ratliff, M.",
-    "Etminan, N.",
-    "Krieg, S.",
-    "Bunse, L.",
-    "Platten, M.",
-    "Wick, W.",
-    "Wick, A.",
-    "von Deimling, A.",
-    "Dietrich, S.",
-    "Sahm, F.",
-    "Suwala, A. K.",
-    "Gerstung, M."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.24.26368523 v1",
-   "primary_category": "oncology",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Gliomas are tumours arising from glial cells, the support cells of the brain; glioblastoma is the most aggressive common type.\n- IDH mutations and 1p/19q codeletion are genetic markers used to classify these tumours.\n- WHO grade is a standard pathology scale of how aggressive a tumour looks under the microscope.\n- Single-cell spatial transcriptomics measures gene activity in individual cells while retaining their positions in a tissue slice.\n- A \"neighbourhood\" here means a recurring group of nearby cells with a characteristic mix of cell types.\n- AC-like (astrocyte-like) refers to a cell state resembling normal astrocytes, a type of glial cell.\n- H&E is the routine stain used to view tissue sections under a microscope.\n- Multiplexed protein imaging labels many proteins at once in the same tissue section.",
-    "difficulty": "research-level",
-    "one_liner": "A single-cell spatial transcriptomic atlas of 275 adult glioma patients (2.6 million cells) reports recurrent cellular neighbourhoods across glioma types, with some neighbourhood abundances linked to survival in astrocytoma.",
-    "plain": "This study looks at the most common malignant brain tumours in adults, gliomas, and asks whether the different types of cells inside them are arranged in repeating local groups. The researchers mapped the position and activity of about 2.6 million cells from 275 patients, using a technique that measures which genes are switched on in each cell while keeping its location in the tissue. They found recurring cell \"neighbourhoods\" with particular immune and support-cell mixes, some shared across tumour types and some linked to clinical features.",
-    "why": "It suggests that the spatial layout of tumour cells, not only their molecular type, may carry information about prognosis, and the authors report that in astrocytoma neighbourhood abundance was associated with survival independently of WHO grade. Whether this could guide treatment or diagnosis is not shown in the text and would need further study."
-   },
-   "abstract": "Glial tumours are the most common primary malignant brain tumours in adults and comprise molecularly and histologically distinct entities with diverse outcomes. Despite this diversity, they arise within a shared anatomical environment, suggesting that common organisational principles may shape tumour heterogeneity. However, how cellular states are organised across gliomas and whether this organisation relates to clinical outcomes remains unclear. To that end, we generated a single-cell resolution spatial transcriptomic atlas of 2.6 million cells from 275 patients spanning IDH-wildtype glioblastoma, IDH-mutant and chromosome 1p/19q codeleted oligodendroglioma, IDH-mutant astrocytoma and ependymoma. Across diagnoses, we show how heterogeneous tumour cell states are spatially organised into recurrent neighbourhoods with distinct immune and glial composition, which in turn assemble into a higher-order architecture. Among these cellular neighbourhoods, some, such as the astrocyte-like (AC-like), are conserved across entities, whereas others segregate by clinicopathological parameters. AI-powered histopathology further reveals selective association of neighbourhoods within histological clusters, providing a link between molecular spatial organisation to routine H&E morphology. In astrocytoma, neighbourhood abundance is associated with patient survival independently of WHO grade, with AC-like enrichment linked to favourable outcomes. Same-cell high-plex spatial transcriptomics and multiplexed protein imaging in an independent astrocytoma cohort validated these neighbourhoods and further confirmed enrichment of oligodendrocytes within the TBI neighbourhood. Collectively, our findings reveal that glial tumours are spatially encoded through recurrent multicellular neighbourhoods across different molecular entities, showing clinical relevance beyond conventional histology and providing a foundation for analogous investigation across cancer types.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.24.26368506",
-   "title": "Integrated real-world and translational studies nominate CREB binding protein/EP3001 inhibition to overcome androgen receptor pathway modulator resistance in men with prostate cancer",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.24.26368506v1",
-   "authors": [
-    "Somarelli, J. A.",
-    "Dougherty, B. V.",
-    "Beckmann, A. G.",
-    "Dutta, A.",
-    "Thomas, B. C.",
-    "Walsh, A. M.",
-    "Xu, D.",
-    "Calvo Vidal, V.",
-    "Olawuni, P. D.",
-    "Caligiuri, M.",
-    "Soderblom, E. J.",
-    "Guichard, S. M.",
-    "Comella, P.",
-    "Monzon, S.",
-    "Forbes, A. N.",
-    "Renstrup, J.",
-    "Schadt, E. E.",
-    "Armstrong, A. J."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.24.26368506 v1",
-   "primary_category": "oncology",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Androgen pathway modulators (APMs): drugs that block male hormones such as testosterone from driving prostate cancer growth through the androgen receptor.\n- Therapy resistance: when tumours keep growing despite treatment.\n- Multi-omic data: measurements across several layers of biology (genes, proteins, and so on) from the same patients.\n- Regulatory network model: a computer map of which genes and proteins control others.\n- EP300 / CBP: related proteins that switch genes on by adding chemical tags (acetylation) to histones and other proteins.\n- Acetylomics: measuring these acetyl tags across the proteome.\n- Oxidative phosphorylation and fatty acid metabolism: cell processes that produce energy; the paper links the drug to suppressing them.\n- In vitro / in vivo: lab-dish and living-animal experiments; a single-patient clinical report is far weaker evidence than a trial.",
-    "difficulty": "research-level",
-    "one_liner": "Regulatory network models built from multi-omic data of over 10,000 prostate cancer patients point to EP300/CBP as a target in androgen pathway modulator-resistant disease, supported by preclinical work with the inhibitor pocenbrodib and one clinical case.",
-    "plain": "Prostate cancer drugs that block male hormone signalling often stop working over time, and doctors need new targets for these resistant tumours. The authors used computer models of gene regulation, built from large sets of patient molecular data, to find a protein called EP300 (and its close relative CBP) linked to resistance. They then tested a new inhibitor of these proteins, pocenbrodib, in lab and animal studies, and report benefit in one patient.",
-    "why": "Resistance to hormone-blocking drugs is nearly universal in advanced prostate cancer, so a new candidate target is of interest. The evidence is limited: the human benefit rests on a single patient, so the finding is a lead for further testing rather than an established treatment."
-   },
-   "abstract": "Androgen pathway modulators (APMs) have significantly improved outcomes for men with metastatic prostate cancer, but the evolution of therapy resistance is nearly universal, and there remains a major clinical need to identify actionable vulnerabilities for therapy-resistant disease. To address this need, we employed regulatory network models that leverage multi-omic data from over 10,000 prostate cancer patients with longitudinal clinical data. Analysis of the architecture of the network models identified EP300 as the top actionable target associated with androgen receptor-mediated therapy resistance. These observations were validated using a novel inhibitor of CBP/EP300, pocenbrodib, which showed preclinical activity in vitro and in vivo. Acetylomics analysis and functional studies pinpointed inhibition of oxidative phosphorylation and fatty acid metabolism as key mechanisms of action for pocenbrodib. Clinical benefit for this agent was demonstrated in a patient with metastatic APM-resistant prostate cancer (NCT04575766), highlighting CBP/EP300 as a key target for further translation.",
    "source": "medrxiv"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "slug": "theory-of-computation",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.41261",
@@ -14,12 +14,12 @@
    "primary_category": "cs.DS",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "For odd $n$, let $M(n)$ denote the minimum worst-case number of comparisons required by a deterministic comparison-based algorithm to find the median of $n$ distinct keys.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "For odd $n$, let $M(n)$ denote the minimum worst-case number of comparisons required by a deterministic comparison-based algorithm to find the median of $n$ distinct keys.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "For odd $n$, let $M(n)$ denote the minimum worst-case number of comparisons required by a deterministic comparison-based algorithm to find the median of $n$ distinct keys. For more than two decades, the best known asymptotic bounds were a $(2+\\varepsilon)n$ lower bound and an upper bound below $2.95n$, with a refined construction achieving roughly $2.942n$. In this note, we prove that $$ 2.32\\,n \\ <\\ M(n)\\ \\le\\ 2.87520\\,n + O(1) $$ for all sufficiently large odd $n$. More precisely, the upper bound holds for every odd $n$, while the lower bound sharpens to $2.320004\\,n - O(\\sqrt{n}\\ln^2(2n))$. These bounds also apply to the problem of partitioning an even number of keys into two equal halves, and our upper bound follows from a uniform bound for selecting any prescribed rank $k$. For the lower bound, we maximize a penalized entropy over log-supermodular distributions on monotone binary labelings of the current partial order; a single trial inequality controls both active comparisons and the activation of small pending trees. Our lower bound is obtained by maximizing a penalized entropy over log-supermodular distributions on monotone binary labelings of partial orders; a single trial inequality jointly controls active comparisons and the activation of small pending trees. For the upper bound, we define an asymptotic single-center stage value, extract an additive supporting functional, and establish a strengthened recursive savings inequality that preserves forests of representatives. Both proofs reduce finite-case analyses to exact integer and rational inequalities, which are certified by accompanying verification scripts.",
    "source": "arxiv"
@@ -43,12 +43,12 @@
    "primary_category": "cs.DS",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "In the generalized $k$-server problem, server $i$ moves in its own metric space.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In the generalized $k$-server problem, server $i$ moves in its own metric space.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In the generalized $k$-server problem, server $i$ moves in its own metric space. At time $t$, a request $r_t=(r_t(1),\\ldots,r_t(k))$ is served by placing some server $i$ at $r_t(i)$. We prove that, on arbitrary finite coordinate metrics, there is a deterministic online algorithm whose competitive ratio is a tower function with height proportional to $k$. We give a lower bound showing that such a dependence on $k$ is necessary.",
    "source": "arxiv"
@@ -816,50 +816,6 @@
     "why": "The authors describe this problem as a major open question in algorithmic game theory, so placing it in PPAD is a step toward understanding its difficulty. The text does not discuss applications beyond game theory, so its wider relevance is unclear from this text alone."
    },
    "abstract": "We study the computational complexity of finding any normal-form correlated equilibria (NFCE for short) in the succinct games of extensive-form with perfect recall, which is considered as a major open problem in algorithmic game theory. Our main results place this problem in PPAD for an arbitrary numbers of players. Our second result establishes PPAD-hardness of computing such an NFCE with support size of at most quadratic in the size of the game, even for two-player games. The posed restriction on the support size in PPAD-hardness construction is motivated by our PPAD algorithm, which constructs an NFCE with support size quadratic in the size of the input extensive-form game.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32565",
-   "title": "Improved Lower Bounds for Online Parallel Machine Scheduling",
-   "url": "https://arxiv.org/abs/2611.32565",
-   "authors": [
-    "Junwen Xiao",
-    "Zhiyi Tan"
-   ],
-   "label": "arXiv:2611.32565v1",
-   "primary_category": "cs.DS",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Makespan: the finish time of the last job; the goal is to minimize it.\n- Parallel identical machines: several machines that run jobs at the same speed.\n- Online algorithm: it must decide on each job immediately, without seeing future jobs.\n- Competitive ratio: the worst-case ratio between an online method's makespan and the best offline (all-knowing) makespan.\n- Lower bound: a proof that no algorithm can achieve a ratio below a given value.\n- Bin packing: packing items into fixed-size bins with as few bins as possible; used here to estimate the optimal makespan.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves improved lower bounds on the competitive ratio of online algorithms for makespan minimization on parallel identical machines, using a bin-packing-based estimate of the optimum and a direct construction for five machines.",
-    "plain": "This paper studies a scheduling problem: jobs arrive one at a time and must be assigned to one of several identical machines without knowing what jobs come later, with the goal of finishing all work as early as possible. The authors show that no method for doing this can do better than a certain worst-case factor, 1.887111 times the best possible finish time in general. For the special case of five machines, they give a separate, smaller bound of 1.74916.",
-    "why": "Lower bounds say how well any online method could ever perform, so raising them narrows the gap between what is known to be achievable and what is known to be impossible. The text says the new bounds beat results that are about two decades old, but it does not compare them to the best upper bounds, so the size of the remaining gap is not stated here."
-   },
-   "abstract": "This paper establishes new lower bounds for online parallel machine scheduling aimed at minimizing the makespan. By leveraging bin packing algorithms to estimate the optimal makespan, we prove that the competitive ratio of any online algorithm is at least 1.887111. Additionally, via a direct construction, we demonstrate a lower bound of 1.74916 for the case of five machines. Our results improve upon the best known lower bounds established two decades ago.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32924",
-   "title": "Better-than-3 Approximation for 2ECSS Using the Primal-Dual Method",
-   "url": "https://arxiv.org/abs/2611.32924",
-   "authors": [
-    "Ana Cezara Danciu",
-    "Sharat Ibrahimpur"
-   ],
-   "label": "arXiv:2611.32924v1",
-   "primary_category": "cs.DS",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Graph: nodes joined by edges (links); a multigraph allows parallel edges.\n- 2-edge-connected: removing any single edge leaves the graph connected.\n- Approximation ratio: worst-case factor by which an algorithm's cost can exceed the optimal cost.\n- Linear relaxation: a continuous version of the problem, used as a lower bound on the optimum.\n- Primal-dual method: an algorithm design approach that grows dual \"prices\" on sets of nodes and buys edges when their dual constraints become tight.\n- Cut: a split of the nodes into two sides; every cut must be crossed by enough chosen edges.\n- Contraction: merging a group of nodes into one node to simplify the graph.",
-    "difficulty": "research-level",
-    "one_liner": "This paper gives a single-phase primal-dual algorithm for the 2-edge-connected spanning subgraph problem with approximation ratio sqrt(3)+1 (about 2.74), improving on the previous best primal-dual ratio of 3, measured against the natural linear relaxation.",
-    "plain": "The paper studies how to build the cheapest network in which every link can fail without cutting off any city from the rest, where links have costs. The authors give a method that finds such a network whose cost is guaranteed to be within about 2.74 times the best possible, improving the previous guarantee of 3 for this style of method. The method works by gradually raising \"prices\" on groups of nodes and buying links once their prices become fully paid, then discarding unneeded links.",
-    "why": "Approximation ratios for a classic network design problem are a measure of how close a fast algorithm can get to the true optimum, and this paper narrows the gap for one specific technique. The text does not say how it compares to the other known 2-approximation methods, so its wider practical or theoretical reach is unclear."
-   },
-   "abstract": "In the $2$-edge-connected spanning subgraph problem (2ECSS), we are given an undirected multigraph whose edges have nonnegative costs, and the goal is to find a $2$-edge-connected spanning subgraph with minimum total cost. Two distinct approaches yield $2$-approximation algorithms: a reduction to the minimum-cost rooted $2$-arborescence problem and iterative rounding. Despite significant efforts, the best known approximation ratio using the primal-dual method has remained at $3$. Our main result in this work is a primal-dual algorithm for 2ECSS that achieves an approximation ratio of $\\sqrt{3}+1 (\\leq 2.74)$. The algorithm runs in a single phase and the approximation guarantee is relative to the natural linear relaxation, which requires the sum of the edge variables across every cut to be at least $2$. The algorithm follows the standard template of growing dual variables corresponding to minimal violated sets, albeit at non-uniform rates, until the dual constraint for an edge becomes tight, at which point the edge is temporarily purchased. Once feasibility is attained, redundant edges are dropped in the reverse order in which they were purchased. Our choice of dual growth rates is inspired by the single-phase $3$-approximation algorithm of Beyer, Chimani, and Spoerhase (COCOON 2020). As in their work, our algorithm maintains a forest of purchased edges by repeatedly contracting $2$-edge-connected subgraphs, and dual variables corresponding to leaves and isolated vertices of this forest are grown at a rate of $1$. Our main modification is to additionally grow dual variables corresponding to nontrivial connected components at rate $(\\sqrt{3}-1)/2 \\approx 0.37$, when the forest is disconnected.",
    "source": "arxiv"
   }
  ]

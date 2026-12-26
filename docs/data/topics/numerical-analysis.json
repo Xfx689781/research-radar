@@ -1,6 +1,6 @@
 {
  "slug": "numerical-analysis",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.40342",
@@ -16,12 +16,12 @@
    "primary_category": "cs.CE",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "We present an intrusive formulation of the Dynamic Stochastic Finite Element Method (DSFEM) that propagates uncertainty from multiple independent random variables in material properties and loading through time-domain finite element systems.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We present an intrusive formulation of the Dynamic Stochastic Finite Element Method (DSFEM) that propagates uncertainty from multiple independent random variables in material properties and loading through time-domain finite element systems.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We present an intrusive formulation of the Dynamic Stochastic Finite Element Method (DSFEM) that propagates uncertainty from multiple independent random variables in material properties and loading through time-domain finite element systems. A fixed generalized polynomial chaos (gPC) basis loses accuracy in dynamic problems, because the solution's dependence on the inputs grows more complex over time. To capture this increasing complexity, we update the basis regularly on the fly with the Karhunen-Lo\\`eve modes of the displacement-velocity field, which optimally represent the solution at the time of the update. We represent the basis over a multidimensional grid in compact form via tensor trains, which preserve the mapping between the input random variables and the finite element solutions. In postprocessing, we evaluate this mapping at any input sample and efficiently reconstruct the time series of the solution at every degree of freedom. We illustrate the method on a three-dimensional soil volume with spatially varying material properties under seismic loading of random frequency content. In this example, a fixed degree-four gPC loses accuracy, whereas the DSFEM stays accurate throughout the time integration with a basis nearly three times smaller. The DSFEM also reproduces the 99th percentile of the peak displacement across the surface with a median error below 2% and reaches the tails at a cost up to two orders of magnitude lower than Monte Carlo sampling. The method therefore makes reliability and risk analysis practical for large-scale time-domain simulations, wherever thousands of Monte Carlo runs are unaffordable.",
    "source": "arxiv"
@@ -48,12 +48,12 @@
    "primary_category": "math.NA",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "New and upcoming high performance computing (HPC) platforms are incorporating increasingly larger capacities for low-precision arithmetic, while their double-precision throughput is almost stagnant.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "New and upcoming high performance computing (HPC) platforms are incorporating increasingly larger capacities for low-precision arithmetic, while their double-precision throughput is almost stagnant.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "New and upcoming high performance computing (HPC) platforms are incorporating increasingly larger capacities for low-precision arithmetic, while their double-precision throughput is almost stagnant. Meanwhile, the resource needs of computational science continue to rise due to the increases in simulated model sizes and resolution. For many scientific domains, the high levels of low-precision compute throughput on modern hardware is not directly usable because of accuracy or stability requirements of first-principles simulations. There are also several types of data-driven methods in scientific studies that do not use neural networks nor gradient descent, and thus do not automatically benefit from low-precision compute throughput. Furthermore, a majority of scientific applications running at HPC centers are not compute-limited but rather constrained by memory bandwidth. Can low-precision formats meaningfully accelerate such applications? With this question, we open a debate with an eventual goal to formulate guidelines for computational scientists in different domains how they should utilize low-precision capabilities of modern hardware, while understanding the impact on accuracy, time to solution, storage footprint, and energy efficiency. The Mixed and Adaptive-Precision Methods for Science (MxP4S) workshop series serves as a forum to make connections between computational science researchers, numerical analysts and computer scientists. We expect these meetings to inform domain scientists of the capabilities of mixed-precision algorithms, while challenging numerical algorithm developers to provide solutions that address the needs of the various scientific domains. Such discussions are also expected to be of high value to hardware vendors, system integrators, and HPC facility stewards to guide the development and procurement of HPC infrastructure for scientific computing.",
    "source": "arxiv"
@@ -821,52 +821,6 @@
     "why": "Neural networks that solve differential equations often struggle with boundary conditions, so a way to supply missing ones could matter for scientific machine learning. The text reports accuracy gains on manufactured solutions and literature benchmarks, along with universal approximation and error/stability analysis, but the strength of these claims depends on experiments I cannot check from the abstract alone."
    },
    "abstract": "We introduce FokasNets, a framework that combines Physics-Informed Neural Networks (PINNs) and operators (PINOs) with the Global Relation (GR) formulation of the Fokas method (also referred to as the Unified Transform), for mixed boundary problems. The general framework considers lifted representations of the neural network models, where the Dirichlet boundary conditions are imposed by construction and the neural network learns the interior correction. The Global Relation is used as an additional solve during training that provides the missing boundary conditions to the lifted neural network, making training more efficient and accurate in the interior and on the boundary. We develop the construction of FokasNets for elliptic and evolution PDEs (Fokas-PINNs), and the corresponding PDE solution operator problems (Fokas Operator Networks - FONets), using the Global Relation formulations for these PDE classes. Furthermore, we develop the necessary theoretical framework for FokasNets, including error and stability analysis and show that FokasNets are universal approximators. We provide comprehensive numerical experiments, using examples with manufactured solutions and literature benchmarks. Compared to standard PINNs and Physics-Informed DeepONets and their lifted versions, FokasNets achieve significant improvements in solution accuracy in the interior and boundaries, both for single PDEs and particularly for solution operators, where the improvement reaches multiple orders of magnitude and fixed threshold errors are reached faster during training.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32479",
-   "title": "An adaptive finite element method for the interior problem of Helmholtz equations with generalized transmission boundary conditions",
-   "url": "https://arxiv.org/abs/2611.32479",
-   "authors": [
-    "Zhe Zhu",
-    "Lei Lin",
-    "Wei Yang",
-    "Tao Yin"
-   ],
-   "label": "arXiv:2611.32479v1",
-   "primary_category": "math.NA",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Helmholtz equation: a standard equation describing steady wave behavior (sound, light, water waves) at a fixed frequency.\n- Interior transmission problem: a setup where waves are coupled across the boundary of a region, with conditions on both sides of that boundary.\n- Generalized transmission boundary conditions: rules that specify how the wave and its normal derivative must match across an interface, here including a surface term.\n- Laplace-Beltrami operator: a differential operator describing how a quantity varies along a curved surface, analogous to a Laplacian restricted to the surface.\n- Finite element method: a numerical technique that splits a domain into small pieces (a mesh) and solves for an approximate solution on them.\n- Adaptive / a posteriori error estimates: methods that compute the error from the approximate solution itself and refine the mesh where the error is largest.\n- T-coercivity and lifting operators: advanced functional-analysis tools used to prove that the variational problem has a unique, stable solution.\n- Interior transmission eigenvalues: special frequencies at which the interior transmission problem has nontrivial solutions.",
-    "difficulty": "research-level",
-    "one_liner": "The paper develops and analyzes an adaptive finite element method, with a-priori and a-posteriori error estimates, for the interior transmission problem of Helmholtz equations with generalized transmission boundary conditions involving a surface Laplace-Beltrami operator, using T-coercivity and a lifting operator to establish well-posedness in nonstandard Sobolev spaces.",
-    "plain": "This paper is about a method for computing wave behavior at the boundary between two materials, where waves can pass through the interface and the interface itself has its own surface behavior. The authors build a computer method that refines its mesh where errors are largest, prove it is mathematically sound, and test it on numerical examples. They also apply the method to find special resonant frequencies (interior transmission eigenvalues) of the problem.",
-    "why": "Computing accurate wave solutions with complicated interface conditions matters for modeling scattering and inverse problems in acoustics and electromagnetics. The text reports numerical examples showing accuracy and convergence, but it does not say how the method compares with existing approaches beyond stating that it is efficient."
-   },
-   "abstract": "This paper proposes a new adaptive finite element method for solving the interior transmission problem with generalized transmission boundary conditions (GTBCs) involving a surface Laplace-Beltrami operator. A $\\mathbb{T}$-coercivity technique relying on a lifting operator is established to show the well-posedness of the variational problem in appropriate nonstandard Sobolev spaces. Then both the a priori error estimates and a posteriori error estimates including the upper bound and local lower bound of the finite element discretization are constructed. Numerical examples are presented to illustrate the accuracy and convergence of the adaptive finite element method. Extension and high efficiency of the proposed method for the computation of the interior transmission eigenvalues for the problem with GTBCs are also discussed numerically.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31859",
-   "title": "Upwind finite element approximation of the gradient blow-up time for a viscous Hamilton--Jacobi equation",
-   "url": "https://arxiv.org/abs/2611.31859",
-   "authors": [
-    "Yohei Fujishima",
-    "Takahiro Yamada"
-   ],
-   "label": "arXiv:2611.31859v1",
-   "primary_category": "math.NA",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Hamilton–Jacobi equation: a partial differential equation describing how a function evolves, often used for optimal control and front motion.\n- Viscous term: a diffusion (smoothing) term that keeps solutions from becoming discontinuous too early.\n- Gradient blow-up: the slope of the solution grows without bound in finite time, even though the solution itself stays bounded.\n- Superquadratic source: a nonlinear growth term in the slope that grows faster than the square of the slope.\n- Dirichlet boundary condition: the solution is fixed (here zero) on the edge of the domain.\n- Finite element method: approximating a function by simple pieces (e.g., piecewise linear) on a mesh of small cells.\n- Upwind scheme: a discretization that takes information from the direction the flow comes from, for stability.\n- Maximum-norm convergence: the worst-case pointwise error goes to zero as the mesh is refined.\n- Polytopal domain: a domain with straight-edged (polygonal/polyhedral) boundary approximating a smooth one.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves maximum-norm convergence of an upwind piecewise-linear finite element scheme, and convergence of computed gradient-blow-up times, for a viscous Hamilton–Jacobi equation with superquadratic gradient source on polytopal approximations of smooth domains in 1–3 dimensions, verified on the disk.",
-    "plain": "The paper studies a equation describing a quantity whose slope becomes infinitely steep in finite time, a \"gradient blow-up.\" The authors use a computer method that splits the domain into small triangles or segments and uses a directional (\"upwind\") rule to handle the steep gradients. They prove that the computed solution approaches the true one before the steepening happens, and that the computed time of steepening approaches the true time, under stated conditions, with a worked example on a disk and numerical experiments.",
-    "why": "Getting the timing of a singularity right is hard for numerical methods, since small errors in a steep slope can shift the predicted event. The work gives rigorous error guarantees for this kind of problem rather than only plots, though the text does not say how it compares with other schemes or applications."
-   },
-   "abstract": "We analyze an upwind finite element method with piecewise linear elements for a viscous Hamilton--Jacobi equation with a superquadratic gradient source term, subject to homogeneous Dirichlet boundary conditions. On polytopal inner approximations of smooth bounded domains in dimensions $N=1,2,3$, we prove maximum-norm convergence of the numerical solution to the exact solution before gradient blow-up and convergence of gradient-threshold times to the blow-up time under explicit mesh and regularity assumptions. We also verify the regularity assumption and finite-time gradient blow-up for an example on the disk, to which the main theorem therefore applies. Numerical experiments illustrate this gradient blow-up.",
    "source": "arxiv"
   }
  ]

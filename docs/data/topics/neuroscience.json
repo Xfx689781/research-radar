@@ -1,7 +1,56 @@
 {
  "slug": "neuroscience",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.775996",
+   "title": "Computational modeling of GABAergic inhibition dynamics to autonomously generate epileptic seizures",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775996v1",
+   "authors": [
+    "Nouveau, C.",
+    "Magloire, V.",
+    "Koksal-Ersoz, E."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.775996 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-26",
+   "summary": {
+    "one_liner": "Seizure onset results from a shift in the balance between excitation and inhibition, driven in part by a failure of GABAergic inhibition.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Seizure onset results from a shift in the balance between excitation and inhibition, driven in part by a failure of GABAergic inhibition. However, the mechanisms by which inhibitory failure triggers the transition from normal background activity to ictal states remain poorly understood. We build on one of the most well-established neural mass model (NMM), which couples an excitatory pyramidal neuron population with two GABAergic interneuron subpopulations: parvalbumine-positive (PV+) interneurons, providing fast somatic inhibition, and somatostatin-positive (SOM+) ones, providing slow dendritic inhibition. Using bifurcation analysis, we show that distinct dynamical regimes, including interictal, ictal and resting states, occupy well-separated regions of GABAergic inhibition parameter space. This raises a central question: can transitions between these regimes arise autonomously from variations in GABAergic inhibition? To investigate this, we extend the conventional NMM by introducing a subsystem in which the synaptic gains of PV+ and SOM+ cell populations evolve autonomously over time, mimicking changes in GABAergic inhibition. We show that these variations can lead to spontaneous transitions to ictal states, with a rapid drop in the synaptic gain of SOM+ interneurons emerging as a key candidate for seizure onset. The resulting seizure duration depends on the parameters of the slow subsystem. Moreover, we discuss the potential of the slow-fast dynamics of the subsystem to reproduce different types of seizure onset through appropriate tuning of its parameters. Finally, constant perturbations of the slow variables shorten or lengthen seizures depending on their sign, but cannot reproduce the timing-dependent, interneuron-specific effects of delayed optogenetic stimulation observed experimentally. Our approach provides a framework for generating hypotheses about how changes in PV+ and SOM+ GABAergic inhibition control seizure onset. This model can then be refined and validated against experimental recordings.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.20.775507",
+   "title": "Inhibitory mechanism for generating hippocampal memory signals in food-caching birds",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775507v1",
+   "authors": [
+    "Wakhloo, A. J.",
+    "Huszar, R.",
+    "Chettih, S.",
+    "Litwin-Kumar, A.",
+    "Abbott, L. F.",
+    "Aronov, D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.20.775507 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-26",
+   "summary": {
+    "one_liner": "Food-caching birds wield an enormous capacity for remembering individual food caches, but their underlying neural circuitry is unknown.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Food-caching birds wield an enormous capacity for remembering individual food caches, but their underlying neural circuitry is unknown. Here, we link this ability in chickadees to the unique connectivity and dynamics of a hippocampal circuit featuring two classes of inhibitory cells, which physiologically resemble mammalian parvalbumin (PV) and somatostatin (SST) neurons. We found that differences between these cells are unremarkable during traditional laboratory navigation behaviors. In contrast, their firing patterns diverge dramatically during transient caching events. This inhibitory change enables an unusual dynamical regime: the hippocampus switches from conventional place coding to uncorrelated, but repeatable patterns unrelated to the place code. We propose a mechanism for this phenomenon: SST-like inhibition stabilizes activity in the rest of the network, while also scrambling it to generate spatially uncorrelated patterns. Our model predicts exceptionally strong recurrent connections between PV-like and excitatory cells, but largely feedforward inhibition from SST-like neurons. We confirm these predictions by measuring synaptic transmission strengths in the hippocampus. The dual-inhibition motif we uncovered enables chickadees to produce neural \"barcodes\" that uniquely tag individual memories, with SST-like activity acting as a memory switch. This motif is adapted for storing large numbers of memories, could exist in other circuits, and may help explain the diversity of inhibitory cells in the hippocampus.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.18.775229",
    "title": "Operational configurations link neural information dynamics to behavior",
@@ -15,12 +64,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "How the brain generates successful behavior depends not only on what information it represents, but also the operations that act on this information.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "How the brain generates successful behavior depends not only on what information it represents, but also the operations that act on this information.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "How the brain generates successful behavior depends not only on what information it represents, but also the operations that act on this information. Here, we combined magnetoencephalography (MEG) with information decomposition to characterize the computational architecture of the cortex and how it is deployed during active cognition. We show that the cortex exhibits an intrinsic computational architecture that tightly follows its structural, functional and temporal organization, with synergistic and redundant information systematically distributed along the sensorimotor-association axis. Using speech perception as a model system for active cognition, we reveal that information processing is dynamically reconfigured along the right superior temporal gyrus, with gamma and alpha activity supporting complementary modes of information transformation and transfer. These frequency-specific dynamics are organized into low-dimensional configurations of coordinated information-processing operations that are highly consistent across individuals. Importantly, the fidelity of these configurations is associated with perceptual and decision-making performance. Together, these findings establish coordinated operational configurations as a fundamental level of organization in neural information processing, providing a framework for understanding the computational principles that link neural activity to cognition and behavior.",
    "source": "biorxiv"
@@ -46,12 +95,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "INTRODUCTION.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "INTRODUCTION.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "INTRODUCTION. Autobiographical memory (AM) impairment is a hallmark of Alzheimer's disease (AD); however, it remains unclear whether impairments are uniform across the lifespan or disproportionately affect memories from particular periods of life. We examined the behavioural and neural correlates of memory remoteness in the early AD spectrum. METHODS. Twenty biomarker-confirmed patients on the AD spectrum (hereafter referred to as AD) and 25 healthy older adults completed two complementary AM paradigms: the Autobiographical Memory Sampling task and the Autobiographical Interview. Participants also underwent ultra-high-field 7T fMRI, structural MRI, and diffusion-weighted imaging. Functional analyses focused on the hippocampal and ventromedial prefrontal cortex (vmPFC) regions implicated in recent and remote AM retrieval. RESULTS. Across both paradigms, AM in AD was both less accessible and reconstructed with less depth than in controls, with the greatest group difference in recent memories. Healthy older adults showed the expected recency gradient, producing increasingly rich episodic memories toward the present day, whereas this gradient was absent in AD. Reduced recollection was accompanied by broad reductions in internal details and phenomenological richness. Neurally, AD was associated with anterior hippocampal atrophy, reduced hippocampal recruitment, and loss of memory-age effects. In contrast, healthy older adults showed coordinated anterior-posterior gradients across the hippocampus-vmPFC network, with anterior regions preferentially engaged during recent memories and posterior regions during remote memories. In AD, this temporal organization was largely absent, and neural effects converged on the posterior vmPFC, a region selectively involved in remote-memory retrieval in healthy ageing. DISCUSSION. Early AD is characterized by a loss of AM recency. Our findings suggest that degeneration of anterior hippocampal systems may disrupt the temporal organization of AM, shifting retrieval away from recent memories and toward remote memories supported by posterior vmPFC networks.",
    "source": "biorxiv"
@@ -1607,57 +1656,6 @@
     "why": "It bears on how the brain achieves perceptual invariance, recognising the same melody across instruments, which is a basic question in hearing science. The text reports that pitch information is spread widely over the population while only about 20 neurons are enough to decode it, but it does not spell out what this means for hearing itself, so its wider implications are uncertain."
    },
    "abstract": "Pitch provides a powerful example of perceptual invariance, enabling us to recognize the same melody across different instruments. The fundamental frequency (F0) at which a pitch is heard can be derived from either the harmonic spacing of frequency components (spectral cues), the waveform periodicity (temporal cues), or both. It is unclear whether population codes for F0 in auditory cortex are invariant across these acoustic cue classes. We addressed this question by training a linear decoder to predict F0 from the spiking responses of 1085 neurons in ferret primary auditory cortex to 10 sound types varying in their spectral and temporal composition. F0 could be decoded accurately when trained and tested on any individual sound type. However, decoding performance generalised well across sounds only if they contained the same class of pitch cue, and poorly between complex sounds and pure tones. Onset and offset responses carried different information about the F0 of complex sounds. Finally, approximately 20 neurons were sufficient to decode F0, but F0 information was widely distributed across the neural population. These findings show that F0 is represented in primary auditory cortex in cue-dependent, temporally multiplexed subspaces, with sparse pitch representations embedded in a distributed, robust population code.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.24.768941",
-   "title": "Benchmarking machine learning across development reveals stage-specific neuroanatomical sex signatures.",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768941v1",
-   "authors": [
-    "Poon, E.",
-    "Honari, H.",
-    "Ansarifar, J.",
-    "Hong, D. S."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.24.768941 v1",
-   "primary_category": "neuroscience",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Machine learning (ML): computer methods that learn patterns from example data to make predictions.\n- Classification: predicting a category, here sex, from measurements.\n- Structural neuroimaging: MRI scans that measure brain size and shape (e.g., cortical thickness, subcortical volumes), not activity.\n- Linear vs. nonlinear models: simple weighted-sum models versus more flexible models that capture complex interactions.\n- Cross-age generalization: testing whether a model trained on one age group works on another.\n- SHAP and LIME: explainability tools that estimate how much each input feature pushed a prediction one way or another.\n- Feature stability: whether the same features are chosen or weighted similarly across training runs or age groups.\n- Cortical/subcortical: outer brain layer versus deeper brain structures.",
-    "difficulty": "intermediate",
-    "one_liner": "A benchmark of linear and nonlinear machine-learning classifiers for sex prediction from structural brain MRI in children and adolescents (ages 8–21), examining how age affects accuracy, feature stability, and SHAP/LIME-based attributions of sex-discriminative regions.",
-    "plain": "Researchers trained computer models to guess a person's sex from brain scans taken across childhood and adolescence. They compared several model types and checked how well the models worked at different ages and whether the brain regions the models relied on stayed consistent. The text reports that simple and complex models performed about the same, but that the patterns the models used changed with developmental stage.",
-    "why": "Sex differences in brain structure are a common but contested topic, and models that look accurate can still rely on unreliable features. The paper's emphasis on checking whether explanations are stable across development is a useful caution for anyone interpreting brain-imaging AI; the text does not establish what the regions mean biologically."
-   },
-   "abstract": "Machine learning (ML) offers powerful approaches for identifying multivariate patterns in neuroimaging data, yet the biological validity and interpretability of the discriminative patterns learned by such models remain incompletely understood. Here, we benchmarked multiple ML approaches for sex classification across development (8-21 years) on structural neuroimaging data and investigated the effects of age on model performance and feature stability. Linear and nonlinear models demonstrated comparable classification performance, indicating that high predictive accuracy can be achieved without relying on highly complex architectures; however, age-stratified analyses and cross-age generalization tests demonstrated that developmental stage influences classification performance, and consistency of learned neuroanatomical features. To assess biological interpretability, we applied SHAP and LIME explainability methods and developed a comprehensive framework for translating feature attributions into biologically interpretable patterns. Sex-discriminative regions were distributed across multiple cortical and subcortical structures and exhibited marked developmental variation. Together, these findings demonstrate the utility of interpretable ML for developmental neuroimaging and highlight the importance of evaluating predictive performance while simultaneously taking biological validity, developmental specificity, and attribution stability into consideration.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.12.765999",
-   "title": "Jump: Making Large-Scale Connectomics Accessible",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.12.765999v1",
-   "authors": [
-    "Morris, G. P.",
-    "Mohamed, H. F.",
-    "Selim, R. S.",
-    "Eyo, U.",
-    "Bonney, S. K.",
-    "Mughal, A.",
-    "Grubb, S."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.12.765999 v1",
-   "primary_category": "neuroscience",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Connectomics: mapping the wiring of neurons and other cells, usually from very thin slices imaged with electron microscopy (EM).\n- Volumetric EM: 3D electron microscope imaging of tissue, producing datasets of hundreds of thousands of cells.\n- Automated segmentation and classification: software that outlines cells and assigns them types, which then needs human checking.\n- MICrONS: a large public mouse visual cortex dataset used here as the example.\n- Pericytes and endothelial cells: cell types that line and support blood vessels in the brain.\n- Web platform: a tool used through a browser, without needing to install specialised software.\n- The paper says the platforms were generated using Claude, an AI model, which is relevant to how the software was built.",
-    "difficulty": "intermediate",
-    "one_liner": "The paper presents Jump, a set of web-based tools (demonstrated through uJump on the MICrONS mouse visual cortex EM dataset) for exploring, community-reviewing, and quantitatively analysing large volume electron microscopy connectomics data, with a case study reclassifying pericytes and endothelial cells in cortical vasculature.",
-    "plain": "Scientists who map the brain with electron microscope images now have huge libraries of cell shapes and connections, but computers label many of the cells automatically and those labels are hard to check. This paper describes Jump, a set of web tools that let people search these libraries, inspect individual cells, measure their shapes and locations, and have experts review and correct labels so the corrections can be shared. The authors show the approach on blood-vessel cells as an example.",
-    "why": "As connectomic datasets grow to hundreds of thousands of cells, checking automated labels becomes a bottleneck, so tools that lower that barrier could matter for many labs. The text does not report measured gains in accuracy or speed, so the practical impact is still to be shown by use over time."
-   },
-   "abstract": "Large-scale connectomic resources generated from volumetric electron microscopy (EM) have transformed neuroscience by enabling detailed 3D reconstructions of cellular and subcellular morphology and connectivity across hundreds of thousands of cells in diverse tissues and organisms. Recent advances in machine learning-based cell classification and automated segmentation have enabled large-scale annotation of these datasets, yet barriers remain in validating automated classifications and extracting biological insights. To address these challenges, we developed Jump, a suite of user-friendly web-based platforms generated using Claude. These platforms support interactive exploration, expert-guided community review, and quantitative analysis of multiple publicly available EM datasets, while building a growing repository of community-generated annotations. Using uJump, which hosts data from the MICrONS mouse visual cortex dataset, as an example, we demonstrate rapid retrieval of specific cell populations, region-of-interest filtering, biological inspection of cells, and extraction of quantitative morphological and spatial metrics. We showcase analytical features including cell abundance and spatial organisation, connectivity, local cellular neighbourhoods, and volumetric measurements. Using pericytes and endothelial cells as a case study on the cortical vasculature, we further demonstrate how manual review and reclassification can generate accurately identified cell populations for downstream analyses. Consistent with the open-science principles underpinning many large-scale EM resources, Jump is designed to enable broad community participation. By lowering technical barriers to the use of EM datasets, Jump increases analytical efficiency and promotes collaborative efforts to accurately classify cells and structures. Expert-reviewed annotations can be shared across the community, allowing users to build on existing work rather than repeatedly validating the same automated classifications. Collectively, Jump will help researchers to accelerate biological discovery from connectomic datasets.",
    "source": "biorxiv"
   }
  ]

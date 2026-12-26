@@ -1,6 +1,6 @@
 {
  "slug": "biological-physics",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.40091",
@@ -15,12 +15,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Chemical waves relayed from cell to cell coordinate how tissues heal, migrate, and develop.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Chemical waves relayed from cell to cell coordinate how tissues heal, migrate, and develop.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Chemical waves relayed from cell to cell coordinate how tissues heal, migrate, and develop. Combining theory with numerical simulations, we show that nematic alignment in a cell monolayer can steer chemical waves in the same way as an optical medium steers light. The shape of the wavefront in turn records the alignment. In some aligned epithelial monolayers, where chemical messengers travel between cells through gap junctions, calcium waves travel about twice as fast across elongated cells as along them. We model tissues in which the nematic director and scalar order parameter vary in space. With uniform activation kinetics, local alignment sets a direction-dependent effective refractive index. Boundaries between misaligned domains refract rays, sometimes negatively; gradual changes in alignment guide waves along curved paths, as in a graded-index optical fiber; and isotropic patches act as lenses that focus or defocus waves. We also study the inverse problem and demonstrate how to infer cell alignment from wave arrival times. Once the speeds along and across the cells are known, one arrival-time map generally gives two possible cell axes, reflected about the front normal. A second wave resolves the ambiguity where the wavefronts cross obliquely. In simulations of uniform alignment and a smooth bend distortion, we recover the cell axes from two waves with median errors of a few degrees.",
    "source": "arxiv"
@@ -40,12 +40,12 @@
    "primary_category": "cond-mat.stat-mech",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Self-propelled particles stir their surroundings, so one expects a probe in an active bath of such particles to heat up.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Self-propelled particles stir their surroundings, so one expects a probe in an active bath of such particles to heat up.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Self-propelled particles stir their surroundings, so one expects a probe in an active bath of such particles to heat up. We prove that this intuition holds for linear dynamics but that nonlinear forces can overturn it. When a fixed structure breaks translation symmetry, the probe's fluctuations shift the bath between configurations that push it differently, and activity makes the resulting drag outweigh the random kicks that balance it in equilibrium. The result is autonomous active cooling: without feedback, the bath holds the probe below the solvent temperature by steadily pumping heat out through the same contact that ordinarily heats it. The mechanism is general, working with attractive or purely repulsive contacts, single or interacting swimmers with overdamped or inertial dynamics, and potentials or curvature as the fixed structure.",
    "source": "arxiv"
@@ -816,54 +816,6 @@
     "why": "It applies random-matrix statistics, a tool from nuclear and quantum chaos, to a small biological molecule, which is an unusual pairing. The authors suggest possible links to charge transfer in biology, but the text does not show such a link, so that connection remains speculative."
    },
    "abstract": "The statistical study of many-body chaotic quantum systems would indicate important phenomena such as short-range level repulsion and long-range spectral rigidity. We investigate such behavior in an ensemble of gas-phase guanine-cytosine (GC) and adenine-thymine (AT) Watson-Crick (WC) base pairs by calculating their Kohn-Sham molecular orbital energy levels via ab initio density functional theory (DFT). We track the probability distribution, adjacent-gap ratios (AGR), number variance, and spectral compressibility of the unfolded level spacings to see whether their statistics follow the statistics of the eigenvalues of random matrices. After comparing the results to Poisson, semi-Poisson (SP), and Gaussian Orthogonal Ensemble (GOE) statistics, it becomes evident that the statistics of orbital energy levels agree closely with the semi-Poisson distribution, pointing to an intermediate regime between integrability and chaos, characterized by level repulsion and strong long-range correlations. Potential biophysical implications for charge transfer and related biological processes are also discussed.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32850",
-   "title": "Geometry and topology of DNA defects",
-   "url": "https://arxiv.org/abs/2611.32850",
-   "authors": [
-    "A. Fassino",
-    "E. Carlon",
-    "D. Marenduzzo"
-   ],
-   "label": "arXiv:2611.32850v1",
-   "primary_category": "cond-mat.soft",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- DNA is a double helix of two strands; each strand has a sugar-phosphate backbone and attached bases (A, T, G, C).\n- Normally the bases stack neatly on top of each other and point in a consistent direction relative to the backbone.\n- A \"defect\" here means a local departure from that regular arrangement, such as a base flipping out or bases stacking imperfectly.\n- A \"polar vector\" is an arrow with a direction, here running from backbone to base; a \"quaternion\" is a compact mathematical way to encode 3D orientation.\n- Atomistic simulations model every atom and its motion; biased molecular dynamics pushes the system toward a chosen deformation to study it.",
-    "difficulty": "research-level",
-    "one_liner": "The paper defines a geometric order parameter (a backbone-to-base polar vector plus a base-orientation quaternion) to classify DNA defects as flips, stacking defects, or composites, and examines their occurrence in real structures and in biased molecular dynamics simulations.",
-    "plain": "DNA is normally a tidy double helix, but its strands can be locally disturbed by damage, by proteins sitting on it, or by enzymes such as RNA polymerase. This paper gives a precise geometric way to describe these local disturbances and how they change over time. The authors combine this description with computer simulations and with analysis of experimentally determined DNA structures.",
-    "why": "A quantitative, shared description of defects could help connect the shape of DNA to its chemical function, and the authors suggest it could be extended to RNA and nucleosome arrays. The text does not show how far these applications would go, so their practical value remains to be tested."
-   },
-   "abstract": "DNA defects arise frequently, either as a result of damage, protein binding or the action of molecular enzymes such as an RNA polymerase. Here we combine geometry, atomistic simulations and an analysis of real DNA structures to provide a quantitative characterisation of DNA defects and their dynamics. The composite order parameter describing defects geometrically is a backbone-to-base polar vector, together with a quaternion capturing 3D base orientation in a single strand. There are three types of defects: flips of the polar vector, stacking defects of bases, and composite defects encompassing both. All types of defects feature in realistic structures for DNA and have functional relevance. Additionally, biased molecular dynamics simulations of DNA with an imposed elastic deformation form flip or stacking defects whose abundance and dynamics strongly depend on sequence and type of deformation. Our results provide a link between geometry and biochemistry, and could also be applied, for instance, to identify defects in RNA molecules and nucleosome arrays.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32743",
-   "title": "Lattice models of chiral random motion: A short review",
-   "url": "https://arxiv.org/abs/2611.32743",
-   "authors": [
-    "E. Kalz",
-    "J. Wojcik",
-    "N. Sherf",
-    "Y. Roichman",
-    "R. Metzler"
-   ],
-   "label": "arXiv:2611.32743v1",
-   "primary_category": "cond-mat.stat-mech",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- A random walk is a path built from repeated random steps; diffusion is its large-scale spreading.\n- A lattice is a regular grid of points that a walker hops between.\n- Mean-squared displacement measures how far, on average, a walker has spread from its start.\n- Chirality means a systematic left or right rotational bias.\n- The diffusion tensor describes how spreading depends on direction; an antisymmetric part produces sideways (odd) transport that does not change the spreading distance.\n- Persistent walks keep their heading for a while; run-and-tumble motion alternates straight runs with random reorientations, as in E. coli.\n- Self-avoiding walks are paths that never revisit a site.",
-    "difficulty": "intermediate",
-    "one_liner": "A short review that frames lattice random walks with a rotational (chiral) bias around a memory-carrying internal state, using the recently introduced chiral random walk as a template and linking persistent, chiral, run-and-tumble and cyclic walks, odd diffusion in environments, and spiral self-avoiding walks.",
-    "plain": "This review looks at random movement on a grid where the walker has a built-in tendency to turn one way, as with bacteria that swim in circles near surfaces or charged particles bent by a magnetic field. The authors argue that on a lattice this sideways bias only works if the walker remembers something about its recent direction, and they organise many scattered earlier models around that idea. The text describes the framework and where the memory shows up: in the walker, the surrounding environment, and the path traced out.",
-    "why": "Chiral random motion appears in biology, active matter and magnetic transport, and lattice models are simple enough to solve exactly, so a common framework could help researchers in several fields see related work. The text does not report new experimental results, and its practical reach beyond these communities is not stated."
-   },
-   "abstract": "Chirality, a systematic rotational bias, is ubiquitous in many random motion patterns, from bacteria cells, that swim in circles near surfaces and spinning colloids, to charged particles diffusing under the influence of magnetic fields. In two dimensions, chirality renders random transport \\textit{odd}: the diffusion tensor acquires an antisymmetric part that leaves the mean-squared displacement invariant but modifies fluxes and boundary currents. Lattice models for random motion are a natural setting to study chirality, since they are exactly solvable, connect directly to heterogeneous media, cellular automata, and programmable robots, and in discrete time admit fully chiral limits with a localised bulk and edge transport. Lattice walks with a rotational bias have been introduced in different communities several times since 1960, yet without a common language or conceptual connection between them. Here we review these models from the perspective that on the lattice, chirality requires memory. Taking the recently introduced chiral random walk model as a template, we describe the walker with an internal degree of freedom. With a chiral biased updating rule, the full diffusion tensor of this chiral walker turns odd. Within this picture, we can unite persistent and chiral walks, run-and-tumble motion, and cyclic random motions in one framework. We discuss how the memory is followed into the environment; in Lorentz lattice gases, kinetic and rotor walks, and random odd environments; and into the path; in spiral self-avoiding walks.",
    "source": "arxiv"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "slug": "optics-atomic",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.41370",
@@ -13,12 +13,12 @@
    "primary_category": "physics.optics",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "A complete photonic band gap forbids light propagation in all directions and for both polarizations.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "A complete photonic band gap forbids light propagation in all directions and for both polarizations.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "A complete photonic band gap forbids light propagation in all directions and for both polarizations. So far the lowest refractive index for which such a gap has been calculated is 1.55. For a photonic crystal of silica glass (index 1.444) and air we calculate a complete gap of 0.31% in frequency. Even at index 1.40 a gap remains. Many weak Bragg gratings in the large unit cell together block all directions. We also show that at weak contrast the gap width of any structure with features on the scale of the wavelength is at most of order the square of the contrast, up to a logarithmic factor.",
    "source": "arxiv"
@@ -41,12 +41,12 @@
    "primary_category": "cond-mat.mes-hall",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Moir\\'e superlattices provide a powerful route to engineer photonic dispersions, but experiments have largely relied on static, fixed twist angles.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Moir\\'e superlattices provide a powerful route to engineer photonic dispersions, but experiments have largely relied on static, fixed twist angles.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Moir\\'e superlattices provide a powerful route to engineer photonic dispersions, but experiments have largely relied on static, fixed twist angles. Here, we introduce a platform for continuous twist control of moir\\'e photonic crystals, in which two photonic crystal slabs are brought into contact and their relative twist angle is continuously varied while the optical response of the bilayer is monitored in situ. Reflection spectroscopy reveals a rich landscape of optical resonances that disperse, cross and reorganize with twist angle. A momentum-folding model links the measured resonance landscape to the underlying photonic dispersion and identifies contributions from multiple moir\\'e reciprocal shells, showing that the moir\\'e superlattice acts as a continuously tunable momentum coupler. Near alignment, the response becomes strongly registry-dependent, consistent with quasi-bound states in the continuum activated by lateral displacement. These results establish continuous twist control as a practical experimental degree of freedom for moir\\'e photonics and provide a versatile route to reconfigurable nanophotonic devices",
    "source": "arxiv"
@@ -941,57 +941,6 @@
     "why": "The text presents this as a proof-of-concept that absorption spectra can be inferred from refractive-index changes caused by heating rather than from transmitted light intensity, which may matter for samples where transmitted light is hard to measure accurately. The text does not establish how broadly the method would apply or how it compares in sensitivity or speed with existing techniques, so its wider significance is uncertain."
    },
    "abstract": "We demonstrate Fourier-transform photothermal spectroscopy using broadband supercontinuum excitation and transient-lens detection. The output of a Ti:sapphire oscillator is broadened in a photonic crystal fiber to generate the supercontinuum pump, which is converted into a phase-stable pulse pair with a controllable femtosecond delay using a birefringent interferometer. The absorption-induced heating from the pump generates a transient thermal lens in the sample, which is detected as a function of delay by an off-resonant 800 nm photothermal probe beam. Fourier transform of the interferometric photothermal response yields a frequency-domain signal corresponding to the sample absorptance spectrum weighted by the pump spectrum. After division by the measured pump spectrum, the reconstructed photothermal spectrum is compared with a direct frequency-domain linear absorption measurement to evaluate the accuracy of the reconstruction. This method combines Fourier-transform broadband excitation with thermal-lens readout, allowing broadband linear absorption spectra to be obtained from pump-induced refractive-index changes rather than from transmitted excitation intensity. We demonstrate the method on phloxine B.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32935",
-   "title": "Integrated lasing and dual-band gain in neodymium-implanted silicon nitride",
-   "url": "https://arxiv.org/abs/2611.32935",
-   "authors": [
-    "Jan de Haan",
-    "Arturo Fern\\'andez Gamez",
-    "Nina Zdravkovi\\'c",
-    "Kevin Kwock",
-    "Ulrich Kentsch",
-    "Rene Heller",
-    "Alberto Curto",
-    "Bart Kuyken",
-    "Kasper Van Gasse"
-   ],
-   "label": "arXiv:2611.32935v1",
-   "primary_category": "physics.optics",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Photonic integrated circuit: a chip that guides light through tiny channels (waveguides), similar to electrical wiring for light.\n- Silicon nitride (LPCVD): a common chip material deposited from gas at low pressure; a standard, mass-producible platform.\n- Rare-earth gain: rare-earth ions such as neodymium emit light at specific wavelengths when pumped with energy, which can amplify light passing through them.\n- Ion implantation: firing ions into a material at high energy to add them to its surface layer.\n- Waveguide amplifier: a guided-light channel that increases the signal passing through it.\n- Ring resonator: a looped waveguide that selects specific wavelengths; a laser cavity can be built from it.\n- Lasing: the point where amplification overcomes losses and the device emits coherent light.",
-    "difficulty": "intermediate",
-    "one_liner": "Demonstrates neodymium-ion-implanted LPCVD silicon nitride waveguide amplifiers with gain in two bands near 920 nm and 1100 nm, and a ring laser built on the same platform, fabricated on 200 mm commercial wafers.",
-    "plain": "This paper is about building tiny laser circuits on a chip for light near 1 micrometer, a wavelength used in quantum technology, precise measurement, and sensing. The authors took standard silicon nitride chip waveguides made on a commercial wafer, implanted neodymium ions (a rare-earth element) into individual chips to add light-amplifying material, and tested them. They report that the amplifiers boost light in two wavelength bands, and that a ring-shaped resonator on the chip lases.",
-    "why": "Making lasers on standard chip-manufacturing lines could make them smaller and easier to produce at scale, which matters for quantum and sensing devices. The text does not report output power, efficiency, or how stable the lasers are, so the practical significance is still open."
-   },
-   "abstract": "Lasers at wavelengths near 1 micrometer are used in quantum technologies, precision metrology, and sensing. Rare-earth gain at these wavelengths in photonic integrated circuits can reduce the size and enable the scalable fabrication of these lasers. We fabricate neodymium-based integrated waveguide amplifiers and a ring laser using neodymium-implanted LPCVD silicon nitride. The photonic integrated circuits were fabricated on a 200 mm commercial wafer platform, and individual dies were implanted with neodymium ions. We show that the amplifiers provide gain in two bands around wavelengths of 920 nm and 1100 nm, and we show lasing in a ring resonator. This demonstrates that neodymium-implanted LPCVD silicon nitride is a suitable gain material for integrated lasers.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31799",
-   "title": "Temporal Soliton Waves in Modern Fiber Laser Systems",
-   "url": "https://arxiv.org/abs/2611.31799",
-   "authors": [
-    "Shilong Liu",
-    "Boris Malomed"
-   ],
-   "label": "arXiv:2611.31799v1",
-   "primary_category": "physics.optics",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Mode-locked laser: a laser that emits a train of very short light pulses instead of a steady beam.\n- Optical fiber: a thin glass strand that guides light; the laser cavity is typically a loop of it.\n- Soliton: a pulse that holds its shape because the fiber's nonlinear response balances its tendency to spread out.\n- Dispersion: the effect where different colors of light travel at slightly different speeds, stretching pulses.\n- Gain and loss: light is amplified in the fiber and lost elsewhere; \"dissipative\" solitons depend on this balance.\n- Soliton molecules: several pulses locked together at fixed spacing, like a bound pair.\n- Breathing state: a pulse that periodically changes its width or energy while traveling.\n- Machine learning control: using trained algorithms to adjust laser settings to reach desired pulse behavior.",
-    "difficulty": "research-level",
-    "one_liner": "A survey chapter reviewing theory, experiments, generation and control methods for temporal soliton families (dissipative solitons, soliton molecules, dispersion-managed solitons) in mode-locked fiber lasers.",
-    "plain": "This is an overview chapter about tiny, self-sustaining pulses of light that keep their shape as they travel through optical fiber inside a laser. The chapter gathers the underlying theory, experimental results, and ways to create, measure, and steer these pulses. It also covers newer work that uses machine learning to help control them.",
-    "why": "Stable ultrashort light pulses are used in precision measurement, communications and materials processing, so a consolidated review of how they form and how they can be controlled is useful for people entering the field. The text does not indicate any single new result, and its claims about recent progress are only described at a general level."
-   },
-   "abstract": "This chapter provides a comprehensive survey of temporal soliton-wave in modern fiber systems. Temporal soliton waves constitute a broad class of nonlinear localized structures in modern fiber laser systems, arising from different balances among dispersion, nonlinearity, gain, loss, spectral filtering, and various forms of cavity coupling. We review the underlying theory, basic experimental findings, and practical methods for the generation, real-time characterization, and active control of soliton families, with a particular focus on recent progress reported for mode-locked fiber-laser platforms. The families covered in the chapter include dissipative solitons, soliton molecules (bound states), and dispersion-managed solitons. For each species, we focus on the pulse energy, duration, stationary and breathing states, and emerging intelligent (machine-learning-assisted) control strategies.",
    "source": "arxiv"
   }
  ]

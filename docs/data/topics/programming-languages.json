@@ -1,6 +1,6 @@
 {
  "slug": "programming-languages",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
   {
    "uid": "arxiv:2612.40337",
@@ -14,12 +14,12 @@
    "primary_category": "cs.SE",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Specification-Driven Development (SDD) has emerged as a promising paradigm in software development.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Specification-Driven Development (SDD) has emerged as a promising paradigm in software development.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Specification-Driven Development (SDD) has emerged as a promising paradigm in software development. This trend is fueled by recent advances in large language models (LLMs) to generate code from user intents expressed in natural language. However, the reliance on natural language specifications introduces ambiguity and challenges in ensuring correctness. To address these problems, we present Expecto, a system that automatically extracts trustworthy formal specifications from natural language intents. Expecto employs a neuro-symbolic approach, combining the strengths of LLMs and program synthesis techniques. Our key idea is to adopt a top-down, modular specification synthesis algorithm that breaks down the complex task of specification extraction into manageable units. The specifications are written in a domain-specific language (DSL) designed to succinctly express formal specifications of functional requirements. This modular synthesis with a concise DSL reduces the reasoning complexity for LLMs and enhances the accuracy of the extracted specifications. Our results demonstrate that Expecto significantly improves the accuracy and reliability of extracted specifications compared to a monolithic, purely LLM-based approach. Furthermore, when applied to real-world buggy programs in Defects4J, Expecto successfully generates formal specifications that detect more bugs than the baselines.",
    "source": "arxiv"
@@ -35,12 +35,12 @@
    "primary_category": "cs.PL",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Mojo is a new systems programming language that combines Python-like syntax with value ownership, argument conventions, first-class origins and as-soon-as-possible (ASAP) destruction of values.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Mojo is a new systems programming language that combines Python-like syntax with value ownership, argument conventions, first-class origins and as-soon-as-possible (ASAP) destruction of values.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Mojo is a new systems programming language that combines Python-like syntax with value ownership, argument conventions, first-class origins and as-soon-as-possible (ASAP) destruction of values. Its memory-safety rules are described in prose and by the behaviour of a rapidly evolving compiler; there is no formal specification. We report on a formalisation in Isabelle/HOL of the ownership system plus a subset of the Mojo language, micro-Mojo, that is large enough to exhibit the interesting ownership phenomena but small enough to be tractable: a big-step semantics (a clocked definitional interpreter with explicit errors), a flow-sensitive ownership and type checker, an ASAP destructor-insertion pass, and a machine-checked proof that checked programs never fail with an ownership or type error. A formal model proves facts about itself, so we also validate it against the real compiler. We built a translator from Mojo source to the Isabelle/HOL syntax that rejects programs outside the micro-Mojo subset with an explanation, and used it to generate an Isabelle/HOL theory that evaluates 76 Mojo programs together with the behaviour (output, compile error or run-time error) that Mojo 1.2.0 showed. The model agrees with the compiler on all of them, apart from two that expose a documented gap; differential testing also exposed two further differences that were closed, one by changing the model and one by narrowing the subset.",
    "source": "arxiv"
@@ -850,51 +850,6 @@
     "why": "The paper gives exact complexity results: over finite ordered structures, disjunctive theories at each scheme order match a level of the exponential-time hierarchy, and one fragment's satisfiability becomes undecidable already at order one. It extends earlier work on regular first-order theories (Mathur et al., POPL 2025), so it is mainly of interest to researchers in logic and verification; its wider relevance is not addressed in the text."
    },
    "abstract": "We introduce a logic whose formulae are finite descriptions of possibly infinite first-order theories. A theory is a set of first-order sentences, generated in our setting by a higher-order recursion scheme. Such a scheme is a finite grammar whose parameters may denote trees or operations on trees. We consider two interpretations: a model must satisfy every generated sentence under the conjunctive interpretation, and at least one under the disjunctive interpretation. For schemes of order $k=0$, these theories coincide with the regular first-order theories of Mathur et al. (POPL 2025). We generalize this representation by allowing higher-order schemes, while retaining first-order quantification in every generated sentence. We study the expressive power, model checking, and satisfiability of this logic. Over finite ordered structures, we show that disjunctive theories of existential sentences generated at order at most $k$ capture $k$-EXPTIME, for every $k\\geq0$. Allowing unrestricted first-order sentences captures $(k+1)$-EXPTIME at the same scheme order, where $0$-EXPTIME denotes polynomial time. We also give model-checking algorithms in the corresponding time classes for each fixed signature, variable-name set, and order bound. For satisfiability under either interpretation, we extend several decidability results for regular theories to every order. However, we show that conjunctive satisfiability of quantifier-free theories, decidable at order zero, becomes undecidable already at order one. Finally, we recover decidable conjunctive satisfiability at every order by separating higher-order generation of Boolean structure from independent regular generation of ground atoms. Together, these results show how higher-order generation of first-order syntax captures the exponential-time hierarchy while retaining decidable satisfiability in restricted fragments.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.32123",
-   "title": "Verifying Type Soundness for Nontransitive Information Flow Security",
-   "url": "https://arxiv.org/abs/2611.32123",
-   "authors": [
-    "Chenyi Zhang"
-   ],
-   "label": "arXiv:2611.32123v1",
-   "primary_category": "cs.PL",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Information flow security: tracking whether secret data can influence publicly visible outputs.\n- Noninterference: the property that high-security inputs have no observable effect on low-security outputs.\n- Nontransitive policies: security rules where information may flow from A to B and from B to C without permitting a flow from A to C.\n- Type system: a set of static rules that classify program parts and reject insecure ones before the program runs.\n- Imperative language: a programming style built on sequences of statements that change memory.\n- Machine-checked proof: a proof whose every step is verified by software, reducing reliance on human error.\n- Dafny: a programming language and verifier used to write and automatically check formal proofs.",
-    "difficulty": "research-level",
-    "one_liner": "A machine-checked (Dafny) soundness proof for a type system enforcing nontransitive noninterference, an information flow security property, extended to an imperative language.",
-    "plain": "This paper is about checking that a set of rules for keeping secret information from leaking through a program is itself correct. The authors used a proof assistant-style tool, Dafny, to mechanically verify that the rule system guarantees its security property, rather than relying on paper arguments alone. The text presents this as the first such machine-checked proof for this kind of type-enforced security property.",
-    "why": "Software that claims to keep data private is only as trustworthy as the rules checking it, so formally verifying those rules gives stronger assurance. The text's main claim is the absence of prior machine-checked proofs for this property, and it does not report wider applications or measured effects beyond that."
-   },
-   "abstract": "We present a machine-checked soundness proof of a type system for the nontransitive noninterference (NTNI) information flow security property in an imperative programming language using Dafny. The original formulation of NTNI was developed for a functional programming language augmented with memory access operators, where security policies are expressed as coarse-grained information flow constraints over component-based software systems. Although subsequent research has extended NTNI type systems in various directions, to the best of our knowledge, no prior work has established a machine-checked soundness proof for type-enforced NTNI. As a result, the correctness of existing NTNI enforcement mechanisms has not been formally verified with a high degree of assurance.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.31724",
-   "title": "Denotational Results in Compiler Correctness and Comparisons with Operational Approaches",
-   "url": "https://arxiv.org/abs/2611.31724",
-   "authors": [
-    "Jeremy G. Siek",
-    "Matthew Heimerdinger",
-    "Tianyu Chen",
-    "Darshal Shetty"
-   ],
-   "label": "arXiv:2611.31724v1",
-   "primary_category": "cs.PL",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Compiler: a program that translates source code into another language, such as machine-level code.\n- Semantics: a precise mathematical description of what programs mean.\n- Operational semantics: describes meaning by the step-by-step execution of a program (for example, abstract machines or interpreters).\n- Denotational semantics: describes meaning by a mathematical object the program stands for, such as a function in a model.\n- Compiler correctness: the target program must behave as the source does; \"preserved\" means meaning carries over, \"reflected\" means meaning of the output implies meaning of the input.\n- Closure conversion: a translation that turns nested functions, which capture variables from their surroundings, into flat first-order code.\n- Turing-complete: powerful enough to express any computation, including ones that never halt.\n- Logical relation: a proof technique that relates source and target values across types, often used for functions.\n- Mechanized proof: a proof checked by a computer proof assistant.",
-    "difficulty": "research-level",
-    "one_liner": "The paper gives the first denotational (meaning-based) proofs that closure conversion for a Turing-complete functional language is semantically reflected, using a graph model and a Scott-domain model, and compares mechanized compiler-correctness proofs across five semantic styles, two denotational and three operational.",
-    "plain": "This paper is about proving that a compiler, the program that translates code from one language into another, does not change what the code means. The authors ask whether \"denotational\" semantics, which describe a program by the mathematical value it stands for, can be used for such proofs as well as the \"operational\" styles, which describe a program by the steps it takes when run. They test this on a compiler from a small functional language to a low-level language, and report which style gave shorter proofs for which step.",
-    "why": "Correctness proofs for compilers are costly, and the choice of semantic style affects how hard they are. The text reports that no single style was best for every pass, and that proof size depends on how different the source and target runs are (operational) or whether a pass needs a logical relation (denotational). This is a measured comparison of tradeoffs rather than a claim that one approach wins."
-   },
-   "abstract": "Anyone setting out to prove a compiler correct must choose a style of semantics. The CakeML and CompCert projects, among others, show that operational semantics such as abstract machines and interpreters are viable choices. In this paper we explore whether denotational semantics can also be used in proofs of compiler correctness and evaluate the tradeoffs. We focus on a compiler from FPC, a language with lexically scoped functions and recursive types, to a first-order low-level intermediate language. This compiler includes closure conversion, but no prior proof of correctness with respect to denotational semantics covers closure conversion for a Turing-complete language. Compiler correctness requires that the denotation of a program be both preserved and reflected by the compiler. For closure conversion, reflection is the hard direction. We present the first denotational proofs of semantic reflection for closure conversion applied to a Turing-complete language, one proof with respect to a graph model and one with respect to Scott domains. For the graph-model proof we develop a new logical relation, the approximant logical relation, and for the Scott-domain proof we adapt a logical relation of Reynolds. As a first step in evaluating the tradeoffs, we compare mechanized correctness proofs of an eight-pass compiler, from FPC down to a typed low-level intermediate language, in five semantic styles. Two of the styles are denotational and three are operational. We find that no one semantics yields the shortest proofs for every compiler pass. We identify two factors that influence proof size. For operational semantics, proof size tends to grow with how much the runs of the source and target differ. For denotational semantics, the proofs are succinct when the correctness of a pass is an equation between meanings, and lengthy when a pass needs a logical relation.",
    "source": "arxiv"
   }
  ]

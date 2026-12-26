@@ -1,7 +1,60 @@
 {
  "slug": "public-health",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.23.26371381",
+   "title": "What adolescents need to know about vaping to make informed health decisions: experts' and professionals' perspectives",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371381v1",
+   "authors": [
+    "Berg, S.",
+    "Stifjell, K.",
+    "Schoning, B.",
+    "Benjaminsen Borch, K.",
+    "Haugdahl Nost, T.",
+    "Roislien, J.",
+    "Sandanger, T. M."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.23.26371381 v1",
+   "primary_category": "public and global health",
+   "date": "2026-12-26",
+   "summary": {
+    "one_liner": "Abstract Background Health communication has paid little attention to what knowledge adolescents need to make informed decisions about vaping-related health risks.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Abstract Background Health communication has paid little attention to what knowledge adolescents need to make informed decisions about vaping-related health risks. According to the mental models approach to risk communication this knowledge is a vital to design effective interventions. This study explores experts and professionals perspectives on the knowledge and understanding adolescents require when evaluating health risks related to vaping. Methods We conducted a qualitative interview study with 12 experts and professionals representing medical research, toxicology, nicotine and drug research, public health, psychology, adolescent services, and youth-support professions. Results Thematic analysis identified four themes reflecting the knowledge and understanding considered necessary for informed decision-making about vaping. The first, well-established facts, concerned nicotine dependence and immediate respiratory effects. The second, complexities, addressed how risks depend on interactions between product characteristics, patterns of use, individual biological sensitivity, and inhalation of flavouring agents. The third, uncertainties, distinguished between scientific uncertainty about health effects, ambiguity concerning long-term consequences, and product-composition uncertainty arising from unregulated products and unknown ingredients. The fourth, appropriate reference points, highlighted the importance of comparing vaping with non-use rather than smoking, while considering the potential benefits of a nicotine-free lifestyle. Experts also emphasized that risk communication should be balanced, evidence-based, and support adolescents critical reflection on vaping-related risks. Conclusions Experts and professionals perceive that informed decision-making about vaping requires not only knowledge of established facts, but also an understanding of the complexities, uncertainties, and reference points used to interpret risk information. These distinct dimensions of knowledge and understanding may contribute differently to health literacy and should inform the development and testing of vaping prevention messages aimed at strengthening adolescents ability to critically appraise health risks.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.23.26371315",
+   "title": "A Tutorial on Population State-Transition Models in R: Modeling Open Populations by Age and Calendar Year",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371315v1",
+   "authors": [
+    "Fan, J.",
+    "Krijkamp, E.",
+    "Jalal, H.",
+    "Pechlivanoglou, P.",
+    "Goldhaber-Fiebert, J. D.",
+    "Alarid-Escudero, F."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.23.26371315 v1",
+   "primary_category": "health policy",
+   "date": "2026-12-26",
+   "summary": {
+    "one_liner": "Decision models allow for the simulation of the long-term consequences of alternative strategies under uncertainty to inform policy questions.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Decision models allow for the simulation of the long-term consequences of alternative strategies under uncertainty to inform policy questions. Many of these policy questions in health and medicine concern an open population whose composition changes over time; for instance, projecting the prevalence of a disease in a country in a future year, evaluating the benefits of an intervention implemented in a population over an extended policy horizon, and making decisions about resource allocation at the population level, all of which require accounting for population aging and flows (e.g., births). In this tutorial, we discuss population state-transition models (pSTMs), a type of decision model that extends the widely-used cohort state-transition (Markov) model to incorporate evolving demographic processes in an open population, indexing by age and calendar year. We provide a coherent matrix formulation of pSTMs that uses a multidimensional transition probability array and accounts for demographic processes, competing risks, and a burn-in that generates an initial population health-state distribution consistent with the model's dynamics. We also give rigorous definitions of epidemiological outcomes, including crude, age-specific, and age-adjusted prevalence and incidence; birth cohort- and period-specific survival; and restricted life expectancy. We illustrate this formulation using a population version of the Sick-Sicker model parameterized using publicly available demographic data from the US Census. Finally, we discuss potential extensions of the framework (e.g., migration) and provide open-source R code in a public repository.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.22.26371244",
    "title": "Joint associations of planetary health diet and active commuting with metabolic health: A cross-sectional analysis of the Healthy Finland Study",
@@ -18,12 +71,12 @@
    "primary_category": "public and global health",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Background: Dietary and physical activity patterns that promote both human and planetary health are of increasing public health interest.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background: Dietary and physical activity patterns that promote both human and planetary health are of increasing public health interest.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background: Dietary and physical activity patterns that promote both human and planetary health are of increasing public health interest. We examined the independent and joint associations of adherence to the planetary health diet (PHD) and active commuting with metabolic syndrome (MetS) and its components. Methods: This cross-sectional population-based study included 2,095 adults from the Healthy Finland Study 2022-2023 (mean age 44 years; 50% women). Adherence to the PHD was assessed using a 13-component planetary health diet score (PHDS) derived from a validated Food Frequency Questionnaire. We estimated annual active commuting in metabolic equivalent hours per week (MET-h/week) from self-reported walking and cycling frequency and distance to work or school. MetS was defined according to the 2009 Joint Interim Statement criteria and clinical measures of metabolic health. Joint associations were examined using nine exposure categories combining low (0-3 points), medium (4-5 p), or high (>5 p) PHDS with low (0 MET-h/week), medium (>0-7.5 MET-h/week) or high (>7.5 MET-h/week) active commuting in logistic regression models. Associations of continuous PHDS and active commuting with individual metabolic components were assessed using linear regression. Survey weights accounted for sampling and non-response. Results: MetS prevalence was 33%, mean PHDS was 4.0, and 67% reported no active commuting. Only 4% adhered to both high PHD and high active commuting. Compared with low adherence to both behaviors, high adherence to both was associated with lower odds of MetS (OR 0.31 [95% CI 0.14, 0.69]). Higher PHDS and active commuting were both associated with lower waist circumference ({beta} ; -0.90 [-1.33, -0.46]; {beta} ; -0.25 [-0.36, -0.14], respectively). Higher PHDS was associated with lower triglycerides (log-transformed {beta} ; -0.02 [-0.03, -0.01]), systolic ({beta} ; -0.63 [-1.04, -0.21]) and diastolic ({beta} ; -0.51, [-0.77, -0.26]) blood pressure, while active commuting was associated with higher high-density lipoprotein ({beta} ; 0.004 [0.001, 0.007]). Conclusions: Sustainable dietary and physical activity behaviors may contribute to both metabolic and planetary health. Efforts to develop a planetary health physical activity index are needed to gain further insights into sustainable health behaviours.",
    "source": "medrxiv"
@@ -46,12 +99,12 @@
    "primary_category": "health economics",
    "date": "2026-12-25",
    "summary": {
-    "one_liner": "Background: The persistent high number of zero-dose (ZD) children in Kano State, Nigeria necessitates strategies that go beyond conventional routine immunization services.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background: The persistent high number of zero-dose (ZD) children in Kano State, Nigeria necessitates strategies that go beyond conventional routine immunization services.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background: The persistent high number of zero-dose (ZD) children in Kano State, Nigeria necessitates strategies that go beyond conventional routine immunization services. Therefore, a digital community engagement platform was implemented. We determined the cost and efficiency of the digital community engagement strategy (DCES) in reaching unvaccinated children. Methods: We conducted a retrospective, bottom-up ingredients-based costing study to estimate the cost of integrating a DCES to the current routine immunization programme in Ungogo, Gabasawa and Kiru Local Government Areas (LGAs) of Kano State. This was done by identification, quantification and valuation of resources during four implementation phases from March 2024 to November 2025. We collected data from Datharm (implementing partner), government managers, immunization providers in four sampled health facilities, and caregivers through interviews and document review to estimate the economic, financial and government costs. Result: The total economic and financial cost of implementing the DCES is USD129,805 and USD68,930 respectively. The economic cost per ZD child identified was USD40.81 while the economic and financial cost per ZD child vaccinated with first dose of Pentavalent vaccine is USD72.06 and USD25.08 respectively. Of these children, 1.6% were aged 24months-5years. Sustaining the platform post-handover would cost the government USD732 per PHC annually. Conclusion: This study addresses a critical gap in global routine immunization and ZD-costing evidence, producing novel metrics such as cost per ZD and other unvaccinated under-five children vaccinated via DCES. These provides information for scale-up and programme considerations for Low- and Middle-Income Countries (LMICs) with demand-side barriers in reaching unvaccinated children.",
    "source": "medrxiv"
@@ -1581,55 +1634,6 @@
     "why": "Self-medication with medicines seen online can carry risks like wrong doses or hidden side effects, and social media is a growing source of health information in many countries. The paper is a small, single-region snapshot, so it cannot show that social media causes self-medication, but it may point to where public health messaging about medicine advertising should focus."
    },
    "abstract": "BackgroundSocial media has become an important source of health information, including information about medicines. Exposure to medicine-related content may affect decisions to use medicines without professional consultation. ObjectiveTo describe self-medication practices and social-media exposure among adults in Punjab, Pakistan, and explore associations between self-medication frequency and demographic, social-media-use, and attitudinal factors. Methods: A cross-sectional analytical survey was conducted among adults aged 18-60 years in Punjab between March and May 2026. The final analytic sample comprised 280 participants. A bilingual (Urdu/English) questionnaire assessed demographics, social-media use and health-content exposure, self-medication in the preceding six months, medicine categories, and attitudes. The questionnaire was reviewed by two clinical experts and piloted among 30 participants. Descriptive analyses, chi-square tests, and multinomial logistic regression were reported using IBM SPSS Statistics; significance was set at =.05. ResultsSelf-medication frequency was reported as Rarely by 117 participants (41.8%), Frequently by 130 (46.4%), and More Often by 33 (11.8%). Fever medicines were reported by 179 participants (63.9%) and gastrointestinal medicines by 96 (34.3%); multiple-response medicine categories were not mutually exclusive. Instagram was the most frequently selected social-media platform. Advertisement recall differed across self-medication frequency groups ({chi}2(22)=35.28, p=.036). Belief that medicines shown in advertisements/posts were safe was associated with self-medication frequency ({chi}2(4)=14.26, p=.007), while perceived risk was not ({chi}2(4)=1.587, p=.811). The multinomial models overall test was not statistically significant ({chi}2(40)=54.07, p=.068; Nagelkerke R2=.205). Likelihood-ratio tests identified associations for daily social-media-use duration ({chi}2(2)=13.085, p=.001), age group ({chi}2(6)=14.930, p=.021), and perceived advertisement safety ({chi}2(4)=10.899, p=.028). ConclusionSelf-medication was commonly reported in this sample. Some social-media-use and advertising-attitude variables were associated with self-medication frequency, but the overall regression model was not statistically significant and the cross-sectional design cannot establish causality. Findings should be interpreted cautiously given the sample composition and reported data limitations.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.23.26368723",
-   "title": "Procedure composition, age and race/color in gender-affirming surgical authorizations of the Brazilian public health system, 2014-2025",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368723v1",
-   "authors": [
-    "dos Santos, J.",
-    "Amorim Costa, C. M."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.23.26368723 v1",
-   "primary_category": "public and global health",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- SUS (Sistema Único de Saúde): Brazil's publicly funded national health system.\n- Hospital admission authorization (AIH): a billing record for a hospital stay or procedure, filed through the Hospital Information System (SIH).\n- Procedure codes: standard billing codes for surgeries; the paper uses a version-tracked list to decide whether each code is feminizing or masculinizing.\n- Descriptive study: it counts and summarizes what happened, without testing causes.\n- Median: the middle value of a set of numbers.\n- \"Parda\": a Brazilian census category for mixed-race people, used in self-reported race/color.\n- Composition vs. rate: the shares reported describe the mix of records in each period, not the rate of surgery in the population.",
-    "difficulty": "intermediate",
-    "one_liner": "A nationwide descriptive study of 1,375 Brazilian Unified Health System (SUS) hospital admission authorizations for gender-affirming surgery from 2014 to 2025, classifying procedures by a versioned code list and reporting procedure mix, age, race/color, and hospital counts.",
-    "plain": "This paper looks at records of surgeries that Brazil's public health system paid for to help people align their bodies with their gender, from 2014 to 2025. The records are billing forms, so they show which procedures were paid for, not who the patients are or why they had them. The authors found that the share of feminizing surgeries fell over time, and that the two groups of surgeries were made up of very different procedures.",
-    "why": "Public health records like these are increasingly used to describe gender-affirming care, so the paper's point that billing codes cannot show identity, need, or access is a useful caution for monitoring. The authors say that questions of access and equity would need person-level or patient-reported data, which this design does not have."
-   },
-   "abstract": "Hospital admission authorizations from publicly financed health systems are increasingly used to describe gender-affirming surgery, although they record billed procedures whose feminizing or masculinizing direction can be inferred from the code, without identifying people, self-reported gender identity or clinical need. This nationwide descriptive study examined the authorizations for gender-affirming surgery processed by the Brazilian Unified Health System from 2014 to 2025, which were selected from 3,888 public monthly state files of the Hospital Information System with a historically versioned classification of procedure codes. Of the 1,375 selected authorizations, 711 corresponded to directly feminizing procedures, 428 to directly masculinizing procedures and 236 to a complementary procedure that was analyzed separately. The feminizing share of the directly classified authorizations decreased from 81.7% (196/240) in 2014-2018 to 72.2% (213/295) in 2019-2023 and to 50.0% (302/604) in 2024-2025, proportions that describe composition within periods of unequal length and cannot be read as population rates. In 2024-2025, bilateral mastectomy accounted for 264 of the 302 masculinizing authorizations (87.4%), whereas bilateral breast reconstruction with silicone implants accounted for 118 of the 302 feminizing authorizations (39.1%). The median recorded age was 35 years in feminizing and 30 years in masculinizing authorizations over the whole period, and 34 and 29 years when the comparison was restricted to 2024-2025. The brown (parda) race/color category was recorded in 42.6% (303/711) of feminizing and 61.0% (261/428) of masculinizing authorizations, in a comparison pooled over the whole period and not adjusted for period or procedure. The number of hospitals habilitated for these surgeries remained at five from 2014 to 2022 and doubled in 2023. All aggregate results were reproduced by an independent pipeline that re-read every original public file. It was observed that the equal numbers of feminizing and masculinizing authorizations in the most recent period resulted from markedly different procedure portfolios, which suggests that the monitoring of publicly funded gender-affirming surgery may benefit from procedure-specific indicators and versioned code definitions, while questions of access and equity would require person-level and patient-reported data.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.23.26368721",
-   "title": "Developing a Stakeholder-Driven One Health Collaboration Framework for Bovine Tuberculosis Control at the Human-Animal Interface in Lundazi and Monze Districts, Zambia",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368721v1",
-   "authors": [
-    "Phiri, A.",
-    "Zulu, M.",
-    "Phiri, M.",
-    "NYIRENDA, W.",
-    "Phiri, E.",
-    "Olea-Popelka, F.",
-    "Malama, S."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.23.26368721 v1",
-   "primary_category": "public and global health",
-   "date": "2026-11-25",
-   "summary": {
-    "ai": true,
-    "background": "- Zoonosis: a disease that passes between animals and people.\n- Mycobacterium bovis: the bacterium that causes bovine tuberculosis in cattle; it is related to the human tuberculosis bacterium, which the paper notes district hospitals often cannot tell apart from it.\n- One Health: an approach that brings human, animal and environmental health workers together to tackle shared diseases.\n- Qualitative study: research based on group discussions and interviews rather than numerical measurement.\n- Focus group discussion (FGD) and key informant interview (KII): structured conversations with groups or with selected experts.\n- Thematic analysis: a method for finding recurring themes in transcribed conversations.\n- Abattoir: a slaughterhouse; carcass condemnation means meat is rejected as unfit.",
-    "difficulty": "intermediate",
-    "one_liner": "A qualitative study in two Zambian districts (Lundazi and Monze) that used focus groups and key informant interviews to identify barriers to veterinary-medical collaboration on bovine tuberculosis and proposes a five-pillar One Health collaboration framework.",
-    "plain": "Bovine tuberculosis is a cattle disease that can spread to people through raw milk, undercooked meat, and handling infected carcasses. Researchers held group discussions with 104 people, including farmers, abattoir workers, vets, doctors and officials, in two rural Zambian districts in 2022. They found that human and animal health workers mostly work separately, with little formal coordination, and they proposed a framework for better teamwork.",
-    "why": "The paper addresses a neglected disease that spreads between animals and people, and it shows how gaps between national policy and district-level practice can leave frontline workers isolated. The authors suggest the framework could also apply to other zoonoses such as brucellosis, anthrax and rabies, but the text does not test this, so that claim remains untested."
-   },
-   "abstract": "Background: Bovine tuberculosis, caused by Mycobacterium bovis, is a neglected zoonosis at the human-animal interface in Zambia, particularly affecting cattle-dependent rural communities in Eastern and Southern Provinces, where cattle are central to livelihoods, nutrition, and cultural identity. While Zambia has a One Health Strategic Plan 2022-2026 and a One Health Secretariat under Zambia National Public Health Institute, operational collaboration between veterinary and medical sectors at district level remains fragmented, contributing to diagnostic gaps, under-reporting, and continued transmission through consumption of raw milk, undercooked meat, and occupational exposure during slaughter and handling of infected carcasses. The disconnect between national policy and district implementation has created a vacuum where frontline workers operate in isolation despite sharing the same disease burden. Methods: This qualitative exploratory study was conducted in Lundazi District (Eastern Province) and Monze District (Southern Province), Zambia, from February to June 2022. Ten Focus Group Discussions were conducted with 104 participants, including cattle farmers, cattle businessmen, abattoir workers, veterinary and para-veterinary professionals, and medical doctors, and ten Key Informant Interviews were conducted with District Veterinary Officers, District Medical Officers, Ministry of Health officials, and Ministry of Fisheries and Livestock officials. Participants were purposively selected based on their role, experience, and knowledge of bovine tuberculosis and One Health collaboration. Discussions were held in local languages (Tumbuka, Tonga, Chewa), audio-recorded with consent, transcribed verbatim, translated into English, and imported into NVivo 12 (QSR International, Melbourne, Australia) for thematic analysis following Braun and Clarke's six-step approach, with framework matrices for triangulation and trustworthiness. This methodological rigor ensured that diverse voices from community to policy level were systematically captured and compared. Results: Five themes emerged: (1) awareness of bovine tuberculosis, (2) socio-economic impacts, (3) public health impacts, (4) cultural practices and transmission, and (5) collaboration gaps and proposed framework. Medical and veterinary professionals demonstrated excellent awareness, while cattle farmers and abattoir workers showed poor awareness. Socio-economic impacts included reduced milk yield and carcass condemnation. Key barriers to collaboration included lack of diagnostic capacity at district hospitals to differentiate Mycobacterium bovis from Mycobacterium tuberculosis, siloed training curricula, absence of formal round-table coordination mechanisms, and limited funding. An existing enabler was informal collaboration in meat inspection between veterinary assistants and environmental health officers. Based on these findings, a five-pillar One Health Collaboration Framework is proposed. This framework was co-constructed from participant recommendations, making it contextually grounded and acceptable to end-users. Conclusion: Effective control of bovine tuberculosis in Zambia requires institutionalized One Health collaboration, moving from informal ad hoc interactions to formal governance structures. The proposed framework provides a practical, low-cost and contextually grounded roadmap for district-level implementation and is applicable to other zoonoses such as brucellosis, anthrax and rabies. Its implementation can help break the cycle of under-reporting and under-funding that currently sustains zoonotic transmission in rural Zambia",
    "source": "medrxiv"
   }
  ]
