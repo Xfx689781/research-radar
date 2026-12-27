@@ -1,6 +1,6 @@
 {
  "slug": "algebraic-geometry",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.39869",
@@ -735,49 +735,6 @@
     "why": "It links two different ways of encoding the same geometry, the derived category view and the moduli-space view, and gives a new kind of equivalence between related spaces. The text does not say how far these results reach beyond this family of fourfolds, so the wider significance is uncertain."
    },
    "abstract": "A smooth ordinary complex Gushel-Mukai fourfold determines two double EPW sextics. We show that the derived category of each smooth cover is equivalent to the categorical Hilbert square of the Kuznetsov component of the fourfold. We realize each such cover, with its hyperplane polarization, as a moduli space of stable objects. When both covers are smooth, the same stability condition realizes both. More generally, for every primitive algebraic Mukai class v of square two and every v-generic stability condition in the distinguished component, we construct an untwisted Fourier-Mukai equivalence from the derived category of the moduli space to the categorical Hilbert square. It sends the ideal of each point to the determinant-normalized equivariant square of the corresponding stable object. For some fourfolds of discriminant twenty, a suitable choice of stability condition and phase lifts gives an equivalence between the smooth covers that admits no vector bundle kernel in degree zero and hence differs from the known rank-eight transform.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33771",
-   "title": "Semiorthogonal decompositions of limit categories for symmetric stacks",
-   "url": "https://arxiv.org/abs/2611.33771",
-   "authors": [
-    "Yukinobu Toda"
-   ],
-   "label": "arXiv:2611.33771v1",
-   "primary_category": "math.AG",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Moduli stack: a geometric object that parametrizes families of mathematical objects (such as vector bundles or sheaves) together with their symmetries.\n- Derived stack: a refinement of a moduli stack that keeps track of extra homological information, used to handle spaces that are not smooth.\n- Cotangent complex: a homological object encoding the infinitesimal shape of a space; \"self-dual\" means it matches its own dual, a symmetry the paper generalizes.\n- Category (in this sense): a collection of objects with maps between them, here built as a limit over a family of such categories.\n- Semiorthogonal decomposition: a way of splitting a category into simpler pieces that interact in a controlled order.\n- Langlands program: a web of conjectures connecting number theory, geometry and representation theory; the Dolbeault version concerns Higgs bundles and sheaves on curves or surfaces.\n- Künneth formula: a rule relating the invariants of a product of spaces to those of the factors.",
-    "difficulty": "research-level",
-    "one_liner": "The paper extends limit categories, previously defined for derived stacks with self-dual cotangent complexes, to a broader class called symmetric stacks, and establishes compact generation, semiorthogonal decompositions, functoriality, and a Künneth formula for them.",
-    "plain": "This paper is about a technical construction in algebraic geometry: a way of attaching a category (a structured collection of objects and maps between them) to a geometric space of solutions to a moduli problem. The authors broaden an earlier version of this construction to a wider class of spaces, which they call symmetric stacks. They then prove several general structural properties of these categories, and a companion paper uses them to state a conjecture.",
-    "why": "The motivation given is to support Dolbeault geometric Langlands-type correspondences for a wider range of moduli stacks, which is a long-running program linking geometry and representation theory. The text does not show any concrete new consequence beyond the structural results listed, so the wider impact is best treated as a possibility rather than an established outcome."
-   },
-   "abstract": "In our earlier work with Tudor Padurariu, we introduced the notion of limit categories for derived stacks with self-dual cotangent complexes and used them to formulate the Dolbeault geometric Langlands conjecture. In this paper, we generalize the notion of limit categories to a broader class of derived stacks, which we call symmetric stacks. One of the motivations for this generalization is to formulate Dolbeault geometric Langlands-type correspondences for a broader class of moduli stacks. We establish several fundamental properties of limit categories for symmetric stacks, including compact generation, the existence of semiorthogonal decompositions, functoriality, and a Kunneth formula. In a companion paper, we apply the results of this paper to formulate a Dolbeault geometric Langlands-type conjecture for moduli stacks of sheaves on smooth surfaces with nef anticanonical divisors.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33491",
-   "title": "Primitive Collections for Klyachko Varieties",
-   "url": "https://arxiv.org/abs/2611.33491",
-   "authors": [
-    "Nicole Lemire",
-    "Jason Palombaro"
-   ],
-   "label": "arXiv:2611.33491v1",
-   "primary_category": "math.AG",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Toric variety: a geometric object built from a collection of cones (a \"fan\") in space, so that combinatorics of the fan controls the geometry.\n- Fano variety: a space whose anticanonical bundle is positive, loosely a \"positively curved\" shape; Gorenstein is a mild regularity condition.\n- Maximal cone and primitive collection: the basic combinatorial pieces of a fan that determine its structure.\n- Cohomology ring: an algebraic invariant recording how the space's pieces intersect.\n- Symmetric group action: permutations of coordinates (S_m × S_n) acting on the variety.\n- Rationality and stable rationality: whether the space can be parametrized by rational functions, in a weak or strong sense.\n- Generalized del Pezzo variety: a centrally symmetric member of this family, X_{2,2k+1}.",
-    "difficulty": "research-level",
-    "one_liner": "The paper determines the maximal cones, primitive collections, cohomology ring, and orbit-stability properties of the fan for Klyachko toric Gorenstein Fano varieties X_{mn} when n is congruent to 1 modulo m.",
-    "plain": "This paper studies a family of geometric shapes built from pieces of a higher-dimensional grid, called Klyachko varieties. The authors focus on the cases where one parameter is one more than a multiple of the other, and they describe the basic building blocks (maximal cones and primitive collections) that define these shapes. They also describe the algebraic bookkeeping (cohomology ring) attached to them and some results about how symmetric groups act on these blocks.",
-    "why": "Klyachko varieties link toric geometry to representation theory, algebraic groups and graph theory, and the generalized del Pezzo special case already supports results on derived categories. The text does not claim wider consequences, so the value here is mainly as a structural description of a known family."
-   },
-   "abstract": "Klyachko introduced a family of $S_m\\times S_n$-invariant toric Gorenstein Fano varieties, $X_{mn}$, with connections to representation theory, algebraic groups, and graph theory. He focused on the case in which $m$ and $n$ are coprime, for which $X_{mn}$ are smooth, and hence Fano. Klyachko and Voskresenskii later proved that all forms of $X_{mn}$ are stably rational when $m, n$ are coprime, and that all forms of $X_{mn}$ are rational when $n$ is congruent to 1 modulo $m$. In the same paper, they classified centrally symmetric toric Fano varieties as products of projective lines and generalized del Pezzo varieties, $X_{2,2k+1}$. For this reason, the special case of generalized del Pezzo varieties are frequently studied. For example, Ballard, Duncan, and McFadden proved that the bounded derived category of generalized del Pezzo varieties has a full exceptional collection of line bundles. An understanding of the maximal cones and primitive collections of the fan associated to $X_{2,2k+1}$ is crucial in their construction. In this paper, we focus on the Klyachko varieties $X_{mn}$ in the case in which $n$ is congruent to 1 modulo $m$. We determine a description of the maximal cones and primitive collections for the associated fan. We also determine a description of their cohomology ring and some stability results on the $S_m\\times S_n$-orbits of maximal cones and primitive collections for $X_{mn}$.",
    "source": "arxiv"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "slug": "ai-news",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "news:a8120882957d1798",
@@ -13,12 +13,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-26",
    "summary": {
-    "one_liner": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
    "source": "rss"
@@ -34,12 +34,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-26",
    "summary": {
-    "one_liner": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
    "source": "rss"
@@ -2776,109 +2776,6 @@
     "why": "Nvidia is a central company in the AI industry, so comments from its leader can matter to investors, customers, and staff. The article is very brief, though, and gives no detail on the cause of the apology or on the White House connection, so its wider significance is unclear from this text alone."
    },
    "abstract": "The Nvidia founder apologized to his staff on Tuesday and said he was grateful for a second chance to lead the company.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:94305b427e5aac0a",
-   "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-   "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-   "authors": [
-    "Connie Loizos"
-   ],
-   "label": "AI News & Artificial Intelligence | TechCrunch",
-   "primary_category": "techcrunch.com",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Nvidia designs AI processors (GPUs) and sells them mostly inside complete servers, which are built by partner manufacturers.\n- U.S. export controls limit the sale and transfer of advanced AI chips to China, for security and competition reasons.\n- Southeast Asian countries such as Malaysia, Singapore, Thailand and Indonesia have become transit and assembly hubs for electronics, which is why rules affecting them matter.\n- \"Pause shipments\" here means an order to hold deliveries; the article does not say whether it is permanent or tied to a specific rule.\n- The text is a brief news item with no official statement quoted, so details should be checked against further reporting.",
-    "difficulty": "introductory",
-    "one_liner": "Nvidia has reportedly told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as U.S. efforts to keep advanced AI chips out of China tighten.",
-    "plain": "The chipmaker Nvidia has asked the companies that build its servers to stop sending them to four Southeast Asian countries: Malaysia, Singapore, Thailand and Indonesia. The reason given is that the United States is pushing harder to stop advanced AI chips from reaching China. The article is short and does not say how long the pause will last.",
-    "why": "Nvidia's chips are central to AI development, and shipping routes through neighboring countries are one way such chips could reach restricted buyers. The text does not give details on how the pause works or what it will affect, so its wider impact is unclear."
-   },
-   "abstract": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:eaadf2423721fd74",
-   "title": "Meta brings its Muse AI assistant directly into Instagram DMs",
-   "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-   "authors": [
-    "Aisha Malik"
-   ],
-   "label": "AI News & Artificial Intelligence | TechCrunch",
-   "primary_category": "techcrunch.com",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Meta owns Instagram and Facebook.\n- Muse is the name of Meta's AI assistant, as the article describes it; the article does not explain its abilities.\n- \"DMs\" means direct messages, the private chat feature in Instagram.\n- An \"AI agent\" is a program that can carry out tasks or answer questions for a user; the article uses this term without detail.\n- Integration here means building one product into another so they work together.",
-    "difficulty": "introductory",
-    "one_liner": "Meta has added its Muse AI assistant directly into Instagram direct messages, so users no longer need to switch to the separate Muse app to use it.",
-    "plain": "Meta, the company that owns Instagram, is letting people use its Muse AI assistant inside Instagram's private messaging feature. Before this change, a user who wanted the assistant had to leave Instagram and open a different app. The article is short and reports the change itself, not how well the assistant performs.",
-    "why": "It shows a common industry direction: AI helpers being placed inside apps people already use daily rather than in separate tools. The text does not say how many people use it or what effect it will have, so its wider importance is unclear."
-   },
-   "abstract": "The new integration gets rid of the need for users to toggle between Instagram and the Muse app when they want to interact with the AI agent.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:e5c5d8632474a2a0",
-   "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-   "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-   "authors": [
-    "Amanda Silberling"
-   ],
-   "label": "AI News & Artificial Intelligence | TechCrunch",
-   "primary_category": "techcrunch.com",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Grand Theft Auto VI: a large, long-awaited video game from Rockstar Games, the studio behind earlier titles in the series.\n- Anthropic: an AI company that develops the Claude family of AI models; the article says it entered the public market that day.\n- \"Going public\": selling shares of a company to ordinary investors on a stock exchange.\n- \"Efficiency\" here means producing the most output for the least effort or cost, often a goal of automation.\n- The article is an opinion-style commentary with no detailed data, so the claims about success are not independently verified in the text.",
-    "difficulty": "introductory",
-    "one_liner": "An opinion-style piece argues that the launch of Grand Theft Auto VI, a handcrafted video game, shows that human-made work can succeed commercially even in a period focused on efficiency, and it contrasts this with Anthropic's entry into public markets the same day.",
-    "plain": "This short article is about a major video game, Grand Theft Auto VI, which launched on the same day that the AI company Anthropic began trading on the public stock market. The text says the game was built by hand, with a lot of human care, and that it became one of the most successful entertainment launches ever. The author uses this to argue that being efficient is not always the same as being valuable.",
-    "why": "It offers a cultural counterpoint to the AI industry's focus on automation and speed, and it touches on how markets value human craft. The text is brief and gives no sales figures or detailed evidence, so its claims should be read as the author's opinion rather than established fact."
-   },
-   "abstract": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:61cb6e1f95ec64ca",
-   "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-   "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-   "authors": [
-    "Lauren Forristal"
-   ],
-   "label": "AI News & Artificial Intelligence | TechCrunch",
-   "primary_category": "techcrunch.com",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- An \"AI agent\" is a software program that can carry out tasks on its own, such as acting on a user's behalf.\n- A \"blockade\" here likely means access to Muse has been restricted, but the article does not explain the mechanism.\n- Amazon and Meta are both large technology companies with major AI businesses.\n- The article reports talks only; no agreement is confirmed in the text.\n- The source of the report and the reasons for the blockade are not given.",
-    "difficulty": "introductory",
-    "one_liner": "Reports say Amazon and Meta are discussing a possible deal that would end a two-month blockade of the AI agent Muse.",
-    "plain": "Two large tech companies, Amazon and Meta, are reportedly negotiating a deal that would lift a block that has been in place on an AI program called Muse for about two months. The article is very short and does not say who imposed the block, why, or what terms are being discussed.",
-    "why": "Disputes over access to AI tools can affect how widely such tools are used and who controls them. The text is too thin to say more, and it is unclear whether a deal has been reached."
-   },
-   "abstract": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:ec442b764e041cd2",
-   "title": "How Intentful uses dots to make more time for growth",
-   "url": "https://openai.com/business/customer-stories/intentful-dots",
-   "authors": [],
-   "label": "OpenAI News",
-   "primary_category": "openai.com",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- \"dot\" appears to be the name of an AI assistant product; the article does not explain how it works.\n- Intentful is the company featured; Marina Petrova is the named user.\n- \"Proactively flagging\" means the assistant surfaces messages or issues without being asked.\n- Proposals here are business documents, such as bids or project plans.\n- The title's claim of \"more time for growth\" is the company's framing, not a measured outcome in the text.\n- The source is thin: only one short paragraph, with no details on costs, accuracy, or how the tool was built.",
-    "difficulty": "introductory",
-    "one_liner": "A short company feature describing how Intentful, a firm, uses an AI assistant called \"dot\" (named Aria in one case, used by Marina Petrova) to research websites, draft proposals, flag messages, and resolve issues.",
-    "plain": "This short article describes how a company called Intentful uses an AI assistant named \"dot\" to take on routine office work. According to the text, the assistant, which goes by Aria for one employee, helps look up information on websites, prepare proposal documents, point out important messages, and sort out problems. The text does not report any measured results.",
-    "why": "It is a customer-style example of AI tools being used to free staff for other work, which is a common theme in workplace AI adoption. The text gives no figures or independent evidence, so it shows one company's described use rather than proof of benefit."
-   },
-   "abstract": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
    "source": "rss"
   }
  ]

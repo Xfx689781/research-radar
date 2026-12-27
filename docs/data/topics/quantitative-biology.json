@@ -1,6 +1,6 @@
 {
  "slug": "quantitative-biology",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.40120",
@@ -798,56 +798,6 @@
     "why": "Brain activity is usually modeled as a network rather than a grid, so a vortex measure that works directly on networks could make these analyses more faithful to the brain's structure. The task-versus-rest finding is suggestive, but the text alone does not show how robust it is or how it relates to cognition."
    },
    "abstract": "The dynamics of brain networks include complex and coordinated spatiotemporal patterns, and it is thus common to model brain dynamics using coupled phase oscillators on networks. They provide an important lens to study vortex-like dynamics in the human brain. Approaches to identify vortices in neuronal dynamics have relied on a geometric picture of the brain, and they have approximated the cortex as a regular grid of plaquettes (i.e., the small regions of a regular lattice), rather than as a network of interconnected regions. The reason for this is that traditional approaches to identify vortices rely on a regular organization of plaquettes. In this paper, we introduce a framework that is based on discrete Hodge theory to identify and quantify the amount of vortex-like dynamics on networks with general undirected topologies. We evaluate our approach, in which we calculate a generalized notion of vorticity that we call \\emph{Hodge vorticity}, using Monte-Carlo (MC) simulations of the XY model on a two-dimensional square lattice, MC simulations on structural brain networks of different sizes, and comparisons of} our results with a traditional vortex-identification approach. We then apply our vortex-identification approach to human functional neuroimaging data and provide evidence that task-activated dynamics have higher vorticities than the resting state. Finally, we expand the neuroimaging data in eigenmodes of a normalized Hodge Laplacian, and we use them to calculate a measure of the complexity of the dynamics. We thereby illustrate that task-activated vortex-like neuronal dynamics are more complex than resting-state neuronal dynamics.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33634",
-   "title": "The evolution of extreme spatial heterochiasmy in amphibians: interactions between sex-specific meiotic program and chromosome architecture",
-   "url": "https://arxiv.org/abs/2611.33634",
-   "authors": [
-    "Ezgi Unal",
-    "Paris Veltsos",
-    "Wen-Juan Ma"
-   ],
-   "label": "arXiv:2611.33634v1",
-   "primary_category": "q-bio.PE",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Meiotic recombination (crossing over): the exchange of DNA segments between paired chromosomes when sex cells form; it reshuffles genes.\n- Chiasma: the visible point where paired chromosomes are physically joined after crossing over; used as a proxy for crossover sites.\n- Heterochiasmy: a difference in recombination between males and females.\n- Interstitial vs terminal: crossovers in the middle of a chromosome arm versus near its tips.\n- Telocentric vs metacentric: chromosomes whose centromere (the constriction point) sits near one end versus near the middle.\n- Phylogenetic comparative analysis: statistics that account for shared ancestry among species.\n- Ancestral reconstruction: inferring traits of extinct ancestors from living species; the authors say the result for deep ancestors is not conclusive.",
-    "difficulty": "research-level",
-    "one_liner": "A review plus phylogenetic comparison of male chiasma (crossover) location across 97 amphibian species, testing how karyotype features and ancestry shape the sex-specific placement of meiotic crossovers.",
-    "plain": "Egg and sperm cells shuffle parental DNA by swapping segments during meiosis, and the places where these swaps happen can differ between the sexes. This paper looks at amphibians, where male swaps cluster near the ends of chromosomes while female swaps are spread along them. The authors compiled male crossover locations for 97 species and compared them with evolutionary family trees and chromosome shapes.",
-    "why": "Most studies of sex differences in recombination only compare total map length, which can hide differences in where swaps occur. The paper proposes that chromosome shape, rather than genome size or sex-chromosome type, is the strongest correlate of where male swaps fall, and that rearrangements like fusions or fissions could shift this without changing the underlying meiotic machinery. These are model-based suggestions from correlations across species, so they are plausible rather than established."
-   },
-   "abstract": "Heterochiasmy, sex differences in meiotic recombination, is usually described in terms of genetic-map length, potentially obscuring more consequential differences in crossover location. Amphibians provide striking examples of extreme spatial heterochiasmy, with male recombination concentrated near chromosome ends and female recombination broadly distributed, yet the evolution and genetic basis of this pattern remains poorly understood. Here, we combine a review with a phylogenetic comparative synthesis of male chiasma location across 97 amphibian species. Male crossover localization is phylogenetically structured, and ancestral reconstruction favors predominantly interstitial recombination at deeper anuran nodes, although not conclusively. The strongest correlate of male terminal crossover location is chromosome morphology: telocentric-rich karyotypes retain more interstitial male chiasmata, whereas metacentric chromosomes show more terminal male chiasmata. Genome size and sex-chromosome system show little association. We propose a sequential model in which sex-specific meiotic regulation first establishes a crossover-precursor placement bias, while centromere position influences which precursors mature into crossovers. This model predicts that chromosome fusion, fission or centromere repositioning can alter male chiasma location without requiring changes to the underlying meiotic program. Our synthesis highlights crossover location as a distinct dimension of heterochiasmy with consequences for genome-wide linkage, adaptation, divergence and sex-chromosome evolution.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34798",
-   "title": "Resolving cell states in spatial transcriptomics with SCATTER",
-   "url": "https://arxiv.org/abs/2611.34798",
-   "authors": [
-    "Lei Huang",
-    "Yun Gong",
-    "Weiqiang Lin",
-    "Lindong Jiang",
-    "Hui Shen",
-    "Chaoyang Zhang",
-    "Hong-Wen Deng"
-   ],
-   "label": "arXiv:2611.34798v1",
-   "primary_category": "q-bio.QM",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Spatial transcriptomics: measuring gene activity (transcript counts) at fixed locations on a tissue section.\n- Spots: each measurement location; in Visium-type data a spot can contain several cells.\n- Deconvolution: estimating the mix of cell types inside a mixed measurement.\n- Single-cell reference: an atlas of individually profiled cells used to define expected cell-type expression.\n- Pseudo-spots: simulated mixed spots built from data where the true single-cell answer is known, used for testing.\n- Xenium, Visium, Visium HD: commercial spatial platforms at different resolutions.\n- Ligand-receptor pairs: signaling molecules and their receptors, used to infer cell-to-cell communication.\n- Regulon: a set of genes controlled by a common transcription factor.",
-    "difficulty": "research-level",
-    "one_liner": "SCATTER is a method that deconvolves mixed spatial transcriptomics spots into per-cell-type proportions and cell-type-specific expression profiles, using a single-cell reference, spatial neighborhood weighting, and Cell2location-based regularization of proportions.",
-    "plain": "Tissue maps made with spatial gene-activity technologies record gene activity in small spots, and each spot often mixes several cell types. This paper presents SCATTER, a computational tool that estimates how much of each cell type is in each spot and how each cell type behaves there, using a reference atlas of single cells and the spot locations. The authors report that it matched measured expression better than three other methods in most of their tests on pseudo-spots built from imaging data, and they show example analyses on breast cancer, multiple sclerosis, and colorectal cancer tissue.",
-    "why": "Being able to see how a cell type's gene expression changes across a tissue, rather than only how its share changes, could help link cell behavior to disease regions such as tumor edges or lesions. The benchmark results are reported only as pairwise win rates on pseudo-spots, and the biological examples are illustrative, so their broader value depends on further validation."
-   },
-   "abstract": "A capture spot can contain transcripts from multiple cell types. Differences between spots may reflect changes in cell-type proportions, expression within a cell type, or both, making local cell-type expression difficult to infer from mixed counts. We developed SCATTER to estimate cell-type proportions and relative expression profiles for each cell type at each spot from spatial transcriptomic counts, coordinates, and annotated single-cell reference data. SCATTER weights reference cell profiles using local spatial context, then jointly fits the resulting profiles and cell-type proportions to reconstruct spot counts. Cell2location estimates regularize the proportions. After fitting, SCATTER uses learned gene-specific calibration factors and fitted proportions to allocate observed counts among cell types. In five pseudo-spot benchmarks constructed from imaging data, SCATTER achieved higher cross-spot correlations with measured expression for 82.8-99.8% of evaluated gene-cell type pairs in pairwise comparisons with DestVI, PANDA, and STged. In breast cancer Xenium data, it recovered gene expression associated with the tumor neighborhood and regulon scores. In breast cancer Visium data, inferred stromal and macrophage expression showed distinct associations with neighborhood malignant cell proportions. In multiple sclerosis brain tissue, SCATTER recovered lesion-associated glial expression programs. In colorectal cancer Visium HD data, it mapped cell-type-specific programs at the invasive front and ranked candidate ligand-receptor pairs. SCATTER enables analysis of spatial expression variation within cell types from mixed tissue measurements.",
    "source": "arxiv"
   }
  ]

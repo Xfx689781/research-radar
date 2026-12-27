@@ -1,6 +1,6 @@
 {
  "slug": "programming-languages",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.40337",
@@ -806,50 +806,6 @@
     "why": "As AI writing of code grows, the bottleneck shifts from writing to verifying, which affects software quality, safety, and oversight rules. The text is a position paper that proposes an approach and discusses its limits; it does not report experimental results, so how well the approach works in practice is not shown here."
    },
    "abstract": "Coding agents can write code faster than developers can review it. Simply attempting to accelerate code review does not address two problems that Bainbridge identified more than 40 years ago: human operators struggle to detect infrequent failures and gradually lose the skills required to intervene when automation fails. To establish a more scalable approach to accepting agent-written code, we argue that acceptance should be based on independently established verification criteria rather than manual review of every change. We propose \\emph{review by exception}, in which human review is required for changes to specifications and verification mechanisms and for changes outside predefined, authorized classes. We also discuss the limitations of review by exception and its implications for software engineering practice, AI safety, and AI governance.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34210",
-   "title": "Direct cognition problem: a semantic skeleton of mathematics and its growth",
-   "url": "https://arxiv.org/abs/2611.34210",
-   "authors": [
-    "Vasilii A. Gromov",
-    "Nikolai N. Evdokimov"
-   ],
-   "label": "arXiv:2611.34210v1",
-   "primary_category": "cs.LO",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Propositional logic: statements built from \"and\", \"or\", \"not\", \"if-then\", with no quantifiers.\n- Axioms: starting rules assumed true; every proof is built from them.\n- Proof structure / combinator: a proof written as a tree of simple steps, here in a typed combinator style.\n- Lemma: a helper result proved once and reused in later proofs.\n- Anchor: a lemma the paper selects as a reusable building block.\n- Post hoc test: an analysis done after seeing the results, so it is weaker evidence than a pre-planned test.",
-    "difficulty": "research-level",
-    "one_liner": "The paper builds a finite set of reusable intermediate lemmas (\"anchors\") from the three axioms of classical propositional logic, grown without a fixed target theorem, and reports that these anchors shorten proofs of previously unseen structures in two external corpora.",
-    "plain": "The authors start from three basic rules of logic and let a program grow a small library of useful intermediate results, chosen by how often they get reused across many proofs. They then test whether this library makes new proofs shorter, and report that it does on two sets of held-out proofs. The text gives only a summary, so the details of the method and how the proof counts were measured are not visible here.",
-    "why": "It is a concrete, measured attempt to find shared structure underlying many proofs, which bears on how proof assistants and automated theorem provers could reuse lemmas. The reported gains are modest in some cases and rest on a post hoc test, so the claim should be read cautiously; the wider significance is unclear from this text alone."
-   },
-   "abstract": "We construct a finite semantic skeleton from three axioms of classical propositional logic without specifying a target theorem. During growth, the constructor records which proofs share an intermediate lemma. When choosing the final anchors, it also counts inferences that use a premise the lemma can supply by substitution. The primary skeleton contains ten anchors whose certificates expand to the axioms through 27 shared inference steps. It shortens all 30 previously unseen proof structures in an external catalogue of typed combinators, saving 90 of 412 steps. One anchor recurs in all five runs of the constructor. In a post hoc test, this anchor alone shortens 26 of the 30 proofs. It also shortens 331 of 475 previously unseen proofs of familiar theorems in a second corpus.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34714",
-   "title": "Higher-Order Generation of First-Order Theories",
-   "url": "https://arxiv.org/abs/2611.34714",
-   "authors": [
-    "Ziyue Jin",
-    "Umang Mathur"
-   ],
-   "label": "arXiv:2611.34714v1",
-   "primary_category": "cs.LO",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- First-order logic: statements using \"for all\", \"there exists\", and relations between objects.\n- Theory: a set of such statements; a model is a structure that makes them all true.\n- Satisfiability: whether some model exists; decidable means a program can always answer yes or no.\n- Model checking: testing whether a given structure satisfies a given theory.\n- Higher-order recursion scheme: a finite grammar that generates trees, where rules can take other rules as inputs.\n- Complexity classes: polynomial time (0-EXPTIME) and the exponential-time hierarchy (k-EXPTIME), which bound how long the best algorithms need as problems grow.\n- Conjunctive vs. disjunctive reading: a model must satisfy all generated sentences vs. at least one.",
-    "difficulty": "research-level",
-    "one_liner": "The paper introduces a logic whose formulas finitely describe possibly infinite first-order theories generated by higher-order recursion schemes, and studies their expressiveness, model checking, and satisfiability under conjunctive and disjunctive interpretations.",
-    "plain": "The paper is about a way to describe very large, even infinite, collections of logical statements using a short, structured recipe. The recipe is a small grammar that can build statements in layers, where the building blocks can themselves be operations. The authors work out how much these descriptions can express, how hard it is to check whether a structure satisfies them, and when it is possible to tell whether such a collection can be satisfied at all.",
-    "why": "The paper gives exact complexity results: over finite ordered structures, disjunctive theories at each scheme order match a level of the exponential-time hierarchy, and one fragment's satisfiability becomes undecidable already at order one. It extends earlier work on regular first-order theories (Mathur et al., POPL 2025), so it is mainly of interest to researchers in logic and verification; its wider relevance is not addressed in the text."
-   },
-   "abstract": "We introduce a logic whose formulae are finite descriptions of possibly infinite first-order theories. A theory is a set of first-order sentences, generated in our setting by a higher-order recursion scheme. Such a scheme is a finite grammar whose parameters may denote trees or operations on trees. We consider two interpretations: a model must satisfy every generated sentence under the conjunctive interpretation, and at least one under the disjunctive interpretation. For schemes of order $k=0$, these theories coincide with the regular first-order theories of Mathur et al. (POPL 2025). We generalize this representation by allowing higher-order schemes, while retaining first-order quantification in every generated sentence. We study the expressive power, model checking, and satisfiability of this logic. Over finite ordered structures, we show that disjunctive theories of existential sentences generated at order at most $k$ capture $k$-EXPTIME, for every $k\\geq0$. Allowing unrestricted first-order sentences captures $(k+1)$-EXPTIME at the same scheme order, where $0$-EXPTIME denotes polynomial time. We also give model-checking algorithms in the corresponding time classes for each fixed signature, variable-name set, and order bound. For satisfiability under either interpretation, we extend several decidability results for regular theories to every order. However, we show that conjunctive satisfiability of quantifier-free theories, decidable at order zero, becomes undecidable already at order one. Finally, we recover decidable conjunctive satisfiability at every order by separating higher-order generation of Boolean structure from independent regular generation of ground atoms. Together, these results show how higher-order generation of first-order syntax captures the exponential-time hierarchy while retaining decidable satisfiability in restricted fragments.",
    "source": "arxiv"
   }
  ]

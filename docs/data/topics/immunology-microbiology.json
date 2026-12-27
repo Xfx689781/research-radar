@@ -1,7 +1,92 @@
 {
  "slug": "immunology-microbiology",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.25.776502",
+   "title": "Environmental exposure and colony history jointly shape the skin microbiome of rewilded laboratory mice",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776502v1",
+   "authors": [
+    "Chang, S.",
+    "Lee, M. J.",
+    "Conlan, S.",
+    "Deming, C.",
+    "Chen, Q.",
+    "Chang van Oordt, D. A.",
+    "Wong, N.",
+    "Smith, P.",
+    "Lee, J.",
+    "Wu, Z.",
+    "Chittenden, A.",
+    "Hua, J.",
+    "Li, C.",
+    "Konkel, J. E.",
+    "Naik, S.",
+    "Segre, J. A.",
+    "Graham, A. L."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.25.776502 v1",
+   "primary_category": "microbiology",
+   "date": "2026-12-27",
+   "summary": {
+    "one_liner": "The skin is the body surface in most direct contact with the environment and is continuously shaped by its variation.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The skin is the body surface in most direct contact with the environment and is continuously shaped by its variation. Yet laboratory mice are housed in conditions that eliminate this exposure, and their skin microbiome is implicitly assumed to be stable and uniform and is rarely treated as an experimental variable. We asked how the skin bacterial and fungal communities of isogenic mice respond when environmental exposure is restored, and whether that response reproduces across independent cohorts. We released three cohorts of C57BL/6J mice into outdoor enclosures across two summers, with cagemates held indoors under outdoor-matched climate and light as controls. We then swabbed ear skin pre-release and four weeks post-release. Rewilding reshaped bacterial composition, with consistent gains of Actinomycetota and Pseudomonadota across all cohorts. Rewilding also shaped fungal colonization, which is often scarce in conventional laboratory mice but increased after release, dominated by the xerotolerant genus Wallemia. However, cohort also explained the variation in bacteria and fungi, and many taxa acquired outdoors were specific to a single cohort. These results indicate that the skin microbiome of inbred laboratory mice is affected by both colony history and subsequent environmental exposures: rewilding supplies more microbes, but the communities that assembled differed among cohorts. The mouse skin microbiome should therefore be treated as a dynamic experimental variable, shaped by colony source, cohort, and housing environment.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.16.774521",
+   "title": "Neonatal eosinophils orchestrate intestinal barrier maturation and long-term immune homeostasis",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774521v1",
+   "authors": [
+    "Gonzalez Perez, I.",
+    "Crepaz, D.",
+    "Handler, K.",
+    "De Lange, G.",
+    "Richter, M.",
+    "Gurtner, A.",
+    "King, J.",
+    "Neves, V. H.",
+    "Wang, Y.",
+    "Grimm, J. M.",
+    "Heitele, S.",
+    "Santoro, S.",
+    "Aslani, S.",
+    "Roussel, E.",
+    "Moore, M.",
+    "Becher, B.",
+    "Mundt, S.",
+    "Greter, M.",
+    "Muenz, C.",
+    "Xu, H.",
+    "Slack, E.",
+    "Melo, R. C. N.",
+    "Fazilaty, H.",
+    "Munitz, A.",
+    "Mueller, A.",
+    "Soehnlein, O.",
+    "Krug, S. M.",
+    "Arnold, I. C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.16.774521 v1",
+   "primary_category": "immunology",
+   "date": "2026-12-27",
+   "summary": {
+    "one_liner": "Eosinophils populate the gastrointestinal tract before birth, but their contribution to postnatal maturation and microbial colonisation remains poorly defined.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Eosinophils populate the gastrointestinal tract before birth, but their contribution to postnatal maturation and microbial colonisation remains poorly defined. Here, we identify a preweaning wave of specialised eosinophils in mice, with shared features in human cord blood. Neonatal eosinophils displayed a stable developmental program combining reduced cytotoxicity with enhanced tissue-remodelling gene expression. They preferentially accumulated near colonic crypts and supported barrier maturation, tight junction architecture and epithelial-stromal organisation. Eosinophil-derived TGF-{beta}1 promoted epithelial proliferation and altered stromal niche-factor expression. Mitochondrial redox regulation supported antibacterial activity and influenced selected microbial taxa. Transient neonatal depletion caused persistent microbial and mucosal immune alterations despite eosinophil recovery, and enhanced adult eosinophilic airway responses and diet-induced hepatic steatosis. These findings reveal the complementary developmental and antimicrobial functions of neonatal eosinophils, highlighting how immune cells acting during early life support intestinal homeostasis and influence later responses to environmental challenges.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.17.775037",
    "title": "High resistance to fluoroquinolones and tetracyclines among poultry-borne Campylobacter in Bangladesh with genomic insights",
@@ -19,12 +104,12 @@
    "primary_category": "microbiology",
    "date": "2026-12-26",
    "summary": {
-    "one_liner": "Campylobacter originating from poultry poses a significant zoonotic threat, contaminating meat during unhygienic slaughter and processing.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Campylobacter originating from poultry poses a significant zoonotic threat, contaminating meat during unhygienic slaughter and processing.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Campylobacter originating from poultry poses a significant zoonotic threat, contaminating meat during unhygienic slaughter and processing. As concern over antimicrobial resistance (AMR) grows, multidrug-resistant (MDR) Campylobacter poses a major public health challenge in resource-limited settings like Bangladesh. We examined cecal samples from 56 apparently healthy chickens across production systems: 41 from commercial farms and 15 from live bird markets (LBM) in Chattogram, Bangladesh. Isolates were recovered using a modified ISO 10272-1:2017 method, and genus (23S rRNA) and species-specific genes (hipO for C. jejuni and glyA for C. coli) were confirmed via multiplex PCR. Phenotypic AMR against erythromycin (E), tetracycline (TE), ciprofloxacin (CIP), and nalidixic acid (N) was assessed by the disc diffusion method, followed by whole-genome sequencing (WGS) of two C. jejuni isolates. The overall prevalence of Campylobacter, C. jejuni, and C. coli was 37.5%, 32.1%, and 5.4%, respectively. LBM chickens showed a higher prevalence (53.3%) than farm chickens (31.7%), with layer chickens having the highest rate (50.0%) among production types. Isolates displayed two AMR patterns: 81% were resistant to CIP, TE, and N, while 19% were resistant to CIP, TE, E, and N. Four isolates (two C. jejuni and two C. coli) were identified as MDR, supported by AMR genes detected by WGS conferring resistance to {beta}-lactams, fluoroquinolones, and tetracyclines. PCR detected the carbapenemase-producing gene (blaIMP) in one isolate. Multilocus sequence typing (MLST) indicated novel or rare sequence types (STs), suggesting wide genetic diversity and ongoing strain evolution. The strains also carried virulence genes, including those encoding adhesion, invasion, and cytolethal distending toxins, indicating their zoonotic potential to cause human disease.",
    "source": "biorxiv"
@@ -59,12 +144,12 @@
    "primary_category": "microbiology",
    "date": "2026-12-26",
    "summary": {
-    "one_liner": "Background: Microbes play an important role in host homeostasis, metabolism and immune regulation, and alterations in their compositions have been associated with different gynaecological and reproductive disorders.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background: Microbes play an important role in host homeostasis, metabolism and immune regulation, and alterations in their compositions have been associated with different gynaecological and reproductive disorders.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background: Microbes play an important role in host homeostasis, metabolism and immune regulation, and alterations in their compositions have been associated with different gynaecological and reproductive disorders. However, individual studies are constrained by small sample sizes, cross-study heterogeneity and technical batch effects, and there is limited consensus on what constitutes a core microbiome at each reproductive site in health and disease. We aimed to build a harmonised microbiome reference atlas and an online, interactive analysis tool that integrates the raw sequencing data across all studies, anatomical sites and clinical conditions related to female reproductive and gynaecological health. Results: Through a living systematic review of original human studies indexed in PubMed between 2007 and 4 July 2026, raw 16S rRNA gene sequencing data and sample-level metadata from 113 datasets of 85 studies were integrated. All datasets were uniformly reprocessed with a single Nextflow pipeline built on QIIME 2, and Lactobacillus was resolved into four common species groups. The current release (2026.11) comprises of 13,243 samples from six anatomical sites (vagina, cervix, cervicovaginal niche, endometrium, rectum and gut), covering healthy controls and 21 gynaecological and reproductive conditions, with a catalogue of 927 taxa. The ReproMB Atlas (https://repromb.ugr.es) is an open-access, online and interactive analysis tool: without bioinformatic expertise, users can define a cohort, inspect its composition, compare clinical groups for relative abundance, alpha and beta diversity, screen for candidate differentially abundant genera and check individual taxa across conditions and studies, with an optional contaminant watchlist for low microbial biomass sites. Conclusions: The ReproMB Atlas provides a dynamic reference infrastructure that bridges fundamental microbial ecology with clinical translation potential in female gynaecological and reproductive medicine. By pooling uniformly reprocessed data to increase statistical power, it is a step towards defining the core microbiome of each reproductive site and identifying novel candidate biomarkers in health and disease.",
    "source": "biorxiv"
@@ -1897,71 +1982,6 @@
     "why": "A vaccine that works on the nose lining could aim to block infection and spread at the point of entry, not just protect the lungs, and a design that covers several virus groups may help against future spillovers. The text reports only mouse data and does not show protection against infection, so its relevance to people is still unknown."
    },
    "abstract": "Betacoronaviruses pose a major threat to human and animal health due to their propensity to cause spillover infections. Broadly protective vaccines that induce mucosal immunity may strengthen pandemic preparedness by limiting infection and onward transmission. Here we have developed intranasal betacoronavirus vaccine candidates combining AdJane Biosciences' Neisseria meningitidis native outer membrane vesicle (Nm-nOMV) platform, a self-adjuvating mucosal delivery platform recently shown to be safe and well tolerated in a first-in-human Phase 1 trial, with multivalent coronavirus spike immunogens. We evaluated betacoronaviruses full Spike proteins, chimeric full Spike proteins, and Receptor Binding Domain (RBD) concatemers representing sarbecoviruses, merbecoviruses, and embecoviruses. Antigenic profiling identified immunogens retaining activity against human convalescent sera and characterized monoclonal antibodies. In mice, intranasal immunization with Nm-nOMVs combined with RBD concatemers induced mucosal IgA responses, systemic IgG and broad neutralization of homologous and heterologous human and bat related betacoronaviruses. Together, findings from the study identify multivalent RBD concatemers co-administered with the Nm-nOMV platform as a promising, modular antigen design for the development of broadly protective mucosal vaccines against emerging betacoronaviruses.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.26.769370",
-   "title": "A tricomponent mRNA pertussis vaccine elicits superior protective immunity over licensed acellular pertussis vaccine against emerging antibiotic-resistant variants",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769370v1",
-   "authors": [
-    "Zhang, W.",
-    "Che, J.",
-    "Wang, G.",
-    "Wang, J.",
-    "Qin, S.",
-    "Dai, H.",
-    "Ma, J.",
-    "Meng, J.",
-    "Shao, X.",
-    "Guo, K.",
-    "Di, Z.",
-    "An, Q.",
-    "Xiao, P.",
-    "Zhuang, S.",
-    "Gao, X.",
-    "Yang, Y.",
-    "Ma, X.",
-    "Yuan, L.",
-    "Zhang, M.",
-    "Wang, L.",
-    "Shao, Z.",
-    "Lin, A."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.26.769370 v1",
-   "primary_category": "microbiology",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Pertussis (whooping cough) is a highly contagious respiratory infection caused by the bacterium Bordetella pertussis.\n- Acellular pertussis vaccines (aPV) use purified bacterial proteins rather than whole killed bacteria; Boostrix is a licensed combined tetanus-diphtheria-pertussis vaccine used as the comparator.\n- mRNA vaccines deliver a genetic message that cells use to make a target protein, which the immune system then learns to recognise; lipid nanoparticles (LNPs) are the fatty carriers that protect the mRNA.\n- The three antigens here are inactivated pertussis toxin subunit 1 (PTS1), truncated filamentous hemagglutinin (FHA) and pertactin (PRN).\n- Th1 and Tfh cells are types of helper T cells that support strong antibody and cell-mediated responses; Th1 is linked to protection against intracellular or respiratory bacteria.\n- Maternal antibody protection means antibodies passed from mother to offspring; \"challenge\" means exposing animals to live bacteria to test protection.",
-    "difficulty": "research-level",
-    "one_liner": "A preclinical study in mice reporting that a three-antigen, lipid-nanoparticle-delivered mRNA pertussis vaccine (mPervax) produced stronger Th1 T-cell, Tfh and antibody responses than the licensed acellular vaccine Boostrix and protected against the reference strain and PRN- or FHA-deficient clinical isolates.",
-    "plain": "Whooping cough (pertussis) has been coming back in many countries, partly because the current acellular vaccine may not give long-lasting, strong protection and bacteria are changing. In this study, researchers built an experimental mRNA vaccine that carries instructions for three pertussis proteins, packaged in fat-bubble particles like those used in some COVID-19 vaccines. In mice, it triggered stronger immune responses than the licensed Boostrix vaccine and protected better against bacterial challenge, including against bacterial strains that lack some of the targeted proteins.",
-    "why": "Pertussis resurgence is a real public health concern, and the paper suggests that mRNA could be a route to better vaccines that still work when bacteria lose a vaccine target. Because the evidence comes from mice and a single comparison with one licensed vaccine, it is an early signal rather than proof that the vaccine would work better in people."
-   },
-   "abstract": "Pertussis remains a major global health burden and has been resurging rapidly over the past decade. The causes of pertussis re-emergence are multifactorial, including vaccine-induced pathogen evolution, antimicrobial resistance, and crucially suboptimal protective immunity elicited by the widely used acellular pertussis vaccine (aPV). In this study, we developed a tricomponent mRNA pertussis vaccine formulated with lipid nanoparticle (LNP), designated mPervax, which encodes inactive pertussis toxin subunit 1 (PTS1), truncated filamentous hemagglutinin (FHA) and pertactin (PRN). Compared to a commercialized Tetanus-diptheria-pertussis vaccine Boostrix, mPervax induced stronger and broader innate immune activation, superior antigen-specific Th1-type CD4+ T and Tfh cell responses, and robust B. pertussis-specific antibody responses with remarkably increased magnitude and functionality. In addition, mPervax conferred an efficient maternal antibody-mediated protection in offspring mice and reshaped the immune profile established by primary Boostrix immunization towards a Th1-phenotype when used as a heterologous booster. Furthermore, upon bacterial challenge, mPervax outperformed Boostrix not only against the WHO reference strain 18323, but strikingly provided effective protection against emerging antibiotic-resistant clinical isolates that are deficient in PRN and/or FHA. Collectively, these data demonstrate that the mRNA pertussis vaccine is superior to Boostrix in multiple contexts, and therefore holds promise for next-generation pertussis vaccine development.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.23.768741",
-   "title": "Testing the impact of gut microbiome rewilding on the health of captive bumble bees",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768741v1",
-   "authors": [
-    "Watrous, K. M.",
-    "Larson, M. J.",
-    "Hammer, T. J."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.23.768741 v1",
-   "primary_category": "microbiology",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- The gut microbiome is the community of microbes living in an animal's digestive tract.\n- Captivity tends to reduce microbial diversity, which may affect nutrition, disease resistance, and reproduction.\n- \"Rewilding\" means deliberately restoring microbes found in wild animals.\n- Bumble bees (Bombus) are important wild and crop pollinators, and colonies are often reared in captivity.\n- \"Core\" bacteria are host-specialized microbes that persist in captive bees; environmental bacteria are those picked up from the outside world.\n- Opportunistic pathogens cause disease mainly when the host's defenses are weak or the microbial balance is disrupted.\n- Glycogen and lipids are stored energy reserves in the body.",
-    "difficulty": "intermediate",
-    "one_liner": "Experimental test of whether inoculating captive Bombus impatiens colonies with wild-derived environmental gut bacteria (\"microbiome rewilding\") improves survival, reproduction, nutrition, or resistance to an opportunistic pathogen, finding no benefit from the environmental bacteria tested.",
-    "plain": "Bumble bees raised in captivity lose much of the variety of microbes they would normally carry from the wild. This study tried adding five wild-collected bacterial species back into captive bee colonies to see whether that restores health. Adding them did not change survival, egg-laying, or energy stores, and one of them, Arsenophonus, did not protect bees from a harmful bacterium, while gut material from captive bees did.",
-    "why": "Captive rearing is common for crops, conservation, and research, so a simple way to restore lost microbes would be useful. The result shows that putting wild microbes back does not automatically help, which suggests that which microbes are restored matters. The text does not establish how these findings would transfer to other species."
-   },
-   "abstract": "Animals and plants are often raised in captivity for food, companionship, conservation, or research purposes, a practice which typically reduces the diversity of their microbiomes. This loss of microbial diversity may in turn compromise host nutrition, pathogen resistance, and reproduction. Microbiome \"rewilding\"--restoring microbes present in the wild, but lost in captivity--has been proposed as a way to ameliorate these effects. However, it has only been tested in a handful of taxa. We evaluated the efficacy of microbiome rewilding in bumble bees (Bombus), a group of ecologically and agriculturally important pollinators. In captivity, bumble bees retain host-specialized \"core\" gut bacteria, but lack the diverse environmental bacteria commonly present in the gut of wild bees. We inoculated captive B. impatiens colonies with five species of environmental bacteria isolated from wild B. impatiens. Rewilding did not affect bee survival, reproduction, or nutrition (glycogen or lipid levels). We conducted a second experiment with Arsenophonus, the environmental bacterium exhibiting the highest colonization rate in captive bees, to test its role in resistance against an opportunistic bacterial pathogen. While inoculation with gut material from captive bees (which is dominated by core bacteria) completely protected hosts from pathogen infection, Arsenophonus inoculation had no effect. These findings demonstrate that microbiome rewilding is not always effective for sustaining the health of captive hosts.",
    "source": "biorxiv"
   }
  ]

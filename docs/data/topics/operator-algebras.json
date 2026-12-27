@@ -1,6 +1,6 @@
 {
  "slug": "operator-algebras",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.09527",
@@ -744,51 +744,6 @@
     "why": "The results sharpen the relationships between solidity, semisolidity, and their ultrapower versions, which are central tools for deciding when subalgebras of these algebras are rigid. The text does not discuss applications beyond this area, so its wider significance is uncertain to me."
    },
    "abstract": "In this paper, we first prove that a type $\\mathrm{II}_1$ factor is solid if and only if it is $\\omega$-solid for any free ultrafilter $\\omega$ on $\\N$. We also prove that semisolidity and $\\omega$-semisolidity are equivalent for tracial von Neumann algebras. Among $\\mathrm{II}_1$ factors with separable predual, we show that unitary orbits of embeddings of nonamenable factors into solid factors are closed in the pointwise $\\|\\cdot\\|_2$-topology and that every unital nonamenable subfactor of a solid factor has weak spectral gap. Finally, we construct a non-solid type $\\mathrm{II}_1$ factor $M$ such that for every nonzero projection $p\\in M$, each irreducible nonamenable subfactor of $pMp$ remains irreducible in $(pMp)^\\omega$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33960",
-   "title": "On Shepp's property in free probability",
-   "url": "https://arxiv.org/abs/2611.33960",
-   "authors": [
-    "Wiktor Ejsmont",
-    "Takahiro Hasebe",
-    "Patrycja H\\k{e}\\'cka-J\\k{e}draszczyk"
-   ],
-   "label": "arXiv:2611.33960v1",
-   "primary_category": "math.OA",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Shepp's theorem: a classical result about when certain squared quadratic forms in independent Gaussian variables are independent; the paper's starting point.\n- Free independence: Voiculescu's noncommutative analogue of independence, used for operators rather than ordinary random variables.\n- Semicircular element: the free analogue of a Gaussian (normal) random variable.\n- Marchenko-Pastur distribution: a limiting distribution of eigenvalues of random sample covariance matrices, here the target law for each self-normalized squared form.\n- Quadratic form: an expression like x^T A x built from a vector and a matrix; Pauli matrices are specific 2x2 complex matrices from quantum physics.\n- Lukacs-type results: characterizations of distributions via independence of certain combinations of variables.\n- Corner algebra / free projection: a compressed piece of an operator algebra cut out by a projection.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves a free-probability analogue of Shepp's theorem for freely independent standard semicircular elements, showing that a family of self-normalized squared quadratic forms is free with standard Marchenko-Pastur laws, and adds free analogues of Lukacs-type independence results.",
-    "plain": "This is a pure mathematics paper about \"free probability,\" a version of probability theory for noncommuting random quantities such as large random matrices. It asks whether a classical fact about independent random variables, Shepp's theorem, still holds when the variables are \"free\" in this noncommutative sense. The authors show that it does, using the three Pauli matrices as coefficients, and they also prove some related results of the Lukacs type.",
-    "why": "The text places the work as a translation of a classical independence result into the noncommutative setting, which is the kind of bridge that matters for operator algebras and random matrix theory. The abstract does not say what applications, if any, follow, so its wider significance beyond this translation is uncertain."
-   },
-   "abstract": "We establish a free analogue of Shepp's theorem for freely independent standard semicircular elements. We show more generally that a family of self-normalized squared quadratic forms is free, and each has a standard Marchenko-Pastur distribution. The free analogue of Shepp's theorem follows by taking the coefficients of quadratic forms to be the three Pauli matrices. We also prove some new free analogues of Lukacs-type independence results. The key part of the proof is a construction of an equivalent and simpler operator model on a corner algebra compressed by a free projection.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34793",
-   "title": "The type I conjecture for locally compact groups acting on trees",
-   "url": "https://arxiv.org/abs/2611.34793",
-   "authors": [
-    "Cyril Houdayer",
-    "Basile Morando"
-   ],
-   "label": "arXiv:2611.34793v1",
-   "primary_category": "math.GR",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Locally finite tree: a connected graph with no cycles where each vertex has finitely many neighbours; its boundary is the set of its \"ends\" (infinite paths going out to infinity).\n- Group acting on a tree: a group of symmetries (automorphisms) of the tree; \"minimal\" means no proper invariant subtree; \"two-transitive\" on the boundary means any two pairs of distinct boundary points can be mapped to each other.\n- Amenable group: roughly, a group with a kind of averaging/invariant-mean property; nonamenable groups are the \"large\" opposite case.\n- Type I: a regularity property of a group's representations (linked to its unitary representation theory); this is the main property studied.\n- Von Neumann algebra: an algebra of bounded operators on a Hilbert space, used as the operator-algebra framework; \"atomic\" means it is generated by minimal projections in a discrete way; \"trace\" is a generalised notion of summing diagonal values.\n- Amalgamated free product: a way of gluing two algebras along a common subalgebra, analogous to gluing groups along a common subgroup.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves that closed groups acting minimally and two-transitively on the boundary of a locally finite tree are uniformly admissible (hence type I), settling Nebbia's conjecture, and uses an operator-algebra result on amenable amalgamated free products of atomic von Neumann algebras with integer traces.",
-    "plain": "The paper studies symmetry groups of tree-like networks, the kind of branching structure where every node has finitely many neighbours and there is no loop. It shows that, under a natural condition on how the group acts on the \"edges at infinity\" of the tree (two-transitivity), the group behaves in a very regular way that mathematicians call type I. The main tool is a result about certain algebras of operators, which are the mathematical objects used to describe these symmetries.",
-    "why": "The text says this settles a conjecture of Nebbia in a strong form, and that together with earlier work by Caprace, Kalantar and Monod it gives a complete if-and-only-if characterisation for nonamenable groups acting minimally on such trees. The text does not say what wider applications it has, so any connection beyond this area is unclear from the text alone."
-   },
-   "abstract": "We prove that a closed group of automorphisms acting minimally on a locally finite tree and two-transitively on its boundary is uniformly admissible, hence of type I. This solves Nebbia's conjecture in a strong form. Together with the work of Caprace, Kalantar and Monod, this shows that for every closed nonamenable subgroup $G$ of $\\mathrm{Aut}(T)$ acting minimally on a locally finite tree $T$, $G$ is of type I if and only if the action on $\\partial T$ is two-transitive. The key ingredient is the following operator algebraic result: if the projections of two atomic von Neumann algebras $A_1, A_2$ have integer traces, then every amenable amalgamated free product $A_1 \\ast_B A_2$ with $B$ atomic is of type I.",
    "source": "arxiv"
   }
  ]

@@ -1,7 +1,93 @@
 {
  "slug": "infectious-diseases",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.23.26371270",
+   "title": "Blood-stage malaria vaccine candidate R78C+RH5.1/Matrix-M in healthy UK adults; an open-label, non-randomised, first-in-human, single-centre, phase 1a trial",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371270v1",
+   "authors": [
+    "Salkeld, J.",
+    "Silk, S. E.",
+    "Roberts, T. W.",
+    "Baker, E. C.",
+    "Baker, M.",
+    "Greenwood, N.",
+    "Etti, M.",
+    "Duncan, A. D. S.",
+    "Williams, B. G.",
+    "Diouf, A.",
+    "Rigby, C. A.",
+    "Byrne, F.",
+    "Pipini, D.",
+    "Quinkert, D.",
+    "van Heerden, J. K.",
+    "Barrett, J. R.",
+    "Nair, M.",
+    "Thiam, L. G.",
+    "Pouye, M. N.",
+    "Atlaw, E.",
+    "Keutcha, C. S.",
+    "Hagadorn, K. A.",
+    "Ba, A.",
+    "Ndiaye, M.",
+    "Bousso Ba, M. D.",
+    "Wei, X.",
+    "M'Polo, L. S. L.",
+    "Pham, P. T.",
+    "Holliday, K.",
+    "Marshall, B.",
+    "Winks, T.",
+    "King, L. D. W.",
+    "Davies, H.",
+    "Pulido, D.",
+    "Strobaek, A.",
+    "Dyring, C.",
+    "Clemmensen, S. B.",
+    "Ashfield, R.",
+    "MacGill, R. S.",
+    "Birkett, A. J.",
+    "Soisson, L. A.",
+    "Lawrie, A. M.",
+    "Payne, R. O."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.23.26371270 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-27",
+   "summary": {
+    "one_liner": "Background An effective vaccine against the blood-stage of Plasmodium falciparum (Pf), if combined with the licensed pre-erythrocytic vaccines, may improve protection against clinical malaria and reduce severe disease.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background An effective vaccine against the blood-stage of Plasmodium falciparum (Pf), if combined with the licensed pre-erythrocytic vaccines, may improve protection against clinical malaria and reduce severe disease. RH5.1/Matrix-M is the most advanced blood-stage vaccine clinically, giving partial efficacy against clinical malaria in African children in a Phase 2b trial. R78C, a novel blood-stage vaccine candidate, given alone or in combination with RH5.1 and formulated with the Matrix-M(R) adjuvant, is now being assessed for safety and immunogenicity in a first-in-human trial, following promising pre-clinical evaluation. Methods We conducted a non-randomised, open-label, Phase 1a, single-centre UK trial of R78C and/or RH5.1/Matrix-M. We recruited healthy, malaria-naive adults (18-45 years) to receive one of: i) 10 g R78C in a 0-1-6-month regimen (\"Delayed R78C\"); ii) 10g R78C + 10 g RH5.1 in a 0-1-6-month regimen (\"Delayed R78C+RH5.1\"); iii) 10 g RH5.1 in a 0-1-2-month regimen (\"Monthly RH5.1\"); or iv) 10 g R78C + 10 g RH5.1 at 0 and 1 months, followed by 10 g R78C at 6 months and 10 g RH5.1 at 7 months (\"Delayed, split R78C+RH5.1\"). All doses were given with 50 g Matrix-M(R) adjuvant. Primary safety outcomes were solicited and unsolicited adverse events after each vaccination, and serious adverse events during the study period. The secondary immunogenicity outcome measures were the serum antibody (ELISA) response to each antigen and the percentage in vitro growth inhibition activity (GIA) using purified total IgG. All participants receiving at least one dose of vaccine were included in the primary analyses. This trial is registered at ClinicalTrials.gov, NCT05385471, and is now complete. Findings Between Feb 1, 2023, and Dec 7, 2023, we recruited 33 adults (eight per group plus one replacement participant in the final group). 32/33 (97%) participants completed the vaccination series and 30/33 (91%) completed 6-18 months of follow-up following the final vaccination. Vaccinations were well-tolerated across all groups, with no serious adverse events during the trial. Antigen-specific serum IgG antibody responses were induced by vaccination and purified total IgG showed in vitro GIA against both laboratory-adapted Pf and field isolates. Participants vaccinated with a delayed third dose regimen of R78C+RH5.1/Matrix-M demonstrated significantly higher GIA compared to R78C or RH5.1 alone. Interpretation R78C, given alone or in combination with RH5.1, with Matrix-M(R) adjuvant shows an acceptable safety profile in malaria-naive adults. The delayed combination R78C+RH5.1 groups give the highest GIA in this study, higher than either vaccine given alone, with 6/16 (38%) participants exceeding the level of GIA associated with protection in non-human primate challenge studies. This is the highest GIA reported in UK adults to-date. GIA was also maintained against genetically diverse field isolates. These data strongly support onward assessment of R78C+RH5.1/Matrix-M in malaria-exposed individuals as part of a multi-stage malaria vaccination strategy. Funding OptiMalVax, an EC Horizon 2020 project, the National Institute for Health and Care Research Oxford Biomedical Research Centre, the Division of Intramural Research, National Institute of Allergy and Infectious Diseases.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.23.26370777",
+   "title": "A free, ready-made tool forecast Lassa fever cases in Nigeria more accurately than simple statistical methods: a retrospective evaluation of data from 2020 to 2026",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26370777v1",
+   "authors": [
+    "Abanni, S.",
+    "Ekure, B. M.",
+    "Sulaiman, M. Y."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.23.26370777 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-27",
+   "summary": {
+    "one_liner": "Background.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background. Forecasts of Lassa fever a few weeks ahead could help health teams position beds, staff and supplies, but conventional forecasting needs statistical skills that many teams lack. We tested whether Chronos-3, a free pretrained model used with no local training, could close this gap. Methods. We used Nigeria Centre for Disease Control and Prevention weekly confirmed cases from January 2020 to November 2026 (358 weeks): nationally, for four high-burden states and for the remaining states combined. Over 199 past weeks, we forecast 1 to 4 weeks ahead from earlier cases only, comparing Chronos-3 with repeating last week's count and four statistical models. Results. Chronos-3 was more accurate than both repeating last week's count and a fixed seasonal ARIMA model in all six series, cutting forecast error by 22 to 40% and 7 to 15% respectively (the latter significant nationally and in Ondo, Bauchi and Taraba). It rivalled even the best statistical model for each series, chosen with unrealistic hindsight: its error ranged from 14% lower to 3% higher. In Bauchi, where cases rose from 52 in 2020 to 297 in 2025, it beat every statistical approach. Its main weakness was in waning outbreaks, where it was less accurate than the best statistical model in five of six series. Conclusion. Without local model-building or licence fees, a free tool produced Lassa fever forecasts that compete with the best conventional models. This puts early-warning forecasting within reach of state and hospital teams in Nigeria. Real-time testing, especially as outbreaks decline, is the next step.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.23.26371387",
    "title": "Transferring Wastewater-Based Prediction Models Across Regions: Application to Confirmed and Hospitalized COVID-19 Cases",
@@ -21,12 +107,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-26",
    "summary": {
-    "one_liner": "Wastewater surveillance enables timely estimation of infectious disease incidence, but differences in viral measurement methods and limited historical data challenge the transferability of prediction models across regions.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Wastewater surveillance enables timely estimation of infectious disease incidence, but differences in viral measurement methods and limited historical data challenge the transferability of prediction models across regions.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Wastewater surveillance enables timely estimation of infectious disease incidence, but differences in viral measurement methods and limited historical data challenge the transferability of prediction models across regions. This study evaluated a common model structure and developed transfer-based models for predicting confirmed and hospitalized COVID-19 cases using wastewater surveillance data from three regions in Japan: Hokkaido, Kanagawa, and Osaka. Multi-group simultaneous regression analyses were conducted using weekly data on confirmed cases (2023-W19 to 2026-W13) and hospitalized cases (2023-W39 to 2026-W13), wastewater SARS-CoV-2 RNA indicators from three consecutive weeks, and epidemic-wave dummy variables. Site-specific and transfer-based sequential models were then evaluated for near-real-time prediction. The regression models achieved R^2 values of 0.73-0.82 (root mean square error, 0.15-0.19) for confirmed cases and 0.56-0.75 (0.13-0.21) for hospitalized cases. Despite differences in viral measurement methods and indicators, regression coefficients for wastewater SARS-CoV-2 RNA indicators were generally similar across regions, whereas intercepts and epidemic-wave effects differed significantly. Sequential models enabled prediction before the corresponding clinical surveillance data were published. Transfer-based models, incorporating wastewater indicator coefficients from other regions and locally estimated wave-specific adjustments, outperformed models trained solely on local data in Hokkaido and Kanagawa during the early prediction period, but not in Osaka. These findings suggest that wastewater-based prediction models can be transferred across regions, potentially supporting and justifying the expansion of wastewater surveillance to additional regions where local training data are limited. Conceptually, this approach may also be applicable to emerging infectious disease outbreaks.",
    "source": "medrxiv"
@@ -56,12 +142,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-26",
    "summary": {
-    "one_liner": "Introduction Aggregate multidrug-resistance metrics summarize local resistance but weight every antimicrobial category equally and can move in the opposite direction to resistance among last-line agents.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Introduction Aggregate multidrug-resistance metrics summarize local resistance but weight every antimicrobial category equally and can move in the opposite direction to resistance among last-line agents.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Introduction Aggregate multidrug-resistance metrics summarize local resistance but weight every antimicrobial category equally and can move in the opposite direction to resistance among last-line agents. We examined whether the resistance burden in Escherichia coli shifted between antimicrobial classes over 13 years at a Saudi tertiary hospital. Methods We retrospectively analyzed 8,437 deduplicated E. coli isolate-episodes from 5,794 patients at Aseer Central Hospital between 12 August 2012 and 15 August 2024. Three co-primary phenotypes were analyzed: extended-spectrum cephalosporin non-susceptibility (ESC-NS), carbapenem non-susceptibility, and difficult-to-treat resistance (DTR), each operationalized from published case definitions. Annual proportions carried Wilson score 95% confidence intervals (CI). Trends were estimated by segmented binomial regression with up to two joinpoints, patient-clustered robust standard errors and delta-method average annual percentage change (AAPC). Adjusted estimates came from segmented modified-Poisson models. All values were derived independently three times and reconciled. Analyses were complete-case; evaluability was 76.9% for ESC-NS, 99.3% for carbapenems and 74.8% for DTR. Results ESC-NS fell from 64.1% in 2012 to 2014 to 37.1% in 2022 to 2024 (AAPC -4.95%; 95% CI -5.84 to -4.05; adjusted risk ratio [aRR] 0.66; 0.60 to 0.72). Over the same interval carbapenem non-susceptibility rose from 5.4% to 11.5% (AAPC +7.21%; +4.21 to +10.31; aRR 2.24; 1.70 to 2.94) and DTR rose from 1.1% to 2.1% (AAPC +15.57%; +6.84 to +25.02; aRR 2.00; 1.05 to 3.78). In post hoc analyses restricted to 2018 to 2024, when carbapenem testing was near-universal, carbapenem non-susceptibility rose by +17.8% per year (+12.4 to +23.5), reproduced at +19.7% per year in a fixed-panel cohort and, for meropenem alone across 2017 to 2024, +15.0% per year. Multidrug resistance fell over the same period (AAPC -2.70%; -3.33 to -2.07), while non-susceptibility rose for every carbapenem but fell for the cephalosporins, aminoglycosides and fluoroquinolones. Conclusion Resistance in E. coli did not simply decline. It moved up the therapeutic ladder. The class clinicians escalate to deteriorate while the class they escalate from improved, a divergence that a falling aggregate multidrug-resistance figure conceals. Local antibiograms and stewardship dashboards that report multidrug resistance alone will misrepresent the direction of travel.",
    "source": "medrxiv"
@@ -1723,64 +1809,6 @@
     "why": "Phage therapy is an understudied option for resistant bacteria, and the authors note that clinical trials in cystic fibrosis have not yet examined Achromobacter. A well-run safety and pharmacology study of this kind is a necessary early step before any judgment about whether phages help patients, though this protocol alone cannot show that."
    },
    "abstract": "BackgroundAchromobacter are a genus of difficult-to-treat, frequently multi-drug-resistant Gram-negative bacteria that can cause severe infections in people with cystic fibrosis (pwCF). Bacteriophages are an understudied yet promising therapy for these and other antibiotic-resistant bacteria. However, data are largely limited to case reports or series, and clinical trials among pwCF to date have not evaluated Achromobacter. MethodsThis is an investigator-initiated, open-label, randomized phase 1 pilot trial to evaluate the safety, tolerability, and biological effects of AchromoPhage, a cocktail of four genetically distinct, obligately lytic Achromobacter-targeting phages (phiACH01, phiACH04, phiACH06, phiACH07) with broad activity against Achromobacter species, in 12 adult participants with CF and pulmonary Achromobacter infection. Twelve participants will be randomized into three groups to receive a total of three, increasing, weekly doses of the AchromoPhage cocktail via one of three routes: 1) intravenous, 2) via inhalation, or 3) or intravenously and inhaled. Participation in the trial will span approximately 7 weeks, which will consist of outpatient phage dose administrations, safety and symptom monitoring, and longitudinal collection of biospecimens for protocol-specified and exploratory analyses through Day 42. The primary safety endpoint is the occurrence of treatment-related Grade 4 or greater adverse events. Secondary endpoints include longitudinal changes in FEV1 by spirometry, longitudinal changes in health-related quality of life, pharmacokinetics of each of the four phages in blood and the respiratory tract, and emergence of a phage neutralizing antibody response in serum. DiscussionWhile existing case anecdotes and observational studies suggest that phages are safe and may have a role in treating human infections, there is a paucity of clinical trials studying the adverse effect profile and basic pharmacological parameters of phages. This trial will study the safety and explore the pharmacokinetic and other properties of a four-phage cocktail in patients with CF and chronic Achromobacter lung infection. Trial registrationClinicalTrials.gov NCT0727590. Registered on 12/10/2025 Structured summary O_TBL View this table: org.highwire.dtl.DTLVardef@11c2137org.highwire.dtl.DTLVardef@1c8a9a0org.highwire.dtl.DTLVardef@f888eaorg.highwire.dtl.DTLVardef@e4e327org.highwire.dtl.DTLVardef@fd2549_HPS_FORMAT_FIGEXP M_TBL C_TBL Protocol versionAchromoPhage Protocol August 26, 2026. Version 2.0",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.23.26368629",
-   "title": "Impact of expanded influenza vaccination programs in children and adults in Australia: a mathematical modelling study",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368629v1",
-   "authors": [
-    "Leung, T.",
-    "Stopard, I. J.",
-    "Wood, J. G.",
-    "Hogan, A. B."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.23.26368629 v1",
-   "primary_category": "infectious diseases",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Influenza (flu) is a common virus causing severe illness, especially in young children and older adults.\n- Inactivated influenza vaccine (IIV) is the standard injected flu shot, mainly used to protect older adults in Australia.\n- Live-attenuated influenza vaccine (LAIV) is a weakened live-virus vaccine, given as a nasal spray, now approved for children aged 2 to 17.\n- Mathematical modelling uses computer simulations of how infection spreads through a population, here calibrated (tuned) to surveillance data, which are routine records of cases and hospitalisations.\n- \"Dose efficiency\" means how much health benefit each vaccine dose delivers.\n- \"Number needed to vaccinate\" (NNV) is how many people must be vaccinated to prevent one hospitalisation; a higher number means less efficient.\n- Coverage is the share of the target group that is vaccinated.",
-    "difficulty": "research-level",
-    "one_liner": "A mathematical model calibrated to Australian surveillance data compares live-attenuated influenza vaccine (LAIV) programs for school-aged children against expanded inactivated vaccine (IIV) uptake in adults, measuring impact per dose given.",
-    "plain": "This paper looks at how best to use flu vaccines in Australia, where most current programs focus on protecting older adults. The researchers built a computer simulation of how flu spreads and gets vaccinated, checked it against real surveillance data, and compared a nasal-spray vaccine for children with strategies that get more adults vaccinated with the injected vaccine. They found the children's program was estimated to prevent the most hospital stays and deaths overall, though it was not the most efficient option for adults aged 65 and over.",
-    "why": "Flu causes serious illness each year, and this study tests whether a newer vaccine type could add to existing programs. The results are model estimates, not trial outcomes, so they depend on the assumptions built into the simulation; the abstract alone does not show how sensitive they are."
-   },
-   "abstract": "Background: Seasonal influenza is a common cause of severe illness, particularly in young children and older adults. In Australia, influenza vaccination programs using the inactivated influenza vaccine (IIV) largely focus on direct protection of older adults. Live-attenuated influenza vaccine (LAIV) is now available for children aged 2-17 years, offering an opportunity to complement existing IIV programs. Methods: We developed a mathematical model of seasonal influenza transmission and vaccination in Australia, calibrated to surveillance data. We evaluated the health impact of LAIV programs on influenza burden relative to a baseline IIV-only scenario that assumed current coverage levels. We compared the dose efficiency of LAIV programs targeting school-aged children with strategies that increased IIV uptake in adults. Findings: An LAIV program targeting children aged 5-17 years was estimated to have the largest population-level impact, reducing influenza hospitalisations by 16% and deaths by 13%, assuming 55% coverage. An IIV program achieving 55% coverage in adults aged 50 years and older was predicted to have a similar population-level reduction in hospitalisations to a primary school-aged LAIV program (around 9.5%). Based only on doses administered, LAIV programs were more efficient at averting cases, hospitalisations, and deaths than strategies that expanded IIV uptake in adults. However, for outcomes in adults [&ge;]65 years old, increasing IIV uptake in this age group was estimated to be the most efficient strategy, with a number needed to vaccinate of 1811 to avert one hospitalisation. Interpretation: Our results support the potential use of LAIV as an additional tool in the prevention of seasonal influenza in Australia.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.23.26368772",
-   "title": "Distinct pulmonary transcriptomic and proteomic host signatures enable accurate diagnosis of severe lower respiratory tract infection",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368772v1",
-   "authors": [
-    "Lydon, E.",
-    "Sax, P. K.",
-    "Van Phan, H.",
-    "Osborne, C.",
-    "Maddux, A. B.",
-    "Leroue, M. K.",
-    "Yehya, N.",
-    "Gunn-Sandell, L.",
-    "Zinter, M. S.",
-    "DeRisi, J. L.",
-    "Wagner, B.",
-    "Ambroggio, L.",
-    "Mourani, P. M.",
-    "Langelier, C. R."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.23.26368772 v1",
-   "primary_category": "infectious diseases",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Lower respiratory tract infection: infection of the lungs and airways, such as pneumonia or bronchiolitis.\n- Tracheal aspirate: a sample of fluid suctioned from the windpipe of a patient on breathing support.\n- Transcriptomics: measuring which genes are active, via their RNA messages.\n- Proteomics: measuring the proteins present in a sample, which carry out most of the body's work.\n- Gene-protein correlation: whether a gene's RNA level tracks its protein level; poor agreement means the two measure partly different things.\n- Classifier and AUC: a computer model that sorts patients into groups; AUC (area under the curve) near 1 means very accurate, and above 0.90 is high.\n- Host signature: a pattern in the patient's own immune response, used as an alternative to detecting the microbe itself.",
-    "difficulty": "research-level",
-    "one_liner": "Paired transcriptomic and proteomic profiling of tracheal aspirates from critically ill children shows that RNA and protein measurements converge on similar immune pathways and give similarly accurate LRTI classifiers, despite poor gene-protein correlation.",
-    "plain": "Lower respiratory tract infections, such as pneumonia in the lungs and airways, can be hard to tell apart from non-infectious illness in very sick children. This study took samples from the airways of 105 critically ill children and measured both their gene activity (RNA) and their proteins. Both measurements pointed to a similar infection pattern, and both could identify infection with similarly high accuracy, though they picked out different key markers.",
-    "why": "It addresses whether it is better to measure RNA or proteins when looking for the body's immune response to infection, which matters for designing future diagnostic tests. The findings are from a single study of 105 children, so how far they generalise to other settings is not established by the text."
-   },
-   "abstract": "Lower respiratory tract infection (LRTI) is a leading cause of acute respiratory illness, yet distinguishing it from noninfectious conditions remains a clinical challenge. Measuring the host immune response in the blood or lower airways, rather than exclusively detecting pathogens, has emerged as an alternative diagnostic strategy. However, it remains unclear whether RNA or protein measurements yield greater diagnostic information, or whether the two capture the same underlying biology. To address this, we performed paired transcriptomics and proteomics on tracheal aspirate specimens from 105 critically ill children with respiratory failure, 72 with microbiologically confirmed LRTI and 33 with noninfectious causes. Both approaches detected a clear host signature of LRTI which converged on similar core immune pathways including interferon signaling, inflammation, and complement activation. Despite this, agreement between individual genes and their corresponding proteins was largely poor. Diagnostic classifiers built from either RNA or protein data identified LRTI with similarly high accuracy (AUC>0.90), but selected different top biomarkers, and yielded discordant classifications for 12% of patients. Taken together, we find that lower airway transcriptomics and proteomics capture similar global biological features of LRTI despite poor correlation between gene and protein expression, providing fresh insight into approaches for biomarker discovery and clinical translation.",
    "source": "medrxiv"
   }
  ]

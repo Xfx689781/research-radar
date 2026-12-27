@@ -1,6 +1,6 @@
 {
  "slug": "math-physics",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.40936",
@@ -754,48 +754,6 @@
     "why": "It gives a precise, checkable condition for when lattice chiral gauge theories can be defined, and it covers the Standard Model and a single 16 of Spin(10) directly. The text does not say how this bears on physical predictions, and the lattice result is restricted to specific lattices, so its broader reach is unclear from this text alone."
    },
    "abstract": "Overlap Weyl fermions define chiral gauge theories on the lattice once a smooth, local and gauge-invariant integration measure is found. L\\\"uscher constructed such a measure for anomaly-free abelian theories, under an additional odd-charge multiplicity assumption in sectors with magnetic flux. We show that, for every compact connected gauge group, on rectangular lattice four-tori at Wilson parameter and kernel mass one and for sufficiently smooth gauge fields, such a measure exists if and only if two anomalies cancel: the cubic anomaly on the whole Lie algebra, including its mixed terms, and Witten's $\\mathrm{SU}(2)$ anomaly on the long-root $\\mathrm{SU}(2)$ of every simple factor. The proof constructs the current explicitly, and its key steps do not depend on the representation: ordered colour traces control locality, and a reduction of five-dimensional histories to long-root subgroups controls integrability. Every spectrum that is anomaly-free in the continuum thus admits the lattice measure, but the converse fails: lattice tori do not detect the mixed gauge-gravitational anomaly and, when the torsion of the fundamental group is not cyclic, certain further global anomalies; for example, a trifundamental Weyl fermion admits a lattice measure on every lattice torus but is anomalous on other spacetimes. The result extends Craig's recent construction to every spectrum satisfying the two anomaly-cancellation conditions. In particular, it treats the Standard Model directly and establishes the existence of a local measure for a single $\\mathbf{16}$ of $\\mathrm{Spin}(10)$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2610.15905",
-   "title": "Quantum limit cycles from phase coupling: A framework for NISQ thermodynamic devices",
-   "url": "https://arxiv.org/abs/2610.15905",
-   "authors": [
-    "Nana Siddhartha"
-   ],
-   "label": "arXiv:2610.15905v1",
-   "primary_category": "quant-ph",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Qubit: the quantum version of a bit, which can sit in superpositions and entangled states.\n- Decoherence: the loss of quantum behaviour when a system interacts with its environment, such as heat.\n- Limit cycle: a self-sustaining steady oscillation, like a pendulum clock kept running by a mechanism.\n- Kuramoto model: a classic model of many oscillators pulling each other into step.\n- Van der Pol oscillator: a standard model of a self-driven electronic oscillator.\n- Quantum thermodynamics: the study of heat, work and energy flow in quantum systems.\n- Entanglement: a strong correlation between quantum systems that persists regardless of distance.\n- Zeno effect: frequent measurement slowing a quantum system's evolution.\n- The text uses \"Spectral Mechanics\" as its framework and gives no detail on it, so the foundational claims cannot be checked from this text alone.",
-    "difficulty": "research-level",
-    "one_liner": "The paper quantises the Kuramoto model and a Van der Pol oscillator, couples them to one or more qubits, and reports a robust quantum limit cycle plus effects it calls entanglement state revivals, Zeno locking and thermal current interference.",
-    "plain": "Tiny quantum devices tend to lose their delicate behaviour to heat and noise, so they usually need outside control. This paper proposes coupling a quantum bit (qubit) to a self-sustaining rhythmic system, so the two lock into a steady cycle, which the authors argue could keep working without that outside help. The text reports that this locking holds up even in typical quantum heat-engine settings, and it describes several effects seen in the model.",
-    "why": "The idea of using synchronisation, the way clocks or fireflies lock their rhythms, as a source of stable behaviour in quantum devices may be useful for designing small quantum machines. The text is a theoretical proposal with toy models, and it gives no experimental test, so its practical value is unconfirmed."
-   },
-   "abstract": "Quantum decoherence does not permit the operation of (new) miniaturised devices or protocols that can otherwise run unassisted in classical settings, without explicit user agent intervention in the quantum realm. Classical driving signals are inadequate to model a truly quantum device built entirely in the quantum realm. Synchronisation endures miniaturisation without sacrificing quantum coherence, unlike thermalisation. We quantise the Kuramoto model and the Van der Pol oscillator and couple it with qubit(s) to show a robust limit cycle even in typical quantum thermodynamical settings. Novel effects such as Entanglement State Revivals, Zeno locking and thermal current interference are observed. We propose toy model devices that can be implemented harnessing the Synchronisation of a qubit (or an arbitrary collection of qubits) with a nonlinear phase oscillator. The framework theory used here, Spectral Mechanics, is a fresh look at the foundations of conventional quantum mechanics and is extensible to completely new forms of interactions and models in experimental settings.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34097",
-   "title": "Higher derivatives and ghosts through three centuries",
-   "url": "https://arxiv.org/abs/2611.34097",
-   "authors": [
-    "Andrei Smilga"
-   ],
-   "label": "arXiv:2611.34097v1",
-   "primary_category": "hep-th",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Lagrangian: a function whose variation gives the equations of motion; \"higher derivatives\" means the equations involve accelerations or beyond.\n- Ghost: a mode with negative norm or energy, which can threaten a theory's consistency.\n- Unitarity: the requirement that probabilities add up to one, so the theory gives sensible predictions.\n- \"Benign\" ghost: a ghost that does not cause unitarity violation or instability in practice.\n- Ostrogradsky (1850) and Pais–Uhlenbeck (1950): classic papers on higher-derivative systems.\n- Conformal supergravity and renormalizability: advanced field-theory frameworks; the text mentions them only briefly.\n- Nonperturbative Hamiltonian: a full quantum energy operator that is not built from a small-coupling expansion.",
-    "difficulty": "research-level",
-    "one_liner": "A historical review of higher-derivative field theories and \"benign\" ghost (negative-norm) modes, covering examples in quantum mechanics, 2D field theory, classical and quantum higher-derivative gravity in 4D, and supersymmetric theories in 6D.",
-    "plain": "This review traces about three centuries of work on physical systems whose equations involve higher rates of change, such as accelerations and their rates, starting with Euler in 1744. A long-standing belief was that such systems must break unitarity, the rule that probabilities stay sensible. The author argues that this belief was a misconception, presents several examples where so-called ghost modes are harmless, and says where the question remains open.",
-    "why": "It corrects a widely held view that shaped decades of research, and it links older mechanics work to modern questions about gravity and quantum theory. The text itself says the status of ghosts in quantum 4D higher-derivative gravity has no definite answer yet, so that part remains unresolved."
-   },
-   "abstract": "We outline the history of the research of dynamic systems including higher derivatives in the Lagrangian, The story starts in 1744 when Euler published a book where the Euler--Lagrange differential equations for a HD system were first written. The next important landmarks were the papers of Ostrogradsky (1850) and of Pais and Uhlenbeck (1950). Many articles written in the second half of the last century were influenced by a misconception that was widespread at the time --- it was believed that higher derivatives necessarily bring about a violation of unitarity. We understand today that this is not the case and there are many systems with benign ghosts where HD are present but unitarity is not violated. In this review, we present and discuss several examples of such (quantum) mechanical systems and 2D field theories. Then we will briefly discuss higher-derivative gravity theories in 4 dimensions. In that case, the question whether the ghosts there are benign or not has a special status due to the absence of a nonperturbative Hamiltonian and does not have a definite answer yet. However, if one restricts oneself to classical theory, one can argue that the ghosts {\\it are} benign (benign classical ghostly system is a system that needs an infinite time to reach a singularity, and it seems to the case both in ordinary and in HD gravity: the cosmic censorship conjecture implies that the singularities are always surrounded by horizons, and it takes an infinite time on the clocks of a distant observer to reach a horizon). Finally, I discuss supersymmetric HD theories: conformal supergravity, where the ghosts are also probably benign, and then an interesting supersymmetric HD gauge theory in 6 dimensions. It involves a dimensionless coupling constant, is renormalizable and rather beautiful. Unfortunately, it is not unitary --- ghosts are not benign there.",
    "source": "arxiv"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "slug": "particle-physics",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.39898",
@@ -917,51 +917,6 @@
     "why": "Dark matter that is very light and interacts only weakly is hard to test with standard detectors, so a constraint from a real astrophysical event in this range is useful for models such as freeze-in production. The text does not show how robust the astrophysical modelling is, so the strength of the bound should be checked against the full paper."
    },
    "abstract": "The cooling rate of SN1987A provides a sensitive probe of new light particles coupled to the Standard Model. If dark matter scatters from nucleons, then the proto-neutron star could radiate light dark matter pairs. Using the leading production channel, we show that this mechanism can place strong constraints on the spin-independent dark matter-nucleon cross section at MeV masses. We find that cross sections down to $\\sigma_{\\chi N} \\simeq 4 \\times 10^{-48}~{\\rm cm^2}$ can be probed for Dirac-fermion dark matter with $m_\\chi \\sim 1~{\\rm MeV}$, coupled via a heavy scalar mediator. This is far below the reach of future direct-detection experiments and complements bounds from kaon decays, which exclude larger cross sections where trapping precludes the supernova bound. This mechanism can be used to constrain models of dark matter produced by freeze-in, which are otherwise difficult to test.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34808",
-   "title": "Probing Ultralight Dark Matter at the Electroweak Scale",
-   "url": "https://arxiv.org/abs/2611.34808",
-   "authors": [
-    "Martin Bauer",
-    "Sreemanti Chakraborti"
-   ],
-   "label": "arXiv:2611.34808v1",
-   "primary_category": "hep-ph",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Dark matter: unseen matter that holds galaxies together; its nature is unknown.\n- Ultralight dark matter: a hypothesized field with an extremely small particle mass, behaving like a wave that oscillates over time.\n- Misalignment mechanism: a way such a field could have been produced in the early universe with the right overall density, leaving it oscillating now.\n- Electroweak scale: the energy range (around the mass of the W, Z and Higgs bosons) where the weak force and the Higgs field operate.\n- Z and Higgs bosons: heavy, short-lived particles; their \"width\" describes how quickly they decay and how spread out their measured mass is.\n- CP-odd observables: measurements sensitive to asymmetry between matter and antimatter behavior, such as electric or magnetic dipole moments.\n- Dipole moment: a measure of how a particle's charge or magnetism is lopsided along an axis.\n- Atomic clocks and equivalence principle tests: precision experiments that currently constrain such fields.",
-    "difficulty": "research-level",
-    "one_liner": "The paper estimates how well current and future collider measurements of Z and Higgs boson widths, and CP-odd observables such as tau dipole moments in Z decays, could detect oscillating signals from ultralight dark matter at the electroweak scale.",
-    "plain": "The paper asks whether particle colliders could spot a very light, invisible form of dark matter that makes certain properties of particles wobble over time. The authors look at how precisely the widths of the Z and Higgs bosons, and certain lopsided decay effects in Z particles decaying to tau pairs, can be measured. They report that the tau-based measurements could be more sensitive than atomic clocks or tests of the equivalence principle, which are the usual ways of searching for this kind of dark matter.",
-    "why": "If dark matter is an ultralight field, it could leave time-varying traces in particle physics measurements, so a new search channel would be useful. The text only supports a claim of better sensitivity than atomic clocks and equivalence tests under the paper's assumptions; it does not say whether any signal has been seen."
-   },
-   "abstract": "Ultralight dark matter provides an explanation for astrophysical evidence for dark matter at all scales. This non-thermal dark matter requires a misalignment mechanism to reproduce the observed matter energy density of the Universe and therefore induce oscillating, time-dependent signals. We determine the sensitivity of current and future collider measurements of the width of the Z and Higgs bosons, and show that CP odd observables such as dipole moments in $Z\\to \\tau^+\\tau^-$ decays provide a better sensitivity to ultralight dark matter than atomic clocks or equivalence principle tests.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34464",
-   "title": "Ultralight Dark Matter Spectrum with Gravitational Focusing and Doppler Motion",
-   "url": "https://arxiv.org/abs/2611.34464",
-   "authors": [
-    "Shao-Feng Ge",
-    "Yong Tang",
-    "Yue-Hui Yao"
-   ],
-   "label": "arXiv:2611.34464v1",
-   "primary_category": "hep-ph",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Dark matter: invisible matter that makes up most of the mass of galaxies; its particle nature is unknown.\n- Ultralight dark matter: hypothetical particles far lighter than an electron, behaving more like waves than particles.\n- Signal spectrum: how the strength of a detected signal varies with energy or frequency.\n- Phase-space distribution: a description of how dark matter particles are spread across positions and velocities.\n- Gravitational focusing: the Sun's gravity bends the paths of passing dark matter, concentrating it in some directions.\n- Doppler effect: the shift in observed frequency caused by a source or detector moving relative to the signal.\n- Bayesian analysis: a statistical method that updates estimates of unknown parameters using data and prior assumptions.",
-    "difficulty": "research-level",
-    "one_liner": "This paper studies how the Sun's gravitational focusing and the Earth-based detector's Doppler motion reshape the expected energy spectrum of ultralight dark matter signals, and how ignoring these effects can bias inferred dark matter parameters.",
-    "plain": "Some proposed dark matter particles are extremely light and could be detected as faint, repeating signals in sensitive instruments. This paper asks how two local effects change the shape of the expected signal: the Sun's gravity pulling dark matter toward it, and the motion of the detector as the Earth moves. The authors estimate the signal strength analytically and run Bayesian statistical tests on simulated data to show that these effects matter for parameter estimates.",
-    "why": "If these local effects are left out of the signal models, a detection could lead to wrong estimates of the dark matter's properties, so the modeling matters for interpreting any future signal. The text does not say whether any experiment has observed such a signal, so the practical payoff depends on future detections."
-   },
-   "abstract": "Ultralight dark matter can produce signals in experiments through its couplings with the Standard Model particles. The resulting signal spectrum is determined by the phase-space distribution of dark matter, which encodes information about its production mechanism and the history of the local universe. However, the local environmental effects can modify the observed spectrum and should be included in signal modeling to avoid biased parameter estimates. In this work, we investigate how the gravitational focusing by Sun and the Doppler effect due to the detector's motion modify the signal spectrum and affect inferring the underlying dark matter parameters. We analytically estimate the signal significance and perform Bayesian analysis on simulated data to demonstrate their impact.",
    "source": "arxiv"
   }
  ]

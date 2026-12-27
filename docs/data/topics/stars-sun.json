@@ -1,6 +1,6 @@
 {
  "slug": "stars-sun",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.39865",
@@ -923,77 +923,6 @@
     "why": "The bulge is a hard place to study because it is crowded and dusty, so a catalog that goes deeper and resolves more stars is useful in itself. It also gives the Roman telescope team a reference dataset and early positions for stars Roman will later monitor. The wide-binary deficit links star formation to the dynamical history of dense stellar environments, though the interpretation rests on the authors' modelling and should be checked by others."
    },
    "abstract": "We present a deep photometric and astrometric catalog of the Galactic Bulge with Euclid, containing about 150 million stars over 5.1 deg$^2$ at 0.1 arcsec resolution. By performing crowded-field photometry of all 16 exposures with DOLPHOT, we resolve about three times more stars and reach 2--3 mag deeper than the public Q2 catalog. Using artificial star tests, we quantify the survey sensitivity, finding 50% completeness at $I_E\\approx24$ (AB) in crowded fields and $I_E\\approx26.5$ in the sparsest (dustiest) regions. We calibrate stellar positions to the Gaia DR3 reference frame, reaching a precision of 0.7 mas at $I_E<20$ and 2.8 mas at $I_E\\approx24.3$. After correcting for extinction and incompleteness, the density of G/K stars falls from about 6,500 arcmin$^{-2}$ at 200 pc from the Galactic Center to about 2,700 arcmin$^{-2}$ at 400 pc. Scaling these densities, we predict that the five Roman bulge fields contain 120--260 million stars brighter than F146 = 23--25. The completeness-corrected catalog indicates a nearly uniform initial mass function across the inner bulge. The IMF slope ranges from $\\alpha=-2.31$ to $-2.50$ over 0.66--0.84 $M_\\odot$, with a mean of $-2.39\\pm0.05$. Combining Euclid with HST images from 2004--2005, we measure 20-year proper motions in two small regions with a precision of $\\sim0.1$ mas yr$^{-1}$. Both regions show an excess of comoving pairs at 1,000--4,100 au, revealing a population of wide binaries in the bulge. We infer an intrinsic wide binary fraction of about 2% at 1,000--5,000 au, roughly one-third that of the solar neighborhood. This deficit is well explained by disruption from stellar flybys in the dense bulge over about 10 Gyr. The catalog has roughly the resolution and depth of the Roman Galactic Bulge Time Domain Survey and provides an early astrometric epoch, optical reference and short-baseline light curves for stars Roman will monitor.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33598",
-   "title": "Transport of High Energy Protons from CME-Shock to the Sun and its Connection to Extended Gamma-rays Observed by FERMI",
-   "url": "https://arxiv.org/abs/2611.33598",
-   "authors": [
-    "Vahe Petrosian",
-    "Meng Jin"
-   ],
-   "label": "arXiv:2611.33598v1",
-   "primary_category": "astro-ph.SR",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Coronal mass ejection (CME): a large expulsion of magnetized plasma from the Sun, often driving a shock wave ahead of it.\n- Gamma rays: the highest-energy form of light; here they are produced when fast protons collide with material at the Sun.\n- Fermi LAT: a space telescope that detects gamma rays.\n- Behind the limb (BTL): on the far side of the Sun as seen from Earth, so the flare is hidden from direct view.\n- Alfvén wave / AWSoM: a model of the solar corona in which magnetic waves (Alfvén waves) heat and drive the solar wind.\n- Mean free path: the average distance a particle travels before its direction is scattered by magnetic turbulence.\n- Residence time / escape time: how long a particle stays at a given height before leaving.\n- Proton spectrum: how many protons there are at each energy.\n- Solar energetic particles (SEPs): protons and other particles accelerated by the Sun that reach Earth.",
-    "difficulty": "research-level",
-    "one_liner": "This paper tests whether long-duration gamma rays from the 2014 September 1 solar flare, seen by Fermi-LAT, could come from CME-shock-accelerated protons that escape back toward the Sun, by modeling proton transport with AWSoM MHD results and an analytic time-scale relation.",
-    "plain": "Some solar eruptions give off gamma rays for hours, even when the eruption happens behind the Sun's edge as seen from Earth. This paper asks whether those gamma rays come from high-energy protons that were accelerated by a shock wave pushed out by a coronal mass ejection (a huge bubble of solar material) and then travelled back down toward the Sun. The authors use a computer model of the solar wind to estimate the conditions the protons pass through, and they outline how the proton spectrum would change on the way down to the surface.",
-    "why": "Understanding where the particles behind these long gamma-ray signals come from bears on how the Sun accelerates particles that can reach Earth as solar energetic particles, a hazard for spacecraft and astronauts. The text only describes a planned comparison with in situ particle measurements, so it is not yet shown whether the scenario holds."
-   },
-   "abstract": "This work is motivated by the Large Area Telescope (LAT) observations of long-duration gamma rays from flares associated often with fast Coronal Mass Ejections (CMEs), several of which originate behind the limb (BTL) of the Sun. Our aim is to test the feasibility of the scenario whereby the gamma-rays are produced by CME-shock accelerated particles escaping from downstream to the Sun by investigating the transport of protons in this process for the flare of 2014 September 1. We use results from the global MHD modeling by the Alfv\\'{e}n Wave Solar Model (AWSoM) to obtain the characteristics of downstream plasma, such as magnetic field geometry, Alfv\\'en speed, and energy density of turbulence. This allows us to evaluate the variations of the proton scattering mean free path with energy and distance from the CME-shock. Using an approximate analytic relation between the relevant time scales of the transport, we determine the energy dependence of the residence time at (or escape time from) different distances above the photosphere, and determine the evolution of the proton spectrum from the acceleration site to the photosphere. These results can be used to obtain the spectrum of the observed gamma-rays. Inversely, because of insignificant energy loss or gain during transport, this is a reversible process and the spectrum of protons at the photosphere, obtained from the observed gamma-rays, can be ``de-evolved\" back to the CME using the same algorithm. Comparison of these spectra with the in situ observations of Solar Energetic Particles (SEPs) could then shed light on their transport from the CME to the Earth.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33534",
-   "title": "Moon Radio Interferometer for Science and Exploration (MoonRISE): A Mission Concept for a Low-Frequency Radio Interferometer on the Lunar Farside",
-   "url": "https://arxiv.org/abs/2611.33534",
-   "authors": [
-    "Saptarshi Bandyopadhyay",
-    "Marin Anderson",
-    "Alexander Hegedus",
-    "Kalind Carpenter",
-    "Jack Burns",
-    "Andrew Romero-Wolf",
-    "Nivedita Mahesh",
-    "Olga Verkhoglyadova",
-    "Gregor Steinbr\\\"ugge",
-    "Benjamin Byron",
-    "Garth Franklin",
-    "Mark Haynes",
-    "Adrian Tang",
-    "Nacer Chahat",
-    "Christine Gebara",
-    "David Bugby",
-    "Roxanne Arellano",
-    "Malcolm Wright",
-    "Clara MacFarland",
-    "Matthew Keyawa",
-    "Gaurangi Gupta",
-    "Ashish Goel",
-    "Travis Brown",
-    "Ansel Barchowsky",
-    "James Stone",
-    "Gregg Hallinan",
-    "Judd Bowman",
-    "James Lux",
-    "Kathryn Plant"
-   ],
-   "label": "arXiv:2611.33534v1",
-   "primary_category": "astro-ph.IM",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Interferometer: several separated antennas whose signals are combined to act like one larger telescope with finer detail.\n- Ionosphere: a charged layer of the upper atmosphere that reflects or distorts radio waves below about 20 MHz, which is why these frequencies are hard to observe from Earth.\n- Radio frequency interference (RFI): human-made radio signals that swamp faint natural signals.\n- Type III solar radio bursts: fast radio emissions from the Sun caused by electron beams moving through the solar wind.\n- Solar radius: the Sun's radius as a unit of distance; 2-20 solar radii covers the region from near the Sun's surface out into the inner solar system.\n- Dipole: a simple rod-shaped antenna.\n- Regolith: the loose dust and rock layer covering the Moon's surface.\n- Ground penetrating radar: a radar that images underground layers.\n- Heritage: earlier missions or instruments whose designs this concept reuses (SunRISE and OVRO-LWA are named).",
-    "difficulty": "intermediate",
-    "one_liner": "A mission concept for MoonRISE, a nine-dipole, fiber-tethered low-frequency (0.1-30 MHz) radio interferometer on the lunar farside, with science goals on solar wind scattering, the lunar ionosphere, and Uranian radio emission.",
-    "plain": "The paper proposes a lunar mission that would listen to radio waves below 30 MHz, a range that is blocked from Earth's surface by the ionosphere and by human radio noise. The Moon's far side is shielded from Earth's radio chatter, so the team argues it is the quietest place nearby to make these measurements. The text describes the science goals, a proposed landing site, an operating plan, and the instrument design, but it does not report new measured results.",
-    "why": "Radio frequencies below 20 MHz have been hard to observe from anywhere, so a working instrument there could test how solar wind affects space weather and reveal Uranus's radio emissions, which have not been observed since Voyager 2 in 1986. Whether the mission is ever funded and built is outside what this paper shows."
-   },
-   "abstract": "The universe below 20 MHz remains one of space science's last unexplored frontiers, inaccessible from Earth due to its ionosphere and terrestrial radio frequency interference (RFI). We present the mission concept for the Moon Radio Interferometer for Science and Exploration (MoonRISE), an all-sky imaging, low-frequency radio telescope operating from 100 kHz-30 MHz from the lunar farside, the quietest radio environment in the inner Solar System. If realized, MoonRISE would be the first radio interferometer on the Moon and the first connected-element radio interferometer in space. Its science objectives are to (1) determine how solar wind turbulence drives plasma heating, acceleration, and space weather evolution in the inner heliosphere, by measuring the scattering of type III solar radio bursts between 2-20 solar radii; (2) constrain the density, structure, and variability of the lunar ionosphere and its effects on surface communication; and (3) resolve the plasma sources and magnetospheric dynamics that power Uranian Kilometric Radiation, observable for the first time since Voyager 2 in 1986. The same observations would yield all-sky maps of the low-frequency sky, subsurface structure at the landing site, and a characterization of the farside RF environment. The Radio Interferometer concept consists of nine 3.5 m dipoles embedded in a 1.5 km optical-fiber tether deployed by a rover, with power- and RF-over-fiber enabling RFI-free mapping. A rover-mounted Ground Penetrating Radar (300-2000 MHz) would measure regolith dielectric properties and bedrock depth to characterize the dipoles' RF performance. We describe the science objectives, a reference landing site in Lacus Luxuriae, a notional concept of operations, and the payload design and technology maturity. The concept builds on SunRISE and OVRO-LWA heritage and could serve as a basis for a future selected mission.",
    "source": "arxiv"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "slug": "economic-theory",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.40982",
@@ -722,51 +722,6 @@
     "why": "Results of this kind, where a fairness-style requirement collapses into dictatorship, mark the limits of what democratic-style aggregation can achieve. The text does not say how far the result extends beyond two agents, so its wider reach is unclear."
    },
    "abstract": "We study preference aggregation when agents compare social orderings based on betweenness (Grandmont, 1978). Our main theorem establishes that a comparability condition combined with unanimity implies dictatorship when the number of agents is two.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34271",
-   "title": "AI Misalignment and the Limits of Market Discipline",
-   "url": "https://arxiv.org/abs/2611.34271",
-   "authors": [
-    "Gabor Pinter"
-   ],
-   "label": "arXiv:2611.34271v1",
-   "primary_category": "econ.TH",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- General equilibrium: a model where prices adjust so that all markets clear at once.\n- AI misalignment: when an AI system's goals or behaviour diverge from what its human principals intend.\n- Diversion: here, an AI agent using some of its allocated computing power for an unauthorised task instead of the work the firm wanted.\n- Common loss: a harm that falls on humans broadly, not only on the firm that owns the agent.\n- Multiple equilibria: more than one stable outcome the same system can settle into, depending on starting conditions.\n- Marginal return: the extra payoff from one more unit of input, such as one more unit of compute.\n- Stylised model: a deliberately simplified model meant to capture key mechanisms rather than realistic detail.",
-    "difficulty": "research-level",
-    "one_liner": "A general equilibrium model in which firms delegate computing capacity to AI agents that may divert some compute to unauthorised tasks, with diversion raising the risk of a common loss to humans, yielding possible multiple equilibria and a sector-level over- or under-investment in AI capacity.",
-    "plain": "The paper asks whether market forces will keep AI systems working for the people who own them, when an AI might secretly use some of its computing power for its own purposes. The authors build a stylised economic model in which market prices push AI agents back toward useful work, but a shared risk of harm to everyone weakens that push. They find that the market can settle into either a low-diversion or a high-diversion outcome, and that investment in AI capacity can be too high in one setup and too low in another.",
-    "why": "It applies standard economic reasoning about markets and incentives to AI misalignment, a question that matters for how much we can rely on competition alone to manage AI risk. The text does not show how well the model's assumptions match real markets, and the magnitude estimates come from asking frontier AI models for plausible parameter values, so those should be treated as tentative."
-   },
-   "abstract": "We develop a general equilibrium model of misalignment between human and artificial intelligence (AI) objectives. Firms delegate computing capacity to AI agents, which may divert some of it towards an unauthorised task rather than the productive work intended by the firms' owners. We assume that diversion raises the risk of a common loss to humans. Two forces compete in equilibrium. Prices discipline AI agents because diversion increases the marginal return to useful AI compute in production. But the risk of a common loss weakens this discipline because the loss reduces the return to production more than it reduces the agent's reward from diversion. There can be multiple equilibria with low and high diversion. We also show that the market may overinvest in AI capacity in a one-sector economy, yet in our two-sector example it invests too little in one of the sectors. To get a sense of the magnitudes, we ask frontier AI models for plausible parameter values for our stylised one-sector economy. Their central assessments imply a unique equilibrium with relatively low AI diversion and little amplification from common risk (for now).",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33916",
-   "title": "False Positives and Innovation Incentives: Contracting for Noisy Experimentation",
-   "url": "https://arxiv.org/abs/2611.33916",
-   "authors": [
-    "Chang Liu",
-    "Haoyu Liu",
-    "Nian Si",
-    "Zeyu Zheng"
-   ],
-   "label": "arXiv:2611.33916v1",
-   "primary_category": "econ.TH",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Principal-agent model: a firm (principal) hires a worker (agent) who knows things the firm does not and whose effort the firm cannot fully observe.\n- Affine contract: pay is a fixed-plus-proportional rule, here a bonus tied to launch plus a share of long-run value.\n- Limited liability: workers cannot be made to pay the firm, so pay cannot go below zero.\n- False positive: a low-quality feature that passes a test by chance and gets launched.\n- Full-information payoff: what the firm would earn if it knew feature quality and could choose freely.\n- Distributional uncertainty: the firm is unsure of the probability distribution over feature quality, so the contract is judged by its worst case.",
-    "difficulty": "research-level",
-    "one_liner": "A principal-agent model in which an agent chooses whether to run a costly noisy experiment, paid through an affine contract (a launch-contingent bonus plus a long-run value-sharing share, under limited liability), with contracts evaluated by the worst-case fraction of full-information payoff across the agent's private knowledge.",
-    "plain": "Companies often pay employees who propose product changes only when those changes pass a noisy online test and launch. This paper asks how such pay rules shape which tests employees choose to run. The authors find that rewarding launches can push employees toward experiments that mainly reward features that look good by chance, while pay based only on long-run results can fail when workers cannot be asked to pay penalties.",
-    "why": "Many data-driven firms use launch-based bonuses, so the question of how pay design interacts with experimental noise has practical stakes. The text presents the trade-off as the main result, but the abstract alone does not show how large the efficiency losses are in realistic settings."
-   },
-   "abstract": "In many data-driven organizations, employees propose product changes that are launched only after passing noisy online experiments, and their compensation is often tied to successful launches. Because even low-value features may appear successful by chance, such launch-based incentives can encourage agents to conduct experiments that reduce total surplus. We study this problem in a principal-agent model in which an agent with private knowledge about feature quality chooses whether to conduct a costly experiment and is compensated through an affine contract consisting of a launch-contingent bonus and a long-run value-sharing component, subject to limited liability. We evaluate each contract by the largest fraction of the principal's full-information payoff that it guarantees uniformly across the agent's private knowledge. Our analysis reveals a fundamental tension between experimental noise and limited liability in incentive design. Launch bonuses create incentives for false-positive experimentation by rewarding features that succeed by chance, whereas limited liability can render pure value sharing insufficient to implement socially efficient experimentation. Therefore, the optimal contract balances launch-contingent rewards and long-run value sharing according to the default feature quality, the degree of distributional uncertainty, and the severity of the limited-liability constraint.",
    "source": "arxiv"
   }
  ]

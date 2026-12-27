@@ -1,6 +1,6 @@
 {
  "slug": "quantitative-finance",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.41262",
@@ -722,54 +722,6 @@
     "why": "It offers a geometric language for a known static-versus-dynamic restriction on smile behaviour in one-factor models, which may help organise model comparisons. The text does not show practical consequences beyond this reformulation, and its claims are limited to the stated model class."
    },
    "abstract": "We study the spot response of the implied-volatility smile in the short-maturity regime and relate it to the geometry of the underlying diffusion. A spot response defined through quadratic covariation admits a geometric interpretation, for Markov diffusions, as a directional derivative along the metric normal to log-forward level sets. Applying this response to short-maturity implied volatility defines a model-induced smile transport field. For a translation-invariant one-factor stochastic-volatility (1FSV) model, the Hamilton--Jacobi relation constrains the leading finite-moneyness transport in terms of the least action and its strike derivative. Its at-the-money expansion recovers the known universal short-maturity skew-stickiness ratio and shows that the first non-universal transport coefficient can be expressed using Gaussian curvature of the diffusion metric. The resulting framework provides a geometric reformulation of the known static--dynamic restriction in 1FSV models, linking quadratic-covariation response to short-time diffusion geometry.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34567",
-   "title": "Large deviations for integrated exponentials of Gaussian Volterra processes - application to variance options",
-   "url": "https://arxiv.org/abs/2611.34567",
-   "authors": [
-    "Antoine Jacquier",
-    "Mugad Oumgari",
-    "Dan Pirjol",
-    "Lingjiong Zhu"
-   ],
-   "label": "arXiv:2611.34567v1",
-   "primary_category": "math.PR",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Volatility: a measure of how much an asset's price moves; in these models it is itself random.\n- Gaussian process: a random quantity evolving over time whose values follow a bell-curve (normal) distribution.\n- Volterra process: a Gaussian process whose value depends on its whole past through a weighted memory; \"rough\" models use memory that makes volatility very irregular.\n- Large deviations: the study of how quickly the probability of rare, extreme outcomes shrinks.\n- Central limit theorem: the result that averages of many random pieces look roughly bell-shaped.\n- Variance option: a derivative paying based on realised variance rather than on the asset price itself.\n- Implied volatility: the volatility value that, plugged into a standard pricing formula, reproduces an observed option price.\n- Short-maturity asymptotics: approximations for option prices as the time to expiry goes to zero.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves small-time large deviation principles, a central limit theorem and moderate deviations for the normalised time integral of the exponential of a Gaussian Volterra process, and applies these to short-maturity asymptotics and implied volatility expansions for variance options in rough volatility models.",
-    "plain": "The paper studies how a randomly fluctuating volatility (how jumpy or unstable an asset's price swings are) behaves over very short time spans, and how that affects the prices of options whose payoff depends on realised variance. The authors prove mathematical results about how unlikely extreme averages of this fluctuating quantity are, and how it behaves in typical cases. They then use these results to derive approximate formulas for option prices and implied volatilities at short maturities, and check the formulas numerically.",
-    "why": "Rough volatility models are a active area in mathematical finance because they fit observed option prices well, and short-maturity behaviour is a key test of them. The text does not say how the results compare with existing models or practice beyond the numerical checks it mentions, so the wider significance is unclear from the abstract alone."
-   },
-   "abstract": "We prove small-time large deviations for the normalised time integral of the exponential of a Gaussian Volterra process, and complement it with a central limit theorem and moderate deviations. As an application, we obtain short-maturity asymptotics for out-of-the-money and at-the-money variance options in rough volatility models, as well as implied volatility expansions which we validate numerically.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34192",
-   "title": "Time-consistency of cash-subadditive risk measures: The infimal cocycle property",
-   "url": "https://arxiv.org/abs/2611.34192",
-   "authors": [
-    "Matteo Ferrari",
-    "Roger J. A. Laeven",
-    "Emanuela Rosazza Gianin",
-    "Marco Zullino"
-   ],
-   "label": "arXiv:2611.34192v1",
-   "primary_category": "q-fin.MF",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Risk measure: a rule that assigns a number (a required capital buffer, say) to an uncertain future payoff.\n- Dynamic risk measure: a risk measure re-computed at several dates, using information available at each date.\n- Time-consistency: if one position is judged riskier than another at a later date, it should be judged riskier today too, so the sequence of assessments does not contradict itself.\n- Cash-subadditivity: adding a sure cash amount reduces risk by at most that amount, a weaker form of the usual \"cash-invariance\" property.\n- Penalty: the dual cost term in the representation of a convex risk measure; the minimal penalty is the smallest such cost.\n- Cocycle property: a multiplicative consistency condition on penalties across two periods; the paper's infimal version takes the smallest value over all admissible splits.\n- Conditional sub-probability density: a non-negative weight, given the information at a date, that is at most one in total, used as the dual variable.\n- L^infinity and L^p spaces: sets of bounded and p-integrable random variables, the settings in which the results hold.\n- BSDE (backward stochastic differential equation) and dynamic programming: tools that link such risk measures to optimal control problems.",
-    "difficulty": "research-level",
-    "one_liner": "The paper characterizes time-consistency of convex, cash-subadditive dynamic risk measures via their minimal penalty, and introduces an infimal cocycle property shown to be equivalent to time-consistency on L^infinity (under continuity from below) and on L^p for p<infinity (without continuity assumptions).",
-    "plain": "The paper studies how to measure the risk of a financial position over time so that the measurements made today and later stay consistent with each other. The authors show that this consistency can be checked using a \"minimal penalty\" term, which is the cost of the risk measure under its dual description. They define a condition, the infimal cocycle property, which says the penalty is the smallest value over all ways of splitting the discounting across an intermediate date, and they show this condition is equivalent to time-consistency.",
-    "why": "Time-consistency is a basic requirement for dynamic risk measures used in finance and insurance, so a precise test for it is useful for the theory. The text also links the result to backward stochastic differential equations and to dynamic programming in stochastic control, which may make it relevant to those areas; the wider practical reach is not stated in the text."
-   },
-   "abstract": "We characterize the time-consistency of convex, cash-subadditive dynamic risk measures in terms of their minimal penalty. The dual variables are conditional sub-probability densities, which factorize across an intermediate date in many ways, according to how the discount is allocated to the two periods. We introduce an infimal cocycle property, in which the penalty is the infimum over all such factorizations, and show that it is equivalent to time-consistency, with the infimum attained. This holds on $L^\\infty$ under continuity from below, and on $L^p$, $p<\\infty$, without continuity assumptions. In the cash-additive case it reduces to the classical cocycle property. For risk measures induced by BSDEs, it represents the dynamic programming principle of a stochastic control problem whose value is the penalty.",
    "source": "arxiv"
   }
  ]

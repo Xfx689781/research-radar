@@ -1,6 +1,6 @@
 {
  "slug": "ml-theory",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.40461",
@@ -776,52 +776,6 @@
     "why": "Smaller yet still reliable prediction ranges matter wherever uncertainty must be stated, such as in medical or engineering decisions. The text does not show how the results would carry over to real applications beyond the simulated or tested settings it describes, so that link remains unclear."
    },
    "abstract": "Conformal prediction (CP) is a widely used model-free uncertainty quantification technique that provides prediction sets with finite sample statistical coverage guarantees. While CP guarantees marginal coverage, the size and shape of its prediction sets depend on the choice of non-conformity scores and the underlying predictive model. When the underlying predictive model is complex or multimodal, incorporating the highest predictive density (HPD) regions derived from Bayesian posterior predictive distributions can give more adaptive and substantially smaller prediction sets. However, it remains unclear when and to what extent HPD regions improve CP set efficiency, and how different conformal optimisation strategies affect this improvement. Here, we provide a systematic construction and optimisation framework for Bayesian CP under multimodal predictive distribution, and study when HPD set geometry produces material efficiency gains. We also evaluate different conformal optimisation approaches under the same PAC coverage guarantee and quantify their relative efficiency across unimodal, multimodal, overlapping distributions, and under model misspecification. Across the four settings, HPD candidates reduce CP set size by up to 47%. The gain will be the most obvious when the multimodal distribution is well-separated. Our results also demonstrate that Bayesian CP-set efficiency depends jointly on HPD geometry, statistical coverage, data splitting allocation, and the characteristics of the optimisation parameters.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33759",
-   "title": "Understanding Double Descent through Universal Compression",
-   "url": "https://arxiv.org/abs/2611.33759",
-   "authors": [
-    "Jiaxuan Cheng",
-    "Addison Spiegel"
-   ],
-   "label": "arXiv:2611.33759v1",
-   "primary_category": "stat.ML",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Double descent: test error first rises near the point where a model can just fit its training data, then falls again as the model gets even larger.\n- Bias-variance tradeoff: the classical view that test error is U-shaped in model size.\n- Maximum likelihood (MLE): fitting parameters that make the observed data most probable.\n- Bayesian posterior and ensemble: averaging predictions over many plausible parameter settings rather than using one fitted setting.\n- SGD / SGLD: stochastic gradient descent, and a noisy variant that samples from an approximate posterior.\n- Cross-entropy loss: a score for predicted probabilities; a uniform guess over 10 classes scores log 10.\n- Universal compression: coding data with a single scheme that performs well without knowing the source; regret measures the extra cost versus the best scheme.",
-    "difficulty": "research-level",
-    "one_liner": "The paper reinterprets neural-network double descent (test loss rising near the interpolation threshold, then falling again as models grow) through universal compression, bounding the maximum-likelihood excess test loss by four terms and linking the MLE-vs-Bayes gap to an MLE-vs-ensemble gap.",
-    "plain": "Large neural networks sometimes get worse on new data as they grow, then get better again, which the classical \"bias-variance\" picture does not predict. This paper explains that pattern using ideas from data compression: it splits the extra test error of a standard fitted model into four pieces. In experiments with random labels, the gap between a standard training method (SGD) and a Bayesian-style averaged predictor (SGLD ensemble) accounts for much of the error peak.",
-    "why": "Double descent is widely observed but still not well explained for modern deep networks, so a new framework for it is of interest. The text reports the main evidence as experiments with random labels, and the theoretical links depend on assumptions (such as exact posterior sampling and a well-specified setting), so the strength of the conclusion beyond these settings is not established here."
-   },
-   "abstract": "Many deep learning models exhibit a double-descent phenomenon, where test loss exhibits a sharp peak near the interpolation threshold and then descends a second time as model size grows further, contrary to the U-shape predicted by the classical bias--variance tradeoff. The double-descent phenomenon has been found and explained in toy classical models, but is not well-understood in modern deep learning despite extensive empirical study. We interpret double descent through the novel lens of universal compression. Specifically, we upper bound the maximum-likelihood excess test loss as a sum of four terms: an approximation-and-shift term, a minimax batch regret, a prior cost, and an MLE-vs-Bayes gap. Under exact posterior sampling, we further show that the expected MLE-vs-ensemble gap lower-bounds the MLE-vs-Bayes gap in the well-specified setting. In our experiments, a Gaussian-prior SGLD approximation to the Bayes predictor, unlike SGD, shows no pronounced interpolation peak. Experiments with uniform random labels support this gap as a major contributor to the double-descent peak; here, the SGD cross-entropy is roughly four times the SGLD ensemble cross-entropy at the peak, while the ensemble cross-entropy remains near $\\log 10$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33592",
-   "title": "Improved Sample Complexity of Robust Reinforcement Learning with KL Uncertainty Sets",
-   "url": "https://arxiv.org/abs/2611.33592",
-   "authors": [
-    "Yudan Wang",
-    "Zilong Deng",
-    "Nathaniel D. Bastian",
-    "Shaofeng Zou"
-   ],
-   "label": "arXiv:2611.33592v1",
-   "primary_category": "stat.ML",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Reinforcement learning: an agent learns a policy (a rule for choosing actions) by trial and reward.\n- Generative model: an assumed simulator that can be queried for outcomes from any state-action pair.\n- Distributionally robust RL: the agent optimizes for the worst environment within a set of plausible alternatives around its nominal model.\n- KL divergence: a measure of how different two probability distributions are; here it sets how far the alternative environments may stray.\n- Sample complexity: the number of data samples needed to reach a target accuracy epsilon.\n- Discount factor gamma: how strongly future rewards count relative to immediate ones; (1-gamma)^-1 reflects the effective planning horizon.\n- Upper and lower bounds: guarantees that enough samples suffice, and that fewer samples cannot work in general.",
-    "difficulty": "research-level",
-    "one_liner": "This paper tightens the upper and lower bounds on the number of generative-model samples needed to find an epsilon-optimal policy for distributionally robust reinforcement learning with KL-divergence uncertainty sets, and extends the lower bound to all uncertainty levels.",
-    "plain": "The paper looks at how much practice data a learning agent needs to make good decisions when the real environment might differ somewhat from its best guess, with the allowed difference measured by a statistical distance called KL divergence. Earlier work left a gap between how much data was known to be enough and how much was known to be necessary, and its lower-bound results only covered a limited range of how far the environment could drift. The authors report a tighter upper bound, a lower bound that holds for any drift level, and say that the two roughly match in several regimes.",
-    "why": "The work refines theoretical limits on how efficiently robust AI decision-making can be learned, which matters for making such methods reliable when deployed conditions shift. The text is limited to the abstract, so it does not show practical impact or experiments, and the significance beyond theory is unclear from this text alone."
-   },
-   "abstract": "In this paper, we study distributionally robust reinforcement learning with Kullback--Leibler (KL) divergence-defined uncertainty sets. The goal is to find a policy that maximizes the robust value function, defined as the worst-case value over all transition kernels in the uncertainty set. Assuming access to a generative model, we aim to understand the sample complexity of finding an $\\epsilon$-optimal robust policy. The best-known sample complexity results in the literature show a non-trivial gap of $\\mathcal{O}\\{\\max\\{p_\\wedge^{-1}(1-\\gamma)^{-1},(1-\\gamma)^{-2}\\}\\}$ between the upper and lower bounds, where $p_\\wedge$ denotes the minimum positive transition probability of the nominal transition kernel, and $\\gamma$ is the discount factor. More importantly, existing results on the lower bound only cover a limited range of the uncertainty level. In this paper, we develop tighter and complete upper and lower bounds for robust RL with KL-defined uncertainty sets. Our upper bound is the tightest among all existing studies, and it improves upon the best-known bound by at least the order of $\\mathcal{O}(\\min\\{p_\\wedge^{-1},(1-\\gamma)^{-1}\\})$ for uncertainty level $\\delta\\in(0,1)$. Furthermore, our lower bound holds for any uncertainty level. Our upper and lower bounds (nearly) match in various regimes, providing improved results for this problem.",
    "source": "arxiv"
   }
  ]

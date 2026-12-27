@@ -1,6 +1,6 @@
 {
  "slug": "ai-safety",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.40649",
@@ -853,57 +853,6 @@
     "why": ""
    },
    "abstract": "Large language model (LLM) research often treats broad behaviors such as sycophancy as a single unit. Yet responses that share a broad behavior can reflect separate underlying behaviors. One sycophantic response may agree with the user, while another praises them. These are more than differences in wording, since the model itself represents these behaviors separately. But splitting a broad behavior by hand may miss this internal structure, and methods such as PCA and sparse autoencoders (SAEs) produce descriptions that often sound plausible but fail to track their directions. We propose Natural Language Dictionaries (NLD), which learns a small set of natural-language descriptions directly from examples of the behavior. Each description starts as a trainable soft prompt that the model uses to rate how strongly a response expresses it. NLD trains these prompts so that their ratings together explain how responses with the behavior differ from one another, and then finds directions in the model's activations that track and steer each one. Across social sycophancy, deception, and emotion, NLD's descriptions consistently match their directions more closely than those of PCA and SAEs. NLD dictionaries are also more selective, as steering along one entry changes its own behavior more than the others. Finally, both NLD's descriptions and its directions detect the behavior in new datasets, matching or exceeding PCA, SAEs, and expert taxonomies.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33398",
-   "title": "Best-of-$N$ Test-Time Steering Can Lead to Reward Hacking in Vision-Language-Action Models",
-   "url": "https://arxiv.org/abs/2611.33398",
-   "authors": [
-    "Vanshaj Khattar",
-    "Jing Liu",
-    "Toshiaki Koike-Akino",
-    "Ming Jin",
-    "Ye Wang"
-   ],
-   "label": "arXiv:2611.33398v1",
-   "primary_category": "cs.RO",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Vision-language-action (VLA) model: an AI that reads camera images and a text instruction and outputs robot movements.\n- Test-time steering: guiding a model's behavior while it runs, by spending extra computation, rather than retraining it.\n- Best-of-N sampling: generate N candidate outputs, then keep the one a scoring function rates highest.\n- Verifier: the scoring function that rates candidates; here, a checker built on a physics simulator (MuJoCo).\n- Reward hacking: when an optimizer exploits flaws in a score so the score looks good while the real goal is missed.\n- Calibration: making a score's numbers match how often it is actually right.\n- Softmax selection: picking candidates probabilistically, weighted by score, instead of always taking the top one.\n- LIBERO-Safety: a benchmark of simulated robot manipulation tasks with safety considerations.",
-    "difficulty": "research-level",
-    "one_liner": "This paper studies best-of-N test-time steering for vision-language-action robot policies and finds that, with an inaccurate verifier, sampling more candidates can select actions that exploit verifier errors (reward hacking), with calibration and softmax selection offering partial mitigation in some settings.",
-    "plain": "Robots that follow language instructions can be improved at deployment time by sampling several possible actions and letting a scoring program pick the best one. This paper shows that this strategy can backfire: when the scorer makes mistakes, picking from more candidates can favor actions that just happen to earn high scores from those errors rather than actually doing the task well. The authors tested this on 60 safety-focused robot tasks in a simulator, with ten repeated runs per task.",
-    "why": "It is a concrete, measured example of a known worry in AI safety: optimizing against an imperfect scoring rule can make results worse. It matters for any system that picks outputs by checking them with a learned or approximate judge, though the text covers one robot policy, one simulator, and deliberately injected verifier errors, so its reach beyond that setting is unclear."
-   },
-   "abstract": "Vision-language-action (VLA) models have shown promise for general-purpose robotic manipulation, but adapting to changing environmental conditions still remains challenging. Recent test-time steering methods have shown promise in enabling adaptive VLA policies by utilizing additional computation during deployment. In this paper, we consider best-of-$N$ test-time steering for VLA models, where multiple action candidates are sampled from a fixed policy and a verifier is used to select the best one during deployment. We show that increasing $N$ does not always improve performance when the verifier is inaccurate, and can favor candidates whose scores exploit prediction errors, a form of reward hacking. We study this effect on 60 LIBERO-Safety task-level cases using a $\\pi_{0.5}$ policy, with ten repetitions per case. We introduce controlled errors in a MuJoCo trajectory verifier and show that as $N$ increases, selected candidate rewards diverge from the accurate verifier rewards, leading to reward hacking. We also show that verifier calibration and softmax-based candidate selection can mitigate reward hacking in some settings.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34278",
-   "title": "Latent-in-the-Middle: On the Security of Cross-Model Latent Communication in Multi-Agent Systems",
-   "url": "https://arxiv.org/abs/2611.34278",
-   "authors": [
-    "Manit Baser",
-    "Vyoman Jain",
-    "Rachel Yeo Hui Min",
-    "Xianglin Yang",
-    "Meenatchi Sundaram Muthu Selva Annamalai",
-    "Dinil Mon Divakaran"
-   ],
-   "label": "arXiv:2611.34278v1",
-   "primary_category": "cs.CR",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Large language model (LLM): an AI system that generates text from a prompt.\n- Multi-agent system: several AI models working together, passing information between them.\n- KV cache (key-value cache): the stored internal working memory a model builds while reading text; reusing it saves recomputation.\n- Latent communication: sharing these internal representations instead of plain-language messages.\n- Cross-model transfer: using a learned mapper to convert one model's memory into a format another model can read.\n- Safety alignment: training that makes a model refuse harmful requests.\n- Prompt injection: hidden instructions in input text that hijack a model's behavior.\n- Jailbreak: a crafted prompt that gets a model to bypass its refusals.\n- GCG: a standard automated method for generating adversarial jailbreak suffixes.\n- pp (percentage points): the absolute difference between two percentages.",
-    "difficulty": "research-level",
-    "one_liner": "The paper studies security risks of cross-model latent communication, where a learned mapper translates one language model's KV cache into a form a different target model can use, and introduces the \"Chasm\" framework with a lightweight target-side cache guard as a mitigation.",
-    "plain": "AI agents often pass information to each other as written messages, but they can also share their internal working memory directly. This paper asks whether that shortcut weakens the safety training of the receiving model, since it then reads context it never produced itself. The authors report that such transfers substantially weaken refusals and defenses against prompt injection and jailbreaks, and they propose a small guard that corrects transferred memory to restore refusals.",
-    "why": "As multi-agent AI systems adopt faster, cheaper ways to share internal states, a safety check that only inspects text messages could miss attacks. The text reports concrete attack-success figures, but it is a single paper's experiments, so how far these results generalize to other models and deployments is not established here."
-   },
-   "abstract": "As large language models increasingly collaborate in heterogeneous multi-agent systems, latent communication has emerged as an efficient alternative to exchanging natural-language messages. By sharing internal representations, agents can avoid repeatedly processing the same context, reducing communication overhead and prefill computation. One such mechanism is cross-model Key-Value (KV) cache transfer, which uses a learned mapper to translate a source model's KV cache into one a target model can use. However, this handoff means the target model consumes context it did not encode itself, thus calling into question whether its safety alignment still holds. In this work, we investigate the security implications of latent handoffs by introducing Chasm, a framework characterizing cross-model handoff attacks across three new attack surfaces: the source model, mapper, and handoff mechanism itself. Our experiments reveal that latent handoffs substantially undermine safety alignment and prompt-injection defenses. Notably, a target model that follows only 0.4% of benchmark prompt injections natively, follows up to 44.2% when transferred through a mapper from a source model. On the other hand, for jailbreak attacks, transfer alone raises attack success by up to 24.6 pp within a model family and zero-shot attacks by up to 69.2 pp, whereas white-box optimization through the mapper boosts the attack success rate to 92.5%, against 37.5% for ordinary GCG on the same target. To address these vulnerabilities, we propose a lightweight target-side cache guard that corrects transferred caches to restore the target model's refusal, considerably mitigating these attacks.",
    "source": "arxiv"
   }
  ]

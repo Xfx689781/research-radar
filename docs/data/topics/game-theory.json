@@ -1,6 +1,6 @@
 {
  "slug": "game-theory",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.40813",
@@ -789,56 +789,6 @@
     "why": "Auction design under interdependent values is a long-studied problem, and the text says the best truthful guarantee was unknown even for some basic valuation classes, so closing those gaps is the main contribution. The text does not discuss practical applications, so its relevance beyond theory is unclear to me."
    },
    "abstract": "We study welfare approximation in one of the most basic auction settings, where a single item is sold to one of $n$ bidders. Values are {\\em interdependent}, so one bidder's signal can affect a rival's value. Despite extensive work on this problem, the best approximation factor achievable by truthful mechanisms has remained unknown even for some basic valuation classes. We establish tight factors for several of these classes and improve the known guarantees for others. Under submodularity over signals (SOS), we prove that the tight approximation factor for universally truthful mechanisms is $3$, closing the gap between the previous lower bound of $2$ and upper bound of $4$. When valuations also satisfy $c$-single crossing, we give a \\emph{deterministic} truthful mechanism that achieves a $c$-approximation, matching the known lower bound for deterministic mechanisms. Under $c$-single crossing alone, we give two universally-truthful mechanisms. For each fixed $c>1$, the first improves the dependence on $n$ from $O_c(\\sqrt{n})$ to $O_c(\\log n)$ for arbitrary finite signal spaces. The second removes the dependence on $n$ altogether: its approximation factor depends only on $c$ and the maximum number of signal levels per bidder. Finally, when each bidder's value depends on her own signal and on at most one rival's signal, we show that the tight universally-truthful approximation factor equals the fractional chromatic number of the dependency graph. This characterization requires neither SOS nor single crossing.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33193",
-   "title": "Formalization, Transparency, and Collusion in Open-Source Game Theory",
-   "url": "https://arxiv.org/abs/2611.33193",
-   "authors": [
-    "Colomban Duclaux",
-    "Riccardo Formenti",
-    "Pepijn Cobben",
-    "Terry Jingchen Zhang",
-    "Bernhard Sch\\\"olkopf",
-    "Zhijing Jin"
-   ],
-   "label": "arXiv:2611.33193v1",
-   "primary_category": "cs.GT",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Prisoner's Dilemma: a standard game where two players each choose to cooperate or defect; mutual cooperation is good for both but tempting to exploit, and here it stands in for collusion.\n- Open-source game theory: a setting where each player is a program that can read its opponent's code and try to prove facts about how it will behave.\n- Proof system: a fixed set of rules for what counts as a valid proof, here with limits on computation (\"resource-bounded\").\n- Replicator dynamics: a model of how strategies spread over time in a population, based on how well they do.\n- Lean 4: a programming language and proof assistant used to check mathematical proofs by computer.\n- Transposition argument: a proof technique that reuses an argument by swapping the roles of the players or programs.",
-    "difficulty": "research-level",
-    "one_liner": "Formal foundations for open-source game theory (programs that read each other's source code and act on what they can prove about it), including a resolution of an open question about DupocBot and CupodBot via a transposition argument, a Lean 4 mechanization, and an extension to partial transparency tested in Prisoner's Dilemma experiments.",
-    "plain": "The paper looks at what happens when AI programs can see some or all of each other's inner workings, and whether that visibility makes them more likely to secretly cooperate in a harmful way (collusion). The authors build a precise mathematical framework for this setting, check the core proofs with a computer proof assistant, and then study a version where each program sees only part of its opponent's code. In their Prisoner's Dilemma experiments, more visibility led to more cooperation, both in the stable outcomes and in the outcomes selected by the learning dynamics they used.",
-    "why": "The text suggests that limiting how much AI agents can learn about one another could be a lever for alignment protocols, which is a practical concern for oversight of multi-agent systems. How far the Prisoner's Dilemma result carries over to real AI systems is not established by the text, so it should be treated as a model-based finding."
-   },
-   "abstract": "Cooperation among AI agents will undermine alignment protocols when it takes the form of collusion. Under these protocols, agents often have some information about one another, and how much they have may determine whether they collude. Open-source game theory studies the extreme case, in which each program reads its opponent's source code and acts based on what it can prove about it. We develop formal foundations for this theory: we specify a concrete proof system, resolve an open problem concerning DupocBot and CupodBot through a transposition argument, and mechanize the framework in Lean 4; to our knowledge, this is the first mechanization of resource-bounded open-source game theory. We then extend the framework to the more realistic setting of partial transparency, where each program receives only partial information about its opponent. In Prisoner's Dilemma experiments, where mutual cooperation models collusion, greater transparency increases both the cooperation sustainable in equilibrium and the cooperation selected by replicator dynamics. This suggests that controlling how much agents can know about one another matters for alignment protocols.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33627",
-   "title": "Welfare-Enhancing Mechanism Design for Agent Ecosystems",
-   "url": "https://arxiv.org/abs/2611.33627",
-   "authors": [
-    "Zitian Guo",
-    "Chen Xu",
-    "Beibei Li",
-    "Chenyan Xiong"
-   ],
-   "label": "arXiv:2611.33627v1",
-   "primary_category": "cs.MA",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Agentic Web: a setting where AI agents, rather than people, search and call services for users.\n- Generative Engine Optimization (GEO): techniques for rewriting content so AI search systems cite it more often.\n- Dynamic game under private monitoring: a repeated strategic interaction where players cannot fully see each other's actions or outcomes.\n- Equilibrium: a stable state where no player gains by changing strategy alone; here a \"harmful\" one is named as an approximate rewriting equilibrium.\n- Mechanism design: designing the rules of a system so that self-interested participants produce a desired outcome.\n- Welfare Gain: the paper's summary score of improvement in overall outcome; the text gives +2.01 points without defining the scale.",
-    "difficulty": "research-level",
-    "one_liner": "The paper models competition among content agents that optimize their submitted profiles to win selection by a user agent in an agentic web, builds a simulation benchmark (WildRegistry) from real search requests, and proposes DEC, a platform-side credit mechanism that reallocates later opportunities based on recorded delivery outcomes.",
-    "plain": "As AI assistants start choosing which websites or content providers to consult on a user's behalf, those providers have an incentive to polish the descriptions they submit to get picked. The paper simulates this repeated competition and finds that it tends to settle into a state where the selections get worse for users. The authors propose a platform rule that uses records of what was actually delivered to shift later chances toward providers that deliver, and report that this improves the outcome in their simulations.",
-    "why": "It addresses a question likely to matter as AI agent marketplaces grow: how platforms should design rules so that competition for visibility does not degrade what users receive. The text does not show how the approach performs outside the authors' simulation, so its practical reach is uncertain."
-   },
-   "abstract": "The emerging Agentic Web forms a multi-agent ecosystem: a decentralized service market where the user agent selects which content agents to query from their submitted profiles, before seeing any documents. Profiles therefore become a new target of optimization. Existing Generative Engine Optimization studies how a single supplier rewrites documents the engine can already retrieve, to improve their citation. In the Agentic Web, multiple content agents optimize profiles to compete for limited opportunities to deliver documents. To study this repeated interaction, we build WildRegistry, a simulation framework and benchmark based on a real agentic-search request stream, and model it as a dynamic game under private monitoring. Long-horizon experiments show that this competition lowers website-selection quality and settles at a harmful stable point, which our empirical criterion identifies as an approximate rewriting equilibrium. We therefore design a welfare-enhancing mechanism, DEC (Delivery-Evidence Credit), a platform-side policy that uses recorded delivery outcomes to reallocate later opportunities and reduce information asymmetry. DEC improves this endpoint, raising website-selection quality while preserving most of providers' exposure gains, for a Welfare Gain of +2.01 points and a healthier long-horizon outcome. More broadly, our findings highlight the importance of mechanism design in agent ecosystems: turning recorded delivery outcomes into evidence that endogenously shapes later user-agent selection and content-agent adaptation can steer long-horizon adaptation toward delivered capabilities.",
    "source": "arxiv"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "slug": "number-theory",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.40125",
@@ -741,51 +741,6 @@
     "why": "Lists like this are used to test and find patterns in conjectures about L-functions and modularity, which sit at the centre of modern number theory. The text does not say more specifically what follow-on work it feeds into, and the completeness claims depend on standard conjectures that are assumed rather than proven."
    },
    "abstract": "We make several improvements to the method of Farmer, Koutsoliotas, and Lemurell for enumerating L-functions associated to abelian surfaces over Q of small conductor. Subject to standard conjectures, we provide a complete enumeration for all conductors N <= 1500, and partial results for some N as large as 3125. In particular, we prove that there are exactly two isogeny classes of modular abelian surfaces with good reduction outside of {7}.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33781",
-   "title": "Murmurations in Short Intervals for Elliptic Curves Ordered by Height",
-   "url": "https://arxiv.org/abs/2611.33781",
-   "authors": [
-    "Aarya J. Kumar"
-   ],
-   "label": "arXiv:2611.33781v1",
-   "primary_category": "math.NT",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Elliptic curve: a smooth curve given by a cubic equation, central to number theory.\n- L-function: an analytic object encoding arithmetic information about a curve; its coefficients a_p are indexed by primes p.\n- Root number (epsilon(E), a sign of plus or minus one): a weighting factor attached to each curve.\n- Conductor: an integer measuring how \"bad\" a curve's reduction is; murmurations were first seen when grouping curves by conductor.\n- Naive height: a different way of ranking curves by the size of their coefficients.\n- Murmuration: an oscillating pattern in averages of epsilon(E)a_p(E) across curves, observed numerically and proven only in some settings.\n- Averaging over an interval of primes: taking the mean over primes in a range (C1, C2).",
-    "difficulty": "research-level",
-    "one_liner": "The paper shows how short the range of primes (C1, C2) can be while still recovering the murmuration formula that Sawin and Sutherland proved for elliptic curves ordered by naive height, rather than averaging over all primes.",
-    "plain": "Mathematicians have noticed a wavy pattern in a statistic computed from elliptic curves, a common family of equations in number theory. This paper asks how narrow a band of prime numbers one can average over and still see the same wavy pattern in a previously proven result. The text indicates the authors determined how small that interval can be taken while keeping the conclusion of an earlier formula.",
-    "why": "It sharpens a known result by showing the averaging window can be made much smaller, which matters for understanding how the pattern arises. The excerpt does not say how far the window can shrink or what broader consequences follow, so its wider significance is unclear from this text alone."
-   },
-   "abstract": "Murmurations are the phenomenon, first observed by He, Lee, Oliver, and Pozdnyakov (2025), that the average value of $\\epsilon(E) a_p(E)$, the $p$-th $L$-function coefficient weighted by the root number, over elliptic curves of conductor in some range $N(E) \\in [N_1, N_2]$ seem to approximate a continuous, oscillating function. While murmurations have been proven for other families of $L$-functions (notably by Zubrilina (2025) for weight $k$ modular forms), the only unconditional murmuration formula for elliptic curves is a partial result by Sawin and Sutherland (2025) ordering by naive height instead of conductor. In this setting, murmurations appear by first averaging $\\epsilon(E) a_p(E)$ for a single curve over $p \\in (C_1, C_2)$ and then average over elliptic curves of bounded height. However, Sawin and Sutherland's results average $\\epsilon(E) a_n(E)$ over all of $\\mathbb{N}$ instead of a small interval $(C_1, C_2).$ In this work, we prove how small the interval $(C_1, C_2)$ can be taken while preserving the conclusion of Sawin and Sutherland's first murmuration formula (Proposition 7).",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34913",
-   "title": "On the Distribution of Prime Factors of $\\lfloor \\alpha n^2 \\rfloor$",
-   "url": "https://arxiv.org/abs/2611.34913",
-   "authors": [
-    "Cati Alexandru",
-    "Johannes Borgwardt",
-    "Benjamin Faltin",
-    "Giorgos Petritakis"
-   ],
-   "label": "arXiv:2611.34913v1",
-   "primary_category": "math.NT",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Prime number: a whole number greater than 1 divisible only by 1 and itself.\n- omega(m): the number of distinct primes dividing m (e.g. omega(12) = 2, since 12 = 2^2 times 3).\n- Typical size: omega(m) for a typical m up to N is about log log N, a result going back to Hardy and Ramanujan.\n- Gaussian (normal) distribution: the familiar bell curve; convergence in distribution means the histogram of the rescaled values approaches this curve as N grows.\n- Irrational vs rational: an irrational number cannot be written as a fraction of integers; a rational can. The two cases behave differently here.\n- Floor function: floor(x) is the largest whole number not exceeding x.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves a central limit theorem for the number of distinct prime factors of floor(alpha n^2) over n up to N, for irrational alpha, and fully describes the distribution for rational alpha.",
-    "plain": "The paper asks how many different prime numbers divide a number of the form (a fixed positive number times n squared), rounded down, when n is picked at random from 1 to N. The authors show that after a standard rescaling, this count behaves like a bell-shaped (Gaussian) random variable as N grows, when the fixed number is irrational. They also work out the exact behaviour when the fixed number is a positive rational.",
-    "why": "This extends a classical line of results, in the style of the Erdos-Kac theorem for ordinary integers, to a sequence built from quadratic expressions with irrational scaling. The text does not say what applications it has, so its wider significance beyond this area is unclear to me."
-   },
-   "abstract": "Let $\\alpha > 0$ be irrational. We show that $\\omega(\\lfloor\\alpha n^2\\rfloor)$ obeys a Gaussian distribution. That is, for $n$ chosen uniformly at random from $\\{1,\\ldots,N\\}$, the random variable $(\\omega(\\lfloor\\alpha n^2\\rfloor) - \\log\\log N)/\\sqrt{\\log\\log N}$ converges in distribution to the standard Gaussian as $N$ tends to infinity. Additionally, we fully describe the distribution of $\\omega(\\lfloor\\alpha n^2\\rfloor)$ for a positive rational $\\alpha$.",
    "source": "arxiv"
   }
  ]

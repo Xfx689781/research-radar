@@ -1,6 +1,6 @@
 {
  "slug": "differential-geometry",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.40737",
@@ -753,53 +753,6 @@
     "why": "Min-max constructions of minimal surfaces are a central tool in geometry, and sharp control of Morse index (the number of independent ways a surface can be shrunk to lower its area) is a key step in understanding them. The text suggests the work extends this theory to anisotropic settings, but its wider consequences are not described in the text, so I cannot say more with confidence."
    },
    "abstract": "Let $(M^3,g)$ be a closed Riemannian three-manifold. We prove that every smooth even elliptic integrand $\\Phi$ admits a nonempty smooth closed embedded $\\Phi$-minimal surface of Morse index at most one. For a residual set of smooth elliptic integrands, we also show that the first anisotropic width is realized by a smooth closed embedded two-sided boundary with multiplicity one and Morse index exactly one. Our proof is based on the min--max theory for prescribed anisotropic mean curvature. We establish compactness theorems for surfaces of bounded Morse index and develop interpolation and deformation results that preserve uniform mass-ratio bounds. We also prove a bumpy integrand theorem and use prescribed anisotropic mean curvature surfaces to obtain multiplicity one. Finally, we establish the exact Morse index by ruling out stability of the surface realizing the first width.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33476",
-   "title": "Nonlocal approximation of stable minimal surfaces with prescribed number of connected components",
-   "url": "https://arxiv.org/abs/2611.33476",
-   "authors": [
-    "Lorenzo De Gaspari",
-    "Serena Dipierro",
-    "Ovidiu Savin",
-    "Enrico Valdinoci"
-   ],
-   "label": "arXiv:2611.33476v1",
-   "primary_category": "math.DG",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Minimal surface: a surface that locally has the least area for its boundary, like a soap film; \"stable\" means it stays minimal under small perturbations.\n- Mean curvature: a local measure of how a surface bends on average; a minimal surface has zero mean curvature.\n- Nonlocal perimeter/mean curvature: a version of area whose cost counts interactions between distant points, weighted by a parameter s in (0,1); as s tends to 1 it approaches the ordinary notion.\n- Foliation: a family of nested or parallel surfaces filling a region, used here as barriers (comparison surfaces).\n- Connected components: separate pieces of a surface.\n- Euclidean ball: a solid round region in ordinary space.",
-    "difficulty": "research-level",
-    "one_liner": "The paper shows that strictly stable classical minimal hypersurfaces in a Euclidean ball can be approximated, for the fractional parameter s close to 1, by stable s-minimal surfaces in a smaller ball, and uses this to build stable nonlocal minimal surfaces with many connected components.",
-    "plain": "The paper studies soap-film-like surfaces that minimize area, in two versions: ordinary ones and \"nonlocal\" ones whose cost depends on long-range interactions, controlled by a parameter s. It shows that, when s is close to 1, a stable nonlocal version can be found that closely follows a given ordinary stable surface inside a smaller region. As a consequence, the authors can build such nonlocal surfaces with many separate pieces, as long as the number of pieces stays below a bound that grows as s approaches 1.",
-    "why": "It connects the classical theory of minimal surfaces with the newer nonlocal theory, showing that the two can be linked quantitatively. The text describes the bound on the number of components as optimal at least in dimensions 2 and 3, though it does not spell out why beyond that claim."
-   },
-   "abstract": "We show that every strictly stable classical minimal hypersurface in a Euclidean ball can be approximated, for $s$ sufficiently close to $1$, by a stable $s$-minimal surface in a smaller ball. We also give an explicit lower bound on the size of the interval of admissible values of $s$. As a consequence, we construct stable nonlocal minimal surfaces with an arbitrarily large number $k$ of connected components in a bounded region, under the quantitative condition $k \\leq \\frac{C}{\\sqrt{1-s}}$, attaining an optimal result (at least in dimensions $2$ and $3$). As part of the proof of our main result, we obtain an auxiliary result of independent interest, providing quantitative estimates for foliations of constant mean curvature embedded hypersurfaces near a stable minimal surface. The resulting foliation supplies nonlocal barriers thanks to known results of uniform convergence of the nonlocal mean curvature to the classical one when $s \\to 1$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33604",
-   "title": "Equivariant cohomology of stacky Lie group actions",
-   "url": "https://arxiv.org/abs/2611.33604",
-   "authors": [
-    "Daniel L\\'opez Garcia",
-    "Cristian Ortiz",
-    "Roberto Villaflor"
-   ],
-   "label": "arXiv:2611.33604v1",
-   "primary_category": "math.DG",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Lie group: a continuous group of symmetries, such as rotations.\n- Group action: a way a group moves the points of a space.\n- Cohomology: an algebraic invariant that counts topological features (holes, loops) of a space.\n- Equivariant cohomology: a version of cohomology that also takes a group's symmetry into account.\n- Lie groupoid: a presentation of a space, possibly with singularities, by a collection of points and arrows between them.\n- Stack / differentiable stack: a generalized space, often presented by a groupoid; two presentations can describe the same stack (Morita equivalence).\n- Lie 2-group: a higher-dimensional analogue of a Lie group, with symmetries between symmetries.\n- Symplectic manifold: a space with a geometric structure from classical mechanics; toric means it has a large symmetry torus acting on it.",
-    "difficulty": "research-level",
-    "one_liner": "The paper defines equivariant cohomology for Lie groupoids and differentiable stacks acted on by Lie 2-groups, proves Morita invariance and a simplicial Cartan model, and applies this to toric symplectic stacks.",
-    "plain": "Mathematicians often study symmetric spaces by tracking how a group of symmetries acts on them. This paper extends that toolkit to \"stacks,\" which are generalized spaces that carry extra structure (such as orbifold-like singularities), and to the higher symmetry groups that act on them. The authors build an invariant of these symmetric objects, check that it does not depend on how the object is presented, and use it to compute an example.",
-    "why": "The work gives a well-defined way to measure symmetry-related topological information for stacks, which are increasingly used in geometry and mathematical physics. The text does not say how far the results reach beyond the toric symplectic examples it mentions, so the wider significance is uncertain."
-   },
-   "abstract": "In this work we introduce equivariant cohomology for Lie groupoids and differentiable stacks. For Lie groupoids equipped with a strict action of a Lie 2-group, we define the corresponding equivariant cohomology via the Borel model and establish its Morita invariance. We also construct a simplicial Cartan model and prove that, under standard compactness assumptions, it recovers the equivariant cohomology defined via the Borel model. In the framework of stacky Lie group actions, we show that if a connected and \\'etale stacky Lie group acts on a differentiable stack admitting an equivariant atlas, then the stacky action admits a strict presentation by a Lie 2-group action. Furthermore, we prove that different choices of equivariant atlases yield equivariantly Morita equivalent presenting actions, giving rise to a well-defined notion of equivariant cohomology for differentiable stacks. As an application, we compute the equivariant cohomology of toric symplectic stacks.",
    "source": "arxiv"
   }
  ]

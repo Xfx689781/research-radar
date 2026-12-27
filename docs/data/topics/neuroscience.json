@@ -1,7 +1,75 @@
 {
  "slug": "neuroscience",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.776030",
+   "title": "A generative neocortical-hippocampal network model of memory replay",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776030v1",
+   "authors": [
+    "Fontaine, L.",
+    "Alexandre, F."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.776030 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-27",
+   "summary": {
+    "one_liner": "The neocortex and the hippocampus are two complementary learning systems, which interact during memory construction and consolidation.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The neocortex and the hippocampus are two complementary learning systems, which interact during memory construction and consolidation. The hippocampus quickly stores experiences using sparse, pattern-separated representations, which minimize interference between experiences. The neocortex slowly learns regularities from experience using dense, overlapping representations that allow it to generalize. The hippocampus replays the stored experiences back to the neocortex, where they are slowly transformed into semantic memory during memory consolidation. Recent work indicates that replay in the hippocampus not only recapitulates past experiences, but also generates novel experiences, suggesting the idea that replay is also a generative process. These two forms of replay were implemented in neural networks as \"experience replay'' and \"generative replay''. Whereas replay is thought to originate in CA3, where the memories are supposed to be stored, it is not clear how the sparse, pattern-separated representations in CA3 could support the generation of novel experiences, which would require a degree of generalization. We propose a computational model of the hippocampus, connected to a predictive coding model of the neocortex, to study the origin of memory replay in the hippocampus. We find that the nature of the representations in CA3 is well suited to fast storage, but comes at the cost of not being able to generalize, limiting its ability to generate novel patterns. On the contrary, we observe that CA1 gradually extracts the structure from experiences, much like the neocortex, enabling it to generalize across experiences and thus to generate novel patterns. These findings suggest that complementary learning pathways within the hippocampus support its dual role in memorization and generalization, providing a plausible implementation of experience replay and generative replay in the hippocampus.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.776228",
+   "title": "Transcriptomic features of limbic/striatal circuits associate with learning in hyperactive Myt1l haploinsufficient mice",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776228v1",
+   "authors": [
+    "Jones, E. F.",
+    "Murrell, C. L.",
+    "McCullough, K. B.",
+    "Nasiru, M.",
+    "Nwacha, A.",
+    "McFarland White, K.",
+    "Nemera, M.",
+    "Feng, A.",
+    "Boua, K.",
+    "D'Souza, R.",
+    "Ji, J.",
+    "Law, T.",
+    "Mellor, R.",
+    "Ji, W.",
+    "Chaturvedi, S. M.",
+    "Fronick, C.",
+    "Ponce, J.",
+    "Chase, R.",
+    "Oviedo, H. V.",
+    "Fulton, R.",
+    "Gaidica, M.",
+    "Mitra, R. D.",
+    "Gabel, H. W.",
+    "Maloney, S. E.",
+    "Kravitz, A. V.",
+    "Dougherty, J. D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.776228 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-27",
+   "summary": {
+    "one_liner": "MYT1L haploinsufficiency causes MYT1L Syndrome, characterized by broad neurodevelopmental delays and significant challenges for patients/families due to emotional dysregulation, inattention, hyperactivity, and impulsivity.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "MYT1L haploinsufficiency causes MYT1L Syndrome, characterized by broad neurodevelopmental delays and significant challenges for patients/families due to emotional dysregulation, inattention, hyperactivity, and impulsivity. Here, using a comprehensive activity and learning pipeline on MYT1L Syndrome model mice and littermate controls, we demonstrate that individual mice exhibit stable, trait-like behavioral patterns across multiple tasks, revealing an interconnected axis of activity, learning, and behavioral regulation. Further, Myt1l haploinsufficiency profoundly impacts this trait, driving substantial home-cage hyperactivity and deficits in accuracy on learning tasks - tasks thought to be associated with limbic function. To understand the links between behavior and brain development, we collected >2 million single-cell and spatial transcriptomic profiles across >30 mice comparing limbic and non-limbic regions, and related molecular features to individualistic behavior in a substantial subset of these mice. We found that the hippocampus, not cortex, carries the largest transcriptional burden in this model. Further, integrated analysis of transcriptomics and behavioral outcomes revealed strong disruptions of gene expression across specific limbic and striatal cells in both wild-type and Myt1l haploinsufficient mice, and enabled association of specific genes and cell types with learning and feeding behaviors across typical and atypical development of the brain.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.22.775996",
    "title": "Computational modeling of GABAergic inhibition dynamics to autonomously generate epileptic seizures",
@@ -15,12 +83,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-26",
    "summary": {
-    "one_liner": "Seizure onset results from a shift in the balance between excitation and inhibition, driven in part by a failure of GABAergic inhibition.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Seizure onset results from a shift in the balance between excitation and inhibition, driven in part by a failure of GABAergic inhibition.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Seizure onset results from a shift in the balance between excitation and inhibition, driven in part by a failure of GABAergic inhibition. However, the mechanisms by which inhibitory failure triggers the transition from normal background activity to ictal states remain poorly understood. We build on one of the most well-established neural mass model (NMM), which couples an excitatory pyramidal neuron population with two GABAergic interneuron subpopulations: parvalbumine-positive (PV+) interneurons, providing fast somatic inhibition, and somatostatin-positive (SOM+) ones, providing slow dendritic inhibition. Using bifurcation analysis, we show that distinct dynamical regimes, including interictal, ictal and resting states, occupy well-separated regions of GABAergic inhibition parameter space. This raises a central question: can transitions between these regimes arise autonomously from variations in GABAergic inhibition? To investigate this, we extend the conventional NMM by introducing a subsystem in which the synaptic gains of PV+ and SOM+ cell populations evolve autonomously over time, mimicking changes in GABAergic inhibition. We show that these variations can lead to spontaneous transitions to ictal states, with a rapid drop in the synaptic gain of SOM+ interneurons emerging as a key candidate for seizure onset. The resulting seizure duration depends on the parameters of the slow subsystem. Moreover, we discuss the potential of the slow-fast dynamics of the subsystem to reproduce different types of seizure onset through appropriate tuning of its parameters. Finally, constant perturbations of the slow variables shorten or lengthen seizures depending on their sign, but cannot reproduce the timing-dependent, interneuron-specific effects of delayed optogenetic stimulation observed experimentally. Our approach provides a framework for generating hypotheses about how changes in PV+ and SOM+ GABAergic inhibition control seizure onset. This model can then be refined and validated against experimental recordings.",
    "source": "biorxiv"
@@ -41,12 +109,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-26",
    "summary": {
-    "one_liner": "Food-caching birds wield an enormous capacity for remembering individual food caches, but their underlying neural circuitry is unknown.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Food-caching birds wield an enormous capacity for remembering individual food caches, but their underlying neural circuitry is unknown.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Food-caching birds wield an enormous capacity for remembering individual food caches, but their underlying neural circuitry is unknown. Here, we link this ability in chickadees to the unique connectivity and dynamics of a hippocampal circuit featuring two classes of inhibitory cells, which physiologically resemble mammalian parvalbumin (PV) and somatostatin (SST) neurons. We found that differences between these cells are unremarkable during traditional laboratory navigation behaviors. In contrast, their firing patterns diverge dramatically during transient caching events. This inhibitory change enables an unusual dynamical regime: the hippocampus switches from conventional place coding to uncorrelated, but repeatable patterns unrelated to the place code. We propose a mechanism for this phenomenon: SST-like inhibition stabilizes activity in the rest of the network, while also scrambling it to generate spatially uncorrelated patterns. Our model predicts exceptionally strong recurrent connections between PV-like and excitatory cells, but largely feedforward inhibition from SST-like neurons. We confirm these predictions by measuring synaptic transmission strengths in the hippocampus. The dual-inhibition motif we uncovered enables chickadees to produce neural \"barcodes\" that uniquely tag individual memories, with SST-like activity acting as a memory switch. This motif is adapted for storing large numbers of memories, could exist in other circuits, and may help explain the diversity of inhibitory cells in the hippocampus.",
    "source": "biorxiv"
@@ -1607,55 +1675,6 @@
     "why": "It links system size to the style of flexible adaptation, not just to how fast learning happens, which may matter for thinking about brain size and cognitive flexibility. The text is limited to simulations of artificial networks, so any connection to real brains is a hypothesis the abstract does not test."
    },
    "abstract": "Neural system size is a fundamental quantitative property that may influence cognitive function. While larger neural systems have been associated with enhanced cognitive performance, how system size contributes to cognitive flexibility remains poorly understood. In particular, it is unclear whether size influences not only how efficiently a system learns but also how previously established neural dynamics are reorganized when learned associations must change. We addressed this question using recurrent neural networks trained on a reversal learning task. Despite reaching the same performance criterion, networks differed strikingly in how their internal dynamics changed across reversal. Some networks largely preserved prereversal population trajectories, thereby reusing previously established dynamics, whereas others substantially reorganized them, effectively reconstructing their dynamical structure. This continuum of adaptation strategies was particularly broad in small networks. Importantly, the extent of reorganization was related to network properties established before reversal: networks with larger prereversal recurrent weights tended to exhibit stronger reconstruction. We then examined whether the balance between reuse and reconstruction depended systematically on network size. As network size increased, changes in internal dynamics became progressively smaller and less variable, indicating increasing convergence toward the reuse strategy. Larger networks also learned both the initial and reversed mappings more rapidly and consistently. Thus, network size shapes not only learning efficiency but also the strategy by which previously learned population dynamics are modified during flexible adaptation, shifting the balance from diverse reuse reconstruction strategies in small networks toward consistent reuse in larger networks.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.23.768703",
-   "title": "Representational geometry shapes noise-driven working memory errors",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768703v1",
-   "authors": [
-    "Alleman, M.",
-    "Panichello, M. F.",
-    "Buschman, T. J.",
-    "Johnston, W. J."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.23.768703 v1",
-   "primary_category": "neuroscience",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Working memory: the brief ability to hold information in mind after it is no longer visible, here for a short delay.\n- \"Guess\" response: a recall answer that is unrelated to the item shown, which the authors treat as a sign of memory failure rather than a deliberate guess.\n- Electrophysiological recording: measuring electrical activity of neurons with electrodes; here, from many sites across the neocortex (the wrinkled outer layer of the brain).\n- Neural population geometry: the way the joint activity of many neurons is arranged in a high-dimensional space, so that similar stimuli map to nearby patterns.\n- Encoding precision: how finely the brain represents a stimulus; lower precision means more noisy, less accurate memories.\n- Noise: random variability in neural activity that can blur or distort the stored information.",
-    "difficulty": "research-level",
-    "one_liner": "Electrophysiological recordings from monkey neocortex during a color working memory task suggest that \"guess\" responses arise from noise in the delay-period neural population code, with the shape of that population's color representation predicting each animal's error pattern.",
-    "plain": "When people try to remember colors or other items for a few seconds, they sometimes give an answer that looks random, as if they guessed. This study recorded brain activity from many sites across the monkey outer brain during a color memory task to ask where those guesses come from. The authors report that signs of guessing appear during the memory delay itself, and that the way the brain's activity is arranged for color matches the pattern of each animal's mistakes.",
-    "why": "It offers a neural explanation for a long-studied behavioral pattern, suggesting that random-looking errors in memory may reflect noise in how populations of neurons represent information. The text does not establish how far this generalizes beyond the two monkeys studied, so its wider relevance remains open."
-   },
-   "abstract": "Humans and other animals have strictly limited working memory capacity. When asked to recall one or more presented items after a delay period, subjects will occasionally recall an apparently random item: a \"guess'' response. Where do these guesses come from? Using electrophysiological recordings from across monkey neocortex during the performance of a color working memory task, we show that the neural correlates of guess responses emerge during the memory delay -- and that variable encoding precision makes guesses more likely, especially in one of our two animals. If guess responses emerge due to noise, we hypothesize that the detailed neural population geometry for color should shape the distribution of behavioral responses. We confirm this hypothesis by showing that the representational geometry specific to each animal is consistent with their idiosyncratic patterns of errors. Despite the often assumed robustness of neural population representations, noise appears to be a key bottleneck on the reliability of working memory.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.25.769094",
-   "title": "Auditory cortical population codes for pitch are cue dependent",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769094v1",
-   "authors": [
-    "Tarka, V. M.",
-    "Gaucher, Q.",
-    "King, A. J.",
-    "Willmore, B. D.",
-    "Walker, K. M. M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.25.769094 v1",
-   "primary_category": "neuroscience",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Pitch: the perceived highness or lowness of a sound, tied to its fundamental frequency (F0), the rate of its repeating waveform.\n- Spectral cues: pitch inferred from the spacing of harmonic frequency components in a sound.\n- Temporal cues: pitch inferred from how the waveform repeats over time.\n- Primary auditory cortex: the first region of the brain's cortex to process sound.\n- Population code: information carried by the joint activity of many neurons rather than by one neuron.\n- Linear decoder: a simple statistical model that maps neural firing patterns to a predicted value, used to test what information is present.\n- Generalisation: whether a decoder trained on one set of conditions still works on different ones.\n- Onset/offset responses: neural activity at the start and end of a sound.",
-    "difficulty": "research-level",
-    "one_liner": "Using a linear decoder on 1085 ferret primary auditory cortex neurons, the authors show that population codes for fundamental frequency (F0) generalise across sounds only when those sounds share the same type of pitch cue (spectral or temporal), and that F0 information is distributed across the population.",
-    "plain": "The paper asks whether the brain's sound-processing area represents musical pitch the same way regardless of how that pitch is signalled in the sound. Researchers recorded from about 1,000 neurons in ferrets while playing 10 kinds of sound, then trained a simple decoder to read the pitch from the firing patterns. The pitch was read reliably within any one sound type, but transferred well only between sounds that carried pitch in the same way, and poorly between complex sounds and pure tones.",
-    "why": "It bears on how the brain achieves perceptual invariance, recognising the same melody across instruments, which is a basic question in hearing science. The text reports that pitch information is spread widely over the population while only about 20 neurons are enough to decode it, but it does not spell out what this means for hearing itself, so its wider implications are uncertain."
-   },
-   "abstract": "Pitch provides a powerful example of perceptual invariance, enabling us to recognize the same melody across different instruments. The fundamental frequency (F0) at which a pitch is heard can be derived from either the harmonic spacing of frequency components (spectral cues), the waveform periodicity (temporal cues), or both. It is unclear whether population codes for F0 in auditory cortex are invariant across these acoustic cue classes. We addressed this question by training a linear decoder to predict F0 from the spiking responses of 1085 neurons in ferret primary auditory cortex to 10 sound types varying in their spectral and temporal composition. F0 could be decoded accurately when trained and tested on any individual sound type. However, decoding performance generalised well across sounds only if they contained the same class of pitch cue, and poorly between complex sounds and pure tones. Onset and offset responses carried different information about the F0 of complex sounds. Finally, approximately 20 neurons were sufficient to decode F0, but F0 information was widely distributed across the neural population. These findings show that F0 is represented in primary auditory cortex in cue-dependent, temporally multiplexed subspaces, with sparse pitch representations embedded in a distributed, robust population code.",
    "source": "biorxiv"
   }
  ]

@@ -1,7 +1,64 @@
 {
  "slug": "health-informatics",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.25.26371459",
+   "title": "Integrative prediction of ALS survival through tabular foundation model adaptation",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.25.26371459v1",
+   "authors": [
+    "Chen, Y.",
+    "Weinreich, M.",
+    "Strange, A.",
+    "Klimovski, H.",
+    "Magen, I.",
+    "Wang, Y.",
+    "Liu, A.",
+    "Gao, P.",
+    "Hornstein, E.",
+    "Shaw, P. J.",
+    "Cooper-Knock, J.",
+    "Zhang, S."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.25.26371459 v1",
+   "primary_category": "health informatics",
+   "date": "2026-12-27",
+   "summary": {
+    "one_liner": "Accurate survival prediction in amyotrophic lateral sclerosis (ALS) remains challenging owing to substantial heterogeneity in disease progression and limited generalizability of existing prognostic models.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Accurate survival prediction in amyotrophic lateral sclerosis (ALS) remains challenging owing to substantial heterogeneity in disease progression and limited generalizability of existing prognostic models. Here we present PORTALS, a survival-adapted tabular foundation model integrating clinical features and plasma proteomics for individualized ALS survival prediction. Developed in our newly established ALS cohort and externally validated in three independent cohorts comprising 714 patients in total, PORTALS outperformed conventional prognostic models, improving the concordance index (C-index) by 4.6-9.6% and reducing the integrated Brier score (IBS) by up to 10.6%. Notably, among patients with similar risk estimates based on clinical features and neurofilament light chain (NfL) but substantially different survival outcomes, incorporating additional proteins increased the odds of correctly ranking survival risk by 1.3- to 1.9-fold, highlighting their prognostic value beyond established predictors. Cross-platform proteomic translation enabled PORTALS to generalize across Olink, SomaScan and mass spectrometry technologies. Biological characterization of PORTALS-prioritized proteins highlighted ALS-relevant cellular and molecular pathways, while a proteomic aging clock revealed associations between age-related molecular variation and survival. Furthermore, integrating multiple cohorts revealed a positive scaling relationship between training sample size and prognostic performance, suggesting the potential of larger, harmonized datasets to further improve prediction. Together, these findings establish PORTALS as a generalizable and scalable framework for proteomics-informed ALS survival prediction, advancing individualized prognostic assessment and clinical trial stratification.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.22.26371312",
+   "title": "A Prototype Personal Cardiovascular Digital Twin Using Adaptive Filtering of Repeated Measurements: A Proof-of-Concept Study",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371312v1",
+   "authors": [
+    "Patel, T.",
+    "El-Sayed, H.",
+    "Patel, D.",
+    "Shandilya, V.",
+    "Sarker, K."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.22.26371312 v1",
+   "primary_category": "health informatics",
+   "date": "2026-12-27",
+   "summary": {
+    "one_liner": "Cardiovascular risk equations use measurements from one clinical encounter and ignore later home or wearable readings.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Cardiovascular risk equations use measurements from one clinical encounter and ignore later home or wearable readings. We developed a prototype digital twin that tracks repeated measurements with an adaptive Kalman filter and passes the filtered values to a 10-year coronary heart disease (CHD) model. We evaluated tracking and risk prediction separately. In 100 simulated users, the mean absolute error for systolic pressure was 1.92 mmHg (95 percent confidence interval 1.84 to 2.00) for the twin, 5.65 mmHg (5.58 to 5.72) for a single reading, and 1.68 mmHg (1.62 to 1.75) for a 14-reading mean. Systolic pressure was misclassified at the 130 mmHg threshold on 17.7 percent of days by a single reading, 7.7 percent by the twin, and 6.6 percent by the 14-reading mean. The 14-reading mean remained more accurate than the twin in all seven sensitivity scenarios. In 14 wearable users, the next-day resting heart-rate error was 1.255 beats per minute for the twin and 0.907 for the previous reading. The risk model, fitted to a publicly distributed Framingham-derived dataset, had an area under the receiver operating characteristic curve (AUC) of 0.704 (0.660 to 0.745) in 1,060 held-out participants. For 10-year heart-disease death in 12,612 national survey participants, a different outcome, its AUC was 0.792 (0.763 to 0.823), against 0.724 for age alone. Repeated readings were far more informative than a single reading, but the filter did not improve on a simple 14-reading average. Validation with real home blood-pressure data and clinical outcomes is required before clinical use.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.21.26368452",
    "title": "Recalibrate, update or build: how a hospital that receives a prediction model should decide. A study in four ICU databases with two pre-registered confirmatory phases",
@@ -16,12 +73,12 @@
    "primary_category": "health informatics",
    "date": "2026-12-26",
    "summary": {
-    "one_liner": "Objective.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Objective.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Objective. A hospital that receives a prediction model developed elsewhere can adopt and recalibrate it, update it with its own data, or build its own. The external model is known to be a good starting point, but not how the hospital should decide with its own sample. We studied which procedure it can use to choose, whether the usual dataset-shift diagnostics indicate when to build, how much each option gains, and whether the answers hold in single hospitals, over time and when the inputs are poorly harmonized. Materials and methods. Four public ICU databases from Korea and the United States (INSPIRE, MIMIC-IV, eICU-CRD and NWICU) and four outcomes: hypotension in the next 6 h, post-ICU length of stay and death (T2), vasopressor initiation in the next 6 h, and ICU discharge within 24 h. A LightGBM developed in other systems was transported to each target. With 100 to 4,000 local patients (8,000 in T2), in repeated samples, we compared adopting it (logistic recalibration), updating it (boosting that starts from its logit) and building an own model, with tuned variants, and four ways of choosing from the local sample. Hypotension and T2 are exploratory. The first confirmatory phase (OSF 10.17605/OSF.IO/YPBVH) used two new outcomes in 9 units. The second (OSF 10.17605/OSF.IO/SAJEX) used 15 single eICU-CRD hospitals, a temporal split of MIMIC-IV and four levels of input-harmonization error, with balanced options. Operational readings, deviations and sensitivity analyses were dated in a decision log before being run. Results. Choosing by cross-validation in the local sample had the lowest regret: with 1,000 or more patients, a median of 0.0007 nats in the first phase (closed testing, 0.0026; fixed rules, 0.0068 and 0.0087) and 0.0001 in the second (G4, a less demanding criterion than H2, which was not met). The shift diagnostic separated own-model wins when all scenarios were pooled (risk difference 0.37; 95 % CI 0.23 to 0.51; G2), but not without induced harmonization errors (0.10;0.01 to 0.20). A unit error in the external model inputs raised the share of samples in which the own model won from 24 % to 81 % (G3). With balanced options, building beat updating in 4 of 17 units: two with a relation shift and two by 0.002 nats or less. In 30 single-hospital units with up to 500 patients, building did not beat updating (G1). Conclusion. For a hospital that receives an external model, two pre-registered phases support a procedure: check that the model receives its inputs as it expects them, recalibrate it with a few hundred patients, update it with more, and choose among the options by cross-validation in the local sample. Building an own model clearly beat starting from the external model only when the relation between predictors and outcome changed, and the usual shift diagnostics were not enough to anticipate it.",
    "source": "medrxiv"
@@ -44,12 +101,12 @@
    "primary_category": "health informatics",
    "date": "2026-12-26",
    "summary": {
-    "one_liner": "Background Preoperative risk stratification is an integral component of perioperative care.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background Preoperative risk stratification is an integral component of perioperative care.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background Preoperative risk stratification is an integral component of perioperative care. We introduce Aotearoa's Smart SUrgical Risk Estimator (ASSURE) to provide a machine-learning-based national postoperative risk-estimation platform. Methods Patients undergoing surgery were identified in the New Zealand National Minimum Dataset (January 2010 to December 2024). Eleven routinely available preoperative predictors were used to train histogram-gradient-boosted and ordinal-binning gradient-boosted models. Discrimination and calibration were assessed using area under the receiver operating characteristic curve (AUROC), integrated calibration index (ICI), mean absolute error (MAE), continuous ranked probability scores (CRPS), area under the marginal calibration curve (MCA), and probability integral transform (PIT) histogram alpha scores. Results The training, calibration, and test cohorts comprised 2,239,441, 177,395, and 168,750 patients, respectively. At geographic cross-validation, models demonstrated excellent discrimination (AUROC 0.70-0.95) and calibration (ICI less than 1.40%) across all outcomes. In temporal external validation, strong discrimination was maintained for mortality (AUROC 0.92-0.95), specific complications (AUROC 0.74-0.94), with moderate performance for readmission (AUROC 0.68-0.69). Calibration was excellent across the clinically relevant probability range (ICI less than 0.40%). Discrete outcomes showed good accuracy (MAE of 3.9 days and CRPS of 2.95 days) and calibration (MCA of 0.89 and PIT alpha of 0.06). Fairness analyses demonstrated minimal performance bias across ethnicity, sex, surgical acuity, and age groups. Conclusions ASSURE is a nationally validated machine learning platform that predicts 24 postoperative outcomes from 11 preoperative inputs. The model is freely accessible at app.assure.cloud.edu.au and supports individualised perioperative risk stratification.",
    "source": "medrxiv"
@@ -1485,61 +1542,6 @@
     "why": "Screening is a large time cost in evidence synthesis, so how many AI models are needed (and at what cost) matters for practical workflows. The main claim rests on a modelling assumption about correlated errors and on a limited set of reviews, so it should be read as a suggestion to test further rather than a settled rule."
    },
    "abstract": "Background and Objectives: Researchers increasingly combine large language models (LLMs) to screen titles and abstracts, assuming that more models make screening safer. We estimated how many models a screening ensemble needs, given correlated errors, and tested the answer on independent reviews and at real prevalence. Methods: We modelled correlated votes with a beta-binomial model and estimated, by bootstrap, the smallest ensemble capturing 95% of the net-benefit gain attainable over the best single model, accounting for human reading time and machine cost. Eleven LLMs from four developers voted blind on records from 13 SYNERGY reviews (derivation). We tested predictions fixed in advance on 10 and 16 Cochrane reviews from a public screening benchmark (replications) and evaluated a two-voter pipeline with an adjudicator on 11 complete benchmark collections and six reviews published in 2026. Results: Errors on relevant records were correlated (intraclass correlation 0.56 among eight different models; 0.75-0.78 among roles or copies of one model): eight models carried the information of about 1.6 independent ones. In derivation, the best single model, pair and trio reached sensitivities of 0.920, 0.975 and 0.981. Three or fewer models captured 95% of the attainable gain in at least 86%, 88% and 80.8% of bootstrap replicates of every scenario in the derivation set and the two replications, respectively. Six of seven registered predictions held in replication 1 and three of five sealed predictions in replication 2, where a fourth model added 2.1 percentage points to trios on average but 0.3 to the best trio. At real prevalence, the pipeline sent 94 of 96 included studies to human reading in the benchmark collections and 163 of 178 in the 2026 reviews (12.1% of 12,196 records sent to reading); its more sensitive voter alone sent 259 of 274 with 12.0%, at under a quarter of the machine cost. Conclusion: Because LLM errors are correlated, our results suggest two or three well-chosen models may suffice, but this needs deeper exploration in future studies. Which models are combined and how matter as much as how many, and any ensemble should be compared with its best single member.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.19.26368519",
-   "title": "Task-specific fine-tuning versus frontier large language models for RoB 2 risk of bias assessment: development and external benchmark evaluation of RoB-BERT",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.19.26368519v1",
-   "authors": [
-    "Pitre, T.",
-    "Mah, J.",
-    "Azlan, A.",
-    "Nguyen, D.",
-    "Zeraatkar, D.",
-    "Agarwal, A.",
-    "Guyatt, G."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.19.26368519 v1",
-   "primary_category": "health informatics",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Randomized controlled trials are experiments comparing treatments; \"risk of bias\" asks whether flaws in how they were run could distort results.\n- RoB 2 is the standard Cochrane tool: it scores five bias domains plus an overall rating (low risk, some concerns, high risk), using 22 yes/no-style signalling questions.\n- Large language models (LLMs) are general AI text systems; \"frontier\" models are the most capable current ones. Fine-tuning means further training a model on a specific task, here 5,304 checked assessments.\n- Agreement is reported as percent agreement and kappa, a score that corrects for chance (0 is chance level, 1 is perfect).\n- The reference standard is a single published judgement per trial, not an expert consensus, which limits how firmly accuracy can be read.\n- Sensitivity is the share of true high-risk domains caught; specificity is the share of non-high-risk domains correctly passed.",
-    "difficulty": "research-level",
-    "one_liner": "A fine-tuned, RoB 2-specific system (RoB-BERT) is benchmarked against three frontier large language models and against human assessors on risk-of-bias judgements for randomized trials, using single published human judgements as the reference.",
-    "plain": "Medical reviews grade how trustworthy each randomized trial is, a job that is slow and where human graders often disagree. This paper builds a specialised AI tool for that grading task and compares it with three general-purpose AI models and with human graders. The tool agreed with the published human judgements about as well as two humans agreed with each other, and it cost very little per trial.",
-    "why": "Trial bias grading feeds into systematic reviews that guide clinical decisions, so cheaper and more consistent tools could matter. The authors themselves note that human agreement was poor, so the main value may be as one rater alongside human consensus rather than a replacement for it."
-   },
-   "abstract": "BackgroundResearchers increasingly use large language models (LLMs) to assess risk of bias in randomized trials, but how task-specific fine-tuned models compare with frontier models remains uncertain. ObjectiveTo develop RoB-BERT, a fine-tuned RoB 2 assessment system, and to compare its agreement with human assessments against that of three frontier LLMs. MethodsRoB 2 rates five bias domains and the trial overall as low risk, some concerns or high risk, based on answers to 22 signalling questions. RoB-BERT answers each question, quotes the supporting sentences from the trial report, and applies the official RoB 2 algorithm. We trained RoB-BERT on 5,304 reviewer-checked assessments, none from a test trial, and compared it with Claude Fable 5.1, GPT-6 Astra and Gemini 4 Argon, each given identical prompts and text, against 419 published human assessments (ROBoto2, LogiMed-RoB and Cochrane reviews) made without AI assistance. Each reference was the single published judgement for that trial, made by one assessor or agreed by two, rather than an expert reference standard, so we also report agreement between two human assessors of the same trial. ResultsIn ROBoto2, pairs of human assessors who rated the same trial agreed on 61.2% to 64.7% of domain judgements ({kappa} 0.15 to 0.35) and 46.2% to 50.0% of overall judgements ({kappa} 0.15 to 0.17); across the 185 ROBoto2 trials, RoB-BERT agreed with the human judgement on 67.4% ({kappa} 0.35) and 53.5% ({kappa} 0.20). Across all 419 assessments, domain agreement was 67.9% ({kappa} 0.29) for RoB-BERT, 65.0% ({kappa} 0.24) for Claude Fable 5.1, 52.7% ({kappa} 0.21) for GPT-6 Astra and 66.7% ({kappa} 0.26) for Gemini 4 Argon; overall agreement was 46.1% ({kappa} 0.16), 47.3% ({kappa} 0.17), 31.0% ({kappa} 0.03) and 46.5% ({kappa} 0.14), respectively. For domains the reference rated high risk, sensitivity was 22.2% for RoB-BERT, 23.1% for Claude Fable 5.1, 41.9% for GPT-6 Astra and 24.8% for Gemini 4 Argon, with specificity of 92.5%, 92.8%, 80.0% and 95.0%. On the 52 ROBoto2 trials rated by two assessors, the second assessors sensitivity for the reference assessors high-risk domains was 23.1% (specificity 90.3%) and RoB-BERTs was 30.8% (specificity 92.7%). RoB-BERT located 95.7% of its quotations verbatim in the report and cost US$0.005 per trial, 2% to 6% of the frontier models cost. ConclusionsRoB-BERT agreed with single human assessors at least as closely as two human assessors agreed with each other, and matched or exceeded frontier LLMs at a fraction of their cost. The results show the poor reliability of human assessors using RoB 2 and the need for consensus ratings, with RoB-BERT potentially serving as one rater.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.23.26368798",
-   "title": "Evaluating Prominent Machine Translation Models for Kinyarwanda to English for Patient-Provider Conversations",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368798v1",
-   "authors": [
-    "Potka, S.",
-    "Mugabo, H.",
-    "Rehman, R. U.",
-    "Liu, A.",
-    "Manson, M.",
-    "Tuyisenge, J.",
-    "Semakula, M.",
-    "Lester, R."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.23.26368798 v1",
-   "primary_category": "health informatics",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Machine translation (MT): software that converts text from one language to another.\n- Low-resource language: a language with little digital text or speech data available to train software, so tools often perform worse on it.\n- Patient-provider conversation: a spoken exchange between a patient and a health worker, here collected via the WelTel mobile health platform.\n- Automated metrics: scoring methods that compare machine output with a human reference text. BLEU and chrF count matching words or character strings; TER counts the edits needed to fix the output; semantic similarity compares meaning-based vector representations.\n- Human rating: professional translators scored outputs from 0 to 100.\n- Intraclass correlation (ICC): a measure of how consistently the raters agreed; the reported value (0.59 to 0.70) is moderate.\n- Fine-tuning: further training a model on domain-specific data to improve it for a task.\n- Large language model (LLM): an AI system trained on large text collections that can generate and translate text.",
-    "difficulty": "intermediate",
-    "one_liner": "A comparison of six machine translation systems for Kinyarwanda-to-English patient-provider clinical conversations, using both automated text-overlap metrics and ratings from professional translators on 600 conversations collected in Rwanda.",
-    "plain": "Patients who speak a language with few digital resources can be misunderstood by clinicians when no interpreter is available, which can lead to diagnostic errors and poor treatment follow-through. This study tested six widely available translation tools on real recorded conversations in Kinyarwanda, a language spoken by over 20 million people, and translated them into English. Three large AI language models (GPT-5, GPT-4o-mini and Gemini 2.5 Flash) scored best, with professional translators rating them far above the older translation systems, including NLLB-200.",
-    "why": "It gives health services a documented, if preliminary, basis for choosing translation tools for a low-resource language in clinical settings, and it suggests that standard automated scores can understate the gap that human reviewers see. The text does not report clinical outcomes, so any effect on patient care is untested here."
-   },
-   "abstract": "Background Linguistic barriers between patients and providers cause diagnostic error, poor adherence, and adverse events, and disproportionately affect speakers of low-resource languages. Kinyarwanda, spoken by more than 20 million people, has a small digital footprint, and the quality of off-the-shelf machine translation (MT) for its clinical dialogue is poorly documented. Methods We evaluated six MT systems (GPT-5, GPT-4o-mini, Gemini 2.5 Flash, Azure Translate, Google Translate, and NLLB-200) for Kinyarwanda-to-English patient-provider conversations. Using a professional reference corpus of 600 conversations, stratified across three pandemic periods and collected in Rwanda via the WelTel platform, we assessed automated metrics (semantic similarity, BLEU, chrF, and translation edit rate [TER]) and 0-100 quality ratings from three professional Kinyarwanda-English translators, with reliability quantified by intraclass correlation (ICC). De-identified secondary data were approved by UBC (H20-01031) and the Rwanda National Ethics Committee (100/RNEC/2020). Findings On the full 600-conversation cohort, GPT-4o-mini, GPT-5, and Gemini 2.5 Flash had closely clustered semantic similarity (0.877, 0.874, 0.873), well above Azure Translate (0.809) and NLLB-200 (0.754); Gemini 2.5 Flash led on BLEU (43.13) and the lowest TER (68.15). Translators ranked GPT-5 and Gemini 2.5 Flash highest (means 81.55 and 81.51), then GPT-4o-mini (72.67), Azure Translate (55.16), and NLLB-200 (39.05); average-rater reliability was moderate (ICC 0.594, rising to 0.701 on a balanced 85-conversation subset). Automated n-gram metrics understated the quality gap human raters perceived between large language models and conventional systems. Interpretation GPT-5 and Gemini 2.5 Flash are the strongest off-the-shelf systems for Kinyarwanda-English clinical translation and primary choices for human-in-the-loop use, with GPT-4o-mini a cost-efficient alternative. NLLB-200 underperformed, showing that models built for low-resource languages are not automatically suited to specialised clinical domains without fine-tuning. Human evaluation should be prioritised over automated metrics alone when comparing LLM-based translation.",
    "source": "medrxiv"
   }
  ]

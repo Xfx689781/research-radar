@@ -1,6 +1,6 @@
 {
  "slug": "reinforcement-learning",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.41298",
@@ -824,53 +824,6 @@
     "why": "Meta-learned intrinsic rewards are a growing research direction, and this paper points to a specific, reproducible failure mode in methods built on LIRPG. The proposed fix, separating the policy and value updates, is simple, though the text alone does not show how broadly it generalizes."
    },
    "abstract": "Meta-learned intrinsic rewards are a powerful tool for shaping policy learning in reinforcement learning, particularly when extrinsic rewards are sparse, delayed, or unavailable. Learning Intrinsic Rewards for Policy Gradient (LIRPG) RL methods introduced this paradigm and serves as the foundation on which subsequent meta-learned intrinsic reward methods are built. While LIRPG and LIRPG-based methods have shown strong results in low-dimensional domains, their behavior in high-dimensional domains, where the policy and value networks use a shared encoder, remains poorly understood. In this work, we analyze meta-learned intrinsic rewards in high-dimensional domains and uncover a consistent failure mode, particularly when training with intrinsic rewards alone, where performance collapses to near-random behavior. We identify the root cause as dense, non-stationary intrinsic rewards inducing large and high-variance value losses that dominate shared encoder updates, suppressing policy learning. We further demonstrate that decoupling policy and value optimization, using existing phasic policy gradient methods, is one simple and effective approach to addressing this issue.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34840",
-   "title": "Provably Efficient Offline Discounted Reinforcement Learning under Recursive Entropic Risk",
-   "url": "https://arxiv.org/abs/2611.34840",
-   "authors": [
-    "Amirparsa Bahrami",
-    "Oliver Mortensen",
-    "Mohammad Sadegh Talebi"
-   ],
-   "label": "arXiv:2611.34840v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Markov decision process (MDP): a model of sequential decisions where actions lead to probabilistic new states and rewards.\n- Reinforcement learning (RL): learning a policy (a strategy for choosing actions) by trial and reward.\n- Offline RL: learning only from a fixed, previously collected dataset, with no new interaction.\n- Discount factor gamma: weights near-term rewards more than distant ones; the horizon is effectively about 1/(1-gamma) steps.\n- Entropic risk measure: a way of scoring uncertain outcomes that penalizes (risk-averse, beta > 0) or rewards (risk-seeking, beta < 0) variability, applied recursively over time.\n- Sample complexity: how much data is needed to reach a near-optimal policy with high probability (PAC-style bound).\n- Lower confidence bound (LCB): a pessimistic estimate used to handle parts of the state space with little data.",
-    "difficulty": "research-level",
-    "one_liner": "This paper gives sample-complexity guarantees for offline, model-based reinforcement learning under a recursive entropic risk measure in discounted infinite-horizon MDPs, covering both risk-averse (beta > 0) and risk-seeking (beta < 0) settings, via an algorithm called ERM-VI-LCB.",
-    "plain": "This is about teaching a computer agent to make good decisions from a fixed log of past experience, while caring not just about average outcomes but also about how risky they are. The authors propose an algorithm and prove how much data it needs to reach a near-optimal policy. They also show that part of the data requirement, which grows exponentially with a risk-tuning parameter, cannot be avoided in the worst case.",
-    "why": "Risk-aware decision making matters wherever a bad tail outcome is costly, such as in finance, medicine, or robotics, and offline learning matters where live experimentation is expensive. The text claims these are the first rigorous sample-complexity guarantees for this combination, though I have not checked that claim against the wider literature."
-   },
-   "abstract": "We study risk-sensitive reinforcement learning in finite discounted infinite-horizon Markov Decision Processes with recursive entropic risk measures (ERM), parameterized by $\\beta\\neq 0$. We consider both risk-averse ($\\beta>0$) and risk-seeking ($\\beta<0$) settings. We consider the offline RL setting, where the agent is provided with a fixed dataset and wishes to learn a near-optimal policy using this dataset. We introduce a model-based algorithm, called ERM Value Iteration Lower Confidence Bound (ERM-VI-LCB) and derive a PAC-type bound on its sample complexity. We also establish a corresponding lower bound, demonstrating that exponential dependence on $|\\beta|/(1-\\gamma)$ asserted by the upper bound is unavoidable in the worst case. The presented bounds provide the first rigorous sample complexity guarantees for offline RL under recursive ERM across both risk-averse and risk-seeking regimes.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33229",
-   "title": "Effect-Driven Skill Abstractions for Offline Reinforcement Learning",
-   "url": "https://arxiv.org/abs/2611.33229",
-   "authors": [
-    "Burcu Kilic",
-    "David Drexel",
-    "Emre Ugur",
-    "Justus Piater"
-   ],
-   "label": "arXiv:2611.33229v1",
-   "primary_category": "cs.RO",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Reinforcement learning: an agent learns by trial and reward; here it learns from a fixed dataset of past experience (offline RL).\n- Goal-conditioned RL: the agent is given a target state or goal to reach.\n- Skill abstraction: short sequences of actions grouped into a reusable unit, so a planner picks among units instead of individual moves.\n- Action chunks: fixed-length sequences of low-level actions treated as one unit.\n- Quantization / discretization: mapping continuous values onto a finite set of codes (a \"vocabulary\").\n- Low-level controller: a learned component that turns a chosen skill back into continuous actions.\n- Baselines: established methods used for comparison.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes learning discrete skill vocabularies for offline, goal-conditioned RL by quantizing action chunks with an objective that predicts next states from the current state and action, so skills are distinguished by their effects.",
-    "plain": "Teaching a robot or simulated agent to plan in longer steps often means grouping small movements into reusable \"skills.\" This paper proposes a way to build a small set of such skills by judging each one by what it does to the agent's surroundings, rather than by how well it reconstructs the original movements. The authors report that this approach, plugged into common offline learning methods, gave substantial and consistent gains on benchmark navigation and manipulation tasks compared with continuous-action baselines and reconstruction-based alternatives.",
-    "why": "Choosing among a finite set of skills, instead of outputting continuous motor commands, could make long-horizon planning easier to structure. The paper's central idea, that skills should be defined by the states they lead to, is a clear conceptual point, though the text alone does not show how well it generalizes beyond the benchmarks tested."
-   },
-   "abstract": "We seek to learn discrete skill abstractions to facilitate long-horizon, goal-conditioned reinforcement-learning (RL) tasks. Recent approaches have shown success by quantizing actions via clustering or reconstruction. However, these objectives lead to skills that are not directly related to what the current state affords or what the goal requires. Instead, we argue that goal-directed skills should be driven by \\emph{how they affect the state} of the agent. To realize this, we introduce a novel quantization method for action chunks that optimizes next-state predictions conditioned on the current state and action. This objective encourages skills to be distinguished by the future states they lead to, resulting in a vocabulary that spans diverse outcomes reachable from a given state. Our framework can easily be paired with common offline RL methods by replacing their continuous actor head with a discrete one that selects among the learned skills. We can execute these skills in the environment by converting them back to continuous actions using a trained low-level controller. Experiments on benchmark navigation and manipulation tasks largely show substantial and consistent improvements over both the continuous-actor baselines and reconstruction-based discretizations. Our project page can be found at: https://burcukilic.github.io/projects/effect-driven-skill-abstractions/.",
    "source": "arxiv"
   }
  ]

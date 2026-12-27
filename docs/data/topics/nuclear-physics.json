@@ -1,6 +1,6 @@
 {
  "slug": "nuclear-physics",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.39785",
@@ -792,50 +792,6 @@
     "why": "Neutron-star radii and maximum masses are key observables that constrain the behavior of dense matter, and the paper claims its refined model addresses earlier overestimates of radius and tidal deformability. Whether this holds up depends on how the approximations and fitted parameters are tested, which the summary text alone does not show; the link to observations should be read as a reported agreement, not a settled result."
    },
    "abstract": "Dyson-Schwinger equations provide a nonperturbative field-theoretical framework to incorporate quantum many-body effects in dense matter beyond conventional relativistic mean-field theory. In a recent work, this framework was adopted to investigate the influence of nuclear quantum many-body effects on the equation of state of neutron stars, where the momentum dependence of renormalization functions $A_{0,1,2}(p_0,|\\mathbf{p}|)$ and the vertex corrections to the nucleon self-energy were omitted. Those calculations gave rise to predictions broadly consistent with astrophysical observations but tended to yield overly large neutron-star radii and excessively high tidal deformabilities, in part due to the lack of a self-consistent core-crust treatment. To quantify the uncertainties from such approximations and improve the theoretical description, here we relax both simplifications and solve the coupled equations of $A_{0,1,2}(p_0,|\\mathbf{p}|)$ with full frequency-momentum dependence together with the lowest-order vertex corrections. We refit the parameters of quantum hadrodynamics models, constrained by the empirical saturation properties of nuclear matter. We furthermore implement smooth matching between the core and realistic crust equations of state. With the resulting unified equation of state, we compute the mass--radius relation of neutron stars and the tidal deformability $\\Lambda_{1.4}$. Our theoretical results are in reasonable agreement with astrophysical observations. In particular, our models produce neutron-star radii compatible with the extremely small radius ($R \\approx 10.4\\,\\mathrm{km}$) of the recently observed ultra-low-mass neutron star HESS J1731-347 ($M \\approx 0.77\\,M_\\odot$). Remarkably, the same models support a maximum neutron-star mass up to $M_{\\mathrm{TOV}} \\approx 2.5\\,M_\\odot$, which can accommodate all currently known massive neutron stars.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34503",
-   "title": "Nuclear Modification of $\\pi^0$ Production in pO and OO Collisions with ALICE",
-   "url": "https://arxiv.org/abs/2611.34503",
-   "authors": [
-    "Nicolas Strangmann"
-   ],
-   "label": "arXiv:2611.34503v1",
-   "primary_category": "nucl-ex",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Quark-gluon plasma: a state of matter with free quarks and gluons, thought to have existed in the early universe, made in very energetic nuclear collisions.\n- Nuclear modification factor (R_AA, R_pO): a ratio comparing particle yields in nucleus collisions to those in simpler reference collisions; values below 1 mean fewer particles than expected (suppression).\n- Energy loss: fast quarks and gluons lose energy by passing through the hot medium, producing fewer high-momentum particles.\n- Cold nuclear matter effects: changes caused by the nuclei themselves even without a hot plasma.\n- Neutral pion (π⁰): a short-lived particle that decays into two photons, measured here with ALICE's electromagnetic calorimeter.\n- This is a conference-style contribution; the text gives the aims and methods but not the final results.",
-    "difficulty": "research-level",
-    "one_liner": "A conference contribution reporting ALICE measurements of neutral pion (π⁰) nuclear modification factors in oxygen–oxygen (OO) and proton–oxygen (pO) collisions, used to separate cold-nuclear-matter effects from hot-medium energy loss.",
-    "plain": "Physicists smash heavy atomic nuclei together at the LHC to briefly recreate a very hot, dense state of matter called the quark-gluon plasma. This work looks at lighter collisions, oxygen on oxygen and proton on oxygen, and counts how many high-energy particles (neutral pions) come out compared with simple proton-proton collisions. The aim is to tell apart effects from the cold nuclei themselves from effects of the hot matter, and to measure how much energy the fast particles lose in oxygen collisions.",
-    "why": "Energy loss in hot matter was clearly seen in lead–lead collisions but not yet in smaller systems, so testing it in oxygen collisions checks how small a system can still show these effects. The text describes the goal and compares to theory, but it does not report final numbers here, so the result's strength cannot be judged from this text alone."
-   },
-   "abstract": "Energy loss of high-momentum partons is one of the key signatures of the quark--gluon plasma formed in heavy-ion collisions. Through measurements of the nuclear modification factor, $R_{\\rm AA}$, where a strong suppression of high-$p_{\\rm T}$ particle yields is observed, parton energy loss has been confirmed in Pb--Pb collisions at the LHC. However, in small collision systems, like pp and p--Pb, energy loss has not yet been confirmed. In this contribution, a measurement of the $\\pi^0$ $R_{\\rm AA}$ in OO and pO collisions at $\\sqrt{s_{\\rm NN}} = 5.36$ TeV and $\\sqrt{s_{\\rm NN}} = 9.62$ TeV, respectively, is presented. These results are based on the measured $\\pi^0$ $p_{\\rm T}$ spectra in OO, pO, and pp collisions using the ALICE electromagnetic calorimeter. The measurement of the $R_{\\rm pO}$ allows for precise constraints on cold-nuclear matter effects. In combination with the $R_{\\rm OO}$, this allows for a separation of cold and hot nuclear matter contributions and enables a quantitative determination of partonic energy loss in OO collisions. The measurements are compared to theoretical model calculations that include both cold and hot nuclear matter effects.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34413",
-   "title": "Large-scale fission properties with BSkG3 I : fission paths and spontaneous fission half-lives",
-   "url": "https://arxiv.org/abs/2611.34413",
-   "authors": [
-    "Adri\\'an S\\'anchez-Fern\\'andez",
-    "Wouter Ryssens",
-    "St\\'ephane Goriely"
-   ],
-   "label": "arXiv:2611.34413v1",
-   "primary_category": "nucl-th",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Atomic nucleus: the dense core of an atom, made of protons (Z) and neutrons.\n- Spontaneous fission: a heavy nucleus splitting into fragments without being hit by anything.\n- Potential energy surface: a map of a nucleus's energy as its shape changes; fission proceeds over hills and valleys on this map.\n- Deformation: how far a nucleus departs from a sphere; triaxial (squashed unevenly in three directions) and octupole (pear-shaped) deformations are the shape variations included.\n- Fission barrier: the energy hump a nucleus must cross to split; the \"two-humped\" picture refers to two such humps in sequence.\n- Energy density functional (BSkG3): a theoretical model that computes nuclear energies and shapes from a single set of rules fitted to data.\n- WKB approximation: a standard semiclassical method for estimating the tunnelling probability through a barrier, and hence the half-life.\n- Drip lines: the limits of how many neutrons or protons a nucleus can hold before it falls apart.\n- r-process: rapid neutron capture, a stellar process that builds many heavy elements.",
-    "difficulty": "research-level",
-    "one_liner": "A large-scale microscopic survey of about 3300 nuclei (80 ≤ Z ≤ 118) using the BSkG3 energy density functional, computing triaxial and octupole potential energy surfaces, least-action fission paths, and WKB spontaneous fission half-lives, with results released to TALYS and BRUSLIB.",
-    "plain": "This paper looks at how heavy atomic nuclei split apart on their own, a process called spontaneous fission. The authors computed the energy landscape that a nucleus must cross to split for nearly 3300 nuclei, from the heaviest known elements out toward the edges of nuclear stability. They found many more route shapes than the simple two-hump picture usually assumed, and they estimated how long each nucleus would take to fission.",
-    "why": "Fission rates for very heavy and unstable nuclei are needed for modelling nuclear reactions and the rapid neutron-capture process that may form heavy elements in stars. The paper says its dataset has been added to the TALYS reaction code and the BRUSLIB repository, so it may feed into those applications, though the text does not show how much it changes those models."
-   },
-   "abstract": "We present our first large-scale analysis of nuclear fission properties based on the BSkG3 energy density functional. Building on the model's unprecedented agreement with ground state observables and fission data in the actinide region, we survey nearly 3300 nuclei with $80\\leq Z\\leq118$, spanning the region between the predicted proton and neutron drip lines. We calculate thousands of potential energy surfaces that explicitly account for triaxial and octupole deformations. We determine the corresponding least-action fission paths using microscopic collective inertias derived consistently from BSkG3 and calculate spontaneous fission (SF) half-lives within the semiclassical WKB approximation. Our results reveal a rich diversity of fission path topologies, extending well beyond the conventional two-humped picture commonly adopted in reaction codes, and a wide variety of nuclear shapes along these paths, highlighting the limitations of exploring only one collective degree of freedom. In particular, triaxiality affects not only inner barriers in the actinide region but also outer barriers and single barriers in several regions of the superheavy nuclei. Our predicted SF half-lives follow trends similar to those of previous large-scale studies, although significant differences emerge near the neutron drip line. The resulting dataset, including fission barriers, SF half-lives, and saddle-point nuclear level densities, is available has been incorporated into the TALYS reaction code and the BRUSLIB repository. It provides a microscopic foundation for nuclear reaction calculations and astrophysical applications, particularly rapid neutron-capture simulations, which require reliable fission properties of nuclei far from the valley of stability.",
    "source": "arxiv"
   }
  ]

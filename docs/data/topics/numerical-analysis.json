@@ -1,6 +1,6 @@
 {
  "slug": "numerical-analysis",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.40342",
@@ -774,53 +774,6 @@
     "why": "Many engineering and science simulations involve inclusions or holes inside a domain, and meshing around them is often the costly step. The work offers a possible route to more accurate results from simpler meshes, though the text alone does not show how it compares on large industrial problems."
    },
    "abstract": "We introduce a novel unfitted finite element method for elliptic problems posed on domains with embedded inclusions. Building upon the augmented boundary Lagrange multiplier fictitious domain (A-BLM/FD) approach originally developed for interface problems, the proposed approach extends the standard fictitious domain framework by enforcing a more regular extension of the solution inside the fictitious region. This property allows the method to attain optimal convergence rates in settings where classical fictitious domain formulations usually exhibit reduced accuracy. The method is simple to implement, does not require any enrichment of the finite element space, and provides an improved trade-off between computational cost and accuracy. We analyze the method within the framework of generalized saddle-point problems, establishing the well-posedness of both the continuous and discrete formulations. Two different inexact integration strategies are presented for the coupling terms, and analytical estimates for the resulting quadrature errors are derived. Although these strategies introduce additional quadrature errors, the corresponding estimates show that, for continuous piecewise linear finite elements, the global convergence of the method is not affected by the inexact integration. These theoretical findings are supported by numerical experiments in two and three dimensions, which confirm the predicted convergence behavior and demonstrate the improved accuracy of the proposed method compared with standard fictitious domain formulations.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34410",
-   "title": "Structure-preserving finite element method for the 2D MHD-$\\alpha$ turbulence system",
-   "url": "https://arxiv.org/abs/2611.34410",
-   "authors": [
-    "Patrick E. Farrell",
-    "Mingdong He",
-    "Kaibo Hu"
-   ],
-   "label": "arXiv:2611.34410v1",
-   "primary_category": "math.NA",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Magnetohydrodynamics (MHD): equations describing conducting fluids coupled to magnetic fields, used for plasmas and astrophysical flows.\n- Invariants: quantities such as energy, cross helicity and magnetic potential that the exact equations conserve, or in the model, dissipate in a controlled way.\n- Finite element method: a standard way to turn partial differential equations into solvable algebraic systems on a mesh.\n- Structure-preserving: a numerical scheme designed so that conservation laws hold exactly at the discrete level.\n- Filter width alpha: the length scale below which the transport velocity is smoothed in the model.\n- Multigrid and preconditioners: fast iterative solvers that work on coarse and fine grids to handle large linear systems.\n- Pseudo-spectral simulation: a high-accuracy reference method that uses Fourier modes to represent the flow.\n- Selective decay and inverse cascade: turbulence phenomena in which some quantities decay while energy moves toward large scales.",
-    "difficulty": "research-level",
-    "one_liner": "A structure-preserving finite element scheme for the 2D MHD-alpha model, which smooths the transport velocity at length alpha while keeping the ideal invariants, with an augmented Lagrangian preconditioned multigrid solver and checks against a pseudo-spectral simulation of the original MHD equations.",
-    "plain": "The paper studies computer simulation of electrically conducting fluids, such as plasmas, in two dimensions, where the flow is turbulent and hard to resolve on a grid. The authors smooth the fluid's transport velocity over a chosen length scale, and build a numerical method that keeps key conserved quantities, such as mass and the magnetic Gauss law, exact at every grid point and dissipates the others in a controlled way. They report that the method converges at the expected rates, matches a reference simulation at large scales, and avoids the buildup of energy at the smallest grid scale that occurs without the smoothing.",
-    "why": "Unphysical energy piling up at the smallest scales is a common failure of simulations of turbulence, so a method that controls it while respecting conservation laws is of interest to people building plasma and fluid codes. The text does not indicate applications beyond this model, and its reach to three-dimensional or real plasma problems is not addressed here."
-   },
-   "abstract": "We propose a structure-preserving finite element method for the two-dimensional MHD-$\\alpha$ turbulence model, which filters the transport velocity at a length $\\alpha$ while retaining the ideal invariants of the original MHD equations, with the energy replaced by an $\\alpha$-dependent energy. The scheme preserves mass conservation and the magnetic Gauss law pointwise and satisfies discrete dissipation laws for the energy, the cross helicity and the mean square magnetic potential, which reduce to exact conservation in the ideal limit. The discrete systems are solved by an augmented Lagrangian preconditioner with monolithic geometric multigrid, observed to be robust with respect to the filter width $\\alpha$ and the Reynolds numbers, and to the mesh size for small time steps. The scheme converges at the optimal rates and agrees with a Fourier pseudo-spectral direct simulation of the original MHD equations at the large scales. In under-resolved flows, the unfiltered scheme has no numerical dissipation and accumulates energy at the grid scale. Filtering relieves this accumulation and a larger $\\alpha$ gives a more compact spectrum. Long-time simulations reproduce selective decay, including relaxation toward the Arnold-type bound and the inverse cascade of the mean square potential.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33549",
-   "title": "FokasNets: Completing missing boundary data in Physics-Informed Neural Networks and Operators via the Global Relation",
-   "url": "https://arxiv.org/abs/2611.33549",
-   "authors": [
-    "Kyriakos C. Georgiou",
-    "Khemraj Shukla",
-    "Athanassios S. Fokas",
-    "George Em Karniadakis"
-   ],
-   "label": "arXiv:2611.33549v1",
-   "primary_category": "math.NA",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Partial differential equations (PDEs): equations relating a function to its rates of change in space and time; they describe heat, waves, fluids, and similar phenomena.\n- Boundary conditions: values or constraints imposed on the edges of the domain; \"Dirichlet\" means the values on the edge are fixed.\n- Physics-Informed Neural Networks (PINNs): neural networks trained to satisfy a PDE and its boundary conditions by penalizing errors in the loss function.\n- Neural operators (PINOs, DeepONets): networks that learn the map from inputs (such as source terms or initial data) to whole solutions, rather than a single solution.\n- Lifted representation: building the boundary values into the network's form so the network only learns the correction in the interior.\n- Fokas method (Unified Transform): an analytic technique for solving boundary-value PDEs; its Global Relation links the unknown boundary data together.\n- Universal approximation: a theoretical result that a network can approximate a target function arbitrarily well.",
-    "difficulty": "research-level",
-    "one_liner": "FokasNets adds the Fokas method's Global Relation as an extra training constraint to lifted PINNs and PINO-style operator networks, so that missing boundary data for mixed boundary-value PDE problems is supplied during training.",
-    "plain": "Scientists often want a computer model to solve equations that describe physical systems, such as heat flow or waves, but they need to know the values at the edges of the region, and those edge values are sometimes missing. This paper proposes FokasNets, which uses a known mathematical identity (the Global Relation from the Fokas method) during training to fill in those missing edge values. The authors report that this improves accuracy both inside the region and at its boundaries, with the largest gains for models that learn whole families of solutions.",
-    "why": "Neural networks that solve differential equations often struggle with boundary conditions, so a way to supply missing ones could matter for scientific machine learning. The text reports accuracy gains on manufactured solutions and literature benchmarks, along with universal approximation and error/stability analysis, but the strength of these claims depends on experiments I cannot check from the abstract alone."
-   },
-   "abstract": "We introduce FokasNets, a framework that combines Physics-Informed Neural Networks (PINNs) and operators (PINOs) with the Global Relation (GR) formulation of the Fokas method (also referred to as the Unified Transform), for mixed boundary problems. The general framework considers lifted representations of the neural network models, where the Dirichlet boundary conditions are imposed by construction and the neural network learns the interior correction. The Global Relation is used as an additional solve during training that provides the missing boundary conditions to the lifted neural network, making training more efficient and accurate in the interior and on the boundary. We develop the construction of FokasNets for elliptic and evolution PDEs (Fokas-PINNs), and the corresponding PDE solution operator problems (Fokas Operator Networks - FONets), using the Global Relation formulations for these PDE classes. Furthermore, we develop the necessary theoretical framework for FokasNets, including error and stability analysis and show that FokasNets are universal approximators. We provide comprehensive numerical experiments, using examples with manufactured solutions and literature benchmarks. Compared to standard PINNs and Physics-Informed DeepONets and their lifted versions, FokasNets achieve significant improvements in solution accuracy in the interior and boundaries, both for single PDEs and particularly for solution operators, where the improvement reaches multiple orders of magnitude and fixed threshold errors are reached faster during training.",
    "source": "arxiv"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "slug": "representation-theory",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.41383",
@@ -752,49 +752,6 @@
     "why": "The motivation given is automorphic period computations in relative Langlands duality, a large program in number theory that links symmetry groups to prime-number-type data. The text does not say more about specific applications, so any wider connection should be treated as the authors' stated motivation rather than established results."
    },
    "abstract": "Let $G'$ be a semisimple group over $\\mathbf{C}$, $V$ an irreducible representation of $G'$, and $G = G' \\cdot \\mathbf{G}_m$, with $\\mathbf{G}_m$ acting on $V$ by scalars. Motivated by automorphic period computations in relative Langlands duality, we determine when the nilcone $\\mathcal{N}(V)$ is a spherical $G$-variety.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34187",
-   "title": "Tensor ideals of oligomorphic permutation categories",
-   "url": "https://arxiv.org/abs/2611.34187",
-   "authors": [
-    "Inna Entova-Aizenbud",
-    "Thorsten Heidersdorf"
-   ],
-   "label": "arXiv:2611.34187v1",
-   "primary_category": "math.RT",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Category: a collection of objects and structure-preserving maps between them.\n- Tensor product: a way of combining two objects, as in the tensor product of vector spaces.\n- Tensor ideal: a subcollection of objects closed under taking summands and tensoring with anything, a kind of \"absorbing\" subset.\n- Thick tensor ideal: a tensor ideal that is also closed under taking direct summands and certain \"two-out-of-three\" exact sequences.\n- Group action on a set: a group permuting the elements of a set; \"transitive\" means any element can be moved to any other.\n- Oligomorphic group: an infinite group with only finitely many orbits on each finite power of its underlying set; the infinite symmetric group is the standard example.\n- Poset: a partially ordered set; downward-closed means if an element is included, everything below it is too.\n- Characteristic: a number describing arithmetic in a field; characteristic 0 (like rationals) versus positive characteristic (like finite fields) behave differently.",
-    "difficulty": "research-level",
-    "one_liner": "The paper classifies tensor ideals in oligomorphic permutation categories Perm(G,μ) by an equivalence relation on transitive smooth G-sets, giving a bijection with downward-closed subsets of the resulting poset, and computes that poset in many cases.",
-    "plain": "This paper is about a family of mathematical structures built from groups that act on sets in a very \"tame\" way, with the aim of listing all the ways one can consistently discard objects from them. The authors sort the relevant sets into classes under a suitable notion of equivalence, and show that the ways of discarding objects (the tensor ideals) correspond exactly to the downward-closed collections of those classes. They then work out this correspondence explicitly for many specific groups, including symmetric groups, wreath products and classical matrix groups over finite fields.",
-    "why": "The text gives a complete classification in a stated class of categories, which is a clean structural result rather than a claim of wide impact. Its connection to other areas (such as tensor triangular geometry or the study of infinite-symmetry categories) is suggested by the setting but is not spelled out in the text, so the wider significance is uncertain."
-   },
-   "abstract": "We classify tensor ideals for oligomorphic permutation categories $Perm(G,\\mu)$. To this end we define an equivalence relation on the class of transitive smooth $G$-sets. We show that there is a bijection between the tensor ideals of $Perm(G,\\mu)$ and the downward-closed subsets of the poset of equivalence classes. As a corollary we obtain that there is a bijection between tensor ideals and thick tensor ideals. We determine the poset in many cases (mostly in characteristic $0$): the infinite symmetric group, wreath products, products of oligomorphic groups, equivariantizations, finite groups in positive characteristic and the classical groups $GL, O, Sp, U$ over a finite field.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34497",
-   "title": "The inductive Galois-McKay conjecture for groups of Lie type C",
-   "url": "https://arxiv.org/abs/2611.34497",
-   "authors": [
-    "Lucas Ruhstorfer"
-   ],
-   "label": "arXiv:2611.34497v1",
-   "primary_category": "math.RT",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Finite groups: sets of symmetries closed under combining them, such as rotations or permutations.\n- Representation theory: describing a group by how it acts as matrices; \"characters\" are compact numerical fingerprints of these actions.\n- Symplectic groups: a classical family of matrix groups of Lie type C, preserving a certain skew-symmetric form.\n- Field automorphisms: relabelings of the number systems the matrix entries live in, which can extend a group.\n- Character fields: the smallest number system needed to write down a group's character values.\n- Brauer trees and generalized Gelfand-Graev characters: specialized tools for organizing and constructing characters in these groups.\n- The Galois-McKay conjecture: a long-standing prediction relating a group's characters to those of its local subgroups, with the \"inductive\" version being a stronger, recursively checkable form.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves the inductive Galois-McKay conjecture for symplectic groups, determining the character fields of irreducible characters of their extensions by field automorphisms, using Brauer trees and generalized Gelfand-Graev characters.",
-    "plain": "This paper is about a central question in the study of symmetry in algebra: how the structure of a group of symmetries relates to the structure of its smaller \"local\" pieces. The authors focus on one large family of such groups, the symplectic groups, and prove that a predicted matching between these two sides holds for them. A key step is working out which number fields are needed to describe the basic symmetry \"measurements\" (characters) of the extended groups.",
-    "why": "The Galois-McKay conjecture links the representation theory of a finite group to that of its local subgroups, and proving the inductive version for a whole infinite family of groups is a concrete step toward that conjecture. The text does not say what wider applications it may have, so its significance beyond this area is unclear from the text alone."
-   },
-   "abstract": "We prove the inductive Galois-McKay conjecture for the symplectic groups. A key result is the determination of the character fields of the irreducible characters of the extensions of the symplectic group by field automorphisms. Two main ingredients for this are the theory of Brauer trees and the generalized Gelfand-Graev characters.",
    "source": "arxiv"
   }
  ]

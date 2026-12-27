@@ -1,6 +1,6 @@
 {
  "slug": "statistical-physics",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.41110",
@@ -776,50 +776,6 @@
     "why": "It applies a established physics tool to a question about how machine-learning models generalize versus memorize, which is a live practical concern. The text is a theoretical analysis of one simplified model, so its relevance to real diffusion models rests on the claim that the leading zero sets the memorization width at finite training-set sizes; that claim is not independently tested in the text."
    },
    "abstract": "Yang and Lee showed that phase transitions are signaled by zeros of the partition function that approach the physical axis in the thermodynamic limit. Later work showed that the way in which the zeros approach the axis gives the order of the transition. However, partition-function zeros have not been located for any statistical-mechanics model of machine learning. Biroli and coworkers showed that the backward trajectories of a generative diffusion model on a two-class Gaussian mixture, with the exact empirical score, pass through two transitions: speciation, at which a trajectory commits to a class, and collapse, at which it commits to a single training image and can no longer generalize. This work presents the first computation of the zero loci of these transitions in complex diffusion time, thus extending Yang-Lee analysis to models of learning. For speciation, the joint density of $N$ cloned backward trajectories, introduced here, is shown to be identical to the partition function of the Curie-Weiss magnet and thus shares its well-known zero locus. These zeros approach the real axis along $45^\\circ$ rays, identifying speciation as a second-order transition. The rays also follow from K.C. Lee's two-phase cumulant expansion of the zero condition, which was developed for first-order transitions and is here extended to a second-order transition. For collapse, the training point on which a trajectory ends competes with a time-parameterized random energy model (REM) formed by the rest of its class, as found by Biroli and coworkers. The zeros show that collapse, which heralds the onset of memorization, is a first-order transition. Furthermore, its leading zero determines the width of the memorization regime at the finite training-set size conditions relevant to real diffusion models.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34004",
-   "title": "Discrete truncated Wigner approximation of the quantum phase transition in the transverse-field Ising model",
-   "url": "https://arxiv.org/abs/2611.34004",
-   "authors": [
-    "Tuan-Vu Truong",
-    "Hoang-Long Nguyen"
-   ],
-   "label": "arXiv:2611.34004v1",
-   "primary_category": "quant-ph",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Spin: a tiny quantum magnet, which can point up or down.\n- Transverse-field Ising model: a standard model of spins on a lattice that compete to align, with a field that flips them sideways; it has a quantum phase transition between disordered and ordered states.\n- Quantum phase transition: a change in a system's collective state driven by quantum effects at zero temperature, rather than by heat.\n- Ramp: slowly or quickly changing the control parameter (the field) through the transition.\n- Kibble-Zurek mechanism: a theory predicting how many defects or how much disorder remains after a transition, depending on ramp speed, following universal power laws (the \"exponents\").\n- Discrete truncated Wigner approximation (DTWA): a semiclassical method that treats quantum spins as classical ones with random initial states to approximate dynamics cheaply.\n- Quantum Monte Carlo (QMC): a numerical method using random sampling to simulate quantum systems accurately, used here as the reference.\n- Effective temperature: a classical thermal temperature that a relaxing simulation settles into, used to explain DTWA's failure in 1D.",
-    "difficulty": "research-level",
-    "one_liner": "This paper tests whether the discrete truncated Wigner approximation (DTWA), a semiclassical method for spin dynamics, captures the Kibble-Zurek scaling of the transverse-field Ising model's quantum phase transition in one to three dimensions and for all-to-all coupling.",
-    "plain": "The study looks at a magnet made of tiny quantum spins that is slowly or quickly tuned through a point where it switches from disordered to ordered. The authors test a cheaper approximate simulation method (DTWA) against more exact quantum Monte Carlo results. They report that the method fails on a one-dimensional chain, locates the onset of order reasonably well in square and cubic lattices, but does not reproduce the universal scaling of the transition there; for all-to-all coupling it tracks the exact order growth.",
-    "why": "Large quantum systems are hard to simulate exactly, so knowing where a cheap approximation can be trusted matters for researchers using it. The text suggests the method's reliability grows with the number of neighbours each spin interacts with, but this is a finding about one model and one method, not a general verdict."
-   },
-   "abstract": "The discrete truncated Wigner approximation (DTWA) has been a workhorse for large-scale spin dynamics, but whether it captures dynamics across a quantum phase transition has not been tested systematically. In this work, we use the transverse-field Ising model (TFIM) to study the quantum phase transition with DTWA from one to three dimensions and with all-to-all connectivity, using slow linear ramps and fast ramps. We find that DTWA cannot capture the dynamics on the one-dimensional chain, and that its behavior is consistent with classical thermalization, in which its classical spins relax toward a thermal state at a finite effective temperature that does not vanish for slow ramps, while a one-dimensional chain cannot order at any finite temperature. For square and cubic lattices, in contrast to the chain, DTWA builds order, and the order sets in close to the quantum critical point found by quantum Monte Carlo (QMC). However, its correlations do not grow with the Kibble-Zurek exponents, so DTWA captures the onset of order but not the universal dynamics of the transition. For all-to-all coupling, DTWA follows the exact growth of the order parameter along the entire ramp. Our results suggest that DTWA becomes more reliable as each spin interacts with more partners, and that beyond one dimension it can indicate where a quantum phase transition lies but cannot capture its critical scaling.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34713",
-   "title": "From Spin Glass Theory to Optimization in High Dimensions and Modern Artificial Neural Networks",
-   "url": "https://arxiv.org/abs/2611.34713",
-   "authors": [
-    "Riccardo Zecchina",
-    "Gianmarco Perrupato"
-   ],
-   "label": "arXiv:2611.34713v1",
-   "primary_category": "cond-mat.dis-nn",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Spin glass: a magnet with randomly mixed friendly and hostile interactions, so it cannot settle into one simple arrangement.\n- Replica method: a mathematical trick from physics for averaging over many random systems at once.\n- Replica symmetry breaking (RSB): Parisi's refinement, where the set of low-energy states splits into many separated clusters.\n- Cavity method: an approximation technique for estimating how a large random system behaves when one piece is removed.\n- Combinatorial optimization: finding the best option among a huge number of discrete choices, e.g. shortest route for a traveling salesman.\n- Survey propagation: a message-passing algorithm for hard satisfiability problems, derived from the cavity approach.\n- Overparameterized model: a neural network with more adjustable weights than training examples.",
-    "difficulty": "research-level",
-    "one_liner": "A tribute chapter reviewing how replica symmetry breaking and cavity methods from spin-glass theory have been applied to combinatorial optimization, random satisfiability, survey propagation, and the geometry of solution spaces in neural networks.",
-    "plain": "This is a review chapter honoring physicist Giorgio Parisi, looking at how ideas he helped develop for disordered magnets (spin glasses) have spread into computer science problems and modern neural networks. It walks through classic puzzles such as matching and the traveling salesman problem, then discusses how the shape of the set of good solutions relates to how hard a problem is to solve and how a network learns. The text is a survey of established ideas and examples rather than a report of one new result.",
-    "why": "The chapter links a body of physics theory to practical questions about why some optimization and learning problems are hard and others are easy to solve. Its link to neural network training is of current interest, though the provided text only outlines these connections and does not give specific quantitative findings."
-   },
-   "abstract": "This chapter pays tribute to Giorgio Parisi by reviewing the influence of his work on spin glasses and replica symmetry breaking (RSB) on combinatorial optimization and artificial neural networks. We first introduce replica and cavity methods through the matching and traveling salesman problems, before discussing random satisfiability and the development of survey propagation. We then examine applications to neural networks, emphasizing the connections between the geometry of solution spaces, computational hardness, and learning. Particular attention is given to rare regions of high local entropy and their role in algorithmic accessibility. Examples involving overparameterized models and asymmetric recurrent networks illustrate how these ideas connect constrained optimization and inference with concepts developed in spin-glass theory.",
    "source": "arxiv"
   }
  ]

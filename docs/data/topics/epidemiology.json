@@ -1,7 +1,63 @@
 {
  "slug": "epidemiology",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.23.26371391",
+   "title": "Associations between early-life infectious illness and growth in a diverse Northern California-based birth cohort",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371391v1",
+   "authors": [
+    "Ley, C.",
+    "Walters, W. A.",
+    "Sanchez, M. L.",
+    "Haggerty, T. D.",
+    "Aziz, N.",
+    "Biller, J. D.",
+    "Leyt, R. E.",
+    "Parsonnet, J."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.23.26371391 v1",
+   "primary_category": "epidemiology",
+   "date": "2026-12-27",
+   "summary": {
+    "one_liner": "Background: Frequent early-life infections have been associated with reduced early childhood growth.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background: Frequent early-life infections have been associated with reduced early childhood growth. Conversely, lack of infection may increase growth. We examined whether maternally-reported infection-like illnesses impacted growth trajectories in a multiethnic birth cohort from the San Francisco Bay Area, California. Methodology/Principal Findings:The Stanford Outcomes Research in Kids (STORK) study followed pregnant mothers then their infants to age 36 months. Mothers reported weekly the number of days their child experienced illness (fever/diarrhea/upper respiratory infection). Weight was measured every four months. Ordinary least squares regression modeling assessed associations between reported illness-days and growth outcomes adjusted for birth weight-for-age Z-score (WAZ), with our primary model examining illness-days in years 1 and 2 (Y12) and mean WAZ in year 3 (meanWAZ). Of 128 newborns enrolled, 82 (64.1%) were followed into year 3. Mothers reported 28 (median; Q1-Q3:14-63) baby-illness-days over Y12; incidence was greater for English-speakers. Accuracy of report to medical records was higher among educated, predominantly English-speaking vs. less educated mothers (fever concordance: 87.0% vs.71.7%, p=0.01). Fewer illness-days corresponded to greater meanWAZ in our model; interaction between language and illness-days necessitated stratification (model coefficients: illness-days: -0.008 (95%CI:-0.01,-0.004); interaction: 0.022 (95%CI:0.01,0.04)). For English-speaking mothers, increasing Y12 illness-days led to meanWAZ decreases (28 illness-days: -0.20 Z-score) and for Spanish-speaking mothers, increases (0.33-Z-score). Conclusions/Significance:In this resource-rich environment, fewer infection-like illness days were associated with increased early childhood growth - but only in children of English-speaking mothers, likely reflecting differential accuracy of weekly reporting. Healthier early childhood may contribute to increasing weight in US children.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.21.26368781",
+   "title": "First predictions of suitable environment for the tick species Hyalomma marginatum, a primary vector of Crimean-Congo hemorrhagic fever virus (CCHFV), in the New World",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26368781v1",
+   "authors": [
+    "Harrigan, R.",
+    "Thomassen, H. A.",
+    "Walters, R. V.",
+    "Zurek, L.",
+    "Ergonul, O.",
+    "Halbrook, M.",
+    "Hensley, L. H.",
+    "Rimoin, A. W."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.21.26368781 v1",
+   "primary_category": "epidemiology",
+   "date": "2026-12-27",
+   "summary": {
+    "one_liner": "Crimean-Congo hemorrhagic fever (CCHF) is a zoonotic disease (caused by Crimean-Congo hemorrhagic fever virus (CCHFV) with a complex life cycle involving reservoir vectors (ticks), asymptomatic hosts (domestic and wild vertebrates), transport vessels (birds), and secondary hosts, including humans.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Crimean-Congo hemorrhagic fever (CCHF) is a zoonotic disease (caused by Crimean-Congo hemorrhagic fever virus (CCHFV) with a complex life cycle involving reservoir vectors (ticks), asymptomatic hosts (domestic and wild vertebrates), transport vessels (birds), and secondary hosts, including humans. The emergence and spread of CCHF, particularly in southern and central Europe over the last decade, has provided a clear warning concerning continental movement of vectors and emerging pathogens in recent years. The primary vector of CCHFV is the tick Hyalomma marginatum, a broad-ranging species that is able to feed on a wide variety of animal hosts. While previous efforts have been made to model the distribution of this species in Europe under both current and future conditions, there have been no similar models developed for temperate regions in the New World. Here, we use species distribution models in a modern statistical framework to predict suitable habitat in this region for the first time. This work provides a template for risk assessment of this vector species that goes beyond a theoretical framework-while the species has not yet been established in the New World, sporadic introductions have already occurred, and are likely to increase in the future, concomitant with increased global connectivity and climate change. Understanding the geographic locations and ecological conditions likely to foster vector populations is a key first step in properly assessing and mitigating risk from vector-borne diseases that may be introduced via these species.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.23.26371407",
    "title": "Daily step and resting heart-rate distributions are consistent markers of geographically varying diabetes and hypertension risk",
@@ -15,12 +71,12 @@
    "primary_category": "epidemiology",
    "date": "2026-12-26",
    "summary": {
-    "one_liner": "Wearable devices record daily steps and heart rate, yet cohort studies typically reduce a year of these records to a single average, ignoring how a person's days differ.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Wearable devices record daily steps and heart rate, yet cohort studies typically reduce a year of these records to a single average, ignoring how a person's days differ.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Wearable devices record daily steps and heart rate, yet cohort studies typically reduce a year of these records to a single average, ignoring how a person's days differ. We studied 26,658 adults in the All of Us Research Program with a year of Fitbit data and linked electronic health records. Cox models used each person's distributions of daily steps and daily resting heart rate, and accounted for spatial variation in baseline risk between states. During follow-up, 690 of 22,833 participants at risk developed type 2 diabetes, and 1,354 of 12,908 developed hypertension. Each 1,000 additional steps on every day was associated with a 10% lower hazard of type 2 diabetes and a 4% lower hazard of hypertension. For diabetes, the least active fifth of days carried most of this association. A resting heart rate 10 beats per minute higher was associated with a 60% higher hazard of type 2 diabetes and a 21% higher hazard of hypertension, and heart rate during sleep carried these associations. Baseline risk differed between states, and state deprivation and temperature accounted for 41% to 50% of this variation. Both associations were consistent across states and health systems, so step targets may transfer across US regions.",
    "source": "medrxiv"
@@ -39,12 +95,12 @@
    "primary_category": "epidemiology",
    "date": "2026-12-26",
    "summary": {
-    "one_liner": "Estimating mortality burden of disease using population-level data is a challenging yet essential task in epidemiology, especially in a crisis situation when information is imperfect.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Estimating mortality burden of disease using population-level data is a challenging yet essential task in epidemiology, especially in a crisis situation when information is imperfect.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Estimating mortality burden of disease using population-level data is a challenging yet essential task in epidemiology, especially in a crisis situation when information is imperfect. Recent literature on modeling disease-attributable excess mortality address gaps in quantifying infection-associated deaths. We present an innovative application of a Bayesian regression model framework for spatiotemporal areal-data, from which time-varying effects of infection rates and death rates not coded to COVID-19 were estimated through a data-driven weight and a dynamic conditional autoregressive spatiotemporal random effects structure with time-varying scale parameters. Accounting for potential influences of areal-level demographic, socioeconomic, and health characteristics, the developed model enabled predictions of monthly state- and national-level excess COVID-19 deaths attributable to underreporting-adjusted SARS-CoV-2 infection among population aged 65+ in the USA from June 2020 to February 2022, unveiling spatial and temporal patterns and variations in excess death rates. An estimated 44,350 (95% Credible Interval: 25,754-63,142) excess deaths were attributable to SARS-CoV-2 infection, representing 6.6% (4.0%-9.2%) of the estimated total COVID-19 deaths (reported plus excess). The study adds new insights into the importance of in-depth sensitivity analyses with careful considerations and assessment of the data likelihood and random effects prior specifications and parameterisations under the proposed Bayesian model framework.",
    "source": "medrxiv"
@@ -1620,59 +1676,6 @@
     "why": ""
    },
    "abstract": "Background: Adequate sleep duration is critical for early childhood development; however, environmental determinants of sleep during this period remain understudied. Objective: We evaluated associations between prenatal exposure to semi-volatile organic compounds (SVOCs) and parent-reported sleep duration among 147 children 2-24 months of age. Methods: Mothers in Project HOPE 1000, a prospective pregnancy cohort in central North Carolina, wore silicone wristbands for 5 days during each trimester, and 117 SVOCs were quantified. Generalized linear mixed-effects models were adjusted for child age, race, ethnicity, and an exposure-age interaction term. Results: At least 70% of wristbands had detectable levels of 36 SVOCs. Among 2-month-olds, higher prenatal exposure to polycyclic aromatic hydrocarbons, phthalates, and organophosphate esters was associated with decreased sleep duration across daytime, nighttime, and total sleep over a 24-hour period (e.g., benzyl butyl phthalate exposure was associated with lower expected nighttime sleep duration (Multiplicative Change: 0.77, 95% Confidence Interval: 0.61, 0.95). Results among 2-month-olds were similar when exposure was assessed as a mixture. Associations were largely null at older ages across all sleep outcomes. Significance: Prenatal SVOC exposure may have significant impacts on sleep duration during early infancy. Future studies should assess how these differences relate to broader measures of sleep health.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.23.26368579",
-   "title": "Sources of protein in UK adults following contemporary plant-based diets: findings from the Feeding the Future (FEED) Study",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368579v1",
-   "authors": [
-    "Lawson, I.",
-    "Bell, W.",
-    "Key, T. J.",
-    "Papier, K."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.23.26368579 v1",
-   "primary_category": "epidemiology",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "intermediate",
-    "one_liner": "Cross-sectional analysis of the UK Feeding the Future (FEED) cohort (n=6,113) quantifying the food sources of protein across omnivore, flexitarian, pescatarian, vegetarian and vegan diets and the share of each group meeting the estimated average requirement (EAR) for protein, with and without under-reporters excluded.",
-    "plain": "This study looks at where protein comes from in the diets of about 6,100 UK adults who eat in different ways, from meat-eaters to vegans. The researchers estimated how much of each person's protein came from different food groups, and how many people got less protein than a basic daily need. Few people fell short, and most of the apparent shortfall among vegetarians and vegans disappeared once people who likely under-reported their food intake were removed.</plain>\n<parameter name=\"why\">Plant-based eating is becoming more common, and people often ask whether it provides enough protein. This paper gives a detailed, food-by-food picture for a large UK group, which is useful for nutrition guidance. The text reports only dietary questionnaire data, so it describes associations and reported intake rather than what people actually absorbed or how their health fared.</plain>\n<parameter name=\"background\">- Protein is built from amino acids and is needed for growth, repair and maintenance of tissue.\n- The estimated average requirement (EAR) is the intake level expected to meet the needs of half of people in a group; it is not a personal target.\n- Cross-sectional means data were collected at one point in time, so no cause and effect can be drawn.\n- Food frequency questionnaire: a survey asking how often people eat listed foods, used here to estimate intake.\n- Under-reporters: people whose recorded energy intake looks implausibly low compared with their likely needs, suggesting incomplete reporting.\n- Plant-based meat alternatives and dairy alternatives are manufactured products (for example, tofu-like or soy-based foods); legumes and pulses are beans, peas and lentils.",
-    "why": ""
-   },
-   "abstract": "Objective To identify and quantify sources of protein intake in United Kingdom (UK) adults following different diets, and assess how these sources contribute to meeting protein requirements. Design Cross-sectional analysis of the Feeding the Future Study (FEED), a UK cohort recruited in 2022-2023. Dietary intake was assessed using an online food frequency questionnaire. We calculated the percentage contribution of food groups to daily protein intake, and the proportion of participants meeting the estimated average requirement (EAR) for protein, with and without exclusion of under-reporters. Setting A contemporary cohort of UK adults. Participants 6,113 adults: 1,540 omnivores, 1,322 flexitarians, 547 pescatarians, 1,212 vegetarians, and 1,492 vegans. Results Grains contributed 10-30% of total protein intake across all groups. Dairy contributed 12.9-14.2% in non-vegan groups, while plant-based dairy alternatives contributed less in vegans (7%), mainly from soy milk (4.3%). Other major contributors (>10%) were meat for omnivores (33.0%) and flexitarians (13.5%); fish for pescatarians (14.9%); plant-based meat alternatives for vegetarians (12.0%); and plant-based meat alternatives (15.0%), legumes and pulses (10.5%), and nuts and seeds (10.5%) for vegans. The proportion below the protein EAR ranged from 1.9% in omnivores to 14.0% in vegans, falling to 0.01% and 3.6% respectively, after excluding under-reporters. Conclusions Grains were a major contributor to protein intake across all diet groups, as was dairy in all non-vegan groups. Protein sources were more varied in non-omnivorous groups, particularly vegans. Few participants fell below the protein EAR and the higher proportions among vegetarians and vegans were largely attenuated after excluding under-reporters.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.23.26368185",
-   "title": "Meta-analysis of Sequencing Data Identifies Candidate Endometrial Cancer Susceptibility Genes",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368185v1",
-   "authors": [
-    "Laker, M.",
-    "O'Mara, T. A.",
-    "Spurdle, A. B.",
-    "Tischkowitz, M.",
-    "Pharoah, P. A.",
-    "Davidson, E. J.",
-    "Easton, D.",
-    "Antoniou, A. C.",
-    "Yang, X."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.23.26368185 v1",
-   "primary_category": "epidemiology",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Endometrial cancer is a cancer of the lining of the womb (uterus).\n- Genes are instructions for building proteins; a \"variant\" is a spelling change in a gene.\n- Protein-truncating variants (PTVs) cut a protein short and often disable it; missense variants (MSVs) swap one building block for another, and only some are predicted to be harmful.\n- Burden tests compare how often rare variants in a gene appear in cases versus controls.\n- RR (relative risk) compares how much more likely someone with the variant is to develop the cancer; wide confidence intervals signal uncertainty.\n- Exome-wide significance is a strict statistical threshold used to correct for testing thousands of genes at once.\n- Mismatch repair genes (MSH2, MSH6, MLH1) are already known to raise risk of Lynch syndrome-related cancers.",
-    "difficulty": "research-level",
-    "one_liner": "A burden-test meta-analysis of rare protein-truncating and missense variants in 2,675 endometrial cancer cases and 160,654 controls from UK Biobank and 100,000 Genomes Project, reporting known and candidate susceptibility genes.",
-    "plain": "Endometrial cancer is the most common gynaecological cancer in wealthy countries, but its inherited causes are only partly known. The researchers looked at rare genetic changes across the protein-coding part of the genome in thousands of people with and without the cancer, asking which genes carry changes linked to higher risk. They confirmed the known risk genes MSH6, MLH1, MSH2 and PTEN and reported about 19 further genes, such as PHKG2, that they describe as candidates needing confirmation.",
-    "why": "Identifying inherited risk genes could eventually help find people at higher risk for screening or counselling. The text itself frames the new genes as preliminary candidates that still need replication in other studies, so their clinical value is not yet established."
-   },
-   "abstract": "BackgroundEndometrial cancer is the most common gynaecological malignancy in high-income countries, yet its genetic architecture remains incompletely understood. While pathogenic variants in mismatch repair genes are well-established contributors, the role of rare variants in other genes has not been systematically characterized. MethodsWe evaluated associations between rare genetic variants and endometrial cancer risk based on 2,675 cases and 160,654 controls from the UK Biobank and the 100,000 Genomes Project. Gene-level associations were assessed using burden tests, with protein-truncating variants (PTVs) and missense variants (MSVs) predicted to be deleterious analysed separately. ResultsEndometrial cancer (EC) risk associations were observed for three established EC susceptibility genes in the rare PTV analysis: MSH6 (RR = 36.6, 95% CI 25.9-51.8), MLH1 (RR = 52.5, 95% CI 21.3-129.4) and MSH2 (RR = 13.0, 95% CI 6.0-28.2). In the rare MSV analysis, PTEN was also significantly associated with EC risk (RR = 9.7, 95% CI 4.0-23.7). Beyond these established susceptibility genes, exome-wide significance was observed for 19 additional genes in the PTV analysis, including PHKG2 (RR = 29.8, 95% CI 9.6-92.8), and eight additional genes in the MSV analysis. ConclusionThis study identifies novel candidate genes associated with endometrial cancer risk, providing a foundation for future replication studies.",
    "source": "medrxiv"
   }
  ]

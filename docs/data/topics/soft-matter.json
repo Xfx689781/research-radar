@@ -1,6 +1,6 @@
 {
  "slug": "soft-matter",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.40136",
@@ -827,57 +827,6 @@
     "why": "If the model holds, it suggests charged colloidal crystals could be a tunable testbed for fluctuation-driven transitions, with peak position, peak width and real-space decay offering measurable links to one underlying description. The text does not include any experimental comparison, so whether these predictions match real suspensions is unknown from this text alone."
    },
    "abstract": "The Brazovskii mechanism describes fluctuation-induced first-order transitions associated with soft modes on a finite-wave-vector shell. Here we derive a Gaussian shell-softening kernel for charged colloidal crystals from screened electrostatic softening and nonlocal elastic rigidity, using the scalar dilation field $\\theta=\\nabla\\cdot\\mathbf u$ as the order parameter. A finite-range central-force lattice supplies the positive strain-gradient term, and Gaussian integration of the electrostatic field supplies the screened softening term. The kernel reaches its Gaussian spinodal at $\\xi_c=(1+\\sqrt{\\gamma})^2$ and yields the onset period $L\\approx2\\pi\\sqrt{\\ell\\lambda_D}$. The structure-factor width scales as $(\\xi_c-\\xi)^{1/2}$; a full-kernel numerical fit over a finite interval gives exponent $0.502$. The same kernel predicts a Fisher--Widom boundary and explicit oscillation and decay wave vectors. Peak position, peak width, and real-space decay are therefore related experimental probes of one microscopic action. Since particle charge, ionic strength, and lattice interactions provide distinct controls, these results establish charged colloidal crystals as a third soft-matter Brazovskii platform alongside liquid crystals and block copolymers.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34194",
-   "title": "Length-scales and fractal scaling in dairy gels: comparisons of the insights from ultra-small angle neutron scattering and rheology",
-   "url": "https://arxiv.org/abs/2611.34194",
-   "authors": [
-    "Koduvayur A. Ramya",
-    "Liliana de Campo",
-    "Markus Strobl",
-    "Fran\\c{c}ois Bou\\'e",
-    "Christopher J. Garvey"
-   ],
-   "label": "arXiv:2611.34194v1",
-   "primary_category": "cond-mat.soft",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Gel: a semi-solid network that holds its shape and resists flow.\n- Fractal dimension: a number describing how a branching, self-similar structure fills space; it relates to how the network scales from small to large sizes.\n- Correlation length: the distance over which the self-similar pattern holds.\n- Scattering (USANS): shining neutrons on a sample and reading the pattern of deflected neutrons to infer structure at a given size range; \"q\" is the scattering vector, where low q means large length scales.\n- Rheology: measuring how a material deforms and flows under applied force; oscillatory rheology gives elastic (solid-like) and viscous (liquid-like) responses and a gelation time.\n- Casein micelles: the protein particles in milk that aggregate to form the gel.\n- Scaling models: equations relating structure at one size to bulk stiffness.",
-    "difficulty": "research-level",
-    "one_liner": "Compares fractal structure of acid- and rennet-induced dairy casein gels, measured by ultra-small-angle neutron scattering over ~60 nm to 15 µm, with bulk rheology interpreted through Shih-Wu-Morbidelli scaling models.",
-    "plain": "This paper studies how milk protein gels, such as the basis of yogurt and cheese, are built at small scales and how that structure sets their firmness. The authors made gels from reconstituted skim milk in two ways, by acid and by the enzyme rennet, and used a neutron-scattering method to look at structures roughly 60 nanometres to 15 microns across. They then linked those structural measurements to the gels' measured stiffness.",
-    "why": "Understanding how particles cluster into fractal networks helps explain the texture of foods and other particulate gels, so the link between structure and mechanical behaviour is useful. The text reports that the two techniques give similar fractal dimensions but different length sizes, and the authors say this leaves room to refine the models; the wider significance beyond dairy is not stated in the text."
-   },
-   "abstract": "A key structural parameter that dictates the textural properties of a particulate gel is the fractal dimension (Df) of the network indicating self-similarity within the spatial range defined by the correlation length (xi). In this study dairy gels are formed from reconstituted skim milk at defined CM volume fractions via two different mechanisms: acidification, and enzymatic (rennet)-induction. Oscillatory rheology is performed to obtain the gelation times, the time-scale for the maturation of mechanical properties of the gel, and the viscoelastic properties of the gel. A direct probe of gel structure is ultra-small-angle neutron scattering (USANS) examining length-scales from approximately 60 nm up to 15 microns. Structural information is extracted from USANS of matured gels by comparing the measured differential scattering cross-section with that calculated from a model constrained by the sample composition. Time-scales for structural equilibration from USANS perspective were shorter than the rheological gelation time for both gels. Rheological scaling theories are utilized to relate the microstructure to their bulk mechanical properties. We show that the fractal scaling at low-q (scattering vectors), due to aggregation of CM, extracted from the USANS at the longest timescales is described by a power-law density-density correlation function, and that rheology relates - through Shih-Wu-Morbidelli models - the local elasticity both within and between the fractal flocs formed by these particles over different size ranges to the bulk moduli of the gels. There are similar values of fractal dimensions from both techniques but different sizes attributed to the complex fractal evolution during dairy gelation, which leaves space to refinements of the models.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33526",
-   "title": "Soft Matter, Hard Rules: Emulsions Follow the Laws of Granular Suspension Rheology",
-   "url": "https://arxiv.org/abs/2611.33526",
-   "authors": [
-    "Wenjun Chen",
-    "Eric De Giuli",
-    "Matthieu Wyart",
-    "Yo\\\"el Forterre",
-    "Jasna Bruji\\'c",
-    "Bloen Metzger"
-   ],
-   "label": "arXiv:2611.33526v1",
-   "primary_category": "cond-mat.soft",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Emulsion: droplets of one liquid dispersed in another (e.g. oil in water).\n- Rheology: the study of how materials flow and deform under stress.\n- Volume fraction (φ): the share of the total volume occupied by droplets.\n- Jamming: the point where particles are packed so densely that they can no longer flow freely.\n- Osmotic pressure (Π): the pressure that pushes water through a membrane; here used as a control knob that squeezes droplets.\n- Power-law divergence: viscosity or stress grows as a fixed power of the distance to the jamming point.\n- Herschel-Bulkley model: a common empirical rule for materials with a yield stress and shear-thinning flow.\n- Granular suspension: particles such as grains or solid spheres suspended in a fluid.",
-    "difficulty": "research-level",
-    "one_liner": "By imposing osmotic pressure instead of droplet volume fraction, the authors show that dense emulsion rheology collapses onto a pressure-dependent jamming point and a granular-style power-law divergence, yielding parameter-free constitutive relations that cover Newtonian, yield-stress and shear-thinning behaviour.",
-    "plain": "Emulsions are mixtures of tiny oil droplets in water, used in foods, medicines and bioengineering, and it is hard to predict how they flow. The authors used a newly developed instrument, the Capillarytron, to control the squeezing of droplets by osmotic pressure (the pressure that drives water across a membrane) rather than by how much space the droplets fill. They report that, once measured relative to the point where the droplets get packed too tightly to move freely, data from both control methods line up on one simple curve, much as granular suspensions such as sand-in-liquid mixtures do.",
-    "why": "If the claim holds, a single framework could describe flow across several soft materials and explain the Herschel-Bulkley model (a standard description of materials that need a push before they flow) by giving its fitted parameters a physical meaning. The authors also suggest links to rigidity transitions in biological tissues, but the text only raises this as a perspective, so that connection remains untested here."
-   },
-   "abstract": "The flow of dense emulsions underlies applications from food and pharmaceutical processing to bioengineering, yet their rheology remains difficult to interpret under conventional volume-imposed conditions. Here, we change the control variable to osmotic-pressure using a recently developed instrument -- the Capillarytron. This approach reveals a unified rheological structure where the osmotic pressure $\\Pi$, by controlling droplet deformation, sets a pressure-dependent jamming volume fraction. When expressed in terms of the distance to this jamming point, all rheological data -- spanning both $\\Pi$- and $\\phi$-imposed measurements -- collapse onto a single power-law divergence, akin to granular suspensions. The resulting constitutive relations provide a predictive, parameter-free description of emulsion rheology across Newtonian, yielding, and shear-thinning regimes. Together with recent results on soft spheres, our findings point to a unifying paradigm: Soft amorphous materials -- from soft spheres to emulsions and likely foams -- obey the same hard rules as granular suspensions, with softness entering through a pressure-dependent jamming point. This framework rationalizes Herschel-Bulkley rheology, assigns its parameters microscopic meaning, and opens perspectives on rigidity transitions in soft, deformable systems, including biological tissues.",
    "source": "arxiv"
   }
  ]

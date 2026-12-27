@@ -1,6 +1,6 @@
 {
  "slug": "information-theory",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.40124",
@@ -772,52 +772,6 @@
     "why": "Codes whose checks touch few bits (low-density) are easier to build in hardware, so families with growing distance and dimension are a relevant step for quantum error correction. The text does not compare these codes to other known families or report hardware or performance results, so its practical significance is unclear from this text alone."
    },
    "abstract": "Generalized Bicycle (GB) codes form an important class of quantum error-correcting codes constructed within the Calderbank-Shor-Steane (CSS) framework using block-circulant matrices. In this work, we study the polynomial description of GB codes to obtain explicit characterizations of their stabilizers and logical operators, and derive a formula for the minimum distance in terms of polynomial weights. Using this framework, we prove a distance lower bound for a broader construction and prove equality in two parameter regimes. We present explicit constructions of infinite families of GB codes with weight-$6$ stabilizer generators, arising from an asymmetric $(2,4)$ split of row weights in the two circulant blocks. These constructions preserve the low-density parity-check (LDPC) property and achieve dimension and minimum distance both growing as $\\Theta(n^{1/3})$, where $n$ denotes the blocklength.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34468",
-   "title": "Exponential Analysis for Trace-Distance Errors in Quantum Information Theory",
-   "url": "https://arxiv.org/abs/2611.34468",
-   "authors": [
-    "Hao-Chung Cheng",
-    "Li Gao",
-    "Shi-Bing Li",
-    "Hongsen Qiu"
-   ],
-   "label": "arXiv:2611.34468v1",
-   "primary_category": "quant-ph",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Quantum states: descriptions of quantum systems, often mixed, written as density matrices.\n- Trace distance: a measure of how distinguishable two quantum states are, between 0 and 1.\n- Reliability function: the exponent describing how quickly the error probability falls as the block length grows.\n- Strong converse exponent: the exponent describing how quickly success vanishes when the transmission rate is pushed past the limit.\n- Soft covering and convex splitting: protocols that make a random set of states look like a target state.\n- Privacy amplification: shrinking a partly secret key so an eavesdropper who has quantum side information learns almost nothing.\n- Decoupling: randomising a system so that it becomes uncorrelated with a part of itself or with a reference.\n- Sandwiched and Petz Rényi information: families of entropy-like quantities that generalise Shannon information to quantum states.\n- Quantum hypothesis testing: deciding which of two quantum states a system is in, the tool linking these errors to the exponents.",
-    "difficulty": "research-level",
-    "one_liner": "The paper determines exact exponential rates (reliability functions and strong converse exponents, in the i.i.d. setting) at which trace-distance errors vanish or blow up for classical-quantum soft covering, privacy amplification, convex splitting, and Haar-random decoupling, with formulas in terms of sandwiched and Petz Rényi information.",
-    "plain": "This paper is about how fast the error shrinks when quantum information is scrambled, shared, or hidden. The errors are measured with \"trace distance,\" a standard way of asking how easily two quantum states can be told apart. The authors work out the exact exponential rates at which these errors fall (and, in the other regime, rise) for several standard quantum protocols when many copies are used.",
-    "why": "Exact error exponents tell engineers and theorists precisely how many resources a protocol needs for a given reliability, which matters for secure communication and quantum data processing. The text does not say how these results will be used in practice, so their wider impact is unclear from this summary alone."
-   },
-   "abstract": "We study the trace-distance error in classical-quantum soft covering, privacy amplification against quantum side information, convex splitting, and decoupling by a Haar-random unitary followed by partial trace. In the independent and identically distributed setting, we determine exact reliability functions and strong converse exponents for soft covering with independent codewords, uniform convex splitting, and Haar partial-trace decoupling. For privacy amplification, we determine the exact reliability function for independent random binning and the exact strong converse exponent for every two-universal hash ensemble. The reliability and strong converse formulas involve sandwiched and Petz-R\\'enyi information, respectively. The proofs connect trace-distance errors to quantum hypothesis testing, using Rosenthal inequalities for sums of random matrices in the reliability analysis and conditional second-moment bounds for the strong converses.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33318",
-   "title": "What Must LLM Agents Communicate? From Information Loss to Communication Failures",
-   "url": "https://arxiv.org/abs/2611.33318",
-   "authors": [
-    "Yi-Yun Chu",
-    "Xiaobin Shen"
-   ],
-   "label": "arXiv:2611.33318v1",
-   "primary_category": "cs.MA",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Multi-agent LLM system: several language-model instances that each see part of a problem and exchange messages.\n- Information theory: the mathematical study of how much information can be stored, sent, and lost.\n- Communication complexity: a field asking how many bits two or more parties must exchange to compute a joint answer.\n- Sufficiency: whether a message keeps all the information needed for the final decision.\n- Information loss: information discarded when an agent compresses its evidence into a summary, such as a probability report.\n- Query-first interaction: an agent first states what it needs to know, so others send only relevant evidence.",
-    "difficulty": "research-level",
-    "one_liner": "A framework drawing on information theory and communication complexity that asks what messages LLM agents must exchange so a team can make accurate joint predictions when evidence is spread across them, tested with controlled experiments and message-level analysis.",
-    "plain": "Several AI agents may each hold a piece of the evidence needed for a decision, and together they may have enough to decide well, yet still fail to do so. The paper asks what those agents must tell each other, and when talking back and forth actually helps. The authors compare theoretical limits on how much information gets lost with the results of controlled experiments.",
-    "why": "Multi-agent LLM systems are increasingly used for joint reasoning, so knowing whether failures come from fundamental limits or from poor communication habits matters for designing them. The link to communication complexity and information loss gives the work a principled footing, though the text alone does not show how broadly the findings generalize beyond the authors' experiments."
-   },
-   "abstract": "When evidence is distributed across LLM agents, a team may collectively possess all the information needed for a decision yet fail to use it effectively. What must agents communicate for accurate joint predictions, and when does interaction help? We study three requirements for effective communication: sufficiency of the information conveyed, selection of relevant evidence, and utilization of received information. Drawing on information theory and communication complexity, we develop a framework that combines theoretical benchmarks with controlled experiments and message-level analyses. We find that local probability reports can discard essential information, with theoretical information loss closely matching observed performance penalties. Query-first interaction improves predictions when relevant evidence depends on a private query, but compact one-shot representations can eliminate this advantage. Even when sufficient information is communicated, agents may fail to select or use it correctly. Together, these findings distinguish fundamental communication limits from failures in how LLM agents communicate and use information.",
    "source": "arxiv"
   }
  ]

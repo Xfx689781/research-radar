@@ -1,6 +1,6 @@
 {
  "slug": "control-systems",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.40082",
@@ -793,49 +793,6 @@
     "why": "Drones often need to brake hard near obstacles, and doing so can push motors to their limits and leave no spare lift, so a method that trades these demands explicitly may matter for safe autonomous flight. The reported gains come from software-in-the-loop simulation only, with no flight hardware results in the text, so their practical strength is not yet established."
    },
    "abstract": "Quadrotors near thrust and body-rate limits in corridors must maintain lateral clearance and altitude safety under crosswinds, disturbances, and actuation delays. Urgent lateral braking tilts the airframe to redirect thrust for obstacle avoidance, reducing vertical lift margin and pushing motors toward saturation. We propose Budget-CBLF, a two-stage quadratic program (QP) safety filter that layers a recovery-aware energy-limiting control barrier function (CBF) above a lateral control-barrier-Lyapunov function (CBLF) and a vertical high-order CBF (HOCBF). The energy constraint bounds attitude-and-rate energy while dynamically expanding its budget during urgent recoveries and releasing it at a controlled rate, preserving primary safety slacks. Exploiting the quadrotor's structure, we derive exact closed-form pointwise compatibility conditions via linear programming duality in at most three scalar evaluations, plus an authority-loss bound, a convex tradeoff frontier, and practical invariance and return-time guarantees under execution residuals. In PX4/AirSim software-in-the-loop (SITL) tests under Niigata wind fields, Budget-CBLF achieves 29.8% shorter boundary exposure than HOCBF and over 95% less oscillation than FxT-CBF. Compared with Base-CBLF under adversarial roll, it reduces peak lateral offset by 10.38%, vertical slack by 49.5%, and pulse-width modulation (PWM) saturation by 80.02%. These results confirm that Budget-CBLF provides stronger safety and actuator protection under disturbances.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33514",
-   "title": "Model Predictive Control of a Multirotor UAV with a Cable-Suspended Payload: A Comparison of Shifted and Transformer-Based Warm Starts",
-   "url": "https://arxiv.org/abs/2611.33514",
-   "authors": [
-    "Athanasios Zeris"
-   ],
-   "label": "arXiv:2611.33514v1",
-   "primary_category": "cs.RO",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Model predictive control (MPC): at each time step, the controller solves a short optimization problem to pick the best next moves, applies the first one, then repeats.\n- Warm start: giving an iterative optimizer a good initial guess so it converges faster.\n- Sequential convex programming (SCP): a method that solves a hard nonlinear optimization as a series of simpler convex problems.\n- Shifted initialization: reusing the last solution, moved forward one time step, as the next starting guess.\n- Transformer: a neural-network architecture, widely known from language models, here trained to predict control sequences.\n- Cable-suspended payload: a load hanging from a drone by a cable, which swings and makes control harder; the paper models the cable as elastic and the load as a double pendulum.\n- Sampling period: the fixed time interval between control updates; real-time use requires the computation to finish within it.",
-    "difficulty": "research-level",
-    "one_liner": "Compares zero, shifted, and Transformer-predicted initializations for warm-starting a sequential convex programming solver in model predictive control of a multirotor UAV carrying a cable-suspended payload.",
-    "plain": "This paper looks at how to steer a drone that is carrying a load hanging from a cable, while the controller re-plans its moves many times per second. The authors trained a neural network (a Transformer) on solutions from an optimizer and used its guess as the starting point for the optimizer's next calculation. They compared this against simply reusing the previous plan, shifted forward by one step.",
-    "why": "Faster re-planning is a practical concern for controlling aerial vehicles with swinging loads, such as delivery or lifting tasks. The paper's main takeaway is cautionary: in closed-loop runs, the simple shift-and-reuse method was fastest, so a learned warm start is not automatically the better choice. The authors also state that real-time operation was not demonstrated, since computation time exceeded the control sampling period."
-   },
-   "abstract": "This study investigates model predictive control (MPC) of a multirotor drone (unmanned aerial vehicle, UAV) carrying a cable-suspended payload, comparing conventional shifted initialization with Transformer-based warm starting of a sequential convex programming (SCP) optimizer. The controller uses a coupled mechanical model with an elastic cable and a double-pendulum representation of the suspended load. Its formulation includes move-blocked control inputs, finite-difference sensitivities, constrained quadratic subproblems, and input-feasibility projection. A Transformer trained on expert SCP solutions predicts an initial control sequence, which is subsequently refined by the same optimizer used for the conventional methods. Numerical experiments compare zero, shifted, and Transformer initialization under identical controller settings. For independently solved MPC problems, Transformer initialization reduces computation time relative to zero initialization. In sequential closed-loop simulations, however, shifting the preceding optimized control sequence provides the lowest computation time, while all three methods produce similar tracking behavior. These findings emphasize the importance of comparing learned warm starts with conventional initialization methods that reuse previous MPC solutions. The measured optimization times exceed the control sampling period; consequently, real-time implementation is not demonstrated. Keywords: Model predictive control; sequential convex programming; Transformer; warm start; cable-suspended payload; multirotor drone.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34558",
-   "title": "Decentralized Control Barrier Function Filters for Frequency Containment With Inverters",
-   "url": "https://arxiv.org/abs/2611.34558",
-   "authors": [
-    "Damola Ajeyemi",
-    "Emiliano Dall'Anese"
-   ],
-   "label": "arXiv:2611.34558v1",
-   "primary_category": "eess.SY",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Grid frequency: the rate at which AC electricity alternates; it drops when load exceeds generation and rises when generation exceeds load.\n- Primary frequency control: automatic local responses that limit the initial frequency swing.\n- Grid-following (GFL) inverter: a power electronic converter that tracks the grid's voltage and frequency rather than setting them.\n- Control barrier function (CBF): a mathematical tool that defines a \"safe\" region and enforces that the system never leaves it.\n- Quadratic program (QP): an optimization problem with a quadratic cost and linear constraints, solved at each time step to pick the least intrusive safe action.\n- Forward invariance: the property that a system starting in the safe set stays there.\n- Decentralized: each device acts on local information only, with no central controller.\n- Electromagnetic-transient (EMT) model: a detailed, high-fidelity simulation of fast electrical dynamics.",
-    "difficulty": "research-level",
-    "one_liner": "The paper designs decentralized, dynamic control-barrier-function safety filters that sit on grid-following inverters and keep grid frequency within admissible limits during generation-demand imbalances, with error bounds relative to an idealized centralized filter validated on the IEEE 39-bus system with an electromagnetic-transient model.",
-    "plain": "Power grids must keep their frequency near 50 or 60 Hz, and sudden mismatches between supply and demand push it away from that value. This paper proposes a \"safety filter\" that adjusts inverters (the electronic interfaces that connect solar, batteries and other sources to the grid) so frequency stays within set limits, on top of the usual primary control. The authors first derive an ideal, centralized version, then approximate it with simpler filters that each inverter can run using only its own local frequency measurements.",
-    "why": "Inverter-based resources are replacing synchronous generators, which weakens the grid's natural frequency support, so local, verifiable safety layers of this kind may matter for grid operation. The text reports bounds on how far the practical filter's behavior can drift from the ideal one, which is the main claim worth checking; its real-world impact beyond the simulated test system is not shown in the text."
-   },
-   "abstract": "This paper addresses the design of safety filters for grid-following (GFL) inverters in power transmission systems. The goal of the filters is to constrain frequency nadir and zenith following generation-demand imbalances, by supplementing primary frequency control. Using a reduced electromechanical model and control barrier functions (CBFs), we define an ideal filter through a convex quadratic program (QP). The ideal QP filter renders the set of admissible frequencies forward invariant; however, its direct implementation is impractical, as it requires centralized implementation and model-based computation. We then use a dual proximal formulation and a two-time-scale implementation to obtain decentralized dynamic filters that can be implemented at each inverter and use only local frequency and rate-of-change-of-frequency estimates. To assess the performance and the ability to regulate frequency, we derive bounds on the distance between state trajectories under the dynamic and ideal CBF filters. The bounds quantify the effects of the filter time constant, initialization, load variation, and frequency estimation errors, and provide estimates of possible frequency-limit violations. We validate the proposed method on the IEEE 39-bus system using a high-fidelity electromagnetic-transient (EMT) model.",
    "source": "arxiv"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "slug": "fluids-plasma",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.39968",
@@ -831,54 +831,6 @@
     "why": "Violent fragmentation is central to spray, atomization and blast-related engineering, and the text suggests that orderly small-scale wave turbulence may coexist with it rather than being replaced. The connection to practical breakup models is not established in the text, so its implications for those models remain unclear."
    },
    "abstract": "Whether a liquid interface fragmenting under strong aerodynamic forcing is turbulent remains unclear. The edge of liquid jets fragmented by blast waves (Weber number $We \\sim 10^{3}-10^{5}$) reveals two components. Sparse shock-like jumps, formed by interface steepening and folding, set $k^{-2}$ wavenumber spectra and Burgers-like intermittency. Between them, the interface is nearly Gaussian and relaxes toward the capillary Kolmogorov--Zakharov spectrum $k^{-15/4}$, with intrinsic frequency spectra that follow capillary dispersion. Capillary wave turbulence may therefore persist beneath catastrophic fragmentation.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33412",
-   "title": "Point vortex dynamics influenced by the surface motion",
-   "url": "https://arxiv.org/abs/2611.33412",
-   "authors": [
-    "Delia Ionescu-Kruse",
-    "Rossen I. Ivanov",
-    "Michail D. Todorov"
-   ],
-   "label": "arXiv:2611.33412v1",
-   "primary_category": "nlin.PS",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Free surface: the upper boundary of a fluid, such as the top of a pond or sea.\n- Point vortex: an idealized, infinitely small whirlpool-like swirl of fluid, treated as a single point.\n- Solitary wave (soliton): a single wave hump that keeps its shape and speed as it travels.\n- Boussinesq regime: an approximation for long, shallow, low-amplitude waves, where simpler equations replace the full fluid equations.\n- Ordinary differential equations (ODEs): equations describing how a few quantities change over time, here used for the vortex's position.\n- Vortex strength: a number measuring how strongly the fluid circulates around the vortex.",
-    "difficulty": "research-level",
-    "one_liner": "A mathematical study of a coupled system in which a free fluid surface (with long, small-amplitude waves in the Boussinesq regime) interacts with a point vortex inside the fluid, showing that surface solitary waves survive the interaction and that the vortex motion can be reduced to decoupled ODEs.",
-    "plain": "This paper looks at what happens when a swirling point of fluid rotation sits beneath a water surface that carries waves. The authors model the surface and the vortex together, using equations that apply to long, gentle waves. They report that solitary waves (single rolling humps that travel without spreading) keep their shape for a wide range of vortex strengths, and that a simpler version of the model can describe the vortex's motion on its own.",
-    "why": "It gives a mathematically tractable picture of how a surface wave and an underlying vortex affect each other, which may matter for understanding nearshore flows or wave-vortex interactions. The text does not say how far these results carry over to real water, so the practical reach is uncertain."
-   },
-   "abstract": "We study a coupled system of differential equations, which models the dynamics of fluid with a free surface and a point vortex in the body of the fluid. For long surface waves of small amplitude, the effects of the interaction between the waves and the point vortex are modeled within the framework of the Boussinesq regime. It turns out that the solitary waves on the surface are not destroyed by the interaction with the vortex, and, as a matter of fact, the solitary waves remain practically unaffected for a significant range of the vortex strength. As a result, a further simplification of the model is proposed, where the vortex motion under solitons propagating on the surface is determined from a system of decoupled ordinary differential equations.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34717",
-   "title": "A 2D fluid model in BOUT++/Hermes-3 for simulating detached divertor plasmas in tokamaks",
-   "url": "https://arxiv.org/abs/2611.34717",
-   "authors": [
-    "Malamas Tsagkaridis",
-    "Ben Dudson",
-    "Mike Kryjak",
-    "Nami Li",
-    "Xueqiao Xu"
-   ],
-   "label": "arXiv:2611.34717v1",
-   "primary_category": "physics.plasm-ph",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Tokamak: a doughnut-shaped magnetic device that confines hot plasma for fusion research.\n- Divertor: the region at the bottom of the tokamak where exhaust plasma hits target plates.\n- Detachment: a state where the plasma is cooled and pulled away from the target plates, lowering heat loads.\n- Fluid model: treats plasma as a continuous fluid with density, temperature and velocity, rather than tracking individual particles.\n- Fixed-fraction impurity radiation: a simplified way of modeling cooling by adding a set share of an impurity gas (here nitrogen) that radiates energy.\n- Steady-state solver and preconditioner: numerical methods that find an unchanging solution of large equation systems faster; the preconditioner helps the linear algebra converge.\n- Separatrix density: the plasma density at the boundary between confined and exhaust plasma, used as an input control.\n- Ion saturation current: a measured electrical current at the target that indicates how much plasma arrives there.",
-    "difficulty": "research-level",
-    "one_liner": "A two-dimensional fluid model in BOUT++/Hermes-3 is used to simulate detached divertor plasmas in a DIII-D tokamak discharge, with an improved PETSc SNES steady-state solver and comparison of sparse preconditioners (STRUMPACK ILU preferred, about 5x faster than HYPRE-based setups in the cases studied).",
-    "plain": "Fusion reactors need a way to keep the exhaust plasma from damaging the metal surfaces that absorb it, and one strategy is \"detachment,\" where the hot plasma is cooled near those surfaces before it arrives. This paper describes a computer model of that cooling process for a real experiment at the DIII-D fusion device, and it also reports how to make the model's calculations run faster. The authors adjust the model to match measured upstream conditions, add nitrogen gas to cool the plasma, and track where energy and particles are gained and lost. They also show that, as the plasma density at the edge is raised, the temperature at the target drops and the measured ion current eventually levels off, as expected for detachment.",
-    "why": "Reliable simulations of detachment matter for designing future high-power tokamaks, where controlling heat loads on divertor surfaces is a central engineering problem. The solver speedup is a practical result for anyone running these large simulations, though the text reports it only for the cases considered, so its general reach is not yet shown."
-   },
-   "abstract": "Detached divertor operation is essential for controlling target heat fluxes in future high-power tokamaks. We present a two-dimensional fluid model implemented in BOUT++/Hermes-3 for simulating detached divertor plasmas with plasma-neutral interactions and fixed-fraction impurity radiation. We report improvements to the PETSc SNES-based steady-state solver used for two-dimensional axisymmetric transport simulations with fluid neutrals and assess the performance of several sparse-solver preconditioning strategies. For the cases considered here, STRUMPACK used as an ILU preconditioner with low-rank compression provides the most favorable performance, reducing the linear-to-nonlinear iteration ratio and achieving approximately a fivefold speedup relative to \\HYPRE{}-based configurations. The optimized solver is then applied to DIII-D shot $\\#174287$ at 4000~ms to characterize detached divertor conditions. Cross-field transport coefficients are adjusted to reproduce upstream experimental profiles, and detachment is modeled using nitrogen fixed-fraction radiation. Steady-state particle and energy balances are evaluated by decomposing the density and pressure equations into their transport and source terms. In the outer divertor, electron energy losses are dominated by ionization and impurity radiation, while ion energy losses occur mainly through collisional transfer to electrons. An upstream separatrix density scan shows decreasing target electron temperature and a rollover of the integrated target ion saturation current at higher $n_{e,\\mathrm{sep}}$ consistent with expected detachment trends. These developments establish a foundation for future multispecies simulations. Hermes-3 is publicly available on GitHub under the GPL-3 open-source license.",
    "source": "arxiv"
   }
  ]

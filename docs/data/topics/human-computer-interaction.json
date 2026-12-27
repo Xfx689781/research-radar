@@ -1,6 +1,6 @@
 {
  "slug": "human-computer-interaction",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.40059",
@@ -838,62 +838,6 @@
     "why": "Designers of driver-assistance and traffic displays need ways to show uncertainty about where vehicles will go, and this work offers evidence from controlled experiments that showing the full spread of possibilities helps people. The text does not say how these results transfer to real vehicle interfaces, so that link remains an open question."
    },
    "abstract": "Distributions of vehicle trajectories through mixed urban/rural environments are challenging to visualize for a number of reasons. To assess which candidate visualizations of trajectories might support better task performance across the course of practice, we conducted two online experiments with human participants. In each experiment, participants completed a trajectory interception task in one of five possible visualization conditions. In the first experiment (N=256), after substantial improvements in task performance due to practice, the spaghetti plot and density contour plot slightly out-performed two visualizations that showed a single most likely trajectory, with all four far out-performing a visualization that showed only the start- and end-points for each trajectory. Experiment 2 (N=250) used a more complex version of the task, with results indicating that the spaghetti and density contour visualizations substantially out-performed the others. Taken together, these findings illustrate the advantages of visualizations that explicitly represent the distribution of trajectories, rather than showing only a single most likely trajectory. The surprisingly similar performance of the spaghetti and density contour visualizations following practice suggest that performance differences among distributional displays might be short-lived when participants have the opportunity to learn from iterated task performance with feedback.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34945",
-   "title": "MidasTUI: Instant Tangible User Interfaces for Wearable Displays using Everyday Objects",
-   "url": "https://arxiv.org/abs/2611.34945",
-   "authors": [
-    "Wen Ying",
-    "Xuweiyi Chen",
-    "Zezhou Cheng",
-    "Seongkook Heo"
-   ],
-   "label": "arXiv:2611.34945v1",
-   "primary_category": "cs.HC",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "",
-    "one_liner": "MidasTUI turns ordinary objects into temporary input devices for wearable displays by using the headset camera and a Transformer-based temporal classifier to detect hand-object motion, infer the intended input type (slider, mouse, keypad), and map it to an app function.",
-    "plain": "Wearable displays such as smart glasses can show a full workspace, but controlling them usually means waving your hands in the air, which is tiring and gives no physical feedback, or carrying a separate controller. This paper proposes using everyday objects instead: for example, sliding an earbud case across a table can act as a mouse. The system watches the user's hand through the display's camera, works out what kind of control the motion is meant to be, and links it to an action on screen.",
-    "why": "The work addresses a practical usability problem for head-worn displays, and it reports a comparative user study claiming lower physical burden and better perceived usability than mid-air gestures. The text gives no detailed numbers, so the strength of these claims can't be judged from this summary alone; it may matter for how future wearable interfaces handle input.</why>\n<parameter name=\"background\">- Tangible user interface: a control built from physical objects a person can touch, rather than purely on-screen or in-air controls.\n- Wearable display: a head-worn screen (such as smart glasses) that overlays digital content on the real world.\n- Mid-air gestures: hand movements made without touching anything, which can cause arm fatigue and offer no tactile feedback.\n- Temporal classifier: a machine-learning model that labels sequences of sensor data over time; a Transformer is a common neural-network architecture for this.\n- Cross-object and cross-user generalization: whether the system still works on objects and people it was not trained on.</background>\n<parameter name=\"difficulty\">intermediate"
-   },
-   "abstract": "While wearable displays can bring digital workspaces anywhere, interaction remains limited by mid-air gestures that lack tactile feedback and induce fatigue, or controllers that are cumbersome to carry. We present MidasTUI, a system that instantly transforms arbitrary everyday objects into opportunistic tangible user interfaces through brief interaction demonstrations. For example, a user can slide an earbud case across a table as a mouse, enabling opportunistic interaction without carrying a dedicated input device. MidasTUI detects when a user is holding and moving an object using the wearable display camera and a Transformer-based temporal classifier. It then infers the intended input modality (e.g., slider, mouse, keypad) from hand movement and maps the tracked hand-object interaction to an application function. Our evaluations demonstrate reliable cross-object and cross-user generalization. A comparative user study further shows that grounding interaction in everyday objects reduces physical burden and improves perceived usability and control relative to mid-air interaction.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34383",
-   "title": "Towards Democratized Academic LLM Hosting: Practical insights from needs, implementations, and governance across Dutch institutions",
-   "url": "https://arxiv.org/abs/2611.34383",
-   "authors": [
-    "Azza Ahmed",
-    "Sreeparna Deb",
-    "Taylor Stone",
-    "Sven Warris",
-    "Aaron Ding",
-    "Joost Bengsch",
-    "Margriet Cox",
-    "Julio Alexandrino de Oliveira Filho",
-    "Alexandre Strube",
-    "Avishek Anand",
-    "Thomas Abeel",
-    "the Towards Democratized Academic LLM Hosting Workshop Consortium"
-   ],
-   "label": "arXiv:2611.34383v1",
-   "primary_category": "cs.CY",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- LLM (large language model): the kind of AI behind chatbots and text-generating tools.\n- Hosting: running the software on one's own servers or a managed environment, rather than only using a company's website or API.\n- Institutionally governed: the university sets the rules on access, data, and responsible use.\n- Democratized access: making such tools available broadly across an institution, not just to well-funded groups.\n- Socio-technical: involving both technology and the people, rules, and organizations around it.\n- Energy and utilization: how much electricity the hardware uses and how much of its capacity is actually used.\n- Dutch academia: the universities and research institutes in the Netherlands.",
-    "difficulty": "introductory",
-    "one_liner": "A workshop-based synthesis of needs, implementation practices, and governance challenges for institutionally hosted large language model (LLM) services across Dutch academic institutions.",
-    "plain": "Universities increasingly want to run their own AI chatbot-style tools instead of relying only on outside commercial services. This paper reports on a workshop with people from university IT, research support, education, and policy, and summarizes the practices, tensions, and open questions they raised. The text itself is a high-level overview; it does not report measured results.",
-    "why": "Decisions about where and how universities host AI tools touch on cost, energy use, data control, and fairness of access, so practical accounts of these choices are useful to people running or funding such services. The text is a short abstract-level description, so it is hard to judge how deep the findings go; it may be most relevant to research-infrastructure and digital-policy readers."
-   },
-   "abstract": "Academic LLM hosting is emerging as an operational infrastructure domain with recurring socio-technical patterns, tensions, and governance requirements across institutions. Based on a workshop with academic infrastructure, research-support, education, and policy-adjacent stakeholders, this paper synthesizes current practices and open questions around institutionally governed LLM services for Dutch academia. It highlights challenges around deployment models, energy and utilization, governance, tooling, commercial integration, and research and education use cases, and identifies emerging directions for service pathways, coordination, and responsible operation.",
    "source": "arxiv"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "slug": "security-cryptography",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.39922",
@@ -794,54 +794,6 @@
     "why": "As AI systems get deployed, there is growing interest in ways for outsiders to check that a service actually ran the claimed model. The paper reports speedups of up to 50x, 12x and 100x over prior work on proving LLM inference, and its offline/online split also yields a proof of training-like behaviour; how much this matters beyond the prototype is not established by the text."
    },
    "abstract": "With the increasing ubiquity of AI systems comes the need for more robust guarantees with respect to those deployed systems. Cryptographic primitives such as Verifiable Computation are appropriate tools for certifying critical properties about deployed services in general. In this work, we demonstrate for the first time that Tabular Foundation Models (TFMs) can be subjected to Verifiable Computation techniques while maintaining practical performance levels. More precisely, our prototype proves correct classification in the order of seconds. To achieve this, we build off of TabPFN v2, an open-weight TFM, and design an efficient SNARK system to prove its correct execution. Practical efficiency is attained by exploiting the structure of TabPFN v2 to separate our protocol in offline/online phases, where the offline phase proves in-context learning and may be executed once per training set while the online phase supplies proofs of correct inference. Interestingly and of independent interest, this separation yields a new notion of Proof of Learning for free. We provide a detailed discussion on this matter highlighting properties specific to this new notion, which we call Proof of In-Context Learning. We also make use of recent advances in context compression to make gains in online efficiency at a small cost in offline efficiency and accuracy. Our experiments demonstrate online proving times in less than $2$ seconds with proofs smaller than $2$MB verifiable in hundreds of milliseconds. We do not claim zero-knowledge for these proofs. Compared to prior art focused on proving LLM inference in zero-knowledge, this represents an improvement of up to $50\\times$, $12\\times$ and $100\\times$ respectively.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34229",
-   "title": "Evaluating Post-Quantum and Hybrid Signatures for Blockchains: Performance, Storage and Ledger Growth",
-   "url": "https://arxiv.org/abs/2611.34229",
-   "authors": [
-    "Anthony Mikhaiel",
-    "Essam Ghadafi"
-   ],
-   "label": "arXiv:2611.34229v1",
-   "primary_category": "cs.CR",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Digital signature: a cryptographic proof that a message was authorised by the holder of a secret key; blockchains use them to approve transactions.\n- ECDSA: the classical signature scheme used by Bitcoin and Ethereum, vulnerable to a sufficiently large quantum computer.\n- Post-quantum cryptography: schemes designed to resist attacks from quantum computers. The paper tests ML-DSA, Falcon and SLH-DSA.\n- Hybrid signature: a combination that requires both a classical and a post-quantum signature to be valid, as a hedge.\n- Signature and key size: larger values mean bigger transactions and more data stored on the ledger.\n- Verification vs. signing: checking a signature is what every node does repeatedly; signing is done by the user.\n- Ledger growth: the total size of the stored transaction history that every full node must keep.",
-    "difficulty": "research-level",
-    "one_liner": "An empirical benchmark of 13 classical, post-quantum and hybrid digital signature configurations, measuring signing and verification cost, throughput, and key/signature sizes, with projected ledger growth for five public blockchains.",
-    "plain": "Blockchains use digital signatures, which are the locks that prove a transaction came from its owner, and those locks are based on math that a future quantum computer could break. This paper tests a range of replacement locks that are designed to resist quantum computers, plus mixed versions that use both the old and new schemes, in a simulated blockchain. It then estimates what would happen to the size of the recorded history of five major chains if they had used these replacements.",
-    "why": "Migrating blockchains to quantum-resistant signatures is a live question for the systems that hold large amounts of value, so the measured trade-offs matter for planning. The paper's main point is that storage growth, not checking speed, may be the harder problem; the storage figures rest on the authors' stated modelling assumptions, so they are estimates rather than measurements of real networks."
-   },
-   "abstract": "Advances in quantum computing pose a long-term threat to blockchain systems that rely on classical digital signature schemes such as ECDSA. Migrating these systems to post-quantum cryptography introduces practical costs beyond cryptographic security, including larger transactions, higher computational costs and faster ledger growth. We present an empirical evaluation of 13 signature configurations in a common simulated blockchain framework: ECDSA, ML-DSA-44/65/87, Falcon-512/1024, SLH-DSA-SHA2-128s, and six hybrids combining ECDSA with each post-quantum scheme. We measure signing and verification costs, transaction-processing throughput, and signature and public-key sizes, and project the measured overheads onto five public blockchains: Bitcoin, Ethereum, Solana, BNB Smart Chain and TRON. Verification remains inexpensive for the evaluated lattice-based schemes, with Falcon-512 achieving a verification time comparable to ECDSA (30.1 versus 32.8 $\\mu$s). Storage overheads, however, are substantial. Under our modelling assumptions, had the recorded transaction histories used Falcon-512, the most compact post-quantum scheme evaluated, ledger sizes would have been 79--229% larger, depending on the blockchain. Hybrid configurations introduce relatively modest additional storage overhead compared with their standalone post-quantum counterparts, while ECDSA+Falcon-512 approximately doubles the verification cost of standalone Falcon-512. Existing transaction- and script-size limits also present obstacles to straightforward migration in Bitcoin and Solana. Overall, our findings suggest that storage overhead may pose a greater challenge than signature verification costs when migrating blockchain systems to post-quantum cryptography.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34340",
-   "title": "Poisoning Attacks to Local Differential Privacy Protocols for Dynamic Graphs",
-   "url": "https://arxiv.org/abs/2611.34340",
-   "authors": [
-    "Shang Liu",
-    "Yuhan Bao",
-    "Hongbin Zhao",
-    "Yanmei Zhang",
-    "Guan Yuan",
-    "Yang Cao"
-   ],
-   "label": "arXiv:2611.34340v1",
-   "primary_category": "cs.CR",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Dynamic graph: a network whose nodes and edges (connections) change over time, such as a social network.\n- Local differential privacy (LDP): each user adds random noise to their own data before sending it, so the collector never sees raw data, at some cost in accuracy.\n- Data poisoning attack: deliberately feeding false data into a system so that its outputs are wrong.\n- Fake nodes and edges: attacker-created accounts and connections submitted as if they were real users.\n- Graph statistics: summary measures of a network, such as degree (how many connections a node has), estimated for a target node.\n- Absolute gain metric: the paper's measure of total deviation of estimates from their pre-attack values, summed across time.",
-    "difficulty": "research-level",
-    "one_liner": "This paper studies data poisoning attacks, where malicious users inject fake nodes and edges, against local differential privacy protocols that estimate statistics of dynamic graphs, and proposes a temporal attack strategy (TEA) with an absolute gain metric.",
-    "plain": "Some systems collect information about who connects to whom in a network while keeping each person's data private by adding noise on their own device. This paper shows that such systems can be manipulated: an attacker who injects fake users and fake connections can distort the statistics estimated for chosen target users. The authors design an attack that decides how many fake users to add at each point in time, and report that it significantly reduces the accuracy of the estimates.",
-    "why": "Privacy-preserving data collection is increasingly used, and this work points out that its privacy guarantees do not protect the accuracy of results against malicious participants. The text does not say how these attacks would perform against deployed systems or what defenses exist, so its practical reach is uncertain."
-   },
-   "abstract": "With the increasing adoption of privacy-preserving techniques in dynamic graph analysis, local differential privacy (LDP) has become a fundamental paradigm for protecting user data in decentralized environments. However, despite its strong privacy guarantees, LDP-based dynamic graph protocols remain vulnerable to data poisoning attacks through malicious data injection. In this paper, we present the first systematic study of data poisoning attacks against privacy-preserving dynamic graphs under the LDP framework. Considering the temporal evolution of dynamic graphs, we identify key challenges in attack design and evaluation, including how to schedule attack resources across time and how to measure cumulative attack impact. To address these challenges, we introduce an absolute gain metric to quantify the overall deviation of graph statistical metrics before and after attacks across time. Based on this metric, we further propose a unified poisoning attack framework for dynamic graphs, which consists of target node selection, dynamic fake node scale scheduling, and fake edge injection. Within this framework, we design a temporal enhanced attack (TEA) strategy that dynamically schedules attack resources to maximize attack effectiveness, along with two baseline strategies, equal-scale attack (ESA) and random-scale attack (RSA), for comparison. Extensive experiments on real-world and synthetic datasets demonstrate that the proposed attacks can significantly degrade the accuracy of graph metric estimation for target nodes.",
    "source": "arxiv"
   }
  ]

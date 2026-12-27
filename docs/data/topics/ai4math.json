@@ -1,6 +1,6 @@
 {
  "slug": "ai4math",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.41388",
@@ -795,59 +795,6 @@
     "why": "Finding the right existing result is a daily bottleneck when formalizing mathematics, and a shared, public benchmark makes search tools comparable. The authors' own tool was designed on part of the benchmark, so its lead is less clear-cut than the raw number suggests; the finding that many queries have more than one correct answer also matters for fair scoring."
    },
    "abstract": "We present LeanExplore Bench, a benchmark for search engines that index Lean 4 declarations. It consists of 3,200 queries about Mathlib, split evenly across four types of query: names and keywords; natural language; formal statements and proof states; and questions derived from Lean Zulip threads. Every query is paired with one or more Mathlib declarations that answer it. We report scores for four hosted engines, a BM25 baseline, and Lumen, the development version of LeanExplore. Among the hosted engines, Lean Finder leads with an MRR@10 of 83.4, ahead of LeanSearch at 73.6, Octo Search at 67.0, and LeanExplore at 48.4. Lumen, which we designed on the benchmark's development split and which searches the descriptions that the query writer saw, scores 92.5. A query often has correct answers beyond the declaration it was written for, and counting them raises the scores of the hosted engines by 8 to 12 points. The dataset and the code are public.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33165",
-   "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
-   "url": "https://arxiv.org/abs/2611.33165",
-   "authors": [
-    "Charles Arnal",
-    "Ahmad Rammal",
-    "Niket Patel",
-    "Fabian Gloeckle",
-    "Bartosz Piotrowski",
-    "Amaury Hayat",
-    "Julia Kempe",
-    "R\\'emi Munos",
-    "Vivien Cabannes"
-   ],
-   "label": "arXiv:2611.33165v1",
-   "primary_category": "cs.AI",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Lean 4: a programming language and proof assistant in which mathematical statements and proofs are checked by computer.\n- Mathlib: Lean's large community library of already-formalized mathematics.\n- Formalization: translating an informal mathematical argument into code the proof checker accepts.\n- Definitions and lemmas: the supporting concepts and intermediate facts a proof relies on; here they must be built by the AI.\n- Benchmark: a fixed set of tasks used to compare systems on equal terms.\n- Agent: an AI system that works through multi-step actions, such as writing and testing code, rather than producing one answer.",
-    "difficulty": "research-level",
-    "one_liner": "AutoformBench is a 341-task benchmark for Lean 4 formalization of advanced mathematics, where agents must build missing definitions and lemmas, not just prove isolated theorems, and the paper reports that frontier models share a common difficulty frontier tied to constructing that infrastructure.",
-    "plain": "Computer proof assistants check mathematics line by line, but writing a result in such a system takes more than proving the final claim: you also need the definitions and helper facts that connect it to the existing library. This paper introduces a test set of 341 such tasks drawn from 24 advanced math sources, where AI agents get the informal proof and must write the Lean version, including the supporting pieces. The authors report that frontier models tend to struggle with the same problems, and that success depends more on building that missing scaffolding than on the field of mathematics.",
-    "why": "Most earlier evaluations gave AI a single theorem in a setting where much of the needed theory already existed, so they may overstate how much real formalization work AI can do. The benchmark targets the harder, more realistic part of the job, which matters for anyone hoping AI can help formalize research mathematics. The text does not report detailed scores, so the size of the gap between models is not something this summary can establish."
-   },
-   "abstract": "AI systems are increasingly capable of producing machine-checked Lean proofs of advanced mathematical results. Real mathematical formalization, however, is not isolated theorem proving: it requires building the definitions and intermediate lemmas that connect a result to a formal library. Existing evaluations often provide isolated theorem statements in settings where much of this supporting theory is already available in Mathlib. We introduce AutoformBench, a benchmark of 341 Lean 4 formalization tasks drawn from 24 advanced mathematical sources. Lean-experienced mathematicians formalized and audited each target statement, leaving the corresponding Lean proof to the evaluated agent. Each problem is embedded in a broader mathematical development: agents receive the informal proof but must translate it into Lean while constructing the missing definitions, intermediate lemmas, and supporting infrastructure. We compare the performance of frontier models on these problems. We find a largely shared difficulty frontier: success depends less on mathematical domain than on models' ability to construct missing formal infrastructure. Data and code at https://github.com/facebookresearch/autoformbench",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33676",
-   "title": "Interactive Proofs as a Unified Framework for Evaluating and Leveraging Verifiable Proof Generation by LLM Agents",
-   "url": "https://arxiv.org/abs/2611.33676",
-   "authors": [
-    "Yankai Shu",
-    "Xingyu Zhao",
-    "Chuan Mao",
-    "Congchi Yin"
-   ],
-   "label": "arXiv:2611.33676v1",
-   "primary_category": "cs.AI",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Interactive proof system: a protocol where a \"prover\" convinces a \"verifier\" through back-and-forth exchanges, drawn from computational complexity theory.\n- Formal verifier: an automatic program that mechanically checks whether a proof is valid, independent of human judgment.\n- LLM agent harness: the surrounding software that lets a language model call tools, run code, and iterate on its work.\n- Theorem proving: using computers to establish mathematical statements with rigorous, checkable proofs.\n- Benchmark: a standard set of test tasks used to compare systems.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes Merlin-Bench, a benchmark that casts LLM agents as provers in an interactive proof protocol with a formal verifier, testing 100 cases across 15 problem families on 10 frontier LLMs and several agent harnesses.",
-    "plain": "Math and software-checking AI systems are often asked for an answer, but a useful answer also needs evidence that others can check. This paper builds a test in which an AI must back up its claimed answer by exchanging messages with an automatic checker, following a set rule for how the exchange works. Across 100 test cases, the authors report that getting current AI models to produce checkable evidence this way is still a substantial challenge.",
-    "why": "Checkable evidence matters if AI is to be trusted with proofs or program verification, because a correct-looking answer alone can't be verified. The work's connection to interactive proof systems from complexity theory is a framing choice; the text does not show how far the benchmark will generalize beyond its 100 cases."
-   },
-   "abstract": "Recent advances in LLM-assisted theorem proving and program verification have attracted widespread attention. Beyond determining whether a proposition is true, LLM agents must produce evidence that can be independently checked by humans or formal verification tools. To evaluate the underlying, protocol-agnostic ability of LLM agents to construct verifiable proofs-rather than their proficiency with any particular proof language or verification tool, we introduce Merlin-Bench. Drawing on interactive proof systems from computational complexity theory, we cast an LLM agent as the prover: under a designated protocol, the agent interacts with a formal verifier to substantiate its claimed answer to a problem instance. We develop an automated framework for constructing test cases and use it to create 100 cases across 15 problem families, each formulated within this prover-verifier framework. Experiments with 10 frontier LLMs across multiple agent harnesses show that reliably producing verifiable proofs in accordance with specified protocols remains a substantial challenge. Our case studies further provide actionable insights into improving agents' ability to generate verifier-accepted proofs: tool use is essential for completing practical proof tasks; different forms of guidance, ranging from engineering instructions to problem-specific knowledge, substantially affect success rates on interactive-proof tasks; and proof-solving experience distilled from abstract tasks can transfer to concrete, real-world verification tasks.",
    "source": "arxiv"
   }
  ]

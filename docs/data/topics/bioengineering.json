@@ -1,7 +1,32 @@
 {
  "slug": "bioengineering",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.776063",
+   "title": "Producing an ethanol-acetate mixture in the syngas-fermenting first stage reduces the pH-control requirements in the yeast-producing second stage of a CO-to-Protein system",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776063v1",
+   "authors": [
+    "Schmitz, L. M.",
+    "McCluskey, J. B.",
+    "Baur, S. T.",
+    "Spormann, A. M.",
+    "Angenent, L. T."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.776063 v1",
+   "primary_category": "bioengineering",
+   "date": "2026-12-27",
+   "summary": {
+    "one_liner": "C1 gases can be used as a carbon source for microbial protein production.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "C1 gases can be used as a carbon source for microbial protein production. Here, we integrated CO-based gas fermentation (Stage A) with microbial protein production using the yeast Saccharomyces cerevisiae (Stage B). Both ethanol and acetate are promising substrates for yeast, but a mixture of the two has not been explored extensively. We found that yeast utilized ethanol and acetate simultaneously. During continuous cultivation, the ethanol-acetate mixture increased the biomass yield 1.6-fold to 0.45 g/g, from the previously reported 0.28 g/g with acetate as the sole carbon source. A maximum volumetric biomass production rate of 0.21 g/L/h was reached. In addition, co-utilization of ethanol and acetate stabilized the pH, requiring only minimal additions of acid or base for pH control, which is a 28-fold reduction in acid consumption compared to previous studies.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.23.776533",
    "title": "Cas12a-mediated gene drive targeting doublesex for population suppression of the malaria mosquito Anopheles gambiae",
@@ -19,12 +44,12 @@
    "primary_category": "synthetic biology",
    "date": "2026-12-26",
    "summary": {
-    "one_liner": "Gene drive systems engineered to bias their own inheritance in target populations offer a promising strategy for reducing the vectorial capacity and population size of disease vectors.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Gene drive systems engineered to bias their own inheritance in target populations offer a promising strategy for reducing the vectorial capacity and population size of disease vectors.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Gene drive systems engineered to bias their own inheritance in target populations offer a promising strategy for reducing the vectorial capacity and population size of disease vectors. While CRISPR/Cas9-based gene drives have shown substantial potential, expanding the molecular toolkit with alternative endonucleases is critical to mitigating target-site resistance and broadening the range of accessible genomic targets. Here, we report the development and characterisation of the first Cas12a-mediated homing suppression gene drive in the major African malaria vector, Anopheles gambiae, targeting a highly conserved sequence within the female-specific exon of the sex-determining gene doublesex (dsx). We demonstrate that Cas12a-mediated gene drive exhibits temperature-dependent super-Mendelian inheritance, with no significant reduction in egg production, larval output or hatching efficiency among heterozygous females carrying the drive allele. Our findings highlight the potential of Cas12a nuclease for developing gene drive systems to control disease vectors and pests.",
    "source": "biorxiv"
@@ -60,12 +85,12 @@
    "primary_category": "bioengineering",
    "date": "2026-12-26",
    "summary": {
-    "one_liner": "Genetic variants causing aberrant protein localization often cause pathological phase separation and underlie diverse diseases, yet current therapies remain incomplete.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Genetic variants causing aberrant protein localization often cause pathological phase separation and underlie diverse diseases, yet current therapies remain incomplete.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Genetic variants causing aberrant protein localization often cause pathological phase separation and underlie diverse diseases, yet current therapies remain incomplete. Here, we demonstrate for the first time the therapeutic potential of a de novo-designed binder fused to a nuclear localisation signal, which restores nuclear localisation in vivo of a disease-associated protein. Using RBM20-associated dilated cardiomyopathy (DCM) as a test case, we show that AAV-mediated cardiomyocyte-specific NLS-fused RBM20 binder expression via a single systemic injection fully rescues cardiac dysfunction in both juvenile and adult mice. Adult mice with an advanced disease state showed full ejection fraction rescue within 4 weeks post treatment, rescuing established heart failure, and not merely preventing it. Single-nucleus RNA-sequencing revealed a reduced cardiomyocyte stress signature, restored contractile gene expression and partial normalisation of the ventricular cardiomyocyte transcriptome toward wild-type. These results establish a mutation-agnostic therapeutic framework with the potential to reverse the pathomechanism for diseases driven by protein mislocalization and aberrant phase separation.",
    "source": "biorxiv"
@@ -1706,54 +1731,6 @@
     "why": "Predicting drug or growth-factor release from carriers could help design bone-repair devices with less trial and error, but this work suggests that published data, as currently reported, may not support predictions for new studies. It is a useful caution about reporting standards in biomaterials research, though the text describes itself as preliminary."
    },
    "abstract": "Published release profiles offer a potential basis for predicting bone morphogenetic protein-2 (BMP-2) delivery from biomaterial carriers, but heterogeneous reporting and study-specific effects complicate their reuse in machine learning (ML) models. As a preliminary exploration, we compiled 79 release experiments and 487 time points from 21 publications with a workflow that combined a large language model assistant and human verification, and we examined data comparability and cross-study prediction with ML models. Only 38 experiments (48%) reported BMP-2 alone as a percentage of the loaded dose. Within individual studies, binding components and coating layers were associated with slower release, consistent with established carrier mechanisms. Using carrier family as the sole predictor, a family-median model and gradient-boosted decision trees achieved lower mean absolute errors than a global-median baseline under random hold-out validation (0.42 and 0.44 versus 0.52 log10 units). Publication-grouped cross-validation did not establish a corresponding improvement (0.57 and 0.48 versus 0.50). Only 10 of the 28 modeling experiments belonged to carrier families represented in the training data under this scheme, and carrier family was strongly associated with publication. These findings highlight the need to distinguish within-study interpolation from cross-study generalization. Broader coverage of each carrier family, quantitative formulation and assay descriptors, and accessible numerical source data are needed to support predictive modeling of BMP-2 release.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.24.768839",
-   "title": "Uncovering mechanisms of cell-free protein synthesis using tailored coarse-grained models",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768839v1",
-   "authors": [
-    "Wagner, C. S.",
-    "Laohakunakorn, N.",
-    "Weisse, A. Y."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.24.768839 v1",
-   "primary_category": "synthetic biology",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Cell-free protein synthesis: making proteins in a test tube using the molecular machinery extracted from cells, instead of growing living cells.\n- Transcription: copying a gene's DNA into messenger RNA. Translation: reading that RNA to build a protein.\n- Coarse-grained model: a simplified model that groups many molecular details into fewer variables.\n- Ordinary differential equations (ODEs): equations describing how quantities such as concentrations change over time.\n- Batch reaction: a single closed run where ingredients are mixed once and the reaction proceeds until it stops.\n- Design-build-test-learn cycle: an iterative loop of designing, making, measuring and refining a model or system.",
-    "difficulty": "research-level",
-    "one_liner": "A coarse-grained ODE model, tested against batch E. coli extract experiments, is used to compare competing hypotheses about gene-length-dependent transcription limits, energy depletion as the cause of reaction termination, and batch-to-batch variability in translation in cell-free protein synthesis.",
-    "plain": "Cell-free protein synthesis makes proteins outside living cells, using a broth made from cell extracts, and it is widely used in labs. This paper builds a simplified computer model of the process and checks its predictions against real batch experiments. The authors report that longer genes appear to limit how fast transcription runs, that running out of chemical energy (not the gene or protein steps themselves) is the main reason reactions stop, and that translation varies most between batches of extract.",
-    "why": "Cell-free systems are a common tool in synthetic biology, and the paper suggests model-guided ways to raise yield and make results more reproducible. The text does not show how far these findings generalise beyond the authors' E. coli batch experiments, so their practical impact is still to be tested."
-   },
-   "abstract": "Cell-free protein synthesis has revolutionised molecular biology research, and it continues to be a fundamental methodology in synthetic biology today. Yet, many of its mechanistic principles remain poorly understood, limiting our ability to predict reaction behaviour. In this work, we introduce a pipeline for uncovering these principles that combines computational models with experimental validation in a design-build-test-learn cycle. First, we develop a coarse-grained ordinary differential equation model describing key processes in the reaction. Next, we adapt the model to predict system behaviour under competing mechanistic hypotheses and compare model predictions to our experimental data from batch reactions using Escherichia coli extract. Our data and analysis indicate that gene length determines the rate-limiting step in transcription; it identifies transcription/translation-independent depletion of chemical energy as the primary cause for reaction termination; and finally it highlights translation as the most variable process between batches of cellular extract. Together, these results point to strategies for improving the yield and reproducibility of cell-free protein synthesis, and provide a framework for rational, model-guided design of cell-free systems.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.23.768527",
-   "title": "Internet of Genetic Things (IoGT): Programmable Long-Distance Cybergenetic Logic Circuits Integrating IoT, Optogenetics, and Bacterial Gene Expression",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768527v1",
-   "authors": [
-    "Paul, A.",
-    "Basu, R.",
-    "Pal, A.",
-    "Mukherjee, B.",
-    "Bagh, S."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.23.768527 v1",
-   "primary_category": "synthetic biology",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Genetic circuit: engineered DNA that makes cells switch genes on or off in a logic-like way.\n- Reporter gene: a gene whose output, such as a colour, shows that another gene is active.\n- Optogenetics: controlling cell genes with light, here blue light.\n- Boolean logic gates: simple yes/no rules (BUFFER copies an input, NOT inverts it, AND needs all inputs, OR needs any input).\n- Escherichia coli (E. coli): a common lab bacterium used as a host for engineered circuits.\n- Raspberry Pi: a small, cheap single-board computer used here to read the optical sensors and relay data.\n- Internet of Things (IoT): networks of internet-connected sensing and control devices.",
-    "difficulty": "research-level",
-    "one_liner": "The paper introduces the Internet of Genetic Things (IoGT), a framework in which internet-linked sensor nodes read colour-based reporter signals from engineered E. coli and trigger blue-light optogenetic control of gene expression in a remote bacterial population, demonstrated as BUFFER, OR, AND and NOT logic gates across sites up to 555 m underground.",
-    "plain": "Engineers have long wanted living cells in different places to coordinate, much as internet-connected devices do, but cells normally communicate only over very short distances. This paper describes a setup where bacteria at one site are monitored by optical sensors and a small computer, and when their signals reach set levels, a message is sent over the internet to switch on light that controls a second bacterial population elsewhere. The authors report that this worked as simple logic gates between sites 100 m apart and between a surface lab and a deep-underground lab.",
-    "why": "It shows a way to link living cells across distance using ordinary internet infrastructure, which could matter for distributed biosensing or biological control in remote or hard-to-reach settings. The text does not show how robust or scalable the approach is beyond these demonstrations, so its broader usefulness remains to be tested."
-   },
-   "abstract": "The Internet of Things (IoT) exchanges information and coordinates functions among geographically separated electronic devices. However, establishing analogous long-distance networks between genetically engineered living systems remains a challenge because synthetic genetic intercellular communication largely relies on local molecular signal transport. Here, we introduced a cybergenetic framework named the Internet of Genetic Things (IoGT) that autonomously regulated long-distance gene expression between geographically separated bacterial populations by integrating IoT, bacterial gene expression, and optogenetics. We engineered interconnected IoT nodes containing genetically engineered Escherichia coli, in which colour signals arising from reporter gene expression were detected using optical sensors interfaced with a Raspberry Pi. When gene expressions reached predefined thresholds and patterns, data were transmitted over the internet to a remote node, triggering blue light illumination to induce target gene expression in an optogenetically engineered E. coli population. Using this genetic, electronic, genetic communication architecture, we demonstrated cybergenetic BUFFER and OR gates between bacterial populations distributed across nodes separated by 100 m, as well as a cybergenetic AND gate coordinated among three locations. To demonstrate geographically extended operation, we constructed a cybergenetic NOT gate connecting a surface laboratory with a deep-subsurface laboratory located 555 m underground and more than 200 km away. To our knowledge, this was Indias first deep-subsurface biology experiment. IoGT was programmable. It reconfigured the same engineered bacterial populations into diverse Boolean logic gates BUFFER, OR, AND, and NOT gates. These results established IoGT as a programmable cybergenetic architecture capable of remote, multi-node intercellular gene expression control, having significant promise for distributed synthetic biology systems operating across remote or extreme environments.",
    "source": "biorxiv"
   }
  ]

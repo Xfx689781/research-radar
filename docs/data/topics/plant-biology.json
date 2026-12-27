@@ -1,7 +1,64 @@
 {
  "slug": "plant-biology",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.21.775953",
+   "title": "Complete C4 biochemical pathway installation confers field yield gains in transgenic rice",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775953v1",
+   "authors": [
+    "Danila, F. R.",
+    "Lo, S.-F.",
+    "Ermakova, M.",
+    "Yalamanchili, K.",
+    "Chapman, K.",
+    "Yuan, D.",
+    "Khambalkar, P.",
+    "Yu, S.-M.",
+    "von Caemmerer, S.",
+    "Furbank, R. T."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.21.775953 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-27",
+   "summary": {
+    "one_liner": "Engineering C4 photosynthesis into rice (Oryza sativa L.) offers a promising route to improving photosynthetic efficiency, water-use efficiency (WUE), and yield potential in this globally critical C3 cereal.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Engineering C4 photosynthesis into rice (Oryza sativa L.) offers a promising route to improving photosynthetic efficiency, water-use efficiency (WUE), and yield potential in this globally critical C3 cereal. We conducted a comprehensive physiological and agronomic characterisation of transgenic rice lines, which carry a complete C4 enzymatic complement (5s) with highly abundant NADP-dependent malic enzyme (NADP-ME) in bundle sheath chloroplasts (MEBS), relative to wildtype rice. 5sxMEBS plants produced up to 36% more seeds by weight than wildtype across two independent field seasons, accompanied by significant increases in plant height and shoot biomass. CO2 response curves revealed no measurable shift in CO2 compensation point in 5sxMEBS plants, indicating that the installed C4 biochemical pathway did not yet operate as a CO2 concentrating mechanism (CCM). However, transgenic lines exhibited faster stomatal opening kinetics and higher stomatal conductance during changes in irradiance. Faster stomatal opening kinetics resulted in lower intrinsic WUE under controlled conditions, yet time-integrated WUE inferred from carbon isotope discrimination ({delta}13C) was maintained under field conditions. Nitrogen-use efficiency, assessed through {delta}15N and leaf nitrogen content, was maintained at wildtype levels across all transgenic lines. These results indicated that faster stomatal regulation in 5sxMEBS plants provided improved biomass and grain yield. This work demonstrates that complete C4 pathway confers substantial agronomic benefit in rice under field conditions and identifies malate metabolism in guard cell as an important and previously underappreciated aspect in C4 engineering.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.776035",
+   "title": "Constitutive expression of the OsNAS2 gene in wheat enhances arbuscular mycorrhizal colonisation, with trade-offs in grain zinc bioaccessibility",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776035v1",
+   "authors": [
+    "Patil, R.",
+    "Watts-Williams, S.",
+    "Berger, B.",
+    "Brien, C.",
+    "Jewell, N.",
+    "Beasley, J. T.",
+    "Johnson, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.776035 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-27",
+   "summary": {
+    "one_liner": "Biofortification of staple food crops such as wheat (Triticum aestivum L.) with essential micronutrients including zinc (Zn) and iron (Fe) will contribute to future food and nutrition security for the human population.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Biofortification of staple food crops such as wheat (Triticum aestivum L.) with essential micronutrients including zinc (Zn) and iron (Fe) will contribute to future food and nutrition security for the human population. Agronomic biofortification strategies including fertiliser application, and plant associations with arbuscular mycorrhizal (AM) fungi, which can both increase Zn and Fe in staple crops. Nicotianamine synthase (NAS) enzymes play important roles in Zn and Fe chelation, uptake and transport in plants and their overexpression in cereals has been associated with enhanced grain micronutrient loading and, thus, genetic biofortification. Here, we investigated the interaction between the of constitutive expression of the rice OsNAS2 gene and AM fungal inoculation in wheat. Plants of two independent OsNAS2 constitutive expression (CE-OsNAS2) lines and two control genotypes; a wild type (WT) and null line; were inoculated with the AM fungus Rhizophagus irregularis and grown under low (5.5 mg/kg) or high (35 mg/kg) plant-available P concentrations. Root AM colonisation, plant growth, shoot P accumulation, grain mineral concentration, and grain in vitro Zn bioaccessibility were measured. The CE-OsNAS2 lines exhibited greater root AM colonisation in both P treatments, compared to WT and null controls. Grain Zn and P concentrations increased with AM colonisation in CE-OsNAS2 plants, yet grain Zn bioaccessibility decreased, likely due to elevated phytate accumulation. Grain Fe concentrations and bioaccessibility were unaffected by AM colonisation. Collectively these results show that OsNAS2 overexpression strengthens AM symbiosis and enhances grain Zn loading in wheat, but with trade-offs for grain nutritional quality.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.22.776177",
    "title": "Non-viability of YY genotypes in Cannabis sativa: the X chromosome is essential for female gametophyte function",
@@ -16,12 +73,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-26",
    "summary": {
-    "one_liner": "Dioecy, the development of distinct male and female individuals, occurs in 6 % of the angiosperms.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Dioecy, the development of distinct male and female individuals, occurs in 6 % of the angiosperms.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Dioecy, the development of distinct male and female individuals, occurs in 6 % of the angiosperms. In Cannabis sativa, sexual identity is primarily governed by an X/Y sex chromosome system, one of the oldest known sex determination systems in plants. It therefore offers an ideal opportunity to study the developmental genetic and evolutionary changes associated with ancient sex determination systems as well as the extent to which the X chromosome is essential for gametophytic and sporophytic development. Here, we leveraged the phenotypical plasticity of sex expression in C. sativa by inducing functional female flowers on genotypically male (XY) plants to perform an XY XY cross and evaluate the occurrence and viability of YY supermales. The XX:XY ratio of the offspring was statistically indistinguishable from a standard XX XY control cross, revealing a complete absence of YY individuals. These findings strongly indicate that functional female flowers on XY plants fail to produce viable Y-bearing female gametophytes. To investigate the underlying molecular mechanisms, we identified C. sativa orthologs of Arabidopsis thaliana genes located on the non-recombining region (NRR) of the X chromosome lacking a functional Y-chromosome counterpart. These candidates were then functionally annotated using Mercator4 and Gene Ontology (GO) terms transferred by homology from A. thaliana, allowing us to pinpoint genes with putative roles in female gametophyte development and fertilization. We propose that even though the ancestral sex determination system in C. sativa likely was restricted to the sporophyte, over evolutionary timescales this extended into a gametophytic sex determination system.",
    "source": "biorxiv"
@@ -51,12 +108,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-26",
    "summary": {
-    "one_liner": "Drought limits crop yields, but plant roots adjust to changes in water availability in part by deposition of suberin, a hydrophobic heteropolymer, in the specialized endodermis and exodermis cell layers to serve as an intercellular barrier.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Drought limits crop yields, but plant roots adjust to changes in water availability in part by deposition of suberin, a hydrophobic heteropolymer, in the specialized endodermis and exodermis cell layers to serve as an intercellular barrier.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Drought limits crop yields, but plant roots adjust to changes in water availability in part by deposition of suberin, a hydrophobic heteropolymer, in the specialized endodermis and exodermis cell layers to serve as an intercellular barrier. However, soil dries unevenly. Shallow soil dries first while deeper layers stay moist, and thus shallow and deeper parts of the root system experience different environments. While many root cell type responses to drought stress are known, these studies have yet to evaluate how these responses vary across a heterogeneous soil environment. Here we combine whole-root-system imaging, depth-resolved transcriptomics and modulation of local soil water potential to define spatial dynamics and genetic control of root suberization under drought. We show that suberization is defined by local water availability and root developmental stage, with shallow roots showing earlier and stronger suberin deposition and abscisic acid responsive gene activation than deep roots. Loss-of-function mutations in the enzyme ALIPHATIC SUBERIN FERULOYL TRANSFERASE or transcription factor MYB92a reduces drought-induced suberization of both barrier layers. To accelerate suberin deposition towards younger (apical) regions of deep roots, we built a synthetic feedforward circuit that increases drought-responsive suberin biosynthesis and deposition. In a soil drydown experiment, suberin-deficient mutants show a decline in photosynthetic efficiency earlier than wild type, whereas feedforward lines maintain efficiency for longer than wild type. These findings demonstrate that rice root suberization is locally tuned and conditionally engineered root barriers is a promising strategy to engineer drought-resilient crops.",
    "source": "biorxiv"
@@ -1622,61 +1679,6 @@
     "why": "Crop breeders looking for drought resilience need to know which genetic regions control it, and this study points to specific regions and some candidate genes. The text reports that growth under drought and under well-watered conditions rests on separate genetic bases, and that the largest drought-linked locus lies in regions affected by domestication. Whether the candidate genes actually cause the effects is not shown here and would need follow-up experiments."
    },
    "abstract": "Tepary bean (Phaseolus acutifolius A. Gray) is an arid-adapted legume, whose drought resilience is widely reported but poorly resolved genetically. Here we resequenced 363 wild, weedy, cultivated and breeding accessions and recovered 6.9 million single-nucleotide polymorphisms (SNPs). We phenotyped 282 of the accessions for growth, evapotranspiration and photosynthesis over 14 days at 60% or 10% soil water-holding capacity. Cultivated and breeding lines grew roughly twice as fast as wild accessions, and the proportional reduction in growth under drought did not differ between these germplasm classes. Evapotranspiration separated the classes under full irrigation, but converged under drought, making it the most plastic trait we measured. Canopy density predicted how much water a plant used, but not how well it tolerated losing it. Association mapping across 104 rank-normalized measurements yielded 113 significant SNPs at 46 positions, which resolved to three drought and six control loci. Three drought loci corresponded to 98 of the 113 SNPs, with the largest one localized on chromosome 8. This locus separates wild from cultivated accessions, and resolves to no gene. Three of the eight remaining loci carry candidates whose interval, expression under drought and published mechanism agree: a cytokinin oxidase, a CIPK1-clade kinase and the antenna subunit LHCB5. The most structure-independent locus localizes to 26 kb but implicates genes with no published role in water relations. Growth under drought and control conditions therefore rest on separate genetic bases, and the variation with the largest effect under deficit lies in haplotypes affected by domestication.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.24.768924",
-   "title": "Augmenting chlorophyll fluorescence-based analysis of plant photosynthesis with genetically encoded biosensors",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768924v1",
-   "authors": [
-    "Cislaghi, A. P.",
-    "Barreto, P.",
-    "Niemeier, J.-O.",
-    "Hoang, M.",
-    "Brünje, A.",
-    "Busch, K.",
-    "Buchert, F.",
-    "Hippler, M.",
-    "Holzwarth, A. R.",
-    "Schwarzländer, M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.24.768924 v1",
-   "primary_category": "plant biology",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Photosynthesis has \"light reactions\" that capture light energy in membranes of chloroplasts (the organelles in plant cells) and make energy carriers such as ATP.\n- Chlorophyll fluorescence: chlorophyll re-emits a small amount of absorbed light; its changes reveal how efficiently photosystem II uses light and how much energy is dissipated as heat (non-photochemical quenching).\n- Stroma: the fluid inside chloroplasts where many metabolic reactions happen; its pH and ATP levels change with light.\n- Genetically encoded biosensors: fluorescent proteins engineered to change brightness when a specific molecule or pH changes, introduced into the plant's own genome.\n- NADH/NAD+ is a redox pair (electron carriers) that reflects the cell's energy and metabolic state.\n- Wavelength-resolved measurement means analyzing the colour/spectrum of emitted light, not just its intensity.",
-    "difficulty": "research-level",
-    "one_liner": "The paper combines genetically encoded fluorescent biosensors for stromal pH, stromal MgATP2-, and cytosolic pH and NADH/NAD+ with time- and wavelength-resolved chlorophyll fluorescence (ChloroSpec L1) in attached Arabidopsis leaves to link photosynthetic light reactions with subcellular metabolism.",
-    "plain": "Plants turn light into chemical energy in their leaves, and the chloroplast's internal chemistry and the cell's metabolism are closely tied to that process. This paper describes a way to watch both at once in living, attached leaves: glowing sensor proteins inside cells report on chemistry, while a light-based instrument measures how the leaf's photosynthetic machinery responds. The authors report that the chloroplast interior became more alkaline in light and returned when light was removed, and that under fluctuating light the chloroplast pH and cytosolic NAD redox state were linked to changes in photosystem II efficiency and non-photochemical quenching.",
-    "why": "Photosynthesis responds to changing light in ways that are hard to observe inside living tissue, so a method that reads cell chemistry alongside leaf-level fluorescence could help explain how plants regulate themselves in variable conditions. The text describes this as a platform rather than a finished explanation, so its broader significance for crop or plant science is not established here."
-   },
-   "abstract": "The status of the light reactions of photosynthesis is tightly linked to subcellular physiology and metabolism. Yet, monitoring how both these levels are coordinated in living plants has remained challenging to explore. Here, we combine genetically encoded biosensors with time- and wavelength-resolved chlorophyll fluorescence spectroscopy (ChloroSpec L1) in attached Arabidopsis thaliana leaves. Stromal pHluorin2 reported a reversible, light-dependent alkalinization in a single mesophyll layer of leaf discs imaged by confocal microscopy and over the illuminated area of attached leaves recorded by ChloroSpec, where a distinct overshoot appeared at all irradiances. Measurement of the light-response dynamics of stromal MgATP2-, cytosolic pH, and cytosolic NADH/NAD+ illustrates the flexibility of the approach to different biosensors and subcellular localizations. Under prolonged fluctuating light, simultaneous recordings linked progressive stromal alkalinization and slow cytosolic NAD redox integration to wavelength-dependent shifts in photosystem II efficiency and non-photochemical quenching. By coupling programmable illumination with multiplexed metabolic and spectroscopic readouts in planta, this platform bridges cellular bioenergetics and leaf physiology to dissect photosynthetic regulation under dynamic environments.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.22.768468",
-   "title": "Functional divergence of D-, A-, and B-type cyclins in the moss Physcomitrium patens",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.22.768468v1",
-   "authors": [
-    "Gan, Y.",
-    "Ruan, J.",
-    "Li, M.",
-    "Li, C.",
-    "Yi, P."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.22.768468 v1",
-   "primary_category": "plant biology",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Cell cycle: the ordered steps a cell goes through to copy its contents and divide (G1, S phase for DNA copying, G2, and M phase for mitosis).\n- Cyclins: proteins whose levels rise and fall through the cycle; they partner with cyclin-dependent kinases (CDKs), enzymes that switch cell-cycle steps on.\n- Cyclin classes: D-type acts early (entry and growth), A-type acts across S to G2/M, B-type acts mainly in mitosis.\n- Physcomitrium patens: a moss used as a lab model; its life stage called the gametophore is the leafy shoot.\n- Overexpression and knockout: boosting or removing a gene to see what changes.\n- Yeast two-hybrid: a lab test in yeast that checks whether two proteins physically bind.",
-    "difficulty": "research-level",
-    "one_liner": "A study of how D-, A- and B-type cyclins (cell-cycle regulators) and their CDK partners differ in function and binding in the moss Physcomitrium patens, using expression tracking, overexpression, loss-of-function mutants and yeast two-hybrid binding assays.",
-    "plain": "Cells divide in a timed sequence, and proteins called cyclins help set the timing by partnering with enzymes called CDKs. This paper looks at three families of cyclins in a small moss, asking what each one does and which partners it binds. The authors report that the families overlap in some roles but each also has its own job, such as D-type cyclins mainly starting cell division and B-type cyclins mainly controlling the mitosis step.",
-    "why": "Plants have expanded their cell-cycle gene families over evolution, and this work tests what that expansion means in a non-vascular land plant, which helps show how division control was organized early in plant evolution. The text also reports that overexpressing the B-type cyclin stopped gametophore (leafy moss shoot) development, suggesting complex tissues are especially sensitive to errors in mitotic control; the broader significance for other plants is not established by this text alone."
-   },
-   "abstract": "Cyclins and cyclin-dependent kinases (CDKs) are central cell-cycle regulators that have undergone diversification in land plants; however, the functional implications of this divergence remain incompletely understood, particularly in non-vascular lineages. Here, we systematically dissected the roles of the three principal cyclin classes--D, A, and B--in the model moss Physcomitrium patens. We show that CYCD2 exhibits constitutive expression throughout the cell cycle, CYCA2 is degraded during mitosis and transcriptionally activated post-mitotically, whereas CYCB1 is M-phase-specific and rapidly depleted at anaphase. Overexpression and loss-of-function analyses revealed functional divergence among these classes: cyclin D primarily governs cell cycle entry and vegetative growth; cyclin B regulates mitotic progression with its overexpression causing division failure and arresting gametophore development; cyclin A regulates S-to-G2/M transition and exhibits overlapping functions with both D- and B-type cyclins, contributing to vegetative growth, mitotic fidelity, and gametophore development. Yeast two-hybrid assays showed that CYCB2 associates broadly with both CDKAs and CDKBs, CYCA2 preferentially interacts with CDKAs, and CYCD1 binds CDKAs along with a subset of CDKBs. Collectively, our results reveal both overlapping and class-specific contributions of D-, A-, and B-type cyclins to cell-cycle progression and development in P. patens, and suggest that complex tissues (gametophores) are particularly vulnerable to mitotic cyclin dysfunction. These findings provide a foundation for understanding how cyclin diversification underpins developmental plasticity across different contexts in non-vascular land plants.",
    "source": "biorxiv"
   }
  ]

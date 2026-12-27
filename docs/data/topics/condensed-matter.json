@@ -1,6 +1,6 @@
 {
  "slug": "condensed-matter",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.40748",
@@ -900,61 +900,6 @@
     "why": "It extends non-Abelian topological band theory to settings without the symmetries that previously made it tractable, and it links edge-state counts to a gap-by-gap rule. The text reports model-level predictions such as switching of edge-state localization and temporal-interface scattering signatures, but it does not show experimental realization, so practical impact is uncertain."
    },
    "abstract": "Integer non-Abelian topological phases with inversion symmetry or related combined symmetries have expanded the scope of topological band theory; however, further exploration of non-Abelian topology without these symmetries has been hindered by non-quantized geometric phases arising from tangled Bloch bands. Here, we discover half-integer non-Abelian topological phases and develop a unified framework by treating a Hamiltonian and its inversion counterpart on equal footing. We demonstrate that the geometric phases of corresponding bands obey a quantized sum rule; the combined description admits an integer-valued topological characterization, whereas either Hamiltonian alone can exhibit half-integer topology associated with unpaired edge states. Through non-Hermitian analytic continuation, we reveal the geometric origin of half-integer topology and establish a gap-resolved bulk-boundary correspondence predicting the number of edge states in each band gap. Applying this framework to a tunable multiband lattice model, we demonstrate unique half-integer topological phenomena, including topological-phase-transition-induced switching of edge state localization and arrangement-dependent interface phenomena. Temporal-interface scattering provides signatures of these transitions. Our findings pave the way for the characterization and manipulation of half-integer non-Abelian topology, opening new opportunities for engineering topological matter.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34145",
-   "title": "Nontrivial criticality and weakly first-order transitions in the frustrated spin-1 chain with single-ion anisotropy",
-   "url": "https://arxiv.org/abs/2611.34145",
-   "authors": [
-    "Qiang Luo",
-    "Shijie Hu",
-    "Jize Zhao",
-    "Sebastian Eggert",
-    "Xiaoqun Wang"
-   ],
-   "label": "arXiv:2611.34145v1",
-   "primary_category": "cond-mat.str-el",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Spin chain: a row of quantum magnetic moments (spins) coupled to their neighbours.\n- Spin-1: each site has three magnetic states; the Haldane phase is a known gapped topological state of such chains.\n- Frustration: competing interactions that prevent all neighbours from ordering comfortably; here, next-nearest-neighbour coupling.\n- Single-ion anisotropy: a preference of each spin for particular directions, tuned by a parameter D.\n- Phase transition: an abrupt or continuous change between states, such as ice melting into water; \"first-order\" means a jump, \"continuous\" means a smooth change.\n- DMRG (density-matrix renormalization group): a numerical method for approximating ground states of quantum chains.\n- Bosonization: a mathematical mapping of such chains onto simpler field theories.\n- Deconfined quantum critical point: a transition between two ordered states not described by the usual single-order-parameter theory.\n- Central charge c and universality class: numbers that label the type of critical behaviour.",
-    "difficulty": "research-level",
-    "one_liner": "A numerical study (large-scale DMRG plus bosonization) of a frustrated spin-1 chain with next-nearest-neighbour coupling and single-ion anisotropy, mapping its phase diagram and reporting weakly first-order, topological, and deconfined quantum critical transitions.",
-    "plain": "This paper looks at a one-dimensional line of tiny magnetic spins that compete with each other, and asks how their collective behaviour changes as the balance of interactions is tuned. The authors used large computer simulations together with a mathematical reduction method to draw a map of the different ordered states and the boundaries between them. They report several transitions, including a weak first-order one, a continuous one, and a dimerized phase whose edge is described as a deconfined quantum critical point.",
-    "why": "The work points to unusual kinds of phase transition in simple quantum chains that go beyond the standard Landau picture of ordering, which is of interest to theorists studying quantum magnets. The text does not establish links to specific experimental materials, so any wider relevance is unclear from this abstract alone."
-   },
-   "abstract": "Frustrated spin chains host exotic phases beyond the Landau paradigm, yet weak first-order transitions and unconventional criticalities remain elusive. Combining large-scale density-matrix renormalization group with bosonization methods, we map the phase diagram of a spin-1 chain with next-nearest-neighbor (NNN) coupling and single-ion anisotropy (SIA). We pinpoint two topological phase transitions: a weakly first-order transition between the Haldane and NNN-Haldane phases with a tiny gap and a continuous transition from the Haldane phase to the large-$D$ phase located via level spectroscopy with Richardson extrapolation. For negative SIA, a spontaneous dimerized phase emerges between the N\\'eel and NNN-N\\'eel phases. Its transition into the N\\'eel phase is a deconfined quantum critical point falling into the eight-vertex universality class, with central charge $c = 1$ and critical exponents varying continuously along the phase boundary. For positive SIA, we identify two vector-spin-chirality orders---an ordinary chiral phase and a narrow Haldane-chiral phase---with a weakly first-order transition between them, evidenced by a soft jump in the string order parameter. Our results reveal that frustration and anisotropy generate emergent orders and non-Landau criticalities, providing a platform for deconfined and topological phase transitions.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34069",
-   "title": "Toward a quantum resistance standard above liquid nitrogen temperature",
-   "url": "https://arxiv.org/abs/2611.34069",
-   "authors": [
-    "Kaining Yang",
-    "Changwei Zhai",
-    "Naijie Ren",
-    "Kai Zhao",
-    "Chengyuan Li",
-    "Changhao Zhao",
-    "Yunfeng Lu",
-    "Yaning Wang",
-    "Jianting Zhao",
-    "Zheng Vitto Han"
-   ],
-   "label": "arXiv:2611.34069v1",
-   "primary_category": "cond-mat.mes-hall",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Hall effect: when current flows through a conductor in a magnetic field, a voltage appears across it; in the quantum Hall regime this voltage divided by current locks to a fixed value.\n- Von Klitzing constant: the fixed value, h/e², where h is the Planck constant and e is the elementary charge; it sets the SI resistance standard.\n- Graphene: a single layer of carbon atoms that conducts electricity very efficiently.\n- Landau gap: an energy gap that forms for electrons in a magnetic field; a larger gap usually allows the effect to hold at higher temperatures.\n- Fermi velocity: how fast electrons move at the top of their energy range; the paper says the interface increases it.\n- Direct current comparator (DCC): a precision instrument used to compare two resistances with very high accuracy.\n- Parts per billion: a measure of relative error; 23 ppb means the deviation is about 0.000023 percent.\n- Kelvin: 50 K is about -223 °C and 100 K is about -173 °C; liquid nitrogen boils near 77 K.",
-    "difficulty": "research-level",
-    "one_liner": "The paper reports quantized Hall resistance in monolayer graphene interfaced with CrOCl, measured at 50 K and 100 K, which the authors propose as a route to a resistance standard that works above liquid nitrogen temperature.",
-    "plain": "Electrical resistance standards are defined using a quantum effect that normally needs very cold temperatures, around liquid helium levels, to work precisely. This paper describes a graphene device placed on a magnetic-ordered material (CrOCl) that the authors say keeps this effect precise at much warmer temperatures, including 50 K and 100 K. The reported measurements are for a single device under a 12 tesla magnetic field and a 10 microamp current.",
-    "why": "A resistance standard that works at 100 K, which can be reached without the liquid helium and bulky refrigerators used today, could make precise electrical measurements cheaper and easier to run. The text does not show how widely the result would reproduce, so its practical reach is still an open question."
-   },
-   "abstract": "Quantum Hall effect (QHE) -- the pioneering demonstration of one-dimensional topologically-protected edge channels -- manifest a transversal resistance quantized solely by two universal constants $e$ and $h$ (the elementary charge and the Planck constant, respectively), referred to as the von Klitzing constant $R_\\mathrm{K}=h/e^{2}$. For decades, this has enabled a unique route for realizing quantum Hall resistance (QHR) standard in the Syst\\`eme international d'unit\\`es (SI), yet high precision QHR under relaxed conditions, especially temperature higher than 30 K, has not been possible. Here, we show that interfacial charge-order coupling inbetween CrOCl and monolayer graphene offers enhanced Fermi velocity, creating a robust Landau cyclotron gap. Using a customized direct current comparator (DCC, mounted at room temperature), we obtain relative deviation of the Hall resistance from $R_\\mathrm{K}/2$ of (15 $\\pm$ 23)\\,n$\\Omega$ $\\Omega$$^{-1}$ (23 parts per billion of relative uncertainty) at 50 K, with an external magnetic field of 12 T and a dc current of 10 $\\mu$A. At 100 K, the system exhibits QHR with 2 parts per million of relative uncertainty. Our results therefore suggest a platform toward a next-generation quantum resistance standard that may work at above liquid nitrogen temperature and free of conventional compressor refrigerators.",
    "source": "arxiv"
   }
  ]

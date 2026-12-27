@@ -1,6 +1,6 @@
 {
  "slug": "logic",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.40888",
@@ -738,49 +738,6 @@
     "why": "The work sharpens what is known about the decidability and axiomatization of the real exponential field, a central topic in mathematical logic. It is not clear from the text whether the full universal theory is covered; the authors state this remains open."
    },
    "abstract": "In this paper, we study the theory of exponential fields augmented by the axioms \\[ \\exp(x) \\geq 1 + x + \\dots + \\frac{x^n}{n!} \\] for each odd $n \\in \\mathbb N$, studied in [1], where it is denoted by $\\mathsf{T_2}$. We prove that $\\mathsf{T_2}$ axiomatizes a substantial fragment of the universal theory of the real exponential field $(\\mathbb R, e^x)$. Namely, every true purely universal sentence in which exponentiation occurs only in subterms of the form $\\exp(x)$ for a fixed variable $x$ is provable in $\\mathsf{T_2}$. It remains unknown whether the universal theory of $(\\mathbb R, e^x)$ is provable in $\\mathsf{T_2}$. Based on this result, we establish an analogue of Shepherdson's Theorem for real closed exponential fields satisfying $\\mathsf{T_2}$. Namely, the $x^y$-integer parts (that is, integer parts whose positive parts are closed under $x^y=\\exp(y\\log x)$) of models $\\mathsf{RCF} + \\mathsf{T_2}$ are exactly the models of the theory of quantifier-free induction $\\mathsf{IOpen}$ together with a finite set of natural axioms for $x^y$ and a scheme of generalized Bernoulli inequalities.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34109",
-   "title": "A family of forcings with hyperfinite equivalence of generics",
-   "url": "https://arxiv.org/abs/2611.34109",
-   "authors": [
-    "Ben De Bondt"
-   ],
-   "label": "arXiv:2611.34109v1",
-   "primary_category": "math.LO",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Forcing: a method from set theory for extending a model of mathematics by adding a \"generic\" object that meets every dense condition.\n- Generic object: an object that avoids all exceptional sets that could be specified in advance in the model.\n- Equivalence of generics: a relation saying when two generics yield the same information or are interchangeable, as defined by Smythe (the text gives no further detail).\n- Borel equivalence relation: a way of sorting points of a Polish space into classes where the sorting rule is simple enough to be \"Borel\" (definable from open sets by countable operations).\n- Countable Borel equivalence relation (CBER): a Borel equivalence relation whose classes are countable.\n- Hyperfinite: a CBER that is an increasing union of finite-class equivalence relations; intuitively, it is as tame as countable classification gets.\n- Background in set theory and descriptive set theory at graduate level is needed.",
-    "difficulty": "research-level",
-    "one_liner": "The paper identifies a class of set-theoretic forcing notions, including several classical ones, and shows that for each forcing in that class the equivalence-of-generics relation of Smythe is a hyperfinite countable Borel equivalence relation (CBER).",
-    "plain": "This is about the logical foundations of mathematics, specifically a technique called forcing, which builds new mathematical universes by adding \"generic\" objects that dodge all prescribed obstacles. The authors look at when two such generic objects count as equivalent, and they group many well-known constructions into one class. For every construction in that class, they show the equivalence is \"hyperfinite,\" meaning it can be approximated by a sequence of finite pieces.",
-    "why": "The work places a family of classical constructions under a single structural description, which may help compare them. Its connection to descriptive set theory (the study of how definable sets of reals can be classified) is the reason it matters to specialists; the text does not say what further applications it has, so the wider significance is uncertain."
-   },
-   "abstract": "We identify a class of forcings that includes several classical forcings and prove that for all forcings $\\mathbb{P}$ in this class the associated equivalence of generics relation $\\equiv^{\\mathbb{P}}_M$, as defined by Smythe, is a hyperfinite CBER.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33530",
-   "title": "Stability in abstract classes via set theoretic techniques",
-   "url": "https://arxiv.org/abs/2611.33530",
-   "authors": [
-    "Jeremy Beard",
-    "Marcos Mazari-Armida"
-   ],
-   "label": "arXiv:2611.33530v1",
-   "primary_category": "math.LO",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Abstract classes: collections of structures with a chosen notion of embedding, generalizing first-order model theory.\n- Independence relation: an abstract analogue of \"independence\" from linear algebra or probability, saying when two parts of a structure are unrelated given a base.\n- Local character: a condition that every element depends only on a small piece of the structure.\n- Stability (in a cardinal λ): a measure of tameness; roughly, the number of distinct ways to describe objects of size λ is controlled, rather than exploding.\n- Modules and pure submodules: modules are generalized vector spaces over a ring R; a pure submodule is one that respects linear equations with parameters in it.\n- Cardinal arithmetic: the condition λ^(card(R)+ℵ₀) = λ is a size-related assumption about infinite cardinal numbers.",
-    "difficulty": "research-level",
-    "one_liner": "The paper shows that abstract elementary classes with an independence relation satisfying a mild local character condition are stable, and applies this to classes of modules closed under pure submodules.",
-    "plain": "This is a paper in mathematical logic about \"abstract classes,\" which are collections of mathematical structures with a notion of substructure, such as classes of modules (algebraic objects like vector spaces, generalized). The authors prove that such classes behave in a tame, orderly way (\"stable\") whenever a certain notion of independence has a mild local property. They reach this using tools from model theory and set theory.",
-    "why": "The result says that a broad family of structures is orderly under a fairly weak assumption, which matters for classifying what such theories can look like. The text does not say how far beyond the module examples the result reaches, so its wider impact is unclear from this summary alone."
-   },
-   "abstract": "We prove that all abstract classes equipped with an independence relation satisfying a mild local character condition are stable. We obtain the result by using methods from model theory and set theory. We have several applications in the context of abstract classes of modules. In particular, we prove that if $K$ is a class of $R$-modules closed under isomorphisms and pure submodules and $\\lambda^{\\operatorname{card}(R) + \\aleph_0} = \\lambda$, then $K$ equipped with pure embeddings is stable in $\\lambda$.",
    "source": "arxiv"
   }
  ]

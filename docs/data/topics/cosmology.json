@@ -1,6 +1,6 @@
 {
  "slug": "cosmology",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.40305",
@@ -922,51 +922,6 @@
     "why": "These early lepton imbalances affect predicted light-element abundances and cosmic microwave background patterns, so getting their evolution right matters for turning those measurements into constraints on physics. The text does not quantify how large the effect is on observables, so its practical impact remains to be checked against the full paper."
    },
    "abstract": "Primordial lepton asymmetries, possibly orders of magnitude larger than the baryon asymmetry, are key properties of particle physics in the early Universe. However, connecting them to cosmological observables, such as light-element abundances or cosmic microwave background anisotropies, requires an accurate treatment of their redistribution by neutrino oscillations prior to big-bang nucleosynthesis. We show that this evolution is dramatically altered when one includes the effect of charged-lepton asymmetries, which were prematurely neglected in previous studies. Indeed, even if small, they have a mean-field contribution to neutrino oscillations that strongly delays and eventually alters flavor conversions in the MeV era. We introduce a consistent, multi-momentum treatment of lepton asymmetries throughout this epoch, obtaining new preferred directions in the parameter space of flavor-dependent asymmetries.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34172",
-   "title": "Black hole accretion flows as dark matter bolometers",
-   "url": "https://arxiv.org/abs/2611.34172",
-   "authors": [
-    "Ran Ding",
-    "Ningqiang Song",
-    "Cong Zhang"
-   ],
-   "label": "arXiv:2611.34172v1",
-   "primary_category": "hep-ph",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Dark matter: unseen matter that makes up most of the mass of galaxies; its particle nature is unknown.\n- Direct-detection experiments: lab detectors that wait for dark matter particles to bump into atoms.\n- Bolometer: a device that measures energy by sensing a temperature rise; here the dark matter acts as a heat sink for electrons.\n- Accretion flow: hot gas spiralling inward toward a black hole, emitting light as it heats up.\n- Advection-dominated accretion flow (ADAF): a thin, very hot, low-density model of such gas in which the electrons and ions are at different temperatures.\n- M87*: the supermassive black hole at the centre of galaxy M87, first imaged by the Event Horizon Telescope.\n- Sub-MeV / keV-to-MeV: particle masses of thousandths to millions of electron-volts, far lighter than a proton.\n- Mediator: the hypothetical particle that carries the force between dark matter and ordinary matter; \"heavy\" and \"light\" mediators give different interaction strengths.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes using the hot accretion flow around the supermassive black hole M87* as a calorimeter for light dark matter, integrating dark-matter cooling of electrons into the flow's thermodynamics and fitting the predicted radio-to-millimeter spectrum to Event Horizon Telescope-era observations to constrain dark matter-electron scattering for keV-to-MeV masses and both heavy and light mediators.",
-    "plain": "The paper asks whether gas falling onto the giant black hole at the center of galaxy M87 can reveal dark matter. The idea is that very light dark matter particles can carry heat away from the hot electrons in that gas, cooling them and slightly changing the radio and millimeter light the gas gives off. The authors model this cooling, compare the predicted light with observations made alongside the Event Horizon Telescope campaign, and use the mismatch limits to rule out some dark matter interaction strengths.",
-    "why": ""
-   },
-   "abstract": "Astrophysical systems provide powerful probes of dark matter interactions, complementing direct-detection searches. We propose using accretion flows of the supermassive black hole as a bolometer for light DM. The kinetic energy of sub-MeV dark matter in the black hole gravitational potential can remain below the thermal energy of the plasma electrons. The colder dark matter population can therefore absorb energy through elastic scattering, cooling the electrons and modifying their emission spectrum. We integrate dark matter cooling into the advection-dominated accretion flow around M87$^{*}$ and solve the full set of thermodynamic equations to obtain the resulting temperature profile and radio-to-millimeter emission. By comparing the predicted spectrum with observations accompanying the Event Horizon Telescope campaign, we use, for the first time, the thermal energy balance of the hot accretion flow to constrain DM-electron scattering, obtaining stringent limits on keV-to-MeV DM for both heavy and light mediators.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34650",
-   "title": "Probing Dynamical Dark Energy with Hyper Suprime-Cam Year 3 Cosmic Shear",
-   "url": "https://arxiv.org/abs/2611.34650",
-   "authors": [
-    "Shreya Mukherjee",
-    "Surhud More"
-   ],
-   "label": "arXiv:2611.34650v1",
-   "primary_category": "astro-ph.CO",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Dark energy: the unexplained component driving the universe's accelerating expansion; its \"equation of state\" w describes its pressure-to-density ratio, with w = -1 matching a cosmological constant.\n- wCDM vs w0waCDM: a constant w versus a version where w changes over cosmic time (w0 today, wa the rate of change).\n- Weak gravitational lensing / cosmic shear: measuring tiny distortions in galaxy shapes caused by intervening matter.\n- Tomography: splitting galaxies into redshift (distance) bins to track changes over cosmic time.\n- BAO (baryon acoustic oscillations): a standard ruler from sound waves in the early universe, used to measure distances.\n- Type Ia supernovae: exploding stars with known brightness, used as cosmic distance markers.\n- BBN (Big Bang Nucleosynthesis): theory of light-element formation in the early universe, used here as a prior on baryon density.\n- S8: a summary number for how clumpy matter is today.\n- Sigma: a standard measure of statistical confidence.",
-    "difficulty": "research-level",
-    "one_liner": "A real-space cosmic shear analysis of Hyper Suprime-Cam Year 3 data, combined with DESI BAO, recalibrated DES supernovae and BBN priors, constrains constant and time-varying dark energy equations of state and the structure growth parameter S8.",
-    "plain": "Astronomers want to know whether dark energy, the unknown force speeding up the universe's expansion, changes over time. This paper uses the shapes of about 25 million faint galaxies, whose light is slightly bent by matter along the way, together with distance measurements from other sky surveys. The combined result is consistent with a constant dark energy, with a modest 2.4-sigma (roughly 2.4 standard deviations, a weak-to-moderate statistical hint) preference for changing dark energy.",
-    "why": "If dark energy evolves, that would change our understanding of fundamental physics, so the result matters for judging the signal. The paper also reports that the weak-lensing measure of how clumpy matter is stays stable across the extended models, while the time-varying signal seems to come mainly from the distance measurements. The text does not establish how robust that hint is beyond this one dataset."
-   },
-   "abstract": "Recent measurements of baryon acoustic oscillations (BAO) and Type Ia Supernovae (SNe) have revealed a preference for a time-evolving dark energy equation of state. Because such dynamical behavior alters both the cosmic expansion history and the late-time growth of structure, weak gravitational lensing measurements can be used to test these extended models. We present an extended analysis of the real-space cosmic shear two-point correlation functions (2PCFs) from the Hyper Suprime-Cam Year 3 (HSC-Y3) survey. Using over 25 million galaxies across 416 deg$^2$, divided into four tomographic redshift bins ($0.3 < z \\le 1.5$), we constrain both a constant ($w$CDM) and a time-varying ($w_0w_a$CDM) dark energy equation of state. To break the geometric degeneracies inherent in cosmic shear, we combine the HSC-Y3 data with a CMB-independent suite of background distance probes: DESI DR2 BAO, the recalibrated DES five-year SN sample (DOVEKIE), and Big Bang Nucleosynthesis (BBN) priors. In the $w$CDM paradigm, our joint analysis yields $w =-0.936^{+0.074}_{-0.067}$, consistent with a cosmological constant. Within the $w_0w_a$CDM framework, we find $w_0 =-0.832^{+0.071}_{-0.059}$ and $w_a = -1.23^{+0.66}_{-0.44}$, representing a $2.4\\sigma$ preference for dynamical dark energy. Although the unconstrained dark energy parameters reduce the cosmic shear-only $S_8$ constraints to smaller values, our joint multi-probe analysis agrees with the baseline HSC-Y3 $\\Lambda$CDM structure growth amplitude. We obtain $S_8 = 0.774^{+0.027}_{-0.034}$ for $w$CDM and $S_8 = 0.772^{+0.031}_{-0.030}$ for $w_0w_a$CDM. Our results demonstrate that the weak lensing amplitude is robust to extended dark energy parameterizations, and that the dynamical dark energy signal is currently driven primarily by the geometric distance ladders, a critical consistency test for next-generation Stage-IV cosmological surveys.",
    "source": "arxiv"
   }
  ]

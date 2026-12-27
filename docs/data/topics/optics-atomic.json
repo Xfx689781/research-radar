@@ -1,6 +1,6 @@
 {
  "slug": "optics-atomic",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.41370",
@@ -893,54 +893,6 @@
     "why": "Gaps between measurements let laser noise leak into clock errors (the Dick effect), so removing them is a known route to better clocks. The text suggests the approach could enable compact clocks with centimetre-scale reference cavities aiming for 10^-18 stability, but that is a stated target, not a demonstrated result."
    },
    "abstract": "Optical clocks use atomic transitions to control laser frequency and resolve fractional frequency shifts at the $10^{-18}$ level, enabling precision tests and gravitational sensing. Their performance relies on an ultrastable laser preserving phase between atomic measurements. In conventional optical lattice clocks, atoms are prepared, interrogated and detected serially in time; the gaps alias laser noise through the Dick effect. Existing zero-dead-time clocks fill these gaps by alternating between independently prepared ensembles. Longitudinal interrogation of transported atoms offers a single-stream alternative, but its ability to stabilise a clock laser has not been demonstrated. Here we show that a moving optical lattice maps the clock sequence from time into space, providing uninterrupted feedback from a continuously renewed stream of $^{88}\\mathrm{Sr}$ atoms. The stabilised light resolves Ramsey fringes with a 12-s dark time on an independent $^{87}\\mathrm{Sr}$ clock transition and reaches a fractional comparison instability of $5\\times10^{-18}$ after a few hundred seconds. At higher transport speed, feedback suppresses added laser noise with a $1\\times10^{-15}$ flicker floor. These modes demonstrate the complementary functions of a two-zone clock: narrow-linewidth frequency discrimination and rapid stabilisation. Together, these results provide an experimental blueprint for compact optical clocks targeting $10^{-18}$-level stability using centimetre-scale reference cavities.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34518",
-   "title": "Site-Resolved Optical Spectroscopy of Thulium in Solid Argon",
-   "url": "https://arxiv.org/abs/2611.34518",
-   "authors": [
-    "Jason Marfey",
-    "Heming Gao",
-    "Colin V. Parker"
-   ],
-   "label": "arXiv:2611.34518v1",
-   "primary_category": "physics.atom-ph",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Atoms have discrete energy levels; light is absorbed or emitted when an atom jumps between them.\n- Thulium is a rare-earth element; its outer electron configuration determines which jumps are possible.\n- Matrix-isolated atoms are atoms trapped in a solid inert gas (here argon) at very low temperature, so they do not react with neighbours.\n- Trapping sites are the different positions or local arrangements an atom can occupy in the solid; each shifts its energy levels slightly.\n- Excitation-emission spectroscopy shines light at one wavelength and records the light re-emitted at others, mapping how the atom absorbs and releases energy.\n- Multiphoton excitation means an atom absorbs several low-energy photons in sequence to reach a higher level.\n- Crystal-field splitting is the separation of energy levels caused by the electric fields of neighbouring atoms in a solid.",
-    "difficulty": "research-level",
-    "one_liner": "Excitation-emission spectroscopy of thulium atoms frozen in solid argon resolves six trapping-site profiles, shows matrix-induced shifts for s→p but not f→d transitions, and identifies a three-photon pathway for a strong 560 nm emission from one site.",
-    "plain": "Researchers placed single thulium atoms inside a block of solid argon, which holds them in fixed positions, and shone light on them while measuring what they gave back. The light patterns split into six groups, which the authors link to different spots where an atom can sit in the argon. They also report that one spot gives off strong green-yellow light at 560 nm, and that this light may come from an atom absorbing three photons in sequence.",
-    "why": "The text shows that the surrounding solid can shift some atomic energy levels a lot while leaving others nearly unchanged, which matters for anyone trying to use atoms embedded in solids as sensors or quantum devices. The link to such applications is not addressed in the text, so the wider significance is uncertain."
-   },
-   "abstract": "We utilize the high resolution of the ground state transition ${}^2\\mathrm{F}_{7/2} \\leftrightarrow {}^2\\mathrm{F}_{5/2}$ in thulium atoms isolated in solid argon to perform excitation-emission spectroscopy. Decomposition of the excitation-emission spectrum reveals 6 absorption-emission profiles, which are attributed to multiple trapping sites in the host matrix. Comparison with vacuum transition energies shows large matrix-induced shifts for $\\mathrm{s}\\rightarrow\\mathrm{p}$ transitions, whereas $\\mathrm{f} \\rightarrow \\mathrm{d}$ transitions remain close to their free-atom energies. A single site exhibiting strong emission at 560nm is investigated and a three-photon excitation pathway is determined as a possible origin of the high energy 560nm light. Additionally, for long-lived levels belonging to the $\\mathrm{f}^{12}\\mathrm{d}$ configuration, narrow, crystal-field split absorption lines are identified. Matrix effects are important for establishing the mechanism behind the observed spectra and long $\\mathrm{f}^{12}\\mathrm{d}$ lifetimes.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34361",
-   "title": "Fourier-Transform Photothermal Spectroscopy with Transient-Lens Detection",
-   "url": "https://arxiv.org/abs/2611.34361",
-   "authors": [
-    "Asha S. Thomas",
-    "Toluwatomi Haastrup",
-    "Luzhou Yu",
-    "Muyi Zhang",
-    "Jennifer P. Ogilvie"
-   ],
-   "label": "arXiv:2611.34361v1",
-   "primary_category": "physics.optics",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Absorption spectrum: how much light a sample absorbs at each wavelength (color).\n- Supercontinuum: very broadband light, produced here by sending ultrashort laser pulses through a special optical fiber.\n- Phase-stable pulse pair: two light pulses whose timing and wave alignment are controlled, so their interference is reproducible.\n- Fourier transform: a mathematical step that converts a signal recorded over time into its frequency content, here turning the time-delay signal into a spectrum.\n- Photothermal effect: light absorbed by a sample turns into heat, which changes the local refractive index (how light bends).\n- Thermal lens: a temporary lens-like effect created by this heating, read out by a probe laser beam.\n- Phloxine B: a fluorescent dye used here as a test sample.",
-    "difficulty": "research-level",
-    "one_liner": "The paper demonstrates Fourier-transform photothermal spectroscopy, using a phase-stable broadband supercontinuum pump pulse pair and an off-resonant 800 nm thermal-lens probe, to reconstruct the linear absorption spectrum of phloxine B and compares it with a conventional frequency-domain absorption measurement.",
-    "plain": "Researchers want to know how strongly a material absorbs light at each color. Normally they measure how much light gets through the sample. Here, a short burst of broadband light is sent into a sample as two pulses with a controlled time gap; the light heats the sample slightly, creating a temporary lens, and a separate laser beam reads out that lens. Mathematically transforming the readout over the time gaps recovers the absorption spectrum, which the authors check against a standard measurement on the dye phloxine B.",
-    "why": "The text presents this as a proof-of-concept that absorption spectra can be inferred from refractive-index changes caused by heating rather than from transmitted light intensity, which may matter for samples where transmitted light is hard to measure accurately. The text does not establish how broadly the method would apply or how it compares in sensitivity or speed with existing techniques, so its wider significance is uncertain."
-   },
-   "abstract": "We demonstrate Fourier-transform photothermal spectroscopy using broadband supercontinuum excitation and transient-lens detection. The output of a Ti:sapphire oscillator is broadened in a photonic crystal fiber to generate the supercontinuum pump, which is converted into a phase-stable pulse pair with a controllable femtosecond delay using a birefringent interferometer. The absorption-induced heating from the pump generates a transient thermal lens in the sample, which is detected as a function of delay by an off-resonant 800 nm photothermal probe beam. Fourier transform of the interferometric photothermal response yields a frequency-domain signal corresponding to the sample absorptance spectrum weighted by the pump spectrum. After division by the measured pump spectrum, the reconstructed photothermal spectrum is compared with a direct frequency-domain linear absorption measurement to evaluate the accuracy of the reconstruction. This method combines Fourier-transform broadband excitation with thermal-lens readout, allowing broadband linear absorption spectra to be obtained from pump-induced refractive-index changes rather than from transmitted excitation intensity. We demonstrate the method on phloxine B.",
    "source": "arxiv"
   }
  ]

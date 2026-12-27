@@ -1,6 +1,6 @@
 {
  "slug": "statistics-theory",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.40129",
@@ -758,52 +758,6 @@
     "why": "Central limit results of this kind let statisticians attach error bars and hypothesis tests to spectral summaries of large random matrices, which matter for high-dimensional data analysis. The text does not discuss specific applications, so its practical reach beyond the theory is not established here."
    },
    "abstract": "We establish a joint central limit theorem for linear spectral statistics of high-dimensional separable sample covariance matrices \\[ \\mathbf S_n=n^{-1}\\mathbf{T}_{1n}\\mathbf{X}_n\\mathbf{T}_{2n}\\mathbf{X}_n^*\\mathbf{T}_{1n}^*. \\] Our result allows for general finite fourth moments of the entries of $\\mathbf X_n$ without imposing Gaussian moment-matching conditions. In addition, neither $\\mathbf T_{1n}^*\\mathbf T_{1n}$ nor $\\mathbf T_{2n}$ is required to be diagonal, and $\\mathbf T_{2n}$ may be indefinite. The proof relies on a novel linearization technique for the analysis of the Stieltjes transform. Two Monte Carlo experiments illustrate the accuracy of our theoretical results.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33892",
-   "title": "Certifying a Sufficient Gaussian Dependence Regime for Learned Weighted FDR Control",
-   "url": "https://arxiv.org/abs/2611.33892",
-   "authors": [
-    "Soyeong Oh"
-   ],
-   "label": "arXiv:2611.33892v1",
-   "primary_category": "stat.ME",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- False discovery rate (FDR): the expected fraction of rejected hypotheses that are actually true nulls.\n- Benjamini-Hochberg (BH) procedure: a standard step-up rule that controls FDR under certain dependence conditions; weighted versions multiply p-values by learned weights.\n- Gaussian correlation: how strongly pairs of normally distributed test statistics move together; the sign and size of these correlations matter for validity.\n- One-sided tests: tests that only look in one direction (e.g., effect greater than zero).\n- Intersection-union test: a test that declares a conclusion only if every one of several sub-hypotheses is rejected.\n- Minimax sample size: the smallest amount of data needed to guarantee a task succeeds in the worst case over allowed settings.\n- Power: the probability of detecting a real effect.",
-    "difficulty": "research-level",
-    "one_liner": "The paper certifies, using reference data, that the joint Gaussian dependence among one-sided tests is mild enough for weighted Benjamini-Hochberg to control the false discovery rate, falling back to a prespecified procedure otherwise, and gives minimax sample-size bounds for this certification.",
-    "plain": "When many hypotheses are tested at once, researchers try to keep the share of false alarms among their discoveries small. This paper studies a version of that method where each test is given a learned weight, and the guarantee only holds if the test results are not too strongly correlated. The authors use separate reference data to check whether that condition is likely satisfied, and switch to a safer fallback procedure if it is not.",
-    "why": "Learned weights can add statistical power, but their validity depends on how the tests are related, which is often unknown in practice. The paper frames this as a sample-size question: how much reference data is needed to certify the condition, with the requirement growing only logarithmically in the number of pairs checked. The text does not indicate how the approach performs beyond the simulations and the Healthy Brain Network-based designs it reports."
-   },
-   "abstract": "Learning hypothesis weights from informative auxiliary data can improve the power of multiple testing. Even when the weights are learned independently of the tests, the validity of weighted Benjamini-Hochberg depends on their joint distribution. We use reference observations to certify a sufficient dependence condition for one-sided Gaussian tests. An intersection-union test of uncertain correlation signs determines whether to apply weighted Benjamini-Hochberg or a prespecified fallback at an adjusted level. Under conditional separation of certification and testing, the procedure controls the false discovery rate (FDR) for every Gaussian correlation matrix satisfying the stated sampling assumptions and weight constraints. We establish a boundary obstruction to uniform certification and matching minimax sample-size bounds for worst-case pair sets and the all-pairs problem. In the parameter ranges of the matching bounds, the minimax sample size grows logarithmically with the number of checked pairs and quadratically with the inverse of their positive margin. For homogeneous Gaussian observations with known marginal variances, residual contrasts from the testing subjects provide an independent source of certification scores. Simulations with up to 4,950 checked pairs, comparisons under a common subject budget, and Gaussian designs based on correlations estimated from the Healthy Brain Network illustrate the trade-off between certification and detection power.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33607",
-   "title": "A Robust Approach for Regression Analysis of Panel Count Data with Time-varying Covariates",
-   "url": "https://arxiv.org/abs/2611.33607",
-   "authors": [
-    "Dayu Sun",
-    "Yuanyuan Guo",
-    "Yang Li",
-    "Wanzhu Tu",
-    "Jianguo Sun"
-   ],
-   "label": "arXiv:2611.33607v1",
-   "primary_category": "stat.ME",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Panel count data: each subject's number of events is observed only at a few irregular visit times, not continuously.\n- Time-varying covariates: explanatory variables (e.g., a patient's treatment status) that change over the study.\n- Mean model vs. rate model: a mean model specifies the average event count directly (and implicitly assumes it is non-decreasing over time); a rate model specifies the instantaneous rate of events, which can change in either direction.\n- Within-subject correlation: repeated measures on the same person are related, so the assumed correlation pattern affects standard errors; \"robust\" methods aim to remain valid if that pattern is wrong.\n- Asymptotic variance: the approximate variance of an estimate for large samples; here it has no simple closed form, so it must be estimated computationally.\n- EM algorithm: an iterative method for maximum-likelihood estimation with missing or hidden information.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes a robust inference method for panel count data with time-varying covariates using rate models instead of mean models, with EM-based variance estimators and simulation and clinical-application support.",
-    "plain": "The paper concerns studies where each person's count of events (such as hospital visits) is recorded at a few check-in times, and factors that change over time may affect those counts. Existing robust methods assume the average event count can only go up over time, which fails when the factors fluctuate. The authors instead use a rate-based model without that constraint, and build a variance estimator using the EM algorithm, a standard iterative computing method.",
-    "why": "Reliable inference from count data is important in clinical and public-health studies, and the approach aims to hold up when the correlation structure is misspecified. The text reports simulations and a real clinical application, but the abstract alone does not show how large the gains are or how the method compares in other settings."
-   },
-   "abstract": "The validity of statistical inference for panel count data with time-varying covariates depends on the correct specification of within-subject correlation structures; misspecification often leads to questionable inference. To alleviate, robust inference has been proposed for mean models, which implicitly assume monotone mean functions. When covariate values fluctuate with time, however, the assumed monotonicity becomes unrealistic. In this research, we propose a robust inference based on rate models that are free of such constraints. Since the asymptotic variance has no closed form under the rate model, we further develop computationally efficient robust variance estimators using the Expectation-Maximization (EM) algorithm, thus sidestepping the need for computationally intensive numerical methods, which could undermine the robustness. Rigorous theoretical development is provided in support of parameter estimation and inference. Extensive simulation studies demonstrate the superiority of the proposed method. We present a real clinical application to illustrate the use of the proposed method.",
    "source": "arxiv"
   }
  ]

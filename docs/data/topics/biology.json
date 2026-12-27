@@ -1,7 +1,57 @@
 {
  "slug": "biology",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.17.774781",
+   "title": "BulkBridge: a unified framework for decoding bulk transcriptomes into proteomes using contextual gene representations",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774781v1",
+   "authors": [
+    "Kang, B.",
+    "Fei, Q.",
+    "Ye, J.",
+    "Cui, C.",
+    "Cui, Q."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.17.774781 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-12-27",
+   "summary": {
+    "one_liner": "Protein abundance can reveal disease characteristics that RNA expression cannot capture, yet most bulk RNA sequencing cohorts lack matched proteomic measurements.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Protein abundance can reveal disease characteristics that RNA expression cannot capture, yet most bulk RNA sequencing cohorts lack matched proteomic measurements. Predictors can partially compensate for this gap by inferring protein abundance from measured RNA expression, however, traditional methods largely fail to capture expression patterns specific to individual proteins. Here we present BulkBridge, a machine learning framework for estimating relative protein abundance from bulk RNA profiles. For each target protein, BulkBridge extracts a contextual representation of the encoding gene from BulkFormer, a foundation model pretrained on bulk transcriptomes. A protein-specific tabular regressor then uses paired RNA-protein measurements to relate this representation, together with RNA principal component scores, to protein abundance. Across held-out cell lines, mean per-protein Pearson correlations reached 0.561 in ProCan-DepMapSanger and 0.592 in the Cancer Cell Line Encyclopedia (CCLE), exceeding the best comparators by 15.7% and 16.7%, respectively. BulkBridge tracked abundance across samples for many proteins with weak cognate RNA-protein correlations. In intrahepatic cholangiocarcinoma, predictions for held-out patients recovered selected associations between measured protein abundance and survival. In cell-line screens, the estimates also highlighted candidate associations with drug sensitivity and gene dependency. BulkBridge can extend protein-level analyses to cohorts profiled by bulk RNA sequencing alone, and the approach could be adapted to other omics modalities.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.17.774302",
+   "title": "Accelerating Enzyme Engineering with EnzymeOS: A Unified AI-Native Platform",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774302v1",
+   "authors": [
+    "Osman, W.",
+    "Kolcak, O. F.",
+    "Gümüstop, I.",
+    "Kurt, I. C.",
+    "Kocyigit, M. T."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.17.774302 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-12-27",
+   "summary": {
+    "one_liner": "Computational protein engineering and metagenomic mining are changing how biocatalysts are found, but the work surrounding the generative step remains fragmented.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Computational protein engineering and metagenomic mining are changing how biocatalysts are found, but the work surrounding the generative step remains fragmented. Retrieving a family-specific corpus at metagenomic scale, screening candidates for family membership and for novelty at the same time, and reducing the survivors to the number of wells an experiment actually has are still assembled by hand, per laboratory and per project. We present EnzymeOS, an end-to-end computational platform that places high-throughput metagenomic discovery, family-specific generative design, and machine-learning-guided directed evolution (MLDE) behind one interface. It is built on the CureCraft Atlas, a repository of ~26 billion deduplicated natural sequences searched by profile and single-sequence homology, with structure-based search run against public structure databases. EnzymeOS is an in silico filter. In the design campaign reported here it reduces 5,000 generated sequences to a 96-member plate, reporting the yield of every stage, the predicted structural confidence of the survivors and their catalytic-site composition. We further report a scoring module that reproduces published ProteinGym zero-shot values to the resolution at which those values are published, and an MLDE benchmark showing that the better surrogate model depends on library design rather than holding universally. All results are computational; no sequence reported here has been assayed.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.22.776190",
    "title": "Universal proteome-scale protein structure alignment with ICARUS2",
@@ -16,12 +66,12 @@
    "primary_category": "bioinformatics",
    "date": "2026-12-26",
    "summary": {
-    "one_liner": "Databases such as the AlphaFold Database and ESM Atlas hold hundreds of millions of protein models, requiring fast structural comparison.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Databases such as the AlphaFold Database and ESM Atlas hold hundreds of millions of protein models, requiring fast structural comparison.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Databases such as the AlphaFold Database and ESM Atlas hold hundreds of millions of protein models, requiring fast structural comparison. Rapid search tools treat chains as rigid and collinear, missing conformational motions, circular permutations and domain swaps, whereas alternatives are task-specific. Here we present ICARUS2, a general method that splits proteins into compact rigid units and assembles them in any order when added bodies exceed chance. Without task-specific options, ICARUS2 matches or significantly outperforms specialized tools. Pairwise alignment takes 20 ms and recovers 85% of residue pairs on swapped domains (+20 percentage points over next best method). On 546,000 Swiss-Prot models, default indexed search reaches 72% sensitivity (+8.4 to +13.4 percentage points over LoL-align and Foldseek) with better calibrated E-values, and general sparse UPGMA tree reranking lifts every tested aligner (+2 to +18 percentage points across five benchmarks), bringing ICARUS2 to 91% on unseen folds (+1.8 to +13.9 percentage points over tree-reranked LoL-align, Foldseek and Reseek). Multiple alignment scales to 100,000 chains in <90 s (>8-fold faster, 21-33-fold less memory than FoldMason), and complex search recalls 99.8% across 239,000 assemblies in 10-fold less memory than Foldseek-Multimer.",
    "source": "biorxiv"
@@ -40,12 +90,12 @@
    "primary_category": "bioinformatics",
    "date": "2026-12-26",
    "summary": {
-    "one_liner": "Enhancers are distal non-coding regulatory elements whose context-specific activation is essential for establishing cell identity.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Enhancers are distal non-coding regulatory elements whose context-specific activation is essential for establishing cell identity.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Enhancers are distal non-coding regulatory elements whose context-specific activation is essential for establishing cell identity. Their activity is constrained by the three-dimensional (3D) organization of chromatin, which enables communication between enhancers and distant target genes. Although single-cell epigenomic technologies enable high-resolution mapping of enhancer activity across cellular sub-populations, two related challenges remain: robustly identifying which enhancer-gene pairs are functionally coupled and resolving the subpopulations in which these regulatory relationships are preferentially active. Here, we present 3D-SC-EG Profiler, a computational framework integrating 3D chromatin architecture with single-cell chromatin accessibility to address these complementary tasks. First, a supervised machine-learning model combines hierarchical chromatin contacts, genomic distance, and enhancer-promoter co-accessibility to learn generalizable principles of enhancer-gene pairing and identify functionally plausible interactions across cell types. Second, population-resolved accessibility patterns predicted interactions with preferential regulatory activity in specific cellular subpopulations. Benchmarking demonstrates improved enhancer-gene pairing across complementary sources of regulatory evidence, alongside recovering of biologically coherent patterns of chromatin organization and lineage-associated regulatory activity. Application of the framework across distinct cellular contexts illustrates how its cell-resolved component can leverage cell-to-cell variation in chromatin accessibility to reveal context-dependent patterns of enhancer activity and target-gene association, providing a finer-grained view of regulatory programs beyond population-level aggregation.",
    "source": "biorxiv"
@@ -1552,52 +1602,6 @@
     "why": "It tests whether learning to predict abstract representations, rather than exact coordinates, can keep both useful biological information and recoverable geometry. The text reports a generation experiment only as exploratory, so its wider significance is uncertain and would need independent replication."
    },
    "abstract": "Motivation: Protein structure representations are often learned by reconstructing coordinates, yet reconstruction quality does not necessarily track performance on biological prediction tasks. We therefore investigate whether joint-embedding prediction can capture information useful for biological prediction while retaining recoverable backbone geometry. Results: We introduce PS-JEPA, a self-supervised model that learns protein structure representations by predicting masked residue embeddings from visible backbone context. The encoder combines geometric graph encoding with bidirectional Mamba and is pretrained without a coordinate-reconstruction objective. On StructTokenBench, frozen PS-JEPA representations achieve a mean remote-homology macro F1 (x100) of 72.24, compared with 67.12 for GearNet-Edge, the strongest baseline for this category, while remaining competitive in functional and flexibility prediction. A separately trained decoder reconstructs backbones from these frozen representations, achieving a mean C RMSD of 1.61 [A] on 309 external test chains filtered to exclude sequence matches to training and reference data. In an exploratory test of unconditional generation, a learned latent prior with the same decoder yields 62 of 384 backbones (16.15%) that meet the computational designability criterion. Together, these results show that joint-embedding prediction can learn representations that support both biological prediction and backbone reconstruction. Availability and Implementation: https://github.com/ahexlwang/PS-JEPA",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.20.768148",
-   "title": "NanoHIV-DR: a Nextflow workflow for consensus and read level HIV-1 drug resistance profiling from Oxford Nanopore sequencing",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.20.768148v1",
-   "authors": [
-    "Lule, D.",
-    "Ssemwanga, D.",
-    "Kaleebu, P.",
-    "Tully, D. C."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.20.768148 v1",
-   "primary_category": "bioinformatics",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- HIV-1 drug resistance: viral mutations that reduce how well antiretroviral drugs work.\n- Genotyping: reading the viral genetic sequence to look for these mutations.\n- Oxford Nanopore sequencing: a portable method that reads long DNA/RNA strands by measuring electrical signal changes as they pass through a pore; raw signal files are POD5 format.\n- Basecalling: converting raw signal into letters (A, C, G, T).\n- Demultiplexing: sorting pooled reads back to their original samples by barcode.\n- Read alignment and consensus: matching reads to a reference genome and summarising them into one sequence.\n- Sierra: a tool that interprets resistance from consensus sequences.\n- Nextflow: a workflow system for running chained analysis steps reproducibly.",
-    "difficulty": "intermediate",
-    "one_liner": "NanoHIV-DR is a Nextflow workflow that takes raw Oxford Nanopore HIV-1 sequencing data through basecalling, demultiplexing, host-read removal, filtering, alignment and consensus building, then reports drug-resistance mutations using both consensus-level (Sierra) and read-level analysis.",
-    "plain": "HIV treatment can fail when the virus carries mutations that make drugs less effective, so labs sequence the virus to check for them. This paper describes a software pipeline that automates the many computing steps needed to turn raw data from a portable DNA-reading device (Oxford Nanopore) into a readable drug-resistance report. The pipeline can also pick up mutations that exist only in a minority of viral copies, which a standard averaged result would miss.",
-    "why": "Faster, portable sequencing for HIV drug resistance could make testing easier to run in clinics with limited bioinformatics staff, which matters for treatment decisions. The text describes the workflow and its goals but does not report accuracy or validation results, so its practical performance is not yet shown here."
-   },
-   "abstract": "Oxford Nanopore sequencing offers a rapid and portable approach for HIV-1 drug resistance (HIVDR) genotyping, but analysis of the resulting long-read data requires multiple bioinformatics steps and currently available nanopore workflows are limited. We developed NanoHIV-DR, a Nextflow-based workflow that streamlines the analysis of Oxford Nanopore sequencing data and generation of HIVDR reports. NanoHIV-DR processes raw POD5 files through basecalling, demultiplexing, host-read removal, quality filtering, read alignment and consensus generation, before identifying resistance-associated mutations and interpreting predicted drug susceptibility. The workflow provides two complementary approaches to HIVDR analysis: consensus-based resistance interpretation using Sierra and read-level detection of resistance-associated variants, enabling mutations below the consensus level to be identified and quantified. Outputs are integrated with clinical metadata to generate human-readable HIVDR reports. NanoHIV-DR provides a reproducible and accessible workflow for Nanopore-based HIVDR analysis with reduced bioinformatics expertise and manual processing for translating long-read sequencing data into interpretable resistance profiles.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.25.769100",
-   "title": "GlycoBind: a general toolkit for protein-glycan binding prediction",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769100v1",
-   "authors": [
-    "Huang, X.",
-    "Tian, Z."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.25.769100 v1",
-   "primary_category": "bioinformatics",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Glycans: chains of sugar molecules attached to proteins and lipids on cell surfaces.\n- Protein-glycan binding: a protein physically docking onto a specific sugar chain, a key step in cell signalling and infection.\n- Protein Data Bank (PDB) format: the standard file type for 3D protein structures.\n- IUPAC-condensed notation: a text string that spells out a glycan's structure.\n- Glycan arrays: lab plates printed with many different sugars, used to measure which proteins bind which glycans and how strongly.\n- AUROC: a score for how well a model ranks true binders above non-binders; 0.5 is random guessing.\n- Frozen representations: pretrained feature encoders (DeepGlycanSite, GlycanGT) whose weights are fixed; only the small final classifier is trained.\n- Holdout test: evaluating on proteins or data withheld from training, to check the model generalises.",
-    "difficulty": "research-level",
-    "one_liner": "GlycoBind is a computational toolkit that scores how likely a protein structure is to bind an intact IUPAC-named glycan, without needing a solved complex or docking pose, by combining frozen DeepGlycanSite protein features with frozen GlycanGT glycan graph features through a small trainable classifier.",
-    "plain": "Sugar chains (glycans) decorate proteins and cells and help them recognise one another, for example in immune responses and in how pathogens stick to host tissue. This paper presents GlycoBind, a software tool that takes a protein's 3D structure and a written description of a sugar chain and outputs a score for how strongly they might bind. The authors report a mean AUROC (a 0 to 1 measure of ranking accuracy, where 0.5 is chance) of 0.767 across five holdout tests grouped by protein, and say it ranked binding strength better than existing models on six external glycan-array datasets.",
-    "why": "Predicting which sugar chains a protein will grab is hard, and lab screening is slow and costly, so a tool that flags likely strong binders could help choose experiments. The text suggests possible uses in studying recognition mechanisms and designing glycan-targeted drugs, but these are stated as possibilities rather than demonstrated results."
-   },
-   "abstract": "Protein-glycan recognition controls immune responses, host-pathogen adhesion, cell signalling and the functional organization of the glycocalyx. Computational models can predict protein binding to monosaccharides or short oligosaccharides, but predicting binding to structurally diverse intact glycans remains challenging. Here we present GlycoBind, a general toolkit that accepts a protein structure in Protein Data Bank (PDB) format and an International Union of Pure and Applied Chemistry (IUPAC)-condensed glycan, and returns a binding score without requiring a protein-glycan complex or a docking pose. GlycoBind adopts the frozen residue-state representation of DeepGlycanSite, a carbohydrate-binding-site predictor, and combines this protein representation with frozen GlycanGT graph representations through a compact trainable classifier. Across five protein-grouped holdouts, GlycoBind achieved a mean area under the receiver operating characteristic curve (AUROC) of 0.767. On six external glycan-array datasets after exact protein and glycan cleaning for both models, GlycoBind showed higher aggregate binding-strength ranking performance and stronger recovery of high-intensity binding pairs than the existing models. By prioritizing high-intensity pairs for experimental follow-up, GlycoBind may support mechanistic studies of protein-glycan recognition and the rational development of glycan-targeted therapeutics.",
    "source": "biorxiv"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "slug": "materials-science",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.40647",
@@ -887,61 +887,6 @@
     "why": "Making titanium dioxide work with more of the light spectrum is a long-standing goal in pollution cleanup, and this paper links a specific heating step to material quality. The text itself does not test pollutant degradation or CO2 storage, so the claimed applications remain possibilities rather than demonstrated results."
    },
    "abstract": "Titanium oxide (TiO2) is an excellent photocatalyst, under ultraviolet light irradiation, for the degradation of various organic pollutants. However, TiO2 is limited by its high band gap value (3.2 eV). To overcome this limitation, graphene oxide (GO) and its derivatives, with their high specific surface area and excellent light absorption properties, can enhance the efficiency of the photocatalytic properties of TiO2 nanotubes. In this study, a material with potential use in photocatalysis was prepared by thermally incorporating GO into titanium oxide nanotubes (TiO2NTs) using dip-coating deposition. The samples were characterized by Raman spectroscopy, field emission gun scanning electron microscopy (FEG-SEM), Fourier transform infrared spectroscopy (FTIR), Thermogravimetric analysis/differential scanning calorimetry/differential thermogravimetry and UV Vis spectroscopy. These techniques allowed for the observation of the effect of thermal treatment on the nanocomposite. It was determined that the optimum temperature for the thermal treatment of the TiO2NTs/GO nanocomposite is 420 {\\deg}C, evidenced by the analyzed Raman parameters (G-band, FWHM, ID/IG, distance between defects - LD and G-band position), which are consistent with a material that has few defects (increased LD). Furthermore, the characterizations demonstrated the satisfactory formation of a reduction of functional groups for the formation of uniform TiO2/rGO nanotubes, decrease in the edge defects of GO, tuning of the diameter TiO2 and confirming the efficiency of the synthesis process of these nanostructures. Finally, the results are promising for potential applications in devices for photocatalysis and CO2 storage.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33544",
-   "title": "Machine-Learning Spin-Fermion Models for Strongly Disordered Magnets: Sb-Doped MnTe",
-   "url": "https://arxiv.org/abs/2611.33544",
-   "authors": [
-    "Do Hoon Kiem",
-    "Parul R. Raghuvanshi",
-    "David S. Parker",
-    "Lucas Lindsay",
-    "Valentino R. Cooper",
-    "Tom Berlijn"
-   ],
-   "label": "arXiv:2611.33544v1",
-   "primary_category": "cond-mat.mtrl-sci",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Spintronics: electronics that use the spin (an intrinsic magnetic property) of electrons as well as their charge.\n- Altermagnets: a recently recognized class of magnets whose opposite-spin sublattices are not related by simple translation, producing spin-split electronic bands even with no net magnetization.\n- Doping: deliberately adding small amounts of another element to change a material's properties, here making an insulator conductive.\n- First-principles calculations: simulations built directly from quantum mechanics with no fitted empirical parameters, but computationally expensive for large systems.\n- Spin-fermion model: a simplified model coupling localized magnetic moments to mobile electrons; exchange couplings describe how neighboring spins interact.\n- Renormalization: systematically simplifying a detailed model into a coarser one that keeps the essential physics.\n- Supercell: a large simulation box repeating the crystal structure, used here to represent random disorder.",
-    "difficulty": "research-level",
-    "one_liner": "A machine-learning method that compresses first-principles calculations into disordered spin-fermion models, applied to altermagnetism in Sb-doped MnTe.",
-    "plain": "Some magnetic materials could be useful for future electronics that use electron spin, but most of them are electrical insulators. Adding impurities can make them conduct electricity, yet the impurities also scramble the atomic and magnetic arrangement, which is hard to simulate accurately. This paper trains a machine-learning model on detailed quantum calculations so that it can reproduce those results and then predict magnetic interactions in very large, randomly disordered samples.",
-    "why": "The authors report that, using this approach on antimony-doped manganese telluride, altermagnetism (a magnetic order with spin-split electronic bands) appears to persist up to about 25% antimony, and that disorder-induced broadening affects how selective the spin behavior is. The text is a short abstract, so the details of the method's accuracy and the strength of these claims cannot be checked here; the approach may be relevant to modeling other disordered magnets, but that is a judgment beyond the text."
-   },
-   "abstract": "Metallic altermagnets are promising for spintronics, but most altermagnets are insulating. Doping can induce metallicity, but introduces chemical and magnetic disorder that is challenging to model from first principles. Here, we introduce a machine-learning approach that renormalizes first-principles calculations onto disordered spin-fermion models. The learned models accurately reproduce first-principles magnetic and electronic properties and enable predictions of millions of inequivalent long-range exchange couplings in large disordered supercells. Applied to Sb-doped MnTe, the approach shows that altermagnetism persists up to about 25\\% Sb, and reveals disorder broadening as a new factor controlling spin selectivity. More broadly, our work opens a route to combining renormalization with machine-learned Hamiltonians for strongly disordered materials.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34507",
-   "title": "AFM metrology for 3D high aspect ratio semiconductor structures",
-   "url": "https://arxiv.org/abs/2611.34507",
-   "authors": [
-    "Hokyun Chin",
-    "Shihwei Yu",
-    "Lucas Rencker",
-    "Omid Tajalizadehkhoob",
-    "Khalid El Maghawry Elsayed",
-    "Po-Cheng Wu",
-    "Duygu Akbulut",
-    "Niranjan Saikumar",
-    "Hamed Sadeghian"
-   ],
-   "label": "arXiv:2611.34507v1",
-   "primary_category": "cond-mat.mtrl-sci",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Transistor: a tiny electronic switch; the basic building block of chips.\n- Gate-all-around FET (GAAFET): a transistor design where the control gate wraps fully around thin channel layers.\n- Nanosheet (NS): a very thin, flat sheet of silicon-based channel material stacked inside such a transistor.\n- Aspect ratio: height divided by width of a feature; high aspect ratio means tall and narrow.\n- Atomic force microscopy (AFM): an instrument that scans a surface with a sharp tip to map its shape at near-atomic scale.\n- Critical dimension (CD): a key width or spacing that determines whether a chip works as designed.\n- Lines and spaces: a repeating pattern of raised lines separated by gaps, used to test measurement quality.\n- Metrology: the science of making precise measurements in manufacturing.",
-    "difficulty": "research-level",
-    "one_liner": "The paper shows atomic force microscopy (AFM) can resolve individual line-and-space profiles in high aspect ratio gate-all-around nanosheet transistor structures, both in the nanosheet region and the isolation region between sheets, and reports a statistical evaluation of their critical dimensions.",
-    "plain": "Modern computer chips are built from tiny three-dimensional transistors, and their features must be measured very precisely to keep manufacturing under control. This paper describes using a probe-based microscope (AFM), which feels the surface with a fine tip, to take clear measurements of very tall, narrow structures inside these transistors. The authors then ran a statistical analysis of the sizes they measured.",
-    "why": "Chip makers need to check feature sizes as transistors get denser and more three-dimensional, so a measurement method that is both fast and reliable matters for production control. The text does not report how the AFM results compare with other measurement techniques, so its wider value is not established here."
-   },
-   "abstract": "Transistors have long been the foundation of the semiconductor industry, with continuous architectural innovations enabling the scaling of integrated circuits while maintaining high performance. Advancements in deposition and lithographic techniques have further expanded design possibilities, while increasing structural complexity demands stricter process control. Atomic force microscopy (AFM) offers a rapid and reliable metrology solution, providing high-resolution measurements and robust statistical analysis of critical parameters. In this work, we present clearly resolved individual profiles of lines and spaces in high aspect ratio (HAR) gate all around FET (GAAFET)-type structures on both the nanosheet (NS) region and in the isolation region between the nanosheets and we present a comprehensive statistical evaluation of their critical dimensions.",
    "source": "arxiv"
   }
  ]

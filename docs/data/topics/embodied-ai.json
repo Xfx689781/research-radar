@@ -1,6 +1,6 @@
 {
  "slug": "embodied-ai",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.39849",
@@ -927,53 +927,6 @@
     "why": "It suggests that cheaper training setups might still yield driving controllers that work on harder scenarios, which matters for the cost of developing autonomous driving systems. The text reports that the transferred policy is comparable to several baselines on the benchmark, and that preprocessing route waypoints closes much of the gap to the top methods; the broader significance beyond this benchmark is not established here."
    },
    "abstract": "Autonomous driving requires policies that can handle different road layouts, traffic conditions, and the behavior of surrounding vehicles. However, training across these diverse scenarios in an advanced simulator can be computationally expensive. In this work, we investigate whether the policy structure can compensate for simplified training environments and support transfer to more complex driving conditions. We propose a structured, continuous-action driving policy modeled as a learned trajectory optimizer. Specifically, we develop a learned variant of the cross-entropy method (LCEM), trained exclusively in a lightweight simulator containing only straight roads using a combination of Imitation and Reinforcement Learning. Operating on privileged information---specifically instantaneous actor positions, velocities, and lane boundaries---the policy transfers directly to CARLA without fine-tuning. On the standard Longest6 v2 benchmark, the transferred policy achieves a driving score of 61 and 91\\% route completion, with results comparable to other evaluated baselines and higher scores than Think2Drive and Roach on both metrics. Moreover, in custom scenarios involving slow-moving traffic and static parked vehicles, our approach substantially outperforms all evaluated baselines. We also discuss several factors that help or prevent the successful transfer from simple training environments to more complex CARLA scenarios. Specifically, we show that route reference waypoints play a key role -- preprocessing the agent's reference lines on Longest6 v2 improves the driving score to 68 and route completion to 98\\%, leaving a five-point driving score gap to PDM-Lite and CaRL.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34403",
-   "title": "Recoverability policy editing for closed-loop safety in autonomous driving",
-   "url": "https://arxiv.org/abs/2611.34403",
-   "authors": [
-    "Yang Guan",
-    "Shengbo Eben Li"
-   ],
-   "label": "arXiv:2611.34403v1",
-   "primary_category": "cs.RO",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Closed-loop: the car's actions affect what it sees next, so errors can compound over time, unlike a single prediction.\n- Policy: the rule or neural network that maps what the car senses to what it does (steer, brake, accelerate).\n- Feasible set: the set of situations from which the policy can still avoid collisions; the paper's notion of recoverability is about returning to it in finite time.\n- Recoverable disturbance: a shock or error that the car can correct from, as opposed to one that already makes collision unavoidable.\n- nuPlan: a public benchmark of urban driving scenarios used for testing planning algorithms in simulation.\n- Safety incident: an event such as a collision counted during simulated runs.",
-    "difficulty": "research-level",
-    "one_liner": "A state-level policy editing method that, for recoverable states where a neural driving policy would eventually lead to a collision, overrides the policy's actions to steer the vehicle back into a safe set, aiming for closed-loop collision avoidance while keeping the original policy elsewhere.",
-    "plain": "Self-driving systems built on neural networks usually come with no formal promise that they will stay safe over time. This paper looks at situations where a car is heading toward trouble but could still get back to safe driving if it reacts in time. The authors' method identifies those situations and corrects the car's actions only there, then hands control back to the original driving model once it has recovered. In simulated urban driving on the nuPlan benchmark, the authors report a 48% drop in safety incidents compared with the original policy, with its driving performance largely kept.",
-    "why": "Neural driving models are hard to certify, so a way to add a safety layer that leaves most of the model's behaviour untouched could matter for deployment. The reported result is from simulation only, and the text does not say how the method performs on real vehicles or in situations outside the tested scenarios."
-   },
-   "abstract": "Autonomous driving powered by neural network models lacks safety guarantees. We propose a state-level policy editing technique that guarantees closed-loop safety under recoverable disturbances while reusing the model's existing driving capabilities. Closed-loop safety means that the vehicle remains free of collisions at all future times. We introduce the concept of policy recoverability to characterize whether a vehicle can safely return to the original policy's feasible set in finite time. Our method identifies states that are unsafe in the long term under the original policy but recoverable, and selectively edits policy outputs within this region. The vehicle corrects its actions upon entering this region and resumes the original policy upon recovery. Closed-loop simulations on nuPlan urban driving scenarios show a 48% reduction in safety incidents under the original policy while largely preserving its driving performance.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34130",
-   "title": "WorldPhy: Benchmarking Fine-Grained Physical Plausibility of World Models in Robotics",
-   "url": "https://arxiv.org/abs/2611.34130",
-   "authors": [
-    "Ziyuan Chu",
-    "Mingzhi Zheng",
-    "Kaiyue Zhang",
-    "Jinan Zhang",
-    "Linchao Zhu"
-   ],
-   "label": "arXiv:2611.34130v1",
-   "primary_category": "cs.RO",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- World model: an AI model that generates or predicts future video frames given a starting image and an action or instruction.\n- Benchmark: a standard set of test tasks used to compare systems fairly.\n- Reward model: a learned scorer that rates outputs, here trained to mimic human ratings.\n- Vision-language model (VLM): an AI model that takes images and text and produces text answers.\n- Physical plausibility: whether motion and contacts in a video look consistent with real-world physics.\n- Human annotation: people labelling or rating examples, used here as ground truth for training and checking the scorer.",
-    "difficulty": "intermediate",
-    "one_liner": "WorldPhy is a benchmark of 300 robotics scenarios, plus a learned reward model (WorldPhyReward) trained on over 12K human annotations, for scoring how physically plausible videos generated by 13 world models are across six fine-grained physical dimensions and instruction following.",
-    "plain": "World models are AI systems that predict or generate future video of a scene, and robots can use them to practice or plan actions. This paper introduces WorldPhy, a test set of 300 robot tasks, each starting from a single image and an instruction, along with a scoring model trained on human judgments. The authors report that the scoring model agrees better with human raters than general vision-language models and existing reward models do, and that 13 current world models often fail to keep motion and object interactions physically realistic across different robot scenes.",
-    "why": "Robots that rely on generated video need that video to obey physics such as contact, motion and object behaviour, so a finer-grained way to check this is useful for judging and improving these models. The text does not show how the benchmark affects real robot performance, so its practical impact remains to be tested."
-   },
-   "abstract": "World models are increasingly used in robotics to improve the performance of embodied models. Compared with general-purpose video generation, robotics places more stringent requirements on world models. Generated videos must satisfy fine-grained physical constraints on robot motion and object interactions. However, existing world model benchmarks can overlook robotics specific physical details and struggle to assess them accurately. To address this problem, we introduce WorldPhy, a world model benchmark for accurate, fine-grained evaluation of physical plausibility in robotics. Our benchmark contains 300 tasks, each consisting of an initial-frame image and a task instruction, covering diverse robotics scenes, task categories, viewpoints, and robot configurations. We further collect over 12K high-quality human annotations, and use them to train WorldPhyReward to accurately provide scores and reasons across six fine-grained physical dimensions and an instruction-following dimension. Comparisons with general VLMs and existing reward models show that WorldPhyReward better aligns with human ratings. We system- atically evaluate 13 frontier open and closed-source world models. The results reveal that current world models struggle to consistently maintain fine-grained physical plausibility across different robotics scenarios. Our code is available at https://github.com/chuziyuan139/ WorldPhy.",
    "source": "arxiv"
   }
  ]

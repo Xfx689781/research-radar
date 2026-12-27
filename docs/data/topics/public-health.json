@@ -1,7 +1,58 @@
 {
  "slug": "public-health",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.24.26371434",
+   "title": "Long-term Outcomes of New Yorkers with COVID-19 Study: Prevalence and functional outcomes of long COVID in a probability-based cohort of New York City residents",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.24.26371434v1",
+   "authors": [
+    "Lans, A.",
+    "Packard, S. E.",
+    "Parrott, J."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.24.26371434 v1",
+   "primary_category": "public and global health",
+   "date": "2026-12-27",
+   "summary": {
+    "one_liner": "Background Long COVID is a public health concern due to its potential physical, mental, social, and economic health outcomes.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background Long COVID is a public health concern due to its potential physical, mental, social, and economic health outcomes. Longitudinal, population-representative data the burden of illness in New York City are limited. Methods The Long-term Outcomes of New Yorkers with COVID-19 study is a probability-based cohort of NYC adults with prior COVID-19 infection. The baseline survey (May-June 2024) measured long COVID defined as new or worsening symptoms < 3 months, symptom domains, mental health, and disability. We used weighted univariate, bivariate, and multivariable regression estimates to characterize the prevalence and symptom profiles of long COVID by sociodemographic and clinical characteristics and assess associations with depression (PHQ-2), anxiety (GAD-2), and disability (WHODAS-2). Results Based on 9,840 baseline survey completions, 28.4% of adults with prior COVID-19 ever experienced long COVID, and prevalence varied by gender, race/ethnicity, socio-economic status, and health history. Most reported moderate illness severity, with symptoms observed across multiple domains. Moderate and severe long COVID were associated with 1.4-3.5 times higher depression, anxiety, and disability after covariate adjustment. Discussion Long COVID is common, multisystemic, and unevenly distributed across NYC with more severe illness associated with disability and adverse mental health. Baseline findings provide a benchmark for longitudinal monitoring.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.22.26371294",
+   "title": "Evaluation and impact assessment of antimicrobial stewardship tools for secondary care (hospitals) in the United Kingdom",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371294v1",
+   "authors": [
+    "Ng, B. Y.",
+    "Berry, R.",
+    "Olaoye, D.",
+    "Guild, S.",
+    "Brandish, C.",
+    "Quinn, O.",
+    "Rai, S.",
+    "Ashiru-Oredope, D."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.22.26371294 v1",
+   "primary_category": "public and global health",
+   "date": "2026-12-27",
+   "summary": {
+    "one_liner": "Background Since 2011, the UK Health Security Agency in collaboration with key stakeholders across four UK nations, have developed twelve evidence-based national tools to support antimicrobial stewardship (AMS) in secondary care (hospitals) across the UK.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background Since 2011, the UK Health Security Agency in collaboration with key stakeholders across four UK nations, have developed twelve evidence-based national tools to support antimicrobial stewardship (AMS) in secondary care (hospitals) across the UK. The purpose of this mixed-method study was to determine the impact of these tools and to gain user insights regarding the barriers and facilitators to their implementation. Methods An initial review of literature for mentions of each tool was conducted in PubMed, Policy Commons, and in UK-based national reports, guidance, and policy from September 2014 to October 2024. Content analysis was undertaken to determine impact, defined as evidence of influence on national or international AMS policy/guidance. This was followed by an online survey disseminated to AMS specialists in September 2025 assessing tool awareness, usability, deployment, perceived Impact, and organisational readiness. Quantitative data were analysed using Microsoft Excel(R). Free-text responses were analysed thematically, with all of the coded free-text responses independently reviewed by two AMS specialists. Findings across the three components were triangulated. Ethical approval for the study was granted by the UKHSA Research Ethics and Governance Group. Results The literature review and content analysis found evidence of impact in the UK for 11 of the 12 tools and internationally for 4 tools. Tools with the highest impact were the Start Smart-Then Focus (SSTF) Toolkit and the Antibiotic Guardian Campaign, while the National Audit tool and the Peer-to-peer Review Tool showed the least evidence of linked impact. Results from the survey (n=90) identified patterns suggesting a relationship between awareness, usability, deployment, and perceived impact. The SSTF toolkit, which demonstrated the strongest evidence of impact in the literature review, also performed consistently well across the Tool Awareness (0.717), Tool Usability (0.618), Tool Deployment (0.668), and Tool Perceived Impact (0.482) indices. In contrast, the National Audit Tool and Secondary Care Peer-to-Peer Review Tool had among the lowest scores across these indices and were the only two tools not publicly available on the national public health institutes website. Respondents with dedicated AMS time had organisational readiness scores approximately 18 percentage points higher than those without dedicated time, aligning with identified qualitative themes from free-text responses around leadership support, organisational readiness, time, resources, and staff capacity. Conclusions To our knowledge, this is the first collective evaluation of the national hospitals AMS tools. Triangulation of the literature review, survey, and thematic analysis showed that tools with greater visibility and uptake among AMS specialists generally also demonstrated stronger evidence of use and wider impact. We also identified that protected AMS time is key to enhance organisation readiness to adopt national AMS tools. This coincides with the qualitative findings highlighting the importance of perceived value, leadership, protected AMS time, and organisational capacity in supporting implementation. This mixed-method approach provides a practical framework for assessing AMS resources and will inform ongoing updates to national AMS tools for use in hospitals in the United Kingdom.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.23.26371381",
    "title": "What adolescents need to know about vaping to make informed health decisions: experts' and professionals' perspectives",
@@ -19,12 +70,12 @@
    "primary_category": "public and global health",
    "date": "2026-12-26",
    "summary": {
-    "one_liner": "Abstract Background Health communication has paid little attention to what knowledge adolescents need to make informed decisions about vaping-related health risks.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Abstract Background Health communication has paid little attention to what knowledge adolescents need to make informed decisions about vaping-related health risks.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Abstract Background Health communication has paid little attention to what knowledge adolescents need to make informed decisions about vaping-related health risks. According to the mental models approach to risk communication this knowledge is a vital to design effective interventions. This study explores experts and professionals perspectives on the knowledge and understanding adolescents require when evaluating health risks related to vaping. Methods We conducted a qualitative interview study with 12 experts and professionals representing medical research, toxicology, nicotine and drug research, public health, psychology, adolescent services, and youth-support professions. Results Thematic analysis identified four themes reflecting the knowledge and understanding considered necessary for informed decision-making about vaping. The first, well-established facts, concerned nicotine dependence and immediate respiratory effects. The second, complexities, addressed how risks depend on interactions between product characteristics, patterns of use, individual biological sensitivity, and inhalation of flavouring agents. The third, uncertainties, distinguished between scientific uncertainty about health effects, ambiguity concerning long-term consequences, and product-composition uncertainty arising from unregulated products and unknown ingredients. The fourth, appropriate reference points, highlighted the importance of comparing vaping with non-use rather than smoking, while considering the potential benefits of a nicotine-free lifestyle. Experts also emphasized that risk communication should be balanced, evidence-based, and support adolescents critical reflection on vaping-related risks. Conclusions Experts and professionals perceive that informed decision-making about vaping requires not only knowledge of established facts, but also an understanding of the complexities, uncertainties, and reference points used to interpret risk information. These distinct dimensions of knowledge and understanding may contribute differently to health literacy and should inform the development and testing of vaping prevention messages aimed at strengthening adolescents ability to critically appraise health risks.",
    "source": "medrxiv"
@@ -45,12 +96,12 @@
    "primary_category": "health policy",
    "date": "2026-12-26",
    "summary": {
-    "one_liner": "Decision models allow for the simulation of the long-term consequences of alternative strategies under uncertainty to inform policy questions.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Decision models allow for the simulation of the long-term consequences of alternative strategies under uncertainty to inform policy questions.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Decision models allow for the simulation of the long-term consequences of alternative strategies under uncertainty to inform policy questions. Many of these policy questions in health and medicine concern an open population whose composition changes over time; for instance, projecting the prevalence of a disease in a country in a future year, evaluating the benefits of an intervention implemented in a population over an extended policy horizon, and making decisions about resource allocation at the population level, all of which require accounting for population aging and flows (e.g., births). In this tutorial, we discuss population state-transition models (pSTMs), a type of decision model that extends the widely-used cohort state-transition (Markov) model to incorporate evolving demographic processes in an open population, indexing by age and calendar year. We provide a coherent matrix formulation of pSTMs that uses a multidimensional transition probability array and accounts for demographic processes, competing risks, and a burn-in that generates an initial population health-state distribution consistent with the model's dynamics. We also give rigorous definitions of epidemiological outcomes, including crude, age-specific, and age-adjusted prevalence and incidence; birth cohort- and period-specific survival; and restricted life expectancy. We illustrate this formulation using a population version of the Sick-Sicker model parameterized using publicly available demographic data from the US Census. Finally, we discuss potential extensions of the framework (e.g., migration) and provide open-source R code in a public repository.",
    "source": "medrxiv"
@@ -1584,56 +1635,6 @@
     "why": "It offers early, individual-level evidence on what happens to people when food aid is cut back, at a time when the government has also reduced its own tracking of food insecurity. Because the study is early and small in scope, its findings should be read as preliminary, and the text does not show how well they generalize to the whole country."
    },
    "abstract": "The One Big Beautiful Bill Act (OBBBA), signed in July 2025, restricted eligibility for the Supplemental Nutrition Assistance Program (SNAP) and expanded its work requirement, while federal tracking of food insecurity was scaled back. Using a national, community-based longitudinal cohort, we examined changes in SNAP receipt and food insecurity between August 2025 and March 2026 among 844 adults with household income below 200% of the federal poverty guideline, comparing participants in states that had and had not begun enforcing the expanded work requirement. SNAP receipt fell from 40.4% to 38.4%, and the share screening positive for food insecurity rose from 48.1% to 51.2%, with no detectable difference by state implementation timing. Adults who discontinued SNAP were as likely to be food insecure (71.1% in March 2026) and as worried about affording food, housing, and utilities as those who continued SNAP, and few had moved above 200% of the poverty guideline. These early findings suggest that need persisted after SNAP ended. As enforcement expands, policy makers should consider measures that keep benefits flowing to eligible people, such as extended certification periods and simplified recertification, and should support longitudinal monitoring of food insecurity. TEASER TEXTFederal changes to the Supplemental Nutrition Assistance Program (SNAP) in 2025 tightened work requirements just as the government stopped tracking food insecurity. Following the same 844 low-income adults from August 2025 to March 2026, we found that half screened positive for food insecurity and that the share rose over time. People who left SNAP were just as likely to be food insecure, and just as worried about paying for food, housing, and utilities, as those who stayed on, suggesting that need did not end when benefits did.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.22.26368698",
-   "title": "Institutional Distrust as the Most Frequently Reported Barrier to Health Insurance Enrollment in Post-Conflict Liberia: A Mixed-Methods Study Extending the Andersen Behavioral Model with Trust as a Fourth Enabling Resource",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.22.26368698v1",
-   "authors": [
-    "Omisore, O. K.",
-    "Wollor, B.",
-    "Agala, V.",
-    "Ogaji, D. S."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.22.26368698 v1",
-   "primary_category": "health policy",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Health insurance enrollment: signing up for a scheme that pays part of medical costs.\n- Andersen Behavioral Model: a widely used framework saying health service use depends on need, predisposing traits, and enabling resources (money, organization, social support).\n- Institutional distrust: doubt that the public body running a scheme will manage funds honestly, deliver promised benefits, or provide good care.\n- Mixed-methods: combining numbers from a survey with interviews and group discussions.\n- Logistic regression and odds ratios: a way to estimate how much a factor raises or lowers the odds of an outcome, adjusting for other factors. An adjusted odds ratio of 8 means roughly eight times the odds.\n- Post-conflict and fragile states: countries recovering from war with weak government institutions.\n- Key informant interviews and focus groups: structured conversations with knowledgeable people and small community groups.",
-    "difficulty": "intermediate",
-    "one_liner": "A concurrent mixed-methods study in four Liberian counties (survey of 542 adults plus key informant interviews and focus groups) finds institutional distrust as the most often named barrier to health insurance enrollment among uninsured adults, and proposes adding trust as a fourth enabling resource to the Andersen Behavioral Model.",
-    "plain": "This paper looks at why most adults in post-conflict Liberia have not signed up for health insurance, where enrollment is below 15%. The researchers surveyed 542 adults, half insured and half not, and talked with local leaders and community groups to learn why people distrust the scheme. Among uninsured people, distrust of the insurance system was the most common main reason given, though only just ahead of cost and access problems.",
-    "why": "It argues that trust in institutions should be counted as a core factor in whether people use health services, not just money and distance, which matters for fragile states that run insurance schemes. The finding that trust barely edges out premium cost is a modest difference, and the study's design (one survey, four counties, 16 interviews) limits how far it generalizes; the paper's own reflexivity note also flags possible bias from its authors' experience with a Nigerian insurance program."
-   },
-   "abstract": "Health insurance enrollment in post-conflict Liberia remains below 15% despite a decade of reform, and the widely used Andersen Behavioral Model gives institutional trust no explicit place among the determinants of service use. We examined institutional distrust as a theoretically distinct barrier to enrollment using a concurrent mixed-methods design in four counties (Montserrado, Margibi, Nimba and Grand Gedeh). A cross-sectional survey of 542 adults (271 insured, 271 uninsured) ranked self-reported primary barriers and modeled enrollment with multivariable logistic regression; 16 key informant interviews and four focus group discussions, one per county, were analyzed thematically, combining deductive orientation to Andersens framework with inductive derivation of trust subtypes, and integrated with survey findings through joint display. Among uninsured respondents, institutional distrust was the most frequently reported primary barrier (57/271, 21.0%), narrowly ahead of premium cost (49, 18.1%) and inaccessibility of services (47, 17.3%), and the barrier distribution did not differ significantly by county. Four analytic subtypes were developed (fund-stewardship, benefit-delivery, provider-quality and generalized-state distrust), although direct evidence for provider-quality distrust overlapped with wider state-health-sector distrust. In multivariable analysis, socioeconomic status was the strongest structural predictor of enrollment: formal employment (adjusted odds ratio [aOR] 8.78, 95% CI 4.90 to 15.76), tertiary education (aOR 8.17, 4.12 to 16.20) and secondary education (aOR 7.36, 3.98 to 13.63) each independently raised the odds of enrollment, whereas informal employment (aOR 1.35, 0.81 to 2.24), sex and county were not significant. Socioeconomic status thus structures who enrolls, while institutional distrust is the barrier the uninsured most often name, a pattern the qualitative data corroborate. We propose extending the Andersen model to treat institutional trust as a fourth enabling resource alongside financial, organizational and social-support resources. In fragile states, trust-building should be treated as health-system infrastructure that complements, rather than replaces, financial-access measures. KEY MESSAGESO_LIAbout one in five uninsured adults in four Liberian counties named distrust of the insurance scheme as their main reason for not enrolling, slightly more than named premium cost, and the overall pattern of barriers did not differ significantly between urban, peri-urban, conflict-affected and remote counties. C_LIO_LIDistrust is not a single attitude. Participants distinguished doubts about whether premiums are safeguarded, whether promised services are delivered, whether care under insurance is of acceptable quality, and whether the state acts in good faith; each points to a different policy lever. C_LIO_LIEducation and formal employment remain the strongest predictors of who holds insurance, so trust-building must accompany, not substitute for, measures that lower financial and access barriers for informal-sector households. C_LIO_LIEnrollment strategies in fragile and post-conflict states should budget for trust-building as health-system infrastructure: ring-fenced and audited funds, published benefit guarantees, responsive grievance redress, quality monitoring and inclusive oversight, and studies using the Andersen model should measure institutional trust as an enabling resource. C_LI Reflexivity statementThe author team comprises public health and health systems researchers based at Nigerian institutions and a Liberia-based co-author: the first author is a doctoral researcher at the University of Port Harcourt, one co-author is based at a medical center in Liberia and facilitated field access, and the other co-authors bring experience from a state contributory health insurance program (RIVCHPP) and a university center of excellence in public health research. With most of the team working from Nigerian institutional bases, the team was attentive to the risk of importing assumptions from the Nigerian insurance context. Experience within the team of insurance program administration may have sensitized the analysis to scheme design and stewardship concerns. To examine how these positions shaped interpretation, the lead analyst kept reflexive memos throughout coding, community leaders were consulted on instrument wording, and preliminary findings were presented back to community focus groups in each study county before manuscript preparation. Ethical approvalEthical approval was granted by the Research Ethics Committee of the University of Port Harcourt (December 2024; reference UPH/CEREMAD/REC/MM105/030). A letter of local institutional support for data collection in Liberia was obtained (May 2026). Written informed consent was obtained from all participants. Funding, acknowledgements, conflicts of interest and author contributions are given in the Declarations section.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.22.26368645",
-   "title": "Association between Social Media Exposure and Self-Medication Practices: Public Health Implications in Punjab, Pakistan",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.22.26368645v1",
-   "authors": [
-    "Ashraf, A.",
-    "Saddique, M. A. B.",
-    "Sajid, M. S.",
-    "Anjum, S.",
-    "Rizwan, F.",
-    "Qasim, M. Z."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.22.26368645 v1",
-   "primary_category": "public and global health",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Self-medication: taking medicines without consulting a doctor or pharmacist about them.\n- Cross-sectional survey: a one-time questionnaire that captures a snapshot; it shows associations, not cause and effect.\n- Chi-square test: a statistical check of whether two categories (e.g., ad recall and medication frequency) are related more than chance would suggest.\n- Multinomial logistic regression: a model that estimates how several factors together relate to one outcome with several categories (here, rarely, frequently, more often).\n- p-value: the probability of seeing results at least this strong if there were truly no link; p below 0.05 is the conventional threshold for \"statistically significant.\"\n- Nagelkerke R²: a rough measure of how much variation the model explains; 0.205 is modest.\n- Sample: 280 adults aged 18–60 who completed a bilingual (Urdu/English) questionnaire, piloted with 30 people first.",
-    "difficulty": "intermediate",
-    "one_liner": "A cross-sectional survey of 280 adults in Punjab, Pakistan (March–May 2026) describes self-medication frequency and tests associations with social-media use, exposure to medicine advertising, and attitudes, finding only partial and cautiously interpreted links because the overall model was not significant.",
-    "plain": "This study looks at whether people who see medicine ads and health posts on social media are more likely to take medicines on their own without a doctor. The researchers surveyed 280 adults in Punjab, Pakistan, and found that most reported some self-medication, with fever and stomach medicines the most common. Some links appeared, such as with daily time spent on social media, age, and believing advertised medicines are safe, but the overall statistical model was not significant, so the results are tentative.",
-    "why": "Self-medication with medicines seen online can carry risks like wrong doses or hidden side effects, and social media is a growing source of health information in many countries. The paper is a small, single-region snapshot, so it cannot show that social media causes self-medication, but it may point to where public health messaging about medicine advertising should focus."
-   },
-   "abstract": "BackgroundSocial media has become an important source of health information, including information about medicines. Exposure to medicine-related content may affect decisions to use medicines without professional consultation. ObjectiveTo describe self-medication practices and social-media exposure among adults in Punjab, Pakistan, and explore associations between self-medication frequency and demographic, social-media-use, and attitudinal factors. Methods: A cross-sectional analytical survey was conducted among adults aged 18-60 years in Punjab between March and May 2026. The final analytic sample comprised 280 participants. A bilingual (Urdu/English) questionnaire assessed demographics, social-media use and health-content exposure, self-medication in the preceding six months, medicine categories, and attitudes. The questionnaire was reviewed by two clinical experts and piloted among 30 participants. Descriptive analyses, chi-square tests, and multinomial logistic regression were reported using IBM SPSS Statistics; significance was set at =.05. ResultsSelf-medication frequency was reported as Rarely by 117 participants (41.8%), Frequently by 130 (46.4%), and More Often by 33 (11.8%). Fever medicines were reported by 179 participants (63.9%) and gastrointestinal medicines by 96 (34.3%); multiple-response medicine categories were not mutually exclusive. Instagram was the most frequently selected social-media platform. Advertisement recall differed across self-medication frequency groups ({chi}2(22)=35.28, p=.036). Belief that medicines shown in advertisements/posts were safe was associated with self-medication frequency ({chi}2(4)=14.26, p=.007), while perceived risk was not ({chi}2(4)=1.587, p=.811). The multinomial models overall test was not statistically significant ({chi}2(40)=54.07, p=.068; Nagelkerke R2=.205). Likelihood-ratio tests identified associations for daily social-media-use duration ({chi}2(2)=13.085, p=.001), age group ({chi}2(6)=14.930, p=.021), and perceived advertisement safety ({chi}2(4)=10.899, p=.028). ConclusionSelf-medication was commonly reported in this sample. Some social-media-use and advertising-attitude variables were associated with self-medication frequency, but the overall regression model was not statistically significant and the cross-sectional design cannot establish causality. Findings should be interpreted cautiously given the sample composition and reported data limitations.",
    "source": "medrxiv"
   }
  ]

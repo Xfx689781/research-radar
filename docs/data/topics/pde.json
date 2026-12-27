@@ -1,6 +1,6 @@
 {
  "slug": "pde",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.41147",
@@ -752,49 +752,6 @@
     "why": "Segregation problems connect partial differential equations to models of competing populations and multi-phase materials, and the paper shows that increasing the number of components does not always change regularity in the way one might expect. The summary is based only on the abstract, so the strength and reach of the results beyond the stated cases are not something I can assess here."
    },
    "abstract": "We consider nonnegative $\\mathbf{R}^d$-valued configurations minimizing the Dirichlet energy under partial segregation constraints, which allow at most $k-1$ components to be positive at each point. Previous studies of optimal regularity and free-boundary structure have focused on the cases $k=2$ (total segregation) and $d=k=3$ (three-component partial segregation). In this paper, we investigate how more general choices of $d$ and $k$ affect the optimal regularity of minimizing configurations and the structure of their free boundaries, establishing general results and identifying new phenomena in selected cases. For $d=k$, we prove a sharp structure theorem for the free boundary in arbitrary space dimension. For $k=4$ in the plane, we establish H\\\"older regularity for every exponent below the sharp threshold $3/4$, for all $d\\ge4$, and prove $C^{0,3/4}$ regularity when $d=4$. Thus, the four-component problem has the same optimal regularity as the three-component case; the key point is that energy minimality now excludes the homogeneous profile with the lowest admissible degree, in contrast to what happens for $k=2$ or $k=3$. Finally, for $(d,k)=(4,3)$, we show that a one-dimensional blow-up limit does not imply regularity of the free boundary, and describe the possible behaviors at singular points. We also construct an extremal configuration with a branching point, a further new phenomenon in segregation problems.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34456",
-   "title": "Existence of odd-frequency free boundary points in the Signorini problem",
-   "url": "https://arxiv.org/abs/2611.34456",
-   "authors": [
-    "Xavier Fern\\'andez-Real"
-   ],
-   "label": "arXiv:2611.34456v1",
-   "primary_category": "math.AP",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Signorini problem: a boundary-value problem where a function must stay above an obstacle, and is either touching it or free, with a free boundary separating the two.\n- Free boundary: the interface between the contact set and the non-contact set.\n- Frequency: a number measuring how the solution grows or behaves near a boundary point; it is a scaling-type index, and only certain values are possible.\n- Density: a measure of how much of a small ball around a point is occupied by the contact or non-contact set; zero density and full density are the two extreme cases referred to.\n- Half-integer, even, and odd frequencies: the three classes of free boundary points the classification allows; the paper concerns the odd class.\n- Regularity: how smooth the free boundary is; known results cover structure of each class.",
-    "difficulty": "research-level",
-    "one_liner": "The paper constructs a solution to the Signorini (obstacle-type) problem with a free boundary point of frequency 3, settling the open question of whether odd-frequency free boundary points exist.",
-    "plain": "The paper studies a mathematical model where a surface is pressed against an obstacle, and the boundary between contact and non-contact regions can have a complicated shape. Researchers had classified the possible boundary points by a number called \"frequency,\" and one class (odd frequencies at full-density points) had never been shown to actually occur. The authors build an explicit solution that has a boundary point of frequency 3, showing that this class is not empty.",
-    "why": "Settling whether a predicted type of singular point exists completes a known classification and tests how far existing structure theory reaches. The text does not indicate applications beyond this theoretical question, so its wider significance is uncertain."
-   },
-   "abstract": "Up to a lower-dimensional set, the free boundary of the Signorini problem consists of points with frequency that is half-integer, even (at zero density points), or odd (at full density points). Surprisingly, despite extensive work on the structure and regularity of each of these sets, the existence of odd-frequency free boundary points has remained open. In this paper, we construct a solution with a free boundary point of frequency 3.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33800",
-   "title": "Critical exponent for Nakao's problem in three space dimensions",
-   "url": "https://arxiv.org/abs/2611.33800",
-   "authors": [
-    "Vladimir Georgiev",
-    "Kosuke Kita"
-   ],
-   "label": "arXiv:2611.33800v1",
-   "primary_category": "math.AP",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- A \"wave equation\" describes vibrations and signals that travel at a finite speed, like sound or light fronts.\n- A \"damped\" wave equation includes friction, so its behaviour at late times looks more like diffusion or heat spreading.\n- \"Semilinear\" means the nonlinear term is a power of the unknown function, and the exponents of these powers decide the outcome.\n- \"Global existence\" means a solution exists for all time; \"finite-time blow-up\" means it becomes infinitely large in a finite time.\n- \"Critical exponent\" is the threshold value of such a power that separates the two behaviours.\n- \"Pointwise estimates\" are bounds on the solution at each individual point, with weights that track how it spreads in space.\n- \"Test functions\" are auxiliary smooth functions used to derive integral inequalities that a blowing-up solution cannot satisfy.",
-    "difficulty": "research-level",
-    "one_liner": "The paper finds the sharp exponent condition in three space dimensions separating global existence of small-data solutions from finite-time blow-up for a damped wave equation coupled to a wave equation (Nakao's problem), using weighted pointwise estimates and test-function arguments.",
-    "plain": "The paper studies a pair of coupled equations that describe how waves and damped (smeared-out, friction-like) motion can feed into each other in three-dimensional space. It asks for which strengths of the nonlinear coupling a small starting disturbance keeps evolving smoothly forever, and for which strengths even tiny starting disturbances can blow up in finite time. The authors identify the exact boundary between these two behaviours.",
-    "why": "Knowing exactly where the line falls between \"stays bounded\" and \"blows up\" is the kind of sharp answer that mathematicians look for in nonlinear wave models. The text does not say how it connects to applications beyond this class of equations, so any wider relevance is unclear from the text alone."
-   },
-   "abstract": "We study a system consisting of a semilinear damped wave equation coupled to a semilinear wave equation in three space dimensions. We determine the sharp condition on the exponents of nonlinear terms that separates global existence for sufficiently small initial data from finite-time blow-up even for arbitrarily small data satisfying suitable positivity assumptions. To prove global existence, we combine a weighted pointwise estimate for the damped wave equation, which we established in earlier work, with a new one for the wave equation. The new pointwise estimate for the wave equation uses a combination of a parabolic weight and a light-cone weight. For the proof of blow-up, pointwise lower bounds are compared with integral upper bounds obtained by test functions. In the main estimates, explicit physical-space representations reveal how forcing near the wave cone influences the damped component on parabolic spatial scales and, in turn, the wave component inside the cone.",
    "source": "arxiv"
   }
  ]

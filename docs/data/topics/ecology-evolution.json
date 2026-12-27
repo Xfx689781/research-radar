@@ -1,7 +1,31 @@
 {
  "slug": "ecology-evolution",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.18.775106",
+   "title": "Genome size predicts biological invasion success and impacts in the reptile-bird tetrapod lineage",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775106v1",
+   "authors": [
+    "Miall, A.",
+    "Bodey, T. W.",
+    "Cuthbert, R. N.",
+    "Pincheria-Donoso, D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.775106 v1",
+   "primary_category": "evolutionary biology",
+   "date": "2026-12-27",
+   "summary": {
+    "one_liner": "The planetary-scale spread of biological invasions ranks among the major human-induced threats to environmental and socio-economic stability.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The planetary-scale spread of biological invasions ranks among the major human-induced threats to environmental and socio-economic stability. Therefore, elucidating the profile of established non-native populations (biological invasions) with the potential to inflict impacts has become a pressing priority in scientific, social and political agendas. Traditionally, these invasive profiles have been based on phenotypic traits. However, although genome size variation is predicted to influence the potential of species to rapidly adjust to new environments, its role in influencing invasion potential remains fundamentally neglected across animals. Here, we implement the first global-scale, tetrapod-wide (spanning >2,900 species) test of the hypothesis that genome size drives invasions and their resulting impacts (establishment success, ecological and economic impact occurrence). Our results reveal that large genome size is associated with an increase in the likelihood of establishment success and with a decreasing ecological impact occurrence in the reptile-bird lineage. No such effects were observed among amphibians or mammals. The incorporation of genome size into trait profiling exhibits the potential to improve the effectiveness of predicting future biological invasions and encourages further utilisation of genomic traits within horizon-scanning and species profiling tools.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.21.775767",
    "title": "Parallel and convergent evolution of receptor-like kinases in green plant lineages",
@@ -21,12 +45,12 @@
    "primary_category": "evolutionary biology",
    "date": "2026-12-26",
    "summary": {
-    "one_liner": "Receptor-like kinases (RLKs) constitute a large family of transmembrane receptors in plants, characterized by diverse extracellular domains (ECDs) that sense self and external signaling molecules.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Receptor-like kinases (RLKs) constitute a large family of transmembrane receptors in plants, characterized by diverse extracellular domains (ECDs) that sense self and external signaling molecules.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Receptor-like kinases (RLKs) constitute a large family of transmembrane receptors in plants, characterized by diverse extracellular domains (ECDs) that sense self and external signaling molecules. In this study, we characterized the landscape and evolutionary road maps of the RLK family across 916 green plant species. Our analysis reveals high RLK abundance in chlorophytes, reflected in both gene copy number and ECD diversity. Phylogenetic analysis reveals that the majority of RLKs in streptophytes and chlorophytes were independently amplified from two distinct ancestral lineages (designated RLK I and RLK II, respectively). Furthermore, RLK expansion coincided with the colonization of terrestrial environments and increased morphological complexity in streptophytes, as well as the evolution of multicellularity in chlorophytes, while independent RLK reduction in streptophytes occurred during lifestyle or habitat specialization. Comparative analysis of ECD profiles in streptophytes and chlorophytes revealed repeated convergent recruitment of a common suite of ECD types in these two anciently separated lineages. By mapping ECDs onto the phylogeny of RLK I genes, our results support that the leucine-rich repeats (LRRs) are the most ancient ECD type, with subsequent domain-shuffling events driving the diversification of ECD profiles in this lineage. These findings provide novel insights into the diversification and adaptive evolution of RLKs and their ECD repertoires in green plants.",
    "source": "biorxiv"
@@ -45,12 +69,12 @@
    "primary_category": "ecology",
    "date": "2026-12-26",
    "summary": {
-    "one_liner": "When time and energy are constrained, maintaining more social relationships is often assumed to require reduced investment in each, creating a trade-off between relationship quantity and quality.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "When time and energy are constrained, maintaining more social relationships is often assumed to require reduced investment in each, creating a trade-off between relationship quantity and quality.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "When time and energy are constrained, maintaining more social relationships is often assumed to require reduced investment in each, creating a trade-off between relationship quantity and quality. The Adaptive Relationships Framework (ARF) distinguishes between high-cost behaviours, such as grooming, which should favour quality, and low-cost behaviours, such as spatial proximity, which should favour quantity. However, little is known about the extent to which quantity and quality trade off, and whether the strength of this depends on behaviour type. Using 661 social networks across 63 species from the Animal Social Network Repository (ASNR), we conducted a cross-species test of whether the number of social connections (i.e.,degree; quantity) is associated with three measures of quality. We predicted that, under a strict trade-off, individuals with more partners would invest less in each, such that strength (summed edge weights) would remain constant as degree increased, reflecting a fixed social budget. We predicted the coefficient of variation in edge weights (CV) and the proportion of investment directed toward an individual's top three partners (TPP3) would decrease as degree increased. In all cases, we predicted that the trade-off would be strongest in high-cost behaviours. Among individuals, we found no simple quality-quantity trade-off, indicating a more complex pattern between partner number and investment. Strength increased with degree, although less than proportionally, suggesting a weak trade-off. Consistent with this, TPP3 decreased with increasing degree, although CV showed the opposite pattern, contrary to our expectations. The effect of degree on CV and TPP3 was stronger for high- than low-cost behaviours, offering clear evidence that, across taxa, the strength of the trade-off between quantity and quality can be shaped by the relative behavioural cost. However, we highlight that cross-sectional data cannot distinguish active reallocation of investment from among-individual differences in behaviour and constraints.",
    "source": "biorxiv"
@@ -1607,53 +1631,6 @@
     "why": "Decades of data on the base of the marine food web are rare, so this record helps show how ecosystems respond to climate swings and recover from them. The link to the North Atlantic Oscillation, a large-scale pattern of atmospheric pressure, suggests the shift came from basin-scale climate rather than local causes, though the text gives only an association, not proof of cause."
    },
    "abstract": "Long-term observations are essential to resolve how ecosystems respond to environmental variability, yet decadal-scale molecular time series of marine plankton communities remain rare. Here, we analysed a >20-year (2001-2023) high-frequency 18S rRNA gene (V9) metabarcoding time series of eukaryotic plankton from a coastal observatory in the Western English Channel. Community composition exhibited recurrent seasonal cycles driven primarily by seawater temperature and water column stratification. Superimposed on this seasonal baseline, we identified a pronounced but transient community shift between 2008 and 2011, characterised by reduced diversity, and distinct community structuring, indicating plankton ecosystem-wide biodiversity turnover. This period reflected marked community reorganisation, with potential declines in larger plankton taxa (including copepods and diatoms) and concurrent increases in picoeukaryotes and heterotrophic stramenopiles, consistent with a shift toward smaller-sized, microbial communities. While temperature explained much of the seasonal-scale variation, it did not account for the proposed biodiversity turnover. Instead, the shift was associated with negative phases of the North Atlantic Oscillation, implicating basin-scale climate forcing. Following 2011, communities returned to a state resembling earlier years, indicating a reversible, rather than persistent, change. These findings demonstrate that coastal plankton communities can undergo rapid, climate-driven but reversible biodiversity turnover that is not captured by seasonal dynamics alone and highlight the power of long-term metabarcoding time series to detect transient and recoverable ecologically significant community reorganisation.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.23.767764",
-   "title": "Resonance-organized phase-locking, extinction and phase-dependent rescue in periodically forced populations with delayed Allee effects",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.767764v1",
-   "authors": [
-    "Sun, J.",
-    "Guichard, F.",
-    "Humphries, A. R."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.23.767764 v1",
-   "primary_category": "ecology",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Hutchinson-type model: a population growth equation with a time delay, so today's growth depends on numbers in the past.\n- Allee effect: a population that falls too small declines further because mates or cooperation become scarce; a strong Allee effect has a threshold below which extinction follows.\n- Periodic forcing: an outside influence that repeats on a fixed cycle, such as seasons.\n- Resonance: when the forcing frequency matches a system's natural frequency, responses can be amplified.\n- Arnold tongues: regions in parameter space where the population's oscillation locks onto the forcing frequency.\n- Bifurcation: a qualitative change in behavior as a parameter varies; Hopf bifurcations create oscillations, saddle-node bifurcations create or destroy periodic orbits.\n- Lyapunov exponent: a measure of whether nearby trajectories diverge (chaotic) or converge (regular).",
-    "difficulty": "research-level",
-    "one_liner": "A numerical study of a periodically forced Hutchinson-type population model with delayed density regulation and a strong Allee effect, mapping how forcing frequency and amplitude, resonance, Hopf-driven oscillations, and phase-dependent rescue shape extinction risk.",
-    "plain": "This paper asks when a population that is hit by repeating environmental swings (such as seasonal changes) is most likely to die out. The authors ran computer simulations of a population model in which individuals struggle when numbers are too low (a strong Allee effect) and growth responds to past conditions with a time lag. They report that extinction is most sensitive when the environmental rhythm matches the population's own natural oscillation, and that some populations recover only when the timing of their dip relative to the environmental cycle is favorable.",
-    "why": "Extinction risk under changing environments is a central question in conservation, and the paper argues that severity, abundance, or regularity alone cannot predict it. The findings are from a single theoretical model, so their relevance to real species is not established by the text and would need field data to test."
-   },
-   "abstract": "Population persistence under environmental fluctuations depends not only on the magnitude of external disturbances but also on their interaction with endogenous population dynamics. However, how environmental resonance interacts with delayed density dependence and Allee effects to determine extinction risk remains poorly understood. Here, we investigate a periodically forced Hutchinson-type population model incorporating delayed density regulation and a strong Allee effect. Through numerical simulations, Lyapunov exponent analysis, and bifurcation continuation, we characterize the organization of population dynamics and extinction across environmental forcing frequencies and amplitudes. We find that extinction vulnerability is strongly organized by resonance between endogenous population oscillations and environmental forcing, with the lowest forcing amplitudes required for extinction occurring near the principal 1:1 resonance. The parameter space exhibits a hierarchy of frequency-locking regions consistent with Arnold tongues, including structures bounded by saddle-node bifurcations of periodic orbits. We further demonstrate that the carrying-capacity-to-Allee-threshold ratio governs the emergence of intrinsic oscillations through a Hopf bifurcation, fundamentally reorganizing the population's response to environmental forcing. Counterintuitively, lowering the Allee threshold can increase extinction vulnerability by strengthening destabilizing delayed feedback. Finally, we identify a history-dependent rescue mechanism through which populations can recover after temporarily crossing below the nominal Allee threshold. Successful recovery events exhibit systematic phase dependence relative to environmental forcing. Together, these findings demonstrate that extinction risk cannot be inferred from environmental severity, population abundance, or dynamical regularity alone. Instead, persistence emerges from the interaction between environmental timescales, endogenous oscillations, and history-dependent opportunities for recovery.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.23.768685",
-   "title": "Explaining an early ground-nesting bee emergence with climate and occurrence data: Temperature, not precipitation, advances onset",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768685v1",
-   "authors": [
-    "Thrift, C. N.",
-    "Ostwald, M. M.",
-    "Schlauch Saiyawong, J.",
-    "Seltmann, K. C."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.23.768685 v1",
-   "primary_category": "ecology",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Phenology: the timing of recurring seasonal events, such as when insects emerge or plants flower.\n- Ground-nesting bees: bees that dig nests in soil, so their emergence can be watched by monitoring nest sites.\n- Melissodes tepidus timberlakei: a long-horned bee species (a type of solitary bee) found in the western United States.\n- Occurrence records: historical collection and sighting records that show where and when a species was found.\n- Temperature versus precipitation: the study compares how warmth and rainfall each relate to emergence timing.\n- Correlation: the study shows an association between climate and emergence, not proof that temperature directly causes it.",
-    "difficulty": "intermediate",
-    "one_liner": "A study of an unusually early spring emergence of the ground-nesting bee Melissodes tepidus timberlakei, using five years of nest monitoring at one site and 119 years of regional occurrence records, linking emergence timing to temperature and precipitation in the western United States.",
-    "plain": "Researchers noticed a type of ground-nesting bee coming out of its nests unusually early in spring 2026. They combined five years of nest observations from one site with more than a century of museum-style records of where this bee was found across the western United States. They report that warmer temperatures went with earlier emergence, while rainfall did not appear to.",
-    "why": "Bee emergence timing matters because it has to line up with when flowers bloom for pollination to work, and climate change could pull these schedules apart. The text supports a modest claim about temperature and emergence, and suggests monitoring ground nests as a useful tool; how far the findings generalize beyond this bee and these sites is not shown in the summary."
-   },
-   "abstract": "Understanding the drivers of bee phenology is important for predicting how climate change may alter the temporal overlap between bee activity and plant flowering, with consequences for pollination. We documented unusually early emergence of Melissodes tepidus timberlakei Cockerell, 1926 at a perennial nesting site in spring 2026 and examined the relationship between emergence and climatic conditions with (1) five years of nesting observations at a single site, and (2) 119 years of M. tepidus occurrence records from across the western United States. We found that warming temperatures were associated with earlier emergence, whereas precipitation was not, and we emphasize the utility of monitoring ground nests to understand emergence drivers in bees during ongoing climate change.",
    "source": "biorxiv"
   }
  ]

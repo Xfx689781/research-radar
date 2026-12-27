@@ -1,6 +1,6 @@
 {
  "slug": "dynamical-systems",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.41103",
@@ -763,50 +763,6 @@
     "why": "Periodic orbits in billiards are a standard test case for understanding how rigid or chaotic a system is, and the text indicates the result goes beyond the classical counting theorem for elliptic tables. The method links billiard geometry with holomorphic curve techniques from symplectic field theory, which may be of interest to researchers working across these areas; the text does not discuss wider applications.</why>\n<parameter name=\"background\">- Billiard table: a region in which a point-like ball moves in straight lines and reflects off the boundary with equal angles in and out.\n- Periodic orbit: a path that closes on itself after some number of bounces.\n- 2-bounce orbit: a path that hits the boundary twice and returns to its start.\n- Convex vs non-convex boundary: convex curves bulge outward everywhere; non-convex ones have inward dips, which change the dynamics.\n- Elliptic table: a table whose dynamics are regular in a specific sense, where the classical Poincaré-Birkhoff theorem guarantees some periodic orbits.\n- Linking: how closed paths wind around each other or around the center of the table, which distinguishes orbits topologically.\n- Morse index: a counting tool that measures how a path can be deformed, used to locate critical points of a function.\n- Symplectic field theory and holomorphic curves: advanced tools from geometry used here to count and control solutions."
    },
    "abstract": "Consider a disk-like billiard table with smooth, possibly non-convex boundary, admitting an intersecting pair of 2-bounce orbits A and B. Under a sharp condition on the lengths and endpoint curvatures of A and B, we prove the existence of infinitely many primitive periodic orbits with prescribed linkings and quadratic growth in the number of bounce points. For elliptic billiard tables, these are distinct from the orbits predicted by the classical Poincar\\'e-Birkhoff theorem. The proof builds on a generalization of the Morse index that ties the billiard geometry and holomorphic curve methods from symplectic field theory in a sharp quantitative way.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34165",
-   "title": "Entropic continuity of Lyapunov exponents in arbitrary dimension",
-   "url": "https://arxiv.org/abs/2611.34165",
-   "authors": [
-    "David Burguet",
-    "Gang Liao",
-    "Yao Tong"
-   ],
-   "label": "arXiv:2611.34165v1",
-   "primary_category": "math.DS",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Diffeomorphism: a smooth, invertible map of a space to itself, viewed as one step of a discrete-time evolution.\n- Lyapunov exponents: rates at which nearby trajectories separate exponentially; positive ones signal chaos.\n- Topological and measure-theoretic entropy: measures of how complex or unpredictable a system's orbits are, counted in total or under a particular statistical measure.\n- Continuity (in this setting): small changes to the map cause only small changes to the quantity.\n- Ergodic measure of maximal entropy: a statistical description of the system's typical long-run behaviour that carries the largest possible entropy.\n- Upper semicontinuity: a one-sided form of continuity where the quantity can jump up only in the limit, never suddenly down.\n- Newhouse phenomenon: the appearance of infinitely many stable structures near a system with a tangency, a known source of complex behaviour.\n- Standard map: a simple model from physics of area-preserving motion, often used to study chaos.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves entropic continuity of the sum of positive Lyapunov exponents for C^∞ diffeomorphisms in arbitrary dimension under an entropy gap condition, extending Buzzi, Crovisier and Sarig's result, and shows the condition is sharp.",
-    "plain": "This paper studies how the chaos of a system that evolves by repeated rule-based motion (a smooth map of a space onto itself, such as a stirred fluid or a planetary-style orbit model) changes when the rule is slightly altered. It shows that, under a stated condition on the system's entropy (a measure of how much complexity or unpredictability it has), a key chaos measure called the sum of positive Lyapunov exponents varies continuously. The authors also give examples showing the condition cannot simply be dropped.",
-    "why": "Continuity of these chaos measures under small changes matters for knowing whether a model's predicted behaviour is robust to small errors in its description. The text links the work to the Newhouse phenomenon and to standard maps, but the abstract does not show how far these applications go."
-   },
-   "abstract": "We prove that the sum of the positive Lyapunov exponents is entropically continuous for every $C^\\infty$ diffeomorphism, provided the entropy exceeds its second-largest exterior growth rate. We also establish stable strong positive recurrence and show that the topological entropy is continuous, and the number of ergodic measures of maximal entropy is upper semicontinuous. This extends the result of Buzzi, Crovisier, and Sarig to arbitrary dimensions. We give examples in both the measure-theoretic and topological senses, showing that this entropy gap condition is sharp. We also present applications related to the Newhouse phenomenon and standard maps.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34103",
-   "title": "From Limit Theorems to Mixing Limit Theorems",
-   "url": "https://arxiv.org/abs/2611.34103",
-   "authors": [
-    "Jianshu Jiang"
-   ],
-   "label": "arXiv:2611.34103v1",
-   "primary_category": "math.DS",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Dynamical system: a rule that moves points forward in time, such as a map or flow.\n- Cocycle: a quantity attached to each step of the dynamics (for example, a running total or a matrix product) that accumulates along orbits.\n- Limit theorem: a statement describing the long-run behaviour of such accumulated quantities, such as a central limit theorem for fluctuations.\n- Mixing: the property that the system forgets its initial state, so distant-in-time events become roughly independent.\n- Mixing limit theorem: a limit theorem that holds in this \"forgetful\" sense, jointly with the dynamics.\n- Background papers: prior work by Gouëzel and by Arana-Herrera and Forni, which the text does not describe.",
-    "difficulty": "research-level",
-    "one_liner": "The paper gives an alternative proof, under weaker assumptions, of an Arana-Herrera–Forni result that turns ordinary limit theorems for cocycles over dynamical systems into mixing limit theorems, following Gouëzel's approach.",
-    "plain": "The paper is about a general technique in the study of chaotic, evolving systems: taking a known \"limit theorem\" (a statement about how averages or fluctuations behave over long times) and upgrading it into a stronger \"mixing\" version that also holds jointly with the system's own dynamics. The authors re-prove an existing result of Arana-Herrera and Forni with fewer assumptions, using an approach inspired by Gouëzel's earlier work.",
-    "why": "The text is short, so its scope is hard to judge beyond the abstract. Its value is mainly methodological: it shows the same upgrading result holds under weaker conditions, which may make the tool applicable to more systems."
-   },
-   "abstract": "Following the work of Gou\\\"ezel, we give an alternative proof, under weaker assumptions, of a result of Arana-Herrera and Forni, which provides a general method for upgrading limit theorems for cocycles over dynamical systems to mixing limit theorems.",
    "source": "arxiv"
   }
  ]

@@ -1,7 +1,29 @@
 {
  "slug": "oncology",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.25.26371472",
+   "title": "Survival and predictors of mortality among men with prostate cancer at a tertiary oncology centre in Lagos, Nigeria: a six-year retrospective cohort study",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.25.26371472v1",
+   "authors": [
+    "Ovueferie, L. O.",
+    "Adebowale, A. S."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.25.26371472 v1",
+   "primary_category": "oncology",
+   "date": "2026-12-27",
+   "summary": {
+    "one_liner": "Background.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background. Although prostate cancer is the most common malignancy in Nigeria, there are very few facility-level estimates of survival from Nigerian treatment centres. This study estimated overall survival and determined the factors associated with mortality in men treated for prostate cancer at a tertiary oncology centre in Lagos, Nigeria. Methods. A retrospective cohort design was used. The records of 1458 men were reviewed who were diagnosed with prostate cancer based on a biopsy from January 2019 to December 2024. Time to event was calculated as the time from diagnosis to death or last documented contact. 1,372 records had computable follow-up, while 86 records had dates that were not usable. Of these, 711 had a documented outcome status, and were included in the main analysis cohort; 661 of whom were untraced were analysed in a prespecified sensitivity analysis. The Kaplan-Meier method was used to estimate overall survival and log-rank test was used to compare the survival between treatment groups. Two Cox proportional hazards models were fit, one without adjustment and the other with adjustment for the other factors. Significance level used for the analyses was 5%. Results. The mean age of diagnosis was 65.1 (9.4) years. At presentation, 45.5% presented with Stage IV disease, 46.3% with bone metastasis, 66.9% with a PSA >20 ng/mL and 33.9% with ISUP grade group 5. In the main group, 167 deaths were recorded during a median follow-up period of 15.4 months. Overall survival was 90.4% at one year (95% CI 87.6-92.6), 83.4% at two years (79.6-86.5) and 73.4% at three years (68.3-77.8), with a median survival of 51.8 months (47.4-60.4). There was no significant difference in survival by surgery (p = 0.101), chemotherapy (p = 0.172), radiotherapy (p = 0.337) or hormonal therapy (p = 0.71). In the multivariable Cox model (n = 551, 104 deaths, concordance 0.766), four factors independently predicted mortality: bone metastasis, HR 3.99 (95% CI 2.42-6.57; p < 0.001); age per ten years, HR 1.45 (95% CI 1.17-1.79; p < 0.001); ISUP grade group per unit increase, HR 1.28 (95% CI 1.08-1.5; p = 0.003); and PSA per log unit, HR 1.19 (95% CI 1.06-1.34; p = 0.004). Two-year survival ranged from 49.8% to 89.9% in sensitivity analysis and hazard ratios remained unchanged with reasonable assumptions. Conclusions. Prostate cancer patients at this centre are advanced, high grade. No treatment modality was found to have an independent survival benefit, with bone metastasis, older age and higher grade and PSA found to be independent predictors of death, reflecting the allocation by disease severity rather than by protocol. Absolute survival rates are affected by incomplete ascertainment of outcomes and improved follow-up in the registry is essential for accurate monitoring of cancer services.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.22.26371252",
    "title": "Partial bisulfite conversion enables detection of microsatellite instability in cancers at single-repeat resolution",
@@ -1103,73 +1125,6 @@
     "why": ""
    },
    "abstract": "Objective: This study examined whether adding sintilimab to standard treatment improves early tumor response and survival in locally advanced cervical cancer. We also determined how peripheral CD8+ T-cell counts and the tumor marker CA125 change from baseline to treatment completion, and whether these measures predict the benefit of combination therapy. Method: We enrolled 126 patients with locally advanced cervical cancer (LACC; FIGO 2018 stage IB3-IVA) treated at our institution between January 2023 and January 2025 in this single-center retrospective cohort. Sixty-six received standard concurrent chemoradiotherapy (CCRT), and 60 received CCRT plus sintilimab (200 mg intravenously every 3 weeks throughout the treatment course). Peripheral blood samples were obtained at baseline and at treatment completion to quantify CD4+ and CD8+ T-cell proportions and serum CA125 levels. Short-term response was assessed by RECIST version 1.1. Progression-free survival (PFS) and overall survival (OS) were estimated by the Kaplan-Meier method and compared between groups with the log-rank test. Independent prognostic factors were identified using Cox proportional hazards regression, and likelihood ratio tests examined interactions between immune markers and treatment assignment. Results: The objective response rate (ORR) was 81.67% with CCRT plus sintilimab versus 65.15% with CCRT alone (P = 0.045). Median progression-free survival (PFS) was 18.6 months in the combination group and 10.0 months in the CCRT group (log-rank P < 0.001). Median overall survival (OS) was not reached in the combination group but was 27.3 months in the CCRT group (log-rank P = 0.0027). After adjustment for age and BMI, combination therapy remained an independent favorable prognostic factor for both PFS (HR = 0.443, 95% CI: 0.290-0.678, P < 0.001) and OS (HR = 0.410, 95% CI: 0.230-0.731, P = 0.002). Stratification by the median post-treatment peripheral CD8+ T-cell proportion (24.48%) gave a median PFS of 19.9 months in the high-CD8+ group versus 12.4 months in the low-CD8+ group (HR = 0.63, 95% CI: 0.42-0.94, P = 0.022). CD8+ T-cell stratification showed a significant interaction with treatment assignment for OS (P = 0.012). Using the median post-treatment CA125 level (31.25 IU/mL), median PFS was 11.9 months in the high-CA125 group versus 19.4 months in the low-CA125 group (HR = 1.89, 95% CI: 1.26-2.83, P = 0.0017); unlike CD8+ stratification, however, CA125 showed no significant interaction with treatment for either PFS (P = 0.959) or OS (P = 0.569). Conclusion: In LACC, concurrent chemoradiotherapy combined with sintilimab improves objective response and is associated with longer PFS and OS. Patients with a higher post-treatment CD8+ T-cell proportion derive greater benefit from combination therapy, supporting its use as a stratification indicator of efficacy. CA125 mainly reflects tumor burden and overall prognosis rather than treatment benefit and is therefore unsuitable for selecting patients for immunotherapy.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.24.26365856",
-   "title": "Non-Blood Liquid Biopsy of Nipple Discharge to Decode Tumor-Derived CNV Signatures for Breast Cancer Detection and Prognostication",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.24.26365856v1",
-   "authors": [
-    "Li, Y.",
-    "Pu, P.",
-    "Xu, H.",
-    "Zhou, R.",
-    "Tang, P.",
-    "Wen, W.",
-    "Qiao, G.",
-    "Zhou, Y.",
-    "Gao, G.",
-    "Liu, Y.",
-    "Huang, Y.",
-    "Guo, Z.",
-    "Shang, T.",
-    "Cong, L.",
-    "Xiang, J.",
-    "Wu, J.",
-    "Ma, D.",
-    "Fang, H.",
-    "Liu, J."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.24.26365856 v1",
-   "primary_category": "oncology",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Liquid biopsy: testing body fluids (here nipple fluid, or blood plasma) for tumor DNA instead of taking tissue.\n- Copy-number variation (CNV): a region of a genome that is present in more or fewer copies than normal, a common feature of cancer cells.\n- Cell-free DNA: small DNA fragments floating in body fluids, released by dying cells.\n- Sensitivity and specificity: the share of cancers correctly flagged, and the share of healthy people correctly cleared.\n- AUC: a 0-to-1 score of overall test accuracy, where 0.5 is no better than chance.\n- Single-cell RNA sequencing: measuring gene activity in individual cells, used here to trace which cells the DNA came from.\n- Estrogen signaling: a hormone pathway that drives many breast cancers.\n- Prognostication: predicting likely outcome, such as survival.",
-    "difficulty": "research-level",
-    "one_liner": "A study testing whether copy-number variations (gains or losses of DNA segments) in nipple discharge DNA can detect breast cancer, with single-cell analysis of where these signals come from and a prognostic \"Fidelity Score\" tied to survival in external cohorts.",
-    "plain": "Nipple discharge is a fluid that some people produce from the breast, and it can sometimes signal cancer, but telling harmful cases apart without surgery or biopsy is hard. The researchers looked for abnormal DNA patterns in the DNA carried by this fluid and compared them with DNA from blood plasma. In their clinical cohorts, the nipple discharge test detected cancer with 74.4% sensitivity and 94.4% specificity, while plasma DNA performed close to chance.",
-    "why": "The paper suggests nipple discharge may be a noninvasive sample that sits closer to the tumor than blood does, which could matter for screening people with discharge symptoms. It also links the DNA signals to estrogen-related cell activity and reports a score associated with better prognosis, though the text gives no detail on cohort sizes or how well these results will hold in wider use."
-   },
-   "abstract": "Accurate, noninvasive diagnosis of malignant nipple discharge remains a longstanding clinical challenge. This study evaluated somatic copy-number variations (CNVs) in nipple discharge DNA (ndDNA) as high-fidelity diagnostic biomarkers and explored their cellular origins and shedding mechanisms. We derived a 20-feature CNV panel from large-scale genomic datasets and validated its diagnostic potential. Integrative single-cell analysis of 50 patients revealed that these features predominantly arose in ancestral states across molecular subtypes and exhibited functionally relevant co-occurrence patterns. In clinical cohorts, ndDNA-based detection achieved 74.4% sensitivity and 94.4% specificity (AUC = 0.863), significantly outperforming plasma cell-free DNA (AUC = 0.517; p < 0.0001). Paired single-cell RNA sequencing confirmed high concordance between ndDNA profiles and malignant epithelial cells. High-fidelity epithelial subclusters displayed active estrogen signaling and distinct immune interactions, and a derived Fidelity Score independently predicted favorable prognosis in two external survival cohorts. Our findings establish nipple discharge as a tumor-proximal liquid biopsy that preserves early tumor genomic signatures with minimal dilution, advancing noninvasive diagnostic and prognostic strategies.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.22.26368676",
-   "title": "Direct tumour-adipocyte contact / Stroma AReactive Invasion Front Areas (TAC/SARIFA) in advanced oropharyngeal cancer",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.22.26368676v1",
-   "authors": [
-    "Haas, S.",
-    "Maerkl, B.",
-    "Peiper, A.",
-    "Sauter, C.",
-    "Fiedler, L.",
-    "Ortmann, N.",
-    "Zenk, J.",
-    "Doescher, J."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.22.26368676 v1",
-   "primary_category": "oncology",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Oropharyngeal cancer: cancer of the throat behind the mouth, including the tonsils and base of tongue.\n- pT3–pT4: tumour stage describing a large or locally invasive primary tumour.\n- Invasion front: the leading edge where a tumour grows into surrounding tissue.\n- H&E staining: routine hematoxylin and eosin stain used on thin tissue slices for pathology.\n- Adipocytes: fat cells; TAC is direct tumour contact with them.\n- SARIFA: \"stroma areactive invasion front area\", a pattern where tumour cells invade without the usual tissue reaction.\n- p16: a protein marker often used to indicate HPV-linked oropharyngeal cancer.\n- Extranodal extension (ENE): cancer spreading beyond the capsule of a lymph node into surrounding tissue.\n- Retrospective study: looks back at records of past patients; cannot prove cause.\n- Overall survival / recurrence-free survival: time until death from any cause / time until cancer returns.",
-    "difficulty": "intermediate",
-    "one_liner": "A single-centre retrospective study of 78 advanced (pT3–pT4) oropharyngeal squamous cell cancers examines whether direct tumour-adipocyte contact at the invasion front (TAC/SARIFA) on routine H&E slides relates to overall survival, recurrence-free survival, extranodal extension and p16 status.",
-    "plain": "This study looks at a feature seen under the microscope in throat cancer: where the tumour edge meets fat cells, it can appear to push into or sit against them. The researchers checked 78 advanced cases treated between 2005 and 2023, including their lymph nodes, and compared this feature with how long patients survived and how often the cancer returned. They found that patients whose tumours showed this feature had shorter overall survival, and that the feature was linked to spread into lymph nodes and to cancer breaking out of the nodes; the link to recurrence was not statistically significant.",
-    "why": "If confirmed, a feature that can be read on standard stained slides at no extra cost could help flag higher-risk throat cancers. The text is a small, single-hospital retrospective analysis, so it suggests a possible prognostic factor rather than establishing one."
-   },
-   "abstract": "IntroductionStroma areactive invasion front areas (SARIFA) are a histopathological phenomenon at the tumour invasion front characterised by direct tumour-adipocyte contact (TAC). It can be detected on histological Haematoxylin-Eosin (H&E) stained tumour slides. TAC/SARIFA has emerged as a strong negative prognostic factor in several tumour entities. In this monocentric retrospective study, we aim to elucidate the impact of TAC/SARIFA in oropharyngeal cancer. Materials and methods78 cases of pT3 - pT4 oropharyngeal squamous cell cancer from 2005 to 2023 and their corresponding lymph nodes were analysed for the occurrence of TAC/SARIFA. Besides, we compared overall survival rates, recurrence-free survival (RFS) and association with biological and pathological tumour characteristics. ResultsIn total, overall survival was significantly reduced in TAC/SARIFA-positive tumours (p=0.014). Moreover, TAC/SARIFA-positive primary tumours are associated with TAC/SARIFA-positive lymph nodes (p<0.001) and extranodal extension (ENE) (p=0.032). Finally, RFS in TAC/SARIFA-positive tumours was reduced, but not significantly (p=0.072). No significant difference was found between p16-positive and p16-negative tumours and prevalence of TAC/SARIFA. ConclusionTAC/SARIFA is a possible prognostically relevant risk factor in oropharyngeal cancer. When detected in the primary tumour or lymph nodes, it is associated with reduced overall survival rates and tendency towards shorter RFS. TAC/SARIFA-positive lymph nodes almost always show ENE.",
    "source": "medrxiv"
   }
  ]

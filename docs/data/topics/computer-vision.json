@@ -1,6 +1,6 @@
 {
  "slug": "computer-vision",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.40296",
@@ -888,56 +888,6 @@
     "why": "Fidelity, meaning how faithfully a restored image matches what the input actually shows, is a known tension with the perceptual sharpness that generative models provide. Single-step inference also matters for practical speed, so the approach may be of interest to people working on fast image restoration; the text alone does not show how large the gains are or how well they hold outside the reported benchmarks."
    },
    "abstract": "Diffusion models substantially improve perceptual quality in real-world image super-resolution through rich generative priors. However, existing methods still struggle to preserve fidelity to the low-resolution input, often leading to inconsistencies in reconstructed textures. Recently, JiT has demonstrated that x-prediction, which directly predicts clean features, enables more accurate denoising than velocity prediction, offering a new perspective for improving reconstruction fidelity. Motivated by this insight, we propose XSR, a one-step x-prediction diffusion model for faithful image super-resolution. Specifically, we introduce a training-friendly three-stage training pipeline: (i) training a multi-step super-resolution model by integrating low-resolution guidance into the attention mechanism of a pre-trained DiT-based diffusion model; (ii) developing an x-Predict transformation block alongside LoRA adapters in the model, enabling it to directly predict clean features from noisy ones; and (iii) distilling the multi-step super-resolution model into a one-step super-resolution model. As a result, XSR achieves state-of-the-art performance in both reconstruction fidelity and perceptual quality across multiple benchmark datasets while enabling efficient inference with only a single diffusion step.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34025",
-   "title": "Incorporating the Knowledge Distillation to Improve the EfficientNet Transfer Learning Capability",
-   "url": "https://arxiv.org/abs/2611.34025",
-   "authors": [
-    "Tjeng Wawan Cenggoro"
-   ],
-   "label": "arXiv:2611.34025v1",
-   "primary_category": "cs.CV",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Transfer learning: reusing a model trained on a large dataset (such as ImageNet) as the starting point for a new task.\n- EfficientNet: a family of image-recognition networks of increasing size, where larger members were built by scaling up a smaller baseline.\n- Knowledge distillation: training a smaller \"student\" model to imitate the outputs of a larger \"teacher\" model.\n- ImageNet: a large benchmark dataset of labeled photographs used to compare vision models.",
-    "difficulty": "intermediate",
-    "one_liner": "The paper proposes using knowledge distillation to pass knowledge from larger EfficientNet models into smaller EfficientNet models as a transfer learning method for computer vision.",
-    "plain": "Image-recognition AI models are often pretrained on a large image collection and then reused for new tasks, a practice called transfer learning. This paper asks whether the smaller models in the EfficientNet family can be improved by learning from the larger models, which they were originally grown from. The authors report that this approach improved each EfficientNet size they tested, and that several smaller models beat a larger model trained the standard way.",
-    "why": "It offers a practical way to get better results from smaller, cheaper vision models without changing their size, which may matter for devices with limited computing power. The text is a short abstract, so it does not show how large or consistent the gains were, or how the method compares with other transfer approaches."
-   },
-   "abstract": "Due to the Deep Learning requirement for a large training dataset, Transfer Learning has become a central method in the field of Computer Vision, which heavily used Deep Learning. Since the adoption of transfer learning in the field, the performance of the models in computer vision is significantly upgraded. The common transfer learning practice in computer vision research is to use state-of-the-art architectures in the ImageNet dataset as the backbone network. The best performing architecture in ImageNet is currently held by EfficientNet, which is a set of architectures that were progressively grown from a baseline architecture. By observing the EfficientNet development approach, it is natural to hypothesize that the smaller EfficientNet architecture is capable to contain the knowledge of the larger architecture. This hypothesis comes from the fact that the larger EfficientNet architecture was grown from the smaller architecture. Therefore, in this study, we experimented if it is beneficial to transfer the knowledge from the larger architecture to the smaller architecture of the EfficientNet. To achieve this goal, we proposed a transfer learning method that uses Knowledge Distillation as the knowledge transfer mechanism from the larger to smaller architecture. We found that the proposed method is able to upgrade the performance of each of the EfficientNet architecture. Several smaller architectures are even able to outperform the larger architecture that was trained using the standard transfer learning method.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33940",
-   "title": "TAT-Det: A Dataset for Testicular Appendage Torsion Detection and Segmentation in Ultrasound Images",
-   "url": "https://arxiv.org/abs/2611.33940",
-   "authors": [
-    "Ying Jiang",
-    "Juntao Jiang",
-    "Linxuan Fan",
-    "Lingling Li",
-    "Yaqi Wang",
-    "Xiuzhen Yang",
-    "Yong Liu",
-    "Jiangning Zhang",
-    "Jingjing Ye"
-   ],
-   "label": "arXiv:2611.33940v1",
-   "primary_category": "cs.CV",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Testicular appendage torsion (TAT): twisting of a tiny appendage attached to the testicle; the leading cause of sudden scrotal pain in prepubertal boys.\n- Ultrasound: sound-wave imaging used to look inside the body without radiation.\n- Dataset annotation: human experts marking the region of interest in each image so software can learn from it.\n- Bounding box vs. segmentation mask: a rectangle around a lesion (detection) versus a pixel-by-pixel outline of it (segmentation).\n- Baseline benchmark: a first set of reference scores that later methods can be compared against.\n- YOLO11m and RWKV-UNet: names of existing deep learning model architectures used for detection and segmentation respectively.",
-    "difficulty": "intermediate",
-    "one_liner": "TAT-Det is a publicly described ultrasound dataset of 2,600 expert-annotated images from 1,203 children, with bounding boxes and pixel masks for testicular appendage torsion, plus baseline detection and segmentation benchmarks.",
-    "plain": "This paper is about a painful condition in young boys called testicular appendage torsion, a small twisted tissue structure in the scrotum that is a common cause of sudden scrotal pain before puberty. The authors built a labeled set of 2,600 ultrasound images from 1,203 patients at a children's hospital in China, with outlines drawn by trained specialists. They then tested several existing AI models on the images, reporting that YOLO11m performed best at finding the lesion and RWKV-UNet performed best at outlining it.",
-    "why": "Pediatric scrotal emergencies are hard to diagnose from symptoms alone, and there were few public datasets for this problem, so a shared labeled resource could let other groups build and compare automated tools. The text does not report how these models would perform in clinical use, so its practical value remains to be tested."
-   },
-   "abstract": "Background: Testicular appendage torsion (TAT) is the leading cause of acute scrotal pain in prepubertal children. Yet, its diagnosis remains challenging due to nonspecific clinical manifestations and the absence of standardized datasets for pediatric acute scrotal emergencies. Results: We present TAT-Det, an expert-annotated ultrasound dataset specifically designed for TAT. TAT-Det comprises 2,600 ultrasound images from 1,203 patients collected at the Children's Hospital, Zhejiang University School of Medicine. Each TAT-positive image is accompanied by lesion-level bounding boxes for detection and pixel-level segmentation masks for fine-grained delineation. Annotations were produced through a multi-stage workflow involving independent annotation by board-certified pediatric sonographers, consensus review, and refinement. Baseline benchmarks for object detection and semantic segmentation using representative deep learning models are further provided, with YOLO11m achieving the best detection performance and RWKV-UNet the best segmentation performance. Conclusions: TAT-Det addresses the lack of publicly available resources for pediatric emergency ultrasound and establishes a foundation for developing and evaluating artificial intelligence methods for automated TAT analysis.",
    "source": "arxiv"
   }
  ]

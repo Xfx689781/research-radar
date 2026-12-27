@@ -1,6 +1,6 @@
 {
  "slug": "optimization-control",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.39904",
@@ -768,54 +768,6 @@
     "why": "Keeping chaotic systems on a desired course with small corrections is a long-standing problem in control, and the comparison with model predictive control gives a concrete benchmark. The text does not show how far the results carry beyond this one simplified model, so applications elsewhere remain an open question."
    },
    "abstract": "In this work, we apply optimal control (OPC) theory with state and control constraints to the Lorenz--63 system. Firstly, we develop an OPC framework to guide the system along a reference trajectory while minimizing the control effort. Secondly, we provide an OPC setting with state and control constraints to keep the system within a desired region. We consider two state-constraint functions that correspond to zero-triggered optimal control and early-triggered optimal control. The performance of these methods is examined for different perturbation limits and control-window lengths. We also compare the success rates and perturbation magnitudes of our methods with those of control simulation experiments and model predictive control. The results show that the early-triggered optimal control increases the success rate and reduces the required perturbation magnitude.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33923",
-   "title": "Wasserstein-Fisher-Rao Reconstruction of Discrete space Population Dynamics",
-   "url": "https://arxiv.org/abs/2611.33923",
-   "authors": [
-    "Junda Ying",
-    "Xinyu Wang",
-    "Peijie Zhou",
-    "Lei Zhang"
-   ],
-   "label": "arXiv:2611.33923v1",
-   "primary_category": "math.OC",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Optimal transport: a way of finding the cheapest way to move one distribution of mass into another; \"unbalanced\" means mass can also appear or disappear.\n- Wasserstein-Fisher-Rao: a specific unbalanced transport distance combining moving mass and growing or shrinking it.\n- Discrete state space: the system is described by a finite set of categories (here, coarse cell types) rather than continuous positions.\n- Flow matching: a machine-learning technique that learns a continuous-time path transforming one distribution into another; the discrete version works on categories.\n- Markovian: the future depends only on the present state, not on the full history.\n- Snapshot data: measurements taken at several time points without following the same individual cells over time.",
-    "difficulty": "research-level",
-    "one_liner": "The paper extends the dynamic Wasserstein-Fisher-Rao (unbalanced optimal transport) problem to discrete state spaces, derives a closed-form solution, and proposes an unbalanced discrete flow matching method as a numerical approximation for large or more general cases.",
-    "plain": "The paper studies how a population of cells changes over time when we only see snapshots of it at a few moments. Cells are grouped into coarse cell types, and the authors build a mathematical method that estimates a smooth, continuous-time path between those snapshots, allowing cells to be created or lost along the way. The authors report a closed-form solution for their framework, a numerical shortcut for very large problems, and tests on simulated and real biological data.",
-    "why": "Reconstructing how cell populations evolve from sparse measurements is a practical problem in developmental and disease biology, where cells cannot be tracked individually. The text does not say how the method compares with existing tools, so its practical advantage is not established here."
-   },
-   "abstract": "Reconstructing the continuous time dynamics of cell state evolution from sparse snapshot observations can be formulated as an unbalanced optimal transport problem. To study such dynamics at a coarse grained cell type level, unbalanced optimal transport must be extended to discrete state spaces. Inspired by discrete flow matching, we extended the dynamic Wasserstein-Fisher-Rao (WFR) problem to discrete spaces, and derived a closed form for its solution. For particularly large state spaces or more general models, we proposed an unbalanced discrete flow matching as a numerical approximation method, which provides a Markovian reconstruction of the optimal WFR flow. Our discrete WFR framework also stays stable across different coarse grain resolution. Finally, numerical experiments demonstrated the effectiveness of the proposed approach, and applications to real biological data supported the plausibility of the reconstructed dynamics.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33802",
-   "title": "BGPNP: A Non-Euclidean Gradient Projection Newton Pursuit Method for Sparsity-Constrained Optimization",
-   "url": "https://arxiv.org/abs/2611.33802",
-   "authors": [
-    "Jiawei Chen",
-    "Huilin Han",
-    "Yibing Lv",
-    "Jen-Chih Yao"
-   ],
-   "label": "arXiv:2611.33802v1",
-   "primary_category": "math.OC",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Sparsity constraint: a rule that only a fixed small number of variables may be nonzero.\n- Gradient method: iteratively moving downhill along the slope of the objective function.\n- Projection: adjusting a point so it satisfies a constraint, here by keeping only the largest entries.\n- Bregman distance: a generalized measure of distance between points that can replace the usual Euclidean (straight-line) distance, useful when geometry is not standard.\n- Newton step: a update using curvature information that converges quickly near a solution.\n- Convergence rates: \"linear\" and \"quadratic\" describe how fast the error shrinks per iteration; quadratic is much faster.\n- Compressed sensing: recovering a sparse signal from fewer measurements than usual.",
-    "difficulty": "research-level",
-    "one_liner": "A non-Euclidean (Bregman-distance-based) gradient projection plus Newton pursuit method, called BGPNP, for minimizing an objective subject to a cap on the number of nonzero variables, with convergence results and compressed sensing experiments.",
-    "plain": "This paper studies a way to solve optimization problems where only a small number of variables are allowed to be nonzero, such as finding a sparse signal that fits measurements. The authors propose a two-stage iterative method: a gradient-based step that keeps the iterates within the sparsity limit, followed by a faster Newton-style step once the set of active variables has settled. They report that the method provably decreases the objective, converges, and does so at a fast local rate, and that it performs competitively on compressed sensing tests.",
-    "why": "Sparse optimization underlies many signal-recovery and data-compression tasks, so faster or more reliable solvers have practical value. The paper's main claimed contribution is convergence guarantees that avoid some restrictive conditions used in earlier work, though the text alone does not show how broadly these conditions are relaxed or how the method compares beyond the compressed sensing tests mentioned."
-   },
-   "abstract": "A non-Euclidean gradient projection Newton pursuit method is proposed for solving sparsity constrained optimization problem via the Bregman distance. The method is also denoted as BGPNP. The method firstly constructs a gradient projection step based on the Bregman distance to ensure that the iterates satisfy the sparsity constraint. Then, when the support set becomes stable or the gradient norm is sufficiently small, a Newton pursuit step is introduced to improve local convergence efficiency. The BGPNP is proved to possess a sufficient descent property and the non-increasing monotonicity of the objective function values. The full convergence and linear convergence rate of the BGPNP are established under appropriate conditions, which do not involve the symmetry coefficient of Bregman distance and the $\\theta$-uniform condition. Moreover, the locally quadratical convergence rate of the BGPNP is also obtained. This method provides an effective algorithmic framework for sparse optimization in non-Euclidean setting. Numerical experiments on sparsity-constrained compressed sensing problems validate the competitive performance of BGPNP compared with existing leading solvers.",
    "source": "arxiv"
   }
  ]

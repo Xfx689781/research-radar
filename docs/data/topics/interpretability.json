@@ -1,6 +1,6 @@
 {
  "slug": "interpretability",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.41246",
@@ -799,57 +799,6 @@
     "why": "Getting neural networks to execute exact algorithms rather than approximate them matters for interpretability and reliability, so the question is worth attention. However, the text is a single abstract with broad claims (such as \"Super AI\" and infinite-horizon reasoning) that go well beyond a toy addition task, so those should be treated as the authors' aspirations rather than established results."
    },
    "abstract": "The mechanistic interpretability of Recurrent Neural Networks (RNNs) executing exact algorithmic tasks remains challenging, as continuous latent spaces typically entangle logic within approximate, non-convex manifolds. We study continuous binary addition with carry using a minimal RNN with hyperbolic tangent activation. Introducing a saturated penalty---the repulsive dead-zone loss---on datasets of 256, 64, and even 16 additions, we show that the optimization landscape abruptly undergoes a topological phase transition to Boolean logic. Rather than stagnating in local minima, this transition quantizes the dynamics into compact, infinitely stable logical regions separated by a finite gap and mapped into their interiors, guaranteeing zero error over arbitrary sequence lengths. We prove exact invariance and zero-error execution in latent dimensions $d=2,3,4$. Crucially, the domain of structurally stable exact solutions includes nonempty open subsets in parameter space encompassing a dense set of dyadic rationals, ensuring that an appropriately optimized RNN inevitably converges into error-absorbing logical regions with infinite zero-error stability without requiring infinite precision. We further demonstrate hierarchical composability by using the exact neural adder as an immutable Arithmetic Logic Unit directed by a lightweight, memoryless neural controller to orchestrate sequential shift-and-add multiplication with absolute zero error over arbitrary lengths. Decomposing complex tasks into a hierarchy of topologically protected, statistically certain micro-tasks thus enables continuous dynamical systems to construct exact logical scaffolding. Serving as a proof of concept for the verticalization of AI via structurally stable neural modules, this result provides a robust path toward a \"Super AI'' capable of infinite-horizon reasoning.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34930",
-   "title": "A gene informed benchmark for BioScoring of pathology foundation models",
-   "url": "https://arxiv.org/abs/2611.34930",
-   "authors": [
-    "Paul Vilars",
-    "Vincent Quoc-Huy Trinh",
-    "Maria Vakalopoulou",
-    "Dimitris Samaras",
-    "Stergios Christodoulidis",
-    "Mahdi S. Hosseini"
-   ],
-   "label": "arXiv:2611.34930v1",
-   "primary_category": "cs.LG",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Pathology foundation models: large AI models trained on many tissue images, then reused for many tasks.\n- Image encoder: the part of a model that turns an image patch into a list of numbers (an embedding).\n- Sparse autoencoder: a method that re-expresses those numbers as a small set of mostly-off features, which can be easier to interpret.\n- Spatial transcriptomics: a technique that measures which genes are active at each location in a tissue section.\n- Marker genes: genes whose activity is characteristic of a particular cell type.\n- Linear probe: a simple supervised classifier trained on frozen model features; BioScore is compared against this kind of benchmark.",
-    "difficulty": "research-level",
-    "one_liner": "BioScore is a label-free benchmark that scores how well pathology image encoders capture 52 marker-gene-defined cell identities, using sparse-autoencoder feature groups matched against spatial transcriptomics of the same tissue.",
-    "plain": "Pathology AI models read tissue slide images, but they are usually judged only by how well they do on tasks like classification, which says little about what biology they have learned. This paper proposes a test that checks whether each model's internal features line up with specific cell types, using gene-activity maps from the same tissue as a reference. The authors scored 8 pathology models and 3 general natural-image models, and found that all the pathology models scored higher.",
-    "why": "It offers a way to look inside pathology models at the biology they represent, rather than only their task scores, which may help researchers compare and understand them. The text does not show how well these scores predict real-world clinical usefulness, so that link remains open."
-   },
-   "abstract": "Pathology foundation models are usually compared by their performance on downstream tasks such as classification and retrieval. While such benchmarks measure how useful a model is, they provide no insight into the biology it represents. We introduce BioScore, a benchmark that quantifies how well an image encoder captures cell identities, with spatial transcriptomics of the same tissue as the reference. A sparse autoencoder splits the encoder's patch embeddings into sparse features, which we cluster into a fixed number of groups. BioScore then measures, for each of 52 cell identities defined by marker genes, how specifically one group follows the identity's expression over the tissue. Because the autoencoder training is fully unsupervised, a match shows that the model represents the cell identity from the image alone. We score 8 pathology foundation models and 3 natural-image models. Every pathology model scores above every natural-image model (0.299--0.371 \\vs 0.214--0.232), and paired tests separate three tiers among the pathology models. Unlike a supervised probe, BioScore needs no labels, builds its reference from the data and scores even from few sections, yet it ranks the encoders as a probe does. Its per-identity breakdown indicates which cell identities each encoder captures or misses.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33966",
-   "title": "PatternMiner: Automated Mathematical Discovery Through LLM-Guided Training and Interpretation of Small Models",
-   "url": "https://arxiv.org/abs/2611.33966",
-   "authors": [
-    "Michael Ruofan Zeng",
-    "Junaid Hasan",
-    "Xuanyu Yang",
-    "Emily Xia Meng",
-    "Henry Kvinge"
-   ],
-   "label": "arXiv:2611.33966v1",
-   "primary_category": "cs.AI",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Positivity problems: questions about whether certain numbers or polynomial coefficients are always nonnegative, a common theme in algebraic combinatorics.\n- Schubert calculus and Kazhdan–Lusztig theory: areas of algebra and combinatorics where such positivity questions arise.\n- Conjecture: a statement believed to be true but not yet proven.\n- Counterexample: a specific case that shows a conjecture is false.\n- Interpretability: techniques for explaining what a trained machine-learning model has learned.\n- Large language model (LLM) agent: an AI system that writes text and can call external tools such as mathematical software.",
-    "difficulty": "research-level",
-    "one_liner": "PatternMiner is an LLM-agent system that generates mathematical datasets, trains small models, interprets them to propose conjectures, and searches for counterexamples, applied to five positivity problems in algebraic combinatorics.",
-    "plain": "This paper describes a computer system that tries to discover new mathematical facts. A language-model agent builds datasets of mathematical objects, trains small machine-learning models on them, and then inspects those models to suggest possible rules. The system also hunts for counterexamples with mathematical software, and it reports that it proved several new theorems in one area of combinatorics.",
-    "why": "It combines two approaches to AI-assisted mathematics, one based on text reasoning by large language models and one based on interpretable models over concrete data, which the text says each lacks alone. Its value rests on the new theorems it reports, and the text does not say how significant those results are to the field."
-   },
-   "abstract": "There are several approaches to AI-driven mathematical discovery. One of these involves the use of large language models (LLMs) to resolve well-specified conjectures via text-based reasoning, while another uses narrow models and interpretability for more open-ended, human-in-the-loop exploration using object-based mathematical data. The latter is limited in its ability to move beyond simple empirical pattern detection while the former is not well-designed for direct, open-ended exploration of large mathematical datasets. In this paper we introduce PatternMiner, a system that combines these two paradigms. In PatternMiner, an LLM agent generates mathematical datasets based on an initial broad question, trains narrow machine learning models on them, uses interpretability techniques to extract patterns from these trained models, and uses these patterns to formulate conjectures. Once an initial conjecture has been formulated, PatternMiner instructs the agent to search for counterexamples using calls to mathematical software. If a set of counterexamples can be found, these are used as feedback for conjecture refinement or another round of training and interpretability. The conjecture progressively evolves through this iterative sequence with the agent allowed to try to prove it at any point. We describe the results of applying PatternMiner to five well-known positivity problems in algebraic combinatorics. PatternMiner proves several new theorems related to Schubert positivity and projection, a character-row evaluation formula, a restricted version of the Kazhdan--Lusztig combinatorial invariance conjecture, and Schur positivity for a family of immanant coefficients. We end by analyzing the most common routes to conjecture generation that are used by PatternMiner in our case studies as well as documenting the most common failure modes.",
    "source": "arxiv"
   }
  ]

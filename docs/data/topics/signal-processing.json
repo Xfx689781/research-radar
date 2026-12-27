@@ -1,6 +1,6 @@
 {
  "slug": "signal-processing",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "papers": [
   {
    "uid": "arxiv:2612.40859",
@@ -824,51 +824,6 @@
     "why": "Underwater communication matters for ocean monitoring and submarine networks, where pilot signals are costly and channels are hard to model. The text does not give the size of the gains or the test conditions, so the strength of the result is hard to judge from this abstract alone."
    },
    "abstract": "Blind equalization for underwater acoustic (UWA) communications remains challenging in highly dispersive and low signal-to-noise ratio (SNR) channels. Motivated by the success of variational autoencoder (VAE) blind equalization in wireless communications, we propose a VAE equalizer tailored for UWA communications. It makes use of the sparse property of UWA channels by introducing Bernoulli-distributed channel-support variables into the physical generative model, and is named the Bernoulli sparse variational autoencoder (BS-VAE) equalizer. An analytically tractable evidence lower bound (ELBO) with a closed-form sparsity regularization term, is derived. It was employed to drive the training of the equalizer. Pool experimental results showed the proposed BS-VAE equalizer consistently outperforms conventional constant modulus algorithm (CMA) and existing VAE blind equalizers.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.34677",
-   "title": "First Order Real Resonant Digital Filters and A Novel Orthogonal State Generator",
-   "url": "https://arxiv.org/abs/2611.34677",
-   "authors": [
-    "Edward J. Daw"
-   ],
-   "label": "arXiv:2611.34677v1",
-   "primary_category": "eess.SP",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- A digital filter processes a stream of sampled numbers to pass or suppress certain frequencies.\n- A resonator amplifies signals near one frequency, like a tuning fork or a swing pushed at its natural rhythm.\n- The \"order\" of a filter is roughly how many past values it must remember; first order is the simplest case.\n- Transfer function and roots: a mathematical description of the filter whose key points are complex (imaginary-containing) numbers.\n- Real coefficients: the filter's settings are ordinary numbers, which are easier to implement in hardware.\n- State-space model: a way of describing a system by its internal memory values over time.\n- Orthogonal state generator: produces two signals that are 90 degrees out of phase, useful for tracking phase.\n- Phase-locked loop: a feedback circuit that locks onto the phase of an incoming signal.\n- Quality factor (high Q): a measure of how sharp and narrow a resonance is.",
-    "difficulty": "intermediate",
-    "one_liner": "The paper presents FOREST, a first-order digital resonant filter with real coefficients that also acts as an orthogonal state generator, implemented on a DSP platform and modelled with a discrete state-space model.",
-    "plain": "Engineers often need a circuit or computer routine that responds strongly to one specific frequency, such as the 50 or 60 Hz hum of mains electricity. This paper describes a simple digital filter of that kind, called FOREST, that gets its job done with only one stage of calculation. The authors say that, although the underlying mathematics of a resonator involves imaginary numbers, it can be read in a way that uses only ordinary real-number settings, and they tested it on a signal-processing board.",
-    "why": "A resonant filter that is both first order and uses real coefficients could be cheaper and simpler to run in real-time systems such as motor control or phase-locked loops. The text does not report how it compares with existing resonator designs, so its practical advantage is not established here."
-   },
-   "abstract": "We describe FOREST, a real, first order digital resonant filter and orthogonal state generator. We show that in spite of the imaginary nature of the roots of the transfer function of a resonator, appropriate interpretation of this transfer function nonetheless leads to a practical first order filter with real coefficients. We use a discrete state space model of FOREST to predict the resonator properties, and implement the filter in digital signal processing slices on a digital signal processing platform. Applications are in real time digital signal processing, engineering fields such as mains electricity monitoring and motor control, any application requiring a phase locked loop, and physics applications utilising high-quality-factor resonators.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.33758",
-   "title": "Domain-Generalizable Semantic Communications With Pilot-Assisted Adaptation over Wireless Channels",
-   "url": "https://arxiv.org/abs/2611.33758",
-   "authors": [
-    "Haoran Chang",
-    "Sweekar Piya",
-    "Xiajun Jiang",
-    "Qianqian Zhang"
-   ],
-   "label": "arXiv:2611.33758v1",
-   "primary_category": "eess.SP",
-   "date": "2026-11-26",
-   "summary": {
-    "ai": true,
-    "background": "- Semantic communication: transmitting the meaning or task-relevant content of data instead of exact bits.\n- Encoder-decoder: a sender-side model that compresses data into a signal and a receiver-side model that reconstructs the task output.\n- Domain shift / domain generalization: when test data differs in distribution from training data, and methods that make models work across such differences.\n- Channel state: the current condition of the wireless link (noise, fading, distortion).\n- Pilot signals: known reference signals sent over a channel so the receiver can estimate its condition.\n- Classification accuracy: the share of inputs assigned the correct label, used here as the task measure.",
-    "difficulty": "research-level",
-    "one_liner": "A semantic communication framework that pairs a transmitter-side domain-generalization module with a receiver-side pilot-based channel characterization module to keep task accuracy up when both input data and wireless channel conditions shift from training.",
-    "plain": "Semantic communication sends only the parts of a message that matter for a task, rather than every bit. This paper addresses the problem that such systems often perform poorly when the incoming data or the radio channel differs from what they were trained on. The authors split the fix into two parts: the sender learns features that ignore source-specific details, and the receiver uses known pilot signals to estimate current channel conditions and guide decoding.",
-    "why": "Wireless systems in next-generation networks will face varied data and conditions, so robustness to unseen scenarios matters for practical deployment. The text reports that classification accuracy improves by more than 18% over a conventional baseline in unseen scenarios, but the summary gives no further detail on the test setup, so the size of this gain should be read with caution."
-   },
-   "abstract": "Semantic communication offers a promising approach to support intelligent services in next-generation wireless networks by efficiently transmitting task-relevant information. However, its performance can degrade significantly when input data and wireless channel conditions differ from those encountered during training. In this paper, we propose a robust semantic communication framework that addresses these distributional mismatches through two independent but complementary modules. At the transmitter, a domain-generalization module extracts task-relevant features while suppressing domain-specific information. At the receiver, a pilot-assisted channel characterization module extracts channel context from received pilot signals to guide semantic recovery under varying wireless conditions. Through the end-to-end training of semantic encoder-decoder pair with domain alignment and channel adaptation models, the proposed framework improves task performance under simultaneous input and channel distribution shifts with limited transmitter-receiver coordination during deployment. Simulation results show that the proposed framework improves classification accuracy by more than $18\\%$ over a conventional semantic communication baseline in the unseen scenarios.",
    "source": "arxiv"
   }
  ]
