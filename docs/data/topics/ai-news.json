@@ -3,6 +3,27 @@
  "updated": "2026-12-27",
  "papers": [
   {
+   "uid": "news:8e170930ce66db74",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "authors": [
+    "Anthony Ha"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-27",
+   "summary": {
+    "one_liner": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "source": "rss"
+  },
+  {
    "uid": "news:a8120882957d1798",
    "title": "2026 was the year AI pace-quitting became a thing",
    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
