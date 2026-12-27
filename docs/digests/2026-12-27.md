@@ -9,7 +9,7 @@ New papers posted from about 2026-12-26 to 2026-12-27 (UTC).
 
 - **[A generative neocortical-hippocampal network model of memory replay](https://www.biorxiv.org/content/10.64898/2026.12.22.776030v1)** (Neuroscience): The neocortex and the hippocampus are two complementary learning systems, which interact during memory construction and consolidation.
 - **[Long-term Outcomes of New Yorkers with COVID-19 Study: Prevalence and functional outcomes of long COVID in a probability-based cohort of New York City residents](https://www.medrxiv.org/content/10.64898/2026.12.24.26371434v1)** (Public and global health): Background Long COVID is a public health concern due to its potential physical, mental, social, and economic health outcomes.
-- **[Google says it’s adding guardrails to prevent Gemini from weakening cryptography](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/)** (AI industry news): It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.
+- **[Environmental exposure and colony history jointly shape the skin microbiome of rewilded laboratory mice](https://www.biorxiv.org/content/10.64898/2026.12.25.776502v1)** (Immunology and microbiology): The skin is the body surface in most direct contact with the environment and is continuously shaped by its variation.
 
 ## Probability
 
@@ -97,6 +97,17 @@ Nothing notable this time.
 <details><summary>Original abstract</summary>
 
 It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.
+
+</details>
+
+### [Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/)
+*Anthony Ha* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.08
+
+- **In one sentence**: A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III." (first sentence of the abstract; AI summaries are off)
+
+<details><summary>Original abstract</summary>
+
+A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III."
 
 </details>
 
@@ -650,7 +661,7 @@ Nothing notable this time.
 | Optimization and control | 0 | 0 | 0 |
 | Statistics theory | 0 | 0 | 0 |
 | Statistical methods and applications | 0 | 0 | 0 |
-| AI industry news | 11 | 7 | 1 |
+| AI industry news | 11 | 8 | 2 |
 | Model architectures and training | 0 | 0 | 0 |
 | Machine learning theory | 0 | 0 | 0 |
 | Large language models | 0 | 0 | 0 |
