@@ -1,7 +1,56 @@
 {
  "slug": "cell-molecular-biology",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.776169",
+   "title": "Human embryonic and trophoblast stem cells possess distinct DNA replication stress responses",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776169v1",
+   "authors": [
+    "Munisha, M.",
+    "Gao, J.",
+    "Huang, R.",
+    "Khan, J.",
+    "Schimenti, J. C."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.776169 v1",
+   "primary_category": "developmental biology",
+   "date": "2026-12-28",
+   "summary": {
+    "one_liner": "Trophoblasts constitute the first lineage specified in developing embryos of placental mammals and are essential for fetal development and maternal health during pregnancy.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Trophoblasts constitute the first lineage specified in developing embryos of placental mammals and are essential for fetal development and maternal health during pregnancy. Genomic instability (GIN) has emerged as a distinctive physiological feature of trophoblasts, yet its underlying molecular mechanisms and the functional consequences of excessive GIN remain unclear. Here, we show that human embryonic and trophoblast progenitors exhibit distinct DNA replication dynamics and responses to replication stress (RS). Human trophoblast stem cells (TSCs) license fewer replication origins and exhibit faster replication fork progression than induced pluripotent stem cells (iPSCs). TSCs also have a limited capacity to resume DNA synthesis following replication fork stalling. Inhibition of DNA replication induced greater accumulation of DNA double-strand breaks and a more pronounced DNA damage response in TSCs than in iPSCs and promoted an STB-like transcriptional program in TSCs. These findings suggest that lineage-specific DNA replication dynamics and stress responses influence genome maintenance and cell fate, with TSCs favoring differentiation under persistent RS.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.28.777022",
+   "title": "A human-mouse cell atlas reveals conserved and divergent programs of early brain development recapitulated in organoids",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777022v1",
+   "authors": [
+    "He, Z.",
+    "Lee, S.",
+    "Esbensen, I. M.",
+    "Treutlein, B."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.28.777022 v1",
+   "primary_category": "developmental biology",
+   "date": "2026-12-28",
+   "summary": {
+    "one_liner": "Mice are the most widely used mammalian model system to study human central nervous system (CNS) development.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Mice are the most widely used mammalian model system to study human central nervous system (CNS) development. However, how well mice recapitulate the cellular and molecular processes, heterogeneity and dynamics of human CNS development remains incompletely characterized and quantified. Here, we integrate 13 single-cell/nucleus RNA sequencing (scRNA-seq) datasets, which cover early CNS development of both human and mouse, into an integrated atlas of 2.75 million cells. We align the early CNS developmental timelines of the two species, and find that cell type compositions and transcriptomic profiles of the two species are overall conserved. Interestingly, almost half of the differentially expressed genes between the two species also show strong dataset variations. With this variation controlled, we report 4,118 robust differentially expressed genes between human and mouse, which are enriched for housekeeping functions including proteasomal and mitochondrial components. We also find that the telencephalon is the most transcriptomically divergent region of the CNS between the two species. We project scRNA-seq data of neural organoids derived from human and mouse pluripotent stem cells (PSCs) onto the integrated atlas, and show that neural organoids recapitulate the species difference between human and mouse. Meanwhile, cells in human neural organoids also present different molecular signatures from their primary counterparts, which affect largely different gene programs from the species differences. Our study provides a framework for cross-species integration and analysis, and a reference for evaluating in vivo and in vitro models of human CNS development.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.24.776605",
    "title": "Progesterone receptor expression drives transcriptional maturation of hiPSC-derived cardiac models",
@@ -30,12 +79,12 @@
    "primary_category": "cell biology",
    "date": "2026-12-27",
    "summary": {
-    "one_liner": "The utility of human induced pluripotent stem cell (hiPSC) derived cardiomyocytes as a model system is restrained by transcriptional immaturity even in the most advanced 3D culture systems.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The utility of human induced pluripotent stem cell (hiPSC) derived cardiomyocytes as a model system is restrained by transcriptional immaturity even in the most advanced 3D culture systems.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The utility of human induced pluripotent stem cell (hiPSC) derived cardiomyocytes as a model system is restrained by transcriptional immaturity even in the most advanced 3D culture systems. Previously, we identified upregulation of the progesterone receptor (PGR) transcription factor as a hallmark of adult cardiomyocyte maturation in humans. Here, we tested whether PGR expression enhances the maturity of hiPSC-cardiac models. PGR expression in hiPSC-cardiac organoids upregulated genes associated with muscle development and repressed cell cycle genes, consistent with a more mature postnatal transcriptional program. Profiling genomic occupancy revealed that PGR primarily acts at enhancer regions distal to transcriptional start sites, including 238 cardiac-specific genes not found in PGR-dependent regulatory programs in other cell types. Furthermore, we identify BCL6 as a transcriptional target of PGR and demonstrate that BCL6 partially mediates PGR transcriptional repression of non-myocyte gene programs. Overall, we show that PGR rewires the transcriptome of hiPSC-cardiac models towards a more mature postnatal phenotype.",
    "source": "biorxiv"
@@ -56,12 +105,12 @@
    "primary_category": "cell biology",
    "date": "2026-12-27",
    "summary": {
-    "one_liner": "Mucociliary clearance is a central defense mechanism of the airway epithelium, and its disruption contributes to the pathogenesis of chronic airway diseases, including chronic obstructive pulmonary disease, cystic fibrosis, and asthma.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Mucociliary clearance is a central defense mechanism of the airway epithelium, and its disruption contributes to the pathogenesis of chronic airway diseases, including chronic obstructive pulmonary disease, cystic fibrosis, and asthma.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Mucociliary clearance is a central defense mechanism of the airway epithelium, and its disruption contributes to the pathogenesis of chronic airway diseases, including chronic obstructive pulmonary disease, cystic fibrosis, and asthma. Multiciliated cells (MCCs) are essential for effective mucociliary transport, and the transcriptional co-activator Multicilin (MCIDAS) drives MCC differentiation through formation of the EDM (E2F4, DP1, and Multicilin) complex. However, we have recently demonstrated that MCIDAS alone is insufficient to induce multiciliogenesis across all epithelial contexts. Here, we established a primary human airway basal stem cell model with inducible MCIDAS expression to dissect how MCIDAS integrates with Notch signaling to regulate MCC fate. In this model, transcriptomic profiling revealed that robust activation of core ciliogenesis genes, including FOXJ1, CCDC20B, and DRC1, occurred only when MCIDAS induction was paired with Notch inhibition. Pathway enrichment analysis further identified changes in PI3K-Akt signaling associated with Notch inhibition, suggesting a role for this pathway in MCC differentiation. Functional studies demonstrated that Akt activity, downstream of the DNA damage response kinase, DNA-PK, is critical for differentiation from club cells to multiciliated cells. Inhibition of either DNA-PK or Akt prevented SAS-6 upregulation and its association with pericentrin (PCNT) during centriole biogenesis, while simultaneously increasing nuclear FOXA2 localization and SCGB1A1 transcript levels, resulting in impaired differentiation beyond the club cell stage. Importantly, this differentiation block was reversible through Akt activation. Collectively, these findings identify DNA-PK-Akt signaling as a critical regulator of club cell progression during multiciliogenesis, coordinating basal body formation with the transition from club cell identity toward multiciliated cell differentiation.",
    "source": "biorxiv"
@@ -1822,57 +1871,6 @@
     "why": "It offers a label-free way to track metabolism inside living tissue over time, which could help future studies of gut regeneration and disease. The text describes these as measurements in organoids only, so how far the findings carry to whole intestines in animals or people is not established here."
    },
    "abstract": "Metabolism contributes globally to energy production at cell and tissue levels, but its cell-specific metabolic states also support tissue function and architecture. Conventionally used bulk metabolic flux assays however provide only the average readouts across cell populations, while fixed-sample and destructive spatial analysis methods result in endpoint. NAD(P)H fluorescence lifetime imaging microscopy (FLIM) enables label-free, spatially resolved imaging of the individual cells and their responses to metabolic perturbations, directly probing dynamics of catabolic and anabolic metabolic pathways. The application of FLIM methodology to the intact living three-dimensional tissues such as stem cell-derived organoids, linking the cellular NAD(P)H dynamics to cell identity and mitochondrial function remains challenging. Here, we combined NAD(P)H-FLIM with lineage reporters, fluorescent probes and pharmacological perturbations in live mouse small intestinal organoids. Optimised acquisition and guided differentiation revealed drastic effects of the culture growth medium and crypt-villus axis on the intercellular gradient of NAD(P)H and mitochondrial polarisation. Further, guided organoids differentiation and marker-based analyses identified enterocytes as the principal population with highest NAD(P)H intensity and long lifetimes. Enterocyte-confined high NAD(P)H correlated with higher cell-specific ATP, contrasting with higher crypt/stem cell niche-associated mitochondrial membrane potential (MMP) that persisted after apical efflux inhibition. Compared to the crypt-based cells, NAD(P)H in villus mitochondria-specific and high ATP enterocyte regions was also more sensitive to oligomycin, suggesting OxPhos as their main energy production mechanism. These findings indicate greater proton-gradient utilisation for ATP synthesis potentially contributing to the lower MMP in enterocytes, whereas higher ROS levels were revealed in crypt. Altogether, integrating epithelial lineage assignment with complementary detection of MMP, ROS and ATP provide better insight in interpretation of NAD(P)H-FLIM applied in a broader context of regional cell metabolic heterogeneity, supporting future epithelial dynamic metabolic studies visualizing intestinal regeneration and disease progression.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.25.769234",
-   "title": "Sex differences and multiregional variation in placental gene expression in late-onset gestational hypertension",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769234v1",
-   "authors": [
-    "Plaisier, S. B.",
-    "Smith, M. D.",
-    "Abdulahad, A.",
-    "Nordstrom, L.",
-    "Coonrod, D. V.",
-    "Roberts, C. T.",
-    "Wilson, M. A."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.25.769234 v1",
-   "primary_category": "developmental biology",
-   "date": "2026-11-27",
-   "summary": {
-    "ai": true,
-    "background": "- Placenta: the temporary organ linking mother and fetus, which supplies nutrients and oxygen.\n- Gestational hypertension: high maternal blood pressure first diagnosed after 20 weeks of pregnancy; \"late-onset\" here means after 34 weeks.\n- Preeclampsia: a more serious hypertensive pregnancy disorder that often includes signs of organ involvement; the \"mild\" late-onset form is discussed here.\n- Gene expression: how actively a gene is switched on to make its products; measured here to compare placentas.\n- Differential expression: a gene being more or less active in one group than another.\n- Intraplacental variation: differences in gene activity between different spots on the same placenta.\n- Karyotype 46,XX / 46,XY: standard chromosome patterns corresponding to female and male sex chromosomes.\n- Enrichment analysis: a statistical check of whether a set of genes shares a common biological function more than chance would predict.\n- Biomarkers LEP and FLT1: genes previously reported as markers of preeclampsia.",
-    "difficulty": "research-level",
-    "one_liner": "Transcriptomic comparison of placentas from ten late-onset gestational hypertension and ten normotensive full-term pregnancies, stratified by fetal sex and sampled at four locations per placenta, identifying sex-dependent differential expression and intraplacental variation.",
-    "plain": "Late-onset high blood pressure in pregnancy, diagnosed after 34 weeks, is common and can affect both mother and baby, but it has been studied less than early-onset forms. The researchers compared gene activity in placentas from full-term pregnancies with and without this condition, separating pregnancies by whether the baby was female or male. They also sampled each placenta in four spots to see how gene activity varied across the organ.",
-    "why": "The text reports that the placental gene differences linked to this condition differed between female and male fetuses, which may matter for how the condition is understood or studied. The study is small (ten pregnancies per group), so the findings are best treated as hypothesis-generating until larger studies confirm them."
-   },
-   "abstract": "Placental dysfunction has been associated with hypertensive disorders of pregnancy which are primarily characterized by high maternal blood pressure newly diagnosed after 20 weeks of gestation (gestational hypertension). Of these, early-onset preeclampsia ([&le;] 34 weeks) has dominated previous research because it is associated with more severe adverse outcomes for the mother and fetus, but late-onset preeclampsia with mild features or late-onset gestational hypertension (>34 weeks) is much more common and can be life-threatening for the mother during pregnancy and increase the risk of future health complications. As sex differences have been observed in the incidence of late-onset preeclampsia (more common when carrying a male fetus), we analyzed differential gene expression in placental tissue from full-term deliveries of ten late-onset gestationally hypertensive and ten normotensive pregnancies, each with nearly half carrying a fetus assigned female at birth (46,XX karyotype) and half assigned male at birth (46,XY karyotype). Every placenta was sampled at four evenly distributed locations, allowing analysis of intraplacental variation across the placental disc. Gene expression differences between hypertensive and normotensive pregnancies in female placentas were enriched for antigen receptor mediated signaling, response to angiotensin, cell junction disassembly, and ribosomal genes. In male placentas, gene expression differences between hypertensive and normotensive pregnancies were enriched for ribosomal genes as well as genes involved in mitochondrial function and DNA/RNA processing, immune system, and inflammatory functions. Comparisons with two previously published preeclampsia datasets identified overlapping placental gene expression signatures which included inflammatory and immune response genes in male placentas and cell adhesion and extracellular matrix organization genes in female placentas. Genes with increased intraplacental variation in gene expression in hypertensive pregnancies were enriched for muscle cell differentiation, vascular development, and response to mechanical stimulus, all related to the establishment of the feto-maternal interface. Previously reported placental marker genes of preeclampsia such as LEP and FLT1 showed greater differential expression comparing hypertensive to normotensive pregnancies in male placentas than in female placentas and were among the highest in intraplacental variation. In summary, we show that differences in placental gene expression associated with late-onset gestational hypertension vary by fetal sex.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.25.769226",
-   "title": "A Tunable Centromere-inheritance Switch Links DNA Replication to Germline Regeneration and Reproductive Aging",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769226v1",
-   "authors": [
-    "Ranjan, R.",
-    "Huang, H.-Y.",
-    "Perumattam, M.",
-    "Chen, X."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.25.769226 v1",
-   "primary_category": "developmental biology",
-   "date": "2026-11-27",
-   "summary": {
-    "ai": true,
-    "background": "- Centromere: the part of a chromosome that holds it to the spindle during cell division.\n- CENP-A (CID in flies): a special histone-like protein that marks where centromeres sit; it is epigenetic, meaning it is inherited without a change in the DNA letters.\n- Kinetochore and CENP-C: the protein structure built on the centromere that grips spindle fibres; CENP-C is an inner component.\n- CAL1: a chaperone protein that delivers CENP-A to centromeres during S phase (the DNA-copying stage).\n- Sister chromatids and leading/lagging strands: the two copies of a chromosome made during replication; one DNA strand is copied continuously and the other in pieces, so the two sides are made differently.\n- Primase: an enzyme that starts the short RNA primers used to build the lagging strand.\n- Germline stem cell and dedifferentiation: stem cells that make sperm, and the process in which progenitor cells revert to a stem-cell state.\n- Gamma-irradiation: radiation used here as a damage test to probe regeneration.",
-    "difficulty": "research-level",
-    "one_liner": "In Drosophila male germline stem cells, the centromere-marking protein CID (CENP-A) and its partner CENP-C are inherited asymmetrically onto sister centromeres during DNA replication, a bias that CAL1 and lagging-strand Primase 1 can shift to tune dedifferentiation, regeneration and fertility.",
-    "plain": "Chromosomes are pulled apart at their centromere, a region whose identity is set by protein markers rather than by a fixed DNA sequence, so those markers must be copied correctly each time DNA is duplicated. This paper studies fruit fly sperm-producing stem cells and finds that the old centromere marker is passed on unevenly between the two new copies in stem cells, and that this unevenness can be adjusted by changing a DNA replication component. The authors link this tuning to how well male flies recover from damage and keep fertility as they age.",
-    "why": "It connects the basic mechanics of how chromosome identity is copied during DNA replication to stem cell behavior, regeneration and fertility, which is a new angle on those questions. The text does not establish whether the same asymmetry matters in mammals or humans, so the wider relevance is untested here."
-   },
-   "abstract": "Centromeres direct chromosome segregation and are defined not by DNA sequence but by CENP-A-containing chromatin, raising the question of how centromeric identity is faithfully transmitted through DNA replication, and whether this process influences stem cell behavior. In the Drosophila male germline, germline stem cells (GSCs) assemble asymmetric sister centromeres linked to non-random sister-chromatid segregation, but how this asymmetry is established and whether it contributes to germline function remain unclear. Using high-resolution microscopy on cell-type and stage-specific chromatin fibers, we show that pre-existing CENP-A (CID in flies) is recycled asymmetrically onto newly replicated sister centromeres in early germ cells including GSCs, while differentiating progenitors redistribute CID nearly symmetrically. Inner kinetochore component CENP-C shows a similar pattern, with both proteins enriched on the lagging strand. The CID chaperone CAL1 associates with centromeres during S phase and is required for this asymmetric incorporation of both CID and CENP-C and for normal germline function; compromising CAL1 leads to either early-germline tumors or germ cell loss. Intriguingly, reducing lagging-strand Primase 1, a component of the DNA polymerase (Pol) complex, is sufficient to induce sister centromere asymmetry in differentiating progenitors, promoting a stem cell-like centromere state, proper centrosome orientation, and niche-directed microtubule behavior during dedifferentiation of progenitors. Combining modest CID overexpression with Primase 1 reduction further enhances dedifferentiation and redifferentiation, significantly improving male fertility during aging and regeneration following {gamma}-irradiation. Together, these findings identify that replication-coupled, strand-biased centromere inheritance can be tuned to regulate cellular plasticity, linking DNA replication to regenerative capacity and reproductive fitness.",
    "source": "biorxiv"
   }
  ]

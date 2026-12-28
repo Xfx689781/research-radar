@@ -1,7 +1,63 @@
 {
  "slug": "bioengineering",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.27.776995",
+   "title": "Magnetic actuation drives cartilage tissue maturation and assembly",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776995v1",
+   "authors": [
+    "Demri, N. S.",
+    "Grasselli, S.",
+    "Rodrigues, C.",
+    "Pueyo Moliner, A.",
+    "Schuerle, S.",
+    "Malda, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.27.776995 v1",
+   "primary_category": "bioengineering",
+   "date": "2026-12-28",
+   "summary": {
+    "one_liner": "Despite significant advances in tissue engineering, recreating native cartilage in vitro remains challenging, largely due to an incomplete understanding of how mechanical cues regulate tissue development.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Despite significant advances in tissue engineering, recreating native cartilage in vitro remains challenging, largely due to an incomplete understanding of how mechanical cues regulate tissue development. Here, we investigated the role of mechanical stimulation in cartilage formation using magnetic bioreactors designed to actuate magnetically labeled cartilage microtissues. Equine articular cartilage progenitor cells were labeled with iron oxide nanoparticles, enabling magnetic responsiveness. Cells were assembled into spheroids and cultured under static compression, dynamic compression, and dynamic sliding using automatically actuated magnets. Dynamic stimulation applied from day 14 enhanced tissue mechanical properties and increased glycosaminoglycan and collagen deposition. Earlier stimulation, initiated from day 1, resulted in greater effects, generating larger tissues with higher glycosaminoglycan content under both static and dynamic loading conditions, including without TGF-{beta} supplementation. Beyond enhancing matrix production, magnetic actuation promoted the fusion and assembly of multiple spheroids into larger constructs, led to enhanced tissue stiffness and collagen organization resembling the arch-like architecture of native articular cartilage. Together, these findings demonstrate that dynamic, multidirectional mechanical stimulation substantially enhances chondrogenesis and underscores the importance of stimulation timing during tissue development. Furthermore, they establish magnetic actuation as a versatile platform for both mechanical conditioning and biofabrication of engineered cartilage.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776344",
+   "title": "Engineered Bacteria Program Persistent Electronic States in Nanowires for Sensing and Computation",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776344v1",
+   "authors": [
+    "Zoaby, N.",
+    "Ber, E.",
+    "Aflalo, N.",
+    "Khairalla, T.",
+    "Keller, Y.",
+    "Habib, M.",
+    "Khoury, L.",
+    "Yalon, E.",
+    "Geva-Zatorsky, N.",
+    "Daniel, R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776344 v1",
+   "primary_category": "bioengineering",
+   "date": "2026-12-28",
+   "summary": {
+    "one_liner": "Integrating synthetic biology with electronics offers opportunities for autonomous biosensing, yet conventional bioelectronic interfaces often require multiple signal-conversion steps and continuous power.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Integrating synthetic biology with electronics offers opportunities for autonomous biosensing, yet conventional bioelectronic interfaces often require multiple signal-conversion steps and continuous power. Here, we introduce a geno-electronic platform interfacing engineered bacteria with tungsten nanowires to encode biological signals as persistent electrical resistance states without external power during sensing and recording. The proposed mechanism exploits competition between electrochemical corrosion and bacterial surface protection, potentially mediated by extracellular polymeric substances (EPS) known to inhibit corrosion. Programmed bacterial lysis limits protection, promoting nanowire degradation and increasing resistance, whereas sustained bacterial growth supports EPS accumulation and preserves conductivity. We demonstrate bacterial density- and lysis timing-dependent resistance programming, supported by a biophysical model and scanning electron microscopy. We further implement single-input sensing, two-input AND-gate logic and multicellular heme-responsive circuits, demonstrating ex vivo detection of bleeding-associated signals in murine fecal samples. This platform establishes a framework for battery-free biosensing with persistent electrical memory and potential applications in ingestible diagnostics.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.22.776063",
    "title": "Producing an ethanol-acetate mixture in the syngas-fermenting first stage reduces the pH-control requirements in the yeast-producing second stage of a CO-to-Protein system",
@@ -17,12 +73,12 @@
    "primary_category": "bioengineering",
    "date": "2026-12-27",
    "summary": {
-    "one_liner": "C1 gases can be used as a carbon source for microbial protein production.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "C1 gases can be used as a carbon source for microbial protein production.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "C1 gases can be used as a carbon source for microbial protein production. Here, we integrated CO-based gas fermentation (Stage A) with microbial protein production using the yeast Saccharomyces cerevisiae (Stage B). Both ethanol and acetate are promising substrates for yeast, but a mixture of the two has not been explored extensively. We found that yeast utilized ethanol and acetate simultaneously. During continuous cultivation, the ethanol-acetate mixture increased the biomass yield 1.6-fold to 0.45 g/g, from the previously reported 0.28 g/g with acetate as the sole carbon source. A maximum volumetric biomass production rate of 0.21 g/L/h was reached. In addition, co-utilization of ethanol and acetate stabilized the pH, requiring only minimal additions of acid or base for pH control, which is a 28-fold reduction in acid consumption compared to previous studies.",
    "source": "biorxiv"
@@ -1673,64 +1729,6 @@
     "why": "It suggests that computer-designed binders can be turned into working protein degraders without first refining them through many rounds of optimization, which could speed up early drug-like tool development. The text reports results only for one target in cell culture, so how well this generalizes to other targets or to therapeutic use is not shown here."
    },
    "abstract": "Targeted protein degradation is a powerful strategy for manipulating protein abundance and function, but developing protein-based degraders typically requires laborious screening and optimization of target-specific binders. Recent advances in de novo protein design offer a promising route to accelerate degrader development, although computationally designed binders often exhibit variable binding activity and require extensive experimental validation. Here, we developed a rapid screening platform that couples cell-free protein synthesis (CFPS) with enzyme-linked immunosorbent assays (ELISA) to identify functional miniprotein binders directly from computational designs. Using {beta}-catenin as a model target, we screened 93 de novo designed minibinders for expression and binding activity in less than three days, identifying six candidates with half-maximal effective concentrations below 500 nM. Two lead minibinders exhibited binding affinities of 299 and 335 nM and, without further affinity maturation, were fused to an engineered E3 ubiquitin ligase to generate functional protein degraders. These constructs reduced cytosolic {beta}-catenin levels by approximately 80% and 60%, respectively, and suppressed {beta}-catenin-dependent transcriptional activity in mammalian cells. These findings demonstrate that moderate-affinity, computationally designed minibinders can support effective targeted protein degradation without iterative binder optimization. More broadly, our integrated design and screening workflow provides a rapid and accessible approach for converting de novo protein binders into functional intracellular degraders.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.22.768423",
-   "title": "Digital light processing of human-scale tissue-engineered heart valves",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.22.768423v1",
-   "authors": [
-    "Jafari, A.",
-    "Nemati, A.",
-    "Sarshoghi, A.",
-    "Rafatian, N.",
-    "Guenette, S.",
-    "Park, Y.",
-    "Karamzadeh, V.",
-    "Hedayatnia, A.",
-    "Leduc, C.",
-    "Liberman, M.",
-    "Bouhout, I.",
-    "Kadem, L.",
-    "Andelfinger, G.",
-    "Savoji, H."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.22.768423 v1",
-   "primary_category": "bioengineering",
-   "date": "2026-11-27",
-   "summary": {
-    "ai": true,
-    "background": "- Heart valves control one-way blood flow; current replacements are mechanical or biological (tissue-based) and have known drawbacks such as immune reactions, calcification, and mismatch with patient size.\n- Tissue engineering builds replacement tissue from scaffolds (structures that support cells) combined with cells.\n- Hydrogels are water-swollen soft gels; the ink here is a mix of synthetic PEG-based and natural polymers (gelatin and a plant mucilage from quince seeds).\n- Methacrylation adds light-reactive groups so the material hardens when exposed to light.\n- Digital light processing (DLP) is a 3D printing method that cures a whole layer of liquid resin at once using projected light.\n- Micro-CT is an X-ray scanning method used here to compare printed shape against the design (deviations are in micrometers, thousandths of a millimeter).\n- Induced pluripotent stem cells are adult cells reprogrammed into an embryonic-like state, which can then be turned into other cell types.\n- A pulse duplicator is a pump rig that simulates heartbeat flow to test valve function.",
-    "difficulty": "research-level",
-    "one_liner": "A composite bioink (PEGDA, GelMA and methacrylated quince seed mucilage, called GPQuin) is used with digital light processing to print a human-scale trileaflet tissue-engineered heart valve, with initial mechanical, cell-viability, implantation and pulse-duplicator tests.",
-    "plain": "Replacement heart valves made from living or biological material could avoid some problems of current implants, but they are hard to manufacture at full human size. This paper describes a new printable gel mixture that lets a light-based 3D printer build a valve about the size of a human one, with three separate flaps and sinus-shaped pockets. The printed valves were checked for shape accuracy, stretchiness, cell compatibility, response to 12 weeks under the skin in an animal model, and opening and closing in a test pump.",
-    "why": "Printing full-size, complex valve shapes is a real bottleneck in heart valve tissue engineering, so a printable ink that handles this geometry is relevant to that field. The text reports only early-stage measurements, and it does not show that the valves would work in a patient, so its clinical significance remains uncertain."
-   },
-   "abstract": "Tissue engineered heart valves (TEHVs) could overcome the complications of current heart valve replacement, such as immunologic events, degenerative fibrocalcific changes, and patient-prosthesis mismatch. Digital light processing (DLP) 3D printing enables creation of complex geometries; however, suitable (bio)inks remain limited. Here, a composite ink comprising poly(ethylene glycol) diacrylate (PEGDA), gelatin methacryloyl (GelMA), and methacrylated quince seed mucilage (QSGM), termed GPQuin, was developed for DLP printing of human-scale TEHVs. GPQuin enabled fabrication of a trileaflet TEHV with separated leaflets and anatomically inspired sinuses. Micro-computed tomography revealed mean positive and negative surface deviations of +214 and -248 micrometers, respectively. The printed hydrogels exhibited a tensile modulus of 117.2 +/- 15.5 kPa, an ultimate tensile strength of 113.2 +/- 17.4 kPa, and an elongation at break of 75.3 +/- 2.3%. Human induced pluripotent stem cell-derived valve cells attached to the hydrogel surfaces and remained predominantly viable over 14 days. After 12 weeks of subcutaneous implantation, the constructs showed a time-dependent inflammatory response. In a pulse duplicator under pulmonary loading, printed valves exhibited good cyclic leaflet opening and closing. Together, these findings establish GPQuin as a printable platform for human-scale valve scaffolds and support further investigation in heart valve tissue engineering.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.13.766607",
-   "title": "BMP-2 Release from Biomaterial Carriers: Reporting Heterogeneity and the Limits of Cross-Study Prediction",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.13.766607v1",
-   "authors": [
-    "Zhou, W.",
-    "Zhou, L.",
-    "Hou, W.",
-    "Yang, Y. P."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.13.766607 v1",
-   "primary_category": "bioengineering",
-   "date": "2026-11-27",
-   "summary": {
-    "ai": true,
-    "background": "- BMP-2 is a protein that signals bone to form; it is used clinically in bone-repair procedures and is often delivered from a carrier material.\n- \"Release profile\" means how the amount of protein leaking from a carrier changes over time.\n- \"Loaded dose\" is the total amount of protein put into the carrier at the start.\n- Machine learning models learn patterns from data to predict new outcomes; \"mean absolute error\" measures average prediction error, here in log10 units.\n- Random hold-out validation tests on data points mixed from the same studies; publication-grouped cross-validation holds out whole papers, a stricter test of generalization to new studies.\n- \"Carrier family\" is a category of material (such as a class of coating or scaffold) used to group carriers.",
-    "difficulty": "research-level",
-    "one_liner": "A preliminary study compiles 79 published BMP-2 release experiments from 21 papers and tests whether carrier-family labels let machine-learning models predict release across different studies, finding that gains largely disappear under publication-grouped validation.",
-    "plain": "The paper asks whether past published measurements of how a bone-growth protein (BMP-2) leaks out of implant materials can be reused to predict future release. The authors pulled 79 experiments from 21 papers, using an AI assistant plus human checking, and found that only 48% reported BMP-2 alone as a percentage of the loaded dose, so the data are hard to compare. Simple models did better than a basic baseline when test data came from the same studies, but not when whole studies were held out.",
-    "why": "Predicting drug or growth-factor release from carriers could help design bone-repair devices with less trial and error, but this work suggests that published data, as currently reported, may not support predictions for new studies. It is a useful caution about reporting standards in biomaterials research, though the text describes itself as preliminary."
-   },
-   "abstract": "Published release profiles offer a potential basis for predicting bone morphogenetic protein-2 (BMP-2) delivery from biomaterial carriers, but heterogeneous reporting and study-specific effects complicate their reuse in machine learning (ML) models. As a preliminary exploration, we compiled 79 release experiments and 487 time points from 21 publications with a workflow that combined a large language model assistant and human verification, and we examined data comparability and cross-study prediction with ML models. Only 38 experiments (48%) reported BMP-2 alone as a percentage of the loaded dose. Within individual studies, binding components and coating layers were associated with slower release, consistent with established carrier mechanisms. Using carrier family as the sole predictor, a family-median model and gradient-boosted decision trees achieved lower mean absolute errors than a global-median baseline under random hold-out validation (0.42 and 0.44 versus 0.52 log10 units). Publication-grouped cross-validation did not establish a corresponding improvement (0.57 and 0.48 versus 0.50). Only 10 of the 28 modeling experiments belonged to carrier families represented in the training data under this scheme, and carrier family was strongly associated with publication. These findings highlight the need to distinguish within-study interpolation from cross-study generalization. Broader coverage of each carrier family, quantitative formulation and assay descriptors, and accessible numerical source data are needed to support predictive modeling of BMP-2 release.",
    "source": "biorxiv"
   }
  ]

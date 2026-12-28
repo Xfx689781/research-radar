@@ -1,7 +1,61 @@
 {
  "slug": "epidemiology",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.27.26371367",
+   "title": "Identifying the climate and ecological drivers to forecast dengue at intra-municipal scales",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.27.26371367v1",
+   "authors": [
+    "Vian, G.",
+    "Cammarota, D.",
+    "Coutinho, R. M.",
+    "dos Santos, K. R.",
+    "Suesdek, L.",
+    "Kraenkel, R. A."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.27.26371367 v1",
+   "primary_category": "epidemiology",
+   "date": "2026-12-28",
+   "summary": {
+    "one_liner": "Background Dengue control is deployed neighbourhood by neighbourhood, but surveillance data are rarely available at that scale, and which local factors should guide it remains uncertain.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background Dengue control is deployed neighbourhood by neighbourhood, but surveillance data are rarely available at that scale, and which local factors should guide it remains uncertain. Using a multivariable approach at the intra-municipal scale, we aimed to identify factors associated with dengue incidence in Santos, Brazil. Methods We assembled a neighbourhood-month panel (48 spatial units; 2012-21) of notified dengue cases, Aedes aegypti trap counts, minimum temperature, a susceptibility index, land surface temperature and vegetation (NDVI) anomalies, and eight census indicators. Because many of these factors are correlated, we fitted 12 zero-inflated negative binomial Bayesian hierarchical models built from alternative sets of non-collinear covariates, and compared their fit, cross-validated prediction, and stability of relative risks (RRs). Findings The two leading models were statistically indistinguishable. In the best model, the susceptibility index (RR per SD 2.653 [95% CrI 2.466-2.850]), lack of a sewage connection (1.441 [1.334-1.553]), mosquito abundance at a three-month lag (1.238 [1.159-1.320]), and minimum temperature at a one-month lag (1.213 [1.011-1.442]) were associated with higher incidence, and population density with lower incidence (0.840 [0.788-0.895]). Lack of a sewage connection was the most stable socioeconomic association. In the second-ranked model, NDVI (0.821 [0.761-0.885]) and household income (0.808 [0.761-0.856]) were associated with lower incidence. The best model detected high-incidence neighbourhood-months with an area under the ROC curve of 0.884. Interpretation Sanitation deficits indicate where dengue concentrates, whereas the susceptibility index and climatic and vector indicators indicate when transmission rises. Combining both could help to target surveillance and vector control within cities. Funding Butantan Foundation; CAPES; CNPq; FAPESP.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.24.26370515",
+   "title": "Hepatitis A in Transition in Jordan: Emerging Direct and Indirect Impact of Childhood Vaccination Amid Declining Natural Exposure",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.24.26370515v1",
+   "authors": [
+    "Abu-Dayyeh, I.",
+    "Sukik, L.",
+    "Al-Tibi, A.",
+    "Ghunaim, M.",
+    "Hasan, T.",
+    "Chemaitelly, H.",
+    "Abdelnour, A.",
+    "Abu-Raddad, L. J."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.24.26370515 v1",
+   "primary_category": "epidemiology",
+   "date": "2026-12-28",
+   "summary": {
+    "one_liner": "Background: Childhood hepatitis A virus (HAV) vaccination was introduced in Jordan on July 1, 2020.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background: Childhood hepatitis A virus (HAV) vaccination was introduced in Jordan on July 1, 2020. This study investigated HAV epidemiology and vaccination associated effects. Research design and methods: Biolab Diagnostic Laboratories records (February 2010 to May 2026) were retrospectively analyzed to assess total anti HAV seroprevalence and IgM seropositivity by age, birth cohort, calendar period, and vaccination eligibility. Analyses used modified Poisson regression and exploratory birth date cutoff analyses. Results: Among 10,871 individuals, total anti HAV seroprevalence was 55.3% (95% CI: 53.8% to 56.7%; n=4,409) and IgM seropositivity 13.0% (95% CI: 12.3% to 13.7%; n=9,090). Seroprevalence was approximately 90% among those born before 1970 versus 41.0% among those born in 1990 to 1999, and lowest (40.4%) at ages 20 to 29 years. IgM seropositivity approached 40% among children/adolescents versus 7% to 9% among young adults. Vaccine eligible children had higher seroprevalence (84.6% versus 60.9%) and lower IgM seropositivity (3.9% versus 39.8%) than noneligible children/adolescents, with findings consistent across birth date cutoff analyses. Following vaccine introduction, multivariable adjusted IgM seropositivity was 57% lower in 2022 to May 2026 than in the initial study period (95% CI: 45% to 66% lower). Conclusions: Serology showed markedly reduced infection among vaccine eligible children and suggested herd protection beyond them. Declining natural exposure across generations leaves younger adults increasingly susceptible.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.23.26371391",
    "title": "Associations between early-life infectious illness and growth in a diverse Northern California-based birth cohort",
@@ -20,12 +74,12 @@
    "primary_category": "epidemiology",
    "date": "2026-12-27",
    "summary": {
-    "one_liner": "Background: Frequent early-life infections have been associated with reduced early childhood growth.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background: Frequent early-life infections have been associated with reduced early childhood growth.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background: Frequent early-life infections have been associated with reduced early childhood growth. Conversely, lack of infection may increase growth. We examined whether maternally-reported infection-like illnesses impacted growth trajectories in a multiethnic birth cohort from the San Francisco Bay Area, California. Methodology/Principal Findings:The Stanford Outcomes Research in Kids (STORK) study followed pregnant mothers then their infants to age 36 months. Mothers reported weekly the number of days their child experienced illness (fever/diarrhea/upper respiratory infection). Weight was measured every four months. Ordinary least squares regression modeling assessed associations between reported illness-days and growth outcomes adjusted for birth weight-for-age Z-score (WAZ), with our primary model examining illness-days in years 1 and 2 (Y12) and mean WAZ in year 3 (meanWAZ). Of 128 newborns enrolled, 82 (64.1%) were followed into year 3. Mothers reported 28 (median; Q1-Q3:14-63) baby-illness-days over Y12; incidence was greater for English-speakers. Accuracy of report to medical records was higher among educated, predominantly English-speaking vs. less educated mothers (fever concordance: 87.0% vs.71.7%, p=0.01). Fewer illness-days corresponded to greater meanWAZ in our model; interaction between language and illness-days necessitated stratification (model coefficients: illness-days: -0.008 (95%CI:-0.01,-0.004); interaction: 0.022 (95%CI:0.01,0.04)). For English-speaking mothers, increasing Y12 illness-days led to meanWAZ decreases (28 illness-days: -0.20 Z-score) and for Spanish-speaking mothers, increases (0.33-Z-score). Conclusions/Significance:In this resource-rich environment, fewer infection-like illness days were associated with increased early childhood growth - but only in children of English-speaking mothers, likely reflecting differential accuracy of weekly reporting. Healthier early childhood may contribute to increasing weight in US children.",
    "source": "medrxiv"
@@ -48,12 +102,12 @@
    "primary_category": "epidemiology",
    "date": "2026-12-27",
    "summary": {
-    "one_liner": "Crimean-Congo hemorrhagic fever (CCHF) is a zoonotic disease (caused by Crimean-Congo hemorrhagic fever virus (CCHFV) with a complex life cycle involving reservoir vectors (ticks), asymptomatic hosts (domestic and wild vertebrates), transport vessels (birds), and secondary hosts, including humans.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Crimean-Congo hemorrhagic fever (CCHF) is a zoonotic disease (caused by Crimean-Congo hemorrhagic fever virus (CCHFV) with a complex life cycle involving reservoir vectors (ticks), asymptomatic hosts (domestic and wild vertebrates), transport vessels (birds), and secondary hosts, including humans.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Crimean-Congo hemorrhagic fever (CCHF) is a zoonotic disease (caused by Crimean-Congo hemorrhagic fever virus (CCHFV) with a complex life cycle involving reservoir vectors (ticks), asymptomatic hosts (domestic and wild vertebrates), transport vessels (birds), and secondary hosts, including humans. The emergence and spread of CCHF, particularly in southern and central Europe over the last decade, has provided a clear warning concerning continental movement of vectors and emerging pathogens in recent years. The primary vector of CCHFV is the tick Hyalomma marginatum, a broad-ranging species that is able to feed on a wide variety of animal hosts. While previous efforts have been made to model the distribution of this species in Europe under both current and future conditions, there have been no similar models developed for temperate regions in the New World. Here, we use species distribution models in a modern statistical framework to predict suitable habitat in this region for the first time. This work provides a template for risk assessment of this vector species that goes beyond a theoretical framework-while the species has not yet been established in the New World, sporadic introductions have already occurred, and are likely to increase in the future, concomitant with increased global connectivity and climate change. Understanding the geographic locations and ecological conditions likely to foster vector populations is a key first step in properly assessing and mitigating risk from vector-borne diseases that may be introduced via these species.",
    "source": "medrxiv"
@@ -1625,57 +1679,6 @@
     "why": "The results point to specific gaps, such as basic newborn equipment being scarce (for example, a functional incubator was present in only 19.5% of facilities) and weaker readiness in integrated health centers and rural areas. The text does not report neonatal death outcomes, so any link to mortality is an inference from the broader context the authors describe."
    },
    "abstract": "BackgroundLimited access to quality emergency neonatal care (EmNC) contributes to high neonatal mortality in Cameroon, yet data on facility readiness in the West Region are scarce. This study assessed the preparedness of health facilities for EmNC in this region. MethodsWe conducted a cross-sectional study from March to May 2026 in five health districts of the West Region. All eligible facilities were included. Data were collected through a questionnaire for health professionals and an observation checklist adapted from the WHO/UNFPA SARA framework. Preparedness scores were classified as high ([&ge;]80%), moderate (60-79%) or low (<60%). ResultsWe surveyed 185 health facilities (74.1% integrated health centers, 63.2% rural, 49.7% public) and 243 health professionals. The mean preparedness score was 51.1%; 11.4% of facilities had a high level of preparedness, 20.0% moderate and 68.6% low. At least one qualified staff member was present in 64.3% of facilities, and written neonatal protocols in 45.9%. Essential equipment was scarce: bag-valve-mask (13.0%), functional incubator (19.5%), newborn transport equipment (13.5%), phototherapy unit (10.8%) and defibrillator (7.6%), whereas vitamin K was widely available (95.7%). Mean scores were highest in private for-profit facilities (64.9%) compared with public (47.7%) and private non-profit facilities (45.1%), in district hospitals (66.2%) and CMAs (66.0%) compared with integrated health centers (45.9%), and in urban areas (60.9%) compared with rural (48.6%) and semi-urban areas (40.4%). ConclusionsMost health facilities in the West Region are poorly prepared for newborn emergencies. Priorities include essential equipment with maintenance systems, qualified staff, written protocols and regular training, especially in integrated health centers and rural areas.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.25.26368973",
-   "title": "Proteogenomic analysis provides insights into the effect of physical activity on cancers",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368973v1",
-   "authors": [
-    "Song, A.",
-    "Chatterjee, C.",
-    "Moore, S. C.",
-    "Dutta, D."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.25.26368973 v1",
-   "primary_category": "epidemiology",
-   "date": "2026-11-27",
-   "summary": {
-    "ai": true,
-    "background": "- Mendelian randomization: uses genetic variants as stand-ins to test whether a factor causes an outcome, reducing confounding from lifestyle and other influences.\n- GWAS summary statistics: published results from genome-wide association studies, which show how common genetic variants relate to a trait, used here without access to individual-level data.\n- Proteome-wide: testing many blood proteins (here 2,940) one by one.\n- Plasma proteins: proteins circulating in blood, measured as biomarkers of tissue activity.\n- FDR (false discovery rate): a correction for the many simultaneous tests, with FDR<0.05 used as the significance threshold.\n- Accelerometer-based measures: wearable motion sensors, compared with self-reported activity.\n- Two-stage design: Stage 1 links activity to proteins; Stage 2 links proteins to cancer.",
-    "difficulty": "research-level",
-    "one_liner": "A two-stage proteome-wide Mendelian randomization study tests whether genetically predicted physical activity changes plasma protein levels and whether those proteins in turn affect risk of several site-specific cancers.",
-    "plain": "Past studies have linked more physical activity with lower rates of several cancers, but the biological route by which this happens is poorly understood. This paper uses genetic data from large population studies as a kind of natural experiment to look for blood proteins that sit between activity and cancer. The authors report many activity-protein links and a smaller set of proteins that also show effects on cancer risk.",
-    "why": "Identifying specific blood proteins that might carry the protective effect of exercise could point to targets for later study. The text is a summary only, so the strength of the causal claims and the validity of the cancer links cannot be judged from it; the prostate cancer example is presented as illustrative."
-   },
-   "abstract": "Background. Increased physical activity (PA) has been associated with decreased risk of several cancers in epidemiologic studies, but the intermediate molecular mechanisms remains poorly characterized. Methods. Leveraging genome-wide association study (GWAS) summary statistics for 22 self-reported and accelerometer-based PA measures, plasma levels of 2,940 proteins (N = 34,557), and multiple site-specific cancers, we performed a two-stage proteome-wide Mendelian randomization (MR) analysis. In Stage 1, we estimated the effects of each PA measure on plasma protein levels and in Stage 2, we evaluated the effects of PA-associated proteins on cancer risk. Results. We identified 687 PA-protein associations involving 503 unique proteins at FDR<0.05. Across 80 PA-responsive proteins curated from intervention-based studies, we nominally replicated 83% using our MR approach. Approximately 40% of PA-associated proteins were differentially expressed in response to exercise in transcriptomic datasets primarily localizing to muscle tissues, and in immune cell populations. In stage 2, 213 (of 503) PA-related proteins demonstrated significant effects on at least one cancer (FDR<0.05) highlighting them as proteomic intermediates of the effect of PA on cancer. For example, for prostate cancer (PCa), we observed that reductions in sedentary time and increases in light-intensity activity were associated with higher MSMB and lower TNF levels, which in turn reduced PCa risk. Conclusions. This study applies a two-stage Mendelian randomization framework to link PA, circulating proteins, and cancer risk, enhancing biological interpretation of epidemiologic PA-cancer associations and nominating a focused set of PA-associated proteins as potential targets for further investigation.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.25.26368881",
-   "title": "Prenatal exposure to semi-volatile organic compounds and early childhood sleep duration",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368881v1",
-   "authors": [
-    "Binczewski, N. R.",
-    "Hurst, J. H.",
-    "Lunsford-Avery, J. R.",
-    "Hoehn, R. M.",
-    "Boxer, E. F.",
-    "Stapleton, H. M.",
-    "Hoffman, K."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.25.26368881 v1",
-   "primary_category": "epidemiology",
-   "date": "2026-11-27",
-   "summary": {
-    "ai": true,
-    "background": "- Semi-volatile organic compounds (SVOCs): chemicals that slowly leave plastics, coatings, pesticides and fuels and float in indoor air and dust.\n- Groups named: polycyclic aromatic hydrocarbons (from combustion such as smoke), phthalates (plasticizers), and organophosphate esters (flame retardants and plasticizers).\n- Silicone wristbands worn for several days act as passive air samplers that collect these chemicals.\n- Prospective pregnancy cohort: families followed from pregnancy onward, with exposure measured before birth.\n- Generalized linear mixed-effects models: statistical models that account for repeated measures within families and for adjustment variables such as child age and race.\n- Multiplicative change: a ratio; 0.77 means expected sleep is about 23% lower per the exposure measured, with a 95% confidence interval of 0.61 to 0.95 (a range of plausible values).\n- Mixture analysis: looks at several chemicals together rather than one at a time.",
-    "difficulty": "research-level",
-    "one_liner": "In a North Carolina pregnancy cohort of 147 children aged 2–24 months, prenatal wristband measures of semi-volatile organic compounds were associated with shorter parent-reported sleep among 2-month-olds but largely not at older ages.",
-    "plain": "This study asks whether chemicals that pregnant women are exposed to from everyday products, such as plastics, flame retardants and fuels, affect how long babies sleep. Mothers wore silicone wristbands that soak up airborne chemicals during each trimester, and parents later reported their children's sleep. Among 2-month-old babies, higher prenatal levels of several of these chemical groups were linked to less sleep over day, night and total 24 hours, while the links were mostly absent in older infants.</plain>\n<parameter name=\"why\">Sleep is central to early brain and body development, and chemical exposures before birth are a modifiable concern, so a link like this is worth tracking. The text reports associations only and relies on parent-reported sleep, so it does not show that the chemicals cause the sleep changes; the authors themselves call for studies of broader sleep health.",
-    "why": ""
-   },
-   "abstract": "Background: Adequate sleep duration is critical for early childhood development; however, environmental determinants of sleep during this period remain understudied. Objective: We evaluated associations between prenatal exposure to semi-volatile organic compounds (SVOCs) and parent-reported sleep duration among 147 children 2-24 months of age. Methods: Mothers in Project HOPE 1000, a prospective pregnancy cohort in central North Carolina, wore silicone wristbands for 5 days during each trimester, and 117 SVOCs were quantified. Generalized linear mixed-effects models were adjusted for child age, race, ethnicity, and an exposure-age interaction term. Results: At least 70% of wristbands had detectable levels of 36 SVOCs. Among 2-month-olds, higher prenatal exposure to polycyclic aromatic hydrocarbons, phthalates, and organophosphate esters was associated with decreased sleep duration across daytime, nighttime, and total sleep over a 24-hour period (e.g., benzyl butyl phthalate exposure was associated with lower expected nighttime sleep duration (Multiplicative Change: 0.77, 95% Confidence Interval: 0.61, 0.95). Results among 2-month-olds were similar when exposure was assessed as a mixture. Associations were largely null at older ages across all sleep outcomes. Significance: Prenatal SVOC exposure may have significant impacts on sleep duration during early infancy. Future studies should assess how these differences relate to broader measures of sleep health.",
    "source": "medrxiv"
   }
  ]

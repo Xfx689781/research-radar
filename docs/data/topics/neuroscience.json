@@ -1,7 +1,66 @@
 {
  "slug": "neuroscience",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776383",
+   "title": "Episodic memory and spatial cognition subcomponents differentially relate to medial temporal subregion volumes and p-tau217 in old age",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776383v1",
+   "authors": [
+    "Iliopoulos, P.",
+    "Gellersen, H. M.",
+    "Rong, B.",
+    "Wenke, L.",
+    "Engler, S.",
+    "Behrenbruch, N.",
+    "Schumann-Werner, B.",
+    "Morgado, B.",
+    "Wiltfang, J.",
+    "Esselmann, H.",
+    "Berron, D.",
+    "Speck, O.",
+    "Wolbers, T.",
+    "Cichy, R. M.",
+    "Maass, A.",
+    "Duezel, E."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776383 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-28",
+   "summary": {
+    "one_liner": "Episodic memory (EM) and spatial cognition can be decomposed into subcomponent processes.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Episodic memory (EM) and spatial cognition can be decomposed into subcomponent processes. Whether they equally track age-related volume loss of medial temporal lobe (MTL) subregions and Alzheimers disease biomarkers is unclear. We performed a within-person deep phenotyping of four component processes comprising EM and spatial navigation and related them to ultra-high-resolution 7T MRI measures of MTL subregions and plasma p-tau217 in 162 cognitively unimpaired older adults (69 with MRI, 139 with p-tau217) and 56 young adults (with MRI). Hippocampal tail volume was positively associated with the mnemonic discrimination (MD) component of EM independent of p-tau217. The visuospatial memory component and cognitive mapping were positively associated with entorhinal cortex (ERC) volume. There was no robust relationship for the associative memory component of EM. None of these associations were significant in young adults. The tail-MD and ERC-visuospatial memory links were stronger with higher education. Higher p-tau217 related to lower right ERC volume which in turn mediated an association between p-tau217 and poorer visuospatial memory. Thus, EM and spatial cognition subcomponents differentially relate to MTL subregion volumes within the same individual and non-uniformly to p-tau217 burden, indicating a need to tailor cognitive measures assessing the transition to early Alzheimers disease and its progression.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776360",
+   "title": "Psychosis as a Phase Transition in Developmental World-Model Learning",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776360v1",
+   "authors": [
+    "Morita, K.",
+    "Hensch, T. K.",
+    "Kumar, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776360 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-28",
+   "summary": {
+    "one_liner": "Acquiring an internal model of the world is essential for adaptive behavior and may be disrupted in schizophrenia.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Acquiring an internal model of the world is essential for adaptive behavior and may be disrupted in schizophrenia. Meta-reinforcement learning and predictive coding offer complementary accounts of internal-model acquisition, but their integration within neural circuits remains unclear. Likewise, how neurodevelopmental alterations implicated in schizophrenia give rise to distinct symptom domains is poorly understood. We constructed a neural circuit model that integrates meta-reinforcement learning and predictive coding through feedback alignment, a process in which neural connections autonomously align during learning. In this model, the combination of excitation-inhibition imbalance and excessive developmental plasticity induced a phase transition from alignment to anti-alignment, reversing the direction of learning. This shift produced motivational impairments and credit misassignment, offering computational candidates of negative and positive symptoms, respectively. These findings identify a potential circuit mechanism linking developmental perturbations to schizophrenia-related dysfunction and generate testable predictions about the emergence of symptom-relevant learning impairments.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.22.776030",
    "title": "A generative neocortical-hippocampal network model of memory replay",
@@ -14,12 +73,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-27",
    "summary": {
-    "one_liner": "The neocortex and the hippocampus are two complementary learning systems, which interact during memory construction and consolidation.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The neocortex and the hippocampus are two complementary learning systems, which interact during memory construction and consolidation.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The neocortex and the hippocampus are two complementary learning systems, which interact during memory construction and consolidation. The hippocampus quickly stores experiences using sparse, pattern-separated representations, which minimize interference between experiences. The neocortex slowly learns regularities from experience using dense, overlapping representations that allow it to generalize. The hippocampus replays the stored experiences back to the neocortex, where they are slowly transformed into semantic memory during memory consolidation. Recent work indicates that replay in the hippocampus not only recapitulates past experiences, but also generates novel experiences, suggesting the idea that replay is also a generative process. These two forms of replay were implemented in neural networks as \"experience replay'' and \"generative replay''. Whereas replay is thought to originate in CA3, where the memories are supposed to be stored, it is not clear how the sparse, pattern-separated representations in CA3 could support the generation of novel experiences, which would require a degree of generalization. We propose a computational model of the hippocampus, connected to a predictive coding model of the neocortex, to study the origin of memory replay in the hippocampus. We find that the nature of the representations in CA3 is well suited to fast storage, but comes at the cost of not being able to generalize, limiting its ability to generate novel patterns. On the contrary, we observe that CA1 gradually extracts the structure from experiences, much like the neocortex, enabling it to generalize across experiences and thus to generate novel patterns. These findings suggest that complementary learning pathways within the hippocampus support its dual role in memorization and generalization, providing a plausible implementation of experience replay and generative replay in the hippocampus.",
    "source": "biorxiv"
@@ -60,12 +119,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-27",
    "summary": {
-    "one_liner": "MYT1L haploinsufficiency causes MYT1L Syndrome, characterized by broad neurodevelopmental delays and significant challenges for patients/families due to emotional dysregulation, inattention, hyperactivity, and impulsivity.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "MYT1L haploinsufficiency causes MYT1L Syndrome, characterized by broad neurodevelopmental delays and significant challenges for patients/families due to emotional dysregulation, inattention, hyperactivity, and impulsivity.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "MYT1L haploinsufficiency causes MYT1L Syndrome, characterized by broad neurodevelopmental delays and significant challenges for patients/families due to emotional dysregulation, inattention, hyperactivity, and impulsivity. Here, using a comprehensive activity and learning pipeline on MYT1L Syndrome model mice and littermate controls, we demonstrate that individual mice exhibit stable, trait-like behavioral patterns across multiple tasks, revealing an interconnected axis of activity, learning, and behavioral regulation. Further, Myt1l haploinsufficiency profoundly impacts this trait, driving substantial home-cage hyperactivity and deficits in accuracy on learning tasks - tasks thought to be associated with limbic function. To understand the links between behavior and brain development, we collected >2 million single-cell and spatial transcriptomic profiles across >30 mice comparing limbic and non-limbic regions, and related molecular features to individualistic behavior in a substantial subset of these mice. We found that the hippocampus, not cortex, carries the largest transcriptional burden in this model. Further, integrated analysis of transcriptomics and behavioral outcomes revealed strong disruptions of gene expression across specific limbic and striatal cells in both wild-type and Myt1l haploinsufficient mice, and enabled association of specific genes and cell types with learning and feeding behaviors across typical and atypical development of the brain.",
    "source": "biorxiv"
@@ -1618,63 +1677,6 @@
     "why": "It offers a testable, quantitative account of how fast learning can rewrite earlier memories in the hippocampus, which matters for understanding memory stability. The text does not show experimental tests of the predictions, so its connection to real memory behavior remains a prediction rather than an established finding."
    },
    "abstract": "Neurons can form new representations within a single experience through behavioral-timescale synaptic plasticity (BTSP), yet how such rapid learning affects previously established representations remains unclear. We present an analytically tractable theory of BTSP, constrained by experimental measurements in hippocampal CA1, to examine how successive learning events interact within individual neurons. Competition between temporally narrow potentiation and broader, weight-dependent depression generates nonmonotonic interference as a function of the separation between instructive events. Nearby events merge representations, intermediate separations produce the strongest suppression and overwriting, and distant events allow coexistence. This interference arises from the distinct timescales of potentiation and depression rather than the precise functional form of the plasticity kernel. Analytically derived synaptic-weight covariances identify the origin of this constructive-destructive interaction, and a quantitative phase diagram predicts how the transitions between regimes depend on running speed and the spatial tuning of presynaptic inputs. The theory further identifies a velocity-dependent exclusion zone in which the coexistence of distinct representations is strongly suppressed. The effects of new learning therefore depend not only on the animal's current running speed but also on the pre-existing tuning width of presynaptic inputs. Our theory thus predicts the conditions under which new hippocampal place fields merge with, overwrite, or preserve existing representations.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.26.769462",
-   "title": "Conditional feature importance with error control for machine-learning-based biomarker discovery in Alzheimer's disease",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769462v1",
-   "authors": [
-    "Paillard, J.",
-    "Silvestri, E.",
-    "Bryois, J.",
-    "Kam-Thong, T.",
-    "Di Paolo, G.",
-    "Reyero Lobo, A.",
-    "Chamma, A.",
-    "Stomrud, E.",
-    "Palmqvist, S.",
-    "Janelidze, S.",
-    "Mattsson-Carlgren, N.",
-    "Thirion, B.",
-    "Engemann, D. A.",
-    "for the Swedish BioFINDER study group,",
-    "for the Alzheimer's Disease Neuroimaging Initiative,"
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.26.769462 v1",
-   "primary_category": "neuroscience",
-   "date": "2026-11-27",
-   "summary": {
-    "ai": true,
-    "background": "- Alzheimer's disease: a progressive brain disorder causing memory loss and thinking decline.\n- Biomarker: a measurable substance or feature (in blood, spinal fluid, genes or scans) that signals disease or its course.\n- Machine learning model: a computer program that learns patterns from data to make predictions.\n- Feature importance: a score for how much a variable contributes to a model's predictions.\n- Conditional (unique) contribution: how much a marker helps after accounting for other markers, which matters when measurements are correlated.\n- False discovery control: statistical safeguards that limit how often chance findings are reported as real.\n- Key markers: amyloid beta and p-tau (amyloid and tau proteins), neurofilament light chain (a marker of nerve damage), APOE ε4 (a common genetic risk variant), neurogranin and alpha-synuclein (synapse and neuron-related proteins).\n- Cohorts named: ADNI, BioFINDER and UK Biobank, large research datasets.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes Conditional Feature Importance (CFI), a statistical framework that measures the unique contribution of individual or grouped variables in any machine learning model while controlling false discoveries, and applies it to protein and imaging biomarkers of Alzheimer's disease across three cohorts.",
-    "plain": "Researchers wanted to find which measurements in blood, spinal fluid, genes and brain scans really help predict Alzheimer's disease, rather than just repeating information already captured by other measurements. They developed a method, Conditional Feature Importance, that asks how much each marker adds once the other markers are already known, and applied it to data from about 48,000 people in three large studies. The text reports that some markers, such as age and neurofilament light chain, mattered across diagnosis, onset and progression, while others, such as plasma total tau in diagnosis and CSF p-tau181 in progression, added unique information for specific outcomes.",
-    "why": "Many Alzheimer's biomarkers are correlated, so it is hard to tell which ones carry distinct information, and this work offers a statistical way to separate them with error control. Its value for clinical biomarker discovery depends on whether the findings hold in other data, which the summary alone cannot establish."
-   },
-   "abstract": "Alzheimer's disease (AD) is characterized by complex biology captured by proteomics, transcriptomics, genetics, and brain imaging. These high-dimensional and correlated data make biomarker discovery challenging. To disentangle biomedical AD data, we propose Conditional Feature Importance (CFI), a theory-grounded framework quantifying the unique contribution of individual or grouped variables in any machine learning model while controlling false discoveries. Across ADNI, BioFINDER, and UK Biobank (nearly 48,000 participants), CFI uncovered a striking contrast between unique versus redundant biomarkers across protein and imaging signatures of AD diagnosis, onset, and progression. Age and neurofilament light chain (NfL) were important for all three outcomes, and A{beta}42 was common to diagnosis and progression. Beyond these shared predictors, in BioFINDER, markers associated with neuronal and synaptic injury, including plasma total tau, CSF -synuclein, and CSF neurogranin, contributed unique predictive information for diagnosis, whereas markers related to the amyloid cascade, CSF p-tau181 and A{beta}40, contributed unique predictive information for progression. APOE {varepsilon}4 offered no unique information once downstream proteins were accounted for, whereas contextual markers such as CSF A{beta}40 emerged only through interactions with other biomarkers. We argue that CFI increases the scientific value of machine learning by providing rigorous statistical insights on complex datasets.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.26.769384",
-   "title": "Network size regulates the balance between reuse and reconstruction of neural dynamics during reversal learning",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769384v1",
-   "authors": [
-    "Nakamura, M.",
-    "Kurikawa, T."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.26.769384 v1",
-   "primary_category": "neuroscience",
-   "date": "2026-11-27",
-   "summary": {
-    "ai": true,
-    "background": "- Reversal learning: after learning that one response is rewarded, the rule is switched and the learner must now respond the opposite way.\n- Recurrent neural network: an artificial network whose units feed back into each other, so it can hold and change activity over time.\n- Population dynamics: the joint pattern of activity across many units, often described as a trajectory through a high-dimensional space.\n- Recurrent weights: the strengths of connections between units inside the network.\n- Reuse vs. reconstruction: whether the network keeps its old activity trajectories after the reversal or substantially reorganizes them.",
-    "difficulty": "research-level",
-    "one_liner": "Recurrent neural network simulations on a reversal learning task show that larger networks more consistently reuse their prereversal population dynamics, while smaller networks vary more in how much they reorganize them, with reorganization linked to larger prereversal recurrent weights.",
-    "plain": "The study asks what happens inside a learning system when the rules change and the old associations must be reversed. Using computer models of small and large artificial neural networks trained on such a reversal task, the authors found that networks reached the same performance but differed in whether they kept their earlier internal activity patterns or substantially rebuilt them. Larger networks tended to keep and adjust the old patterns in a more consistent way.",
-    "why": "It links system size to the style of flexible adaptation, not just to how fast learning happens, which may matter for thinking about brain size and cognitive flexibility. The text is limited to simulations of artificial networks, so any connection to real brains is a hypothesis the abstract does not test."
-   },
-   "abstract": "Neural system size is a fundamental quantitative property that may influence cognitive function. While larger neural systems have been associated with enhanced cognitive performance, how system size contributes to cognitive flexibility remains poorly understood. In particular, it is unclear whether size influences not only how efficiently a system learns but also how previously established neural dynamics are reorganized when learned associations must change. We addressed this question using recurrent neural networks trained on a reversal learning task. Despite reaching the same performance criterion, networks differed strikingly in how their internal dynamics changed across reversal. Some networks largely preserved prereversal population trajectories, thereby reusing previously established dynamics, whereas others substantially reorganized them, effectively reconstructing their dynamical structure. This continuum of adaptation strategies was particularly broad in small networks. Importantly, the extent of reorganization was related to network properties established before reversal: networks with larger prereversal recurrent weights tended to exhibit stronger reconstruction. We then examined whether the balance between reuse and reconstruction depended systematically on network size. As network size increased, changes in internal dynamics became progressively smaller and less variable, indicating increasing convergence toward the reuse strategy. Larger networks also learned both the initial and reversed mappings more rapidly and consistently. Thus, network size shapes not only learning efficiency but also the strategy by which previously learned population dynamics are modified during flexible adaptation, shifting the balance from diverse reuse reconstruction strategies in small networks toward consistent reuse in larger networks.",
    "source": "biorxiv"
   }
  ]

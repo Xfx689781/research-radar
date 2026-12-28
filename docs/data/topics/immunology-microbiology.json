@@ -1,7 +1,85 @@
 {
  "slug": "immunology-microbiology",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.775907",
+   "title": "Gut Microbial Phospholipids Associate with Protection from Airway Atopic Disease and Induce Antiviral Immunity in Urban Children",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775907v1",
+   "authors": [
+    "Ozcam, M.",
+    "Lin, D. L.",
+    "McCauley, K. E.",
+    "Tolson, D.",
+    "Schachtschneider, C. S.",
+    "Mandalaparthi, S.",
+    "Devries, M.",
+    "Sundaramurthy, P.",
+    "Visness, C. M.",
+    "Calatroni, A.",
+    "Wheatley, L. M.",
+    "Baloh, C. H.",
+    "Sanda, S.",
+    "Jones, S. M.",
+    "Becker, P. M.",
+    "Rivera-Spoljaric, K.",
+    "Kattan, M.",
+    "OConnor, G. T.",
+    "Wood, R. A.",
+    "Bacharier, L. B.",
+    "Togias, A.",
+    "Jackson, D. J.",
+    "Altman, M. C.",
+    "Gern, J. E.",
+    "Lynch, S. V."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.775907 v1",
+   "primary_category": "microbiology",
+   "date": "2026-12-28",
+   "summary": {
+    "one_liner": "Emerging evidence links infant gut microbiome perturbations and lipid dysfunction with childhood atopy and asthma development, yet gut microbiome features associated with airway protection in older children remain poorly characterized.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Emerging evidence links infant gut microbiome perturbations and lipid dysfunction with childhood atopy and asthma development, yet gut microbiome features associated with airway protection in older children remain poorly characterized. To assess these relationships, we performed a cross-sectional gut microbiome and paired nasal epithelial transcriptomic study of 9-10 year-old children in an urban, predominantly low socioeconomic multicenter cohort (N=345) with previously defined respiratory endotypes. Fecal microbial phospholipids associated with low-atopy-associated respiratory endotypes with both phosphatidylcholines and lysophospholipids positively correlated with lung function and negatively associated with mucus secretion. Fecal phosphatidylethanolamines were positively correlated with nasal epithelial antiviral immunity. Ex vivo exposure of primary human bronchial epithelial cells to 1-palmitoyl-2-oleoyl-sn-glycero-3-phosphoethanolamine upregulated a program of type-I interferon-stimulated antiviral effector pathways and suppressed type 2 inflammatory genes, even upon rhinovirus C15 infection. These findings indicate that microbial cell wall phospholipids may promote airway antiviral immunity while suppressing allergic inflammation.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776363",
+   "title": "Release of SARS-CoV-2 Spike-containing Extracellular Vesicles upon Comirnaty mRNA Vaccine treatment and during COVID-19",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776363v1",
+   "authors": [
+    "Hagelauer, E.",
+    "Kieferle, S.",
+    "Stopper, S.",
+    "Schwaemmle, M. E.",
+    "Masood, R.",
+    "Hu, D.",
+    "Yilmaz, A.",
+    "Dreher, S. I.",
+    "Stritzker, J.",
+    "Bengsch, B.",
+    "Weigert, C.",
+    "Nazarenko, I. I.",
+    "Schindler, M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776363 v1",
+   "primary_category": "microbiology",
+   "date": "2026-12-28",
+   "summary": {
+    "one_liner": "Extracellular vesicles (EVs) and enveloped viruses share striking structural similarities and partially overlapping biogenesis pathways, which can result in the incorporation of viral proteins into EVs.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Extracellular vesicles (EVs) and enveloped viruses share striking structural similarities and partially overlapping biogenesis pathways, which can result in the incorporation of viral proteins into EVs. In particular, viral envelope glycoproteins can be presented on the surface of EVs, exerting immune-modulatory activity that impacts viral pathogenesis. However, the extent to which different viral glycoproteins are incorporated into EVs and the cellular factors regulating their release remain incompletely understood. Here, we investigated the incorporation of Spike (S) proteins from different coronaviruses into EV-enriched fractions and identified the antiviral restriction factor tetherin (BST2/CD317) as a negative regulator of S-containing EV release. To extend these findings to a setting of vaccine-induced S expression, different cell lines and primary cells were treated in vitro with the Comirnaty mRNA vaccine. Both, cellular S expression and its detection in EV-enriched fractions varied substantially between cellular models. Finally, to assess the presence of circulating S-containing EVs during COVID-19 disease, EV-specific immunocapture was employed to analyze patient serum samples. Using this approach, EV-associated S was detected in patients with COVID-19, with its presence correlating with disease severity. Together, these findings demonstrate that coronavirus S can be released from cells in an EV-associated manner following in vitro mRNA vaccine treatment and during COVID-19. This highlights the potential relevance of S-EVs in viral pathogenesis in vivo.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.25.776502",
    "title": "Environmental exposure and colony history jointly shape the skin microbiome of rewilded laboratory mice",
@@ -29,12 +107,12 @@
    "primary_category": "microbiology",
    "date": "2026-12-27",
    "summary": {
-    "one_liner": "The skin is the body surface in most direct contact with the environment and is continuously shaped by its variation.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The skin is the body surface in most direct contact with the environment and is continuously shaped by its variation.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The skin is the body surface in most direct contact with the environment and is continuously shaped by its variation. Yet laboratory mice are housed in conditions that eliminate this exposure, and their skin microbiome is implicitly assumed to be stable and uniform and is rarely treated as an experimental variable. We asked how the skin bacterial and fungal communities of isogenic mice respond when environmental exposure is restored, and whether that response reproduces across independent cohorts. We released three cohorts of C57BL/6J mice into outdoor enclosures across two summers, with cagemates held indoors under outdoor-matched climate and light as controls. We then swabbed ear skin pre-release and four weeks post-release. Rewilding reshaped bacterial composition, with consistent gains of Actinomycetota and Pseudomonadota across all cohorts. Rewilding also shaped fungal colonization, which is often scarce in conventional laboratory mice but increased after release, dominated by the xerotolerant genus Wallemia. However, cohort also explained the variation in bacteria and fungi, and many taxa acquired outdoors were specific to a single cohort. These results indicate that the skin microbiome of inbred laboratory mice is affected by both colony history and subsequent environmental exposures: rewilding supplies more microbes, but the communities that assembled differed among cohorts. The mouse skin microbiome should therefore be treated as a dynamic experimental variable, shaped by colony source, cohort, and housing environment.",
    "source": "biorxiv"
@@ -77,12 +155,12 @@
    "primary_category": "immunology",
    "date": "2026-12-27",
    "summary": {
-    "one_liner": "Eosinophils populate the gastrointestinal tract before birth, but their contribution to postnatal maturation and microbial colonisation remains poorly defined.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Eosinophils populate the gastrointestinal tract before birth, but their contribution to postnatal maturation and microbial colonisation remains poorly defined.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Eosinophils populate the gastrointestinal tract before birth, but their contribution to postnatal maturation and microbial colonisation remains poorly defined. Here, we identify a preweaning wave of specialised eosinophils in mice, with shared features in human cord blood. Neonatal eosinophils displayed a stable developmental program combining reduced cytotoxicity with enhanced tissue-remodelling gene expression. They preferentially accumulated near colonic crypts and supported barrier maturation, tight junction architecture and epithelial-stromal organisation. Eosinophil-derived TGF-{beta}1 promoted epithelial proliferation and altered stromal niche-factor expression. Mitochondrial redox regulation supported antibacterial activity and influenced selected microbial taxa. Transient neonatal depletion caused persistent microbial and mucosal immune alterations despite eosinophil recovery, and enhanced adult eosinophilic airway responses and diet-induced hepatic steatosis. These findings reveal the complementary developmental and antimicrobial functions of neonatal eosinophils, highlighting how immune cells acting during early life support intestinal homeostasis and influence later responses to environmental challenges.",
    "source": "biorxiv"
@@ -1922,66 +2000,6 @@
     "why": "It offers a defined bacterial molecule for studying how a simple relative of animals recognizes a pathogen, which could inform the evolution of immune defense. The text does not establish links to human disease beyond noting that HNQ also reduced viability of human cells in the study."
    },
    "abstract": "Choanoflagellates are emerging models for studying host-pathogen interactions, and as the closest living relatives of animals, offer a window into the evolution of immune defense against bacteria. However, investigating mechanisms of pathogen recognition and response in choanoflagellates remains challenging in the absence of defined bacterial effectors. By studying the interaction between the pathogen Pseudomonas aeruginosa and the choanoflagellate Monosiga brevicollis, we identify alkylquinolone HNQ (2-nonyl-4-quinolone) as a potent effector that reduces host viability. Structure-activity studies reveal that both the nine-carbon side chain and the unmodified 4-quinolone core contribute to HNQ's potency. HNQ is enriched in outer membrane vesicles, suggesting a route for its delivery in aquatic environments. In addition, HNQ reduces the viability of diverse choanoflagellate species and human cells, indicating that its effector activity may extend across evolutionarily distant hosts. Notably, M. brevicollis distinguishes HNQ, a molecule produced primarily by P. aeruginosa, from closely related hydroxylated compounds and mounts a selective response involving MbABCG1, a novel ABCG transporter that modulates sensitivity to HNQ. Together, these findings identify HNQ as a broadly active P. aeruginosa effector and show that choanoflagellates distinguish among closely related metabolites produced by a pathogen, providing a foundation for understanding the molecular basis of pathogen recognition and response.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.25.769327",
-   "title": "Maternal periconceptional nutrition is associated with the vaginal microbiome along pregnancy",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769327v1",
-   "authors": [
-    "Liu, J.",
-    "Batuure, A.",
-    "Urban, J.",
-    "Watters, E.",
-    "Park, H.",
-    "Hoffman, M. K.",
-    "Brown Kav, A.",
-    "Uhlemann, A.-C.",
-    "Korem, T."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.25.769327 v1",
-   "primary_category": "microbiology",
-   "date": "2026-11-27",
-   "summary": {
-    "ai": true,
-    "background": "- The vaginal microbiome is the mix of microbes living in the vagina; a mix dominated by Lactobacillus species is generally considered healthier, while other bacteria can signal \"dysbiosis\" (imbalance).\n- Periconceptional period: the window around conception and early pregnancy.\n- Food frequency questionnaire: a survey asking how often people eat particular foods, used to estimate nutrient intake.\n- Recommended daily allowance (RDA): the amount of a nutrient considered sufficient for most healthy people.\n- Associations found in observational data do not establish that a nutrient causes a change in the microbiome.",
-    "difficulty": "intermediate",
-    "one_liner": "A longitudinal cohort study (280 vaginal samples from 101 pregnant women) that links periconceptional diet and supplement use to vaginal microbiome composition across pregnancy trimesters, reporting stage-specific associations with Lactobacillus species and with dysbiosis-linked taxa such as Sneathia and Megasphaera.",
-    "plain": "Researchers asked whether what women eat and supplement around the time of conception is linked to the community of bacteria living in the vagina during pregnancy. They tracked 101 women over several samples each and compared those samples with food questionnaires. They found that overall diet scores were not strongly tied to the bacteria, but some individual nutrients and supplements were linked to shifts in bacterial groups, especially in the third trimester.",
-    "why": "Vaginal bacterial imbalance has been linked to adverse pregnancy outcomes, so knowing whether diet or supplements shift that balance could inform future nutrition strategies. The text reports associations only, not cause and effect, and it does not show that any supplement changes pregnancy outcomes."
-   },
-   "abstract": "The human vaginal microbiome has been repeatedly associated with adverse pregnancy outcomes, and therefore understanding lifestyle factors associated with it may provide insights into strategies for improving pregnancy and reproductive health. The periconceptional period is a critical time window in pregnancy, with nutrition seen as a key factor for pregnancy health. However, the associations between periconceptional nutrition and the vaginal microbiome along pregnancy remain underexplored. Using 280 vaginal microbiome samples from 101 women collected longitudinally throughout pregnancy, along with paired food frequency questionnaires targeting the periconceptional period, we characterized the associations between periconceptional diet, dietary supplementation, and the vaginal microbiome. We found that periconceptional dietary indices are not strongly associated with the vaginal microbiome during pregnancy. However, several dietary components are significantly associated with both Lactobacillus crispatus and Lactobacillus iners in the first trimester, and in opposite directions. Additionally, we identified several associations between consumption of periconceptional dietary supplements and the vaginal microbiome in the third trimester. Interestingly, an increase in taxa typically associated with vaginal dysbiosis, such as Sneathia and Megaphera, was associated with the intake of specific micronutrients. Among these micronutrients, copper and zinc were notable, as individuals reporting their supplementation had average intake levels that exceeded the recommended daily allowance. Overall, our findings reveal pregnancy-stage-specific associations of the human vaginal microbiome with periconceptional nutrition, and suggest the potential of specific nutrients to modulate the vaginal microbiome.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.26.769503",
-   "title": "A modular intranasal Nm-nOMV RBD concatemer vaccine induces broad betacoronavirus-neutralizing antibodies",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769503v1",
-   "authors": [
-    "Harichandran, K.",
-    "van den Braak, W. J. P.",
-    "Hulswit, R. J. G.",
-    "van der Lee, J.",
-    "Krug, N.",
-    "Retscglag, F.",
-    "Oosterhoff, D.",
-    "Drosten, C.",
-    "Mueller, M. A.",
-    "Bosch, B.-J.",
-    "Kruiswijk, C. P."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.26.769503 v1",
-   "primary_category": "immunology",
-   "date": "2026-11-27",
-   "summary": {
-    "ai": true,
-    "background": "- Betacoronaviruses: one genus of coronaviruses, including SARS-CoV, MERS-CoV and SARS-CoV-2, some of which spread from animals to humans.\n- Spike protein: the surface protein coronaviruses use to enter cells; its receptor-binding domain (RBD) is the part that latches onto a host cell.\n- Concatemer: several copies or pieces of a protein joined into one chain, here to display multiple RBDs together.\n- Outer membrane vesicles (OMVs): small spheres of bacterial membrane that can act as a natural immune stimulant and carrier.\n- Mucosal IgA vs systemic IgG: IgA is the antibody type found on nose and airway surfaces; IgG is the main antibody type in the blood.\n- Neutralizing antibodies: antibodies that block a virus from infecting cells.\n- Preclinical: tested in animals, not yet in people. The delivery platform was reported safe in a first-in-human Phase 1 trial, but that trial is not the subject of this paper.",
-    "difficulty": "research-level",
-    "one_liner": "A mouse study testing intranasal vaccine candidates that pair a meningococcal outer-membrane-vesicle delivery platform with multivalent receptor-binding-domain (RBD) concatemers from sarbecovirus, merbecovirus and embecovirus spike proteins, reporting mucosal IgA, systemic IgG and neutralization of several betacoronaviruses.",
-    "plain": "Betacoronaviruses are a family that includes SARS-CoV-2 and other viruses that can jump from animals to people. This paper describes a nose-spray vaccine design that uses tiny bubbles of membrane from a bacterium (Neisseria meningitidis) to carry pieces of several coronavirus spike proteins. In mice, the approach produced antibodies in the nose and blood that neutralized the homologous virus and some related viruses, including bat-associated ones.",
-    "why": "A vaccine that works on the nose lining could aim to block infection and spread at the point of entry, not just protect the lungs, and a design that covers several virus groups may help against future spillovers. The text reports only mouse data and does not show protection against infection, so its relevance to people is still unknown."
-   },
-   "abstract": "Betacoronaviruses pose a major threat to human and animal health due to their propensity to cause spillover infections. Broadly protective vaccines that induce mucosal immunity may strengthen pandemic preparedness by limiting infection and onward transmission. Here we have developed intranasal betacoronavirus vaccine candidates combining AdJane Biosciences' Neisseria meningitidis native outer membrane vesicle (Nm-nOMV) platform, a self-adjuvating mucosal delivery platform recently shown to be safe and well tolerated in a first-in-human Phase 1 trial, with multivalent coronavirus spike immunogens. We evaluated betacoronaviruses full Spike proteins, chimeric full Spike proteins, and Receptor Binding Domain (RBD) concatemers representing sarbecoviruses, merbecoviruses, and embecoviruses. Antigenic profiling identified immunogens retaining activity against human convalescent sera and characterized monoclonal antibodies. In mice, intranasal immunization with Nm-nOMVs combined with RBD concatemers induced mucosal IgA responses, systemic IgG and broad neutralization of homologous and heterologous human and bat related betacoronaviruses. Together, findings from the study identify multivalent RBD concatemers co-administered with the Nm-nOMV platform as a promising, modular antigen design for the development of broadly protective mucosal vaccines against emerging betacoronaviruses.",
    "source": "biorxiv"
   }
  ]

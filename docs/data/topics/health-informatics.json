@@ -1,7 +1,60 @@
 {
  "slug": "health-informatics",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.28.26371356",
+   "title": "Extracting what patients need from portal messages across cardiovascular-kidney-metabolic stages",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.28.26371356v1",
+   "authors": [
+    "Lutz, M. C.",
+    "Hwang, J.",
+    "Somani, S.",
+    "Ngo, S.",
+    "Linos, E.",
+    "Kim, D. S.",
+    "Sandhu, A. T.",
+    "Maron, D. J.",
+    "Ashley, E.",
+    "Eskofier, B. M.",
+    "Rodriguez, F.",
+    "Schmiedmayer, P."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.28.26371356 v1",
+   "primary_category": "health informatics",
+   "date": "2026-12-28",
+   "summary": {
+    "one_liner": "Patient portal messages connect patients with their care teams between visits for help with prevention and chronic disease care.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Patient portal messages connect patients with their care teams between visits for help with prevention and chronic disease care. Understanding the needs patients express in their own words can guide the design of patient-facing AI tools. To identify these needs at scale, we developed HEARD, a physician-validated large language model pipeline that reconstructs conversations, extracts individual needs and groups similar ones into themes. Our ANCHOR algorithm applies the 2026 cardiovascular-kidney-metabolic (CKM) guideline to link each need to the patient's stage in the year of writing, from stage 0 (no CKM risk factors) to stage 4 (established cardiovascular disease). Across 55 million Stanford Health Care messages (2009-2026), we identified 19,591,683 needs from 603,327 patients. Of these, 12,335,676 fell into 115 clusters. Five of the ten largest concerned organizing care. Each stage had a distinct, reproducible mix of themes. Clustered needs per patient-year nearly doubled between stages 0 and 4.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.27.26371548",
+   "title": "Cross-Validated Generalized Leverage and the Optimism of Naive Cross-Validation for Clinical Prediction Models with Fixed and Repeated-Measures Predictors",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.27.26371548v1",
+   "authors": [
+    "Hagan, J."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.27.26371548 v1",
+   "primary_category": "health informatics",
+   "date": "2026-12-28",
+   "summary": {
+    "one_liner": "Background: Clinical prediction models are often developed from data in which each subject contributes repeated measurements, time-invariant (fixed) baseline characteristics, and a single binary outcome.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background: Clinical prediction models are often developed from data in which each subject contributes repeated measurements, time-invariant (fixed) baseline characteristics, and a single binary outcome. Naive cross-validation assigns rows rather than subjects to folds, placing the same subject in training and held-out data. Methods: A Monte Carlo simulation of 567 conditions compared naive and subject-level cross-validation for fixed-only, longitudinal-only, and mixed predictor sets under penalized logistic regression and gradient boosted trees. Cross-validated generalized leverage, the change in a subject's held-out prediction when its outcome is changed, was related to Brier optimism through the covariance-penalty identity, verified in a separate simulation. A neonatal retinopathy of prematurity cohort illustrated the methods. Results: Fixed-only naive optimism averaged +0.071 AUROC units under penalized logistic regression and +0.404 under gradient boosted trees, and longitudinal-only optimism at an intraclass correlation of 0.9 matched it under the linear learner. The identity held for both learners. The naive minus subject-level Brier gap overstated the penalty under penalized logistic regression (ratio 0.83 to 0.98) and could overstate or understate it under gradient boosted trees (0.87 to 1.20). For penalized logistic regression, a closed-form approximation in sample size, observations per subject, and within-subject dependence was within 8% of simulated leverage. Two fixed covariates identified every subject in the empirical cohort. Conclusions: Fixed baseline covariates are a source of cross-validation leakage in their own right, the limiting case of within-subject dependence. Generalized leverage quantifies this leakage for any deterministic learner, and subject-level cross-validation, which removes it, is the recommended default.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.25.26371459",
    "title": "Integrative prediction of ALS survival through tabular foundation model adaptation",
@@ -24,12 +77,12 @@
    "primary_category": "health informatics",
    "date": "2026-12-27",
    "summary": {
-    "one_liner": "Accurate survival prediction in amyotrophic lateral sclerosis (ALS) remains challenging owing to substantial heterogeneity in disease progression and limited generalizability of existing prognostic models.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Accurate survival prediction in amyotrophic lateral sclerosis (ALS) remains challenging owing to substantial heterogeneity in disease progression and limited generalizability of existing prognostic models.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Accurate survival prediction in amyotrophic lateral sclerosis (ALS) remains challenging owing to substantial heterogeneity in disease progression and limited generalizability of existing prognostic models. Here we present PORTALS, a survival-adapted tabular foundation model integrating clinical features and plasma proteomics for individualized ALS survival prediction. Developed in our newly established ALS cohort and externally validated in three independent cohorts comprising 714 patients in total, PORTALS outperformed conventional prognostic models, improving the concordance index (C-index) by 4.6-9.6% and reducing the integrated Brier score (IBS) by up to 10.6%. Notably, among patients with similar risk estimates based on clinical features and neurofilament light chain (NfL) but substantially different survival outcomes, incorporating additional proteins increased the odds of correctly ranking survival risk by 1.3- to 1.9-fold, highlighting their prognostic value beyond established predictors. Cross-platform proteomic translation enabled PORTALS to generalize across Olink, SomaScan and mass spectrometry technologies. Biological characterization of PORTALS-prioritized proteins highlighted ALS-relevant cellular and molecular pathways, while a proteomic aging clock revealed associations between age-related molecular variation and survival. Furthermore, integrating multiple cohorts revealed a positive scaling relationship between training sample size and prognostic performance, suggesting the potential of larger, harmonized datasets to further improve prediction. Together, these findings establish PORTALS as a generalizable and scalable framework for proteomics-informed ALS survival prediction, advancing individualized prognostic assessment and clinical trial stratification.",
    "source": "medrxiv"
@@ -49,12 +102,12 @@
    "primary_category": "health informatics",
    "date": "2026-12-27",
    "summary": {
-    "one_liner": "Cardiovascular risk equations use measurements from one clinical encounter and ignore later home or wearable readings.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Cardiovascular risk equations use measurements from one clinical encounter and ignore later home or wearable readings.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Cardiovascular risk equations use measurements from one clinical encounter and ignore later home or wearable readings. We developed a prototype digital twin that tracks repeated measurements with an adaptive Kalman filter and passes the filtered values to a 10-year coronary heart disease (CHD) model. We evaluated tracking and risk prediction separately. In 100 simulated users, the mean absolute error for systolic pressure was 1.92 mmHg (95 percent confidence interval 1.84 to 2.00) for the twin, 5.65 mmHg (5.58 to 5.72) for a single reading, and 1.68 mmHg (1.62 to 1.75) for a 14-reading mean. Systolic pressure was misclassified at the 130 mmHg threshold on 17.7 percent of days by a single reading, 7.7 percent by the twin, and 6.6 percent by the 14-reading mean. The 14-reading mean remained more accurate than the twin in all seven sensitivity scenarios. In 14 wearable users, the next-day resting heart-rate error was 1.255 beats per minute for the twin and 0.907 for the previous reading. The risk model, fitted to a publicly distributed Framingham-derived dataset, had an area under the receiver operating characteristic curve (AUC) of 0.704 (0.660 to 0.745) in 1,060 held-out participants. For 10-year heart-disease death in 12,612 national survey participants, a different outcome, its AUC was 0.792 (0.763 to 0.823), against 0.724 for age alone. Repeated readings were far more informative than a single reading, but the filter did not improve on a simple 14-reading average. Validation with real home blood-pressure data and clinical outcomes is required before clinical use.",
    "source": "medrxiv"
@@ -1491,57 +1544,6 @@
     "why": "Trials that test whether an AI tool actually improves patient survival, rather than only accuracy, are relatively rare, so how they are designed and read matters for hospital decisions. The letter does not show the original findings are wrong; it identifies specific concerns that the original authors would need to address."
    },
    "abstract": "Rossetti et al. report that hospitalized patients whose care was informed by an AI-based clinical deterioration early warning system (EWS) were 36% less likely to die during a pragmatic cluster-randomized trial when compared to patients on usual care units without the EWS (adjusted hazard ratio [HR], 0.64; 95% confidence interval [CI], 0.53-0.78).1 The authors should be applauded for conducting a trial evaluating the effect of an AI intervention on patient health outcomes; more such trials are needed. Several aspects of the study, however, raise concerns that its findings may not accurately reflect the effect of the EWS. First, spillover effects on availability of scarce intensive care unit (ICU) beds could have led to worse outcomes for patients in the control group. Second, EWS-informed clinical decisions may have led to more frequent exclusion of high-risk patients from the intervention group. Either of these concerns could have led to overestimation of AI benefit. Finally, large pre-trial differences in hospital unit mortality rates suggest that unreported cluster-level imbalance or between-cluster variance could also have affected trial results.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.24.26368871",
-   "title": "DiabetIA: A Longitudinal Electronic Health Record Dataset for Diabetes Research from Mexico",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.24.26368871v1",
-   "authors": [
-    "Lopez Pineda, A.",
-    "Tripp, J.",
-    "Santana-Quinteros, D.",
-    "Flores-Garrido, M.",
-    "Garcia-Velazquez, L. M.",
-    "Figueroa-Mora, K. M.",
-    "Gomez-Garcia, A.",
-    "Alvarez-Aguilar, C."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.24.26368871 v1",
-   "primary_category": "health informatics",
-   "date": "2026-11-27",
-   "summary": {
-    "ai": true,
-    "background": "- Electronic health record (EHR): a patient's medical chart stored digitally by clinics.\n- Longitudinal data: repeated measurements of the same people over many years, rather than a single snapshot.\n- Primary care: routine first-contact care from family doctors.\n- Type 2 diabetes: a long-term condition where the body does not regulate blood sugar well; often linked with obesity and hypertension (high blood pressure).\n- ICD-10: the standard international coding system for diagnoses.\n- Two-year window: a slice of a patient's history used to predict whether they will be diagnosed with diabetes in the following year.\n- IMSS: Mexico's Institute of Social Security, a large public health insurer.",
-    "difficulty": "intermediate",
-    "one_liner": "DiabetIA is a publicly downloadable longitudinal primary-care EHR dataset from six IMSS family medicine units in Michoacán, Mexico (2005–2020), with two-year patient windows and next-year type 2 diabetes as the prediction target, plus a technical validation against a state health survey.",
-    "plain": "Doctors' electronic patient records from a Mexican public social security system were organized into a dataset that researchers can use to study how chronic illnesses like diabetes develop over time. It covers about 136,000 adults followed for up to 15 years, with more than 3.2 million visits. The authors also checked the data's completeness, plausibility, consistency and how well it matches a state health survey.",
-    "why": "Long-term primary-care records from low- and middle-income countries, especially in Latin America, are rarely shared, so a free dataset could let researchers build and test diabetes prediction and disease-trajectory models for a population that is often underrepresented. The text does not report any model results or clinical outcomes, so its practical impact remains to be seen."
-   },
-   "abstract": "Longitudinal electronic health records (EHRs) from primary care are scarce in low- and middle-income countries, and few have been made available to researchers in Latin America. We present DiabetIA, a longitudinal dataset derived from the primary care records of the Mexican Institute of Social Security (IMSS). The first release comprises 136,674 adults followed in six IMSS family medicine units in the state of Michoacan between 2005 and 2020, with more than 3.2 million visits summarized in 414,770 two-year windows with at least one visit. Each window includes demographics, ICD-10 diagnoses, anthropometry, vital signs, laboratory results and prescriptions, and type 2 diabetes diagnoses in the following year as prediction targets. At baseline, 24.4% of the patients had type 2 diabetes, 37.1% hypertension and 32.3% obesity. Technical validation assessed completeness, plausibility, consistency, temporal coverage and agreement with a state health survey. DiabetIA is freely available for download to support research on chronic disease trajectories and prediction in an underrepresented population.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.25.26369001",
-   "title": "How many large language models does title-abstract screening need? Theory, two replications and an evaluation at real prevalence",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26369001v1",
-   "authors": [
-    "Quinelen, E.",
-    "Neumann, I.",
-    "Contreras, M."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.25.26369001 v1",
-   "primary_category": "health informatics",
-   "date": "2026-11-27",
-   "summary": {
-    "ai": true,
-    "background": "- Systematic review: a structured literature review that screens many records by title and abstract to find relevant studies.\n- Large language model (LLM): an AI system that can read and classify text; here, used as a voter that says include or exclude.\n- Ensemble: a group of models whose votes are combined into one decision.\n- Sensitivity: the share of truly relevant studies that are caught.\n- Correlated errors: when models tend to be wrong on the same records, so adding more of them adds less new information.\n- Intraclass correlation: a 0 to 1 measure of how much errors agree; higher means more shared mistakes.\n- Beta-binomial model: a statistical model for counts of votes that vary between cases.\n- Bootstrap: resampling the data many times to estimate how stable a result is.\n- Net benefit: gain in correct decisions balanced against the human reading time and machine cost.\n- Prevalence: the share of records that are truly relevant; real reviews have very few.\n- Derivation vs replication: the first dataset used to build the rule, and later independent datasets used to test it.",
-    "difficulty": "research-level",
-    "one_liner": "A beta-binomial analysis of correlated votes from eleven LLMs on SYNERGY and Cochrane title-abstract screening sets, estimating that about two or three well-chosen models may suffice for an ensemble, with replication tests and a two-voter pipeline evaluated at real prevalence.",
-    "plain": "Systematic reviews require researchers to read thousands of titles and abstracts to find the few studies that are relevant. This paper asks how many AI language models should vote together to do this screening safely, and finds that because the models tend to make the same mistakes, a small group (about two or three well-chosen models) may be enough, though the authors say this needs more study. Their pipeline sent about 12% of records to human reading while catching most relevant studies in the test sets.",
-    "why": "Screening is a large time cost in evidence synthesis, so how many AI models are needed (and at what cost) matters for practical workflows. The main claim rests on a modelling assumption about correlated errors and on a limited set of reviews, so it should be read as a suggestion to test further rather than a settled rule."
-   },
-   "abstract": "Background and Objectives: Researchers increasingly combine large language models (LLMs) to screen titles and abstracts, assuming that more models make screening safer. We estimated how many models a screening ensemble needs, given correlated errors, and tested the answer on independent reviews and at real prevalence. Methods: We modelled correlated votes with a beta-binomial model and estimated, by bootstrap, the smallest ensemble capturing 95% of the net-benefit gain attainable over the best single model, accounting for human reading time and machine cost. Eleven LLMs from four developers voted blind on records from 13 SYNERGY reviews (derivation). We tested predictions fixed in advance on 10 and 16 Cochrane reviews from a public screening benchmark (replications) and evaluated a two-voter pipeline with an adjudicator on 11 complete benchmark collections and six reviews published in 2026. Results: Errors on relevant records were correlated (intraclass correlation 0.56 among eight different models; 0.75-0.78 among roles or copies of one model): eight models carried the information of about 1.6 independent ones. In derivation, the best single model, pair and trio reached sensitivities of 0.920, 0.975 and 0.981. Three or fewer models captured 95% of the attainable gain in at least 86%, 88% and 80.8% of bootstrap replicates of every scenario in the derivation set and the two replications, respectively. Six of seven registered predictions held in replication 1 and three of five sealed predictions in replication 2, where a fourth model added 2.1 percentage points to trios on average but 0.3 to the best trio. At real prevalence, the pipeline sent 94 of 96 included studies to human reading in the benchmark collections and 163 of 178 in the 2026 reviews (12.1% of 12,196 records sent to reading); its more sensitive voter alone sent 259 of 274 with 12.0%, at under a quarter of the machine cost. Conclusion: Because LLM errors are correlated, our results suggest two or three well-chosen models may suffice, but this needs deeper exploration in future studies. Which models are combined and how matter as much as how many, and any ensemble should be compared with its best single member.",
    "source": "medrxiv"
   }
  ]

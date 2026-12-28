@@ -1,7 +1,73 @@
 {
  "slug": "plant-biology",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776333",
+   "title": "Expression profiling and preliminary functional screening reveal candidate LBD genes for downy mildew susceptibility in grapevine",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776333v1",
+   "authors": [
+    "Ricciardi, V.",
+    "Sergi, E.",
+    "Maddalena, G.",
+    "Puccio, G.",
+    "Bologna, L.",
+    "Belotti, G.",
+    "Lecchi, B.",
+    "Prevedi, G.",
+    "Maghradze, D.",
+    "Sunseri, F.",
+    "Mercati, F.",
+    "Cantu, D.",
+    "Failla, O.",
+    "Toffolatti, S. L.",
+    "De Lorenzis, G."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776333 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-28",
+   "summary": {
+    "one_liner": "LATERAL ORGAN BOUNDARIES DOMAIN (LBD) transcription factors regulate plant development and stress responses, and individual family members have been implicated in disease susceptibility.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "LATERAL ORGAN BOUNDARIES DOMAIN (LBD) transcription factors regulate plant development and stress responses, and individual family members have been implicated in disease susceptibility. However, their contribution to grapevine susceptibility to Plasmopara viticola, the causal agent of downy mildew, remains poorly understood. In this work, we profiled the expression of 46 VviLBD genes during P. viticola infection and across organs and developmental stages in the resistant cultivar Mgaloblishvili and the susceptible cultivar Pinot noir. Five LBD genes (VviLBDIa6, VviLBDId4, VviLBDIf7, VviLBDIIa1 and VviLBDIIa4) showed contrasting infection responses between cultivars and distinct organ-, stage- and genotype-dependent expression patterns. Haplotype-resolved comparative genomics, including a second susceptible cultivar, Merlot, revealed extensive conservation of the gene family and candidate proteins, alongside localized structural variation. Cis-regulatory diversification was strongly locus dependent and most pronounced for VviLBDId4, whereas the remaining candidates showed transcriptional divergence despite limited proximal promoter variation. Co-expression network analysis of reference datasets linked the candidates to hormone signaling, defense, and cell-wall processes. Finally, the transient dsRNA-mediated knockdown of VviLBDId4 and VviLBDIIa4 in Merlot was found associated with significantly reduced P. viticola sporulation. Altogether, these findings expand the repertoire of putative VviLBD susceptibility genes, identifying potential targets for RNA-based protection and resistance breeding.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.27.776994",
+   "title": "Reduced catalase activity suppresses the consequences of GSNOR deficiency in Arabidopsis and Drosophila",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776994v1",
+   "authors": [
+    "Li, Y.",
+    "Chang, T.-h.",
+    "Brzezek, K.",
+    "Sorhagen, K.",
+    "Hussain, A.",
+    "Homem, R. A.",
+    "Zheng, J.",
+    "Miller, M. R.",
+    "Campbell, C. J.",
+    "Finnegan, D. J.",
+    "Loake, G. J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.27.776994 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-28",
+   "summary": {
+    "one_liner": "Protein S-nitrosylation modulates nitric oxide signalling in plants and animals.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Protein S-nitrosylation modulates nitric oxide signalling in plants and animals. Loss of S-nitrosoglutathione reductase (GSNOR) causes S-nitrosoglutathione (GSNO) accumulation, excessive protein S-nitrosylation and impaired immunity. Non-enzymatic routes of GSNO removal in vivo remain poorly understood. A forward genetic screen in Arabidopsis thaliana identified two independent loss-of-function alleles of CATALASE 3 (CAT3) that partially restored development defects in the GSNOR-deficient mutant atgsnor1-3. Loss of CAT3 also restored resistance to Pseudomonas syringae and reduced protein S-nitrosylation in petioles. Genetic crosses and promoter-swap complementation using a CAT3 promoter fragment indicate that reduced catalase activity in plant vasculature tissue, rather than total catalase dosage, determines suppression. In vitro, GSNO broke down in the presence of ferrous iron and hydrogen peroxide. Adding GSNO to this reaction reduced the hydroxyl radical signal. In petiole extracts, loss of CAT3 increased the hydroxyl radical signal only when GSNOR was functional. In GSNOR-deficient Drosophila melanogaster, reducing catalase activity lowered protein S-nitrosylation and improved survival after infection with Beauveria bassiana. These findings support a model in which hydroxyl radicals consume excess GSNO, limiting protein S-nitrosylation and preserving immunity when GSNOR activity is compromised.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.21.775953",
    "title": "Complete C4 biochemical pathway installation confers field yield gains in transgenic rice",
@@ -22,12 +88,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-27",
    "summary": {
-    "one_liner": "Engineering C4 photosynthesis into rice (Oryza sativa L.) offers a promising route to improving photosynthetic efficiency, water-use efficiency (WUE), and yield potential in this globally critical C3 cereal.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Engineering C4 photosynthesis into rice (Oryza sativa L.) offers a promising route to improving photosynthetic efficiency, water-use efficiency (WUE), and yield potential in this globally critical C3 cereal.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Engineering C4 photosynthesis into rice (Oryza sativa L.) offers a promising route to improving photosynthetic efficiency, water-use efficiency (WUE), and yield potential in this globally critical C3 cereal. We conducted a comprehensive physiological and agronomic characterisation of transgenic rice lines, which carry a complete C4 enzymatic complement (5s) with highly abundant NADP-dependent malic enzyme (NADP-ME) in bundle sheath chloroplasts (MEBS), relative to wildtype rice. 5sxMEBS plants produced up to 36% more seeds by weight than wildtype across two independent field seasons, accompanied by significant increases in plant height and shoot biomass. CO2 response curves revealed no measurable shift in CO2 compensation point in 5sxMEBS plants, indicating that the installed C4 biochemical pathway did not yet operate as a CO2 concentrating mechanism (CCM). However, transgenic lines exhibited faster stomatal opening kinetics and higher stomatal conductance during changes in irradiance. Faster stomatal opening kinetics resulted in lower intrinsic WUE under controlled conditions, yet time-integrated WUE inferred from carbon isotope discrimination ({delta}13C) was maintained under field conditions. Nitrogen-use efficiency, assessed through {delta}15N and leaf nitrogen content, was maintained at wildtype levels across all transgenic lines. These results indicated that faster stomatal regulation in 5sxMEBS plants provided improved biomass and grain yield. This work demonstrates that complete C4 pathway confers substantial agronomic benefit in rice under field conditions and identifies malate metabolism in guard cell as an important and previously underappreciated aspect in C4 engineering.",
    "source": "biorxiv"
@@ -49,12 +115,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-27",
    "summary": {
-    "one_liner": "Biofortification of staple food crops such as wheat (Triticum aestivum L.) with essential micronutrients including zinc (Zn) and iron (Fe) will contribute to future food and nutrition security for the human population.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Biofortification of staple food crops such as wheat (Triticum aestivum L.) with essential micronutrients including zinc (Zn) and iron (Fe) will contribute to future food and nutrition security for the human population.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Biofortification of staple food crops such as wheat (Triticum aestivum L.) with essential micronutrients including zinc (Zn) and iron (Fe) will contribute to future food and nutrition security for the human population. Agronomic biofortification strategies including fertiliser application, and plant associations with arbuscular mycorrhizal (AM) fungi, which can both increase Zn and Fe in staple crops. Nicotianamine synthase (NAS) enzymes play important roles in Zn and Fe chelation, uptake and transport in plants and their overexpression in cereals has been associated with enhanced grain micronutrient loading and, thus, genetic biofortification. Here, we investigated the interaction between the of constitutive expression of the rice OsNAS2 gene and AM fungal inoculation in wheat. Plants of two independent OsNAS2 constitutive expression (CE-OsNAS2) lines and two control genotypes; a wild type (WT) and null line; were inoculated with the AM fungus Rhizophagus irregularis and grown under low (5.5 mg/kg) or high (35 mg/kg) plant-available P concentrations. Root AM colonisation, plant growth, shoot P accumulation, grain mineral concentration, and grain in vitro Zn bioaccessibility were measured. The CE-OsNAS2 lines exhibited greater root AM colonisation in both P treatments, compared to WT and null controls. Grain Zn and P concentrations increased with AM colonisation in CE-OsNAS2 plants, yet grain Zn bioaccessibility decreased, likely due to elevated phytate accumulation. Grain Fe concentrations and bioaccessibility were unaffected by AM colonisation. Collectively these results show that OsNAS2 overexpression strengthens AM symbiosis and enhances grain Zn loading in wheat, but with trade-offs for grain nutritional quality.",
    "source": "biorxiv"
@@ -1621,64 +1687,6 @@
     "why": "The paper offers a list of candidate RHD6-linked genes as a resource for others studying root growth under combined stress, and points to HEC3 as a possible modulator. The text does not show how these findings would transfer to crops in real fields, and the HEC3 result rests on mutant root-hair measurements alone."
    },
    "abstract": "Phosphate deficiency and salinity can coincide, but how roots integrate the two stresses is poorly understood. Root hairs (RHs) elongate under low inorganic phosphate and are inhibited by salt. Screening {beta}-estradiol-inducible TRANSPLANTA lines for 18 RH-expressed transcription factors (TFs) in Arabidopsis (Arabidopsis thaliana), we found that induction of ROOT HAIR DEFECTIVE 6 (RHD6) maintained RH growth under combined low phosphate (5 {micro}M) and salt (100 mM NaCl), which inhibited wild-type RH growth. RNA sequencing of RHD6-induced roots under dual stress identified 1,811 differentially expressed genes. Up-regulated genes were enriched for RH differentiation, tip growth and cell wall organization; down-regulated genes were enriched for phenylpropanoid and suberin metabolism, hydrogen peroxide catabolism, photosynthesis and responses to wounding and jasmonic acid. Promoter motif scanning combined with ensemble co-expression analysis defined a core network of 396 candidate direct RHD6 targets, including 31 TFs. The TFs with the largest expression changes were HEC3, HEC1 and EIL4. In T-DNA insertion mutants, dual stress did not shorten hec3 RHs; eil4 and hec1 had shorter RHs on the control medium but no significant change in relative inhibition. These data provide a resource of RHD6-dependent genes and identify HEC3 as a modulator of the RH response to combined stress.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.25.769136",
-   "title": "The thylakoid K+ exchange antiporter KEA3 affects NPQ dynamics and growth in the green algae Chlamydomonas reinhardtii",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769136v1",
-   "authors": [
-    "Andree, I.",
-    "Wunder, T.",
-    "Käbe, S.",
-    "Atlantas, B.",
-    "Eirich, J.",
-    "Kunz, H.-H.",
-    "Finkemeier, I.",
-    "Buchert, F.",
-    "Armbruster, U."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.25.769136 v1",
-   "primary_category": "plant biology",
-   "date": "2026-11-27",
-   "summary": {
-    "ai": true,
-    "background": "- Photosynthesis: using light to fix CO2 into sugar, which needs a steady CO2 supply.\n- Nonphotochemical quenching (NPQ): a protective process that releases surplus light energy as heat so it does not damage the photosynthetic machinery.\n- qE (energy-dependent quenching): the fastest NPQ component, switched on when the thylakoid interior (lumen) becomes acidic.\n- Thylakoid: membrane inside chloroplasts where light reactions happen.\n- KEA3 antiporter: a membrane protein that exchanges potassium ions for protons, helping control acidity inside the thylakoid.\n- Low-CO2-induced (LCI) proteins: proteins a cell makes more of when carbon dioxide is scarce, used here as a marker of CO2 deficit.\n- Chlamydomonas reinhardtii: a standard single-celled green alga used as a lab model.",
-    "difficulty": "research-level",
-    "one_liner": "In the green alga Chlamydomonas reinhardtii, the thylakoid K+/H+ antiporter CrKEA3 is shown to help relax energy-dependent quenching (qE) in both light-to-dark transitions and in darkness, and its loss slows growth and raises low-CO2-induced protein levels.",
-    "plain": "Plants and algae capture sunlight for photosynthesis but must safely get rid of excess light energy, which they do by dissipating it as heat. This paper looks at a protein called KEA3, which helps switch off this heat-release protective system when light drops. The authors knocked out KEA3 in a single-celled green alga and found that the mutants kept the protective response switched on more strongly, grew more slowly at higher light, and showed signs that they were short of carbon dioxide.",
-    "why": "The text suggests KEA3 does more in algae than previously described for land plants, touching on how cells balance light and carbon dioxide. Its relevance to crop productivity is not addressed in the text, so any link to farming should be treated as speculative."
-   },
-   "abstract": "The highly variable environmental conditions that photosynthetic organism experience in nature require rapid and long-term acclimatory responses. Light and CO2 availability are tightly linked within the cell. When light intensity rises, CO2 fixation accelerates, causing intracellular CO2 to become limiting for photosynthesis. Nonphotochemical quenching (NPQ) mechanisms prevent over excitation of the photosynthetic electron transport chain and consequent damage by reactive oxygen species. Energy dependent quenching (qE) is the fastest NPQ component and responds to thylakoid lumen acidification, a consequence of photosynthesis limiting CO2 concentrations. In vascular plants, the thylakoid K/H antiporter KEA3 is required for qE downregulation after a high to low light transition, transiently enhancing photosynthetic quantum yield. Here, we demonstrate that the same holds for the unicellular green alga Chlamydomonas reinhardtii (Cr). Unlike vascular plants, CrKEA3 also contributes to qE relaxation in the dark and influences growth. The crkea3 mutants from higher light intensities, showed increased qE compared to the wild type (WT) background and grew more slowly. The growth reduction was accompanied by increased accumulation of low-CO2-induced (LCI) proteins, suggesting that crkea3 mutants experience a relative CO2 deficit. Our data suggest that KEA3 activity modulates multiple regulatory layers of photosynthesis in unicellular green algae, extending beyond the functions previously described for vascular plants.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.24.768977",
-   "title": "Whole-genome resequencing and indoor phenotyping resolve the genetic architecture of drought stress response in tepary bean",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768977v1",
-   "authors": [
-    "Srinivasan, A.",
-    "Yu, L.",
-    "Nichols, R.",
-    "Miller, E.",
-    "Voss, A.",
-    "Nelson, A. D. L.",
-    "Pauli, D.",
-    "Porch, T.",
-    "Julkowska, M. M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.24.768977 v1",
-   "primary_category": "plant biology",
-   "date": "2026-11-27",
-   "summary": {
-    "ai": true,
-    "background": "- Tepary bean (Phaseolus acutifolius) is a legume adapted to arid regions, related to common bean.\n- Resequencing: reading the genome of many individuals to find small DNA differences (SNPs, single-nucleotide polymorphisms).\n- Association mapping: testing which DNA differences statistically go with differences in a trait, to locate genomic regions (loci) that influence it.\n- Domestication: the process by which wild plants were selected over time for farming traits; cultivated and wild groups differ genetically.\n- Evapotranspiration: water lost from soil and leaves together; photosynthesis: the plant's process of making sugar from light.\n- Water-holding capacity: the share of water soil can hold; 10% represents drought, 60% well-watered in this study.\n- Rank-normalized: a statistical adjustment that makes measurements comparable across traits.\n- Candidate genes: genes located in a mapped region that might plausibly explain the trait, pending testing.",
-    "difficulty": "research-level",
-    "one_liner": "Whole-genome resequencing of 363 tepary bean accessions, combined with indoor drought and well-watered phenotyping of 282 of them, maps genetic loci for growth, water use and photosynthesis under drought versus control conditions.",
-    "plain": "Tepary bean is a legume that grows in dry climates, but scientists have not understood well which genes make it drought-tolerant. The team sequenced the genomes of 363 wild, weedy, cultivated and breeding lines and grew 282 of them for 14 days at either well-watered or very dry soil, measuring growth, water loss and photosynthesis. They then linked differences in the genetic code to differences in these traits.",
-    "why": "Crop breeders looking for drought resilience need to know which genetic regions control it, and this study points to specific regions and some candidate genes. The text reports that growth under drought and under well-watered conditions rests on separate genetic bases, and that the largest drought-linked locus lies in regions affected by domestication. Whether the candidate genes actually cause the effects is not shown here and would need follow-up experiments."
-   },
-   "abstract": "Tepary bean (Phaseolus acutifolius A. Gray) is an arid-adapted legume, whose drought resilience is widely reported but poorly resolved genetically. Here we resequenced 363 wild, weedy, cultivated and breeding accessions and recovered 6.9 million single-nucleotide polymorphisms (SNPs). We phenotyped 282 of the accessions for growth, evapotranspiration and photosynthesis over 14 days at 60% or 10% soil water-holding capacity. Cultivated and breeding lines grew roughly twice as fast as wild accessions, and the proportional reduction in growth under drought did not differ between these germplasm classes. Evapotranspiration separated the classes under full irrigation, but converged under drought, making it the most plastic trait we measured. Canopy density predicted how much water a plant used, but not how well it tolerated losing it. Association mapping across 104 rank-normalized measurements yielded 113 significant SNPs at 46 positions, which resolved to three drought and six control loci. Three drought loci corresponded to 98 of the 113 SNPs, with the largest one localized on chromosome 8. This locus separates wild from cultivated accessions, and resolves to no gene. Three of the eight remaining loci carry candidates whose interval, expression under drought and published mechanism agree: a cytokinin oxidase, a CIPK1-clade kinase and the antenna subunit LHCB5. The most structure-independent locus localizes to 26 kb but implicates genes with no published role in water relations. Growth under drought and control conditions therefore rest on separate genetic bases, and the variation with the largest effect under deficit lies in haplotypes affected by domestication.",
    "source": "biorxiv"
   }
  ]

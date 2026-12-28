@@ -1,7 +1,28 @@
 {
  "slug": "oncology",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.23.26370869",
+   "title": "Durability of survival benefit with daraxonrasib in metastatic pancreatic cancer: a secondary analysis of the RASolute 302 trial",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26370869v1",
+   "authors": [
+    "Barone-Adesi, F."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.23.26370869 v1",
+   "primary_category": "oncology",
+   "date": "2026-12-28",
+   "summary": {
+    "one_liner": "Results of the phase III randomized RASolute 302 trial showed substantial improvements with daraxonrasib compared with standard chemotherapy in both progression-free survival (PFS) and overall survival (OS) among patients with metastatic pancreatic ductal adenocarcinoma.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Results of the phase III randomized RASolute 302 trial showed substantial improvements with daraxonrasib compared with standard chemotherapy in both progression-free survival (PFS) and overall survival (OS) among patients with metastatic pancreatic ductal adenocarcinoma. Using publicly available data, we reconstructed individual patient data from the trial and conducted a secondary analysis to characterize the temporal dynamics of the treatment benefits. Evidence of a violation of the proportional hazards assumption was observed for both PFS (P = .0014) and OS (P = .0050). A clear attenuation of the relative benefit was observed after 4 and 8 months from randomization for PFS and OS, respectively, with hazard ratio estimates approaching unity during later follow-up. The difference in restricted mean survival time (RMST) for OS between the two treatment arms was 3.06 months (95% CI, 1.94 - 4.18) at 18 months of follow-up. These exploratory findings suggest that the medium- and long-term relative benefits associated with daraxonrasib may be less pronounced than initially anticipated. Analyses using the original individual patient data would be useful to assess the robustness of our results and further characterize the durability of the benefit associated with daraxonrasib.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.25.26371472",
    "title": "Survival and predictors of mortality among men with prostate cancer at a tertiary oncology centre in Lagos, Nigeria: a six-year retrospective cohort study",
@@ -14,12 +35,12 @@
    "primary_category": "oncology",
    "date": "2026-12-27",
    "summary": {
-    "one_liner": "Background.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background. Although prostate cancer is the most common malignancy in Nigeria, there are very few facility-level estimates of survival from Nigerian treatment centres. This study estimated overall survival and determined the factors associated with mortality in men treated for prostate cancer at a tertiary oncology centre in Lagos, Nigeria. Methods. A retrospective cohort design was used. The records of 1458 men were reviewed who were diagnosed with prostate cancer based on a biopsy from January 2019 to December 2024. Time to event was calculated as the time from diagnosis to death or last documented contact. 1,372 records had computable follow-up, while 86 records had dates that were not usable. Of these, 711 had a documented outcome status, and were included in the main analysis cohort; 661 of whom were untraced were analysed in a prespecified sensitivity analysis. The Kaplan-Meier method was used to estimate overall survival and log-rank test was used to compare the survival between treatment groups. Two Cox proportional hazards models were fit, one without adjustment and the other with adjustment for the other factors. Significance level used for the analyses was 5%. Results. The mean age of diagnosis was 65.1 (9.4) years. At presentation, 45.5% presented with Stage IV disease, 46.3% with bone metastasis, 66.9% with a PSA >20 ng/mL and 33.9% with ISUP grade group 5. In the main group, 167 deaths were recorded during a median follow-up period of 15.4 months. Overall survival was 90.4% at one year (95% CI 87.6-92.6), 83.4% at two years (79.6-86.5) and 73.4% at three years (68.3-77.8), with a median survival of 51.8 months (47.4-60.4). There was no significant difference in survival by surgery (p = 0.101), chemotherapy (p = 0.172), radiotherapy (p = 0.337) or hormonal therapy (p = 0.71). In the multivariable Cox model (n = 551, 104 deaths, concordance 0.766), four factors independently predicted mortality: bone metastasis, HR 3.99 (95% CI 2.42-6.57; p < 0.001); age per ten years, HR 1.45 (95% CI 1.17-1.79; p < 0.001); ISUP grade group per unit increase, HR 1.28 (95% CI 1.08-1.5; p = 0.003); and PSA per log unit, HR 1.19 (95% CI 1.06-1.34; p = 0.004). Two-year survival ranged from 49.8% to 89.9% in sensitivity analysis and hazard ratios remained unchanged with reasonable assumptions. Conclusions. Prostate cancer patients at this centre are advanced, high grade. No treatment modality was found to have an independent survival benefit, with bone metastasis, older age and higher grade and PSA found to be independent predictors of death, reflecting the allocation by disease severity rather than by protocol. Absolute survival rates are affected by incomplete ascertainment of outcomes and improved follow-up in the registry is essential for accurate monitoring of cancer services.",
    "source": "medrxiv"
@@ -1070,61 +1091,6 @@
     "why": "If validated, this could let routine tumor sequencing flag which patients might respond to ALT-targeted treatments, without a separate assay. The text does not report how well the classifier performs on independent samples or whether it has been tested clinically, so the practical value remains to be shown."
    },
    "abstract": "Alternative lengthening of telomeres (ALT) sustains replicative immortality in 10-15% of cancers, yet clinical detection remains limited by the lack of scalable assays and unreliable ATRX/DAXX genetic surrogates. We developed a machine learning classifier using off-target reads from the FDA-authorized MSK-IMPACT sequencing panel, trained against C-circle measurements, and mapped ALT across 78,709 tumors representing 81 cancer types. Predicted ALT prevalence varied by more than 40-fold across lineages, revealing previously unrecognized ALT-positive subsets in cancers traditionally considered ALT-negative. ATRX/DAXX genotype misclassified ALT in both directions, while ATRX helicase-domain missense variants emerged as an ALT-permissive class beyond truncation mutations. ALT was associated with RB1 loss, genomic instability, and lineage-specific patterns of metastasis and clinical outcome. This pan-cancer atlas establishes a scalable approach to identify ALT in routine tumor sequencing, enabling patient stratification for ALT-targeted therapies while providing a resource to study the genetic determinants and biology of this telomere maintenance mechanism.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.24.26368897",
-   "title": "Unmet Needs in NSCLC Care: Insights from Temporal Routes to Treatment",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.24.26368897v1",
-   "authors": [
-    "Abbas, M.",
-    "Bitton, N.",
-    "Sharma, R.",
-    "Arunachalam, A.",
-    "Santorelli, M. L.",
-    "Facktor, M. A.",
-    "Kirchner, H. L.",
-    "Simonelli, P. F.",
-    "EL-Manzalawy, Y."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.24.26368897 v1",
-   "primary_category": "oncology",
-   "date": "2026-11-27",
-   "summary": {
-    "ai": true,
-    "background": "- NSCLC (non-small cell lung cancer): the most common type of lung cancer.\n- LDCT (low-dose CT): a low-radiation scan used to screen high-risk people for lung cancer before symptoms appear.\n- Early-stage diagnosis: cancer found before it has spread, usually when treatment works best.\n- PCP (primary care provider): a patient's regular family or general doctor.\n- ED (emergency department): hospital emergency room.\n- Charlson index: a score for how many other serious health conditions a patient has; higher means more comorbidity.\n- K-means clustering: a statistical method that sorts records into groups with similar patterns.\n- Gap Statistic: a standard check used to choose how many groups the data should be split into.\n- n-gram encoding: turning a sequence of events into short overlapping chunks (single steps or pairs of steps) so patterns can be compared.\n- Retrospective cohort: a study that looks back at existing medical records for a defined group of patients.",
-    "difficulty": "intermediate",
-    "one_liner": "A retrospective cohort of 3,541 NSCLC patients treated in one health system (2012–2022) used sequence clustering of pre-treatment clinical events to identify four distinct routes to diagnosis and treatment, highlighting gaps in screening, primary care, and emergency-based presentation.",
-    "plain": "This study looks at the order and timing of medical steps people took before starting lung cancer treatment, such as scans, visits to family doctors and lung specialists, and emergency room trips. The researchers grouped patients by these patterns and found four common routes. The routes differed in how often cancer was caught early and how well patients did, which points to where care may be falling short.",
-    "why": "Finding out when and where patients first enter the system can show why cancers are caught late, which matters because lung cancer is a leading cause of cancer deaths. The text reports associations within one health system, so it does not show that the suggested interventions would work; that would need testing."
-   },
-   "abstract": "Background: Lung cancer remains the leading cause of cancer-related deaths worldwide. Analyzing the sequence and timing of clinical events before treatment can reveal barriers to early non-small cell lung cancer (NSCLC) diagnosis and care. Methods: We established a retrospective cohort of 3541 adult patients diagnosed between 2012 and 2022, and received all or part of their initial treatment within our health system. Sequences of pre-treatment clinical events including imaging, primary care provider (PCP) and lung specialist visits, Emergency Department (ED) presentation, diagnosis, and treatment type were encoded using 1-gram and 2-gram representations. K-means clustering, guided by the Gap Statistic method, determined the optimal pathway groups. Results: Four distinct care pathways were identified: (1) Low-Dose Computed Tomography (LDCT) Screening (n=215), with high LDCT use (98.6%) and early-stage diagnoses (67.0%), yielding the highest 5-year survival rate (72.1%). (2) Moderate Early-Stage Detection (MESD) (n=1236) showed the second-highest rate of early-stage diagnoses (53.2%) with minimal LDCT uptake (0.3%) and the lowest rate of primary care engagement (15.2%). (3) High Comorbidity Burden (HCB) (n=1200), with the highest Charlson index (5), low early-stage diagnosis (36.5%), and low LDCT referral rates (3%). (4) ED Presentation (EDP) (n=890), with frequent ED visits prior to diagnosis (65.5%), low LDCT referral (1.2%), and the lowest rate of early-stage detection (19.8%). Conclusion: Distinct routes revealed unmet needs, including limited LDCT screening, low primary care engagement in MESD, and barriers to early medical attention in the EDP group. Targeted interventions may enable early detection and improve survival.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.25.26368911",
-   "title": "Concurrent chemoradiotherapy combined with immunotherapy in locally advanced cervical cancer: an evaluation of efficacy",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368911v1",
-   "authors": [
-    "Xue, Y.",
-    "Hao, Y.",
-    "Shi, C.",
-    "Sun, X.",
-    "Li, K.",
-    "Li, J."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.25.26368911 v1",
-   "primary_category": "oncology",
-   "date": "2026-11-27",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "",
-    "one_liner": "A single-center retrospective cohort of 126 locally advanced cervical cancer patients comparing concurrent chemoradiotherapy with or without sintilimab, examining response, PFS/OS, and whether post-treatment CD8+ T-cell proportion or CA125 identifies who benefits.",
-    "plain": "This study looks at whether adding an immunotherapy drug, sintilimab, to the usual combined radiation and chemotherapy helps women with advanced cervical cancer that has spread locally. The researchers compared 60 patients who received the add-on with 66 who received standard treatment alone, all treated at one hospital. They reported better tumor shrinkage and longer progression-free and overall survival with the add-on, and suggested that a blood measure of immune cells may help identify who benefits most.</plain>\n<parameter name=\"why\">It adds to the evidence on combining immune checkpoint drugs with chemoradiotherapy for cervical cancer, and it raises the question of whether a simple blood test could guide treatment choice. Because the study is retrospective, from one center, and uses post-treatment markers, the findings are hypothesis-generating and would need confirmation in larger prospective trials.</plain>\n<parameter name=\"background\">- Cervical cancer: a cancer of the cervix; \"locally advanced\" means it has grown beyond the cervix into nearby tissue but not distant organs (FIGO stage IB3–IVA).\n- Concurrent chemoradiotherapy (CCRT): radiation and chemotherapy given at the same time.\n- Sintilimab: an immune checkpoint inhibitor, a drug that releases the immune system's brake so it can attack cancer cells.\n- CD8+ T cells: immune cells that can kill cancer cells; measured here as a share of white blood cells in the blood.\n- CA125: a protein in the blood often raised when tumors are large; used here as a marker of tumor burden.\n- RECIST 1.1: a standard set of rules for measuring whether tumors shrink on scans.\n- Progression-free survival (PFS) and overall survival (OS): time until cancer worsens, and time until death, respectively. Hazard ratio (HR) below 1 suggests lower risk in the group.\n- Retrospective cohort: patients' past records are analyzed rather than assigning treatments randomly, so differences may reflect factors other than the drug.</background>\n<parameter name=\"difficulty\">research-level",
-    "why": ""
-   },
-   "abstract": "Objective: This study examined whether adding sintilimab to standard treatment improves early tumor response and survival in locally advanced cervical cancer. We also determined how peripheral CD8+ T-cell counts and the tumor marker CA125 change from baseline to treatment completion, and whether these measures predict the benefit of combination therapy. Method: We enrolled 126 patients with locally advanced cervical cancer (LACC; FIGO 2018 stage IB3-IVA) treated at our institution between January 2023 and January 2025 in this single-center retrospective cohort. Sixty-six received standard concurrent chemoradiotherapy (CCRT), and 60 received CCRT plus sintilimab (200 mg intravenously every 3 weeks throughout the treatment course). Peripheral blood samples were obtained at baseline and at treatment completion to quantify CD4+ and CD8+ T-cell proportions and serum CA125 levels. Short-term response was assessed by RECIST version 1.1. Progression-free survival (PFS) and overall survival (OS) were estimated by the Kaplan-Meier method and compared between groups with the log-rank test. Independent prognostic factors were identified using Cox proportional hazards regression, and likelihood ratio tests examined interactions between immune markers and treatment assignment. Results: The objective response rate (ORR) was 81.67% with CCRT plus sintilimab versus 65.15% with CCRT alone (P = 0.045). Median progression-free survival (PFS) was 18.6 months in the combination group and 10.0 months in the CCRT group (log-rank P < 0.001). Median overall survival (OS) was not reached in the combination group but was 27.3 months in the CCRT group (log-rank P = 0.0027). After adjustment for age and BMI, combination therapy remained an independent favorable prognostic factor for both PFS (HR = 0.443, 95% CI: 0.290-0.678, P < 0.001) and OS (HR = 0.410, 95% CI: 0.230-0.731, P = 0.002). Stratification by the median post-treatment peripheral CD8+ T-cell proportion (24.48%) gave a median PFS of 19.9 months in the high-CD8+ group versus 12.4 months in the low-CD8+ group (HR = 0.63, 95% CI: 0.42-0.94, P = 0.022). CD8+ T-cell stratification showed a significant interaction with treatment assignment for OS (P = 0.012). Using the median post-treatment CA125 level (31.25 IU/mL), median PFS was 11.9 months in the high-CA125 group versus 19.4 months in the low-CA125 group (HR = 1.89, 95% CI: 1.26-2.83, P = 0.0017); unlike CD8+ stratification, however, CA125 showed no significant interaction with treatment for either PFS (P = 0.959) or OS (P = 0.569). Conclusion: In LACC, concurrent chemoradiotherapy combined with sintilimab improves objective response and is associated with longer PFS and OS. Patients with a higher post-treatment CD8+ T-cell proportion derive greater benefit from combination therapy, supporting its use as a stratification indicator of efficacy. CA125 mainly reflects tumor burden and overall prognosis rather than treatment benefit and is therefore unsuitable for selecting patients for immunotherapy.",
    "source": "medrxiv"
   }
  ]

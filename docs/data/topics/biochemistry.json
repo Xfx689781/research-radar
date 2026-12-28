@@ -1,7 +1,80 @@
 {
  "slug": "biochemistry",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.776187",
+   "title": "Reversible and covalent Bromo-dTAG heterodimerizers for chemical genetic exploration of induced proximity concepts",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776187v1",
+   "authors": [
+    "Spallek, R.",
+    "Izert-Nowakowska, M.",
+    "McLaughlin, C.",
+    "Paradela, L. S.",
+    "Montagna, S.",
+    "Pinto, A. L.",
+    "Berterame, F.",
+    "Zhao, J.-F.",
+    "Rodriguez-Rios, M.",
+    "Craigon, C.",
+    "Dorward, M.",
+    "Holmqvist, A.",
+    "Arnold, R. E.",
+    "Marsh, G. P.",
+    "Gil-Rivas, A.",
+    "Nakasone, M. A.",
+    "Cresser-Brown, J. O.",
+    "Maple, H. J.",
+    "Tarver, G. J.",
+    "Field, M. C.",
+    "Sheridan, M.",
+    "Saurin, A. T.",
+    "Ciulli, A.",
+    "Sapkota, G.",
+    "De Rycker, M.",
+    "Farnaby, W."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.776187 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-28",
+   "summary": {
+    "one_liner": "Chemical induced proximity (CIP) is now an integral part of the chemical biology repertoire.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Chemical induced proximity (CIP) is now an integral part of the chemical biology repertoire. When testing new CIP hypotheses, it is rarely clear at the outset which heterodimerizer design will productively recruit the proteins of interest, and this uncertainty stalls early proof-of-concept work. To address this, we generated a structurally diverse set of heterodimerizers targeting BromoTag, BromoCatch and dTAG recruitment tags, and profiled them head-to-head across a battery of biophysical and cellular assays. These compounds induce ternary complexes between tagged fusion proteins in mammalian cells and in the protozoan parasite Leishmania donovani, extending CIP to a system where genetic tools are limited. Many are also functionally active, driving targeted dephosphorylation of the transcription factor TFEB, with the extent of dephosphorylation and its phospho-site specificity depending on which phosphatase is recruited. Notably, using the BromoTag and BromoCatch tags interchangeably, we show that covalent recruitment of a single partner markedly enhances ternary complex formation in vitro and in cells. Guided by the combined dataset, we then nominated three compounds, named as BDPIC, BDPIC-Ar and BCPIC, to represent an essential toolkit and starting point for the community to test future CIP concepts.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.776189",
+   "title": "Elevated taurine reprograms glucose metabolism in ovarian cancer precursor cells",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776189v1",
+   "authors": [
+    "Hyde, E.",
+    "Polotaye, R. T.",
+    "Centeno, D.",
+    "Rubio, M. E. D.",
+    "Su, X.",
+    "Iwanicki, M.",
+    "McBride, M. J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.776189 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-28",
+   "summary": {
+    "one_liner": "Taurine, an abundant non-proteogenic amino sulfonic acid, is a broad regulator of cellular metabolism and has been implicated in tumor progression and multidrug resistance.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Taurine, an abundant non-proteogenic amino sulfonic acid, is a broad regulator of cellular metabolism and has been implicated in tumor progression and multidrug resistance. Ovarian tumors accumulate taurine, and modeling these concentrations in fallopian tube epithelial cells expressing mutant p53R175H (FNE-mp53) protects against cisplatin-induced DNA damage. Here, we show that cytoprotective taurine concentrations confer a distinct metabolic phenotype, altering pool sizes and flux through key drug resistance-promoting pathways. Stable isotope tracing revealed an absence of de novo taurine synthesis from cysteine, indicating that intracellular taurine pools are controlled by uptake from extracellular supply. This elevation in taurine reversed the increased flux of glutathione synthesis associated with cisplatin treatment, consistent with lowering cisplatin-induced oxidative stress and DNA damage. The increased taurine supply reduced glycolytic flux and redirected glucose carbons toward nucleotide synthesis, increasing capacity that could support DNA damage repair. Yet taurine did not alter sensitivity to the ferroptosis inducer RSL3, identifying ferroptosis induction as a potential means of overcoming taurine-driven resistance. These results define the metabolic consequences of a taurine-rich microenvironment in ovarian cancer and point to metabolic vulnerabilities of taurine-associated drug resistance.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.22.776049",
    "title": "Weak ligase-substrate complexes as templates for molecular glue discovery",
@@ -19,12 +92,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-27",
    "summary": {
-    "one_liner": "Molecular glue degraders induce proximity between target proteins and E3 ubiquitin ligases, yet their discovery remains largely empirical.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Molecular glue degraders induce proximity between target proteins and E3 ubiquitin ligases, yet their discovery remains largely empirical.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Molecular glue degraders induce proximity between target proteins and E3 ubiquitin ligases, yet their discovery remains largely empirical. Identifying compatible protein pairs and potential glue-binding sites without prior ligand information remains challenging. Here, we describe a structure-first strategy for molecular glue discovery based on identifying ligandable pockets within pre-existing protein-protein interfaces. We applied this approach to the interaction between the CRL4DCAF15 ubiquitin ligase and its substrate RBM39. Using cryo-electron microscopy, we determined structures of apo CRL4DCAF15 and its unliganded complex with RBM39 at 2.96 and 3.08 [A] resolution, respectively. Mild chemical crosslinking enabled structural characterisation of this weak and conformationally heterogeneous complex. Molecular dynamics simulations and pocket analysis identified a ligandable pocket at the DCAF15-RBM39 interface, which was targeted by virtual screening. Experimental evaluation of 149 selected compounds using a TR-FRET recruitment assay recovered E7820, a known RBM39-recruiting molecular glue. We also identified BZ-1, a chemically distinct compound with a weak, concentration-dependent TR-FRET response consistent with RBM39 recruitment. These findings demonstrate that an experimentally determined compound-free ligase-substrate complex can provide a template for molecular glue screening.",
    "source": "biorxiv"
@@ -53,12 +126,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-27",
    "summary": {
-    "one_liner": "Protein-protein interactions are the engines of molecular functions in cardiac tissue, such as contraction/relaxation, calcium homeostasis, and bioenergetics.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Protein-protein interactions are the engines of molecular functions in cardiac tissue, such as contraction/relaxation, calcium homeostasis, and bioenergetics.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Protein-protein interactions are the engines of molecular functions in cardiac tissue, such as contraction/relaxation, calcium homeostasis, and bioenergetics. State-of-the-art methods to identify these interactions include complexome profiling (CP) and large-scale crosslinking mass spectrometry (XL-MS). However, the false-positive rates associated with individual methods increase the risk of unsuccessful downstream biochemical validation, thereby limiting scientific progress. Systematically cross-validating CP and XL-MS is a promising strategy to detect protein networks de novo. Here, we introduce SIMUV (Serial Integration and Mutual Validation), a systematic approach to generate robust protein networks by combining these orthogonal methods through serial false discovery-controlled integration. Using adult mouse cardiac tissue as a test case, we first developed an ex vivo XL-MS protocol employing two homobifunctional crosslinkers, disuccinimidyl sulfoxide (DSSO) and bis(sulfosuccinimidyl) suberate (BS3), with crosslinked peptides identified by data-dependent acquisition mass spectrometry. In parallel, we performed CP using near native separation of protein complexes by size-exclusion chromatography and detection by data-independent acquisition mass spectrometry. By applying our SIMUV approach, we generated a proximity network comprising 185 nodes and 140 edges, highlighting a novel putative interaction between sarcoplasmic/endoplasmic reticulum Ca2+-ATPase 2a (SERCA2a) and von Willebrand factor A domain-containing protein 8 (VWA8) at the interface of mitochondria and the sarcoplasmic reticulum (SR). This association was supported by convergent evidence from XL-MS, CP, co-immunoprecipitation (Co-IP), and confocal microscopy, with consistent coelution profiles observed in left and right ventricular cardiomyocytes. Together, our findings establish SIMUV as a versatile framework for detection of high-confidence interactomics de novo, and provide novel insight into the structural organization of mitochondria-SR contact sites.",
    "source": "biorxiv"
@@ -1605,60 +1678,6 @@
     "why": "The work suggests these magnesium transporters matter for parasite biology and may be useful targets for new antimalarial drugs, though the text only points to this as a candidate idea and does not test a drug. Its link to actual treatment is not shown here."
    },
    "abstract": "Magnesium (Mg{superscript 2}?) homeostasis is essential for parasite survival, yet its transport mechanisms in Plasmodium falciparum remain poorly defined. CorA-family Mg2+ transporters are established targets of cation hexaammines in bacteria, providing a pharmacological approach to investigate CorA-like proteins in malaria parasites. Cation hexaammines exhibited parasiticidal activities, and Co(III)Hex selection yielded a resistant parasite line with an approximately seven-fold increase in IC50 and a substantial growth defect. No coding mutations were detected in PfMIT1, PfMIT2, or PfMIT3; instead, resistance was associated with reduced PfMIT1 and PfMIT2 transcript expression levels. Structural analyses revealed conserved CorA features, including the GMN motif and two C-terminal transmembrane helices. PfMIT1 localized to both the apicoplast and mitochondrion, whereas PfMIT2 and PfMIT3 localized predominantly to the apicoplast. Membrane fractionation further demonstrated distinct membrane-associated states among the three proteins. Collectively, these findings implicate CorA-like Mg{superscript 2}? transporters in parasite biology and identify PfMIT proteins as candidates for antimalarial target development.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.25.769289",
-   "title": "Structure-guided discovery of zinc enzymes and prediction of acetophenone reduction activity",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769289v1",
-   "authors": [
-    "Xu, Q.",
-    "Zhou, Y.",
-    "Han, Y.",
-    "Liu, Z.",
-    "Lu, D."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.25.769289 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-11-27",
-   "summary": {
-    "ai": true,
-    "background": "- Enzymes are proteins that speed up chemical reactions; a metal atom at the active site can do the chemistry.\n- Artificial metalloenzymes are proteins with a metal added or placed in them to catalyse reactions they do not normally do.\n- Zn-His motif: a zinc atom held in place by histidine amino acids.\n- Protein Data Bank (PDB): a public archive of experimentally determined protein structures. AlphaFold: an AI tool that predicts protein structures from sequence.\n- Asymmetric reduction: adding hydrogen to a molecule so that one of two mirror-image forms is favoured.\n- Phenylsilane: the hydrogen source used in the reaction. Apparent yield: the amount of product observed relative to the maximum possible.\n- Small-sample machine learning: training models on limited data; feature ablation means removing feature groups to see which ones matter.",
-    "difficulty": "research-level",
-    "one_liner": "The paper uses structure-guided mining of Zn-His protein structures and AlphaFold predictions, experimental assays of 25 candidates, and small-sample machine learning to find and predict zinc enzymes that reduce acetophenone with phenylsilane.",
-    "plain": "Researchers wanted to find natural proteins that can carry out a chemical reaction they do not normally perform, using a zinc atom as the active metal center. They searched a large protein structure database for zinc-binding sites, grouped 2,660 candidate sequences into 200 structural clusters, and tested 25 samples on a model reaction that turns acetophenone into a reduced alcohol. Eight samples passed a 10% yield threshold, and a machine-learning model trained on a more diverse set of examples recalled active samples better on the test data.",
-    "why": "It offers a way to pick candidate enzyme scaffolds from structural data rather than testing them blindly, which may help in designing enzymes for new reactions. The text reports only one model reaction and a small set of assays, so how far the approach generalises is not shown here."
-   },
-   "abstract": "Advances in artificial metalloenzyme design have expanded the range of reactions accessible to enzymes, yet the diversity of available scaffolds remains limited. Experimental activity data for individual non-native reactions are scarce, making it difficult to establish how the environment around a metal center shapes catalysis across scaffolds. Using phenylsilane-driven asymmetric reduction of acetophenone as a model reaction, we developed a workflow that combines structure-guided mining, experimental activity assays, and small-sample machine learning. We used the Zn-His coordination motif to mine experimental Protein Data Bank structures and AlphaFold predictions and grouped 2,660 candidate sequences into 200 structural clusters. Of 25 samples assayed, eight met the 10% apparent-yield threshold, including the positive enzymatic control. To evaluate small-sample learning, we assembled literature-derived training sets that differed in scaffold diversity. Training on the larger, more diverse dataset substantially improved recall on the experimental test set. Feature ablation identified contributions from pocket and tunnel geometry, hydrophobicity and solvent exposure, and local packing and metal coordination. These results provide a basis for discovering natural enzyme scaffolds with non-native activities from structural data.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.24.768724",
-   "title": "Identification of Functional NOD2-Specific Aptamers Using APT-SNAP Microarrays to Screen Zebrafish Nod-like Receptors",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768724v1",
-   "authors": [
-    "Messa, P. E.",
-    "Pearson, K. S.",
-    "Conti, B. J.",
-    "Vogt, D. T.",
-    "Nicol, N. R.",
-    "Kumar, V.",
-    "Ozers, E. S.",
-    "Warren, C. L.",
-    "Ozers, M. S."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.24.768724 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-11-27",
-   "summary": {
-    "ai": true,
-    "background": "- NOD-like receptors (NLRs) are proteins inside cells that sense signs of microbes or tissue damage and trigger immune responses.\n- Antibodies are proteins that bind specific targets and are used as detection tools in labs; many do not work well for some proteins.\n- Aptamers are short single-stranded DNA or RNA sequences that fold into shapes that bind a target, serving as an antibody-like alternative.\n- A microarray is a glass or chip surface carrying thousands of different spots, here used to test many aptamers at once.\n- Zebrafish are a common model organism for studying the immune system.\n- Biolayer interferometry (BLI) measures how strongly and how fast a molecule binds a target; pull-downs use a bait to fish out binding partners; ELASA is an enzyme-linked assay similar to ELISA but with aptamers.\n- Affinity means how tightly a binder holds its target.",
-    "difficulty": "intermediate",
-    "one_liner": "The paper reports DNA aptamers, identified with the APT-SNAP high-density microarray, that bind zebrafish NOD2 and other zebrafish NOD-like receptors, and validates the lead NOD2 binders with ELASA, pull-down, biolayer interferometry and fluorescence microscopy.",
-    "plain": "Researchers wanted reliable tools to detect a family of immune sensor proteins in zebrafish, a small fish widely used in immunology, because commercial antibodies for these proteins were not working well. They used a method that screens large arrays of short DNA strands to find ones that stick to these proteins, and selected candidates that bind a protein called NOD2. Several tests indicated that the lead DNA binders grab zebrafish NOD2 tightly and specifically.",
-    "why": "Good detection reagents are a bottleneck for studying immune signaling, which is linked to inflammatory diseases and cancers, and the authors suggest the same approach could help with other hard-to-target proteins. The text does not show any disease or clinical application, so the broader value remains a proposal rather than a demonstrated result."
-   },
-   "abstract": "NOD-like receptors (NLRs) are intracellular immune sensors that monitor for pathogen- and damage-associated molecular patterns (PAMPs, DAMPs) and initiate innate immune signaling pathways upon detection. Dysregulation of NLR signaling contributes to numerous inflammatory diseases and cancers, yet mechanistic studies of NLR proteins are limited by the availability of reliable detection reagents, particularly in emerging model organisms such as zebrafish (Danio rerio). Although zebrafish provide a powerful system for studying innate immunity, few validated antibodies exist for zebrafish NLR proteins. Here, we describe the development of aptamer-based detection reagents targeting zebrafish NLRs using the APT-SNAP platform, a high-density aptamer microarray technology that enables rapid identification of protein-binding nucleic acid ligands. Using this approach, we identified multiple DNA aptamers that bind zebrafish NLR proteins and selected candidates targeting NOD2 for further characterization. Orthogonal validation assays, which include enzyme-linked apta-sorbent assays (ELASAs), pull-downs, biolayer interferometry (BLI), and fluorescence microscopy, confirmed that the lead aptamers bind zebrafish NOD2 with high affinity and specificity, and function effectively in biochemical and cellular assays. These results demonstrate that APT-SNAP generated validated, native-state affinity reagents for a zebrafish immune protein where commercial antibodies failed, providing new molecular tools for investigating NLR biology in zebrafish. More broadly, this strategy establishes a generalizable approach for generating affinity reagents against challenging protein targets that lack reliable antibodies.",
    "source": "biorxiv"
   }
  ]

@@ -1,7 +1,77 @@
 {
  "slug": "infectious-diseases",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.26.26371505",
+   "title": "Estimating the Potential Impact of Shigella Vaccines on Moderate-to-Severe Diarrhea and Linear Growth Among Children Under Five in Kenya, Mali, and The Gambia: A Multi-Cohort Counterfactual Simulation Study",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.26.26371505v1",
+   "authors": [
+    "Ogwel, B.",
+    "Awuor, A. O.",
+    "Onyando, B. O.",
+    "Hossain, J.",
+    "Tapia, M. D.",
+    "Brennhofer, S. A.",
+    "Sow, S.",
+    "Kotloff, K. L.",
+    "Pavlinac, P.",
+    "Omore, R.",
+    "Rogawski McQuade, E."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.26.26371505 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-28",
+   "summary": {
+    "one_liner": "Background: Although several Shigella vaccine candidates are in clinical development, evidence on their potential population level impact, particularly on child growth, remains limited.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background: Although several Shigella vaccine candidates are in clinical development, evidence on their potential population level impact, particularly on child growth, remains limited. We estimated the potential impact of hypothetical Shigella vaccines on moderate to severe diarrhea (MSD) and growth outcomes among children under five in Kenya, Mali, and The Gambia. Methods: We conducted a Monte Carlo counterfactual simulation using individual-level data from 9,487 children enrolled in the Global Enteric Multicenter Study (2007:2011), the Vaccine Impact on Diarrhea in Africa (2015:2018), and Enterics for Global Health Shigella Study (2022:2024). A hypothetical two-dose vaccine, administered at 6 and 9 months, was modelled with mean efficacy of 60%, with protection beginning 14 days after the second dose. The primary scenario assumed 100% coverage. We estimated absolute and relative reductions in all cause MSD, Shigella attributable, and severe Shigella attributable MSD. Potential effects on height-for-age z-score (HAZ) /length-for-age z-score (LAZ) and stunting were also assessed. Sensitivity analyses examined alternative assumptions for efficacy, coverage, vaccination timing, and severity attenuation. Results: Under the primary scenario, all-cause MSD incidence decreased from 3.39 to 2.89 episodes per 100 child-years, a reduction of 14.69% (95% simulation interval [SI]: 8.70,19.88). Shigella-attributable MSD declined from 0.84 to 0.0.34 episodes per 100 child-years, corresponding to a 59.62% reduction (95% SI: 35.39,80.52). Shigella-attributable severe MSD decreased from 0.15 to 0.05 episodes per 100 child-years, a 67.26% reduction (95% SI: 37.54,87.61). The largest absolute reductions generally occurred among children aged 12_23 months. Site-specific relative reductions in Shigella-attributable MSD were comparable (approximately 56 to 57%), although absolute benefits varied with largest reductions reported in The Gambia. Mean HAZ remained unchanged, while stunting prevalence decreased marginally from 26.17% to 26.04%. Vaccine impact was sensitive to efficacy, coverage, and vaccination timing; reducing efficacy to 40% or coverage to 60% attenuated the projected reductions. Conclusion: A Shigella vaccine could substantially reduce Shigella-attributable and severe diarrheal morbidity, with additional benefits for all-cause MSD. However, meaningful population-level impact will depend on vaccine efficacy and timely, high-coverage delivery. Short-term growth benefits are likely to be limited, supporting integration of vaccination with broader child nutrition and infection-prevention interventions. These findings provide country-specific evidence to inform future vaccine development and introduction strategies.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.23.26371033",
+   "title": "Novel F-type tailocin in pediatric bloodstream isolates of Pseudomonas aeruginosa selectively kills a globally disseminated high-risk clone",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371033v1",
+   "authors": [
+    "Sarkar, H.",
+    "Tabassum, N.",
+    "Das, D. C.",
+    "Karim, M. D.",
+    "Tanmoy, A. M.",
+    "Saha Raju, R.",
+    "Rahman, H.",
+    "Nahar, S.",
+    "Hasanuzzaman, M.",
+    "Islam, M. S.",
+    "Shirin, M.",
+    "Mobarak, R.",
+    "Islam, M. M. Z.",
+    "Hoque, M. M.",
+    "Hossain, M. M.",
+    "Ahmed, A. N. U.",
+    "Saha, S. K.",
+    "Hooda, Y.",
+    "Saha, S."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.23.26371033 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-28",
+   "summary": {
+    "one_liner": "Pseudomonas aeruginosa is a major cause of difficult-to-treat infection because of intrinsic and acquired antimicrobial resistance and the global spread of high-risk clones, such as ST235.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Pseudomonas aeruginosa is a major cause of difficult-to-treat infection because of intrinsic and acquired antimicrobial resistance and the global spread of high-risk clones, such as ST235. As treatment options narrow, alternative strategies such as phages and phage-tail-like bacteriocins, also known as tailocins, are being explored. Tailocins are phage-derived protein complexes that kill bacteria with high specificity but, unlike phages, do not replicate in the target cell. In P. aeruginosa, tailocins occur as contractile R-types and noncontractile F-types and are encoded in almost every genome sequenced to date. However, their diversity and activity against invasive clinical isolates remain poorly understood, particularly in low- and middle-income settings. Here, we analyzed 48 bloodstream isolates of P. aeruginosa collected from children treated at four hospitals in Bangladesh between 2010 and 2021. Whole-genome sequencing revealed a diverse population structure with 35 sequence types, including six high-risk clones and nine multidrug-resistant isolates, and showed that all isolates encoded at least one tailocin, including three previously undescribed F-type tailocins designated F13, F14, and F15 here. These were mosaic variants, with divergence concentrated in predicted specificity regions. Functional testing of induced lysates against all 35 circulating sequence types revealed distinct killing spectra, and a cocktail of three tailocins (R1, F2, and F10) was predicted to kill 31 of the 35 STs. Notably, F2 and F13 killed all six ST235 isolates, the predominant multidrug-resistant clone in this collection. These findings expand current understanding of tailocin diversity in clinical P. aeruginosa and identify a novel F-type tailocin with strong activity against ST235.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.23.26371270",
    "title": "Blood-stage malaria vaccine candidate R78C+RH5.1/Matrix-M in healthy UK adults; an open-label, non-randomised, first-in-human, single-centre, phase 1a trial",
@@ -55,12 +125,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-27",
    "summary": {
-    "one_liner": "Background An effective vaccine against the blood-stage of Plasmodium falciparum (Pf), if combined with the licensed pre-erythrocytic vaccines, may improve protection against clinical malaria and reduce severe disease.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background An effective vaccine against the blood-stage of Plasmodium falciparum (Pf), if combined with the licensed pre-erythrocytic vaccines, may improve protection against clinical malaria and reduce severe disease.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background An effective vaccine against the blood-stage of Plasmodium falciparum (Pf), if combined with the licensed pre-erythrocytic vaccines, may improve protection against clinical malaria and reduce severe disease. RH5.1/Matrix-M is the most advanced blood-stage vaccine clinically, giving partial efficacy against clinical malaria in African children in a Phase 2b trial. R78C, a novel blood-stage vaccine candidate, given alone or in combination with RH5.1 and formulated with the Matrix-M(R) adjuvant, is now being assessed for safety and immunogenicity in a first-in-human trial, following promising pre-clinical evaluation. Methods We conducted a non-randomised, open-label, Phase 1a, single-centre UK trial of R78C and/or RH5.1/Matrix-M. We recruited healthy, malaria-naive adults (18-45 years) to receive one of: i) 10 g R78C in a 0-1-6-month regimen (\"Delayed R78C\"); ii) 10g R78C + 10 g RH5.1 in a 0-1-6-month regimen (\"Delayed R78C+RH5.1\"); iii) 10 g RH5.1 in a 0-1-2-month regimen (\"Monthly RH5.1\"); or iv) 10 g R78C + 10 g RH5.1 at 0 and 1 months, followed by 10 g R78C at 6 months and 10 g RH5.1 at 7 months (\"Delayed, split R78C+RH5.1\"). All doses were given with 50 g Matrix-M(R) adjuvant. Primary safety outcomes were solicited and unsolicited adverse events after each vaccination, and serious adverse events during the study period. The secondary immunogenicity outcome measures were the serum antibody (ELISA) response to each antigen and the percentage in vitro growth inhibition activity (GIA) using purified total IgG. All participants receiving at least one dose of vaccine were included in the primary analyses. This trial is registered at ClinicalTrials.gov, NCT05385471, and is now complete. Findings Between Feb 1, 2023, and Dec 7, 2023, we recruited 33 adults (eight per group plus one replacement participant in the final group). 32/33 (97%) participants completed the vaccination series and 30/33 (91%) completed 6-18 months of follow-up following the final vaccination. Vaccinations were well-tolerated across all groups, with no serious adverse events during the trial. Antigen-specific serum IgG antibody responses were induced by vaccination and purified total IgG showed in vitro GIA against both laboratory-adapted Pf and field isolates. Participants vaccinated with a delayed third dose regimen of R78C+RH5.1/Matrix-M demonstrated significantly higher GIA compared to R78C or RH5.1 alone. Interpretation R78C, given alone or in combination with RH5.1, with Matrix-M(R) adjuvant shows an acceptable safety profile in malaria-naive adults. The delayed combination R78C+RH5.1 groups give the highest GIA in this study, higher than either vaccine given alone, with 6/16 (38%) participants exceeding the level of GIA associated with protection in non-human primate challenge studies. This is the highest GIA reported in UK adults to-date. GIA was also maintained against genetically diverse field isolates. These data strongly support onward assessment of R78C+RH5.1/Matrix-M in malaria-exposed individuals as part of a multi-stage malaria vaccination strategy. Funding OptiMalVax, an EC Horizon 2020 project, the National Institute for Health and Care Research Oxford Biomedical Research Centre, the Division of Intramural Research, National Institute of Allergy and Infectious Diseases.",
    "source": "medrxiv"
@@ -78,12 +148,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-27",
    "summary": {
-    "one_liner": "Background.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background. Forecasts of Lassa fever a few weeks ahead could help health teams position beds, staff and supplies, but conventional forecasting needs statistical skills that many teams lack. We tested whether Chronos-3, a free pretrained model used with no local training, could close this gap. Methods. We used Nigeria Centre for Disease Control and Prevention weekly confirmed cases from January 2020 to November 2026 (358 weeks): nationally, for four high-burden states and for the remaining states combined. Over 199 past weeks, we forecast 1 to 4 weeks ahead from earlier cases only, comparing Chronos-3 with repeating last week's count and four statistical models. Results. Chronos-3 was more accurate than both repeating last week's count and a fixed seasonal ARIMA model in all six series, cutting forecast error by 22 to 40% and 7 to 15% respectively (the latter significant nationally and in Ondo, Bauchi and Taraba). It rivalled even the best statistical model for each series, chosen with unrealistic hindsight: its error ranged from 14% lower to 3% higher. In Bauchi, where cases rose from 52 in 2020 to 297 in 2025, it beat every statistical approach. Its main weakness was in waning outbreaks, where it was less accurate than the best statistical model in five of six series. Conclusion. Without local model-building or licence fees, a free tool produced Lassa fever forecasts that compete with the best conventional models. This puts early-warning forecasting within reach of state and hospital teams in Nigeria. Real-time testing, especially as outbreaks decline, is the next step.",
    "source": "medrxiv"
@@ -1733,82 +1803,6 @@
     "why": "The paper suggests that typhoid spreads substantially in this area without being picked up by clinical surveillance, which bears on whether a typhoid vaccine should be introduced there. The authors note that seroincidence also counts mild and asymptomatic infections, so it cannot be directly matched to the WHO clinical thresholds used for vaccine decisions.</why>\n<parameter name=\"background\">- Typhoidal Salmonella: bacteria (mainly Salmonella Typhi and Paratyphi) that cause typhoid fever.\n- Serosurvey: testing blood samples for antibodies to learn who has been infected, rather than counting sick patients.\n- Seroincidence: estimated rate of new infections over time, inferred from antibody levels and how fast they fade after infection.\n- HlyE IgA: an antibody response to a bacterial protein (haemolysin E) used as a marker of recent typhoid infection.\n- Dried blood spots (DBS): blood dried onto paper, easy to collect and transport in field surveys.\n- Person-years: a unit combining number of people and years observed, so rates can be compared.\n- Typhoid conjugate vaccine (TCV): a vaccine the WHO recommends for areas with high typhoid burden.\n- The study is one area, a single survey, and the authors note limits of interpreting seroincidence against clinical thresholds.</background>\n<parameter name=\"difficulty\">research-level"
    },
    "abstract": "Background: The Democratic Republic of the Congo (DRC) lacks population-based estimates of the incidence of typhoidal Salmonella infection, despite clinical and mortality evidence of a high burden, and has yet to introduce typhoid conjugate vaccine (TCV). We estimated seroincidence in conflict-affected Angumu Health Zone, Ituri Province. Methods: We conducted a cross-sectional serosurvey across 14 health areas within an operational malaria intervention survey in April-May 2024. Seroincidence was estimated from IgA responses to haemolysin E (HlyE) in dried blood spots (DBS) with models of post-infection antibody decay. Seropositivity was the proportion of participants with HlyE IgA at or above a cut-off indicating recent infection. Estimates were weighted by intervention-zone population. Findings: We included 2586 participants from 582 households. Overall IgA seroincidence was 25 infections per 1000 person-years (95% CI 22-29), peaking in children younger than 2 years (91, 95% CI 46-180) and exceeding 20 per 1000 person-years in every older age group. The differences in age-standardised seroincidence by sex (28 in male and 22 in female participants, p=0.051) and by self-reported typhoid history among participants aged 5 years or older (p>0.99) were not statistically significant. HlyE IgA seropositivity was 3.1% (95% CI 2.4-4.0), with smoothed seropositivity ranging from 2.4% to 7.2% across the study area. Interpretation: These findings indicate substantial typhoidal Salmonella transmission in Angumu that clinical surveillance alone could not detect. Among children, seroincidence was higher than in serosurveys in Nepal but lower than in Bangladesh and Pakistan, and among adults it was lower than in all three. Because seroincidence includes mild and asymptomatic infections, it cannot be mapped directly onto WHO clinical-incidence thresholds for TCV introduction. Integrating DBS serosurveillance into an existing household survey was operationally feasible. These findings support consideration of targeted TCV introduction in similarly under-surveilled, high-transmission settings in eastern DRC. Funding: Medecins Sans Frontieres, Operational Centre Geneva.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.25.26368672",
-   "title": "Evolutionary and transmission dynamics of vaccine-derived poliovirus serotype 2 (cVDPV2) outbreaks in the Horn of Africa region",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368672v1",
-   "authors": [
-    "Owuor, D. C.",
-    "Cheruiyot, C. K.",
-    "Onyango, M.",
-    "Ombija, S. O.",
-    "Barmasai, S.",
-    "Nzunza, R.",
-    "Hassan, J.",
-    "Ali, S.",
-    "Chepkurui, A.",
-    "Ndunge, A.",
-    "Komen, E.",
-    "Mwangi, B.",
-    "Oswago, L. O.",
-    "Kipchirchir, C.",
-    "Gathenji, C.",
-    "Kipterer, J.",
-    "Mwanza, M. N.",
-    "Touray, K.",
-    "Ali, A.",
-    "Mdodo, R.",
-    "Khamadi, S. A.",
-    "Borus, P."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.25.26368672 v1",
-   "primary_category": "infectious diseases",
-   "date": "2026-11-27",
-   "summary": {
-    "ai": true,
-    "background": "- Polio: a viral disease that can cause paralysis; eradication relies on vaccination.\n- Serotypes: poliovirus comes in three types (1, 2, 3); type 2 wild virus has already been eradicated.\n- cVDPV2: circulating vaccine-derived poliovirus type 2, which arises when the weakened oral vaccine virus mutates and spreads in under-immunised populations.\n- VP1 gene: a part of the virus genome commonly sequenced to track its lineage.\n- Phylogeographic analysis: a method that combines genetic family trees with geographic locations to infer where a virus came from and how it travelled.\n- SOM-BAN-1: a named lineage of the virus within the broader type 2 family tree.\n- WHO AFRO / EMRO / EURO: World Health Organization regional offices (Africa, Eastern Mediterranean, Europe).",
-    "difficulty": "research-level",
-    "one_liner": "A phylogeographic analysis of 234 full-length VP1 sequences from clinical and environmental surveillance in three WHO AFRO countries and one EMRO country (2017–2025) traces the origins and spread of SOM-BAN-1 lineage circulating vaccine-derived poliovirus type 2 (cVDPV2) in the Horn of Africa, pointing to Somalia as the likely origin.",
-    "plain": "Vaccine-derived polio is a form of polio that has mutated from the weakened oral vaccine strain and begun spreading in communities with low immunity. This paper looks at a version of it, type 2, circulating in the Horn of Africa, and uses the genetic sequences of viruses collected from patients and sewage-type environmental samples to reconstruct where the outbreaks came from and how they moved between countries. The authors report that the virus appears to have originated in Somalia and then seeded outbreaks in neighbouring countries, with multiple separate transmission chains.",
-    "why": "Understanding how an outbreak moves between countries can show where response and vaccination efforts fell short, and the authors suggest regular sequence updates could help guide timelier responses. The text describes the findings as supporting evidence rather than definitive proof, and the link to real-world response decisions is the authors' suggestion, not something tested here."
-   },
-   "abstract": "The poliovirus eradication campaign by the Global Polio Eradication Initiative (GPEI) has resulted in the eradication of wild poliovirus (WPV) serotypes two (WPV2) and three (WPV3) and limited transmission of serotype one (WPV1) in two countries. However, increased emergence of circulating vaccine-derived poliovirus (cVDPV) outbreaks and continued circulation of WPV1 poses a continuous threat of international spread. Recently, cVDPV serotype 2 (cVDPV2) isolates from environmental samples in five World Health Organization (WHO) European Region (EURO) countries were genetically linked to cVDPV2 originating in Nigeria. We utilized phylogeographic methods to infer the origins and geographic spread cVDPV2 poliovirus in WHO African Region (AFRO) Horn of Africa using 234 full-length VP1 gene sequences from three WHO AFRO and one WHO Eastern Mediterranean Region (EMRO) countries collected through clinical and environmental surveillance between 2017 and 2025. cVDPV2 outbreak strains from different countries in the Horn of Africa spanned the overall SOM-BAN-1 phylogeny, reflecting multiple introductions into the region, with strains harboring unique nucleotide mutations and amino acid substitutions. Phylogeographic analyses revealed SOM-BAN-1 origins from Somalia, with subsequent spread to other Horn of African countries and subsequent seeding of cVDPV2 outbreaks from other countries in the region, but with phylogenetic predominance of Somalia. The cVDPV2 transmission dynamics in the region were characterized by circulation of multiple chains of transmission in multiple countries, with poliovirus spread characterized by localized evolution and regionally linked chains of transmission. Stronger evidence for SOM-BAN-1 origins from Somalia was observed, with multiple chains of transmission observed in multiple sub-national locations, supporting the important role played by the country in the predominance and persistence of cVDPV2 in Horn of Africa region. The spread of cVDPV2 outside the country of first detection, with further international spread, reveals gaps in the effectiveness and timeliness of outbreak responses. Therefore, regular updates of poliovirus surveillance sequence data using phylogeographic tools may provide insights into changes in poliovirus epidemiology, which can in turn guide the implementation of timely outbreak response and more strategic and effective vaccination campaigns. The analyses may be particularly relevant to understand the evolutionary and transmission dynamics of ongoing cVDPV outbreaks in AFRO, halting ongoing transmissions in AFRO and recent spread to other regions, achieving the GPEIs efforts of a poliovirus-free world.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.22.26368705",
-   "title": "Safety and microbiological activity of a combined phage cocktail in persons with cystic fibrosis colonized with Achromobacter: Study protocol for a phase 1, investigator-initiated, randomized clinical trial.",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.22.26368705v1",
-   "authors": [
-    "Massey, J.",
-    "Hughes Kramer, K.",
-    "Snook Barrett, S.",
-    "Bishop, B.",
-    "Rothenberger, S.",
-    "Aslam, S.",
-    "Silveira, F.",
-    "Pilewski, J.",
-    "Robinson, K.",
-    "Zemke, A.",
-    "Shields, R. K.",
-    "Stellfox, M.",
-    "Van Tyne, D.",
-    "Haidar, G."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.22.26368705 v1",
-   "primary_category": "infectious diseases",
-   "date": "2026-11-27",
-   "summary": {
-    "ai": true,
-    "background": "- Cystic fibrosis is an inherited condition that causes thick mucus and chronic lung infections.\n- Achromobacter is a group of Gram-negative bacteria (a bacterial category with a protective outer membrane) that often resists many antibiotics.\n- Bacteriophages (phages) are viruses that infect and kill specific bacteria; \"obligately lytic\" means they always kill the cell rather than living quietly inside it.\n- A phase 1 trial is an early-stage study focused mainly on safety and how a treatment behaves in the body, not on whether it works.\n- Pharmacokinetics means how a drug is absorbed, spread, and cleared from the body.\n- FEV1 is a standard breathing test measuring how much air a person can forcefully exhale in one second.\n- The primary safety endpoint is serious (Grade 4 or higher) treatment-related adverse events; the study is registered as NCT0727590.",
-    "difficulty": "intermediate",
-    "one_liner": "A study protocol for a small phase 1 open-label randomized trial testing the safety, tolerability, and early biological effects of a four-phage cocktail (AchromoPhage), given intravenously, by inhalation, or both, in 12 adults with cystic fibrosis and Achromobacter lung infection.",
-    "plain": "This is a plan for a small safety trial of viruses that kill bacteria, called phages, used against a hard-to-treat lung bacterium in people with cystic fibrosis. Twelve adults will be randomly assigned to receive three weekly doses by vein, by breathing them in, or both, and researchers will track side effects, lung function, quality of life, how the phages move through the body, and whether the immune system produces antibodies against them. The text is a protocol, so it reports no results yet.",
-    "why": "Phage therapy is an understudied option for resistant bacteria, and the authors note that clinical trials in cystic fibrosis have not yet examined Achromobacter. A well-run safety and pharmacology study of this kind is a necessary early step before any judgment about whether phages help patients, though this protocol alone cannot show that."
-   },
-   "abstract": "BackgroundAchromobacter are a genus of difficult-to-treat, frequently multi-drug-resistant Gram-negative bacteria that can cause severe infections in people with cystic fibrosis (pwCF). Bacteriophages are an understudied yet promising therapy for these and other antibiotic-resistant bacteria. However, data are largely limited to case reports or series, and clinical trials among pwCF to date have not evaluated Achromobacter. MethodsThis is an investigator-initiated, open-label, randomized phase 1 pilot trial to evaluate the safety, tolerability, and biological effects of AchromoPhage, a cocktail of four genetically distinct, obligately lytic Achromobacter-targeting phages (phiACH01, phiACH04, phiACH06, phiACH07) with broad activity against Achromobacter species, in 12 adult participants with CF and pulmonary Achromobacter infection. Twelve participants will be randomized into three groups to receive a total of three, increasing, weekly doses of the AchromoPhage cocktail via one of three routes: 1) intravenous, 2) via inhalation, or 3) or intravenously and inhaled. Participation in the trial will span approximately 7 weeks, which will consist of outpatient phage dose administrations, safety and symptom monitoring, and longitudinal collection of biospecimens for protocol-specified and exploratory analyses through Day 42. The primary safety endpoint is the occurrence of treatment-related Grade 4 or greater adverse events. Secondary endpoints include longitudinal changes in FEV1 by spirometry, longitudinal changes in health-related quality of life, pharmacokinetics of each of the four phages in blood and the respiratory tract, and emergence of a phage neutralizing antibody response in serum. DiscussionWhile existing case anecdotes and observational studies suggest that phages are safe and may have a role in treating human infections, there is a paucity of clinical trials studying the adverse effect profile and basic pharmacological parameters of phages. This trial will study the safety and explore the pharmacokinetic and other properties of a four-phage cocktail in patients with CF and chronic Achromobacter lung infection. Trial registrationClinicalTrials.gov NCT0727590. Registered on 12/10/2025 Structured summary O_TBL View this table: org.highwire.dtl.DTLVardef@11c2137org.highwire.dtl.DTLVardef@1c8a9a0org.highwire.dtl.DTLVardef@f888eaorg.highwire.dtl.DTLVardef@e4e327org.highwire.dtl.DTLVardef@fd2549_HPS_FORMAT_FIGEXP M_TBL C_TBL Protocol versionAchromoPhage Protocol August 26, 2026. Version 2.0",
    "source": "medrxiv"
   }
  ]

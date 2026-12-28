@@ -1,7 +1,53 @@
 {
  "slug": "biology",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.27.776990",
+   "title": "DuoPro: a patch-based hierarchical model for inter-protein contact prediction",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776990v1",
+   "authors": [
+    "Guo, Y.",
+    "Liu, Y.",
+    "Shu, X.",
+    "Li, Z."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.27.776990 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-12-28",
+   "summary": {
+    "one_liner": "Protein-protein interactions (PPIs) are essential for many biological processes.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Protein-protein interactions (PPIs) are essential for many biological processes. Although many protein interaction pairs have been detected experimentally, the structures of their complexes often remain unknown. Constructing the residue-residue contact map between interacting protein pairs is crucial for modelling the structures of protein complexes, identifying the PPI interface, and understanding the mechanisms underlying PPIs. Advances in deep learning have accelerated the development of contact map prediction methods. However, it is still challenging to accurately predict the contact maps owing to the substantial imbalance between contacting and non-contacting residue pairs. Herein, we present DuoPro, a deep learning model that mitigates this imbalance through patch-based sampling. By integrating hierarchical information exchange with a two-stage curriculum learning strategy, DuoPro captures local interaction features while preserving global structural context. DuoPro was benchmarked against state-of-the-art methods on Test270, a self-curated dataset, and a dataset of dimeric targets from CASP13 through CASP16. DuoPro outperformed the competing methods on both datasets, demonstrating its ability to recover inter-protein contacts missed by advanced structure prediction models.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776384",
+   "title": "Wnt Drives Clone Cooperation through Reciprocal Proportion Control",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776384v1",
+   "authors": [
+    "Ayyappan, V.",
+    "Raj, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776384 v1",
+   "primary_category": "systems biology",
+   "date": "2026-12-28",
+   "summary": {
+    "one_liner": "Cell populations have an underlying clonal structure.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Cell populations have an underlying clonal structure. Recent evidence shows that clonally-related cells share many distinct, heritable properties and that these heritable differences among clones are important for proper tissue development. These intrinsic differences in cells' growth rates can lead to clonal competition, in which one population expands at the expense of another. However, it remains unknown whether self-organizing systems possess cooperative mechanisms that enable clones to compensate for growth rate differences. Here, we demonstrate that cooperative growth interactions can exist in self-organizing systems. Heritable differences in Wnt secretion and response among clones in gastruloids coordinate their growth, enabling initially unequal populations to converge toward similar abundances. We propose a mathematical model for \"reciprocal proportion control\" among clones in gastruloids. The key feature of this model is heritable differences among clones in their production of, and growth in response to, a signal such as Wnt. We directly measure Wnt secretion and responses in clonal stem cell populations and show that the reciprocal proportion control model quantitatively predicts the outcome of clone-clone interactions with minimal parameter fitting. Our model and mechanism suggest how developmental systems may have evolved ways to maintain clonal diversity.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.17.774781",
    "title": "BulkBridge: a unified framework for decoding bulk transcriptomes into proteomes using contextual gene representations",
@@ -17,12 +63,12 @@
    "primary_category": "bioinformatics",
    "date": "2026-12-27",
    "summary": {
-    "one_liner": "Protein abundance can reveal disease characteristics that RNA expression cannot capture, yet most bulk RNA sequencing cohorts lack matched proteomic measurements.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Protein abundance can reveal disease characteristics that RNA expression cannot capture, yet most bulk RNA sequencing cohorts lack matched proteomic measurements.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Protein abundance can reveal disease characteristics that RNA expression cannot capture, yet most bulk RNA sequencing cohorts lack matched proteomic measurements. Predictors can partially compensate for this gap by inferring protein abundance from measured RNA expression, however, traditional methods largely fail to capture expression patterns specific to individual proteins. Here we present BulkBridge, a machine learning framework for estimating relative protein abundance from bulk RNA profiles. For each target protein, BulkBridge extracts a contextual representation of the encoding gene from BulkFormer, a foundation model pretrained on bulk transcriptomes. A protein-specific tabular regressor then uses paired RNA-protein measurements to relate this representation, together with RNA principal component scores, to protein abundance. Across held-out cell lines, mean per-protein Pearson correlations reached 0.561 in ProCan-DepMapSanger and 0.592 in the Cancer Cell Line Encyclopedia (CCLE), exceeding the best comparators by 15.7% and 16.7%, respectively. BulkBridge tracked abundance across samples for many proteins with weak cognate RNA-protein correlations. In intrahepatic cholangiocarcinoma, predictions for held-out patients recovered selected associations between measured protein abundance and survival. In cell-line screens, the estimates also highlighted candidate associations with drug sensitivity and gene dependency. BulkBridge can extend protein-level analyses to cohorts profiled by bulk RNA sequencing alone, and the approach could be adapted to other omics modalities.",
    "source": "biorxiv"
@@ -42,12 +88,12 @@
    "primary_category": "bioinformatics",
    "date": "2026-12-27",
    "summary": {
-    "one_liner": "Computational protein engineering and metagenomic mining are changing how biocatalysts are found, but the work surrounding the generative step remains fragmented.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Computational protein engineering and metagenomic mining are changing how biocatalysts are found, but the work surrounding the generative step remains fragmented.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Computational protein engineering and metagenomic mining are changing how biocatalysts are found, but the work surrounding the generative step remains fragmented. Retrieving a family-specific corpus at metagenomic scale, screening candidates for family membership and for novelty at the same time, and reducing the survivors to the number of wells an experiment actually has are still assembled by hand, per laboratory and per project. We present EnzymeOS, an end-to-end computational platform that places high-throughput metagenomic discovery, family-specific generative design, and machine-learning-guided directed evolution (MLDE) behind one interface. It is built on the CureCraft Atlas, a repository of ~26 billion deduplicated natural sequences searched by profile and single-sequence homology, with structure-based search run against public structure databases. EnzymeOS is an in silico filter. In the design campaign reported here it reduces 5,000 generated sequences to a 96-member plate, reporting the yield of every stage, the predicted structural confidence of the survivors and their catalytic-site composition. We further report a scoring module that reproduces published ProteinGym zero-shot values to the resolution at which those values are published, and an MLDE benchmark showing that the better surrogate model depends on library design rather than holding universally. All results are computational; no sequence reported here has been assayed.",
    "source": "biorxiv"
@@ -1542,66 +1588,6 @@
     "why": "Replicability is a central problem in single-cell genomics, and the paper argues that designing for robustness matters more than adding model complexity. The CTLA4-marked population is a possible partial explanation for the age-related decline in naive T-cell responses, and the mouse and CD8 observations and the blocking experiment suggest it may be reversible, though the text alone does not establish how far this generalizes."
    },
    "abstract": "Single-cell genomics has been instrumental for studying the variation between cell states. Yet, the use of single-cell technologies to study variation between sample groups remains challenging, with findings often failing to replicate across cohorts. Here, we introduce a general framework for robust single-cell analysis that uses subsampling of individuals to identify statistical patterns that hold regardless of which unmeasured characteristics of those individuals covary with the condition of interest. Within this framework, a t-test for differential expression, a chi-squared test for differential composition, and a linear projection for contrastive representation learning outperform state-of-the-art alternatives in cross-cohort replicability. This identifies robustness by design, rather than refined distributional assumptions and model expressiveness, as a principal driver of reproducible discovery in single-cell studies. Applying robust contrastive learning to naive CD4 T cells from human blood, we uncover eleven replicating age-associated subpopulations, largely uncharacterized, that express programs of other states and go undetected by standard analysis. One of them is most strongly defined by CTLA4, a checkpoint receptor considered a hallmark of antigen-experienced and regulatory T cells, yet carries a naive surface phenotype and is distinct from regulatory T cells. This population is conserved in mice and increases in frequency with age in both the CD4 and CD8 compartments. Upon stimulation, these cells exhibit attenuated proliferation compared with conventional naive T cells and enrichment of regulatory phenotypes. Blocking CTLA4 signaling largely restores the downstream activation program to that of conventional naive cells, suggesting these cells may be a reversible contributor to the age-associated decline in naive T-cell responsiveness. By prioritizing robustness over richer models, our framework enables discovery of previously hidden cellular heterogeneity and offers a general strategy for improving resolution and replicability in single-cell genomics. Code is available at github.com/robust-precision-medicine.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.26.769378",
-   "title": "Reconstructing regulatory histories of cell fate decisions from single-cell lineage and multi-omics",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769378v1",
-   "authors": [
-    "Yu, X.",
-    "Wang, Z.",
-    "Zhang, Z.",
-    "Wang, Y.",
-    "Wang, H.",
-    "Lin, Y.",
-    "Hong, L.",
-    "Yang, W.",
-    "Huang, Z.",
-    "Li, Y.",
-    "Chen, X.",
-    "He, X.",
-    "Yang, J.-R.",
-    "Zhang, J."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.26.769378 v1",
-   "primary_category": "bioinformatics",
-   "date": "2026-11-27",
-   "summary": {
-    "ai": true,
-    "background": "- Gene regulatory network (GRN): a map of which regulator genes switch other genes on or off.\n- Transcriptomic profile: a measurement of which genes are active in cells, typically from RNA sequencing.\n- Chromatin data: information about how accessible DNA is, indicating where regulators may bind.\n- Single-cell lineage: a record of which cells descended from which, often reconstructed from cell division history.\n- Progenitor/ancestral cell: an earlier cell that gives rise to several later cell types.\n- Model organisms: C. elegans (a small worm with a fully mapped cell lineage) and zebrafish (used to study heart repair after injury).\n- Simulation: testing a method on artificial data where the true answer is known.",
-    "difficulty": "research-level",
-    "one_liner": "RegArch is a probabilistic framework that combines transcriptomic, chromatin-derived, and time-scaled lineage data to reconstruct terminal and unobserved ancestral gene regulatory networks during cell fate decisions, validated in simulations and in C. elegans and zebrafish heart datasets.",
-    "plain": "Cells in an embryo or a healing organ take on different identities, but we usually only see snapshots of their final or current gene activity, not the earlier steps that led there. This paper presents a computational method, RegArch, that combines gene activity measurements, chromatin (DNA packaging) data, and family trees of cells to infer the gene control networks that likely operated in both final cells and their ancestors. The authors report that the method recovers ancestral networks in simulations and gives useful patterns in worm and zebrafish data.",
-    "why": "Being able to infer how regulatory programs were set up along a cell's ancestry could help explain where cell types diversify, and the paper frames its output as hypotheses to test. The text does not show how well the predictions hold up experimentally, so the practical value remains to be judged by follow-up work."
-   },
-   "abstract": "Understanding how distinct cell identities emerge from common progenitors requires access to regulatory histories that molecular snapshots cannot directly reveal. We introduce RegArch, a probabilistic framework integrating transcriptomic profiles, chromatin-derived evidence, and time-scaled cell lineages to reconstruct terminal and unobserved ancestral gene regulatory networks (GRNs). These lineage-resolved networks enable characterization of regulatory reorganization, prioritization of differentiation-associated and branch-biased regulators, and identification of constitutive, lineage-associated, and state-restricted modules. Simulations demonstrate ancestral network recovery and improved terminal GRN inference. In Caenorhabditis elegans, inferred ancestral GRNs combined with measured regulator expression generated target-expression signatures preferentially matching their corresponding progenitor profiles. EMS lineage analyses identified a shared regulatory module and branch-enriched modules with distinct ancestral representation. In zebrafish hearts sampled after injury, developmental ancestry informed endocardial- and epicardial-associated candidate regulator prioritization. RegArch thus generates testable hypotheses about the regulatory origins of cellular diversity.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.25.769343",
-   "title": "Learning Protein Structure Representations through Joint-Embedding Prediction",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769343v1",
-   "authors": [
-    "Hwang, U.",
-    "Shin, Y.",
-    "Song, J.",
-    "Kim, D.",
-    "Sim, J.",
-    "Lee, J."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.25.769343 v1",
-   "primary_category": "bioinformatics",
-   "date": "2026-11-27",
-   "summary": {
-    "ai": true,
-    "background": "- Protein backbone: the main chain of atoms that defines a protein's 3D shape.\n- Self-supervised learning: training on unlabeled data by hiding part of the input and predicting it.\n- Joint-embedding prediction (JEPA): predicting the representation of a hidden part, not its raw values.\n- Frozen representations: a pretrained model's outputs are used as-is, without further training, for downstream tasks.\n- Remote homology: detecting proteins that share ancestry and fold but have diverged in sequence; scored here by macro F1 (a balanced accuracy-style score, higher is better).\n- RMSD (in Å): root-mean-square deviation between two structures; lower means closer match.\n- Designability: a computational check of whether a generated backbone is likely to be foldable into a real protein.\n- Mamba: a sequence-modeling architecture; bidirectional means it reads context in both directions.\n- GearNet-Edge: an existing graph-based protein structure model used here as the baseline.",
-    "difficulty": "research-level",
-    "one_liner": "PS-JEPA is a self-supervised model that learns protein backbone-structure representations by predicting masked residue embeddings from visible context, without a coordinate-reconstruction objective, and is evaluated on StructTokenBench and backbone reconstruction.",
-    "plain": "Proteins are chains of amino acids that fold into 3D shapes, and computer models need a compact numerical summary of that shape to make predictions. This paper trains such a model by hiding parts of a protein's backbone and having it predict the hidden parts' summaries, rather than asking it to redraw exact coordinates. The authors report that these summaries do well on several biology prediction tasks, especially detecting remote evolutionary relatives, and can still be decoded back into backbone shapes with about 1.61 Å error on 309 test chains.",
-    "why": "It tests whether learning to predict abstract representations, rather than exact coordinates, can keep both useful biological information and recoverable geometry. The text reports a generation experiment only as exploratory, so its wider significance is uncertain and would need independent replication."
-   },
-   "abstract": "Motivation: Protein structure representations are often learned by reconstructing coordinates, yet reconstruction quality does not necessarily track performance on biological prediction tasks. We therefore investigate whether joint-embedding prediction can capture information useful for biological prediction while retaining recoverable backbone geometry. Results: We introduce PS-JEPA, a self-supervised model that learns protein structure representations by predicting masked residue embeddings from visible backbone context. The encoder combines geometric graph encoding with bidirectional Mamba and is pretrained without a coordinate-reconstruction objective. On StructTokenBench, frozen PS-JEPA representations achieve a mean remote-homology macro F1 (x100) of 72.24, compared with 67.12 for GearNet-Edge, the strongest baseline for this category, while remaining competitive in functional and flexibility prediction. A separately trained decoder reconstructs backbones from these frozen representations, achieving a mean C RMSD of 1.61 [A] on 309 external test chains filtered to exclude sequence matches to training and reference data. In an exploratory test of unconditional generation, a learned latent prior with the same decoder yields 62 of 384 backbones (16.15%) that meet the computational designability criterion. Together, these results show that joint-embedding prediction can learn representations that support both biological prediction and backbone reconstruction. Availability and Implementation: https://github.com/ahexlwang/PS-JEPA",
    "source": "biorxiv"
   }
  ]

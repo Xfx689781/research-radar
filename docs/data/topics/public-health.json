@@ -1,7 +1,63 @@
 {
  "slug": "public-health",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.26.26371506",
+   "title": "Balancing centralized response and local flexibility: A case study on decision-making in a rapidly emergent pandemic",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.26.26371506v1",
+   "authors": [
+    "Fahim, C.",
+    "Sweet, S. J.",
+    "Danok, L.",
+    "Gapare, C. R.",
+    "Boyd, J. M.",
+    "Baral, S.",
+    "Chan, A. K.",
+    "Handley, A.",
+    "Sander, B.",
+    "Lakoh, S.",
+    "Sevalie, S.",
+    "Molleh, B.",
+    "Mishra, S.",
+    "Straus, S."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.26.26371506 v1",
+   "primary_category": "public and global health",
+   "date": "2026-12-28",
+   "summary": {
+    "one_liner": "Decisions concerning rapidly emergent infectious diseases must be made rapidly and often under conditions of uncertainty.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Decisions concerning rapidly emergent infectious diseases must be made rapidly and often under conditions of uncertainty. Learning retrospectively from recent experiences can advance pandemic preparedness. We conducted a comparative case study with diverse actors to understand the processes of designing and implementing Coronavirus disease 2019 (COVID-19) public health policies and to identify lessons for future pandemic preparedness. We present two case studies pertaining to the establishment of COVID-19 early public health measures and vaccine prioritization policies. Participants included actors involved in designing and/or implementing COVID-19 policy in Ontario, Canada between January 1, 2020 and May 31, 2022. Participants were recruited using purposive and snowball sampling and participated in a semi-structured interview. Transcripts were thematically analyzed using open and axial coding. Thematic analysis was guided by Miles and Huberman's data display matrices to facilitate within and across case comparisons. We interviewed 60 participants (35 provincial or federal decisionmakers/advisors and 25 community representatives). Public health measures were initially decentralized, with decisions made at the municipal level, but became increasingly centralized to the provincial level over time. Conversely, the vaccine response was initially centralized but evolved into a collaborative and adaptive process that centered community leadership. The case studies demonstrate that future pandemic response must include a clear, testable, and rapidly implementable plan with guidance on jurisdictional decision-making, mechanisms to rapidly and meaningfully engage communities in decision-making, better integration of public health expertise, and clarity on roles and coordination across government, researchers, communities and other sectors. This study highlights the tensions between centralized coordination and local flexibility in pandemic response. It demonstrates the critical role of public health units and community organizations in shaping policy to support implementation and highlights the need for rapidly implementable pandemic governance structures and coordination mechanisms.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.28.26371583",
+   "title": "The Embodiment of Social Vulnerability: Developing a Multidimensional Index of Women's Health Risk in India",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.28.26371583v1",
+   "authors": [
+    "Sebastine, B.",
+    "Kundu, S."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.28.26371583 v1",
+   "primary_category": "public and global health",
+   "date": "2026-12-28",
+   "summary": {
+    "one_liner": "Aim: To develop a multidimensional Social Vulnerability Index (SVI) for women in India and examine its association with selected health outcomes using nationally representative survey data.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Aim: To develop a multidimensional Social Vulnerability Index (SVI) for women in India and examine its association with selected health outcomes using nationally representative survey data. Subject and Methods: Data were drawn from the fifth National Family Health Survey (NFHS-5, 2019-21). Sixteen indicators representing socio-economic status, socio-demographic characteristics, agency and empowerment, and healthcare accessibility were used to construct the SVI. Principal component factor analysis identified six dimensions of vulnerability, and a composite index was rescaled to a 0-10 scale and categorised into tertiles. Associations between SVI tertiles and anaemia, underweight, diabetes, and hypertension were examined using survey-weighted logistic regression models adjusted for age and state of residence. Concentration indices were calculated to assess inequalities across the vulnerability spectrum. Results: The analytical sample comprised 102,331 women aged 15-49 years. Six factors explained 57.2% of the variance in social vulnerability. Compared with the least vulnerable women, those in the most vulnerable tertile had higher odds of anaemia (AOR: 1.25, 95% CI: 1.19-1.32) and underweight (AOR: 1.81, 95% CI: 1.70-1.93). Anaemia and underweight were disproportionately concentrated among socially vulnerable women. In contrast, diagnosed and treated diabetes (AOR: 0.57, 95% CI: 0.37-0.89) and hypertension (AOR: 0.80, 95% CI: 0.63-1.02) were less frequently observed among the most vulnerable women, suggesting potential inequalities in access to diagnosis and treatment. Conclusion: Social vulnerability among women in India is multidimensional and strongly associated with health inequalities. The proposed SVI provides a useful tool for identifying populations experiencing compounded social disadvantage and may support more equitable public health planning, resource allocation, and intervention targeting.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.24.26371434",
    "title": "Long-term Outcomes of New Yorkers with COVID-19 Study: Prevalence and functional outcomes of long COVID in a probability-based cohort of New York City residents",
@@ -15,12 +71,12 @@
    "primary_category": "public and global health",
    "date": "2026-12-27",
    "summary": {
-    "one_liner": "Background Long COVID is a public health concern due to its potential physical, mental, social, and economic health outcomes.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background Long COVID is a public health concern due to its potential physical, mental, social, and economic health outcomes.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background Long COVID is a public health concern due to its potential physical, mental, social, and economic health outcomes. Longitudinal, population-representative data the burden of illness in New York City are limited. Methods The Long-term Outcomes of New Yorkers with COVID-19 study is a probability-based cohort of NYC adults with prior COVID-19 infection. The baseline survey (May-June 2024) measured long COVID defined as new or worsening symptoms < 3 months, symptom domains, mental health, and disability. We used weighted univariate, bivariate, and multivariable regression estimates to characterize the prevalence and symptom profiles of long COVID by sociodemographic and clinical characteristics and assess associations with depression (PHQ-2), anxiety (GAD-2), and disability (WHODAS-2). Results Based on 9,840 baseline survey completions, 28.4% of adults with prior COVID-19 ever experienced long COVID, and prevalence varied by gender, race/ethnicity, socio-economic status, and health history. Most reported moderate illness severity, with symptoms observed across multiple domains. Moderate and severe long COVID were associated with 1.4-3.5 times higher depression, anxiety, and disability after covariate adjustment. Discussion Long COVID is common, multisystemic, and unevenly distributed across NYC with more severe illness associated with disability and adverse mental health. Baseline findings provide a benchmark for longitudinal monitoring.",
    "source": "medrxiv"
@@ -43,12 +99,12 @@
    "primary_category": "public and global health",
    "date": "2026-12-27",
    "summary": {
-    "one_liner": "Background Since 2011, the UK Health Security Agency in collaboration with key stakeholders across four UK nations, have developed twelve evidence-based national tools to support antimicrobial stewardship (AMS) in secondary care (hospitals) across the UK.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background Since 2011, the UK Health Security Agency in collaboration with key stakeholders across four UK nations, have developed twelve evidence-based national tools to support antimicrobial stewardship (AMS) in secondary care (hospitals) across the UK.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background Since 2011, the UK Health Security Agency in collaboration with key stakeholders across four UK nations, have developed twelve evidence-based national tools to support antimicrobial stewardship (AMS) in secondary care (hospitals) across the UK. The purpose of this mixed-method study was to determine the impact of these tools and to gain user insights regarding the barriers and facilitators to their implementation. Methods An initial review of literature for mentions of each tool was conducted in PubMed, Policy Commons, and in UK-based national reports, guidance, and policy from September 2014 to October 2024. Content analysis was undertaken to determine impact, defined as evidence of influence on national or international AMS policy/guidance. This was followed by an online survey disseminated to AMS specialists in September 2025 assessing tool awareness, usability, deployment, perceived Impact, and organisational readiness. Quantitative data were analysed using Microsoft Excel(R). Free-text responses were analysed thematically, with all of the coded free-text responses independently reviewed by two AMS specialists. Findings across the three components were triangulated. Ethical approval for the study was granted by the UKHSA Research Ethics and Governance Group. Results The literature review and content analysis found evidence of impact in the UK for 11 of the 12 tools and internationally for 4 tools. Tools with the highest impact were the Start Smart-Then Focus (SSTF) Toolkit and the Antibiotic Guardian Campaign, while the National Audit tool and the Peer-to-peer Review Tool showed the least evidence of linked impact. Results from the survey (n=90) identified patterns suggesting a relationship between awareness, usability, deployment, and perceived impact. The SSTF toolkit, which demonstrated the strongest evidence of impact in the literature review, also performed consistently well across the Tool Awareness (0.717), Tool Usability (0.618), Tool Deployment (0.668), and Tool Perceived Impact (0.482) indices. In contrast, the National Audit Tool and Secondary Care Peer-to-Peer Review Tool had among the lowest scores across these indices and were the only two tools not publicly available on the national public health institutes website. Respondents with dedicated AMS time had organisational readiness scores approximately 18 percentage points higher than those without dedicated time, aligning with identified qualitative themes from free-text responses around leadership support, organisational readiness, time, resources, and staff capacity. Conclusions To our knowledge, this is the first collective evaluation of the national hospitals AMS tools. Triangulation of the literature review, survey, and thematic analysis showed that tools with greater visibility and uptake among AMS specialists generally also demonstrated stronger evidence of use and wider impact. We also identified that protected AMS time is key to enhance organisation readiness to adopt national AMS tools. This coincides with the qualitative findings highlighting the importance of perceived value, leadership, protected AMS time, and organisational capacity in supporting implementation. This mixed-method approach provides a practical framework for assessing AMS resources and will inform ongoing updates to national AMS tools for use in hospitals in the United Kingdom.",
    "source": "medrxiv"
@@ -1574,67 +1630,6 @@
     "why": "Diabetes is a major health concern in Indigenous communities in Canada, and public drug coverage decisions turn on cost per unit of health gained. The result is sensitive to an assumption about whether avoided diabetes stays avoided after the drug is stopped, so the conclusion that it is \"likely\" cost-effective should be read as conditional on that assumption."
    },
    "abstract": "Background: British Columbia's Plan W could cover generic semaglutide for Status First Nations adults with obesity and prediabetes. Its value for money is unknown. Methods: We modelled lifetime public costs and quality-adjusted life-years for adults with obesity and hemoglobin A1c of 6.0% to 6.4% who added semaglutide 1 mg to usual care, using the best available Canadian diabetes costs (Alberta and Ontario). After stopping, everyone returned to usual diabetes risk. In addition, the cases avoided on treatment either stayed avoided (100%), mostly stayed avoided (83%, from one-year trial data), or all occurred within a year (0%). Results: At 83%, treatment gained 0.124 quality-adjusted life-years and cost $4,250 (Alberta) or $16,297 (Ontario-derived) per quality-adjusted life-year. At 0%, costs were $39,500 and $46,376. At 100% with Alberta costs, spending fell by $38. Conclusions: Generic semaglutide is likely a cost-effective way to postpone diabetes. Whether it pays for itself is uncertain.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.25.26368982",
-   "title": "Potential public health and economic impact of influenza and COVID-19 multicomponent vaccination (mRNA-1083) for adults aged 65 years and older in France",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368982v1",
-   "authors": [
-    "Mehta, D.",
-    "Biron, L.",
-    "Carette, J.",
-    "Demont, C.",
-    "Gavazzi, G.",
-    "Guerin, O.",
-    "Leleu, H.",
-    "Reynaud Levy, O.",
-    "Rozaire, O.",
-    "Uhart, M.",
-    "Van de Velde, N.",
-    "Beck, E."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.25.26368982 v1",
-   "primary_category": "health economics",
-   "date": "2026-11-27",
-   "summary": {
-    "ai": true,
-    "background": "- Influenza (flu) and SARS-CoV-2 (the COVID-19 virus) are seasonal respiratory infections that are most dangerous for older adults.\n- A decision-tree model is a flowchart-style calculation that follows people through possible outcomes (infection, clinic visit, hospital stay) and attaches probabilities and costs to each branch.\n- \"Static\" means the model does not simulate how the epidemic changes over time.\n- High-dose inactivated influenza vaccine (HD-IIV) and BNT162b2 are existing comparator vaccines.\n- Vaccine coverage rate (VCR) is the share of the target group that gets vaccinated.\n- Antigenic drift is gradual change in flu virus surface proteins, which can make the chosen vaccine strain a poor match; egg-adaptation is a change that can occur when flu vaccine viruses are grown in eggs.\n- The mRNA platform is the technology behind the vaccine; the text says it allows later strain selection, which may improve matching.\n- The headline figures (for example 25,830 cases prevented and EUR69.4 million saved) are model estimates for an average season, and the text does not give their uncertainty ranges in the summary provided.",
-    "difficulty": "research-level",
-    "one_liner": "A static decision-tree economic model estimates the public health and cost impact in France of a combined influenza/COVID-19 mRNA vaccine (mRNA-1083) versus separate high-dose flu and BNT162b2 COVID-19 vaccines in adults aged 65 and older, across five value dimensions.",
-    "plain": "Flu and COVID-19 both still cause a lot of illness and hospital visits in older adults, and they are usually given as separate shots. This paper is a computer-based estimate of what would happen in France if one combined shot, mRNA-1083, replaced the two separate vaccines for people aged 65 and over. The authors model one typical flu season after the pandemic and add up the expected cases, hospital stays, costs and staff time saved.",
-    "why": "It is a modelled estimate, not a trial, so the figures depend on the model's assumptions about protection, uptake and strain matching. It is relevant to how countries plan seasonal respiratory vaccination and whether a single injection could raise uptake among older adults."
-   },
-   "abstract": "Seasonal influenza and SARS-CoV-2 continue to cause substantial disease burden, particularly among older adults. The potential public health and economic impact of introducing combined enhanced influenza/COVID-19 vaccine, mRNA-1083, was assessed, for adults [&ge;]65 years, versus separate high-dose inactivated influenza vaccine (HD-IIV) and BNT162b2 COVID-19 vaccination. A static decision-tree health economic model for France evaluated five value dimensions with mRNA-1083, in a stepwise approach, during an average post-pandemic season. Health system efficiencies, potential improved protection versus current comparators, avoidance of influenza egg-adaptation effects, and increased vaccine coverage rates (VCR) were assessed in the base case, and a future-looking scenario assessed potential reduced strain mismatch from antigenic drift, due to later influenza strain selection enabled by the mRNA platform. During an average season, mRNA-1083 was estimated to potentially prevent 25,830 medically-attended cases and 4,286 hospitalisations, saving EUR69.4 million in healthcare costs. Replacing separate influenza and COVID-19 vaccinations with mRNA-1083 may generate health system efficiencies, including 439,285 healthcare-provider hours saved. Potential improved clinical protection with mRNA-1083 prevented 2,194 hospitalisations saving EUR11.8 million in treatment costs. Avoiding egg-adaptation effects prevented a further 75 influenza hospitalisations, saving EUR0.3 million. Increased VCR with mRNA-1083 prevented an additional 2,017 hospitalisations, saving EUR10.4 million. Later strain selection could reduce antigenic drift and prevent a further 148 influenza hospitalisations and EUR0.6 million treatment cost on average per season. Results support that mRNA-1083 may improve seasonal respiratory vaccination by combining convenience, health system efficiency and potential for improved protection, higher coverage, and better influenza strain matching in a single injection.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.19.26368514",
-   "title": "Monitoring SNAP and Food Insecurity After the One Big Beautiful Bill Act: Early Evidence from a National Longitudinal Cohort",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.19.26368514v1",
-   "authors": [
-    "Robertson, M.",
-    "Sanborn, J.",
-    "Penrose, K.",
-    "Nunez, J.",
-    "Arabadjis, S.",
-    "Silva, E.",
-    "Rane, M.",
-    "Parcesepe, A.",
-    "Nash, D."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.19.26368514 v1",
-   "primary_category": "health policy",
-   "date": "2026-11-27",
-   "summary": {
-    "ai": true,
-    "background": "- SNAP (Supplemental Nutrition Assistance Program): the main U.S. federal food aid program, often called food stamps.\n- Work requirement: a condition that adults receive benefits only if they meet work or training hours; the paper concerns an expanded version.\n- OBBBA: the One Big Beautiful Bill Act, a July 2025 U.S. federal law that restricted SNAP eligibility.\n- Federal poverty guideline: the government's income threshold for poverty; the study focuses on households under 200% of it.\n- Food insecurity: a screening-based measure of uncertain or insufficient access to food due to money or resources.\n- Longitudinal cohort: the same group of people surveyed repeatedly over time, which lets researchers see changes within individuals.\n- Recertification: the periodic process of re-proving eligibility to keep benefits.",
-    "difficulty": "intermediate",
-    "one_liner": "A longitudinal study of 844 low-income U.S. adults tracks SNAP receipt and food insecurity from August 2025 to March 2026, comparing states that did and did not yet enforce the expanded OBBBA work requirement.",
-    "plain": "In July 2025 the U.S. passed a law (the One Big Beautiful Bill Act) that made it harder to qualify for SNAP, the federal food assistance program, and added work rules. The authors followed the same group of 844 lower-income adults over several months to see whether fewer people got food aid and whether hunger worries changed. They found SNAP use dipped slightly, food insecurity (not having enough food or money for it) rose, and people who left SNAP were about as food insecure as those who stayed.",
-    "why": "It offers early, individual-level evidence on what happens to people when food aid is cut back, at a time when the government has also reduced its own tracking of food insecurity. Because the study is early and small in scope, its findings should be read as preliminary, and the text does not show how well they generalize to the whole country."
-   },
-   "abstract": "The One Big Beautiful Bill Act (OBBBA), signed in July 2025, restricted eligibility for the Supplemental Nutrition Assistance Program (SNAP) and expanded its work requirement, while federal tracking of food insecurity was scaled back. Using a national, community-based longitudinal cohort, we examined changes in SNAP receipt and food insecurity between August 2025 and March 2026 among 844 adults with household income below 200% of the federal poverty guideline, comparing participants in states that had and had not begun enforcing the expanded work requirement. SNAP receipt fell from 40.4% to 38.4%, and the share screening positive for food insecurity rose from 48.1% to 51.2%, with no detectable difference by state implementation timing. Adults who discontinued SNAP were as likely to be food insecure (71.1% in March 2026) and as worried about affording food, housing, and utilities as those who continued SNAP, and few had moved above 200% of the poverty guideline. These early findings suggest that need persisted after SNAP ended. As enforcement expands, policy makers should consider measures that keep benefits flowing to eligible people, such as extended certification periods and simplified recertification, and should support longitudinal monitoring of food insecurity. TEASER TEXTFederal changes to the Supplemental Nutrition Assistance Program (SNAP) in 2025 tightened work requirements just as the government stopped tracking food insecurity. Following the same 844 low-income adults from August 2025 to March 2026, we found that half screened positive for food insecurity and that the share rose over time. People who left SNAP were just as likely to be food insecure, and just as worried about paying for food, housing, and utilities, as those who stayed on, suggesting that need did not end when benefits did.",
    "source": "medrxiv"
   }
  ]

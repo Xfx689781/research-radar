@@ -1,7 +1,77 @@
 {
  "slug": "cancer-biology",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.776204",
+   "title": "KRAS inhibition with NK-cell engager immunotherapy overcome spatial exclusion and resistance to natural cytotoxicity in pancreatic cancer",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776204v1",
+   "authors": [
+    "Dodhiawala, P. B.",
+    "Zahm, C. D.",
+    "Zhang, B.",
+    "Soignier, Y.",
+    "Madden, C.",
+    "Fischer, S.",
+    "teDuits, B.",
+    "Bendzick, L.",
+    "Felices, M.",
+    "Miller, J. S.",
+    "Cichocki, F.",
+    "Provenzano, P. P."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.776204 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-28",
+   "summary": {
+    "one_liner": "KRAS mutations occur in >90% of pancreatic ductal adenocarcinomas (PDAC), a malignancy resistant to immunotherapy.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "KRAS mutations occur in >90% of pancreatic ductal adenocarcinomas (PDAC), a malignancy resistant to immunotherapy. Here, we identify spatial-exclusion and resistance to natural cytotoxicity as distinct barriers to natural killer (NK) cell immunotherapy. Higher NK cell infiltration is associated with improved patient survival, yet spatial and live imaging reveals sequestration of NK cells in collagen-rich stroma, effectively limiting tumor-cell engagement. Combination with KRAS inhibition (KRASi) induced tumor-cell expression of CXCL10/11 and NKG2D ligands. This promoted CXCR3+ NK cell recruitment and cytotoxicity but could not fully overcome tumor-intrinsic resistance to natural cytotoxicity. Accordingly, combining KRASi with a B7-H3-targeted Tri-Specific Killer Engager (TriKE) mobilized NK cells and directed antigen-specific CD16-mediated cytotoxicity, resulting in maximal spheroid and patient-derived organoid killing. In resistant tumor models, combination therapy increased NK infiltration, prevented metastasis, and sustained tumor control. Our findings are informing a monotherapy trial and support investigating KRASi and TriKE combination therapy.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776368",
+   "title": "Multiclonal evolution and ongoing genomic instability in multiple myeloma",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776368v1",
+   "authors": [
+    "McPherson, A.",
+    "Myers, M. A.",
+    "Sereewattanawoot, S.",
+    "Havasov, E.",
+    "Maclachlan, K.",
+    "Yun, H.",
+    "Bahlis, N. J.",
+    "Firestone, R.",
+    "Lesokhin, A.",
+    "Wiedmeier-Nutor, E. E.",
+    "Morgan, G.",
+    "Chesi, M.",
+    "Korde, N.",
+    "Fonseca, R.",
+    "Bergsagel, L.",
+    "Usmani, S.",
+    "Shah, S. P.",
+    "Maura, F."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776368 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-28",
+   "summary": {
+    "one_liner": "Multiple myeloma (MM) develops over decades, yet its evolution remains poorly understood because bulk sequencing obscures clonal dynamics and ongoing genomic instability.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Multiple myeloma (MM) develops over decades, yet its evolution remains poorly understood because bulk sequencing obscures clonal dynamics and ongoing genomic instability. We performed single-cell whole-genome sequencing (scWGS) DLP+ on 22 patients and validated in 66 additional patients with single cell copy number data. Phylogenetic reconstruction revealed distinct clones descending from a common post-germinal-center ancestor that, in several patients, diverged early and coexisted for years before diagnosis (multiclonal evolution). Hyperdiploidy and 1q gain can arise as ancestral, subclonal and single-cell events, with convergent acquisition on different parental alleles. A subset of patients showed ongoing genomic instability, defined by three hallmarks: complex structural variants that continued to diversify, with clustered APOBEC mutagenesis; compound copy-number events on already-altered chromosomes; and outlier cells diverging from the ancestral clone. Ongoing genomic instability was associated with early progression. Overall, scWGS DLP+ reveals MM as coexisting lineages shaped by multiclonal competition and ongoing chromosomal instability.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.17.774897",
    "title": "Characterization of the Tumor Immune Microenvironment in the Subcutaneous MOC2 Model of Head and Neck Squamous Cell Carcinoma",
@@ -20,12 +90,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-27",
    "summary": {
-    "one_liner": "Background The subcutaneous MOC2 model is widely used in preclinical head and neck squamous cell carcinoma, but its growth kinetics, humane endpoints, and immune microenvironment have not been characterized concurrently in the same animals.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background The subcutaneous MOC2 model is widely used in preclinical head and neck squamous cell carcinoma, but its growth kinetics, humane endpoints, and immune microenvironment have not been characterized concurrently in the same animals.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background The subcutaneous MOC2 model is widely used in preclinical head and neck squamous cell carcinoma, but its growth kinetics, humane endpoints, and immune microenvironment have not been characterized concurrently in the same animals. We integrated these parameters to establish a baseline for designing and interpreting future treatment studies. Methods MOC2 cells (5 x 105) were implanted subcutaneously in the flanks of 23 female C57BL/6 mice across three independent cohorts. Tumor volumes were measured at least twice weekly, and humane endpoint causes were recorded. Tumor-volume functions were evaluated using mixed-effects models, with model fit and estimation performance assessed using Akaike Information Criterion and cross-validation. Tumor-infiltrating immune cells were profiled by flow cytometry in 16 mice and compared between slow- and fast-growing tumors, defined by the cohort median growth rate, with correction across 31 immune parameters. Results All 23 mice developed tumors, with 78.3% having measurable tumors by days 10-14. An exponential model best described growth, with a doubling time of 5.1 days (95% CI, 4.3-6.2) and estimated times to 500, 1,000, and 2,000 mm3 of 22.8, 27.9, and 33.0 days; growth rates differed significantly between cohorts (p < 0.001). Ulceration accounted for 11 of 15 humane endpoints across an 11-fold range of tumor volumes (129.9-1,414.8 mm3), whereas three mice reached the 2,000 mm3 limit. Among tumor-infiltrating leukocytes, T-cell frequencies ranged from 1.59% to 80.4% of CD45.2+ cells. Nine of 31 immune parameters differed between slow- and fast-growing tumors after correction; the CD8+ effector score discriminated the groups with an AUC of 0.98. Conclusions MOC2 flank tumors engraft reliably and grow exponentially, but growth varies between experiments, and ulceration, rather than tumor volume, limits most studies. Lower T-cell effector-marker expression was associated with faster growth. These data provide a baseline for planning treatment studies, including enrollment criteria, study duration, and expected attrition.",
    "source": "biorxiv"
@@ -63,12 +133,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-27",
    "summary": {
-    "one_liner": "Breast cancer is typically viewed as a disease driven by point mutations and copy-number alterations, with gene fusions considered rare.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Breast cancer is typically viewed as a disease driven by point mutations and copy-number alterations, with gene fusions considered rare.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Breast cancer is typically viewed as a disease driven by point mutations and copy-number alterations, with gene fusions considered rare. To more comprehensively investigate fusions in metastatic breast cancer (MBC), we integrated whole-transcriptome RNA sequencing of 466 frozen metastatic biopsies, fusion-sensitive circulating tumor DNA profiling of 973 samples from 454 patients with hormone receptor-positive/HER2-negative MBC, and genome-scale CRISPR screens to infer functional relevance. High-confidence, cancer-specific fusion RNAs were common, detected in 89% of patients (65% with an in-frame coding fusion). Most fusion pairs were private but converged on recurrent partner genes and functional architectures, including loss-of-function rearrangements involving tumor suppressors, truncal fusions shared across metastatic sites that may represent unusually stable therapeutic targets, and potentially targetable fusions. ESR1 rearrangements, most predicted to truncate the ligand-binding domain, were the most recurrent plasma-detected rearrangement (9.9% cumulatively)--likely missed because of historically insensitive assays and their late emergence. Partners of outlier-expressed, n-of-1 fusions were enriched for gene-level CRISPR dependencies in breast cancer cell lines (1.8-fold over expression- and copy-number-matched genes), but these dependencies concentrated at amplified loci, whereas guides that cut kinase fusions of genes rearranged in patients were dependencies in other lineages. These findings indicate that fusion RNAs and related rearrangements are common, biologically structured features of breast cancer--supporting systematic fusion-aware profiling and further mechanistic studies to uncover private therapeutic targets and resistance mechanisms.",
    "source": "biorxiv"
@@ -1890,60 +1960,6 @@
     "why": "If slide-based estimates hold up, they could offer a cheaper way to add molecular risk information without extra genetic testing, which is a practical concern in routine care. The text does not show clinical use, though; the associations are modest (pooled odds ratios of about 1.4 to 1.6 per standard deviation) and the study is retrospective and discovery-oriented."
    },
    "abstract": "Background: Triple-negative breast cancer (TNBC) is a highly aggressive and biologically heterogeneous disease for which reliable biomarkers of metastatic progression remain limited. Although transcriptomic profiling can reveal clinically important molecular programs, its routine implementation is constrained by cost, tissue availability, and workflow complexity. We hypothesized that metastasis-associated transcriptional states are encoded within routine hematoxylin and eosin (H&E) histopathology and can be recovered using artificial intelligence enabled virtual transcriptomics. Methods: We applied the Path2Space foundation model to infer genome-wide gene expression from treatment-naive TNBC H&E tissue microarrays and identified virtual transcriptomic programs associated with lymph node metastasis. We systematically validated candidate genes across three independent international TNBC cohorts (TCGA-BRCA, SCAN-B, and FUSCC). Candidate genes were evaluated in three independent international TNBC cohorts using experimentally measured RNA sequencing, followed by TNBC-specific co-expression network analysis, molecular subtype characterization, and cross-cohort meta-analysis. Results: Virtual transcriptomic analysis nominated 118 candidate genes associated with nodal status at a nominal discovery threshold; these candidates were subsequently evaluated using experimentally measured transcriptomic data across three independent international TNBC cohorts. Cross-cohort validation converged on a parsimonious two-gene Virtual Metastatic Prediction Score (VMPS) composed of TMEM184A and ZNF57, the only genes that remained significantly associated with nodal metastasis across all four datasets. TMEM184A and ZNF57 represented complementary biological programs: a TMEM184A-centered epithelial remodeling network and a ZNF57-centered KRAB zinc-finger transcriptional regulatory network. These transcriptional modules were biologically coherent and demonstrated reproducible associations with established TNBC molecular subtypes. Across TCGA-BRCA, SCAN-B, and FUSCC, the TMEM184A module showed a pooled OR of 1.44 per SD (95% CI, 1.25-1.67; I2=0%), while the two-gene VMPS showed a pooled OR of 1.58 (95% CI, 1.28-1.94). Moreover, higher VMPS and TMEM184A module activity defined reproducible metastatic risk gradients and enriched for lymph node-positive disease across independent cohorts. Conclusions: AI-enabled virtual transcriptomics transforms routine H&E histopathology into a scalable platform for molecular discovery in TNBC. These findings establish virtual transcriptomics as a scalable discovery framework for recovering biologically interpretable, metastasis associated molecular programs from routine histopathology, with potential applications in precision risk stratification.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.22.768425",
-   "title": "Single-agent PD-L1 blockade and tumour volume in orthotopic GL261 glioma, with an exploratory lipid analysis of the treated tumours",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.22.768425v1",
-   "authors": [
-    "Carretero-Navarro, P.",
-    "Lopez-Larrubia, P.",
-    "Pacheco-Torres, J."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.22.768425 v1",
-   "primary_category": "cancer biology",
-   "date": "2026-11-27",
-   "summary": {
-    "ai": true,
-    "background": "- Glioblastoma (GBM): the most common and most aggressive primary brain cancer in adults.\n- GL261: a mouse glioma cell line grown in the brain of immunocompetent mice, so the immune system is intact.\n- Orthotopic: implanted in the organ where the tumour naturally arises (here, the brain).\n- Immune checkpoint blockade: antibodies that block signals such as PD-L1 that tumours use to suppress immune attack.\n- IDH1 mutation: a genetic change in some gliomas linked to a better prognosis; the study compares wild-type and mutant versions of the model.\n- MRI volume and diffusion imaging: MRI measures tumour size; diffusion metrics (apparent diffusion coefficient, fractional anisotropy) reflect how water moves through tissue and tumour structure.\n- Mass spectrometry imaging: maps the distribution of molecules such as lipids across a tissue section.\n- Confidence interval and linear mixed model: a range of plausible values for the effect and a statistical model that handles repeated measurements in the same animals.",
-    "difficulty": "research-level",
-    "one_liner": "In mice with orthotopic GL261 gliomas, single-agent anti-PD-L1 reduced MRI-measured tumour volume in both an IDH1-wild-type and an IDH1-mutant line, with exploratory diffusion-imaging and ex vivo lipid mass-spectrometry readouts.",
-    "plain": "Glioblastoma is an aggressive brain cancer, and drugs that release the immune system's brake (checkpoint blockers) have so far not improved outcomes in patients. This study tested an antibody against PD-L1, a checkpoint protein, alone in mice with brain tumours, and tracked tumour size over time with MRI scans. Treated mice had tumours about a third (IDH1-wild-type line) to two-fifths (IDH1-mutant line) the size of untreated controls at day 14.",
-    "why": "The paper reports tumour volume with confidence intervals rather than only survival, which is a more direct measure of effect in this mouse model. It is a mouse study with modest group sizes and some secondary analyses labelled exploratory, so it does not show the treatment would work in patients; its main value is in suggesting which measurements and tumour types merit further testing."
-   },
-   "abstract": "Immune checkpoint blockade has not yet changed outcomes in glioblastoma (GBM), and in immunocompetent mouse glioma the effect of a single blocking antibody is usually reported as survival rather than as tumour volume with its own confidence interval. We treated mice bearing orthotopic GL261 gliomas with anti-PD-L1 as a single agent in an IDH1-wild-type and in an IDH1-mutant line, and followed tumour volume by MRI. At day 14, tumours of treated animals were 0.33 times the volume of control tumours in the IDH1-wild-type line (95 % CI 0.21 to 0.53; p < 0.001; 16 anti-PD-L1 and 20 control animals) and 0.42 times in the IDH1-mutant line (0.22 to 0.78; p = 0.006; 10 and 10 animals), from a linear mixed model of log tumour volume over days 8 to 16. Diffusion imaging of the same tumours gave a higher apparent diffusion coefficient in the treated IDH1-wild-type tumours, by 23 % over the whole tumour (p = 0.027), and lower fractional anisotropy in the treated IDH1-mutant tumours, by 25 % over the whole tumour (p = 0.023), and in the periphery of the IDH1-wild-type ones, by 24 % (p = 0.005). We also imaged the lipid composition of treated and control IDH1-wild-type tumours ex vivo by mass spectrometry imaging: relative to the healthy brain of the same section, sphingomyelin was higher in the treated tumours and phosphatidylcholine species shifted towards shorter chains (p = 0.016 for both). In orthotopic GL261 glioma, anti-PD-L1 as a single agent reduces tumour volume in the IDH1-wild-type and in the IDH1-mutant line.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.23.768674",
-   "title": "CSF Boundary Disruption and Tumor-Dependent Patterns of Medulloblastoma Metastasis",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768674v1",
-   "authors": [
-    "Ryan, l. N.",
-    "Jimenez Garcia, L.",
-    "Gross, A. C.",
-    "Gholap, R. R.",
-    "Albrecht, A. M.",
-    "Patel, K. A.",
-    "Thompson, E. A.",
-    "Koubourli, D. V.",
-    "Roberts, R. D.",
-    "Wechsler-Reya, R. J.",
-    "Reinecke, J. B."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.23.768674 v1",
-   "primary_category": "cancer biology",
-   "date": "2026-11-27",
-   "summary": {
-    "ai": true,
-    "background": "- Medulloblastoma: the most common malignant brain tumor in children, arising in the cerebellum (the lower back part of the brain that coordinates movement).\n- Leptomeningeal metastasis: cancer spreading into the thin membranes covering the brain and spinal cord, where cerebrospinal fluid (CSF) flows.\n- CSF: clear fluid that cushions the brain and spinal cord and circulates through spaces around them.\n- Xenograft: human tumor cells grown in a mouse, used to model human disease.\n- Orthotopic: implanted in the organ where the tumor naturally arises, here the cerebellum.\n- Bioluminescence imaging: tracking tumor growth by light emitted from cells engineered to glow.\n- Metastatic topology: the pattern of where and how spread disease is distributed across the brain and spine.",
-    "difficulty": "research-level",
-    "one_liner": "In mouse xenograft models of medulloblastoma, the paper links disruption of cerebrospinal fluid (CSF)-facing tumor boundaries and primary growth architecture to spinal and intracranial spread, while showing that tumor biology alone shapes where metastases settle.",
-    "plain": "Medulloblastoma is a childhood brain tumor that often spreads through the fluid surrounding the brain and spinal cord, and that spread is the main cause of death. The researchers implanted human tumor lines into mice at different positions in the cerebellum and tracked how the disease grew, spread, and where it settled. They found that how a tumor grew into its surroundings mattered more for spread than its position or size alone, and that different tumor types settled in different places even when implanted in the same spot.",
-    "why": "Spread through the cerebrospinal fluid is the leading cause of death in this cancer, so understanding which factors drive it is useful. The study offers a framework for separating anatomical causes of spread from tumor-specific patterns, though its findings come from mouse models and would need testing in patients."
-   },
-   "abstract": "Background: Leptomeningeal metastasis is the major cause of mortality in medulloblastoma, yet the mechanisms that facilitate dissemination are poorly resolved. Here, we leveraged preclinical models to define metastatic topology, the anatomical distribution and organization of disseminated disease across craniospinal compartments and ask how topology is influenced by cerebrospinal fluid (CSF) access, primary tumor anatomy, and tumor biology. Methods: Orthotopic D425 xenograft models were used to manipulate primary tumor geometry, defined by anatomical position of primary tumors within the cerebellum relative to CSF facing boundaries. Longitudinal bioluminescence, survival, primary growth architecture at the tumor host interface, CSF boundary breach, and craniospinal metastatic distribution were quantified. Additional medulloblastoma models MED411, MED2112, and CHLA-01-MED were implanted at a common midline cerebellar location to assess tumor-intrinsic contributions to metastatic topology. Results: While primary tumor geometry altered disease progression and survival, it did not significantly alter metastasis distribution. Strikingly, growth architecture and primary tumor burden correlated with dissemination. Despite their large size, circumscribed tumors frequently remained localized, whereas smaller, disruptive primary growth architecture was strongly associated with boundary breach, intracranial, and spinal dissemination. Conversely, when anatomical origin was held constant, distinct medulloblastoma models generated significantly different metastatic topologies. Conclusions: Disruption of CSF-facing anatomical boundaries is associated with distant dissemination, whereas the distribution of established metastatic disease differs substantially among medulloblastoma models despite standardized implantation conditions. These findings distinguish anatomical factors associated with dissemination from tumor-dependent patterns of metastatic colonization and establish an experimental framework for investigating the mechanisms underlying metastatic topology.",
    "source": "biorxiv"
   }
  ]

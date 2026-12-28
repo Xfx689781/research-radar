@@ -1,7 +1,36 @@
 {
  "slug": "pharmacology",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776414",
+   "title": "A Multiparametric Approach Using a Human Liver Chip for the Early Prediction of Drug-Induced Liver Injury",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776414v1",
+   "authors": [
+    "Seo, J. H.",
+    "Kulkarni, G.",
+    "Albaum-Getzen, M. B.",
+    "Chaff, J. T.",
+    "Yuan, Y.-C.",
+    "Qian, X.",
+    "Bai, H.",
+    "Ye, S.",
+    "Xie, X."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776414 v1",
+   "primary_category": "pharmacology and toxicology",
+   "date": "2026-12-28",
+   "summary": {
+    "one_liner": "Accurate preclinical safety assessment is critical for drug development, yet traditional in vitro and animal models often fail to replicate the complexity of human liver physiology, leading to limited predictive accuracy.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Accurate preclinical safety assessment is critical for drug development, yet traditional in vitro and animal models often fail to replicate the complexity of human liver physiology, leading to limited predictive accuracy. To address this gap, advanced microphysiological systems (MPS), including Liver-Chip platforms, have been developed to provide more physiologically relevant environments for drug toxicity testing. In this study, we present an optimized primary human hepatocyte-based 3D Liver-Chip platform leveraging Xellar's proprietary microfluidic devices to improve the assessment of drug-induced liver injury (DILI). Our initial proof-of-concept study demonstrated high cell viability, stable ALB production, and robust hepatocyte functionality. To further validate the platform's reproducibility, we evaluated hepatocyte performance across three independent human hepatocyte donors, confirming consistent viability, sustained ALB secretion, minimal alanine transaminase (ALT) release, and reproducible hepatotoxicant responses. Additionally, we explored the effects of dynamic media perfusion using a rocker-based gravity-driven culture system to better replicate human physiological conditions. Two well-characterized hepatotoxicants, acetaminophen (APAP) and troglitazone (TGZ), both classified as compounds of Most-DILI-concern in the FDA DILIrank 2.0 database, were tested under both static and dynamic conditions. Functional readouts including ALB secretion, ALT release, and live/dead cell imaging showed that the dynamic culture significantly increased sensitivity to hepatotoxicant-induced toxicity compared to static conditions. These findings demonstrate the robustness and versatility of Xellar's liver-chip platform for predictive toxicology applications. By modelling reproducibility and/or variability across multiple donors and improved hepatotoxicity detection under dynamic fluid flow conditions, this model provides a highly physiologically relevant tool for preclinical drug safety assessments. Due to the risk of DILI, liver enzymes such as ALT are closely monitored in patients during clinical trials. When liver enzymes are elevated, additional tests are needed to understand whether the drug is causing liver injury and to identify the possible mechanisms. Combining clinical data with results from appropriate mechanistic assays can provide a more complete assessment of the potential liver injury risk. This weight-of-evidence approach helps determine whether an investigational drug may pose a risk of severe DILI and whether it is safe to continue clinical development. Therefore, using the most responsive PHH donor selected from three evaluated donors, we assessed additional multiple functional and mechanistic endpoints in our Liver-Chip model using compounds with moderate to high DILI risk. These endpoints included CYP3A4 activity, ATP levels, MitoTracker, TMRM, Cell Painting, and RNA-seq analysis. Together, these complementary assays will provide a broader assessment of DILI and its potential mechanisms in the Liver-Chip model.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.21.775893",
    "title": "An immune-competent 3D vascular microphysiological model for preclinical assessment of drug-induced vascular injury",
@@ -664,38 +693,6 @@
     "why": "Modeling choices about how much individuals differ can quietly shape the predictions a clinician or researcher would use for a given patient, so it matters for pharmacogenetic dosing. The authors themselves note that better statistical fit does not prove the resulting distributions are biologically correct, so the work is best read as a careful check of model assumptions rather than a confirmed clinical finding."
    },
    "abstract": "Interindividual variability (IIV) defines part of the prior distribution used in Bayesian parameter estimation. However, the dependence of model-implied priors on IIV and covariate model specifications is rarely examined explicitly. We evaluated empirical support for pooled versus phenotype-specific IIV structures and their consequences for predictive distributions in a CYP2D6-dependent population pharmacokinetic model. Four variants of a published codeine-metabolite model were independently re-estimated in NONMEM using data from 997 patients, combining continuous activity-score or categorical CYP2D6 parameterizations with pooled or phenotype-specific IIV. Distributions of morphine formation clearance were simulated in mrgsolve with 10,000 virtual individuals per phenotype and model. Two controlled 2 x 2 simulations isolated the effects of IIV variance structure within each parameterization. Phenotype-specific IIV improved model fit under both parameterizations ({Delta}OFV -448.57 and -44.27, respectively). The corresponding IIV variance estimates for poor metabolizers were 5.79 and 0.355. ETA variance shrinkage exceeded 90% in poor and ultrarapid metabolizers under both phenotype-specific IIV models. The four fitted models differed in the central tendency and dispersion of predicted morphine formation clearance. In controlled simulations, phenotype-specific IIV increased the coefficient of variation of morphine formation clearance in poor metabolizers approximately threefold under the continuous parameterization and by approximately 40% under the categorical parameterization. Both IIV estimates and their effects on population predictions depended on CYP2D6 parameterization. Importantly, improved model fit alone does not establish the biological validity of these distributions, and their implications for individual Bayesian posterior predictions remain to be evaluated.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.26.769199",
-   "title": "The Impact of Highly Effective Modulator Therapies on the ABCG5 ABCG8 Sterol Transporter and Hepatobiliary Function",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769199v1",
-   "authors": [
-    "Campbell, M. G.",
-    "Chauhan, I.",
-    "Poole, B.",
-    "Hutchison, R.",
-    "Noffsinger, V.",
-    "Morgan, R. A.",
-    "Nguyen, N. H.",
-    "Brodsky, J. L.",
-    "Anspach, G.",
-    "Park, S.",
-    "Helsley, R. N.",
-    "Graf, G. A."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.26.769199 v1",
-   "primary_category": "pharmacology and toxicology",
-   "date": "2026-11-27",
-   "summary": {
-    "ai": true,
-    "background": "- ABC transporters: membrane proteins that move molecules across cell membranes, using energy from ATP.\n- ABCG5 and ABCG8: two \"half\" transporters that must pair up to function; together they push cholesterol and plant sterols out of cells into bile and the gut.\n- Sitosterolemia: a recessive genetic disorder where mutations in ABCG5 or ABCG8 cause plant sterols to accumulate.\n- CFTR: the transporter defective in cystic fibrosis; HEMT are drug combinations that correct or boost faulty CFTR.\n- Protein maturation: proteins are processed and folded in the cell before they reach their correct location; faulty maturation often traps them in the cell.\n- Hepatocytes: the main liver cells; bile is the liver fluid that carries cholesterol and other lipids to the gut.\n- In vitro vs. in vivo: \"in vitro\" means in lab dishes; \"in vivo\" means in living animals.",
-    "difficulty": "research-level",
-    "one_liner": "In cultured human hepatocytes and in mice, highly effective CF modulator drugs (HEMT) altered ABCG5/ABCG8 sterol transporter abundance, localization and maturation, with reduced biliary lipid secretion and signs of liver fat and collagen changes in the mice.",
-    "plain": "Sitosterolemia is a rare inherited condition in which plant-derived fats (sterols) build up in the blood because two liver and gut transporter proteins, ABCG5 and ABCG8, do not work properly. Cystic fibrosis drugs called HEMT, which also act on some related transporter proteins, were tested on these transporters in liver cells grown in the lab and in mice. The drugs changed how much of the transporters was present and where they sat in cells, but did not fix the faulty forms caused by sitosterolemia mutations.",
-    "why": "The paper suggests that cystic fibrosis drugs may have unintended effects on liver transporters and bile flow, which could help explain liver problems seen in some CF patients (CF with hepatobiliary involvement). The text does not establish how these mouse findings translate to patients, so the clinical link remains a hypothesis."
-   },
-   "abstract": "Sitosterolemia (STSL) is a monogenic, recessive disorder characterized by the accumulation of xenosterols in plasma and tissues. STSL is caused by mutations in either ABCG5 or ABCG8, genes that encode ABC half-transporters that form an obligate heterodimer (G5G8) that opposes sterol absorption and promotes biliary cholesterol secretion in the small intestine and liver, respectively. Like STSL, Cystic Fibrosis (CF) is caused by mutations in an ABC transporter, the CF transmembrane conductance regulator (CFTR, ABCC7). Highly Effective Modulator Therapies (HEMT) are small molecule drugs used in combination to treat CF. HEMT modulate additional ABC transporters, suggesting they may interact with G5G8 to alter wild-type or mutant protein function. We established human hepatocyte cell lines expressing ABCG5 and ABCG8 and tested the effect of HEMT independently and in combination on G5G8 protein abundance, localization, and maturation. HEMT increase G5G8 abundance, induce the appearance of a high-molecular weight form of ABCG5, and redistribute ABCG8 intracellularly in cultured hepatocytes. However, HEMT failed to rescue maturation of STSL-causing mutants of either ABCG5 or ABCG8 in vitro. Finally, we examined the effect of HEMT on G5G8 and biliary cholesterol secretion in mice. In contrast to cultured hepatocytes, HEMT reduced Abcg5 and Abcg8 protein and biliary lipid secretion. HEMT treatment also promoted hepatic triglyceride accumulation and the expression of collagens, suggesting that HEMT may contribute to CF with Hepatobiliary Involvement (CFHBI) in patients.",
    "source": "biorxiv"
   }
  ]

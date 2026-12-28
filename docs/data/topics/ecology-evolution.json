@@ -1,7 +1,64 @@
 {
  "slug": "ecology-evolution",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.775339",
+   "title": "How graph cycles shape ecosystem stability",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775339v1",
+   "authors": [
+    "Thibault, F.",
+    "Clenet, M.",
+    "Gravel, D.",
+    "Allard, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.775339 v1",
+   "primary_category": "ecology",
+   "date": "2026-12-28",
+   "summary": {
+    "one_liner": "Ever since the works of Robert May, it has been understood that ecosystem stability is linked to the notion of complexity in the species' interactions.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Ever since the works of Robert May, it has been understood that ecosystem stability is linked to the notion of complexity in the species' interactions. However, it is still difficult to relate complexity to precise interaction structures. A possible advancement to characterizing the link between stability and interaction structure is in the feedback, which is known to play a major role in the behavior of dynamical systems. We propose a theoretical reinterpretation of stability through feedback, with a particular focus on how it is shaped by graph cycles. We then show, using 117 empirical network datasets, that the cycle strengths of food webs are limited, which limits feedback and favors stability. Finally, we use the graph cycles framework to decouple the influence of specific cycles, allowing us to estimate the stability of the empirical datasets with only a subset of the structure. This provides a theoretical correction to known proxies for stability, shows the dominance of 2- and 3-cycles in determining stability, and also shows that weak cycles longer than 3 species play a major role in fine-tuning the stability of ecosystems.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.776130",
+   "title": "Cell-type transcriptional identity is weakly conserved across more than 500 million years of sponge evolution",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776130v1",
+   "authors": [
+    "Nicolini, F.",
+    "Kay, C.",
+    "Lewis, C.",
+    "Rossi, M. E.",
+    "Goulty, M.",
+    "Khalid, R.",
+    "Rivera Rivera, C.",
+    "Riesgo, A.",
+    "Donoghue, P. C. J.",
+    "Solana, J.",
+    "Modepalli, V.",
+    "Pisani, D.",
+    "Feuda, R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.776130 v1",
+   "primary_category": "evolutionary biology",
+   "date": "2026-12-28",
+   "summary": {
+    "one_liner": "Tracing how animal cell types originate, diversify, and remain conserved over deep evolutionary timescales is key to understanding the emergence of metazoan cellular diversity.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Tracing how animal cell types originate, diversify, and remain conserved over deep evolutionary timescales is key to understanding the emergence of metazoan cellular diversity. Sponges are one of the oldest animal phyla, with the four extant sponge lineages (Homoscleromorpha, Calcarea, Hexactinellida, and Demospongiae) having diverged in the Ediacaran. Despite this deep divergence, morphologically similar cell types, such as choanocytes, pinacocytes, archaeocytes and sclerocytes, are found across most sponge species. Yet whether these cell types share conserved transcriptional profiles remains unknown, as single-cell data are available only for Demospongiae. Here, we generated the first single-cell atlas for the calcarean sponge Sycon ciliatum, resolving its major cell types and performed a cross-species comparison with demosponge atlases, and performed a phylogenetic study of sponge gene-family evolution across 39 poriferan species. Cross-species mapping revealed weak transcriptional similarity between calcarean and demosponge cell types, and we identify extensive lineage-specific gene families turnover across Porifera. While the gene repertoires underlying cell types are broadly similar, we found the evolution of cell types to be governed by both rewiring of existing programmes and the addition of recently-duplicated paralogues. Our results suggest that sponge cell types diversified through extensive remodelling and redeployment of ancient molecular repertoires, providing a mechanism by which differentiated cellular functions can persist while their underlying genomic programmes change.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.18.775106",
    "title": "Genome size predicts biological invasion success and impacts in the reptile-bird tetrapod lineage",
@@ -16,12 +73,12 @@
    "primary_category": "evolutionary biology",
    "date": "2026-12-27",
    "summary": {
-    "one_liner": "The planetary-scale spread of biological invasions ranks among the major human-induced threats to environmental and socio-economic stability.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The planetary-scale spread of biological invasions ranks among the major human-induced threats to environmental and socio-economic stability.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The planetary-scale spread of biological invasions ranks among the major human-induced threats to environmental and socio-economic stability. Therefore, elucidating the profile of established non-native populations (biological invasions) with the potential to inflict impacts has become a pressing priority in scientific, social and political agendas. Traditionally, these invasive profiles have been based on phenotypic traits. However, although genome size variation is predicted to influence the potential of species to rapidly adjust to new environments, its role in influencing invasion potential remains fundamentally neglected across animals. Here, we implement the first global-scale, tetrapod-wide (spanning >2,900 species) test of the hypothesis that genome size drives invasions and their resulting impacts (establishment success, ecological and economic impact occurrence). Our results reveal that large genome size is associated with an increase in the likelihood of establishment success and with a decreasing ecological impact occurrence in the reptile-bird lineage. No such effects were observed among amphibians or mammals. The incorporation of genome size into trait profiling exhibits the potential to improve the effectiveness of predicting future biological invasions and encourages further utilisation of genomic traits within horizon-scanning and species profiling tools.",
    "source": "biorxiv"
@@ -1576,61 +1633,6 @@
     "why": "The stability of cooperative relationships between species is an open question in ecology, and the paper argues that dependence on a partner should be studied alongside cheating. The results come only from a theoretical model with no experiments described in the text, so they are predictions to be tested rather than established facts about real communities."
    },
    "abstract": "Microbial mutualisms, in which species exchange resources through cross-feeding, are common in nature. Yet the stability of mutualistic interactions is debated, and cross-feeding communities are vulnerable to cheaters that benefit from the excretions of others but reduce or cease their own excretion of resources, which can lead to community collapse. Here, we demonstrate with a mathematical model that in addition to decreased excretion, increased reliance on cross-fed resources can also lead to community collapse. In a two-species model of bacteria that metabolizes lactose and provides yeast with galactose, in exchange for amino acids from yeast, we show that the set of excretion and reliance parameters that maximizes biomass is adjacent to a region of community collapse in the phase diagram. By expanding the model to include multiple bacterial auxotrophs competing for lactose and either separate or overlapping amino acids, we also demonstrate that a trade-off between reliance and excretion can enable coexistence within the bacterial mutualist guild. Finally, we show that intraguild coexistence of bacteria favors yeast, increasing biodiversity but decreasing total community biomass. Our results argue that the question of cheaters should be paired with analysis of reliance on mutualistic exchange, and that both of these parameters modulate biodiversity and the stability of mutualisms to collapse.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.25.769002",
-   "title": "Sodium-enriched nectar increases seed set in low diversity prairies",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769002v1",
-   "authors": [
-    "Darst, A. L.",
-    "Lamm, M. E.",
-    "Haddad, N. M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.25.769002 v1",
-   "primary_category": "ecology",
-   "date": "2026-11-27",
-   "summary": {
-    "ai": true,
-    "background": "- Nectar is a sugary liquid flowers produce to reward pollinators such as bees and butterflies.\n- Micronutrients are minerals needed in tiny amounts; sodium is scarce in many plants but important to some animals.\n- Seed set is the proportion of flower ovules that develop into seeds, a common measure of plant reproductive success.\n- Germination rate is the share of seeds that sprout, used here to check seed quality.\n- Context dependency means an interaction's outcome changes with surrounding conditions, here the diversity of the plant community.\n- The sodium-visitation link was explored only in a supplementary experiment, so the main evidence is seed set.",
-    "difficulty": "intermediate",
-    "one_liner": "A field experiment testing whether sodium-enriched nectar in black-eyed Susan (Rudbeckia hirta) raises seed set, and whether that effect depends on how diverse the surrounding prairie plant community is.",
-    "plain": "Flowers make nectar to feed visiting insects, and that nectar can carry trace minerals such as sodium, which plants themselves need very little of but many pollinators seek out. The researchers grew black-eyed Susan plants in soil with added sodium or ordinary soil, then placed paired plants in prairie plots seeded with either many or few plant species. They found that sodium-boosted plants produced more seeds in the low-diversity prairies but not in the high-diversity ones, while seed germination was unaffected.",
-    "why": "It suggests that a small mineral in nectar may matter for plant reproduction, and that its benefit can depend on the surrounding plant community. This points to context dependence in plant-pollinator relationships, though the text alone does not show how broadly the result would hold across other species or sites."
-   },
-   "abstract": "Plant-pollinator interactions depend on floral traits and background plant community properties, yet the role of nectar micronutrients in these interactions is poorly understood. Sodium is a micronutrient of particular interest because although plants need little to no sodium, animal pollinators require it. It is unknown whether sodium-enriched nectar increases plant fitness in animal-pollinated plants and how this may be affected by the broader plant community. To test this, we grew black-eyed Susan (Rudbeckia hirta) plants in sodium-enriched or control soil. We placed pairs of sodium-addition and control plants in prairies seeded with high or low diversity and measured seed set and germination rate. In a supplementary experiment, we explored differences in floral visitation. We found that black-eyed Susan plants grown in sodium-enriched soil had sodium-enriched nectar. Seed set increased in sodium-addition plants in prairies seeded with low diversity but not in prairies seeded with high diversity. Germination rate was not affected by sodium addition. Altogether, our study highlights the importance of considering both micronutrients and context dependency in understanding plant reproduction and complex species interactions.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.25.768829",
-   "title": "Biodiversity turnover in coastal marine eukaryotic plankton revealed by a 20-year metabarcoding time series",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.768829v1",
-   "authors": [
-    "Warwick-Dugdale, J.",
-    "Ostle, C.",
-    "Bird, K.",
-    "Touhami, Y.",
-    "Allen, R.",
-    "Roberts, C.",
-    "Branscombe, L.",
-    "Helliwell, K.",
-    "Henry, N.",
-    "Djeghri, N.",
-    "Smyth, T.",
-    "Cunliffe, M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.25.768829 v1",
-   "primary_category": "ecology",
-   "date": "2026-11-27",
-   "summary": {
-    "ai": true,
-    "background": "- Plankton: free-floating organisms in water, from microscopic algae to small animals; they form the base of marine food webs.\n- Eukaryotes: organisms whose cells have a nucleus, including algae, protists and small animals.\n- Metabarcoding: identifying species by sequencing a standard short stretch of DNA (here the 18S rRNA gene, region V9) from a water sample, rather than by microscope.\n- Picoeukaryotes: very small eukaryotic cells, roughly a few micrometres or less across.\n- Heterotrophic stramenopiles: a large group of protists that feed on other organisms or organic matter rather than making their own food by photosynthesis.\n- Stratification: layering of warm, light water over cold, dense water, which limits mixing.\n- North Atlantic Oscillation (NAO): a recurring pattern of pressure differences between Iceland and the Azores that shapes winds and weather across the North Atlantic.\n- Biodiversity turnover: change in which species are present and how common they are over time.",
-    "difficulty": "intermediate",
-    "one_liner": "A 20-year (2001–2023) high-frequency 18S rRNA (V9) metabarcoding time series from a Western English Channel coastal observatory shows recurrent seasonal plankton cycles, plus a transient 2008–2011 shift toward smaller, microbial-dominated communities linked to negative North Atlantic Oscillation phases.",
-    "plain": "This study looks at tiny floating organisms in coastal seawater off southwest England, sampled over more than two decades. The authors found the usual yearly ups and downs, plus a clear shift between 2008 and 2011 when the community had fewer kinds of organisms and more very small ones. Afterwards the community went back to looking like it did before.",
-    "why": "Decades of data on the base of the marine food web are rare, so this record helps show how ecosystems respond to climate swings and recover from them. The link to the North Atlantic Oscillation, a large-scale pattern of atmospheric pressure, suggests the shift came from basin-scale climate rather than local causes, though the text gives only an association, not proof of cause."
-   },
-   "abstract": "Long-term observations are essential to resolve how ecosystems respond to environmental variability, yet decadal-scale molecular time series of marine plankton communities remain rare. Here, we analysed a >20-year (2001-2023) high-frequency 18S rRNA gene (V9) metabarcoding time series of eukaryotic plankton from a coastal observatory in the Western English Channel. Community composition exhibited recurrent seasonal cycles driven primarily by seawater temperature and water column stratification. Superimposed on this seasonal baseline, we identified a pronounced but transient community shift between 2008 and 2011, characterised by reduced diversity, and distinct community structuring, indicating plankton ecosystem-wide biodiversity turnover. This period reflected marked community reorganisation, with potential declines in larger plankton taxa (including copepods and diatoms) and concurrent increases in picoeukaryotes and heterotrophic stramenopiles, consistent with a shift toward smaller-sized, microbial communities. While temperature explained much of the seasonal-scale variation, it did not account for the proposed biodiversity turnover. Instead, the shift was associated with negative phases of the North Atlantic Oscillation, implicating basin-scale climate forcing. Following 2011, communities returned to a state resembling earlier years, indicating a reversible, rather than persistent, change. These findings demonstrate that coastal plankton communities can undergo rapid, climate-driven but reversible biodiversity turnover that is not captured by seasonal dynamics alone and highlight the power of long-term metabarcoding time series to detect transient and recoverable ecologically significant community reorganisation.",
    "source": "biorxiv"
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "language": "en",
  "fields": [
   "Mathematics",
@@ -240,7 +240,7 @@
    "description": "New AI models and releases, AI companies and labs, model launches, large language models, open-weight models, AI products and agents, research announcements, funding and partnerships, AI chips and compute, AI policy and regulation.",
    "source": "rss",
    "categories": [],
-   "new_today": 2
+   "new_today": 3
   },
   {
    "slug": "model-architectures",
@@ -671,7 +671,7 @@
    "categories": [
     "pharmacology and toxicology"
    ],
-   "new_today": 0
+   "new_today": 1
   },
   {
    "slug": "biology",
@@ -756,7 +756,7 @@
     "evolutionary biology",
     "animal behavior and cognition"
    ],
-   "new_today": 1
+   "new_today": 2
   },
   {
    "slug": "plant-biology",
@@ -779,7 +779,7 @@
     "bioengineering",
     "synthetic biology"
    ],
-   "new_today": 1
+   "new_today": 2
   },
   {
    "slug": "quantitative-biology",
