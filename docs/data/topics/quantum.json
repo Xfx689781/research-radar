@@ -3,6 +3,51 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.44653",
+   "title": "Energy-based quantum machine learning model for classification with qudits",
+   "url": "https://arxiv.org/abs/2612.44653",
+   "authors": [
+    "Marcin P{\\l}odzie\\'n"
+   ],
+   "label": "arXiv:2612.44653v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "In quantum machine learning the features of classical data are usually encoded in a quantum state vector.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In quantum machine learning the features of classical data are usually encoded in a quantum state vector. Here, each feature and each class is represented instead by a trainable Hermitian operator acting on a single qudit. An image together with a candidate label then defines a Hamiltonian, and the label with the lowest ground-state energy is predicted, as in classical energy-based models. The gradient of the loss function is given analytically by expectation values of observables, hence it can be estimated on a quantum device from the same measurements which provide the class energies. Finally, we consider two qudits which receive different inputs, and we show that they have to interact in order to decide whether both inputs belong to the same class.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.42099",
+   "title": "Quantum Machine Learning: Promise, Reality, and Roadmap",
+   "url": "https://arxiv.org/abs/2612.42099",
+   "authors": [
+    "Mostafizur Rahaman Laskar",
+    "Sajad Daei",
+    "Gabor Fodor",
+    "Mikael Skoglund"
+   ],
+   "label": "arXiv:2612.42099v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Quantum machine learning (QML) addresses learning tasks such as classification, forecasting, generative modelling, and decision-making using the laws of quantum mechanics.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Quantum machine learning (QML) addresses learning tasks such as classification, forecasting, generative modelling, and decision-making using the laws of quantum mechanics. Whether it can perform such tasks better than classical methods remains an open question. At present, QML does not replace classical machine learning tools, and no general practical advantage has been established. Progress requires rethinking the computational model itself, namely how data are accessed, which structure is exploited, and what is measured. In this article, we examine the conditions under which a quantum model can improve a learning task and the associated cost, from near-term machines to fault-tolerant quantum computers. The linearity of the Born rule, the sampling cost of measurement, the Holevo bound, decoherence, and concentration of measure determine the learning capability of a quantum model and its resource requirements. On this basis, we analyse data encoding, quantum linear algebra and its dequantisation, variational circuits, quantum kernels, reservoir computing, and generative models. We further review learning from quantum data and the use of classical machine learning in quantum technologies. Theoretical advances, numerical evidence, hardware demonstrations, and applications are reported, and selected experiments are discussed together with their classical baselines. Particular attention is given to the conditions for quantum-enhanced learning, such as few training samples, constrained parameter budgets, structured data, data of quantum origin, and weak physical signals. Finally, we present a staged roadmap of QML algorithms, organised by hardware generation from noisy processors to fault-tolerant devices, which indicates where quantum benefits for learning are likely to appear.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.40908",
    "title": "Investigation of Quantum Fluid Transition and its potential in Quantum Sensing",
    "url": "https://arxiv.org/abs/2612.40908",

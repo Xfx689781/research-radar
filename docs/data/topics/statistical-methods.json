@@ -3,6 +3,55 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.42313",
+   "title": "Low-rank tensors for estimating multi-dimensional Markov models",
+   "url": "https://arxiv.org/abs/2612.42313",
+   "authors": [
+    "Madeline Navarro",
+    "Sergio Rozada",
+    "Antonio G. Marques",
+    "Santiago Segarra"
+   ],
+   "label": "arXiv:2612.42313v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We propose a low-rank tensor model for representing Markov chains on multi-dimensional state spaces.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We propose a low-rank tensor model for representing Markov chains on multi-dimensional state spaces. Estimating Markov chains in data-scarce settings can be simplified through structural priors such as low rankness. Additionally, states that correspond to multi-dimensional data can be naturally modeled via tensors. We thus present a model for Markov chains based on low-rank tensors. Critically, not only does this intuitively simplify model structure, but we also show that a sufficiently low-rank tensor of co-occurrence probabilities necessitates Markov chain reversibility. We then present a maximum-likelihood approach to recover such models via tensor decomposition. We further derive high-probability performance guarantees for our method that depend on tensor structure. We also provide an efficient and provably convergent block-randomized proximal gradient descent algorithm to estimate Markov chains. Empirical results on synthetic and real-world data demonstrate that our proposed method recovers multi-dimensional transition dynamics more efficiently than conventional, matrix-based methods, both in terms of sample complexity and parameter efficiency. We further analyze individual dimensions of our estimated Markov chains to highlight the benefits of our approach for interpretation.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45143",
+   "title": "A Flexible Multiple Imputation Approach to Reduce Assessment Schedule Bias in Clinical Trial and Real-World Progression-Free Survival Data",
+   "url": "https://arxiv.org/abs/2612.45143",
+   "authors": [
+    "Se Yoon Lee",
+    "Jieying Jiang",
+    "Yulei He",
+    "Weili He",
+    "Dai Feng"
+   ],
+   "label": "arXiv:2612.45143v1",
+   "primary_category": "stat.AP",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "The use of external control data from real-world sources or historical trials is increasing for comparisons with clinical trial data.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The use of external control data from real-world sources or historical trials is increasing for comparisons with clinical trial data. A key challenge in this setting is the absence of randomization and the resulting systematic differences across data sources. While existing work has primarily focused on balancing baseline covariates, comparability of time-to-event (TTE) endpoints -- such as progression-free survival (PFS) -- may require additional attention due to inconsistencies in disease assessment schedules (DAS). Such mismatches can introduce bias into comparative analyses. A further challenge is prespecifying a hazard model in the protocol when the underlying hazard shape remains uncertain, highlighting the need for flexible models that can accommodate diverse event-time distributions. We propose a flexible multiple imputation framework to harmonize DAS-based TTE data using a piecewise exponential model that allows hazards to vary across time intervals. Fully Bayesian multiple imputation also propagates uncertainty in the component-model parameters without relying on a Gaussian approximation to their posterior distribution. We further extend the framework by incorporating baseline covariates into the imputation models and combining endpoint harmonization with propensity-score weighting to mitigate confounding bias from measured baseline covariates. Simulations evaluate the restricted mean survival time difference, the hazard ratio, the landmark probability difference, and, in settings with baseline covariates, the marginal hazard ratio in the treated population. Compared with unadjusted analyses, our framework reduced schedule-related bias in the evaluated settings. Two case studies highlight endpoint harmonization as an essential step for comparing PFS between clinical trial and real-world cohorts assessed under different DAS.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.41200",
    "title": "Text-assisted conformal causal inference for randomized trials with missing outcomes",
    "url": "https://arxiv.org/abs/2612.41200",

@@ -3,56 +3,48 @@
  "updated": "2026-12-29",
  "papers": [
   {
-   "uid": "biorxiv:10.64898/2026.12.17.774951",
-   "title": "Machine Learning Regression of Reaction and Mapped Atoms Between Metabolites Across Metabolic Networks",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774951v1",
+   "uid": "biorxiv:10.64898/2026.12.29.777258",
+   "title": "TANGOFold: a tangent-space conditional displacement model for protein dynamics across time, temperature and experiment",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777258v1",
    "authors": [
-    "Su, E. L.",
-    "Sun, G.",
-    "Huckvale, E. D.",
-    "Moseley, H. N. B."
+    "Ma, G.",
+    "Cao, H."
    ],
-   "label": "bioRxiv doi:10.64898/2026.12.17.774951 v1",
-   "primary_category": "systems biology",
-   "date": "2026-12-29",
-   "summary": {
-    "one_liner": "Background/Objectives: A large portion of metabolites in metabolomics datasets are poorly annotated.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Background/Objectives: A large portion of metabolites in metabolomics datasets are poorly annotated. While machine learning methods have been developed for metabolite-pathway annotations, methods for predictive placement of metabolites within pathways are lacking. Estimating metabolic span between metabolites using reaction atom and mapped atom counts provides atom-resolution metrics for intra-network placement, which can improve the biological interoperability of metabolite data lacking metabolic network annotations, especially in metabolomics studies. Methods: We developed a computational framework for predicting metabolic span, including a deterministic reaction atom identification algorithm, a stereochemistry resolution algorithm, an optimized metabolic reaction path search algorithm, and multilayer perceptron (MLP) regression models for predicting reaction atom and mapped atom counts from the chemical structures of metabolite compound pairs. Using data from KEGG, we generated a series of machine-learning datasets for these regression modeling tasks. Results: Our reaction center classification algorithm reproduced KEGG RCLASS's manually curated annotations with 98.71% accuracy, significantly outperforming KEGG's own E-zyme tools. Our optimized path search algorithm allows for the generation of much larger machine-learning training datasets containing metabolite compound pairs separated by up to 12 reactions across networks. The best MLP models trained on our largest datasets achieved very high predictive accuracy (R-squared > 0.99) with very low error (MAE [&le;] 0.16) for both reaction atom count and mapped atom count regression. Generally, models trained on larger, stereochemistry-resolved and stereochemistry-enumerated datasets performed better than models trained on smaller datasets with some ambiguous stereochemistry. Conclusions: Our results show that metabolic span metrics can be accurately regressed from the chemical structures of metabolite compound pairs. Our work provides a potential method for relating orphan metabolites to known metabolites, allowing for precise placement of orphan metabolites within metabolic networks, which may improve the biological interpretation of incompletely annotated metabolomics datasets.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.12.23.776157",
-   "title": "CLAP-BAQ27: A leakage controlled benchmark set for fair performance assessment of affinity prediction models",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776157v1",
-   "authors": [
-    "Wander, B.",
-    "Van Damme, M.",
-    "Noyes, M.",
-    "Zin, P. P.",
-    "Hong, R.",
-    "Alverio, J.",
-    "Jha, P. K.",
-    "Ryczko, K.",
-    "Ganahl, M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.23.776157 v1",
+   "label": "bioRxiv doi:10.64898/2026.12.29.777258 v1",
    "primary_category": "biophysics",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Estimation of binding affinity for protein-ligand systems is considered a potential key enabler for early-stage drug discovery and development.",
+    "one_liner": "Protein structures are usually reported as single conformations, yet function depends on motions over time and temperature.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Estimation of binding affinity for protein-ligand systems is considered a potential key enabler for early-stage drug discovery and development. Fueled by the successes of deep learning for structure prediction, the field is experiencing a surge of research activities and model publications. Despite the hype, real-world performances of many models routinely fall short of those reported on various public and private benchmarks. The lack of published training data makes fair comparisons between models challenging, and information leakage from training to test sets is hypothesized to be a major driver of performance. A confounding factor is the lack of a community adopted high-quality data set with rigorous train-test splits that would enable fair comparisons and allow progress towards more powerful model architectures. In this work, we curate and publish a high-quality data set for training sequence-based affinity prediction models, and a rigorous training-validation split over the data. We use these splits to train and validate four different models and a molecular weight baseline to make direct architecture comparisons. Our results indicate that structural priors from co-folding do not meaningfully enhance model performance over simple ligand-only or proteochemometric model (PCM) baselines. The data and trained models will be made publicly available.",
+   "abstract": "Protein structures are usually reported as single conformations, yet function depends on motions over time and temperature. We introduce TANGOFold, a tangent-space conditional displacement model that converts a folded structure into a horizon- and temperature-conditioned forecast of future contacts and local C displacements, anchored by a structure-derived mobility prior (SMP). On held-out ATLAS trajectories, contact AUC reached 0.991-0.995 with lower Brier scores than persistence; a horizon-dependent full-CA recipe reduced RMSD from 1.186/1.711/2.186 A to 1.087/1.571/1.858 A . Temperature conditioning transferred to mdCATH, and a centered conditional flow reached 90% conformal coverage while reducing ECE from 0.027 to 0.004. Across five experimental benchmark panels, SMP ranked displacement direction correctly in 616 of 631 tests (97.6%; 95% CI 96.1-98.6%), and SMP-ANM disagreement tracked prediction error across NMR and cryo-EM data. Full-CA temperature extrapolation and absolute kinetics remain unsupported. These results indicate how far one folded structure can support a calibrated dynamics forecast.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.19.775237",
+   "title": "Predictable perturbations have good neighbors",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775237v1",
+   "authors": [
+    "Presman, S.",
+    "Jones, B. C.",
+    "Platig, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.19.775237 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "A central goal of systems biology is to predict the downstream effects of activating or inactivating a gene.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A central goal of systems biology is to predict the downstream effects of activating or inactivating a gene. High-throughput assays now make it possible to perturb many genes in parallel and measure the corresponding transcriptomic response. Because these assays are costly and the downstream effects of altering a gene are condition-specific, efforts are underway to build \"virtual cell\" models. Many leading models combine prior biological knowledge with Perturb-seq screens to predict unseen perturbations. However, the extent to which these models performance tracks agreement between prior knowledge and perturbation data has received little attention. To quantify this, we use neighborhood alignment, a model-free, per-perturbation measure of how well a perturbations neighbors in a prior-knowledge embedding match its neighbors in the Perturb-seq data. Model performance was strongly correlated with neighborhood alignment across 13 datasets and all models tested. Dataset-level performance was disproportionately driven by the best-aligned perturbations, which were enriched for established biological processes. Inspired by neighborhood alignment, we tested Nadaraya-Watson kernel regression, a one-parameter model that weights training perturbations by their similarity in the prior-knowledge embedding. It matched or outperformed five other architectures on all 13 datasets. We therefore propose Nadaraya-Watson kernel regression as a baseline for future models and neighborhood alignment as an inexpensive tool for matching knowledge sources and perturbations.",
    "source": "biorxiv"
   },
   {

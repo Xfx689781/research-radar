@@ -3,6 +3,50 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.45162",
+   "title": "Reconstructing 2D CFT Spectra with the Iterative Modular Bootstrap",
+   "url": "https://arxiv.org/abs/2612.45162",
+   "authors": [
+    "Zechuan Zheng"
+   ],
+   "label": "arXiv:2612.45162v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We develop an iterative modular bootstrap that exploits the integrality of Virasoro primary multiplicities to progressively refine bounds on the spectrum.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We develop an iterative modular bootstrap that exploits the integrality of Virasoro primary multiplicities to progressively refine bounds on the spectrum. Under simple assumptions on the low-lying spectrum and symmetries, we find evidence that modular invariance and unitarity can isolate the spectra of several recently proposed irrational conformal field theories. In our most precise example, we determine both the central charge and the lowest nontrivial scaling dimension to at least 30 decimal places. This approach opens the possibility of systematically mapping out the space of two-dimensional Virasoro conformal field theories.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.44326",
+   "title": "Imprints of a cosmological bounce on gravitational waves from first-order phase transitions",
+   "url": "https://arxiv.org/abs/2612.44326",
+   "authors": [
+    "Yuan-Jie Li",
+    "Jing Liu",
+    "Zong-Kuan Guo"
+   ],
+   "label": "arXiv:2612.44326v1",
+   "primary_category": "astro-ph.CO",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "A thermal sector in a bouncing universe can undergo inverse and direct first-order phase transitions during contraction and expansion, respectively, producing gravitational waves in both phases.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A thermal sector in a bouncing universe can undergo inverse and direct first-order phase transitions during contraction and expansion, respectively, producing gravitational waves in both phases. We use lattice simulations to study the effects of contraction, expansion, and propagation through a nonsingular bounce on the combined present-day gravitational-wave energy spectrum. The simulation results show that the spectrum generated during contraction has a lower collision-peak wavenumber and amplitude than that generated during expansion. Furthermore, propagation through the bounce enhances long-wavelength gravitational waves and introduces spectral breaks governed by two characteristic scales. These results provide a new observable prediction for bouncing cosmologies and offer a novel avenue to test the bounce scenario and probe the cosmological evolution across the bounce.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.40662",
    "title": "Dynamical Systems Approach of Type 1 Newer General Relativity with Matter",
    "url": "https://arxiv.org/abs/2612.40662",

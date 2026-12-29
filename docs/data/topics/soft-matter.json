@@ -3,6 +3,50 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.44247",
+   "title": "Equilibrium conformations of ring-type polymers in dilute solutions",
+   "url": "https://arxiv.org/abs/2612.44247",
+   "authors": [
+    "Prabeen Kumar Pattnayak",
+    "Aloke Kumar",
+    "Gaurav Tomar"
+   ],
+   "label": "arXiv:2612.44247v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Scaling the monomer density profiles of topologically distinct macromolecules by N/Rg^3, where N is the molecular weight and Rg is the radius of gyration, leads to their collapse beyond a certain radial distance across different molecular weights within each topology.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Scaling the monomer density profiles of topologically distinct macromolecules by N/Rg^3, where N is the molecular weight and Rg is the radius of gyration, leads to their collapse beyond a certain radial distance across different molecular weights within each topology. Based on this scaling, we introduce the normalized monomer density profile and elucidate its significance by investigating the conformational characteristics of seven topologically distinct macromolecules, namely, linear, ring, linear[2]catenane, trefoil knot, linear[3]catenane, cyclic[3]catenane, and Borromean ring. The polymers are numerically modeled using molecular dynamics-multi-particle collision dynamics (MD-MPCD). We investigate the effect of mechanical interlocking on the radial monomer distributions by comparing the density profiles of the mechanically interlocked macromolecules with those of ring polymers. The normalized monomer density profiles of mechanically interlocked polymers are found to intersect those of ring polymers at radial distances of 0.65-0.8 Rg from the center of mass. Using this range as a reference, we distinguish two radial regimes: an inner and an outer region. Mechanical interlocking is found to significantly influence the radial monomer distributions of macromolecules in the inner region, whereas its effects are less pronounced in the outer region.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.44857",
+   "title": "A Generalized Rouse Model for Semiflexible Gaussian Chains with Nonreciprocal Interactions",
+   "url": "https://arxiv.org/abs/2612.44857",
+   "authors": [
+    "Tian Wen-de"
+   ],
+   "label": "arXiv:2612.44857v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "For Gaussian polymers in thermal equilibrium, conformational fluctuations, relaxation, and mechanical response are closely related through the elastic modes of the chain.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "For Gaussian polymers in thermal equilibrium, conformational fluctuations, relaxation, and mechanical response are closely related through the elastic modes of the chain. We develop a statistical theory of semiflexible Gaussian polymers to determine how nonreciprocal interactions modify these relations and affect translational diffusion. The theory distinguishes two effects of nonreciprocity: irreversible motion in conformation space and the generation of a net force by internal deformations. We show that conformational memory remains directly related to static mechanical response even when equilibrium fluctuation-response relations break down. Enhanced diffusion depends on both the magnitude and persistence of net force fluctuations and can be determined from the translational response to a suitably distributed external force. Consequently, polymers with identical conformational statistics can diffuse at different rates.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.40136",
    "title": "Dynamics of Symmetry Breaking: Evolution of the Order Parameter in a Liquid Crystal",
    "url": "https://arxiv.org/abs/2612.40136",

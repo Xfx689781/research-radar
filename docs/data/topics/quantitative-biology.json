@@ -3,6 +3,64 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.43776",
+   "title": "Efficient Histopathology Representation Learning for Spatial Gene Expression Prediction",
+   "url": "https://arxiv.org/abs/2612.43776",
+   "authors": [
+    "Srihith Chennareddy",
+    "Alisa Yurovsky"
+   ],
+   "label": "arXiv:2612.43776v1",
+   "primary_category": "q-bio.QM",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Spatial Transcriptomics (ST) enables spatially resolved molecular characterization of tissue but remain resource intensive compared to Hematoxylin and Eosin (H&E)-stained histology.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Spatial Transcriptomics (ST) enables spatially resolved molecular characterization of tissue but remain resource intensive compared to Hematoxylin and Eosin (H&E)-stained histology. Predicting spatial gene expression directly from Whole Slide Images (WSIs) offers a scalable alternative to molecular assays. However, existing models are computationally expensive and lack spatial context within the tumor microenvironment (TME). We propose ePathST, a lightweight model for Efficient Histopathology Representation Learning for Spatial Gene Expression Prediction. ePathST is a 3.39 million-parameter ConvNeXt V2-Atto student distilled from 1.1 billion-parameter H-Optimus-0 using patient-disjoint CPTAC WSIs across breast, colorectal, and kidney cancer cohorts. We created a scale-aware PNA-based graph neural network (GNN) that integrates local, mesoscopic, and macroscopic tissue context to predict spatial gene expression beyond patch-level morphology. Across HEST-1K, ePathST achieves an average Pearson correlation coefficient (PCC) of 0.3687, retaining almost 94% performance of billion-parameter state of the art pathology foundation models (PFMs) with 215x smaller parameter size and 533x less compute per WSI. Further, ePathST achieves a new compute-performance Pareto frontier. External evaluation on independent TCGA cohorts, comprising over 31 million tissue patches, demonstrated significant positive molecular correlations across the HVG50 genes, including CD3E in BRCA (rho = 0.47). Combined clinical and ePathST predicted gene expression risk scores were associated with COAD progression and KIRC mortality, providing spatial molecular features for prognostic modeling in precision oncology. Overall, ePathST provides an efficient and scalable model for gene expression prediction from routine histology with significantly fewer computational resources.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.43751",
+   "title": "An AI-for-AI system for multimodal biomedical research",
+   "url": "https://arxiv.org/abs/2612.43751",
+   "authors": [
+    "Zongbo Han",
+    "Wuyang Lan",
+    "Tianrun Gao",
+    "Siqi Zhang",
+    "Di Yin",
+    "Zifan Wang",
+    "Jing Chen",
+    "Wenzheng Wang",
+    "Jingxuan Ning",
+    "Huihuan Xu",
+    "Xiaoyu Wang",
+    "Xiaohong Liu",
+    "Ping Zhang",
+    "Jiangning Song",
+    "Changqing Zhang",
+    "Guangyu Wang"
+   ],
+   "label": "arXiv:2612.43751v1",
+   "primary_category": "q-bio.QM",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Artificial intelligence (AI) is increasingly central to biomedical research, enabling the integration of heterogeneous data to characterize biological and clinical tasks.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Artificial intelligence (AI) is increasingly central to biomedical research, enabling the integration of heterogeneous data to characterize biological and clinical tasks. However, developing effective multimodal AI models for open-ended biomedical research remains expertise-intensive, as varying tasks and modality combinations demand continual adaptation, limiting the scope of systematically explorable solutions. Here we introduce Multimodal Scientist (MM-Scientist), a self-evolving AI-for-AI system that autonomously develops task-adapted multimodal AI models and learns from its own development experience. We establish an executable environment equipped with a standardized toolkit of reusable multimodal modelling components. Specifically, MM-Scientist couples two evolution loops: an inner evolution loop that leverages tree search and execution feedback to generate, evaluate and refine executable modelling programs, and an outer evolution loop that distils the resulting development trajectories into reusable experience to guide future AI development on new problems. We evaluated MM-Scientist across more than 100 multimodal tasks spanning clinical-care pathways, cross-scale oncology modelling and clinical trial prediction. Across these benchmarking tasks, MM-Scientist outperformed general-purpose LLM methods and automated data-science agents. Notably, modelling experience accumulated from prior tasks improved performance on previously unseen clinical-trial prediction tasks in TrialBench, while the system also autonomously adapted to missing-modality conditions. Together, these findings highlight the broader potential of AI-for-AI to accelerate biomedical research, representing a paradigm shift from tools to solve isolated problems towards self-improving systems that learn from their own experiments to drive scientific discovery.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.40120",
    "title": "Emergent oscillations as a phase code for sequential memory in recurrent networks",
    "url": "https://arxiv.org/abs/2612.40120",

@@ -3,6 +3,54 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.43935",
+   "title": "YuLan-Hybrid: A MoE Language Model with Hybrid Linear and Sparse Attention",
+   "url": "https://arxiv.org/abs/2612.43935",
+   "authors": [
+    "YuLan Hybrid Team"
+   ],
+   "label": "arXiv:2612.43935v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Pre-training large language models (LLMs) remains computationally demanding, posing significant barriers to research groups with limited access to large-scale computing infrastructure.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Pre-training large language models (LLMs) remains computationally demanding, posing significant barriers to research groups with limited access to large-scale computing infrastructure. In this report, we present YuLan-Hybrid, a 34B-parameter Mixture-of-Experts (MoE) language model with 2B activated parameters per token, developed under constrained computational resources. YuLan-Hybrid integrates linear and sparse attention mechanisms to improve the computational efficiency of long-context modeling and supports context lengths of up to 512K tokens. To reduce computational costs, we progressively transform our previously developed 2.42B-parameter dense model, YuLan-Mini, into the target hybrid architecture through three major stages: linear attention conversion, MoE upcycling, and sparse attention conversion, involving approximately 1T additional training tokens in total. Throughout this process, despite severe computational constraints, we systematically explore architectural variants, data curation strategies, and training optimizations, while developing and optimizing our training infrastructure across both GPUs and NPUs. Extensive evaluations of both the base and instructed models show that YuLan-Hybrid is competitive on selected mathematical and coding benchmarks and achieves strong results on the evaluated agentic benchmarks. Related resources will be released at https://github.com/RUCAIBox/YuLan-Hybrid.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.44934",
+   "title": "Attention- and Graph-based Deep Learning for Multiparametric Neuroimaging Analysis of Autism Spectrum Disorder",
+   "url": "https://arxiv.org/abs/2612.44934",
+   "authors": [
+    "Giuseppe Antonio Motisi",
+    "Gianmarco Tiddia",
+    "Francesca Lizzi",
+    "Francesca Mainas",
+    "Sara Calderoni",
+    "Alessandra Retico",
+    "Piernicola Oliva"
+   ],
+   "label": "arXiv:2612.44934v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Autism Spectrum Disorder (ASD) is a complex neurodevelopmental condition characterized by atypical social interaction, restricted and repetitive behaviors, and differences in sensory and perceptual experience, that has been associated with alterations in both brain morphology, structure and function…",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Autism Spectrum Disorder (ASD) is a complex neurodevelopmental condition characterized by atypical social interaction, restricted and repetitive behaviors, and differences in sensory and perceptual experience, that has been associated with alterations in both brain morphology, structure and functional connectivity. Magnetic Resonance Imaging (MRI) is well suited to identifying candidate biomarkers of ASD, because its multiparametric nature allows both aspects to be studied. It has been shown that a joint fusion approach improves classification performance, and that post-hoc explainability methods identify biological meaningful alterations in functional connectivity and structural features. Since then, attention-based architectures (Transformers) and graph neural networks (GNNs) have emerged as promising approaches in neuroimaging, offering both improved classification performance and model-intrinsic interpretability. Here, we introduce a joint fusion model that evaluates the integration of transformers and GNNs for binary ASD classification. We use a Feature Tokenizer Transformer for the structural branch, and a Graph Attention Network for analysing the functional connectivity as a sparsified graph, showing that such approach significantly improves classification performance, achieving an AUC of 0.83 $\\pm$ 0.03. Additionally, we compared post-hoc explanation with respect to the previous joint fusion implementation.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.39772",
    "title": "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
    "url": "https://arxiv.org/abs/2612.39772",

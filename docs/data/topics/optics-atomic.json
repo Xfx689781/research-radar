@@ -3,6 +3,57 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.44009",
+   "title": "Laser writing and welding of all-glass vapor cells for optically pumped magnetometers",
+   "url": "https://arxiv.org/abs/2612.44009",
+   "authors": [
+    "Y. Taheri Mazinani",
+    "P. Chettri",
+    "D. Nodop",
+    "R. Viljoen",
+    "D. Sera",
+    "V. Tamborra",
+    "V. G. Lucivero"
+   ],
+   "label": "arXiv:2612.44009v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We report scalable manufacturing of all-glass atomic vapor cells combining 3D femtosecond laser irradiation followed by chemical etching (FLICE) with localized fs laser welding and activation.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We report scalable manufacturing of all-glass atomic vapor cells combining 3D femtosecond laser irradiation followed by chemical etching (FLICE) with localized fs laser welding and activation. We demonstrate the preform fabrication of multi-design laser-written vapor cells (LWVCs) on a 4-inch fused silica wafer and execute fs laser welding under atmospheric conditions. Using the same fs laser source for both glass microwelding and surface ablation of cesium dispenser pills, we selectively getter reactive oxygen while preserving $\\eta \\approx 0.63\\text{ amg}$ of $\\text{N}_2$ buffer-gas pressure, measured via absorption spectroscopy. We report the optimization of a zero-field resonance optically pumped magnetometer using a laser-welded LWVC, reaching a picotesla level magnetic sensitivity. This hybrid FLICE and laser-welding platform establishes a scalable pathway for fabricating arbitrary, all-dielectric 3D cell geometries tailored for integrated quantum sensors, including multi-axis magnetometers, microfluidic quantum platforms, atomic gyroscopes and Rydberg-atom electrometers.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.42886",
+   "title": "Transfer learning for photonic reservoir computing using a semiconductor laser",
+   "url": "https://arxiv.org/abs/2612.42886",
+   "authors": [
+    "Rie Sakamaki",
+    "Kazutaka Kanno",
+    "Masanobu Inubushi",
+    "Atsushi Uchida"
+   ],
+   "label": "arXiv:2612.42886v1",
+   "primary_category": "physics.optics",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Photonic reservoir computing has been demonstrated using a single nonlinear element with time-delayed feedback.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Photonic reservoir computing has been demonstrated using a single nonlinear element with time-delayed feedback. However, re-training of the output weights is required when the characteristics of the input data is changed. In this study, we use transfer learning in a photonic reservoir computer based on a semiconductor laser to infer laser dynamics when the system parameters change. We investigate how parameter mismatch and the number of training samples affect inference performance. We compare reservoir computing with and without transfer learning by calculating the normalized mean square error between the inferred and target waveforms. The results show that transfer learning can infer semiconductor laser dynamics when the parameter values differ between the source and target domains. Transfer learning reduces inference error even when the parameter mismatch is substantial. It also achieves lower inference errors with fewer target-domain training samples than conventional reservoir computing. These findings demonstrate the potential of transfer learning for photonic reservoir computing when system parameters are changed and training data are limited.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.41370",
    "title": "Complete photonic band gap in silica glass",
    "url": "https://arxiv.org/abs/2612.41370",

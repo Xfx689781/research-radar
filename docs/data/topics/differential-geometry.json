@@ -3,6 +3,50 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.43457",
+   "title": "Asymptotic scalar curvature radio of ancient Ricci flows",
+   "url": "https://arxiv.org/abs/2612.43457",
+   "authors": [
+    "Chuanhuan Li",
+    "Yi Li"
+   ],
+   "label": "arXiv:2612.43457v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We prove that the asymptotic scalar curvature ratio of a complete noncompact ancient Ricci flow with bounded nonnegative curvature operator is either zero or infinite.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We prove that the asymptotic scalar curvature ratio of a complete noncompact ancient Ricci flow with bounded nonnegative curvature operator is either zero or infinite. In the finite case, the flow is flat or, up to scaling, a quotient of the product of Hamilton's cigar soliton and a Euclidean space. In dimensions $n\\geq 3$, positive sectional curvature at a single spacetime point forces the ratio to be infinite, answering Problem 19.25 of [10] without any noncollapsing assumption.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.44170",
+   "title": "Entropy formulas for Schr\\\"odinger bridges on Riemannian manifolds and Ricci flow",
+   "url": "https://arxiv.org/abs/2612.44170",
+   "authors": [
+    "Yu-Zhao Wang",
+    "Xiang-Dong Li"
+   ],
+   "label": "arXiv:2612.44170v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We study Schr\\\"odinger bridges on fixed Riemannian manifolds and a Fisher regularization of the $L_0$ transport action under Ricci flow.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study Schr\\\"odinger bridges on fixed Riemannian manifolds and a Fisher regularization of the $L_0$ transport action under Ricci flow. On a closed manifold with nonnegative Ricci curvature, the geodesic-scale $W$-entropy is strictly decreasing, and Fisher information gives a quantitative bound on the second derivative of the entropy power. Under Ricci flow, we prove an $\\mathcal F_\\varepsilon$-monotonicity formula without a curvature sign assumption and characterize equality. A shrinking normalization gives Perelman's $W$-entropy on the conjugate heat branch. In both settings, fixing one bridge potential yields a logarithmic Sobolev inequality with a monotone variational constant.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.40737",
    "title": "Pointwise taut metrics and biinvariance on compact simple Lie groups",
    "url": "https://arxiv.org/abs/2612.40737",

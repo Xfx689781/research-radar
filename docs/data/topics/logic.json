@@ -3,6 +3,51 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.44753",
+   "title": "There are more groups in the next universe",
+   "url": "https://arxiv.org/abs/2612.44753",
+   "authors": [
+    "Marc Bezem",
+    "Thierry Coquand",
+    "Peter Dybjer",
+    "Mart\\'in H\\\"otzel Escard\\'o"
+   ],
+   "label": "arXiv:2612.44753v1",
+   "primary_category": "math.LO",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We show that, for every universe $\\mathcal{U}$ in a univalent type theory, there are more groups in the next universe $\\mathcal{U}^+$ than in $\\mathcal{U}$, in the following sense.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We show that, for every universe $\\mathcal{U}$ in a univalent type theory, there are more groups in the next universe $\\mathcal{U}^+$ than in $\\mathcal{U}$, in the following sense. Every group in $\\mathcal{U}$ has an isomorphic copy in $\\mathcal{U}^+$, and there is a group in $\\mathcal{U}^+$ that is isomorphic to no group in $\\mathcal{U}$. We work in Martin-L\\\"of type theory with W-types and a hierarchy of universes, assuming univalence and the existence of propositional truncations, and we do not assume propositional resizing. The group is the free group on the type of ordinals, which is a set in $\\mathcal{U}^+$ with no copy in $\\mathcal{U}$ by the Burali-Forti argument. The main technical contribution is that the fibers of the insertion of generators of this free group have copies in $\\mathcal{U}$, so that a copy of the free group in $\\mathcal{U}$ would give a copy of the type of ordinals. We also prove the counterpart of this result for other algebraic structures, such as abelian groups, commutative rings and lattices, and we show that function and propositional extensionality suffice in place of univalence. We discuss the simplifications that arise if set quotients, propositional resizing or classical axioms are assumed.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.42363",
+   "title": "Mad spectra and the failure of SCH",
+   "url": "https://arxiv.org/abs/2612.42363",
+   "authors": [
+    "Lukas Schembecker"
+   ],
+   "label": "arXiv:2612.42363v1",
+   "primary_category": "math.LO",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "The mad spectrum $\\mathrm{spec}(\\mathfrak{a})$ is the set of cardinalities of infinite maximal almost disjoint families.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The mad spectrum $\\mathrm{spec}(\\mathfrak{a})$ is the set of cardinalities of infinite maximal almost disjoint families. Raghavan asked whether it is consistent that $\\aleph_\\omega\\in\\mathrm{spec}(\\mathfrak{a})$ but $\\aleph_{\\omega+1}\\notin\\mathrm{spec}(\\mathfrak{a})$. We show that if CH holds and $\\aleph_\\omega^{\\aleph_0}=\\aleph_{\\omega+2}$, a failure of the singular cardinals hypothesis (SCH), then Hechler's forcing for adding a mad family of size $\\aleph_\\omega$ forces $\\mathrm{spec}(\\mathfrak{a})=\\{\\aleph_1,\\aleph_\\omega,\\aleph_{\\omega+2}\\}$. So the answer is positive relative to a measurable cardinal $\\kappa$ with $o(\\kappa)=\\kappa^{++}$. The same method shows that, relative to the same large cardinal, the spectra of partitions of the real line into closed sets and into Borel sets can contain $\\aleph_\\omega$ without containing $\\aleph_{\\omega+1}$; this answers questions of Brian. The key new ingredient is a substitute for the $\\Delta$-system lemma for countable supports at successors of singular cardinals, whose hypothesis follows from the failure of SCH by pcf theory. Without the use of large cardinals, Raghavan's question remains open, and we explain why one step of the argument of Shelah and Spinas for this case cannot be carried out in general.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.40888",
    "title": "The Ziegler spectrum of a discrete valuation ring",
    "url": "https://arxiv.org/abs/2612.40888",

@@ -3,6 +3,47 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "medrxiv:10.64898/2026.12.28.26371599",
+   "title": "Platform Adaptive Randomised Trial for NEw and Repurposed Filovirus treatmentS (PARTNERS): protocol for a multi-country, multi-outbreak, adaptive platform randomised controlled trial",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.28.26371599v1",
+   "authors": [
+    "Rojek, A.",
+    "Fieggen, J.",
+    "Riveros, X.",
+    "Yango, J.",
+    "Pradhan, A.",
+    "Gouws, M.",
+    "Brent, C.",
+    "Siddiqui, A.",
+    "De Clerke, H.",
+    "Hyatt, R.",
+    "Peto, L.",
+    "Byakika, P.",
+    "Amuasi, J.",
+    "Higgs, L.",
+    "Liesenborghs, L.",
+    "Mbala, P.",
+    "da Costa, B.",
+    "Emberson, J.",
+    "Landray, M.",
+    "Haynes, R.",
+    "Horby, P."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.28.26371599 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Introduction Filovirus diseases, including Ebola and Marburg virus diseases, cause severe and often fatal disease.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Introduction Filovirus diseases, including Ebola and Marburg virus diseases, cause severe and often fatal disease. Licensed treatments exist only for Ebola virus disease, while reliable evidence for treatment of other filoviruses, including Bundibugyo virus disease, is lacking. The unpredictable timing, size and location of outbreaks complicate the conduct of clinical trials. PARTNERS (Platform Adaptive Randomised Trial for NEw and Repurposed Filovirus treatmentS) is designed to generate reliable evidence on treatments across outbreaks, viruses, and countries. Methods and analysis PARTNERS will be a multi-country, multi-outbreak, open-label, adaptive platform randomised controlled trial (RCT). A pre-approved core protocol details the overarching methods and is supplemented by virus-specific annexes, which define candidate treatments for each virus strain, and country-specific annexes, which specify local procedures and regulatory requirements. Patients of any age, including pregnant women and neonates, admitted to a treatment unit with laboratory-confirmed filovirus disease will be eligible. Using a factorial design, participants undergo independent 1:1 randomisation within eligible and available treatment domains to receive or not receive an investigational treatment in addition to usual care. The primary outcome will be all-cause mortality at 28 days after randomisation, analysed by intention-to-treat. The secondary outcome will be time to viral clearance. The trial will integrate streamlined study procedures and risk-proportionate safety reporting and monitoring. Treatment comparisons may continue across multiple small outbreaks to prevent unblinding of underpowered results. Ethics and dissemination The WHO Ethics Review Committee and relevant national ethics committees and regulatory authorities have approved the trial protocols. Findings are intended to inform national and international treatment guidelines and regulatory decisions and will be disseminated through peer-reviewed publications and engagement with affected communities.",
+   "source": "medrxiv"
+  },
+  {
    "uid": "medrxiv:10.64898/2026.12.23.26371378",
    "title": "In-depth longitudinal profiling of systemic and mucosal immune responses to SARS-CoV-2 infection and vaccination",
    "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371378v1",
@@ -41,44 +82,6 @@
     "ai": false
    },
    "abstract": "Repeated mRNA vaccination against severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) reshapes the magnitude, subclass composition, and functionality of the spike-specific antibody response, but how these immune responses evolve over the years and differ according to baseline infection status remains incompletely defined. We analyzed 932 sera from 30 adults (15 infection-naive and 15 infected before vaccination) and 891 saliva from 60 adults (30 infection-naive and 30 infected before vaccination) collected in the longitudinal observational PARIS (Protection Associated with Rapid Immunity to SARS-CoV-2) cohort over three and a half years. We measured twenty serological parameters including spike- and receptor-binding domain (RBD)-binding IgG subclasses, live-virus neutralization, SARS-CoV-1 pseudotype cross-neutralization, antibody-dependent cellular cytotoxicity (ADCC), mucosal IgA, and anti-polyethylene glycol (PEG) antibodies, and modeled their durability with a mixed-effects model anchored to the post-dose 3 peak. Spike-specific IgG4 antibodies were already detectable after the two-dose primary series in infection-naive individuals and were further amplified by each subsequent dose. Whether the IgG4 class switch has functional consequences remains unresolved. Spike binding IgG3 antibodies decayed fastest of any subclass. Pre-vaccination infection was associated with slower decay and higher peak neutralization, SARS-CoV-1 cross-neutralization, and ADCC antibody responses. Anti-PEG antibodies were induced specifically by the mRNA-1273 vaccine but generally were not further boosted by infection or additional immunizations. Saliva spike-binding IgG tracked with the serum IgG response at substantially lower magnitude in both groups, whereas saliva secretory IgA was induced inconsistently by intramuscular vaccination and was most apparent after breakthrough infection. These findings define the divergent multi-year trajectories of SARS-CoV-2 vaccine-driven versus hybrid humoral immunity in a cohort of adults followed continuously since the beginning of the pandemic.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.12.24.26371050",
-   "title": "Comparative Genetic Epidemiology of Co-Endemic Plasmodium falciparum and Plasmodium vivax Across Heterogeneous Transmission Settings in Ethiopia",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.12.24.26371050v1",
-   "authors": [
-    "Gorman, C. C.",
-    "Sime, H.",
-    "Sadler, J. M.",
-    "Geberetsadik, A.",
-    "Tesfaye, M.",
-    "Muleta, G. J.",
-    "Mekonen, B.",
-    "Zerefaw, G.",
-    "Chalchisa, D.",
-    "Hennelly, C. M.",
-    "Brhane, B. G.",
-    "Bailey, J. A.",
-    "Parr, J. B.",
-    "Tolera, G.",
-    "Tasew, G.",
-    "Assefa, A.",
-    "Fola, A. A.",
-    "Juliano, J. J."
-   ],
-   "label": "medRxiv doi:10.64898/2026.12.24.26371050 v1",
-   "primary_category": "infectious diseases",
-   "date": "2026-12-29",
-   "summary": {
-    "one_liner": "Genomic metrics such as infection complexity and parasite relatedness are increasingly used to infer malaria transmission dynamics, yet their interpretation across co-endemic Plasmodium parasite species remains poorly understood.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Genomic metrics such as infection complexity and parasite relatedness are increasingly used to infer malaria transmission dynamics, yet their interpretation across co-endemic Plasmodium parasite species remains poorly understood. We analyzed 276 Plasmodium falciparum and 270 Plasmodium vivax infections collected from four geographically distinct sites in Ethiopia between 2015 and 2021 using multiplex amplicon sequencing. Across species, we integrated measures of complexity of infection (COI), genetic diversity, population structure, identity-by-descent (IBD) relatedness, and antimalarial resistance markers. Although P. vivax generally exhibited greater within-host complexity than sympatric P. falciparum, COI varied substantially across locations and did not consistently correspond with expected transmission intensity. Analyses of parasite relatedness revealed species-specific patterns. P. falciparum populations remained genetically connected across geographically separated sites, despite evidence of localized differentiation in Pawe, western Ethiopia, where genetic diversity was highest (HE = 0.59 versus 0.35-0.38 elsewhere). In contrast, highly related P. vivax parasites formed increasingly geographically restricted clusters, with no apparent between-site connectivity at IBD[&ge;]0.50. Temporal analyses further identified marked changes in parasite population structure, including a decline in near-identical P. falciparum infections in Metehara site from 40.7% in 2015 to 4.4% in 2020/2021 (IBD[&ge;]0.90). Resistance-associated variants also displayed substantial spatial heterogeneity, including the pfk13 R622I mutation in 47.5% of infections in Hamusit, northern Ethiopia, but not at other sites, while pvmdr1 F1076L was fixed across sites and other pvmdr1 and pvdhps variants varied geographically. Together, these findings show that co-endemic malaria species generate fundamentally different genomic signatures of transmission and connectivity, suggesting that species-specific traits may shape parasite diversity, relatedness, and population structure estimates.",
    "source": "medrxiv"
   },
   {

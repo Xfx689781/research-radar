@@ -3,6 +3,49 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.41586",
+   "title": "Safexten: Generating Zero-Knowledge Proofs for Browser Extension Safety",
+   "url": "https://arxiv.org/abs/2612.41586",
+   "authors": [
+    "Diya Krishnan",
+    "Sarah Scheffler"
+   ],
+   "label": "arXiv:2612.41586v1",
+   "primary_category": "cs.CR",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Current methods for ensuring that browser extensions adhere to security and privacy policies primarily rely on the trust in the hosting software store such as Google's Chrome Store or Firefox's add-on site.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Current methods for ensuring that browser extensions adhere to security and privacy policies primarily rely on the trust in the hosting software store such as Google's Chrome Store or Firefox's add-on site. However, programmers have been able to repeatedly evade the hybrid methods of automated and manual quality control. This allows malicious actors to distribute browser extensions that spy on and exfiltrate sensitive and private user data. We introduce Safexten, a novel extension analysis tool based on zero-knowledge proofs that provides a cryptographically verifiable guarantee that an extension follows stated objectives of safety. Safexten utilizes Nova and Circom to perform static analysis, validating that the input extension's JavaScript code does not invoke any methods from a predefined deny list. In particular, Safexten also generates a cryptographic hash of the extension's code, ensuring integrity. On a typical 100 KB extension, Safexten generates a proof of safety in about seven minutes on a standard laptop, which can be verified in less than a second.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.44592",
+   "title": "The Price of Joint Differential Privacy in Bandits",
+   "url": "https://arxiv.org/abs/2612.44592",
+   "authors": [
+    "Chi Quan Luu"
+   ],
+   "label": "arXiv:2612.44592v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "In a bandit problem with one new person per round, joint differential privacy (JDP) protects each person's data against all the others, who do not see that person's arm.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In a bandit problem with one new person per round, joint differential privacy (JDP) protects each person's data against all the others, who do not see that person's arm. Trace privacy is stronger: it protects the same data even if a log of all arms is visible. For $K\\ge2$ arms, $T\\ge K$ people, $0<\\varepsilon\\le1$ and $0<\\delta\\le1/(100T)$, we show that the minimax regret under $(\\varepsilon,\\delta)$-JDP is, up to logarithms of $K$, $T$ and $1/\\delta$, $\\min\\{T, (KT)^{1/2}+1/\\varepsilon+\\min\\{K^{1/3}T^{2/3}, K^{1/2}(T/\\varepsilon)^{1/3}\\}\\}.$ Up to these logarithms, privacy adds at most $K^{1/2}/\\varepsilon$ to the nonprivate rate $(KT)^{1/2}$, against $K/\\varepsilon$ for visible arms. Under pure JDP ($\\delta=0$) privacy can still add a term of order $K/\\varepsilon$, but hidden arms help at short horizons: for $T=K^2$ and $\\varepsilon=1/K$ the rate is $K^{5/3}$, against $K^2$ for visible arms. The two guarantees have the same rate for $T\\ge K/\\varepsilon^2$ and for constant $\\varepsilon$. For fixed $K$ and privacy levels $0<\\varepsilon_T\\le1$, pure JDP permits the optimal nonprivate coefficient of $\\log T$ on every fixed i.i.d. instance with rewards in $[0,1]$ if and only if $\\varepsilon_T\\log T\\to\\infty$. The gap between JDP and trace privacy also refutes a lemma that Vietri et al. use to derive lower bounds for private reinforcement learning. For every number of states and steps, their regret and PAC lower bounds fail on finite runs with many actions and small $\\varepsilon$, if the constants are uniform in both. Hiding one action at a time gives a pure JDP sample bound whose privacy term is logarithmic in the action count. We also treat fixed-sample identification of a good arm, private contexts, and linear bandits with fixed arms of rank $d$, where $(\\varepsilon,\\delta)$-JDP with $0<\\delta<1$ adds at most $d^{1/2}/\\varepsilon$ up to logarithms of $K$, $T$ and $1/\\delta$.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.39922",
    "title": "Differential Privacy for Antennas (DPA): A Physical Layer Privacy Metric for Secure Communication",
    "url": "https://arxiv.org/abs/2612.39922",

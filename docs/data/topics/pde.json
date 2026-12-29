@@ -3,6 +3,50 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.44927",
+   "title": "Two-phase Bernoulli free boundary problems in Hilbert space",
+   "url": "https://arxiv.org/abs/2612.44927",
+   "authors": [
+    "Daniel M. Pellegrino",
+    "Eduardo V. Teixeira"
+   ],
+   "label": "arXiv:2612.44927v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We initiate the study of two-phase Bernoulli free boundary problems in infinite-dimensional Hilbert spaces.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We initiate the study of two-phase Bernoulli free boundary problems in infinite-dimensional Hilbert spaces. Our main result is an interior Lipschitz estimate for sign-changing solutions of a singularly perturbed elliptic equation, uniform as the thickness of the reaction layer tends to zero. Already for the Laplacian in $\\mathbb{R}^n$, our approach yields a direct proof of the two-phase Lipschitz estimate without recourse to a monotonicity formula. The first departures from the classical finite-dimensional theory emerge in the Dirichlet problem itself. We characterize the diffusions for which this problem on a fixed ball is uniquely solvable for every Lipschitz profile and every bounded uniformly continuous boundary datum. The geometry of the free boundary is subtler still. By prescribing the interface and the incoming slope, we construct a solution whose Lipschitz free boundary contains no $C^1$ patch, despite unique two-plane blow-ups on compact sets at every free boundary point. In a second example, the interface is asymptotically flat almost everywhere with respect to Gaussian perimeter, yet nowhere admits a tangent hyperplane in the Hilbert norm.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.43529",
+   "title": "Vanishing discount and viscosity of Hamilton-Jacobi equations",
+   "url": "https://arxiv.org/abs/2612.43529",
+   "authors": [
+    "Renato Iturriaga",
+    "Hector Sanchez Morgado"
+   ],
+   "label": "arXiv:2612.43529v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "In the recent papers DOI:10.1137/25M1811227, arXiv:2609.24009, the authors study the combined vanishing discount and viscosity limit of a Hamilton-Jacobi equation.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In the recent papers DOI:10.1137/25M1811227, arXiv:2609.24009, the authors study the combined vanishing discount and viscosity limit of a Hamilton-Jacobi equation. Paper DOI:10.1137/25M1811227 study the case when the viscosity vanishes faster than the discount, obtaining a very general result. For mechanical Hamiltonians, paper arXiv:2609.24009 study the cases when the discount vanishes as fast or faster than the viscosity. In this paper we generalize the results of arXiv:2609.24009 to Lagrangian that have as Aubry set a finite collection of hyperbolic periodic orbits of the Euler-Lagrange flow.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.41147",
    "title": "Skeleton Evolution Equations in Critical Spaces",
    "url": "https://arxiv.org/abs/2612.41147",

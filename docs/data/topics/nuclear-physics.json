@@ -3,6 +3,53 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.41950",
+   "title": "Charge-Dependent Flow Fluctuations from Event-by-Event Electromagnetic Fields in Heavy-Ion Collisions",
+   "url": "https://arxiv.org/abs/2612.41950",
+   "authors": [
+    "Lin-Jian Li",
+    "Diyu Shen",
+    "Xin-Li Zhao"
+   ],
+   "label": "arXiv:2612.41950v1",
+   "primary_category": "nucl-th",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "The electromagnetic fields in heavy-ion collisions have gained wide interest not only because of their extreme strength (tens of thousands of times stronger than typical neutron-star magnetic fields), but also because of their critical role in the novel chiral anomaly transport phenomenon, known as…",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The electromagnetic fields in heavy-ion collisions have gained wide interest not only because of their extreme strength (tens of thousands of times stronger than typical neutron-star magnetic fields), but also because of their critical role in the novel chiral anomaly transport phenomenon, known as the chiral magnetic effect. Charge-dependent collective flow has been used to investigate the electromagnetic response of the quark-gluon plasma (QGP). However, fluctuations in the electromagnetic fields remain largely unexplored experimentally. In this work, we study how event-by-event electromagnetic field fluctuations affect the charge-dependent flow. We use the iEBE-VISHNU model as in Refs.~\\cite{Gursoy:2014aka,Gursoy:2018yai} but with event-by-event Glauber initial conditions in Au+Au collisions at $\\sqrt{s_{NN}}=$ 200 GeV. The results show that the fluctuations of electromagnetic fields could induce sizable charge-dependent flow fluctuations which are comparable to the strength of the event-averaged charge-splitting effects. We study the in-plane and out-of-plane fluctuations using flow coefficients $\\Delta v_n = v_n^+ - v_n^-$ and the corresponding orthogonal quantity $\\Delta a_n$ between $\\pi^+$ and $\\pi^-$. We find that the Gaussian widths of the event-by-event fluctuations increase with impact parameter for both coefficients. We further separate the rapidity-odd and even components of these fluctuations and find that the rapidity-odd components have clear rapidity dependence, whereas the rapidity-even components depend weakly on rapidity.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.41611",
+   "title": "Recent developments in shell-model methods for nuclear structure",
+   "url": "https://arxiv.org/abs/2612.41611",
+   "authors": [
+    "Calvin W. Johnson",
+    "Duy-Duc Dao",
+    "Noritaka Shimizu",
+    "Fr\\'ed\\'eric Nowacki"
+   ],
+   "label": "arXiv:2612.41611v1",
+   "primary_category": "nucl-th",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "The interacting nuclear shell model, an example of the configuration-interaction method where one expands wave functions in a basis, is a flexible and intuitive approach to nuclear structure, and continues to be used even after more than seventy years.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The interacting nuclear shell model, an example of the configuration-interaction method where one expands wave functions in a basis, is a flexible and intuitive approach to nuclear structure, and continues to be used even after more than seventy years. Much of the history of the shell-model can be understood through the story of constructing the basis. Simple basis states, such as Slater determinants with fixed total $J_z$ or $M$, are easy and efficient to work with, but require large dimensions to build up collectivity and other correlations. More complicated basis states may capture much of the physics, but also come with significant computational overhead. Both the 'M-scheme' basis states and the Hamiltonian matrix elements in the M-scheme can be computed very efficiently, so efficiently that one can reduce the storage of many-body matrix elements by orders of magnitude. Other basis schemes, such as using only states of good total angular momentum J or states within a group irrep, are attractive because of the much smaller dimensionality and the capture of important physics, but in those cases calculation of Hamiltonian matrix elements is significantly more expensive. The exponential growth of the dimensions of 'simple' bases, limiting current calculations even on modern supercomputers, has spurred interest in bases that both capture collectivity, in particular deformation and pairing correlations, but are nonetheless practical. We explore three recent developments: the Monte Carlo Shell Model built upon quasi-particle vacua; the discrete non-orthogonal basis shell model; and the weak proton-neutron entanglement approximation. Each of these capture important collective modes in the nucleus, and will help to keep the shell model a forefront tool into the near future.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.39785",
    "title": "Connecting Nuclear Tomography to Jet Transport",
    "url": "https://arxiv.org/abs/2612.39785",

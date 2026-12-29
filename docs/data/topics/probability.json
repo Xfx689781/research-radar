@@ -3,6 +3,51 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.42970",
+   "title": "Heat kernel bounds for singular attractive interactions under the mean-field limit",
+   "url": "https://arxiv.org/abs/2612.42970",
+   "authors": [
+    "Damir Kinzebulatov"
+   ],
+   "label": "arXiv:2612.42970v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We obtain two-sided bounds on the $k$-particle marginals of the heat kernel of a system of $N$ Brownian particles with attractive logarithmic interaction.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We obtain two-sided bounds on the $k$-particle marginals of the heat kernel of a system of $N$ Brownian particles with attractive logarithmic interaction. For fixed $k$ the constants in the bounds are independent of $N$. We study the passage to the mean-field limit both in the marginal heat kernels and in their two-sided bounds.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.42079",
+   "title": "Graphon Mean-Field Limits for Heterogeneous Particle Systems with State-Dependent Interactions",
+   "url": "https://arxiv.org/abs/2612.42079",
+   "authors": [
+    "Hamed Amini",
+    "Zhongyuan Cao",
+    "Pierre Cardaliaguet",
+    "Agn\\`es Sulem"
+   ],
+   "label": "arXiv:2612.42079v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We study graphon mean-field limits of nonexchangeable interacting diffusions with heterogeneous drift and volatility, which both may depend on a weighted local state-dependent interaction measure.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study graphon mean-field limits of nonexchangeable interacting diffusions with heterogeneous drift and volatility, which both may depend on a weighted local state-dependent interaction measure. Under uniform boundedness, Lipschitz, ellipticity and moment assumptions, we prove that every sequence admits a subsequence which, after measure-preserving relabelling, converges to a graphon McKean--Vlasov limit. The limiting dynamics, interaction kernel and initial conditions are constructed jointly through a compactness property for colored graphons. We also study the case of sparse inhomogeneous random graphs, constructed through independent sparsification and suitable scaling of interactions.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.40992",
    "title": "Mean Field Limits for Stochastic Hilbert-Space-Valued Particle Systems on Digraph Measures",
    "url": "https://arxiv.org/abs/2612.40992",

@@ -3,6 +3,51 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.42102",
+   "title": "Five-loop renormalization of the tensor $\\varphi^3$ model",
+   "url": "https://arxiv.org/abs/2612.42102",
+   "authors": [
+    "Loran Ts. Adzhemyan",
+    "Diana A. Davletbaeva",
+    "Mikhail V. Kompaniets",
+    "Kay J\\\"org Wiese"
+   ],
+   "label": "arXiv:2612.42102v1",
+   "primary_category": "cond-mat.stat-mech",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We obtain the 5-loop renormalization group functions for a cubic theory containing both a vector and a tensor field.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We obtain the 5-loop renormalization group functions for a cubic theory containing both a vector and a tensor field. Applications are spin glasses, including the Nishimori line, and measurement phase transitions for the critical and non-critical Ising model. For measurements, the expansion is in powers of $\\sqrt{6-d}$. Multi-fractal exponents are given to 3-loop order. The available coefficients do not allow us to reliably estimate critical exponents.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.43498",
+   "title": "Learning to sample: generative models for complex statistical physics systems",
+   "url": "https://arxiv.org/abs/2612.43498",
+   "authors": [
+    "Luca Maria Del Bono"
+   ],
+   "label": "arXiv:2612.43498v1",
+   "primary_category": "cond-mat.dis-nn",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Numerical sampling is a central tool in statistical mechanics, but its computational cost can become prohibitive in the presence of rough energy landscapes.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Numerical sampling is a central tool in statistical mechanics, but its computational cost can become prohibitive in the presence of rough energy landscapes. Generative machine learning can complement classical Monte Carlo methods by enabling global proposals that accelerate the exploration of configuration space. This thesis analyzes the application of generative models to sampling and optimization in statistical mechanics from both analytical and numerical perspectives. First, diffusion models are studied in the large-$n$ Gaussian limit of the $O(n)$ model, where the exact score and training dynamics can be derived explicitly. This analysis shows how a form of critical slowing down can arise in the training of neural networks and how suitable architectural choices can mitigate it. The thesis then considers the setting in which equilibrium samples are not available in advance, studying the global annealing procedure (also termed sequential tempering), in which generative models are progressively retrained along an annealing schedule and used to propose global Monte Carlo moves. The procedure is first analyzed for the Curie-Weiss model using a shallow autoregressive architecture, showing that, once the finite training time of the network is taken into account, local moves become essential. These insights are then tested on the NP-hard problem of optimizing three-dimensional Edwards-Anderson spin glasses, where global annealing outperforms simulated annealing at different system sizes, and population annealing on larger system sizes, in terms of wall-clock time. Finally, the thesis introduces the nearest-neighbors neural network architecture, a sparse autoregressive model that exploits the locality of physical interactions. It correctly reproduces the observables of interest while keeping a clear connection between the number of layers and the correlation length of the system.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.41110",
    "title": "Triangular-lattice Toom's rule and the phase transition where it loses bistability",
    "url": "https://arxiv.org/abs/2612.41110",

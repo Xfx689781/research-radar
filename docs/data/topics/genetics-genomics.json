@@ -3,6 +3,40 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.23.776256",
+   "title": "Functional Characterization of the Human and Mouse Genome",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776256v1",
+   "authors": [
+    "Ko, K.-Y.",
+    "Shigaki, D.",
+    "Skubi, B.",
+    "Zhang, J.",
+    "Oh, J. W.",
+    "Venukuttan, R.",
+    "Barrera, A.",
+    "ENCODE Functional Characterization Center,",
+    "Lis, J. T.",
+    "Yu, H.",
+    "Beer, M. A.",
+    "Reddy, T. E.",
+    "Yardimci, G. G.",
+    "Siklenka, K."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776256 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Gene regulatory elements control patterns of gene expression across the human body.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Gene regulatory elements control patterns of gene expression across the human body. Chromatin accessibility and transcription factor occupancy mark millions of putative regulatory elements; however, determining which elements are functional requires direct testing via reporter assays and perturbation screens. Here, as part of the ENCODE Functional Characterization Center, we present 166 reporter and 135 CRISPR based functional assays across diverse cell lines and states to catalogue cis-regulatory activity in the human and mouse genomes. In total, we identify 406,818 functionally active elements strongly enriched at DNase hypersensitive sites. Comparing seven modalities of functional characterization assay in K562 cells, we show reporter assays primarily reflect DNA sequence, whereas CRISPR screens depend on cell-type-specific chromatin state. Distinct assay designs detect separate regulatory subclasses, and through integrating them we establish a consensus set of 33,953 regulatory elements. Finally, we show that functionally active elements can physically interact with promoters in the absence of local CTCF and cohesin binding. Together, these results define the distinct sequence and chromatin features captured by each assay, relate enhancer subclasses and 3D architecture to regulatory activity, and establish a reference benchmark to design and interpet future functional genomic studies.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.23.776520",
    "title": "Cytonuclear effects on grain morphology and macronutrient composition in a barley multi-parent mapping population",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776520v1",
@@ -26,37 +60,6 @@
     "ai": false
    },
    "abstract": "<SPAN style=\"font-weight: 400;\">Barley (</SPAN><SPAN style=\"font-weight: 400;\">Hordeum vulgare</SPAN><SPAN style=\"font-weight: 400;\">) grain quality is important for animal feed, malting, and human consumption. Cytonuclear interactions between the nuclear and organellar genomes are largely neglected contribution to genetic variation in crops. The Cytonuclear Multi-Parent Mapping Population (CMPP) of barley, formed via reciprocal crosses of 10 wild (</SPAN><SPAN style=\"font-weight: 400;\">H. spontaneum</SPAN><SPAN style=\"font-weight: 400;\">) accessions with the cultivar Noga, has elucidated cytonuclear effects on phenotypic variation and plasticity, but only for grain morphology and weight. Here, we examine how cytonuclear backgrounds in a validation subset comprising four of the 10 subfamilies from the CMPP (i.e., the CMPPV), grown across two environmentally distinct regions of Israel, impacted grain macronutrient content. This study also aimed to determine if there were shared cytonuclear controls between grain morphology (grain width, grain area, grain length, thousand-grain weight) and macronutrient traits (protein, starch, ash, fat, moisture) in these subfamilies. Phenotypic modeling revealed significant subfamily </SPAN><SPAN style=\"font-weight: 400;\"> location interactions for grain protein, starch, fat, moisture, and length (all </SPAN><SPAN style=\"font-weight: 400;\">P</SPAN><SPAN style=\"font-weight: 400;\"><0.05). Protein was significantly different between environments for all four subfamilies (explaining 37% of variance overall), and was significantly lower in carriers of the wild cytoplasm for two of the four subfamilies. Genome-wide association studies using Nested Association Mapping, FastmrMLM and MatrixEpistasis methodologies identified 47 marker-trait associations (MTAs) in across-location BLUEs, and 84 in within-location BLUEs. Associations concentrated in one region on each of chromosomes 1, 3, and 5, for grain morphological traits and at least one grain compositional trait. Overall, these findings support the importance of considering cytonuclear effects in crop improvement.</SPAN>",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.12.27.776959",
-   "title": "A reference genome assembly for Quercus pyrenaica Willd",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776959v1",
-   "authors": [
-    "Couturier, F.",
-    "Cravero, C.",
-    "Lesur, I.",
-    "Confais, J.",
-    "Belmonte, E.",
-    "Piat, L.",
-    "marande, w.",
-    "Christian, R.",
-    "Valbuena Carabana, M.",
-    "Saez-Laguna, E.",
-    "Duvaux, L."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.27.776959 v1",
-   "primary_category": "genomics",
-   "date": "2026-12-29",
-   "summary": {
-    "one_liner": "We present a chromosome-scale reference genome of Quercus pyrenaica (Fagaceae; Fagales; Magnoliopsida), assembled from 39x PacBio HiFi reads and reference-guided scaffolding.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "We present a chromosome-scale reference genome of Quercus pyrenaica (Fagaceae; Fagales; Magnoliopsida), assembled from 39x PacBio HiFi reads and reference-guided scaffolding. Each haplotype comprised 12 chromosomal pseudomolecules, spanning 816.0 Mb in haplotype 1 and 804.8 Mb in haplotype 2 with an additional 29.4 Mb and 11.1 Mb of further unplaced sequences, respectively. BUSCO completeness reached 98.3% and 98.2% for haplotypes 1 and 2, respectively. Structural annotation of the complete assemblies yielded 51,882 predicted proteins in haplotype 1 and 46,482 in haplotype 2. Transposable element annotations covered 54.35% of the chromosomal sequence of haplotype 1. We also assembled and annotated a 161,177-bp circular chloroplast genome. This assembly provides a resource for genomic and evolutionary studies of Q. pyrenaica, an understudied member of the hybridizing white oak species complex.",
    "source": "biorxiv"
   },
   {

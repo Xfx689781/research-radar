@@ -3,6 +3,32 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.23.776468",
+   "title": "Impaired light-induced proteostasis underlies photoreceptor protein trafficking defects in BBS6-deficient human retinal organoids",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776468v1",
+   "authors": [
+    "Gambin, F. M.",
+    "Elrefaay, E.",
+    "Hruba, E.",
+    "Pavlinkova, A. M.",
+    "Bosakova, M.",
+    "Barta, T."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776468 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Bardet-Biedl syndrome (BBS) is an inherited ciliopathy characterised by progressive retinal degeneration.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Bardet-Biedl syndrome (BBS) is an inherited ciliopathy characterised by progressive retinal degeneration. MKKS (BBS6) encodes a chaperonin-like protein required for BBSome assembly, yet the mechanisms linking its deficiency to human retinal degeneration remain poorly understood. Here, we generated three independent CRISPR/Cas9-mediated BBS6 knockout (KO) human induced pluripotent stem cell clones and differentiated them, alongside their isogenic parental control, into retinal pigment epithelium (iRPE) and retinal organoids. BBS6-KO iRPE cells exhibited transcriptional alterations in cilia-, phagocytosis- and Wnt signalling-associated genes, shortened primary cilia and impaired phagocytic capacity. Retinal specification and photoreceptor differentiation were preserved in BBS6 KO organoids, although both rod and cone photoreceptors exhibited shorter outer segment-like structures. Light-stimulation revealed additional abnormalities in photoreceptor homeostasis. Whereas control photoreceptors redistributed rod (SAG) and cone (ARR3) arrestins towards the outer segment compartment upon light exposure, BBS6 deficiency attenuated the rod response and reversed the cone response. Furthermore, light stimulation induced a coordinated transcriptional response involving components of all three canonical unfolded protein response (UPR) branches in control organoids, whereas this response was largely attenuated in BBS6 KO organoids. Treatment with the chemical chaperone tauroursodeoxycholic acid partially restored light-dependent cone arrestin redistribution. Together, our findings demonstrate that loss of BBS6 compromises photoreceptor adaptation to light despite preserved retinal differentiation and identify impaired proteostatic adaptation as a potential contributor to BBS-associated retinal degeneration.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.23.776146",
    "title": "Enveloped delivery vehicles enable efficient genome editing of human pancreatic islets",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776146v1",
@@ -40,36 +66,6 @@
     "ai": false
    },
    "abstract": "Genetic engineering of human stem cell-derived pancreatic islets (SC-islets) enables mechanistic studies of beta cell biology and disease, but conventional approaches require laborious modification of stem cells before differentiation. Here, we used Enveloped Delivery Vehicles (EDVs) to deliver CRISPR-Cas9 directly into terminally differentiated islet cells. This allowed multiple genes to be targeted in parallel from a single differentiation batch, with high editing efficiency and minimal toxicity. In SC-islets, we generated functional knockouts of INS, NKX6-1 and the beta cell disallowed gene SLC16A1 and used adenine base editing to introduce hyperinsulinism variants in ABCC8 and KCNJ11 and to correct a diabetes-causing KCNJ11 variant. The same approach achieved near-complete ABCC8 editing in a human beta cell line and primary human islets, enabling functional validation within one week. EDVs thus offer a rapid, efficient and scalable route to engineering human islets, accelerating disease modelling and the study of islet biology.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.12.22.775909",
-   "title": "Sustained loss of regenerative competency in axolotl limbs following hedgehog signaling inhibition",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775909v1",
-   "authors": [
-    "Curtis, T. G.",
-    "Ailuri, R.",
-    "Singer-Freeman, E.",
-    "Barrett, J. E.",
-    "Speed, M. C.",
-    "Hussey, M. A.",
-    "Lang, J.",
-    "Miocevich, A.",
-    "Horb, M. E.",
-    "Currie, J. D."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.22.775909 v1",
-   "primary_category": "developmental biology",
-   "date": "2026-12-29",
-   "summary": {
-    "one_liner": "Regenerative competency varies across vertebrates, but these differences are difficult to compare across species with divergent phenotypic outcomes.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Regenerative competency varies across vertebrates, but these differences are difficult to compare across species with divergent phenotypic outcomes. To address this, we developed a tractable system for moving axolotls between regenerative and non-regenerative outcomes. Inhibiting hedgehog signaling with the Smoothened antagonist BMS-833923 during blastema formation produces cartilaginous spikes that closely resemble the regenerates of non-regenerative Xenopus froglets. Treating uninjured limbs weeks before amputation also produces spikes, revealing a hedgehog-dependent competency that is maintained prior to injury. The two types of spikes behave differently upon re-amputation: pre-injury spikes restore patterning after secondary amputation, whereas blastema-generated spikes show permanent and progressively worsening regenerative failure. Transcriptomic profiling identified a shared signature of reduced hedgehog target gene expression across pre-injury spikes, blastema-generated spikes, and failed spike re-amputations, along with paradigm-specific changes in lipid metabolism and extracellular matrix gene expression. The axolotl spike phenotype can be rescued by pre-injury or acute administration of Smoothened agonist (SAG), which durably restores regenerative competency. BMS-treated axolotl limbs therefore provide an intraspecies model for dissecting mechanisms that poise tissues for regenerative success.",
    "source": "biorxiv"
   },
   {

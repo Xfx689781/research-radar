@@ -3,6 +3,50 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.45192",
+   "title": "Self-quotients of complex elliptic curves of square-free degree and the distribution of class-number corrections",
+   "url": "https://arxiv.org/abs/2612.45192",
+   "authors": [
+    "Radu Gaba"
+   ],
+   "label": "arXiv:2612.45192v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We count isomorphism classes of complex elliptic curves admitting a self-quotient of square-free degree $mq$, where $q$ is prime.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We count isomorphism classes of complex elliptic curves admitting a self-quotient of square-free degree $mq$, where $q$ is prime. The Kronecker-Hurwitz sum counts kernels with multiplicity. We recover the number of distinct curves by separating conjugation-fixed ideals and repeated classes of ideals of norm $m$. The latter correction uses only orders of absolute discriminant at most $4m^2-1$, and this bound is attained for every square-free $m>1$. We compute the mean correction over primes $q$. In degree $6q$ seven binary quadratic forms determine the correction. Its limiting distribution has mean $7/2$ and variance $71/4$. Every prediction of its parity from a fixed congruence modulus has error density at least $1/6$, and this bound is optimal.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.44897",
+   "title": "The $L$-function as a one-way function: arithmetic and quantum approaches",
+   "url": "https://arxiv.org/abs/2612.44897",
+   "authors": [
+    "Eleni Agathocleous",
+    "Doyon Kim",
+    "Tian Wang"
+   ],
+   "label": "arXiv:2612.44897v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "In 1997, Anshel and Goldfeld proposed the use of Fourier projections of $L$-functions of elliptic curves over $\\mathbb{Q}$ as a one-way function and developed an inversion algorithm based on the Chinese remainder theorem.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In 1997, Anshel and Goldfeld proposed the use of Fourier projections of $L$-functions of elliptic curves over $\\mathbb{Q}$ as a one-way function and developed an inversion algorithm based on the Chinese remainder theorem. In this paper, we refine the number-theoretic and algorithmic aspects of their work, study the number of Frobenius traces required to determine the isogeny class of an elliptic curve, and develop a quantum algorithm that significantly reduces the computational cost of inversion. Our algorithm does not run in polynomial time and to the best of our knowledge there is no existing algorithm that inverts this one-way function in quantum polynomial time, thereby suggesting that the construction of Anshel and Goldfeld could have potential applications in post-quantum cryptography.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.40125",
    "title": "Agentic $q$-Series and Modular Forms",
    "url": "https://arxiv.org/abs/2612.40125",

@@ -3,6 +3,30 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.25.776495",
+   "title": "The stable pain-relieving synthetic peptide ModEnk2 is an opioid receptor agonist that does not cause harmful effects typical for morphine and related drugs",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776495v1",
+   "authors": [
+    "Kropotova, E. S.",
+    "Ivleva, I. S.",
+    "Karpenko, M. N.",
+    "Mosevitsky, M. I."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.25.776495 v1",
+   "primary_category": "pharmacology and toxicology",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Objective: The effective painkillers morphine and related drugs that are opioid receptor agonists cause harmful side effects.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Objective: The effective painkillers morphine and related drugs that are opioid receptor agonists cause harmful side effects. Endogenous opioid peptides enkephalins, endomorphins, etc. are also effective painkillers, but they are rapidly destroyed in the brain environment and therefore cannot be used as a medicine. In our previous work, a modification of the endogenous analgesic neuropeptide enkephalin was developed (ModEnk2: {beta}Ala-Tyr-Gly-Gly-Phe-NH2). In an animal experiments (rats), after intranasal administration, ModEnk2 caused pain relief for an order of magnitude longer than enkephalin itself. The aim of this study was to demonstrate that ModEnk2 is an opioid receptor agonist and to determine whether ModEnk2 has harmful side effects. Method: Male Wistar rats were used. Test 'Tail flick' was used for finding an inhibitory effect of naloxone and naltrexone on the activity of ModEnk2. Y-maze preference test was used for measuring of ModEnk2 effect on rats working memory. Conditioned place preference test was used to assess addiction. Acute toxicity, respiratory depression, tolerance and constipation were also assessed. All substances were administered intranasally (IN). Results: We show that the opioid receptor antagonists naloxone and naltrexone effectively suppress the analgesic activity of ModEnk2. This result shows that ModEnk2 is an agonist of opioid receptors. We also show that ModEnk2 does not cause harmful side effects typical for morphine and related drugs: memory impairment, respiratory disorders, constipation, tolerance, and high addictive potential. Conclusions: From all of the above it follows that ModEnk2 has good prospects of becoming an effective, long-lasting and harmless pain-relieving medication.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.23.776414",
    "title": "A Multiparametric Approach Using a Human Liver Chip for the Early Prediction of Drug-Induced Liver Injury",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776414v1",

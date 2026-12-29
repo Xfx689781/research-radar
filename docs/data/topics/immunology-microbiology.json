@@ -3,6 +3,30 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.23.776395",
+   "title": "The distribution and diversity of plasmid-encoded defense systems vary with plasmid taxonomy and ecology",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776395v1",
+   "authors": [
+    "Jamora, A.",
+    "Contarin, R.",
+    "Coluzzi, C.",
+    "Chevallereau, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776395 v1",
+   "primary_category": "microbiology",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Plasmids drive bacterial evolution by spreading adaptive genes, such as virulence and antimicrobial resistance genes.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Plasmids drive bacterial evolution by spreading adaptive genes, such as virulence and antimicrobial resistance genes. Recent studies revealed that plasmids also frequently encode defense systems, shaping bacterial immunity. Here, we analyzed over 60,000 plasmids to investigate how the distribution and diversity of defense systems vary with plasmid lineage, mobility and host range. More than one third of all plasmids encode defense systems. Yet, their prevalence and diversity vary considerably across plasmid lineages. Defense systems are more frequent in large, mobile plasmids and are preferentially associated with plasmid of intermediate host range, in contrast to antimicrobial resistance genes, which are preferentially associated with plasmids of broad host range. Despite these differences, plasmid lineages enriched in antimicrobial resistance genes are three times as likely to be enriched in defense systems as other lineages. Our findings suggest that plasmid lineages differ in their potential to disseminate adaptive traits, and that these differences depend on the trait under selection.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.22.774968",
    "title": "paq-1, a novel mobilizable Paraquat resistance gene, drives herbicide-mediated co-selection of Antimicrobial Resistance",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.774968v1",
@@ -32,28 +56,6 @@
     "ai": false
    },
    "abstract": "Antimicrobial resistance (AMR) is increasingly recognized as a One Health challenge, yet the contribution of agricultural pesticides to the co-selection of antibiotic resistance remains poorly understood. Investigating pesticide resistance among Klebsiella spp. isolated from pesticide-exposed farmers in Thailand, we identified paq-1, a novel plasmid-borne major facilitator superfamily efflux gene conferring high-level, paraquat-specific resistance. paq-1 is embedded within mobilizable composite transposons and frequently co-localizes with a mer operon, the sulfonamide-resistance gene sul1, and a class II 5-enolpyruvylshikimate-3-phosphate synthase (EPSPS) gene (aroAII). AroAII is a functional, glyphosate-insensitive EPSPS conferring a growth advantage under glyphosate, illustrating how a single mobile element couples two distinct routes of resistome evolution. Phylogenomic analyses indicate a recent environmental origin for both genes, followed by rapid horizontal dissemination across diverse Proteobacteria from clinical, agricultural and food-associated sources. Experimental conjugation demonstrated that paraquat exposure alone increased plasmid transfer nearly 40-fold and co-selected sulfonamide resistance in the absence of any antibiotic. In public genomes, paq-1 co-occurred with clinically important resistance genes, including carbapenemases. The detection of both genes in food products imported into France underscores their dissemination through the global food chain. Together, these findings provide direct experimental evidence that agricultural herbicides can accelerate the spread of clinical antibiotic resistance.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.12.22.775976",
-   "title": "Primary H3N2 Influenza Virus Exposure Shapes Subsequent Responses",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775976v1",
-   "authors": [
-    "Dharmapal, D.",
-    "Ross, T. M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.22.775976 v1",
-   "primary_category": "immunology",
-   "date": "2026-12-29",
-   "summary": {
-    "one_liner": "Influenza virus infects 5?15% of the global population annually and remains a major cause of respiratory disease.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Influenza virus infects 5?15% of the global population annually and remains a major cause of respiratory disease. Its high mutation rate drives continuous antigenic drift, presenting a major challenge to the development of broadly protective or universal influenza vaccines. Computationally optimized broadly reactive antigens (COBRA) are designed using layered consensus sequence methodologies to generate HA antigens capable of eliciting broad reactivity against diverse influenza strains. In this study, we used serum-based immune assays, B-cell ELISpot, and bulk RNA sequencing to evaluate immune responses in mice with distinct H3N2 pre-immunity backgrounds following vaccination with recombinant COBRA or wild-type HA antigens to determine how primary influenza virus antigenic exposure influences immune responses to subsequent vaccination. Mice were infected with primary H3N2 influenza virus and vaccinated with antigenically similar HA antigens had a reduction in the breadth of antibody responses, supporting the role for immune imprinting in shaping vaccine-induced immunity. Pre-immune mice vaccinated with COBRA HA vaccines had antibodies that recognized a broader number of H3N2 influenza viruses than mice vaccinated with wild-type HA proteins. Overall, the use of COBRA HA immunogens partially overcomes imprinting-associated immune bias.",
    "source": "biorxiv"
   },
   {

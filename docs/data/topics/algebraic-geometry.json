@@ -3,6 +3,49 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.41571",
+   "title": "Koszul duality for toric varieties",
+   "url": "https://arxiv.org/abs/2612.41571",
+   "authors": [
+    "Michael K. Brown",
+    "Daniel Erman"
+   ],
+   "label": "arXiv:2612.41571v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We prove a Koszul duality equivalence for toric varieties.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We prove a Koszul duality equivalence for toric varieties. More precisely, we prove that the derived category of a smooth projective toric variety (or stack) is equivalent to a homotopy category of free differential exterior modules satisfying exactness conditions encoded by its irrelevant ideal. This gives the first uniform representation of the derived categories of such varieties as homotopy categories. We also identify these homotopy categories with analogues of singularity categories, extending a theorem of Buchweitz",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.43121",
+   "title": "Analytic geometry of moduli of curves and bundles",
+   "url": "https://arxiv.org/abs/2612.43121",
+   "authors": [
+    "Leon A Takhtajan"
+   ],
+   "label": "arXiv:2612.43121v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "This survey addresses various topics in the complex, symplectic, spectral, and algebraic geometry of moduli spaces of algebraic curves and of stable vector bundles over a curve.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "This survey addresses various topics in the complex, symplectic, spectral, and algebraic geometry of moduli spaces of algebraic curves and of stable vector bundles over a curve.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.39869",
    "title": "Counterexamples to Mukai's conjecture on syzygies of algebraic varieties",
    "url": "https://arxiv.org/abs/2612.39869",

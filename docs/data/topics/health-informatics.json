@@ -26,31 +26,29 @@
    "source": "medrxiv"
   },
   {
-   "uid": "medrxiv:10.64898/2026.12.26.26371491",
-   "title": "A compact CGM foundation model for short-term and next-day glucose forecasting and complication screening, benchmarked against simple personal rules and zero-shot time-series models",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.12.26.26371491v1",
+   "uid": "medrxiv:10.64898/2026.12.29.26371545",
+   "title": "Day-to-Day Variability in Wearable-Derived Heart Rate and Risk of Incident Hypertension",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371545v1",
    "authors": [
-    "Zhao, X.",
-    "Chida, K.",
-    "Masuyama, A.",
-    "Kobayashi, Y.",
-    "Iwasa, K.",
-    "Fujino, K.",
-    "Tokunaga, S.",
-    "Kawakami, E."
+    "Ahamed, A.",
+    "Ye, Q.",
+    "Etzel, L.",
+    "Spangler, D. P.",
+    "Veturi, Y.",
+    "Shalev, I."
    ],
-   "label": "medRxiv doi:10.64898/2026.12.26.26371491 v1",
+   "label": "medRxiv doi:10.64898/2026.12.29.26371545 v1",
    "primary_category": "health informatics",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Continuous glucose monitoring (CGM) foundation models are rarely compared with simple rules a person could apply to their own data, or at every forecast horizon.",
+    "one_liner": "Objective: To examine whether day-to-day variability in wearable-derived heart rate is prospectively associated with incident hypertension.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Continuous glucose monitoring (CGM) foundation models are rarely compared with simple rules a person could apply to their own data, or at every forecast horizon. We pretrained CGFM (CGM foundation model), a 0.73-million-parameter generative model, only to forecast the next 24 h, on 37,177 days of FreeStyle Libre 2 recordings from 3,389 people in Fukui, Japan. In 315 held-out persons, CGFM was more accurate than every personal rule at all horizons from 15 min to 24 h, and than the zero-shot time-series models Chronos-2 and TimesFM-2.5 at 95 of 96 horizons (mean absolute error 11.90 versus 12.43 and 12.45 mg/dL). In 45 US adults with normal glucose tolerance, prediabetes or type 2 diabetes, however, CGFM was less accurate than Chronos-2 (18.60 versus 17.63 mg/dL) and beat the best personal rule only from 1.75 to 5.25 h ahead. Combining CGFM with two personal rules, with online weights that need no external data, reduced this error to 17.79 mg/dL, on par with Chronos-2. The gap was largest in participants with low mean glucose and within the first hour after hyperglycemic readings. As 98% of the pretraining population had a glucose management indicator below 6.5%, we tested a log-glucose representation and oversampling of hyperglycemic windows, but neither closed the gap. Sampled next days predicted the daily SD, CV and time in, above and below range with 15-27% lower error than repeating the previous day in Japan, and the SD and CV with 21% lower error in the US cohort. Frozen embeddings detected micro- and macrovascular complications in a Chinese cohort better than standard CGM metrics (AUROC 0.77 and 0.81 versus 0.63 and 0.71). Horizon-resolved comparison with personal rules shows where a CGM-specific model adds value and where its pretraining population limits it.",
+   "abstract": "Objective: To examine whether day-to-day variability in wearable-derived heart rate is prospectively associated with incident hypertension. Methods: This prospective cohort study used linked Fitbit and electronic health record data from the All of Us Research Program. Normotensive adults without prior hypertension diagnoses or first-line antihypertensive medications contributed heart rate data on [&ge;]150 days of a 180-day characterization period. Day-to-day variability was the within-person standard deviation (SD) of daily mean heart rate, residualized on mean heart rate and standardized. Incident hypertension required blood pressure (BP) [&ge;]140/90 mmHg on two dates [&ge;]7 days apart. Cox models were adjusted for age, sex assigned at birth, body mass index, and race and ethnicity, then additionally for baseline systolic BP (SBP). Results: During a median 3.1-year follow-up, 49 of 270 participants developed hypertension. Each 1-SD higher day-to-day variability (approximately 1.1 beats/min) was associated with incident hypertension (hazard ratio [HR] 1.43, 95% confidence interval [CI] 1.13-1.82; P = 0.003). The highest versus lowest quartile HR was 3.14 (95% CI 1.41-6.97). Estimates were similar after adjustment for mean heart rate, step count, step-count variability, or wear time. Adjustment for baseline SBP attenuated the association (HR 1.28, 95% CI 0.99-1.66; P = 0.057). Day-to-day variability was not associated with incident BP [&ge;]130/80 mmHg (HR 0.96, 95% CI 0.75-1.21). Conclusions: Greater day-to-day variability in wearable-derived heart rate was associated with incident hypertension independent of mean heart rate and step-based activity, with attenuation after baseline SBP adjustment. Larger studies should evaluate this measure as an adjunct to BP measurement.",
    "source": "medrxiv"
   },
   {

@@ -3,6 +3,51 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.44546",
+   "title": "Radiative Corrections to Neutrino Energy in the Open Quantum Systems Framework",
+   "url": "https://arxiv.org/abs/2612.44546",
+   "authors": [
+    "Vladislav Motovilov",
+    "Konstantin Stankevich",
+    "Alexander Studenikin"
+   ],
+   "label": "arXiv:2612.44546v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Within the open quantum systems framework, we study the coherent part of the evolution of neutrinos interacting with a bosonic environment.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Within the open quantum systems framework, we study the coherent part of the evolution of neutrinos interacting with a bosonic environment. We show that this coherent part contains a correction to the free neutrino Hamiltonian, which has both vacuum and thermal contributions. We treat the case of pseudoscalar neutrino interaction exactly.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.44454",
+   "title": "Resonant non-abelian vector dark matter and indirect detection",
+   "url": "https://arxiv.org/abs/2612.44454",
+   "authors": [
+    "Hyun Min Lee",
+    "Sanghun Lee"
+   ],
+   "label": "arXiv:2612.44454v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We present the $SU(2)_X\\times U(1)_{Z'}$ models for vector dark matter where the resonant mass condition is obtained from the VEV of a quintuplet Higgs scalar of $SU(2)_X$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We present the $SU(2)_X\\times U(1)_{Z'}$ models for vector dark matter where the resonant mass condition is obtained from the VEV of a quintuplet Higgs scalar of $SU(2)_X$. We regard $U(1)_{Z'}$ as the dark $U(1)_{Z'}$ with a gauge kinetic mixing or new anomaly-free gauge symmetries beyond the SM such as $U(1)_{B-L}$ or $U(1)_{L_\\mu-L_\\tau}$. We show that the $s$-channel resonance condition for dark matter can be maintained for a small dark Weinberg angle between dark isospin-neutral gauge bosons. Taking into account both the direct detection bounds and the correct relic density for dark matter, we show that the DM annihilation channels into the visible sector are suppressed by the combination of the $p$-wave suppression and a small dark Weinberg angle at freeze-out, but they can be enhanced by the efficient resonance phenomena in Milky Way(MW), exceeding the thermal cross section by the order of magnitude. In particular, we find that the $p$-wave DM annihilations into $WW$ in the dark $U(1)_{Z'}$ case or $\\tau{\\bar\\tau}$ in the $U(1)_{L_\\mu-L_\\tau}$ model can be enhanced on-resonance to account for the gamma-ray excesses observed in the MW halo while satisfying the bounds from Fermi-LAT dwarf galaxies. It would be worthwhile to study the detailed DM phenomenology for cosmic gamma-ray and neutrino searches including the other annihilation channels in each of the models.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.39898",
    "title": "The Core-Cusp Problem and the Cascading Dark Matter Tower",
    "url": "https://arxiv.org/abs/2612.39898",

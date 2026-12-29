@@ -3,6 +3,51 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.43641",
+   "title": "Centers, ideals, and graded extensions of modular lattice vertex algebras",
+   "url": "https://arxiv.org/abs/2612.43641",
+   "authors": [
+    "Haihua Huang"
+   ],
+   "label": "arXiv:2612.43641v1",
+   "primary_category": "math.QA",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Let $V$ be the reduction modulo an odd prime $p$ of the standard integral form of the vertex algebra of a positive definite even lattice.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Let $V$ be the reduction modulo an odd prime $p$ of the standard integral form of the vertex algebra of a positive definite even lattice. We determine its center $Z$ and show that intersection with $Z$ gives a bijection between the ideals of $V$ and the ideals of $Z$ stable under all translation operators. The radical of the reduced invariant form is the unique maximal graded ideal. If $p$ divides the discriminant, there are infinitely many maximal ideals that are not graded. Let $S$ be the quotient by the radical. Using integral lifts of Witt monomials, we identify the associated graded vertex algebra for the filtration defined by the pairing with the tensor product of $S$ and the associated graded vertex algebra of $Z$. A reduced classical coset module has a nonzero quotient on which the action factors through $S$ exactly when the coset has order prime to $p$. For every integer $h$, we compute the extension group $\\operatorname{Ext}^1$ of $S$ by its shift by $h$ in the category of graded $V$-modules. For the shift by one, the dimensions of the successive quotients of the induced filtration on the extension group determine the $p$-primary part of the discriminant group up to isomorphism.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.44915",
+   "title": "The equivalence of rationality and C2-cofiniteness for unitary vertex operator algebras",
+   "url": "https://arxiv.org/abs/2612.44915",
+   "authors": [
+    "Chongying Dong",
+    "Li Ren",
+    "Feng Xu",
+    "Yiyi Zhu"
+   ],
+   "label": "arXiv:2612.44915v1",
+   "primary_category": "math.QA",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Let $V$ be a simple unitary vertex operator algebra.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Let $V$ be a simple unitary vertex operator algebra. We prove that $V$ is rational if and only if $V$ is $C_2$-cofinite. Moreover, both conditions are equivalent to the algebraicity of the image of the Virasoro element in Zhu's algebra $A(V)$. We also prove that every irreducible $V$-module is unitary if $V$ is rational.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.41383",
    "title": "Twisted endoscopy and triality",
    "url": "https://arxiv.org/abs/2612.41383",

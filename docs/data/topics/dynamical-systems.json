@@ -3,6 +3,51 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.43422",
+   "title": "On Bowen polynomial entropy",
+   "url": "https://arxiv.org/abs/2612.43422",
+   "authors": [
+    "Ma\\v{s}a {\\DJ}ori\\'{c}",
+    "Jelena Kati\\'{c}",
+    "Bojana Laskovi\\'{c}",
+    "Milan Peri\\'{c}"
+   ],
+   "label": "arXiv:2612.43422v1",
+   "primary_category": "math.DS",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We study Bowen polynomial entropy and its relationship with upper capacity polynomial entropy.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study Bowen polynomial entropy and its relationship with upper capacity polynomial entropy. We investigate the role of the non-wandering set and show that, unlike topological entropy, Bowen polynomial entropy cannot in general be recovered from the restriction of the map to its non-wandering set. We also give a necessary and sufficient condition for the equality of the two polynomial entropies in the case of finite positive upper capacity polynomial entropy. By establishing a connection with Hausdorff and upper box-counting dimensions, we construct homeomorphisms with prescribed values of both entropies. Finally, we study the behaviour of Bowen polynomial entropy under direct products and show that it is not additive.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.43943",
+   "title": "Volume estimates and quantitative equidistribution of periodic points in complex dynamics",
+   "url": "https://arxiv.org/abs/2612.43943",
+   "authors": [
+    "Y\\^usuke Okuyama"
+   ],
+   "label": "arXiv:2612.43943v1",
+   "primary_category": "math.DS",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We show that for every complex rational function $f$ on $\\mathbb{P}^1$ of degree $d>1$, the Fubini-Study area of the set of points $z$ such that the chordal distance between $z$ and $f^n(z)$ is less than $e^{-s}$ admits an exponential upper bound in $s/n$, uniformly in $n\\in\\mathbb{N}$ and $s\\ge 0$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We show that for every complex rational function $f$ on $\\mathbb{P}^1$ of degree $d>1$, the Fubini-Study area of the set of points $z$ such that the chordal distance between $z$ and $f^n(z)$ is less than $e^{-s}$ admits an exponential upper bound in $s/n$, uniformly in $n\\in\\mathbb{N}$ and $s\\ge 0$. The decay rate can be taken to be an absolute positive constant times $1/(d-1)$, and this order is asymptotically best possible as $d\\to\\infty$. We deduce an $O(n)$ estimate for the logarithmic mean proximity between $f^n$ and the identity and an $O(n/d^n)$ estimate for the equidistribution of the fixed points of $f^n$ towards the canonical equilibrium measure of $f$ for $C^2$ test functions.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.41103",
    "title": "Ivrii's conjecture for three-periodic outer symplectic billiards",
    "url": "https://arxiv.org/abs/2612.41103",

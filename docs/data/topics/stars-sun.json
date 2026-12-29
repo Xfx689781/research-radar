@@ -3,6 +3,61 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.43058",
+   "title": "SNOW: A Tool for Mapping the Relative Response of Neutron Monitors to Solar Neutrons",
+   "url": "https://arxiv.org/abs/2612.43058",
+   "authors": [
+    "Abhinandan Dass",
+    "Birupaksha De",
+    "Veronica Bindi",
+    "Cristina Consolandi",
+    "Claudio Corti",
+    "Nikolay Nikonov"
+   ],
+   "label": "arXiv:2612.43058v1",
+   "primary_category": "physics.space-ph",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "The expected solar neutron signal at ground-based neutron monitors varies with station altitude and solar zenith angle.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The expected solar neutron signal at ground-based neutron monitors varies with station altitude and solar zenith angle. We have developed SNOW (Solar Neutron Observability Worldmap), a numerical tool that maps the relative response of an NM64 neutron monitor at a reference atmospheric depth and accounts for station altitude when comparing individual monitors. The user specifies the event date and UTC time, assumed source spectral index, and response model. The station list can be extended. The default model combines the assumed solar neutron source spectrum, neutron survival during Sun-Earth propagation, atmospheric transmission, and the NM64 detector yield. The alternative model uses a published 6NM64 yield function derived from atmospheric cascade simulations, tabulated up to a solar zenith angle of $60^\\circ$. For the September 7, 2005 solar neutron event, SNOW ranks Mexico City first among the 16 stations considered, consistent with observations. Using the default model, we find that the sea-level signal falls to 1% of its overhead value at a solar zenith angle of $\\sim 47^\\circ$. At similar solar zenith angles, Calgary (1123 m) has a modeled signal five times that at Nain (46 m). Both models identify the same highest-ranked station for all eight historical events within their common angular coverage. The dependence of normalized response on spectral index is sensitive to the lower energy limit and response model. SNOW facilitates rapid identification of favorable neutron monitors following solar flares for solar neutron detection and could be integrated into near-real-time space weather monitoring systems.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45095",
+   "title": "A century of orbital decay points to strong tides in a red giant",
+   "url": "https://arxiv.org/abs/2612.45095",
+   "authors": [
+    "Karan Akbari (St. Xavier's College",
+    "Mumbai",
+    "India)",
+    "Sayantan Bhattacharya (Tata Institute of Fundamental Research",
+    "Mumbai",
+    "India)",
+    "Sudip Bhattacharyya (Tata Institute of Fundamental Research",
+    "Mumbai",
+    "India)"
+   ],
+   "label": "arXiv:2612.45095v1",
+   "primary_category": "astro-ph.SR",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "The tide that a companion raises on a red giant can shrink its orbit, but this has rarely been observed directly.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The tide that a companion raises on a red giant can shrink its orbit, but this has rarely been observed directly. Here we follow a red giant and its hot companion, probably a white dwarf, through more than a century of eclipses on photographic plates and in modern photometry. The orbital period fell by a tenth, from 1,392 days in 1905 to 1,248 days in 2023, the fastest sustained fractional decay known in any binary star not about to merge. Of the mechanisms that we tested, only the tide, including lifted material that falls back, can explain most of this decay. Standard theory gives 0.3 to 1.0 times the observed rate, depending on the radius of the giant, but the eccentric orbits of other luminous giants allow only tides 20 to 100 times weaker. The decay is fast because the orbit is eccentric and the companion comes within about two giant radii, where tides may be more efficient than in wider binaries. The decay also implies that the orbit is becoming circular, the first such evidence in a red giant binary. Such tides partly determine which planets, including the Earth, survive when their star becomes a red giant.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.39865",
    "title": "Making a case for Case B: Dissecting the long-period WR + Be binary WR 143 with HERMES and Gaia",
    "url": "https://arxiv.org/abs/2612.39865",

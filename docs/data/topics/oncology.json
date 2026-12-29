@@ -33,6 +33,37 @@
    "source": "medrxiv"
   },
   {
+   "uid": "medrxiv:10.64898/2026.12.28.26371631",
+   "title": "Multimodal AI models for reducing overtreatment of grade group 2 prostate cancer",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.28.26371631v1",
+   "authors": [
+    "Anibal, J. T.",
+    "Le, A. V.-A.",
+    "Ji, G.",
+    "Coffey, B. D.",
+    "Fu, H.",
+    "Michael, P.",
+    "Millan, B.",
+    "Azar, W.",
+    "Gurram, S.",
+    "Gallagher, A.",
+    "Pinto, P. A."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.28.26371631 v1",
+   "primary_category": "oncology",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Prostate cancer (PCa) is a leading cause of cancer-related death among men worldwide.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Prostate cancer (PCa) is a leading cause of cancer-related death among men worldwide. While interventions exist that improve survival rates, overtreatment of milder disease can cause lasting harm to quality of life, including incontinence and erectile dysfunction. Due to uncertainty about future progression risk, Grade Group 2 (GG2) prostate cancer cases present a particular challenge for treatment planning and care management. As a result, these patients often undergo definitive treatment despite the potential to remain on active surveillance. Artificial intelligence systems trained on complex data may provide a solution. These models could be used to identify subtle, high-dimensional patterns that forecast the future need for intervention, facilitating clinical decision support and reducing overtreatment. This work presents a multimodal AI system in which predictions from a tabular model were integrated with standardized clinical notes and input into a pretrained large language model (LLM) for a final, adjusted output probability. Upon evaluation in a cohort of 263 GG2 prostate cancer patients, the pipeline achieved an AUC of 0.86 on the task of predicting intervention within one year of either study enrollment or first available biopsy data, whichever is later. This method significantly outperformed XGBoost (AUC 0.80), the same pipeline without clinical notes (AUC 0.79), and the LLM without the reference prediction (AUC 0.81). These results demonstrate the complementary predictive value of specialized tabular models trained for specific tasks, foundation models applied in zero-shot contexts, and unstructured clinical notes, indicating the potential of multimodal AI to improve management of GG2 prostate cancer and reduce unnecessary intervention.",
+   "source": "medrxiv"
+  },
+  {
    "uid": "medrxiv:10.64898/2026.12.23.26370869",
    "title": "Durability of survival benefit with daraxonrasib in metastatic pancreatic cancer: a secondary analysis of the RASolute 302 trial",
    "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26370869v1",

@@ -3,6 +3,66 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.44844",
+   "title": "MT-Marathon: Towards Benchmarking Long-Horizon Agentic Translation",
+   "url": "https://arxiv.org/abs/2612.44844",
+   "authors": [
+    "Minghao Wu",
+    "Weixuan Wang",
+    "Yuchun Fan",
+    "Jiangnan Li",
+    "Ruize Gao",
+    "Jialong Tang",
+    "Haoran Wei",
+    "Alexandra Birch",
+    "Baosong Yang"
+   ],
+   "label": "arXiv:2612.44844v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Large language model agents must plan, use tools, and adapt to feedback to complete tasks over long horizons.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Large language model agents must plan, use tools, and adapt to feedback to complete tasks over long horizons. Professional translation is a natural example of such a task, as translators must keep related documents consistent through successive revisions. Yet conventional machine translation benchmarks focus on individual texts, leaving open whether agents can reliably complete an entire client assignment. We introduce MT-Marathon, a benchmark for agentic translation over long horizons. To our knowledge, it is the first to evaluate translation agents on complete client assignments spanning multiple related documents. Its 60 assignments cover five domains and both directions between Chinese and English. We derive scoring rubrics from client briefs and real source documents. To validate the rubrics and reference translations, we combine automated checks with review by bilingual experts. Across two agent harnesses, the strongest of 17 models passes 92.7% of the rubrics on average, yet only 10.8% of its submissions pass every rubric. Most of the failures we examine stem from errors in the first draft. When reviewing their translations, agents focus on form rather than meaning and often overlook omissions and mistranslations. MT-Marathon broadens the scope of machine translation research from how well agents translate individual texts to how reliably they complete client assignments over long horizons.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.44876",
+   "title": "OrgLaw: Bridging Organizational Topology and Context Representation via Scaling Laws",
+   "url": "https://arxiv.org/abs/2612.44876",
+   "authors": [
+    "Yuzhou Chen",
+    "Yifan Zhu",
+    "Yan Wang",
+    "Yu Mi",
+    "Xuekun Zhang",
+    "Runze Jiang",
+    "Shuaike Dong",
+    "Licheng Pan",
+    "Bingyu Zhu",
+    "Longtao Huang",
+    "Zhixuan Chu"
+   ],
+   "label": "arXiv:2612.44876v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Organizational contexts for large language model agents span heterogeneous sources, intricate role and access structures, and multi-domain tasks, yet existing long-context methods treat context as flat token sequences and overlook how organizational and task structure shape performance and cost.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Organizational contexts for large language model agents span heterogeneous sources, intricate role and access structures, and multi-domain tasks, yet existing long-context methods treat context as flat token sequences and overlook how organizational and task structure shape performance and cost. To study this systematically, we build OrgGrid, a controlled benchmark covering 84 organizational worlds, 2,688 tasks, and five context representations, and evaluate ten models to derive OrgLaw, empirical scaling laws for organizational context. We show that both task success and execution cost are closely governed by measurable organizational context dimensions, with regression scaling models achieving an average $R^2 = 0.842$ for success and $R^2 = 0.993$ for cost across six diverse models, while no single representation is universally optimal across regimes. Guided by OrgLaw, condition-aware selection identifies the optimal representation in 85% of unseen regimes, improving success by +3.45 percentage points over raw context on average across six models while outperforming even the per-model best fixed representation at lower token cost, with up to 30.9% token savings on our primary backbone.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.40836",
    "title": "TailNLG: A Multilingual Benchmark Addressing Verbalization of Long-Tail Entities",
    "url": "https://arxiv.org/abs/2612.40836",

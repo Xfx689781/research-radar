@@ -3,6 +3,57 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.44473",
+   "title": "Contextual Design Friction to Foster Mindful Interaction in Human-AI Collaboration",
+   "url": "https://arxiv.org/abs/2612.44473",
+   "authors": [
+    "Junti Zhang",
+    "Yugin Tan",
+    "Renwen Zhang",
+    "Yitian Yang",
+    "Yi-Chieh Lee"
+   ],
+   "label": "arXiv:2612.44473v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "The drive toward frictionless AI systems promises efficiency but risks fostering mindless AI reliance, eroding the critical engagement and user control essential to meaningful human-AI collaboration.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The drive toward frictionless AI systems promises efficiency but risks fostering mindless AI reliance, eroding the critical engagement and user control essential to meaningful human-AI collaboration. To counter this, researchers have proposed design friction, which strategically constrains AI outputs to disrupt heuristic acceptance and prompt analytical thinking. However, existing frictional designs have been evaluated only within single-task settings, leaving their cross-context efficacy unexamined, which is increasingly problematic as general-purpose generative AI is now deployed across tasks with widely varying cognitive demands. We operationalized two frictional design features: deliberate uncertainty and deliberate withholding, and evaluated them in a between-subjects experiment across four task contexts varying in stakes and creativity demand. We found that the effectiveness of AI friction is conditional on specific task characteristics. Deliberate uncertainty elevated critical thinking under high stakes, but offered little under low stakes. Deliberate withholding promoted autonomy and solution diversity in high-creativity tasks, but actively degraded task accuracy in low-creativity ones. We synthesize these findings into a contextual framework that reframes the design question from whether to introduce friction toward which form of friction suits which configuration of task demand.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.43272",
+   "title": "aCADemy: Guided Reflection on Fabrication-centric CAD Decisions Through AI",
+   "url": "https://arxiv.org/abs/2612.43272",
+   "authors": [
+    "Shuo Feng",
+    "Wenqing Pan",
+    "Yixuan Gao",
+    "Ritik Batra",
+    "Rene F. Kizilcec",
+    "Thijs Roumen"
+   ],
+   "label": "arXiv:2612.43272v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "When designing in Computer-Aided Design (CAD) for fabrication, modifications users make to a model form decisions (e.g., dimension change, reinforcing weaknesses, fabrication method) leading to a fabricated object.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "When designing in Computer-Aided Design (CAD) for fabrication, modifications users make to a model form decisions (e.g., dimension change, reinforcing weaknesses, fabrication method) leading to a fabricated object. Cutting-edge AI tools automate these decisions, making it easier for non-experts to design and fabricate. Simultaneously, this reduces opportunities for users to reflect on design decisions and understand the reasoning behind design choices. We propose aCADemy, an AI-based CAD interface that supports users in making informed design decisions. aCADemy infers the user's design intent as they are designing and presents users with questions to make them reflect on their decisions. All interactions start from user decisions to maximize their agency. Users in our study (N = 12) report that the resulting objects are better aligned with what they wanted to make when comparing aCADemy to a genAI workflow. They could reflect on decisions made, supporting informed decisions for this workflow.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.40059",
    "title": "A Descriptive Framework for Characterizing Causal Visualizations",
    "url": "https://arxiv.org/abs/2612.40059",

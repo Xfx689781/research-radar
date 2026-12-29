@@ -3,6 +3,51 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.42595",
+   "title": "Building Simulation-Free Solvers for Optimal Transport Based Single-Cell Dynamics: A Tutorial Review",
+   "url": "https://arxiv.org/abs/2612.42595",
+   "authors": [
+    "Junda Ying",
+    "Lei Zhang",
+    "Peijie Zhou"
+   ],
+   "label": "arXiv:2612.42595v1",
+   "primary_category": "math.OC",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Time-resolved single-cell assays provide unpaired snapshots of cell populations, leaving the dynamics between observations underdetermined.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Time-resolved single-cell assays provide unpaired snapshots of cell populations, leaving the dynamics between observations underdetermined. Optimal transport based models are widely used for modeling these dynamics. This tutorial review examines how flow matching can be used to build simulation-free solvers for optimal transport, Schr\\\"odinger bridges, unbalanced transport, and branching models. We organize these solvers around two design choices. An endpoint coupling or semi-coupling specifies how mass is associated across observations. A conditional path describes how mass moves, diffuses, or changes along each paired trajectory. Marginalization relates these conditional dynamics to population-level velocity, score, and growth rate, allowing us to learn these fields by direct regression. We show how optimal transport couplings paired with displacement interpolation recover dynamic optimal transport, and how entropic couplings paired with Brownian bridges recover Schr\\\"odinger bridge dynamics. For unbalanced transport, we trace the progression from endpoint mass relaxation and prescribed velocity and growth paths to Wasserstein-Fisher-Rao matching, more general dynamic formulations, and stochastic branching approximations. We also discuss extensions to multiple marginals, latent representations, contextual couplings, and population-dependent dynamics. Throughout, we emphasize that recovering the intended variational solution requires the endpoint coupling and conditional paths to be jointly compatible with the transport problem.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.42042",
+   "title": "Dynamic Programming and Hamilton-Jacobi-Bellman Equations for Stochastic Control with Jumps under Progressive Controls",
+   "url": "https://arxiv.org/abs/2612.42042",
+   "authors": [
+    "Yuanzhuo Song",
+    "Hanxiao Wang"
+   ],
+   "label": "arXiv:2612.42042v1",
+   "primary_category": "math.OC",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "This paper establishes the dynamic programming principle for stochastic control systems driven by Brownian motion and a Poisson random measure, with progressively measurable controls.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "This paper establishes the dynamic programming principle for stochastic control systems driven by Brownian motion and a Poisson random measure, with progressively measurable controls. We characterize the admissible control space through two mutually singular measures associated with its continuous and jump components and establish a density result in the corresponding control metric. This allows us to prove that the value function is deterministic and to establish the dynamic programming principle. We then derive the associated Hamilton-Jacobi-Bellman equation, which involves separate optimizations for the local and nonlocal terms, with the supremum in the latter taken inside the L\\'evy integral. Under suitable assumptions, the value function is characterized as the unique viscosity solution in a prescribed growth class. The uniqueness proof combines the nonlocal Jensen-Ishii lemma with estimates uniform in the control variable. These results describe how allowing controls to use information revealed at jump times changes the dynamic programming equation.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.39904",
    "title": "A species-based optimal control for a biofilm free-boundary problem",
    "url": "https://arxiv.org/abs/2612.39904",

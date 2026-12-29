@@ -3,6 +3,51 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.42703",
+   "title": "Late-time parity violation in tracer clustering",
+   "url": "https://arxiv.org/abs/2612.42703",
+   "authors": [
+    "Matthew Lewandowski"
+   ],
+   "label": "arXiv:2612.42703v1",
+   "primary_category": "astro-ph.CO",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We consider possible cosmological signals of parity violation generated at late times during the evolution of the Universe's large-scale structure, which could be present even if the primordial fluctuations preserve parity.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We consider possible cosmological signals of parity violation generated at late times during the evolution of the Universe's large-scale structure, which could be present even if the primordial fluctuations preserve parity. Using the Effective Field Theory of Large-Scale Structure, we derive leading parity-violating contributions to the bispectrum in redshift space and the trispectrum in real space, including both deterministic and stochastic contributions. We find that two of the five quadrupoles of the redshift-space bispectrum, usually not considered in analyses of galaxy clustering, are sensitive exclusively to parity violation. We also identify a particular non-local momentum dependence of the redshift-space trispectrum, a measurement of which would provide evidence for parity violation directly in the dark-matter sector. In the presence of multiple fluids, such as cold dark matter and baryons, we find that contributions involving the relative velocity can be considerably less derivative suppressed and can have an enhanced squeezed limit, even for the equal-time bispectrum of a single tracer. Our estimates motivate searches in current and upcoming large-scale-structure data sets.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.44711",
+   "title": "Scotogenic Dark Matter under Kination: Muon Collider Signatures",
+   "url": "https://arxiv.org/abs/2612.44711",
+   "authors": [
+    "Eung Jin Chun",
+    "Sanjoy Mandal",
+    "Abhishek Roy",
+    "Chandrima Sen"
+   ],
+   "label": "arXiv:2612.44711v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We investigate fermionic dark matter in the scotogenic model within a non-standard cosmological history and explore its discovery prospects at a future $10~\\mathrm{TeV}$ muon collider.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We investigate fermionic dark matter in the scotogenic model within a non-standard cosmological history and explore its discovery prospects at a future $10~\\mathrm{TeV}$ muon collider. For a compressed spectrum of the lightest singlet Majorana fermion $N_1$ and the inert scalars, efficient co-annihilation and scalar-pair annihilation lead to an underabundant dark matter relic in standard cosmology. An early kination-dominated epoch can restore the observed relic abundance through an enhanced expansion rate, while accommodating order-one Yukawa couplings consistent with neutrino oscillation data and existing experimental constraints. For representative dark matter masses of $260$--$480~\\mathrm{GeV}$, the observed abundance is recovered for kination--radiation equality temperatures of $T_{\\rm RH}\\simeq0.3$--$1~\\mathrm{GeV}$. Large muon-flavor Yukawa couplings substantially enhance charged scalar and heavy singlet fermion pair production at a muon collider. Our detector-level analysis of dilepton, trilepton, and inclusive $\\geq4\\ell$ signatures with missing transverse momentum reveals excellent discovery prospects. In particular, the nearly background-free $\\geq4\\ell$ channel can probe visible cross-sections as small as $\\mathcal{O} (10^{-3})~\\mathrm{fb}$ at an integrated luminosity of $10~\\mathrm{ab}^{-1}$. These results establish a connection between radiative neutrino mass generation, fermionic dark matter, and the pre-BBN expansion history that can be explored at a high energy muon collider.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.40305",
    "title": "Multi-Tracer Analysis of Galaxy Clustering and the Kinetic Sunyaev-Zel'dovich Effect for Future Cosmological Surveys",
    "url": "https://arxiv.org/abs/2612.40305",

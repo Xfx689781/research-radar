@@ -3,6 +3,49 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.43607",
+   "title": "A solution to Kotzig's problem on tournaments",
+   "url": "https://arxiv.org/abs/2612.43607",
+   "authors": [
+    "Yulai Ma",
+    "Jiaxiang Yang"
+   ],
+   "label": "arXiv:2612.43607v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "A tournament is an orientation of a complete graph.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A tournament is an orientation of a complete graph. A tournament is Kotzig if deleting any one vertex produces the same isomorphism type. We prove that a nonempty finite tournament is Kotzig if and only if it is obtained by replacing every vertex of a vertex-transitive tournament by a copy of the same transitive tournament or by a copy of the same tournament obtained by deleting one vertex from an arc-transitive tournament on at least three vertices. Our result solves a problem posed by Kotzig in 1973 and recorded by Bondy and Murty [Graph Theory with Applications (1976), Problem 45, p.~252].",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.42570",
+   "title": "Size Ramsey numbers of stars versus $k$-chromatic graphs",
+   "url": "https://arxiv.org/abs/2612.42570",
+   "authors": [
+    "Oleg Pikhurko"
+   ],
+   "label": "arXiv:2612.42570v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "This note proves that for every $k\\ge 4$ the size Ramsey number of the $n$-edge star $K_{1,n}$ versus a fixed $(k+1)$-chromatic graph is $((k^2-1)/2+o(1))n^2$ as $n\\to\\infty$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "This note proves that for every $k\\ge 4$ the size Ramsey number of the $n$-edge star $K_{1,n}$ versus a fixed $(k+1)$-chromatic graph is $((k^2-1)/2+o(1))n^2$ as $n\\to\\infty$. This complements the previously known results for $k\\le 3$. The same asymptotic value holds for the $k$-colour vertex size Ramsey number of $K_{1,n}$.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.40602",
    "title": "The probability limits of a random graph or digraph being asymmetric, unretractive, or rigid",
    "url": "https://arxiv.org/abs/2612.40602",

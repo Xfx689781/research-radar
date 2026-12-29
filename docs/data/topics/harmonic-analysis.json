@@ -3,6 +3,51 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.43383",
+   "title": "On Mixed Commutators of Singular Integrals",
+   "url": "https://arxiv.org/abs/2612.43383",
+   "authors": [
+    "Jinsong Li",
+    "Yuhao Wu"
+   ],
+   "label": "arXiv:2612.43383v1",
+   "primary_category": "math.CA",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We show that the \\(L^2\\) boundedness of mixed commutators of the Riesz transforms does not extend to general Calder\\'on-Zygmund operators.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We show that the \\(L^2\\) boundedness of mixed commutators of the Riesz transforms does not extend to general Calder\\'on-Zygmund operators. Among homogeneous singular integrals with smooth real odd kernels, we prove that such an extension holds precisely for linear combinations of the Riesz transforms.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.41777",
+   "title": "Sharp Herz conditions and optimal weight dependence for Fourier multipliers on matrix-weighted Triebel-Lizorkin spaces",
+   "url": "https://arxiv.org/abs/2612.41777",
+   "authors": [
+    "Tengfei Bai",
+    "Pengfei Guo",
+    "Jingshi Xu"
+   ],
+   "label": "arXiv:2612.41777v1",
+   "primary_category": "math.CA",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Let $0<p<\\infty$, $0<q\\leq\\infty$ and $\\alpha\\in\\mathbb R$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Let $0<p<\\infty$, $0<q\\leq\\infty$ and $\\alpha\\in\\mathbb R$. We determine sharp Herz conditions on the localized kernels of Fourier multipliers for boundedness on the homogeneous Triebel--Lizorkin spaces $\\dot F_p^{\\alpha,q}(W)$ for all matrix weights $W\\in\\mathcal A_p$ on $\\mathbb R^n$. For the Herz spaces $K_u^{s,t}$, $0<u,t\\leq\\infty$, the critical decay is $\\max\\{n/\\min\\{1,p\\},n/q-n/u\\}$. We determine the admissible summability indices $t$ at critical decay. For $q\\ne p$, whenever the critical decay is admissible, we also determine the optimal power of $[W]_{\\mathcal A_p}$ at the largest admissible $t$.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.40281",
    "title": "$H^1$-$L^1$ Boundedness of a New Class of Maximal Singular Integrals and Its Applications",
    "url": "https://arxiv.org/abs/2612.40281",

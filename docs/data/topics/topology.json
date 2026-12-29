@@ -3,6 +3,48 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.45259",
+   "title": "Low-Rank Geometric Criteria for the Six Operations in Motivic Homotopy Theory",
+   "url": "https://arxiv.org/abs/2612.45259",
+   "authors": [
+    "Chenqingshui Huang"
+   ],
+   "label": "arXiv:2612.45259v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We give a rank-two presentation $\\mathscr{R}_2$ of non-$\\mathbb{A}^1$-invariant motivic homotopy theory with Nisnevich descent by reducing elementary blow-up excision to the rank-two case.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We give a rank-two presentation $\\mathscr{R}_2$ of non-$\\mathbb{A}^1$-invariant motivic homotopy theory with Nisnevich descent by reducing elementary blow-up excision to the rank-two case. This identifies $\\mathbb{A}^1$-localization with $T$-stabilization in $\\mathscr{R}_2$ and thus recovers Morel-Voevodsky's stable motivic homotopy theory. Pursuing an analogous low-rank principle for the six operations, we prove that Gysin compatibility in codimensions one and two determines compatibility with all smooth projective traces, thereby obtaining a geometric criterion for lifting the initiality of $\\mathscr{R}_2$ to pullback formalisms with trace-preserving morphisms.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.44414",
+   "title": "Characteristic Classes, Twisted Laplacians, and Equivariant Torsion of Graph Lifts",
+   "url": "https://arxiv.org/abs/2612.44414",
+   "authors": [
+    "Johnny Lim"
+   ],
+   "label": "arXiv:2612.44414v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Let $G$ be a connected graph and let $\\tau$ be a signing of its edges.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Let $G$ be a connected graph and let $\\tau$ be a signing of its edges. We express the equivariant analytic torsion of a twisted A\\c{c}{\\i}kme\\c{s}e lift as a ratio of weighted covolumes of its integral cycle lattices. We give a family of cospectral signed Laplacians for which a single self-loop separates the torsions at every positive weight. For a known graph, $b_1(G)$ exact torsion values at the common weight $1/2$ determine the first Stiefel-Whitney class of the associated real line bundle. For a finite group $\\Gamma$, we prove that the torsion at a nonidentity element detects whether its conjugacy class meets the holonomy subgroup. For $\\Gamma=Q_8$ this determines the subgroup, whereas the higher Borel characteristic classes of an equivariant bundle are determined by the representation at the fixed vertex.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.41263",
    "title": "Mapping class groups of simply connected 6-manifolds with torsion-free homology",
    "url": "https://arxiv.org/abs/2612.41263",

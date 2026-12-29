@@ -3,6 +3,49 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.41768",
+   "title": "State-Conditional Trading Behavior Across Onchain Execution Identities",
+   "url": "https://arxiv.org/abs/2612.41768",
+   "authors": [
+    "Wen-Ting Wang",
+    "Shen-Ning Tung"
+   ],
+   "label": "arXiv:2612.41768v1",
+   "primary_category": "q-fin.TR",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Uniswap v3 swaps are signed by addresses whose trades can be followed over time.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Uniswap v3 swaps are signed by addresses whose trades can be followed over time. If addresses respond differently to market conditions, modeling this should improve order-flow forecasts. Two models give each address its own propensity to buy; one shares the response to the lagged market state, the other varies it by latent class. The class model improves held-out log score by 0.108 nats per swap in the development pool and passes a pre-specified test in three of four overlapping pools. Responses differ across addresses, although an exploratory rule based on past trading recovers most of the gain in three pools.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.43535",
+   "title": "What Backtests Cannot See",
+   "url": "https://arxiv.org/abs/2612.43535",
+   "authors": [
+    "Marcell Moln\\'ar"
+   ],
+   "label": "arXiv:2612.43535v1",
+   "primary_category": "stat.AP",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Can a backtest show whether indirect links in a financial network are worth trading?",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Can a backtest show whether indirect links in a financial network are worth trading? We prove a limit for comparisons of risk- and cost-adjusted performance. In a network model with quadratic trading costs, the signal-to-noise ratio of the comparison between a truncated signal and the full one is at most proportional to the square root of the utility lost by truncation. A sharp version covers every trading strategy and identifies the best experiment, a small position in the average state at the end of walks one edge longer than the truncation. The required sample grows geometrically with depth in either case. Coefficient tests of propagation and pricing do not have this problem. In a simulated weak network they detect the second edge in 98 percent of samples after five years. A backtest with known parameters detects it in 7 percent after fifty years. We study stocks, industries, crypto perpetuals, hourly data and stock volatility. Propagation is significant in seven of eight settings. In the seven return settings even the best experiment would need at least ten times the available data. Only in volatility is the second edge clearly priced. There the network improves one-day forecasts beyond a standard benchmark. A test fixed in advance confirms this in pooled data from six other markets, also beyond sector effects, although gains are small and not significant in every market. Return strategies built on the signals show no reliable profit after costs.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.39833",
    "title": "Predicting ESG scores from economic factors: A cross-market analysis",
    "url": "https://arxiv.org/abs/2612.39833",

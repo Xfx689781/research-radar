@@ -3,6 +3,50 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.45096",
+   "title": "Metric Geometry of Ultrametric Balls and Applications to Pluripotential Theory",
+   "url": "https://arxiv.org/abs/2612.45096",
+   "authors": [
+    "Alexander Brudnyi"
+   ],
+   "label": "arXiv:2612.45096v1",
+   "primary_category": "math.CV",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We survey an approach to capacity theory based on ultrametric spaces associated with families of normed spaces and the metric geometry of their balls.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We survey an approach to capacity theory based on ultrametric spaces associated with families of normed spaces and the metric geometry of their balls. Asymptotic comparison of such balls gives rise to analogues of Chebyshev and Robin constants and the transfinite diameter. We describe the connection with classical pluripotential theory and the resulting metric geometry of compact sets in $\\mathbb C^N$, its extension to weak-* compact sets in complex dual Banach spaces, and projective capacitive characteristics related to operator theory. The underlying results and proofs are developed in the author's forthcoming monograph.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.43695",
+   "title": "Characterizing of unique range sets of meromorphic functions in several complex variables",
+   "url": "https://arxiv.org/abs/2612.43695",
+   "authors": [
+    "Sujoy Majumder",
+    "Abhijit Banerjee",
+    "Shantanu Panja"
+   ],
+   "label": "arXiv:2612.43695v1",
+   "primary_category": "math.CV",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We show that there exist finite sets $S_1,S_2\\subset\\mathbb{P}^1$ with $|S_1|=1$ and $|S_2|=8$ such that any two non-constant meromorphic functions $f,g$ on $\\mathbb{C}^n$ satisfying $E_f(S_j)=E_g(S_j)$ for $j=1,2$ must be identical.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We show that there exist finite sets $S_1,S_2\\subset\\mathbb{P}^1$ with $|S_1|=1$ and $|S_2|=8$ such that any two non-constant meromorphic functions $f,g$ on $\\mathbb{C}^n$ satisfying $E_f(S_j)=E_g(S_j)$ for $j=1,2$ must be identical. For $n=1$, this improves the known nine-point result of Fang and Guo to eight points. We also prove a variant in which the poles are shared ignoring multiplicities, at the cost of one extra point ($|S_2|=9$).",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.41371",
    "title": "Nonuniqueness of Simply Connected Quadrature Domains",
    "url": "https://arxiv.org/abs/2612.41371",

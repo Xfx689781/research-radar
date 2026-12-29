@@ -3,6 +3,41 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "medrxiv:10.64898/2026.12.28.26371595",
+   "title": "External validation of D-DATS for device-aided therapy referral in Parkinson's disease",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.28.26371595v1",
+   "authors": [
+    "Moes, H. R.",
+    "Buskens, E.",
+    "Portman, A.",
+    "van Harten, B.",
+    "van Kesteren, M.",
+    "Mondria, T.",
+    "Teune, L. K.",
+    "van Wensen, E.",
+    "van Onna, M.",
+    "Schilperoord, M.",
+    "Wertenbroek, A. A. A. C. M.",
+    "Tjepkema-Cloostermans, M. C.",
+    "Dorresteijn, L. D. A.",
+    "Lunter, G.",
+    "van Laar, T."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.28.26371595 v1",
+   "primary_category": "neurology",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Timely referral of patients with Parkinson's disease (PD) for device-aided therapy (DAT) remains challenging for general neurologists.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Timely referral of patients with Parkinson's disease (PD) for device-aided therapy (DAT) remains challenging for general neurologists. The Dutch Device-Aided Therapy Screening tool (D-DATS) was developed for this purpose but required external validation. In this cross-sectional study in four Dutch non-university hospitals, D-DATS was compared with the 5-2-1 criteria and MANAGE-PD. Anonymized vignettes of 164 DAT-naive PD patients were assessed for DAT referral by five DAT-experienced neurologists. Twenty-five patients (15.2%) were deemed eligible. D-DATS demonstrated excellent discrimination (AUROC 0.94; 95% CI: 0.90-0.97) and moderate calibration in-the-large, with a tendency to overestimation. At a cut-off of 5.8, sensitivity was 92%, specificity 90%, and positive predictive value (PPV) 62%. The 5-2-1 criteria and MANAGE-PD had 96% sensitivity, specificities of 58% and 42%, and PPVs of 29% and 23%, respectively. Decision curve analysis favored D-DATS at all clinically relevant thresholds. D-DATS identifies PD patients in secondary care who may benefit from DAT referral.",
+   "source": "medrxiv"
+  },
+  {
    "uid": "medrxiv:10.64898/2026.12.24.26371394",
    "title": "A Longitudinal Analysis: Rising Creatinine Levels and Alzheimer's Disease and its Biomarkers",
    "url": "https://www.medrxiv.org/content/10.64898/2026.12.24.26371394v1",
@@ -32,36 +67,6 @@
     "ai": false
    },
    "abstract": "Importance: Impaired kidney function has been linked both to increased AD biomarkers, as well as to increased risk of AD, but studies exploring the relationship between creatinine levels over time and AD biomarkers have been limited. Objective: To determine the relationship of kidney function with AD diagnosis and AD blood biomarker concentrations. Design: We analyzed longitudinal plasma samples acquired at three time points from individuals between 1994 and 2021, in the Washington Heights, Hamilton Heights, and Inwood Columbia Aging Project. Setting: Community-based prospective cohort study. Participants: The group comprised non-Hispanic White (23.2%), non-Hispanic Black (23.8%), and Caribbean Hispanic (53%) individuals. Women accounted for 68.2% of the participants. Exposures: Creatinine levels were measured in plasma samples using high-resolution mass spectrometry and metabolite identity was confirmed using a chemical standard. A latent class mixed model was used to identify two longitudinal trajectories: stable creatinine (SC) and increasing creatinine (IC). Main Outcome(s) and Measure(s): AD diagnoses based on a biomarker-based cut-off (BM+AD): plasma P-tau181 [&ge;] 2.63 pg/mL, irrespective of clinical symptoms. Alzheimer's disease related biomarker concentrations: Ptau181, NfL, GFAP, A{beta}42/A{beta}40 and their trajectories. Results: Among 617 participants (mean age of 80 [6.65] years at third time point), there were 304 individuals designated as BM+AD (49.3%, defined as biomarker positive with or without clinical symptoms), and 44 individuals diagnosed with other dementia (7.1%, defined as presence of clinical symptoms without biomarker positivity) by the third time point. Plasma creatinine was associated with an increased risk of both diagnoses. It was also positively associated with: P-tau181 levels in BM+AD and other dementia groups, NfL in BM+AD and controls, GFAP in BM+AD and other dementia, and it was negatively associated with A{beta}42/A{beta}40 among those with BM+AD. There were no differences in sex, ethnic group, age, APOE-{epsilon}4 alleles, or follow up time between participants in the SC (N = 321, 52%) and IC (N=296, 48%) groups. The IC group had higher levels of P-tau181 (OR, 1.25, 95% CI,1.04 -- 1.50) and NfL (OR, 1.47, 95% CI,1.19 -- 1.81) and a 35% higher risk of BM+AD (AHR, 1.35, 95% CI, 1.03 -- 1.76). The IC group also had higher levels of uremic toxins, including indoxyl sulfate, kynurenine, uric acid and asymmetric dimethylarginine. There was no significant difference in GFAP or A{beta}42/A{beta}40 between the two groups nor was there a difference in the incidence rate of other dementia (AHR, 0.76, 95% CI, 0.42 -- 1.39). Conclusion and Relevance: As creatinine levels increased there was an increase in AD biomarker levels, and classification of the sample based on longitudinal creatinine trajectories showed a greater risk of a diagnosis of BM+AD among those with increasing creatinine.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.12.26.26371384",
-   "title": "Targeting Social Reward Sensitivity to Improve Social Disconnection in Anxiety and Depression: A Randomized Controlled Trial of Amplification of Positivity versus Stress Management Training",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.12.26.26371384v1",
-   "authors": [
-    "Spaulding, I. G.",
-    "Rassaby, M.",
-    "Adams, S. N.",
-    "Bomyea, J. A.",
-    "He, F.",
-    "Sieber, W. J.",
-    "Shakya, H. B.",
-    "Jain, S.",
-    "Stein, M. B.",
-    "Taylor, C. T."
-   ],
-   "label": "medRxiv doi:10.64898/2026.12.26.26371384 v1",
-   "primary_category": "psychiatry and clinical psychology",
-   "date": "2026-12-29",
-   "summary": {
-    "one_liner": "Objective: The positive valence system supports social connection yet is hyporesponsive in internalizing psychopathology and insufficiently targeted by prevailing therapies.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Objective: The positive valence system supports social connection yet is hyporesponsive in internalizing psychopathology and insufficiently targeted by prevailing therapies. Amplification of Positivity (AMP) is a transdiagnostic cognitive-behavioral intervention shown to enhance social reward sensitivity, a candidate mechanism underpinning social connection. This randomized controlled trial tested replication of AMP-related social reward target engagement relative to Stress Management Training (SMT) and examined whether increases in social reward sensitivity correlated with social connection improvements. Method: N=109 adults with clinically elevated anxiety or depression and social impairment were randomized to 6 sessions of AMP (n=55) or SMT (n=54). Changes in social reward sensitivity were assessed via 1) functional magnetic resonance imaging of striatal activation to social reward and 2) approach behaviors and positive affect during a standardized social affiliation task. Changes in social connection were measured using global self-report surveys, ecological momentary assessment, and following the affiliation task. Results: Striatal activation during social reward anticipation did not change following AMP but decreased following SMT. AMP produced greater increases in approach behavior (d=0.62 [95% CI=0.18-1.06]) and positive affect (d=0.38 [95% CI=-0.05-0.82]) during social affiliation compared to SMT. Across both treatments, increases in positive affect and approach behavior correlated with social connection improvements, though associations varied in magnitude across outcomes. Medium-to-large social connection improvements were observed across treatments; AMP showed the largest gains relative to SMT in social satisfaction (d=0.32-0.43). Conclusions: Targeting positive valence processes may help individuals with anxiety or depression respond to social reward opportunities that support social connection and quality.",
    "source": "medrxiv"
   },
   {

@@ -3,6 +3,52 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.42897",
+   "title": "Deflated Krylov subspace solvers for the pseudo-stress unsteady Stokes problem: a numerical comparison",
+   "url": "https://arxiv.org/abs/2612.42897",
+   "authors": [
+    "Alessandra Cancrini",
+    "Gabriele Ciaramella",
+    "Luca Formaggia",
+    "Paola F. Antonietti"
+   ],
+   "label": "arXiv:2612.42897v1",
+   "primary_category": "math.NA",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We consider deflated Krylov subspace iterative methods for solving the algebraic system stemming from the unsteady Stokes problem in its pseudo-stress formulation discretised in space via a polytopal discontinuous Galerkin method and in time with implicit integration schemes.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We consider deflated Krylov subspace iterative methods for solving the algebraic system stemming from the unsteady Stokes problem in its pseudo-stress formulation discretised in space via a polytopal discontinuous Galerkin method and in time with implicit integration schemes. The deflation strategy involves an inner system corresponding to a discrete Laplace problem, whose solution can be computed either exactly (exact deflation) or approximately (inexact deflation), leading to different iterative solution strategies. For exact deflation, we investigate Conjugate Gradient (CG) and Generalized Minimal Residual (GMRES) iterative solvers as outer solvers. For inexact deflation, we propose two approaches: an inexact deflated approach and a variable preconditioner strategy, combined with flexible CG and GMRES. We provide an overview of the theoretical foundations and algorithmic aspects of the proposed methods, complemented by numerical experiments assessing their convergence and performance across different spatial and temporal resolutions and inner solver tolerances.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.44611",
+   "title": "A simplified primal-dual weak Galerkin finite element method for div-curl systems with tangential boundary conditions",
+   "url": "https://arxiv.org/abs/2612.44611",
+   "authors": [
+    "Yujie Liu",
+    "Junping Wang"
+   ],
+   "label": "arXiv:2612.44611v1",
+   "primary_category": "math.NA",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "The primal-dual weak Galerkin (PDWG) finite element method proposed in [Y.~Liu and J.~Wang, Computers & Mathematics with Applications, 213 (2026), pp.~225--241] approximates div--curl systems with tangential boundary conditions using the primal variable $u$, the weak gradient dual variable $\\lambda$…",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The primal-dual weak Galerkin (PDWG) finite element method proposed in [Y.~Liu and J.~Wang, Computers & Mathematics with Applications, 213 (2026), pp.~225--241] approximates div--curl systems with tangential boundary conditions using the primal variable $u$, the weak gradient dual variable $\\lambda$, the weak curl dual variable $q$, and an auxiliary slack variable $s$ that controls the weak divergence of $q$. We show that the slack variable $s$ can be completely eliminated without affecting the approximation of $u$. The resulting simplified scheme (PDWGSimple) has a $5\\times5$ block saddle-point element matrix and, at the lowest order, saves $19\\%$--$21\\%$ of the degrees of freedom and about $20\\%$ of the nonzero entries compared with the original scheme on tetrahedral, hexahedral and polyhedral meshes, while retaining the same accuracy and convergence rates. Eliminating $s$ renders the coefficient matrix singular, and a well-posedness theory for this singular system is developed: the null space is confined to the $(\\lambda,q)$ block, so the $u$-component of any least-squares solution is unique; the right-hand side is orthogonal to the kernel, so the system is consistent; and an exact algebraic characterization of the kernel is given. An a priori error estimate of order $O(h^{\\theta+\\alpha-1})$ is established, coinciding with that of the original scheme but with a shorter proof. The normal-flux constraint on each internal boundary component is enforced by a single scalar Lagrange multiplier. Numerical experiments cover smooth solutions, edge and re-entrant-corner singularities, and domains with nontrivial topology, on all three mesh families; the observed rates agree with the regularity-limited theoretical bounds.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.40342",
    "title": "Dynamic Stochastic Finite Elements for Multivariate Material and Loading Uncertainty Using Time-Dependent Polynomial Chaos in Tensor-Train Format",
    "url": "https://arxiv.org/abs/2612.40342",

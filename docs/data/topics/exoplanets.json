@@ -3,6 +3,61 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.44825",
+   "title": "FAUST XXXIV. Formaldehyde deuteration in the L1551 protostellar infalling streamer",
+   "url": "https://arxiv.org/abs/2612.44825",
+   "authors": [
+    "C. Codella",
+    "E. Bianchi",
+    "L. Podio",
+    "C. Ceccarelli",
+    "P. Pirlot Jankowiak",
+    "N. Sakai",
+    "C. Chandler",
+    "M. De Simone",
+    "G. Sabatini",
+    "T. Sakai",
+    "B. Svoboda",
+    "A. Lopez-Sepulcre",
+    "Z. E. Zhang",
+    "S. Yamamoto"
+   ],
+   "label": "arXiv:2612.44825v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "As part of the ALMA Large Program FAUST, we imaged the L1551 protostellar system, characterised by a prominent accretion streamer (called SE), in the p-H$_{2}$CO(3$_{0,3}$-2$_{0,2}$), HDCO(4$_{1,4}$-3$_{1,3}$), HDCO(4$_{2,2}$-3$_{2,1}$), o-D$_{2}$CO(4$_{0,4}$-3$_{0,3}$), and o-D$_{2}$CO(4$_{2,3}$-3$…",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "As part of the ALMA Large Program FAUST, we imaged the L1551 protostellar system, characterised by a prominent accretion streamer (called SE), in the p-H$_{2}$CO(3$_{0,3}$-2$_{0,2}$), HDCO(4$_{1,4}$-3$_{1,3}$), HDCO(4$_{2,2}$-3$_{2,1}$), o-D$_{2}$CO(4$_{0,4}$-3$_{0,3}$), and o-D$_{2}$CO(4$_{2,3}$-3$_{2,2}$) line emission with a spatial resolution of 50 au. Formaldehyde and its deuterated isotopologues are detected in the rotating hot corinos around the protostellar sources, as well as in the surrounding envelope, and in the SE blue-shifted accretion streamer delivering material to the binary system. The two HDCO transitions indicate excitation temperatures of 144-205 K toward the protostars, and 57$\\pm$24 K in the SE streamer. We estimate the deuterium fractionation in H$_2$CO for the first time in a streamer. More specifically, the inferred [D$_2$CO]/[HDCO] ratio, which minimises potential opacity effects, lies in the range of $52-73\\%$, and is consistent with the values found in the hot corinos of the L1551 protobinary system ([D$_2$CO]/[HDCO] $\\sim17-67\\%$). Moreover, these [D$_2$CO]/[HDCO] values are in agreement with those previously measured towards Class 0 hot corinos and outflow cavities, and in one Class I protoplanetary disk. The consistency of the [D$_2$CO]/[HDCO] abundance ratio in the hot corinos and streamer of L1551, as well as in other protostellar regions, supports the inheritance of formaldehyde deuteration from the prestellar stage, with no or little reprocessing through the protostellar and disk stages. The observed [D$_2$CO]/[HDCO] in L1551 likely arises from desorption of grain-mantles formed during the prestellar stage, either through thermal desorption in hot corinos and in the inner portion of the SE streamer, and/or through dust sputtering associated with mild shocks along the accretion streamer.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.43910",
+   "title": "Reconstructing Solar Gravity between Mars and Jupiter with Gaia DR4 Asteroid Orbits",
+   "url": "https://arxiv.org/abs/2612.43910",
+   "authors": [
+    "Leandros Perivolaropoulos (University of Ioannina)"
+   ],
+   "label": "arXiv:2612.43910v1",
+   "primary_category": "astro-ph.EP",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We test solar gravity between Mars and Jupiter using 183,497 astrometric positions of 3,437 asteroids from Gaia Data Release 4.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We test solar gravity between Mars and Jupiter using 183,497 astrometric positions of 3,437 asteroids from Gaia Data Release 4. We define the fractional gravitational excess as the difference between the inferred inward solar acceleration and its Newtonian prediction, divided by the latter. A constant fractional excess would be indistinguishable from a change in the solar gravitational parameter. We therefore reconstruct its radial variation while simultaneously fitting this parameter and each asteroid's orbit. The fractional excess at 2.7 astronomical units (AU) minus the mean excess at 2.3 and 3.1 AU is $(-0.22 \\pm 3.69)\\times 10^{-10}$ (one formal standard error), consistent with the inverse-square law. Planetary perihelion precession places tighter constraints than Gaia on the power-law and Yukawa modifications of Newton's law considered here. Asteroid observations, however, can provide stronger constraints on gravitational modifications concentrated within the asteroid belt. For a Gaussian fractional excess centered at 2.7 AU with standard deviation 0.20 AU, our formal 95% upper limit on the magnitude of the additional acceleration at the center is $3.12\\times 10^{-13}$ m s$^{-2}$. Alternative models of astrometric uncertainties and asteroid dynamics yield limits of $(2.8\\text{--}9.1)\\times 10^{-13}$ m s$^{-2}$. Our reference constraint is approximately 1,200 times tighter than that inferred from Mars's residual perihelion precession. This advantage depends critically on how rapidly the additional acceleration decreases toward Mars. The two constraints become equally stringent when a second Gaussian with the same center and twice the width contributes only 4.4% of the peak gravitational excess.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.40685",
    "title": "GUIBRUSHR - A comprehensive tool to characterize exoplanet atmospheres at different spectroscopic resolutions and with a multi-instrument approach",
    "url": "https://arxiv.org/abs/2612.40685",

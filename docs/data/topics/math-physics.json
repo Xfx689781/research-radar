@@ -3,6 +3,48 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.45367",
+   "title": "Domain Walls and Dynamical Chern-Simons Levels in Adjusted Higher Gauge Theory",
+   "url": "https://arxiv.org/abs/2612.45367",
+   "authors": [
+    "Hyungrok Kim"
+   ],
+   "label": "arXiv:2612.45367v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We study domain walls in three-dimensional adjusted higher gauge theories.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study domain walls in three-dimensional adjusted higher gauge theories. In three dimensions, the electric flux of a two-form potential is a quantised constant, which labels superselection sectors. We show that the adjustment turns this flux into a dynamical Chern-Simons level: a single theory contains Yang-Mills-Chern-Simons theories at an infinite series of levels as its sectors; the theta angle of the two-form potential selects the one of lowest energy. A charged wall is therefore both a Brown-Teitelboim membrane and a level-changing interface: the flux jumps by the charge and the level by the 't Hooft anomaly of the worldsheet theory, so that the level can relax by bubble nucleation. We construct such worldsheet theories from the 2-group data. For the string 2-group of SU(2) at level one, the walls with chiral fermions between consecutive levels are expected to carry consecutive unitary minimal models (plus a free boson). If the one-form gauge group is disconnected, the flux also determines the unbroken gauge group and the discrete part of the level; a level-changing wall can then end on a vortex. For instance, if SU(2) is broken to its centre, the sectors alternate between the toric code and the double semion model although the two-form potential and the gauge field no longer interact locally. Further examples are the T-duality 2-group and a doubled string 2-group, whose walls separate discrete gauge theories of different order and Turaev-Viro theories, respectively. As a by-product, we show that a gauge 2-group with compact one-form gauge group admits an adjustment if and only if its connected part does and that the extension is essentially unique.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.44392",
+   "title": "Lectures on Orthogonal Polynomials for Quantum Complexity",
+   "url": "https://arxiv.org/abs/2612.44392",
+   "authors": [
+    "Jeff Murugan"
+   ],
+   "label": "arXiv:2612.44392v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "These lectures provide a pedagogical introduction to the mathematical foundations of orthogonal polynomial theory, with particular emphasis on aspects relevant to quantum complexity and operator growth.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "These lectures provide a pedagogical introduction to the mathematical foundations of orthogonal polynomial theory, with particular emphasis on aspects relevant to quantum complexity and operator growth. The first lecture develops the algebraic and analytic theory of orthogonal polynomials, including their construction from positive measures, three-tern recurrence relations, and interlacing of zeros, culminating in the Christoffel-Darboux identity. The second lecture then builds on this to explore the connections with functional analysis and spectral theory. Particular attention is paid to the existence and uniqueness of orthogonality measures and the role of self-adjointness in spectral reconstruction. Finally, in an extensive third lecture, we develop the machinery of the Riemann-Hilbert problem and associated nonlinear steepest descent method to extract the asymptotic of orthogonal polynomials. Together these topics establish a mathematical framework for understanding the spectral structures underlying Krylov complexity and provide a foundation for more advanced analytical approaches to quantum dynamics. The lectures are intended for advanced undergraduates, graduate students and researchers in theoretical and mathematical physics, assuming familiarity with undergraduate linear algebra, quantum mechanics and elementary complex analysis, but no prior knowledge of orthogonal polynomial theory. Even though they are organised as three lectures, this should be understood in a Arkani-Hamed sense in that they would probably form the basis for a fifteen-lecture short course.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.40936",
    "title": "Four-Dimensional $\\mathcal{N}=2$ Gauge Theories and the Cotangent Yangian",
    "url": "https://arxiv.org/abs/2612.40936",

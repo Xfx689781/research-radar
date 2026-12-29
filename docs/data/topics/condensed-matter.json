@@ -3,6 +3,50 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.44267",
+   "title": "Probing monitored quantum many-body dynamics through measurement records",
+   "url": "https://arxiv.org/abs/2612.44267",
+   "authors": [
+    "Kazuki Yamamoto",
+    "Ryusuke Hamazaki"
+   ],
+   "label": "arXiv:2612.44267v1",
+   "primary_category": "cond-mat.stat-mech",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We review the statistics of measurement records as probes of monitored quantum many-body systems.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We review the statistics of measurement records as probes of monitored quantum many-body systems. In monitored open quantum systems, the measurement record itself carries information about the underlying many-body dynamics. In particular, recording the detection times and corresponding jump channels without postselecting quantum states provides access to the statistical properties of measurement records, which can then be systematically analyzed using theoretical frameworks for open quantum systems. We first introduce the basic framework of quantum trajectories and measurement records and summarize their relation to current fluctuations and large-deviation theory. We then review representative studies demonstrating how the statistics of measurement records provide insights into nonequilibrium many-body dynamics, ranging from transport and phase transitions to spatiotemporal correlations. We place particular emphasis on how measurement records from selected monitoring channels reveal spatiotemporal correlations through their fluctuations and waiting-time statistics, even when the unconditional steady state is featureless. Finally, we discuss experimental prospects and open questions, including the universality of the statistical properties of measurement records in quantum many-body systems. This topical review is intended as a guide to the statistics of measurement records as experimentally friendly, postselection-free diagnostics of monitored many-body dynamics.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45129",
+   "title": "Emergence of gapped spin liquid phase in the spin-$\\frac{1}{2}$ $J_1-J_2-J_3$ Heisenberg model on the square lattice: a bosonic RVB theory",
+   "url": "https://arxiv.org/abs/2612.45129",
+   "authors": [
+    "Ke-Wei Huang",
+    "Tao Li"
+   ],
+   "label": "arXiv:2612.45129v1",
+   "primary_category": "cond-mat.str-el",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We investigate the ground-state phase diagram of the spin-$\\frac{1}{2}$ $J_1$-$J_2$-$J_3$ Heisenberg model on the square lattice within the framework of bosonic resonating valence bond (RVB) theory.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We investigate the ground-state phase diagram of the spin-$\\frac{1}{2}$ $J_1$-$J_2$-$J_3$ Heisenberg model on the square lattice within the framework of bosonic resonating valence bond (RVB) theory. Guided by a semiclassical analysis of the model, we develop a systematic approach to constructing Schwinger boson mean-field ans\\\"atze for the competing quantum phases. The resulting mean-field phase diagram features an extended region of a gapped spin liquid that emerges continuously from the collinear N\\'eel-ordered phase. We assess the effects of Gutzwiller projection using both a cluster approximation developed in this work and variational Monte Carlo simulations of fully projected RVB states on finite lattices. Remarkably, the spin liquid region survives Gutzwiller projection and extends to $J_2=0$, despite the enhanced tendency toward valence-bond crystal order revealed by our unrestricted optimization of the RVB amplitudes. We further argue that the spin liquid can be locally stable against Gaussian gauge fluctuations despite the staggered $U(1)$ gauge symmetry of the underlying mean-field ansatz. Central to this argument is the exact enforcement of the local single-occupancy constraint in deriving the low-energy effective action for the emergent gauge field. Our results suggest that a fully symmetric gapped $Z_2$ spin liquid can emerge continuously from a collinear N\\'eel-ordered phase.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.40748",
    "title": "Spectroscopic study on the relation between the $c-f$ hybridization and Planckian metallicity in Ni-substituted CeCoIn$_5$",
    "url": "https://arxiv.org/abs/2612.40748",

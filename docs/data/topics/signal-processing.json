@@ -3,6 +3,58 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.45230",
+   "title": "Noise-OFDM: Estimation and Detection for Noise-Based Communication over Frequency-Selective Channels",
+   "url": "https://arxiv.org/abs/2612.45230",
+   "authors": [
+    "Hadi Zayyani",
+    "Nargess Sadeghzadeh-Nokhodberiz",
+    "Felipe A. P. de Figueiredo",
+    "Rausley A. A. de Souza",
+    "Fatma S. Alrayes",
+    "Muhammad Attique Khan"
+   ],
+   "label": "arXiv:2612.45230v1",
+   "primary_category": "eess.SP",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Noise-based communication conveys bits through the variance of noise waveforms and suits low-power IoT links.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Noise-based communication conveys bits through the variance of noise waveforms and suits low-power IoT links. Over a frequency-selective channel, the received power is a mixture of the powers of several transmitted symbols, which complicates channel estimation and detection. This paper proposes noise-OFDM: a cyclic prefix (CP) and a DFT turn the memory channel into parallel flat subcarriers whose outputs are independent Gaussian variables with bit-dependent variance. We derive the exact separable likelihood, prove that the channel power response (the autocorrelation of the taps) is identifiable from any training sequence, give its Fisher information, and develop moment, contrast, and exact structured ML estimators that are asymptotically efficient. The optimal noncoherent detector is a spectrally weighted energy detector. We derive its exact bit error probability (BEP), Chernoff bounds, and high- and low-SNR behavior, and show that the BEP penalty of channel estimation is of second order in the number of training symbols. As a benchmark, we develop the exact-likelihood time-domain receiver (identifiability, ML, EM, and sequence detectors) for an arbitrary symbol-to-memory ratio. In simulations at equal training budget, the structured noise-OFDM ML estimator follows its Cramer-Rao bound and is comparable to exact time-domain ML, while per-subcarrier estimators are about an order of magnitude less accurate. At equal rate, noise-OFDM is close to the exact time-domain sequence detectors at low SNR and far better than the time-domain energy detector, whose error floor exceeds 0.02. For short blocks (T < L), the exact time-domain detectors reach a given BER with fewer samples per bit than noise-OFDM, whose CP imposes a minimum block length, but they are much more complex.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.41605",
+   "title": "Multi-Beam GRIN Luneburg Lens Antenna for Millimeter-Wave Radar Sensing",
+   "url": "https://arxiv.org/abs/2612.41605",
+   "authors": [
+    "Mohammad Omid Bagheri",
+    "Veronica Leong",
+    "Justin Chow",
+    "Josh Visser",
+    "Yahia M. M. Antar",
+    "George Shaker"
+   ],
+   "label": "arXiv:2612.41605v1",
+   "primary_category": "eess.SP",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Compact millimeter-wave radar modules are attractive front ends for short-range sensing owing to their small form factor, low cost, and wide modulation bandwidth.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Compact millimeter-wave radar modules are attractive front ends for short-range sensing owing to their small form factor, low cost, and wide modulation bandwidth. Their embedded antennas, however, provide limited aperture, moderate gain, and broad fixed radiation characteristics, which constrain sector-resolved sensing when several radar channels operate simultaneously. This paper presents a passive multi-beam tailored GRIN Luneburg lens antenna in which five commercial FMCW radar modules simultaneously excite a single shared aperture. Although a conventional Luneburg lens focuses individual feeds effectively, its purely radial phase profile is not optimized to control the composite electromagnetic response of multiple simultaneously excited off-axis feeds. The proposed TLL introduces fabrication-aware non-radial volumetric phase control to reorganize this composite response into predefined sensing sectors while also improving adjacent-channel isolation near the design frequency. A 10-cm-diameter lens is designed and fabricated for five 58-63 GHz radar modules targeting sectors centered at -56, -28, 0, +28, and +56 degrees, corresponding to about 140 degrees of sectorized angular coverage. Under simultaneous five-port excitation, full-wave simulations show that the CLL composite response exhibits substantial central crowding and displaced sector maxima, whereas the TLL forms five dominant lobes near the prescribed directions with peak realized gains of about 20-22 dB. The TLL also produces frequency-selective adjacent-channel coupling minima of about -50 to -70 dB near 60 GHz. Measurements demonstrate about 10-13 dB received-power enhancement across the operating band together with threshold-based sector-selective target detection. These results demonstrate a passive shared-aperture approach for simultaneous multi-beam millimeter-wave radar sensing using commercial radar-module feeds.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.40859",
    "title": "Radio Pulsar Navigation Systems: System Architecture and Design Considerations",
    "url": "https://arxiv.org/abs/2612.40859",

@@ -3,6 +3,52 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.43711",
+   "title": "Efficiency-accuracy trade-off in template copying",
+   "url": "https://arxiv.org/abs/2612.43711",
+   "authors": [
+    "Arthur Genthon",
+    "Carl D. Modes",
+    "Stephan W. Grill",
+    "Frank J\\\"ulicher"
+   ],
+   "label": "arXiv:2612.43711v1",
+   "primary_category": "cond-mat.stat-mech",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Accurate copying of molecular sequences is fundamental to living systems and is powered by chemical free energy.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Accurate copying of molecular sequences is fundamental to living systems and is powered by chemical free energy. Biological copying occurs within reaction networks where competing pathways can assemble and disassemble information-bearing molecules. This raises the question of how network organization governs copying accuracy and constrains the efficiency with which chemical free energy is converted into sequence information. Here, we investigate a minimal copying network in which a fuel-driven templated pathway competes with a spontaneous, sequence-independent pathway. We consider a thermodynamically consistent ensemble to investigate universal population features of template copying. In particular, we derive a steady-state lower bound on the free-energy dissipated per assembly-disassembly cycle. It extends existing information-theoretic bounds by accounting for the energetic cost of maintaining the number of information-bearing molecules above its equilibrium value. This additional cost limits the copying efficiency, while competition between pathways generates an efficiency-accuracy trade-off for finite templates. Strikingly, the trade-off can disappear in the limit of infinitely long templates: by tuning the relative timescales of competing pathways, unit efficiency and the highest accuracy attainable by an intrinsically error-prone copying mechanism can be achieved simultaneously. However, the kinetics imposed by fuel and waste reservoirs can constrain the maximum efficiency below unity. Our results show that the thermodynamic limits of template copying depend not only on the intrinsic properties of the copying machinery but also on how the templated pathway is embedded in the reaction network.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.44699",
+   "title": "Collective dynamics of cardiomyocytes as a mechanically coupled oscillator ring",
+   "url": "https://arxiv.org/abs/2612.44699",
+   "authors": [
+    "Akinari Tomiie",
+    "Nariya Uchida"
+   ],
+   "label": "arXiv:2612.44699v1",
+   "primary_category": "nlin.AO",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We study the collective dynamics of mechanically motivated phase oscillators on a ring with inverse-cubic coupling.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study the collective dynamics of mechanically motivated phase oscillators on a ring with inverse-cubic coupling. The phase lag of the coupling function depends on the nonlinearity of the individual cardiomyocyte oscillators. Simulations from random initial phases reveal $q$-twisted states, traveling defects, and irregular states. Increasing the nonlinearity from weak to moderate values accelerates the development of local phase alignment. At moderate nonlinearity, higher harmonics favor global in-phase synchronization while leaving the late-time fractions of the three state classes largely unchanged. To describe the propagation of existing defects, we derive a finite-amplitude velocity formula from a nonlinear conservation law for a general periodic coupling function. Unlike the linear theory, which often predicts the wrong propagation direction, the finite-amplitude theory predicts the numerical velocities with a mean relative error below $1\\%$ in both the first-harmonic model and the model retaining harmonics through order five. This accuracy, even for sharply varying phase gradients, is partly explained by the exact cancellation of nearest-neighbor flux errors in the spatial sum.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.40091",
    "title": "Reading and routing chemical waves with tissue order",
    "url": "https://arxiv.org/abs/2612.40091",

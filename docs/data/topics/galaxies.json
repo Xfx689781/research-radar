@@ -3,6 +3,49 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.44035",
+   "title": "Probing the cold ISM in the Milky Way, M31 and Magellanic Clouds with Roman: identification of quasars behind their disks",
+   "url": "https://arxiv.org/abs/2612.44035",
+   "authors": [
+    "Valentin D. Ivanov"
+   ],
+   "label": "arXiv:2612.44035v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "The cold ISM in the Milky Way and in nearby galaxies is difficult to detect and characterize, except in absorption.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The cold ISM in the Milky Way and in nearby galaxies is difficult to detect and characterize, except in absorption. This requires the identification of background objects, preferably with flat spectra and distant quasars are well suited for this purpose. However, the blending with the intervening population of the Milky Way and the nearby galaxies and the dust in them modify the quasar colors due to blending and reddening, making the quasar identification more challenging. Here we report a study of quasar selection strategies with the Roman filter set and conclude that combined optical - near-infrared (NIR) color-magnitude diagrams (CMDs) have an advantage over pure optical or pure NIR CMDs. Furthermore, we underline that variability monitoring can improve significantly the success rate of such a selection.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.42607",
+   "title": "Predicting the Distribution of Metals in the Intergalactic Medium using a Semi-Analytical Model of Galaxy Formation",
+   "url": "https://arxiv.org/abs/2612.42607",
+   "authors": [
+    "Yue Pan",
+    "Romain Teyssier"
+   ],
+   "label": "arXiv:2612.42607v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We present a semi-analytical framework for the inhomogeneous enrichment of the intergalactic medium (IGM), applying the \\texttt{GRUMPY} regulator model to a \\texttt{RAMSES} dark-matter-only simulation.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We present a semi-analytical framework for the inhomogeneous enrichment of the intergalactic medium (IGM), applying the \\texttt{GRUMPY} regulator model to a \\texttt{RAMSES} dark-matter-only simulation. Instead of a fixed metallicity floor, we follow the metals that galaxies eject into supernova-driven wind bubbles, which move with their halos. The IGM metallicity around each halo sets that of the gas accreted by its galaxy. Our model reproduces the large-scale distribution of metals in a hydrodynamical simulation run from the same initial conditions, at a fraction of the computational cost. The gas around a typical halo has about one per cent of the solar metallicity at every redshift. For classical dwarfs ($M_\\star\\sim10^6$--$10^{10}\\,M_\\odot$), our patchy IGM metallicity raises the mass--metallicity relations slightly but systematically compared with a uniform pre-enrichment, most for the smallest galaxies. At $z=0.45$, our mock Lyman-$\\alpha$ absorbers contain metals at least as often as the observed ones, but none of our wind models produces the most metal-rich absorbers. Our model also misses the metal-rich gas of the hydrodynamical simulation. Because our bubbles spread the metals of each galaxy evenly, they lack the metal-rich circumgalactic gas that these absorbers most likely probe. The missing metal-rich gas may also come from outflows driven by active galactic nuclei, which \\texttt{GRUMPY} does not include. An independent Monte Carlo model reproduces the range and main peak of the IGM metallicity distribution, showing that it is mostly set by galactic outflows and halo statistics.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.40508",
    "title": "Accurate stellar properties of early galaxies with JWST/NIRCam and MIRI photometry",
    "url": "https://arxiv.org/abs/2612.40508",

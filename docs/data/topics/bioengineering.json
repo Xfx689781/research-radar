@@ -3,34 +3,6 @@
  "updated": "2026-12-29",
  "papers": [
   {
-   "uid": "biorxiv:10.64898/2026.12.23.776452",
-   "title": "Material-Intrinsic Osteo-Immunomodulation by Redirecting Innate Immune Recognition of a Sulfated Polysaccharide",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776452v1",
-   "authors": [
-    "Gupta, T.",
-    "Rath, P.",
-    "Pakharenko, V.",
-    "Vyas, A.",
-    "Nandi, S. K.",
-    "Ghosh, S. B.",
-    "Bandyopadhyay-Ghosh, S.",
-    "Sain, M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.23.776452 v1",
-   "primary_category": "bioengineering",
-   "date": "2026-12-29",
-   "summary": {
-    "one_liner": "Carrageenan, a sulfated polysaccharide similar in structure to glycosaminoglycans, is a promising material for bone tissue engineering (BTE).",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Carrageenan, a sulfated polysaccharide similar in structure to glycosaminoglycans, is a promising material for bone tissue engineering (BTE). However, its tendency to trigger inflammation through TLR4 activation limits its therapeutic translation. This work reports the covalent derivatization of the pendant hydroxyl moieties of kappa carrageenan ({kappa}C) to synthesize two distinct derivatives: carboxymethyl-{kappa}C (C-{kappa}C) and methacryloyl-{kappa}C (M-{kappa}C). These chemical substitutions were designed to induce a conformational reorganization of the polysaccharide backbone to reduce TLR4 recognition and foster a regenerative immune response. Both C-{kappa}C and M-{kappa}C, acting independent of exogenous immunomodulatory factors, attenuated TLR4-associated inflammatory responses and promoted anti-inflammatory, pro-repair macrophage phenotypes (CD206+/Ly6Clow), while enhancing osteogenic signaling. Notably, C-{kappa}C achieved a favorable balance between immunomodulation and bone regeneration. TLR4 inhibition studies further supported the mechanistic role of TLR4-associated inflammatory signaling modulation in promoting an alternative macrophage phenotype. In-vivo, C-{kappa}C triggered a transient immune response resembling native tissue regeneration that facilitated robust osseointegration and active tissue remodeling. In contrast, M-{kappa}C promoted fibrous encapsulation and achieved only partial, non-uniform integration. These findings demonstrate that targeted immunomodulation, rather than broad immunosuppression, supports functional regeneration. These functionalized {kappa}C derivatives offer a scalable, material-intrinsic, and exogenous-factor-independent immunoinstructive platform for bioprinting of BTE scaffolds.",
-   "source": "biorxiv"
-  },
-  {
    "uid": "biorxiv:10.64898/2026.12.23.776446",
    "title": "A Split GFP Rheostat reveals the effect of codon order on protein yield and expression burden",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776446v1",
@@ -56,6 +28,34 @@
     "ai": false
    },
    "abstract": "Efficient translation is essential for protein production, and in turn for engineering genetic circuits and metabolic pathways. Its output is set mainly at initiation, the focus of most engineering approaches. Few studies have harnessed elongation to tune expression, and fewer still have asked whether codon order, rather than identity, shapes output. The question has remained open because the amino acid sequence of a protein constrains design to synonymous codon choice, leaving codon order fixed. Here we lift this constraint with the novel Split GFP Rheostat (SGR), in which split inteins flanking any coding insert reconstitute superfolder GFP, so that the insert's effect on yield and growth can be measured. Very high initiation rates reduced yield in Escherichia coli and cell-free expression, with growth recovery in the former, indicating that translation had become elongation-limited. Operating in this regime makes the SGR sensitive to codon order. At identical codon composition, multiple codon ramps outperformed one, increasing yield up to 63-fold in cells and 76-fold in cell-free. A totally asymmetric simple exclusion process model reproduced these trends in both settings. These results establish codon order, not merely composition, as a key determinant of protein yield and expression burden. Because it accepts any coding sequence, the SGR can guide codon design for proteins with no natural counterparts, including those from generative AI models.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776452",
+   "title": "Material-Intrinsic Osteo-Immunomodulation by Redirecting Innate Immune Recognition of a Sulfated Polysaccharide",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776452v1",
+   "authors": [
+    "Gupta, T.",
+    "Rath, P.",
+    "Pakharenko, V.",
+    "Vyas, A.",
+    "Nandi, S. K.",
+    "Ghosh, S. B.",
+    "Bandyopadhyay-Ghosh, S.",
+    "Sain, M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776452 v1",
+   "primary_category": "bioengineering",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Carrageenan, a sulfated polysaccharide similar in structure to glycosaminoglycans, is a promising material for bone tissue engineering (BTE).",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Carrageenan, a sulfated polysaccharide similar in structure to glycosaminoglycans, is a promising material for bone tissue engineering (BTE). However, its tendency to trigger inflammation through TLR4 activation limits its therapeutic translation. This work reports the covalent derivatization of the pendant hydroxyl moieties of kappa carrageenan ({kappa}C) to synthesize two distinct derivatives: carboxymethyl-{kappa}C (C-{kappa}C) and methacryloyl-{kappa}C (M-{kappa}C). These chemical substitutions were designed to induce a conformational reorganization of the polysaccharide backbone to reduce TLR4 recognition and foster a regenerative immune response. Both C-{kappa}C and M-{kappa}C, acting independent of exogenous immunomodulatory factors, attenuated TLR4-associated inflammatory responses and promoted anti-inflammatory, pro-repair macrophage phenotypes (CD206+/Ly6Clow), while enhancing osteogenic signaling. Notably, C-{kappa}C achieved a favorable balance between immunomodulation and bone regeneration. TLR4 inhibition studies further supported the mechanistic role of TLR4-associated inflammatory signaling modulation in promoting an alternative macrophage phenotype. In-vivo, C-{kappa}C triggered a transient immune response resembling native tissue regeneration that facilitated robust osseointegration and active tissue remodeling. In contrast, M-{kappa}C promoted fibrous encapsulation and achieved only partial, non-uniform integration. These findings demonstrate that targeted immunomodulation, rather than broad immunosuppression, supports functional regeneration. These functionalized {kappa}C derivatives offer a scalable, material-intrinsic, and exogenous-factor-independent immunoinstructive platform for bioprinting of BTE scaffolds.",
    "source": "biorxiv"
   },
   {

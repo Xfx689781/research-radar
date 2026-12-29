@@ -3,59 +3,60 @@
  "updated": "2026-12-29",
  "papers": [
   {
-   "uid": "biorxiv:10.64898/2026.12.18.775285",
-   "title": "Proteomic and phenotypic profiling link diphthamide biosynthesis proteins to ergosterol and membrane biology",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775285v1",
+   "uid": "biorxiv:10.64898/2026.12.23.776476",
+   "title": "Disrupting methionine metabolism with MAT2A inhibitor AG-270 in triple negative breast cancer",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776476v1",
    "authors": [
-    "Mazurkiewicz, L. E.",
-    "Xu, Z.",
-    "Coyle, S. M.",
-    "Weeks, A. M."
+    "Shams, S.",
+    "Li, Y.",
+    "Luo, E.",
+    "Hyde, E.",
+    "Shakil, M. S.",
+    "Rubio, M. E. D.",
+    "Su, X.",
+    "McBride, M. J."
    ],
-   "label": "bioRxiv doi:10.64898/2026.12.18.775285 v1",
+   "label": "bioRxiv doi:10.64898/2026.12.23.776476 v1",
    "primary_category": "biochemistry",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Diphthamide is a highly conserved post-translational modification of translation elongation factor 2 whose biosynthesis in eukaryotes requires at least seven conserved proteins that catalyze four chemical transformations.",
+    "one_liner": "Methionine metabolism supports cancer growth by producing the global methyl donor S-adenosylmethionine (SAM).",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Diphthamide is a highly conserved post-translational modification of translation elongation factor 2 whose biosynthesis in eukaryotes requires at least seven conserved proteins that catalyze four chemical transformations. Disruption of the diphthamide biosynthesis pathway causes severe developmental and physiological defects in higher organisms, but how the established biochemical functions of the Dph proteins relate to these consequences remains unresolved. Here, we applied multiple complementary proteomics approaches focused on Dph2, an enzyme involved in the first step of diphthamide biosynthesis, to uncover new roles for Dph2 in ergosterol biology and membrane-associated processes in Saccharomyces cerevisiae. Interaction proteomics experiments showed that Dph2 physically associates with enzymes in the ergosterol biosynthetic pathway, and phenotypic profiling revealed that loss of Dph2 alters sensitivity to drugs targeting ergosterol biosynthesis. Deletion of DPH2 also disrupts the normal intracellular distribution of ergosterol, alters the localization of the plasma membrane arginine permease Can1, confers resistance to the toxic arginine analog canavanine, and alters sensitivity to cell wall stress. Consistent with these phenotypic observations, thermal proteome profiling revealed that loss of Dph2 alters the thermal stability of several proteins involved in membrane-associated biological processes. Together, our results reveal a previously unappreciated connection between diphthamide biosynthesis proteins and ergosterol and membrane biology, and demonstrate the utility of an enzyme-centric proteomics approach for interrogating the cellular roles of specialized post-translational modification enzymes.",
+   "abstract": "Methionine metabolism supports cancer growth by producing the global methyl donor S-adenosylmethionine (SAM). Manipulating SAM availability through pharmacological inhibition of Methionine Adenosyltransferase 2A (MAT2A) is under clinical investigation for treating numerous cancer types, including Triple Negative Breast Cancer (TNBC), when there is a chromosomal deletion leading to loss of the methionine salvage enzyme MTAP. However, the impact of MAT2A inhibition on metabolite levels downstream of SAM in the methionine cycle in TNBC cells is unknown. Here we show that TNBC cells require exogenous uptake of methionine to maintain SAM levels and support cell growth due to low rates of endogenous generation of methionine from homocysteine. Treatment of MTAP-loss TNBC cell lines with the MAT2A inhibitor AG-270 reduces cell viability, colony formation, and migration. Downstream of SAM depletion, LC-MS metabolomics show that AG-270 treatment reduces homocysteine levels and increases oxidative stress. Restoring homocysteine levels through exogenous supplementation is insufficient to rescue the growth of AG-270 treated cells. Such findings show that AG-270 disrupts metabolism downstream of SAM in the methionine cycle, yet these downstream metabolic alterations are independent of the therapeutic benefit of targeting MAT2A in TNBC cells with MTAP-loss.",
    "source": "biorxiv"
   },
   {
-   "uid": "biorxiv:10.64898/2026.12.23.776443",
-   "title": "Cryo-EM structures of spider and insect vitellogenins repurposed for green camouflage",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776443v1",
+   "uid": "biorxiv:10.64898/2026.12.23.776471",
+   "title": "Reversible 2'-OH Lipidation of RNA Therapeutics for Enhanced Cytosolic Delivery",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776471v1",
    "authors": [
-    "Egorkin, N. A.",
-    "Burtseva, A. D.",
-    "Latypova, A. A.",
-    "Aleksin, A. M.",
-    "Botsmanov, E. I.",
-    "Mingalev, G. A.",
-    "Klimuk, E. I.",
-    "Zhang, H.",
-    "Popov, V. O.",
-    "Boyko, K. M.",
-    "Severinov, K. V.",
-    "Sluchanko, N. N."
+    "Gao, D.",
+    "Duan, Z.",
+    "Villarreal, G.",
+    "Tang, X.",
+    "Francis, K. J.",
+    "Chen, J.",
+    "Utama, B.",
+    "Ma, L.",
+    "Mou, Q."
    ],
-   "label": "bioRxiv doi:10.64898/2026.12.23.776443 v1",
+   "label": "bioRxiv doi:10.64898/2026.12.23.776471 v1",
    "primary_category": "biochemistry",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Vitellogenins are essential yet structurally underexplored yolk precursors with diverse functions, including a recently emerged link to green animal coloration.",
+    "one_liner": "Endosomal entrapment remains a major barrier to the intracellular delivery of RNA therapeutics.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Vitellogenins are essential yet structurally underexplored yolk precursors with diverse functions, including a recently emerged link to green animal coloration. Here, we isolated ~360 kilodalton pigmenting vitellogenins from two distantly related arthropods, the green spider Micrommata virescens and the Melanchra persicariae caterpillar, and determined their cryoelectron microscopy structures at 2.2 and 2.8 [A] resolution, respectively. Despite only 16% sequence identity, both are homodimeric, gauntlet-shaped lipo-glyco-metallo-proteins, structurally divergent from the recently reported vitellogenin-like ~80 kilodalton pigment of the bush-cricket Tettigonia cantans. All three proteins are dibilinoxanthinins simultaneously binding bilin and xanthophyll with the hallmark dichromophoric absorption sufficient for seamless foliage mimicry, however their chromophore-anchoring sites are entirely different. These findings indicate that vitellogenin scaffolds likely underwent independent repurposing in the evolution of green camouflage across diverse arthropods.",
+   "abstract": "Endosomal entrapment remains a major barrier to the intracellular delivery of RNA therapeutics. Chemical modifications that facilitate cytosolic delivery may also interfere with RNA function. Herein, we report a reversible RNA lipidation strategy that exploits native ribose hydroxyl groups to transiently impart delivery-promoting properties to RNA itself. Ionizable lipid motifs were introduced through reversible 2'-OH acylation using photocleavable coumarin linkers. Varying the hydrophobic tail and spacer lengths allowed systematic tuning of lipid hydrophobicity and ionization behavior. The lead modification, C12-L3, promoted a more diffuse intracellular distribution and reduced colocalization with endo-lysosomal compartments. Quantitative subcellular fractionation revealed that approximately 25% of the recovered oligonucleotide signal was detected in the cytosolic fraction, compared with 5% for the unmodified control. Photocleavage substantially restored the activity of the splice-switching oligonucleotide while maintaining high cell viability. These findings highlight the potential of reversible RNA modification to reconcile the competing requirements of intracellular delivery and biological function.",
    "source": "biorxiv"
   },
   {

@@ -3,6 +3,53 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.43228",
+   "title": "Causal Limits on Neutron Star Observables",
+   "url": "https://arxiv.org/abs/2612.43228",
+   "authors": [
+    "Boyang Sun",
+    "James M. Lattimer"
+   ],
+   "label": "arXiv:2612.43228v1",
+   "primary_category": "gr-qc",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Based on fundamental physical assumptions, i.e., the validity of general relativity, causality and thermodynamic stability, and constraints from astronomical inferences of neutron star masses, we show there exist general bounds for neutron star masses and radii satisfied by all neutron star equation…",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Based on fundamental physical assumptions, i.e., the validity of general relativity, causality and thermodynamic stability, and constraints from astronomical inferences of neutron star masses, we show there exist general bounds for neutron star masses and radii satisfied by all neutron star equations of state (EOSs) as long as they satisfy causality and thermodynamic stability. Two classes of bounds are identified, the first being a self-bound star in which the energy density is finite at the surface where the pressure vanishes, and the normal neutron star case having a low-density surface region with a fixed, known, EOS. Using sound speed $c_s$ as a control variable, and applying Pontryagin's principle from optimal control theory, extremization results in the so-called bang-bang solution, which specifies that the resulting limiting EOS either has $c_s=c$ or $c_s=0$ for all energy densities greater than zero in the self-bound case and $E_{low}$ in the normal neutron star case. We determine minimum and maximum radii, moments of inertia, tidal deformabilities, baryon numbers, and binding energies, as well as the maximum compactness and spin rate of uniformly rotating stars, as functions of central energy density or neutron star mass. Our results not only provide a solid basis for many often-used conjectures and methods, but also serve as an application of optimal control theory in nuclear astrophysics. These general limits have significant application to inferences of neutron star properties from radio, X-ray and gravitational-wave observations.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.44841",
+   "title": "General relativistic effects on the orbit of S301 near Sgr A* and challenges in tests of black hole \"no-hair\" theorem",
+   "url": "https://arxiv.org/abs/2612.44841",
+   "authors": [
+    "P. C Lalremruati",
+    "Sanjeev Kalita",
+    "Pranjali Bhattacharjee",
+    "N Malsawmtluangi",
+    "Zodinmawia"
+   ],
+   "label": "arXiv:2612.44841v1",
+   "primary_category": "gr-qc",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "In this work, we investigate challenges in testing the black hole \"no - hair\" theorem through the newly discovered star S301 having highly eccentric and compact orbit around the Galactic Centre black hole.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In this work, we investigate challenges in testing the black hole \"no - hair\" theorem through the newly discovered star S301 having highly eccentric and compact orbit around the Galactic Centre black hole. We calculate the Schwarzschild, Lense-Thirring (LT) apsidal and nodal, and quadrupole-induced precession and then compute perturbations in extraction of black hole spin. A disk of unknown mass may contaminate the general relativistic nodal precession. A joint analysis of S301 with the stars S2, S38 and S55 shows that uniform disk challenges extraction of the nodal signal due to uncertain disk radius, but Mestel disk makes it possible to extract the relativistic spin signal. From an analysis of spin detection significance, we forecast that detectors with 10$\\mu$as astrometric accuracy will be able to extract spin with at least 4$\\sigma$ significance within a decade. In testing the black hole \"no - hair\" theorem, we report the following (a) Non-self-annihilating dark matter is likely to contaminate the LT and quadrupole signals (b) dark mass in the range of few tens of thousands of solar masses down to Primordial Black Hole mass scales contribute fractional quadrupole of $10^{-5}$ - 1, (c) deviation from Kerr geometry interferes with extraction of quadrupole moment of the black hole and (d) tidal charge induced by extra dimensions of space can mimic the effect of black hole spin. We inform that high-precision astrometry together with careful modelling of environmental and spacetime physics will be essential for testing the black hole \"no-hair\" theorem through S301.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.41144",
    "title": "Thermodynamic and dynamical instability of the Canfora-Maeda black hole",
    "url": "https://arxiv.org/abs/2612.41144",

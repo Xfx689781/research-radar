@@ -3,6 +3,48 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.42654",
+   "title": "Hundreds of Times the Energy for Fewer Theorems: LLM Provers vs. Automated Theorem Provers in Computational Metaphysics",
+   "url": "https://arxiv.org/abs/2612.42654",
+   "authors": [
+    "Christoph Benzm\\\"uller"
+   ],
+   "label": "arXiv:2612.42654v1",
+   "primary_category": "cs.LO",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Large language models now prove competition mathematics in Lean 4 and have settled open problems with machine-checked proofs, in the vocabulary of Mathlib and at a cost reported in dollars, if at all.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Large language models now prove competition mathematics in Lean 4 and have settled open problems with machine-checked proofs, in the vocabulary of Mathlib and at a cost reported in dollars, if at all. We ask how such models perform far from Mathlib, and what a proof costs in energy. The benchmark is computational metaphysics: 294 theorems and 45 non-theorems from a machine-checked analysis of G\\\"odel's ontological argument, short problems whose difficulty lies in higher-order modal reasoning, each in parallel formalisations for Isabelle/HOL, Lean 4 and higher-order automated theorem provers (ATPs), every LLM proof checked by a kernel. A second, unrelated family of 288 tasks, a deep embedding of HOL in HOL, serves as a control. Eight open-weight models together prove 193 of the 294 theorems, the best of them 177; the ATPs prove 235 and Isabelle's Sledgehammer 229. No theorem is proved only by a model in our runs: the four that a model reaches beyond the ATPs fall to the ATPs given the theory's earlier theorems as premises, and to native Sledgehammer. On matched sets, each method charged for its work on exactly the theorems a model proves, a proof costs an ATP between 0.014 and 10.4 mWh and a model between 1.1 and 109 Wh, a factor of 594 at best and of five orders of magnitude at worst. More than 99 % of the 243 kWh that all runs of this study consumed, pilots and ablations included, went into the arm that proves less. On the residue the ATPs leave open, the strongest model adds a theorem for 6 to 11 kWh, and a smaller model that only decomposes the goal into lemmas for the ATPs to close certifies more of them at 26 Wh each. These measurements suggest a cascade: the ATPs first, Sledgehammer on what they leave, and the model last -- as a decomposer where the open goals need an intermediate lemma, as a prover where they do not, which the second family shows.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.41536",
+   "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
+   "url": "https://arxiv.org/abs/2612.41536",
+   "authors": [
+    "Yue Zhang"
+   ],
+   "label": "arXiv:2612.41536v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We present a rigorous proof of the cyclic inequality (x+y)/(4+yz) + (y+z)/(4+xz) + (x+z)/(4+xy) >= 3/2 for nonnegative reals x, y, z satisfying x^2+y^2+z^2=12.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We present a rigorous proof of the cyclic inequality (x+y)/(4+yz) + (y+z)/(4+xz) + (x+z)/(4+xy) >= 3/2 for nonnegative reals x, y, z satisfying x^2+y^2+z^2=12. The proof uses a constrained Positivstellensatz certificate after normalizing to the first octant of the sphere. We obtain exact rational Gram matrices and multiplier polynomials whose denominators divide 20000, and prove that equality holds if and only if x=y=z=2 through the exact positive definiteness of the reduced quadratic form of the free SOS block. We also describe targeted upgrades to the DMVK verification kernel, including a multi-block exact rational Positivstellensatz verifier and a Lean 4 source exporter, and fix a Windows Mathlib import fallback issue. The same certificate is cross-checked by complementary exact checking paths: DMVK exact rational Schur-complement verification, Lean 4 kernel proofs of both the cleared polynomial form and the original fractional statement (using only propext, Classical.choice, and Quot.sound, with no sorryAx), and a standard-library Python verifier. All certificates, sources, supplementary material, and pinned links are provided, with limitations and provenance boundaries discussed.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.41388",
    "title": "MiniHOL: A Minimal Object Logic for Teaching Practical Formalisation Work in Isabelle/HOL",
    "url": "https://arxiv.org/abs/2612.41388",

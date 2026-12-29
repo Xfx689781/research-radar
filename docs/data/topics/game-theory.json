@@ -3,6 +3,51 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.45371",
+   "title": "EFX Allocations Exist for Four Agents with Additive Goods",
+   "url": "https://arxiv.org/abs/2612.45371",
+   "authors": [
+    "Xiaolin Bu",
+    "Wentao He",
+    "Jiarong Jin",
+    "Biaoshuai Tao"
+   ],
+   "label": "arXiv:2612.45371v1",
+   "primary_category": "cs.GT",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We study the fair division problem of indivisible goods with additive valuations.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study the fair division problem of indivisible goods with additive valuations. We show that an EFX (envy-free up to any item) allocation always exists for four agents. Our result is formally verified by Lean 4.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.43099",
+   "title": "Robust Multi-Unit Auctions",
+   "url": "https://arxiv.org/abs/2612.43099",
+   "authors": [
+    "Jerry Anunrojwong"
+   ],
+   "label": "arXiv:2612.43099v1",
+   "primary_category": "econ.TH",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "A seller has $k$ identical units and faces $n$ buyers who each want one unit.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A seller has $k$ identical units and faces $n$ buyers who each want one unit. Buyer values are independent and identically distributed, but the seller knows only that they lie in an interval $[a,b]$. We characterize an optimal dominant-strategy incentive-compatible mechanism for both minimax regret and the maximin ratio, measured against the revenue attainable if she knew the values. Two auction formats suffice. Both draw a random threshold and first serve the bids above it. A Vickrey auction leaves the remaining units unsold, so the threshold is a reserve price. A pooling auction allocates them by a uniform lottery among the other buyers. Under regret, the seller uses Vickrey auctions if $a/b$ is low, pooling auctions if it is high, and both in between. In the middle range, every optimal mechanism sometimes leaves units unsold and sometimes serves a buyer who is not among the $k$ highest bidders. Additional units favor the Vickrey auction, and additional buyers favor the pooling auction. Under the ratio, some pooling is always optimal. We also study standard mechanisms, which may serve only the $k$ highest bidders. If $k=1$, the best one is a Vickrey auction with a random reserve. If $1<k<n$, the seller can do strictly better on an interval of $a/b$, by sometimes setting a higher reserve for a buyer who competes for the last unit. In large markets where a fixed fraction of the buyers can be served, such reserves no longer improve the maximin ratio, but the lottery still does. Our results offer one rationale for why sellers use reserve prices, and why some combine an auction with a lottery.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.40813",
    "title": "Logarithmic Subsidies Suffice for Envy-Freeness with Monotone Valuations",
    "url": "https://arxiv.org/abs/2612.40813",

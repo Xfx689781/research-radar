@@ -3,6 +3,52 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.45381",
+   "title": "A Theory of Collective Communications",
+   "url": "https://arxiv.org/abs/2612.45381",
+   "authors": [
+    "Ryan Yang"
+   ],
+   "label": "arXiv:2612.45381v1",
+   "primary_category": "cs.NI",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Collectives are core primitives for constructing distributed systems such as distributed machine learning systems.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Collectives are core primitives for constructing distributed systems such as distributed machine learning systems. The importance of collectives has motivated a large number of studies, resulting in advances in both effective scheduling algorithms such as ring-based algorithms and high-performance implementation frameworks such as NCCL. In particular, the recent forests-based approaches apply graph-theory advances such as tree packing to establish optimal collective bandwidth for AllGather, making advances to handle increasingly larger and more heterogeneous network topologies. Motivated by this promising direction, we derive and prove maximal bandwidth characterization for the AllGatherV, AllReduce, and Scan collectives, providing a complete set of results covering all commonly used collectives. In the theoretical foundations, we not only extend the previous AllGather bound to AllGatherV, but additionally establish, complete, realizable bandwidth-optimal bounds on AllReduce and Scan. In the design framework, we introduce merge-copy graphs on collective design to reach bandwidth optimality, and show that using only graph-theoretic spanning trees has systematic gaps. In algorithmic design, we construct substantially more efficient collective generation algorithms. For example, we reduce the complexity of bandwidth-optimal AllGather generation algorithms from the state-of-the-art $O(N^8)$ to $O(Nm^{1+o(1)})$, where $N$ and $m$ are the number of nodes and edges in the network; for $N$ = 256 GPUs, we show a practical runtime speedup of 2800x+. We also develop an $O(m^{3+o(1)})$ algorithm for AllReduce with forward-only switches, and an $O(m^{4+o(1)})$ algorithm for Scan.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.44098",
+   "title": "ArchLean: Formally Verified Multi-Resolution Simulation and Auditing for Pre-RTL Computer Architecture",
+   "url": "https://arxiv.org/abs/2612.44098",
+   "authors": [
+    "Zekai Chen",
+    "Zhonghao Chen",
+    "Taixin Li",
+    "Xueqing Li",
+    "Huazhong Yang"
+   ],
+   "label": "arXiv:2612.44098v1",
+   "primary_category": "cs.AR",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Pre-RTL architecture exploration relies on multi-resolution (zoom-in/zoom-out) simulation, modeling a focal block in cycle detail while folding surrounding memory and fabric layers into coarse approximations.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Pre-RTL architecture exploration relies on multi-resolution (zoom-in/zoom-out) simulation, modeling a focal block in cycle detail while folding surrounding memory and fabric layers into coarse approximations. When custom C++ or Python simulators act as both design and evaluator, two silent failures undermine conclusions: conservation collapse (negative times, phantom bandwidth, dropped tensors) and granularity overdraft from unmodeled contention. We present ArchLean, a postulate-driven Lean 4 foundation for pre-RTL simulation and auditing. A category-free kernel (6,438 LoC) derives four contention/quota primitives and a compositional timing algebra from Metric Temporal Causality (P1) and Bounded-Supply Conservation (P2) under disclosed technology presets. One core drives two engines: (1) Forward Constructive Modeling checks zero-proof mixed-resolution graphs in <0.5 s, prunes designs via all-schedule bounds, and compiles stream-equivalent loops via Perceus to native C (1.75-27.7 ms per 100k steps, 0 KiB RSS growth from 100k to 1M); (2) Reverse Non-Invasive Auditing pairs parity and work-floor gates with a proved O(Nlog N) trace auditor and interval verifier. Across 44 open-source simulators (134 pairs, 2023-2026), 21.6% certify sufficient granularity within 5% width, 22.4% fail physical constraints (26 upstream defect certificates across 22 simulators [23 bugs] plus 4 hardware wear/thermal walls), and 56.0% show insufficient granularity (52.2% threshold-invariant). Across 192 agentic co-design rounds (4 benchmarks, 4 LLM families), constructive ArchLean cuts final violations from 56.3% to 0%, lifts valid speedup 1.70x over Python and +19.9% over trace auditing, and raises unseen-skew certification from 1/4 to 4/4 with zero wasted rounds.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.40870",
    "title": "TEMPO: Bridging Signal Temporal Logic and Stream Processing for Scalable Monitoring",
    "url": "https://arxiv.org/abs/2612.40870",

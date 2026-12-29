@@ -3,6 +3,50 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.44555",
+   "title": "When Communication Design Substitutes for Information Design",
+   "url": "https://arxiv.org/abs/2612.44555",
+   "authors": [
+    "Keita Kuwahara"
+   ],
+   "label": "arXiv:2612.44555v1",
+   "primary_category": "econ.TH",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Under information design, the designer uses only players' reported types to determine what information each player receives.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Under information design, the designer uses only players' reported types to determine what information each player receives. Under communication design, the designer sets the rules for cheap talk, including the number of rounds. Two players cannot reproduce certain outcomes of information design in any finite conversation, whatever the rules. If an uninformed third party with arbitrary preferences joins the conversation, the designer can choose rules that make those outcomes attainable. In finite Bayesian games with at least three players, both designs yield the same set of equilibrium outcomes. Four rounds suffice for three players and two for four or more.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.43542",
+   "title": "Public vs Private Communication in Bayesian Games",
+   "url": "https://arxiv.org/abs/2612.43542",
+   "authors": [
+    "Keita Kuwahara",
+    "Sho Mikami",
+    "Yuichi Yamamoto"
+   ],
+   "label": "arXiv:2612.43542v1",
+   "primary_category": "econ.TH",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "This paper considers an information design problem where the designer observes players' private types.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "This paper considers an information design problem where the designer observes players' private types. Assuming atomless types and absolute continuity of their joint distribution with respect to the product of their marginals, we show that every equilibrium outcome attainable via private communication in a finite-action game can also be attained via privacy-preserving public communication. Under adverse equilibrium selection, public communication can reproduce the smallest and largest equilibria in games with strategic complementarities. More generally, under appropriate regularity and absolute continuity conditions, finite-valued public signals suffice to approximate the optimal guaranteed payoff under private communication. An application to regulatory disclosure shows that collecting confidential records can substitute for private communication and improve the targeting of information. We also establish similar irrelevance results for games with continuous actions.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.40982",
    "title": "Hilbert Elasticity",
    "url": "https://arxiv.org/abs/2612.40982",

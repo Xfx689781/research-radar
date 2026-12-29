@@ -3,6 +3,51 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.43379",
+   "title": "Autonomous scientific discovery in fluid mechanics using Fluid Research Agent",
+   "url": "https://arxiv.org/abs/2612.43379",
+   "authors": [
+    "Haoran Luo",
+    "Zeyu Li",
+    "Lihao Zhao"
+   ],
+   "label": "arXiv:2612.43379v1",
+   "primary_category": "physics.flu-dyn",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "A key challenge in AI-driven scientific discovery is whether AI agents can formulate and adapt research strategies, develop physical theories, and extract new knowledge from scientific findings.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A key challenge in AI-driven scientific discovery is whether AI agents can formulate and adapt research strategies, develop physical theories, and extract new knowledge from scientific findings. We introduce Fluid Research Agent (FRA), a domain-specialised multi-agent system with several task-oriented roles, each with distinct skills and structured handoffs. The Coordinator designs dynamic workflows and orchestrates Literature, Methods, Theory, Numerics, Statistics, Physics, and other roles according to the research problem and the progress made. We evaluate FRA through three representative studies in multiphase fluid dynamics, covering blind reproduction of published papers and autonomous exploration of open questions. In studying electrophoresis, a sign error in a recently published theory was identified according to FRA's outcomes, challenging the predicted reversal of the shape-dependent mobility correction. For spheroids in random flows, FRA developed a finite-time theory of particle tumbling, revealing distinct inertial scaling laws in transient and stationary stages. For eccentric oblate spheroids in simple shear, FRA discovered a bistable regime in which stable spinning and tumbling coexist and established how mass eccentricity affects the translational and angular dynamics compared to homogeneous particles. These results demonstrate FRA's capability to autonomously conduct research and obtain new findings, implying that FRA can be a promising framework for accelerating the discovery of new knowledge in fluid mechanics.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.44345",
+   "title": "Interpretation and practical resolution of numerical problem in MHD linear response analyses of tokamak plasmas using RESTOK code",
+   "url": "https://arxiv.org/abs/2612.44345",
+   "authors": [
+    "M. Furukawa",
+    "N. Aiba"
+   ],
+   "label": "arXiv:2612.44345v1",
+   "primary_category": "physics.plasm-ph",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "A numerical code RESTOK (RESponse and STability of TOKamak plasmas) has been developed for computing ideal and resistive magnetohydrodynamics (MHD) linear stability and linear response of tokamak plasmas.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A numerical code RESTOK (RESponse and STability of TOKamak plasmas) has been developed for computing ideal and resistive magnetohydrodynamics (MHD) linear stability and linear response of tokamak plasmas. The formulation and numerical methods adopted in RESTOK are described. It is pointed out that a static magnetic perturbation causes singularity of the matrix to be inverted in the plasma response calculation, although such static magnetic perturbations have been often applied in experiments. Moreover, it is shown that the response fields oscillates rapidly in minor radius if the applied magnetic perturbation is taken to be slightly damping for avoiding the singularity. A toy model for the plasma response problem is introduced, and analyzed using Laplace transform to interpret the problem; The matrix to be inverted becomes singular not only for the static magnetic perturbation but also for any frequency coinciding a frequency in the Alfv\\'en spectra. The practical resolution for this numerical problem is found to give the magnetic perturbation at the unstable side of the complex frequency plane where no resonance occurs for stable plasmas. Some examples of the response analyses based on the resolution are presented, which show good agreement with the existing well-verified code and the theory.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.39968",
    "title": "Sub-Grid Integration of Narrow Edge Current Profiles for Free-Boundary Tokamak Equilibrium Calculations",
    "url": "https://arxiv.org/abs/2612.39968",

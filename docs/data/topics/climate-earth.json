@@ -3,6 +3,59 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.41805",
+   "title": "Improving tropical cyclone representation in training data for global machine-learning weather prediction",
+   "url": "https://arxiv.org/abs/2612.41805",
+   "authors": [
+    "Zeyi Niu",
+    "Wei Huang",
+    "Zhuo Wang",
+    "Bo Qin",
+    "Yongqiang Sun",
+    "Zhaoyang Huo",
+    "Haofei Sun",
+    "Xinhai Han",
+    "Renlong Hang",
+    "Mu Mu"
+   ],
+   "label": "arXiv:2612.41805v1",
+   "primary_category": "physics.ao-ph",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Global machine learning weather prediction (MLWP) models predict tropical cyclone (TC) tracks with high skill.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Global machine learning weather prediction (MLWP) models predict tropical cyclone (TC) tracks with high skill. However, they often oversmooth inner core vortex structures and underestimate extreme TC intensities. This limitation may stem from systematic vortex damping in training reanalyses and the diluted weight of rare extremes during global optimization. Here we improve TC representation in the fifth generation ECMWF atmospheric reanalysis (ERA5) via observation constrained vortex reconstruction on a global 0.25 grid. We also strengthen model learning on extreme TC samples to build HITS-G, a global MLWP model based on a graph neural network (GNN) and Transformer architecture. Evaluations across 2024 and 2025 western North Pacific TCs show that HITS-G outperforms the ECMWF Integrated Forecasting System (ECMWF-IFS) in track skill and matches the ECMWF Artificial Intelligence Forecasting System (ECMWF-AIFS). For intensity, HITS-G substantially outperforms both ECMWF-IFS and ECMWF-AIFS while matching Google's WeatherNext Cyclones. It also captures intensity evolution and peak values across multiple rapid intensification and rapid weakening events. Crucially, near surface wind forecasts from HITS resolve compact inner core structures missed by other MLWP models and agree better with spaceborne synthetic aperture radar (SAR) observations. These results show that preserving intensity structure consistency in training data and increasing the optimization weight of extremes can markedly advance global MLWP forecasts of extreme TCs without finer grid resolution.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.44662",
+   "title": "Physics-Guided Machine Learning for Grid-Scale Prediction of Indian Summer Monsoon Rainfall",
+   "url": "https://arxiv.org/abs/2612.44662",
+   "authors": [
+    "Naimish Mani B",
+    "James A. Baskaradas",
+    "Akhilesh Raja"
+   ],
+   "label": "arXiv:2612.44662v1",
+   "primary_category": "physics.ao-ph",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Seasonal forecasts of Indian summer monsoon rainfall (ISMR) are usually issued for spatial averages, which can hide regional variability that matters for agriculture and water management.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Seasonal forecasts of Indian summer monsoon rainfall (ISMR) are usually issued for spatial averages, which can hide regional variability that matters for agriculture and water management. We test how well machine-learning models predict June-September (JJAS) rainfall at each of 4,964 0.25 degree cells of India Meteorological Department (IMD) gridded data from information available on 15 May: pre-monsoon ERA5 fields, 22 climate indices and MERRA-2 surface aerosol. Various model configurations, from linear regression to vision transformers, are evaluated by leave-one-year-out cross-validation over 1980-2025 with every preprocessing step fitted inside the training fold, and 2026 is forecast retrospectively as an independent test year. A small vision transformer has an all-India anomaly correlation of 0.57 and a mean-squared-error skill score (MSSS) of +0.32. A physics-guided loss term that penalises errors in the area-weighted regional total increases the all-India MSSS of a convolutional network from +0.06 to +0.17 (pre-specified one-sided test, p=0.035). We observed that aerosol predictors add no skill relative to a random-noise control. Skill is concentrated at large scales; at individual cells it is low (median r=0.13). Masking tests show that skill comes mainly from late-winter Indian Ocean sea-surface temperature and early-May moisture. The largest errors occur in years when El Nino develops after May and in years dominated by intraseasonal break spells.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.41216",
    "title": "Learning to Predict Subsurface Quantities of Interest from Their Own Histories",
    "url": "https://arxiv.org/abs/2612.41216",

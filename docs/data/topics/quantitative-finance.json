@@ -3,6 +3,52 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.43699",
+   "title": "Model-free fundamental theorems with European and American options",
+   "url": "https://arxiv.org/abs/2612.43699",
+   "authors": [
+    "Beatrice Acciaio",
+    "Mathias Beiglb\\\"ock",
+    "Evgeny Kolosov",
+    "Gudmund Pammer"
+   ],
+   "label": "arXiv:2612.43699v1",
+   "primary_category": "q-fin.MF",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "We establish a model-free fundamental theorem of asset pricing in finite discrete time for arbitrary families of European and American options with bounded continuous payoffs.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We establish a model-free fundamental theorem of asset pricing in finite discrete time for arbitrary families of European and American options with bounded continuous payoffs. Absence of weak arbitrage is equivalent to the existence of a nonnegative martingale $S$ on a probability space $(\\Omega,\\mathcal{F},(\\mathcal{F}_t),\\mathbb{P})$ satisfying $p^e=\\mathbb{E}_{\\mathbb{P}}[f^e(S)]$, $p^a=\\sup_\\tau\\mathbb{E}_{\\mathbb{P}}[g^a_\\tau(S)]$ simultaneously for all contracts. Here $f^e$ and $g^a$ denote discounted payoffs of European and American options, $p^e$ and $p^a$ the respective market prices, and the supremum runs over admissible stopping times. We also characterize which stock-price laws admit an information structure consistent with all quoted European and American prices. American option prices depend on both the stock-price law and the information available for exercise. We therefore work in the space of filtered processes, which allows both the probability space and the filtration to vary and makes optimal-stopping values continuous in the adapted topology. We first treat the case of finitely many options by a separation argument and then pass to arbitrary families by compactness in the adapted weak topology.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.44673",
+   "title": "H\\\"usler--Reiss meet Black--Scholes",
+   "url": "https://arxiv.org/abs/2612.44673",
+   "authors": [
+    "Ilya Molchanov",
+    "Michael Schmutz"
+   ],
+   "label": "arXiv:2612.44673v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "A H\\\"usler--Reiss distribution is uniquely determined within its family by its bivariate margins.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A H\\\"usler--Reiss distribution is uniquely determined within its family by its bivariate margins. We ask whether these margins also determine the joint distribution among all max-stable distributions with the same univariate margins. The answer depends on the geometry of the variogram. Represent its entries as squared Euclidean distances between points whose affine span has dimension $q\\ge1$. We show that the margins of order $q+1$ determine the joint distribution uniquely, whereas those of order $q$ leave infinitely many possibilities, even if all extremal coefficients are known. The uniqueness proof uses the connection between the H\\\"usler--Reiss distribution and the Black--Scholes formula for European call options. At unit forward price, integrating the excess of the undiscounted call price over intrinsic value with respect to log strike gives a relative entropy. For a H\\\"usler--Reiss pair it equals half the squared distance between the two points. This connection also leads to an identification problem in financial mathematics. For two assets, the prices of individual calls and exchange options at all strikes determine the joint distribution at maturity under the pricing measure if they agree with those of a one-factor Black--Scholes model. In contrast, if the Gaussian log returns in the reference model have a nonsingular covariance matrix, the same option prices do not even determine the price of a call on the maximum of the two assets. We also derive sharp bounds on stable tail dependence functions in terms of extremal coefficients and discuss their interpretation in statistical decision theory.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.41262",
    "title": "Thermodynamics of Asset Allocation",
    "url": "https://arxiv.org/abs/2612.41262",

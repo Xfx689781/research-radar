@@ -3,6 +3,55 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "arxiv:2612.43142",
+   "title": "LaRenderer: Latent-Space Rendering for Physically-Based Scene Representation",
+   "url": "https://arxiv.org/abs/2612.43142",
+   "authors": [
+    "Sicheng Zhou",
+    "Qingcheng Zhao",
+    "Ruofan Liang",
+    "Alec Jacobson"
+   ],
+   "label": "arXiv:2612.43142v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Generalizable neural rendering aims to synthesize photorealistic global illumination without per-scene optimization.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Generalizable neural rendering aims to synthesize photorealistic global illumination without per-scene optimization. However, existing methods either operate in screen space, missing off-screen light transport, or bind tokens directly to surface triangles, suffering from scalability bottlenecks on dense meshes and struggling with complex effects such as caustics. We present LaRenderer, a two-stage latent-space neural rendering framework for physically-based scene representation. Rather than operating on raw geometric primitives, LaRenderer lifts the 3D scene into a compact sparse voxel latent volume jointly encoding surface geometry, physically-based materials, local emitters, and dielectric media, decoupling rendering complexity from mesh tessellation. A view-independent scene encoder built on a noncausal hybrid linear-softmax transformer resolves global light transport once per scene, while a ray-conditioned flow-matching camera decoder synthesizes view-coherent reflections, shadows, and caustics. We curate a dataset of over 660k physically-based scenes covering diverse assets, illumination, and caustics. Across synthetic, indoor, and high-tessellation benchmarks, LaRenderer outperforms prior screen-space and primitive-based renderers while supporting downstream gradient-based inverse rendering in latent space.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.43334",
+   "title": "ResKV-Tree: Residual KV-Caching Tree For Streaming Video Understanding",
+   "url": "https://arxiv.org/abs/2612.43334",
+   "authors": [
+    "Qizhong Tan",
+    "Zhuotao Tian",
+    "Jun Yu",
+    "Guangming Lu",
+    "Wenjie Pei"
+   ],
+   "label": "arXiv:2612.43334v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Streaming video understanding requires storing historical evidence for questions that are unknown when frames arrive, making it essential to reduce memory redundancy while preserving potentially useful details.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Streaming video understanding requires storing historical evidence for questions that are unknown when frames arrive, making it essential to reduce memory redundancy while preserving potentially useful details. Existing methods rely on granularity-agnostic storage that compresses all evidence uniformly, making it difficult to preserve information at different granularities. To address this, we propose Residual KV-Caching Tree (ResKV-Tree), a hierarchical KV-caching structure for effective and efficient evidence retrieval. During the construction of ResKV-Tree, we select nodes to merge based on semantic similarity, temporal proximity, and evidence saliency, then apply KV non-maximum suppression (KV-NMS) to remove redundant KV pairs using key-based saliency estimation and value-based redundancy suppression. To form the hierarchical structure, we recursively promote salient KV pairs to parent nodes and keep residual ones in children. During question answering, best-first search is employed to explore hierarchical paths starting from the roots and efficiently retrieve relevant evidence at different granularities. Extensive evaluations on two streaming and three offline video understanding benchmarks demonstrate the superiority of ResKV-Tree over baselines and recent methods across three different backbones. Our code is available at https://github.com/qizhongtan/ResKV-Tree.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.40296",
    "title": "MedScissor: Towards General and Efficient Medical Image Understanding with Vision-Language Models",
    "url": "https://arxiv.org/abs/2612.40296",
