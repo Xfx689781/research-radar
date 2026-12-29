@@ -3,6 +3,38 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.22.774968",
+   "title": "paq-1, a novel mobilizable Paraquat resistance gene, drives herbicide-mediated co-selection of Antimicrobial Resistance",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.774968v1",
+   "authors": [
+    "Makoudi, H.",
+    "Hamieh, A.",
+    "Zerrouki, H.",
+    "Hadjadj, L.",
+    "Pinault, L.",
+    "Merhej, V.",
+    "Vo, T.",
+    "Kritiyakan, A.",
+    "Chaisiri, K.",
+    "Morand, S.",
+    "Rolain, J.-M.",
+    "Baron, S. A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.774968 v1",
+   "primary_category": "microbiology",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Antimicrobial resistance (AMR) is increasingly recognized as a One Health challenge, yet the contribution of agricultural pesticides to the co-selection of antibiotic resistance remains poorly understood.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Antimicrobial resistance (AMR) is increasingly recognized as a One Health challenge, yet the contribution of agricultural pesticides to the co-selection of antibiotic resistance remains poorly understood. Investigating pesticide resistance among Klebsiella spp. isolated from pesticide-exposed farmers in Thailand, we identified paq-1, a novel plasmid-borne major facilitator superfamily efflux gene conferring high-level, paraquat-specific resistance. paq-1 is embedded within mobilizable composite transposons and frequently co-localizes with a mer operon, the sulfonamide-resistance gene sul1, and a class II 5-enolpyruvylshikimate-3-phosphate synthase (EPSPS) gene (aroAII). AroAII is a functional, glyphosate-insensitive EPSPS conferring a growth advantage under glyphosate, illustrating how a single mobile element couples two distinct routes of resistome evolution. Phylogenomic analyses indicate a recent environmental origin for both genes, followed by rapid horizontal dissemination across diverse Proteobacteria from clinical, agricultural and food-associated sources. Experimental conjugation demonstrated that paraquat exposure alone increased plasmid transfer nearly 40-fold and co-selected sulfonamide resistance in the absence of any antibiotic. In public genomes, paq-1 co-occurred with clinically important resistance genes, including carbapenemases. The detection of both genes in food products imported into France underscores their dissemination through the global food chain. Together, these findings provide direct experimental evidence that agricultural herbicides can accelerate the spread of clinical antibiotic resistance.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.22.775976",
    "title": "Primary H3N2 Influenza Virus Exposure Shapes Subsequent Responses",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775976v1",
@@ -22,34 +54,6 @@
     "ai": false
    },
    "abstract": "Influenza virus infects 5?15% of the global population annually and remains a major cause of respiratory disease. Its high mutation rate drives continuous antigenic drift, presenting a major challenge to the development of broadly protective or universal influenza vaccines. Computationally optimized broadly reactive antigens (COBRA) are designed using layered consensus sequence methodologies to generate HA antigens capable of eliciting broad reactivity against diverse influenza strains. In this study, we used serum-based immune assays, B-cell ELISpot, and bulk RNA sequencing to evaluate immune responses in mice with distinct H3N2 pre-immunity backgrounds following vaccination with recombinant COBRA or wild-type HA antigens to determine how primary influenza virus antigenic exposure influences immune responses to subsequent vaccination. Mice were infected with primary H3N2 influenza virus and vaccinated with antigenically similar HA antigens had a reduction in the breadth of antibody responses, supporting the role for immune imprinting in shaping vaccine-induced immunity. Pre-immune mice vaccinated with COBRA HA vaccines had antibodies that recognized a broader number of H3N2 influenza viruses than mice vaccinated with wild-type HA proteins. Overall, the use of COBRA HA immunogens partially overcomes imprinting-associated immune bias.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.12.23.776373",
-   "title": "Coronavirus infection of myeloid cells leads to gasdermin D-dependent secretion of ISG15",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776373v1",
-   "authors": [
-    "Ali, M. S.",
-    "Zhu, J.",
-    "Kroken, A. R.",
-    "Liu, G.",
-    "Campbell, E. M.",
-    "Gack, M. U.",
-    "Baker, S. C.",
-    "Abbineni, P. S."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.23.776373 v1",
-   "primary_category": "immunology",
-   "date": "2026-12-29",
-   "summary": {
-    "one_liner": "Coronavirus infection can trigger innate immune responses and inflammatory pathology, particularly through activation of myeloid cells which secrete immunomodulatory molecules.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Coronavirus infection can trigger innate immune responses and inflammatory pathology, particularly through activation of myeloid cells which secrete immunomodulatory molecules. Interferon-stimulated gene 15 (ISG15) is strongly induced in myeloid cells in response to viral infection and can function intracellularly through ISGylation, or extracellularly as a free, unconjugated immunomodulatory protein. Although extracellular ISG15 is highly abundant in the serum of patients infected with SARS-CoV-2, it is unclear whether the accumulation of extracellular ISG15 is through regulated secretion or passive release from dying cells. Since ISG15 lacks a signal peptide, its export requires an unconventional secretory pathway. We recently found that NLRP3 inflammasome activation in murine macrophages triggered gasdermin D (GSDMD)-dependent ISG15 secretion in a lysis-independent manner [1]. Here, we investigated whether coronavirus infection promotes ISG15 secretion through the NLRP3-caspase-1-GSDMD pathway prior to cell lysis. Using mouse and human myeloid cell models, we found that ISG15 is secreted from infected cells, even when cell lysis is suppressed, implicating regulated secretion of ISG15 from virus-infected myeloid cells. Furthermore, we found that coronavirus infection activated the NLRP3 inflammasome, triggered caspase-1 and GSDMD cleavage, and induced extracellular ISG15 accumulation. Disruption of individual components of the NLRP3-caspase-1-GSDMD pathway impaired ISG15 secretion and expression of the pore-forming N-GSDMD was sufficient to mediate secretion of ISG15. These findings highlight GSDMD as a key conduit for unconventional secretion of ISG15 and implicate a mechanism by which infected myeloid cells may amplify coronavirus-associated inflammation through the secretion of ISG15.",
    "source": "biorxiv"
   },
   {

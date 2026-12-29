@@ -7,9 +7,9 @@ New papers posted from about 2026-12-28 to 2026-12-29 (UTC).
 
 ## Highlights
 
-- **[Parvalbumin-positive interneurons mediate social recognition memory and social place preference through distinct hippocampal and delta opioid receptor mechanisms](https://www.biorxiv.org/content/10.64898/2026.12.23.776016v1)** (Neuroscience): Social cognition encompasses social recognition and the ability to integrate social cues with broader contextual features into multidimensional representations.
+- **[paq-1, a novel mobilizable Paraquat resistance gene, drives herbicide-mediated co-selection of Antimicrobial Resistance](https://www.biorxiv.org/content/10.64898/2026.12.22.774968v1)** (Immunology and microbiology): Antimicrobial resistance (AMR) is increasingly recognized as a One Health challenge, yet the contribution of agricultural pesticides to the co-selection of antibiotic resistance remains poorly understood.
 - **[Cytonuclear effects on grain morphology and macronutrient composition in a barley multi-parent mapping population](https://www.biorxiv.org/content/10.64898/2026.12.23.776520v1)** (Genetics and genomics): <SPAN style="font-weight: 400;">Barley (</SPAN><SPAN style="font-weight: 400;">Hordeum vulgare</SPAN><SPAN style="font-weight: 400;">) grain quality is important for animal feed, malting, and human consumption.
-- **[Primary H3N2 Influenza Virus Exposure Shapes Subsequent Responses](https://www.biorxiv.org/content/10.64898/2026.12.22.775976v1)** (Immunology and microbiology): Influenza virus infects 5?15% of the global population annually and remains a major cause of respiratory disease.
+- **[Parvalbumin-positive interneurons mediate social recognition memory and social place preference through distinct hippocampal and delta opioid receptor mechanisms](https://www.biorxiv.org/content/10.64898/2026.12.23.776016v1)** (Neuroscience): Social cognition encompasses social recognition and the ability to integrate social cues with broader contextual features into multidimensional representations.
 
 ## Probability
 
@@ -316,14 +316,14 @@ Orexin/hypocretin (Ox/Hcrt) signaling in the brain is a key regulator of sleep b
 
 </details>
 
-### [Butt-seq of sub-cellular fractions reveals dynamics of the full transcriptome](https://www.biorxiv.org/content/10.64898/2026.12.23.776394v1)
-*Bryson, T. D.; carter, L. m.; Ahmad, K. et al.* · `genomics` · bioRxiv doi:10.64898/2026.12.23.776394 v1 · relevance 0.05
+### [A reference genome assembly for Quercus pyrenaica Willd](https://www.biorxiv.org/content/10.64898/2026.12.27.776959v1)
+*Couturier, F.; Cravero, C.; Lesur, I. et al.* · `genomics` · bioRxiv doi:10.64898/2026.12.27.776959 v1 · relevance 0.05
 
-- **In one sentence**: Butt-seq uses Thermostable Group II Intronic Reverse Transcriptase (TGIRT) for sensitive mapping of nascent RNA 3-prime-OH ends by template-switching from an RNA/DNA primer. (first sentence of the abstract; AI summaries are off)
+- **In one sentence**: We present a chromosome-scale reference genome of Quercus pyrenaica (Fagaceae; Fagales; Magnoliopsida), assembled from 39x PacBio HiFi reads and reference-guided scaffolding. (first sentence of the abstract; AI summaries are off)
 
 <details><summary>Original abstract</summary>
 
-Butt-seq uses Thermostable Group II Intronic Reverse Transcriptase (TGIRT) for sensitive mapping of nascent RNA 3-prime-OH ends by template-switching from an RNA/DNA primer. We have modified Butt-seq for increased throughput and for small RNA profiling in archival tissue sections. By applying Butt-seq to nascent, nucleoplasmic and cytoplasmic fractions, we infer export dynamics of microRNAs from human ribosomal DNA tandem arrays, including from rDNA spacer promoters and a non-canonical ~80-nt foldback RNA from the 5-prime External Transcribed Spacer. Depletion of either RNA Polymerase I (Pol1) or RNA polymerase II (Pol2) reduced S-phase-dependent histone transcription from all subcellular fractions in linear proportion to gene expression, suggesting a homeostatic mechanism to maintain stoichiometric balance. Pol2 but not Pol1 depletion uniquely upregulated the H4C3 gene in nucleoplasmic and cytoplasmic fractions, which suggests that co-transcriptional processing of H4C3 RNA feedback regulates histone gene transcription during the cell cycle. Thus, Butt-seq with sub-cellular fractionation detects full transcriptome dynamics and reveals fundamental insights into cell cycle regulation of the histone genes.
+We present a chromosome-scale reference genome of Quercus pyrenaica (Fagaceae; Fagales; Magnoliopsida), assembled from 39x PacBio HiFi reads and reference-guided scaffolding. Each haplotype comprised 12 chromosomal pseudomolecules, spanning 816.0 Mb in haplotype 1 and 804.8 Mb in haplotype 2 with an additional 29.4 Mb and 11.1 Mb of further unplaced sequences, respectively. BUSCO completeness reached 98.3% and 98.2% for haplotypes 1 and 2, respectively. Structural annotation of the complete assemblies yielded 51,882 predicted proteins in haplotype 1 and 46,482 in haplotype 2. Transposable element annotations covered 54.35% of the chromosomal sequence of haplotype 1. We also assembled and annotated a 161,177-bp circular chloroplast genome. This assembly provides a resource for genomic and evolutionary studies of Q. pyrenaica, an understudied member of the hybridizing white oak species complex.
 
 </details>
 
@@ -353,6 +353,17 @@ Regenerative competency varies across vertebrates, but these differences are dif
 
 ## Immunology and microbiology
 
+### [paq-1, a novel mobilizable Paraquat resistance gene, drives herbicide-mediated co-selection of Antimicrobial Resistance](https://www.biorxiv.org/content/10.64898/2026.12.22.774968v1)
+*Makoudi, H.; Hamieh, A.; Zerrouki, H. et al.* · `microbiology` · bioRxiv doi:10.64898/2026.12.22.774968 v1 · relevance 0.17
+
+- **In one sentence**: Antimicrobial resistance (AMR) is increasingly recognized as a One Health challenge, yet the contribution of agricultural pesticides to the co-selection of antibiotic resistance remains poorly understood. (first sentence of the abstract; AI summaries are off)
+
+<details><summary>Original abstract</summary>
+
+Antimicrobial resistance (AMR) is increasingly recognized as a One Health challenge, yet the contribution of agricultural pesticides to the co-selection of antibiotic resistance remains poorly understood. Investigating pesticide resistance among Klebsiella spp. isolated from pesticide-exposed farmers in Thailand, we identified paq-1, a novel plasmid-borne major facilitator superfamily efflux gene conferring high-level, paraquat-specific resistance. paq-1 is embedded within mobilizable composite transposons and frequently co-localizes with a mer operon, the sulfonamide-resistance gene sul1, and a class II 5-enolpyruvylshikimate-3-phosphate synthase (EPSPS) gene (aroAII). AroAII is a functional, glyphosate-insensitive EPSPS conferring a growth advantage under glyphosate, illustrating how a single mobile element couples two distinct routes of resistome evolution. Phylogenomic analyses indicate a recent environmental origin for both genes, followed by rapid horizontal dissemination across diverse Proteobacteria from clinical, agricultural and food-associated sources. Experimental conjugation demonstrated that paraquat exposure alone increased plasmid transfer nearly 40-fold and co-selected sulfonamide resistance in the absence of any antibiotic. In public genomes, paq-1 co-occurred with clinically important resistance genes, including carbapenemases. The detection of both genes in food products imported into France underscores their dissemination through the global food chain. Together, these findings provide direct experimental evidence that agricultural herbicides can accelerate the spread of clinical antibiotic resistance.
+
+</details>
+
 ### [Primary H3N2 Influenza Virus Exposure Shapes Subsequent Responses](https://www.biorxiv.org/content/10.64898/2026.12.22.775976v1)
 *Dharmapal, D.; Ross, T. M.* · `immunology` · bioRxiv doi:10.64898/2026.12.22.775976 v1 · relevance 0.14
 
@@ -361,17 +372,6 @@ Regenerative competency varies across vertebrates, but these differences are dif
 <details><summary>Original abstract</summary>
 
 Influenza virus infects 5?15% of the global population annually and remains a major cause of respiratory disease. Its high mutation rate drives continuous antigenic drift, presenting a major challenge to the development of broadly protective or universal influenza vaccines. Computationally optimized broadly reactive antigens (COBRA) are designed using layered consensus sequence methodologies to generate HA antigens capable of eliciting broad reactivity against diverse influenza strains. In this study, we used serum-based immune assays, B-cell ELISpot, and bulk RNA sequencing to evaluate immune responses in mice with distinct H3N2 pre-immunity backgrounds following vaccination with recombinant COBRA or wild-type HA antigens to determine how primary influenza virus antigenic exposure influences immune responses to subsequent vaccination. Mice were infected with primary H3N2 influenza virus and vaccinated with antigenically similar HA antigens had a reduction in the breadth of antibody responses, supporting the role for immune imprinting in shaping vaccine-induced immunity. Pre-immune mice vaccinated with COBRA HA vaccines had antibodies that recognized a broader number of H3N2 influenza viruses than mice vaccinated with wild-type HA proteins. Overall, the use of COBRA HA immunogens partially overcomes imprinting-associated immune bias.
-
-</details>
-
-### [Coronavirus infection of myeloid cells leads to gasdermin D-dependent secretion of ISG15](https://www.biorxiv.org/content/10.64898/2026.12.23.776373v1)
-*Ali, M. S.; Zhu, J.; Kroken, A. R. et al.* · `immunology` · bioRxiv doi:10.64898/2026.12.23.776373 v1 · relevance 0.09
-
-- **In one sentence**: Coronavirus infection can trigger innate immune responses and inflammatory pathology, particularly through activation of myeloid cells which secrete immunomodulatory molecules. (first sentence of the abstract; AI summaries are off)
-
-<details><summary>Original abstract</summary>
-
-Coronavirus infection can trigger innate immune responses and inflammatory pathology, particularly through activation of myeloid cells which secrete immunomodulatory molecules. Interferon-stimulated gene 15 (ISG15) is strongly induced in myeloid cells in response to viral infection and can function intracellularly through ISGylation, or extracellularly as a free, unconjugated immunomodulatory protein. Although extracellular ISG15 is highly abundant in the serum of patients infected with SARS-CoV-2, it is unclear whether the accumulation of extracellular ISG15 is through regulated secretion or passive release from dying cells. Since ISG15 lacks a signal peptide, its export requires an unconventional secretory pathway. We recently found that NLRP3 inflammasome activation in murine macrophages triggered gasdermin D (GSDMD)-dependent ISG15 secretion in a lysis-independent manner [1]. Here, we investigated whether coronavirus infection promotes ISG15 secretion through the NLRP3-caspase-1-GSDMD pathway prior to cell lysis. Using mouse and human myeloid cell models, we found that ISG15 is secreted from infected cells, even when cell lysis is suppressed, implicating regulated secretion of ISG15 from virus-infected myeloid cells. Furthermore, we found that coronavirus infection activated the NLRP3 inflammasome, triggered caspase-1 and GSDMD cleavage, and induced extracellular ISG15 accumulation. Disruption of individual components of the NLRP3-caspase-1-GSDMD pathway impaired ISG15 secretion and expression of the pore-forming N-GSDMD was sufficient to mediate secretion of ISG15. These findings highlight GSDMD as a key conduit for unconventional secretion of ISG15 and implicate a mechanism by which infected myeloid cells may amplify coronavirus-associated inflammation through the secretion of ISG15.
 
 </details>
 
@@ -401,18 +401,29 @@ A large diversity of influenza A viruses continually circulate in the wild, aqua
 
 </details>
 
-### [Evolutionary history is tightly correlated with phenotypic, ecological, and behavioral traits in Vireo and Pachysylvia (Aves: Vireonidae)](https://www.biorxiv.org/content/10.64898/2026.12.23.776448v1)
-*Schaefer, L. N. M.; Cicero, C.; Benham, P. M. et al.* · `evolutionary biology` · bioRxiv doi:10.64898/2026.12.23.776448 v1 · relevance 0.08
+### [Ancient genomes reveal lineage turnover within a connected European cave bear metapopulation](https://www.biorxiv.org/content/10.64898/2026.12.22.776091v1)
+*Meleg, I. N.; Gonzalez, J.; Alberti, F. et al.* · `evolutionary biology` · bioRxiv doi:10.64898/2026.12.22.776091 v1 · relevance 0.11
 
-- **In one sentence**: Trait differentiation serves a fundamental role in lineage diversification, and joint assessment of multi-trait and genetic datasets provides insight into patterns of speciation, especially within cryptically diverse clades. (first sentence of the abstract; AI summaries are off)
+- **In one sentence**: When one mitochondrial lineage replaces another at a site, it is often assumed that the newcomers replaced the resident population, although as a single, maternally inherited marker, mitochondrial DNA is not suitable to distinguish between population replacement and interbreeding combined with genet… (first sentence of the abstract; AI summaries are off)
 
 <details><summary>Original abstract</summary>
 
-Trait differentiation serves a fundamental role in lineage diversification, and joint assessment of multi-trait and genetic datasets provides insight into patterns of speciation, especially within cryptically diverse clades. One such clade is the vireos (Vireo) and canopy greenlets (Pachysylvia), a group of songbirds that occupy a wide range of temperate and tropical ecosystems, show conserved plumage and morphological traits, and have diverged behaviorally. Here, we aggregate and analyze a species-level trait dataset using a new multilocus phylogeny to explore phenotypic, ecological, and behavioral trait evolution and to test whether specific traits are phylogenetically conserved or labile. In agreement with prior data, we found Vireo split into eye-ringed, spectacled, and eye-lined groups. We also found Pachysylvia nested within Vireo and uncovered several polyphyletic vireo species. Using this phylogenetic framework, we found that plumage, bill morphology, body size, habitat preference, foraging ecology, and song characteristics were phylogenetically conserved. Migratory behavior was the most labile trait. We also found associations between song and morphology, latitude of the breeding range, and island endemism. While phylogenetic divergence in Vireo and Pachysylvia was accompanied by changes in species-specific traits, lineage diversification was constrained such that evolutionary history predicts an array of phenotypic, ecological, and behavioral traits.
+When one mitochondrial lineage replaces another at a site, it is often assumed that the newcomers replaced the resident population, although as a single, maternally inherited marker, mitochondrial DNA is not suitable to distinguish between population replacement and interbreeding combined with genetic drift. To distinguish between these possibilities, we analysed 24 ancient cave bear genomes, focusing on 19 large-bodied European cave bears from 45,000-28,000 years ago. We found that bears from different mitochondrial lineages were sometimes more closely related across their nuclear genomes than bears from the same mitochondrial lineage, questioning the power of mitochondrial DNA alone to be informative regarding past population dynamics. In Germany's Ach Valley, the observed mitochondrial, X-chromosomal and autosomal patterns were consistent with newcomers interbreeding with residents during a turnover in maternal lineages. In Romania, distinct populations that succeeded one another over millennia based on both mitochondrial and nuclear evidence nevertheless showed evidence of gene flow. More generally, across central and western Europe, the strongest gene-flow signals linked neighbouring populations. Together, these findings support a picture of a cave bear metapopulation in which genetic connections extended across regions and through time as lineages and populations turned over locally. Long after a population network has, as in the case of the extinct cave bear, disappeared, palaeogenomes can reveal how its populations changed and interacted.
 
 </details>
 
 ## Plant biology
+
+### [An evolutionarily conserved mechanism of gene-specific translation reinitiation controls EIN2 expression and ethylene sensitivity in plants](https://www.biorxiv.org/content/10.64898/2026.12.22.774767v1)
+*Stepanova, A. N.; Chen, H.; Kuo, A.-T. et al.* · `plant biology` · bioRxiv doi:10.64898/2026.12.22.774767 v1 · relevance 0.12
+
+- **In one sentence**: Precise protein production is essential for plant development and adaptation. (first sentence of the abstract; AI summaries are off)
+
+<details><summary>Original abstract</summary>
+
+Precise protein production is essential for plant development and adaptation. Translational regulation provides a rapid means of controlling protein synthesis, with upstream open reading frames (uORFs) acting as widespread cis-regulatory elements. After uORF translation, ribosomes can resume scanning and reinitiate through specialized machinery. The conserved MCTS1-DENR complex promotes post-termination ribosome recycling and supports translation reinitiation on selected short-uORF-containing transcripts in metazoans. Whether it plays a similar role in plants remained unknown. Here, we identify the Arabidopsis MCTS1 and DENR orthologues, EAD1 and EAD2, as components of a ribosome-associated complex required for efficient translation of specific uORF-containing mRNAs, including key ethylene and auxin signaling genes. Loss of EAD1 and EAD2 causes severe developmental defects, including infertility. Ribo-seq analyses reveal a preferential requirement for EAD1 in translating transcripts with translated start-stop uORFs. Loss of EAD1 causes ribosome accumulation upstream of stop codons, consistent with impaired post-termination recycling. Auxin attenuates the translational defects of ead1 in uORF-containing mRNAs without substantially correcting ribosome accumulation at stop codons. Bypassing uORF-mediated translational control of EIN2 restores ethylene responsiveness in ead mutants and enhances ethylene sensitivity in wild-type plants. Our findings link ribosome recycling and translation reinitiation to plant development and hormone responsiveness.
+
+</details>
 
 ### [Distinct roles of SARD1 paralogs and CBP60g in tobaccoimmunity](https://www.biorxiv.org/content/10.64898/2026.12.21.775006v1)
 *Bensedira, H. E. S.; Nishiwaki, H.; Unung, O. O. et al.* · `plant biology` · bioRxiv doi:10.64898/2026.12.21.775006 v1 · relevance 0.12
@@ -422,17 +433,6 @@ Trait differentiation serves a fundamental role in lineage diversification, and 
 <details><summary>Original abstract</summary>
 
 The transcription factors CBP60g and SARD1 function redundantly to promote salicylic acid (SA)-mediated resistance to bacterial pathogens by regulating the isochorismate pathway of SA biosynthesis in Arabidopsis thaliana. However, their contributions to immunity in other plant species, particularly against viral pathogens, remain poorly understood. Their functions in antiviral immunity were studied in Nicotiana tabacum carrying the tomato mosaic virus (ToMV) resistance gene N' using knockdown and overexpression lines in combination with transcriptome analysis. NtSARD1 paralogs played an essential role in antiviral resistance: knockdown of NtSARD1 paralogs compromised ToMV resistance despite sustained SA accumulation, whereas their overexpression enhanced virus resistance. In contrast, knockdown of NtCBP60g alleviated virus infection-associated growth suppression without affecting antiviral resistance, suggesting its role in the growth-defense trade-off. Transcriptome analysis identified defense-related transcription factor genes and phytohormone signaling-associated genes potentially underlying the distinct phenotypes of NtSARD1 and NtCBP60g knockdown plants. Unlike in antiviral defense, NtSARD1 paralogs and NtCBP60g played partially redundant roles in antibacterial defense, as reported in Arabidopsis. Together, these findings highlight the functional specialization of CBP60 family immune regulators in plant immunity and pathogenesis.
-
-</details>
-
-### [ATX1 and SDG8 coordinate contrasting transcriptome-metabolome responses to RNA virus infection in Arabidopsis thaliana](https://www.biorxiv.org/content/10.64898/2026.12.28.777072v1)
-*Bustos, M.; Caballero-Cervero, M.; Cheng, J. et al.* · `plant biology` · bioRxiv doi:10.64898/2026.12.28.777072 v1 · relevance 0.10
-
-- **In one sentence**: Plant viruses cause substantial agricultural losses, yet how chromatin regulation shapes antiviral transcriptional and metabolic responses remains poorly understood. (first sentence of the abstract; AI summaries are off)
-
-<details><summary>Original abstract</summary>
-
-Plant viruses cause substantial agricultural losses, yet how chromatin regulation shapes antiviral transcriptional and metabolic responses remains poorly understood. Histone modifications such as H3K4 monomethylation (H3K4m1) and H3K36 trimethylation (H3K36m3) have emerged as important regulators of stress responses, but their roles during virus infection are largely unknown. Using Arabidopsis thaliana and turnip mosaic virus as a model system, we integrated chromatin, transcriptomic, small RNA, and metabolomic analyses to investigate the functions of the ARABIDOPSIS HOMOLOG OF TRITHORAX 1 (ATX1)-associated H3K4m1 and SET DOMAIN GROUP 8 (SDG8)-associated H3K36m3 pathways. Despite their mechanistic connection, these chromatin marks coordinated distinct and complementary antiviral programs. H3K4m1 was primarily associated with stress and immune signaling, hormone responses, glucosinolate metabolism, and detoxification pathways. In contrast, H3K36m3 was more strongly linked to canonical immune activation and included key components of antiviral RNA silencing. Loss of ATX1 redirected infection responses toward flavonoid and detoxification-related metabolism, whereas loss of SDG8 resulted in broad repression of immune and secondary-metabolic transcriptional programs. Remarkably, many defense-associated metabolites remained elevated in H3K36m3-deficient plants despite coordinated chromatin and transcriptional repression of their corresponding pathways, revealing transcriptome-metabolome divergence. This molecular phenotype was associated with a tolerance-like response characterized by reduced symptoms without reduced viral accumulation. Finally, pharmacological inhibition of phenylalanine ammonia-lyase demonstrated that PAL-dependent metabolism contributes to symptom buffering during infection. These findings together reveal distinct epigenetic mechanisms that coordinate antiviral defense, metabolic reprogramming, and disease tolerance.
 
 </details>
 
@@ -689,15 +689,15 @@ Nothing notable this time.
 | AI for chemistry and materials | 0 | 0 | 0 |
 | Biochemistry | 18 | 14 | 2 |
 | Pharmacology and drug discovery | 4 | 3 | 0 |
-| Computational and systems biology | 53 | 50 | 2 |
+| Computational and systems biology | 54 | 51 | 2 |
 | Neuroscience | 68 | 64 | 2 |
-| Genetics and genomics | 18 | 13 | 2 |
+| Genetics and genomics | 19 | 14 | 2 |
 | Cell and molecular biology | 39 | 33 | 2 |
-| Immunology and microbiology | 40 | 36 | 2 |
+| Immunology and microbiology | 44 | 40 | 2 |
 | Cancer biology | 12 | 8 | 1 |
-| Ecology and evolution | 22 | 19 | 2 |
-| Plant biology | 13 | 10 | 2 |
-| Bioengineering and synthetic biology | 23 | 20 | 2 |
+| Ecology and evolution | 32 | 29 | 2 |
+| Plant biology | 14 | 11 | 2 |
+| Bioengineering and synthetic biology | 24 | 21 | 2 |
 | Mathematical biology (arXiv) | 0 | 0 | 0 |
 | Epidemiology | 12 | 8 | 2 |
 | Infectious diseases | 9 | 3 | 2 |

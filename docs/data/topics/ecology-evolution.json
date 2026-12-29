@@ -26,28 +26,41 @@
    "source": "biorxiv"
   },
   {
-   "uid": "biorxiv:10.64898/2026.12.23.776448",
-   "title": "Evolutionary history is tightly correlated with phenotypic, ecological, and behavioral traits in Vireo and Pachysylvia (Aves: Vireonidae)",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776448v1",
+   "uid": "biorxiv:10.64898/2026.12.22.776091",
+   "title": "Ancient genomes reveal lineage turnover within a connected European cave bear metapopulation",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776091v1",
    "authors": [
-    "Schaefer, L. N. M.",
-    "Cicero, C.",
-    "Benham, P. M.",
-    "Benedict, L.",
-    "Bowie, R. C. K."
+    "Meleg, I. N.",
+    "Gonzalez, J.",
+    "Alberti, F.",
+    "Garcia-Vazquez, A.",
+    "Paijmans, J. L. A.",
+    "Harvey, A.",
+    "Caldwell, A.",
+    "Muenzel, S.",
+    "Conard, N.",
+    "Robu, M.",
+    "Grandal-d'Anglade, A. M.",
+    "Fritsch, G.",
+    "Hildebrandt, T. B.",
+    "Manica, A.",
+    "Bocherens, H.",
+    "Dalen, L.",
+    "Hofreiter, M.",
+    "Barlow, A."
    ],
-   "label": "bioRxiv doi:10.64898/2026.12.23.776448 v1",
+   "label": "bioRxiv doi:10.64898/2026.12.22.776091 v1",
    "primary_category": "evolutionary biology",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Trait differentiation serves a fundamental role in lineage diversification, and joint assessment of multi-trait and genetic datasets provides insight into patterns of speciation, especially within cryptically diverse clades.",
+    "one_liner": "When one mitochondrial lineage replaces another at a site, it is often assumed that the newcomers replaced the resident population, although as a single, maternally inherited marker, mitochondrial DNA is not suitable to distinguish between population replacement and interbreeding combined with genet…",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Trait differentiation serves a fundamental role in lineage diversification, and joint assessment of multi-trait and genetic datasets provides insight into patterns of speciation, especially within cryptically diverse clades. One such clade is the vireos (Vireo) and canopy greenlets (Pachysylvia), a group of songbirds that occupy a wide range of temperate and tropical ecosystems, show conserved plumage and morphological traits, and have diverged behaviorally. Here, we aggregate and analyze a species-level trait dataset using a new multilocus phylogeny to explore phenotypic, ecological, and behavioral trait evolution and to test whether specific traits are phylogenetically conserved or labile. In agreement with prior data, we found Vireo split into eye-ringed, spectacled, and eye-lined groups. We also found Pachysylvia nested within Vireo and uncovered several polyphyletic vireo species. Using this phylogenetic framework, we found that plumage, bill morphology, body size, habitat preference, foraging ecology, and song characteristics were phylogenetically conserved. Migratory behavior was the most labile trait. We also found associations between song and morphology, latitude of the breeding range, and island endemism. While phylogenetic divergence in Vireo and Pachysylvia was accompanied by changes in species-specific traits, lineage diversification was constrained such that evolutionary history predicts an array of phenotypic, ecological, and behavioral traits.",
+   "abstract": "When one mitochondrial lineage replaces another at a site, it is often assumed that the newcomers replaced the resident population, although as a single, maternally inherited marker, mitochondrial DNA is not suitable to distinguish between population replacement and interbreeding combined with genetic drift. To distinguish between these possibilities, we analysed 24 ancient cave bear genomes, focusing on 19 large-bodied European cave bears from 45,000-28,000 years ago. We found that bears from different mitochondrial lineages were sometimes more closely related across their nuclear genomes than bears from the same mitochondrial lineage, questioning the power of mitochondrial DNA alone to be informative regarding past population dynamics. In Germany's Ach Valley, the observed mitochondrial, X-chromosomal and autosomal patterns were consistent with newcomers interbreeding with residents during a turnover in maternal lineages. In Romania, distinct populations that succeeded one another over millennia based on both mitochondrial and nuclear evidence nevertheless showed evidence of gene flow. More generally, across central and western Europe, the strongest gene-flow signals linked neighbouring populations. Together, these findings support a picture of a cave bear metapopulation in which genetic connections extended across regions and through time as lineages and populations turned over locally. Long after a population network has, as in the case of the extinct cave bear, disappeared, palaeogenomes can reveal how its populations changed and interacted.",
    "source": "biorxiv"
   },
   {
