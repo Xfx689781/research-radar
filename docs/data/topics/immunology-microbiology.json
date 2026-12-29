@@ -1,7 +1,57 @@
 {
  "slug": "immunology-microbiology",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.775976",
+   "title": "Primary H3N2 Influenza Virus Exposure Shapes Subsequent Responses",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775976v1",
+   "authors": [
+    "Dharmapal, D.",
+    "Ross, T. M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.775976 v1",
+   "primary_category": "immunology",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Influenza virus infects 5?15% of the global population annually and remains a major cause of respiratory disease.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Influenza virus infects 5?15% of the global population annually and remains a major cause of respiratory disease. Its high mutation rate drives continuous antigenic drift, presenting a major challenge to the development of broadly protective or universal influenza vaccines. Computationally optimized broadly reactive antigens (COBRA) are designed using layered consensus sequence methodologies to generate HA antigens capable of eliciting broad reactivity against diverse influenza strains. In this study, we used serum-based immune assays, B-cell ELISpot, and bulk RNA sequencing to evaluate immune responses in mice with distinct H3N2 pre-immunity backgrounds following vaccination with recombinant COBRA or wild-type HA antigens to determine how primary influenza virus antigenic exposure influences immune responses to subsequent vaccination. Mice were infected with primary H3N2 influenza virus and vaccinated with antigenically similar HA antigens had a reduction in the breadth of antibody responses, supporting the role for immune imprinting in shaping vaccine-induced immunity. Pre-immune mice vaccinated with COBRA HA vaccines had antibodies that recognized a broader number of H3N2 influenza viruses than mice vaccinated with wild-type HA proteins. Overall, the use of COBRA HA immunogens partially overcomes imprinting-associated immune bias.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776373",
+   "title": "Coronavirus infection of myeloid cells leads to gasdermin D-dependent secretion of ISG15",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776373v1",
+   "authors": [
+    "Ali, M. S.",
+    "Zhu, J.",
+    "Kroken, A. R.",
+    "Liu, G.",
+    "Campbell, E. M.",
+    "Gack, M. U.",
+    "Baker, S. C.",
+    "Abbineni, P. S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776373 v1",
+   "primary_category": "immunology",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Coronavirus infection can trigger innate immune responses and inflammatory pathology, particularly through activation of myeloid cells which secrete immunomodulatory molecules.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Coronavirus infection can trigger innate immune responses and inflammatory pathology, particularly through activation of myeloid cells which secrete immunomodulatory molecules. Interferon-stimulated gene 15 (ISG15) is strongly induced in myeloid cells in response to viral infection and can function intracellularly through ISGylation, or extracellularly as a free, unconjugated immunomodulatory protein. Although extracellular ISG15 is highly abundant in the serum of patients infected with SARS-CoV-2, it is unclear whether the accumulation of extracellular ISG15 is through regulated secretion or passive release from dying cells. Since ISG15 lacks a signal peptide, its export requires an unconventional secretory pathway. We recently found that NLRP3 inflammasome activation in murine macrophages triggered gasdermin D (GSDMD)-dependent ISG15 secretion in a lysis-independent manner [1]. Here, we investigated whether coronavirus infection promotes ISG15 secretion through the NLRP3-caspase-1-GSDMD pathway prior to cell lysis. Using mouse and human myeloid cell models, we found that ISG15 is secreted from infected cells, even when cell lysis is suppressed, implicating regulated secretion of ISG15 from virus-infected myeloid cells. Furthermore, we found that coronavirus infection activated the NLRP3 inflammasome, triggered caspase-1 and GSDMD cleavage, and induced extracellular ISG15 accumulation. Disruption of individual components of the NLRP3-caspase-1-GSDMD pathway impaired ISG15 secretion and expression of the pore-forming N-GSDMD was sufficient to mediate secretion of ISG15. These findings highlight GSDMD as a key conduit for unconventional secretion of ISG15 and implicate a mechanism by which infected myeloid cells may amplify coronavirus-associated inflammation through the secretion of ISG15.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.22.775907",
    "title": "Gut Microbial Phospholipids Associate with Protection from Airway Atopic Disease and Induce Antiviral Immunity in Urban Children",
@@ -37,12 +87,12 @@
    "primary_category": "microbiology",
    "date": "2026-12-28",
    "summary": {
-    "one_liner": "Emerging evidence links infant gut microbiome perturbations and lipid dysfunction with childhood atopy and asthma development, yet gut microbiome features associated with airway protection in older children remain poorly characterized.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Emerging evidence links infant gut microbiome perturbations and lipid dysfunction with childhood atopy and asthma development, yet gut microbiome features associated with airway protection in older children remain poorly characterized.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Emerging evidence links infant gut microbiome perturbations and lipid dysfunction with childhood atopy and asthma development, yet gut microbiome features associated with airway protection in older children remain poorly characterized. To assess these relationships, we performed a cross-sectional gut microbiome and paired nasal epithelial transcriptomic study of 9-10 year-old children in an urban, predominantly low socioeconomic multicenter cohort (N=345) with previously defined respiratory endotypes. Fecal microbial phospholipids associated with low-atopy-associated respiratory endotypes with both phosphatidylcholines and lysophospholipids positively correlated with lung function and negatively associated with mucus secretion. Fecal phosphatidylethanolamines were positively correlated with nasal epithelial antiviral immunity. Ex vivo exposure of primary human bronchial epithelial cells to 1-palmitoyl-2-oleoyl-sn-glycero-3-phosphoethanolamine upregulated a program of type-I interferon-stimulated antiviral effector pathways and suppressed type 2 inflammatory genes, even upon rhinovirus C15 infection. These findings indicate that microbial cell wall phospholipids may promote airway antiviral immunity while suppressing allergic inflammation.",
    "source": "biorxiv"
@@ -70,12 +120,12 @@
    "primary_category": "microbiology",
    "date": "2026-12-28",
    "summary": {
-    "one_liner": "Extracellular vesicles (EVs) and enveloped viruses share striking structural similarities and partially overlapping biogenesis pathways, which can result in the incorporation of viral proteins into EVs.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Extracellular vesicles (EVs) and enveloped viruses share striking structural similarities and partially overlapping biogenesis pathways, which can result in the incorporation of viral proteins into EVs.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Extracellular vesicles (EVs) and enveloped viruses share striking structural similarities and partially overlapping biogenesis pathways, which can result in the incorporation of viral proteins into EVs. In particular, viral envelope glycoproteins can be presented on the surface of EVs, exerting immune-modulatory activity that impacts viral pathogenesis. However, the extent to which different viral glycoproteins are incorporated into EVs and the cellular factors regulating their release remain incompletely understood. Here, we investigated the incorporation of Spike (S) proteins from different coronaviruses into EV-enriched fractions and identified the antiviral restriction factor tetherin (BST2/CD317) as a negative regulator of S-containing EV release. To extend these findings to a setting of vaccine-induced S expression, different cell lines and primary cells were treated in vitro with the Comirnaty mRNA vaccine. Both, cellular S expression and its detection in EV-enriched fractions varied substantially between cellular models. Finally, to assess the presence of circulating S-containing EVs during COVID-19 disease, EV-specific immunocapture was employed to analyze patient serum samples. Using this approach, EV-associated S was detected in patients with COVID-19, with its presence correlating with disease severity. Together, these findings demonstrate that coronavirus S can be released from cells in an EV-associated manner following in vitro mRNA vaccine treatment and during COVID-19. This highlights the potential relevance of S-EVs in viral pathogenesis in vivo.",
    "source": "biorxiv"
@@ -1948,58 +1998,6 @@
     "why": "Fungal vesicles are thought to carry molecules that affect how fungi interact with their hosts, so knowing how they are made may matter for understanding infection. The text does not show whether this pathway affects virulence or could be a drug target, so those links remain open."
    },
    "abstract": "Extracellular vesicles (EVs) are increasingly recognized as important mediators of fungal physiology and host-pathogen interactions, but the mechanisms governing their biogenesis remain poorly understood. Here, we combined time-course RNA sequencing with genome-wide genetic screening to define the regulatory network controlling EV production in the human fungal pathogen Cryptococcus neoformans. Transcriptomic analysis identified an EV-associated regulon enriched in genes involved in vesicular trafficking, cell wall remodeling, lipid metabolism, mitochondrial function and ion homeostasis. Our screen further identified diverse regulators of EV production, highlighting endosomal trafficking, mitochondrial metabolism and calcium homeostasis. Cell viability was only weakly associated with EV production, arguing against cell lysis as the primary mechanism of EV release. Genetic and pharmacological analyses established calcium-dependent calcineurin signalling as a major regulator of EV production. We identified the calcineurin target Had1 as a positive regulator of EV production and demonstrate that Had1 functions as a glycerol-3-phosphate phosphatase. Loss of HAD1 caused glycerol-3-phosphate accumulation and extensive remodeling of cellular phospholipids, accompanied by a marked reduction in EV production. Together, these findings identify a calcium-calcineurin-Had1 pathway linking intracellular signalling and lipid homeostasis to fungal EV biogenesis.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.23.768523",
-   "title": "Salmonella MgtC promotes polymyxin B resistance and systemic infection by activating LpxO-mediated lipid A hydroxylation",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768523v1",
-   "authors": [
-    "Choi, N.",
-    "Baek, S.",
-    "Choi, E.",
-    "Lee, E.-J."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.23.768523 v1",
-   "primary_category": "microbiology",
-   "date": "2026-11-28",
-   "summary": {
-    "ai": true,
-    "background": "- Lipid A: the fatty anchor of lipopolysaccharide, the outer coating of many Gram-negative bacteria.\n- Hydroxylation: adding an oxygen-containing group to a molecule; here, to a fatty chain of lipid A.\n- LpxO: the enzyme that performs this hydroxylation on the hexa-acylated form of lipid A.\n- MgtC: a Salmonella virulence factor needed for survival inside host cells.\n- Cationic antimicrobial peptides: positively charged host defense molecules; polymyxin B is an antibiotic peptide used as a test for this resistance.\n- Bacterial two-hybrid screen: a lab method that detects pairs of proteins that physically interact.\n- Mouse infection model: used to test whether a bacterial change affects virulence in a living animal.",
-    "difficulty": "research-level",
-    "one_liner": "MgtC, a Salmonella virulence factor, binds the lipid A hydroxylase LpxO and boosts its activity, and a single LpxO residue (Leu287) needed for that binding contributes to polymyxin B and serum resistance and to virulence in mice.",
-    "plain": "Salmonella bacteria coat themselves with a modified fat-like anchor (lipid A) in their outer membrane, which helps them survive attacks from the host's immune defenses. This paper looks at a protein called MgtC that appears to switch on one of the enzymes making that coat change, rather than changing how much of the enzyme is made. The authors found that MgtC binds to the enzyme LpxO and speeds up its chemical modification of the coat, and that altering one amino acid in LpxO weakens this link, making the bacteria more vulnerable to an antibiotic peptide, to human serum, and less harmful in mice.",
-    "why": "It suggests a way bacteria control enzyme activity after the enzymes are already made, which the authors note is less studied than control at the gene-expression level. The work may point toward new ways to weaken Salmonella's defenses, though the text does not discuss any such application."
-   },
-   "abstract": "The intracellular pathogen Salmonella Typhimurium modifies the lipid A moiety of lipopolysaccharide through various lipid A-modifying enzymes, thereby acquiring resistance to host cationic antimicrobial peptides during infection. While regulation of these enzymes at the transcription level has been extensively studied, however, regulation at the activity level remains poorly understood. Here, we show that the Salmonella virulence factor MgtC interacts with LpxO, an enzyme that hydroxylates the 3'-myristoyl chain of hexa-acylated lipid A, identified through bacterial two-hybrid screening for potential MgtC interaction partners. MgtC binding to LpxO promotes lipid A hydroxylation in a concentration-dependent manner, and the Leu287 residue in the C-terminal helix of LpxO is required for this interaction. Substitution of Leu287 with Ala reduces MgtC binding without affecting intrinsic hydroxylase activity, consequently impairing MgtC-enhanced lipid A hydroxylation. This substitution decreases resistance to both the antimicrobial peptide polymyxin B and human serum, and attenuates virulence in a mouse infection model. These findings suggest that Salmonella exploits MgtC to promote LpxO hydroxylation activity, thereby enhancing survival inside the host.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.26.768673",
-   "title": "Choanoflagellates discriminate among Pseudomonas aeruginosa alkylquinolones during pathogen response",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.768673v1",
-   "authors": [
-    "Gabriel, J. P.",
-    "McNairy, C.",
-    "Dayras, M.",
-    "Peng, C.-c.",
-    "Deng, V.",
-    "Meyer, F.-X.",
-    "Beemelmanns, C.",
-    "Woznica, A."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.26.768673 v1",
-   "primary_category": "microbiology",
-   "date": "2026-11-28",
-   "summary": {
-    "ai": true,
-    "background": "- Choanoflagellates: tiny free-living aquatic single-celled organisms; the closest living relatives of animals.\n- Pseudomonas aeruginosa: a common bacterium that can cause infections; it is a model pathogen here.\n- Alkylquinolones: small bacterial signaling/toxic molecules; HNQ is one of them.\n- Outer membrane vesicles: small bubbles shed from bacterial cell walls that can carry molecules to other cells.\n- ABC transporters: membrane proteins that move molecules across cell membranes; ABCG is one family.\n- Structure-activity studies: testing modified versions of a molecule to see which parts matter for its effect.",
-    "difficulty": "research-level",
-    "one_liner": "In the choanoflagellate Monosiga brevicollis, the bacterium Pseudomonas aeruginosa's alkylquinolone HNQ (2-nonyl-4-quinolone) reduces host viability, its potency depends on the side chain and quinolone core, it is enriched in outer membrane vesicles, and an ABCG transporter (MbABCG1) modulates sensitivity to it.",
-    "plain": "Single-celled water organisms called choanoflagellates are close living relatives of animals, so they can help show how defenses against germs first evolved. This study looked at how one such organism responds to a harmful bacterium, Pseudomonas aeruginosa, and found that a specific chemical the bacterium makes, HNQ, is enough to reduce the organism's survival. The organism also seems to tell HNQ apart from similar chemicals, and a particular transport protein helps set how sensitive it is.",
-    "why": "It offers a defined bacterial molecule for studying how a simple relative of animals recognizes a pathogen, which could inform the evolution of immune defense. The text does not establish links to human disease beyond noting that HNQ also reduced viability of human cells in the study."
-   },
-   "abstract": "Choanoflagellates are emerging models for studying host-pathogen interactions, and as the closest living relatives of animals, offer a window into the evolution of immune defense against bacteria. However, investigating mechanisms of pathogen recognition and response in choanoflagellates remains challenging in the absence of defined bacterial effectors. By studying the interaction between the pathogen Pseudomonas aeruginosa and the choanoflagellate Monosiga brevicollis, we identify alkylquinolone HNQ (2-nonyl-4-quinolone) as a potent effector that reduces host viability. Structure-activity studies reveal that both the nine-carbon side chain and the unmodified 4-quinolone core contribute to HNQ's potency. HNQ is enriched in outer membrane vesicles, suggesting a route for its delivery in aquatic environments. In addition, HNQ reduces the viability of diverse choanoflagellate species and human cells, indicating that its effector activity may extend across evolutionarily distant hosts. Notably, M. brevicollis distinguishes HNQ, a molecule produced primarily by P. aeruginosa, from closely related hydroxylated compounds and mounts a selective response involving MbABCG1, a novel ABCG transporter that modulates sensitivity to HNQ. Together, these findings identify HNQ as a broadly active P. aeruginosa effector and show that choanoflagellates distinguish among closely related metabolites produced by a pathogen, providing a foundation for understanding the molecular basis of pathogen recognition and response.",
    "source": "biorxiv"
   }
  ]

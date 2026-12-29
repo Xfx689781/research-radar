@@ -1,7 +1,77 @@
 {
  "slug": "cell-molecular-biology",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776146",
+   "title": "Enveloped delivery vehicles enable efficient genome editing of human pancreatic islets",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776146v1",
+   "authors": [
+    "Tikkakoski, S.",
+    "Ibrahim, H.",
+    "Montazeri, S.",
+    "Eurola, S.",
+    "Montaser, H.",
+    "Ryhanen, E.",
+    "Jalil, S.",
+    "Banerjee, R.",
+    "Hietanen, E.",
+    "Merz, S.",
+    "Keskinen, T. K.",
+    "Asumaa, N.",
+    "Pardo Dominguez, A.",
+    "Saarimaki-Vire, J.",
+    "Juutila, J.",
+    "Kuuluvainen, E.",
+    "Katajisto, P.",
+    "Hietakangas, V.",
+    "Wartiovaara, K.",
+    "Balboa, D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776146 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Genetic engineering of human stem cell-derived pancreatic islets (SC-islets) enables mechanistic studies of beta cell biology and disease, but conventional approaches require laborious modification of stem cells before differentiation.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Genetic engineering of human stem cell-derived pancreatic islets (SC-islets) enables mechanistic studies of beta cell biology and disease, but conventional approaches require laborious modification of stem cells before differentiation. Here, we used Enveloped Delivery Vehicles (EDVs) to deliver CRISPR-Cas9 directly into terminally differentiated islet cells. This allowed multiple genes to be targeted in parallel from a single differentiation batch, with high editing efficiency and minimal toxicity. In SC-islets, we generated functional knockouts of INS, NKX6-1 and the beta cell disallowed gene SLC16A1 and used adenine base editing to introduce hyperinsulinism variants in ABCC8 and KCNJ11 and to correct a diabetes-causing KCNJ11 variant. The same approach achieved near-complete ABCC8 editing in a human beta cell line and primary human islets, enabling functional validation within one week. EDVs thus offer a rapid, efficient and scalable route to engineering human islets, accelerating disease modelling and the study of islet biology.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.775909",
+   "title": "Sustained loss of regenerative competency in axolotl limbs following hedgehog signaling inhibition",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775909v1",
+   "authors": [
+    "Curtis, T. G.",
+    "Ailuri, R.",
+    "Singer-Freeman, E.",
+    "Barrett, J. E.",
+    "Speed, M. C.",
+    "Hussey, M. A.",
+    "Lang, J.",
+    "Miocevich, A.",
+    "Horb, M. E.",
+    "Currie, J. D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.775909 v1",
+   "primary_category": "developmental biology",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Regenerative competency varies across vertebrates, but these differences are difficult to compare across species with divergent phenotypic outcomes.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Regenerative competency varies across vertebrates, but these differences are difficult to compare across species with divergent phenotypic outcomes. To address this, we developed a tractable system for moving axolotls between regenerative and non-regenerative outcomes. Inhibiting hedgehog signaling with the Smoothened antagonist BMS-833923 during blastema formation produces cartilaginous spikes that closely resemble the regenerates of non-regenerative Xenopus froglets. Treating uninjured limbs weeks before amputation also produces spikes, revealing a hedgehog-dependent competency that is maintained prior to injury. The two types of spikes behave differently upon re-amputation: pre-injury spikes restore patterning after secondary amputation, whereas blastema-generated spikes show permanent and progressively worsening regenerative failure. Transcriptomic profiling identified a shared signature of reduced hedgehog target gene expression across pre-injury spikes, blastema-generated spikes, and failed spike re-amputations, along with paradigm-specific changes in lipid metabolism and extracellular matrix gene expression. The axolotl spike phenotype can be rescued by pre-injury or acute administration of Smoothened agonist (SAG), which durably restores regenerative competency. BMS-treated axolotl limbs therefore provide an intraspecies model for dissecting mechanisms that poise tissues for regenerative success.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.22.776169",
    "title": "Human embryonic and trophoblast stem cells possess distinct DNA replication stress responses",
@@ -17,12 +87,12 @@
    "primary_category": "developmental biology",
    "date": "2026-12-28",
    "summary": {
-    "one_liner": "Trophoblasts constitute the first lineage specified in developing embryos of placental mammals and are essential for fetal development and maternal health during pregnancy.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Trophoblasts constitute the first lineage specified in developing embryos of placental mammals and are essential for fetal development and maternal health during pregnancy.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Trophoblasts constitute the first lineage specified in developing embryos of placental mammals and are essential for fetal development and maternal health during pregnancy. Genomic instability (GIN) has emerged as a distinctive physiological feature of trophoblasts, yet its underlying molecular mechanisms and the functional consequences of excessive GIN remain unclear. Here, we show that human embryonic and trophoblast progenitors exhibit distinct DNA replication dynamics and responses to replication stress (RS). Human trophoblast stem cells (TSCs) license fewer replication origins and exhibit faster replication fork progression than induced pluripotent stem cells (iPSCs). TSCs also have a limited capacity to resume DNA synthesis following replication fork stalling. Inhibition of DNA replication induced greater accumulation of DNA double-strand breaks and a more pronounced DNA damage response in TSCs than in iPSCs and promoted an STB-like transcriptional program in TSCs. These findings suggest that lineage-specific DNA replication dynamics and stress responses influence genome maintenance and cell fate, with TSCs favoring differentiation under persistent RS.",
    "source": "biorxiv"
@@ -41,12 +111,12 @@
    "primary_category": "developmental biology",
    "date": "2026-12-28",
    "summary": {
-    "one_liner": "Mice are the most widely used mammalian model system to study human central nervous system (CNS) development.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Mice are the most widely used mammalian model system to study human central nervous system (CNS) development.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Mice are the most widely used mammalian model system to study human central nervous system (CNS) development. However, how well mice recapitulate the cellular and molecular processes, heterogeneity and dynamics of human CNS development remains incompletely characterized and quantified. Here, we integrate 13 single-cell/nucleus RNA sequencing (scRNA-seq) datasets, which cover early CNS development of both human and mouse, into an integrated atlas of 2.75 million cells. We align the early CNS developmental timelines of the two species, and find that cell type compositions and transcriptomic profiles of the two species are overall conserved. Interestingly, almost half of the differentially expressed genes between the two species also show strong dataset variations. With this variation controlled, we report 4,118 robust differentially expressed genes between human and mouse, which are enriched for housekeeping functions including proteasomal and mitochondrial components. We also find that the telencephalon is the most transcriptomically divergent region of the CNS between the two species. We project scRNA-seq data of neural organoids derived from human and mouse pluripotent stem cells (PSCs) onto the integrated atlas, and show that neural organoids recapitulate the species difference between human and mouse. Meanwhile, cells in human neural organoids also present different molecular signatures from their primary counterparts, which affect largely different gene programs from the species differences. Our study provides a framework for cross-species integration and analysis, and a reference for evaluating in vivo and in vitro models of human CNS development.",
    "source": "biorxiv"
@@ -1814,63 +1884,6 @@
     "why": "Lab-grown heart cells that match specific chambers could help model chamber-linked heart diseases and test drugs more precisely than mixed heart cell populations. The text does not describe clinical use, so any therapeutic relevance remains potential."
    },
    "abstract": "Second heart field (SHF) progenitors give rise to distinct populations of cardiomyocytes (CMs) in developing heart including right ventricular (rv) and atrial (a) CMs, but robust methods to generate these CM types from human pluripotent stem cells (hPSCs) are lacking. Here we differentiated hPSCs to SHF progenitors, rvCMs and aCMs identified by scRNA-seq transcriptome analysis in comparison to FHF-derived left ventricular (lv) CMs. The hPSC-CM single cell transcriptomes overlapped human fetal heart transcriptomes supporting the chamber-specific identity. The rvCMs strongly express the trabecular myocardium marker, NPPA, in contrast to the lvCMs which express HEY2, a compact myocardium marker. Functional studies demonstrated subtly different cardiac action potentials with a more prominent phase 1 repolarization in rvCMs and chamber-specific pharmacological responses. The gene expression pattern and functional properties suggest greater maturity of rvCMs relative to lvCMs. Overall, this study enables scalable access to chamber-specific hPSC-CMs for disease modeling and potential therapeutic applications.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.17.767348",
-   "title": "Niche contact during development programs hematopoietic stem cells",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.17.767348v1",
-   "authors": [
-    "Woodhead, N. M.",
-    "Agarwala, S.",
-    "Li, W.",
-    "Blaser, B. W.",
-    "Ou, J.",
-    "Calderon, R.",
-    "Espin-Palazon, R.",
-    "Campbell, C. A.",
-    "Tamplin, O. J."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.17.767348 v1",
-   "primary_category": "developmental biology",
-   "date": "2026-11-28",
-   "summary": {
-    "ai": true,
-    "background": "- Hematopoietic stem and progenitor cells (HSPCs): cells that produce all blood and immune cells.\n- Self-renewal: a stem cell dividing to make more stem cells rather than becoming specialized.\n- Fetal vs. adult HSPCs: fetal cells engraft better after transplant, so researchers want to make adult cells behave more like fetal ones.\n- Niche: the local tissue environment that supports and shapes stem cells. Here, the zebrafish caudal hematopoietic tissue (CHT) plays the role of the mammalian fetal liver.\n- Integrin alpha 4 (Itga4): a cell-surface adhesion protein that helps cells attach to the niche.\n- Myeloid-biased: tending to produce myeloid cells (such as neutrophils and macrophages) over other blood lineages.\n- Inflammatory signature: a pattern of gene activity typical of immune activation.",
-    "difficulty": "research-level",
-    "one_liner": "In zebrafish, blocking Itga4-dependent lodgment of hematopoietic stem and progenitor cells in the caudal hematopoietic tissue leaves them more immature, mitotic, myeloid-biased and inflammatory, with features persisting into adulthood.",
-    "plain": "Blood-forming stem cells in the embryo normally settle into a specific \"home\" tissue, and this paper asks what changes happen to them once they arrive there. The authors compared normal zebrafish stem cells that had settled in that home with mutant stem cells that, lacking the integrin Itga4 protein, could not settle and bypassed it. The mutant cells stayed younger in character, kept dividing more, leaned toward making myeloid (infection-fighting) cells, and carried an inflammatory signature.",
-    "why": "The work suggests that making contact with the right niche is part of what matures stem cells, which may matter for efforts to expand stem cells for transplantation. The text links the immature state to chronic inflammation and reduced stem cell function, but this is a suggestion from the authors' findings rather than something the summary shows directly in patients."
-   },
-   "abstract": "Fetal liver-derived hematopoietic stem and progenitor cells (HSPCs) have a higher capacity for self-renewal and reconstitution than bone marrow-derived HSPCs when transplanted into recipients. Therefore, stimulating self-renewal by reverting adult quiescent HSPCs to a fetal-like state could enable HSPC expansion for clinical applications. However, the gene regulatory networks and extrinsic signals involved in HSPC maturation that would need to be reversed are not well understood. Integrin alpha 4 (Itga4) has a conserved role for lodgment of HSPCs in the mammalian fetal liver, and the equivalent caudal hematopoietic tissue (CHT) in zebrafish. We hypothesized that comparison of wild-type HSPCs after lodgment in the CHT, and itga4 mutant HSPCs that had bypassed the CHT, would reveal programming changes that occur during niche contact and maturation. We found itga4 mutant HSPCs that did not lodge in the CHT are more immature, mitotic, myeloid-biased, and have an inflammatory signature. These features persisted into adulthood, suggesting that HSPCs kept in an immature state could result in chronic inflammation and reduced stem cell function.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.25.769250",
-   "title": "NAD(P)H-FLIM reveals spatial and temporal epithelial metabolic heterogeneity in live intestinal organoids",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769250v1",
-   "authors": [
-    "Zhou, H.",
-    "Okkelman, I. A.",
-    "Lei, L.",
-    "De Kinder, A.",
-    "Vereecke, L.",
-    "Lambrecht, B. N.",
-    "Jalink, K.",
-    "Dmitriev, R. I."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.25.769250 v1",
-   "primary_category": "cell biology",
-   "date": "2026-11-28",
-   "summary": {
-    "ai": true,
-    "background": "- Metabolism: how cells turn food into energy (ATP), the cell's energy currency.\n- NAD(P)H: a natural molecule central to energy reactions; it fluoresces, and its glow duration (lifetime) reveals its metabolic state.\n- FLIM (fluorescence lifetime imaging): a microscope method that maps how long fluorescence lasts at each point, without needing added dyes.\n- Organoids: small, self-organising 3D tissue models grown from stem cells.\n- Crypt-villus axis: the intestine's structure, with stem cells in crypts and mature absorptive cells (enterocytes) on finger-like villi.\n- Mitochondrial membrane potential (MMP): the electrical charge across mitochondrial membranes that drives ATP production.\n- Oligomycin: a drug that blocks ATP synthesis in mitochondria, used to test how much a cell relies on that pathway.\n- ROS: reactive oxygen species, chemically reactive byproducts of metabolism.",
-    "difficulty": "research-level",
-    "one_liner": "Live-imaging study using NAD(P)H fluorescence lifetime microscopy, with lineage markers and pharmacological perturbations, mapping cell-to-cell metabolic differences across the crypt-villus axis of mouse small intestinal organoids.",
-    "plain": "Cells in the gut lining do not all burn fuel in the same way, and this paper asks how to see those differences in living, three-dimensional mini-intestines grown in a lab dish. The authors used a light-based method that measures how long a natural fluorescent molecule (NAD(P)H) glows, without adding any dye. They found that mature absorptive cells (enterocytes) on the villus had the strongest signal and higher cell-level ATP, while stem-cell-rich crypt regions showed higher mitochondrial membrane potential and higher reactive oxygen species.",
-    "why": "It offers a label-free way to track metabolism inside living tissue over time, which could help future studies of gut regeneration and disease. The text describes these as measurements in organoids only, so how far the findings carry to whole intestines in animals or people is not established here."
-   },
-   "abstract": "Metabolism contributes globally to energy production at cell and tissue levels, but its cell-specific metabolic states also support tissue function and architecture. Conventionally used bulk metabolic flux assays however provide only the average readouts across cell populations, while fixed-sample and destructive spatial analysis methods result in endpoint. NAD(P)H fluorescence lifetime imaging microscopy (FLIM) enables label-free, spatially resolved imaging of the individual cells and their responses to metabolic perturbations, directly probing dynamics of catabolic and anabolic metabolic pathways. The application of FLIM methodology to the intact living three-dimensional tissues such as stem cell-derived organoids, linking the cellular NAD(P)H dynamics to cell identity and mitochondrial function remains challenging. Here, we combined NAD(P)H-FLIM with lineage reporters, fluorescent probes and pharmacological perturbations in live mouse small intestinal organoids. Optimised acquisition and guided differentiation revealed drastic effects of the culture growth medium and crypt-villus axis on the intercellular gradient of NAD(P)H and mitochondrial polarisation. Further, guided organoids differentiation and marker-based analyses identified enterocytes as the principal population with highest NAD(P)H intensity and long lifetimes. Enterocyte-confined high NAD(P)H correlated with higher cell-specific ATP, contrasting with higher crypt/stem cell niche-associated mitochondrial membrane potential (MMP) that persisted after apical efflux inhibition. Compared to the crypt-based cells, NAD(P)H in villus mitochondria-specific and high ATP enterocyte regions was also more sensitive to oligomycin, suggesting OxPhos as their main energy production mechanism. These findings indicate greater proton-gradient utilisation for ATP synthesis potentially contributing to the lower MMP in enterocytes, whereas higher ROS levels were revealed in crypt. Altogether, integrating epithelial lineage assignment with complementary detection of MMP, ROS and ATP provide better insight in interpretation of NAD(P)H-FLIM applied in a broader context of regional cell metabolic heterogeneity, supporting future epithelial dynamic metabolic studies visualizing intestinal regeneration and disease progression.",
    "source": "biorxiv"
   }
  ]

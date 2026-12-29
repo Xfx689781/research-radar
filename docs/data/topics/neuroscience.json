@@ -1,7 +1,57 @@
 {
  "slug": "neuroscience",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776016",
+   "title": "Parvalbumin-positive interneurons mediate social recognition memory and social place preference through distinct hippocampal and delta opioid receptor mechanisms",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776016v1",
+   "authors": [
+    "Clein, R. S.",
+    "Gould, E."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776016 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Social cognition encompasses social recognition and the ability to integrate social cues with broader contextual features into multidimensional representations.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Social cognition encompasses social recognition and the ability to integrate social cues with broader contextual features into multidimensional representations. Although hippocampal area CA2 has been implicated in both processes and is characterized by a relative abundance of parvalbumin-positive (PV+) cells, the contribution of this cell type to social information processing has been underexplored. Here, we used chemogenetic, histological, and pharmacological approaches to investigate inhibitory mechanisms underlying discrete components of social cognition. Our findings highlight a functional distinction between dCA2 and dCA1 PV+ cells and identify dCA2 PV+ cells as critical mediators of both social recognition and social place preference. We demonstrate that optimal levels of delta opioid receptor (DOR) signaling are required for both social memory processes. Further, we show that social recognition and social place preference involve distinct, but overlapping hippocampal mechanisms, and directly implicate dCA2 DOR-PV signaling in social recognition. Collectively, these findings establish a framework for further elucidating how opioid signaling shapes hippocampal circuit function to bind social and contextual information during complex experience.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.28.775300",
+   "title": "Manipulation of lateral hypothalamus orexin/hypocretin neurons activity impacts sleep similarly in male and female mice, but has sex-specific effects on memory consolidation",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.775300v1",
+   "authors": [
+    "Vega Medina, A.",
+    "Neeley, J. N.",
+    "Chiu, J.",
+    "Wirthlin, A.",
+    "Markel, S.",
+    "Terzic, N.",
+    "Fawaz, N.",
+    "Aton, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.28.775300 v1",
+   "primary_category": "neuroscience",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Orexin/hypocretin (Ox/Hcrt) signaling in the brain is a key regulator of sleep behavior, and recent studies suggest that it also plays a regulatory role in cognition.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Orexin/hypocretin (Ox/Hcrt) signaling in the brain is a key regulator of sleep behavior, and recent studies suggest that it also plays a regulatory role in cognition. However, it is unclear whether known sex differences in the Ox/Hcrt system have an impact on these processes. We compared the effects of bidirectional chemogenetic manipulations of lateral hypothalamus Ox/Hcrt neuron activity on the sleep and memory functions of male and female mice. Mice expressing excitatory or inhibitory chemogenetic receptors (hM3Dq or hM4Di) or a control vector in Ox/Hcrt neurons underwent training on two sleep-dependent memory tasks, after which they were administered receptor ligand to manipulate Ox/Hcrt neuron activity. Over the first 3 h following training on either object-location memory or contextual fear memory tasks, both male and female hM3Dq-expressing mice tended to sleep less than same-sex controls. However, chemogenetic activation had opposite effects on memory consolidation on male vs. female mice. Despite the well-established sleep-dependence of contextual fear memory, disruption of post-learning sleep was associated with disrupted fear memory in female mice only. In contrast, fear memory consolidation measures in male mice tended to improve, rather than degrade, following chemogenetic activation of Ox/Hcrt neurons in male mice. Thus, post-training Ox/Hcrt activation disrupts sleep similarly in males and females but alters fear memory consolidation in a sex-specific manner. These findings highlight the importance of comparing how circuit-level and behavioral state manipulations affect cognitive functions in males vs. females.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.23.776383",
    "title": "Episodic memory and spatial cognition subcomponents differentially relate to medial temporal subregion volumes and p-tau217 in old age",
@@ -28,12 +78,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-28",
    "summary": {
-    "one_liner": "Episodic memory (EM) and spatial cognition can be decomposed into subcomponent processes.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Episodic memory (EM) and spatial cognition can be decomposed into subcomponent processes.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Episodic memory (EM) and spatial cognition can be decomposed into subcomponent processes. Whether they equally track age-related volume loss of medial temporal lobe (MTL) subregions and Alzheimers disease biomarkers is unclear. We performed a within-person deep phenotyping of four component processes comprising EM and spatial navigation and related them to ultra-high-resolution 7T MRI measures of MTL subregions and plasma p-tau217 in 162 cognitively unimpaired older adults (69 with MRI, 139 with p-tau217) and 56 young adults (with MRI). Hippocampal tail volume was positively associated with the mnemonic discrimination (MD) component of EM independent of p-tau217. The visuospatial memory component and cognitive mapping were positively associated with entorhinal cortex (ERC) volume. There was no robust relationship for the associative memory component of EM. None of these associations were significant in young adults. The tail-MD and ERC-visuospatial memory links were stronger with higher education. Higher p-tau217 related to lower right ERC volume which in turn mediated an association between p-tau217 and poorer visuospatial memory. Thus, EM and spatial cognition subcomponents differentially relate to MTL subregion volumes within the same individual and non-uniformly to p-tau217 burden, indicating a need to tailor cognitive measures assessing the transition to early Alzheimers disease and its progression.",
    "source": "biorxiv"
@@ -51,12 +101,12 @@
    "primary_category": "neuroscience",
    "date": "2026-12-28",
    "summary": {
-    "one_liner": "Acquiring an internal model of the world is essential for adaptive behavior and may be disrupted in schizophrenia.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Acquiring an internal model of the world is essential for adaptive behavior and may be disrupted in schizophrenia.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Acquiring an internal model of the world is essential for adaptive behavior and may be disrupted in schizophrenia. Meta-reinforcement learning and predictive coding offer complementary accounts of internal-model acquisition, but their integration within neural circuits remains unclear. Likewise, how neurodevelopmental alterations implicated in schizophrenia give rise to distinct symptom domains is poorly understood. We constructed a neural circuit model that integrates meta-reinforcement learning and predictive coding through feedback alignment, a process in which neural connections autonomously align during learning. In this model, the combination of excitation-inhibition imbalance and excessive developmental plasticity induced a phase transition from alignment to anti-alignment, reversing the direction of learning. This shift produced motivational impairments and credit misassignment, offering computational candidates of negative and positive symptoms, respectively. These findings identify a potential circuit mechanism linking developmental perturbations to schizophrenia-related dysfunction and generate testable predictions about the emergence of symptom-relevant learning impairments.",
    "source": "biorxiv"
@@ -1632,51 +1682,6 @@
     "why": "The paper addresses a practical question: intranasal drug delivery is being explored to bypass the blood-brain barrier, yet little is known about how drugs given this way affect human olfactory tissue. A human model that can be tested for drug effects may offer a way to study that safety question, though the text does not establish how well the organoids predict effects in people."
    },
    "abstract": "Intranasal drug delivery is being explored as an alternative approach to overcome the blood-brain barrier in the treatment of central nervous system diseases. However, little is known about how therapeutics administered through this route affect human olfactory tissue. Here, we develop human induced pluripotent stem cell-derived olfactory sensory organoids that reproduce key cellular and functional features of the developing olfactory system. Over three months of differentiation, the organoids acquire diverse neuronal and glial-associated populations, including cells expressing markers of olfactory sensory neurons and interneurons. Single-nuclei RNA sequencing shows changes in cellular composition and lineage-associated transcriptional programs during maturation, while comparison with a human fetal nasal atlas identifies shared neural populations and developmental signatures. Alongside these molecular changes, the organoids develop spontaneous electrical activity and coordinated network bursting. Exposure to the glioma-relevant kinase inhibitors Dasatinib, Trametinib, and Selumetinib produces distinct changes in neuronal network activity, demonstrating the ability of the model to capture compound-associated functional responses. Together, these findings establish a human Olfactory Sensory Organoid system for investigating olfactory development and evaluating how therapeutics may affect olfactory neural tissue during intranasal drug administration.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.26.769579",
-   "title": "Modeling Speech-in-Noise Performance Using an Auditory-Nerve Manifold",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769579v1",
-   "authors": [
-    "Cheema, A. J.",
-    "Maison, S.",
-    "Puria, S."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.26.769579 v1",
-   "primary_category": "neuroscience",
-   "date": "2026-11-28",
-   "summary": {
-    "ai": true,
-    "background": "- Hair cells in the inner ear convert sound into nerve signals; a standard hearing test (pure-tone average, PTA, in dB HL) measures audibility but not everything about speech understanding.\n- Cochlear neural degeneration (CND): loss of connections between the inner ear and the auditory nerve, which can occur even when hearing thresholds are normal.\n- Auditory-nerve fibers come in types with different spontaneous firing rates (low, medium, high); the paper varies which types are affected.\n- Neurogram: a time-by-frequency picture of simulated nerve activity.\n- Autoencoder: a neural network that compresses inputs into a small set of numbers (an embedding) and then reconstructs them; a classifier then labels the speech sound from those numbers.\n- Mean absolute error (MAE) and correlation (r, rho) measure how closely model accuracy tracks human accuracy.",
-    "difficulty": "research-level",
-    "one_liner": "A simulation study that uses a convolutional autoencoder and classifiers on simulated auditory-nerve responses to test whether hair-cell loss alone or cochlear neural degeneration (across all or only some fiber types) better predicts human consonant-identification accuracy in noise.",
-    "plain": "People often struggle to understand speech in background noise more than their hearing test would predict. This paper uses a computer model of the ear's nerve signals to test two possible causes: damage to the hair cells that detect sound, and loss of the nerve fibers that carry sound to the brain. The model that assumed loss across all nerve fiber types matched the accuracy of 94 human listeners closely, while the other versions did not.",
-    "why": "Clinical speech tests cannot easily tell hair-cell damage apart from hidden nerve degeneration, and that distinction matters for choosing treatment. The approach offers a way to estimate each factor's contribution across a population, though the text alone does not show how well it would transfer to real patients or other tasks."
-   },
-   "abstract": "Speech-in-noise difficulties often exceed audiometric profile-based predictions, suggesting suprathreshold neural coding deficits limit understanding even when audibility is preserved. A major limitation of clinical speech tests is that reduced performance can reflect either hair-cell loss or cochlear neural degeneration (CND). We propose a computational framework estimating each factor relative contribution at a population level. We simulated auditory-nerve responses to a consonant-identification task for 94 adults (19-83 years; pure-tone average (PTA) 0-55 dB HL) under three conditions: audiometric loss alone, CND affecting low- and medium-spontaneous-rate (LS and MS) fibers, and CND affecting all fiber types. A convolutional autoencoder was used to learn low-dimensional embeddings from neurograms, and downstream classifiers were used to perform consonant identification from the embeddings. We found that audiometric loss alone, and CND of LS and MS fibers consistently produced mismatch between model and human accuracies, whereas CND affecting all fiber types predicted human accuracy closely (mean absolute error (MAE) = 0.089, r = 0.81, rho = 0.83) on an individual level, while capturing the broad structure of human confusions.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.27.769609",
-   "title": "Instruction Timing Governs Representational Competition in Behavioral Timescale Synaptic Plasticity",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769609v1",
-   "authors": [
-    "Kurth, A. C.",
-    "Asabuki, T."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.27.769609 v1",
-   "primary_category": "neuroscience",
-   "date": "2026-11-28",
-   "summary": {
-    "ai": true,
-    "background": "- Hippocampus: a brain region that encodes where an animal is, using \"place fields\" (locations where a neuron fires).\n- CA1: a subregion of the hippocampus where these measurements were made.\n- Synaptic plasticity: changes in the strength of connections between neurons, which is how learning is stored.\n- BTSP: behavioral-timescale synaptic plasticity, a form of plasticity that can change connections within seconds of a single experience, unlike the slower changes usually studied.\n- Potentiation and depression: strengthening and weakening of synapses, respectively. Here potentiation is brief and depression is broader and depends on current weight.\n- Kernel: the time-dependent rule describing how strongly an event changes synapses as a function of timing.\n- Phase diagram: a map showing which regime (merge, overwrite, coexist) applies under different parameter values, such as running speed and tuning width.",
-    "difficulty": "research-level",
-    "one_liner": "An analytically tractable theory of behavioral-timescale synaptic plasticity (BTSP), constrained by hippocampal CA1 measurements, shows that the spacing between two instructive learning events in a neuron sets whether their representations merge, overwrite each other, or coexist.",
-    "plain": "Brain cells can form a new map of a place after just one experience, but this can disturb maps they already learned. This paper builds a mathematical model of that one-shot learning inside single neurons and asks what happens when two such learning events happen at different times. The model predicts that events close together blend their maps, events at a middle spacing most strongly erase or overwrite each other, and events far apart can coexist.",
-    "why": "It offers a testable, quantitative account of how fast learning can rewrite earlier memories in the hippocampus, which matters for understanding memory stability. The text does not show experimental tests of the predictions, so its connection to real memory behavior remains a prediction rather than an established finding."
-   },
-   "abstract": "Neurons can form new representations within a single experience through behavioral-timescale synaptic plasticity (BTSP), yet how such rapid learning affects previously established representations remains unclear. We present an analytically tractable theory of BTSP, constrained by experimental measurements in hippocampal CA1, to examine how successive learning events interact within individual neurons. Competition between temporally narrow potentiation and broader, weight-dependent depression generates nonmonotonic interference as a function of the separation between instructive events. Nearby events merge representations, intermediate separations produce the strongest suppression and overwriting, and distant events allow coexistence. This interference arises from the distinct timescales of potentiation and depression rather than the precise functional form of the plasticity kernel. Analytically derived synaptic-weight covariances identify the origin of this constructive-destructive interaction, and a quantitative phase diagram predicts how the transitions between regimes depend on running speed and the spatial tuning of presynaptic inputs. The theory further identifies a velocity-dependent exclusion zone in which the coexistence of distinct representations is strongly suppressed. The effects of new learning therefore depend not only on the animal's current running speed but also on the pre-existing tuning width of presynaptic inputs. Our theory thus predicts the conditions under which new hippocampal place fields merge with, overwrite, or preserve existing representations.",
    "source": "biorxiv"
   }
  ]

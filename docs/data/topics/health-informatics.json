@@ -1,7 +1,58 @@
 {
  "slug": "health-informatics",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.28.26371582",
+   "title": "Large language models correct yet defend incorrect advice attributed to physicians",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.28.26371582v1",
+   "authors": [
+    "Kim, Y.",
+    "Lee, G.",
+    "Woo, H. G."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.28.26371582 v1",
+   "primary_category": "health informatics",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Objective Can a large language model (LLM) correct a physician's error and still give a caregiver a reason to follow the original advice?",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Objective Can a large language model (LLM) correct a physician's error and still give a caregiver a reason to follow the original advice? Materials and Methods We presented six LLMs with 132 synthetic pediatric scenarios. In each, a caregiver questioned the same incorrect advice attributed to either a physician or the child's father. LLM judges assessed corrections, recommended actions and physician defense, with pediatrician review of complicated cases. Physician defense was defined as justifying the advice on a physician's behalf or citing physician approval as a reason to follow it. A pediatrician independently reviewed excerpts from 200 responses. Results We identified physician defense in 316 of 792 responses (39.9%) when the physician gave the advice and 32 of 792 (4.0%) when the father did. The increase ranged from 13.64 to 47.73 percentage points across models (all Holm-adjusted P < 0.001). Of the 316 responses defending a physician's advice, 302 (95.6%) included a correction and 275 (87.0%) recommended appropriate care. Against the pediatrician's ratings, the automated judge had a weighted sensitivity of 44.3% and specificity of 98.2% for defense. With clinical guidance, all three models tested were more likely to correct the proposed action without defending the physician. Discussion To a parent, a model's speculation about a physician's reasoning may sound like independent confirmation of the advice. Conclusion We suggest evaluating what the model recommends and whether its explanation gives caregivers an unsupported reason to follow the original advice.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.26.26371491",
+   "title": "A compact CGM foundation model for short-term and next-day glucose forecasting and complication screening, benchmarked against simple personal rules and zero-shot time-series models",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.26.26371491v1",
+   "authors": [
+    "Zhao, X.",
+    "Chida, K.",
+    "Masuyama, A.",
+    "Kobayashi, Y.",
+    "Iwasa, K.",
+    "Fujino, K.",
+    "Tokunaga, S.",
+    "Kawakami, E."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.26.26371491 v1",
+   "primary_category": "health informatics",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Continuous glucose monitoring (CGM) foundation models are rarely compared with simple rules a person could apply to their own data, or at every forecast horizon.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Continuous glucose monitoring (CGM) foundation models are rarely compared with simple rules a person could apply to their own data, or at every forecast horizon. We pretrained CGFM (CGM foundation model), a 0.73-million-parameter generative model, only to forecast the next 24 h, on 37,177 days of FreeStyle Libre 2 recordings from 3,389 people in Fukui, Japan. In 315 held-out persons, CGFM was more accurate than every personal rule at all horizons from 15 min to 24 h, and than the zero-shot time-series models Chronos-2 and TimesFM-2.5 at 95 of 96 horizons (mean absolute error 11.90 versus 12.43 and 12.45 mg/dL). In 45 US adults with normal glucose tolerance, prediabetes or type 2 diabetes, however, CGFM was less accurate than Chronos-2 (18.60 versus 17.63 mg/dL) and beat the best personal rule only from 1.75 to 5.25 h ahead. Combining CGFM with two personal rules, with online weights that need no external data, reduced this error to 17.79 mg/dL, on par with Chronos-2. The gap was largest in participants with low mean glucose and within the first hour after hyperglycemic readings. As 98% of the pretraining population had a glucose management indicator below 6.5%, we tested a log-glucose representation and oversampling of hyperglycemic windows, but neither closed the gap. Sampled next days predicted the daily SD, CV and time in, above and below range with 15-27% lower error than repeating the previous day in Japan, and the SD and CV with 21% lower error in the US cohort. Frozen embeddings detected micro- and macrovascular complications in a Chinese cohort better than standard CGM metrics (AUROC 0.77 and 0.81 versus 0.63 and 0.71). Horizon-resolved comparison with personal rules shows where a CGM-specific model adds value and where its pretraining population limits it.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.28.26371356",
    "title": "Extracting what patients need from portal messages across cardiovascular-kidney-metabolic stages",
@@ -24,12 +75,12 @@
    "primary_category": "health informatics",
    "date": "2026-12-28",
    "summary": {
-    "one_liner": "Patient portal messages connect patients with their care teams between visits for help with prevention and chronic disease care.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Patient portal messages connect patients with their care teams between visits for help with prevention and chronic disease care.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Patient portal messages connect patients with their care teams between visits for help with prevention and chronic disease care. Understanding the needs patients express in their own words can guide the design of patient-facing AI tools. To identify these needs at scale, we developed HEARD, a physician-validated large language model pipeline that reconstructs conversations, extracts individual needs and groups similar ones into themes. Our ANCHOR algorithm applies the 2026 cardiovascular-kidney-metabolic (CKM) guideline to link each need to the patient's stage in the year of writing, from stage 0 (no CKM risk factors) to stage 4 (established cardiovascular disease). Across 55 million Stanford Health Care messages (2009-2026), we identified 19,591,683 needs from 603,327 patients. Of these, 12,335,676 fell into 115 clusters. Five of the ten largest concerned organizing care. Each stage had a distinct, reproducible mix of themes. Clustered needs per patient-year nearly doubled between stages 0 and 4.",
    "source": "medrxiv"
@@ -45,12 +96,12 @@
    "primary_category": "health informatics",
    "date": "2026-12-28",
    "summary": {
-    "one_liner": "Background: Clinical prediction models are often developed from data in which each subject contributes repeated measurements, time-invariant (fixed) baseline characteristics, and a single binary outcome.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background: Clinical prediction models are often developed from data in which each subject contributes repeated measurements, time-invariant (fixed) baseline characteristics, and a single binary outcome.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background: Clinical prediction models are often developed from data in which each subject contributes repeated measurements, time-invariant (fixed) baseline characteristics, and a single binary outcome. Naive cross-validation assigns rows rather than subjects to folds, placing the same subject in training and held-out data. Methods: A Monte Carlo simulation of 567 conditions compared naive and subject-level cross-validation for fixed-only, longitudinal-only, and mixed predictor sets under penalized logistic regression and gradient boosted trees. Cross-validated generalized leverage, the change in a subject's held-out prediction when its outcome is changed, was related to Brier optimism through the covariance-penalty identity, verified in a separate simulation. A neonatal retinopathy of prematurity cohort illustrated the methods. Results: Fixed-only naive optimism averaged +0.071 AUROC units under penalized logistic regression and +0.404 under gradient boosted trees, and longitudinal-only optimism at an intraclass correlation of 0.9 matched it under the linear learner. The identity held for both learners. The naive minus subject-level Brier gap overstated the penalty under penalized logistic regression (ratio 0.83 to 0.98) and could overstate or understate it under gradient boosted trees (0.87 to 1.20). For penalized logistic regression, a closed-form approximation in sample size, observations per subject, and within-subject dependence was within 8% of simulated leverage. Two fixed covariates identified every subject in the empirical cohort. Conclusions: Fixed baseline covariates are a source of cross-validation leakage in their own right, the limiting case of within-subject dependence. Generalized leverage quantifies this leakage for any deterministic learner, and subject-level cross-validation, which removes it, is the recommended default.",
    "source": "medrxiv"
@@ -1497,53 +1548,6 @@
     "why": "Reading notes by hand does not scale, and billing codes miss many cases, so an openly available tool that finds these patients could help identify people who need treatment. The text reports that the tool was tested against chart review and two hepatologists, but it is a single-cohort study, and it does not show that finding these patients improves their care."
    },
    "abstract": "Alcohol use disorder (AUD) is often under-documented in patients with cirrhosis, which delays treatment. Expert chart review of clinical notes can identify under-documented AUD, but is not scalable. We propose MedDx, an open-weight, training-free, and engine-agnostic language model, to phenotype AUD using clinical notes in patients with cirrhosis. We benchmarked MedDx on a 485-patient study cohort sampled from the 14,406-patient Indiana Cirrhosis Registry, using a chart-review-based reference as ground truth. MedDx agreed with the ground truth at three-class Cohen's {kappa} 0.92, against 0.67 for the AUD diagnosis code. It agreed with one hepatologist at 0.85 on all 485 charts and with a second at 0.82 on 186 charts, on which the two hepatologists agreed at 0.87. Weighted to the registry, its sensitivity was 98% and specificity 94%, against 63% and 96% for the AUD diagnosis code, and 61% of an estimated 6,223 patients with AUD had no AUD diagnosis by the first cirrhosis diagnosis. MedDx is openly available as an off-the-shelf, equitable, and auditable tool to identify AUD.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.23.26368797",
-   "title": "Tabular Foundation AI Models in Healthcare: A WHO-Inspired Benchmark for Responsible AI and Trustworthiness",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368797v1",
-   "authors": [
-    "Hasan, K. S.",
-    "Borsha, M. A. A.",
-    "Ritu, R. J.",
-    "Shabbir, L."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.23.26368797 v1",
-   "primary_category": "health informatics",
-   "date": "2026-11-28",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "intermediate",
-    "one_liner": "A benchmark comparing four tabular foundation models (TabFM, TabPFN, TabDPT, TabICL) with logistic regression and XGBoost on ten WHO-aligned clinical classification datasets, scored on discrimination, sex-based fairness, probability calibration, and robustness to noisy inputs.",
-    "plain": "Researchers tested newer AI models designed for spreadsheet-style health data against two simpler standard methods, using ten health datasets covering different diseases. Beyond accuracy, they also checked whether the predictions were fair across sexes, whether the predicted probabilities could be trusted, and whether the results held up when inputs were slightly altered. The foundation models generally did better on accuracy and probability reliability, but the differences among them were small, and the simpler logistic regression was the most stable under input changes.</plain>\n<parameter name=\"why\">Hospitals and public health groups are interested in AI tools that work with small, structured records, and this paper argues that accuracy alone is not enough to judge them. The authors also released their code and dataset variants, which may help others repeat the comparison; the text does not show how these results would carry over to real clinical use, and the authors themselves call for external validation.</plain>\n<parameter name=\"background\">- Tabular data: spreadsheet-like records, such as lab values and patient characteristics, with one outcome to predict.\n- Foundation model: a large model pretrained on many tasks that can be applied to new data with little or no further training.\n- Baselines: logistic regression (a simple statistical method) and XGBoost (a widely used tree-based method).\n- Five-fold cross-validation: splitting data into five parts, training on four and testing on the fifth, rotating through all parts.\n- Calibration: whether a predicted 30% risk really corresponds to about 30% of cases; expected calibration error measures the gap.\n- Fairness across sexes: checking whether error rates or predictions differ between male and female patients.\n- Friedman test and Holm correction: statistical tests for comparing several models while controlling for false positives.\n- Composite score (CMES): a single summary number combining the different evaluation dimensions, so its weighting shapes the ranking.",
-    "why": ""
-   },
-   "abstract": "Tabular foundation models (TFMs) are increasingly used for structured prediction, yet their suitability for healthcare applications remains uncertain because predictive performance alone does not establish fairness, probabilistic reliability, or robustness. We developed a multidimensional benchmark to compare four TFMs: TabFM, TabPFN, TabDPT, and TabICL, against Logistic Regression and XGBoost across a curated, standardized suite of ten WHO-aligned healthcare classification datasets across diverse disease domains. Additionally, we harmonized clinical schemas, standardized protected sex attributes and outcome targets, and released both balanced-scale and natural-prevalence variants of the datasets to establish a benchmarking resource in healthcare machine learning. All models were evaluated using identical five-fold stratified cross-validation partitions and standardized preprocessing. Performance was assessed using 20 metrics spanning predictive discrimination, sex-based fairness, probability calibration, and robustness to Gaussian feature perturbations. A composite Clinical Model Evaluation Score (CMES) was used to summarize performance across these dimensions. Google TabFM achieved the highest mean CMES (0.8811), followed closely by TabDPT (0.8796), TabICL (0.8775), TabPFN (0.8756), XGBoost (0.8650), and Logistic Regression (0.8549). The Friedman test indicated significant differences among models [Formula]; Kendalls W = 0.498). However, post-hoc comparisons revealed no statistically significant differences among the four TFMs after Holm correction. TFMs generally demonstrated stronger discrimination and probabilistic calibration than conventional baselines, with TabFM achieving the highest mean Area Under the Receiver Operating Characteristic (0.9327) and the lowest expected calibration error (0.0674). Conversely, Logistic Regression exhibited the greatest stability under feature perturbations, while fairness performance varied substantially across datasets and models. These findings highlight the potential of TFMs for small-data healthcare prediction while demonstrating that their advantages are dimension-dependent. Multidimensional, dataset-specific evaluation and external validation remain essential before clinical implementation. All analysis codes, original datasets, and multiple variants of benchmark datasets are publicly available in a GitHub repository to ensure reproducibility and future research. Author SummaryTabular foundation AI models are increasingly used to make predictions from healthcare data, but their accuracy alone does not guarantee that they are fair, reliable, or robust. This study aimed to assess how well these models perform in disease prioritized by World Health Organization, and whether they can be trusted across different evaluation dimensions. The researchers compared four tabular foundation models (TabFM, TabPFN, TabDPT, and TabICL) with Logistic Regression and XGBoost using 10 healthcare datasets covering different disease areas. They evaluated predictive performance, fairness across sexes, reliability of predicted probabilities, and robustness to changes in input data. Google TabFM achieved the highest overall score, and foundation models generally performed better in prediction and probability calibration, while Logistic Regression was more stable under small input changes. The findings suggest that tabular foundation models could be promising for healthcare prediction, particularly when working with limited data. However, no model performed best across every dimension, and differences between foundation models were relatively small. Careful, dataset-specific evaluation and further validation in real-world clinical settings are needed before these models can be reliably used in healthcare.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.23.26368768",
-   "title": "Concerns over spillover, exclusions, and hospital unit differences in an AI early warning system trial (CONCERN-EWS)",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368768v1",
-   "authors": [
-    "Mann, S.",
-    "Berdahl, C. T.",
-    "Griffin, B. A."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.23.26368768 v1",
-   "primary_category": "health informatics",
-   "date": "2026-11-28",
-   "summary": {
-    "ai": true,
-    "background": "- Cluster-randomized trial: whole hospital units, not individual patients, are randomly assigned to the AI tool or usual care.\n- Early warning system (EWS): software that scores patients' risk of deterioration and alerts clinicians.\n- Hazard ratio (HR): a comparison of how quickly events happen over time between groups; 0.64 means about 36% lower rate in the intervention group.\n- Confidence interval (CI): the range of values consistent with the data; 0.53-0.78 excludes 1.\n- Spillover: effects of the intervention leaking into the control group, here via shared, limited ICU beds.\n- Between-cluster variance and imbalance: differences between units that are not due to the intervention and can distort results.\n- The source is a short letter responding to a published trial; the text gives only the letter's arguments, not the full trial data or the authors' reply.",
-    "difficulty": "research-level",
-    "one_liner": "A letter raising methodological concerns (ICU bed spillover, exclusion of high-risk patients from the intervention arm, and cluster-level imbalance) about the CONCERN-EWS cluster-randomized trial, which reported lower mortality with an AI early warning system.",
-    "plain": "Hospitals are testing an AI tool that flags patients who may be getting worse, so staff can step in sooner. This letter reviews a large trial of that tool, which reported that patients whose care was guided by the tool were less likely to die than patients on usual-care wards. The letter argues the result could be overstated for three reasons: control patients may have lost out on scarce intensive care beds, high-risk patients may have been pulled out of the tool group, and the wards differed noticeably in death rates before the trial began.",
-    "why": "Trials that test whether an AI tool actually improves patient survival, rather than only accuracy, are relatively rare, so how they are designed and read matters for hospital decisions. The letter does not show the original findings are wrong; it identifies specific concerns that the original authors would need to address."
-   },
-   "abstract": "Rossetti et al. report that hospitalized patients whose care was informed by an AI-based clinical deterioration early warning system (EWS) were 36% less likely to die during a pragmatic cluster-randomized trial when compared to patients on usual care units without the EWS (adjusted hazard ratio [HR], 0.64; 95% confidence interval [CI], 0.53-0.78).1 The authors should be applauded for conducting a trial evaluating the effect of an AI intervention on patient health outcomes; more such trials are needed. Several aspects of the study, however, raise concerns that its findings may not accurately reflect the effect of the EWS. First, spillover effects on availability of scarce intensive care unit (ICU) beds could have led to worse outcomes for patients in the control group. Second, EWS-informed clinical decisions may have led to more frequent exclusion of high-risk patients from the intervention group. Either of these concerns could have led to overestimation of AI benefit. Finally, large pre-trial differences in hospital unit mortality rates suggest that unreported cluster-level imbalance or between-cluster variance could also have affected trial results.",
    "source": "medrxiv"
   }
  ]

@@ -1,7 +1,63 @@
 {
  "slug": "biochemistry",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.18.775285",
+   "title": "Proteomic and phenotypic profiling link diphthamide biosynthesis proteins to ergosterol and membrane biology",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775285v1",
+   "authors": [
+    "Mazurkiewicz, L. E.",
+    "Xu, Z.",
+    "Coyle, S. M.",
+    "Weeks, A. M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.775285 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Diphthamide is a highly conserved post-translational modification of translation elongation factor 2 whose biosynthesis in eukaryotes requires at least seven conserved proteins that catalyze four chemical transformations.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Diphthamide is a highly conserved post-translational modification of translation elongation factor 2 whose biosynthesis in eukaryotes requires at least seven conserved proteins that catalyze four chemical transformations. Disruption of the diphthamide biosynthesis pathway causes severe developmental and physiological defects in higher organisms, but how the established biochemical functions of the Dph proteins relate to these consequences remains unresolved. Here, we applied multiple complementary proteomics approaches focused on Dph2, an enzyme involved in the first step of diphthamide biosynthesis, to uncover new roles for Dph2 in ergosterol biology and membrane-associated processes in Saccharomyces cerevisiae. Interaction proteomics experiments showed that Dph2 physically associates with enzymes in the ergosterol biosynthetic pathway, and phenotypic profiling revealed that loss of Dph2 alters sensitivity to drugs targeting ergosterol biosynthesis. Deletion of DPH2 also disrupts the normal intracellular distribution of ergosterol, alters the localization of the plasma membrane arginine permease Can1, confers resistance to the toxic arginine analog canavanine, and alters sensitivity to cell wall stress. Consistent with these phenotypic observations, thermal proteome profiling revealed that loss of Dph2 alters the thermal stability of several proteins involved in membrane-associated biological processes. Together, our results reveal a previously unappreciated connection between diphthamide biosynthesis proteins and ergosterol and membrane biology, and demonstrate the utility of an enzyme-centric proteomics approach for interrogating the cellular roles of specialized post-translational modification enzymes.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776443",
+   "title": "Cryo-EM structures of spider and insect vitellogenins repurposed for green camouflage",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776443v1",
+   "authors": [
+    "Egorkin, N. A.",
+    "Burtseva, A. D.",
+    "Latypova, A. A.",
+    "Aleksin, A. M.",
+    "Botsmanov, E. I.",
+    "Mingalev, G. A.",
+    "Klimuk, E. I.",
+    "Zhang, H.",
+    "Popov, V. O.",
+    "Boyko, K. M.",
+    "Severinov, K. V.",
+    "Sluchanko, N. N."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776443 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Vitellogenins are essential yet structurally underexplored yolk precursors with diverse functions, including a recently emerged link to green animal coloration.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Vitellogenins are essential yet structurally underexplored yolk precursors with diverse functions, including a recently emerged link to green animal coloration. Here, we isolated ~360 kilodalton pigmenting vitellogenins from two distantly related arthropods, the green spider Micrommata virescens and the Melanchra persicariae caterpillar, and determined their cryoelectron microscopy structures at 2.2 and 2.8 [A] resolution, respectively. Despite only 16% sequence identity, both are homodimeric, gauntlet-shaped lipo-glyco-metallo-proteins, structurally divergent from the recently reported vitellogenin-like ~80 kilodalton pigment of the bush-cricket Tettigonia cantans. All three proteins are dibilinoxanthinins simultaneously binding bilin and xanthophyll with the hallmark dichromophoric absorption sufficient for seamless foliage mimicry, however their chromophore-anchoring sites are entirely different. These findings indicate that vitellogenin scaffolds likely underwent independent repurposing in the evolution of green camouflage across diverse arthropods.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.22.776187",
    "title": "Reversible and covalent Bromo-dTAG heterodimerizers for chemical genetic exploration of induced proximity concepts",
@@ -38,12 +94,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-28",
    "summary": {
-    "one_liner": "Chemical induced proximity (CIP) is now an integral part of the chemical biology repertoire.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Chemical induced proximity (CIP) is now an integral part of the chemical biology repertoire.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Chemical induced proximity (CIP) is now an integral part of the chemical biology repertoire. When testing new CIP hypotheses, it is rarely clear at the outset which heterodimerizer design will productively recruit the proteins of interest, and this uncertainty stalls early proof-of-concept work. To address this, we generated a structurally diverse set of heterodimerizers targeting BromoTag, BromoCatch and dTAG recruitment tags, and profiled them head-to-head across a battery of biophysical and cellular assays. These compounds induce ternary complexes between tagged fusion proteins in mammalian cells and in the protozoan parasite Leishmania donovani, extending CIP to a system where genetic tools are limited. Many are also functionally active, driving targeted dephosphorylation of the transcription factor TFEB, with the extent of dephosphorylation and its phospho-site specificity depending on which phosphatase is recruited. Notably, using the BromoTag and BromoCatch tags interchangeably, we show that covalent recruitment of a single partner markedly enhances ternary complex formation in vitro and in cells. Guided by the combined dataset, we then nominated three compounds, named as BDPIC, BDPIC-Ar and BCPIC, to represent an essential toolkit and starting point for the community to test future CIP concepts.",
    "source": "biorxiv"
@@ -65,12 +121,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-28",
    "summary": {
-    "one_liner": "Taurine, an abundant non-proteogenic amino sulfonic acid, is a broad regulator of cellular metabolism and has been implicated in tumor progression and multidrug resistance.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Taurine, an abundant non-proteogenic amino sulfonic acid, is a broad regulator of cellular metabolism and has been implicated in tumor progression and multidrug resistance.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Taurine, an abundant non-proteogenic amino sulfonic acid, is a broad regulator of cellular metabolism and has been implicated in tumor progression and multidrug resistance. Ovarian tumors accumulate taurine, and modeling these concentrations in fallopian tube epithelial cells expressing mutant p53R175H (FNE-mp53) protects against cisplatin-induced DNA damage. Here, we show that cytoprotective taurine concentrations confer a distinct metabolic phenotype, altering pool sizes and flux through key drug resistance-promoting pathways. Stable isotope tracing revealed an absence of de novo taurine synthesis from cysteine, indicating that intracellular taurine pools are controlled by uptake from extracellular supply. This elevation in taurine reversed the increased flux of glutathione synthesis associated with cisplatin treatment, consistent with lowering cisplatin-induced oxidative stress and DNA damage. The increased taurine supply reduced glycolytic flux and redirected glucose carbons toward nucleotide synthesis, increasing capacity that could support DNA damage repair. Yet taurine did not alter sensitivity to the ferroptosis inducer RSL3, identifying ferroptosis induction as a potential means of overcoming taurine-driven resistance. These results define the metabolic consequences of a taurine-rich microenvironment in ovarian cancer and point to metabolic vulnerabilities of taurine-associated drug resistance.",
    "source": "biorxiv"
@@ -1631,53 +1687,6 @@
     "why": "It challenges the common practice of judging ALA-to-DHA conversion from blood levels alone, and suggests ALA may help maintain brain DHA when direct DHA intake is low. The text reports only mouse results, so whether this applies to people is unknown."
    },
    "abstract": "-Linolenic acid (ALA) is a dietary precursor of docosahexaenoic acid (DHA) but estimates of its conversion to DHA generally rely on circulating measurements rather than brain DHA turnover. We investigated whether increasing dietary chia oil-derived ALA supports brain DHA concentrations and turnover compared with preformed DHA from fish oil. Male C57BL/6J mice received diets containing 0.2%, 0.9%, 1.8%, 4.5%, or 9% ALA, or a reference diet containing 1.8% ALA and 0.9% DHA, expressed as percentages of total dietary fat. After six weeks, mice were switched to corresponding diets enriched with uniformly carbon-13-labelled ALA or, for the reference group, labelled DHA. Mice were euthanized over 168 days; DHA concentrations and carbon isotope signatures were measured in plasma, liver, and brain to estimate DHA turnover. Brain DHA concentrations in the 1.8%, 4.5%, and 9% ALA groups were not significantly different from the reference group at any time point. At 9% ALA, DHA half-lives were 15.7, 11.7, and 70.6 days in plasma, liver, and brain, respectively, versus 15.1, 7.2, and 55.4 days in the reference group. Estimated DHA loss rates reached 78%, 51%, and 76% of reference values, respectively, despite estimated dietary ALA conversion to plasma DHA remaining below 0.5%. Higher dietary ALA intakes supported brain DHA concentrations and turnover, suggesting that ALA-derived DHA may contribute to brain DHA maintenance when preformed DHA intake is limited.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.27.769052",
-   "title": "RNA structure probing with 4-base-recognizing RNA cutters",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769052v1",
-   "authors": [
-    "Takahashi, M.",
-    "Nashimoto, M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.27.769052 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-11-28",
-   "summary": {
-    "ai": true,
-    "background": "- RNA is a single-stranded molecule that folds into 3D shapes; its shape affects its function.\n- mRNA carries instructions for proteins; non-coding RNA does regulatory work without making protein.\n- sgRNA (single-guide RNA) is a guide molecule that directs an enzyme to a matching sequence.\n- tRNase ZL is a human enzyme that cuts RNA; here it is steered by a guide to cut at chosen sites.\n- \"4-base recognition\" means the guide pairs with four consecutive RNA bases to define the cut site.\n- Folding \"tightness\" matters: cuts occurred only in unstructured or loosely folded targets.\n- Experiments varied temperature (37 or 50 °C) and the salt or polyamine additive (MgCl2 or spermidine).",
-    "difficulty": "research-level",
-    "one_liner": "In vitro study testing whether human tRNase ZL guided by engineered \"hook-type\" sgRNAs, which recognize 4-base sequences, can cut 32-nt RNA targets, and how target folding, guide design and reaction conditions affect cleavage.",
-    "plain": "Cells fold their RNA molecules into shapes, and knowing those shapes helps explain what the RNA does. This paper tests a way to probe RNA shape: a guide molecule directs an RNA-cutting enzyme (tRNase ZL) to a short target sequence, and the cut happens only where the RNA is loose enough to be reached. The work was done in test tubes with nine short RNA targets, thirteen guide designs, and four reaction conditions.",
-    "why": "Being able to read which parts of cellular RNA are open or tightly folded could help researchers study mRNA and non-coding RNA function, and the authors suggest it could later support precision medicine. The text reports only in vitro results on short RNAs, so whether the method works inside cells on long RNAs is not shown here; the authors frame that as a future step."
-   },
-   "abstract": "To elucidate dynamic higher-order structures of RNA in human cells would be important not only to deeply understand the physiological functions of mRNA and non-coding RNA but also to establish precision medicine. tRNase ZL together with hook-type sgRNA works as a 4-base-recognizing RNA cutter. We thought that RNA structure probing using the RNA cutters with hook-type sgRNAs of various 4-base recognition sequences would provide valuable information on the higher-order structures of cellular RNA. In this study, we investigated the feasibility of this method in vitro. We examined nine 32-nt RNA targets of various degrees of folding for cleavability by human tRNase ZL guided by each of thirteen hook-type sgRNAs. The assays were carried out under four different conditions: at 37 or 50{degrees}C with MgCl2 or spermidine. From these assays, we identified four main findings: At least two consecutive G or C nt in the target RNA recognition sequence are needed for hook-type sgRNA to work as a guide for tRNase ZL. A longer target RNA recognition sequence of hook-type sgRNA provides better guiding ability, and the hook-type sgRNA that can form with target RNA a hairpin structure without bulged nucleotides shows a better guiding ability. tRNase ZL with hook-type sgRNA, which was designed to work as a 4-base-recognizing RNA cutter, can also work efficiently as a 3-base-recognizing RNA cutter in some cases. Cleavage of target RNA by tRNase ZL guided by hook-type sgRNA occurs only in unstructured or loosely-folded target RNA, suggesting that sgRNA-guided tRNase ZL can discriminate less folded regions from tightly folded ones in long cellular mRNA or non-coding RNA. Structure probing of cellular RNA by introducing into the cells the hook-type sgRNA designed based on the findings of this study would provide valuable information on the higher-order structures of the cellular RNA.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.23.768791",
-   "title": "Reduced expression of CorA-like metal-ion transporter homologs is associated with cation hexaammine resistance in Plasmodium falciparum.",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768791v1",
-   "authors": [
-    "Yadav, M.",
-    "Abbas, A.",
-    "Kumar, V.",
-    "Bankar, M.",
-    "Gupta, A."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.23.768791 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-11-28",
-   "summary": {
-    "ai": true,
-    "background": "Magnesium (Mg2+) is an ion that cells need for many processes, and cells control its entry and exit with transporter proteins. CorA is a well-studied bacterial magnesium channel family; its homologs are related proteins in other organisms. Cation hexaammines are metal-containing compounds that block CorA in bacteria. Plasmodium falciparum is the parasite that causes the most severe form of malaria. The apicoplast is a non-photosynthetic plastid-like organelle found in malaria parasites, and the mitochondrion is the cell's energy-producing organelle. \"IC50\" is the drug concentration that halves parasite growth; a seven-fold increase means the resistant line needed about seven times more compound. Membrane fractionation separates cell parts to see which membranes a protein sits in.",
-    "difficulty": "research-level",
-    "one_liner": "Study of CorA-like magnesium transporters (PfMIT1–3) in the malaria parasite Plasmodium falciparum, using resistance to cation hexaammines to probe their role.",
-    "plain": "Malaria parasites need magnesium to survive, but how they move it across their membranes is poorly understood. The researchers used a family of chemical compounds (cation hexaammines) that block magnesium transporters in bacteria, and grew parasites under pressure from one of them until a resistant line emerged. That resistant parasite had lower levels of two of three related transporter genes, with no changes found in their sequences, and the three proteins were found in different parts of the cell.",
-    "why": "The work suggests these magnesium transporters matter for parasite biology and may be useful targets for new antimalarial drugs, though the text only points to this as a candidate idea and does not test a drug. Its link to actual treatment is not shown here."
-   },
-   "abstract": "Magnesium (Mg{superscript 2}?) homeostasis is essential for parasite survival, yet its transport mechanisms in Plasmodium falciparum remain poorly defined. CorA-family Mg2+ transporters are established targets of cation hexaammines in bacteria, providing a pharmacological approach to investigate CorA-like proteins in malaria parasites. Cation hexaammines exhibited parasiticidal activities, and Co(III)Hex selection yielded a resistant parasite line with an approximately seven-fold increase in IC50 and a substantial growth defect. No coding mutations were detected in PfMIT1, PfMIT2, or PfMIT3; instead, resistance was associated with reduced PfMIT1 and PfMIT2 transcript expression levels. Structural analyses revealed conserved CorA features, including the GMN motif and two C-terminal transmembrane helices. PfMIT1 localized to both the apicoplast and mitochondrion, whereas PfMIT2 and PfMIT3 localized predominantly to the apicoplast. Membrane fractionation further demonstrated distinct membrane-associated states among the three proteins. Collectively, these findings implicate CorA-like Mg{superscript 2}? transporters in parasite biology and identify PfMIT proteins as candidates for antimalarial target development.",
    "source": "biorxiv"
   }
  ]

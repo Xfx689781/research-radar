@@ -1,7 +1,86 @@
 {
  "slug": "infectious-diseases",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.23.26371378",
+   "title": "In-depth longitudinal profiling of systemic and mucosal immune responses to SARS-CoV-2 infection and vaccination",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371378v1",
+   "authors": [
+    "Abbad, A.",
+    "Gleason, C.",
+    "Lerman, B.",
+    "Yellin, T.",
+    "Ehrenhaus, J.",
+    "Fried, M.",
+    "van Kesteren, M.",
+    "Mischka, J.",
+    "Kang, H.-M.",
+    "Monahan, B.",
+    "Bhavsar, D.",
+    "Singh, G.",
+    "Sandhu, H.",
+    "Srivastava, K.",
+    "Khalil, Z.",
+    "Gonzalez-Reiche, A. S.",
+    "Fernandez-Sesma, A.",
+    "van Bakel, H.",
+    "Mulder, L. C. F.",
+    "Simon, V.",
+    "Krammer, F."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.23.26371378 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Repeated mRNA vaccination against severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) reshapes the magnitude, subclass composition, and functionality of the spike-specific antibody response, but how these immune responses evolve over the years and differ according to baseline infection stat…",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Repeated mRNA vaccination against severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) reshapes the magnitude, subclass composition, and functionality of the spike-specific antibody response, but how these immune responses evolve over the years and differ according to baseline infection status remains incompletely defined. We analyzed 932 sera from 30 adults (15 infection-naive and 15 infected before vaccination) and 891 saliva from 60 adults (30 infection-naive and 30 infected before vaccination) collected in the longitudinal observational PARIS (Protection Associated with Rapid Immunity to SARS-CoV-2) cohort over three and a half years. We measured twenty serological parameters including spike- and receptor-binding domain (RBD)-binding IgG subclasses, live-virus neutralization, SARS-CoV-1 pseudotype cross-neutralization, antibody-dependent cellular cytotoxicity (ADCC), mucosal IgA, and anti-polyethylene glycol (PEG) antibodies, and modeled their durability with a mixed-effects model anchored to the post-dose 3 peak. Spike-specific IgG4 antibodies were already detectable after the two-dose primary series in infection-naive individuals and were further amplified by each subsequent dose. Whether the IgG4 class switch has functional consequences remains unresolved. Spike binding IgG3 antibodies decayed fastest of any subclass. Pre-vaccination infection was associated with slower decay and higher peak neutralization, SARS-CoV-1 cross-neutralization, and ADCC antibody responses. Anti-PEG antibodies were induced specifically by the mRNA-1273 vaccine but generally were not further boosted by infection or additional immunizations. Saliva spike-binding IgG tracked with the serum IgG response at substantially lower magnitude in both groups, whereas saliva secretory IgA was induced inconsistently by intramuscular vaccination and was most apparent after breakthrough infection. These findings define the divergent multi-year trajectories of SARS-CoV-2 vaccine-driven versus hybrid humoral immunity in a cohort of adults followed continuously since the beginning of the pandemic.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.24.26371050",
+   "title": "Comparative Genetic Epidemiology of Co-Endemic Plasmodium falciparum and Plasmodium vivax Across Heterogeneous Transmission Settings in Ethiopia",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.24.26371050v1",
+   "authors": [
+    "Gorman, C. C.",
+    "Sime, H.",
+    "Sadler, J. M.",
+    "Geberetsadik, A.",
+    "Tesfaye, M.",
+    "Muleta, G. J.",
+    "Mekonen, B.",
+    "Zerefaw, G.",
+    "Chalchisa, D.",
+    "Hennelly, C. M.",
+    "Brhane, B. G.",
+    "Bailey, J. A.",
+    "Parr, J. B.",
+    "Tolera, G.",
+    "Tasew, G.",
+    "Assefa, A.",
+    "Fola, A. A.",
+    "Juliano, J. J."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.24.26371050 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Genomic metrics such as infection complexity and parasite relatedness are increasingly used to infer malaria transmission dynamics, yet their interpretation across co-endemic Plasmodium parasite species remains poorly understood.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Genomic metrics such as infection complexity and parasite relatedness are increasingly used to infer malaria transmission dynamics, yet their interpretation across co-endemic Plasmodium parasite species remains poorly understood. We analyzed 276 Plasmodium falciparum and 270 Plasmodium vivax infections collected from four geographically distinct sites in Ethiopia between 2015 and 2021 using multiplex amplicon sequencing. Across species, we integrated measures of complexity of infection (COI), genetic diversity, population structure, identity-by-descent (IBD) relatedness, and antimalarial resistance markers. Although P. vivax generally exhibited greater within-host complexity than sympatric P. falciparum, COI varied substantially across locations and did not consistently correspond with expected transmission intensity. Analyses of parasite relatedness revealed species-specific patterns. P. falciparum populations remained genetically connected across geographically separated sites, despite evidence of localized differentiation in Pawe, western Ethiopia, where genetic diversity was highest (HE = 0.59 versus 0.35-0.38 elsewhere). In contrast, highly related P. vivax parasites formed increasingly geographically restricted clusters, with no apparent between-site connectivity at IBD[&ge;]0.50. Temporal analyses further identified marked changes in parasite population structure, including a decline in near-identical P. falciparum infections in Metehara site from 40.7% in 2015 to 4.4% in 2020/2021 (IBD[&ge;]0.90). Resistance-associated variants also displayed substantial spatial heterogeneity, including the pfk13 R622I mutation in 47.5% of infections in Hamusit, northern Ethiopia, but not at other sites, while pvmdr1 F1076L was fixed across sites and other pvmdr1 and pvdhps variants varied geographically. Together, these findings show that co-endemic malaria species generate fundamentally different genomic signatures of transmission and connectivity, suggesting that species-specific traits may shape parasite diversity, relatedness, and population structure estimates.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.26.26371505",
    "title": "Estimating the Potential Impact of Shigella Vaccines on Moderate-to-Severe Diarrhea and Linear Growth Among Children Under Five in Kenya, Mali, and The Gambia: A Multi-Cohort Counterfactual Simulation Study",
@@ -23,12 +102,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-28",
    "summary": {
-    "one_liner": "Background: Although several Shigella vaccine candidates are in clinical development, evidence on their potential population level impact, particularly on child growth, remains limited.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background: Although several Shigella vaccine candidates are in clinical development, evidence on their potential population level impact, particularly on child growth, remains limited.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background: Although several Shigella vaccine candidates are in clinical development, evidence on their potential population level impact, particularly on child growth, remains limited. We estimated the potential impact of hypothetical Shigella vaccines on moderate to severe diarrhea (MSD) and growth outcomes among children under five in Kenya, Mali, and The Gambia. Methods: We conducted a Monte Carlo counterfactual simulation using individual-level data from 9,487 children enrolled in the Global Enteric Multicenter Study (2007:2011), the Vaccine Impact on Diarrhea in Africa (2015:2018), and Enterics for Global Health Shigella Study (2022:2024). A hypothetical two-dose vaccine, administered at 6 and 9 months, was modelled with mean efficacy of 60%, with protection beginning 14 days after the second dose. The primary scenario assumed 100% coverage. We estimated absolute and relative reductions in all cause MSD, Shigella attributable, and severe Shigella attributable MSD. Potential effects on height-for-age z-score (HAZ) /length-for-age z-score (LAZ) and stunting were also assessed. Sensitivity analyses examined alternative assumptions for efficacy, coverage, vaccination timing, and severity attenuation. Results: Under the primary scenario, all-cause MSD incidence decreased from 3.39 to 2.89 episodes per 100 child-years, a reduction of 14.69% (95% simulation interval [SI]: 8.70,19.88). Shigella-attributable MSD declined from 0.84 to 0.0.34 episodes per 100 child-years, corresponding to a 59.62% reduction (95% SI: 35.39,80.52). Shigella-attributable severe MSD decreased from 0.15 to 0.05 episodes per 100 child-years, a 67.26% reduction (95% SI: 37.54,87.61). The largest absolute reductions generally occurred among children aged 12_23 months. Site-specific relative reductions in Shigella-attributable MSD were comparable (approximately 56 to 57%), although absolute benefits varied with largest reductions reported in The Gambia. Mean HAZ remained unchanged, while stunting prevalence decreased marginally from 26.17% to 26.04%. Vaccine impact was sensitive to efficacy, coverage, and vaccination timing; reducing efficacy to 40% or coverage to 60% attenuated the projected reductions. Conclusion: A Shigella vaccine could substantially reduce Shigella-attributable and severe diarrheal morbidity, with additional benefits for all-cause MSD. However, meaningful population-level impact will depend on vaccine efficacy and timely, high-coverage delivery. Short-term growth benefits are likely to be limited, supporting integration of vaccination with broader child nutrition and infection-prevention interventions. These findings provide country-specific evidence to inform future vaccine development and introduction strategies.",
    "source": "medrxiv"
@@ -62,12 +141,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-28",
    "summary": {
-    "one_liner": "Pseudomonas aeruginosa is a major cause of difficult-to-treat infection because of intrinsic and acquired antimicrobial resistance and the global spread of high-risk clones, such as ST235.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Pseudomonas aeruginosa is a major cause of difficult-to-treat infection because of intrinsic and acquired antimicrobial resistance and the global spread of high-risk clones, such as ST235.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Pseudomonas aeruginosa is a major cause of difficult-to-treat infection because of intrinsic and acquired antimicrobial resistance and the global spread of high-risk clones, such as ST235. As treatment options narrow, alternative strategies such as phages and phage-tail-like bacteriocins, also known as tailocins, are being explored. Tailocins are phage-derived protein complexes that kill bacteria with high specificity but, unlike phages, do not replicate in the target cell. In P. aeruginosa, tailocins occur as contractile R-types and noncontractile F-types and are encoded in almost every genome sequenced to date. However, their diversity and activity against invasive clinical isolates remain poorly understood, particularly in low- and middle-income settings. Here, we analyzed 48 bloodstream isolates of P. aeruginosa collected from children treated at four hospitals in Bangladesh between 2010 and 2021. Whole-genome sequencing revealed a diverse population structure with 35 sequence types, including six high-risk clones and nine multidrug-resistant isolates, and showed that all isolates encoded at least one tailocin, including three previously undescribed F-type tailocins designated F13, F14, and F15 here. These were mosaic variants, with divergence concentrated in predicted specificity regions. Functional testing of induced lysates against all 35 circulating sequence types revealed distinct killing spectra, and a cocktail of three tailocins (R1, F2, and F10) was predicted to kill 31 of the 35 STs. Notably, F2 and F13 killed all six ST235 isolates, the predominant multidrug-resistant clone in this collection. These findings expand current understanding of tailocin diversity in clinical P. aeruginosa and identify a novel F-type tailocin with strong activity against ST235.",
    "source": "medrxiv"
@@ -1768,41 +1847,6 @@
     "why": "The reporting rule is used to judge hospital infection rates, so counting cases that clinicians consider not to be urinary infections may distort those numbers and push staff toward unnecessary antibiotics. The authors suggest the surveillance definition could be revised, for example by requiring pyuria (white blood cells in urine), but the text only proposes this for further evaluation and does not test a new definition."
    },
    "abstract": "Background: The National Healthcare Safety Network (NHSN) catheter associated urinary tract infection (CAUTI) surveillance definition may not correlate well with clinical infection. Objective: To describe the frequency of antibiotic treatment of NHSN reported CAUTIs and identify factors associated with non-treatment. Methods: Retrospective study of adults with NHSN reported CAUTI at five hospitals (two teaching, three community) in Maryland and Washington, DC, January 2023 to May 2026. Antibiotic indication and alternative diagnoses for symptoms were extracted from the electronic health record by chart review. Results: Of 301 CAUTI events, 63 (20.9%) were not treated with antibiotics. Fever was the qualifying criterion for CAUTI in 244 (81.1%), localizing urinary findings were present in only 62 (20.60%); and the urinalysis lacked pyuria (WBC <10/HPF or <=50/uL) for 37 patients (12.3%). There was a greater proportion of untreated CAUTIs in teaching hospitals compared to community sites (23.7% vs 10.8%; P=0.023) and in intensive care units (ICUs) than non-ICUs (27.1% vs 15.3%; P=0.012). An alternative diagnosis was documented in 59 of 63 untreated CAUTIs (93.7%), most often respiratory infection. In multivariable analysis, absence of pyuria was the strongest predictor of non-treatment status (adjusted odds ratio, 4.19; 95% CI, 1.92 - 9.14). Conclusions: Most CAUTI events met the NHSN definition based on fever alone, and one in five was not treated, usually due to an alternative diagnosis. Alternative surveillance definition criteria, including lack of pyuria and antimicrobial treatment of UTI, warrant further evaluation.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.25.26368987",
-   "title": "Seroincidence of typhoidal Salmonella infection in eastern Democratic Republic of the Congo: a population-based cross-sectional serosurvey",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368987v1",
-   "authors": [
-    "Polonsky, J.",
-    "Grout, L.",
-    "Maiga, M.",
-    "Gacheru, B.",
-    "Alcoba, G.",
-    "Nkemenang, P.",
-    "Lunguya, O.",
-    "Azman, A. S.",
-    "Gakima, P.",
-    "Incerti, A.",
-    "Gignoux, E.",
-    "Aiemjoy, K.",
-    "Seidman, J. C.",
-    "Ciglenecki, I.",
-    "Charles, R. C."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.25.26368987 v1",
-   "primary_category": "infectious diseases",
-   "date": "2026-11-28",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "",
-    "one_liner": "A cross-sectional serosurvey in Angumu Health Zone, eastern DRC, uses HlyE IgA antibodies in dried blood spots to estimate typhoidal Salmonella seroincidence across age groups, sex and self-reported typhoid history.",
-    "plain": "Typhoid is a serious bacterial infection spread through contaminated food and water, and the Democratic Republic of the Congo has little reliable data on how often it occurs. Researchers tested blood spots from 2,586 people in a conflict-affected region of Ituri Province, looking for antibodies that signal a recent infection. They estimated that about 25 new infections per 1,000 person-years occurred, with the highest rate in children under two.",
-    "why": "The paper suggests that typhoid spreads substantially in this area without being picked up by clinical surveillance, which bears on whether a typhoid vaccine should be introduced there. The authors note that seroincidence also counts mild and asymptomatic infections, so it cannot be directly matched to the WHO clinical thresholds used for vaccine decisions.</why>\n<parameter name=\"background\">- Typhoidal Salmonella: bacteria (mainly Salmonella Typhi and Paratyphi) that cause typhoid fever.\n- Serosurvey: testing blood samples for antibodies to learn who has been infected, rather than counting sick patients.\n- Seroincidence: estimated rate of new infections over time, inferred from antibody levels and how fast they fade after infection.\n- HlyE IgA: an antibody response to a bacterial protein (haemolysin E) used as a marker of recent typhoid infection.\n- Dried blood spots (DBS): blood dried onto paper, easy to collect and transport in field surveys.\n- Person-years: a unit combining number of people and years observed, so rates can be compared.\n- Typhoid conjugate vaccine (TCV): a vaccine the WHO recommends for areas with high typhoid burden.\n- The study is one area, a single survey, and the authors note limits of interpreting seroincidence against clinical thresholds.</background>\n<parameter name=\"difficulty\">research-level"
-   },
-   "abstract": "Background: The Democratic Republic of the Congo (DRC) lacks population-based estimates of the incidence of typhoidal Salmonella infection, despite clinical and mortality evidence of a high burden, and has yet to introduce typhoid conjugate vaccine (TCV). We estimated seroincidence in conflict-affected Angumu Health Zone, Ituri Province. Methods: We conducted a cross-sectional serosurvey across 14 health areas within an operational malaria intervention survey in April-May 2024. Seroincidence was estimated from IgA responses to haemolysin E (HlyE) in dried blood spots (DBS) with models of post-infection antibody decay. Seropositivity was the proportion of participants with HlyE IgA at or above a cut-off indicating recent infection. Estimates were weighted by intervention-zone population. Findings: We included 2586 participants from 582 households. Overall IgA seroincidence was 25 infections per 1000 person-years (95% CI 22-29), peaking in children younger than 2 years (91, 95% CI 46-180) and exceeding 20 per 1000 person-years in every older age group. The differences in age-standardised seroincidence by sex (28 in male and 22 in female participants, p=0.051) and by self-reported typhoid history among participants aged 5 years or older (p>0.99) were not statistically significant. HlyE IgA seropositivity was 3.1% (95% CI 2.4-4.0), with smoothed seropositivity ranging from 2.4% to 7.2% across the study area. Interpretation: These findings indicate substantial typhoidal Salmonella transmission in Angumu that clinical surveillance alone could not detect. Among children, seroincidence was higher than in serosurveys in Nepal but lower than in Bangladesh and Pakistan, and among adults it was lower than in all three. Because seroincidence includes mild and asymptomatic infections, it cannot be mapped directly onto WHO clinical-incidence thresholds for TCV introduction. Integrating DBS serosurveillance into an existing household survey was operationally feasible. These findings support consideration of targeted TCV introduction in similarly under-surveilled, high-transmission settings in eastern DRC. Funding: Medecins Sans Frontieres, Operational Centre Geneva.",
    "source": "medrxiv"
   }
  ]

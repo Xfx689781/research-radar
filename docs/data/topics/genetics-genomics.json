@@ -1,7 +1,60 @@
 {
  "slug": "genetics-genomics",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776520",
+   "title": "Cytonuclear effects on grain morphology and macronutrient composition in a barley multi-parent mapping population",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776520v1",
+   "authors": [
+    "Fuentes, A.",
+    "Bodenheimer, S.",
+    "Parry, S.",
+    "Koenig, D.",
+    "Fridman, E.",
+    "Diepenbrock, C. H."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776520 v1",
+   "primary_category": "genetics",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "<SPAN style=\"font-weight: 400;\">Barley (</SPAN><SPAN style=\"font-weight: 400;\">Hordeum vulgare</SPAN><SPAN style=\"font-weight: 400;\">) grain quality is important for animal feed, malting, and human consumption.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "<SPAN style=\"font-weight: 400;\">Barley (</SPAN><SPAN style=\"font-weight: 400;\">Hordeum vulgare</SPAN><SPAN style=\"font-weight: 400;\">) grain quality is important for animal feed, malting, and human consumption. Cytonuclear interactions between the nuclear and organellar genomes are largely neglected contribution to genetic variation in crops. The Cytonuclear Multi-Parent Mapping Population (CMPP) of barley, formed via reciprocal crosses of 10 wild (</SPAN><SPAN style=\"font-weight: 400;\">H. spontaneum</SPAN><SPAN style=\"font-weight: 400;\">) accessions with the cultivar Noga, has elucidated cytonuclear effects on phenotypic variation and plasticity, but only for grain morphology and weight. Here, we examine how cytonuclear backgrounds in a validation subset comprising four of the 10 subfamilies from the CMPP (i.e., the CMPPV), grown across two environmentally distinct regions of Israel, impacted grain macronutrient content. This study also aimed to determine if there were shared cytonuclear controls between grain morphology (grain width, grain area, grain length, thousand-grain weight) and macronutrient traits (protein, starch, ash, fat, moisture) in these subfamilies. Phenotypic modeling revealed significant subfamily </SPAN><SPAN style=\"font-weight: 400;\"> location interactions for grain protein, starch, fat, moisture, and length (all </SPAN><SPAN style=\"font-weight: 400;\">P</SPAN><SPAN style=\"font-weight: 400;\"><0.05). Protein was significantly different between environments for all four subfamilies (explaining 37% of variance overall), and was significantly lower in carriers of the wild cytoplasm for two of the four subfamilies. Genome-wide association studies using Nested Association Mapping, FastmrMLM and MatrixEpistasis methodologies identified 47 marker-trait associations (MTAs) in across-location BLUEs, and 84 in within-location BLUEs. Associations concentrated in one region on each of chromosomes 1, 3, and 5, for grain morphological traits and at least one grain compositional trait. Overall, these findings support the importance of considering cytonuclear effects in crop improvement.</SPAN>",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776394",
+   "title": "Butt-seq of sub-cellular fractions reveals dynamics of the full transcriptome",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776394v1",
+   "authors": [
+    "Bryson, T. D.",
+    "carter, L. m.",
+    "Ahmad, K.",
+    "Henikoff, J. G.",
+    "Codomo, C. A.",
+    "Almassalha, L.",
+    "Henikoff, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776394 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Butt-seq uses Thermostable Group II Intronic Reverse Transcriptase (TGIRT) for sensitive mapping of nascent RNA 3-prime-OH ends by template-switching from an RNA/DNA primer.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Butt-seq uses Thermostable Group II Intronic Reverse Transcriptase (TGIRT) for sensitive mapping of nascent RNA 3-prime-OH ends by template-switching from an RNA/DNA primer. We have modified Butt-seq for increased throughput and for small RNA profiling in archival tissue sections. By applying Butt-seq to nascent, nucleoplasmic and cytoplasmic fractions, we infer export dynamics of microRNAs from human ribosomal DNA tandem arrays, including from rDNA spacer promoters and a non-canonical ~80-nt foldback RNA from the 5-prime External Transcribed Spacer. Depletion of either RNA Polymerase I (Pol1) or RNA polymerase II (Pol2) reduced S-phase-dependent histone transcription from all subcellular fractions in linear proportion to gene expression, suggesting a homeostatic mechanism to maintain stoichiometric balance. Pol2 but not Pol1 depletion uniquely upregulated the H4C3 gene in nucleoplasmic and cytoplasmic fractions, which suggests that co-transcriptional processing of H4C3 RNA feedback regulates histone gene transcription during the cell cycle. Thus, Butt-seq with sub-cellular fractionation detects full transcriptome dynamics and reveals fundamental insights into cell cycle regulation of the histone genes.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.17.774932",
    "title": "Population-level analyses of clinical Coccidioides species from New Mexico causing coccidioidomycosis",
@@ -19,12 +72,12 @@
    "primary_category": "genomics",
    "date": "2026-12-28",
    "summary": {
-    "one_liner": "Coccidioidomycosis is an emerging fungal disease in the Southwestern United States, Mexico, and arid regions of South and Central America, yet genomic characterization of Coccidioides populations in traditionally low-endemic regions remains limited.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Coccidioidomycosis is an emerging fungal disease in the Southwestern United States, Mexico, and arid regions of South and Central America, yet genomic characterization of Coccidioides populations in traditionally low-endemic regions remains limited.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Coccidioidomycosis is an emerging fungal disease in the Southwestern United States, Mexico, and arid regions of South and Central America, yet genomic characterization of Coccidioides populations in traditionally low-endemic regions remains limited. Here, we sequenced and analyzed eight Coccidioides clinical isolates from New Mexico, providing the first genomic analysis of Coccidioides from the state. The majority of the isolates were identified as C. posadasii and clustered into the proposed Texas/New Mexico/Mexico/South America (TX/NM/MX/SA) clade. Principal component analysis and ancestry coefficient analysis (LEA package) of 81 C. posadasii isolates revealed genetic diversity among New Mexico isolates. Both MAT idiomorphs were represented among the New Mexico isolates, indicating the potential for sexual reproduction within the regional population. Notably, New Mexico isolates were genetically distinct from neighboring Arizona populations, suggesting that observed population structure may reflect historical dispersal and biogeographic processes that do not correspond simply to geographic proximity. One C. immitis isolate from the Four Corners region highlights the need for additional genomic sampling to determine whether C. immitis occurs regionally in New Mexico versus this isolate representing a travel-acquired infection. Together, these findings demonstrate substantial genetic diversity among New Mexico Coccidioides and suggest that historical dispersal patterns extend beyond modern geopolitical boundaries. Expanded genomic surveillance across low-endemic regions will be critical for resolving the historical and contemporary processes shaping Coccidioides population structure and distribution.",
    "source": "biorxiv"
@@ -44,12 +97,12 @@
    "primary_category": "genomics",
    "date": "2026-12-28",
    "summary": {
-    "one_liner": "Despite success elsewhere in biology, it remains challenging to demonstrate the predictive advantage of deep learning over linear models on high-dimensional genomic data.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Despite success elsewhere in biology, it remains challenging to demonstrate the predictive advantage of deep learning over linear models on high-dimensional genomic data.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Despite success elsewhere in biology, it remains challenging to demonstrate the predictive advantage of deep learning over linear models on high-dimensional genomic data. Here, we show that the limiting factor is the selection and representation of the input features. In a two-stage pipeline, a fast Bayesian linear model fitted jointly to genome-wide markers localizes trait-associated regions, which are then re-expanded to one-hot-encoded full marker density and made available to any downstream learner. We show that across 2,922 plasma proteins in 39,125 UK Biobank participants, this reduces input dimensionality over 1,100 times, with our selected regions replicating across cohorts and assay platforms in a previously considered set of proteins. The same linear model applied to the selected features already improves relative performance by 6.9% over a recent deep learning baseline. Furthermore, the vast dimensionality reduction unlocks the use of machine learning methods: gradient-boosted trees (XGBoost) and an open-weight tabular foundation model (NVIDIA Kumo Tabular) respectively, which then improve performance by 13.6% and 21.0%. In summary, we present a general way of applying machine learning to high-dimensional omics data through a step of sparse variable selection.",
    "source": "biorxiv"
@@ -1666,55 +1719,6 @@
     "why": "It connects cellular methyl-group metabolism to gene switching and cancer cell growth, which could matter for understanding how metabolic drugs might act on tumours. The text reports a single cell line and does not show whether these effects would hold in patients or in other cancers, so its wider relevance is uncertain."
    },
    "abstract": "DNA methylation is an important epigenetic mechanism regulating gene expression, and its maintenance depends on cellular methyl group metabolism. Adenosylhomocysteinase (AHCY) is a key enzyme in the methionine cycle that hydrolyzes S-adenosylhomocysteine (SAH), thereby preventing its accumulation and inhibition of methyltransferase activity. Although AHCY has been implicated in cancer cell proliferation and transcriptional regulation, the effects of its inhibition on genome-wide DNA methylation and their relationship to gene expression remain poorly understood in colorectal cancer (CRC). Here, we investigated the consequences of pharmacological AHCY inhibition in GP5d colorectal cancer cells by integrating metabolomic profiling, nanopore sequencing-based DNA methylation analysis and RNA sequencing. AHCY inhibition resulted in SAH accumulation, widespread DNA hypomethylation and reduced cell proliferation, accompanied by changes in purine metabolism and gene expression. Despite the overall loss of DNA methylation, localized hypermethylation was also observed, particularly at CpG-rich regulatory regions. Transcriptomic analysis revealed changes in proliferation-associated and cell cycle checkpoint pathways, including strong upregulation of the cell cycle regulator CDKN1A. Importantly, promoter hypomethylation was significantly enriched among upregulated genes, including genes involved in cell cycle regulation, whereas gene body hypomethylation showed no comparable association with differential gene expression. Together, these findings demonstrate that AHCY inhibition induces extensive metabolic, epigenetic and transcriptional changes in CRC cells and suggest that promoter hypomethylation may contribute to the transcriptional responses associated with reduced cell proliferation.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.25.769208",
-   "title": "THREAD: a Bayesian nonparametric framework for resolving polygenic risk into multicellular programs",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769208v1",
-   "authors": [
-    "Lou, J.",
-    "Li, T.",
-    "Chen, X.",
-    "Zhou, R.",
-    "Wang, H.",
-    "Zhang, Y. D."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.25.769208 v1",
-   "primary_category": "genetics",
-   "date": "2026-11-28",
-   "summary": {
-    "ai": true,
-    "background": "- GWAS (genome-wide association study): scans of many people's DNA to find genetic variants linked to a disease; summary statistics are the aggregated per-variant results.\n- Single-cell expression: measurements of which genes are active in individual cells, used to define cell types or subtypes.\n- Polygenic risk: the combined effect of many small genetic variants on disease risk.\n- Linkage disequilibrium (LD): the tendency of nearby genetic variants to be inherited together, which affects how statistical noise is modeled.\n- Bayesian nonparametric model (Dirichlet process mixture): a flexible statistical model that lets the number of groups be learned from the data rather than fixed in advance.\n- Heteroscedasticity: unequal variability in measurements across data points.\n- Multicellular program: a set of cell subtypes that act together in a coordinated way, as interpreted by the authors.",
-    "difficulty": "research-level",
-    "one_liner": "THREAD is a Bayesian nonparametric method that combines GWAS summary statistics with single-cell gene expression to split polygenic disease risk into a data-driven number of gene modules, each linked to a set of cell subtypes interpreted as a multicellular program.",
-    "plain": "Genetic studies have found thousands of spots in the genome linked to diseases like Alzheimer's and cancer, but it is hard to say which cells carry out that risk. This paper presents a statistical method, THREAD, that groups the genes behind a disease's genetic risk into clusters, and links each cluster to a set of cell types that behave together. The authors report that in simulations the method recovers these groupings where simpler models mislabel the risk, and that in real data for several diseases the groupings held up in independent cohorts.",
-    "why": "It shifts the question from which single cell types carry a disease's genetic risk to which coordinated groups of cells might do so, which could help generate mechanistic hypotheses. The text does not show how these programs translate into treatments, and the reported cohort replications and clinical links come from the authors' own framing, so the strength of that link is unclear without the full results."
-   },
-   "abstract": "Genome-wide association studies have linked thousands of loci to complex disease, yet translating these associations into the cellular mechanisms that generate risk remains difficult. Existing methods relate genetic risk to individual cell types or, at single-cell resolution, to individual cells, yet how that risk is organized across coordinated cellular programs remains less explored. We present THREAD, a Bayesian nonparametric framework that integrates GWAS summary statistics with single-cell expression: a Dirichlet process mixture over genes partitions heritable risk into a data-driven number of latent modules, each with its own cell-subtype coefficients and a likelihood whose heteroscedasticity is fixed by local linkage disequilibrium. Modules consistently prioritized coordinated sets of cell subtypes, which we interpret as multicellular programs. In simulations, single-coefficient models misattribute heterogeneous risk rather than merely losing power, whereas THREAD recovers the underlying programs across a broad range of heterogeneous architectures. Across Alzheimer's disease, schizophrenia and bipolar disorder, colorectal cancer and breast cancer, THREAD resolves disease-specific multicellular programs that reproduce in independent cohorts and align with clinical progression, molecular subtype and survival, shifting genetic mapping from identifying individual risk-associated cell subtypes to resolving the multicellular programs through which polygenic risk is organized.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.24.769033",
-   "title": "Benchmarking sequence-to-function models and mapping enhancer-gene interactions with E2GScore",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.769033v1",
-   "authors": [
-    "The-Tjoean, C.",
-    "Alinejad-Rokny, H.",
-    "Voineagu, I."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.24.769033 v1",
-   "primary_category": "genomics",
-   "date": "2026-11-28",
-   "summary": {
-    "ai": true,
-    "background": "- Enhancer: a DNA region that boosts expression of a target gene, often at a distance.\n- Sequence-to-function model: a deep learning model that takes raw DNA letters as input and predicts measurable activity such as gene expression or chromatin openness.\n- Attribution score: a measure of how much each part of the input DNA influences a model's prediction.\n- In silico mutagenesis vs. input gradients: two ways of computing attribution; the first simulates mutations, the second uses model sensitivity.\n- CRISPR interference (CRISPRi): a method that switches off a DNA region in cells to see which genes change, used here as the experimental ground truth.\n- K562 cells: a common leukemia-derived cell line; primary human astrocytes are brain support cells taken directly from people.\n- Benchmarking: testing methods against a common reference dataset to compare them.",
-    "difficulty": "research-level",
-    "one_liner": "The paper introduces E2GScore, a unified framework for extracting and benchmarking enhancer-gene links from sequence-to-function deep learning models, evaluated against CRISPR interference screens in K562 cells and primary human astrocytes, and uses the open-weight AlphaGenome 1 to build a genome-wide enhancer-gene resource (E2GMap).</one_liner>\n<parameter name=\"plain\">Genes are switched on or off by stretches of DNA called enhancers, which can sit far away from the genes they control. Deep learning models that read DNA sequence can predict such links, but researchers score and test them in inconsistent ways, so the models are hard to compare. This paper builds a common scoring and testing framework, compares seven such models and three established methods against gene-silencing experiments, and releases a large map of predicted enhancer-gene links across 454 human biological samples.",
-    "plain": "",
-    "why": "A fair, shared way to test these models and a large public map of predicted gene regulation could help researchers interpret disease-linked DNA variants and gene control in many cell types. The text reports that AlphaGenome models did well on distant enhancers, but the evaluation is limited to two cell types, so how far the results generalize is not established here."
-   },
-   "abstract": "Sequence-to-function models predict gene expression and chromatin features directly from DNA sequence and are increasingly used to infer enhancer-gene regulatory interactions. However, differences in attribution procedures and benchmarking datasets complicate comparisons between models, while the biological information captured by their enhancer-gene scores remains poorly understood. Here we introduce E2GScore, a unified framework for extracting and benchmarking enhancer-gene predictions from sequence-to-function models. By systematically varying scoring protocols, we identify gene-readout normalization and cell-type-matched expression tracks as important determinants of performance, whereas in silico mutagenesis offers no advantage over less computationally demanding input gradients. We compare seven sequence-to-function models and three established enhancer-gene predictors against CRISPR interference screens in K562 cells and primary human astrocytes. AlphaGenome 1 and 2 outperformed all other sequence-to-function models, and matched or outperformed experimentally informed predictors, particularly for distal enhancers, without a statistically significant difference between AlphaGenome versions after multiple-testing correction. We further show that the apparent reduction in predictive performance in astrocytes relative to K562 cells observed across models results primarily from differences in benchmarking dataset composition, particularly enhancer-TSS distance and target-gene expression. Using the open-weight AlphaGenome 1, we then generated E2GMap, a genome-wide resource of enhancer-gene regulation comprising 14.7 billion enhancer-gene attribution scores across 454 human biosamples, 45% of which are absent from existing enhancer-gene maps such as those from ENCODE-rE2G and AlphaGenome 2. E2GMap is available at e2gscore.com. Together, E2GScore and E2GMap establish a framework for rigorous evaluation of sequence-based enhancer-gene predictions and provide an extensible resource for studying gene regulation across human cell types and tissues.",
    "source": "biorxiv"
   }
  ]

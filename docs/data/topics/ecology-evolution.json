@@ -1,7 +1,55 @@
 {
  "slug": "ecology-evolution",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.27.776997",
+   "title": "Spillover into non-reservoir birds drives adaptive evolution in avian influenza viruses",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776997v1",
+   "authors": [
+    "Kistler, K.",
+    "Moncla, L.",
+    "Bedford, T."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.27.776997 v1",
+   "primary_category": "evolutionary biology",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "A large diversity of influenza A viruses continually circulate in the wild, aquatic avian reservoir, where it commonly spills over into other hosts including humans, non-human mammals, and non-reservoir birds.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A large diversity of influenza A viruses continually circulate in the wild, aquatic avian reservoir, where it commonly spills over into other hosts including humans, non-human mammals, and non-reservoir birds. Evolution of influenza viruses within various avian hosts dictates not only the continued persistence of avian influenza virus (AIV), but also its potential to effectively infect and transmit between mammals. Here, we characterize the evolution of AIV in the reservoir and how it is impacted by jumps into other bird hosts. We find that the mutation spectrum, but not the underlying mutation rate, is impacted by avian host groups. Selection for protein-coding changes increases when the virus jumps into non-reservoir avian hosts and we identify host-specific mutations that repeatedly occur after transitions into particular non-reservoir host groups. Rates of reassortment drop in non-reservoir hosts. These changes in adaptive evolution and reassortment between avian hosts show that evolution of AIV in birds is not a uniform process, but instead depends intricately on the species and ecology of the bird hosts.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776448",
+   "title": "Evolutionary history is tightly correlated with phenotypic, ecological, and behavioral traits in Vireo and Pachysylvia (Aves: Vireonidae)",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776448v1",
+   "authors": [
+    "Schaefer, L. N. M.",
+    "Cicero, C.",
+    "Benham, P. M.",
+    "Benedict, L.",
+    "Bowie, R. C. K."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776448 v1",
+   "primary_category": "evolutionary biology",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Trait differentiation serves a fundamental role in lineage diversification, and joint assessment of multi-trait and genetic datasets provides insight into patterns of speciation, especially within cryptically diverse clades.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Trait differentiation serves a fundamental role in lineage diversification, and joint assessment of multi-trait and genetic datasets provides insight into patterns of speciation, especially within cryptically diverse clades. One such clade is the vireos (Vireo) and canopy greenlets (Pachysylvia), a group of songbirds that occupy a wide range of temperate and tropical ecosystems, show conserved plumage and morphological traits, and have diverged behaviorally. Here, we aggregate and analyze a species-level trait dataset using a new multilocus phylogeny to explore phenotypic, ecological, and behavioral trait evolution and to test whether specific traits are phylogenetically conserved or labile. In agreement with prior data, we found Vireo split into eye-ringed, spectacled, and eye-lined groups. We also found Pachysylvia nested within Vireo and uncovered several polyphyletic vireo species. Using this phylogenetic framework, we found that plumage, bill morphology, body size, habitat preference, foraging ecology, and song characteristics were phylogenetically conserved. Migratory behavior was the most labile trait. We also found associations between song and morphology, latitude of the breeding range, and island endemism. While phylogenetic divergence in Vireo and Pachysylvia was accompanied by changes in species-specific traits, lineage diversification was constrained such that evolutionary history predicts an array of phenotypic, ecological, and behavioral traits.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.22.775339",
    "title": "How graph cycles shape ecosystem stability",
@@ -16,12 +64,12 @@
    "primary_category": "ecology",
    "date": "2026-12-28",
    "summary": {
-    "one_liner": "Ever since the works of Robert May, it has been understood that ecosystem stability is linked to the notion of complexity in the species' interactions.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Ever since the works of Robert May, it has been understood that ecosystem stability is linked to the notion of complexity in the species' interactions.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Ever since the works of Robert May, it has been understood that ecosystem stability is linked to the notion of complexity in the species' interactions. However, it is still difficult to relate complexity to precise interaction structures. A possible advancement to characterizing the link between stability and interaction structure is in the feedback, which is known to play a major role in the behavior of dynamical systems. We propose a theoretical reinterpretation of stability through feedback, with a particular focus on how it is shaped by graph cycles. We then show, using 117 empirical network datasets, that the cycle strengths of food webs are limited, which limits feedback and favors stability. Finally, we use the graph cycles framework to decouple the influence of specific cycles, allowing us to estimate the stability of the empirical datasets with only a subset of the structure. This provides a theoretical correction to known proxies for stability, shows the dominance of 2- and 3-cycles in determining stability, and also shows that weak cycles longer than 3 species play a major role in fine-tuning the stability of ecosystems.",
    "source": "biorxiv"
@@ -49,12 +97,12 @@
    "primary_category": "evolutionary biology",
    "date": "2026-12-28",
    "summary": {
-    "one_liner": "Tracing how animal cell types originate, diversify, and remain conserved over deep evolutionary timescales is key to understanding the emergence of metazoan cellular diversity.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Tracing how animal cell types originate, diversify, and remain conserved over deep evolutionary timescales is key to understanding the emergence of metazoan cellular diversity.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Tracing how animal cell types originate, diversify, and remain conserved over deep evolutionary timescales is key to understanding the emergence of metazoan cellular diversity. Sponges are one of the oldest animal phyla, with the four extant sponge lineages (Homoscleromorpha, Calcarea, Hexactinellida, and Demospongiae) having diverged in the Ediacaran. Despite this deep divergence, morphologically similar cell types, such as choanocytes, pinacocytes, archaeocytes and sclerocytes, are found across most sponge species. Yet whether these cell types share conserved transcriptional profiles remains unknown, as single-cell data are available only for Demospongiae. Here, we generated the first single-cell atlas for the calcarean sponge Sycon ciliatum, resolving its major cell types and performed a cross-species comparison with demosponge atlases, and performed a phylogenetic study of sponge gene-family evolution across 39 poriferan species. Cross-species mapping revealed weak transcriptional similarity between calcarean and demosponge cell types, and we identify extensive lineage-specific gene families turnover across Porifera. While the gene repertoires underlying cell types are broadly similar, we found the evolution of cell types to be governed by both rewiring of existing programmes and the addition of recently-duplicated paralogues. Our results suggest that sponge cell types diversified through extensive remodelling and redeployment of ancient molecular repertoires, providing a mechanism by which differentiated cellular functions can persist while their underlying genomic programmes change.",
    "source": "biorxiv"
@@ -1582,57 +1630,6 @@
     "why": "It suggests that counting species alone may miss or overstate the ecological effects of chronic pollution, which matters for how impact assessments are done in biodiversity hotspots. The text does not show whether the apparent functional redundancy would hold over longer periods or for other groups, and the sample is small (169 individuals from 24 species across six streams)."
    },
    "abstract": "Conservation assessments of chronic anthropogenic disturbance increasingly ask whether changes in species composition translate into comparable changes in ecological function. This distinction is central to anticipating the long-term consequences of disturbance for ecosystem processes. Crude oil spills are a recurrent but understudied source of chronic disturbance in tropical freshwater ecosystems. We evaluated whether chronic oil contamination is associated with changes in taxonomic and functional diversity of anuran communities in six streams of the Narino coastal piedmont (Colombian Choco), within the area of influence of the Trans-Andean Pipeline. Amphibians are the most threatened vertebrate group worldwide and are particularly sensitive to both aquatic and terrestrial habitat degradation, making them sensitive indicators of chronic disturbance. We compared three oil-contaminated and three reference streams using standardized nocturnal surveys, Hill-number diversity, beta diversity, and multidimensional functional traits. We recorded 169 individuals from 24 species. Reference streams collectively contained more species and individuals than oil-contaminated streams, although coverage-standardized diversity varied substantially among individual streams and confidence intervals broadly overlapped. In contrast, functional diversity metrics, including functional richness, evenness, divergence, and trait composition, showed broad overlap between stream types. Overall, taxonomic patterns tended to favor reference streams, but these differences were not accompanied by a clear functional simplification, revealing a partial decoupling between taxonomic and functional responses consistent with high functional redundancy in one of the world's most biodiverse and chronically oil-exposed tropical regions. This decoupling underscores the need to incorporate functional, not only taxonomic, metrics into biodiversity impact assessments of chronic contamination in biodiversity hotspots.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.26.769452",
-   "title": "The fate of social dilemmas under randomly fluctuating growth rates",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769452v1",
-   "authors": [
-    "Babajanyan, S.",
-    "Sargsyan, H.",
-    "Berujanyan, A.",
-    "Cheong, K. H."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.26.769452 v1",
-   "primary_category": "evolutionary biology",
-   "date": "2026-11-28",
-   "summary": {
-    "ai": true,
-    "background": "- Evolutionary game theory: models where payoffs from interactions change how fast different types of individuals grow.\n- Prisoner's Dilemma: defecting always pays more individually, even though mutual cooperation would be better for everyone.\n- Hawk-Dove and Coordination games: other standard interaction models with different incentives for aggression, sharing, or matching choices.\n- Fixation probability: the chance that one type eventually takes over the whole population.\n- Stationary distribution: the long-run pattern of population mix that the random process settles into.\n- Dichotomous noise: an environment that flips randomly between two states, with a switching rate controlling how often it flips.\n- Invasion rate: how fast a rare type grows when introduced into the population.",
-    "difficulty": "research-level",
-    "one_liner": "Exact stationary distributions and fixation probabilities for Prisoner's Dilemma, Hawk-Dove and Coordination games between two phenotypes whose growth rates switch randomly under dichotomous environmental noise.",
-    "plain": "This paper asks what happens to competing types of individuals, such as cooperators and defectors, when the rate at which each type grows changes randomly over time with the environment. The authors work out exact formulas for how the population mix is likely to look over the long run and for how often one type takes over completely. They report that only the average growth advantage over time decides which type persists, so fluctuations that average out to zero do not change who wins.",
-    "why": "The result matters for understanding whether cooperation can survive in changing environments, a question central to evolutionary game theory. It is a theoretical study from the text alone, so its relevance to real populations is not shown here."
-   },
-   "abstract": "We study three social dilemmas Prisoner's Dilemma, Hawk-Dove and Coordination games between two phenotypes whose intrinsic growth rates switch randomly with the environment, modeled as dichotomous noise. We derive the exact stationary distributions of the population composition and the fixation probabilities. The persistence of each phenotype is set by its invasion rate, which depend only on the time-averaged environment, hence, zero-mean fluctuations do not alter the invasion abilities. Consequently, in the Prisoner's Dilemma the takeover of defectors cannot be prevented unless the fluctuations of the intrinsic growth rates favor cooperators on average more than defectors. The switching rate of the environment, instead, shapes the distribution of the population composition, from bell-shaped to M-shaped and bimodal, and the fixation statistics of the Coordination game. Finally, since the growth rates and the payoffs enter the dynamics only in combination, different social dilemmas can be dynamically equivalent under different statistics of the fluctuations, so the underlying social dilemma can not be inferred from the population dynamics alone.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.24.768994",
-   "title": "Trade-off between resource excretion and reliance maintains biodiversity of a cross-feeding mutualism",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768994v1",
-   "authors": [
-    "Yu, Y.",
-    "Bisesi, A. T.",
-    "Mandyam Dhati, A.",
-    "Kambouridis, I.",
-    "Parikh, H.",
-    "Goyal, A.",
-    "Abreu, C. I."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.24.768994 v1",
-   "primary_category": "ecology",
-   "date": "2026-11-28",
-   "summary": {
-    "ai": true,
-    "background": "- Mutualism: a relationship where two or more species both benefit from exchanging resources.\n- Cross-feeding: one microbe's waste or released product becomes food for another.\n- Auxotroph: a microbe that cannot make a certain nutrient itself and must obtain it from its surroundings.\n- Excretion (in this context): how much of a resource a microbe releases into its environment.\n- Reliance: how much a species depends on resources supplied by its partner.\n- Cheater: a partner that takes benefits while reducing its own contribution.\n- Phase diagram: a map showing which combinations of parameters lead to stable coexistence versus collapse.\n- Coexistence: several species persisting together in the same environment.",
-    "difficulty": "research-level",
-    "one_liner": "A mathematical model of a bacteria-yeast cross-feeding mutualism shows that high reliance on cross-fed resources, not only cheating by reduced excretion, can drive community collapse, and that a trade-off between excretion and reliance can allow several bacterial species to coexist.",
-    "plain": "Many microbes trade food with each other: one species releases a nutrient that another needs, and gets something back in return. This paper uses a computer model of a bacteria-and-yeast pair, where bacteria eat lactose and release galactose for yeast, and yeast return amino acids, to ask when such partnerships fall apart. The authors find that a species becoming too dependent on what it receives can cause the whole community to collapse, just as a partner that stops giving can.",
-    "why": "The stability of cooperative relationships between species is an open question in ecology, and the paper argues that dependence on a partner should be studied alongside cheating. The results come only from a theoretical model with no experiments described in the text, so they are predictions to be tested rather than established facts about real communities."
-   },
-   "abstract": "Microbial mutualisms, in which species exchange resources through cross-feeding, are common in nature. Yet the stability of mutualistic interactions is debated, and cross-feeding communities are vulnerable to cheaters that benefit from the excretions of others but reduce or cease their own excretion of resources, which can lead to community collapse. Here, we demonstrate with a mathematical model that in addition to decreased excretion, increased reliance on cross-fed resources can also lead to community collapse. In a two-species model of bacteria that metabolizes lactose and provides yeast with galactose, in exchange for amino acids from yeast, we show that the set of excretion and reliance parameters that maximizes biomass is adjacent to a region of community collapse in the phase diagram. By expanding the model to include multiple bacterial auxotrophs competing for lactose and either separate or overlapping amino acids, we also demonstrate that a trade-off between reliance and excretion can enable coexistence within the bacterial mutualist guild. Finally, we show that intraguild coexistence of bacteria favors yeast, increasing biodiversity but decreasing total community biomass. Our results argue that the question of cheaters should be paired with analysis of reliance on mutualistic exchange, and that both of these parameters modulate biodiversity and the stability of mutualisms to collapse.",
    "source": "biorxiv"
   }
  ]

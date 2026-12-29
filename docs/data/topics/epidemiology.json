@@ -1,7 +1,74 @@
 {
  "slug": "epidemiology",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.24.26371415",
+   "title": "Developing and harmonising codelists for multi-database studies: A scalable application of the VAC4EU CodeMapper platform",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.24.26371415v1",
+   "authors": [
+    "mohammadi, s.",
+    "Riera-Arnau, J.",
+    "Becker, B. F. H.",
+    "Duran, C. E.",
+    "Rebordosa, C.",
+    "Fortuny, J.",
+    "Arana, A.",
+    "Ehrenstein, V.",
+    "Girardi, A.",
+    "Hyeraci, G.",
+    "Roberto, G.",
+    "Hoxhaj, V.",
+    "Andaur Navarro, C. L.",
+    "Gutierrez, L.",
+    "Margulis, A. V.",
+    "Aurelius, T.",
+    "Morris, D. E.",
+    "Martin, S.",
+    "Weibel, D.",
+    "Sturkenboom, M. C. J. M."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.24.26371415 v1",
+   "primary_category": "epidemiology",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Background Multi-database pharmacoepidemiologic studies require rapid and reproducible semantic harmonisation of study variables across healthcare data sources.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background Multi-database pharmacoepidemiologic studies require rapid and reproducible semantic harmonisation of study variables across healthcare data sources. In Europe, diverse medical vocabularies and non-standardised local coding practices complicate this process. Objectives To describe a scalable workflow for developing and semantically harmonising clinical codelists across heterogeneous healthcare coding systems within the Vaccine Monitoring Collaboration for Europe (VAC4EU). Methods VAC4EU conducts distributed analyses to generate real-world evidence on vaccines using the ConcePTION common data model. Structured Event Definition Forms (EDFs) specify clinical definitions and analytical roles (e.g., outcomes, exposures, covariates) for study variables, which are operationalised through codelists and algorithms. CodeMapper software facilitates code retrieval across medical vocabularies using the Unified Medical Language System (UMLS). Non-UMLS vocabularies can be integrated through lexical or ontology-based mapping. Study-specific folders support adaptation and traceability. Concepts and codes are classified as Narrow, Possible, or Exclude according to the study definition and intended use. Codelists undergo dual clinical review, expert adjudication, and quality control before finalisation and export for study implementation. Study-specific adaptations and review decisions are documented through version control and audit trails to support transparency and reuse. Results By July 2026, 970 semantically harmonised codelists had been created and reviewed through an iterative, structured workflow, now fully integrated and managed within CodeMapper. Across 34 studies, these comprised 316 outcomes (e.g., obstetric, neurological, cardiac, and vascular conditions), 394 covariates (e.g., infectious and immune-related comorbidities), 158 medicines, 46 vaccines, and 56 codelists to identify pregnancy through structured healthcare records. Overall, 41 coding systems were mapped to the concepts, including 20 represented in UMLS and 21 non-UMLS systems. Conclusion The VAC4EU semantic harmonisation workflow using CodeMapper transforms a clinical concept into a machine-readable codelist for a study script using a governed, auditable process. Expert review, automated updating, and machine-readable outputs enable rapid, transparent, and scalable multi-database studies.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.23.26371072",
+   "title": "Family-Based Mendelian Randomization Study Across 28 UK Biobank Phenotypes",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371072v1",
+   "authors": [
+    "Mai, J.-H.",
+    "Yu, J.-D.",
+    "Zeng, S.-Q.",
+    "Guo, J.-H.",
+    "Zhang, S.",
+    "Zhu, Q.-W.",
+    "Zhou, J.-Y."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.23.26371072 v1",
+   "primary_category": "epidemiology",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Background: Family-based genome-wide association studies separate offspring direct from parental indirect genetic associations.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background: Family-based genome-wide association studies separate offspring direct from parental indirect genetic associations. We applied Mendelian randomization based on constrained maximum likelihood for families with model averaging (MRcML-Family-MA) to 756 ordered exposure-outcome pairs across 28 UK Biobank phenotypes. We used the European reference panel from Phase 3 of the 1000 Genomes Project to prune variants in linkage disequilibrium. We compared instrumental variable (IV) retention, estimate availability, and directional agreement with conventional offspring-only Mendelian randomization estimators at two IV selection thresholds (P value < 5 x 10- and P value < 5 x 10-). We used a post hoc rule to prioritize significant estimates for interpretation. We retained estimates when the goodness-of-fit (GoF) test did not reject the candidate model or, after rejection, when data perturbation (DP) yielded a significant estimate in the same direction. Results: Of 756 pairs, 717 (94.8%) yielded usable MRcML-Family-MA estimates at P value < 5 x 10- and 216 (28.6%) at P value < 5 x 10-. After Bonferroni correction for 1,512 tests per method, MRcML-Family-MA identified 38 and 10 pairs, respectively, with nine in common. Of the 39 distinct pairs, 15 also reached significance with a conventional estimator. The GoF test rejected 17 of 48 candidates. Four associations remained significant after DP, all at P value < 5 x 10-. Estimates were positive in both directions between systolic and diastolic blood pressure and negative for height on body mass index (BMI) and forced expiratory volume in 1 second on asthma. We prioritized 32 distinct pairs, three of which qualified at both thresholds. Conclusions: The three associations that met the prioritization criteria at both thresholds were BMI with self-rated health, height with non-high-density lipoprotein (non-HDL) cholesterol and non-HDL cholesterol with morningness. Independent family-based studies with separate samples for IV selection and estimation are needed to assess these potential causal effects.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.27.26371367",
    "title": "Identifying the climate and ecological drivers to forecast dengue at intra-municipal scales",
@@ -18,12 +85,12 @@
    "primary_category": "epidemiology",
    "date": "2026-12-28",
    "summary": {
-    "one_liner": "Background Dengue control is deployed neighbourhood by neighbourhood, but surveillance data are rarely available at that scale, and which local factors should guide it remains uncertain.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background Dengue control is deployed neighbourhood by neighbourhood, but surveillance data are rarely available at that scale, and which local factors should guide it remains uncertain.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background Dengue control is deployed neighbourhood by neighbourhood, but surveillance data are rarely available at that scale, and which local factors should guide it remains uncertain. Using a multivariable approach at the intra-municipal scale, we aimed to identify factors associated with dengue incidence in Santos, Brazil. Methods We assembled a neighbourhood-month panel (48 spatial units; 2012-21) of notified dengue cases, Aedes aegypti trap counts, minimum temperature, a susceptibility index, land surface temperature and vegetation (NDVI) anomalies, and eight census indicators. Because many of these factors are correlated, we fitted 12 zero-inflated negative binomial Bayesian hierarchical models built from alternative sets of non-collinear covariates, and compared their fit, cross-validated prediction, and stability of relative risks (RRs). Findings The two leading models were statistically indistinguishable. In the best model, the susceptibility index (RR per SD 2.653 [95% CrI 2.466-2.850]), lack of a sewage connection (1.441 [1.334-1.553]), mosquito abundance at a three-month lag (1.238 [1.159-1.320]), and minimum temperature at a one-month lag (1.213 [1.011-1.442]) were associated with higher incidence, and population density with lower incidence (0.840 [0.788-0.895]). Lack of a sewage connection was the most stable socioeconomic association. In the second-ranked model, NDVI (0.821 [0.761-0.885]) and household income (0.808 [0.761-0.856]) were associated with lower incidence. The best model detected high-incidence neighbourhood-months with an area under the ROC curve of 0.884. Interpretation Sanitation deficits indicate where dengue concentrates, whereas the susceptibility index and climatic and vector indicators indicate when transmission rises. Combining both could help to target surveillance and vector control within cities. Funding Butantan Foundation; CAPES; CNPq; FAPESP.",
    "source": "medrxiv"
@@ -46,12 +113,12 @@
    "primary_category": "epidemiology",
    "date": "2026-12-28",
    "summary": {
-    "one_liner": "Background: Childhood hepatitis A virus (HAV) vaccination was introduced in Jordan on July 1, 2020.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background: Childhood hepatitis A virus (HAV) vaccination was introduced in Jordan on July 1, 2020.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background: Childhood hepatitis A virus (HAV) vaccination was introduced in Jordan on July 1, 2020. This study investigated HAV epidemiology and vaccination associated effects. Research design and methods: Biolab Diagnostic Laboratories records (February 2010 to May 2026) were retrospectively analyzed to assess total anti HAV seroprevalence and IgM seropositivity by age, birth cohort, calendar period, and vaccination eligibility. Analyses used modified Poisson regression and exploratory birth date cutoff analyses. Results: Among 10,871 individuals, total anti HAV seroprevalence was 55.3% (95% CI: 53.8% to 56.7%; n=4,409) and IgM seropositivity 13.0% (95% CI: 12.3% to 13.7%; n=9,090). Seroprevalence was approximately 90% among those born before 1970 versus 41.0% among those born in 1990 to 1999, and lowest (40.4%) at ages 20 to 29 years. IgM seropositivity approached 40% among children/adolescents versus 7% to 9% among young adults. Vaccine eligible children had higher seroprevalence (84.6% versus 60.9%) and lower IgM seropositivity (3.9% versus 39.8%) than noneligible children/adolescents, with findings consistent across birth date cutoff analyses. Following vaccine introduction, multivariable adjusted IgM seropositivity was 57% lower in 2022 to May 2026 than in the initial study period (95% CI: 45% to 66% lower). Conclusions: Serology showed markedly reduced infection among vaccine eligible children and suggested herd protection beyond them. Declining natural exposure across generations leaves younger adults increasingly susceptible.",
    "source": "medrxiv"
@@ -1626,59 +1693,6 @@
     "why": "It is a careful check of a fashionable idea (reusing large pretrained forecasting models) in a setting where errors matter for real decisions. The text supports a measured conclusion: these models are competitive at times but not consistently better than existing ensembles, so they are not a ready replacement."
    },
    "abstract": "Time series foundation models (TSFMs) have emerged as a promising frontier in forecasting, particularly for their strong zero-shot performance (i.e., the ability to forecast without task-specific training) and domain generalization. Despite a few early studies, their potential for operational epidemic forecasting remains an open question. Here, we prospectively evaluate six state-of-the-art TSFMs (Chronos-2, Lag-Llama, Moirai-2, TabPFN-TS, TimeGPT, and TimesFM) for real-time short-term epidemic forecasting, providing each model with recent surveillance data. We benchmark their performance against that of individual and ensemble models submitted to FluSight and CovidHub, two U.S. CDC-coordinated collaborative hubs covering the U.S. national level and 52 U.S. jurisdictions. Forecasts were generated prospectively during the 2025/26 winter season for weekly laboratory-confirmed influenza or COVID-19 hospital admissions. Additionally, we conducted a retrospective evaluation of the 2024/25 season to assess the robustness of our findings. Our results show that TSFMs' performance is highly heterogeneous across diseases, locations, epidemic phases, and seasons. Among the TSFMs considered, Chronos-2, TimesFM, and TabPFN-TS are the most competitive; TimeGPT exhibits strong point-forecast accuracy but limited calibration; Moirai-2 shows context-dependent performance; and Lag-Llama consistently underperforms across all settings. Although the best-performing TSFMs achieve performance comparable to the multi-model ensemble in some forecasting instances, none does so consistently across diseases, locations, forecasting rounds, and evaluation metrics. The multi-model ensemble remains the most reliable strategy for communicating forecasts up to 3-weeks ahead to public health agencies and to the public. These findings highlight that TSFMs, despite promising performance, are not a single solution for epidemic forecasting, and that rigorous evaluation remains a prerequisite for their integration into operational forecasting efforts.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.23.26368794",
-   "title": "Place or placeholder? AlphaEarth satellite embeddings did not detectably improve weekly dengue forecasts in four countries",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368794v1",
-   "authors": [
-    "Patel, B. K.",
-    "Asokan, A. V.",
-    "Pant, S."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.23.26368794 v1",
-   "primary_category": "epidemiology",
-   "date": "2026-11-28",
-   "summary": {
-    "ai": true,
-    "background": "- Dengue: a mosquito-borne viral disease; weekly case counts vary by district and season.\n- Forecast skill here is measured by a weighted interval score (lower is better; it rewards accurate, well-calibrated prediction ranges).\n- AlphaEarth embeddings: compressed numerical summaries of satellite imagery for each place.\n- Location control: an input that only identifies a district, so any gain beyond it is evidence of learned environmental information.\n- Gradient boosting: a standard machine-learning method that builds many decision trees.\n- Diebold-Mariano test and Holm correction: statistical tools for comparing forecast errors and adjusting for many comparisons.\n- Held-out places and future years: testing on districts or time periods the model did not see during training.",
-    "difficulty": "research-level",
-    "one_liner": "Retrospective gradient-boosting forecasts of weekly district dengue cases in Brazil, Colombia, Peru and Taiwan (2020-2024) test whether AlphaEarth satellite embeddings improve accuracy beyond a simple location control, finding no detectable gain after multiple-comparison correction.",
-    "plain": "This study asks whether a set of satellite-derived number summaries of places helps predict how many dengue cases each district will report in the coming one or four weeks. The authors tested this across 6,909 districts in four countries and found no clear improvement; a few comparisons got slightly worse. Much of what the satellite numbers seemed to capture was simply which districts usually have more dengue, and simple location information already held most of that.",
-    "why": "Satellite-based inputs are increasingly added to disease forecasts, so checking them against a plain location control is a useful caution about what such gains really mean. The paper is a single retrospective study with no field deployment, so its findings apply to these models and periods rather than settling the question generally."
-   },
-   "abstract": "Background. Some recent disease forecasts use satellite embeddings (numbers summarising places). A model may use them only as a placeholder, recognising districts and their usual dengue levels without learning about the environment. We asked whether AlphaEarth embeddings improve weekly district dengue forecasts and whether gains go beyond such recognition. Methods. We retrospectively forecast cases one and four weeks ahead in 6,909 districts of Brazil, Colombia, Peru and Taiwan (OpenDengue, 2020-2024) with gradient boosting. In 14 comparisons across future years and held-out places, we measured how embeddings changed the weighted interval score, with and without a location control (an input that only identifies a district), to test whether location alone explains gains. We used Diebold-Mariano tests, the Holm correction and a +/-1% equivalence margin set after the first Brazil and Peru results. Findings. No comparison showed a significant gain after correction. Six showed losses: five small (-0.42% to -0.68%) and one with Taiwan held out (-18.3%; absolute -0.0037). Only Colombia's held-out-states loss (-0.52%) stayed significant under two stricter checks and a check for cases hidden in zero-filled weeks. In 8 comparisons (5 under the stricter checks), any gain or loss was shown to be smaller than 1% of forecast error. This margin is roughly Brazil's gain from all non-case inputs combined. In exploratory analyses, embeddings alone predicted district burden in unseen states. Without case history, neither coordinates nor embeddings helped detectably in Brazil's held-out states; both hurt in Colombia's. In Brazil's future years, coordinates cut error by 3.3% (1.7 to 4.9); embeddings added nothing detectable. Interpretation. Embeddings partly showed which districts usually have more dengue, but in Brazil and Colombia other non-case inputs already held most of it. With case history they added no detectable accuracy; without it, evidence was inconclusive. Embeddings should be tested against location-only controls in held-out places.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.23.26368724",
-   "title": "Preparedness of health facilities for emergency neonatal care in West Cameroon: a cross-sectional study",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368724v1",
-   "authors": [
-    "NGASSAM KAMGNO, I.",
-    "MURHABAZI BASHOMBWA, A.",
-    "NANA DJAPOU, M. C.",
-    "BLAMA ABBA, I.",
-    "NGOUNOU NTONWEN, H. A.",
-    "BUH NKUM, C.",
-    "WANDJI NONO, A. V.",
-    "NGUEDIA DONGMO, I. W.",
-    "ATEUKENG, C. G.",
-    "ATEUDJIEU, J."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.23.26368724 v1",
-   "primary_category": "epidemiology",
-   "date": "2026-11-28",
-   "summary": {
-    "ai": true,
-    "background": "- Emergency neonatal care (EmNC): essential treatment for newborns with life-threatening problems, such as breathing difficulty or serious infection, in the first weeks of life.\n- Facility preparedness: whether a clinic has the trained staff, equipment, medicines and written procedures to deliver that care.\n- SARA framework: a WHO/UNFPA method for assessing health service availability and readiness.\n- Cross-sectional study: a one-time snapshot survey of many sites at the same period, which shows what exists but not cause and effect.\n- Facility types: integrated health centers (basic primary clinics), district hospitals and CMAs (medical-administrative centers, mid-level facilities that serve as a referral point).\n- Preparedness score: a percentage built from checklist items; the study grades 80% or more as high, 60–79% as moderate, and below 60% as low.",
-    "difficulty": "intermediate",
-    "one_liner": "A cross-sectional survey of 185 health facilities in five districts of Cameroon's West Region scores their readiness to provide emergency newborn care and finds low overall preparedness, with gaps in equipment, staffing, protocols and differences by facility type and location.",
-    "plain": "Babies who become seriously ill soon after birth need fast, skilled care, and many die when clinics are not ready to give it. This study checked 185 health facilities in Cameroon's West Region, using staff questionnaires and direct observation, to see whether they had the staff, supplies and written procedures needed. Most facilities scored low: the average readiness score was 51.1%, and only 11.4% reached a high level.",
-    "why": "The results point to specific gaps, such as basic newborn equipment being scarce (for example, a functional incubator was present in only 19.5% of facilities) and weaker readiness in integrated health centers and rural areas. The text does not report neonatal death outcomes, so any link to mortality is an inference from the broader context the authors describe."
-   },
-   "abstract": "BackgroundLimited access to quality emergency neonatal care (EmNC) contributes to high neonatal mortality in Cameroon, yet data on facility readiness in the West Region are scarce. This study assessed the preparedness of health facilities for EmNC in this region. MethodsWe conducted a cross-sectional study from March to May 2026 in five health districts of the West Region. All eligible facilities were included. Data were collected through a questionnaire for health professionals and an observation checklist adapted from the WHO/UNFPA SARA framework. Preparedness scores were classified as high ([&ge;]80%), moderate (60-79%) or low (<60%). ResultsWe surveyed 185 health facilities (74.1% integrated health centers, 63.2% rural, 49.7% public) and 243 health professionals. The mean preparedness score was 51.1%; 11.4% of facilities had a high level of preparedness, 20.0% moderate and 68.6% low. At least one qualified staff member was present in 64.3% of facilities, and written neonatal protocols in 45.9%. Essential equipment was scarce: bag-valve-mask (13.0%), functional incubator (19.5%), newborn transport equipment (13.5%), phototherapy unit (10.8%) and defibrillator (7.6%), whereas vitamin K was widely available (95.7%). Mean scores were highest in private for-profit facilities (64.9%) compared with public (47.7%) and private non-profit facilities (45.1%), in district hospitals (66.2%) and CMAs (66.0%) compared with integrated health centers (45.9%), and in urban areas (60.9%) compared with rural (48.6%) and semi-urban areas (40.4%). ConclusionsMost health facilities in the West Region are poorly prepared for newborn emergencies. Priorities include essential equipment with maintenance systems, qualified staff, written protocols and regular training, especially in integrated health centers and rural areas.",
    "source": "medrxiv"
   }
  ]

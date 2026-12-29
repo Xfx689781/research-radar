@@ -1,7 +1,69 @@
 {
  "slug": "mental-health",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.24.26371394",
+   "title": "A Longitudinal Analysis: Rising Creatinine Levels and Alzheimer's Disease and its Biomarkers",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.24.26371394v1",
+   "authors": [
+    "Kalia, V.",
+    "Udhani, H.",
+    "Dubey, S.",
+    "Nandakumar, R.",
+    "Reyes, D.",
+    "Manly, J. J.",
+    "Brickman, A. M.",
+    "Gu, Y.",
+    "Honig, L. S.",
+    "Mayeux, R. P.",
+    "Miller, G. W.",
+    "Vardarajan, B."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.24.26371394 v1",
+   "primary_category": "neurology",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Importance: Impaired kidney function has been linked both to increased AD biomarkers, as well as to increased risk of AD, but studies exploring the relationship between creatinine levels over time and AD biomarkers have been limited.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Importance: Impaired kidney function has been linked both to increased AD biomarkers, as well as to increased risk of AD, but studies exploring the relationship between creatinine levels over time and AD biomarkers have been limited. Objective: To determine the relationship of kidney function with AD diagnosis and AD blood biomarker concentrations. Design: We analyzed longitudinal plasma samples acquired at three time points from individuals between 1994 and 2021, in the Washington Heights, Hamilton Heights, and Inwood Columbia Aging Project. Setting: Community-based prospective cohort study. Participants: The group comprised non-Hispanic White (23.2%), non-Hispanic Black (23.8%), and Caribbean Hispanic (53%) individuals. Women accounted for 68.2% of the participants. Exposures: Creatinine levels were measured in plasma samples using high-resolution mass spectrometry and metabolite identity was confirmed using a chemical standard. A latent class mixed model was used to identify two longitudinal trajectories: stable creatinine (SC) and increasing creatinine (IC). Main Outcome(s) and Measure(s): AD diagnoses based on a biomarker-based cut-off (BM+AD): plasma P-tau181 [&ge;] 2.63 pg/mL, irrespective of clinical symptoms. Alzheimer's disease related biomarker concentrations: Ptau181, NfL, GFAP, A{beta}42/A{beta}40 and their trajectories. Results: Among 617 participants (mean age of 80 [6.65] years at third time point), there were 304 individuals designated as BM+AD (49.3%, defined as biomarker positive with or without clinical symptoms), and 44 individuals diagnosed with other dementia (7.1%, defined as presence of clinical symptoms without biomarker positivity) by the third time point. Plasma creatinine was associated with an increased risk of both diagnoses. It was also positively associated with: P-tau181 levels in BM+AD and other dementia groups, NfL in BM+AD and controls, GFAP in BM+AD and other dementia, and it was negatively associated with A{beta}42/A{beta}40 among those with BM+AD. There were no differences in sex, ethnic group, age, APOE-{epsilon}4 alleles, or follow up time between participants in the SC (N = 321, 52%) and IC (N=296, 48%) groups. The IC group had higher levels of P-tau181 (OR, 1.25, 95% CI,1.04 -- 1.50) and NfL (OR, 1.47, 95% CI,1.19 -- 1.81) and a 35% higher risk of BM+AD (AHR, 1.35, 95% CI, 1.03 -- 1.76). The IC group also had higher levels of uremic toxins, including indoxyl sulfate, kynurenine, uric acid and asymmetric dimethylarginine. There was no significant difference in GFAP or A{beta}42/A{beta}40 between the two groups nor was there a difference in the incidence rate of other dementia (AHR, 0.76, 95% CI, 0.42 -- 1.39). Conclusion and Relevance: As creatinine levels increased there was an increase in AD biomarker levels, and classification of the sample based on longitudinal creatinine trajectories showed a greater risk of a diagnosis of BM+AD among those with increasing creatinine.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.26.26371384",
+   "title": "Targeting Social Reward Sensitivity to Improve Social Disconnection in Anxiety and Depression: A Randomized Controlled Trial of Amplification of Positivity versus Stress Management Training",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.26.26371384v1",
+   "authors": [
+    "Spaulding, I. G.",
+    "Rassaby, M.",
+    "Adams, S. N.",
+    "Bomyea, J. A.",
+    "He, F.",
+    "Sieber, W. J.",
+    "Shakya, H. B.",
+    "Jain, S.",
+    "Stein, M. B.",
+    "Taylor, C. T."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.26.26371384 v1",
+   "primary_category": "psychiatry and clinical psychology",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Objective: The positive valence system supports social connection yet is hyporesponsive in internalizing psychopathology and insufficiently targeted by prevailing therapies.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Objective: The positive valence system supports social connection yet is hyporesponsive in internalizing psychopathology and insufficiently targeted by prevailing therapies. Amplification of Positivity (AMP) is a transdiagnostic cognitive-behavioral intervention shown to enhance social reward sensitivity, a candidate mechanism underpinning social connection. This randomized controlled trial tested replication of AMP-related social reward target engagement relative to Stress Management Training (SMT) and examined whether increases in social reward sensitivity correlated with social connection improvements. Method: N=109 adults with clinically elevated anxiety or depression and social impairment were randomized to 6 sessions of AMP (n=55) or SMT (n=54). Changes in social reward sensitivity were assessed via 1) functional magnetic resonance imaging of striatal activation to social reward and 2) approach behaviors and positive affect during a standardized social affiliation task. Changes in social connection were measured using global self-report surveys, ecological momentary assessment, and following the affiliation task. Results: Striatal activation during social reward anticipation did not change following AMP but decreased following SMT. AMP produced greater increases in approach behavior (d=0.62 [95% CI=0.18-1.06]) and positive affect (d=0.38 [95% CI=-0.05-0.82]) during social affiliation compared to SMT. Across both treatments, increases in positive affect and approach behavior correlated with social connection improvements, though associations varied in magnitude across outcomes. Medium-to-large social connection improvements were observed across treatments; AMP showed the largest gains relative to SMT in social satisfaction (d=0.32-0.43). Conclusions: Targeting positive valence processes may help individuals with anxiety or depression respond to social reward opportunities that support social connection and quality.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.27.26371521",
    "title": "Parkinson's disease in Central Asia and the South Caucasus: biobank and genome-wide association study",
@@ -50,12 +112,12 @@
    "primary_category": "neurology",
    "date": "2026-12-28",
    "summary": {
-    "one_liner": "Understanding of Parkinson's disease genetics derives largely from European-ancestry populations.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Understanding of Parkinson's disease genetics derives largely from European-ancestry populations.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Understanding of Parkinson's disease genetics derives largely from European-ancestry populations. No genome-wide association study of Parkinson's disease exists for Central Asia and the South Caucasus (Central Eurasia), a region of more than 90 million people with layered East-West admixture. We aimed to establish a regional biobank, describe population genetic structure, identify common genetic risk variants and test whether European-derived risk findings transfer. In this case-control genome-wide association study, participants were recruited at 12 centres in Armenia, Azerbaijan, Georgia, Kazakhstan and Tajikistan into the Central Asia-Transcaucasia Parkinson's Disease biobank, and genotyped on the NeuroBooster array, with genome sequencing in a subset. Parkinson's disease was diagnosed using the 2015 Movement Disorder Society criteria. We combined ancestry-stratified, cross-population meta-analytic, mixed-model, Cochran-Armitage trend-test and local-ancestry-aware association analyses with conditional analysis, fine-mapping, sequencing-based validation, external replication, in silico functional follow-up, concordance with published risk variants and polygenic risk scoring. The biobank holds blood or DNA from more than 11 000 individuals, serum (1524), plasma (490), whole-blood RNA (1404) and more than 60 fibroblast lines. Of 7168 genotyped case-control participants, 6270 passed quality control; genetically inferred ancestry was mainly Middle Eastern (47.4%), Central Asian (33.5%) and European (13.7%). SNCA was genome-wide significant in the mixed-model analysis of 6259 participants (rs356182 G allele: odds ratio 1.31, 95% confidence interval 1.20, 1.43; P = 1.37 x 10^-9), the trend test, the local-ancestry-aware analysis, the Central Asian stratum and the meta-analyses. A chromosome 12 locus in LINC02955 was genome-wide significant in the mixed-model analysis (rs10743448 C allele: odds ratio 1.74, 95% confidence interval 1.45, 2.09; P = 2.71 x 10^-9) and the trend test, was confirmed with genome-sequencing genotypes in 2904 participants and fine-mapped to two variants, but lacked an identified effector transcript and was not replicated in European, South Asian or multi-ancestry studies or in independent Middle Eastern participants (odds ratio 0.95, 95% confidence interval 0.73, 1.22). Established risk variants were directionally concordant (66.1%-91.7%; binomial P <= 0.0092). A European-derived polygenic score was associated with Parkinson's disease in the two largest ancestry groups (odds ratio per standard deviation 1.50-1.53) and modestly improved discrimination (area under the curve 0.765 to 0.790). The genetic risk architecture of Parkinson's disease in Central Eurasia largely overlaps that of previously studied populations, and European-derived polygenic scores remain informative. The chromosome 12 locus requires independent replication. The growing, shareable biobank will support the larger cohorts needed.",
    "source": "medrxiv"
@@ -77,12 +139,12 @@
    "primary_category": "neurology",
    "date": "2026-12-28",
    "summary": {
-    "one_liner": "INTRODUCTION: White matter hyperintensities (WMH) may contribute to cognitive heterogeneity in Parkinsons disease (PD).",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "INTRODUCTION: White matter hyperintensities (WMH) may contribute to cognitive heterogeneity in Parkinsons disease (PD).",
+    "plain": "",
+    "why": ""
    },
    "abstract": "INTRODUCTION: White matter hyperintensities (WMH) may contribute to cognitive heterogeneity in Parkinsons disease (PD). However, whether diagnosis-dependent sex differences in WMH burden correspond to differences in WMH-associated cognitive vulnerability remains unclear. METHODS: Imaging and cognition data were obtained from four observational cohorts, the Canadian Consortium on Neurodegeneration in Aging (CCNA), the Consortium for the Early Identification of Alzheimers Disease-Quebec (CIMA-Q), the Quebec Parkinson Network (QPN), and the Parkinson's Precision Medicine Initiative (PPMI). 1,728 and 619 participants had T1- and fluid-attenuated inversion recovery (FLAIR)-derived WMH measurements, respectively. Linear regression models examined diagnostic group differences in WMH burden and WMH-cognition associations, and whether these differences varied by sex. The results were corrected for multiple comparisons using false discovery rate or Holm methods, as appropriate. RESULTS: While greater total and regional WMH burden was observed in individuals with PD in FLAIR-derived analyses (all adjusted p < 0.05), diagnosis:sex interactions were not statistically significant. WMH burden showed more negative associations with global cognition and executive function in PD than in control participants (all adjusted p < 0.002). Males with PD exhibited the most negative associations between WMH burden and executive function performance, with significant WMH:diagnosis:sex interactions (both adjusted p < 0.001), and consistent frontal lobe involvement. DISCUSSION: Differences in WMH burden and WMH-associated cognitive vulnerability may represent distinct dimensions of heterogeneity in PD. Despite nonsignificant diagnosis:sex interactions in WMH burden, sex-dependent WMH executive associations emerged in PD, highlighting the distinction between lesion burden and WMH-associated cognitive vulnerability.",
    "source": "medrxiv"
@@ -1909,75 +1971,6 @@
     "why": "Most risk models assume straight-line links between biomarkers and disease, so testing curved relationships in a South Asian population that is often under-studied is a useful check on that assumption. The improvements are small in absolute terms (for example, external AUC of about 0.53 in one holdout set), so the practical value for diagnosis or prevention is unclear from this text alone.</why>\n<parameter name=\"background\">- Cohort study: Genes & Health recruits British South Asian volunteers and links genetic data to routine electronic health records (EHR).\n- Depression here is identified from EHR diagnoses, not from structured clinical interviews.\n- Biomarkers: BMI (weight relative to height), HbA1c (average blood sugar over months), HDL and LDL (often called \"good\" and \"bad\" cholesterol), triglycerides (blood fats).\n- Linear model: assumes risk changes at a constant rate with a measure. Restricted cubic spline: a flexible curve fitted in segments, so it can bend.\n- Hybrid model: uses straight-line terms for some markers and curves for others.\n- Metrics: C-index and AUC measure how well a model ranks cases above non-cases (0.5 is chance); Nagelkerke R2 is a rough share of variation explained (here about 0.06 to 0.08).\n- Case-control design with 1:3 matching; \"holdout\" sets test the model on later or separate data.\n- Association does not establish cause."
    },
    "abstract": "Abstract: Background Cardiometabolic dysregulation and depression frequently co-occur, yet studies often assume linear biomarker and depression relationships and under-represent South Asian populations. We investigated linear and non-linear associations between cardiometabolic biomarkers and electronic health record (EHR) derived depression in British Bangladeshi and British Pakistani adults. Methods We analysed Genes & Health data across five EHR biomarkers: body mass index (BMI), glycated haemoglobin (HbA1c), high-density lipoprotein (HDL) cholesterol, low-density lipoprotein (LDL) cholesterol and triglycerides. In a primary development cohort (N = 6,340; 1,585 cases matched 1:3 to 4,755 controls), we applied principal component analysis and sex- and ethnicity-adjusted logistic regression to compare linear, restricted cubic spline, and optimised hybrid models. Models were validated externally in two temporal holdout sets sharing 18,733 controls: Holdout Set 1 (281 cases measured 6 to 12 months pre-diagnosis; N = 19,014) and Holdout Set 2 (1,815 cases measured >12 months pre-diagnosis; N = 20,548). Results Depression cases exhibited higher median HbA1c and lower LDL cholesterol in both ethnic groups, alongside higher BMI and triglycerides among Pakistani participants (all p < 0.05). The first three principal components explained 72.7% of metabolic variance with extensive ethnic overlap. Splines revealed non-linear trajectories, including a J-shaped curve for HbA1c and a U-shaped curve for LDL cholesterol. Relative to the linear model (C index = 0.6219; Nagelkerke R2 = 0.0557), both the full spline (C index = 0.6542; R2 = 0.0849; p < 0.0001) and optimised hybrid models retaining linear HbA1c (C-index = 0.6514; R2 = 0.0826; p < 0.0001) substantially improved fit, discrimination and calibration. External discrimination remained superior in Holdout Set 1 (AUC = 0.6229 - 0.6230 vs 0.5793 linear) but attenuated in Holdout Set 2 (AUC = 0.5295 - 0.5354 vs 0.5231 linear). Conclusions Cardiometabolic biomarkers exhibit distinct non-linear relationships with depression in British South Asian adults, particularly within 12 months of diagnosis. Incorporating biomarker-specific functional forms significantly improves model performance over conventional linear approaches.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.25.26368989",
-   "title": "Predicting pediatric stroke outcomes using adult lesion-symptom models",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368989v1",
-   "authors": [
-    "Griffis, J. C.",
-    "Bruss, J.",
-    "Mhanna, A.",
-    "Brzus, M.",
-    "Fullerton, H. J.",
-    "Wintermark, M.",
-    "Dlamini, N.",
-    "Hills, N. K.",
-    "Dowling, M. M.",
-    "Lo, W.",
-    "Bernard, T. J.",
-    "Jordan, L. C.",
-    "Mackay, M.",
-    "Lehman, L.",
-    "Kirton, A.",
-    "Cummings, D. D.",
-    "Lee, S.",
-    "Taylor, J. M.",
-    "Fox, C. K.",
-    "Boes, A. D."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.25.26368989 v1",
-   "primary_category": "neurology",
-   "date": "2026-11-28",
-   "summary": {
-    "ai": true,
-    "background": "- Lesion-symptom mapping: linking the location of brain damage to the functions it impairs.\n- Multivariate model: a statistical model that uses many brain-region features together to make a prediction.\n- Chronic outcome: a problem still present at least six months after the stroke.\n- Grooved Peg-Board Test: a timed test of fine hand dexterity; the Token Test measures language comprehension.\n- Spearman rho and AUC: measures of how well predictions rank or separate patients (AUC 0.5 is chance, 1.0 is perfect).\n- Adjusted odds ratio: how much more likely impairment is given a positive prediction, after accounting for other factors.\n- Pediatric Stroke Outcome Measure and Recurrence and Recovery Questionnaire: parent- or clinician-reported outcome tools used in the childhood cohort (SCOUTS).",
-    "difficulty": "research-level",
-    "one_liner": "Adult lesion-symptom models trained on sensorimotor and language deficits were applied to brain lesion segmentations from childhood stroke survivors, where their predictions tracked chronic pediatric impairments (rho about 0.42-0.43, AUC 0.76) and added predictive value beyond standard clinical covariates.",
-    "plain": "Strokes in children can leave lasting problems with movement and speech, but predicting them is hard. This study took computer models built from adults with brain lesions, which learned where damage tends to cause hand-movement and language problems, and applied them to children's stroke scans. The adult-trained models gave predictions that matched children's later impairments reasonably well, though they did no better than models built on children's own data.",
-    "why": "If damage to the same brain regions causes similar lasting deficits in children and adults, adult stroke data could help guide care and outcome forecasting for children, who have far fewer cases to learn from. The text supports this for the two domains tested, but the correlations are moderate and the claim that anatomy is \"generally conserved across development\" goes beyond what two tasks in one cohort can show."
-   },
-   "abstract": "Lesion location is a key predictor of post-stroke outcomes in adults, but its relevance for predicting childhood stroke outcomes is unclear. Recent developmental neuroscience work suggests that the gross spatial organization of large-scale brain systems may be generally conserved across development, raising the possibility that damage to common anatomical substrates might underlie chronic domain-level impairments after both adult-onset and childhood stroke. If so, then it should be possible to leverage adult lesion-symptom relationships to predict chronic childhood stroke outcomes. We tested the hypothesis that lesion-symptom models trained to predict sensorimotor and language impairments in patients with adult-onset brain lesions can be translated to predict chronic sensorimotor and language outcomes after childhood stroke. We trained multivariate lesion-symptom models to predict sensorimotor (Grooved Peg-Board Test: N=463; median age=53.6, IQR=17.9 years) and language (Token Test: N=379; median age=53.2, IQR=19.4 years) impairments in patients with adult-onset brain lesions. We applied the trained models to lesion segmentations from childhood stroke survivors enrolled in the SCOUTS Study (N=469; median age=9.3, IQR=11.0 years), resulting in outcome predictions that we compared against chronic (6+ month) measures of sensorimotor and language impairment derived from the Pediatric Stroke Outcome Measure and the Recurrence and Recovery Questionnaire. The adult lesion-symptom models generated outcome predictions that robustly correlated with pediatric impairment scores (sensorimotor: rho=0.43; language: rho=0.42; PFWE <0.001), enabled classification of pediatric impairment status (both AUC=0.76; PFWE=0.004), and afforded unique predictive power in multivariable pediatric outcome models (sensorimotor: adjusted OR=3.6, 95% CI=2.4-5.2; language: adjusted OR=3.0, 95% CI=1.67-5.30). Lesion-symptom models trained using pediatric lesion and outcome data captured robust lesion-symptom relationships (both rhocv=0.40, P<0.001), but yielded no advantage over the adult model predictions when compared directly via cross-validation in the pediatric cohort. Further, the adult and pediatric models made similar predictions when applied to the same lesion data even after adjusting for common effects of lesion size and laterality, suggesting a general convergence towards common anatomical signals present in both children and adults. Lesion-symptom models trained in patients with adult-onset brain lesions can be translated across outcome measures and developmental stages to predict chronic sensorimotor and language impairments after childhood stroke. These results establish lesion location as an important predictor of childhood stroke outcomes, demonstrate the feasibility of translating adult lesion-symptom models for chronic outcome prediction in children, and support the broader conclusion that the critical anatomy underlying post-stroke sensorimotor and language impairments may be generally conserved across development.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.23.26368742",
-   "title": "Integrating Plasma Brain-Derived pTau217, White Matter Hyperintensity and Hippocampal Volumes as Optimized Prognostic Markers for Cognitive Decline in an Asian Cohort with High Cerebrovascular Disease Burden",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368742v1",
-   "authors": [
-    "Chong, J. R.",
-    "Hilal, S.",
-    "Karikari, T. K.",
-    "Venketasubramanian, N.",
-    "Schöll, M.",
-    "Zetterberg, H.",
-    "Johnson, S. C.",
-    "Chen, C. P.",
-    "Lai, M. K."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.23.26368742 v1",
-   "primary_category": "neurology",
-   "date": "2026-11-28",
-   "summary": {
-    "ai": true,
-    "background": "- Alzheimer's disease involves abnormal proteins such as amyloid and tau that build up in the brain; pTau217 is a form of tau measurable in blood.\n- Cerebral small vessel disease damages tiny brain blood vessels and appears on MRI as white matter hyperintensities (bright spots).\n- Hippocampal volume is a brain scan measure of the memory-related hippocampus; shrinkage suggests neurodegeneration.\n- GFAP (inflammation marker) and NfL (nerve-damage marker) were also measured in blood.\n- CDR-SB is a clinician-rated scale of memory and daily functioning; its annual change (slope) was the outcome.\n- \"Brain-derived\" tau is a blood measure thought to reflect brain tau more specifically than total tau.\n- Participants were grouped by how many of three markers were abnormal (0 to 3 positives).",
-    "difficulty": "research-level",
-    "one_liner": "In 523 Singaporean adults without dementia or with mild dementia, combining a plasma pTau217 blood test with white matter hyperintensity volume and hippocampal volume on MRI was associated with stepwise faster cognitive decline over about four years of follow-up.",
-    "plain": "This study asks whether a combination of blood tests and brain scans can better predict who will get worse in memory and thinking over time. Researchers followed older adults from Singapore, most with no dementia or mild dementia, and measured several blood markers along with brain scan measures of small vessel damage and shrinkage of the hippocampus, a memory region. They found that the more of these three markers were abnormal, the faster people's cognitive ratings declined.",
-    "why": "Many people in Asian populations have both Alzheimer's-type brain changes and damage to small blood vessels in the brain, so a tool that accounts for both may predict decline more usefully than one focused on Alzheimer's alone. The findings are observational and come from one cohort, so whether this panel would improve clinical decisions remains to be tested."
-   },
-   "abstract": "BackgroundCombination of plasma and neuroimaging biomarkers associated with Alzheimers disease (AD) and cerebrovascular pathophysiology might provide more accurate prediction of cognitive decline in populations with extensive AD and cerebral small vessel disease copathologies. Here, we aimed to identify an optimized biomarker panel for predicting cognitive decline by evaluating combinations of plasma and magnetic resonance imaging (MRI) biomarkers. MethodsWe investigated participants without dementia or with mild dementia, recruited from memory clinics and the community in Singapore between August 2010 and August 2020. Plasma biomarkers of brain amyloid (brain-derived [BD]-pTau217, BD-pTau181, BD-pTau231, total-pTau217, total-pTau181, and total-pTau231), astrogliosis (GFAP), and neuroaxonal injury (NfL), with MRI measures of cerebrovascular disease (white matter hyperintensity [WMH] volume) and neurodegeneration (hippocampal volume), and primary outcome of longitudinal Clinical Dementia Rating Sum of Boxes (CDR-SB; mean [SD] follow-up duration, 51.0 [15.8] months). All plasma and MRI biomarker combinations for predicting CDR-SB slope (annual change in CDR-SB) were evaluated. ResultsThis study included 523 participants (mean [SD] age, 72.4 [7.9] years; 291 females [55.6%]). The parsimonious model included plasma BD-pTau217, WMH volume, and hippocampal volume (all P [&le;] 0.004). Dichotomizing these biomarkers yielded A, V, and N status, respectively, classifying participants as all negative (A-V-N-; n = 128), 1-positive (A+V-N-, A-V+N- or A-V-N+; n = 154), 2-positive (A+V+N-, A+V-N+, A-V+N+;n = 158) or 3-positive (A+V+N+; n = 83). Annual CDR-SB progression increased stepwise with the number of positive biomarkers. Compared with the all negative group ({beta}, 0.016), the 1-positive ({beta}, 0.409), 2-positive ({beta}, 1.16) and 3-positive groups ({beta}, 1.49) showed faster cognitive decline (all P < 0.001). Moreover, the 2-positive and 3-positive groups progressed faster than the 1-positive group (both P < 0.001), and the 3-positive group declined faster than 2-positive group (P = 0.009). ConclusionsPresence of multiple pathophysiological processes was associated with greater cognitive decline, highlighting the utility of a comprehensive multimodal biomarker profile to enhance prognostication.",
    "source": "medrxiv"
   }
  ]

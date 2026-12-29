@@ -1,7 +1,60 @@
 {
  "slug": "public-health",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.27.26371572",
+   "title": "Global, regional and income-group patterns in youth mortality and causes of death, 1990-2023: a GBD time-series analysis with a focus on Iran",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.27.26371572v1",
+   "authors": [
+    "Ashkboos, K.",
+    "Heydari, M.",
+    "Yaseri, M.",
+    "Tajvar, M."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.27.26371572 v1",
+   "primary_category": "public and global health",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Youth mortality has declined more slowly than childhood mortality.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Youth mortality has declined more slowly than childhood mortality. We examined all-cause and cause-specific mortality among people aged 15-24 years by WHO region and World Bank income group, with a comparative focus on Iran. We conducted an ecological timeseries analysis of Global Burden of Disease Study 2023 estimates for 1990-2023 across 204 countries and territories. Log-linear regression with HC3 heteroskedasticity-consistent standard errors estimated annual percentage changes (APCs) and 95% confidence intervals (CIs), with Newey-West autocorrelation-consistent sensitivity analyses. Pooled interaction models compared temporal slopes across income groups and between Iran, the Eastern Mediterranean Region (EMR) and the global benchmark. Global youth mortality declined from 193.55 to 117.51 per 100 000 (39.28%; APC-1.82%, 95% CI-2.04% to-1.61%). Declines were fastest in SouthEast Asia (APC-3.27%) and the Western Pacific (-2.91%), and slowest in the Americas (-0.44%) and EMR (-0.59%). Substance use disorder mortality increased in the Americas (APC +5.75%), and HIV/AIDS and sexually transmitted infection mortality increased in the Western Pacific (+6.48%). Transport injury mortality declined faster in high-income than low-income countries (APCs-3.42% and-0.57%). In Iran, mortality declined by 59.98% (APC-1.88%); the estimated slope differed from EMR (interaction p<0.0001), but not from the global benchmark (p=0.808). Injury-related mortality in Iran declined by 67.28%. Youth mortality declined globally, but progress varied by region, income group and cause. The findings highlight the need for equity-oriented transport safety, substance use prevention and youth-responsive health services.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.23.26371374",
+   "title": "Boosted Spatial Regression for County-Level COVID-19 Case and Mortality Rates: Predictive Gains and the Role of Neighborhood Information",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371374v1",
+   "authors": [
+    "Bao, Y.",
+    "Le, T. D.",
+    "Mwanza, M.",
+    "Gaillard, P.",
+    "Jiang, T.",
+    "Yao, W.",
+    "Zhao, Y.",
+    "Ha, H. P.",
+    "Wang, Z."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.23.26371374 v1",
+   "primary_category": "public and global health",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Background: Recent advances in spatial regression allow gradient boosting to capture nonlinear associations between population characteristics and disease rates while retaining explicit measures of spatial dependence.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background: Recent advances in spatial regression allow gradient boosting to capture nonlinear associations between population characteristics and disease rates while retaining explicit measures of spatial dependence. To our knowledge, this is the first study to evaluate both boosted spatial autoregressive and boosted spatial error models for predicting county-level COVID-19 case and mortality rates in the United States. We examined whether boosting improved prediction, how estimates of spatial dependence changed, and when neighboring reports contributed to predictive accuracy. Methods: We analyzed COVID-19 case and mortality rates in 3,106 US counties during 2020. We compared boosted spatial models with classical spatial regression and nonspatial machine learning models using five-fold cross-validation. We withheld randomly selected counties, entire states or spatial blocks and predicted rates for the same period. We assessed differences in mean absolute error using a paired state-level bootstrap. To quantify the contribution of neighboring reports, we varied the neighborhood input while holding each fitted spatial model fixed. Results: Boosting reduced mean absolute error in all 12 primary comparisons with classical spatial models. Evidence of improvement was stronger for case rates than for mortality. Under a common maximum likelihood estimator, boosted models yielded smaller spatial coefficients in 59 of 60 paired comparisons. For reported case rates, the largest gains from boosting coincided with the smallest gains from neighboring reports across the three validation designs. Under spatial blocking, boosting reduced case-rate mean absolute error by 7.74% in the spatial autoregressive model and 10.43% in the spatial error model. Random forest achieved the lowest mean absolute error in five of six settings. Under spatial blocking, population-weighted mean absolute error was higher with neighboring reports for both boosted models and both outcomes. Conclusions: Boosted spatial regression improved predictions over classical spatial models while preserving the ability to estimate spatial dependence. Greater gains from boosting can coincide with less predictive value from neighboring observations. For public health surveillance, the value of nearby reports should be evaluated under realistic geographic gaps and with attention to whether the priority is accuracy in county rates or local disease counts.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.26.26371506",
    "title": "Balancing centralized response and local flexibility: A case study on decision-making in a rapidly emergent pandemic",
@@ -26,12 +79,12 @@
    "primary_category": "public and global health",
    "date": "2026-12-28",
    "summary": {
-    "one_liner": "Decisions concerning rapidly emergent infectious diseases must be made rapidly and often under conditions of uncertainty.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Decisions concerning rapidly emergent infectious diseases must be made rapidly and often under conditions of uncertainty.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Decisions concerning rapidly emergent infectious diseases must be made rapidly and often under conditions of uncertainty. Learning retrospectively from recent experiences can advance pandemic preparedness. We conducted a comparative case study with diverse actors to understand the processes of designing and implementing Coronavirus disease 2019 (COVID-19) public health policies and to identify lessons for future pandemic preparedness. We present two case studies pertaining to the establishment of COVID-19 early public health measures and vaccine prioritization policies. Participants included actors involved in designing and/or implementing COVID-19 policy in Ontario, Canada between January 1, 2020 and May 31, 2022. Participants were recruited using purposive and snowball sampling and participated in a semi-structured interview. Transcripts were thematically analyzed using open and axial coding. Thematic analysis was guided by Miles and Huberman's data display matrices to facilitate within and across case comparisons. We interviewed 60 participants (35 provincial or federal decisionmakers/advisors and 25 community representatives). Public health measures were initially decentralized, with decisions made at the municipal level, but became increasingly centralized to the provincial level over time. Conversely, the vaccine response was initially centralized but evolved into a collaborative and adaptive process that centered community leadership. The case studies demonstrate that future pandemic response must include a clear, testable, and rapidly implementable plan with guidance on jurisdictional decision-making, mechanisms to rapidly and meaningfully engage communities in decision-making, better integration of public health expertise, and clarity on roles and coordination across government, researchers, communities and other sectors. This study highlights the tensions between centralized coordination and local flexibility in pandemic response. It demonstrates the critical role of public health units and community organizations in shaping policy to support implementation and highlights the need for rapidly implementable pandemic governance structures and coordination mechanisms.",
    "source": "medrxiv"
@@ -48,12 +101,12 @@
    "primary_category": "public and global health",
    "date": "2026-12-28",
    "summary": {
-    "one_liner": "Aim: To develop a multidimensional Social Vulnerability Index (SVI) for women in India and examine its association with selected health outcomes using nationally representative survey data.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Aim: To develop a multidimensional Social Vulnerability Index (SVI) for women in India and examine its association with selected health outcomes using nationally representative survey data.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Aim: To develop a multidimensional Social Vulnerability Index (SVI) for women in India and examine its association with selected health outcomes using nationally representative survey data. Subject and Methods: Data were drawn from the fifth National Family Health Survey (NFHS-5, 2019-21). Sixteen indicators representing socio-economic status, socio-demographic characteristics, agency and empowerment, and healthcare accessibility were used to construct the SVI. Principal component factor analysis identified six dimensions of vulnerability, and a composite index was rescaled to a 0-10 scale and categorised into tertiles. Associations between SVI tertiles and anaemia, underweight, diabetes, and hypertension were examined using survey-weighted logistic regression models adjusted for age and state of residence. Concentration indices were calculated to assess inequalities across the vulnerability spectrum. Results: The analytical sample comprised 102,331 women aged 15-49 years. Six factors explained 57.2% of the variance in social vulnerability. Compared with the least vulnerable women, those in the most vulnerable tertile had higher odds of anaemia (AOR: 1.25, 95% CI: 1.19-1.32) and underweight (AOR: 1.81, 95% CI: 1.70-1.93). Anaemia and underweight were disproportionately concentrated among socially vulnerable women. In contrast, diagnosed and treated diabetes (AOR: 0.57, 95% CI: 0.37-0.89) and hypertension (AOR: 0.80, 95% CI: 0.63-1.02) were less frequently observed among the most vulnerable women, suggesting potential inequalities in access to diagnosis and treatment. Conclusion: Social vulnerability among women in India is multidimensional and strongly associated with health inequalities. The proposed SVI provides a useful tool for identifying populations experiencing compounded social disadvantage and may support more equitable public health planning, resource allocation, and intervention targeting.",
    "source": "medrxiv"
@@ -1584,52 +1637,6 @@
     "why": "Whether vaping helps smokers quit is a contested public health question, and the paper tries to address confounding (people who vape may differ from those who don't) with a more careful statistical design. The reported findings are observational, so they show association-style estimates under assumptions, not proof of cause, and the text does not establish how they compare with trial evidence."
    },
    "abstract": "ObjectiveObservational evidence on the effects of ENDS use on cigarette smoking cessation remains mixed, partly because of potential confounding. This study aimed to estimate the effects of ENDS use on subsequent current smoking over a two-year follow-up. MethodsWe analyzed longitudinal data from Waves 4 to 6 of the Population Assessment of Tobacco and Health (PATH) Study (collected between 2016/12 and 2021/11), comprising a cohort of 4,792 US adults who were current established cigarette smokers at Wave 4. Using Bayesian Additive Regression Trees (BART) for causal inference, we estimated the effect of current ENDS use on subsequent current smoking, adjusting for a comprehensive set of 25 pre-exposure covariates. We characterized ENDS exposure as no use (0 days), some-day use (1 - 29 days), and daily use (30 days) in the past 30 days. Current cigarette smoking outcome was defined as past-30-day smoking, two years after the exposure measure. ResultsOver a two-year period, daily ENDS use substantially reduced the percentage of current smoking compared with no use (estimate = -15.7%, 95% CI: -21.5% to -9.9%) or compared with some-day use (estimate = -15.0%, 95% CI: -22.3% to -7.8%). In contrast, some-day ENDS reduced a much smaller percentage compared with no use (estimate = -0.6%, 95% CI: -3.2% to -2.0%). Sensitivity analyses indicated that the estimated effect of daily ENDS use was robust to moderate-to-large unmeasured confounding. There was no evidence that these effects varied meaningfully by sex, race/ethnicity, annual household income, sexual orientation, internalization, externalization, or age. ConclusionsAmong established cigarette smokers, daily ENDS use, compared with some-day or no use, reduced the probability of current smoking. These findings support the potential role of ENDS as a harm reduction tool to facilitate smoking cessation among adults.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.25.26369023",
-   "title": "Effects of Internet Adoption on Depressive Scores and Self-Rated Health in China: Multi-Period Difference-in-Differences Analysis",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26369023v1",
-   "authors": [
-    "Yun, Y.",
-    "Zhang, Y. D."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.25.26369023 v1",
-   "primary_category": "public and global health",
-   "date": "2026-11-28",
-   "summary": {
-    "ai": true,
-    "background": "- Difference-in-differences: compares change over time between people who adopted a treatment (here, internet use) and those who had not yet, to estimate its effect while netting out common trends.\n- Multiple time periods: people adopt at different years, so the method estimates effects separately by adoption timing and exposure length (the \"event study\" view).\n- Conditional parallel trends: the key assumption that, after accounting for measured characteristics, the groups would have followed similar paths without adoption.\n- CES-D 8: an 8-item short questionnaire for depressive symptoms; higher scores mean more symptoms.\n- Self-rated health: a single question on a 5-point scale asking how healthy one feels.\n- China Family Panel Studies: a nationally representative longitudinal household survey.\n- ATT (average treatment effect on the treated): the average effect among those who actually adopted.",
-    "difficulty": "research-level",
-    "one_liner": "Multi-period difference-in-differences analysis of China Family Panel Studies data (2016-2022, n=4026) estimating how adopting the internet affects CES-D 8 depressive scores and self-rated health among baseline nonusers.",
-    "plain": "This paper asks whether starting to use the internet changes people's mood and how healthy they rate themselves, using a long-running Chinese household survey. The authors followed adults who did not use the internet in 2016 and compared those who later started with those who did not, across four survey waves. They found a modest cumulative drop in depressive symptom scores that grew with time since adoption, but no clear change in self-rated health.",
-    "why": "Most earlier work on internet use and health is correlational, so a design that tracks timing of adoption is a step toward causal claims relevant to digital public health policy. The authors' own conclusions are measured, and the effect on depression is borderline in the simple average (P < .10), so the findings should be read as suggestive rather than settled."
-   },
-   "abstract": "Abstract Background: Internet use has grown rapidly worldwide over the past decades. Extensive research has explored the health implications of internet use across diverse demographic groups, but most existing studies rely on associational designs. Evidence on the population-level causal effects of internet adoption on both psychological well-being and overall health status remains limited, particularly in settings where individuals adopt the internet across different time points. Objective: This study aimed to investigate the dynamic causal effects of internet adoption on both depressive scores and self-rated health among baseline internet nonusers in China. Methods: This study used longitudinal data from 4 waves of the China Family Panel Studies spanning 2016-2022. Participants who were internet nonusers at the 2016 baseline and provided complete responses across all 4 waves were included, whereas those who ever discontinued internet use after initial adoption were excluded. Internet use was assessed via self-reported questionnaires, depressive scores were evaluated using the Center for Epidemiologic Studies Depression Scale Short Form (CES-D 8), and overall health status was measured using self-rated health on a 5-point scale. A Difference-in-Differences framework with multiple time periods was applied to estimate the causal effects of internet adoption on both outcomes under the conditional parallel trends assumption. Robustness checks and mechanism analyses were further conducted to verify result validity and explore underlying pathways. Results: A total of 4026 participants were included in the analysis. Internet adoption reduced depressive scores on the CES-D 8 scale under a simple weighted average of all group-time average treatment effects (overall ATT = -0.302, SE = 0.156, P < .10), whereas event-study aggregation across post-adoption periods revealed a statistically significant cumulative reduction that intensified with longer exposure durations (overall dynamic ATT = -0.354, SE = 0.179, P < .05). In contrast, the average treatment effect on self-rated health was not statistically different from 0 (overall ATT = 0.039, SE = 0.046). Mechanism analyses suggested that internet adoption may have lowered depressive scores through expanded engagement in media entertainment, more frequent physical exercise, and higher total family expenditure, whereas the physiological gains of physical exercise may have been offset by prolonged sedentary behavior and health-compromising habits such as smoking. Robustness checks confirmed that these findings were not driven by random chance or sample selection bias. Conclusions: This study demonstrated that among baseline internet nonusers in China, internet adoption generated a cumulative reduction in depressive scores relative to what would have happened in the absence of internet adoption, yet had no statistically significant effect on self-rated health. Future public health initiatives should prioritize inclusive digital infrastructure expansion and age-friendly adaptations alongside fostering digital health literacy, curating health-oriented online content, and implementing targeted measures to mitigate the physiological risks of sedentary behavior and health-compromising habits.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.24.26368896",
-   "title": "Cost-effectiveness of generic semaglutide for Status First Nations adults with obesity and prediabetes under British Columbia's Plan W",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.24.26368896v1",
-   "authors": [
-    "Curry, T. E.",
-    "Kovalko, I.",
-    "Stockdale, J. E.",
-    "Spackman, E."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.24.26368896 v1",
-   "primary_category": "health economics",
-   "date": "2026-11-28",
-   "summary": {
-    "ai": true,
-    "background": "- Prediabetes: blood sugar (HbA1c 6.0% to 6.4%) above normal but below the diabetes threshold.\n- Semaglutide: a injectable drug that lowers appetite and blood sugar; generic versions are now relevant in Canada.\n- Plan W: a British Columbia public program that could cover this drug for Status First Nations people.\n- Cost-effectiveness analysis: compares extra cost with extra health gained, here measured in quality-adjusted life-years (QALYs), where one QALY is one year of full-health life.\n- Scenario analysis: the paper tests three cases for how many diabetes cases avoided during treatment remain avoided later (100%, 83%, or 0%).\n- The 83% figure comes from one-year trial data; the text does not describe the trial in detail.\n- Results are given in Canadian dollars per QALY gained; the text reports that at 100% with Alberta costs, spending falls.",
-    "difficulty": "research-level",
-    "one_liner": "A lifetime cost-effectiveness model of adding generic semaglutide 1 mg to usual care for Status First Nations adults in British Columbia with obesity and prediabetes, using Alberta and Ontario diabetes costs and three scenarios for how long prevented diabetes cases stay prevented.",
-    "plain": "The study asks whether a generic version of the weight-loss and blood-sugar drug semaglutide is good value for money if British Columbia's Plan W pays for it for Status First Nations adults who have obesity and prediabetes (blood sugar higher than normal but not yet diabetes). The researchers used computer models to estimate public costs and healthy life gained over a lifetime. They found the drug likely gives value at the middle assumption, but the answer depends heavily on how long the benefit lasts.",
-    "why": "Diabetes is a major health concern in Indigenous communities in Canada, and public drug coverage decisions turn on cost per unit of health gained. The result is sensitive to an assumption about whether avoided diabetes stays avoided after the drug is stopped, so the conclusion that it is \"likely\" cost-effective should be read as conditional on that assumption."
-   },
-   "abstract": "Background: British Columbia's Plan W could cover generic semaglutide for Status First Nations adults with obesity and prediabetes. Its value for money is unknown. Methods: We modelled lifetime public costs and quality-adjusted life-years for adults with obesity and hemoglobin A1c of 6.0% to 6.4% who added semaglutide 1 mg to usual care, using the best available Canadian diabetes costs (Alberta and Ontario). After stopping, everyone returned to usual diabetes risk. In addition, the cases avoided on treatment either stayed avoided (100%), mostly stayed avoided (83%, from one-year trial data), or all occurred within a year (0%). Results: At 83%, treatment gained 0.124 quality-adjusted life-years and cost $4,250 (Alberta) or $16,297 (Ontario-derived) per quality-adjusted life-year. At 0%, costs were $39,500 and $46,376. At 100% with Alberta costs, spending fell by $38. Conclusions: Generic semaglutide is likely a cost-effective way to postpone diabetes. Whether it pays for itself is uncertain.",
    "source": "medrxiv"
   }
  ]

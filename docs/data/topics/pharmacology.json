@@ -1,6 +1,6 @@
 {
  "slug": "pharmacology",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "papers": [
   {
    "uid": "biorxiv:10.64898/2026.12.23.776414",
@@ -21,12 +21,12 @@
    "primary_category": "pharmacology and toxicology",
    "date": "2026-12-28",
    "summary": {
-    "one_liner": "Accurate preclinical safety assessment is critical for drug development, yet traditional in vitro and animal models often fail to replicate the complexity of human liver physiology, leading to limited predictive accuracy.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Accurate preclinical safety assessment is critical for drug development, yet traditional in vitro and animal models often fail to replicate the complexity of human liver physiology, leading to limited predictive accuracy.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Accurate preclinical safety assessment is critical for drug development, yet traditional in vitro and animal models often fail to replicate the complexity of human liver physiology, leading to limited predictive accuracy. To address this gap, advanced microphysiological systems (MPS), including Liver-Chip platforms, have been developed to provide more physiologically relevant environments for drug toxicity testing. In this study, we present an optimized primary human hepatocyte-based 3D Liver-Chip platform leveraging Xellar's proprietary microfluidic devices to improve the assessment of drug-induced liver injury (DILI). Our initial proof-of-concept study demonstrated high cell viability, stable ALB production, and robust hepatocyte functionality. To further validate the platform's reproducibility, we evaluated hepatocyte performance across three independent human hepatocyte donors, confirming consistent viability, sustained ALB secretion, minimal alanine transaminase (ALT) release, and reproducible hepatotoxicant responses. Additionally, we explored the effects of dynamic media perfusion using a rocker-based gravity-driven culture system to better replicate human physiological conditions. Two well-characterized hepatotoxicants, acetaminophen (APAP) and troglitazone (TGZ), both classified as compounds of Most-DILI-concern in the FDA DILIrank 2.0 database, were tested under both static and dynamic conditions. Functional readouts including ALB secretion, ALT release, and live/dead cell imaging showed that the dynamic culture significantly increased sensitivity to hepatotoxicant-induced toxicity compared to static conditions. These findings demonstrate the robustness and versatility of Xellar's liver-chip platform for predictive toxicology applications. By modelling reproducibility and/or variability across multiple donors and improved hepatotoxicity detection under dynamic fluid flow conditions, this model provides a highly physiologically relevant tool for preclinical drug safety assessments. Due to the risk of DILI, liver enzymes such as ALT are closely monitored in patients during clinical trials. When liver enzymes are elevated, additional tests are needed to understand whether the drug is causing liver injury and to identify the possible mechanisms. Combining clinical data with results from appropriate mechanistic assays can provide a more complete assessment of the potential liver injury risk. This weight-of-evidence approach helps determine whether an investigational drug may pose a risk of severe DILI and whether it is safe to continue clinical development. Therefore, using the most responsive PHH donor selected from three evaluated donors, we assessed additional multiple functional and mechanistic endpoints in our Liver-Chip model using compounds with moderate to high DILI risk. These endpoints included CYP3A4 activity, ATP levels, MitoTracker, TMRM, Cell Painting, and RNA-seq analysis. Together, these complementary assays will provide a broader assessment of DILI and its potential mechanisms in the Liver-Chip model.",
    "source": "biorxiv"
@@ -644,55 +644,6 @@
     "why": "The approach aims to make structured population models as easy to write as ordinary compartment models, which could matter for drug-dosing and disease-progression modeling. The text reports 78 checks passed across 12 reference models, but its practical impact for working pharmacologists is not established by the text alone."
    },
    "abstract": "Many pharmacometric and quantitative systems pharmacology (QSP) models contain quantities distributed over one or more attributes, such as time since an event, tissue position or phenotype, rather than held in a well-mixed compartment. Because established population-modeling software does not solve partial differential equations (PDEs) directly, such structure is approximated by transit-compartment chains or discretized by hand. We present TenQSP, an open-source Python library in which these models are written directly as PDEs. Each population is a tensor with one continuous or categorical dimension per axis, coupled to compartments and dosing events. TenQSP discretizes it by conservative finite volumes, states the numerical assumption behind each term, tracks mass balance, and computes derivatives with respect to parameters, dose amounts and times by automatic differentiation. Its companion, TenQSP-fit, fits individual and population models to NONMEM-formatted data. In 12 reference models, TenQSP passed all 78 checks against closed forms, published ODE models and mass balance. A chain of N transit compartments is exactly a first-order upwind discretization of transport, so N fixes the delay's dispersion; in simulated absorption data, fixed chains overestimated the total delay by up to 39%, whereas estimating the dispersion recovered it. At fixed parameters, the eclipse-duration distribution changed an influenza model's early viral growth rate up to 1.39-fold. Case studies represent whole-body PBPK as one organ x tissue-space tensor and a tumor spheroid over depth x resistance. By making PDEs as easy to write as ODEs, TenQSP removes a constraint that software has placed on how pharmacometric models are formulated.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.18.767501",
-   "title": "AI-Driven Prediction of Drug-Target Interactions for New Chemical Entities",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767501v1",
-   "authors": [
-    "Rontala, V.",
-    "Singh, B."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.18.767501 v1",
-   "primary_category": "pharmacology and toxicology",
-   "date": "2026-11-28",
-   "summary": {
-    "ai": true,
-    "background": "- Drug-target interaction: whether a small molecule binds to and affects a protein (target) in the body.\n- Ki (inhibition constant): a lab measure of how tightly a compound binds; lower means stronger binding. Here, Ki of 100 nM or less counts as \"active.\"\n- pChEMBL: a standardized log-scale potency score; 6 or above is used as the active cutoff in external testing.\n- Fingerprints (MACCS, ECFP4/ECFP6): numerical codes describing a molecule's structural features.\n- ADMET: absorption, distribution, metabolism, excretion, and toxicity properties, here predicted by a model.\n- XGBoost: a widely used machine-learning method that builds many decision trees.\n- ROC-AUC, PR-AUC, MCC: standard scores for classification accuracy; 1.0 is perfect and 0 is chance-level for MCC.\n- Random split vs. novel compounds: random splits can leak near-identical chemistry between training and test sets, inflating scores.",
-    "difficulty": "research-level",
-    "one_liner": "A gradient-boosting classifier (XGBoost) trained on fingerprints, physicochemical and ADMET-predicted properties, and protein composition predicts whether compounds bind protein targets, and its performance drops sharply when tested on truly novel compounds compared with random data splits.",
-    "plain": "Drug discovery teams use computer models to guess which chemical compounds will act on a given protein before spending money on lab tests. This paper asks how well such models work on compounds that are genuinely new, not just similar to ones seen in training. The authors found that the models perform well on randomly split test data but lose much of their accuracy on new compounds, with the fingerprint type ECFP6 holding up best.",
-    "why": "Many published models look accurate because their test data closely resemble their training data, so this work points to a likely overestimate of real-world usefulness. It matters for anyone deciding whether such tools can help pick candidates for new chemistry. The text gives no direct evidence about any specific drug project."
-   },
-   "abstract": "BackgroundModels that Ranking compounds may improve efficiency in drug discovery; however, due to similar chemistry in train/test sets, performance is often measured using random data splits. Here, we assess the predictive performance on completely novel compounds. MethodExact Ki values from BindingDB v202609 were used to create a dataset of 421,968 unique ligand-protein interactions. Interactions were defined as active if Ki [&le;] 100 nM (53% active). Fingerprints (MACCS, ECFP4/ECFP6), six physicochemical properties, nine ADMET-AI predicted properties and amino acid composition of proteins were used as features, and interactions were classified with XGBoost. Thresholds were optimised on the validation set. External validation was performed using 1,524 target-compound pairs with no exact match in BindingDB. Compounds were defined as active if pChEMBL [&ge;] 6. ResultsUsing all three fingerprints, the best performance was achieved with ECFP6 (ROC-AUC 0.9125 [95%CI: 0.9105-0.9145], PR-AUC 0.9222, MCC 0.6613) on 84,394 hidden interactions. Performance dropped significantly on external validation with novel compounds. The lowest drop was seen with ECFP6, with ROC-AUC 0.8040 and MCC 0.4701. All three fingerprints showed a decrease in performance. Performance decreased significantly (by [~]0.11 ROC-AUC and [~]0.19 MCC) when applied to novel compounds compared to performance in random splits. Uncertainty in performance is much less ([~]{+/-}0.02). ConclusionGradient boosting using fingerprints retains some predictive performance in novel compounds. However, performance in random splits overestimates performance in external validation. This is due to several factors including chemical novelty, mismatch between classes and mismatch between ADMET features in train/validation sets. This is discussed",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.27.769637",
-   "title": "Influence of interindividual variability structures on implied priors and population predictions in pharmacogenetic models",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769637v1",
-   "authors": [
-    "Ashraf, M. W.",
-    "Punt, N.",
-    "Ramsey, L.",
-    "Niemi, M.",
-    "OIkkola, K. T.",
-    "Kontinen, V.",
-    "Saari, T. I."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.27.769637 v1",
-   "primary_category": "pharmacology and toxicology",
-   "date": "2026-11-28",
-   "summary": {
-    "ai": true,
-    "background": "- Pharmacokinetics: the study of how the body absorbs, moves, and clears a drug.\n- Population pharmacokinetic model: a model fitted to many patients at once, separating typical behavior from person-to-person variation.\n- CYP2D6: a liver enzyme encoded by a gene with many variants; people are classed as poor, intermediate, normal, or ultrarapid metabolizers.\n- Interindividual variability (IIV): how much a parameter differs between individuals; it also sets the \"prior\" assumed before looking at a patient's own data in Bayesian estimation.\n- Prior distribution: the assumed starting range for a parameter before data are considered.\n- NONMEM and mrgsolve: software used for model fitting and for simulating virtual patients.\n- Objective function value (OFV) drop: a standard measure of improved model fit; the reported drops indicate better fit with phenotype-specific variability.\n- Shrinkage: when individual estimates are pulled toward the average because data are limited, which weakens the information they carry.\n- Coefficient of variation: spread relative to the mean.",
-    "difficulty": "research-level",
-    "one_liner": "Re-estimates four variants of a published CYP2D6-dependent codeine population pharmacokinetic model in NONMEM (997 patients), comparing pooled versus phenotype-specific between-individual variability structures and their effects on simulated morphine formation clearance.",
-    "plain": "This paper looks at how a drug-metabolism model treats the differences between people, using codeine as the test case. Codeine is turned into morphine by the liver enzyme CYP2D6, which varies genetically from person to person. The authors refit the model in four versions and simulate many virtual patients to see how the way those differences are assumed changes the predicted spread of morphine production.",
-    "why": "Modeling choices about how much individuals differ can quietly shape the predictions a clinician or researcher would use for a given patient, so it matters for pharmacogenetic dosing. The authors themselves note that better statistical fit does not prove the resulting distributions are biologically correct, so the work is best read as a careful check of model assumptions rather than a confirmed clinical finding."
-   },
-   "abstract": "Interindividual variability (IIV) defines part of the prior distribution used in Bayesian parameter estimation. However, the dependence of model-implied priors on IIV and covariate model specifications is rarely examined explicitly. We evaluated empirical support for pooled versus phenotype-specific IIV structures and their consequences for predictive distributions in a CYP2D6-dependent population pharmacokinetic model. Four variants of a published codeine-metabolite model were independently re-estimated in NONMEM using data from 997 patients, combining continuous activity-score or categorical CYP2D6 parameterizations with pooled or phenotype-specific IIV. Distributions of morphine formation clearance were simulated in mrgsolve with 10,000 virtual individuals per phenotype and model. Two controlled 2 x 2 simulations isolated the effects of IIV variance structure within each parameterization. Phenotype-specific IIV improved model fit under both parameterizations ({Delta}OFV -448.57 and -44.27, respectively). The corresponding IIV variance estimates for poor metabolizers were 5.79 and 0.355. ETA variance shrinkage exceeded 90% in poor and ultrarapid metabolizers under both phenotype-specific IIV models. The four fitted models differed in the central tendency and dispersion of predicted morphine formation clearance. In controlled simulations, phenotype-specific IIV increased the coefficient of variation of morphine formation clearance in poor metabolizers approximately threefold under the continuous parameterization and by approximately 40% under the categorical parameterization. Both IIV estimates and their effects on population predictions depended on CYP2D6 parameterization. Importantly, improved model fit alone does not establish the biological validity of these distributions, and their implications for individual Bayesian posterior predictions remain to be evaluated.",
    "source": "biorxiv"
   }
  ]
