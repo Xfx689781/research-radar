@@ -470,7 +470,7 @@ The use of external control data from real-world sources or historical trials is
 ## AI industry news
 
 ### [AI will get cheaper to use, and pricier to build, in 2027](https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/)
-*Rebecca Bellan* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.20
+*Rebecca Bellan* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.19
 
 - **In one sentence**: AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets. (first sentence of the abstract; AI summaries are off)
 
@@ -488,6 +488,17 @@ AI investors and founders predict cheaper intelligence, infrastructure consolida
 <details><summary>Original abstract</summary>
 
 Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.
+
+</details>
+
+### [XPeng CEO says humanoid robots could become more profitable than its cars](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/)
+*Kate Park* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.05
+
+- **In one sentence**: XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years. (first sentence of the abstract; AI summaries are off)
+
+<details><summary>Original abstract</summary>
+
+XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.
 
 </details>
 
@@ -1480,6 +1491,17 @@ Antimicrobial resistance (AMR) is increasingly recognized as a One Health challe
 
 ## Cancer biology
 
+### [A computational framework for identifying cancer patients genomically predisposed to acquire specific actionable events](https://www.biorxiv.org/content/10.64898/2026.12.18.775209v1)
+*Lösch, A.; Böhme, D.; Hu, Y. L. et al.* · `cancer biology` · bioRxiv doi:10.64898/2026.12.18.775209 v1 · relevance 0.11
+
+- **In one sentence**: Genomic profiling is increasingly used in clinical cancer care, where the presence or absence of somatic alterations informs prognosis and treatment decisions. (first sentence of the abstract; AI summaries are off)
+
+<details><summary>Original abstract</summary>
+
+Genomic profiling is increasingly used in clinical cancer care, where the presence or absence of somatic alterations informs prognosis and treatment decisions. Genomic testing is often performed once per patient, providing a static snapshot of a cancer genome that continues to evolve over time. A key unanswered question is whether a patient's current genomic profile can inform which genomic events are likely to arise subsequently. Here, we used computational cancer progression models to estimate patient-specific risks for genomic events that are not yet present. We trained cancer-type-specific Mutual Hazard Networks on more than 15,000 primary tumour profiles from five major solid cancer types (breast, colorectal, lung, pancreas, and prostate) from the MSK-CHORD dataset. Forward simulation yielded risk scores that reflect how likely an absent event is to emerge soon, relative to other patients. These risk scores were associated with genomic alterations observed later in metastases and with subclonal events masked from clonal-only genomic profiles. Finally, we focused on actionable events that indicate clinical outcome in general or in association with specific treatments. We show that in 11 of 20 testable cases the risk score for acquiring a specific genomic event was associated with overall clinical outcome. Further, in 4 of 30 cases, genomic event risk was associated with clinical outcome after a specific treatment. Cancer progression models might therefore transform a static genomic profile into a forecast of future actionable genomic states.
+
+</details>
+
 ### [Extracellular vesicle-associated miR-28-5p is required for cell-extrinsic induction of chromosome mis-segregation in VHL-deficient renal cell carcinoma](https://www.biorxiv.org/content/10.64898/2026.12.22.776165v1)
 *Richmond, G.; Golba, E.; Sedgwick, A. et al.* · `cancer biology` · bioRxiv doi:10.64898/2026.12.22.776165 v1 · relevance 0.05
 
@@ -1946,7 +1968,7 @@ Reliable field-robot path following on snow and ice requires accounting for terr
 | Optimization and control | 102 | 102 | 2 |
 | Statistics theory | 69 | 69 | 2 |
 | Statistical methods and applications | 94 | 94 | 2 |
-| AI industry news | 12 | 5 | 2 |
+| AI industry news | 13 | 6 | 3 |
 | Model architectures and training | 157 | 157 | 2 |
 | Machine learning theory | 31 | 31 | 2 |
 | Large language models | 142 | 142 | 2 |
@@ -1981,14 +2003,14 @@ Reliable field-robot path following on snow and ice requires accounting for terr
 | Materials science | 94 | 94 | 2 |
 | Soft matter and polymers | 25 | 25 | 2 |
 | AI for chemistry and materials | 34 | 34 | 2 |
-| Biochemistry | 26 | 22 | 2 |
+| Biochemistry | 27 | 23 | 2 |
 | Pharmacology and drug discovery | 5 | 4 | 1 |
-| Computational and systems biology | 104 | 101 | 2 |
-| Neuroscience | 95 | 91 | 2 |
+| Computational and systems biology | 113 | 110 | 2 |
+| Neuroscience | 97 | 93 | 2 |
 | Genetics and genomics | 29 | 24 | 2 |
-| Cell and molecular biology | 55 | 49 | 2 |
-| Immunology and microbiology | 57 | 53 | 2 |
-| Cancer biology | 20 | 16 | 1 |
+| Cell and molecular biology | 56 | 50 | 2 |
+| Immunology and microbiology | 59 | 55 | 2 |
+| Cancer biology | 21 | 17 | 2 |
 | Ecology and evolution | 41 | 38 | 2 |
 | Plant biology | 16 | 13 | 2 |
 | Bioengineering and synthetic biology | 33 | 30 | 2 |

@@ -3,6 +3,33 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.18.775209",
+   "title": "A computational framework for identifying cancer patients genomically predisposed to acquire specific actionable events",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775209v1",
+   "authors": [
+    "Lösch, A.",
+    "Böhme, D.",
+    "Hu, Y. L.",
+    "Hansch, S.",
+    "Pfahler, S.",
+    "Cross, W.",
+    "Spang, R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.775209 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Genomic profiling is increasingly used in clinical cancer care, where the presence or absence of somatic alterations informs prognosis and treatment decisions.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Genomic profiling is increasingly used in clinical cancer care, where the presence or absence of somatic alterations informs prognosis and treatment decisions. Genomic testing is often performed once per patient, providing a static snapshot of a cancer genome that continues to evolve over time. A key unanswered question is whether a patient's current genomic profile can inform which genomic events are likely to arise subsequently. Here, we used computational cancer progression models to estimate patient-specific risks for genomic events that are not yet present. We trained cancer-type-specific Mutual Hazard Networks on more than 15,000 primary tumour profiles from five major solid cancer types (breast, colorectal, lung, pancreas, and prostate) from the MSK-CHORD dataset. Forward simulation yielded risk scores that reflect how likely an absent event is to emerge soon, relative to other patients. These risk scores were associated with genomic alterations observed later in metastases and with subclonal events masked from clonal-only genomic profiles. Finally, we focused on actionable events that indicate clinical outcome in general or in association with specific treatments. We show that in 11 of 20 testable cases the risk score for acquiring a specific genomic event was associated with overall clinical outcome. Further, in 4 of 30 cases, genomic event risk was associated with clinical outcome after a specific treatment. Cancer progression models might therefore transform a static genomic profile into a forecast of future actionable genomic states.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.22.776165",
    "title": "Extracellular vesicle-associated miR-28-5p is required for cell-extrinsic induction of chromosome mis-segregation in VHL-deficient renal cell carcinoma",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776165v1",
