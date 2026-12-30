@@ -494,11 +494,11 @@ Over the last few years, Nvidia has used its ballooning fortunes to invest in mo
 ### [XPeng CEO says humanoid robots could become more profitable than its cars](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/)
 *Kate Park* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.05
 
-- **In one sentence**: XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years. (first sentence of the abstract; AI summaries are off)
+- **In one sentence**: XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years. (first sentence of the abstract; AI summaries are off)
 
 <details><summary>Original abstract</summary>
 
-XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.
+XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.
 
 </details>
 
@@ -1371,6 +1371,17 @@ Objective: The effective painkillers morphine and related drugs that are opioid 
 
 ## Computational and systems biology
 
+### [A Four-Variable Gene Regulatory Network Model of FLI1 Activation Timing in Megakaryocyte-Erythroid Fate Choice](https://www.biorxiv.org/content/10.64898/2026.12.18.775208v1)
+*Gao, Y.; Qiu, L.; Zhang, T.* · `systems biology` · bioRxiv doi:10.64898/2026.12.18.775208 v1 · relevance 0.10
+
+- **In one sentence**: Haematopoietic stem cells (HSCs) generate megakaryocytes and erythrocytes through a megakaryocyte-erythroid (M/E) fate decision regulated by the transcription factors GATA2, PU.1, GATA1, and FLI1. (first sentence of the abstract; AI summaries are off)
+
+<details><summary>Original abstract</summary>
+
+Haematopoietic stem cells (HSCs) generate megakaryocytes and erythrocytes through a megakaryocyte-erythroid (M/E) fate decision regulated by the transcription factors GATA2, PU.1, GATA1, and FLI1. M and E states can be classified from their transcription-factor profiles, but bulk and static single-cell measurements do not determine the order in which these regulators act. In particular, it remains unclear whether FLI1 is activated early through GATA2, later through GATA1, or through a combination of both inputs. To distinguish these temporal activation histories, we developed a minimal four-variable ordinary differential equation model and constructed five candidate models representing different activation orders. After identifying parameter ranges in which each of the five models produced stable M/E states, we quantified parameter effects by Sobol sensitivity analysis and compared the models using full four-variable simulations and stage-specific perturbations. Across the sampled parameter space, all five models generated stable M/E states, and differences among them were limited. Nevertheless, the model with early GATA2-dependent FLI1 activation exhibited a lower FLI1 commitment threshold, whereas the joint GATA2/GATA1-dependent model covered the largest M/E-feasible parameter region. These results indicate that the M/E phenotype alone does not uniquely identify the FLI1 activation history. The model provides a quantitative basis for interpreting time-resolved single-cell data and for designing experiments to resolve the timing of FLI1 activation.
+
+</details>
+
 ### [TANGOFold: a tangent-space conditional displacement model for protein dynamics across time, temperature and experiment](https://www.biorxiv.org/content/10.64898/2026.12.29.777258v1)
 *Ma, G.; Cao, H.* · `biophysics` · bioRxiv doi:10.64898/2026.12.29.777258 v1 · relevance 0.09
 
@@ -1379,17 +1390,6 @@ Objective: The effective painkillers morphine and related drugs that are opioid 
 <details><summary>Original abstract</summary>
 
 Protein structures are usually reported as single conformations, yet function depends on motions over time and temperature. We introduce TANGOFold, a tangent-space conditional displacement model that converts a folded structure into a horizon- and temperature-conditioned forecast of future contacts and local C displacements, anchored by a structure-derived mobility prior (SMP). On held-out ATLAS trajectories, contact AUC reached 0.991-0.995 with lower Brier scores than persistence; a horizon-dependent full-CA recipe reduced RMSD from 1.186/1.711/2.186 A to 1.087/1.571/1.858 A . Temperature conditioning transferred to mdCATH, and a centered conditional flow reached 90% conformal coverage while reducing ECE from 0.027 to 0.004. Across five experimental benchmark panels, SMP ranked displacement direction correctly in 616 of 631 tests (97.6%; 95% CI 96.1-98.6%), and SMP-ANM disagreement tracked prediction error across NMR and cryo-EM data. Full-CA temperature extrapolation and absolute kinetics remain unsupported. These results indicate how far one folded structure can support a calibrated dynamics forecast.
-
-</details>
-
-### [Predictable perturbations have good neighbors](https://www.biorxiv.org/content/10.64898/2026.12.19.775237v1)
-*Presman, S.; Jones, B. C.; Platig, J.* · `bioinformatics` · bioRxiv doi:10.64898/2026.12.19.775237 v1 · relevance 0.08
-
-- **In one sentence**: A central goal of systems biology is to predict the downstream effects of activating or inactivating a gene. (first sentence of the abstract; AI summaries are off)
-
-<details><summary>Original abstract</summary>
-
-A central goal of systems biology is to predict the downstream effects of activating or inactivating a gene. High-throughput assays now make it possible to perturb many genes in parallel and measure the corresponding transcriptomic response. Because these assays are costly and the downstream effects of altering a gene are condition-specific, efforts are underway to build "virtual cell" models. Many leading models combine prior biological knowledge with Perturb-seq screens to predict unseen perturbations. However, the extent to which these models performance tracks agreement between prior knowledge and perturbation data has received little attention. To quantify this, we use neighborhood alignment, a model-free, per-perturbation measure of how well a perturbations neighbors in a prior-knowledge embedding match its neighbors in the Perturb-seq data. Model performance was strongly correlated with neighborhood alignment across 13 datasets and all models tested. Dataset-level performance was disproportionately driven by the best-aligned perturbations, which were enriched for established biological processes. Inspired by neighborhood alignment, we tested Nadaraya-Watson kernel regression, a one-parameter model that weights training perturbations by their similarity in the prior-knowledge embedding. It matched or outperformed five other architectures on all 13 datasets. We therefore propose Nadaraya-Watson kernel regression as a baseline for future models and neighborhood alignment as an inexpensive tool for matching knowledge sources and perturbations.
 
 </details>
 
@@ -1968,7 +1968,7 @@ Reliable field-robot path following on snow and ice requires accounting for terr
 | Optimization and control | 102 | 102 | 2 |
 | Statistics theory | 69 | 69 | 2 |
 | Statistical methods and applications | 94 | 94 | 2 |
-| AI industry news | 13 | 6 | 3 |
+| AI industry news | 13 | 7 | 3 |
 | Model architectures and training | 157 | 157 | 2 |
 | Machine learning theory | 31 | 31 | 2 |
 | Large language models | 142 | 142 | 2 |
@@ -2005,10 +2005,10 @@ Reliable field-robot path following on snow and ice requires accounting for terr
 | AI for chemistry and materials | 34 | 34 | 2 |
 | Biochemistry | 27 | 23 | 2 |
 | Pharmacology and drug discovery | 5 | 4 | 1 |
-| Computational and systems biology | 113 | 110 | 2 |
-| Neuroscience | 97 | 93 | 2 |
+| Computational and systems biology | 122 | 119 | 2 |
+| Neuroscience | 98 | 94 | 2 |
 | Genetics and genomics | 29 | 24 | 2 |
-| Cell and molecular biology | 56 | 50 | 2 |
+| Cell and molecular biology | 58 | 52 | 2 |
 | Immunology and microbiology | 59 | 55 | 2 |
 | Cancer biology | 21 | 17 | 2 |
 | Ecology and evolution | 41 | 38 | 2 |

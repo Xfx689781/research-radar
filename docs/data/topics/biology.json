@@ -3,6 +3,29 @@
  "updated": "2026-12-29",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.18.775208",
+   "title": "A Four-Variable Gene Regulatory Network Model of FLI1 Activation Timing in Megakaryocyte-Erythroid Fate Choice",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775208v1",
+   "authors": [
+    "Gao, Y.",
+    "Qiu, L.",
+    "Zhang, T."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.775208 v1",
+   "primary_category": "systems biology",
+   "date": "2026-12-29",
+   "summary": {
+    "one_liner": "Haematopoietic stem cells (HSCs) generate megakaryocytes and erythrocytes through a megakaryocyte-erythroid (M/E) fate decision regulated by the transcription factors GATA2, PU.1, GATA1, and FLI1.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Haematopoietic stem cells (HSCs) generate megakaryocytes and erythrocytes through a megakaryocyte-erythroid (M/E) fate decision regulated by the transcription factors GATA2, PU.1, GATA1, and FLI1. M and E states can be classified from their transcription-factor profiles, but bulk and static single-cell measurements do not determine the order in which these regulators act. In particular, it remains unclear whether FLI1 is activated early through GATA2, later through GATA1, or through a combination of both inputs. To distinguish these temporal activation histories, we developed a minimal four-variable ordinary differential equation model and constructed five candidate models representing different activation orders. After identifying parameter ranges in which each of the five models produced stable M/E states, we quantified parameter effects by Sobol sensitivity analysis and compared the models using full four-variable simulations and stage-specific perturbations. Across the sampled parameter space, all five models generated stable M/E states, and differences among them were limited. Nevertheless, the model with early GATA2-dependent FLI1 activation exhibited a lower FLI1 commitment threshold, whereas the joint GATA2/GATA1-dependent model covered the largest M/E-feasible parameter region. These results indicate that the M/E phenotype alone does not uniquely identify the FLI1 activation history. The model provides a quantitative basis for interpreting time-resolved single-cell data and for designing experiments to resolve the timing of FLI1 activation.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.29.777258",
    "title": "TANGOFold: a tangent-space conditional displacement model for protein dynamics across time, temperature and experiment",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777258v1",
@@ -22,29 +45,6 @@
     "ai": false
    },
    "abstract": "Protein structures are usually reported as single conformations, yet function depends on motions over time and temperature. We introduce TANGOFold, a tangent-space conditional displacement model that converts a folded structure into a horizon- and temperature-conditioned forecast of future contacts and local C displacements, anchored by a structure-derived mobility prior (SMP). On held-out ATLAS trajectories, contact AUC reached 0.991-0.995 with lower Brier scores than persistence; a horizon-dependent full-CA recipe reduced RMSD from 1.186/1.711/2.186 A to 1.087/1.571/1.858 A . Temperature conditioning transferred to mdCATH, and a centered conditional flow reached 90% conformal coverage while reducing ECE from 0.027 to 0.004. Across five experimental benchmark panels, SMP ranked displacement direction correctly in 616 of 631 tests (97.6%; 95% CI 96.1-98.6%), and SMP-ANM disagreement tracked prediction error across NMR and cryo-EM data. Full-CA temperature extrapolation and absolute kinetics remain unsupported. These results indicate how far one folded structure can support a calibrated dynamics forecast.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.12.19.775237",
-   "title": "Predictable perturbations have good neighbors",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775237v1",
-   "authors": [
-    "Presman, S.",
-    "Jones, B. C.",
-    "Platig, J."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.19.775237 v1",
-   "primary_category": "bioinformatics",
-   "date": "2026-12-29",
-   "summary": {
-    "one_liner": "A central goal of systems biology is to predict the downstream effects of activating or inactivating a gene.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "A central goal of systems biology is to predict the downstream effects of activating or inactivating a gene. High-throughput assays now make it possible to perturb many genes in parallel and measure the corresponding transcriptomic response. Because these assays are costly and the downstream effects of altering a gene are condition-specific, efforts are underway to build \"virtual cell\" models. Many leading models combine prior biological knowledge with Perturb-seq screens to predict unseen perturbations. However, the extent to which these models performance tracks agreement between prior knowledge and perturbation data has received little attention. To quantify this, we use neighborhood alignment, a model-free, per-perturbation measure of how well a perturbations neighbors in a prior-knowledge embedding match its neighbors in the Perturb-seq data. Model performance was strongly correlated with neighborhood alignment across 13 datasets and all models tested. Dataset-level performance was disproportionately driven by the best-aligned perturbations, which were enriched for established biological processes. Inspired by neighborhood alignment, we tested Nadaraya-Watson kernel regression, a one-parameter model that weights training perturbations by their similarity in the prior-knowledge embedding. It matched or outperformed five other architectures on all 13 datasets. We therefore propose Nadaraya-Watson kernel regression as a baseline for future models and neighborhood alignment as an inexpensive tool for matching knowledge sources and perturbations.",
    "source": "biorxiv"
   },
   {
