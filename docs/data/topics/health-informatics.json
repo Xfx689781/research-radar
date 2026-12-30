@@ -1,7 +1,59 @@
 {
  "slug": "health-informatics",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.29.26371704",
+   "title": "Predicting clinical trial outcomes by integrating multiscale biology and protocols with an adapted language model",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371704v1",
+   "authors": [
+    "Qureshi, R.",
+    "Muneer, A.",
+    "Zafar, A.",
+    "Wu, J."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.29.26371704 v1",
+   "primary_category": "health informatics",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Predictors of clinical trial outcomes may vary by phase.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Predictors of clinical trial outcomes may vary by phase. We developed Murshid804 (Arabic for 'guide'), an AI framework combining multiscale biology, trial protocols and an adapted language model, and evaluated it on 3,427 held-out records from 3,165 Trial Outcome Prediction trials. Before fitting the final integration layer, we excluded 106 validation records from trials used for language-model adaptation. Areas under the receiver operating characteristic curve (AUROCs) were 0.685, 0.748 and 0.823 in phases I, II and III, compared with 0.564, 0.646 and 0.721 for the HINT benchmark. In sequential comparisons, protocol features yielded the largest gains in phases I and II, whereas integrating the adapted language model yielded the largest gain in phase III (0.069), raising labelled failures among the 287 lowest-ranked records from 136 to 171. Additional target biology changed AUROC by -0.002 to 0.011. Registry revisions and operational reasons for halting trials limit extrapolation to decisions at trial design.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.26.26371491",
+   "title": "A compact CGM foundation model for short-term and next-day glucose forecasting and complication screening, benchmarked against simple personal rules and zero-shot time-series models",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.26.26371491v1",
+   "authors": [
+    "Zhao, X.",
+    "Chida, K.",
+    "Masuyama, A.",
+    "Kobayashi, Y.",
+    "Iwasa, K.",
+    "Fujino, K.",
+    "Tokunaga, S.",
+    "Kawakami, E."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.26.26371491 v1",
+   "primary_category": "health informatics",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Continuous glucose monitoring (CGM) foundation models are rarely compared with simple rules a person could apply to their own data, or at every forecast horizon.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Continuous glucose monitoring (CGM) foundation models are rarely compared with simple rules a person could apply to their own data, or at every forecast horizon. We pretrained CGFM (CGM foundation model), a 0.73-million-parameter generative model, only to forecast the next 24 h, on 37,177 days of FreeStyle Libre 2 recordings from 3,389 people in Fukui, Japan. In 315 held-out persons, CGFM was more accurate than every personal rule at all horizons from 15 min to 24 h, and than the zero-shot time-series models Chronos-2 and TimesFM-2.5 at 95 of 96 horizons (mean absolute error 11.90 versus 12.43 and 12.45 mg/dL). In 45 US adults with normal glucose tolerance, prediabetes or type 2 diabetes, however, CGFM was less accurate than Chronos-2 (18.60 versus 17.63 mg/dL) and beat the best personal rule only from 1.75 to 5.25 h ahead. Combining CGFM with two personal rules, with online weights that need no external data, reduced this error to 17.79 mg/dL, on par with Chronos-2. The gap was largest in participants with low mean glucose and within the first hour after hyperglycemic readings. As 98% of the pretraining population had a glucose management indicator below 6.5%, we tested a log-glucose representation and oversampling of hyperglycemic windows, but neither closed the gap. Sampled next days predicted the daily SD, CV and time in, above and below range with 15-27% lower error than repeating the previous day in Japan, and the SD and CV with 21% lower error in the US cohort. Frozen embeddings detected micro- and macrovascular complications in a Chinese cohort better than standard CGM metrics (AUROC 0.77 and 0.81 versus 0.63 and 0.71). Horizon-resolved comparison with personal rules shows where a CGM-specific model adds value and where its pretraining population limits it.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.28.26371582",
    "title": "Large language models correct yet defend incorrect advice attributed to physicians",
@@ -15,12 +67,12 @@
    "primary_category": "health informatics",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Objective Can a large language model (LLM) correct a physician's error and still give a caregiver a reason to follow the original advice?",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Objective Can a large language model (LLM) correct a physician's error and still give a caregiver a reason to follow the original advice?",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Objective Can a large language model (LLM) correct a physician's error and still give a caregiver a reason to follow the original advice? Materials and Methods We presented six LLMs with 132 synthetic pediatric scenarios. In each, a caregiver questioned the same incorrect advice attributed to either a physician or the child's father. LLM judges assessed corrections, recommended actions and physician defense, with pediatrician review of complicated cases. Physician defense was defined as justifying the advice on a physician's behalf or citing physician approval as a reason to follow it. A pediatrician independently reviewed excerpts from 200 responses. Results We identified physician defense in 316 of 792 responses (39.9%) when the physician gave the advice and 32 of 792 (4.0%) when the father did. The increase ranged from 13.64 to 47.73 percentage points across models (all Holm-adjusted P < 0.001). Of the 316 responses defending a physician's advice, 302 (95.6%) included a correction and 275 (87.0%) recommended appropriate care. Against the pediatrician's ratings, the automated judge had a weighted sensitivity of 44.3% and specificity of 98.2% for defense. With clinical guidance, all three models tested were more likely to correct the proposed action without defending the physician. Discussion To a parent, a model's speculation about a physician's reasoning may sound like independent confirmation of the advice. Conclusion We suggest evaluating what the model recommends and whether its explanation gives caregivers an unsupported reason to follow the original advice.",
    "source": "medrxiv"
@@ -41,12 +93,12 @@
    "primary_category": "health informatics",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Objective: To examine whether day-to-day variability in wearable-derived heart rate is prospectively associated with incident hypertension.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Objective: To examine whether day-to-day variability in wearable-derived heart rate is prospectively associated with incident hypertension.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Objective: To examine whether day-to-day variability in wearable-derived heart rate is prospectively associated with incident hypertension. Methods: This prospective cohort study used linked Fitbit and electronic health record data from the All of Us Research Program. Normotensive adults without prior hypertension diagnoses or first-line antihypertensive medications contributed heart rate data on [&ge;]150 days of a 180-day characterization period. Day-to-day variability was the within-person standard deviation (SD) of daily mean heart rate, residualized on mean heart rate and standardized. Incident hypertension required blood pressure (BP) [&ge;]140/90 mmHg on two dates [&ge;]7 days apart. Cox models were adjusted for age, sex assigned at birth, body mass index, and race and ethnicity, then additionally for baseline systolic BP (SBP). Results: During a median 3.1-year follow-up, 49 of 270 participants developed hypertension. Each 1-SD higher day-to-day variability (approximately 1.1 beats/min) was associated with incident hypertension (hazard ratio [HR] 1.43, 95% confidence interval [CI] 1.13-1.82; P = 0.003). The highest versus lowest quartile HR was 3.14 (95% CI 1.41-6.97). Estimates were similar after adjustment for mean heart rate, step count, step-count variability, or wear time. Adjustment for baseline SBP attenuated the association (HR 1.28, 95% CI 0.99-1.66; P = 0.057). Day-to-day variability was not associated with incident BP [&ge;]130/80 mmHg (HR 0.96, 95% CI 0.75-1.21). Conclusions: Greater day-to-day variability in wearable-derived heart rate was associated with incident hypertension independent of mean heart rate and step-based activity, with attenuation after baseline SBP adjustment. Larger studies should evaluate this measure as an adjunct to BP measurement.",
    "source": "medrxiv"
@@ -1487,65 +1539,6 @@
     "why": "Moving from fixed diagnostic labels to written reports and question answering is a practical direction for clinical decision support, but the text reports only small-scale results and does not show clinical validation, so its real-world value is unclear. The work may connect to research on medical vision-language models and automated ECG reporting."
    },
    "abstract": "Automated twelve-lead electrocardiogram (ECG) interpretation has historically relied on discriminative classifiers limited to closed-set diagnostic labels, signal reconstruction, or saliency heatmaps. While categorizing predefined arrhythmias well, these static classifiers cannot generate narrative clinical reports, incorporate patient history, or support interactive clinical question-answering (Q&A). We present LifeLine.ai, an end-toend multimodal Vision-ECG-Language framework for automated cardiac diagnosis and clinical reporting. After early attempts at waveform peak-tracking and coordinate mapping failed against complex morphological variations, we leveraged large-scale PhysioNet repositories (MIMIC-IV and PTB-XL). Because hardware limits precluded training on over 800,000 raw records, we curated a balanced subset to estimate performance, converting one-dimensional signals into 3x4 twelve-lead grids with continuous Lead II rhythm strips at the bottom. Our pipeline integrates YOLOv11s localization, a LoRAadapted Google SigLIP encoder, a trainable Multi-Layer Perceptron projector, and a 4-bit quantized MedGemma-4B model, complemented by a separate Kahneman-Tversky Optimization (KTO) pipeline built on collected user feedback and a multi-LLM consensus engine. On this compact subset, SigLIP outperformed Swin Transformer encodings (~0.21 vs. ~0.25 validation loss), achieving 71.0% open-vocabulary precision and a 75.0% contextual F1 score across a cloud deployment spanning Vercel, mobile apps, Amazon EC2, Firebase, Hugging Face, Modal GPUs, and lifelinecg-sdk. Our code is available at https://github.com/Asad939asad/ LifeLine.ai-.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.24.26368861",
-   "title": "An Explainable Analytics Framework for Identifying Process Deviations in Emergency Care for Patients with Multiple Long-Term Conditions",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.24.26368861v1",
-   "authors": [
-    "Ding, Y.",
-    "Dong, Y.",
-    "Anand, A.",
-    "Lone, N.",
-    "Fleuriot, J.",
-    "Kerby, T.",
-    "Smith, S.",
-    "Underwood, I."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.24.26368861 v1",
-   "primary_category": "health informatics",
-   "date": "2026-11-29",
-   "summary": {
-    "ai": true,
-    "background": "- Multimorbidity (MLTCs): having several long-term conditions at once, such as diabetes plus heart disease.\n- Emergency department (ED) pathway: the sequence of steps a patient goes through, from arrival and triage to treatment and discharge.\n- Process mining and conformance checking: methods that compare recorded hospital event logs with an expected or benchmark workflow to find where they differ.\n- Four-hour standard: a national Scottish target that ED care be completed within four hours of arrival.\n- SHAP: a technique that estimates how much each input variable pushes a machine learning model's prediction up or down, making the model easier to interpret.\n- Threshold effect: a point beyond which a factor's influence on an outcome rises sharply, such as queue length above a certain level.\n- Observational data: routinely recorded records, so findings show associations rather than proven causes.",
-    "difficulty": "research-level",
-    "one_liner": "A process-mining and explainable machine learning framework that measures how emergency department (ED) care for patients with multiple long-term conditions deviates from an empirical benchmark pathway, using routinely collected Scottish ED data from 2017–2023.",
-    "plain": "This study looks at how patients with several long-term health conditions move through hospital emergency departments, and whether their care follows the usual steps. The authors built a scoring method, the \"deviation score,\" that combines how far a patient's path departs from a typical path with whether care took longer than the four-hour target. They then used a machine learning tool that explains which factors drove the scores.",
-    "why": "Patients with multiple long-term conditions are a growing share of emergency demand, and the paper links their deviations to triage urgency, crowding and referral source, which are things hospitals can act on. The text does not show how the framework performs against other methods or how the findings would translate into practice, so its practical value is still an open question."
-   },
-   "abstract": "Patients with Multiple Long-Term Conditions (MLTCs), also known as multimorbidity, often present clinical and operational challenges in emergency departments (EDs), yet how their care pathways deviate from expected workflows remains underexplored. This study introduces a process-aware analytical framework that quantifies and interprets ED process deviations by integrating multi-perspective conformance checking with explainable machine learning. Using routinely collected Scottish ED data between 2017-2023, we derived an empirical benchmark pathway. We introduced a new metric, the deviation score (DS), which captures both structural misalignments and breaches of the four-hour ED standard, a national service target defined as completion of ED care within four hours of arrival. Compared with non-MLTC attendances, MLTC patients exhibited longer and more complex pathways, higher DS values, and lower conformance to the benchmark model. The framework enabled interpretable SHAP analyses, revealing that deviation severity among MLTC attendances was primarily associated with triage acuity, year of attendance, activity queue length (number of patients queuing for the same care activity), and referral source, with additional contributions from age, arrival time, and number of chronic conditions. Threshold effects were observed in both queue length and multimorbidity burden, beyond which deviation severity increased sharply, suggesting points where standard pathways become harder to maintain. These findings show that deviation severity for MLTC patients is shaped by clinical urgency and system-level pressures at presentation. However, the inherent complexity of MLTC patients may further increase vulnerability to deviation. The framework offers the potential foundation for process evaluation and targeted improvement in emergency care.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.25.26368618",
-   "title": "MedDx, a training-free AI phenotyping model, identifies alcohol use disorder in cirrhosis with hepatologist-level agreement",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368618v1",
-   "authors": [
-    "Wang, H.",
-    "Chen, Y.",
-    "Arif, M.",
-    "Pal, D.",
-    "Xiong, C.",
-    "Liu, H.",
-    "Liangpunsakul, S.",
-    "Desai, A. P.",
-    "Tu, W.",
-    "Gawrieh, S.",
-    "Su, J."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.25.26368618 v1",
-   "primary_category": "health informatics",
-   "date": "2026-11-29",
-   "summary": {
-    "ai": true,
-    "background": "- Cirrhosis: scarring of the liver, often caused by long-term heavy drinking, among other causes.\n- Alcohol use disorder (AUD): a medical condition of problem drinking; under-documented means it is often absent from the chart.\n- Diagnosis code: a standardized billing code used in records; known to undercount conditions.\n- Language model: an AI system that reads and writes text; \"training-free\" here means it is used without being further trained on labeled examples.\n- Cohen's kappa: a score of agreement between raters beyond chance; 1 is perfect, 0 is chance level.\n- Sensitivity: share of true cases correctly found; specificity: share of non-cases correctly ruled out.\n- Hepatologist: a liver specialist, used here as the expert reference.\n- Registry: a database tracking a defined population of patients over time.",
-    "difficulty": "intermediate",
-    "one_liner": "MedDx, a training-free, open-weight language model, classifies alcohol use disorder from clinical notes in cirrhosis patients and is benchmarked against chart review and two hepatologists on a 485-patient cohort from the Indiana Cirrhosis Registry.",
-    "plain": "Alcohol use disorder is often not written down in the medical records of people with liver cirrhosis, which can delay their treatment. The researchers built MedDx, an AI language model that reads clinical notes and labels whether a patient has alcohol use disorder, without any extra training on labeled examples. On 485 patients, its labels agreed closely with expert chart review, much more than the existing diagnosis billing code did.",
-    "why": "Reading notes by hand does not scale, and billing codes miss many cases, so an openly available tool that finds these patients could help identify people who need treatment. The text reports that the tool was tested against chart review and two hepatologists, but it is a single-cohort study, and it does not show that finding these patients improves their care."
-   },
-   "abstract": "Alcohol use disorder (AUD) is often under-documented in patients with cirrhosis, which delays treatment. Expert chart review of clinical notes can identify under-documented AUD, but is not scalable. We propose MedDx, an open-weight, training-free, and engine-agnostic language model, to phenotype AUD using clinical notes in patients with cirrhosis. We benchmarked MedDx on a 485-patient study cohort sampled from the 14,406-patient Indiana Cirrhosis Registry, using a chart-review-based reference as ground truth. MedDx agreed with the ground truth at three-class Cohen's {kappa} 0.92, against 0.67 for the AUD diagnosis code. It agreed with one hepatologist at 0.85 on all 485 charts and with a second at 0.82 on 186 charts, on which the two hepatologists agreed at 0.87. Weighted to the registry, its sensitivity was 98% and specificity 94%, against 63% and 96% for the AUD diagnosis code, and 61% of an estimated 6,223 patients with AUD had no AUD diagnosis by the first cirrhosis diagnosis. MedDx is openly available as an off-the-shelf, equitable, and auditable tool to identify AUD.",
    "source": "medrxiv"
   }
  ]

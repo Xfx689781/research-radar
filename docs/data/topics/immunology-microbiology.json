@@ -1,7 +1,52 @@
 {
  "slug": "immunology-microbiology",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776397",
+   "title": "Enhancing influenza vaccine-specific T-cell responses in aged mice with the immunostimulatory cationic lipid R-DOTAP.",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776397v1",
+   "authors": [
+    "Ward, M. R.",
+    "Woodward, J. G.",
+    "Gandhapudi, S. K."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776397 v1",
+   "primary_category": "immunology",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Protein-based seasonal influenza vaccines have an excellent safety profile and induce protective neutralizing antibodies to relevant viral strains included in the vaccine.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Protein-based seasonal influenza vaccines have an excellent safety profile and induce protective neutralizing antibodies to relevant viral strains included in the vaccine. However, the effectiveness of these seasonal vaccines varies from year to year because of limited cross-reactivity to drifted variants, viral strain mismatch, poor induction of T cell-mediated immune responses, and recipients' immune status. Vaccine technologies that elicit strong T cell responses can improve cross-reactivity and protect against escape variants. Although vaccine adjuvants can improve T cell responses to vaccine antigens, current adjuvants approved for seasonal influenza vaccines weakly induce cytotoxic T cell responses. In this study, we evaluated whether the immune-stimulatory cationic lipid R-enantiomer of 1,2-dioleoyl-3-trimethylammonium-propane (RDOTAP) can enhance CD8 T cell responses elicited by commercial seasonal influenza vaccines. We found that formulating influenza vaccines with RDOTAP significantly increased CD8 and CD4 T cell-mediated immunity to all influenza antigens tested. Interestingly, T cell responses were enhanced in both young and aged animals and were stronger than those induced by Fluad, an MF59-adjuvanted influenza vaccine recommended for older adults. We found that RDOTAP efficiently primed naive T cells and boosted pre-existing memory. The effects of the MF59 adjuvant were seen mainly during the boosting stage and not during the T cell priming stage. Furthermore, RDOTAP-adjuvanted vaccines induced a Th1-skewed T cell response, whereas MF59-adjuvanted vaccines generated a Th2-skewed response. Collectively, this study shows that adjuvants suitable for protein subunit vaccines differ in their ability to prime naive T cells, and that this choice can significantly affect protection in naive hosts, with implications for protection against pandemic influenza viruses.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.775976",
+   "title": "Primary H3N2 Influenza Virus Exposure Shapes Subsequent Responses",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775976v1",
+   "authors": [
+    "Dharmapal, D.",
+    "Ross, T. M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.775976 v1",
+   "primary_category": "immunology",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Influenza virus infects 5?15% of the global population annually and remains a major cause of respiratory disease.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Influenza virus infects 5?15% of the global population annually and remains a major cause of respiratory disease. Its high mutation rate drives continuous antigenic drift, presenting a major challenge to the development of broadly protective or universal influenza vaccines. Computationally optimized broadly reactive antigens (COBRA) are designed using layered consensus sequence methodologies to generate HA antigens capable of eliciting broad reactivity against diverse influenza strains. In this study, we used serum-based immune assays, B-cell ELISpot, and bulk RNA sequencing to evaluate immune responses in mice with distinct H3N2 pre-immunity backgrounds following vaccination with recombinant COBRA or wild-type HA antigens to determine how primary influenza virus antigenic exposure influences immune responses to subsequent vaccination. Mice were infected with primary H3N2 influenza virus and vaccinated with antigenically similar HA antigens had a reduction in the breadth of antibody responses, supporting the role for immune imprinting in shaping vaccine-induced immunity. Pre-immune mice vaccinated with COBRA HA vaccines had antibodies that recognized a broader number of H3N2 influenza viruses than mice vaccinated with wild-type HA proteins. Overall, the use of COBRA HA immunogens partially overcomes imprinting-associated immune bias.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.23.776395",
    "title": "The distribution and diversity of plasmid-encoded defense systems vary with plasmid taxonomy and ecology",
@@ -16,12 +61,12 @@
    "primary_category": "microbiology",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Plasmids drive bacterial evolution by spreading adaptive genes, such as virulence and antimicrobial resistance genes.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Plasmids drive bacterial evolution by spreading adaptive genes, such as virulence and antimicrobial resistance genes.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Plasmids drive bacterial evolution by spreading adaptive genes, such as virulence and antimicrobial resistance genes. Recent studies revealed that plasmids also frequently encode defense systems, shaping bacterial immunity. Here, we analyzed over 60,000 plasmids to investigate how the distribution and diversity of defense systems vary with plasmid lineage, mobility and host range. More than one third of all plasmids encode defense systems. Yet, their prevalence and diversity vary considerably across plasmid lineages. Defense systems are more frequent in large, mobile plasmids and are preferentially associated with plasmid of intermediate host range, in contrast to antimicrobial resistance genes, which are preferentially associated with plasmids of broad host range. Despite these differences, plasmid lineages enriched in antimicrobial resistance genes are three times as likely to be enriched in defense systems as other lineages. Our findings suggest that plasmid lineages differ in their potential to disseminate adaptive traits, and that these differences depend on the trait under selection.",
    "source": "biorxiv"
@@ -48,12 +93,12 @@
    "primary_category": "microbiology",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Antimicrobial resistance (AMR) is increasingly recognized as a One Health challenge, yet the contribution of agricultural pesticides to the co-selection of antibiotic resistance remains poorly understood.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Antimicrobial resistance (AMR) is increasingly recognized as a One Health challenge, yet the contribution of agricultural pesticides to the co-selection of antibiotic resistance remains poorly understood.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Antimicrobial resistance (AMR) is increasingly recognized as a One Health challenge, yet the contribution of agricultural pesticides to the co-selection of antibiotic resistance remains poorly understood. Investigating pesticide resistance among Klebsiella spp. isolated from pesticide-exposed farmers in Thailand, we identified paq-1, a novel plasmid-borne major facilitator superfamily efflux gene conferring high-level, paraquat-specific resistance. paq-1 is embedded within mobilizable composite transposons and frequently co-localizes with a mer operon, the sulfonamide-resistance gene sul1, and a class II 5-enolpyruvylshikimate-3-phosphate synthase (EPSPS) gene (aroAII). AroAII is a functional, glyphosate-insensitive EPSPS conferring a growth advantage under glyphosate, illustrating how a single mobile element couples two distinct routes of resistome evolution. Phylogenomic analyses indicate a recent environmental origin for both genes, followed by rapid horizontal dissemination across diverse Proteobacteria from clinical, agricultural and food-associated sources. Experimental conjugation demonstrated that paraquat exposure alone increased plasmid transfer nearly 40-fold and co-selected sulfonamide resistance in the absence of any antibiotic. In public genomes, paq-1 co-occurred with clinically important resistance genes, including carbapenemases. The detection of both genes in food products imported into France underscores their dissemination through the global food chain. Together, these findings provide direct experimental evidence that agricultural herbicides can accelerate the spread of clinical antibiotic resistance.",
    "source": "biorxiv"
@@ -1950,60 +1995,6 @@
     "why": "Resting T cells are a major reason HIV persists in the body, so understanding how the cell's nuclear gateways control viral steps may matter for future antiviral strategies. The text does not establish any therapeutic application, and the link to clinical outcomes is unclear from this abstract alone."
    },
    "abstract": "Resting CD4 T cells resist productive HIV-1 infection. T cell activation licenses replication, increases nuclear pore complex (NPC) density, and alters chromatin organization. Paradoxically, HIV-1 nuclear import is more efficient in resting than in activated CD4 T cells, despite lower NPC abundance. Using activation-neutral gene editing in primary human CD4 T cells, we show that T cell activation reshapes nucleoporin (NUP) contributions to infection. The FG-nucleoporin NUP62 switches from an inhibitor of HIV infection in resting cells to a dependency factor in activated cells. In resting cells, NUP62 depletion modestly increases nuclear import, shifts proviral integration away from transcriptionally active chromatin, and enhances viral transcript abundance and gene expression. In activated cells, NUP62 depletion leaves steps through integration unaffected but strongly reduces nascent viral transcripts and gene expression. T cell activation switches previously unrecognized post-nuclear-import functions of NUP62, uncoupling early and late steps of HIV-1 replication.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.24.768567",
-   "title": "Beyond antigen delivery: tailoring the Coated Bacterial Vaccine platform with a Lentilactobacillus kefiri S-layer protein to modulate vaccine-induced immunity",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768567v1",
-   "authors": [
-    "Harguindeguy, I.",
-    "Assandri, M. H.",
-    "Homse, M. A.",
-    "Daza Millone, M. A.",
-    "Serradell, M. d. l. A.",
-    "Ortiz, G. E."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.24.768567 v1",
-   "primary_category": "immunology",
-   "date": "2026-11-29",
-   "summary": {
-    "ai": true,
-    "background": "- Vaccines work by training the immune system to recognize a target (antigen); carriers help present that target effectively.\n- Bacillus subtilis is a harmless soil bacterium; here its cells are chemically killed and used as a scaffold.\n- S-layer proteins are protein sheets that cover the surface of many bacteria and can bind to other materials.\n- Antibody subclasses IgG1 and IgG2a are markers of different immune \"arms\" in mice: IgG1 is typical of a Th2 response, IgG2a of a Th1-type response.\n- Th2-biased responses are one pattern; a more balanced ratio is often sought depending on the disease.\n- Tetanus toxin fragment C (TTFC) is a non-toxic piece of the tetanus toxin used as the antigen.\n- Macrophages are immune cells; IL-1β, IL-6 and IL-10 are signalling molecules (cytokines) that they release.\n- MP-SPR and adsorption isotherms are lab methods for measuring how strongly and how much a molecule binds to a surface.",
-    "difficulty": "research-level",
-    "one_liner": "Adding an S-layer protein from Lentilactobacillus kefiri to a coated, chemically inactivated Bacillus subtilis vaccine carrier shifts the antibody response toward a more balanced IgG1/IgG2a profile in mice immunized against tetanus toxin fragment TTFC.",
-    "plain": "Vaccines often need a carrier to show the immune system a target, and this study tests whether a protein from a common gut-associated bacterium can be attached to a dead bacterial carrier to change the type of immune response. The researchers coated inactivated Bacillus subtilis cells with a tetanus toxin fragment, with or without the added protein, and immunized mice. The version with the added protein gave a more even mix of antibody types and a trend toward better survival after a lethal toxin challenge, though the survival difference was not clearly significant in the text.",
-    "why": "It suggests that the coated bacterial vaccine platform can be deliberately tuned, not just used to deliver antigens, which may matter for designing vaccines that need a specific immune profile. Because the work is in mice and reports only a trend on survival, its relevance to human vaccines is uncertain."
-   },
-   "abstract": "Coated Bacterial Vaccines (CBVs) are a versatile antigen display platform based on chemically inactivated Bacillus subtilis. We previously showed that CBVs induce protective immune responses with a predominant Th2 profile and are effective with both strongly and weakly immunogenic antigens. Here, we explored whether the S-layer protein SLP 83111 from Lentilactobacillus kefiri can be co-immobilized on CBVs to modulate this response. Native SLP 83111 was co-immobilized with the C-terminal fragment of tetanus toxin (TTFC-dSLPA) on inactivated B. subtilis, and binding was characterized by MP-SPR and adsorption isotherms. BALB/c mice were immunized with CBVs-TTFC, CBVs-TTFC-SLP, or soluble TTFC, and anti-TTFC IgG, IgG1 and IgG2a levels, protection against lethal tetanus toxin challenge and cytokine expression in RAW 264.7 macrophages were evaluated. SLP 83111 bound to the carrier with high affinity (KD {approx} 10-8 M; Bmax 25 {micro}g/OD), and its co-incorporation with TTFC was confirmed by SDS-PAGE and Western blot. CBVs-TTFC induced a strongly Th2-biased response (IgG1/IgG2a ratio 30:1), whereas CBVs-TTFC-SLP displayed a more balanced ratio (5:1), mainly due to lower IgG1 titers. CBVs-TTFC-SLP showed a trend toward improved survival compared with CBVs-TTFC and significantly outperformed soluble TTFC. In macrophages, SLP 83111 reduced IL-1{beta} expression without affecting IL-6 or IL-10. These results demonstrate that the CBVs platform can be rationally modulated, extending its scope beyond antigen delivery and supporting the design of tailored bacterial vaccines.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.25.769125",
-   "title": "Calcium Signaling and Glycerol-3-Phosphate Metabolism Coordinate Extracellular Vesicle Biogenesis in Cryptococcus neoformans",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769125v1",
-   "authors": [
-    "Piffer, A. C.",
-    "Coppee, J.-Y.",
-    "Commere, P.-H.",
-    "Maufrais, C.",
-    "Moyrand, F.",
-    "Rizzo, J.",
-    "Saveanu, C.",
-    "Janbon, G."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.25.769125 v1",
-   "primary_category": "microbiology",
-   "date": "2026-11-29",
-   "summary": {
-    "ai": true,
-    "background": "- Extracellular vesicles: tiny membrane-enclosed sacs that cells release into their surroundings, carrying molecules between cells.\n- Cryptococcus neoformans: a yeast that can cause serious infections, mainly in people with weakened immune systems.\n- Calcium signalling and calcineurin: calcium ions act as messengers inside cells; calcineurin is an enzyme that responds to calcium and switches other proteins on or off.\n- Glycerol-3-phosphate: a small molecule used as a building block for fats (phospholipids) that form cell membranes.\n- Phosphatase: an enzyme that removes a phosphate group from a molecule; Had1 is one such enzyme.\n- RNA sequencing: a way of measuring which genes a cell is switching on at a given time.\n- Genome-wide genetic screen: testing many gene knockouts one by one to see which ones change a trait.",
-    "difficulty": "research-level",
-    "one_liner": "Using time-course RNA sequencing and a genome-wide genetic screen in Cryptococcus neoformans, this study maps a calcium-calcineurin-Had1 pathway that links intracellular signalling and glycerol-3-phosphate/phospholipid homeostasis to extracellular vesicle biogenesis.",
-    "plain": "Many fungi, including the disease-causing yeast Cryptococcus neoformans, pack small membrane bubbles called extracellular vesicles and release them outside the cell. This paper asks how the yeast controls making those bubbles. The authors combined gene-activity measurements over time with a large screen of gene knockouts, and found that a calcium-driven signalling switch (calcineurin) turns on a protein called Had1; removing Had1 builds up a lipid building block and cuts vesicle output.",
-    "why": "Fungal vesicles are thought to carry molecules that affect how fungi interact with their hosts, so knowing how they are made may matter for understanding infection. The text does not show whether this pathway affects virulence or could be a drug target, so those links remain open."
-   },
-   "abstract": "Extracellular vesicles (EVs) are increasingly recognized as important mediators of fungal physiology and host-pathogen interactions, but the mechanisms governing their biogenesis remain poorly understood. Here, we combined time-course RNA sequencing with genome-wide genetic screening to define the regulatory network controlling EV production in the human fungal pathogen Cryptococcus neoformans. Transcriptomic analysis identified an EV-associated regulon enriched in genes involved in vesicular trafficking, cell wall remodeling, lipid metabolism, mitochondrial function and ion homeostasis. Our screen further identified diverse regulators of EV production, highlighting endosomal trafficking, mitochondrial metabolism and calcium homeostasis. Cell viability was only weakly associated with EV production, arguing against cell lysis as the primary mechanism of EV release. Genetic and pharmacological analyses established calcium-dependent calcineurin signalling as a major regulator of EV production. We identified the calcineurin target Had1 as a positive regulator of EV production and demonstrate that Had1 functions as a glycerol-3-phosphate phosphatase. Loss of HAD1 caused glycerol-3-phosphate accumulation and extensive remodeling of cellular phospholipids, accompanied by a marked reduction in EV production. Together, these findings identify a calcium-calcineurin-Had1 pathway linking intracellular signalling and lipid homeostasis to fungal EV biogenesis.",
    "source": "biorxiv"
   }
  ]

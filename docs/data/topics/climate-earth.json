@@ -1,7 +1,54 @@
 {
  "slug": "climate-earth",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.46401",
+   "title": "Learning Optimal Drifter Release Locations for Surface Current Estimation in the Levantine Mediterranean",
+   "url": "https://arxiv.org/abs/2612.46401",
+   "authors": [
+    "Anis Hammoud",
+    "Julien Brajard",
+    "Leila Issa"
+   ],
+   "label": "arXiv:2612.46401v1",
+   "primary_category": "physics.ao-ph",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Satellite-derived ocean currents provide valuable estimates of surface circulation, but they are affected by measurement errors, especially near coastal regions, and often do not resolve smaller-scale dynamics.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Satellite-derived ocean currents provide valuable estimates of surface circulation, but they are affected by measurement errors, especially near coastal regions, and often do not resolve smaller-scale dynamics. Lagrangian drifter trajectories can help correct these altimetry velocity fields through data assimilation. The success of assimilation strongly depends on the placement of drifters. In this work, we propose a deep-learning framework for identifying favorable drifter release locations in the Levantine Mediterranean. Using synthetic drifter trajectories generated from an ocean reanalysis and assimilated into a satellite-derived field, we compute spatial maps of the improvement in velocity reconstruction associated with different release locations. These maps are then used to train an ensemble of U-Net convolutional neural networks (CNNs) to predict favorable release regions from the first day of the background and reference velocity fields. We evaluate the suggested locations against a deployment strategy based on the unstable manifolds of the flow, considering both random releases within selected regions and single deterministic releases. We evaluated the deployment strategies in one region and assessed geographical generalization in a second region without retraining the CNN. In the first region, the CNN-guided random release achieved a normalized efficiency of 71.64%, compared with 39.55% for the manifold-based strategy. The CNN-guided strategy also outperformed the baseline in the second region. These results demonstrate the promise of the proposed framework for guiding drifter deployments and provide a basis for further development toward operational use.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45659",
+   "title": "Monitoring and forecasting Super El Ninos with operator-theoretic techniques",
+   "url": "https://arxiv.org/abs/2612.45659",
+   "authors": [
+    "Gary Froyland",
+    "Dimitrios Giannakis",
+    "Benjamin Lintner",
+    "Joanna Slawinska"
+   ],
+   "label": "arXiv:2612.45659v1",
+   "primary_category": "physics.ao-ph",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "This study addresses monitoring and prediction of the three strongest El Ni\\~no events, the so-called Super El Ninos, of the past 40 years (the 1997-98, 2015-16, and 2026-27 El Ninos) using data-driven dynamical operator methods.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "This study addresses monitoring and prediction of the three strongest El Ni\\~no events, the so-called Super El Ninos, of the past 40 years (the 1997-98, 2015-16, and 2026-27 El Ninos) using data-driven dynamical operator methods. First, using the kernel analog forecasting technique for approximating the conditional expectation of the evolution of observables under the Koopman operator, we find that the occurrence of a 2026-27 El Nino, which is still developing at the time of writing of this article, was predictable at least as early as January 2026 from time histories of Nino 3.4 SST alone, albeit with a reduced amplitude compared to what was observed later in the year. Meanwhile, forecasts initialized in June 2026 or later predict a historic El Nino event, with peak Nino 3.4 indices exceeding those of the 1997-98 El Nino, and a robust signal indicating return to neutral conditions in May-June 2026 followed by La Nina conditions lasting through the spring of 2028. A comparison of predictive skill with KAF for the 1997-98, 2015-16, and 2026-27 El Ninos finds 2026-27 to be the most predictable of the three events, with 2015-16 being the least predictable, potentially due to the \"stalled\" El Nino of 2014-15. In a second part of this study, we perform spectral decomposition of Koopman operators to diagnose the background conditions due to trends and decadal variability underlying the 1997-98, 2015-16, and 2026-27 events, and to delineate the differences between them. We find that the 1997-98 El Nino projects strongly on a pair of Koopman eigenfunctions that represent the canonical eastern Pacific (EP) El Nino Southern Oscillation (ENSO) cycle, whereas the 2015-16 event is characterized by strong activity of a secondary Koopman ENSO mode exhibiting central Pacific (CP) characteristics.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.41805",
    "title": "Improving tropical cyclone representation in training data for global machine-learning weather prediction",
@@ -22,12 +69,12 @@
    "primary_category": "physics.ao-ph",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Global machine learning weather prediction (MLWP) models predict tropical cyclone (TC) tracks with high skill.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Global machine learning weather prediction (MLWP) models predict tropical cyclone (TC) tracks with high skill.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Global machine learning weather prediction (MLWP) models predict tropical cyclone (TC) tracks with high skill. However, they often oversmooth inner core vortex structures and underestimate extreme TC intensities. This limitation may stem from systematic vortex damping in training reanalyses and the diluted weight of rare extremes during global optimization. Here we improve TC representation in the fifth generation ECMWF atmospheric reanalysis (ERA5) via observation constrained vortex reconstruction on a global 0.25 grid. We also strengthen model learning on extreme TC samples to build HITS-G, a global MLWP model based on a graph neural network (GNN) and Transformer architecture. Evaluations across 2024 and 2025 western North Pacific TCs show that HITS-G outperforms the ECMWF Integrated Forecasting System (ECMWF-IFS) in track skill and matches the ECMWF Artificial Intelligence Forecasting System (ECMWF-AIFS). For intensity, HITS-G substantially outperforms both ECMWF-IFS and ECMWF-AIFS while matching Google's WeatherNext Cyclones. It also captures intensity evolution and peak values across multiple rapid intensification and rapid weakening events. Crucially, near surface wind forecasts from HITS resolve compact inner core structures missed by other MLWP models and agree better with spaceborne synthetic aperture radar (SAR) observations. These results show that preserving intensity structure consistency in training data and increasing the optimization weight of extremes can markedly advance global MLWP forecasts of extreme TCs without finer grid resolution.",
    "source": "arxiv"
@@ -45,12 +92,12 @@
    "primary_category": "physics.ao-ph",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Seasonal forecasts of Indian summer monsoon rainfall (ISMR) are usually issued for spatial averages, which can hide regional variability that matters for agriculture and water management.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Seasonal forecasts of Indian summer monsoon rainfall (ISMR) are usually issued for spatial averages, which can hide regional variability that matters for agriculture and water management.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Seasonal forecasts of Indian summer monsoon rainfall (ISMR) are usually issued for spatial averages, which can hide regional variability that matters for agriculture and water management. We test how well machine-learning models predict June-September (JJAS) rainfall at each of 4,964 0.25 degree cells of India Meteorological Department (IMD) gridded data from information available on 15 May: pre-monsoon ERA5 fields, 22 climate indices and MERRA-2 surface aerosol. Various model configurations, from linear regression to vision transformers, are evaluated by leave-one-year-out cross-validation over 1980-2025 with every preprocessing step fitted inside the training fold, and 2026 is forecast retrospectively as an independent test year. A small vision transformer has an all-India anomaly correlation of 0.57 and a mean-squared-error skill score (MSSS) of +0.32. A physics-guided loss term that penalises errors in the area-weighted regional total increases the all-India MSSS of a convolutional network from +0.06 to +0.17 (pre-specified one-sided test, p=0.035). We observed that aerosol predictors add no skill relative to a random-noise control. Skill is concentrated at large scales; at individual cells it is low (median r=0.13). Masking tests show that skill comes mainly from late-winter Indian Ocean sea-surface temperature and early-May moisture. The largest errors occur in years when El Nino develops after May and in years dominated by intraseasonal break spells.",
    "source": "arxiv"

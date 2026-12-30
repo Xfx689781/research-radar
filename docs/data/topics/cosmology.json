@@ -1,7 +1,53 @@
 {
  "slug": "cosmology",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.46103",
+   "title": "Joint constraints on the epoch of reionization from the cosmic microwave background and 21-cm global signal",
+   "url": "https://arxiv.org/abs/2612.46103",
+   "authors": [
+    "Shuo Zhang",
+    "Chang Feng",
+    "Filipe B. Abdalla",
+    "Luis Hector Gonzalez Villegas"
+   ],
+   "label": "arXiv:2612.46103v1",
+   "primary_category": "astro-ph.CO",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "The epoch of reionization (EoR) is a unique cosmological stage but remains largely unexplored due to the extremely faint signatures that are hard to measure at radio and optical wavelengths.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The epoch of reionization (EoR) is a unique cosmological stage but remains largely unexplored due to the extremely faint signatures that are hard to measure at radio and optical wavelengths. The EoR bridges the gap between the early and late universe and can provide crucial information for understanding fundamental questions including formation of the first luminous objects. In this work, we simulate the evolution of neutral hydrogen brightness temperature and ionization process with astrophysical effects incorporated, and investigate the impact of different ionization history on both the 21-cm global signal and the cosmic microwave background (CMB) anisotropies. We adopt the Bayesian formalism and run Markov chain Monte Carlo analysis to constrain the EoR timing and duration using the 21-cm global signal as a probe of the ionization history in conjunction with the CMB observations. We find that the joint dataset combining the future high sensitivity CMB and global signal can place tight constraints on the ionization history under idealized conditions. Also, we investigate the impact of foreground residuals, systematic and astrophysical effects on the inference of the EoR ionization history. The work demonstrates that the 21-cm global signal is a promising probe of ionization history and can offer insights into the tensions among cosmological parameters.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46982",
+   "title": "Generalized Unimodular Gravity",
+   "url": "https://arxiv.org/abs/2612.46982",
+   "authors": [
+    "J\\'ulio C. Fabris",
+    "Alexander Yu. Kamenshchik"
+   ],
+   "label": "arXiv:2612.46982v1",
+   "primary_category": "gr-qc",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "The Unimodular Gravity is an alternative to General Relativity which gives a new approach to the cosmological constant problem.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The Unimodular Gravity is an alternative to General Relativity which gives a new approach to the cosmological constant problem. It can be generalized by extending the relation for the lapse function allowing to consider other matter components (including dark matter) given to them a geometrical formulation. We present the main features of the Generalized Unimodular Gravity discussing the implications both for the background and the perturbed universe in a single component framework. It is shown that, at both level, the results of the geometric approach coincide with the usual matter formulation of General Relativity.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.42703",
    "title": "Late-time parity violation in tracer clustering",
@@ -13,12 +59,12 @@
    "primary_category": "astro-ph.CO",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "We consider possible cosmological signals of parity violation generated at late times during the evolution of the Universe's large-scale structure, which could be present even if the primordial fluctuations preserve parity.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We consider possible cosmological signals of parity violation generated at late times during the evolution of the Universe's large-scale structure, which could be present even if the primordial fluctuations preserve parity.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We consider possible cosmological signals of parity violation generated at late times during the evolution of the Universe's large-scale structure, which could be present even if the primordial fluctuations preserve parity. Using the Effective Field Theory of Large-Scale Structure, we derive leading parity-violating contributions to the bispectrum in redshift space and the trispectrum in real space, including both deterministic and stochastic contributions. We find that two of the five quadrupoles of the redshift-space bispectrum, usually not considered in analyses of galaxy clustering, are sensitive exclusively to parity violation. We also identify a particular non-local momentum dependence of the redshift-space trispectrum, a measurement of which would provide evidence for parity violation directly in the dark-matter sector. In the presence of multiple fluids, such as cold dark matter and baryons, we find that contributions involving the relative velocity can be considerably less derivative suppressed and can have an enhanced squeezed limit, even for the equal-time bispectrum of a single tracer. Our estimates motivate searches in current and upcoming large-scale-structure data sets.",
    "source": "arxiv"
@@ -37,12 +83,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "We investigate fermionic dark matter in the scotogenic model within a non-standard cosmological history and explore its discovery prospects at a future $10~\\mathrm{TeV}$ muon collider.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We investigate fermionic dark matter in the scotogenic model within a non-standard cosmological history and explore its discovery prospects at a future $10~\\mathrm{TeV}$ muon collider.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We investigate fermionic dark matter in the scotogenic model within a non-standard cosmological history and explore its discovery prospects at a future $10~\\mathrm{TeV}$ muon collider. For a compressed spectrum of the lightest singlet Majorana fermion $N_1$ and the inert scalars, efficient co-annihilation and scalar-pair annihilation lead to an underabundant dark matter relic in standard cosmology. An early kination-dominated epoch can restore the observed relic abundance through an enhanced expansion rate, while accommodating order-one Yukawa couplings consistent with neutrino oscillation data and existing experimental constraints. For representative dark matter masses of $260$--$480~\\mathrm{GeV}$, the observed abundance is recovered for kination--radiation equality temperatures of $T_{\\rm RH}\\simeq0.3$--$1~\\mathrm{GeV}$. Large muon-flavor Yukawa couplings substantially enhance charged scalar and heavy singlet fermion pair production at a muon collider. Our detector-level analysis of dilepton, trilepton, and inclusive $\\geq4\\ell$ signatures with missing transverse momentum reveals excellent discovery prospects. In particular, the nearly background-free $\\geq4\\ell$ channel can probe visible cross-sections as small as $\\mathcal{O} (10^{-3})~\\mathrm{fb}$ at an integrated luminosity of $10~\\mathrm{ab}^{-1}$. These results establish a connection between radiative neutrino mass generation, fermionic dark matter, and the pre-BBN expansion history that can be explored at a high energy muon collider.",
    "source": "arxiv"

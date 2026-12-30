@@ -1,7 +1,53 @@
 {
  "slug": "theory-of-computation",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.47160",
+   "title": "Coloring 3-Colorable Graphs Online",
+   "url": "https://arxiv.org/abs/2612.47160",
+   "authors": [
+    "Ken-ichi Kawarabayashi",
+    "Hirotaka Yoneda",
+    "Masataka Yoneda"
+   ],
+   "label": "arXiv:2612.47160v1",
+   "primary_category": "cs.DS",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "We study online graph coloring for 3-colorable graphs.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study online graph coloring for 3-colorable graphs. For this problem, Kierstead (1998) presented a deterministic algorithm that uses $\\widetilde{O}(n^{2/3})$ colors, and Vishwanathan (1992) presented a randomized algorithm that uses $\\widetilde{O}(n^{1/2})$ colors in expectation. In this paper, we improve both algorithms. We achieve $O(n^{1/2+\\varepsilon})$ colors for the deterministic case, and $O(n^{11/23+\\varepsilon})$ colors in expectation for the randomized case, for any fixed $\\varepsilon > 0$. Our algorithms do not necessarily run in polynomial time.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46974",
+   "title": "Subquadratic Time Matrix Multiplication Data Structures Beyond the Dual Exponent, with Applications",
+   "url": "https://arxiv.org/abs/2612.46974",
+   "authors": [
+    "Josh Alman",
+    "Jakob Nogler",
+    "Virginia Vassilevska Williams"
+   ],
+   "label": "arXiv:2612.46974v1",
+   "primary_category": "cs.DS",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "In the matrix multiplication data structure problem, we preprocess an $N\\times D$ matrix $X$ and a $D\\times N$ matrix $Y$, then answer each query $(i,j)$ with $(XY)[i,j]$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In the matrix multiplication data structure problem, we preprocess an $N\\times D$ matrix $X$ and a $D\\times N$ matrix $Y$, then answer each query $(i,j)$ with $(XY)[i,j]$. A solution is nontrivial if it has preprocessing time $O(N^{2-\\varepsilon})$ and query time $O(D^{1-\\varepsilon})$ for a constant $\\varepsilon>0$. Alman and Vassilevska Williams gave the first nontrivial solution, for $D<N^{0.1204}$, by extending a static algorithm discovered by Anthropic and used to refute the 3SUM and APSP hypotheses; Majdoddin extended this to $D<N^{0.172}$. We give a nontrivial data structure whenever $D<N^{0.5012}$. Perhaps surprisingly, $0.5012$ exceeds the best known bound $\\alpha\\ge 0.5$ on the dual exponent of matrix multiplication: our preprocessing is subquadratic in a regime where even quadratic-time offline matrix multiplication remains open. Our two new ideas are a generic reduction that improves the inner dimension of any algebraic data structure of a certain \"bilinear\" type using any bound on $\\alpha$ (under a mild condition), and enlargement, a new operation on approximate bilinear identities inspired by Coppersmith and Winograd, which iteratively improves the underlying identities. Via known and novel reductions, we polynomially improve longstanding running times for many problems, including (for a constant $\\delta>0$): multiplying a dense $\\sqrt n\\times n$ matrix by an $n\\times n$ matrix with $n^{3/2}$ nonzeros, randomized $5/3$-approximate girth, and $\\sqrt n$-source distances and diameter approximation in unweighted graphs with $n^{3/2}$ edges, all in $O(n^{2-\\delta})$ time; fully sparse Boolean matrix multiplication in $O(m^{4/3-\\delta})$ time for $m$ input and output nonzeros; dynamic matrix inverse with $O(n^{3/2-\\delta})$ update and $O(n^{1/2-\\delta})$ query time; and minimum witness products and vertex-weighted all-pairs bottleneck paths in $O(n^{5/2-\\delta})$ time.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.45030",
    "title": "The Exact Circuit Complexity of Counting Modulo 3",
@@ -16,12 +62,12 @@
    "primary_category": "cs.CC",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "In 1977, Stockmeyer proved a lower bound of $2.5n-O(1)$ binary gates for a broad class of symmetric Boolean functions.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In 1977, Stockmeyer proved a lower bound of $2.5n-O(1)$ binary gates for a broad class of symmetric Boolean functions.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In 1977, Stockmeyer proved a lower bound of $2.5n-O(1)$ binary gates for a broad class of symmetric Boolean functions. His bound applies in particular to majority and to counting modulo $3$ and $4$. It is tight up to an additive constant for counting modulo $4$. For nearly fifty years, no stronger lower bound was known for any symmetric Boolean function. We determine the exact circuit complexity of the function $\\mathrm{MOD}_n^{3,r}(x_1,\\dotsc,x_n)=[x_1+\\dotsb+x_n\\equiv r\\pmod 3]$. In 2015, Knuth conjectured that it equals $3n-5-[n+r\\equiv 0\\pmod 3]$ for all $n\\ge 3$ and $r\\in\\{0,1,2\\}$. In 2022, Kulikov, Pechenev, and Slezkin established the matching upper bound. We give a self-contained proof of the lower bound $3n-11$. A refinement, formally verified in Lean, yields the exact bound and settles Knuth's conjecture. Our proof proceeds by induction on the dimension of an affine subspace of $\\mathbb{F}_2^n$. At each step, we impose affine equations and count the gates and inputs we eliminate. The number we need to eliminate depends on how many dimensions we lose and how many terms disappear from the sum $x_1+\\dotsb+x_n$ after we impose these equations.",
    "source": "arxiv"
@@ -37,12 +83,12 @@
    "primary_category": "cs.CC",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "This paper investigates the computational complexity of generalizations of the well-known $\\mathtt{PPAD}$-complete problem SPERNER.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "This paper investigates the computational complexity of generalizations of the well-known $\\mathtt{PPAD}$-complete problem SPERNER.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "This paper investigates the computational complexity of generalizations of the well-known $\\mathtt{PPAD}$-complete problem SPERNER. We focus on the computational aspects of Lov\\'{a}sz's theorem, which is a matroid version of Sperner's lemma. This paper presents a further generalization of Lov\\'{a}sz's theorem. We prove the existence of an independent simplex other than the given one on a parity-uniform complex when a matroid without loops is defined on its vertices. Here, a parity-uniform complex is a generalization of an Euler complex, a generalization of a weak pseudo-manifold. We show that the problem of finding another independent simplex whose existence is guaranteed by our generalized statement is $\\mathtt{PPA}$-complete. If the parity-uniform complex has a consistent orientation, then the complexity of such a problem becomes to be $\\mathtt{PPAD}$-complete.",
    "source": "arxiv"

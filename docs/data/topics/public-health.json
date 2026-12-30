@@ -1,7 +1,66 @@
 {
  "slug": "public-health",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.29.26371659",
+   "title": "Particles, Temperature and Microbes: Drivers of Enterovirus Stability in Estuarine Waters",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371659v1",
+   "authors": [
+    "Astorch-Cardona, A.",
+    "Peeters, S. H.",
+    "Mancardi, L.",
+    "Wynn, H. K.",
+    "Desdouits, M.",
+    "Kohn, T."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.29.26371659 v1",
+   "primary_category": "public and global health",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Viral contamination of shellfish-growing waters represents a significant public health concern, as bivalve shellfish can accumulate infectious viruses from surrounding waters.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Viral contamination of shellfish-growing waters represents a significant public health concern, as bivalve shellfish can accumulate infectious viruses from surrounding waters. In this study, we investigated how contrasting environmental conditions influence the partitioning and persistence of two enterovirus (EV) types - Echovirus 11 (E11) and Coxsackievirus B5 (CVB5) - in water from the Loire estuary. Partitioning and decay experiments were performed using water samples collected across three seasons, in the presence and absence of the indigenous microbial community. E11 and CVB5 differed substantially in their partitioning between the solid and liquid fractions of estuarine water, with 0.8 of E11 but only 0.2 of CVB5 recovered in the particle-associated fraction. Particle association also had virus-specific effects on persistence: CVB5 was consistently more stable in the solid than in the liquid fraction, whereas the effect on E11 decay varied across water samples and incubation temperatures. Temperature was an important modulator of viral decay, while the relative contributions of abiotic and microbial processes varied with EV type and water fraction. A quantitative model identified temperature, EV type and their interaction with water fraction as drivers of decay. These findings highlight the importance of virus-specific partitioning and persistence for understanding the fate of enteric viruses in estuarine waters, which is relevant to environmental surveillance and the assessment of potential public health risks associated with waterborne viral contamination, particularly in shellfish-growing areas.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.29.26371213",
+   "title": "Implementation of a randomised controlled trial to test an integrated care pathway for infants at risk of poor growth and development: a realist-informed process evaluation",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371213v1",
+   "authors": [
+    "McGrath, M.",
+    "Girma, S.",
+    "Berhane, M.",
+    "Abera, M.",
+    "Hailu, E.",
+    "Bathorp, H.",
+    "Grijalva-Eternod, C.",
+    "Beaumont, E.",
+    "Woldie, M.",
+    "Abdissa, A.",
+    "Girma, T.",
+    "Kerac, M.",
+    "Smythe, T."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.29.26371213 v1",
+   "primary_category": "public and global health",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Globally, one in five infants is born or becomes vulnerable in the first six months of life, facing elevated risks of mortality, illness, malnutrition, poor growth and development.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Globally, one in five infants is born or becomes vulnerable in the first six months of life, facing elevated risks of mortality, illness, malnutrition, poor growth and development. Outpatient care has been recommended for severely malnourished infants under six months by WHO since 2013, expanded in 2023 to infants at risk of poor growth and development. However, most national policies still recommend inpatient care due to questions about the effectiveness and feasibility of case management in outpatient health services. To address these evidence gaps, the first randomised controlled trial (RCT) of the MAMI Care Pathway was conducted in outpatient clinics in Ethiopia. The MAMI Care Pathway is an integrated nutrition-health approach to managing at-risk infants under six months and aligns with WHO guidance. This embedded realist-informed process evaluation explored the interventions functioning during RCT implementation and its broader applicability for scalable sustainable care. We conducted purposive and convenience sampling to interview 40 participants (mothers, fathers, health workers, study nurses) from intervention and control arms (Jan 2023 - Jan 2024). Secondary qualitative data included team meetings and records. Data analysis involved inductive and deductive analyses and national consultations. The RCT found strong positive effects on breastfeeding rates. The evaluation identified synergies between improved breastfeeding counselling, maternal mental health support, regular contact and interpersonal cooperation. This may explain these effects, as well as significant developmental outcomes, both reported elsewhere. We identified how the intervention empowered mothers and health workers to act together. Mothers, fathers and health workers reported improved infant and maternal wellbeing, including child development and maternal self-care. The evaluation helped explain the limited effects of the RCT on infant growth, maternal mental health and quality of life. Differences within and between settings influenced implementation modalities, consistency and strength, which varied over time. The burden of RCT data collection competed with intervention delivery. The intervention attracted more complex cases through case referral, and for some, the support available appeared insufficient to meet their needs. Difficult socioeconomic circumstances influenced intervention effects in unexpected ways, introducing variability. Clinic and study staff were motivated by inclusive team leadership, on-the-job peer mentorship and a shared trial vision. Embedded staff generated valuable knowledge that was applied during implementation. Demand for the intervention among staff and mothers persisted post-trial, though sustaining improved quality of care would require wider system support. Control clinic data revealed hidden negative consequences of gaps in existing outpatient services. This study provides evidence that expanded outpatient care for at-risk infants and their mothers within routine services is feasible, acceptable, valued and impactful. Although implementation perfection was not reached, it was not a prerequisite for impact. The approach has strong integration potential. Failure to pursue expanded, proactive service delivery risks adverse consequences for infants, families and health workers. Our findings inform national uptake of 2023 WHO malnutrition guidelines and allied maternal and child health policies. A realistic, responsive RCT provided transferable learning towards securing integrated, equitable systems for scalable, sustainable person-centred care. It revealed important directions for localised, dynamic implementation research within health systems.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.27.26371572",
    "title": "Global, regional and income-group patterns in youth mortality and causes of death, 1990-2023: a GBD time-series analysis with a focus on Iran",
@@ -16,12 +75,12 @@
    "primary_category": "public and global health",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Youth mortality has declined more slowly than childhood mortality.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Youth mortality has declined more slowly than childhood mortality.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Youth mortality has declined more slowly than childhood mortality. We examined all-cause and cause-specific mortality among people aged 15-24 years by WHO region and World Bank income group, with a comparative focus on Iran. We conducted an ecological timeseries analysis of Global Burden of Disease Study 2023 estimates for 1990-2023 across 204 countries and territories. Log-linear regression with HC3 heteroskedasticity-consistent standard errors estimated annual percentage changes (APCs) and 95% confidence intervals (CIs), with Newey-West autocorrelation-consistent sensitivity analyses. Pooled interaction models compared temporal slopes across income groups and between Iran, the Eastern Mediterranean Region (EMR) and the global benchmark. Global youth mortality declined from 193.55 to 117.51 per 100 000 (39.28%; APC-1.82%, 95% CI-2.04% to-1.61%). Declines were fastest in SouthEast Asia (APC-3.27%) and the Western Pacific (-2.91%), and slowest in the Americas (-0.44%) and EMR (-0.59%). Substance use disorder mortality increased in the Americas (APC +5.75%), and HIV/AIDS and sexually transmitted infection mortality increased in the Western Pacific (+6.48%). Transport injury mortality declined faster in high-income than low-income countries (APCs-3.42% and-0.57%). In Iran, mortality declined by 59.98% (APC-1.88%); the estimated slope differed from EMR (interaction p<0.0001), but not from the global benchmark (p=0.808). Injury-related mortality in Iran declined by 67.28%. Youth mortality declined globally, but progress varied by region, income group and cause. The findings highlight the need for equity-oriented transport safety, substance use prevention and youth-responsive health services.",
    "source": "medrxiv"
@@ -45,12 +104,12 @@
    "primary_category": "public and global health",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Background: Recent advances in spatial regression allow gradient boosting to capture nonlinear associations between population characteristics and disease rates while retaining explicit measures of spatial dependence.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background: Recent advances in spatial regression allow gradient boosting to capture nonlinear associations between population characteristics and disease rates while retaining explicit measures of spatial dependence.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background: Recent advances in spatial regression allow gradient boosting to capture nonlinear associations between population characteristics and disease rates while retaining explicit measures of spatial dependence. To our knowledge, this is the first study to evaluate both boosted spatial autoregressive and boosted spatial error models for predicting county-level COVID-19 case and mortality rates in the United States. We examined whether boosting improved prediction, how estimates of spatial dependence changed, and when neighboring reports contributed to predictive accuracy. Methods: We analyzed COVID-19 case and mortality rates in 3,106 US counties during 2020. We compared boosted spatial models with classical spatial regression and nonspatial machine learning models using five-fold cross-validation. We withheld randomly selected counties, entire states or spatial blocks and predicted rates for the same period. We assessed differences in mean absolute error using a paired state-level bootstrap. To quantify the contribution of neighboring reports, we varied the neighborhood input while holding each fitted spatial model fixed. Results: Boosting reduced mean absolute error in all 12 primary comparisons with classical spatial models. Evidence of improvement was stronger for case rates than for mortality. Under a common maximum likelihood estimator, boosted models yielded smaller spatial coefficients in 59 of 60 paired comparisons. For reported case rates, the largest gains from boosting coincided with the smallest gains from neighboring reports across the three validation designs. Under spatial blocking, boosting reduced case-rate mean absolute error by 7.74% in the spatial autoregressive model and 10.43% in the spatial error model. Random forest achieved the lowest mean absolute error in five of six settings. Under spatial blocking, population-weighted mean absolute error was higher with neighboring reports for both boosted models and both outcomes. Conclusions: Boosted spatial regression improved predictions over classical spatial models while preserving the ability to estimate spatial dependence. Greater gains from boosting can coincide with less predictive value from neighboring observations. For public health surveillance, the value of nearby reports should be evaluated under realistic geographic gaps and with attention to whether the priority is accuracy in county rates or local disease counts.",
    "source": "medrxiv"
@@ -1585,58 +1644,6 @@
     "why": "Vaccination gaps in low- and middle-income countries can lead to outbreaks of preventable diseases, so tracking recovery matters for regional health planning. The paper's recovery categories are a self-described pragmatic tool, not a validated standard, so its labels should be read as provisional."
    },
    "abstract": "**Background** The COVID-19 pandemic caused unprecedented disruptions to routine childhood immunization globally, with severe consequences in low- and middle-income countries. EAC member states experienced substantial vaccination coverage setbacks during 2020-2021. This study examines immunization coverage trends and recovery across the seven EAC member states from 2019 to 2024. **Methods** A descriptive trend analysis was conducted using WUENIC coverage estimates for DTP1, DTP3, and MCV1 from 2019 to 2024 for the seven EAC member states, via the WHO Global Health Observatory API. An operational four-tier recovery decision aid (baseline-relative, marginal, not recovered, and inconclusive) was applied using 2019 baselines, with sensitivity analysis using 2025 estimates. The framework is pragmatic and not a validated classification. DTP1-to-DTP3 dropout rates were calculated as a quality indicator. **Results** Recovery was highly heterogeneous. South Sudan met baseline-relative recovery criteria (all indicators were at least 2 percentage points above baseline), although absolute coverage remained insufficient and identical 2022-2024 values may reflect non-updated estimates. Rwanda's status was inconclusive (marginal margins reversed under 2025 data); Uganda showed marginal recovery (1 percentage point margins on two indicators), strengthened under 2025 data but sensitive to threshold choice. Kenya, Tanzania, Burundi, and the Democratic Republic of the Congo had not recovered by 2024. The Democratic Republic of the Congo had the steepest declines at the 2023 trough (DTP3: 73% to 60%), with widening dropout rates. Kenya declined from 2023 onward (DTP1: 99% to 93%). **Conclusions** Post-pandemic immunization recovery in the EAC has been uneven and incomplete. South Sudan met baseline-relative recovery criteria, although absolute coverage remained insufficient; Rwanda's status was inconclusive and Uganda's was marginal. Persistent declines in Kenya, Tanzania, Burundi, and the Democratic Republic of the Congo underscore the need for catch-up interventions and targeted support for zero-dose children. Regional cooperation through EAC frameworks and the Big Catch-Up initiative remains critical for progress toward IA2030 targets.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.23.26368803",
-   "title": "Electronic Nicotine Delivery Systems Use and Reduced Days of Cigarette Smoking: A Causal Bayesian Additive Regression Tree Analysis of Population Assessment of Tobacco and Health Study Waves 4 to 6",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368803v1",
-   "authors": [
-    "Xu, S.",
-    "Hill, J.",
-    "Cui, L.",
-    "Feng, Y.",
-    "Niaura, R. S."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.23.26368803 v1",
-   "primary_category": "public and global health",
-   "date": "2026-11-29",
-   "summary": {
-    "ai": true,
-    "background": "- ENDS (electronic nicotine delivery systems) include e-cigarettes and vaping devices.\n- PATH Study: a long-running US national survey tracking tobacco use across waves (yearly or multi-year rounds).\n- Average treatment effect (ATE): the average difference in outcome between groups that were exposed and not exposed to something, here ENDS use.\n- Causal inference from observational data: statistical methods that try to estimate cause-and-effect from non-randomized data by adjusting for other variables; results still depend on which variables were measured.\n- Bayesian Additive Regression Trees (BART): a flexible machine-learning method for modeling outcomes and treatment effects.\n- Harm reduction: strategies that lower health risks for people who continue a risky behavior, rather than requiring them to stop entirely.\n- 95% confidence interval: a range that the true average effect is likely to fall within, given the data and model.",
-    "difficulty": "research-level",
-    "one_liner": "Observational analysis of PATH Study Waves 4–6 using Bayesian Additive Regression Trees for causal inference to estimate how current e-cigarette (ENDS) use at Wave 5 relates to cigarette smoking days at Wave 6 among 4,909 established adult smokers.",
-    "plain": "This paper asks whether using electronic cigarettes (vaping devices) helps adult smokers cut back on regular cigarettes. The authors followed about 4,900 long-term adult smokers in a large US national survey over several years and compared those who vaped daily, vaped some days, or did not vape. They found that daily vaping was linked to about six fewer smoking days per month two years later, and some-day vaping to about one fewer day.",
-    "why": "The debate over whether e-cigarettes reduce harm for smokers who cannot quit is a live public health question, so a large longitudinal dataset is relevant to it. The study is observational, so the estimates reflect associations adjusted for measured factors rather than proof of cause, and the text does not address unmeasured differences between groups."
-   },
-   "abstract": "Background. Debate persists regarding the potential harm reduction role of Electronic Nicotine Delivery Systems (ENDS). This study estimated the effect of ENDS use on subsequent cigarette smoking days in the past 30 days among adult smokers. Methods. We analyzed longitudinal data from Waves 4 to 6 of the Population Assessment of Tobacco and Health (PATH) Study, including 4,909 established current smokers. Bayesian Additive Regression Trees for causal inference was used to estimate the average exposure effect (ATE) of current ENDS use (characterized as no use, some-day use, and daily use) at Wave 5 (2018 - 2019) on cigarette smoking days at Wave 6 (2021), adjusting for 26 covariates measured at Wave 4 (2016 - 2018). Results. Compared with no ENDS use, daily ENDS use reduced cigarette smoking by 6.17 days per month over a two-year period (ATE = -6.17, 95% CI: -8.16 to -5.29); whereas some-day use reduced smoking by 0.99 days (ATE = -0.99, 95% CI: -1.65 to -0.28). Compared with some-day use, daily ENDS users reduced smoking by 5.65 days per month (ATE = -5.65, 95% CI: -6.72 to -4.72). There was no evidence that these effects differed meaningfully across demographic or psychosocial subgroups. Conclusions. Among established adult smokers, daily ENDS use reduced subsequent smoking days compared with some-day and no ENDS use. These findings support the potential role of ENDS as a harm reduction strategy for adult smokers while highlighting the need for better characterizing behavioral patterns and health consequences associated with sustained ENDS use.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.23.26368804",
-   "title": "Do Electronic Nicotine Delivery Systems (ENDS) Help Smokers Quit? A Causal Bayesian Additive Regression Tree Analysis of PATH Study Waves 4 to 6",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368804v1",
-   "authors": [
-    "Xu, S.",
-    "Hill, J.",
-    "Cui, L.",
-    "He, P.",
-    "Feng, Y.",
-    "Jiang, N.",
-    "Niaura, R. S."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.23.26368804 v1",
-   "primary_category": "public and global health",
-   "date": "2026-11-29",
-   "summary": {
-    "ai": true,
-    "background": "- PATH Study: a long-running, nationally representative US survey of tobacco use, repeated in waves over time.\n- ENDS: electronic nicotine delivery systems, such as e-cigarettes and vape pens.\n- Current smoking: smoked on at least some of the past 30 days.\n- Confounding: when other traits (age, income, mental health) affect both vaping and quitting, making a simple comparison misleading.\n- Causal inference from observational data: statistical methods that try to estimate what would happen under different exposures, relying on assumptions such as no unmeasured confounding.\n- Bayesian Additive Regression Trees (BART): a flexible machine-learning method that models outcomes with many small decision trees and yields uncertainty estimates.\n- Sensitivity analysis: testing how strongly unmeasured confounding would have to be to overturn the result.",
-    "difficulty": "research-level",
-    "one_liner": "A causal analysis using Bayesian Additive Regression Trees on PATH Study Waves 4 to 6 estimates how daily versus occasional or no electronic nicotine delivery system (ENDS, e.g., e-cigarette) use affects whether established adult smokers still smoke two years later.",
-    "plain": "This study asks whether adults who smoke cigarettes and also use e-cigarettes (vaping devices) are more likely to quit smoking over time. Using survey data from about 4,800 US adults followed for two years, the researchers found that daily e-cigarette use was linked to a substantially lower share still smoking, while occasional use was linked to only a very small change.",
-    "why": "Whether vaping helps smokers quit is a contested public health question, and the paper tries to address confounding (people who vape may differ from those who don't) with a more careful statistical design. The reported findings are observational, so they show association-style estimates under assumptions, not proof of cause, and the text does not establish how they compare with trial evidence."
-   },
-   "abstract": "ObjectiveObservational evidence on the effects of ENDS use on cigarette smoking cessation remains mixed, partly because of potential confounding. This study aimed to estimate the effects of ENDS use on subsequent current smoking over a two-year follow-up. MethodsWe analyzed longitudinal data from Waves 4 to 6 of the Population Assessment of Tobacco and Health (PATH) Study (collected between 2016/12 and 2021/11), comprising a cohort of 4,792 US adults who were current established cigarette smokers at Wave 4. Using Bayesian Additive Regression Trees (BART) for causal inference, we estimated the effect of current ENDS use on subsequent current smoking, adjusting for a comprehensive set of 25 pre-exposure covariates. We characterized ENDS exposure as no use (0 days), some-day use (1 - 29 days), and daily use (30 days) in the past 30 days. Current cigarette smoking outcome was defined as past-30-day smoking, two years after the exposure measure. ResultsOver a two-year period, daily ENDS use substantially reduced the percentage of current smoking compared with no use (estimate = -15.7%, 95% CI: -21.5% to -9.9%) or compared with some-day use (estimate = -15.0%, 95% CI: -22.3% to -7.8%). In contrast, some-day ENDS reduced a much smaller percentage compared with no use (estimate = -0.6%, 95% CI: -3.2% to -2.0%). Sensitivity analyses indicated that the estimated effect of daily ENDS use was robust to moderate-to-large unmeasured confounding. There was no evidence that these effects varied meaningfully by sex, race/ethnicity, annual household income, sexual orientation, internalization, externalization, or age. ConclusionsAmong established cigarette smokers, daily ENDS use, compared with some-day or no use, reduced the probability of current smoking. These findings support the potential role of ENDS as a harm reduction tool to facilitate smoking cessation among adults.",
    "source": "medrxiv"
   }
  ]

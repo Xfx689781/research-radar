@@ -1,7 +1,63 @@
 {
  "slug": "biochemistry",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.18.775285",
+   "title": "Proteomic and phenotypic profiling link diphthamide biosynthesis proteins to ergosterol and membrane biology",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775285v1",
+   "authors": [
+    "Mazurkiewicz, L. E.",
+    "Xu, Z.",
+    "Coyle, S. M.",
+    "Weeks, A. M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.18.775285 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Diphthamide is a highly conserved post-translational modification of translation elongation factor 2 whose biosynthesis in eukaryotes requires at least seven conserved proteins that catalyze four chemical transformations.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Diphthamide is a highly conserved post-translational modification of translation elongation factor 2 whose biosynthesis in eukaryotes requires at least seven conserved proteins that catalyze four chemical transformations. Disruption of the diphthamide biosynthesis pathway causes severe developmental and physiological defects in higher organisms, but how the established biochemical functions of the Dph proteins relate to these consequences remains unresolved. Here, we applied multiple complementary proteomics approaches focused on Dph2, an enzyme involved in the first step of diphthamide biosynthesis, to uncover new roles for Dph2 in ergosterol biology and membrane-associated processes in Saccharomyces cerevisiae. Interaction proteomics experiments showed that Dph2 physically associates with enzymes in the ergosterol biosynthetic pathway, and phenotypic profiling revealed that loss of Dph2 alters sensitivity to drugs targeting ergosterol biosynthesis. Deletion of DPH2 also disrupts the normal intracellular distribution of ergosterol, alters the localization of the plasma membrane arginine permease Can1, confers resistance to the toxic arginine analog canavanine, and alters sensitivity to cell wall stress. Consistent with these phenotypic observations, thermal proteome profiling revealed that loss of Dph2 alters the thermal stability of several proteins involved in membrane-associated biological processes. Together, our results reveal a previously unappreciated connection between diphthamide biosynthesis proteins and ergosterol and membrane biology, and demonstrate the utility of an enzyme-centric proteomics approach for interrogating the cellular roles of specialized post-translational modification enzymes.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776443",
+   "title": "Cryo-EM structures of spider and insect vitellogenins repurposed for green camouflage",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776443v1",
+   "authors": [
+    "Egorkin, N. A.",
+    "Burtseva, A. D.",
+    "Latypova, A. A.",
+    "Aleksin, A. M.",
+    "Botsmanov, E. I.",
+    "Mingalev, G. A.",
+    "Klimuk, E. I.",
+    "Zhang, H.",
+    "Popov, V. O.",
+    "Boyko, K. M.",
+    "Severinov, K. V.",
+    "Sluchanko, N. N."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776443 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Vitellogenins are essential yet structurally underexplored yolk precursors with diverse functions, including a recently emerged link to green animal coloration.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Vitellogenins are essential yet structurally underexplored yolk precursors with diverse functions, including a recently emerged link to green animal coloration. Here, we isolated ~360 kilodalton pigmenting vitellogenins from two distantly related arthropods, the green spider Micrommata virescens and the Melanchra persicariae caterpillar, and determined their cryoelectron microscopy structures at 2.2 and 2.8 [A] resolution, respectively. Despite only 16% sequence identity, both are homodimeric, gauntlet-shaped lipo-glyco-metallo-proteins, structurally divergent from the recently reported vitellogenin-like ~80 kilodalton pigment of the bush-cricket Tettigonia cantans. All three proteins are dibilinoxanthinins simultaneously binding bilin and xanthophyll with the hallmark dichromophoric absorption sufficient for seamless foliage mimicry, however their chromophore-anchoring sites are entirely different. These findings indicate that vitellogenin scaffolds likely underwent independent repurposing in the evolution of green camouflage across diverse arthropods.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.23.776476",
    "title": "Disrupting methionine metabolism with MAT2A inhibitor AG-270 in triple negative breast cancer",
@@ -20,12 +76,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Methionine metabolism supports cancer growth by producing the global methyl donor S-adenosylmethionine (SAM).",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Methionine metabolism supports cancer growth by producing the global methyl donor S-adenosylmethionine (SAM).",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Methionine metabolism supports cancer growth by producing the global methyl donor S-adenosylmethionine (SAM). Manipulating SAM availability through pharmacological inhibition of Methionine Adenosyltransferase 2A (MAT2A) is under clinical investigation for treating numerous cancer types, including Triple Negative Breast Cancer (TNBC), when there is a chromosomal deletion leading to loss of the methionine salvage enzyme MTAP. However, the impact of MAT2A inhibition on metabolite levels downstream of SAM in the methionine cycle in TNBC cells is unknown. Here we show that TNBC cells require exogenous uptake of methionine to maintain SAM levels and support cell growth due to low rates of endogenous generation of methionine from homocysteine. Treatment of MTAP-loss TNBC cell lines with the MAT2A inhibitor AG-270 reduces cell viability, colony formation, and migration. Downstream of SAM depletion, LC-MS metabolomics show that AG-270 treatment reduces homocysteine levels and increases oxidative stress. Restoring homocysteine levels through exogenous supplementation is insufficient to rescue the growth of AG-270 treated cells. Such findings show that AG-270 disrupts metabolism downstream of SAM in the methionine cycle, yet these downstream metabolic alterations are independent of the therapeutic benefit of targeting MAT2A in TNBC cells with MTAP-loss.",
    "source": "biorxiv"
@@ -49,12 +105,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Endosomal entrapment remains a major barrier to the intracellular delivery of RNA therapeutics.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Endosomal entrapment remains a major barrier to the intracellular delivery of RNA therapeutics.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Endosomal entrapment remains a major barrier to the intracellular delivery of RNA therapeutics. Chemical modifications that facilitate cytosolic delivery may also interfere with RNA function. Herein, we report a reversible RNA lipidation strategy that exploits native ribose hydroxyl groups to transiently impart delivery-promoting properties to RNA itself. Ionizable lipid motifs were introduced through reversible 2'-OH acylation using photocleavable coumarin linkers. Varying the hydrophobic tail and spacer lengths allowed systematic tuning of lipid hydrophobicity and ionization behavior. The lead modification, C12-L3, promoted a more diffuse intracellular distribution and reduced colocalization with endo-lysosomal compartments. Quantitative subcellular fractionation revealed that approximately 25% of the recovered oligonucleotide signal was detected in the cytosolic fraction, compared with 5% for the unmodified control. Photocleavage substantially restored the activity of the splice-switching oligonucleotide while maintaining high cell viability. These findings highlight the potential of reversible RNA modification to reconcile the competing requirements of intracellular delivery and biological function.",
    "source": "biorxiv"
@@ -1635,59 +1691,6 @@
     "why": "It suggests that a basic cellular machine was modified during animal evolution to cope with bigger, multi-part proteins, which matters for understanding how mitochondria maintain their proteins. The text does not show how broadly this applies beyond the systems studied, so its wider significance remains to be tested."
    },
    "abstract": "Group-I chaperonins such as GroEL/GroES fold proteins by encapsulating a complete non-native chain within a central chamber. This limits its substrates to proteins that can be accommodated within the cavity. Whether human mitochondrial Hsp60/10, a descendant of bacterial GroEL/ES, serving a larger proteome, retains the size constraint or bypasses it has remained unknown. Here, we show that human Hsp60/10 assists the folding of large multidomain proteins without the size-dependent decline in folding efficiency as observed with bacterial GroEL/ES. The human Hsp60/10 chaperonin assists the folding of large substrates not by expanding its cavity, but by preferentially folding the N-terminal domain of a substrate. This positional preference is absent during the refolding of fully synthesised proteins but observed only when folding is coupled to synthesis. This preference is maintained in vivo within the mitochondrial matrix, where the N-termini of precursor proteins are imported first. Comparative analysis of a wide array of chaperonin homologues further reveals that this mode of size-independent, N-terminally directed folding is confined to the metazoan lineage. Our findings identify vectorial folding as an evolutionary adaptation of the ancestral chaperonin system, enabling metazoan Hsp60/10s to assist the folding of larger, multidomain proteins.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.24.768040",
-   "title": "Antifungal and Antibiofilm Activity of a Thermostable Lipid Transfer Protein-Enriched Fraction from Capsicum annuum L. Seeds against Candidozyma auris",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768040v1",
-   "authors": [
-    "Vera Gonzalez, S. M.",
-    "Larrondo, C.",
-    "Claver, S.",
-    "Moreno-Romero, J.",
-    "Garcia-Pardo, J.",
-    "Obregon, W. D."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.24.768040 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-11-29",
-   "summary": {
-    "ai": true,
-    "background": "- Candidozyma auris (formerly Candida auris): a drug-resistant yeast that causes serious hospital infections.\n- Biofilm: a film of microbes stuck to a surface and encased in a protective matrix, which makes them harder to kill.\n- Minimum inhibitory concentration (MIC): the lowest dose that stops visible growth; minimum fungicidal concentration (MFC): the lowest dose that kills the organism.\n- Lipid transfer proteins (nsLTPs): small plant proteins that move fat-like molecules between membranes; some have antimicrobial activity.\n- Thermostable: stays active after heating, which here was used to separate the proteins from other material.\n- Fluconazole: a common antifungal drug to which some C. auris isolates are resistant.\n- LC-MS/MS: a lab method that identifies proteins by their mass and fragment patterns.",
-    "difficulty": "intermediate",
-    "one_liner": "A heat-treated fraction of crude Capsicum annuum (pepper) seed extract, enriched in the lipid-transfer proteins Ca-nsLTP1 and Ca-nsLTP2, shows antifungal and antibiofilm activity against multidrug-resistant Candidozyma auris and other Candida species in laboratory tests.",
-    "plain": "Candidozyma auris is a hospital-linked yeast that is increasingly resistant to standard antifungal drugs. The researchers pulled a group of small, heat-stable proteins out of pepper seeds and tested them against several Candida and C. auris isolates, including some that did not respond to fluconazole. The fraction slowed or stopped yeast growth, killed the yeast at higher doses, and weakened the sticky biofilm layers the yeast form on surfaces.",
-    "why": "Drug-resistant fungi are a growing clinical concern, so a plant-derived molecule with a different mode of action is of interest for future antifungal development. The text reports laboratory results only, so it does not show safety, effectiveness in patients, or that these proteins are the sole active agents."
-   },
-   "abstract": "The emergence of multidrug-resistant Candidozyma auris (C. auris) has intensified the search for antifungal molecules with alternative structures and mechanisms of action. Here, we investigated Capsicum annuum L. seeds as a source of thermostable antifungal peptides. Thermal fractionation of a crude aqueous seed extract (RBPCE) yielded a heat-treated fraction (RBPHT) enriched in low-molecular-weight proteins. LC-MS/MS identified the type I and type II non-specific lipid-transfer proteins Ca-nsLTP1 and Ca-nsLTP2 as its predominant constituents. Compared with RBPCE, RBPHT displayed increased trypsin-inhibitory potency. RBPHT inhibited C. albicans, C. krusei, and C. auris isolates from clades I, III, and IV, including isolates showing no detectable response to fluconazole under the conditions tested. Against a representative South American clade IV isolate, the nsLTP-enriched fraction exhibited minimum inhibitory and fungicidal concentrations of 180 and 360 g/mL, respectively. RBPHT also suppressed early biofilm establishment by C. albicans and C. auris and markedly reduced viable biofilm-associated populations when applied after initial cell adhesion. These findings provide the first evidence of antifungal and antibiofilm activity by a Capsicum seed-derived nsLTP-enriched fraction against C. auris and position Ca-nsLTP1 and Ca-nsLTP2 as promising plant-derived candidates for further antifungal development.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.25.769228",
-   "title": "Chia Oil-Derived α-Linolenic Acid Supports Brain Docosahexaenoic Acid Concentrations with Turnover Approaching That of Preformed DHA in Mice",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769228v1",
-   "authors": [
-    "Klievik, B. J.",
-    "Tyrrell, A. D.",
-    "Chen, C. T.",
-    "Gillot, S.",
-    "Chica Castaneda, C.",
-    "Metherel, A. H.",
-    "Bazinet, R. P."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.25.769228 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-11-29",
-   "summary": {
-    "ai": true,
-    "background": "- ALA (alpha-linolenic acid): an omega-3 fat found in plants such as chia and flax.\n- DHA (docosahexaenoic acid): a long omega-3 fat that is a major building block of brain and retina; it is often obtained directly from fish oil.\n- Conversion: the body can lengthen and modify ALA into DHA, but this process is generally thought to be inefficient.\n- Half-life: the time for half of a substance to be replaced or cleared from a tissue; a longer half-life means slower turnover.\n- Isotope labelling: using a heavier, non-radioactive form of carbon (carbon-13) as a traceable tag to follow where a fat goes and how fast it is replaced.\n- Study design: male mice on diets with 0.2% to 9% ALA (as share of dietary fat), compared with a reference group on 1.8% ALA plus 0.9% DHA.",
-    "difficulty": "research-level",
-    "one_liner": "In mice fed graded doses of chia-oil alpha-linolenic acid (ALA), carbon-13 labelling shows brain and tissue DHA turnover approaching that of preformed fish-oil DHA at the highest ALA dose, with plasma-based conversion estimates below 0.5%.",
-    "plain": "The body can turn a plant fat called ALA into DHA, an omega-3 fat the brain relies on, but how much this happens is hard to measure. This study fed mice different amounts of chia-oil ALA, then tracked a labelled version of the fat through blood, liver and brain over up to 168 days. At the highest ALA dose, brain DHA levels matched those of mice given DHA directly from fish oil, and the brain's DHA turnover came closer to that of the preformed DHA than the blood-based estimates would suggest.",
-    "why": "It challenges the common practice of judging ALA-to-DHA conversion from blood levels alone, and suggests ALA may help maintain brain DHA when direct DHA intake is low. The text reports only mouse results, so whether this applies to people is unknown."
-   },
-   "abstract": "-Linolenic acid (ALA) is a dietary precursor of docosahexaenoic acid (DHA) but estimates of its conversion to DHA generally rely on circulating measurements rather than brain DHA turnover. We investigated whether increasing dietary chia oil-derived ALA supports brain DHA concentrations and turnover compared with preformed DHA from fish oil. Male C57BL/6J mice received diets containing 0.2%, 0.9%, 1.8%, 4.5%, or 9% ALA, or a reference diet containing 1.8% ALA and 0.9% DHA, expressed as percentages of total dietary fat. After six weeks, mice were switched to corresponding diets enriched with uniformly carbon-13-labelled ALA or, for the reference group, labelled DHA. Mice were euthanized over 168 days; DHA concentrations and carbon isotope signatures were measured in plasma, liver, and brain to estimate DHA turnover. Brain DHA concentrations in the 1.8%, 4.5%, and 9% ALA groups were not significantly different from the reference group at any time point. At 9% ALA, DHA half-lives were 15.7, 11.7, and 70.6 days in plasma, liver, and brain, respectively, versus 15.1, 7.2, and 55.4 days in the reference group. Estimated DHA loss rates reached 78%, 51%, and 76% of reference values, respectively, despite estimated dietary ALA conversion to plasma DHA remaining below 0.5%. Higher dietary ALA intakes supported brain DHA concentrations and turnover, suggesting that ALA-derived DHA may contribute to brain DHA maintenance when preformed DHA intake is limited.",
    "source": "biorxiv"
   }
  ]

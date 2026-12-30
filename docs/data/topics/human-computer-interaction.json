@@ -1,7 +1,53 @@
 {
  "slug": "human-computer-interaction",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.45946",
+   "title": "EmbleMR: Gaze-Gesture Multimodal Interaction with Real-World Objects in Mixed Reality",
+   "url": "https://arxiv.org/abs/2612.45946",
+   "authors": [
+    "Gangtae Park",
+    "Juyoung Lee",
+    "Hyunyoung Han",
+    "Jieun Han",
+    "Ian Oakley"
+   ],
+   "label": "arXiv:2612.45946v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Head-mounted displays (HMDs) continuously sense users' gaze, head, hands, and surroundings, yet object-centric interaction in Mixed Reality (MR) still largely relies on object-anchored GUIs and voice commands.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Head-mounted displays (HMDs) continuously sense users' gaze, head, hands, and surroundings, yet object-centric interaction in Mixed Reality (MR) still largely relies on object-anchored GUIs and voice commands. We propose EmbleMR, a gaze-gesture multimodal interaction technique that uses gaze to select a target object and hand gestures to specify an action. Through a gesture elicitation study, we derived a user-defined gesture vocabulary for 11 referents and then implemented an open-source pipeline on Android XR that supports a selected, representative set of seven of them. In a user study comparing EmbleMR with UI and voice-based baselines, EmbleMR was the fastest overall and was never significantly slower than UI. Subjective user experience diverged by action: gestures were favored for tasks including follow-up manipulation or multiple targets; UI for simple single-step tasks; Voice+Gaze for open-ended queries. We use these quantitative and qualitative results to derive design guidelines for object-centric interaction in MR.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46978",
+   "title": "LogicalCompose: From a Graph of Ideas to an Article",
+   "url": "https://arxiv.org/abs/2612.46978",
+   "authors": [
+    "Marco Falda"
+   ],
+   "label": "arXiv:2612.46978v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Problem: The ideas of a scientific article form a network of logical dependencies and looser relations, whereas the finished text is strictly linear.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Problem: The ideas of a scientific article form a network of logical dependencies and looser relations, whereas the finished text is strictly linear. As the text is drafted and rearranged, conventional editors do nothing to ensure that its linear order respects those dependencies. Program: LogicalCompose is a LaTeX editor in which the author represents this network as a directed graph and writes the prose of each idea. Solid arrows encode binding precedence constraints, whereas dotted arrows indicate non-binding conceptual relations. The graph and the linear text remain synchronized, and any edit that would place an idea before a prerequisite is rejected. Results: Across 40,000 randomized operations on synthetic articles, the precedence invariant was never violated and no valid operation was erroneously rejected. No user study has yet been conducted, so we make no claim regarding writing effectiveness. This article was authored in LogicalCompose, which generated its LaTeX source; both the software and the full conceptual graph and dependency structure of this manuscript (its native .lcp project file) are publicly available at https://github.com/mfalda/LogicalCompose.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.44473",
    "title": "Contextual Design Friction to Foster Mindful Interaction in Human-AI Collaboration",
@@ -17,12 +63,12 @@
    "primary_category": "cs.HC",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "The drive toward frictionless AI systems promises efficiency but risks fostering mindless AI reliance, eroding the critical engagement and user control essential to meaningful human-AI collaboration.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The drive toward frictionless AI systems promises efficiency but risks fostering mindless AI reliance, eroding the critical engagement and user control essential to meaningful human-AI collaboration.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The drive toward frictionless AI systems promises efficiency but risks fostering mindless AI reliance, eroding the critical engagement and user control essential to meaningful human-AI collaboration. To counter this, researchers have proposed design friction, which strategically constrains AI outputs to disrupt heuristic acceptance and prompt analytical thinking. However, existing frictional designs have been evaluated only within single-task settings, leaving their cross-context efficacy unexamined, which is increasingly problematic as general-purpose generative AI is now deployed across tasks with widely varying cognitive demands. We operationalized two frictional design features: deliberate uncertainty and deliberate withholding, and evaluated them in a between-subjects experiment across four task contexts varying in stakes and creativity demand. We found that the effectiveness of AI friction is conditional on specific task characteristics. Deliberate uncertainty elevated critical thinking under high stakes, but offered little under low stakes. Deliberate withholding promoted autonomy and solution diversity in high-creativity tasks, but actively degraded task accuracy in low-creativity ones. We synthesize these findings into a contextual framework that reframes the design question from whether to introduce friction toward which form of friction suits which configuration of task demand.",
    "source": "arxiv"
@@ -43,12 +89,12 @@
    "primary_category": "cs.HC",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "When designing in Computer-Aided Design (CAD) for fabrication, modifications users make to a model form decisions (e.g., dimension change, reinforcing weaknesses, fabrication method) leading to a fabricated object.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "When designing in Computer-Aided Design (CAD) for fabrication, modifications users make to a model form decisions (e.g., dimension change, reinforcing weaknesses, fabrication method) leading to a fabricated object.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "When designing in Computer-Aided Design (CAD) for fabrication, modifications users make to a model form decisions (e.g., dimension change, reinforcing weaknesses, fabrication method) leading to a fabricated object. Cutting-edge AI tools automate these decisions, making it easier for non-experts to design and fabricate. Simultaneously, this reduces opportunities for users to reflect on design decisions and understand the reasoning behind design choices. We propose aCADemy, an AI-based CAD interface that supports users in making informed design decisions. aCADemy infers the user's design intent as they are designing and presents users with questions to make them reflect on their decisions. All interactions start from user decisions to maximize their agency. Users in our study (N = 12) report that the resulting objects are better aligned with what they wanted to make when comparing aCADemy to a genAI workflow. They could reflect on decisions made, supporting informed decisions for this workflow.",
    "source": "arxiv"

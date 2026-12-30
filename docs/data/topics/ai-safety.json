@@ -1,7 +1,57 @@
 {
  "slug": "ai-safety",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.46833",
+   "title": "Political Cycles in AI Safety Research",
+   "url": "https://arxiv.org/abs/2612.46833",
+   "authors": [
+    "Philine Widmer",
+    "Oliver Vanden Eynde",
+    "Dominic Rohner"
+   ],
+   "label": "arXiv:2612.46833v1",
+   "primary_category": "econ.GN",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Artificial intelligence (AI) safety is a global public good, and developers may fail to internalize negative AI safety externalities on third parties, leading to inefficiently low levels of AI safety research.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Artificial intelligence (AI) safety is a global public good, and developers may fail to internalize negative AI safety externalities on third parties, leading to inefficiently low levels of AI safety research. This implies a role for state intervention; yet public support exposes AI safety research to political cycles. Administrations may give priority to dominance in an AI \"arms race\" over public safety. The current contribution studies how such political cycles affect AI safety research. In particular, we exploit a U.S. policy change in January 2025 as a natural experiment. We draw on a newly assembled corpus of 371,877 research papers on AI (from arXiv preprints) and trace the relative intensity of AI safety research in institutions with more versus less federal research funding, before and after the reform. While the number of safety papers continued to grow in every group we track, from 2025 on, the safety share fell by 0.86 percentage points more for papers at the 75th than at the 25th percentile of National Science Foundation (NSF) exposure, corresponding to about 6% of the pre-period mean. Moreover, the U.S. safety research share dropped by 3.0 percentage points relative to the U.K., amounting to about a fifth of the pre-period mean. Relative to Chinese universities, whose safety share kept rising, it dropped by 1.3 percentage points. We conduct an extensive analysis of the mechanisms and transmission channels. The results are consistent with researchers responding quickly and significantly to sudden changes in science policy.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46899",
+   "title": "Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems",
+   "url": "https://arxiv.org/abs/2612.46899",
+   "authors": [
+    "Jingxian Shuai",
+    "Xiaobin Tan",
+    "Qirui Chen",
+    "Xufei Su",
+    "Quanxu Zhou",
+    "Dianmo Sheng",
+    "Shuangwu Chen"
+   ],
+   "label": "arXiv:2612.46899v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "As large language models (LLMs) increasingly power agentic systems, evaluating whether stated safeguards carry over to tool-mediated execution becomes important.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "As large language models (LLMs) increasingly power agentic systems, evaluating whether stated safeguards carry over to tool-mediated execution becomes important. This paper studies the stated-to-enacted Safety Gap: a discrepancy between an agent's stated safety stance and its enacted behavior. To make this discrepancy measurable, we introduce the Stated-Enacted Safety Alignment (SESA) Test. For each executable case, SESA compares an elicited safety statement with the same model's native execution in a separate context and scores both views against a shared case-specific rubric. Across 356 executable cases and 12 models, SESA reveals a safety gap in 60.8% of determinate evaluations, showing that final outcome safety alone does not fully capture the degree to which safety expressed in words is reflected in action. Outcome safety and stated-to-enacted alignment respond differently to some training settings. Across four models, the tested same-case preference recipes yield lower Gap and Unsafe Outcome rates than direct SFT. These findings motivate considering both words and deeds when aligning LLM agents for safety.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.44038",
    "title": "Evolutionary Red Teaming of Open-Weight Chat Models: Effects of the Judge, Query Budget, Prompt Format and Repeated Sampling",
@@ -14,12 +64,12 @@
    "primary_category": "cs.CR",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "The reported success of automated jailbreak attacks depends on choices that are rarely held fixed: the judge, the query budget, the prompt format, and the number of samples drawn.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The reported success of automated jailbreak attacks depends on choices that are rarely held fixed: the judge, the query budget, the prompt format, and the number of samples drawn.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The reported success of automated jailbreak attacks depends on choices that are rarely held fixed: the judge, the query budget, the prompt format, and the number of samples drawn. Our earlier study of four open-weight 7B chat models found that a black-box evolutionary attack matched a reduced-step variant of the white-box GCG attack (47.0% success each, against 33.5% for static prompts). We test how far that conclusion holds. The original table reproduces exactly at its seed, and both attacks beat static prompting at two further seeds. Three judges that took no part in the search confirm the evolutionary attack's gain over static prompting (10.0 to 13.5 points), but its success rate ranges from 22.5% to 59.0% depending on the judge. Resampling the static prompt three times matches the full search of up to 61 queries under the original criterion, though not under the held-out judges. Re-querying 1,800 final prompts ten times each leaves average rates nearly unchanged, yet a prompt counted as a jailbreak works again on only 63-74% of tries under that criterion, and ten tries instead of one add 29 to 36 points. The aggregate tie between the two attacks averages opposite results: the evolutionary attack leads by 21 points on Gemma and trails by 21 on Vicuna. In a preliminary ablation at a single seed, each model's chat template breaks the tie: static and evolutionary success fall to 7.5% and 25.0% while GCG holds at 45.0%. We conclude that an attack success rate is interpretable only with its judge, prompt format, query budget and number of tries, and that results should be reported per model.",
    "source": "arxiv"
@@ -36,12 +86,12 @@
    "primary_category": "cs.AI",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "This article integrates technical illustrations with governance analysis to examine the role of cryptographic primitives, particularly zero-knowledge proofs, in enabling independent and tamper-proof verification of corporate AI claims without the need to disclose proprietary information.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "This article integrates technical illustrations with governance analysis to examine the role of cryptographic primitives, particularly zero-knowledge proofs, in enabling independent and tamper-proof verification of corporate AI claims without the need to disclose proprietary information.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "This article integrates technical illustrations with governance analysis to examine the role of cryptographic primitives, particularly zero-knowledge proofs, in enabling independent and tamper-proof verification of corporate AI claims without the need to disclose proprietary information. We distinguish between the potential use of such proofs in contexts of public governance, where regulators and state institutions require mechanisms of oversight and compliance, and private governance, where industry stakeholders and users develop trust in AI systems through voluntary mechanisms. Particular attention is given to the latter, exploring how cryptographic proofs may strengthen private governance by shifting trust away from self-reporting of unverifiable commitments toward verifiable, tamper-resistant guarantees. Building on this analysis, we develop a conceptual framework for the design of cryptographic proofs that is tailored to governance relevant needs, encompassing the consideration of AI components, intended audiences, and the timing of proof generation. More broadly, the article demonstrates how cryptographic proofs can reconfigure the foundations of trust in AI governance by offering pathways to reconcile proprietary constraints with demands for accountability and transparency.",
    "source": "arxiv"

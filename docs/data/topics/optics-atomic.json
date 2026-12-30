@@ -1,7 +1,56 @@
 {
  "slug": "optics-atomic",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.45523",
+   "title": "Quantum polaritonics with a single perovskite quantum dot in a microcavity",
+   "url": "https://arxiv.org/abs/2612.45523",
+   "authors": [
+    "Amir Rahmani",
+    "Jakub S\\k{e}k",
+    "Maciej Dems",
+    "Micha{\\l} Matuszewski"
+   ],
+   "label": "arXiv:2612.45523v1",
+   "primary_category": "cond-mat.mes-hall",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Interactions between single photons are highly sought in quantum optics.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Interactions between single photons are highly sought in quantum optics. One way to make them interact is to couple them to excitons, which do interact, and thus to turn them into dressed photons, or polaritons. This route requires both a coupling strong enough to form the polaritons, and an interaction between them strong enough to be felt at the level of single quanta. We consider a single CsPbBr$_3$ perovskite quantum dot in a dielectric micropillar cavity, where the confinement of the photon by the cavity provides the coupling, and the confinement of the exciton by the dot provides the interaction. From the full three-dimensional modes of the structure we obtain, without any fitting parameter, a model of two interacting polariton modes. We show that, with state-of-the-art quantum dot parameters, the polariton blockade regime is reached, with strongly suppressed two- and multi-polariton detection events. Close to the two-polariton resonance, the same interaction also produces a two-polariton blockade, where two polaritons are bunched while a third one is blocked, whereas for a driving rate comparable to the polariton linewidth, it entangles the two polariton modes. This provides a realistic route to quantum polaritonics with single perovskite quantum dots, and thus to optical nonlinearities at the level of single quanta with fewer resources than with linear optics.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46739",
+   "title": "Geometry-invariant flat-top modes in photonic Dirac cavities",
+   "url": "https://arxiv.org/abs/2612.46739",
+   "authors": [
+    "Bofeng Zhu",
+    "Qiang Wang",
+    "Yu Luo",
+    "Qi Jie Wang",
+    "Y. D. Chong"
+   ],
+   "label": "arXiv:2612.46739v1",
+   "primary_category": "physics.optics",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Cavity modes with strictly uniform or ``flat-top'' envelopes are desirable for photonic crystal lasers and related devices, but scalar envelope theory inherently obstructs their formation in homogeneous closed cavities.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Cavity modes with strictly uniform or ``flat-top'' envelopes are desirable for photonic crystal lasers and related devices, but scalar envelope theory inherently obstructs their formation in homogeneous closed cavities. There have been several recent schemes aiming to overcome this limitation, but the resulting flat-top modes have been closely tied to specific geometries. Here, we show how to construct flat-top modes in arbitrarily shaped two-dimensional photonic crystal cavities surrounded by band-gap media. Using a four-band Dirac envelope equation with independent mass terms, we formulate a local boundary condition for a constant interior spinor envelope, which can be met by a tailored three-component mass texture in the cladding. Continuum calculations and full-wave simulations confirm near-uniform modes in freeform and/or multiply-bounded cavities. The decay envelope in the cladding can also be customized, such as switching between exponential and power law decay while keeping the gap fixed. This scheme may have applications in the design of novel large-area surface-emitting lasers and integrated photonic devices.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.44009",
    "title": "Laser writing and welding of all-glass vapor cells for optically pumped magnetometers",
@@ -19,12 +68,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "We report scalable manufacturing of all-glass atomic vapor cells combining 3D femtosecond laser irradiation followed by chemical etching (FLICE) with localized fs laser welding and activation.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We report scalable manufacturing of all-glass atomic vapor cells combining 3D femtosecond laser irradiation followed by chemical etching (FLICE) with localized fs laser welding and activation.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We report scalable manufacturing of all-glass atomic vapor cells combining 3D femtosecond laser irradiation followed by chemical etching (FLICE) with localized fs laser welding and activation. We demonstrate the preform fabrication of multi-design laser-written vapor cells (LWVCs) on a 4-inch fused silica wafer and execute fs laser welding under atmospheric conditions. Using the same fs laser source for both glass microwelding and surface ablation of cesium dispenser pills, we selectively getter reactive oxygen while preserving $\\eta \\approx 0.63\\text{ amg}$ of $\\text{N}_2$ buffer-gas pressure, measured via absorption spectroscopy. We report the optimization of a zero-field resonance optically pumped magnetometer using a laser-welded LWVC, reaching a picotesla level magnetic sensitivity. This hybrid FLICE and laser-welding platform establishes a scalable pathway for fabricating arbitrary, all-dielectric 3D cell geometries tailored for integrated quantum sensors, including multi-axis magnetometers, microfluidic quantum platforms, atomic gyroscopes and Rydberg-atom electrometers.",
    "source": "arxiv"
@@ -43,12 +92,12 @@
    "primary_category": "physics.optics",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Photonic reservoir computing has been demonstrated using a single nonlinear element with time-delayed feedback.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Photonic reservoir computing has been demonstrated using a single nonlinear element with time-delayed feedback.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Photonic reservoir computing has been demonstrated using a single nonlinear element with time-delayed feedback. However, re-training of the output weights is required when the characteristics of the input data is changed. In this study, we use transfer learning in a photonic reservoir computer based on a semiconductor laser to infer laser dynamics when the system parameters change. We investigate how parameter mismatch and the number of training samples affect inference performance. We compare reservoir computing with and without transfer learning by calculating the normalized mean square error between the inferred and target waveforms. The results show that transfer learning can infer semiconductor laser dynamics when the parameter values differ between the source and target domains. Transfer learning reduces inference error even when the parameter mismatch is substantial. It also achieves lower inference errors with fewer target-domain training samples than conventional reservoir computing. These findings demonstrate the potential of transfer learning for photonic reservoir computing when system parameters are changed and training data are limited.",
    "source": "arxiv"

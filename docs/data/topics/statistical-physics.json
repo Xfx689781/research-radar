@@ -1,7 +1,51 @@
 {
  "slug": "statistical-physics",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.47081",
+   "title": "Replica symmetry breaking in long-range spin glasses: the Dyson hierarchical model and the one-dimensional ring, with and without a random field",
+   "url": "https://arxiv.org/abs/2612.47081",
+   "authors": [
+    "Silvio Franz",
+    "Giorgio Parisi",
+    "Federico Ricci-Tersenghi"
+   ],
+   "label": "arXiv:2612.47081v1",
+   "primary_category": "cond-mat.dis-nn",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "We study two Ising spin glasses in which the couplings are Gaussian and decay with the distance: the Dyson hierarchical model and the one-dimensional ring of Kotliar, Anderson and Stein.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study two Ising spin glasses in which the couplings are Gaussian and decay with the distance: the Dyson hierarchical model and the one-dimensional ring of Kotliar, Anderson and Stein. The coupling variance at distance $r$ is $r^{-\\rho}$. There is also a Gaussian random field of strength $H$, which may be zero. We consider the full range $1<\\rho<2$, both where the critical behavior at $H=0$ is believed to be of the mean-field type ($\\rho<4/3$) and where it is not ($\\rho>4/3$). We prove that at low temperature the overlap of two replicas $q$ fluctuates in the infinite-volume limit, in zero field and in a field: for any $H_\\text{max}$, if $0\\le H\\le H_\\text{max}$ and $T$ is small enough, the variance of the squared overlap and the average thermal variance of $|q|$ stay between two positive multiples of $T$, uniformly in the volume. The region with fluctuations extends to fields that grow at least as a positive power of $1/T$ when the temperature goes to zero; fields larger than a constant times $1/T$ destroy the fluctuations, and so does a high temperature.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45672",
+   "title": "Reentrance and temperature chaos in the infinite-range Potts gauge glass",
+   "url": "https://arxiv.org/abs/2612.45672",
+   "authors": [
+    "Hidetoshi Nishimori"
+   ],
+   "label": "arXiv:2612.45672v1",
+   "primary_category": "cond-mat.dis-nn",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Reentrant transitions and temperature chaos are two unusual properties of spin glasses, and a general logical relation between them has recently been proposed [Phys.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Reentrant transitions and temperature chaos are two unusual properties of spin glasses, and a general logical relation between them has recently been proposed [Phys. Rev. E 112, 044140 (2025)]. We provide an explicit example of this relation in the infinite-range $q$-state Potts gauge glass with Gaussian disorder under a ferromagnetic bias. Using one-step replica symmetry breaking, we show that for $q>4$ the triple point, where the paramagnetic, ferromagnetic, and spin glass phases meet, lies on the Nishimori line, unlike in the replica-symmetric approximation. The ferromagnetic-spin glass boundary has a tangent parallel to the temperature axis at the triple point, and its curvature is proportional to the difference between the specific heats of the spin glass and ferromagnetic phases. For integer $q>4$, we prove that this difference is positive under a nondegeneracy condition, so that the boundary is reentrant. Numerical evaluation confirms this result and gives the same sign for noninteger $q$. If the replica solutions represent the equilibrium phases, as is usually assumed, the logical relation implies that the overlap of spin configurations vanishes for at least one pair of distinct temperatures in the spin glass phase. Since it would be unusual for this to occur only for isolated pairs, the results strongly suggest the existence of temperature chaos, which is also supported by an independent two-temperature replica calculation. These properties parallel those of the $p$-spin Ising spin glass [Phys. Rev. E 114, 044127 (2026)]. Temperature chaos concerns the relation between equilibrium states at different temperatures and is notoriously difficult to detect. The present results illustrate that, in gauge-invariant spin glasses, it can instead be inferred from the phase diagram, which is determined at each temperature separately, through the presence of a reentrant transition.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.42102",
    "title": "Five-loop renormalization of the tensor $\\varphi^3$ model",
@@ -16,12 +60,12 @@
    "primary_category": "cond-mat.stat-mech",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "We obtain the 5-loop renormalization group functions for a cubic theory containing both a vector and a tensor field.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We obtain the 5-loop renormalization group functions for a cubic theory containing both a vector and a tensor field.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We obtain the 5-loop renormalization group functions for a cubic theory containing both a vector and a tensor field. Applications are spin glasses, including the Nishimori line, and measurement phase transitions for the critical and non-critical Ising model. For measurements, the expansion is in powers of $\\sqrt{6-d}$. Multi-fractal exponents are given to 3-loop order. The available coefficients do not allow us to reliably estimate critical exponents.",
    "source": "arxiv"
@@ -37,12 +81,12 @@
    "primary_category": "cond-mat.dis-nn",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Numerical sampling is a central tool in statistical mechanics, but its computational cost can become prohibitive in the presence of rough energy landscapes.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Numerical sampling is a central tool in statistical mechanics, but its computational cost can become prohibitive in the presence of rough energy landscapes.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Numerical sampling is a central tool in statistical mechanics, but its computational cost can become prohibitive in the presence of rough energy landscapes. Generative machine learning can complement classical Monte Carlo methods by enabling global proposals that accelerate the exploration of configuration space. This thesis analyzes the application of generative models to sampling and optimization in statistical mechanics from both analytical and numerical perspectives. First, diffusion models are studied in the large-$n$ Gaussian limit of the $O(n)$ model, where the exact score and training dynamics can be derived explicitly. This analysis shows how a form of critical slowing down can arise in the training of neural networks and how suitable architectural choices can mitigate it. The thesis then considers the setting in which equilibrium samples are not available in advance, studying the global annealing procedure (also termed sequential tempering), in which generative models are progressively retrained along an annealing schedule and used to propose global Monte Carlo moves. The procedure is first analyzed for the Curie-Weiss model using a shallow autoregressive architecture, showing that, once the finite training time of the network is taken into account, local moves become essential. These insights are then tested on the NP-hard problem of optimizing three-dimensional Edwards-Anderson spin glasses, where global annealing outperforms simulated annealing at different system sizes, and population annealing on larger system sizes, in terms of wall-clock time. Finally, the thesis introduces the nearest-neighbors neural network architecture, a sparse autoregressive model that exploits the locality of physical interactions. It correctly reproduces the observables of interest while keeping a clear connection between the number of layers and the correlation length of the system.",
    "source": "arxiv"

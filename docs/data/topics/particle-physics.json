@@ -1,7 +1,56 @@
 {
  "slug": "particle-physics",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.45411",
+   "title": "Hunting Axions with Altermagnets",
+   "url": "https://arxiv.org/abs/2612.45411",
+   "authors": [
+    "Florian Millo",
+    "Raffaele Tito D'Agnolo"
+   ],
+   "label": "arXiv:2612.45411v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Axions, originally proposed to solve the strong CP problem, are a leading dark matter candidate whose weak interactions make their detection especially challenging.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Axions, originally proposed to solve the strong CP problem, are a leading dark matter candidate whose weak interactions make their detection especially challenging. We propose to discover axion dark matter through its coupling to magnetic eigenexcitations in altermagnets. We discuss a proposal that leverages the large number of spins and the high characteristic resonant frequencies in altermagnets to potentially reach the QCD axion line for masses around one meV. Our setup can also probe new axion dark matter parameter space above the QCD line for masses below one meV.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45733",
+   "title": "Can Self-Interacting Dark Matter Spikes Solve the Final Parsec Problem?",
+   "url": "https://arxiv.org/abs/2612.45733",
+   "authors": [
+    "Donghui Jeong",
+    "Juhan Kim",
+    "Jinn-Ouk Gong",
+    "Jeong-Gyu Kim",
+    "Ho Seong Hwang",
+    "Hyun Min Lee",
+    "Seong Chan Park"
+   ],
+   "label": "arXiv:2612.45733v1",
+   "primary_category": "astro-ph.CO",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "A hard supermassive black hole binary stalls after emptying its stellar loss cone, but can shrink further by ejecting particles from a self-interacting dark matter spike.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A hard supermassive black hole binary stalls after emptying its stellar loss cone, but can shrink further by ejecting particles from a self-interacting dark matter spike. Each e-fold of hardening by three-body slingshots demands ejecting dark matter comparable to the binary mass. The spike must supply this mass per hardening time, but self-interactions replace only one spike mass per relaxation time. For example, in the hardening time predicted by Alonso-\\'Alvarez et al. [Phys. Rev. Lett. 133, 021401 (2024)], they supply under 1% of the binary mass, too little to solve the final parsec problem.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.44546",
    "title": "Radiative Corrections to Neutrino Energy in the Open Quantum Systems Framework",
@@ -15,12 +64,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Within the open quantum systems framework, we study the coherent part of the evolution of neutrinos interacting with a bosonic environment.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Within the open quantum systems framework, we study the coherent part of the evolution of neutrinos interacting with a bosonic environment.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Within the open quantum systems framework, we study the coherent part of the evolution of neutrinos interacting with a bosonic environment. We show that this coherent part contains a correction to the free neutrino Hamiltonian, which has both vacuum and thermal contributions. We treat the case of pseudoscalar neutrino interaction exactly.",
    "source": "arxiv"
@@ -37,12 +86,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "We present the $SU(2)_X\\times U(1)_{Z'}$ models for vector dark matter where the resonant mass condition is obtained from the VEV of a quintuplet Higgs scalar of $SU(2)_X$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We present the $SU(2)_X\\times U(1)_{Z'}$ models for vector dark matter where the resonant mass condition is obtained from the VEV of a quintuplet Higgs scalar of $SU(2)_X$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We present the $SU(2)_X\\times U(1)_{Z'}$ models for vector dark matter where the resonant mass condition is obtained from the VEV of a quintuplet Higgs scalar of $SU(2)_X$. We regard $U(1)_{Z'}$ as the dark $U(1)_{Z'}$ with a gauge kinetic mixing or new anomaly-free gauge symmetries beyond the SM such as $U(1)_{B-L}$ or $U(1)_{L_\\mu-L_\\tau}$. We show that the $s$-channel resonance condition for dark matter can be maintained for a small dark Weinberg angle between dark isospin-neutral gauge bosons. Taking into account both the direct detection bounds and the correct relic density for dark matter, we show that the DM annihilation channels into the visible sector are suppressed by the combination of the $p$-wave suppression and a small dark Weinberg angle at freeze-out, but they can be enhanced by the efficient resonance phenomena in Milky Way(MW), exceeding the thermal cross section by the order of magnitude. In particular, we find that the $p$-wave DM annihilations into $WW$ in the dark $U(1)_{Z'}$ case or $\\tau{\\bar\\tau}$ in the $U(1)_{L_\\mu-L_\\tau}$ model can be enhanced on-resonance to account for the gamma-ray excesses observed in the MW halo while satisfying the bounds from Fermi-LAT dwarf galaxies. It would be worthwhile to study the detailed DM phenomenology for cosmic gamma-ray and neutrino searches including the other annihilation channels in each of the models.",
    "source": "arxiv"

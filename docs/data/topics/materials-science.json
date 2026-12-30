@@ -1,7 +1,60 @@
 {
  "slug": "materials-science",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.46440",
+   "title": "Magnetic structure and multiscale structural characterization of EuPd2Sn4",
+   "url": "https://arxiv.org/abs/2612.46440",
+   "authors": [
+    "Alberto Martinelli",
+    "Clemens Ritter",
+    "Imen Trabelsi",
+    "Rached Ben Hassen",
+    "Ivan Curlik",
+    "Julian Sereni",
+    "Giorgio Palla",
+    "Riccardo Freccero",
+    "Mauro Giovannini"
+   ],
+   "label": "arXiv:2612.46440v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "EuPd2Sn4 is an intermetallic compound in which localized Eu magnetism is associated with a cage-like Pd Sn framework.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "EuPd2Sn4 is an intermetallic compound in which localized Eu magnetism is associated with a cage-like Pd Sn framework. Here, its structural and magnetic properties are investigated over multiple length scales by combining synchrotron X-ray diffraction, pair distribution function analysis, neutron powder diffraction, and first-principles calculations. The average orthorhombic Pnma structure is retained down to low temperature, with no evidence of a structural phase transition. However, the diffraction data reveal pronounced anomalous Eu displacements, consistent with short-range anisotropic dynamics and suggesting a distinct displacement behaviour of the Eu substructure from the Pd Sn framework. Neutron diffraction reveals a commensurate non-collinear antiferromagnetic structure described by a commensurate propagation vector k = [0,0,0.5]. First-principles calculations support a predominantly divalent and localized Eu2+ state with highly localized 4f states within a metallic Pd Sn framework. The coexistence of localized Eu magnetism, anomalous low-frequency Eu dynamics, and a relatively rigid metallic Pd Sn framework identifies EuPd2Sn4 as an interesting intermetallic system for investigating the interplay between magnetic order and structural dynamics.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.47185",
+   "title": "Bound states and non-Hermitian skin effects on ordinary lattice defects",
+   "url": "https://arxiv.org/abs/2612.47185",
+   "authors": [
+    "Aiden J. Mains",
+    "Jiaxin Zhong",
+    "Yun Jing",
+    "Bitan Roy"
+   ],
+   "label": "arXiv:2612.47185v1",
+   "primary_category": "cond-mat.mes-hall",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Crystalline defects are ubiquitous in real materials.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Crystalline defects are ubiquitous in real materials. Yet their role in non-Hermitian (NH) systems remains largely unexplored. Here, combining theoretical analysis with acoustic lattice-based experiments, we showcase that ordinary lattice defects can host both topological bound states and NH skin effects. We investigate five common defect configurations, namely vacancies, Schottky pairs, substitutions, interstitials, and Frenkel pairs, and uncover a remarkable localization phenomenon: the entire spectrum can accumulate around a defect, even under periodic boundary conditions. Beyond the conventional directional (asymmetric) NH skin effect, we reveal an unconventional symmetric variant in which spectral weight accumulates around defects without a preferred spatial direction. Fascinatingly, such phenomena persist even when topological bound states are absent, highlighting the distinct origins of defect-bound states and NH skin accumulation. We experimentally validate these predictions using programmable NH acoustic lattices, demonstrating the characteristic spectral rearrangements and spatial localization patterns across all five defect configurations. Our findings establish ordinary lattice defects as versatile localization centers in NH systems and open avenues for exploring NH phenomena in experimentally accessible platforms.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.44573",
    "title": "I2DM: A Monte Carlo framework for ion irradiation on two-dimensional materials",
@@ -22,12 +75,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Recent years have witnessed a surge of research on the structure, property and performance engineering of two-dimensional (2D) materials by ion irradiation.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Recent years have witnessed a surge of research on the structure, property and performance engineering of two-dimensional (2D) materials by ion irradiation.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Recent years have witnessed a surge of research on the structure, property and performance engineering of two-dimensional (2D) materials by ion irradiation. Compared to the 3D counterparts, 2D systems exhibit drastically different and even counter-intuitive irradiation response, and an atomic insight into the ion bombardment and defect formation is essential. In this work, we develop a theoretical framework I2DM for simulating ion irradiation on two-dimensional (2D) materials using Monte Carlo (MC) algorithm. I2DM can generate incident ions with adjustable ion species, incident energy, ion fluence and incident angle. Based on binary collision approximation (BCA), the primary collisions, cascade collisions and defect recombination during irradiation process are explicitly described. As output, details on the defect type/yield and morphology of irradiated material are provided. We have performed systematic simulations on three typical 2D structures, including graphene, h-BN, and MoS2 under different ion irradiation conditions, and reveal that the obtained results are in excellent agreement with the available experimental measurements and molecular dynamics data. The developed framework is generally applicable and computationally efficient, highly valuable for understanding the fundamental mechanism of ion irradiation on 2D systems and designing/optimizing low-dimensional structures for nanoelectronics, spintronics, optics, energy storage and environmental protection.",
    "source": "arxiv"
@@ -47,12 +100,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "The properties of magnetic materials are intimately linked to the interplay between atomic structure and magnetic order.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The properties of magnetic materials are intimately linked to the interplay between atomic structure and magnetic order.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The properties of magnetic materials are intimately linked to the interplay between atomic structure and magnetic order. Capturing this interplay in atomistic simulations remains challenging owing to the complexity of magnetic interactions and their dependence on the local atomic environment. Here we introduce CarNet-M, a machine learning interatomic potential for both magnetic and nonmagnetic systems. The model represents atomic environments and local magnetic moments using irreducible Cartesian tensors, respecting spatial and time-reversal symmetries. When all magnetic moments vanish, it naturally reduces to its nonmagnetic counterpart, enabling pretraining without magnetic moment labels. CarNet-M accurately predicts energies, atomic and magnetic forces, and stresses across diverse magnetic materials, outperforming existing magnetic potentials on FeAl, CrN, and FePd benchmarks. In iron, it captures the influence of atomic motion on the Curie temperature and, with targeted refinement, the pressure-induced bcc--hcp magnetostructural transition. Remarkably, pretraining on MatPES without magnetic moment labels recovers much of the benefit of explicit magnetic pretraining when finetuning on iron, even for predicting energy differences between magnetic states at fixed atomic geometry. These findings open a route to developing magnetic interatomic potentials by leveraging existing large-scale atomistic datasets.",
    "source": "arxiv"

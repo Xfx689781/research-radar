@@ -1,7 +1,56 @@
 {
  "slug": "galaxies",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.47072",
+   "title": "Line reverberation mapping of active galactic nuclei with Gaia DR4",
+   "url": "https://arxiv.org/abs/2612.47072",
+   "authors": [
+    "Juri Wladimir Seib",
+    "Francisco Pozo Nu\\~nez"
+   ],
+   "label": "arXiv:2612.47072v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Reverberation mapping provides a direct measurement of the size of the broad-line region in active galactic nuclei and forms the basis of virial black hole mass estimates.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Reverberation mapping provides a direct measurement of the size of the broad-line region in active galactic nuclei and forms the basis of virial black hole mass estimates. However, the observational demands of dedicated monitoring campaigns have limited the number of AGN with measured BLR sizes. Gaia Data Release 4 provides multi-epoch low-resolution BP/RP spectroscopy over a baseline of 66 months, opening new opportunities for BLR RM. We investigate the feasibility of measuring BLR sizes using Gaia epoch spectroscopy and establish the observational conditions under which reliable emission-line delays can be recovered. Starting from a compilation of 1187 AGN targeted by previous RM campaigns, we selected 412 sources for analysis of their Gaia epoch spectroscopy and photometry. We extracted continuum and emission-line light curves using a forward-modelling approach that accounts for the instrumental response of Gaia. Time delays were measured using the interpolated cross-correlation function. The reliability of the measurements was assessed using simulations, control stars, and individual robustness tests. We report seven H_alpha and four H_beta time-delay measurements in nine AGN at z<0.4 and G<17.5 mag. Reliable lag recovery is favoured by emission-line light curves with S/N > 10. No reliable delays were recovered for the ultraviolet emission lines, primarily owing to their low S/N and the difficulty of separating line and continuum variability. Our results demonstrate that Gaia epoch spectroscopy enables BLR RM in bright, low-redshift AGN despite its limited spectral resolution and sparse temporal sampling. The recovery of Balmer-line delays establishes Gaia as a complementary resource for BLR RM studies. The observational constrains identified in this work provide a basis for selecting suitable candidates for future investigations of BLR sizes using Gaia epoch spectroscopy.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.47004",
+   "title": "BEES: Ionization and gas dynamics around z~6 quasars with the JWST NIRSpec Integral Field Unit",
+   "url": "https://arxiv.org/abs/2612.47004",
+   "authors": [
+    "Yuzo Ishikawa",
+    "Anna-Christina Eilers",
+    "Dominika Durovcikova",
+    "Minghao Yue",
+    "Fabrizio Arrigoni Battaia",
+    "Rebekka Bieri",
+    "Laura Blecha"
+   ],
+   "label": "arXiv:2612.47004v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Observations of high-redshift quasars hosting $10^9M_{\\odot}$ supermassive black holes (SMBHs) within the first Gyr of cosmic history challenge our understanding of early SMBH and galaxy growth.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Observations of high-redshift quasars hosting $10^9M_{\\odot}$ supermassive black holes (SMBHs) within the first Gyr of cosmic history challenge our understanding of early SMBH and galaxy growth. Using JWST/NIRSpec IFU, we have obtained spatially resolved spectroscopy of five quasars at z~6 that were selected based on their small proximity zone sizes observed in their rest0UV spectra, indicating short quasar lifetimes and thus recent triggering of their quasar activity. In 19 hour observations, we find that the nebular emission - i.e. H$\\alpha$, [O III], H$\\beta$, [N II], [S II], and [O I] - and gas dynamics vary widely among the targets. Both kinematic and line ratio ionization analyses indicate that the diffuse nebulae mostly trace star-forming gas. The stellar masses inferred from gas-phase metallicities appear to be broadly consistent with the local $M_{BH}$-$M_*$ scaling relation. We do not find any signs of quasar-driven outflows. One quasar, J158-14, shows signs of ordered rotation; this system was found to be much older than the rest of the sample, which are dispersion-dominated. These z~6 quasars appear to reside in star-forming host environments, possibly enabled by the short quasar lifetime and lack of early feedback. These results suggest that the earliest SMBHs can coexist with star-forming host galaxies.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.44035",
    "title": "Probing the cold ISM in the Milky Way, M31 and Magellanic Clouds with Roman: identification of quasars behind their disks",
@@ -13,12 +62,12 @@
    "primary_category": "astro-ph.GA",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "The cold ISM in the Milky Way and in nearby galaxies is difficult to detect and characterize, except in absorption.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The cold ISM in the Milky Way and in nearby galaxies is difficult to detect and characterize, except in absorption.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The cold ISM in the Milky Way and in nearby galaxies is difficult to detect and characterize, except in absorption. This requires the identification of background objects, preferably with flat spectra and distant quasars are well suited for this purpose. However, the blending with the intervening population of the Milky Way and the nearby galaxies and the dust in them modify the quasar colors due to blending and reddening, making the quasar identification more challenging. Here we report a study of quasar selection strategies with the Roman filter set and conclude that combined optical - near-infrared (NIR) color-magnitude diagrams (CMDs) have an advantage over pure optical or pure NIR CMDs. Furthermore, we underline that variability monitoring can improve significantly the success rate of such a selection.",
    "source": "arxiv"
@@ -35,12 +84,12 @@
    "primary_category": "astro-ph.GA",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "We present a semi-analytical framework for the inhomogeneous enrichment of the intergalactic medium (IGM), applying the \\texttt{GRUMPY} regulator model to a \\texttt{RAMSES} dark-matter-only simulation.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We present a semi-analytical framework for the inhomogeneous enrichment of the intergalactic medium (IGM), applying the \\texttt{GRUMPY} regulator model to a \\texttt{RAMSES} dark-matter-only simulation.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We present a semi-analytical framework for the inhomogeneous enrichment of the intergalactic medium (IGM), applying the \\texttt{GRUMPY} regulator model to a \\texttt{RAMSES} dark-matter-only simulation. Instead of a fixed metallicity floor, we follow the metals that galaxies eject into supernova-driven wind bubbles, which move with their halos. The IGM metallicity around each halo sets that of the gas accreted by its galaxy. Our model reproduces the large-scale distribution of metals in a hydrodynamical simulation run from the same initial conditions, at a fraction of the computational cost. The gas around a typical halo has about one per cent of the solar metallicity at every redshift. For classical dwarfs ($M_\\star\\sim10^6$--$10^{10}\\,M_\\odot$), our patchy IGM metallicity raises the mass--metallicity relations slightly but systematically compared with a uniform pre-enrichment, most for the smallest galaxies. At $z=0.45$, our mock Lyman-$\\alpha$ absorbers contain metals at least as often as the observed ones, but none of our wind models produces the most metal-rich absorbers. Our model also misses the metal-rich gas of the hydrodynamical simulation. Because our bubbles spread the metals of each galaxy evenly, they lack the metal-rich circumgalactic gas that these absorbers most likely probe. The missing metal-rich gas may also come from outflows driven by active galactic nuclei, which \\texttt{GRUMPY} does not include. An independent Monte Carlo model reproduces the range and main peak of the IGM metallicity distribution, showing that it is mostly set by galactic outflows and halo statistics.",
    "source": "arxiv"

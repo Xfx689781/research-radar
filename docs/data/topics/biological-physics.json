@@ -1,7 +1,53 @@
 {
  "slug": "biological-physics",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.46907",
+   "title": "Exact composition-space control of multicomponent membrane domains",
+   "url": "https://arxiv.org/abs/2612.46907",
+   "authors": [
+    "Hao Wu"
+   ],
+   "label": "arXiv:2612.46907v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Lipid membranes phase-separate into compositionally distinct domains whose size and shape are governed by the line tension of their boundary, so controlling domains means controlling line tension at the constitutive level.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Lipid membranes phase-separate into compositionally distinct domains whose size and shape are governed by the line tension of their boundary, so controlling domains means controlling line tension at the constitutive level. We show that composition-gradient elasticity---the dependence of a membrane's composition stiffness on the composition itself---provides such a control: the equilibrium line tension is the minimum path cost in composition space, not the cost of any prescribed composition profile. An exactly solvable ternary model makes this quantitative. A single stiffness parameter raises the line tension by 40% while leaving the coexisting compositions and the coexistence potential unchanged, and the interface width and the line tension scale in lockstep with a universal ratio, so a measured interface width fixes the line tension. The same parameter change contracts a circular membrane domain by about 3.4% and increases its bending deflection. This composition-controlled tension is mechanically distinct from the boundary work of Gaussian-rigidity contrast, which acts through a line bending moment and a normal force; three natural transmission conditions at a smooth interface keep the two contributions separate. The results form a quantitative constitutive chain from a measurable composition stiffness to line tension and then to domain shape, offering a design route for multi-component membranes and model cell systems.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46807",
+   "title": "A liquid-crystal defect reference decodes confinement, activity, and chirality in living cell layers",
+   "url": "https://arxiv.org/abs/2612.46807",
+   "authors": [
+    "Ryo Ienaga",
+    "Hiroki Matsukiyo",
+    "Kazusa Beppu",
+    "Jun-ichi Fukuda",
+    "Yusuke T. Maeda"
+   ],
+   "label": "arXiv:2612.46807v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "In nematic cell layers, topological defects link cell alignment to tissue mechanics, yet their positions reflect intertwined contributions from elasticity, geometry, and cellular activity.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In nematic cell layers, topological defects link cell alignment to tissue mechanics, yet their positions reflect intertwined contributions from elasticity, geometry, and cellular activity. Here, we disentangle these contributions with a defect reference: a pair of -1/2 defects whose position is known analytically in liquid crystals. In myoblast cell layers, we generate this pair using ridge micropatterns that tune cell alignment and a circular nonadhesive obstacle with tangential anchoring. Defect positions deviated from this reference, shifting inward as ridge confinement strengthened. Our perturbation theory, together with simulations, attributes this shift to ridge-induced alignment, with contractile flow adding a weak outward displacement. Myoblast layers also undergo spontaneous chiral rotation, which turns cell alignment away from the imposed direction, tilting the defect pair and shifting it outward by weakening the inward pull of the ridges. Defect positions thus carry information about geometric guidance, activity, and chirality, which a liquid-crystal reference helps decode.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.43711",
    "title": "Efficiency-accuracy trade-off in template copying",
@@ -16,12 +62,12 @@
    "primary_category": "cond-mat.stat-mech",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Accurate copying of molecular sequences is fundamental to living systems and is powered by chemical free energy.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Accurate copying of molecular sequences is fundamental to living systems and is powered by chemical free energy.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Accurate copying of molecular sequences is fundamental to living systems and is powered by chemical free energy. Biological copying occurs within reaction networks where competing pathways can assemble and disassemble information-bearing molecules. This raises the question of how network organization governs copying accuracy and constrains the efficiency with which chemical free energy is converted into sequence information. Here, we investigate a minimal copying network in which a fuel-driven templated pathway competes with a spontaneous, sequence-independent pathway. We consider a thermodynamically consistent ensemble to investigate universal population features of template copying. In particular, we derive a steady-state lower bound on the free-energy dissipated per assembly-disassembly cycle. It extends existing information-theoretic bounds by accounting for the energetic cost of maintaining the number of information-bearing molecules above its equilibrium value. This additional cost limits the copying efficiency, while competition between pathways generates an efficiency-accuracy trade-off for finite templates. Strikingly, the trade-off can disappear in the limit of infinitely long templates: by tuning the relative timescales of competing pathways, unit efficiency and the highest accuracy attainable by an intrinsically error-prone copying mechanism can be achieved simultaneously. However, the kinetics imposed by fuel and waste reservoirs can constrain the maximum efficiency below unity. Our results show that the thermodynamic limits of template copying depend not only on the intrinsic properties of the copying machinery but also on how the templated pathway is embedded in the reaction network.",
    "source": "arxiv"
@@ -38,12 +84,12 @@
    "primary_category": "nlin.AO",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "We study the collective dynamics of mechanically motivated phase oscillators on a ring with inverse-cubic coupling.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study the collective dynamics of mechanically motivated phase oscillators on a ring with inverse-cubic coupling.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study the collective dynamics of mechanically motivated phase oscillators on a ring with inverse-cubic coupling. The phase lag of the coupling function depends on the nonlinearity of the individual cardiomyocyte oscillators. Simulations from random initial phases reveal $q$-twisted states, traveling defects, and irregular states. Increasing the nonlinearity from weak to moderate values accelerates the development of local phase alignment. At moderate nonlinearity, higher harmonics favor global in-phase synchronization while leaving the late-time fractions of the three state classes largely unchanged. To describe the propagation of existing defects, we derive a finite-amplitude velocity formula from a nonlinear conservation law for a general periodic coupling function. Unlike the linear theory, which often predicts the wrong propagation direction, the finite-amplitude theory predicts the numerical velocities with a mean relative error below $1\\%$ in both the first-harmonic model and the model retaining harmonics through order five. This accuracy, even for sharply varying phase gradients, is partly explained by the exact cancellation of nearest-neighbor flux errors in the spatial sum.",
    "source": "arxiv"

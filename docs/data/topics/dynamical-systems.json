@@ -1,7 +1,53 @@
 {
  "slug": "dynamical-systems",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.45986",
+   "title": "Density of positive metric entropy in convex billiards",
+   "url": "https://arxiv.org/abs/2612.45986",
+   "authors": [
+    "Ren Asagiri",
+    "Bo Chen",
+    "Yixiong Chen"
+   ],
+   "label": "arXiv:2612.45986v1",
+   "primary_category": "math.DS",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "We prove that every smooth convex planar billiard admits arbitrarily small $C^\\infty$ perturbations with positive metric entropy for Liouville measure.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We prove that every smooth convex planar billiard admits arbitrarily small $C^\\infty$ perturbations with positive metric entropy for Liouville measure. A single perturbation produces disjoint invariant open sets of positive entropy accumulating at grazing and, for tables of positive curvature, may be confined to any prescribed open arc. Real analytic tables with positive metric entropy are also $C^\\infty$ dense. We use equality of action at consecutive phases of a periodic orbit to join their invariant manifolds. Along this connection we construct a long return, reserving one reflection to restore eight heteroclinic arcs.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45563",
+   "title": "Measures of Maximal Entropy for a Class of $C^1$ Endomorphisms Displaying Critical Points",
+   "url": "https://arxiv.org/abs/2612.45563",
+   "authors": [
+    "Yuri Lima",
+    "Cristina Lizana",
+    "Elivan Neri"
+   ],
+   "label": "arXiv:2612.45563v1",
+   "primary_category": "math.DS",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "We study the class of robustly transitive endomorphisms with critical points on the torus introduced by Lizana and Ranter.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study the class of robustly transitive endomorphisms with critical points on the torus introduced by Lizana and Ranter. Each such map $f$ is obtained as a $C^0$ perturbation of an expanding linear map $L(x,y)=(\\lambda_1 x,\\lambda_2 y)$ with $1<\\lambda_1<\\lambda_2$; it is partially hyperbolic with a one-dimensional center bundle and contains a blender. Here, we give a geometric description of the critical set of $f$ and prove that it is topologically exact. We then use this information to prove that $f$ admits at most one measure of maximal entropy; when it exists, this measure is expanding, adapted, and Bernoulli.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.43422",
    "title": "On Bowen polynomial entropy",
@@ -16,12 +62,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "We study Bowen polynomial entropy and its relationship with upper capacity polynomial entropy.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study Bowen polynomial entropy and its relationship with upper capacity polynomial entropy.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study Bowen polynomial entropy and its relationship with upper capacity polynomial entropy. We investigate the role of the non-wandering set and show that, unlike topological entropy, Bowen polynomial entropy cannot in general be recovered from the restriction of the map to its non-wandering set. We also give a necessary and sufficient condition for the equality of the two polynomial entropies in the case of finite positive upper capacity polynomial entropy. By establishing a connection with Hausdorff and upper box-counting dimensions, we construct homeomorphisms with prescribed values of both entropies. Finally, we study the behaviour of Bowen polynomial entropy under direct products and show that it is not additive.",
    "source": "arxiv"
@@ -37,12 +83,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "We show that for every complex rational function $f$ on $\\mathbb{P}^1$ of degree $d>1$, the Fubini-Study area of the set of points $z$ such that the chordal distance between $z$ and $f^n(z)$ is less than $e^{-s}$ admits an exponential upper bound in $s/n$, uniformly in $n\\in\\mathbb{N}$ and $s\\ge 0$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We show that for every complex rational function $f$ on $\\mathbb{P}^1$ of degree $d>1$, the Fubini-Study area of the set of points $z$ such that the chordal distance between $z$ and $f^n(z)$ is less than $e^{-s}$ admits an exponential upper bound in $s/n$, uniformly in $n\\in\\mathbb{N}$ and $s\\ge 0$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We show that for every complex rational function $f$ on $\\mathbb{P}^1$ of degree $d>1$, the Fubini-Study area of the set of points $z$ such that the chordal distance between $z$ and $f^n(z)$ is less than $e^{-s}$ admits an exponential upper bound in $s/n$, uniformly in $n\\in\\mathbb{N}$ and $s\\ge 0$. The decay rate can be taken to be an absolute positive constant times $1/(d-1)$, and this order is asymptotically best possible as $d\\to\\infty$. We deduce an $O(n)$ estimate for the logarithmic mean proximity between $f^n$ and the identity and an $O(n/d^n)$ estimate for the equidistribution of the fixed points of $f^n$ towards the canonical equilibrium measure of $f$ for $C^2$ test functions.",
    "source": "arxiv"

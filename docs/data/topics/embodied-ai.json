@@ -1,7 +1,60 @@
 {
  "slug": "embodied-ai",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.47093",
+   "title": "MixWorld: Sim-and-Real Co-Training for Robotic World Models",
+   "url": "https://arxiv.org/abs/2612.47093",
+   "authors": [
+    "Lei Huang",
+    "Abhay Deshpande",
+    "Samuel M. Batema",
+    "Edison Zhu",
+    "Muhammad Zubair Irshad",
+    "Sergey Zakharov",
+    "Zhengbo Zou",
+    "Dhruv Shah"
+   ],
+   "label": "arXiv:2612.47093v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Action-conditioned world models require training data spanning diverse interactions and camera viewpoints to generalize reliably, yet collecting such data at scale in the real world is challenging.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Action-conditioned world models require training data spanning diverse interactions and camera viewpoints to generalize reliably, yet collecting such data at scale in the real world is challenging. Physics simulators offer a scalable alternative that can generate off-nominal interactions, such as retries and inter-object contacts, across diverse camera viewpoints. In this paper, we investigate whether large-scale simulation data can complement limited real-world data for training robotic world models. We present MixWorld, a family of world models jointly trained on real-world and simulated robot trajectories, where real-world data ground predictions in the deployment domain while simulation data expand coverage of off-nominal interactions and camera viewpoints. Across three real-world datasets, MixWorld improves video prediction quality, achieves higher overall WorldArena scores, and receives higher human preference scores than Ctrl-World. The most pronounced gains in human preference occur on the evaluation set featuring missed grasps, inter-object contacts, and randomized camera viewpoints. Compared with the base world model, MixWorld increases Spearman correlation in policy evaluation from 0.196 to 0.475 and increases average success rates under Best-of-N test-time search by 16.7 percentage points across four tasks.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46665",
+   "title": "DriveSys$^2$: How General-Purpose Agents Share Control with Driving Models",
+   "url": "https://arxiv.org/abs/2612.46665",
+   "authors": [
+    "Zhiliu Liu",
+    "Qifeng Li",
+    "Yuxuan Yang",
+    "Xiaosong Jia",
+    "Junchi Yan"
+   ],
+   "label": "arXiv:2612.46665v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Recent advances in multimodal reasoning and tool use have spurred efforts to apply general-purpose agents directly to decision-making in the physical world.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Recent advances in multimodal reasoning and tool use have spurred efforts to apply general-purpose agents directly to decision-making in the physical world. In autonomous driving, an agent may need to change a vehicle's path while retaining a trained driving model's ability to respond to traffic along it. We introduce DriveSys$^2$, a framework in which a System 2 agent decides which aspects of motion to control and which to leave to a frozen System 1 driving model. The model continues to react to new observations between agent decisions. Across three benchmarks, we evaluate DriveSys$^2$ with four System 2 agents and four frozen System 1 driving models. On Bench2Drive v0.0.3 (220 routes), GPT-6.3 Astra with SimLingo achieves a Driving Score of 96.96, preserving 147 of SimLingo's 150 successful routes and adding 55. On 193 routes, the agent uses full delegation, shared control, and takeover within the same drive. With DrivoR, the same agent raises HUGSIM HD-Score from 32.53 to 67.49. We also examine why the one-shot planning setting of NAVSIM v2 cannot capture how frontier agents use feedback to revise their plans during execution.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.42300",
    "title": "DexHarness: Harness Learning for Dexterous Manipulation",
@@ -15,12 +68,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Recent frontier models have demonstrated the ability to control robots directly without a dedicated action model.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Recent frontier models have demonstrated the ability to control robots directly without a dedicated action model.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Recent frontier models have demonstrated the ability to control robots directly without a dedicated action model. However, recent studies have reported limited success on dexterous manipulation tasks that require fine coordination of multiple fingers. In this work, we investigate whether harness learning can improve the dexterous manipulation capabilities of frontier models without updating their weights. Inspired by the training paradigm of foundation models, we introduce DexHarness, an agent harness trained in two stages to support a wide range of dexterous manipulation tasks. During pre-training, a coding agent analyzes execution traces across tasks to develop shared manipulation principles and reusable tools. During post-training, the agent independently develops task-specific strategies in parallel, which are then integrated into a shared skill library. Across all 15 DexBench tasks, DexHarness improves the mean success rate of GPT-6.3 Astra from 44.7% to 76.3%, substantially outperforming previously reported robot action models. These gains also carry over to an earlier version of Astra without further harness optimization. Furthermore, DexHarness transfers to different robot embodiments in both simulation and the real world, despite differences in kinematics, camera configurations, and the number of hands. Our results suggest that the two-stage training paradigm of foundation models extends to harness learning. We further show that, with a suitable harness, agentic direct control is effective even on challenging dexterous manipulation tasks. We publicly release our code on the DexHarness project page.",
    "source": "arxiv"
@@ -43,12 +96,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Predicting 3D point motion under robot actions is essential for anticipating and planning physical interactions.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Predicting 3D point motion under robot actions is essential for anticipating and planning physical interactions.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Predicting 3D point motion under robot actions is essential for anticipating and planning physical interactions. Neural world models learn these dynamics implicitly from large-scale interaction data, including physical and geometric relationships that are already known. We instead study programmatic world models: executable programs that map 3D observations and robot actions to future point positions. We propose 3DProgramWorld, to our knowledge, the first such framework for dense, action-conditioned 3D dynamics. A large language model (LLM) leverages its physical knowledge to write the program, including its own learning algorithm, which fits the program to thousands of recorded clips beyond the LLM's context. The program encodes physical and geometric rules and learns from data which objects move and how they move. The LLM refines the program by analyzing its errors and designing targeted physical experiments. On BEHAVIOR-1K, the program achieves a lower mean error than PointWorld, a neural world model trained on approximately two million trajectories, while learning from substantially less data and running on a CPU without an LLM or simulator. On RoboTwin, it achieves a lower moving-point error than UNITAS, a 3D world-action model trained on about 27,000 episodes, while learning from about 1,900 episodes. These results demonstrate that the physical knowledge of LLMs can be leveraged to construct 3D world models with substantially less interaction data.",
    "source": "arxiv"

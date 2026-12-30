@@ -1,7 +1,50 @@
 {
  "slug": "topology",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.46504",
+   "title": "Tangent Bundles of Spaces of Submanifolds",
+   "url": "https://arxiv.org/abs/2612.46504",
+   "authors": [
+    "Christian Blohmann",
+    "Masaki Taho"
+   ],
+   "label": "arXiv:2612.46504v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "The space of closed embedded submanifolds of fixed dimension of a smooth manifold arises in the study of cobordism categories and moduli spaces of manifolds.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The space of closed embedded submanifolds of fixed dimension of a smooth manifold arises in the study of cobordism categories and moduli spaces of manifolds. It carries a natural diffeology that, by a result of Schommer-Pries, induces the Galatius-Randal-Williams topology when the ambient manifold is Euclidean. We conjecture that this diffeological space is elastic, so that it admits a Cartan calculus of vector fields and differential forms. In a first step, we show that its tangent space at every submanifold, compact or not, is canonically diffeomorphic to the space of smooth sections of the normal bundle. We further describe the diffeology of the tangent bundle and the linear structure of its fibers in terms of smooth families of normal sections along plots.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46750",
+   "title": "Khovanov torsion detects the unknot",
+   "url": "https://arxiv.org/abs/2612.46750",
+   "authors": [
+    "Zhechi Cheng"
+   ],
+   "label": "arXiv:2612.46750v1",
+   "primary_category": "math.GT",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "We prove a conjecture of Shumakovitch that the integral Khovanov homology of every nontrivial knot contains a $\\mathbb{Z}/2\\mathbb{Z}$-summand.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We prove a conjecture of Shumakovitch that the integral Khovanov homology of every nontrivial knot contains a $\\mathbb{Z}/2\\mathbb{Z}$-summand. We also show that the reduced Bar-Natan homology over $\\mathbb{F}_2[h]$ contains a $\\mathbb{F}_2[h]/(h)$-summand. As a consequence, a knot is the unknot if and only if its reduced Khovanov homology is supported in a single quantum grading modulo four.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.45259",
    "title": "Low-Rank Geometric Criteria for the Six Operations in Motivic Homotopy Theory",
@@ -13,12 +56,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "We give a rank-two presentation $\\mathscr{R}_2$ of non-$\\mathbb{A}^1$-invariant motivic homotopy theory with Nisnevich descent by reducing elementary blow-up excision to the rank-two case.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We give a rank-two presentation $\\mathscr{R}_2$ of non-$\\mathbb{A}^1$-invariant motivic homotopy theory with Nisnevich descent by reducing elementary blow-up excision to the rank-two case.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We give a rank-two presentation $\\mathscr{R}_2$ of non-$\\mathbb{A}^1$-invariant motivic homotopy theory with Nisnevich descent by reducing elementary blow-up excision to the rank-two case. This identifies $\\mathbb{A}^1$-localization with $T$-stabilization in $\\mathscr{R}_2$ and thus recovers Morel-Voevodsky's stable motivic homotopy theory. Pursuing an analogous low-rank principle for the six operations, we prove that Gysin compatibility in codimensions one and two determines compatibility with all smooth projective traces, thereby obtaining a geometric criterion for lifting the initiality of $\\mathscr{R}_2$ to pullback formalisms with trace-preserving morphisms.",
    "source": "arxiv"
@@ -34,12 +77,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Let $G$ be a connected graph and let $\\tau$ be a signing of its edges.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Let $G$ be a connected graph and let $\\tau$ be a signing of its edges.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Let $G$ be a connected graph and let $\\tau$ be a signing of its edges. We express the equivariant analytic torsion of a twisted A\\c{c}{\\i}kme\\c{s}e lift as a ratio of weighted covolumes of its integral cycle lattices. We give a family of cospectral signed Laplacians for which a single self-loop separates the torsions at every positive weight. For a known graph, $b_1(G)$ exact torsion values at the common weight $1/2$ determine the first Stiefel-Whitney class of the associated real line bundle. For a finite group $\\Gamma$, we prove that the torsion at a nonidentity element detects whether its conjugacy class meets the holonomy subgroup. For $\\Gamma=Q_8$ this determines the subgroup, whereas the higher Borel characteristic classes of an equivariant bundle are determined by the representation at the fixed vertex.",
    "source": "arxiv"

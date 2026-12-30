@@ -1,7 +1,52 @@
 {
  "slug": "quantitative-finance",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.47177",
+   "title": "Stochastic control without dynamic programming: direct optimization over combinations of path features",
+   "url": "https://arxiv.org/abs/2612.47177",
+   "authors": [
+    "Anastasis Kratsios",
+    "Chong Liu",
+    "Giulia Livieri",
+    "Philipp Schmocker"
+   ],
+   "label": "arXiv:2612.47177v1",
+   "primary_category": "math.OC",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Many control and reinforcement learning problems aim to steer a state $X$ along an optimal trajectory, and requiring $X$ to follow a Markovian stochastic differential equation is only one way to do so.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Many control and reinforcement learning problems aim to steer a state $X$ along an optimal trajectory, and requiring $X$ to follow a Markovian stochastic differential equation is only one way to do so. Instead, we parameterize the state $X$ via a bounded linear operator acting on controls that weight exogenous, possibly non-Markovian features chosen offline. This formulation covers Volterra integral and signature features. When the nested operator ranges are dense in a prescribed closed subspace of $\\overline{\\mathcal{H}}_T^2(\\mathbb{R}^{d})$ - the space of $\\mathbb{R}^{d}$-valued square-integrable progressively measurable processes on $[0,T]$ (including the full space) - our formulation asymptotically achieves the minimal expected running and terminal cost for convex, coercive losses on that subspace. By contrast, for quadratic tracking starting away from an attainable constant target, a controlled diffusion in a family sharing a common drift-diffusion domination condition suffer a strict gap even when optimizing the drift and diffusion coefficients over the family. For smooth convex running and terminal costs, our formulation makes the state linear in the control and the objective convex; at fixed resolution, exact forward-backward splitting achieves $\\varepsilon>0$ objective accuracy in $\\mathcal{O}(\\varepsilon^{-1})$ iterations (and geometric convergence under a strongly convex penalty) without dynamic programming. We numerically evaluate our framework on a flat linear-quadratic problem which admits a closed-form solution, and on a signal-adaptive liquidation problem in mathematical finance, comparing against an approximate dynamic programming benchmark.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.44938",
+   "title": "\\'Emery generative adversarial networks",
+   "url": "https://arxiv.org/abs/2612.44938",
+   "authors": [
+    "Aleksandar Arandjelovi\\'c"
+   ],
+   "label": "arXiv:2612.44938v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "We develop a generative adversarial framework for approximating semimartingales in the \\'Emery topology using parametrized families of generators and discriminators defined in terms of neural networks.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We develop a generative adversarial framework for approximating semimartingales in the \\'Emery topology using parametrized families of generators and discriminators defined in terms of neural networks. To characterize the resulting optimization problem, we construct two families of metrics inducing the \\'Emery topology, one of which is based solely on terminal values of stochastic integrals. We show that the supremum defining each metric may be taken over the same countable family of elementary predictable discriminators with coefficients represented by feedforward neural networks. For any driving semimartingale, we use such networks to construct a dense sequence of generators in the corresponding space of stochastic integrals. Under additional assumptions on the driving semimartingale, we identify a linear projection onto this space that is simultaneously optimal for all the metrics considered and characterize the irreducible approximation error via the total variation of the difference between a semimartingale and its projection. Furthermore, we derive disintegration formulas expressing distances and optimal approximation errors under initial enlargement of the filtration as averages of their conditional counterparts. Numerical experiments with a stochastic volatility model illustrate how the approximation error depends on the information available to the generators and on the underlying filtration.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.43699",
    "title": "Model-free fundamental theorems with European and American options",
@@ -16,12 +61,12 @@
    "primary_category": "q-fin.MF",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "We establish a model-free fundamental theorem of asset pricing in finite discrete time for arbitrary families of European and American options with bounded continuous payoffs.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We establish a model-free fundamental theorem of asset pricing in finite discrete time for arbitrary families of European and American options with bounded continuous payoffs.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We establish a model-free fundamental theorem of asset pricing in finite discrete time for arbitrary families of European and American options with bounded continuous payoffs. Absence of weak arbitrage is equivalent to the existence of a nonnegative martingale $S$ on a probability space $(\\Omega,\\mathcal{F},(\\mathcal{F}_t),\\mathbb{P})$ satisfying $p^e=\\mathbb{E}_{\\mathbb{P}}[f^e(S)]$, $p^a=\\sup_\\tau\\mathbb{E}_{\\mathbb{P}}[g^a_\\tau(S)]$ simultaneously for all contracts. Here $f^e$ and $g^a$ denote discounted payoffs of European and American options, $p^e$ and $p^a$ the respective market prices, and the supremum runs over admissible stopping times. We also characterize which stock-price laws admit an information structure consistent with all quoted European and American prices. American option prices depend on both the stock-price law and the information available for exercise. We therefore work in the space of filtered processes, which allows both the probability space and the filtration to vary and makes optimal-stopping values continuous in the adapted topology. We first treat the case of finitely many options by a separation argument and then pass to arbitrary families by compactness in the adapted weak topology.",
    "source": "arxiv"
@@ -38,12 +83,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "A H\\\"usler--Reiss distribution is uniquely determined within its family by its bivariate margins.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "A H\\\"usler--Reiss distribution is uniquely determined within its family by its bivariate margins.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "A H\\\"usler--Reiss distribution is uniquely determined within its family by its bivariate margins. We ask whether these margins also determine the joint distribution among all max-stable distributions with the same univariate margins. The answer depends on the geometry of the variogram. Represent its entries as squared Euclidean distances between points whose affine span has dimension $q\\ge1$. We show that the margins of order $q+1$ determine the joint distribution uniquely, whereas those of order $q$ leave infinitely many possibilities, even if all extremal coefficients are known. The uniqueness proof uses the connection between the H\\\"usler--Reiss distribution and the Black--Scholes formula for European call options. At unit forward price, integrating the excess of the undiscounted call price over intrinsic value with respect to log strike gives a relative entropy. For a H\\\"usler--Reiss pair it equals half the squared distance between the two points. This connection also leads to an identification problem in financial mathematics. For two assets, the prices of individual calls and exchange options at all strikes determine the joint distribution at maturity under the pricing measure if they agree with those of a one-factor Black--Scholes model. In contrast, if the Gaussian log returns in the reference model have a nonsingular covariance matrix, the same option prices do not even determine the price of a call on the maximum of the two assets. We also derive sharp bounds on stable tail dependence functions in terms of extremal coefficients and discuss their interpretation in statistical decision theory.",
    "source": "arxiv"

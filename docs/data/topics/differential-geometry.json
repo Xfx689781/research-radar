@@ -1,7 +1,53 @@
 {
  "slug": "differential-geometry",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.46722",
+   "title": "Density of tangent planes of closed minimal surfaces in three-manifolds",
+   "url": "https://arxiv.org/abs/2612.46722",
+   "authors": [
+    "Xiaoxiang Jiao",
+    "Wenduo Zou"
+   ],
+   "label": "arXiv:2612.46722v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Let $M$ be a closed smooth three-manifold.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Let $M$ be a closed smooth three-manifold. We prove that, for a $C^\\infty$-generic Riemannian metric on $M$, the set of tangent planes to all closed embedded minimal surfaces is dense in the Grassmann bundle of unoriented $2$-planes over $M$. This strengthens the density theorem of Irie, Marques and Neves \\cite[Main Theorem]{IMN} in dimension three, which asserts that the union of these surfaces is dense in $M$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46253",
+   "title": "On the existence of two-ended minimal surfaces with least total curvature",
+   "url": "https://arxiv.org/abs/2612.46253",
+   "authors": [
+    "Rivu Bardhan",
+    "Indranil Biswas",
+    "Shoichi Fujimori",
+    "Pradip Kumar"
+   ],
+   "label": "arXiv:2612.46253v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "For every integer $g\\geq 1$, we construct a complete conformal minimal immersion into $\\mathbb{R}^3$ of a surface of genus $g$ with one catenoidal end and one Enneper-type end of order three.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "For every integer $g\\geq 1$, we construct a complete conformal minimal immersion into $\\mathbb{R}^3$ of a surface of genus $g$ with one catenoidal end and one Enneper-type end of order three. Its total absolute curvature is $4\\pi(g+2)$, the least possible value for a two-ended surface of genus $g$. This answers a question of Fujimori and Shoda, existence was previously open for every odd genus $g\\geq 3$. We deform a one-ended family of Weierstrass data to open a catenoidal end at a previously regular point. The deformed period problem is solved by proving compactness of the zero set of the one-ended period map and computing its degree modulo two.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.43457",
    "title": "Asymptotic scalar curvature radio of ancient Ricci flows",
@@ -14,12 +60,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "We prove that the asymptotic scalar curvature ratio of a complete noncompact ancient Ricci flow with bounded nonnegative curvature operator is either zero or infinite.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We prove that the asymptotic scalar curvature ratio of a complete noncompact ancient Ricci flow with bounded nonnegative curvature operator is either zero or infinite.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We prove that the asymptotic scalar curvature ratio of a complete noncompact ancient Ricci flow with bounded nonnegative curvature operator is either zero or infinite. In the finite case, the flow is flat or, up to scaling, a quotient of the product of Hamilton's cigar soliton and a Euclidean space. In dimensions $n\\geq 3$, positive sectional curvature at a single spacetime point forces the ratio to be infinite, answering Problem 19.25 of [10] without any noncollapsing assumption.",
    "source": "arxiv"
@@ -36,12 +82,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "We study Schr\\\"odinger bridges on fixed Riemannian manifolds and a Fisher regularization of the $L_0$ transport action under Ricci flow.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study Schr\\\"odinger bridges on fixed Riemannian manifolds and a Fisher regularization of the $L_0$ transport action under Ricci flow.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study Schr\\\"odinger bridges on fixed Riemannian manifolds and a Fisher regularization of the $L_0$ transport action under Ricci flow. On a closed manifold with nonnegative Ricci curvature, the geodesic-scale $W$-entropy is strictly decreasing, and Fisher information gives a quantitative bound on the second derivative of the entropy power. Under Ricci flow, we prove an $\\mathcal F_\\varepsilon$-monotonicity formula without a curvature sign assumption and characterize equality. A shrinking normalization gives Perelman's $W$-entropy on the conjugate heat branch. In both settings, fixing one bridge potential yields a logarithmic Sobolev inequality with a monotone variational constant.",
    "source": "arxiv"

@@ -1,7 +1,53 @@
 {
  "slug": "biology",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.26.776833",
+   "title": "Surrogate Modelling for the Arabidopsis Flowering Time Gene Regulatory Network",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776833v1",
+   "authors": [
+    "Valentim, F. L.",
+    "Porri, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.26.776833 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "One decade ago, we witnessed a revolution in plant biology pivoted by scientific advancements in \"omics\" technologies.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "One decade ago, we witnessed a revolution in plant biology pivoted by scientific advancements in \"omics\" technologies. Back then, dynamic models using complex mathematical equations were proposed for the gene regulation network of flowering time genes. After the pandemics, machine learning (ML) has expanded from a niche academic discipline into a foundational technology. In this work, we piloted a surrogate modelling framework with ML to snapshot the state of the gene regulatory network of flowering time genes. For this, models for the gene expression of SHORT VEGETATIVE PHASE (SVP), FLOWERING LOCUS C (FLC), AGAMOUS-LIKE 24 (AGL24), SUPPRESSOR OF OVEREXPRESSION OF CONSTANS 1 (SOC1), FLOWERING LOCUS T (FT), LEAFY (LFY), FD were implemented in the function of APETALA 1 (AP1); while setting AP1 as output of a target model. We used ARIMA modelling to forecast for 5 time points after the last observation and to assess and to evaluate stationarity of the data. Results show that except for AP1 (Dickey-Fuller=-6.084 , p.pvalue=0.01) there is no evidence that the series is stationary around a trend. Moreover, R squared (R2) calculated from the predictions of the surrogate models for each gene (AGL24 R2=0.83, SOC1 R2=0.78, LFY R2=0.87, SVP R2=0.93, FLC R2=0.88, FT R2=0,28, FD R2=0,89) suggests that noise reduction can be applied to FT expression. Curves representing declines of AP1 expression were simulated to represent its down-regulation, from which we obtained snapshots of the state of the genes in the network. Altogether, we proved a concept for surrogate modelling of the flowering time genes.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.27.776884",
+   "title": "Differential Conformational Atlas: A Framework for Integrating Experimental and AI-Generated Protein Conformational Ensembles",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776884v1",
+   "authors": [
+    "Milanesi, M.",
+    "Giorgino, T.",
+    "Manconi, A.",
+    "Lavitrano, M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.27.776884 v1",
+   "primary_category": "biophysics",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Recent advances in artificial intelligence have enabled protein structure prediction to move beyond single static conformations towards the generation of conformational ensembles.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Recent advances in artificial intelligence have enabled protein structure prediction to move beyond single static conformations towards the generation of conformational ensembles. However, the rapidly increasing number of available methods highlights the need for standardized approaches to analyse, compare and interpret their outputs. Here, we present the Conformational Atlas, a modular computational workflow that integrates experimentally determined protein structures with AI-generated conformational ensembles within a common analytical framework. Starting from a protein sequence, the workflow automatically retrieves and annotates structures available in the Protein Data Bank, identifies representative experimental conformational states, and characterises structural variability and similarity across ensembles. Interactive low-dimensional representations enable the exploration of the conformational landscape and its relationship with individual three-dimensional structures. The workflow is illustrated using adenylate kinase from Escherichia coli as a case study, comparing ensembles generated using AlphaFlow, ESMFlow, BioEmu, BioEmu2 and Boltz-2. The analysis reveals substantial differences in the conformational space explored by these methods and illustrates how the inclusion of ligands and protein--ligand contact constraints influences the generated conformational ensembles. By providing a standardized and extensible framework, the Conformational Atlas facilitates both the comparative assessment of emerging ensemble generation methods and the investigation of protein conformational diversity, with potential applications in the study of ligand-induced conformational changes and structure-based drug discovery.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.18.775208",
    "title": "A Four-Variable Gene Regulatory Network Model of FLI1 Activation Timing in Megakaryocyte-Erythroid Fate Choice",
@@ -15,12 +61,12 @@
    "primary_category": "systems biology",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Haematopoietic stem cells (HSCs) generate megakaryocytes and erythrocytes through a megakaryocyte-erythroid (M/E) fate decision regulated by the transcription factors GATA2, PU.1, GATA1, and FLI1.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Haematopoietic stem cells (HSCs) generate megakaryocytes and erythrocytes through a megakaryocyte-erythroid (M/E) fate decision regulated by the transcription factors GATA2, PU.1, GATA1, and FLI1.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Haematopoietic stem cells (HSCs) generate megakaryocytes and erythrocytes through a megakaryocyte-erythroid (M/E) fate decision regulated by the transcription factors GATA2, PU.1, GATA1, and FLI1. M and E states can be classified from their transcription-factor profiles, but bulk and static single-cell measurements do not determine the order in which these regulators act. In particular, it remains unclear whether FLI1 is activated early through GATA2, later through GATA1, or through a combination of both inputs. To distinguish these temporal activation histories, we developed a minimal four-variable ordinary differential equation model and constructed five candidate models representing different activation orders. After identifying parameter ranges in which each of the five models produced stable M/E states, we quantified parameter effects by Sobol sensitivity analysis and compared the models using full four-variable simulations and stage-specific perturbations. Across the sampled parameter space, all five models generated stable M/E states, and differences among them were limited. Nevertheless, the model with early GATA2-dependent FLI1 activation exhibited a lower FLI1 commitment threshold, whereas the joint GATA2/GATA1-dependent model covered the largest M/E-feasible parameter region. These results indicate that the M/E phenotype alone does not uniquely identify the FLI1 activation history. The model provides a quantitative basis for interpreting time-resolved single-cell data and for designing experiments to resolve the timing of FLI1 activation.",
    "source": "biorxiv"
@@ -37,12 +83,12 @@
    "primary_category": "biophysics",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Protein structures are usually reported as single conformations, yet function depends on motions over time and temperature.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Protein structures are usually reported as single conformations, yet function depends on motions over time and temperature.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Protein structures are usually reported as single conformations, yet function depends on motions over time and temperature. We introduce TANGOFold, a tangent-space conditional displacement model that converts a folded structure into a horizon- and temperature-conditioned forecast of future contacts and local C displacements, anchored by a structure-derived mobility prior (SMP). On held-out ATLAS trajectories, contact AUC reached 0.991-0.995 with lower Brier scores than persistence; a horizon-dependent full-CA recipe reduced RMSD from 1.186/1.711/2.186 A to 1.087/1.571/1.858 A . Temperature conditioning transferred to mdCATH, and a centered conditional flow reached 90% conformal coverage while reducing ECE from 0.027 to 0.004. Across five experimental benchmark panels, SMP ranked displacement direction correctly in 616 of 631 tests (97.6%; 95% CI 96.1-98.6%), and SMP-ANM disagreement tracked prediction error across NMR and cryo-EM data. Full-CA temperature extrapolation and absolute kinetics remain unsupported. These results indicate how far one folded structure can support a calibrated dynamics forecast.",
    "source": "biorxiv"
@@ -1528,53 +1574,6 @@
     "why": "Overly optimistic test scores can mislead researchers choosing which models to trust, so a leakage-aware, open-source workflow may help make such comparisons fairer. Its practical value for finding new drugs is not established by the text, which reports computational results only.</why>\n<parameter name=\"background\">- Antimicrobial peptides (AMPs): short chains of amino acids that can kill or disable microbes, studied as possible antibiotic alternatives.\n- Machine learning classifier: a program that learns from labelled examples to predict a category, here active or inactive.\n- Random Forest: a method that combines many decision trees to make predictions.\n- Data leakage: when information from test examples sneaks into training, inflating measured performance.\n- Sequence identity clustering (CD-HIT at 40%): grouping peptides that share many amino acids, so similar sequences are kept on the same side of a train/test split.\n- AUC-ROC and MCC: standard scores for how well a classifier separates classes; higher is better, with 1 the maximum for AUC and 1 the maximum for MCC.\n- ESMFold: a tool that predicts a 3D protein shape from its sequence.\n- SHAP: a method for showing which input features most drive a model's predictions.\n- Net cationic charge: the overall positive electrical charge of a peptide, which relates to how it interacts with bacterial membranes."
    },
    "abstract": "Antimicrobial peptides (AMPs) are key alternatives to conventional antibiotics, but published machine learning models may overestimate predictive performance because of positive-class sequence redundancy and data leakage. We developed a leakage-aware pipeline using 13,469 peptides from DRAMP v5.0 and UniProt, clustered at 40% sequence identity with CD-HIT to enforce cluster-level splitting. A Random Forest trained on sequence and physicochemical features achieved an AUC-ROC of 0.939 and a Matthews correlation coefficient (MCC) of 0.671 on a cluster-disjoint test set (mean AUC-ROC 0.923 {+/-} 0.012 across 20 repeated cluster-disjoint splits, versus 0.945 {+/-} 0.004 under random splitting). Adding ESMFold-derived structural features did not improve aggregate metrics; a diagnostic analysis that separated directly folded from propagated sequences, and examined a length confound, showed a small positive difference (+0.010 AUC, not tested for significance) on directly folded sequences and a small negative difference (-0.007) on sequences with propagated features. SHAP analysis identified net cationic charge as the primary driver of predictions, consistent with known membrane-disruption mechanisms. Secondary classifiers of activity spectrum achieved AUC-ROCs of 0.871 (Gram-positive) and 0.851 (Gram-negative). Among 22 clinical-stage peptides with no exact-sequence match in the training or test sets, the mean predicted probability was 0.73; a high score for the non-antibacterial amphipathic peptide enfuvirtide suggests that the features capture broad membrane-interaction traits rather than antibacterial specificity. The pipeline is implemented as an open-source, 29-rule Snakemake workflow.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.16.767195",
-   "title": "Recovering Missing Regulations by Multiplex Graph Aggregation of GRN Predictions (Technical Report)",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.16.767195v1",
-   "authors": [
-    "Tong, T. P.",
-    "Pang, J."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.16.767195 v1",
-   "primary_category": "bioinformatics",
-   "date": "2026-11-29",
-   "summary": {
-    "ai": true,
-    "background": "- Gene regulatory network (GRN): a map of which genes influence which other genes, drawn as nodes (genes) and edges (influences).\n- Single-cell RNA sequencing: a measurement of how active each gene is inside individual cells.\n- Unsupervised setting: the tools are not trained on known correct links, because those are scarce.\n- Aggregation / ensemble: combining several imperfect predictions into one, in the hope the combination is more reliable.\n- Link prediction: a graph task of guessing which missing connections should exist between nodes.\n- Multiplex network: a network with several types of links (layers) among the same nodes.\n- Graph neural networks (CompGCN, variational graph autoencoder): machine learning models that learn from network structure.\n- AUPRC: a score for how well predicted links rank true links above false ones; higher is better.\n- True-positive edge: a predicted or recovered link that is actually correct.",
-    "difficulty": "research-level",
-    "one_liner": "MuxGRN aggregates gene regulatory networks inferred by nine models from single-cell RNA data, using self-supervised multiplex link prediction with CompGCN and a variational graph autoencoder rather than edge-level voting.",
-    "plain": "Cells switch genes on and off through a web of gene-to-gene influences, called a gene regulatory network, and computer tools that guess this web from single-cell activity data often miss real links. This paper proposes MuxGRN, which combines the guesses from nine such tools into one network, treating the network's structure as a whole rather than judging each link separately. On 14 real datasets, the authors report it recovers up to 26.55% of true links that individual tools miss, while keeping accuracy (AUPRC) comparable to the best single tool.",
-    "why": "Better reconstruction of gene networks could help researchers find which genes drive a cell's behavior, which matters for understanding disease and development. The text does not show how the method performs beyond the reported datasets, so its practical value remains to be tested."
-   },
-   "abstract": "Gene regulatory networks (GRNs) capture the complex gene interactions underlying biological systems. However, existing GRN inference models face technical challenges in recovering faithful GRNs from single-cell RNA sequencing data in an unsupervised setting. GRN aggregation has been proposed to leverage the wisdom of different GRN models and improve overall performance, but aggregation methods either train on ground-truth edges, overlook the network nature of GRNs, or are computationally expensive. To bridge this gap, we propose MuxGRN, a novel GRN aggregation method that leverages multiplex link prediction to aggregate GRNs inferred from various state-of-the-art models and extract the information propagated within different layers of GRNs. We use CompGCN for representation learning and the variational graph autoencoder framework for self-supervised link prediction, which does not require ground-truth labels and can capture GRN network structure efficiently. Under this formulation, MuxGRN aggregates GRNs inferred by 9 GRN models and is evaluated on 14 real single-cell RNA sequencing datasets against the individual models and two edge-level aggregation baselines. Our evaluation shows that MuxGRN recovers up to 26.55% of previously missed true-positive edges that individual GRN models miss, substantially exceeding edge-level baselines while maintaining AUPRC comparable to the best individual GRN models. This supports the importance of the network structure in GRN and the potential for link prediction in GRN aggregation.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.25.769154",
-   "title": "Argonomics Explorer: an interactive database for dissecting Argonaute-RNA regulatory networks",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769154v1",
-   "authors": [
-    "Wu, W.-S.",
-    "Bhandari, M.",
-    "Tai, C.-Y.",
-    "Huang, S.-W.",
-    "Lee, H.-C."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.25.769154 v1",
-   "primary_category": "bioinformatics",
-   "date": "2026-11-29",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "research-level",
-    "one_liner": "Argonomics Explorer is a free, searchable web database that integrates public small-RNA sequencing data from Argonaute-IP and mutant experiments in C. elegans, Drosophila, and human cells to compare AGO-sRNA and AGO-target interactions.",
-    "plain": "Cells use small RNA molecules and Argonaute proteins as a targeting system that switches off specific messenger RNAs. Researchers have measured which small RNAs each Argonaute protein carries, but the data sit in separate studies that are hard to compare. This paper presents an online tool that gathers those public datasets so users can look up and compare Argonaute proteins, transcripts, and small RNAs across worms, flies, and human cells.",
-    "why": "It makes existing datasets easier to compare, which helps judge how specific or overlapping the roles of different Argonaute proteins are. The text reports a few example applications (fly miRNA star strands on AGO-2, a mir-35 family preference for worm ALG-2, and oncomiR-1 with human AGO2), but it does not show broader impact beyond these examples.</why>\n<parameter name=\"background\">- Argonaute (AGO) proteins: carriers that load small RNAs and guide them to matching target RNAs.\n- Small RNAs (sRNAs): short RNA molecules, including microRNAs (miRNAs), that regulate gene expression.\n- miRNA star strand: the less abundant partner strand of a miRNA duplex, normally discarded but sometimes loaded into an Argonaute.\n- AGO-IP: immunoprecipitation, a lab method that pulls out one Argonaute protein and the RNAs bound to it for sequencing.\n- Mutant-derived profiles: small RNA measurements from organisms lacking a specific Argonaute, used to test which small RNAs depend on it.\n- Specificity vs. redundancy: whether each Argonaute has unique roles or can be replaced by others."
-   },
-   "abstract": "Argonaute (AGO) family proteins associate with small RNAs (sRNAs) to form complexes that direct sequence-specific regulation of target RNAs. Recent studies in Caenorhabditis elegans, Drosophila melanogaster, and human cell lines have systematically characterized the repertoire of sRNA associations and targets for individual AGOs in these organisms; however, the lack of an accessible, searchable platform limits efficient comparison of the specificity and redundancy of Argonaute functions. Here, we present Argonomics Explorer (AE), an interactive database suite that integrates publicly available sRNA sequencing datasets to enable systematic interrogation of AGO-sRNA and AGO-target interactions across common model systems. AE combines independent AGO-IP datasets, AGO mutant-derived sRNA profiles, and systematic analyses to provide a cross-validated framework for examining AGO-RNA interactions. This database empowers users to query specific AGOs, transcripts, or sRNAs, and to compare associated sRNAs or targets across AGOs. Specifically, we recapitulate findings that certain microRNA (miRNA) star strands are uniquely loaded onto AGO-2 but not AGO-1 in flies. In addition, we report a preferential association of most members of the mir-35 family with the worm Argonaute ALG-2 and the association of the oncogenic oncomiR-1 miRNA superfamily with human AGO2. Such applications illustrate how the AE framework facilitates investigations into AGO specificity, redundancy, and the broader regulatory networks that shape gene expression. The Argonomics Explorer suite is freely available at https://cosbi10.ee.ncku.edu.tw/AE/.",
    "source": "biorxiv"
   }
  ]

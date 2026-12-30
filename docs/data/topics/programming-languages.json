@@ -1,7 +1,58 @@
 {
  "slug": "programming-languages",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.46677",
+   "title": "Understanding Optimization Bugs Across GCC and LLVM: An Empirical Study of Failures and Reproducibility",
+   "url": "https://arxiv.org/abs/2612.46677",
+   "authors": [
+    "Abdullah Al Noman",
+    "Jace Yarborough",
+    "Mengfei Ren",
+    "Hailong Jiang",
+    "Sihong He",
+    "Xinda Wang"
+   ],
+   "label": "arXiv:2612.46677v1",
+   "primary_category": "cs.PL",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Modern compilers rely on increasingly complex optimization pipelines to improve program performance while preserving program semantics.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Modern compilers rely on increasingly complex optimization pipelines to improve program performance while preserving program semantics. When these optimizations fail, they can cause subtle miscompilations, crashes, and other incorrect behaviors. Although prior compiler testing research has detected many optimization bugs, the available evidence remains fragmented between individual studies and compiler repositories. This fragmentation limits our understanding of how such bugs manifest across compiler infrastructures, what artifacts are preserved for subsequent analysis, and whether historical failures can be reliably reproduced. In this paper, we present an empirical cross-compiler study of optimization bugs in GCC and LLVM. Our goal is to establish a systematic empirical foundation for understanding these failures and improving future optimization-oriented compiler testing. We systematically collect bugs reported by previous compiler testing studies, map them to the corresponding compiler repository records, and analyze 196 GCC and 296 LLVM optimization bugs. Our results show both shared patterns and substantial differences between compilers. Wrong code is the most frequent failure type in both compilers, while bug concentration differs across compiler components and optimization passes. Artifact support differs even more strongly. Only 32.7% of GCC bugs preserve an original Proof-of-Concept (PoC), whereas every valid LLVM case does, with LLVM artifacts spanning source code and intermediate representation. For all 132 GCC bugs without an original PoC, our AI-assisted procedure generated standalone PoCs that were subsequently validated against the reported failures. These findings provide empirical evidence for designing optimization-oriented testing and preserving reusable compiler bug artifacts.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46686",
+   "title": "Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls",
+   "url": "https://arxiv.org/abs/2612.46686",
+   "authors": [
+    "Shuyang Xie",
+    "Shuxiao Xie",
+    "Dezhi Ran",
+    "Wei Yang",
+    "Tao Xie"
+   ],
+   "label": "arXiv:2612.46686v1",
+   "primary_category": "cs.SE",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Coding agents run tool calls with side effects: deploying services, calling paid APIs, or sending email.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Coding agents run tool calls with side effects: deploying services, calling paid APIs, or sending email. When a stop, crash, or timeout interrupts a call, the resumed model initially sees only what the execution harness recorded. Because an interrupted call may finish or keep running unseen, what happened, what the harness knows, and what it reports can diverge. If the harness drops the call or asserts failure without evidence, the model may repeat the action or mislead the user. Judging reports against harness knowledge rather than unobserved outcomes yields one principle: a harness should retain every started call in history and report what it knows, no more and no less. Using HarnessCheck, our automated interruption testbed, we find that 15 coding harnesses (16 versions) violate this principle in 144 of 226 tested scenarios, most often overstating what they know. Code and trace analysis shows that interrupted commands often keep running, yet harnesses discard started calls during recovery or emit generic failure or cancellation errors without checking state. These misleading reports steer real models to repeat actions with side effects or prematurely report missing output. Guided by this principle, a minimal fix preserves call records through recovery and replaces unsupported errors with stop and crash messages that report unknown outcomes and advise checking state. Across five harnesses and five model families, this fix cuts repeats from 203/315 to 11/314.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.42643",
    "title": "A fast, formally verified, and trustworthy Wasm compiler",
@@ -18,12 +69,12 @@
    "primary_category": "cs.PL",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "We describe Unute, the first formally verified WebAssembly (Wasm) compiler.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We describe Unute, the first formally verified WebAssembly (Wasm) compiler.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We describe Unute, the first formally verified WebAssembly (Wasm) compiler. Wasm is widely used as an intermediate language for isolation: systems ranging from Firefox to Akamai's serverless platform simply compile untrusted code to Wasm (before compiling to native code) to get isolation \"for free\". Alas, the recent flurry of AI-driven vulnerability reports has not spared the Wasm ecosystem: toolchains like Wasmtime release security patches almost weekly. Rather than chasing bugs, we address correctness at the source: we implement Unute in Rocq and, like recent verification efforts, use AI agents to develop its proof. Unlike these efforts, however, we write the specifications ourselves. Our initial attempt took a wholly agent-driven approach and produced a compiler with a mechanically checked 100KLOC proof that passed all Wasm specification tests, but whose seemingly reasonable specifications were subtly wrong. Instead, we build on trustworthy semantics from WasmCert-Coq and CompCert, write our own ~2.4 KLOC specification, and implement the compiler in ~4 KLOC. This simplifies the proof (we generate a ~50 KLOC proof in roughly 20 hours) and lets agents optimize the compiler without compromising correctness. Unute implements Wasm 1.0 to spec and is fast: on SPEC 2006, it matches production wasm2c (compiled with Clang) and is more than twice as fast as vWasm, even with CompCert as its backend, while providing much stronger guarantees.",
    "source": "arxiv"
@@ -42,12 +93,12 @@
    "primary_category": "cs.SE",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Diffusion large language models (dLLMs) can predict multiple tokens in parallel and refine them in a flexible order.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Diffusion large language models (dLLMs) can predict multiple tokens in parallel and refine them in a flexible order.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Diffusion large language models (dLLMs) can predict multiple tokens in parallel and refine them in a flexible order. How well does this approach work for explaining existing code? We compare nine dLLMs and seven autoregressive (AR) models on code summarization and commit message generation in Java and Python. We also evaluate selected models on long-code extraction, README generation, and repository-level question answering. With model- and task-specific decoding settings for dLLMs and fixed settings for AR baselines, the dLLM group scores 19.7% higher in mean BLEU and 30.6% higher in mean ROUGE-L on code summarization. The corresponding relative gains on commit message generation are 40.8% and 46.8%. No single decoding configuration performs best across all models and tasks. With few denoising steps, the three dLLMs tested for efficiency can exceed the token throughput of AR baselines with KV caching, but higher throughput does not always shorten decoding time per function. LLaDA-1.5 and Dream-v0-Instruct-7B retain some ability to extract code structure beyond their nominal context windows. On README generation, Claude Sonnet 4.5 achieves higher BLEU and ROUGE-L, while Mercury 2 achieves higher structural similarity and code consistency. Both models generate substantially shorter documents than the longest references. Across 259 paired SWE-QA-Pro questions, repository tools raise Mercury 2's mean score from 29.98 to 39.22 out of 50, with the largest gains in correctness and completeness.",
    "source": "arxiv"

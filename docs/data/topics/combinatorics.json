@@ -1,7 +1,52 @@
 {
  "slug": "combinatorics",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.46769",
+   "title": "Spherical point configurations in sets of positive density",
+   "url": "https://arxiv.org/abs/2612.46769",
+   "authors": [
+    "\\'Akos Magyar",
+    "Wenbo Sun"
+   ],
+   "label": "arXiv:2612.46769v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "We establish a density analogue of Graham's conjecture in geometric Ramsey theory for spherical configurations.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We establish a density analogue of Graham's conjecture in geometric Ramsey theory for spherical configurations. For each spherical configuration, we show that every measurable set of positive upper density in a sufficiently high-dimensional Euclidean space contains congruent copies of all sufficiently large dilates of the configuration.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46563",
+   "title": "On block-transitive 6-designs with odd \\(\\lambda\\)",
+   "url": "https://arxiv.org/abs/2612.46563",
+   "authors": [
+    "Rongxin Wang",
+    "Haiyan Guan",
+    "Yong Yang"
+   ],
+   "label": "arXiv:2612.46563v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "The Cameron--Praeger conjecture asserts that no nontrivial block-transitive $6$-design exists.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The Cameron--Praeger conjecture asserts that no nontrivial block-transitive $6$-design exists. In this paper, we investigate the conjecture under the assumption that \\(\\lambda\\) is odd. Let \\(\\mathcal{D}=(\\mathcal{P},\\mathcal{B})\\) be a nontrivial block-transitive \\(6\\)-\\((v,k,\\lambda)\\) design admitting a block-transitive automorphism group \\(G\\). We prove that $G$ is neither of affine type, nor isomorphic to \\(\\operatorname{PSL}(2,q)\\) or \\(\\operatorname{PGL}(2,q)\\) for any prime power $q$. Moreover, we establish that \\(\\lambda > 3\\cdot 10^{12}\\), and \\(\\lambda\\) cannot be of the form \\(mr^{a}\\) with \\(m\\le 2\\cdot 10^{7}\\) or \\(mr^{a}s^{b}\\) with \\(m\\le 665\\), where \\(m,a,b\\) are positive integers and \\(r,s\\) are distinct odd primes. Finally, if \\(\\lambda=rsu\\) for three distinct primes \\(r<s<u\\), then \\(r>10^{12}\\).",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.43607",
    "title": "A solution to Kotzig's problem on tournaments",
@@ -14,12 +59,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "A tournament is an orientation of a complete graph.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "A tournament is an orientation of a complete graph.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "A tournament is an orientation of a complete graph. A tournament is Kotzig if deleting any one vertex produces the same isomorphism type. We prove that a nonempty finite tournament is Kotzig if and only if it is obtained by replacing every vertex of a vertex-transitive tournament by a copy of the same transitive tournament or by a copy of the same tournament obtained by deleting one vertex from an arc-transitive tournament on at least three vertices. Our result solves a problem posed by Kotzig in 1973 and recorded by Bondy and Murty [Graph Theory with Applications (1976), Problem 45, p.~252].",
    "source": "arxiv"
@@ -35,12 +80,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "This note proves that for every $k\\ge 4$ the size Ramsey number of the $n$-edge star $K_{1,n}$ versus a fixed $(k+1)$-chromatic graph is $((k^2-1)/2+o(1))n^2$ as $n\\to\\infty$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "This note proves that for every $k\\ge 4$ the size Ramsey number of the $n$-edge star $K_{1,n}$ versus a fixed $(k+1)$-chromatic graph is $((k^2-1)/2+o(1))n^2$ as $n\\to\\infty$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "This note proves that for every $k\\ge 4$ the size Ramsey number of the $n$-edge star $K_{1,n}$ versus a fixed $(k+1)$-chromatic graph is $((k^2-1)/2+o(1))n^2$ as $n\\to\\infty$. This complements the previously known results for $k\\le 3$. The same asymptotic value holds for the $k$-colour vertex size Ramsey number of $K_{1,n}$.",
    "source": "arxiv"

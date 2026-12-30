@@ -1,7 +1,53 @@
 {
  "slug": "probability",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.45893",
+   "title": "Distribution Dependent Backward Stochastic Differential Equations Driven by $G$-Brownian Motion",
+   "url": "https://arxiv.org/abs/2612.45893",
+   "authors": [
+    "Hao Jiang",
+    "Panyu Wu"
+   ],
+   "label": "arXiv:2612.45893v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "In this paper, we consider the distribution dependent backward stochastic differential equations driven by $G$-Brownian motion which have the following form $$Y_{t}=\\xi +\\int_{t}^{T} g(s,Y_{s} ,Z_{s} ,\\mathbb{F}_{s} ^{Y} )ds+ \\sum_{i,j=1}^d\\int_{t}^{T} h_{ij} (s,Y_{s} ,Z_{s} ,\\mathbb{F}_{s} ^{Y} )d…",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In this paper, we consider the distribution dependent backward stochastic differential equations driven by $G$-Brownian motion which have the following form $$Y_{t}=\\xi +\\int_{t}^{T} g(s,Y_{s} ,Z_{s} ,\\mathbb{F}_{s} ^{Y} )ds+ \\sum_{i,j=1}^d\\int_{t}^{T} h_{ij} (s,Y_{s} ,Z_{s} ,\\mathbb{F}_{s} ^{Y} )d \\langle B^i,B^j \\rangle _{s}-\\sum_{i=1}^d\\int_{t}^{T}Z_{s} ^i dB_{s}^i -\\left ( K_{T}-K_{t} \\right ).$$ We first establish the well-posedness and a comparison theorem for this type of $G$-BSDEs with Lipschitz coefficients. Subsequently, we derive a priori estimates and prove the existence and uniqueness of solutions under the integral-Lipschitz condition.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46498",
+   "title": "Does Euler discretization preserve most probable transition paths?",
+   "url": "https://arxiv.org/abs/2612.46498",
+   "authors": [
+    "Shanqi Liu",
+    "Qiqi Lian",
+    "Jinqiao Duan",
+    "Hongjun Gao"
+   ],
+   "label": "arXiv:2612.46498v1",
+   "primary_category": "math.NA",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Whether numerical discretization preserves the most probable transition paths of stochastic dynamical systems is an important problem in stochastic dynamics.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Whether numerical discretization preserves the most probable transition paths of stochastic dynamical systems is an important problem in stochastic dynamics. In this paper, we derive the Onsager--Machlup action functional for the Euler approximation of stochastic differential equations driven by additive Brownian noise. Our derivation is based on the Girsanov transformation and conditional exponential estimates under a class of norms on the path space. For fixed endpoints, we prove that the numerical action functionals $\\Gamma$-converge to a functional with no divergence term. We also show that every sequence of numerical minimizers has a subsequence converging to a minimizer of the limiting functional. Finally, we derive the corresponding Euler--Lagrange equations. Numerical experiments illustrate that the most probable transition paths of the Euler approximation may converge to a path different from that of the original stochastic differential equation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.42970",
    "title": "Heat kernel bounds for singular attractive interactions under the mean-field limit",
@@ -13,12 +59,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "We obtain two-sided bounds on the $k$-particle marginals of the heat kernel of a system of $N$ Brownian particles with attractive logarithmic interaction.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We obtain two-sided bounds on the $k$-particle marginals of the heat kernel of a system of $N$ Brownian particles with attractive logarithmic interaction.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We obtain two-sided bounds on the $k$-particle marginals of the heat kernel of a system of $N$ Brownian particles with attractive logarithmic interaction. For fixed $k$ the constants in the bounds are independent of $N$. We study the passage to the mean-field limit both in the marginal heat kernels and in their two-sided bounds.",
    "source": "arxiv"
@@ -37,12 +83,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "We study graphon mean-field limits of nonexchangeable interacting diffusions with heterogeneous drift and volatility, which both may depend on a weighted local state-dependent interaction measure.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study graphon mean-field limits of nonexchangeable interacting diffusions with heterogeneous drift and volatility, which both may depend on a weighted local state-dependent interaction measure.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study graphon mean-field limits of nonexchangeable interacting diffusions with heterogeneous drift and volatility, which both may depend on a weighted local state-dependent interaction measure. Under uniform boundedness, Lipschitz, ellipticity and moment assumptions, we prove that every sequence admits a subsequence which, after measure-preserving relabelling, converges to a graphon McKean--Vlasov limit. The limiting dynamics, interaction kernel and initial conditions are constructed jointly through a compactness property for colored graphons. We also study the case of sparse inhomogeneous random graphs, constructed through independent sparsification and suitable scaling of interactions.",
    "source": "arxiv"

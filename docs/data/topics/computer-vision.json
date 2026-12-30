@@ -1,7 +1,59 @@
 {
  "slug": "computer-vision",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.45615",
+   "title": "Hough Regions for Joining Instance Localization and Segmentation",
+   "url": "https://arxiv.org/abs/2612.45615",
+   "authors": [
+    "Hayko Riemenschneider",
+    "Sabine Sternig",
+    "Michael Donoser",
+    "Peter M. Roth",
+    "Horst Bischof"
+   ],
+   "label": "arXiv:2612.45615v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Object detection and segmentation are two challenging tasks in computer vision, which are usually considered as independent steps.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Object detection and segmentation are two challenging tasks in computer vision, which are usually considered as independent steps. In this paper, we propose a framework which jointly optimizes for both tasks and implicitly provides detection hypotheses and corresponding segmentations. Our novel approach is attachable to any of the available generalized Hough voting methods. We introduce Hough Regions by formulating the problem of Hough space analysis as Bayesian labeling of a random field. This exploits provided classifier responses, object center votes and low-level cues like color consistency, which are combined into a global energy term. We further propose a greedy approach to solve this energy minimization problem providing a pixel-wise assignment to background or to a specific category instance. This way we bypass the parameter sensitive non-maximum suppression that is required in related methods. The experimental evaluation demonstrates that state-of-the-art detection and segmentation results are achieved and that our method is inherently able to handle overlapping instances and an increased range of articulations, aspect ratios and scales.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.47136",
+   "title": "Grounding Video Understanding in 4D Motion Evidence",
+   "url": "https://arxiv.org/abs/2612.47136",
+   "authors": [
+    "Xuejun Zhang",
+    "Jiateng Liu",
+    "Jeonghwan Kim",
+    "Cheng Qian",
+    "Jiarui Yao",
+    "Hui Ren",
+    "Heng Ji"
+   ],
+   "label": "arXiv:2612.47136v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames and connecting those dynamics to the objects and events referenced by a question. To address this challenge, we propose a training-free framework that grounds video understanding in motion evidence from a frozen 4D perception model. Our query grounding localizes the relevant objects over time, while object-initialized point tracking establishes correspondences across frames. These correspondences support measuring the motion of these objects and how it changes over the video. We further incorporate camera motion and organize these complementary observations into query-grounded motion evidence. By connecting geometric measurements to the objects and events in the question, this evidence provides VLMs with an explicit basis for motion reasoning alongside the video's visual context. Experiments across five video benchmarks and five VLMs demonstrate substantial gains in motion understanding and reasoning, outperforming visual prompting and supervised fine-tuning on average. Averaged over these models, accuracy increases from 31.27% to 40.15% on TOMATO, and macro AP on CameraBench increases from 33.70% to 60.21%. Further analyses show that explicit directional meaning and quantitative magnitude are complementary, highlighting the importance of how geometric information is organized for language-based reasoning. The project page is available at https://xuejunzhang2002.github.io/4d-motion-evidence/",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.43142",
    "title": "LaRenderer: Latent-Space Rendering for Physically-Based Scene Representation",
@@ -16,12 +68,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Generalizable neural rendering aims to synthesize photorealistic global illumination without per-scene optimization.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Generalizable neural rendering aims to synthesize photorealistic global illumination without per-scene optimization.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Generalizable neural rendering aims to synthesize photorealistic global illumination without per-scene optimization. However, existing methods either operate in screen space, missing off-screen light transport, or bind tokens directly to surface triangles, suffering from scalability bottlenecks on dense meshes and struggling with complex effects such as caustics. We present LaRenderer, a two-stage latent-space neural rendering framework for physically-based scene representation. Rather than operating on raw geometric primitives, LaRenderer lifts the 3D scene into a compact sparse voxel latent volume jointly encoding surface geometry, physically-based materials, local emitters, and dielectric media, decoupling rendering complexity from mesh tessellation. A view-independent scene encoder built on a noncausal hybrid linear-softmax transformer resolves global light transport once per scene, while a ray-conditioned flow-matching camera decoder synthesizes view-coherent reflections, shadows, and caustics. We curate a dataset of over 660k physically-based scenes covering diverse assets, illumination, and caustics. Across synthetic, indoor, and high-tessellation benchmarks, LaRenderer outperforms prior screen-space and primitive-based renderers while supporting downstream gradient-based inverse rendering in latent space.",
    "source": "arxiv"
@@ -41,12 +93,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Streaming video understanding requires storing historical evidence for questions that are unknown when frames arrive, making it essential to reduce memory redundancy while preserving potentially useful details.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Streaming video understanding requires storing historical evidence for questions that are unknown when frames arrive, making it essential to reduce memory redundancy while preserving potentially useful details.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Streaming video understanding requires storing historical evidence for questions that are unknown when frames arrive, making it essential to reduce memory redundancy while preserving potentially useful details. Existing methods rely on granularity-agnostic storage that compresses all evidence uniformly, making it difficult to preserve information at different granularities. To address this, we propose Residual KV-Caching Tree (ResKV-Tree), a hierarchical KV-caching structure for effective and efficient evidence retrieval. During the construction of ResKV-Tree, we select nodes to merge based on semantic similarity, temporal proximity, and evidence saliency, then apply KV non-maximum suppression (KV-NMS) to remove redundant KV pairs using key-based saliency estimation and value-based redundancy suppression. To form the hierarchical structure, we recursively promote salient KV pairs to parent nodes and keep residual ones in children. During question answering, best-first search is employed to explore hierarchical paths starting from the roots and efficiently retrieve relevant evidence at different granularities. Extensive evaluations on two streaming and three offline video understanding benchmarks demonstrate the superiority of ResKV-Tree over baselines and recent methods across three different backbones. Our code is available at https://github.com/qizhongtan/ResKV-Tree.",
    "source": "arxiv"

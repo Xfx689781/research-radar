@@ -1,7 +1,51 @@
 {
  "slug": "theoretical-physics",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.45467",
+   "title": "Reforging General Relativity in Spinor Form: On Roger Penrose's first paper on general relativity",
+   "url": "https://arxiv.org/abs/2612.45467",
+   "authors": [
+    "Dennis Lehmkuhl"
+   ],
+   "label": "arXiv:2612.45467v1",
+   "primary_category": "physics.hist-ph",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "I analyse Roger Penrose's very first contribution to the general theory of relativity: the expression of the theory in the language of spinors rather than tensors, first put forward in 1959.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "I analyse Roger Penrose's very first contribution to the general theory of relativity: the expression of the theory in the language of spinors rather than tensors, first put forward in 1959. I shall describe what motivated Penrose to approach the theory in this way, what kind of advantages he found this new language to have, how he exploited the analogy between electromagnetic and gravitational fields that the new formalism brought to the surface, and how it has fuelled many of his contributions to general relativity, particularly because of the relationship the spinor formalism has to the light-cone structure of general relativity.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45426",
+   "title": "A point of divergence: quantum field theory without infinities",
+   "url": "https://arxiv.org/abs/2612.45426",
+   "authors": [
+    "Yulia Ageeva",
+    "Mikhail Shaposhnikov",
+    "Inar Timiryasov"
+   ],
+   "label": "arXiv:2612.45426v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "As soon as one goes beyond the tree approximation, quantum field theory produces integrals that are infinite.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "As soon as one goes beyond the tree approximation, quantum field theory produces integrals that are infinite. The standard way to deal with them, renormalisation, absorbs the infinities into the parameters of the Lagrangian, which are not observable and become infinite themselves. We show that a different formulation is possible in which no infinity appears at all. A quantum field theory can be written as a closed system of equations for two objects, the full propagator and the full interaction vertex, which contain only the mass and the coupling defined through these Green's functions. All other Green's functions are expressed through these two. No infinity appears at any step of the perturbative solution of these equations, and the parameters of the Lagrangian never have to be computed.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.45162",
    "title": "Reconstructing 2D CFT Spectra with the Iterative Modular Bootstrap",
@@ -13,12 +57,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "We develop an iterative modular bootstrap that exploits the integrality of Virasoro primary multiplicities to progressively refine bounds on the spectrum.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We develop an iterative modular bootstrap that exploits the integrality of Virasoro primary multiplicities to progressively refine bounds on the spectrum.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We develop an iterative modular bootstrap that exploits the integrality of Virasoro primary multiplicities to progressively refine bounds on the spectrum. Under simple assumptions on the low-lying spectrum and symmetries, we find evidence that modular invariance and unitarity can isolate the spectra of several recently proposed irrational conformal field theories. In our most precise example, we determine both the central charge and the lowest nontrivial scaling dimension to at least 30 decimal places. This approach opens the possibility of systematically mapping out the space of two-dimensional Virasoro conformal field theories.",
    "source": "arxiv"
@@ -36,12 +80,12 @@
    "primary_category": "astro-ph.CO",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "A thermal sector in a bouncing universe can undergo inverse and direct first-order phase transitions during contraction and expansion, respectively, producing gravitational waves in both phases.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "A thermal sector in a bouncing universe can undergo inverse and direct first-order phase transitions during contraction and expansion, respectively, producing gravitational waves in both phases.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "A thermal sector in a bouncing universe can undergo inverse and direct first-order phase transitions during contraction and expansion, respectively, producing gravitational waves in both phases. We use lattice simulations to study the effects of contraction, expansion, and propagation through a nonsingular bounce on the combined present-day gravitational-wave energy spectrum. The simulation results show that the spectrum generated during contraction has a lower collision-peak wavenumber and amplitude than that generated during expansion. Furthermore, propagation through the bounce enhances long-wavelength gravitational waves and introduces spectral breaks governed by two characteristic scales. These results provide a new observable prediction for bouncing cosmologies and offer a novel avenue to test the bounce scenario and probe the cosmological evolution across the bounce.",
    "source": "arxiv"

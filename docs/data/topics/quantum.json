@@ -1,7 +1,52 @@
 {
  "slug": "quantum",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.45463",
+   "title": "Adapting Quantum Codes to New Errors",
+   "url": "https://arxiv.org/abs/2612.45463",
+   "authors": [
+    "Ning Bao",
+    "Christian Ferko",
+    "Jacob March"
+   ],
+   "label": "arXiv:2612.45463v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Quantum error correcting codes are typically designed to correct arbitrary errors acting on up to a specified number of qubits, a requirement which limits their rate via the quantum Singleton bound.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Quantum error correcting codes are typically designed to correct arbitrary errors acting on up to a specified number of qubits, a requirement which limits their rate via the quantum Singleton bound. In practice, however, only a few specific multi-qubit errors may occur frequently enough to warrant correction, and new ones may become important as a device is characterized and improved. We present an algorithm that adapts an existing quantum error correcting code to correct additional, possibly non-Pauli, errors while seeking to minimize the number of added physical qubits. We use machine learning to rank several specialized code construction procedures, with direct minimization of the Knill-Laflamme loss as a fallback. On a benchmark of 110 problems involving up to 32 physical qubits, our algorithm solves an average of 96.7 problems within five minutes per problem, compared with 80.0 for the strongest of three competing approaches.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45795",
+   "title": "Quantum Algorithms for Projected Linear Systems and Linear ODEs with Additive Complexity",
+   "url": "https://arxiv.org/abs/2612.45795",
+   "authors": [
+    "Yixuan Liang",
+    "Jin-Peng Liu"
+   ],
+   "label": "arXiv:2612.45795v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "We give new quantum algorithms for projected linear systems and linear ordinary differential equations (ODEs).",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We give new quantum algorithms for projected linear systems and linear ordinary differential equations (ODEs). Our main idea is to amplify the target component of the solution and use residual correction to achieve additive query complexity. For $x=B^{-1}b$ and an orthogonal projection $\\Pi$, we prepare a state proportional to $\\Pi x$ to error $\\epsilon$. The matrix and initial-state query complexities are $Q_B=O\\left(\\|\\Pi B^{-1}\\|\\frac{\\|x\\|}{\\|\\Pi x\\|}+\\|B^{-1}\\|\\log\\frac{1}{\\epsilon}\\right)$ and $Q_b=O\\left(\\frac{\\|\\Pi B^{-1}\\|}{\\|\\Pi x\\|}\\right)$, respectively. For the time-independent linear ODE $u'(t)=-Au(t)$, the corresponding query complexities for preparing the normalized final state $u(T)/\\|u(T)\\|$ are $Q_A=O\\left(\\alpha T\\max_{0\\le t\\le T}\\|e^{-tA}\\|\\left(\\frac{\\max_{0\\le t\\le T}\\|u(t)\\|}{\\|u(T)\\|}+\\log\\frac{1}{\\epsilon}\\right)\\right)$ and $Q_0=O\\left(\\frac{\\max_{0\\le t\\le T}\\|e^{-tA}\\|}{\\|u(T)\\|}\\right)$, respectively, where $\\alpha$ is the normalization factor of the block-encoding of $A$. We obtain similar query bounds for time-dependent linear ODEs. Neither ODE algorithm requires contractivity or diagonalizability. In all three algorithms, the dependence on the norm ratio and $\\log(1/\\epsilon)$ is additive in the matrix query bound, while the initial-state query bound is independent of $\\epsilon$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.44653",
    "title": "Energy-based quantum machine learning model for classification with qudits",
@@ -13,12 +58,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "In quantum machine learning the features of classical data are usually encoded in a quantum state vector.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In quantum machine learning the features of classical data are usually encoded in a quantum state vector.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In quantum machine learning the features of classical data are usually encoded in a quantum state vector. Here, each feature and each class is represented instead by a trainable Hermitian operator acting on a single qudit. An image together with a candidate label then defines a Hamiltonian, and the label with the lowest ground-state energy is predicted, as in classical energy-based models. The gradient of the loss function is given analytically by expectation values of observables, hence it can be estimated on a quantum device from the same measurements which provide the class energies. Finally, we consider two qudits which receive different inputs, and we show that they have to interact in order to decide whether both inputs belong to the same class.",
    "source": "arxiv"
@@ -37,12 +82,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Quantum machine learning (QML) addresses learning tasks such as classification, forecasting, generative modelling, and decision-making using the laws of quantum mechanics.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Quantum machine learning (QML) addresses learning tasks such as classification, forecasting, generative modelling, and decision-making using the laws of quantum mechanics.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Quantum machine learning (QML) addresses learning tasks such as classification, forecasting, generative modelling, and decision-making using the laws of quantum mechanics. Whether it can perform such tasks better than classical methods remains an open question. At present, QML does not replace classical machine learning tools, and no general practical advantage has been established. Progress requires rethinking the computational model itself, namely how data are accessed, which structure is exploited, and what is measured. In this article, we examine the conditions under which a quantum model can improve a learning task and the associated cost, from near-term machines to fault-tolerant quantum computers. The linearity of the Born rule, the sampling cost of measurement, the Holevo bound, decoherence, and concentration of measure determine the learning capability of a quantum model and its resource requirements. On this basis, we analyse data encoding, quantum linear algebra and its dequantisation, variational circuits, quantum kernels, reservoir computing, and generative models. We further review learning from quantum data and the use of classical machine learning in quantum technologies. Theoretical advances, numerical evidence, hardware demonstrations, and applications are reported, and selected experiments are discussed together with their classical baselines. Particular attention is given to the conditions for quantum-enhanced learning, such as few training samples, constrained parameter budgets, structured data, data of quantum origin, and weak physical signals. Finally, we present a staged roadmap of QML algorithms, organised by hardware generation from noisy processors to fault-tolerant devices, which indicates where quantum benefits for learning are likely to appear.",
    "source": "arxiv"

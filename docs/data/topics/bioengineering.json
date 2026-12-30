@@ -1,7 +1,58 @@
 {
  "slug": "bioengineering",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.28.774883",
+   "title": "Effects of Hydrogel Properties on Human iPSC-Derived Macrophage Phenotype",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.774883v1",
+   "authors": [
+    "Sung, S.",
+    "Zirkler, C.",
+    "Eggers, F.",
+    "Valdivia, E. E. M.",
+    "Lachmann, N.",
+    "Spiller, K."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.28.774883 v1",
+   "primary_category": "bioengineering",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Macrophage cell therapies leverage the diverse roles of macrophages in regulating inflammation and tissue repair but remain limited by poor cell retention, phenotypic instability, and challenges associated with primary cell sourcing.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Macrophage cell therapies leverage the diverse roles of macrophages in regulating inflammation and tissue repair but remain limited by poor cell retention, phenotypic instability, and challenges associated with primary cell sourcing. Biomaterials offer the potential to address issues with cell retention and phenotype instability, while induced pluripotent stem cell-derived macrophages (iPSC-Ms) offer a scalable and engineerable alternative to conventional peripheral blood monocyte-derived macrophages (MDMs). However, the interactions between iPSC-Ms and biomaterial delivery systems remain poorly understood. Here, we investigated how cell source and gelatin methacryloyl (GelMA) hydrogel formulation influence macrophage viability and phenotype, and whether encapsulated iPSC-Ms, in turn, can influence the phenotype of surrounding macrophages through secreted factors. Human MDMs and iPSC-Ms derived from two independent iPSC lines were encapsulated within GelMA hydrogels varying in polymer concentration, degree of methacryloyl modification, and photoinitiator concentration. Macrophage viability, survival, and expression of CD64, CD86, CD163, and CD206 were strongly influenced by biomaterial properties and cell source. Secreted factors from GelMA-encapsulated iPSC-Ms influenced the phenotype of surrounding MDMs. These findings demonstrate that iPSC-M-biomaterial interactions are both cell-source- and formulation-dependent and highlight the importance of considering iPSC line, biomaterial properties, and interactions with surrounding immune cells when designing biomaterial-assisted iPSC-M therapies.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.26.776785",
+   "title": "Spatially Controlled Stem Cell Differentiation in 3D-Printed Scaffolds for Osteochondral Tissue Engineering",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776785v1",
+   "authors": [
+    "Truong, H.",
+    "Urciuoli, A.",
+    "Santillan, A.",
+    "Liaw, C.-Y.",
+    "Guvendiren, M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.26.776785 v1",
+   "primary_category": "bioengineering",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Engineering complex tissue interfaces, such as the osteochondral (OC) junction, requires biofabrication strategies that integrate structural support, spatial regulation of cellular infiltration, and localized biochemical signaling.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Engineering complex tissue interfaces, such as the osteochondral (OC) junction, requires biofabrication strategies that integrate structural support, spatial regulation of cellular infiltration, and localized biochemical signaling. Here, we developed a hybrid scaffold platform combining macroporous 3D-printed polycaprolactone (PCL) frameworks with airbrushed gelatin methacrylate/methacrylated heparin (GelMA/HepMA) nanofibrous membranes. Optimization of polymer concentration (17.5% w/v) and airbrushing pressure (241 kPa) enabled control over fiber packing density and membrane thickness by varying deposition time while maintaining a consistent fiber diameter (~690 nm). Photocrosslinking stabilized the nanofibrous membranes under aqueous conditions, and their integration did not significantly affect the compressive modulus of the scaffolds. In vitro studies with human mesenchymal stem cells (hMSCs) demonstrated enhanced cell attachment and density-dependent regulation of cellular infiltration, with high-density membranes restricting cell migration and low-density membranes permitting cellular penetration. Incorporation of HepMA enabled localized presentation of BMP-2 and TGF-{beta}1, enhancing osteogenic and chondrogenic differentiation, respectively. Scaffolds with spatially localized growth factors exhibited region-specific hMSC differentiation, as evidenced by matrix mineralization, glycosaminoglycan (GAG) deposition, ALP activity, differential expression of osteocalcin and SOX9, and significantly higher expression of osteogenic (COL1, ALP, and OCN) and chondrogenic (ACAN, SOX9, and COL2) genes in their respective regions. These findings demonstrate that spatial control over nanofibrous membrane architecture and biochemical functionality within 3D-printed scaffolds provides a versatile strategy for engineering complex tissue interfaces.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.23.776446",
    "title": "A Split GFP Rheostat reveals the effect of codon order on protein yield and expression burden",
@@ -20,12 +71,12 @@
    "primary_category": "synthetic biology",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Efficient translation is essential for protein production, and in turn for engineering genetic circuits and metabolic pathways.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Efficient translation is essential for protein production, and in turn for engineering genetic circuits and metabolic pathways.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Efficient translation is essential for protein production, and in turn for engineering genetic circuits and metabolic pathways. Its output is set mainly at initiation, the focus of most engineering approaches. Few studies have harnessed elongation to tune expression, and fewer still have asked whether codon order, rather than identity, shapes output. The question has remained open because the amino acid sequence of a protein constrains design to synonymous codon choice, leaving codon order fixed. Here we lift this constraint with the novel Split GFP Rheostat (SGR), in which split inteins flanking any coding insert reconstitute superfolder GFP, so that the insert's effect on yield and growth can be measured. Very high initiation rates reduced yield in Escherichia coli and cell-free expression, with growth recovery in the former, indicating that translation had become elongation-limited. Operating in this regime makes the SGR sensitive to codon order. At identical codon composition, multiple codon ramps outperformed one, increasing yield up to 63-fold in cells and 76-fold in cell-free. A totally asymmetric simple exclusion process model reproduced these trends in both settings. These results establish codon order, not merely composition, as a key determinant of protein yield and expression burden. Because it accepts any coding sequence, the SGR can guide codon design for proteins with no natural counterparts, including those from generative AI models.",
    "source": "biorxiv"
@@ -48,12 +99,12 @@
    "primary_category": "bioengineering",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Carrageenan, a sulfated polysaccharide similar in structure to glycosaminoglycans, is a promising material for bone tissue engineering (BTE).",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Carrageenan, a sulfated polysaccharide similar in structure to glycosaminoglycans, is a promising material for bone tissue engineering (BTE).",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Carrageenan, a sulfated polysaccharide similar in structure to glycosaminoglycans, is a promising material for bone tissue engineering (BTE). However, its tendency to trigger inflammation through TLR4 activation limits its therapeutic translation. This work reports the covalent derivatization of the pendant hydroxyl moieties of kappa carrageenan ({kappa}C) to synthesize two distinct derivatives: carboxymethyl-{kappa}C (C-{kappa}C) and methacryloyl-{kappa}C (M-{kappa}C). These chemical substitutions were designed to induce a conformational reorganization of the polysaccharide backbone to reduce TLR4 recognition and foster a regenerative immune response. Both C-{kappa}C and M-{kappa}C, acting independent of exogenous immunomodulatory factors, attenuated TLR4-associated inflammatory responses and promoted anti-inflammatory, pro-repair macrophage phenotypes (CD206+/Ly6Clow), while enhancing osteogenic signaling. Notably, C-{kappa}C achieved a favorable balance between immunomodulation and bone regeneration. TLR4 inhibition studies further supported the mechanistic role of TLR4-associated inflammatory signaling modulation in promoting an alternative macrophage phenotype. In-vivo, C-{kappa}C triggered a transient immune response resembling native tissue regeneration that facilitated robust osseointegration and active tissue remodeling. In contrast, M-{kappa}C promoted fibrous encapsulation and achieved only partial, non-uniform integration. These findings demonstrate that targeted immunomodulation, rather than broad immunosuppression, supports functional regeneration. These functionalized {kappa}C derivatives offer a scalable, material-intrinsic, and exogenous-factor-independent immunoinstructive platform for bioprinting of BTE scaffolds.",
    "source": "biorxiv"
@@ -1668,65 +1719,6 @@
     "why": "Losing material during sample transfer is a real limit when tissue regions are very small, so a workflow that avoids extra transfer steps is practically useful. The text reports that the approach was used on two intestinal experiments and recovered opposing gradients in epithelial proteins, but it is a methods paper and its broader significance for research or medicine is not established by the text."
    },
    "abstract": "The rapid growth in instrumental sensitivity has enabled deep proteomic profiling of small tissue regions, increasing the availability and interest in spatial proteomics. However, sample preparation remains a practical bottleneck, as any additional clean-up and transfer steps increase losses of already limited material. Here, we developed a onepot workflow in which laser-microdissected tissue is collected, de-crosslinked, and digested in the same well, followed by direct injection for liquid chromatography-mass spectrometry. We first evaluated the de-crosslinking and digestion across different tissue inputs. Heating at 95 {degrees}C for 15 minutes provided a practical balance between proteome coverage and processing time, reducing the heating period by 75% relative to a 60-minute incubation. Using this condition, we quantified a mean of 2,751, 3,237, 3,786, and 5,046 protein groups from 1,000, 2,000, 5,000, and 10,000 m2 regions, respectively, without match-between-runs. We next evaluated 1,536-well plates for higher-throughput tissue collection and sample preparation. Following transfer for LC-MS analysis, the strongest proteomic signals generally coincided with the intended collection wells, indicating that tissue collection in this format is feasible. In parallel, we developed ShapeX, a QuPath extension that links tissue annotation to laser microdissection and plate-based sample preparation through customizable plate layouts, annotation tessellation, and coordinated export of sampling and dispensing files. We used ShapeX to map proteomic measurements back to the original tissue regions in two intestinal experiments. Spatial reconstruction recovered opposing gradients in proteins associated with epithelial differentiation and replication and distinguished the sampled glandular epithelium from adjacent stroma. Together, the one-pot preparation and ShapeX provide a practical workflow for image-guided spatial proteomics, from tissue annotation and sample collection to spatial mapping of protein abundance.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.27.768368",
-   "title": "Advancing bronchial tissue engineering: 3D Bioprinting of a Human Bronchial Model Integrating Stromal and Airway Epithelial Compartments",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.768368v1",
-   "authors": [
-    "carre, a.",
-    "houmera, n.",
-    "Essayan, L.",
-    "Delorme, N.",
-    "Thomann, C.",
-    "Alexandra, E.",
-    "Gabin, T.",
-    "Maurat, E.",
-    "Dupin, I.",
-    "Moreau, K.",
-    "Archer, F.",
-    "petiot, e."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.27.768368 v1",
-   "primary_category": "bioengineering",
-   "date": "2026-11-29",
-   "summary": {
-    "ai": true,
-    "background": "- Bronchi are the large airways of the lungs, lined by epithelial cells that make mucus and have hair-like cilia.\n- Stroma is the supporting tissue beneath the lining, here made of lung fibroblasts and endothelial (blood-vessel) cells.\n- 3D bioprinting builds tissue layer by layer by extruding cell-laden gel, similar to a precision 3D printer.\n- Air-liquid interface culture exposes the top of the cells to air, which encourages them to form a realistic lining.\n- Calu-3 is a standard lab cell line; primary human airway epithelial cells come directly from donor tissue and are more representative but harder to obtain.\n- Extracellular matrix (ECM) is the protein scaffolding that surrounds cells in tissue.",
-    "difficulty": "research-level",
-    "one_liner": "The paper reports a 3D-bioprinted human bronchial (airway) tissue model in which a printed stromal layer of lung fibroblasts and endothelial cells supports airway epithelial cells from either a cell line (Calu-3) or primary human airway cells, which mature into a pseudostratified epithelium at the air-liquid interface.",
-    "plain": "Researchers wanted a more realistic lab model of the human airway, the tube-shaped passage that carries air into the lungs, because flat cell cultures and animal tests often miss how the tissue really works. They used a 3D printer to lay down a supporting layer of connective-tissue cells in a custom gel, then grew airway lining cells on top. The printed model kept cells alive, produced mucus, and contained several of the cell types found in native airway lining.",
-    "why": "Better airway models could reduce reliance on animal testing and help study respiratory disease and how inhaled substances act on the airway. The text does not show how the model performs against established alternatives or in actual disease studies, so its practical value remains to be tested."
-   },
-   "abstract": "Advancing in vitro bronchial models is essential to overcome the limitations of traditional 2D cultures and animal testing in respiratory research. Most existing systems fail to replicate the complex architecture and stromal-epithelial interactions of native bronchial tissue. In this study, we present an innovative approach employing 3D bioprinting to fabricate a functional human bronchial model that integrates both epithelial and stromal components. Using micro-extrusion 3D bioprinting, we engineered a stromal compartment composed of normal human lung fibroblasts (NHLFs) and human umbilical vein endothelial cells (HUVECs) within a custom-designed hydrogel. Pre- and post-printing analysis confirmed high cell viability. Extracellular matrix (ECM) synthesis was significantly enhanced by evaluating and selecting a combination of encapsulated cell density, 3D bioprinted construct thickness, and medium change frequency. Following epithelial seeding with either Calu-3 cell line or primary human airway epithelial cells (hAECs), we demonstrated that the 3D bioprinted stromal compartment supported epithelial attachment, expansion, and maturation into pseudostratified epithelium at the air-liquid interface. Calu-3 3D model functionality was confirmed by a robust mucus secretion while the hAEC 3D model recapitulated key cell types of the native bronchial epithelium, including basal cells, ciliated cells, club cells, and goblet cells, and associated functions (mucus secretion). Qualitative and quantitative methods were used to characterize the composition of epithelial differentiated population on the hAEC 3D and to compare it to the cell population of the native tissue, highlighting its physiological relevance. This work highlights 3D bioprinting as a powerful technology for generating biomimetic bronchial tissues. The resulting model offers a physiologically relevant and ethically sustainable platform for studying respiratory biology, disease mechanisms, and therapeutic approaches responses, with potential applications in personalized medicine and environmental toxicology.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.24.768944",
-   "title": "Natural and synthetic polyamines as organic counterions for multi-crossover DNA nanostructures",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768944v1",
-   "authors": [
-    "Madhanagopal, B. R.",
-    "Gallagher, G.",
-    "Kabbara, N.",
-    "Morya, V.",
-    "Zheng, M.",
-    "Halvorsen, K.",
-    "Chandrasekaran, A. R."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.24.768944 v1",
-   "primary_category": "synthetic biology",
-   "date": "2026-11-29",
-   "summary": {
-    "ai": true,
-    "background": "- DNA nanostructures: shapes folded or assembled from short single strands of DNA that pair up at designed positions.\n- Counterions: charged particles (here positive) that cancel out the negative charge of the DNA backbone so strands can stick together.\n- Polyamines: small organic molecules carrying several positive charges; some occur naturally in cells, others are synthetic.\n- Crossovers: points where two DNA helices are linked within a structure; antiparallel and parallel crossovers differ in how the strands run relative to each other.\n- DX tile: a flat building block built from two linked DNA double helices, which can join into larger lattices.\n- Assembly yield and thermal stability: the fraction of correctly formed structures, and how much heat they withstand before coming apart.",
-    "difficulty": "research-level",
-    "one_liner": "The paper tests three natural and two synthetic polyamines as positive counterions for assembling three DNA nanostructures that differ in crossover number and topology, and shows hierarchical assembly of DX tiles into 2D lattices.",
-    "plain": "DNA nanostructures are small, programmed shapes built from strands of DNA, and their strands only hold together if positive charges neutralize the repulsion between them. Usually magnesium ions do this job, but the authors asked whether polyamines, organic molecules with several positive charges, could work instead. They built three DNA shapes of the same size with different link patterns and found that all assembled, with yields depending on the polyamine type, its concentration, and the shape.",
-    "why": "Magnesium is not a good fit inside living cells, and polyamines occur naturally in cells, so they could support building DNA structures in a biological setting. The text reports only slightly lower thermal stability than magnesium-assembled versions, and it does not test cells, so the link to intracellular use remains a possibility the authors suggest rather than a demonstrated result."
-   },
-   "abstract": "Assembly of DNA nanostructures requires positive counterions to shield the negative charge repulsion between the strands in the assembly. While several counterions have been explored for DNA nanostructure assembly, polyamines are particularly attractive candidates because they could support intracellular assembly of DNA nanostructures. However, a systematic analysis of natural and synthetic polyamines for DNA nanostructure assembly is currently lacking. In this study, we demonstrate the assembly of three model DNA nanostructures of the same size but with different number and topology of crossovers using three naturally occurring and two synthetic polyamines. The model DNA nanostructures are a double crossover motif with two antiparallel crossovers (DX-A), a double crossover motif with two parallel crossovers (DX-P), and a paranemic crossover with six parallel crossovers (PX). We successfully assembled all nanostructures, and relative assembly yields depended on the concentration and the type of polyamine and the type of DNA nanostructure. The structures exhibited comparable conformations but displayed slightly lower thermal stabilities compared to their Mg2+ assembled counterparts. We also demonstrate hierarchical assembly of DX tiles into periodic 2D lattices using the polyamines. Our results shed light on how polyamines differentially impact DNA nanostructures with distinct topological features and different crossover densities. Polyamines can serve as organic biocompatible counterions for the assembly of simple DNA motifs as well as larger arrays with implications for intracellular assembly and biological applications of DNA nanostructures.",
    "source": "biorxiv"
   }
  ]

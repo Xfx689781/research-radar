@@ -1,7 +1,55 @@
 {
  "slug": "optimization-control",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.46567",
+   "title": "Method for Solving Singular Optimal Control Problems via Costate Augmentation and Direct Collocation",
+   "url": "https://arxiv.org/abs/2612.46567",
+   "authors": [
+    "Arin M. Crow",
+    "Anil V. Rao"
+   ],
+   "label": "arXiv:2612.46567v1",
+   "primary_category": "math.OC",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "A direct collocation method is presented for solving singular optimal control problems in which the singular control and/or singular arc entrance conditions depend upon the costate.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A direct collocation method is presented for solving singular optimal control problems in which the singular control and/or singular arc entrance conditions depend upon the costate. The method employs a multiple-phase formulation in which the singular arc entrance conditions are enforced explicitly and the appropriate higher-order derivative of the switching function is enforced as a path constraint. The singular control is retained as an optimization variable, and the costate dynamics are augmented to the state dynamics only in singular phases where the singular control and/or singular arc entrance conditions depend upon the costate. The method does not require either algebraic simplification of the singular arc conditions or solution of the Hamiltonian dynamics over the entire problem horizon. Conditions are established under which the costate-augmented formulation preserves global optimality of the original optimal control problem. The resulting multiple-phase optimal control problem is discretized using integral Legendre-Gauss-Lobatto (LGL-I) collocation. The method is demonstrated on three benchmark problems and is compared against three alternative numerical methods for solving singular optimal control problems. In addition, the costate obtained via costate augmentation is compared with the costate approximation obtained via transformation of the Lagrange multipliers associated with the state collocation constraints. The numerical results demonstrate that the method accurately approximates the singular control and the locations of control discontinuities without requiring regularization.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46729",
+   "title": "GHOST: Gene-regulation and Homeostasis in Optimal Single-cell Transport",
+   "url": "https://arxiv.org/abs/2612.46729",
+   "authors": [
+    "Heather A. Harrington",
+    "Asgar Jamneshan",
+    "Leyi Jiang",
+    "Martin Keller-Ressel",
+    "Kelly Maggs",
+    "Maximilian Wiesmann"
+   ],
+   "label": "arXiv:2612.46729v1",
+   "primary_category": "math.OC",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "We infer evolutionary dynamics for cell populations in homeostasis from single time-snapshot data modeled as transport plans of Markov processes.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We infer evolutionary dynamics for cell populations in homeostasis from single time-snapshot data modeled as transport plans of Markov processes. Additional biological input is provided by a gene regulatory network. Consistency with its regulatory relations constrains the dynamics of the inferred transport plan. Combined with the principle of least effort this is encoded in a discrete optimal transport problem with equal marginals. No assumption on a pre-specified SDE model is being made: the underlying process is Markovian with transitions determined by the transport plan. On a simulated Waddington landscape, we use a Hodge decomposition to distinguish cyclic motion from branching towards two terminal cell fates. In human dermal fibroblasts, GHOST recovers the known direction of cell-cycle progression in the first two principal components, using only the signs of RNA splicing and decay as regulatory input.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.42595",
    "title": "Building Simulation-Free Solvers for Optimal Transport Based Single-Cell Dynamics: A Tutorial Review",
@@ -15,12 +63,12 @@
    "primary_category": "math.OC",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Time-resolved single-cell assays provide unpaired snapshots of cell populations, leaving the dynamics between observations underdetermined.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Time-resolved single-cell assays provide unpaired snapshots of cell populations, leaving the dynamics between observations underdetermined.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Time-resolved single-cell assays provide unpaired snapshots of cell populations, leaving the dynamics between observations underdetermined. Optimal transport based models are widely used for modeling these dynamics. This tutorial review examines how flow matching can be used to build simulation-free solvers for optimal transport, Schr\\\"odinger bridges, unbalanced transport, and branching models. We organize these solvers around two design choices. An endpoint coupling or semi-coupling specifies how mass is associated across observations. A conditional path describes how mass moves, diffuses, or changes along each paired trajectory. Marginalization relates these conditional dynamics to population-level velocity, score, and growth rate, allowing us to learn these fields by direct regression. We show how optimal transport couplings paired with displacement interpolation recover dynamic optimal transport, and how entropic couplings paired with Brownian bridges recover Schr\\\"odinger bridge dynamics. For unbalanced transport, we trace the progression from endpoint mass relaxation and prescribed velocity and growth paths to Wasserstein-Fisher-Rao matching, more general dynamic formulations, and stochastic branching approximations. We also discuss extensions to multiple marginals, latent representations, contextual couplings, and population-dependent dynamics. Throughout, we emphasize that recovering the intended variational solution requires the endpoint coupling and conditional paths to be jointly compatible with the transport problem.",
    "source": "arxiv"
@@ -37,12 +85,12 @@
    "primary_category": "math.OC",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "This paper establishes the dynamic programming principle for stochastic control systems driven by Brownian motion and a Poisson random measure, with progressively measurable controls.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "This paper establishes the dynamic programming principle for stochastic control systems driven by Brownian motion and a Poisson random measure, with progressively measurable controls.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "This paper establishes the dynamic programming principle for stochastic control systems driven by Brownian motion and a Poisson random measure, with progressively measurable controls. We characterize the admissible control space through two mutually singular measures associated with its continuous and jump components and establish a density result in the corresponding control metric. This allows us to prove that the value function is deterministic and to establish the dynamic programming principle. We then derive the associated Hamilton-Jacobi-Bellman equation, which involves separate optimizations for the local and nonlocal terms, with the supremum in the latter taken inside the L\\'evy integral. Under suitable assumptions, the value function is characterized as the unique viscosity solution in a prescribed growth class. The uniqueness proof combines the nonlocal Jensen-Ishii lemma with estimates uniform in the control variable. These results describe how allowing controls to use information revealed at jump times changes the dynamic programming equation.",
    "source": "arxiv"

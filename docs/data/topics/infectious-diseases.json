@@ -1,7 +1,58 @@
 {
  "slug": "infectious-diseases",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.29.26370978",
+   "title": "Effectiveness of the adjuvanted RSVPreF3 vaccine in preventing RSV-associated hospitalizations among adults age 60 years or older during two consecutive seasons, United States 2023-2025",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26370978v1",
+   "authors": [
+    "Grijalva, C. G.",
+    "Zhu, Y.",
+    "Self, W. H."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.29.26370978 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Background A single dose of a respiratory syncytial virus (RSV) vaccine is recommended for adults age 60 years or older in the United States.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background A single dose of a respiratory syncytial virus (RSV) vaccine is recommended for adults age 60 years or older in the United States. Clarifying the duration of protection derived from initial RSV vaccination is necessary to inform potential revaccination programs. We assessed the adjuvanted RSVPreF3 vaccine effectiveness (VE) against RSV-associated hospitalization among adults aged 60 years or older during two consecutive seasons, considering relevant high-risk subgroups and effectiveness over time. Methods Retrospective test-negative study using data collected through prospective multicenter hospital-based surveillance of adult hospitalizations in the United States (2023-2025). History of adjuvanted RSVPreF3 vaccination was compared between patients hospitalized with acute respiratory illness who tested positive for RSV (cases) and those who tested negative (controls). VE (%) was calculated as (1- adjusted odds ratio)*100 using multivariable logistic regression models accounting for relevant covariates. VE assessed protection over one season, over two consecutive seasons and during a second season after vaccination. Results There were 777 RSV cases and 5561 controls in the assessment of VE over one season. Adjuvanted RSVPreF3 VE against RSV-associated hospitalization during a single season was 79.5% (95% CI 55.6, 90.5). VE over two seasons was 63.3% (43.0, 76.4) and VE during a second season after vaccination was 50.4% (23.2, 68.0). VE estimates for subgroups, including by age group and comorbidities, were generally consistent with their VE estimates, but some subgroup estimates had limited precision. Conclusion The adjuvanted RSVPreF3 vaccine prevented RSV-associated hospitalizations among adults age 60 years or older over one season, two consecutive seasons and during a second season after vaccination.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.29.26370647",
+   "title": "SARS-CoV-2 Intrahost Variation Reveals Complex Evolutionary Dynamics",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26370647v1",
+   "authors": [
+    "Adhikari, T. M.",
+    "Leclaire, Z.",
+    "El-Haddad, K.",
+    "Tu, Z. J.",
+    "Cheng, Y.-W.",
+    "Rubin, B. P.",
+    "Esper, F. P.",
+    "Li, J."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.29.26370647 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "The extensive and high-resolution genomic data collected for SARS-CoV-2 throughout the pandemic present an unprecedented opportunity to study viral evolution, enabling researchers to investigate key questions related to viral mutations such as variant distribution, within-host diversity, substitutio…",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The extensive and high-resolution genomic data collected for SARS-CoV-2 throughout the pandemic present an unprecedented opportunity to study viral evolution, enabling researchers to investigate key questions related to viral mutations such as variant distribution, within-host diversity, substitution rate, and natural selection. In this study, by leveraging two high quality datasets, we conducted a comprehensive investigation on various patterns and properties of intrahost single nucleotide variants (iSNVs). We observed uneven distributions of iSNVs and variant sites across different genes and different codon positions. Mutational spectrum analysis indicated that both positive selection and purifying selection might occur simultaneously, but act on different types of mutations. Patients with prolonged infection had enriched iSNVs with low variant allele frequencies, which led to increased genetic diversity. Our data also showed that the virus underwent elevated intrahost substitutions, followed by strong purifying selection. The insights gained from our study can be instrumental in comprehending mutational dynamics in studying future emerging pathogens.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.28.26371599",
    "title": "Platform Adaptive Randomised Trial for NEw and Repurposed Filovirus treatmentS (PARTNERS): protocol for a multi-country, multi-outbreak, adaptive platform randomised controlled trial",
@@ -33,12 +84,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Introduction Filovirus diseases, including Ebola and Marburg virus diseases, cause severe and often fatal disease.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Introduction Filovirus diseases, including Ebola and Marburg virus diseases, cause severe and often fatal disease.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Introduction Filovirus diseases, including Ebola and Marburg virus diseases, cause severe and often fatal disease. Licensed treatments exist only for Ebola virus disease, while reliable evidence for treatment of other filoviruses, including Bundibugyo virus disease, is lacking. The unpredictable timing, size and location of outbreaks complicate the conduct of clinical trials. PARTNERS (Platform Adaptive Randomised Trial for NEw and Repurposed Filovirus treatmentS) is designed to generate reliable evidence on treatments across outbreaks, viruses, and countries. Methods and analysis PARTNERS will be a multi-country, multi-outbreak, open-label, adaptive platform randomised controlled trial (RCT). A pre-approved core protocol details the overarching methods and is supplemented by virus-specific annexes, which define candidate treatments for each virus strain, and country-specific annexes, which specify local procedures and regulatory requirements. Patients of any age, including pregnant women and neonates, admitted to a treatment unit with laboratory-confirmed filovirus disease will be eligible. Using a factorial design, participants undergo independent 1:1 randomisation within eligible and available treatment domains to receive or not receive an investigational treatment in addition to usual care. The primary outcome will be all-cause mortality at 28 days after randomisation, analysed by intention-to-treat. The secondary outcome will be time to viral clearance. The trial will integrate streamlined study procedures and risk-proportionate safety reporting and monitoring. Treatment comparisons may continue across multiple small outbreaks to prevent unblinding of underpowered results. Ethics and dissemination The WHO Ethics Review Committee and relevant national ethics committees and regulatory authorities have approved the trial protocols. Findings are intended to inform national and international treatment guidelines and regulatory decisions and will be disseminated through peer-reviewed publications and engagement with affected communities.",
    "source": "medrxiv"
@@ -74,12 +125,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Repeated mRNA vaccination against severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) reshapes the magnitude, subclass composition, and functionality of the spike-specific antibody response, but how these immune responses evolve over the years and differ according to baseline infection stat…",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Repeated mRNA vaccination against severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) reshapes the magnitude, subclass composition, and functionality of the spike-specific antibody response, but how these immune responses evolve over the years and differ according to baseline infection stat…",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Repeated mRNA vaccination against severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) reshapes the magnitude, subclass composition, and functionality of the spike-specific antibody response, but how these immune responses evolve over the years and differ according to baseline infection status remains incompletely defined. We analyzed 932 sera from 30 adults (15 infection-naive and 15 infected before vaccination) and 891 saliva from 60 adults (30 infection-naive and 30 infected before vaccination) collected in the longitudinal observational PARIS (Protection Associated with Rapid Immunity to SARS-CoV-2) cohort over three and a half years. We measured twenty serological parameters including spike- and receptor-binding domain (RBD)-binding IgG subclasses, live-virus neutralization, SARS-CoV-1 pseudotype cross-neutralization, antibody-dependent cellular cytotoxicity (ADCC), mucosal IgA, and anti-polyethylene glycol (PEG) antibodies, and modeled their durability with a mixed-effects model anchored to the post-dose 3 peak. Spike-specific IgG4 antibodies were already detectable after the two-dose primary series in infection-naive individuals and were further amplified by each subsequent dose. Whether the IgG4 class switch has functional consequences remains unresolved. Spike binding IgG3 antibodies decayed fastest of any subclass. Pre-vaccination infection was associated with slower decay and higher peak neutralization, SARS-CoV-1 cross-neutralization, and ADCC antibody responses. Anti-PEG antibodies were induced specifically by the mRNA-1273 vaccine but generally were not further boosted by infection or additional immunizations. Saliva spike-binding IgG tracked with the serum IgG response at substantially lower magnitude in both groups, whereas saliva secretory IgA was induced inconsistently by intramuscular vaccination and was most apparent after breakthrough infection. These findings define the divergent multi-year trajectories of SARS-CoV-2 vaccine-driven versus hybrid humoral immunity in a cohort of adults followed continuously since the beginning of the pandemic.",
    "source": "medrxiv"

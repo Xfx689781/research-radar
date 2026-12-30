@@ -1,7 +1,50 @@
 {
  "slug": "information-theory",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.45820",
+   "title": "Distcert: certified bounds on the distance of quantum CSS codes",
+   "url": "https://arxiv.org/abs/2612.45820",
+   "authors": [
+    "Dongheng Qian",
+    "Tianyi Li"
+   ],
+   "label": "arXiv:2612.45820v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "The distance of a quantum error-correcting code determines how many errors it is guaranteed to correct, but computing it is NP-hard.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The distance of a quantum error-correcting code determines how many errors it is guaranteed to correct, but computing it is NP-hard. For many large quantum low-density parity-check codes, the reported distance is therefore either an upper bound found by a heuristic search or the result of an exhaustive search that can be confirmed only by trusting or rerunning the program. We present Distcert, a fast tool that computes certified upper and lower bounds on the distance of Calderbank-Shor-Steane codes and determines the distance exactly when the two bounds meet. Each upper bound comes with an explicit logical operator. Each lower bound comes with a certificate, a record of the branch-and-bound proof carried out by the lower-bound search, which a separate checker verifies step by step from the check matrices alone. On 169 codes with up to 5278 qubits, most of them from published benchmarks, Distcert finds logical operators of the lightest known weight faster than existing searches, by a factor that grows with the distance from about 1.5 to more than 60. Its certified lower bounds are higher on average than those of existing exact solvers at every time we examine, and it proves more distances than any of these solvers. Distcert thus backs every bound it reports with independently checkable evidence while running considerably faster than existing tools.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46661",
+   "title": "Error Exponents for Classical-Quantum Channels via the Cost-Constrained Petz-Augustin Capacity",
+   "url": "https://arxiv.org/abs/2612.46661",
+   "authors": [
+    "Gonzalo Vazquez-Vilar"
+   ],
+   "label": "arXiv:2612.46661v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "We derive both random-coding and sphere-packing bounds for memoryless classical-quantum channels under average and maximal input cost constraints.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We derive both random-coding and sphere-packing bounds for memoryless classical-quantum channels under average and maximal input cost constraints. The optimality conditions for the cost-constrained Petz-Augustin capacity identify the exponential tilt used in random coding and bound the divergence of each codeword from an auxiliary state in the converse. For a range of rates below capacity, the two bounds coincide, establishing the exact reliability function under both cost constraints and show that relaxing a maximal to an average cost constraint yields no improvement in the error exponent.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.42186",
    "title": "On the classification of rigid LCD codes",
@@ -14,12 +57,12 @@
    "primary_category": "cs.IT",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "A linear complementary dual (LCD) code is rigid if every monomially equivalent code is also LCD.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "A linear complementary dual (LCD) code is rigid if every monomially equivalent code is also LCD.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "A linear complementary dual (LCD) code is rigid if every monomially equivalent code is also LCD. We classify rigid Hermitian LCD codes over $\\mathbb{F}_{q^2}$ for all prime powers $q$. For $q=2$, every Hermitian LCD code is rigid. For $q>2$, the rigid Hermitian LCD codes are precisely the coordinate subspaces. We use orthogonal projection matrices to classify rigid Hermitian LCD codes and to show how to rescale any non-coordinate Hermitian LCD code to an equivalent code with one-dimensional hull. We give bounds on the maximum attainable Hermitian hull dimension and on the minimum number of coordinates that must be rescaled to attain a prescribed hull dimension. We obtain analogous results in the Euclidean case for even $q\\ge4$, extending earlier results of Chen and of Bhowmick, Dalai and Mesnager. As an application, we obtain new qutrit entanglement-assisted quantum error-correcting codes that improve on the corresponding entries in Grassl's table.",
    "source": "arxiv"
@@ -35,12 +78,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "We present a new data compression paradigm, where an autonomous coding agent synthesizes a self-contained decompressor program directly from the input file.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We present a new data compression paradigm, where an autonomous coding agent synthesizes a self-contained decompressor program directly from the input file.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We present a new data compression paradigm, where an autonomous coding agent synthesizes a self-contained decompressor program directly from the input file. Across 50 files including the complete Canterbury and Silesia corpora, real-world science, systems, and media, and new late-2026 files, our method beats a strong oracle that selects the best of 18 general-purpose and domain-specific state-of-the-art compressors per file (including paq8px, cmix, lzma, zstd, nncp, cjxl, and JARVIS3) under fixed resource limits on 42 / 49 real files (42 / 45 on files >= 25 KB), reducing aggregate compressed size by 23.7% (corpus: 253.9 MB, oracle: 39.0 MB, ours: 29.7 MB), mean per-file compression rate by 22.0% (1.99 bpb to 1.55 bpb), and decoding 5.1x faster overall than the oracle. On the complete 212 MB official Silesia Corpus, our system wins 11 / 12 files and compresses the corpus under 1 bit per byte (0.826 bpb) to 21.89 MB, compared to 27.94 MB (1.055 bpb) for the oracle (-21.6%, 4.7x faster overall decode) and 27.33 MB (1.032 bpb) for the best published unbounded open-source per-file results (19.9% smaller). Gains hold on 14 unseen late-2026 files (12 / 14 wins, -35.0% aggregate, 5.0x faster overall decode). These results show that autonomous coding agents open a new path toward Kolmogorov-inspired compression on real-world data.",
    "source": "arxiv"

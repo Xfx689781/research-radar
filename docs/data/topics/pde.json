@@ -1,7 +1,50 @@
 {
  "slug": "pde",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.47107",
+   "title": "Anisotropic planetary fluids",
+   "url": "https://arxiv.org/abs/2612.47107",
+   "authors": [
+    "Ian Tice"
+   ],
+   "label": "arXiv:2612.47107v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "We develop mathematical models of planetary fluids based on rational continuum mechanics.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We develop mathematical models of planetary fluids based on rational continuum mechanics. To incorporate the direction-dependent viscosity effects observed in shallow geophysical flows without relying on ad hoc modifications to the Navier-Stokes system, we model the fluid as a material continuum with an effective local symmetry group given by $O_n(3) = \\{R \\in O(3) \\mid Rn = n \\}$, the stabilizer of the planetary surface normal $n$. We derive thermodynamically consistent anisotropic viscous stress tensors and heat fluxes for both incompressible and compressible fluids, and we identify novel viscosity mechanisms not present in the ad hoc modifications. We then use the resulting anisotropic fluid models to formulate free boundary problems with shallow layers of fluid lying above a rigid rotating planetary body, with shallowness measured by a dimensionless parameter $\\varepsilon >0$. To evaluate formal asymptotic limits as $\\varepsilon\\to 0$, we pull the free boundary problems back to a fixed vector bundle over an $\\varepsilon$-independent domain. The limits split into three distinct regimes. Regimes (I) and (II) yield geometric PDE systems governed by covariant differential operators over the curved planetary surface: (I) an $O(1)$ gravity limit produces a system in which the free surface does not contribute a hydrostatic bulk force, while (II) an $O(\\varepsilon^{-1})$ gravity limit over a gravitational equipotential restores this bulk contribution. Regime (III) executes a localized expanding-geometry limit over an effective geopotential surface, collapsing the geometric operators to recover a generalized Euclidean primitive system with an $f$-plane Coriolis approximation. Across all three limits, the free boundary formulation avoids the depth-integrated horizontal constraints and nonlocal Lagrange multipliers inherent to rigid lid models.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46427",
+   "title": "Reaction-diffusion equations with a Stefan boundary condition: Sharp spreading asymptotics and eventual strict convexity",
+   "url": "https://arxiv.org/abs/2612.46427",
+   "authors": [
+    "Xing Liang",
+    "Ziqi Zhen"
+   ],
+   "label": "arXiv:2612.46427v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "We study sharp spreading asymptotics and eventual strict convexity for nonlinear Stefan problems in dimensions $N\\geq 2$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study sharp spreading asymptotics and eventual strict convexity for nonlinear Stefan problems in dimensions $N\\geq 2$. We show that spreading induces eventual strict convexity of the free boundary, even when the initial domain is nonconvex or disconnected. Remarkably, this geometric phenomenon is independent of the specific form of the nonlinearity within the monostable, bistable and combustion classes considered here. More precisely, we establish sharp spreading asymptotics for the free boundary, which is eventually a radial graph with radius $R(t,\\omega)=c_*t-(N-1)\\gamma_*\\log t+s_\\infty(\\omega)+o(1)$ uniformly in direction, where $c_*$ is the spreading speed and $s_\\infty$ is a Lipschitz continuous phase on $\\mathbb{S}^{N-1}$. We also obtain a uniform semi-wave approximation throughout the expanding region. Moreover, we prove that for every $\\lambda_+\\in(0,1)$, there exists $T>0$ such that, for all $t\\geq T$, the free boundary and all level sets $\\{u(t,\\cdot)=\\lambda\\}$ with $0<\\lambda\\leq\\lambda_+$ are strictly convex. Their principal curvatures are uniformly asymptotic to $(c_*t)^{-1}$ as $t\\to\\infty$. Under an additional regularity assumption on the reaction term near the stable state, we establish eventual quasiconcavity and simultaneous strict convexity of all nonmaximal positive level sets. We further relate eventual log-concavity to the shape of the Stefan semi-wave.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.44927",
    "title": "Two-phase Bernoulli free boundary problems in Hilbert space",
@@ -14,12 +57,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "We initiate the study of two-phase Bernoulli free boundary problems in infinite-dimensional Hilbert spaces.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We initiate the study of two-phase Bernoulli free boundary problems in infinite-dimensional Hilbert spaces.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We initiate the study of two-phase Bernoulli free boundary problems in infinite-dimensional Hilbert spaces. Our main result is an interior Lipschitz estimate for sign-changing solutions of a singularly perturbed elliptic equation, uniform as the thickness of the reaction layer tends to zero. Already for the Laplacian in $\\mathbb{R}^n$, our approach yields a direct proof of the two-phase Lipschitz estimate without recourse to a monotonicity formula. The first departures from the classical finite-dimensional theory emerge in the Dirichlet problem itself. We characterize the diffusions for which this problem on a fixed ball is uniquely solvable for every Lipschitz profile and every bounded uniformly continuous boundary datum. The geometry of the free boundary is subtler still. By prescribing the interface and the incoming slope, we construct a solution whose Lipschitz free boundary contains no $C^1$ patch, despite unique two-plane blow-ups on compact sets at every free boundary point. In a second example, the interface is asymptotically flat almost everywhere with respect to Gaussian perimeter, yet nowhere admits a tangent hyperplane in the Hilbert norm.",
    "source": "arxiv"
@@ -36,12 +79,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "In the recent papers DOI:10.1137/25M1811227, arXiv:2609.24009, the authors study the combined vanishing discount and viscosity limit of a Hamilton-Jacobi equation.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In the recent papers DOI:10.1137/25M1811227, arXiv:2609.24009, the authors study the combined vanishing discount and viscosity limit of a Hamilton-Jacobi equation.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In the recent papers DOI:10.1137/25M1811227, arXiv:2609.24009, the authors study the combined vanishing discount and viscosity limit of a Hamilton-Jacobi equation. Paper DOI:10.1137/25M1811227 study the case when the viscosity vanishes faster than the discount, obtaining a very general result. For mechanical Hamiltonians, paper arXiv:2609.24009 study the cases when the discount vanishes as fast or faster than the viscosity. In this paper we generalize the results of arXiv:2609.24009 to Lagrangian that have as Aubry set a finite collection of hyperbolic periodic orbits of the Euler-Lagrange flow.",
    "source": "arxiv"

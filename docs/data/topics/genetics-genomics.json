@@ -1,7 +1,60 @@
 {
  "slug": "genetics-genomics",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.24.776585",
+   "title": "DNA methylation changes in peripheral blood after kidney transplantation: associations with induction regimen and recipient age",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776585v1",
+   "authors": [
+    "Wang, T.",
+    "Wang, J.",
+    "Wang, T.",
+    "Li, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.24.776585 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Background: Kidney transplant recipients face increased risks of long-term complications; this study explored post-transplant DNA methylation changes from an epigenetic perspective.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background: Kidney transplant recipients face increased risks of long-term complications; this study explored post-transplant DNA methylation changes from an epigenetic perspective. Methods: Inspired by three generations of epigenetic clocks, three heuristic indices were constructed: GMVI (genome-wide methylation variability), TMCI (transplantation-associated methylation change), and PEDI (paired epigenetic dynamical instability). Kidney transplant, lung transplant, transcriptomic, and complement stimulation cohorts were analyzed. Cell composition-adjusted analyses included differential methylation, DMR, WGCNA, chromatin state, TFBS enrichment, DMR-RNA-seq cross-validation, and SIMULECT response modeling. Results: Post-transplant TMCI increased significantly (delta = 13.75, p = 3.95*10^-8), and the association remained robust after adjustment (r = 0.89). GMVI was stable; the mean PEDI was 0.0139 (73% positive). All 141 DMPs became non-significant after adjustment. SIMULECT was associated with a smaller increase in TMCI (beta = -16.66, p < 0.001), whereas older age was associated with a larger increase (beta = 0.25, p = 0.04). Multi-omics analysis revealed TNF/NF-kappa B enrichment, which was consistent in the lung transplant cohort (n = 7). WGCNA showed that SIMULECT-associated turquoise and blue modules were enriched for telomere maintenance and signal transduction, while the ATG-associated brown module was enriched for metabolism and immune regulation. SLC4A1 formed a high-confidence methylation-expression pair (rho = -0.82, p = 0.04). A SIMULECT response model based on delta TMCI, age, and donor CMV achieved an AUC of 0.96. Conclusions: SIMULECT and ATG may associate with distinct epigenetic remodeling patterns. TMCI could be an exploratory index for post-transplant epigenetic alterations, though its clinical value requires validation.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.28.777168",
+   "title": "Multiscale chromatin remodeling and structural protein redistribution during viral infection reshape genome structure-function relationships",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777168v1",
+   "authors": [
+    "Roth, C. J. N.",
+    "Small, E. M.",
+    "Venu, V.",
+    "Adikari, S. H.",
+    "Banerjee, S.",
+    "Bujack, R. B.",
+    "Bacot, S.",
+    "Starkenburg, S. R.",
+    "Steadman, C. R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.28.777168 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Viral infection induces extensive transcriptional reprogramming of host cells, yet the accompanying changes in three-dimensional genome organization and their relationships to gene regulation remain poorly understood.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Viral infection induces extensive transcriptional reprogramming of host cells, yet the accompanying changes in three-dimensional genome organization and their relationships to gene regulation remain poorly understood. Here, we integrate Hi-C, CUT&Tag profiling of CTCF, RAD21, and LMNB1, RNA-seq, and 3D genome modeling to delineate host genome structure-function relationships during human coronavirus 229E infection. We observe progressive, multiscale chromatin reorganization particularly during late-stage infection. Chromatin contacts shift from shorter (10 kb-1 Mb) toward longer genomic distances (>25 Mb), accompanied by increased inter-chromosomal interactions (8.2% to 27.6%) and extensive A/B compartment switching. Although ~1% of chromatin loops are significantly remodeled, these loops preferentially associate with persistent differential gene expression. Structural proteins undergo widespread redistribution, with occupancy gains enriched at transcription start sites and protein-specific associations with loop strength and compartment identity. Transcriptional reprogramming affects nearly half of expressed genes, exhibiting nuanced, temporally dependent associations across genomic scales, protein identities, and stages of infection. Our findings demonstrate that coronavirus infection preferentially remodels higher-order chromatin architecture while selectively perturbing established genome structure-function relationships, highlighting genome organization as an important regulatory interface between viral infection and host transcriptional responses.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.23.776256",
    "title": "Functional Characterization of the Human and Mouse Genome",
@@ -26,12 +79,12 @@
    "primary_category": "genomics",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Gene regulatory elements control patterns of gene expression across the human body.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Gene regulatory elements control patterns of gene expression across the human body.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Gene regulatory elements control patterns of gene expression across the human body. Chromatin accessibility and transcription factor occupancy mark millions of putative regulatory elements; however, determining which elements are functional requires direct testing via reporter assays and perturbation screens. Here, as part of the ENCODE Functional Characterization Center, we present 166 reporter and 135 CRISPR based functional assays across diverse cell lines and states to catalogue cis-regulatory activity in the human and mouse genomes. In total, we identify 406,818 functionally active elements strongly enriched at DNase hypersensitive sites. Comparing seven modalities of functional characterization assay in K562 cells, we show reporter assays primarily reflect DNA sequence, whereas CRISPR screens depend on cell-type-specific chromatin state. Distinct assay designs detect separate regulatory subclasses, and through integrating them we establish a consensus set of 33,953 regulatory elements. Finally, we show that functionally active elements can physically interact with promoters in the absence of local CTCF and cohesin binding. Together, these results define the distinct sequence and chromatin features captured by each assay, relate enhancer subclasses and 3D architecture to regulatory activity, and establish a reference benchmark to design and interpet future functional genomic studies.",
    "source": "biorxiv"
@@ -52,12 +105,12 @@
    "primary_category": "genetics",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "<SPAN style=\"font-weight: 400;\">Barley (</SPAN><SPAN style=\"font-weight: 400;\">Hordeum vulgare</SPAN><SPAN style=\"font-weight: 400;\">) grain quality is important for animal feed, malting, and human consumption.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "<SPAN style=\"font-weight: 400;\">Barley (</SPAN><SPAN style=\"font-weight: 400;\">Hordeum vulgare</SPAN><SPAN style=\"font-weight: 400;\">) grain quality is important for animal feed, malting, and human consumption.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "<SPAN style=\"font-weight: 400;\">Barley (</SPAN><SPAN style=\"font-weight: 400;\">Hordeum vulgare</SPAN><SPAN style=\"font-weight: 400;\">) grain quality is important for animal feed, malting, and human consumption. Cytonuclear interactions between the nuclear and organellar genomes are largely neglected contribution to genetic variation in crops. The Cytonuclear Multi-Parent Mapping Population (CMPP) of barley, formed via reciprocal crosses of 10 wild (</SPAN><SPAN style=\"font-weight: 400;\">H. spontaneum</SPAN><SPAN style=\"font-weight: 400;\">) accessions with the cultivar Noga, has elucidated cytonuclear effects on phenotypic variation and plasticity, but only for grain morphology and weight. Here, we examine how cytonuclear backgrounds in a validation subset comprising four of the 10 subfamilies from the CMPP (i.e., the CMPPV), grown across two environmentally distinct regions of Israel, impacted grain macronutrient content. This study also aimed to determine if there were shared cytonuclear controls between grain morphology (grain width, grain area, grain length, thousand-grain weight) and macronutrient traits (protein, starch, ash, fat, moisture) in these subfamilies. Phenotypic modeling revealed significant subfamily </SPAN><SPAN style=\"font-weight: 400;\"> location interactions for grain protein, starch, fat, moisture, and length (all </SPAN><SPAN style=\"font-weight: 400;\">P</SPAN><SPAN style=\"font-weight: 400;\"><0.05). Protein was significantly different between environments for all four subfamilies (explaining 37% of variance overall), and was significantly lower in carriers of the wild cytoplasm for two of the four subfamilies. Genome-wide association studies using Nested Association Mapping, FastmrMLM and MatrixEpistasis methodologies identified 47 marker-trait associations (MTAs) in across-location BLUEs, and 84 in within-location BLUEs. Associations concentrated in one region on each of chromosomes 1, 3, and 5, for grain morphological traits and at least one grain compositional trait. Overall, these findings support the importance of considering cytonuclear effects in crop improvement.</SPAN>",
    "source": "biorxiv"
@@ -1673,59 +1726,6 @@
     "why": "Knowing where short reads fail and why helps decide when the more expensive long-read method is worth using, which matters for clinical and population genetics. The text supports the mechanism and the ability to predict the size of the error from sequence length and paralog similarity, but it does not show clinical outcomes or cost trade-offs."
    },
    "abstract": "Accurate detection of small variants underpins population, functional and clinical genomics, yet short-read sequencing remains unreliable in repetitive and duplicated regions of the human genome, where long reads provide substantially greater sequence context. Although this disparity is well documented, aggregate accuracy metrics delineate where short- and long-read callsets diverge but not the mechanisms that give rise to these differences. Here, we present a region-stratified benchmark of single-nucleotide polymorphism (SNP) and insertion--deletion (INDEL) detection from Illumina short-read and PacBio HiFi long-read sequencing of the Genome in a Bottle reference sample HG002, evaluating multiple variant callers across genomic contexts, sequencing depths and INDEL lengths. Both platforms achieved near-complete accuracy in high-confidence regions, whereas short-read performance deteriorated in low-mappability regions and segmental duplications, a deficit that persisted with increasing sequencing depth. Within these regions, short-read recall declined toward the interiors of long tracts, with increasing sequence identity to the closest paralog and with greater distance from paralogous sequence variants, and these declines coincided with a pronounced excess of ambiguously placed reads. Together, these findings implicate ambiguous read placement as the predominant source of the short-read deficit, demonstrate that its magnitude can be anticipated from the length and paralog similarity of the surrounding sequence, and thereby delineate the genomic contexts in which long-read sequencing is most warranted.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.19.767865",
-   "title": "A Mediator subunit regulates genome stability via direct and indirect transcriptional targets in Candida albicans",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767865v1",
-   "authors": [
-    "Shahina, Z.",
-    "Hendricks, P. S.",
-    "Carriel, C. C.",
-    "Mei, E.",
-    "Woodruff, A. L.",
-    "Ali, A.",
-    "Anderson, M. Z."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.19.767865 v1",
-   "primary_category": "genetics",
-   "date": "2026-11-29",
-   "summary": {
-    "ai": true,
-    "background": "- Mediator: a large protein complex that helps turn genes on or off, acting as a bridge between transcription factors and the cell's gene-copying machinery.\n- MED2 / TLO family: MED2 is one Mediator part; C. albicans has 14 copies (TLO genes), unlike the single copy of most Mediator subunits.\n- Candida albicans: a fungus that lives harmlessly in many people but can cause infections when the immune system is weakened.\n- Toxic sugar tests: sorbose and 2-deoxygalactose (2-DOG) kill wildtype cells, so growth on them signals a change in the cell's genetic or regulatory state.\n- Loss of heterozygosity and aneuploidy: genome-level changes where one copy of a chromosome region is lost or chromosomes are present in abnormal numbers.\n- Telomeres: protective caps at chromosome ends; their dysregulation signals genome instability.\n- Complementation: putting a working gene back into a mutant to check that it restores the original trait.",
-    "difficulty": "research-level",
-    "one_liner": "In the fungus Candida albicans, deleting the TLO gene family (the MED2 paralogs of the Mediator transcription complex) lets mutants grow on the normally toxic sugars sorbose and 2-deoxygalactose, with survival linked to direct transcriptional changes and to genome instability such as loss of heterozygosity, aneuploidy, and telomere dysregulation.",
-    "plain": "Cells switch genes on and off using a large protein assembly called Mediator, and the common fungus Candida albicans has an unusually large family of 14 near-copies of one Mediator part. When researchers removed these copies, the fungus could grow on two sugars that normally poison it. The authors report that this survival came partly from changes in which genes are switched on and partly from scrambled or extra chromosome copies in the genome, with the chromosome ends (telomeres) also less well controlled.",
-    "why": "It suggests that this gene family does more than regulate gene activity: it may also help keep the fungal genome stable, which could matter for how the organism adapts and survives in a host. The text is a summary of findings only, so the wider significance for infection or treatment is not established here."
-   },
-   "abstract": "Gene families often arise for effector proteins that serve critical functions in organismal survival and fitness. Paralogs encoding the MED2 subunit of the transcriptional regulatory complex Mediator, designated the telomere-associated (TLO) gene family, form the largest lineage-specific gene family expansion in the fungal commensal and opportunistic pathogen Candida albicans. Mediator controls global gene expression through site-specific contact with transcription factors in the Tail domain where Tlo resides. The C. albicans TLOs have previously been shown to contribute to fungal traits important for growth and host interactions. However, construction of multiple tlo{Delta}/{Delta} lineages unexpectedly produced strains capable of growth on carbon sources that are toxic to wildtype cells, sorbose and 2-deoxygalactose (2-DOG). Growth on these toxic sugars was partially reversible, suggesting genetic and regulatory contributions to tlo{Delta}/{Delta} mutant survival. Transcriptional regulation was responsible for growth on sorbose, but survival on 2-DOG resulted from transcriptional regulation and increased genome instability. Survival on 2-DOG was frequently associated with loss of heterozygosity and aneuploidy, and tlo{Delta}/{Delta} mutants displayed increased telomere dysregulation. Complementation of the tlo{Delta}/{Delta} mutant with - and {beta}-TLO genes at the NEUT5L locus restored susceptibility to both toxic carbon sources and telomere function, whereas addition of most TLO{gamma} genes to the tlo{Delta}/{Delta} mutants did not suppress growth on these media. Taken together, we demonstrate a broad role for these Mediator subunits in controlling cellular functions via direct regulation and genome architecture. AUTHORS SUMMARYThe regulation of gene expression is critical to cell survival when encountering new and diverse environments. In eukaryotes, the Mediator complex is a major source of transcriptional regulation. The fungal organism Candida albicans encodes each of the 25 Mediator subunits as a single gene with the exception of a MED2 homolog that exists as 14 different copies. These genes are called the telomere-associated (TLO) gene family, and their collective and individuals roles in the regulation of C. albicans gene expression has been difficult to discern. When all of the TLO genes were removed from C. albicans, the strains were able to grow under conditions that normally kill the fungus. Further investigation found that survival under these toxic conditions was a consequence of direct regulation of genes that promote toxicity and the indirect production of genome-level changes that alter the susceptibility of these cells to killing. These results highlight an unappreciated role for these genes in maintaining the integrity of the C. albicans genome in addition to their role in transcriptional regulation.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.26.769437",
-   "title": "AHCY inhibition reshapes DNA methylation and transcriptional regulation in colorectal cancer cells",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769437v1",
-   "authors": [
-    "Tikkakoski, I.",
-    "Karttunen, K.",
-    "Patel, D.",
-    "Datta, S.",
-    "Sahu, B.",
-    "Pihlajamaa, P."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.26.769437 v1",
-   "primary_category": "genomics",
-   "date": "2026-11-29",
-   "summary": {
-    "ai": true,
-    "background": "- DNA methylation: adding a small chemical tag to DNA, usually reducing how active nearby genes are.\n- Methyl groups: small carbon-hydrogen units that cells pass around in a metabolic cycle (the methionine cycle) to build and tag molecules.\n- AHCY (adenosylhomocysteinase): an enzyme that clears S-adenosylhomocysteine (SAH), a by-product that blocks the enzymes which add methyl tags.\n- Hypomethylation / hypermethylation: losing or gaining these tags across DNA.\n- Promoter vs gene body: the promoter is the switch region just before a gene; the gene body is the coding stretch itself.\n- CDKN1A: a protein that slows cell division, acting as a brake on the cell cycle.\n- Nanopore sequencing: a method that reads DNA strands directly, able to detect methyl tags.\n- Colorectal cancer (CRC) cell line GP5d: cancer cells grown in a lab dish, used as a model.",
-    "difficulty": "research-level",
-    "one_liner": "Pharmacological inhibition of AHCY in GP5d colorectal cancer cells causes SAH accumulation, genome-wide DNA hypomethylation, reduced proliferation, and gene expression changes, with promoter hypomethylation linked to upregulated cell-cycle genes such as CDKN1A.",
-    "plain": "Cells rely on chemical tags, called methyl groups, that switch genes on or off without changing the DNA sequence itself. This study blocked an enzyme called AHCY in colon cancer cells, which caused a waste product to build up and removed many of these tags across the genome. The researchers found that cells grew more slowly, and that losing tags near the start of genes was linked to genes becoming more active, including a cell-cycle brake gene called CDKN1A.",
-    "why": "It connects cellular methyl-group metabolism to gene switching and cancer cell growth, which could matter for understanding how metabolic drugs might act on tumours. The text reports a single cell line and does not show whether these effects would hold in patients or in other cancers, so its wider relevance is uncertain."
-   },
-   "abstract": "DNA methylation is an important epigenetic mechanism regulating gene expression, and its maintenance depends on cellular methyl group metabolism. Adenosylhomocysteinase (AHCY) is a key enzyme in the methionine cycle that hydrolyzes S-adenosylhomocysteine (SAH), thereby preventing its accumulation and inhibition of methyltransferase activity. Although AHCY has been implicated in cancer cell proliferation and transcriptional regulation, the effects of its inhibition on genome-wide DNA methylation and their relationship to gene expression remain poorly understood in colorectal cancer (CRC). Here, we investigated the consequences of pharmacological AHCY inhibition in GP5d colorectal cancer cells by integrating metabolomic profiling, nanopore sequencing-based DNA methylation analysis and RNA sequencing. AHCY inhibition resulted in SAH accumulation, widespread DNA hypomethylation and reduced cell proliferation, accompanied by changes in purine metabolism and gene expression. Despite the overall loss of DNA methylation, localized hypermethylation was also observed, particularly at CpG-rich regulatory regions. Transcriptomic analysis revealed changes in proliferation-associated and cell cycle checkpoint pathways, including strong upregulation of the cell cycle regulator CDKN1A. Importantly, promoter hypomethylation was significantly enriched among upregulated genes, including genes involved in cell cycle regulation, whereas gene body hypomethylation showed no comparable association with differential gene expression. Together, these findings demonstrate that AHCY inhibition induces extensive metabolic, epigenetic and transcriptional changes in CRC cells and suggest that promoter hypomethylation may contribute to the transcriptional responses associated with reduced cell proliferation.",
    "source": "biorxiv"
   }
  ]

@@ -1,7 +1,53 @@
 {
  "slug": "soft-matter",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.46201",
+   "title": "Universal coarse-grained models with equivariant tensor embeddings",
+   "url": "https://arxiv.org/abs/2612.46201",
+   "authors": [
+    "Jingwoong Chae",
+    "Gihyeon Jeon",
+    "Sungwoo Kang"
+   ],
+   "label": "arXiv:2612.46201v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "{Graph neural networks that represent atoms as nodes can accurately describe soft matter systems, but their computational cost often imposes a trade-off between predictive accuracy and system size.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "{Graph neural networks that represent atoms as nodes can accurately describe soft matter systems, but their computational cost often imposes a trade-off between predictive accuracy and system size. Here we present EquiCG, an equivariant coarse-grained architecture for molecular systems. Each rigid or semi-rigid group of atoms, such as a molecule, a building block or a polymer fragment, is represented as a single grain. An atomistic graph neural network encodes the internal structure of each grain, and the resulting atomic features are pooled into tensor-valued grain embeddings. Message passing is then performed between grains using these tensor embeddings. We evaluate EquiCG across three tasks, including property prediction for molecular crystals, interatomic potential development for molecular liquids, polymers and amorphous and crystalline organic materials, and diffusion-model-based structure generation for metal--organic frameworks. Across all these tasks, EquiCG matches or outperforms state-of-the-art models with about 10--50 times fewer parameters.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.47090",
+   "title": "Transport of a droplet enclosing active particles",
+   "url": "https://arxiv.org/abs/2612.47090",
+   "authors": [
+    "Javier Diaz",
+    "Carles Calero",
+    "Ignacio Pagonabarraga"
+   ],
+   "label": "arXiv:2612.47090v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Active particles enclosed by a droplet can transfer stress to the soft boundary, leading to nonequilibrium deformations, transport, and rupture of the containing droplet.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Active particles enclosed by a droplet can transfer stress to the soft boundary, leading to nonequilibrium deformations, transport, and rupture of the containing droplet. We use a hybrid phase-field approach combined with active Brownian particle modeling to study the diffusion and propulsion of droplets containing active particles in the absence of explicit hydrodynamic flows. First, we revisit the passive regime and establish predictions for the diffusion of a Model B droplet under thermal fluctuations. Second, we show that apolar active particles contribute to droplet diffusion, and derive a theoretical prediction that quantitatively agrees with numerical results. Finally, we introduce a simple Vicsek-like alignment interaction to promote coherent polarization, under which the droplet behaves as an active Brownian particle whose propulsion velocity, persistence time and long-time diffusivity are emergent properties of the enclosed particles and are predicted without fitted parameters. These theoretical and simulation results demonstrate how active stresses under confinement can be transferred to the motion of a droplet, giving rise to both enhanced diffusion and persistent propulsion of the collective object.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.44247",
    "title": "Equilibrium conformations of ring-type polymers in dilute solutions",
@@ -15,12 +61,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Scaling the monomer density profiles of topologically distinct macromolecules by N/Rg^3, where N is the molecular weight and Rg is the radius of gyration, leads to their collapse beyond a certain radial distance across different molecular weights within each topology.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Scaling the monomer density profiles of topologically distinct macromolecules by N/Rg^3, where N is the molecular weight and Rg is the radius of gyration, leads to their collapse beyond a certain radial distance across different molecular weights within each topology.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Scaling the monomer density profiles of topologically distinct macromolecules by N/Rg^3, where N is the molecular weight and Rg is the radius of gyration, leads to their collapse beyond a certain radial distance across different molecular weights within each topology. Based on this scaling, we introduce the normalized monomer density profile and elucidate its significance by investigating the conformational characteristics of seven topologically distinct macromolecules, namely, linear, ring, linear[2]catenane, trefoil knot, linear[3]catenane, cyclic[3]catenane, and Borromean ring. The polymers are numerically modeled using molecular dynamics-multi-particle collision dynamics (MD-MPCD). We investigate the effect of mechanical interlocking on the radial monomer distributions by comparing the density profiles of the mechanically interlocked macromolecules with those of ring polymers. The normalized monomer density profiles of mechanically interlocked polymers are found to intersect those of ring polymers at radial distances of 0.65-0.8 Rg from the center of mass. Using this range as a reference, we distinguish two radial regimes: an inner and an outer region. Mechanical interlocking is found to significantly influence the radial monomer distributions of macromolecules in the inner region, whereas its effects are less pronounced in the outer region.",
    "source": "arxiv"
@@ -36,12 +82,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "For Gaussian polymers in thermal equilibrium, conformational fluctuations, relaxation, and mechanical response are closely related through the elastic modes of the chain.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "For Gaussian polymers in thermal equilibrium, conformational fluctuations, relaxation, and mechanical response are closely related through the elastic modes of the chain.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "For Gaussian polymers in thermal equilibrium, conformational fluctuations, relaxation, and mechanical response are closely related through the elastic modes of the chain. We develop a statistical theory of semiflexible Gaussian polymers to determine how nonreciprocal interactions modify these relations and affect translational diffusion. The theory distinguishes two effects of nonreciprocity: irreversible motion in conformation space and the generation of a net force by internal deformations. We show that conformational memory remains directly related to static mechanical response even when equilibrium fluctuation-response relations break down. Enhanced diffusion depends on both the magnitude and persistence of net force fluctuations and can be determined from the translational response to a suitably distributed external force. Consequently, polymers with identical conformational statistics can diffuse at different rates.",
    "source": "arxiv"

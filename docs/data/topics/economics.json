@@ -1,7 +1,60 @@
 {
  "slug": "economics",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.45560",
+   "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
+   "url": "https://arxiv.org/abs/2612.45560",
+   "authors": [
+    "Xuan Chen",
+    "Shuo Wang",
+    "Yi Zhang",
+    "Wendy Jung",
+    "Rui Song",
+    "Hengrui Cai",
+    "Wei Zhang",
+    "Di Zeng",
+    "Vincent Gao"
+   ],
+   "label": "arXiv:2612.45560v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Large language models (LLMs) have shown success in data analysis, but causal inference remains difficult to automate, because a correct estimate depends on identifying assumptions that the data may not support.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Large language models (LLMs) have shown success in data analysis, but causal inference remains difficult to automate, because a correct estimate depends on identifying assumptions that the data may not support. Existing causal agents focus on individual stages, and they largely leave the decision of whether to estimate to the user. In this work, we introduce CAUSA, a multi-agent system that turns a natural-language question into a credibility-scored causal report and refuses to estimate when the data cannot support identification. CAUSA uses a credibility gate that aggregates continuous assumption diagnostics with a weakest-link safeguard, while deterministic code, rather than the LLM, makes every statistical decision and an independent reviewer checks the analysis. By conducting evaluations on 628 labeled datasets, we show that the gate decides correctly 94.3% of the time with a 1.0% false-proceed rate, and that the router and the gate each address a distinct failure mode (overall accuracy 52.5% to 90.5%). Compared with oci-agent, CAUSA covers more designs and makes more accurate proceed/refuse decisions (97.2% vs. 76.6%) at comparable estimation error, and it recovers all nine canonical published estimates within their confidence intervals. Hyperparameter perturbations change at most 6% of decisions, and decisions are identical across three LLM backbones.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45496",
+   "title": "World Model Econometrics: With an Application to Yield Curve Pricing",
+   "url": "https://arxiv.org/abs/2612.45496",
+   "authors": [
+    "Ghassane Benmir",
+    "Galo Nu\\~no",
+    "Josselin Roman",
+    "Simon Scheidegger"
+   ],
+   "label": "arXiv:2612.45496v1",
+   "primary_category": "econ.GN",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Structural models of expectations specify how agents filter hidden states and learn unknown parameters in real time.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Structural models of expectations specify how agents filter hidden states and learn unknown parameters in real time. Estimation nests that inference problem inside an outer search. Every candidate parameter vector or prior distribution requires recomputing beliefs at every historical date. Outside linear Gaussian and conjugate settings, this burden restricts what applied work lets agents learn about. We introduce world model econometrics. A neural network learns the agents' belief-updating rule once across candidate values, while the economic laws of motion stay exact. Evaluation drops to milliseconds. One trained network serves any criterion built on the agents' forecasts, and all estimates at the selected candidate are recomputed without the network. We develop the framework in full for estimating agents' initial beliefs and validate it where the exact answer is known. In our application to postwar US interest rates, bond investors learn about shifts between calm and volatile regimes. That extension cuts mean squared discrepancy across 29 survey and yield-curve statistics by 74.8%. In 1980Q4, investors raise expected ten-year average short rates by 59 basis points rather than 243 without regimes, reversing the sign of the implied change in the ten-year yield residual. We then reuse the same network to estimate the prior on short-horizon surveys alone. That specification raises the 1980Q4 revision to 390 basis points and breaks down on the yield curve.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2405.09003",
    "title": "Nonparametric Inference on Dose-Response Curves Under Positivity Violations via Integrated Derivative Effects",
@@ -15,12 +68,12 @@
    "primary_category": "stat.ME",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Standard methods for causal inference with continuous treatments often rely on the positivity condition, where the conditional treatment density is assumed to be strictly positive across all treatment levels and covariate strata.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Standard methods for causal inference with continuous treatments often rely on the positivity condition, where the conditional treatment density is assumed to be strictly positive across all treatment levels and covariate strata.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Standard methods for causal inference with continuous treatments often rely on the positivity condition, where the conditional treatment density is assumed to be strictly positive across all treatment levels and covariate strata. This assumption may fail in observational studies, in which case unconfoundedness alone does not identify the standard causal estimands for continuous treatments, such as the dose-response curve. In this paper, we develop identification and nonparametric inference for the dose-response curve and its derivative under an extrapolation condition on derivative effects. In particular, this condition requires conditional derivative effects to be uncorrelated with the conditional treatment density, which holds under additive confounding models and certain models with heterogeneous treatment effects. We identify and estimate the derivative on the observed support and recover the dose-response curve by integration over the connected treatment support. This yields a localized derivative estimator and an integral estimator. We derive their asymptotic properties and establish consistency of the nonparametric bootstrap for valid inference over compact subsets of the treatment support. Finally, we evaluate the proposed estimators through simulation studies and an analysis of the effect of air pollution exposure (PM$_{2.5}$) on cardiovascular mortality rates.",
    "source": "arxiv"
@@ -36,12 +89,12 @@
    "primary_category": "econ.EM",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Difference-in-differences relies on parallel trends, which often fails to hold exactly.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Difference-in-differences relies on parallel trends, which often fails to hold exactly.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Difference-in-differences relies on parallel trends, which often fails to hold exactly. In staggered designs, where cohorts adopt treatment at different dates, the assumption is often more believable for some cohorts than for others. This difference plays no role in the average treatment effect on the treated (ATT), which weights cohorts by their size. We propose the credible ATT, which makes it part of the definition. The result is a causal effect for a population that includes every cohort but leans towards those that tend to stay closer to parallel trends. We estimate it with a Bayesian model that learns from the pre-trends of all cohorts how far each one tends to depart from parallel trends. In simulations where cohorts differ in credibility, the interval for the credible ATT is shorter than the one for the ATT, and it is reliable as long as violations after treatment resemble those before. In an application to fracking in the United States, the ATT shows a clear rise in local population of 0.7% on average over the first three years, while the credible ATT is 0.3% and its interval includes zero.",
    "source": "arxiv"

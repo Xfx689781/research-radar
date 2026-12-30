@@ -1,7 +1,52 @@
 {
  "slug": "statistical-methods",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.45549",
+   "title": "Small sample clinical trial design and analysis when including external data with longitudinal measurements",
+   "url": "https://arxiv.org/abs/2612.45549",
+   "authors": [
+    "Emily K. Roberts",
+    "Tzu-Hsuan Lin",
+    "Jeremy M. G. Taylor"
+   ],
+   "label": "arXiv:2612.45549v1",
+   "primary_category": "stat.ME",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Randomized clinical trials (RCTs) for rare diseases often enroll small numbers of participants, making efficient estimation of treatment effects a primary challenge.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Randomized clinical trials (RCTs) for rare diseases often enroll small numbers of participants, making efficient estimation of treatment effects a primary challenge. When longitudinal measures are available, model-based approaches may improve precision, and externally controlled trials integrating historical or co-data similarly offer the opportunity to increase precision and power to detect treatment effects. We propose a mixed-model-based estimation framework that constructs treatment effect estimates using subject-specific random effects while borrowing information from external controls to estimate population-level quantities. Our proposed estimation method uses Best Linear Unbiased Predictor (BLUP) estimates from the RCT cohort to construct the treatment effect estimate. The proposed model formulation improves robustness by allowing selected fixed effects to differ between populations, including separate random effects for before and after treatment intervention, and using a James-Stein style shrinkage estimator. We examine multiple trial designs in a repeated measures setting, including a standard RCT, RCT with pretreatment measurements, and crossover or delayed start designs, and we compare analysis strategies such as two-group comparisons to the model-based approaches. In a simulation study we investigate bias, efficiency, mean square error, confidence interval coverage, power, and robustness of different designs and analysis approaches. A key advantage of the framework is its ability to accommodate irregularly spaced measures arising from differing observation schedules between RCT and external cohorts. Results show efficiency gains in small sample trials, with the proposed estimator showing robustness under several forms of mismatch between data sources. We provide recommendations for small-sample trial design and analysis, along with R code to support implementation.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45966",
+   "title": "A multiscale test for spatial organization in multiplexed tissue images",
+   "url": "https://arxiv.org/abs/2612.45966",
+   "authors": [
+    "Sanghun Jung",
+    "Hoseung Song"
+   ],
+   "label": "arXiv:2612.45966v1",
+   "primary_category": "stat.ME",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Ripley's K-function is widely used to characterize the spatial organization of cells in multiplexed tissue images.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Ripley's K-function is widely used to characterize the spatial organization of cells in multiplexed tissue images. In practice, however, the relevant spatial scale is often unknown, and a test of K statistic at a single radius may miss patterns that vary across scales. Combining two-sided p-values across radii discards the signs of the deviations from the null expectation. We propose Multi-KAMP, a multiscale test of random labeling that accounts for both the magnitudes and the relative signs of these deviations. The proposed test incorporates the covariance structure across radii to capture spatial patterns that may be difficult to detect at individual scales. Conditional on the observed cell locations and the number of target cells, we express the exact covariance matrix as a weighted sum of two matrices, characterize its invertibility, and establish a chi-square limit for the test statistic under suitable conditions. Simulation studies demonstrate the effectiveness of Multi-KAMP in detecting complex spatial patterns and illustrate how its relative performance depends on the underlying spatial structure. We use Multi-KAMP scores from tumor images of patients with high-grade serous ovarian cancer to examine the association between immune-cell organization and overall survival.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.42313",
    "title": "Low-rank tensors for estimating multi-dimensional Markov models",
@@ -16,12 +61,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "We propose a low-rank tensor model for representing Markov chains on multi-dimensional state spaces.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We propose a low-rank tensor model for representing Markov chains on multi-dimensional state spaces.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We propose a low-rank tensor model for representing Markov chains on multi-dimensional state spaces. Estimating Markov chains in data-scarce settings can be simplified through structural priors such as low rankness. Additionally, states that correspond to multi-dimensional data can be naturally modeled via tensors. We thus present a model for Markov chains based on low-rank tensors. Critically, not only does this intuitively simplify model structure, but we also show that a sufficiently low-rank tensor of co-occurrence probabilities necessitates Markov chain reversibility. We then present a maximum-likelihood approach to recover such models via tensor decomposition. We further derive high-probability performance guarantees for our method that depend on tensor structure. We also provide an efficient and provably convergent block-randomized proximal gradient descent algorithm to estimate Markov chains. Empirical results on synthetic and real-world data demonstrate that our proposed method recovers multi-dimensional transition dynamics more efficiently than conventional, matrix-based methods, both in terms of sample complexity and parameter efficiency. We further analyze individual dimensions of our estimated Markov chains to highlight the benefits of our approach for interpretation.",
    "source": "arxiv"
@@ -41,12 +86,12 @@
    "primary_category": "stat.AP",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "The use of external control data from real-world sources or historical trials is increasing for comparisons with clinical trial data.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The use of external control data from real-world sources or historical trials is increasing for comparisons with clinical trial data.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The use of external control data from real-world sources or historical trials is increasing for comparisons with clinical trial data. A key challenge in this setting is the absence of randomization and the resulting systematic differences across data sources. While existing work has primarily focused on balancing baseline covariates, comparability of time-to-event (TTE) endpoints -- such as progression-free survival (PFS) -- may require additional attention due to inconsistencies in disease assessment schedules (DAS). Such mismatches can introduce bias into comparative analyses. A further challenge is prespecifying a hazard model in the protocol when the underlying hazard shape remains uncertain, highlighting the need for flexible models that can accommodate diverse event-time distributions. We propose a flexible multiple imputation framework to harmonize DAS-based TTE data using a piecewise exponential model that allows hazards to vary across time intervals. Fully Bayesian multiple imputation also propagates uncertainty in the component-model parameters without relying on a Gaussian approximation to their posterior distribution. We further extend the framework by incorporating baseline covariates into the imputation models and combining endpoint harmonization with propensity-score weighting to mitigate confounding bias from measured baseline covariates. Simulations evaluate the restricted mean survival time difference, the hazard ratio, the landmark probability difference, and, in settings with baseline covariates, the marginal hazard ratio in the treated population. Compared with unadjusted analyses, our framework reduced schedule-related bias in the evaluated settings. Two case studies highlight endpoint harmonization as an essential step for comparing PFS between clinical trial and real-world cohorts assessed under different DAS.",
    "source": "arxiv"

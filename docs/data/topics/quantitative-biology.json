@@ -1,7 +1,53 @@
 {
  "slug": "quantitative-biology",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.46501",
+   "title": "An analytically tractable spiking neuron model with tunable bandwidth and efficiency of population coding",
+   "url": "https://arxiv.org/abs/2612.46501",
+   "authors": [
+    "Wei Wei",
+    "Andreas Neef",
+    "Fred Wolf"
+   ],
+   "label": "arXiv:2612.46501v1",
+   "primary_category": "q-bio.NC",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Cortical neurons can transmit fast changing signals efficiently and faithfully at the level of cortical populations.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Cortical neurons can transmit fast changing signals efficiently and faithfully at the level of cortical populations. Experiments have firmly established that in many neuron populations the cutoff fre- quencies of such population codes are much higher than the reverse membrane time constants or the average firing rates of individual neurons. Previous numerical and biophysical studies demonstrate that the dynamics of action potential (AP) initiation plays a pivotal role in shaping bandwidth and efficiency of dynamical population coding. Here we introduce an analytically solvable spiking neuron model constructed to support understanding the influence of AP onset dynamics on the operation of cortical populations and recurrent circuits. The stationary and linear responses are obtained analytically in the limit of short synaptic current time constants. We introduce a novel spike time renormalization procedure, by which the response functions become independent of the absorbing boundary at the formal spike threshold. We show that by this renormalization all known artifacts induced by the absorbing boundary are eliminated. The model exhibits a novel exponential decay of the transmission functions that enables rigid control over the presence or absence of high frequency components in the populations output firing rate. We further characterize correlation gain by cal- culating the correlation of the spike trains of pairs of model neurons receiving weakly correlated common input. Fast AP initiation can enhance the high frequency part of the cross-spectrum and sharpen and increase the peak of the correlation function. Peak correlations also increase with mean firing rate. Our results corroborate the role of AP onset dynamics as a key determinant of the signal encoding capacity of cortical population codes.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45576",
+   "title": "Robustness of pinwheel stabilization by long-range interactions",
+   "url": "https://arxiv.org/abs/2612.45576",
+   "authors": [
+    "Fred Wolf",
+    "Kerstin E. Schmidt",
+    "Wolfgang Keil"
+   ],
+   "label": "arXiv:2612.45576v1",
+   "primary_category": "q-bio.NC",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Neurons in the mammalian primary visual cortex (V1) are often preferentially driven by only one of the two eyes and respond best to oriented bar stimuli at a particular position in the visual field.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Neurons in the mammalian primary visual cortex (V1) are often preferentially driven by only one of the two eyes and respond best to oriented bar stimuli at a particular position in the visual field. Most carnivorans and primates exhibit ordered columns of eye preference referred to as ocular dominance maps (ODMs). Similarly, orientation preferences in the V1 of these species are arranged into smooth and roughly periodic orientation preference maps (OPMs). Glires (rodents and lagomorphs), although in part clearly visual animals, apparently lack any orderly arrangement of preferred orientations. It is still controversial whether and how these dichotomic V1 functional architectures can be explained by the self-organized activity-dependent development of neuronal circuits and to what degree their development is influenced or dominated by biological constraints. We investigate how simple optimization dynamics and biological constraints can be used to understand quantitative features of the V1 circuits in carnivorans and primates on the one side and Glires on the other. We consider optimization models for the coordinated development of OPMs and the system of long-range tangential connections in V1. We show that, independent of the precise structure of the long-range coupling, the spatial organization of predicted OPMs is in good agreement with experiments, provided that the coupling exceeds a critical strength and range. Consequently, according to these theories, only experimental or genetic perturbations that substantially weaken tangential interactions or restrict their range may alter the spatially complex layout of OPMs.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.43776",
    "title": "Efficient Histopathology Representation Learning for Spatial Gene Expression Prediction",
@@ -14,12 +60,12 @@
    "primary_category": "q-bio.QM",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Spatial Transcriptomics (ST) enables spatially resolved molecular characterization of tissue but remain resource intensive compared to Hematoxylin and Eosin (H&E)-stained histology.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Spatial Transcriptomics (ST) enables spatially resolved molecular characterization of tissue but remain resource intensive compared to Hematoxylin and Eosin (H&E)-stained histology.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Spatial Transcriptomics (ST) enables spatially resolved molecular characterization of tissue but remain resource intensive compared to Hematoxylin and Eosin (H&E)-stained histology. Predicting spatial gene expression directly from Whole Slide Images (WSIs) offers a scalable alternative to molecular assays. However, existing models are computationally expensive and lack spatial context within the tumor microenvironment (TME). We propose ePathST, a lightweight model for Efficient Histopathology Representation Learning for Spatial Gene Expression Prediction. ePathST is a 3.39 million-parameter ConvNeXt V2-Atto student distilled from 1.1 billion-parameter H-Optimus-0 using patient-disjoint CPTAC WSIs across breast, colorectal, and kidney cancer cohorts. We created a scale-aware PNA-based graph neural network (GNN) that integrates local, mesoscopic, and macroscopic tissue context to predict spatial gene expression beyond patch-level morphology. Across HEST-1K, ePathST achieves an average Pearson correlation coefficient (PCC) of 0.3687, retaining almost 94% performance of billion-parameter state of the art pathology foundation models (PFMs) with 215x smaller parameter size and 533x less compute per WSI. Further, ePathST achieves a new compute-performance Pareto frontier. External evaluation on independent TCGA cohorts, comprising over 31 million tissue patches, demonstrated significant positive molecular correlations across the HVG50 genes, including CD3E in BRCA (rho = 0.47). Combined clinical and ePathST predicted gene expression risk scores were associated with COAD progression and KIRC mortality, providing spatial molecular features for prognostic modeling in precision oncology. Overall, ePathST provides an efficient and scalable model for gene expression prediction from routine histology with significantly fewer computational resources.",
    "source": "arxiv"
@@ -50,12 +96,12 @@
    "primary_category": "q-bio.QM",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Artificial intelligence (AI) is increasingly central to biomedical research, enabling the integration of heterogeneous data to characterize biological and clinical tasks.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Artificial intelligence (AI) is increasingly central to biomedical research, enabling the integration of heterogeneous data to characterize biological and clinical tasks.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Artificial intelligence (AI) is increasingly central to biomedical research, enabling the integration of heterogeneous data to characterize biological and clinical tasks. However, developing effective multimodal AI models for open-ended biomedical research remains expertise-intensive, as varying tasks and modality combinations demand continual adaptation, limiting the scope of systematically explorable solutions. Here we introduce Multimodal Scientist (MM-Scientist), a self-evolving AI-for-AI system that autonomously develops task-adapted multimodal AI models and learns from its own development experience. We establish an executable environment equipped with a standardized toolkit of reusable multimodal modelling components. Specifically, MM-Scientist couples two evolution loops: an inner evolution loop that leverages tree search and execution feedback to generate, evaluate and refine executable modelling programs, and an outer evolution loop that distils the resulting development trajectories into reusable experience to guide future AI development on new problems. We evaluated MM-Scientist across more than 100 multimodal tasks spanning clinical-care pathways, cross-scale oncology modelling and clinical trial prediction. Across these benchmarking tasks, MM-Scientist outperformed general-purpose LLM methods and automated data-science agents. Notably, modelling experience accumulated from prior tasks improved performance on previously unseen clinical-trial prediction tasks in TrialBench, while the system also autonomously adapted to missing-modality conditions. Together, these findings highlight the broader potential of AI-for-AI to accelerate biomedical research, representing a paradigm shift from tools to solve isolated problems towards self-improving systems that learn from their own experiments to drive scientific discovery.",
    "source": "arxiv"

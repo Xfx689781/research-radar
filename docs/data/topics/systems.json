@@ -1,7 +1,60 @@
 {
  "slug": "systems",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.45959",
+   "title": "XFaaS: Cost- and Latency-Aware Placement and Fusion of FaaS Workflows across Public Clouds",
+   "url": "https://arxiv.org/abs/2612.45959",
+   "authors": [
+    "Varad Kulkarni",
+    "Aakash Khochare",
+    "Tuhin Khare",
+    "Yogesh Simmhan"
+   ],
+   "label": "arXiv:2612.45959v1",
+   "primary_category": "cs.DC",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Functions as a Service (FaaS) simplifies the deployment and elastic execution of cloud applications, but provider-specific function and workflow interfaces limit application portability across public clouds.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Functions as a Service (FaaS) simplifies the deployment and elastic execution of cloud applications, but provider-specific function and workflow interfaces limit application portability across public clouds. Further, differences in function execution, workflow orchestration, payload limits, and pricing make it non-trivial to determine where the functions of a workflow should execute. We present XFaaS, a system that compiles a provider-independent FaaS workflow into provider-native sub-workflows and automatically generates the wrappers, queues, and connector functions required to execute it across public clouds. XFaaS models a workflow as an ordered sequence of admissible Directed Acyclic Graph (DAG) segments and uses a Dynamic Programming (DP) algorithm to find the minimum-latency placement of N segments across K provider-region deployment targets in $O(NK^2)$ time. An additional, budget-aware DP jointly selects admissible function fusions and placements in $O(N^2K^2T)$ time. We implement XFaaS for AWS Lambda with Step Functions and Azure Functions with Durable Functions, and evaluate it using four XFBench workflows across two cloud providers and five regions. The 283 evaluated configurations cover different payload sizes, static request rates, dynamic request traces, placement alternatives, fusion choices and planner-scaling experiments. Compared with the placement-only DP baseline, joint fusion and placement reduce end-to-end latency by up to approx. 82.5% and modeled per-invocation cost by up to approx. 99.9%, with mean reductions of approx. 55% and 48%, respectively, across the measured fusion configurations. The XFaaS abstractions also provide an extensible foundation for emerging quantum-classical and agentic FaaS workflows.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45686",
+   "title": "What Survives Preemption? Validating LLM Post-Training Recovery Across Accelerators",
+   "url": "https://arxiv.org/abs/2612.45686",
+   "authors": [
+    "Loki Chen",
+    "Li Han",
+    "Tianyi Chen",
+    "Gregory B. Rehm",
+    "Hongye Xie",
+    "Song Yang",
+    "Mingfu Liang",
+    "Tej Choudhary",
+    "Xi Liu"
+   ],
+   "label": "arXiv:2612.45686v1",
+   "primary_category": "cs.DC",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "A preempted LLM post-training job can wait minutes for GPUs while another pool has capacity.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A preempted LLM post-training job can wait minutes for GPUs while another pool has capacity. A checkpoint may load on available hardware even if the learner cannot tell which saved responses and teacher scores belong in its next update. We present NextUpdate, a system that validates which trainer state and in-flight work a learner can reuse in supervised fine-tuning (SFT), reinforcement learning with GRPO, and on-policy distillation. Its two-queue scheduler compares the work candidate victims could preserve, then revisits placement as pools offer capacity. An optional allocation rule checks whether the offered devices can sustain the job's original warm training rate. We evaluate NextUpdate on NVIDIA A100, H100 and GB200 GPUs, AMD MI350X, Google TPU v7 and MTIA Iris, with models up to 35B parameters. SFT met its quality targets on all four accelerator families. In five matched SFT restarts, one MI350X sustained 1.40 to 1.71 times the warm rate of one H100. In four paired H100 restarts, reusing completed rollouts shortened the mean time to train on all 64 outstanding groups by 28% relative to regeneration on the same engine. In three five-minute SFT trials with inputs prestaged and the home GPU unavailable for the first half, moving completed 48 updates versus 16 by waiting in each trial.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.45381",
    "title": "A Theory of Collective Communications",
@@ -13,12 +66,12 @@
    "primary_category": "cs.NI",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Collectives are core primitives for constructing distributed systems such as distributed machine learning systems.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Collectives are core primitives for constructing distributed systems such as distributed machine learning systems.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Collectives are core primitives for constructing distributed systems such as distributed machine learning systems. The importance of collectives has motivated a large number of studies, resulting in advances in both effective scheduling algorithms such as ring-based algorithms and high-performance implementation frameworks such as NCCL. In particular, the recent forests-based approaches apply graph-theory advances such as tree packing to establish optimal collective bandwidth for AllGather, making advances to handle increasingly larger and more heterogeneous network topologies. Motivated by this promising direction, we derive and prove maximal bandwidth characterization for the AllGatherV, AllReduce, and Scan collectives, providing a complete set of results covering all commonly used collectives. In the theoretical foundations, we not only extend the previous AllGather bound to AllGatherV, but additionally establish, complete, realizable bandwidth-optimal bounds on AllReduce and Scan. In the design framework, we introduce merge-copy graphs on collective design to reach bandwidth optimality, and show that using only graph-theoretic spanning trees has systematic gaps. In algorithmic design, we construct substantially more efficient collective generation algorithms. For example, we reduce the complexity of bandwidth-optimal AllGather generation algorithms from the state-of-the-art $O(N^8)$ to $O(Nm^{1+o(1)})$, where $N$ and $m$ are the number of nodes and edges in the network; for $N$ = 256 GPUs, we show a practical runtime speedup of 2800x+. We also develop an $O(m^{3+o(1)})$ algorithm for AllReduce with forward-only switches, and an $O(m^{4+o(1)})$ algorithm for Scan.",
    "source": "arxiv"
@@ -38,12 +91,12 @@
    "primary_category": "cs.AR",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Pre-RTL architecture exploration relies on multi-resolution (zoom-in/zoom-out) simulation, modeling a focal block in cycle detail while folding surrounding memory and fabric layers into coarse approximations.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Pre-RTL architecture exploration relies on multi-resolution (zoom-in/zoom-out) simulation, modeling a focal block in cycle detail while folding surrounding memory and fabric layers into coarse approximations.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Pre-RTL architecture exploration relies on multi-resolution (zoom-in/zoom-out) simulation, modeling a focal block in cycle detail while folding surrounding memory and fabric layers into coarse approximations. When custom C++ or Python simulators act as both design and evaluator, two silent failures undermine conclusions: conservation collapse (negative times, phantom bandwidth, dropped tensors) and granularity overdraft from unmodeled contention. We present ArchLean, a postulate-driven Lean 4 foundation for pre-RTL simulation and auditing. A category-free kernel (6,438 LoC) derives four contention/quota primitives and a compositional timing algebra from Metric Temporal Causality (P1) and Bounded-Supply Conservation (P2) under disclosed technology presets. One core drives two engines: (1) Forward Constructive Modeling checks zero-proof mixed-resolution graphs in <0.5 s, prunes designs via all-schedule bounds, and compiles stream-equivalent loops via Perceus to native C (1.75-27.7 ms per 100k steps, 0 KiB RSS growth from 100k to 1M); (2) Reverse Non-Invasive Auditing pairs parity and work-floor gates with a proved O(Nlog N) trace auditor and interval verifier. Across 44 open-source simulators (134 pairs, 2023-2026), 21.6% certify sufficient granularity within 5% width, 22.4% fail physical constraints (26 upstream defect certificates across 22 simulators [23 bugs] plus 4 hardware wear/thermal walls), and 56.0% show insufficient granularity (52.2% threshold-invariant). Across 192 agentic co-design rounds (4 benchmarks, 4 LLM families), constructive ArchLean cuts final violations from 56.3% to 0%, lifts valid speedup 1.70x over Python and +19.9% over trace auditing, and raises unseen-skew certification from 1/4 to 4/4 with zero wasted rounds.",
    "source": "arxiv"

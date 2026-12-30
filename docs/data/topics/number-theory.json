@@ -1,7 +1,50 @@
 {
  "slug": "number-theory",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.46162",
+   "title": "Divisibility of Fourier coefficients and the $U_p$-operator on weakly holomorphic modular forms",
+   "url": "https://arxiv.org/abs/2612.46162",
+   "authors": [
+    "Wei Wang"
+   ],
+   "label": "arXiv:2612.46162v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "We give a unified approach to partition congruences modulo prime powers by studying the $p$-adic divisibility of the iterates $U_p^bF$ of a weakly holomorphic modular form $F$ with an eta-quotient multiplier.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We give a unified approach to partition congruences modulo prime powers by studying the $p$-adic divisibility of the iterates $U_p^bF$ of a weakly holomorphic modular form $F$ with an eta-quotient multiplier. Let $p\\ge5$ be a prime, possibly dividing the level of $F$. Under suitable $p$-adic hypotheses on the Fourier expansions of $F$ at the cusps, we prove that $v_p(U_p^bF)$ is a linear function of $b$ up to an eventually periodic error unless some iterate vanishes. We give an explicit bound, linear in $s$, for the least $b$ such that $v_p(U_p^bF)\\ge s$, whenever such a $b$ exists. We also obtain a common linear recurrence for the iterates modulo each $p^s$ beyond an explicit depth. Our proofs are based on a geometric interpretation of Watson's method in terms of two alternating trace operators on spaces of overconvergent modular forms.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45642",
+   "title": "Complete solutions of the Lebesgue--Ramanujan--Nagell equation $x^2+3^a11^b17^c=2^\\delta y^n$",
+   "url": "https://arxiv.org/abs/2612.45642",
+   "authors": [
+    "Mustafa Ayd{\\i}n",
+    "Murat Alan"
+   ],
+   "label": "arXiv:2612.45642v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "In this paper, we completely determine all integer solutions to the Diophantine equation \\[ x^2+3^a 11^b 17^c =\\lambda y^n, \\] where $\\lambda=2^\\delta$, $x,y\\geq 1$, $a,b,c, \\delta \\geq 0$, $n\\geq 3$, and $\\gcd(x,y)=1$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In this paper, we completely determine all integer solutions to the Diophantine equation \\[ x^2+3^a 11^b 17^c =\\lambda y^n, \\] where $\\lambda=2^\\delta$, $x,y\\geq 1$, $a,b,c, \\delta \\geq 0$, $n\\geq 3$, and $\\gcd(x,y)=1$. Our approach combines the Primitive Divisor Theorem for Lehmer sequences due to Bilu, Hanrot, and Voutier with factorizations in rings of algebraic integers, elementary congruence arguments, and computational methods involving elliptic curves.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.45192",
    "title": "Self-quotients of complex elliptic curves of square-free degree and the distribution of class-number corrections",
@@ -13,12 +56,12 @@
    "primary_category": "math.NT",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "We count isomorphism classes of complex elliptic curves admitting a self-quotient of square-free degree $mq$, where $q$ is prime.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We count isomorphism classes of complex elliptic curves admitting a self-quotient of square-free degree $mq$, where $q$ is prime.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We count isomorphism classes of complex elliptic curves admitting a self-quotient of square-free degree $mq$, where $q$ is prime. The Kronecker-Hurwitz sum counts kernels with multiplicity. We recover the number of distinct curves by separating conjugation-fixed ideals and repeated classes of ideals of norm $m$. The latter correction uses only orders of absolute discriminant at most $4m^2-1$, and this bound is attained for every square-free $m>1$. We compute the mean correction over primes $q$. In degree $6q$ seven binary quadratic forms determine the correction. Its limiting distribution has mean $7/2$ and variance $71/4$. Every prediction of its parity from a fixed congruence modulus has error density at least $1/6$, and this bound is optimal.",
    "source": "arxiv"
@@ -36,12 +79,12 @@
    "primary_category": "math.NT",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "In 1997, Anshel and Goldfeld proposed the use of Fourier projections of $L$-functions of elliptic curves over $\\mathbb{Q}$ as a one-way function and developed an inversion algorithm based on the Chinese remainder theorem.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In 1997, Anshel and Goldfeld proposed the use of Fourier projections of $L$-functions of elliptic curves over $\\mathbb{Q}$ as a one-way function and developed an inversion algorithm based on the Chinese remainder theorem.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In 1997, Anshel and Goldfeld proposed the use of Fourier projections of $L$-functions of elliptic curves over $\\mathbb{Q}$ as a one-way function and developed an inversion algorithm based on the Chinese remainder theorem. In this paper, we refine the number-theoretic and algorithmic aspects of their work, study the number of Frobenius traces required to determine the isogeny class of an elliptic curve, and develop a quantum algorithm that significantly reduces the computational cost of inversion. Our algorithm does not run in polynomial time and to the best of our knowledge there is no existing algorithm that inverts this one-way function in quantum polynomial time, thereby suggesting that the construction of Anshel and Goldfeld could have potential applications in post-quantum cryptography.",
    "source": "arxiv"

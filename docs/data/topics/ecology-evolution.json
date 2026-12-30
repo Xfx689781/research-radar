@@ -1,7 +1,55 @@
 {
  "slug": "ecology-evolution",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.21.775677",
+   "title": "The Crisis in Detecting Correlated Evolution in Discrete Characters",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775677v1",
+   "authors": [
+    "da Silva, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.21.775677 v1",
+   "primary_category": "evolutionary biology",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "It has been argued that a method commonly used to detect correlated evolution in discrete characters is biased when applied to scenarios that constitute phylogenetic pseudoreplication.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "It has been argued that a method commonly used to detect correlated evolution in discrete characters is biased when applied to scenarios that constitute phylogenetic pseudoreplication. These are Darwin's scenario, in which states of two characters are inferred to change on the same branch of a tree, and the unreplicated burst scenario, in which the state of the dependent character is inferred to change on multiple branches of a clade defined by an ancestral state change in the independent character. It is argued here that these scenarios do constitute pseudoreplication for methods that count events, such as regression, but not for Pagel's method, which uses a continuous-time Markov chain model to estimate character state transition rates. The validity of Pagel's method is demonstrated empirically for Darwin's scenario using amniote traits. For the unreplicated burst scenario, Pagel's method is shown to not be biased the burst of eusociality in the Hymenoptera when testing for its dependence on haplodiploidy. Regression methods may fail to detect correlated evolution under these circumstances because they do not incorporate informative state transition rates. Therefore, there is no crisis in the detection of correlated evolution in discrete characters.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.28.777106",
+   "title": "Multidimensional biodiversity assessment reveals conservation gaps in seahorses",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777106v1",
+   "authors": [
+    "Bosso, L.",
+    "Olave, M.",
+    "Gabrielli, M.",
+    "Biello, R.",
+    "Stiller, J.",
+    "Schneider, R. F.",
+    "Raffini, F."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.28.777106 v1",
+   "primary_category": "evolutionary biology",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Conservation planning has traditionally prioritized taxonomic and census patterns for protected-area design and extinction-risk assessments, yet these capture only part of the biodiversity facets supporting species' long-term persistence, overlooking evolutionary history and genetic vulnerability.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Conservation planning has traditionally prioritized taxonomic and census patterns for protected-area design and extinction-risk assessments, yet these capture only part of the biodiversity facets supporting species' long-term persistence, overlooking evolutionary history and genetic vulnerability. Here, we combine ecological, phylogenetic and genetic approaches to assess whether their conservation priorities align, using seahorses (Hippocampus spp.) as a case study. We integrate (i) global species distribution models, (ii) phylogenetic diversity and endemism derived from ultra-conserved elements, and (iii) whole-genome estimates of genetic diversity, effective population size, inbreeding and genetic load to map priority areas and species and assess their representation in protected-areas and IUCN assessments. The three facets (i-iii) showed discrepancies: a species richness-only solution captured limited evolutionary distinctiveness and adaptive potential. Integrating all three facets partially shifted spatial and species priorities and revealed protected-area gaps more holistically. Concerningly, genetic indicators and integrated species conservation ranking aligned poorly with the IUCN status. Despite uneven data coverage, this integrated assessment therefore provides a crucial, multifaceted perspective on biodiversity conservation, highlighting species and regions of conservation concern. As datasets expand, our approach can integrate multifaceted perspectives and provide more comprehensive conservation indications across taxa and biodiversity levels.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.22.776091",
    "title": "Ancient genomes reveal lineage turnover within a connected European cave bear metapopulation",
@@ -30,12 +78,12 @@
    "primary_category": "evolutionary biology",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "When one mitochondrial lineage replaces another at a site, it is often assumed that the newcomers replaced the resident population, although as a single, maternally inherited marker, mitochondrial DNA is not suitable to distinguish between population replacement and interbreeding combined with genet…",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "When one mitochondrial lineage replaces another at a site, it is often assumed that the newcomers replaced the resident population, although as a single, maternally inherited marker, mitochondrial DNA is not suitable to distinguish between population replacement and interbreeding combined with genet…",
+    "plain": "",
+    "why": ""
    },
    "abstract": "When one mitochondrial lineage replaces another at a site, it is often assumed that the newcomers replaced the resident population, although as a single, maternally inherited marker, mitochondrial DNA is not suitable to distinguish between population replacement and interbreeding combined with genetic drift. To distinguish between these possibilities, we analysed 24 ancient cave bear genomes, focusing on 19 large-bodied European cave bears from 45,000-28,000 years ago. We found that bears from different mitochondrial lineages were sometimes more closely related across their nuclear genomes than bears from the same mitochondrial lineage, questioning the power of mitochondrial DNA alone to be informative regarding past population dynamics. In Germany's Ach Valley, the observed mitochondrial, X-chromosomal and autosomal patterns were consistent with newcomers interbreeding with residents during a turnover in maternal lineages. In Romania, distinct populations that succeeded one another over millennia based on both mitochondrial and nuclear evidence nevertheless showed evidence of gene flow. More generally, across central and western Europe, the strongest gene-flow signals linked neighbouring populations. Together, these findings support a picture of a cave bear metapopulation in which genetic connections extended across regions and through time as lineages and populations turned over locally. Long after a population network has, as in the case of the extinct cave bear, disappeared, palaeogenomes can reveal how its populations changed and interacted.",
    "source": "biorxiv"
@@ -53,12 +101,12 @@
    "primary_category": "evolutionary biology",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "A large diversity of influenza A viruses continually circulate in the wild, aquatic avian reservoir, where it commonly spills over into other hosts including humans, non-human mammals, and non-reservoir birds.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "A large diversity of influenza A viruses continually circulate in the wild, aquatic avian reservoir, where it commonly spills over into other hosts including humans, non-human mammals, and non-reservoir birds.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "A large diversity of influenza A viruses continually circulate in the wild, aquatic avian reservoir, where it commonly spills over into other hosts including humans, non-human mammals, and non-reservoir birds. Evolution of influenza viruses within various avian hosts dictates not only the continued persistence of avian influenza virus (AIV), but also its potential to effectively infect and transmit between mammals. Here, we characterize the evolution of AIV in the reservoir and how it is impacted by jumps into other bird hosts. We find that the mutation spectrum, but not the underlying mutation rate, is impacted by avian host groups. Selection for protein-coding changes increases when the virus jumps into non-reservoir avian hosts and we identify host-specific mutations that repeatedly occur after transitions into particular non-reservoir host groups. Rates of reassortment drop in non-reservoir hosts. These changes in adaptive evolution and reassortment between avian hosts show that evolution of AIV in birds is not a uniform process, but instead depends intricately on the species and ecology of the bird hosts.",
    "source": "biorxiv"
@@ -1594,55 +1642,6 @@
     "why": "It addresses a practical bottleneck in evolutionary biology publishing and is one of the few tools described as designed for AI agents to edit figures in a checkable way. Its real-world value depends on how widely researchers adopt it and how the label-placement results hold up beyond the authors' own demonstration, which the text alone does not establish."
    },
    "abstract": "Publication-quality phylogenetic figures are central to evolutionary biology and phylogenomics. Scientific workflows are now entering the AI agent era, where AI agents already automate many routine analytical and plotting tasks. Preparing phylogenetic figures, however, still requires heavy manual work due to three bottlenecks. First, existing tree viewers and plotting packages were not built for AI agents and lack both a Model Context Protocol (MCP) server and a domain agent skill for structured, verifiable editing. Second, the standard figures of a phylogenomic paper (multi-support phylograms, fossil-calibrated chronograms, cytonuclear tanglegrams, and gene-tree cloudograms with discordance pies) cannot be made in one program, forcing files across a dozen separate tools. Third, raw plots suffer from a \"last-mile\" problem: support values overlap short branches, while clade grouping, nested labels, branch coloring, and geologic backgrounds take hours of manual cleanup in vector editors. We present PhyloRender, an open-source package that addresses all three bottlenecks by combining a browser workbench, a built-in MCP server, and a domain Agent Skill on one rendering engine across all four figure types. It places crowded node labels with leader lines, thickens full-support branches, aligns multi-tier clade brackets, draws International Commission on Stratigraphy (ICS) timescales, and splits tall trees into two panels without altering input topologies, branch lengths, supports, ages, or taxon names. Demonstrated on published Sapindaceae phylogenomic datasets (up to 176 taxa and 86 gene trees), PhyloRender generated publication-ready figures across all four modes with zero label overlaps (https://github.com/Jhe1004/PhyloRender).",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.25.769263",
-   "title": "Predicting antibiotic resistance evolution by mapping the local fitness landscape",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769263v1",
-   "authors": [
-    "Fink, T.",
-    "Aufdermauer, J.",
-    "Bollenbach, T."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.25.769263 v1",
-   "primary_category": "evolutionary biology",
-   "date": "2026-11-29",
-   "summary": {
-    "ai": true,
-    "background": "- Fitness: how much more (or less) a mutant reproduces than the original strain, here measured under drug.\n- Distribution of fitness effects (DFE): the spread of fitness changes produced by new random mutations; its shape determines which mutants can be favoured by selection.\n- Chloramphenicol: an antibiotic that blocks bacterial protein synthesis.\n- Dose-response: how the effect of a drug changes with its concentration.\n- Barcoding: tagging each mutant lineage with a unique DNA sequence so many can be tracked in one pooled experiment.\n- Whole-genome sequencing: reading the full DNA of a strain to find its mutations.\n- Efflux: pumping a drug out of the cell; amplifications are extra copies of a gene region.\n- Population-genetic simulation: computer models of how mutations spread through a population over time.",
-    "difficulty": "research-level",
-    "one_liner": "Using barcoded E. coli mutants, the authors map the fitness effects of first-step chloramphenicol resistance mutations across antibiotic doses and show that a dose-response scaling rule plus population-genetic simulations can predict later resistance evolution.",
-    "plain": "Bacteria can become resistant to antibiotics through random mutations, and it is hard to know in advance which mutations will help and by how much. The researchers collected more than 500 spontaneous resistant E. coli mutants, measured how fit each one was at different drug levels, and traced many of them to their genetic changes. They report that a simple scaling rule, using two numbers per mutant, predicts each mutant's fitness at any drug dose, and that simulations built on this map predicted outcomes of longer lab evolution experiments.",
-    "why": "Forecasting which resistance routes bacteria will take matters for how antibiotics are used and dosed, and the approach of mapping a local fitness landscape could in principle carry over to other evolving systems. The text does not show how well this generalises beyond chloramphenicol and E. coli, so that remains an open question."
-   },
-   "abstract": "Antibiotic resistance evolution is shaped by the distribution of fitness effects (DFE) of resistance mutations, yet measurements have been confined to small sets of mutants, single proteins, or knockout libraries. Here, we show that a map of the first mutational step toward chloramphenicol resistance in Escherichia coli makes subsequent evolution largely predictable. Using high-throughput barcoding, we collected more than 500 spontaneous resistant mutants and measured fitness across antibiotic concentrations. With increasing concentration, the DFE broadened and its beneficial tail changed from bounded to heavy, producing rare, exceptionally fit mutants. A dose--response scaling principle explains this pattern and predicts the fitness of each mutant at any concentration from just two mutant-specific parameters. Whole-genome sequencing linked these fitness effects to their underlying mutations, exposing a vast mutational target that is dominated by amplifications and loss-of-function mutations, reaches from efflux regulators to central metabolism, and contains variants of minimal fitness cost in every class. Population-genetic simulations built on these data, without any fitted parameters, predicted the phenotypic and mutational outcomes of longer-term evolution experiments. Mapping local fitness landscapes may thus offer a general route to forecasting antibiotic resistance evolution.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.25.769224",
-   "title": "Contrasting taxonomic and functional diversity of tropical anuran communities across crude oil-contaminated and reference streams in a biodiversity hotspot",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769224v1",
-   "authors": [
-    "Betancourth-Cundar, M.",
-    "Toro-Gomez, M. P.",
-    "Rios-Orjuela, J. C.",
-    "Florez Pai, C.",
-    "Posada-Vera, M. V.",
-    "O Connell, L."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.25.769224 v1",
-   "primary_category": "ecology",
-   "date": "2026-11-29",
-   "summary": {
-    "ai": true,
-    "background": "- Taxonomic diversity: how many species are present and how common each is.\n- Functional diversity: how much range there is in the traits species carry (such as body size, body shape, or habitat use), which relates to the roles they play.\n- Functional redundancy: when several species do similar jobs, so losing one may not change the overall function.\n- Hill numbers and coverage standardization: ways of measuring diversity that allow fair comparison between samples of different sizes.\n- Beta diversity: how much the species composition differs from one site to another.\n- Amphibians are considered sensitive indicators because they breathe and absorb water through their skin and live in both water and land habitats.\n- Trans-Andean Pipeline: a major oil pipeline in Colombia, the source of the contamination context.",
-    "difficulty": "research-level",
-    "one_liner": "Six Colombian Chocó streams (three oil-contaminated, three reference) were compared for taxonomic and functional diversity of frog and toad communities, finding fewer species in contaminated streams but broadly overlapping functional diversity.",
-    "plain": "Crude oil leaks from a regional pipeline can repeatedly contaminate nearby streams, and frogs and toads are sensitive to such damage. The researchers surveyed frogs and toads at night in three oil-affected streams and three unaffected streams in a biodiversity-rich part of Colombia. They found fewer species and individuals in the oil-affected streams, but the range of roles those species play in the ecosystem looked much the same.",
-    "why": "It suggests that counting species alone may miss or overstate the ecological effects of chronic pollution, which matters for how impact assessments are done in biodiversity hotspots. The text does not show whether the apparent functional redundancy would hold over longer periods or for other groups, and the sample is small (169 individuals from 24 species across six streams)."
-   },
-   "abstract": "Conservation assessments of chronic anthropogenic disturbance increasingly ask whether changes in species composition translate into comparable changes in ecological function. This distinction is central to anticipating the long-term consequences of disturbance for ecosystem processes. Crude oil spills are a recurrent but understudied source of chronic disturbance in tropical freshwater ecosystems. We evaluated whether chronic oil contamination is associated with changes in taxonomic and functional diversity of anuran communities in six streams of the Narino coastal piedmont (Colombian Choco), within the area of influence of the Trans-Andean Pipeline. Amphibians are the most threatened vertebrate group worldwide and are particularly sensitive to both aquatic and terrestrial habitat degradation, making them sensitive indicators of chronic disturbance. We compared three oil-contaminated and three reference streams using standardized nocturnal surveys, Hill-number diversity, beta diversity, and multidimensional functional traits. We recorded 169 individuals from 24 species. Reference streams collectively contained more species and individuals than oil-contaminated streams, although coverage-standardized diversity varied substantially among individual streams and confidence intervals broadly overlapped. In contrast, functional diversity metrics, including functional richness, evenness, divergence, and trait composition, showed broad overlap between stream types. Overall, taxonomic patterns tended to favor reference streams, but these differences were not accompanied by a clear functional simplification, revealing a partial decoupling between taxonomic and functional responses consistent with high functional redundancy in one of the world's most biodiverse and chronically oil-exposed tropical regions. This decoupling underscores the need to incorporate functional, not only taxonomic, metrics into biodiversity impact assessments of chronic contamination in biodiversity hotspots.",
    "source": "biorxiv"
   }
  ]

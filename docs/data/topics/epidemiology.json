@@ -1,7 +1,69 @@
 {
  "slug": "epidemiology",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.25.26371482",
+   "title": "Wastewater Surveillance and Robustness of State-Level COVID-19 Hospital Admission Forecasts to Site Loss, United States, 2022-2026",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.25.26371482v1",
+   "authors": [
+    "Ansah, E.",
+    "Frimpong, E. K."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.25.26371482 v1",
+   "primary_category": "epidemiology",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Recent US studies found that wastewater data did not clearly improve COVID-19 hospital admission forecasts, while the wastewater network is shrinking.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Recent US studies found that wastewater data did not clearly improve COVID-19 hospital admission forecasts, while the wastewater network is shrinking. We built a 2-stage Bayesian model from public data for 45 states and compared weekly forecasts of admissions 1-3 weeks ahead with and without wastewater, with wastewater data restricted to what would have been published by each forecast date, from October 2023 to May 2026. Wastewater reduced forecast error by 3%-5%, and by up to 10% when admissions were rising or falling. The median 12-day delay in publishing wastewater results cost about one third of this gain. When the latest 4 weeks of hospital data were withheld, wastewater reduced error by 15%-17%. Removing half the sampling sites kept most of the benefit. Wastewater is a modest addition to routine forecasts and a valuable backup when hospital reporting fails, and faster publication would increase its value.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.29.26371705",
+   "title": "Pre-diagnostic blood DNA methylation signatures associated with lung cancer risk in never-smoking women.",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371705v1",
+   "authors": [
+    "Rahman, M. L.",
+    "Shu, X.-o.",
+    "Hu, W.",
+    "Blechter, B.",
+    "Hurwitz, L.",
+    "Shi, J.",
+    "Cardenas, A.",
+    "Hong, H. G.",
+    "Cai, Q.",
+    "Yang, G.",
+    "Cai, H.",
+    "Long, J.",
+    "Gao, S.",
+    "Gao, Y.-T.",
+    "Christiani, D. C.",
+    "Rothman, N.",
+    "Breeze, C. E.",
+    "Zheng, W.",
+    "Wong, J. Y. Y.",
+    "Lan, Q."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.29.26371705 v1",
+   "primary_category": "epidemiology",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Background: Lung cancer in never-smokers disproportionately affects women, particularly in East Asia, yet its biological mechanisms remain unclear.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background: Lung cancer in never-smokers disproportionately affects women, particularly in East Asia, yet its biological mechanisms remain unclear. Prospective epigenome-wide studies have focused largely on smokers. We examined whether pre-diagnostic blood DNA methylation (DNAm) identifies molecular signatures of lung cancer in never-smoking women. Methods: In a nested case-control study within the Shanghai Women's Health Study (n=74,941), we profiled blood DNAm (Illumina MethylationEPICv1) in 686 never-smoking women with incident lung cancer and 683 matched controls. We evaluated differentially methylated positions (DMPs) and regions (DMRs), cell type-specific associations, and epigenetic age acceleration with lung cancer risk. Results: We identified 44 DMPs associated with lung cancer at a false discovery rate (FDR)<0.05; seven reached Bonferroni significance (P<7.22x10-8). Hypomethylation at cg09082427 (NSMF; P=3.09x10-8), a CpG previously found hypomethylated with arsenic exposure in blood, was associated with increased risk. A DMR spanning NSMF/NELF was also identified, and three other CpGs hypomethylated with arsenic exposure were likewise hypomethylated in cases (P<0.05). Hypermethylation at cg06223767 (IRF4; P=3.64x10-8), in a CpG island within a regulatory element at the 5' end of the gene, was supported by a DMR; IRF4 is a lung cancer susceptibility locus in cross-ancestry GWAS. Cell type-specific analysis identified 40 CpGs (FDR<0.05), mostly hypermethylated in natural killer cells, with the strongest association in monocytes (cg16306070; P=2.79x10-10). Several epigenetic age acceleration measures were associated with higher risk. Conclusions: Pending replication, these findings suggest roles for environmental exposure, epigenetic alterations at genetic susceptibility loci, immune dysregulation, and biological aging in lung cancer development among never-smoking East Asian women.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.28.26371594",
    "title": "From maternal proximity to independent sleep: how do mother-child sleeping arrangements and their determinants vary across the first decade of life?",
@@ -18,12 +80,12 @@
    "primary_category": "epidemiology",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Background: Where children sleep in relation to their mother is influenced by child age and sociocultural factors, varying across countries.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background: Where children sleep in relation to their mother is influenced by child age and sociocultural factors, varying across countries.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background: Where children sleep in relation to their mother is influenced by child age and sociocultural factors, varying across countries. While most studies focus on infancy and Western countries, little is known about sleeping arrangements in older children and in other cultural regions. We aim to describe the evolution of mother-child sleeping arrangements and their determinants throughout the first 10 years of life in an urban population in Uruguay, a Latin American country with strong European influence. Methods: A cross-sectional online survey was conducted among 1189 mothers of children aged 0-10 years. Mother-child sleeping arrangements, family nighttime dynamics, sociodemographic characteristics and maternal and child sleeping characteristics were assessed. Chi-square tests and adjusted pairwise comparisons examined differences across age groups. Logistic regression models identified factors associated with sleeping arrangements. Results: Sleep location differed significantly across age groups (chi-square=16, N = 1189) = 405.11, p < 0.001, Cramer's V = 0.413. Room-sharing predominated during early infancy (64.9% at 0-5 months), whereas bed-sharing exhibited a non-linear age-related pattern, peaking at 18-23 months (54.7%). Solitary sleeping increased with age, becoming predominant from 3 years (64.7%) onward. Most associated variables varied by child age: maternal sleep quality predicted sleeping arrangements primarily among preschoolers, but also among toddlers, whereas family composition was associated with sleeping arrangements among preschool and school-aged children. However, maternal activities after the child's sleep onset and methods to resettle the child after nighttime awakenings were associated with sleeping arrangements throughout childhood. Conclusions: Overall findings suggest a developmental transition from parental proximity-based sleeping arrangements toward independent sleep across childhood, emphasizing the importance of considering developmental stage. This study provides the first Latin American data on sleeping arrangements over the first decade of life with novel evidence on how maternal, child, and family characteristics shape sleeping arrangements across childhood.",
    "source": "medrxiv"
@@ -45,12 +107,12 @@
    "primary_category": "epidemiology",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Background: Family-based genome-wide association studies separate offspring direct from parental indirect genetic associations.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background: Family-based genome-wide association studies separate offspring direct from parental indirect genetic associations.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background: Family-based genome-wide association studies separate offspring direct from parental indirect genetic associations. We applied Mendelian randomization based on constrained maximum likelihood for families with model averaging (MRcML-Family-MA) to 756 ordered exposure-outcome pairs across 28 UK Biobank phenotypes. We used the European reference panel from Phase 3 of the 1000 Genomes Project to prune variants in linkage disequilibrium. We compared instrumental variable (IV) retention, estimate availability, and directional agreement with conventional offspring-only Mendelian randomization estimators at two IV selection thresholds (P value < 5 x 10- and P value < 5 x 10-). We used a post hoc rule to prioritize significant estimates for interpretation. We retained estimates when the goodness-of-fit (GoF) test did not reject the candidate model or, after rejection, when data perturbation (DP) yielded a significant estimate in the same direction. Results: Of 756 pairs, 717 (94.8%) yielded usable MRcML-Family-MA estimates at P value < 5 x 10- and 216 (28.6%) at P value < 5 x 10-. After Bonferroni correction for 1,512 tests per method, MRcML-Family-MA identified 38 and 10 pairs, respectively, with nine in common. Of the 39 distinct pairs, 15 also reached significance with a conventional estimator. The GoF test rejected 17 of 48 candidates. Four associations remained significant after DP, all at P value < 5 x 10-. Estimates were positive in both directions between systolic and diastolic blood pressure and negative for height on body mass index (BMI) and forced expiratory volume in 1 second on asthma. We prioritized 32 distinct pairs, three of which qualified at both thresholds. Conclusions: The three associations that met the prioritization criteria at both thresholds were BMI with self-rated health, height with non-high-density lipoprotein (non-HDL) cholesterol and non-HDL cholesterol with morningness. Independent family-based studies with separate samples for IV selection and estimation are needed to assess these potential causal effects.",
    "source": "medrxiv"
@@ -1651,34 +1713,6 @@
     "why": "Knowing how many people are missed by diagnosis helps show how large the problem is and which groups may be left without care. The approach is a way to estimate hidden cases quickly from existing records, though the estimates depend on how well a model trained on coded cases matches people who were never coded, which the summary does not fully establish."
    },
    "abstract": "Background: Long COVID (LC) is a complex, multisystemic condition whose prevalence is poorly understood due, in part, to underdiagnosis. Methods: We used the Colorado All Payer Claims Database (CO APCD), which covers approximately 70% of insured Coloradans, to train a machine learning eXtreme Gradient Boosting model to predict undiagnosed LC. The 243 candidate predictors included clinical symptoms, comorbid conditions, healthcare utilization, pharmaceutical prescriptions, and individual- and neighborhood-level socioeconomic conditions. Models were trained on a dataset of 38,064 adults (18+), including individuals with the LC diagnostic code (U09.9), and a set of comparators without the code, matched by age, sex and payer. The trained model was used to estimate the prevalence of undiagnosed LC within a larger CO APCD extract comprising 2.1 million adults. We compared diagnostic patterns across sociodemographic and geographic characteristics by calculating the ratio of predicted undiagnosed to diagnosed prevalence. Results: The prevalence of undiagnosed adult LC in Colorado was estimated to be 8%, corresponding with an estimated 7 undiagnosed cases for every 1 diagnosed case. High levels of healthcare utilization and respiratory-related symptoms were top predictors of LC. Conditions that helped to rule out LC (e.g., musculoskeletal pain) were also important to model performance. Groups with higher proportions of probable, undiagnosed LC relative to diagnosed LC include younger adults, males, and urban populations. Conclusions: Leveraging medical claims, neighborhood socioeconomic and geographic data in advanced machine learning algorithms can facilitate rapid estimation of the hidden burden of undiagnosed LC and identify populations less likely to receive a diagnosis.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.24.26368762",
-   "title": "Are time series foundation models the new frontier for operational epidemic forecasting?",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.24.26368762v1",
-   "authors": [
-    "Fiandrino, S.",
-    "Parovic, A.",
-    "Urbinati, A.",
-    "Venturini, S.",
-    "Borchering, R.",
-    "Biggerstaff, M.",
-    "Gozzi, N.",
-    "Vespignani, A."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.24.26368762 v1",
-   "primary_category": "epidemiology",
-   "date": "2026-11-29",
-   "summary": {
-    "ai": true,
-    "background": "- Time series: data recorded over time, such as weekly case or admission counts.\n- Foundation model: a large model pretrained on broad data that can be applied to new tasks, here without task-specific training (zero-shot).\n- Forecast hubs (FluSight, CovidHub): U.S. CDC-coordinated collections of forecasts from many research teams.\n- Ensemble: a combined forecast made by averaging several models, often more reliable than any single one.\n- Point forecast vs. calibration: point accuracy is how close the central prediction is; calibration is whether stated uncertainty ranges cover outcomes about as often as claimed.\n- Prospective evaluation: forecasts were made in real time before outcomes were known, which is harder to game than retrospective tests.",
-    "difficulty": "intermediate",
-    "one_liner": "A prospective and retrospective evaluation of six time series foundation models (Chronos-2, Lag-Llama, Moirai-2, TabPFN-TS, TimeGPT, TimesFM) for short-term U.S. influenza and COVID-19 hospital admission forecasts, benchmarked against CDC FluSight and CovidHub individual and ensemble models.",
-    "plain": "Public health agencies need short-term forecasts of how many people will be admitted to hospital with flu or COVID-19 each week. This paper tests whether general-purpose AI forecasting models, which are trained on many kinds of time series and can predict without being specifically trained on flu or COVID data, can do this job. The authors ran six such models in real time during the 2025/26 winter and compared them with forecasts submitted to CDC-coordinated hubs. They found the results varied a lot by disease, place, and season, and that the combined ensemble of many models remained the most reliable.",
-    "why": "It is a careful check of a fashionable idea (reusing large pretrained forecasting models) in a setting where errors matter for real decisions. The text supports a measured conclusion: these models are competitive at times but not consistently better than existing ensembles, so they are not a ready replacement."
-   },
-   "abstract": "Time series foundation models (TSFMs) have emerged as a promising frontier in forecasting, particularly for their strong zero-shot performance (i.e., the ability to forecast without task-specific training) and domain generalization. Despite a few early studies, their potential for operational epidemic forecasting remains an open question. Here, we prospectively evaluate six state-of-the-art TSFMs (Chronos-2, Lag-Llama, Moirai-2, TabPFN-TS, TimeGPT, and TimesFM) for real-time short-term epidemic forecasting, providing each model with recent surveillance data. We benchmark their performance against that of individual and ensemble models submitted to FluSight and CovidHub, two U.S. CDC-coordinated collaborative hubs covering the U.S. national level and 52 U.S. jurisdictions. Forecasts were generated prospectively during the 2025/26 winter season for weekly laboratory-confirmed influenza or COVID-19 hospital admissions. Additionally, we conducted a retrospective evaluation of the 2024/25 season to assess the robustness of our findings. Our results show that TSFMs' performance is highly heterogeneous across diseases, locations, epidemic phases, and seasons. Among the TSFMs considered, Chronos-2, TimesFM, and TabPFN-TS are the most competitive; TimeGPT exhibits strong point-forecast accuracy but limited calibration; Moirai-2 shows context-dependent performance; and Lag-Llama consistently underperforms across all settings. Although the best-performing TSFMs achieve performance comparable to the multi-model ensemble in some forecasting instances, none does so consistently across diseases, locations, forecasting rounds, and evaluation metrics. The multi-model ensemble remains the most reliable strategy for communicating forecasts up to 3-weeks ahead to public health agencies and to the public. These findings highlight that TSFMs, despite promising performance, are not a single solution for epidemic forecasting, and that rigorous evaluation remains a prerequisite for their integration into operational forecasting efforts.",
    "source": "medrxiv"
   }
  ]

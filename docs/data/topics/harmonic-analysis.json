@@ -1,7 +1,50 @@
 {
  "slug": "harmonic-analysis",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.45592",
+   "title": "Dilation operators on the Fock space: a quantum harmonic analysis approach",
+   "url": "https://arxiv.org/abs/2612.45592",
+   "authors": [
+    "Miguel Angel Rodriguez Rodriguez"
+   ],
+   "label": "arXiv:2612.45592v1",
+   "primary_category": "math.FA",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "We study the unitary dilation operators on the Fock space $F^2(\\mathbb{C})$ obtained via the Bargmann transform.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study the unitary dilation operators on the Fock space $F^2(\\mathbb{C})$ obtained via the Bargmann transform. Using quantum harmonic analysis, we show that the Toeplitz algebra is invariant under dilations. For a fixed $r>0$, $r\\neq 1$, we show that $\\delta_r(T_a)=T_{\\delta_r(a)}$ if and only if the polynomially bounded symbol $a$ satisfies the wave equation $\\partial_x^2a-r^{-2}\\partial_y^2a=0$ in the distributional sense. For bounded symbols $a$, we also give a necessary and sufficient condition for $\\delta_r(T_a)$ to admit a bounded Toeplitz symbol. Finally, we show that the intersection of the Toeplitz algebra with the algebra of dilation-continuous operators is the largest translation-invariant subspace of the latter and study the relation between the two algebras.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46731",
+   "title": "Besicovitch's 1/2 problem in Hilbert spaces",
+   "url": "https://arxiv.org/abs/2612.46731",
+   "authors": [
+    "Zhouzhe Wang",
+    "Shiliang Zhao"
+   ],
+   "label": "arXiv:2612.46731v1",
+   "primary_category": "math.FA",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Let $H$ be a real or complex Hilbert space and let $E\\subseteq H$ be a Borel set with $\\mathcal{H}^1(E)<\\infty$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Let $H$ be a real or complex Hilbert space and let $E\\subseteq H$ be a Borel set with $\\mathcal{H}^1(E)<\\infty$. We prove that $E$ is countably $1$-rectifiable if \\[ \\liminf_{r\\downarrow 0} \\frac{\\mathcal{H}^1(E\\cap B_r(\\mathbf{x}))}{2r} >\\frac{1}{2} \\quad\\text{for }\\mathcal{H}^1\\text{-almost every }\\mathbf{x}\\in E. \\] In particular, this settles Besicovitch's $1/2$ conjecture in the plane. We also construct a counterexample in $c_0$, showing that the conclusion fails in general Banach spaces.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.43383",
    "title": "On Mixed Commutators of Singular Integrals",
@@ -14,12 +57,12 @@
    "primary_category": "math.CA",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "We show that the \\(L^2\\) boundedness of mixed commutators of the Riesz transforms does not extend to general Calder\\'on-Zygmund operators.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We show that the \\(L^2\\) boundedness of mixed commutators of the Riesz transforms does not extend to general Calder\\'on-Zygmund operators.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We show that the \\(L^2\\) boundedness of mixed commutators of the Riesz transforms does not extend to general Calder\\'on-Zygmund operators. Among homogeneous singular integrals with smooth real odd kernels, we prove that such an extension holds precisely for linear combinations of the Riesz transforms.",
    "source": "arxiv"
@@ -37,12 +80,12 @@
    "primary_category": "math.CA",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Let $0<p<\\infty$, $0<q\\leq\\infty$ and $\\alpha\\in\\mathbb R$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Let $0<p<\\infty$, $0<q\\leq\\infty$ and $\\alpha\\in\\mathbb R$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Let $0<p<\\infty$, $0<q\\leq\\infty$ and $\\alpha\\in\\mathbb R$. We determine sharp Herz conditions on the localized kernels of Fourier multipliers for boundedness on the homogeneous Triebel--Lizorkin spaces $\\dot F_p^{\\alpha,q}(W)$ for all matrix weights $W\\in\\mathcal A_p$ on $\\mathbb R^n$. For the Herz spaces $K_u^{s,t}$, $0<u,t\\leq\\infty$, the critical decay is $\\max\\{n/\\min\\{1,p\\},n/q-n/u\\}$. We determine the admissible summability indices $t$ at critical decay. For $q\\ne p$, whenever the critical decay is admissible, we also determine the optimal power of $[W]_{\\mathcal A_p}$ at the largest admissible $t$.",
    "source": "arxiv"

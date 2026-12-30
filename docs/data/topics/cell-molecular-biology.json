@@ -1,7 +1,61 @@
 {
  "slug": "cell-molecular-biology",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776434",
+   "title": "Dynamic coupling of epithelial stem cells and elastin networks shapes lung architecture",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776434v1",
+   "authors": [
+    "Liu, S.",
+    "Konkimalla, A.",
+    "Morowitz, J.",
+    "Dubey, V. K.",
+    "Tsuge, K.",
+    "Miyashita, N.",
+    "Tata, A.",
+    "Tata, P. R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776434 v1",
+   "primary_category": "developmental biology",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Complex three-dimensional tissue architecture is shaped by cells, the extracellular matrix (ECM), and the organization of these components.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Complex three-dimensional tissue architecture is shaped by cells, the extracellular matrix (ECM), and the organization of these components. Although interactions between stem cells and niche cells are well established, how stem cells interact with the ECM to shape tissue architecture remains poorly understood. Leveraging mammalian lung alveoli as a paradigm, we utilized live imaging to identify that alveolar type 2 (AT2) epithelial stem cells preferentially reside within elastin cages. This spatial arrangement is established postnatally, dynamically remodeled during regeneration, and injury-induced migrating AT2s remain associated with elastin fibers. Manipulating AT2 abundance, perturbation of actin or loss of ITGA9, and their dysregulation in aging and diseases, disrupts elastin organization, suggesting that balanced stem cell number and AT2 attachment are important for maintaining tissue architecture. Together, AT2s act as anchors for elastin networks, thereby shaping the lung alveolar architecture.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.30.777469",
+   "title": "Reactive Oxygen Species control cell fate decisions in intestinal stem cells",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777469v1",
+   "authors": [
+    "Torchio, S.",
+    "Stamelou, A.",
+    "Huyghe, M.",
+    "Rodrigues, C.",
+    "Truong, J.",
+    "Fre, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.30.777469 v1",
+   "primary_category": "cell biology",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Intestinal stem cells must constantly balance self-renewal with differentiation, due to the high cell turnover in the tissue.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Intestinal stem cells must constantly balance self-renewal with differentiation, due to the high cell turnover in the tissue. Although genetic, epigenetic, and mechanical cues controlling stem cell decisions are well studied, the contribution of biochemical signals such as redox signaling remains less clear. We asked how reactive oxygen species (ROS) are distributed across the mouse small intestinal epithelium and whether they can influence cell fate. In mouse intestinal organoids, stem cells presented considerably higher ROS levels than differentiated cells. Freshly isolated intestinal crypts also showed a stronger ROS signal than villi in vivo. This difference is crucial to maintain a balanced cell type composition, as altering ROS levels in organoids shifted the balance between self-renewal and differentiation choices. Interestingly, increasing ROS also prompted differentiated Paneth cells to re-enter the cell cycle. Furthermore, a transient rise in ROS was crucial to promote the maturation of fetal intestinal organoids and the emergence of an adult-like stem cell pool in vitro. These findings identify redox signaling as a regulator of cell fate in organoid models of mouse small intestinal development and adult homeostasis.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.23.776468",
    "title": "Impaired light-induced proteostasis underlies photoreceptor protein trafficking defects in BBS6-deficient human retinal organoids",
@@ -18,12 +72,12 @@
    "primary_category": "cell biology",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Bardet-Biedl syndrome (BBS) is an inherited ciliopathy characterised by progressive retinal degeneration.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Bardet-Biedl syndrome (BBS) is an inherited ciliopathy characterised by progressive retinal degeneration.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Bardet-Biedl syndrome (BBS) is an inherited ciliopathy characterised by progressive retinal degeneration. MKKS (BBS6) encodes a chaperonin-like protein required for BBSome assembly, yet the mechanisms linking its deficiency to human retinal degeneration remain poorly understood. Here, we generated three independent CRISPR/Cas9-mediated BBS6 knockout (KO) human induced pluripotent stem cell clones and differentiated them, alongside their isogenic parental control, into retinal pigment epithelium (iRPE) and retinal organoids. BBS6-KO iRPE cells exhibited transcriptional alterations in cilia-, phagocytosis- and Wnt signalling-associated genes, shortened primary cilia and impaired phagocytic capacity. Retinal specification and photoreceptor differentiation were preserved in BBS6 KO organoids, although both rod and cone photoreceptors exhibited shorter outer segment-like structures. Light-stimulation revealed additional abnormalities in photoreceptor homeostasis. Whereas control photoreceptors redistributed rod (SAG) and cone (ARR3) arrestins towards the outer segment compartment upon light exposure, BBS6 deficiency attenuated the rod response and reversed the cone response. Furthermore, light stimulation induced a coordinated transcriptional response involving components of all three canonical unfolded protein response (UPR) branches in control organoids, whereas this response was largely attenuated in BBS6 KO organoids. Treatment with the chemical chaperone tauroursodeoxycholic acid partially restored light-dependent cone arrestin redistribution. Together, our findings demonstrate that loss of BBS6 compromises photoreceptor adaptation to light despite preserved retinal differentiation and identify impaired proteostatic adaptation as a potential contributor to BBS-associated retinal degeneration.",
    "source": "biorxiv"
@@ -58,12 +112,12 @@
    "primary_category": "cell biology",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Genetic engineering of human stem cell-derived pancreatic islets (SC-islets) enables mechanistic studies of beta cell biology and disease, but conventional approaches require laborious modification of stem cells before differentiation.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Genetic engineering of human stem cell-derived pancreatic islets (SC-islets) enables mechanistic studies of beta cell biology and disease, but conventional approaches require laborious modification of stem cells before differentiation.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Genetic engineering of human stem cell-derived pancreatic islets (SC-islets) enables mechanistic studies of beta cell biology and disease, but conventional approaches require laborious modification of stem cells before differentiation. Here, we used Enveloped Delivery Vehicles (EDVs) to deliver CRISPR-Cas9 directly into terminally differentiated islet cells. This allowed multiple genes to be targeted in parallel from a single differentiation batch, with high editing efficiency and minimal toxicity. In SC-islets, we generated functional knockouts of INS, NKX6-1 and the beta cell disallowed gene SLC16A1 and used adenine base editing to introduce hyperinsulinism variants in ABCC8 and KCNJ11 and to correct a diabetes-causing KCNJ11 variant. The same approach achieved near-complete ABCC8 editing in a human beta cell line and primary human islets, enabling functional validation within one week. EDVs thus offer a rapid, efficient and scalable route to engineering human islets, accelerating disease modelling and the study of islet biology.",
    "source": "biorxiv"
@@ -1822,64 +1876,6 @@
     "why": "Growing stem cells for clinical use needs methods that avoid animal serum and keep cells from aging too quickly, and this paper offers a small-scale test of one such approach. The text itself notes that the findings need validation across multiple donors and in functional tests, so they are preliminary and should not be read as a proven manufacturing method."
    },
    "abstract": "BackgroundIn vitro expansion of human dental pulp stem cells (DPSCs) in serum-free, three-dimensional suspension culture is important for scalable, clinically relevant manufacturing. However, this approach is limited by reduced proliferative capacity and passage-dependent senescence accumulation. In this study, we evaluated whether insulin supplementation could address these limitations while maintaining mesenchymal immunophenotype and stemness-related gene expression across serial passages in a downscale model as a reference for further DPSCs upscaling. MethodsDPSCs were expanded as spheroids for five consecutive 8-day passages (40 days total) in serum-free medium (SF), serum-free medium supplemented with insulin (SF+I), or medium containing 10% fetal bovine serum (FBS). Spheroid diameter, cell-equivalent yield, and fold expansion per passage were quantified. qPCR analysis of proliferation-associated (Ki67, PCNA), senescence-associated (p16, p21), and stemness-associated (OCT4, SOX2, NANOG, KLF4) transcripts, SA-{beta}-galactosidase staining, and flow-cytometric analysis of MSC-associated surface markers were performed. ResultsSF+I increased per-passage fold expansion relative to SF and produced expansion values that were comparable from those in FBS (22.3 fold vs 25.0 fold) with larger spheroid diameters. SF showed progressive upregulation of senescence marker p16 and p21 across passages (2.7-fold increase from passage 1 to passage 5), whereas SF+I maintained lower expression of both markers and showed markedly less SA-{beta}-galactosidase positivity at passage 5, compared with SF-based medium (13.19% vs 46.81%). KLF4 and NANOG were better retained in Sf and SF+I under serum-free conditions than under FBS, although the statistical differences were marker-specific. SF and SF+I also retained high positivity for CD105, CD90, and CD73 (>90%), whereas FBS showed substantial loss of these MSC-associated markers (CD90: 31.6%; CD73: 28.4%). ConclusionsInsulin supplementation supported long-term serum-free 3D DPSC expansion and was associated with lower senescence-associated readouts. Serum-free conditions were also associated with better preservation of the measured MSC-associated surface-marker profile and selected stemness-associated transcripts than FBS conditions. These findings warrant further multi-donor and functional validation of insulin-supplemented serum-free media for DPSC manufacturing.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.25.769153",
-   "title": "Hepatocyte NMD restrains inflammation and is impaired in alcohol-associated hepatitis",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769153v1",
-   "authors": [
-    "Jaso-Vera, M. E.",
-    "Takaoka, S.",
-    "Peiffer, B.",
-    "Sun, Z.",
-    "Ruan, X."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.25.769153 v1",
-   "primary_category": "molecular biology",
-   "date": "2026-11-29",
-   "summary": {
-    "ai": true,
-    "background": "- mRNA is a temporary copy of a gene's instructions used to build proteins.\n- Nonsense-mediated mRNA decay (NMD) is a cell process that destroys mRNAs carrying premature stop signals (PTCs), and also regulates some normal mRNAs.\n- UPF1 and UPF2 are core proteins needed for NMD to work.\n- Alcohol-associated hepatitis is a serious, inflammatory form of alcohol-related liver disease.\n- Hepatocytes are the main liver cells; macrophages are immune cells that accumulate during inflammation.\n- Conditional gene deletion in mice removes a gene only in chosen tissue, here the liver cells.\n- RNA-seq measures the amount of RNA across the genome; intron-exon analysis looks at unspliced and spliced forms.",
-    "difficulty": "research-level",
-    "one_liner": "In mouse and human liver, reduced nonsense-mediated mRNA decay (NMD) in hepatocytes, via loss of UPF1/UPF2 or Upf2 deletion, is linked to inflammatory gene induction and liver injury in alcohol-associated hepatitis, with canonical PTC-containing substrates responding only modestly.",
-    "plain": "The paper looks at a cellular quality-control system that cleans up faulty messenger RNA copies, the instructions cells use to make proteins. In human livers from people with alcohol-associated hepatitis, two key parts of this system were markedly less abundant. When the researchers removed one of these parts from liver cells in mice, the livers showed injury, cell death, immune cell buildup, and rising inflammatory genes.",
-    "why": "It suggests that a loss of this mRNA clean-up system in liver cells could feed the inflammation seen in alcohol-related liver disease, a link that is worth testing further. The authors also note that the usual test transcripts may not fully capture the system's effects, so the picture of how it works may need broadening; the text does not show whether blocking it would help patients."
-   },
-   "abstract": "Nonsense-mediated mRNA decay (NMD) limits the abundance of transcripts containing premature termination codons (PTCs) and regulates other endogenous mRNAs. How distinct transcripts respond to reduced NMD capacity in liver disease remains poorly understood. Here, we found that hepatic UPF1 and UPF2 protein abundance was markedly reduced in human alcohol-associated hepatitis. Hepatocyte-specific Upf2 deletion in mice caused liver injury, cell death, and macrophage accumulation, with innate immune gene induction evident by day 11. Integrated intron-exon RNA-seq analysis identified 259 protein-coding candidate NMD-regulated genes, including genes involved in inflammation, stress responses, and metabolism. Canonical NMD substrates, including the PTC-containing isoforms of Tra2b, Hnrnpl, and Ptbp2, accumulated markedly following hepatocyte-specific Upf2 deletion. In contrast, partial Upf2 knockdown in primary mouse hepatocytes induced NMD-targeted inflammatory genes, including Ccl2, Ccl7, Icam1, and Ifit2 while producing only modest changes in the examined PTC-containing isoforms. Human alcohol-associated hepatitis livers likewise exhibited increased CCL2, ICAM1, and IFIT2 expression, accompanied by modest and variable changes in these canonical NMD substrates. These findings support differential transcript responsiveness to reduced NMD capacity and indicate that selected PTC-containing substrates may incompletely reflect its effects on endogenous gene regulation. Together, our results identify hepatocyte NMD as a restraint on inflammatory gene expression and suggest that its suppression may contribute to hepatic inflammation in alcohol-associated hepatitis.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.25.769301",
-   "title": "Functional Right Ventricular and Atrial Cardiomyocytes Generated from Human Pluripotent Stem Cell-derived Second Heart Field Progenitors",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769301v1",
-   "authors": [
-    "Zhang, J.",
-    "Kim, G. C.",
-    "Leonov, V.",
-    "Jang, H. J.",
-    "Hsieh, J.",
-    "Zheng, E.",
-    "Feng, X.",
-    "Fink, H.",
-    "Van Aartsen, A.",
-    "Glukhov, A. V.",
-    "Eckhardt, L. L.",
-    "Palecek, S. V.",
-    "Kamp, T. J."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.25.769301 v1",
-   "primary_category": "developmental biology",
-   "date": "2026-11-29",
-   "summary": {
-    "ai": true,
-    "background": "- Pluripotent stem cells can, in principle, become any cell type, including heart muscle cells (cardiomyocytes).\n- The embryonic heart forms from two progenitor groups: the first heart field, which gives rise to the left ventricle, and the second heart field, which gives rise to the right ventricle and atria.\n- Single-cell RNA sequencing measures which genes each individual cell is switching on, which helps identify cell identity.\n- Action potential: the electrical pulse that makes a heart cell contract; its shape (for example, the early \"phase 1\" dip) varies by chamber.\n- Trabecular and compact myocardium are the spongy inner and dense outer layers of the ventricular wall; NPPA and HEY2 are marker genes for these.\n- Maturity here means how closely lab-grown cells resemble adult or fetal heart cells.",
-    "difficulty": "research-level",
-    "one_liner": "Human pluripotent stem cells were directed into second heart field progenitors, yielding right ventricular and atrial cardiomyocytes that were compared by single-cell transcriptomics and electrophysiology with left ventricular cells from the first heart field lineage.",
-    "plain": "Heart muscle cells come in chamber-specific types, such as those in the right lower chamber, the upper chambers, and the left lower chamber. This paper describes a way to grow human stem cells into right-ventricle-type and atrial-type heart muscle cells, and compares them with left-ventricle-type cells. The authors report that the cells' gene activity resembles human fetal heart tissue and that their electrical signals and drug responses differ by chamber.",
-    "why": "Lab-grown heart cells that match specific chambers could help model chamber-linked heart diseases and test drugs more precisely than mixed heart cell populations. The text does not describe clinical use, so any therapeutic relevance remains potential."
-   },
-   "abstract": "Second heart field (SHF) progenitors give rise to distinct populations of cardiomyocytes (CMs) in developing heart including right ventricular (rv) and atrial (a) CMs, but robust methods to generate these CM types from human pluripotent stem cells (hPSCs) are lacking. Here we differentiated hPSCs to SHF progenitors, rvCMs and aCMs identified by scRNA-seq transcriptome analysis in comparison to FHF-derived left ventricular (lv) CMs. The hPSC-CM single cell transcriptomes overlapped human fetal heart transcriptomes supporting the chamber-specific identity. The rvCMs strongly express the trabecular myocardium marker, NPPA, in contrast to the lvCMs which express HEY2, a compact myocardium marker. Functional studies demonstrated subtly different cardiac action potentials with a more prominent phase 1 repolarization in rvCMs and chamber-specific pharmacological responses. The gene expression pattern and functional properties suggest greater maturity of rvCMs relative to lvCMs. Overall, this study enables scalable access to chamber-specific hPSC-CMs for disease modeling and potential therapeutic applications.",
    "source": "biorxiv"
   }
  ]

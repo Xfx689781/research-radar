@@ -1,7 +1,51 @@
 {
  "slug": "fluids-plasma",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.45662",
+   "title": "Geometry-based model for thresholds, growth rates, and heat flux of localized ITG modes in tokamaks",
+   "url": "https://arxiv.org/abs/2612.45662",
+   "authors": [
+    "G. T. Roberg-Clark"
+   ],
+   "label": "arXiv:2612.45662v1",
+   "primary_category": "physics.plasm-ph",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Inspired by recent work studying transport in tokamaks and stellarators, we construct a phenomenological model for ion temperature gradient (ITG) heat fluxes from nonlinear gyrokinetic simulations, which supposes a linear scaling with the temperature gradient ratio $a/L_{T}$, with $a$ the minor radi…",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Inspired by recent work studying transport in tokamaks and stellarators, we construct a phenomenological model for ion temperature gradient (ITG) heat fluxes from nonlinear gyrokinetic simulations, which supposes a linear scaling with the temperature gradient ratio $a/L_{T}$, with $a$ the minor radius and $L_{T}$ the temperature gradient scale length. It is argued that the often-invoked scaling from critical balance theories - that the turbulence outer scale wavenumber decreases in tandem with the temperature gradient length scale - could also be linked to enforcing nonlinear marginal stability relative to the nonlinear threshold in a time-averaged sense. The model nonlinear threshold is composed of terms inferred from linear and nonlinear simulations, for which the terms are products of field-line averages of well-known metrics that appear in the gyrokinetic equation. Using Miller tokamak equilibria, we scan in safety factor $q$, major radius $R_{maj}$, and shear $\\hat{s}$ to produce a small data set to fit the model. Field-line averages use a guess for the electrostatic potential variation along the field line, centered on locations of ``bad'' magnetic curvature and modulated by magnetic shear. Given that the linear and nonlinear thresholds, growth rates, and nonlinear stiffness are evaluated independently, the estimates from the model can be improved over time via comparison with larger data sets. Ideally, the model could be used as a framework for transport studies, comparison with experiments, turbulence optimization, or inspiration for quasilinear modeling.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46060",
+   "title": "Wave--particle turbulence simulation (WPTS):a conservative kinetic paradigm for near-wall turbulence on under-resolved meshes",
+   "url": "https://arxiv.org/abs/2612.46060",
+   "authors": [
+    "Gaocheng Liu",
+    "Xiaojian Yang",
+    "Kun Xu"
+   ],
+   "label": "arXiv:2612.46060v1",
+   "primary_category": "physics.flu-dyn",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Wall turbulence is difficult to predict on meshes that resolve the viscous sublayer but are coarse in the spanwise direction: implicit large-eddy simulation (iLES) and eddy-viscosity models under-predict the crossstream momentum transport, while grid-scale streaks retain excessive tangential energy.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Wall turbulence is difficult to predict on meshes that resolve the viscous sublayer but are coarse in the spanwise direction: implicit large-eddy simulation (iLES) and eddy-viscosity models under-predict the crossstream momentum transport, while grid-scale streaks retain excessive tangential energy. To address this, we extend wave--particle turbulence simulation (WPTS) to such flows without a wall model, with discrete fluid particles representing unresolved transport and a continuous wave component describing grid-resolved motion through a gas-kinetic scheme (GKS). Near a wall, particle velocities are sampled from an anisotropic distribution set by the spanwise resolution deficit, wall distance and mean shear. In the under-resolved near-wall layer, the grid-scale spanwise motion of the wave component is damped at a rate proportional to the mean shear, and the covariance of the sampled velocities is adjusted to account for the reduction in resolved stress and kinetic energy. The method conserves mass, momentum and energy and reduces to GKS when the spanwise mesh resolves the near-wall structures. Channel flow at $Re_\\tau \\approx 180$ and plane Couette flow at $Re_w = 1500$ are computed with one set of model constants, calibrated for these flows, on meshes whose spanwise spacing is about half the near-wall streak spacing. WPTS gives wall tractions within 2% of direct numerical simulation and Reynolds-stress errors of 6--11%, against 10--39% for iLES on the same solver and wall tractions about 20% low for a WALE model. In the buffer layer the particles represent about two-thirds of the wall-normal variance and half of the Reynolds shear stress.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.43379",
    "title": "Autonomous scientific discovery in fluid mechanics using Fluid Research Agent",
@@ -15,12 +59,12 @@
    "primary_category": "physics.flu-dyn",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "A key challenge in AI-driven scientific discovery is whether AI agents can formulate and adapt research strategies, develop physical theories, and extract new knowledge from scientific findings.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "A key challenge in AI-driven scientific discovery is whether AI agents can formulate and adapt research strategies, develop physical theories, and extract new knowledge from scientific findings.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "A key challenge in AI-driven scientific discovery is whether AI agents can formulate and adapt research strategies, develop physical theories, and extract new knowledge from scientific findings. We introduce Fluid Research Agent (FRA), a domain-specialised multi-agent system with several task-oriented roles, each with distinct skills and structured handoffs. The Coordinator designs dynamic workflows and orchestrates Literature, Methods, Theory, Numerics, Statistics, Physics, and other roles according to the research problem and the progress made. We evaluate FRA through three representative studies in multiphase fluid dynamics, covering blind reproduction of published papers and autonomous exploration of open questions. In studying electrophoresis, a sign error in a recently published theory was identified according to FRA's outcomes, challenging the predicted reversal of the shape-dependent mobility correction. For spheroids in random flows, FRA developed a finite-time theory of particle tumbling, revealing distinct inertial scaling laws in transient and stationary stages. For eccentric oblate spheroids in simple shear, FRA discovered a bistable regime in which stable spinning and tumbling coexist and established how mass eccentricity affects the translational and angular dynamics compared to homogeneous particles. These results demonstrate FRA's capability to autonomously conduct research and obtain new findings, implying that FRA can be a promising framework for accelerating the discovery of new knowledge in fluid mechanics.",
    "source": "arxiv"
@@ -37,12 +81,12 @@
    "primary_category": "physics.plasm-ph",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "A numerical code RESTOK (RESponse and STability of TOKamak plasmas) has been developed for computing ideal and resistive magnetohydrodynamics (MHD) linear stability and linear response of tokamak plasmas.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "A numerical code RESTOK (RESponse and STability of TOKamak plasmas) has been developed for computing ideal and resistive magnetohydrodynamics (MHD) linear stability and linear response of tokamak plasmas.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "A numerical code RESTOK (RESponse and STability of TOKamak plasmas) has been developed for computing ideal and resistive magnetohydrodynamics (MHD) linear stability and linear response of tokamak plasmas. The formulation and numerical methods adopted in RESTOK are described. It is pointed out that a static magnetic perturbation causes singularity of the matrix to be inverted in the plasma response calculation, although such static magnetic perturbations have been often applied in experiments. Moreover, it is shown that the response fields oscillates rapidly in minor radius if the applied magnetic perturbation is taken to be slightly damping for avoiding the singularity. A toy model for the plasma response problem is introduced, and analyzed using Laplace transform to interpret the problem; The matrix to be inverted becomes singular not only for the static magnetic perturbation but also for any frequency coinciding a frequency in the Alfv\\'en spectra. The practical resolution for this numerical problem is found to give the magnetic perturbation at the unstable side of the complex frequency plane where no resonance occurs for stable plasmas. Some examples of the response analyses based on the resolution are presented, which show good agreement with the existing well-verified code and the theory.",
    "source": "arxiv"

@@ -1,7 +1,50 @@
 {
  "slug": "operator-algebras",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.47166",
+   "title": "Von Neumann--Day type theorems for $C^*$-algebras with the local lifting property",
+   "url": "https://arxiv.org/abs/2612.47166",
+   "authors": [
+    "Jean Roydor"
+   ],
+   "label": "arXiv:2612.47166v1",
+   "primary_category": "math.OA",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "We prove a dichotomy for separable unital $C^*$-algebras with the local lifting property (LLP).",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We prove a dichotomy for separable unital $C^*$-algebras with the local lifting property (LLP). Each is either nuclear or locally equivalent to $C^*(\\F_\\infty)$ as an operator space. Under the lifting property (LP), the local equivalence in the nonnuclear case holds in the maximally bounded sense. Along the way, we show that every exact $C^*$-algebra with the LLP is nuclear, answering a question of Kirchberg. We also show that the Calkin algebra detects nuclearity, answering a question of Brown and Ozawa. Any separable unital nonnuclear $C^*$-algebra with the LP can replace $C^*(\\F_\\infty)$ in Kirchberg's criterion for the weak expectation property (WEP). For separable unital $C^*$-algebras $A,B$ and any $C^*$-norm $\\alpha$ on $A\\odot B$, we prove that $A\\otimes_\\alpha B$ has the LLP if and only if one factor is nuclear and the other has the LLP. The analogous criterion holds for the LP. As an application, we show that the full $C^*$-algebra of Thompson's group $F$ fails the LLP. We also prove that the maximal tensor product of two nonnuclear von Neumann algebras detects nuclearity and fails the WEP. In particular, $\\B(\\ell_2)\\mx\\B(\\ell_2)$ fails the WEP, answering a question of Pisier. None of these results relies on a solution to Connes'~embedding~problem.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46140",
+   "title": "Spectral Geometry on Noncommutative Tori, II. Weyl Laws",
+   "url": "https://arxiv.org/abs/2612.46140",
+   "authors": [
+    "Gihyun Lee",
+    "Rapha\\\"el Ponge"
+   ],
+   "label": "arXiv:2612.46140v1",
+   "primary_category": "math.OA",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "This paper is the second part of a series devoted to spectral geometry on noncommutative tori.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "This paper is the second part of a series devoted to spectral geometry on noncommutative tori. By means of the Wiener-Ikehara Tauberian theorem and the properties of the zeta functions established in the first part, we obtain Weyl laws for selfadjoint elliptic pseudodifferential operators with positive principal symbol. For curved noncommutative tori these results give a Weyl law for the Laplace-Beltrami operator associated with an arbitrary Riemannian metric, in which the Riemannian volume is replaced by the spectral volume of the metric. We go further and establish local and microlocal Weyl laws for this operator. The microlocal Weyl laws lead us to a notion of quantum ergodicity for curved noncommutative tori, and we show that the flat Laplacian is not quantum ergodic. We further derive from our Weyl laws spectral asymptotics for the singular values and the positive and negative eigenvalues of negative order pseudodifferential operators, which need not be elliptic. These are the analogues for noncommutative tori of the well-known spectral asymptotics of Birman-Solomyak. In particular, we obtain a new proof of a conjecture of McDonald and the second-named author. As an application we obtain a version of Connes' trace theorem for noncommutative tori in terms of spectral measurability, which is a stronger property than the strong measurability established in earlier papers. For curved noncommutative tori this yields a version of Connes' integration formula. Finally, we relate these results to quantum ergodicity.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.44405",
    "title": "Ortho-sets, diametral relations and von Neumann algebras",
@@ -13,12 +56,12 @@
    "primary_category": "math.OA",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "In the literature, there is a version of ``quantum set theory'' studied under the name ortho-sets (also known as orthogonality spaces).",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In the literature, there is a version of ``quantum set theory'' studied under the name ortho-sets (also known as orthogonality spaces).",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In the literature, there is a version of ``quantum set theory'' studied under the name ortho-sets (also known as orthogonality spaces). In this article, we will introduce and study a version of ``non-commutative probability measures'' (called q-states) and two versions of ``non-commutative function algebras'' on ortho-sets. Given a Hilbert space $H$, we define the notion of a $B(H)^+$-valued q-state on an ortho-set $X$ as well as the notion of an ortho-representation of $X$ on $H$. The universal real von Neumann algebra, $vN(X)$, for ortho-representations exists, which can be seen as a form of non-commutative function algebra on $X$. For a complex von Neumann algebra $M$, its normal state space $S_n(M)$ admits a canonical ortho-set structure. When $M$ has no type $I_2$ summand, there are canonical bijections: from the set of $B(H)^+$-valued q-states on the ortho-set $S_n(M)$ to the set of normal unital positive linear maps from $M$ to $B(H)$, as well as from the collection of projection-valued q-states on the ortho-set $S_n(M)$ to the collection of normal unital Jordan $^*$-representations of $M$. When $M$ has no type $I_1$ nor type $I_2$ summands, there is a canonical real-linear $^*$-isomorphism from $M$ onto $vN(S_n(M))$.",
    "source": "arxiv"
@@ -36,12 +79,12 @@
    "primary_category": "math.OA",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "We develop asymptotic freeness methods for bundles of von Neumann algebras, analogous to Robert's concept of selflessness for $\\mathrm{C}^*$-algebras or the applications of Popa's asymptotic freeness theorem for von Neumann algebras.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We develop asymptotic freeness methods for bundles of von Neumann algebras, analogous to Robert's concept of selflessness for $\\mathrm{C}^*$-algebras or the applications of Popa's asymptotic freeness theorem for von Neumann algebras.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We develop asymptotic freeness methods for bundles of von Neumann algebras, analogous to Robert's concept of selflessness for $\\mathrm{C}^*$-algebras or the applications of Popa's asymptotic freeness theorem for von Neumann algebras. We say that a $\\mathrm{W}^*$-bundle $(\\mathcal{M},K)$ is selfless if the embedding of $(\\mathcal{M},K)$ into the fibrewise free product bundle $(\\mathcal{M},K) * (L^\\infty[0,1],\\tau_{\\leb})$ is existential, or if $(\\cM,K)$ admits a net $u_i$ that is asymptotically free Haar unitary with respect to the trace, uniformly over the fibres. Combining free probability techniques with Baire category and approximation arguments, we show that selflessness of a $\\mathrm{W}^*$-bundle implies several regularity properties, including real rank zero, stable rank one, and comparison of projections. As consequences, we obtain Dixmier averaging in operator norm, computation of $K$-theory, and classification of traces and quasitraces. We also show that several classes of $\\mathrm{W}^*$-bundles are selfless, including all locally trivial bundles of $\\mathrm{II}_1$ factors.",
    "source": "arxiv"

@@ -1,7 +1,52 @@
 {
  "slug": "logic",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.45704",
+   "title": "The Adams spectral sequence in homotopy type theory",
+   "url": "https://arxiv.org/abs/2612.45704",
+   "authors": [
+    "Arseniy Kryazhev"
+   ],
+   "label": "arXiv:2612.45704v1",
+   "primary_category": "math.AT",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "The Adams spectral sequence is the main tool for computing the stable homotopy groups.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The Adams spectral sequence is the main tool for computing the stable homotopy groups. Working in homotopy type theory, we construct this spectral sequence at the prime 2, together with its products, and as an application, we compute the 2-primary part of these groups through degree 13. To do this, we develop a computational perspective on the Steenrod algebra: we define the Steenrod squares as transgressions in the Serre spectral sequence, and find all operations in mod 2 cohomology and all relations between them by computing the cohomology of Eilenberg-Mac Lane spaces.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45442",
+   "title": "Cohomology in Synthetic Stone Duality",
+   "url": "https://arxiv.org/abs/2612.45442",
+   "authors": [
+    "Felix Cherubini",
+    "Thierry Coquand",
+    "Freek Geerligs",
+    "Hugo Moeneclaey"
+   ],
+   "label": "arXiv:2612.45442v1",
+   "primary_category": "math.LO",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Clausen and Scholze introduced light condensed sets, the sheaves on the site of light profinite sets, as an alternative to topological spaces.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Clausen and Scholze introduced light condensed sets, the sheaves on the site of light profinite sets, as an alternative to topological spaces. Synthetic Stone duality extends homotopy type theory by four axioms that hold in the higher topos of light condensed anima, and so gives a language for reasoning internally about it. In previous work the authors shown that $H^1(S,\\mathbb{Z}) = 0$ for $S$ a Stone space, that $H^1(X,\\mathbb{Z})$ for $X$ compact Hausdorff can be computed by \\v{C}ech cohomology, and that $H^1(\\mathbb{I},\\mathbb{Z}) = 0$ for the unit interval $\\mathbb{I}$. We extend these results by elementary internal reasoning to cohomology in all degrees, with coefficients in families of countably presented abelian groups that may vary over the space; in degree $1$ the coefficient groups need not be abelian. These are synthetic analogues of results of Dyckhoff, which Scholze uses to compare condensed and sheaf cohomology of compact Hausdorff spaces. We show this implies deloopings of countably presented groups, and more generally Postnikov complete types with countably presented homotopy groups, are local with respect to the unit interval. Our main tool is a form of Scott continuity, which also allows us to show that all the axioms of Barton and Commelin's condensed type theory hold in synthetic Stone duality.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.44753",
    "title": "There are more groups in the next universe",
@@ -16,12 +61,12 @@
    "primary_category": "math.LO",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "We show that, for every universe $\\mathcal{U}$ in a univalent type theory, there are more groups in the next universe $\\mathcal{U}^+$ than in $\\mathcal{U}$, in the following sense.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We show that, for every universe $\\mathcal{U}$ in a univalent type theory, there are more groups in the next universe $\\mathcal{U}^+$ than in $\\mathcal{U}$, in the following sense.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We show that, for every universe $\\mathcal{U}$ in a univalent type theory, there are more groups in the next universe $\\mathcal{U}^+$ than in $\\mathcal{U}$, in the following sense. Every group in $\\mathcal{U}$ has an isomorphic copy in $\\mathcal{U}^+$, and there is a group in $\\mathcal{U}^+$ that is isomorphic to no group in $\\mathcal{U}$. We work in Martin-L\\\"of type theory with W-types and a hierarchy of universes, assuming univalence and the existence of propositional truncations, and we do not assume propositional resizing. The group is the free group on the type of ordinals, which is a set in $\\mathcal{U}^+$ with no copy in $\\mathcal{U}$ by the Burali-Forti argument. The main technical contribution is that the fibers of the insertion of generators of this free group have copies in $\\mathcal{U}$, so that a copy of the free group in $\\mathcal{U}$ would give a copy of the type of ordinals. We also prove the counterpart of this result for other algebraic structures, such as abelian groups, commutative rings and lattices, and we show that function and propositional extensionality suffice in place of univalence. We discuss the simplifications that arise if set quotients, propositional resizing or classical axioms are assumed.",
    "source": "arxiv"
@@ -37,12 +82,12 @@
    "primary_category": "math.LO",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "The mad spectrum $\\mathrm{spec}(\\mathfrak{a})$ is the set of cardinalities of infinite maximal almost disjoint families.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The mad spectrum $\\mathrm{spec}(\\mathfrak{a})$ is the set of cardinalities of infinite maximal almost disjoint families.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The mad spectrum $\\mathrm{spec}(\\mathfrak{a})$ is the set of cardinalities of infinite maximal almost disjoint families. Raghavan asked whether it is consistent that $\\aleph_\\omega\\in\\mathrm{spec}(\\mathfrak{a})$ but $\\aleph_{\\omega+1}\\notin\\mathrm{spec}(\\mathfrak{a})$. We show that if CH holds and $\\aleph_\\omega^{\\aleph_0}=\\aleph_{\\omega+2}$, a failure of the singular cardinals hypothesis (SCH), then Hechler's forcing for adding a mad family of size $\\aleph_\\omega$ forces $\\mathrm{spec}(\\mathfrak{a})=\\{\\aleph_1,\\aleph_\\omega,\\aleph_{\\omega+2}\\}$. So the answer is positive relative to a measurable cardinal $\\kappa$ with $o(\\kappa)=\\kappa^{++}$. The same method shows that, relative to the same large cardinal, the spectra of partitions of the real line into closed sets and into Borel sets can contain $\\aleph_\\omega$ without containing $\\aleph_{\\omega+1}$; this answers questions of Brian. The key new ingredient is a substitute for the $\\Delta$-system lemma for countable supports at successors of singular cardinals, whose hypothesis follows from the failure of SCH by pcf theory. Without the use of large cardinals, Raghavan's question remains open, and we explain why one step of the argument of Shelah and Spinas for this case cannot be carried out in general.",
    "source": "arxiv"

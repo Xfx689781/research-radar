@@ -1,7 +1,52 @@
 {
  "slug": "representation-theory",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.45644",
+   "title": "Tensor categories of prime Frobenius-Perron dimension",
+   "url": "https://arxiv.org/abs/2612.45644",
+   "authors": [
+    "Pavel Etingof",
+    "Shlomo Gelaki",
+    "Dmitri Nikshych",
+    "Victor Ostrik"
+   ],
+   "label": "arXiv:2612.45644v1",
+   "primary_category": "math.QA",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "We prove that every finite tensor category of prime Frobenius-Perron dimension $p$ over an algebraically closed field of characteristic zero is semisimple and hence equivalent to the category of ${\\mathbb Z/p}-$graded vector spaces (possibly with nontrivial associator).",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We prove that every finite tensor category of prime Frobenius-Perron dimension $p$ over an algebraically closed field of characteristic zero is semisimple and hence equivalent to the category of ${\\mathbb Z/p}-$graded vector spaces (possibly with nontrivial associator). For factorizable pivotal finite tensor categories, we extend the notions of the Frobenius-Perron object and formal codegree from the fusion case and prove an arithmetic identity relating them. We also show that every braided finite tensor category whose Frobenius-Perron dimension has odd norm contains a simple projective object. Finally, a unimodular finite tensor category of odd integer Frobenius-Perron dimension $n$ admits a pivotal structure if its Drinfeld center contains a simple projective object $W$ with Frobenius-Perron dimension relatively prime to $n$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45439",
+   "title": "Murmurations for $\\mathrm{GL}_n$",
+   "url": "https://arxiv.org/abs/2612.45439",
+   "authors": [
+    "Leonard Tomczak"
+   ],
+   "label": "arXiv:2612.45439v1",
+   "primary_category": "math.NT",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "We prove a murmuration result in the depth aspect for a family of automorphic representations of $\\mathrm{GL}_n$ with $n$ an odd prime.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We prove a murmuration result in the depth aspect for a family of automorphic representations of $\\mathrm{GL}_n$ with $n$ an odd prime. More precisely, we consider the family of cuspidal automorphic representations on $\\mathrm{GL}_n$ with trivial central character that have supercuspidal components at primes in a fixed set $S$, are unramified at all other finite primes and spherical at infinity. We also introduce the notion of an adelic murmuration density which captures the dependence of murmurations on both the archimedean and nonarchimedean properties of the ratio of the Hecke prime to the conductor. In particular, it is the murmuration limit without prime averaging. After prime averaging we recover the usual notion of murmuration density in the sense of Sarnak.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.43641",
    "title": "Centers, ideals, and graded extensions of modular lattice vertex algebras",
@@ -13,12 +58,12 @@
    "primary_category": "math.QA",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Let $V$ be the reduction modulo an odd prime $p$ of the standard integral form of the vertex algebra of a positive definite even lattice.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Let $V$ be the reduction modulo an odd prime $p$ of the standard integral form of the vertex algebra of a positive definite even lattice.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Let $V$ be the reduction modulo an odd prime $p$ of the standard integral form of the vertex algebra of a positive definite even lattice. We determine its center $Z$ and show that intersection with $Z$ gives a bijection between the ideals of $V$ and the ideals of $Z$ stable under all translation operators. The radical of the reduced invariant form is the unique maximal graded ideal. If $p$ divides the discriminant, there are infinitely many maximal ideals that are not graded. Let $S$ be the quotient by the radical. Using integral lifts of Witt monomials, we identify the associated graded vertex algebra for the filtration defined by the pairing with the tensor product of $S$ and the associated graded vertex algebra of $Z$. A reduced classical coset module has a nonzero quotient on which the action factors through $S$ exactly when the coset has order prime to $p$. For every integer $h$, we compute the extension group $\\operatorname{Ext}^1$ of $S$ by its shift by $h$ in the category of graded $V$-modules. For the shift by one, the dimensions of the successive quotients of the induced filtration on the extension group determine the $p$-primary part of the discriminant group up to isomorphism.",
    "source": "arxiv"
@@ -37,12 +82,12 @@
    "primary_category": "math.QA",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Let $V$ be a simple unitary vertex operator algebra.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Let $V$ be a simple unitary vertex operator algebra.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Let $V$ be a simple unitary vertex operator algebra. We prove that $V$ is rational if and only if $V$ is $C_2$-cofinite. Moreover, both conditions are equivalent to the algebraicity of the image of the Virasoro element in Zhu's algebra $A(V)$. We also prove that every irreducible $V$-module is unitary if $V$ is rational.",
    "source": "arxiv"

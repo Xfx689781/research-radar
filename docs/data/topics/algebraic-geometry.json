@@ -1,7 +1,49 @@
 {
  "slug": "algebraic-geometry",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.46312",
+   "title": "Bridgeland stability conditions and derived base change",
+   "url": "https://arxiv.org/abs/2612.46312",
+   "authors": [
+    "Riku Fushimi"
+   ],
+   "label": "arXiv:2612.46312v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "We show that $t$-structures, semiorthogonal decompositions and Bridgeland stability conditions on suitable derived categories of a dg category over a commutative ring $R$ are in natural bijection with those after derived base change along a quotient map $R\\to R/I$, although the categories themselves…",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We show that $t$-structures, semiorthogonal decompositions and Bridgeland stability conditions on suitable derived categories of a dg category over a commutative ring $R$ are in natural bijection with those after derived base change along a quotient map $R\\to R/I$, although the categories themselves may change drastically. The bijections are induced by restriction of scalars. This has applications to both algebra and geometry. On the algebraic side, let $A$ be a module-finite algebra over a commutative noetherian local ring $R$, and let $I$ be a proper ideal of $R$. Then the $t$-structures, bounded or not, on the finite-length derived categories of $A$ and of $A\\otimes^{\\mathbf{L}}_RR/I$ are in natural bijection, and the spaces of stability conditions on these categories are isometric. On the geometric side, the same holds for the derived categories of coherent sheaves on a separated noetherian scheme over $R$ and on its derived base change to $R/I$, with cohomology supported on the closed fiber.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46892",
+   "title": "Linear bounds for generalized theta functions",
+   "url": "https://arxiv.org/abs/2612.46892",
+   "authors": [
+    "Xucheng Zhang"
+   ],
+   "label": "arXiv:2612.46892v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "We prove linear bounds for global generation of generalized theta line bundles on moduli spaces of semistable bundles of rank $r$ on a smooth projective curve.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We prove linear bounds for global generation of generalized theta line bundles on moduli spaces of semistable bundles of rank $r$ on a smooth projective curve. For every integer $m \\geq 2$, the $m$-th tensor power is globally generated when $r \\leq 2m+1$ on fixed-determinant moduli and when $r<2m$ on the full moduli space, in every degree. This proves the base point freeness assertions in two conjectures of Popa.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.41571",
    "title": "Koszul duality for toric varieties",
@@ -14,12 +56,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "We prove a Koszul duality equivalence for toric varieties.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We prove a Koszul duality equivalence for toric varieties.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We prove a Koszul duality equivalence for toric varieties. More precisely, we prove that the derived category of a smooth projective toric variety (or stack) is equivalent to a homotopy category of free differential exterior modules satisfying exactness conditions encoded by its irrelevant ideal. This gives the first uniform representation of the derived categories of such varieties as homotopy categories. We also identify these homotopy categories with analogues of singularity categories, extending a theorem of Buchweitz",
    "source": "arxiv"
@@ -35,12 +77,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "This survey addresses various topics in the complex, symplectic, spectral, and algebraic geometry of moduli spaces of algebraic curves and of stable vector bundles over a curve.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "This survey addresses various topics in the complex, symplectic, spectral, and algebraic geometry of moduli spaces of algebraic curves and of stable vector bundles over a curve.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "This survey addresses various topics in the complex, symplectic, spectral, and algebraic geometry of moduli spaces of algebraic curves and of stable vector bundles over a curve.",
    "source": "arxiv"

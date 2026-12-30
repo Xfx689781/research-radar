@@ -1,7 +1,56 @@
 {
  "slug": "plant-biology",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.28.777072",
+   "title": "ATX1 and SDG8 coordinate contrasting transcriptome-metabolome responses to RNA virus infection in Arabidopsis thaliana",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777072v1",
+   "authors": [
+    "Bustos, M.",
+    "Caballero-Cervero, M.",
+    "Cheng, J.",
+    "Martinez, G.",
+    "Correa, R. L."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.28.777072 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Plant viruses cause substantial agricultural losses, yet how chromatin regulation shapes antiviral transcriptional and metabolic responses remains poorly understood.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Plant viruses cause substantial agricultural losses, yet how chromatin regulation shapes antiviral transcriptional and metabolic responses remains poorly understood. Histone modifications such as H3K4 monomethylation (H3K4m1) and H3K36 trimethylation (H3K36m3) have emerged as important regulators of stress responses, but their roles during virus infection are largely unknown. Using Arabidopsis thaliana and turnip mosaic virus as a model system, we integrated chromatin, transcriptomic, small RNA, and metabolomic analyses to investigate the functions of the ARABIDOPSIS HOMOLOG OF TRITHORAX 1 (ATX1)-associated H3K4m1 and SET DOMAIN GROUP 8 (SDG8)-associated H3K36m3 pathways. Despite their mechanistic connection, these chromatin marks coordinated distinct and complementary antiviral programs. H3K4m1 was primarily associated with stress and immune signaling, hormone responses, glucosinolate metabolism, and detoxification pathways. In contrast, H3K36m3 was more strongly linked to canonical immune activation and included key components of antiviral RNA silencing. Loss of ATX1 redirected infection responses toward flavonoid and detoxification-related metabolism, whereas loss of SDG8 resulted in broad repression of immune and secondary-metabolic transcriptional programs. Remarkably, many defense-associated metabolites remained elevated in H3K36m3-deficient plants despite coordinated chromatin and transcriptional repression of their corresponding pathways, revealing transcriptome-metabolome divergence. This molecular phenotype was associated with a tolerance-like response characterized by reduced symptoms without reduced viral accumulation. Finally, pharmacological inhibition of phenylalanine ammonia-lyase demonstrated that PAL-dependent metabolism contributes to symptom buffering during infection. These findings together reveal distinct epigenetic mechanisms that coordinate antiviral defense, metabolic reprogramming, and disease tolerance.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.25.776714",
+   "title": "The RUBY betalain reporter enables non-destructive visualisation of gene expression during plant-nematode interactions",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776714v1",
+   "authors": [
+    "Mondal, C.",
+    "Hayes, A.",
+    "Lilley, C.",
+    "Urwin, P. E."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.25.776714 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Sedentary plant parasitic nematodes induce specialised feeding sites in host roots through extensive reprogramming of host gene expression.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Sedentary plant parasitic nematodes induce specialised feeding sites in host roots through extensive reprogramming of host gene expression. Although a variety of reporter systems have been used to study these molecular changes, most are either destructive or require specialised microscopy, limiting their utility for real-time monitoring in whole root-systems. Here, we evaluated the betalain-based RUBY reporter in potato plants infected with root-knot and cyst nematodes as a non-destructive visual reporter of transcriptional activity. Transgenic potato lines expressing CaMV35S:RUBY exhibited strong and stable betalain accumulation throughout plant development with no evidence of transgene silencing. RUBY expression was maintained in nematode-induced giant cells and syncytia during infection, suggesting that the apparent reduction in CaMV35S-driven GUS and GFP expression previously reported in syncytia likely reflects reporter-specific limitations rather than genuine promoter down-regulation. Interestingly, betalain accumulated within feeding root-knot nematode females but was never observed in cyst nematodes. Further investigation using a vacuole-targeted RFP marker suggested that this difference is not explained by differential access to vacuolar contents and instead may reflect differences in the uptake or processing of host-derived metabolites. To assess the utility of RUBY for monitoring infection-responsive transcription, the promoter of a nematode-induced potato auxin efflux carrier gene (pAEC) was used to drive RUBY expression. The resulting construct enabled visualisation of nematode-induced transcription in potato roots and showed clear root-specific, infection-responsive expression. Together, these findings establish RUBY as a robust, non-destructive visual reporter for studying plant-nematode interactions and reveal previously unrecognised differences between root-knot and cyst nematode feeding biology.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.21.775006",
    "title": "Distinct roles of SARD1 paralogs and CBP60g in tobaccoimmunity",
@@ -20,12 +69,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "The transcription factors CBP60g and SARD1 function redundantly to promote salicylic acid (SA)-mediated resistance to bacterial pathogens by regulating the isochorismate pathway of SA biosynthesis in Arabidopsis thaliana.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The transcription factors CBP60g and SARD1 function redundantly to promote salicylic acid (SA)-mediated resistance to bacterial pathogens by regulating the isochorismate pathway of SA biosynthesis in Arabidopsis thaliana.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The transcription factors CBP60g and SARD1 function redundantly to promote salicylic acid (SA)-mediated resistance to bacterial pathogens by regulating the isochorismate pathway of SA biosynthesis in Arabidopsis thaliana. However, their contributions to immunity in other plant species, particularly against viral pathogens, remain poorly understood. Their functions in antiviral immunity were studied in Nicotiana tabacum carrying the tomato mosaic virus (ToMV) resistance gene N' using knockdown and overexpression lines in combination with transcriptome analysis. NtSARD1 paralogs played an essential role in antiviral resistance: knockdown of NtSARD1 paralogs compromised ToMV resistance despite sustained SA accumulation, whereas their overexpression enhanced virus resistance. In contrast, knockdown of NtCBP60g alleviated virus infection-associated growth suppression without affecting antiviral resistance, suggesting its role in the growth-defense trade-off. Transcriptome analysis identified defense-related transcription factor genes and phytohormone signaling-associated genes potentially underlying the distinct phenotypes of NtSARD1 and NtCBP60g knockdown plants. Unlike in antiviral defense, NtSARD1 paralogs and NtCBP60g played partially redundant roles in antibacterial defense, as reported in Arabidopsis. Together, these findings highlight the functional specialization of CBP60 family immune regulators in plant immunity and pathogenesis.",
    "source": "biorxiv"
@@ -51,12 +100,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Precise protein production is essential for plant development and adaptation.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Precise protein production is essential for plant development and adaptation.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Precise protein production is essential for plant development and adaptation. Translational regulation provides a rapid means of controlling protein synthesis, with upstream open reading frames (uORFs) acting as widespread cis-regulatory elements. After uORF translation, ribosomes can resume scanning and reinitiate through specialized machinery. The conserved MCTS1-DENR complex promotes post-termination ribosome recycling and supports translation reinitiation on selected short-uORF-containing transcripts in metazoans. Whether it plays a similar role in plants remained unknown. Here, we identify the Arabidopsis MCTS1 and DENR orthologues, EAD1 and EAD2, as components of a ribosome-associated complex required for efficient translation of specific uORF-containing mRNAs, including key ethylene and auxin signaling genes. Loss of EAD1 and EAD2 causes severe developmental defects, including infertility. Ribo-seq analyses reveal a preferential requirement for EAD1 in translating transcripts with translated start-stop uORFs. Loss of EAD1 causes ribosome accumulation upstream of stop codons, consistent with impaired post-termination recycling. Auxin attenuates the translational defects of ead1 in uORF-containing mRNAs without substantially correcting ribosome accumulation at stop codons. Bypassing uORF-mediated translational control of EIN2 restores ethylene responsiveness in ead mutants and enhances ethylene sensitivity in wild-type plants. Our findings link ribosome recycling and translation reinitiation to plant development and hormone responsiveness.",
    "source": "biorxiv"
@@ -1635,62 +1684,6 @@
     "why": "It suggests that the link between SMR proteins and endoreduplication is a later, derived addition rather than the original job of these proteins, which is useful for understanding how plant cell size control evolved. The text does not show how broadly these findings will hold beyond the species studied."
    },
    "abstract": "Endoreduplication is central to cell enlargement and differentiation in flowering plants, yet its evolutionary origin and relationship to core cell-cycle regulators remain poorly understood. SIAMESE-RELATED (SMR) proteins promote endoreduplication in angiosperms, but their ancestral function outside seed plants is unknown. We investigated the evolution of endoreduplication across land plants and the physiological role of SMRs in the liverwort Marchantia polymorpha. Ancestral-state reconstruction of endoreduplication levels in the vegetative body of the dominant generation supports the absence of this trait in the common ancestor of land plants, with at least two independent evolutionary origins in mosses and seed plants. Phylogenetic analysis of SMR proteins supports their origin before the diversification of land plants and their presence in species that lack endoreduplication. In Marchantia, SMR acts as a CDK inhibitor by suppressing cell division and promoting cell expansion, while loss of SMR results in increased growth but does not impair cell differentiation. In addition, an SMR gene from the alga Chara braunii is functional in Marchantia, revealing deep conservation of SMR activity. These findings are consistent with SMRs having originated before the emergence of land plants as regulators of cell size and suggest that their role in promoting endoreduplication is a derived function.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.24.769068",
-   "title": "Mechanical Induced Stress Enhances Arabidopsis Susceptibility to Fusarium oxysporum in a Jasmonic Acid-Dependent Manner",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.769068v1",
-   "authors": [
-    "Brenya, E.",
-    "Pervin, M.",
-    "Biswas, A.",
-    "Paudel, L.",
-    "Chen, Z.-H.",
-    "Tissue, D. T.",
-    "Johnson, S. N.",
-    "Cazzonelli, C. I."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.24.769068 v1",
-   "primary_category": "plant biology",
-   "date": "2026-11-29",
-   "summary": {
-    "ai": true,
-    "background": "- Arabidopsis thaliana: a small model plant widely used in laboratory research.\n- Mechanical-induced stress (MIS): repeated gentle touching or bending of plants, which can change their growth and defences.\n- Jasmonic acid (JA): a plant hormone that switches on defence genes. Its levels and the expression of JA-linked genes (such as PDF1.2, VSP1, LOX1) were measured.\n- Necrotrophic vs hemibiotrophic pathogens: necrotrophs kill plant tissue to feed; hemibiotrophs live on plant tissue for a while before killing it. The fungus here is hemibiotrophic and is said to exploit the JA pathway.\n- jar1-11: a mutant line that cannot make the active form of JA, used to test whether JA is needed for the effect.\n- Priming: a prior stimulus that changes how a plant responds to a later challenge.",
-    "difficulty": "intermediate",
-    "one_liner": "Prolonged mechanical stress (touch) in Arabidopsis increased susceptibility to the hemibiotrophic fungus Fusarium oxysporum f. sp. conglutinans through hyper-induced jasmonic acid signalling, and the jar1-11 biosynthesis mutant was more resistant.",
-    "plain": "Plants that are repeatedly touched, as happens with wind or brushing, are often made tougher against some attackers. This study asked whether that touch-driven toughening also helps them against a fungus that uses the plant's own defence hormone to infect it. The authors found the opposite: touched plants got sicker, and a mutant that cannot make the hormone resisted the fungus better.",
-    "why": "The text suggests a possible trade-off: touch treatments used to boost defence against one class of pathogens, or to change plant shape for farming, could make plants more vulnerable to another class. How far this applies beyond Arabidopsis and this one fungus is not established by the text provided."
-   },
-   "abstract": "Prolonged mechanical-induced stress (MIS) primes juvenile Arabidopsis plants for enhanced resistance against necrotrophic pathogens through the activation of jasmonate-mediated defense pathways. We hypothesised that MIS would weaken defense against hemibiotrophic pathogens that exploit jasmonate pathways to promote infection. We show that touch-acclimated wild-type plants were more susceptible to Fusarium oxysporum f. sp. conglutinans (Foc) infection than un-touched control plants. Jasmonic acid (JA) levels as well as JA defense-related gene expression were hyper-induced for up to 5 days post-inoculation in the MIS plants. In contrast, the MIS- and control- JA biosynthesis-deficient mutant jasmonate resistance 1 (jar1-11) was more resistant to Foc infection compared to the WT. The jar1-11 mutant showed significant attenuation in the induction of JA defense-responsive gene expression. In the absence of Foc infection, a single event of MIS similarly induced JA biosynthesis and stress-associated marker genes, but not JA signalling genes, in naive and touch-acclimated plant tissues. Touch-acclimated plants had higher basal levels of JA and JA defense-related genes expression, including PDF1.2, VSP1, and LOX1. Our findings highlight that prolonged MIS of Arabidopsis cross-primes JA-dependent susceptibility to a hemibiotrophic pathogen that can hijack the JA pathway to promote infection, revealing a potential trade-off when utilising MIS to promote immunity against necrotrophic pathogens or alter morphological traits for agronomical gains.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.25.769241",
-   "title": "Time-resolved multi-omics reveals constitutive defense preparedness and early responses to soybean cyst nematode in wild soybean",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769241v1",
-   "authors": [
-    "Yates, P.",
-    "Tan, Z.",
-    "Maharjan, S.",
-    "Singh, Y.",
-    "Wang, Y.",
-    "Mukhtar, S. M.",
-    "Chen, S.",
-    "Song, B.-H."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.25.769241 v1",
-   "primary_category": "plant biology",
-   "date": "2026-11-29",
-   "summary": {
-    "ai": true,
-    "background": "- Soybean cyst nematode (SCN): a microscopic roundworm that infects soybean roots and reduces yield.\n- Wild soybean (Glycine soja): the wild ancestor-type relative of cultivated soybean, often a source of useful genetic diversity.\n- Resistance vs. susceptibility: a resistant plant limits the worm's ability to feed and reproduce; a susceptible one does not.\n- Multi-omics: measuring many molecule types at once. Transcriptomics tracks gene activity (RNA), proteomics tracks proteins, and metabolomics tracks small chemical products of metabolism.\n- Constitutive vs. induced: \"constitutive\" means present before any attack; \"induced\" means switched on in response to it.\n- Co-expression network: a map of genes whose activity rises and falls together, suggesting they work in the same process.",
-    "difficulty": "research-level",
-    "one_liner": "A comparative transcriptomic, metabolomic and proteomic study of two wild soybean genotypes (resistant S54, susceptible S67) at early and late stages of soybean cyst nematode infection, identifying constitutive differences, early defense-signaling responses, and candidate genes and metabolites for future testing.",
-    "plain": "Soybean cyst nematode is a tiny worm that attacks soybean roots and is the most costly pest of the crop worldwide, and the resistance bred into current varieties is wearing out. This study looked at wild soybean plants, which are relatives of cultivated soybean, comparing one plant line that resists the worm with one that does not. The researchers measured genes, proteins and small chemicals at early and late stages of infection to see how the two lines differ.",
-    "why": "Finding new sources of resistance matters because worm populations are adapting to existing resistant varieties. The paper reports candidate genes and metabolites for later testing, but the text does not show that any of them causally confer resistance, so its practical value remains to be tested."
-   },
-   "abstract": "Soybean (Glycine max), a versatile cash crop, is the largest global source of plant-based protein and second-largest source of vegetable oil. However, soybean cyst nematode (SCN; Heterodera glycines) is the most economically damaging pest of soybean worldwide, causing substantial yield losses annually. Currently, the effectiveness of widely deployed genetic resistance in soybean cultivars is increasingly challenged by evolving SCN populations; therefore, identifying new sources and mechanisms of SCN resistance is critical. Crop wild relatives, the ancestral or closely related wild species of domesticated crops, are rich sources of genetic diversity encompassing various beneficial traits, including pathogen resistance. In this study, we applied a comparative, multi-omics approach to examine the molecular mechanisms underlying SCN resistance in wild soybean (Glycine soja). We integrated transcriptomic, metabolomic, and proteomic data from two wild soybean genotypes representing contrasting responses to SCN (S54, resistant; S67, susceptible) at early- and late-stage infection. Our results reveal distinct constitutive molecular profiles and contrasting genotype-specific responses to SCN infection. The resistant genotype S54 exhibited a stronger early transcriptional response, particularly involving defense signaling and stress-responsive processes, whereas the susceptible genotype S67 showed a delayed response. Gene co-expression and integrative multi-omics analyses identified coordinated molecular networks associated with resistance, including defense-related genes and metabolic features. Together, these findings suggest that SCN resistance in wild soybean involves both pre-existing molecular differences and early activation of defense-associated responses. Our work identifies candidate genes, metabolites, and pathways for future functional testing. Ultimately, these findings provide an integrated multi-omics view of SCN resistance mechanisms in wild soybean, extending our understanding beyond commonly studied cultivar-based resistance and offering potential targets for soybean improvement.",
    "source": "biorxiv"
   }
  ]

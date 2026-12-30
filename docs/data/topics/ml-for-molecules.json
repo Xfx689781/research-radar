@@ -1,7 +1,57 @@
 {
  "slug": "ml-for-molecules",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.45481",
+   "title": "Parsimonious Bounded-Spectrum Diffusion for Graph Generation",
+   "url": "https://arxiv.org/abs/2612.45481",
+   "authors": [
+    "Guoqing Zhang",
+    "Hanyu Ouyang",
+    "Chunbo Luo"
+   ],
+   "label": "arXiv:2612.45481v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Synthesizing realistic graphs powers critical applications across de novo drug discovery, protein design, crystalline material synthesis, physical mesh construction, and relational network modeling, demanding global topological validity and rapid throughput.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Synthesizing realistic graphs powers critical applications across de novo drug discovery, protein design, crystalline material synthesis, physical mesh construction, and relational network modeling, demanding global topological validity and rapid throughput. Existing graph diffusion models confront a trilemma across dense $O(n^2)$ matrix noising on an $n$-vertex graph, relational transformers consuming heavy floating-point operations (FLOPs), and spectral models on unbounded adjacency spectra or the curved orthogonal group $O(n)$. We introduce Efficient Spectral Graph Diffusion (ESGD), decoupling offline orthonormal eigenvector frames $U \\in O(n)$ of the shifted symmetric normalized Laplacian (SNL), a traceless operator $S$ centered by subtracting the identity from the standard SNL, from $O(n)$ diffusion over vertex features and bounded eigenvalues. Coupling score networks solely via $S_t = U \\mathrm{diag}(\\Lambda_t) U^\\top$ at diffusion time $t$ cancels eigenvector sign and multiplicity ambiguity, while degree normalization confines clean spectra $\\Lambda_0$ to a compact $O(1)$ interval aligned with a unit Gaussian prior. We prove vertex permutation invariance, establish degree-independent spectral signal-to-noise ratio (SNR) and score Jacobian bounds, and solve the coupled degree inverse problem in closed form, predicting an exact covalent bond boundary ($\\Delta_{\\max}^{-1} = 0.25$) verified by a molecular phase transition. Across eleven generic and molecular benchmarks, ESGD achieves high topological and chemical fidelity at millisecond latency and end-to-end FLOPs near direct generators, while Grassmannian subspace audits, $O(n)$ Lie algebra perturbations, and iterative retraining reveal unseen eigenspace generalization, zero-shot novelty, and intrinsic planar stabilization.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46237",
+   "title": "Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential",
+   "url": "https://arxiv.org/abs/2612.46237",
+   "authors": [
+    "Jing Wu",
+    "Yinan Wang",
+    "Xiaoyang Wang",
+    "Jiawei Huang",
+    "Shi Liu",
+    "Tiancheng Li",
+    "Han Wang"
+   ],
+   "label": "arXiv:2612.46237v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Finite-temperature molecular dynamics requires accurate interatomic potentials and extensive sampling.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Finite-temperature molecular dynamics requires accurate interatomic potentials and extensive sampling. Here we introduce DPA4-OpenMD, a universal machine-learning interatomic potential for such simulations. Its open training dataset, OpenMD, spans 83 elements and combines chemically diverse crystals from databases and structure searches with configurations selected from molecular dynamics trajectories of these crystals at 50--4000~K and 0--10~GPa. Although OpenMD contains only 3.1 million configurations labeled using density functional theory, 97\\% fewer than in the OMat24 training set, DPA4-OpenMD generally matches or outperforms its OMat24-trained counterpart and other universal potentials in tests of defect energetics, solid--solid phase transitions, melting points and lattice thermal conductivity. In a single-GPU benchmark, it achieves 4.3--19.5 times the estimated saturated throughput of MACE-OMat, PET-MAD and MatterSim and accommodates at least twice as many atoms. We use DPA4-OpenMD to screen scandium nitride alloys for low lattice thermal conductivity, identifying tantalum as the most effective of five proposed dopants. The fine-tuned model predicts lithium self-diffusion coefficients directly from room-temperature simulations of solid electrolytes, revealing microscopic migration pathways. The accuracy and computational efficiency of DPA4-OpenMD make it practical to predict how material properties vary with composition, temperature and pressure across diverse materials, and to identify the atomic processes that drive those changes.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.42142",
    "title": "Hypergraph-guided Complex Structure Enhancement for Accurate 3D Molecule Generation",
@@ -17,12 +67,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Recent advances in generative models have enabled the de novo generation of 3D molecules, offering new opportunities for drug discovery.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Recent advances in generative models have enabled the de novo generation of 3D molecules, offering new opportunities for drug discovery.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Recent advances in generative models have enabled the de novo generation of 3D molecules, offering new opportunities for drug discovery. Despite substantial progress with flow- and diffusion-based methods, accurately generating chemically valid molecules with complex structural patterns remains challenging. Existing approaches predominantly rely on atom-level representations and pairwise interactions, lacking explicit set-level inductive biases and structural supervision for higher-order chemical substructures. To address these limitations, we propose HSA-Mol3D, a hypergraph-guided framework for enhancing higher-order structural consistency in 3D molecular generation. Specifically, HSA-Mol3D introduces a dynamic hypergraph branch into a flow-based generative backbone to explicitly capture set-level chemical relationships and incorporate higher-order structural supervision. Furthermore, we develop a staged and stabilized hypergraph fusion strategy that progressively integrates higher-order structural information into the generative process, mitigating interference from unreliable structural representations at early generation stages. Experiments show that our method achieves competitive performance on drug-like molecular generation, with particularly strong results in scaffold quality and the investigation of novel, higher-order skeletal medicinal molecules with superior properties.",
    "source": "arxiv"
@@ -68,12 +118,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "A decade of research on molecular, protein and crystal structure prediction has yielded specialist models and, more recently, LLM agents, but how best to combine them in a unified training framework remains open.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "A decade of research on molecular, protein and crystal structure prediction has yielded specialist models and, more recently, LLM agents, but how best to combine them in a unified training framework remains open.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "A decade of research on molecular, protein and crystal structure prediction has yielded specialist models and, more recently, LLM agents, but how best to combine them in a unified training framework remains open. We introduce dual-system reinforcement learning (RL) and use it to train ShiftMind, an agent that infers molecular structures from nuclear magnetic resonance (NMR) spectra. A frozen specialist (System 1) proposes candidates, which a reasoning language model (System 2) verifies and revises using chemical knowledge acquired during pretraining. A dual reward credits correct identifications and gives a bonus for recovering the answer when every call to System 1 ranks another molecule first. From 400613 molecular records we construct 23808 bilingual question pairs, grouped by available evidence to define a curriculum for mixed RL. Alignment RL then teaches the agent to request missing evidence and explain its ranking. We also study world modeling and on-policy distillation. ShiftMind-176B combines a looped Transformer with recursive self-improvement at inference time. Built on Flash Next with 6B active backbone parameters per token, it leads both benchmarks with Top-1 accuracies of 91.41% on Spectune-524 and 90.20% on FairNMR-500 with formula (90.82% overall). On Spectune-524, its Top-1 accuracy exceeds the specialist's top-20 coverage by 4.01 percentage points. These results suggest that agents can help chemists recover overlooked structures, raising the question of whether similar gains are possible beyond NMR.",
    "source": "arxiv"

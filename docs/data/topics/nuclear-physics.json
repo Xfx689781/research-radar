@@ -1,7 +1,56 @@
 {
  "slug": "nuclear-physics",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.46682",
+   "title": "Einstein-like relations for spin transport of heavy quarks in the quark-gluon plasma",
+   "url": "https://arxiv.org/abs/2612.46682",
+   "authors": [
+    "Mahesh Srikanth",
+    "Sourav Dey",
+    "Arpan Das",
+    "Hiranmaya Mishra",
+    "Amaresh Jaiswal"
+   ],
+   "label": "arXiv:2612.46682v1",
+   "primary_category": "nucl-th",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Heavy-quark momentum and spin diffusion in the quark-gluon plasma probe the same color-field correlators but are dominated by chromoelectric and chromomagnetic fluctuations, respectively.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Heavy-quark momentum and spin diffusion in the quark-gluon plasma probe the same color-field correlators but are dominated by chromoelectric and chromomagnetic fluctuations, respectively. We derive the coupled Fokker-Planck equation and generalized Einstein relations. For electric kicks, Larmor precession reverses the Thomas-Wigner rotation and the sign of momentum-spin covariance without changing the leading electric spin-relaxation rate. With lattice QCD input, we find that bottom quarks retain most of their polarization in an expanding plasma, but charm quarks lose most of it above 400 MeV.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45452",
+   "title": "Hydrodynamic equivalence of expanding and nonexpanding nonthermal fixed points",
+   "url": "https://arxiv.org/abs/2612.45452",
+   "authors": [
+    "Matisse De Lescluze",
+    "David Garcia-Fari\\~na",
+    "Michal P. Heller",
+    "Aleksandr N. Mikheev"
+   ],
+   "label": "arXiv:2612.45452v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "In ideal hydrodynamics, expanding and nonexpanding fluids share the same local equilibrium description.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In ideal hydrodynamics, expanding and nonexpanding fluids share the same local equilibrium description. We establish a far-from-equilibrium analog of this equivalence for the anisotropic nonthermal fixed point governing the early stages of bottom-up thermalization in heavy-ion collisions. Within small-angle kinetic theory for highly occupied gluons, we identify a family of nonexpanding anisotropic attractors. In the strongly anisotropic limit, an exact rescaling of momenta and time maps any nonexpanding solution to an expanding one for arbitrary homogeneous longitudinal expansion. Apart from dilution and redshift, expansion changes only the rate of evolution. We trace this equivalence to the scaling properties of the collision kernel and propose Rydberg-dressed Bose gases as a tabletop realization.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.41950",
    "title": "Charge-Dependent Flow Fluctuations from Event-by-Event Electromagnetic Fields in Heavy-Ion Collisions",
@@ -15,12 +64,12 @@
    "primary_category": "nucl-th",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "The electromagnetic fields in heavy-ion collisions have gained wide interest not only because of their extreme strength (tens of thousands of times stronger than typical neutron-star magnetic fields), but also because of their critical role in the novel chiral anomaly transport phenomenon, known as…",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The electromagnetic fields in heavy-ion collisions have gained wide interest not only because of their extreme strength (tens of thousands of times stronger than typical neutron-star magnetic fields), but also because of their critical role in the novel chiral anomaly transport phenomenon, known as…",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The electromagnetic fields in heavy-ion collisions have gained wide interest not only because of their extreme strength (tens of thousands of times stronger than typical neutron-star magnetic fields), but also because of their critical role in the novel chiral anomaly transport phenomenon, known as the chiral magnetic effect. Charge-dependent collective flow has been used to investigate the electromagnetic response of the quark-gluon plasma (QGP). However, fluctuations in the electromagnetic fields remain largely unexplored experimentally. In this work, we study how event-by-event electromagnetic field fluctuations affect the charge-dependent flow. We use the iEBE-VISHNU model as in Refs.~\\cite{Gursoy:2014aka,Gursoy:2018yai} but with event-by-event Glauber initial conditions in Au+Au collisions at $\\sqrt{s_{NN}}=$ 200 GeV. The results show that the fluctuations of electromagnetic fields could induce sizable charge-dependent flow fluctuations which are comparable to the strength of the event-averaged charge-splitting effects. We study the in-plane and out-of-plane fluctuations using flow coefficients $\\Delta v_n = v_n^+ - v_n^-$ and the corresponding orthogonal quantity $\\Delta a_n$ between $\\pi^+$ and $\\pi^-$. We find that the Gaussian widths of the event-by-event fluctuations increase with impact parameter for both coefficients. We further separate the rapidity-odd and even components of these fluctuations and find that the rapidity-odd components have clear rapidity dependence, whereas the rapidity-even components depend weakly on rapidity.",
    "source": "arxiv"
@@ -39,12 +88,12 @@
    "primary_category": "nucl-th",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "The interacting nuclear shell model, an example of the configuration-interaction method where one expands wave functions in a basis, is a flexible and intuitive approach to nuclear structure, and continues to be used even after more than seventy years.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The interacting nuclear shell model, an example of the configuration-interaction method where one expands wave functions in a basis, is a flexible and intuitive approach to nuclear structure, and continues to be used even after more than seventy years.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The interacting nuclear shell model, an example of the configuration-interaction method where one expands wave functions in a basis, is a flexible and intuitive approach to nuclear structure, and continues to be used even after more than seventy years. Much of the history of the shell-model can be understood through the story of constructing the basis. Simple basis states, such as Slater determinants with fixed total $J_z$ or $M$, are easy and efficient to work with, but require large dimensions to build up collectivity and other correlations. More complicated basis states may capture much of the physics, but also come with significant computational overhead. Both the 'M-scheme' basis states and the Hamiltonian matrix elements in the M-scheme can be computed very efficiently, so efficiently that one can reduce the storage of many-body matrix elements by orders of magnitude. Other basis schemes, such as using only states of good total angular momentum J or states within a group irrep, are attractive because of the much smaller dimensionality and the capture of important physics, but in those cases calculation of Hamiltonian matrix elements is significantly more expensive. The exponential growth of the dimensions of 'simple' bases, limiting current calculations even on modern supercomputers, has spurred interest in bases that both capture collectivity, in particular deformation and pairing correlations, but are nonetheless practical. We explore three recent developments: the Monte Carlo Shell Model built upon quasi-particle vacua; the discrete non-orthogonal basis shell model; and the weak proton-neutron entanglement approximation. Each of these capture important collective modes in the nucleus, and will help to keep the shell model a forefront tool into the near future.",
    "source": "arxiv"

@@ -1,7 +1,51 @@
 {
  "slug": "signal-processing",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.46448",
+   "title": "RadarLRP - Part I: Indoor Positioning with Active Radar Sensing and Passive Reflectors",
+   "url": "https://arxiv.org/abs/2612.46448",
+   "authors": [
+    "Sven Hinderer",
+    "Bin Yang"
+   ],
+   "label": "arXiv:2612.46448v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "The growing number of indoor applications for autonomous mobile robots has increased the de- mand for robust, low-cost indoor positioning systems with decimeter to centimeter accuracy.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The growing number of indoor applications for autonomous mobile robots has increased the de- mand for robust, low-cost indoor positioning systems with decimeter to centimeter accuracy. Ultra-wideband technol- ogy is widely used for this purpose, but has high costs for hardware, infrastructure, and deployment. In this two-part article, we present RadarLRP, an indoor positioning sys- tem in which an active, single-channel, low-cost millimeter- wave chirp-sequence radar on the robot senses passive radar retro-reflectors at known positions on the ceiling, which we refer to as local reference points. Since these low-cost passive reflectors have no unique IDs, positioning with RadarLRP is ambiguous. Part II optimizes the reflec- tor placement to reduce the ambiguity and enhance the localization accuracy while keeping the infrastructure cost, i.e., the number of reflectors, low. In Part I, we propose a radar processing chain that detects the reflectors in range- Doppler maps, and a particle filter that resolves the ambi- guity over time and estimates the robot position from the detected reflectors and odometry. We calibrate a raytracing- based baseband simulator with real indoor radar data and use it for controlled localization experiments. Finally, we realize a RadarLRP prototype and measure its real local- ization accuracy in a small laboratory for different radar bandwidths of 1, 2, and 4 GHz, i.e., range resolutions of 15, 7.5, and 3.75 cm. Once the particle filter has resolved the global ambiguity at the beginning of a robot tour, RadarLRP achieves median 2D positioning errors between 1.00 cm at 4 GHz and 3.30 cm at 1 GHz.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46452",
+   "title": "RadarLRP - Part II: Placement of Passive Reflectors with Multi-Objective Particle Swarm Optimization",
+   "url": "https://arxiv.org/abs/2612.46452",
+   "authors": [
+    "Sven Hinderer",
+    "Bin Yang"
+   ],
+   "label": "arXiv:2612.46452v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "RadarLRP is an indoor self-localization sys- tem for autonomous mobile robots.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "RadarLRP is an indoor self-localization sys- tem for autonomous mobile robots. A single-channel chirp- sequence radar acts as the sensor, while passive radar re- flectors on the ceiling serve as known position references, denoted local reference points. In Part I of this two-part article, we presented the overall system, discussed the radar processing and localization, and performed experi- ments with both raytracing-simulated and real radar sig- nals. Part II addresses the placement of the local reference points, which affects the robot localization. The unidenti- fiable, passive reflectors cause ambiguity due to similar measurements at different locations. An optimal local ref- erence point placement minimizes the global positioning ambiguity and maximizes the local tracking accuracy for a given number of reflectors. Unfortunately, the ambiguity and local tracking objectives conflict. Further, installation and coverage constrain the reflector placement. Its opti- mization is formulated as a constrained multi-objective op- timization problem with a variable number of reflectors. To solve this problem, we propose a particle swarm optimiza- tion algorithm. It extends an established multi-objective particle swarm optimizer by mutations that add or remove local reference points, a permutation-invariant velocity up- date, and a physics-inspired routine that projects infeasible placements to feasible ones. We test our reflector place- ment in three rooms with simple shapes of varying size and find better placement solutions than brute-force random placement. Using raytracing-simulated radar signals and the localization framework of Part I, we show that optimal reflector placements tend to lead to better localization.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.45230",
    "title": "Noise-OFDM: Estimation and Detection for Noise-Based Communication over Frequency-Selective Channels",
@@ -18,12 +62,12 @@
    "primary_category": "eess.SP",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Noise-based communication conveys bits through the variance of noise waveforms and suits low-power IoT links.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Noise-based communication conveys bits through the variance of noise waveforms and suits low-power IoT links.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Noise-based communication conveys bits through the variance of noise waveforms and suits low-power IoT links. Over a frequency-selective channel, the received power is a mixture of the powers of several transmitted symbols, which complicates channel estimation and detection. This paper proposes noise-OFDM: a cyclic prefix (CP) and a DFT turn the memory channel into parallel flat subcarriers whose outputs are independent Gaussian variables with bit-dependent variance. We derive the exact separable likelihood, prove that the channel power response (the autocorrelation of the taps) is identifiable from any training sequence, give its Fisher information, and develop moment, contrast, and exact structured ML estimators that are asymptotically efficient. The optimal noncoherent detector is a spectrally weighted energy detector. We derive its exact bit error probability (BEP), Chernoff bounds, and high- and low-SNR behavior, and show that the BEP penalty of channel estimation is of second order in the number of training symbols. As a benchmark, we develop the exact-likelihood time-domain receiver (identifiability, ML, EM, and sequence detectors) for an arbitrary symbol-to-memory ratio. In simulations at equal training budget, the structured noise-OFDM ML estimator follows its Cramer-Rao bound and is comparable to exact time-domain ML, while per-subcarrier estimators are about an order of magnitude less accurate. At equal rate, noise-OFDM is close to the exact time-domain sequence detectors at low SNR and far better than the time-domain energy detector, whose error floor exceeds 0.02. For short blocks (T < L), the exact time-domain detectors reach a given BER with fewer samples per bit than noise-OFDM, whose CP imposes a minimum block length, but they are much more complex.",
    "source": "arxiv"
@@ -44,12 +88,12 @@
    "primary_category": "eess.SP",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "Compact millimeter-wave radar modules are attractive front ends for short-range sensing owing to their small form factor, low cost, and wide modulation bandwidth.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Compact millimeter-wave radar modules are attractive front ends for short-range sensing owing to their small form factor, low cost, and wide modulation bandwidth.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Compact millimeter-wave radar modules are attractive front ends for short-range sensing owing to their small form factor, low cost, and wide modulation bandwidth. Their embedded antennas, however, provide limited aperture, moderate gain, and broad fixed radiation characteristics, which constrain sector-resolved sensing when several radar channels operate simultaneously. This paper presents a passive multi-beam tailored GRIN Luneburg lens antenna in which five commercial FMCW radar modules simultaneously excite a single shared aperture. Although a conventional Luneburg lens focuses individual feeds effectively, its purely radial phase profile is not optimized to control the composite electromagnetic response of multiple simultaneously excited off-axis feeds. The proposed TLL introduces fabrication-aware non-radial volumetric phase control to reorganize this composite response into predefined sensing sectors while also improving adjacent-channel isolation near the design frequency. A 10-cm-diameter lens is designed and fabricated for five 58-63 GHz radar modules targeting sectors centered at -56, -28, 0, +28, and +56 degrees, corresponding to about 140 degrees of sectorized angular coverage. Under simultaneous five-port excitation, full-wave simulations show that the CLL composite response exhibits substantial central crowding and displaced sector maxima, whereas the TLL forms five dominant lobes near the prescribed directions with peak realized gains of about 20-22 dB. The TLL also produces frequency-selective adjacent-channel coupling minima of about -50 to -70 dB near 60 GHz. Measurements demonstrate about 10-13 dB received-power enhancement across the operating band together with threshold-based sector-selective target detection. These results demonstrate a passive shared-aperture approach for simultaneous multi-beam millimeter-wave radar sensing using commercial radar-module feeds.",
    "source": "arxiv"

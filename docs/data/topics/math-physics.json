@@ -1,7 +1,49 @@
 {
  "slug": "math-physics",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "papers": [
+  {
+   "uid": "arxiv:2612.46696",
+   "title": "The Standard Model from the exceptional Jordan algebra",
+   "url": "https://arxiv.org/abs/2612.46696",
+   "authors": [
+    "Albert Schwarz"
+   ],
+   "label": "arXiv:2612.46696v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "The present paper shows the way to get the Standard Model from the exceptional Jordan algebra (Albert algebra) as the minimal renormalizable quantization of a classical CFT related to the Albert algebra.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The present paper shows the way to get the Standard Model from the exceptional Jordan algebra (Albert algebra) as the minimal renormalizable quantization of a classical CFT related to the Albert algebra. We start with a description of the embeddings of $\\SU(3)\\times\\U(2)$ (of the gauge group of the Standard Model) into the structure group of the Albert algebra. We show that for every embedding of this kind one can construct a classical four-dimensional CFT as a gauge theory with the group $\\SU(3)\\times\\U(2)$. At the end of the paper, we show how one can use embeddings of $\\SU(3)\\times \\U(2)$ into the structure group of the Albert algebra to obtain ten-dimensional conformal theories. Four-dimensional CFTs can be obtained from ten-dimensional ones by means of dimensional reduction.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45589",
+   "title": "Bound States in the Continuum",
+   "url": "https://arxiv.org/abs/2612.45589",
+   "authors": [
+    "Savdeep Sethi"
+   ],
+   "label": "arXiv:2612.45589v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Supersymmetric collections of D-particles often have flat directions along which particles can separate with no cost in energy.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Supersymmetric collections of D-particles often have flat directions along which particles can separate with no cost in energy. Examples of this type include the quantum mechanics of one or two D0-branes interacting with any number of coincident D4-branes, and the relative quantum mechanics of two D0-branes. In each of these systems, we find infinitely many positive-energy non-BPS bound states. Somewhat surprisingly, in the systems with a single D0-brane we find infinitely many bound states embedded in the continuum, even within a single symmetry sector. Supersymmetry is central to the existence of both the continuum and these embedded bound states. We determine the large angular momentum behavior of the lowest energies in several families of bound states. For a single D0-brane interacting with multiple D4-branes, even the power governing this growth can depend on whether we fix the flavor representation. For two D0-branes interacting with D4-branes, we find infinitely many symmetry sectors in which the lowest energy lies strictly below the breakup threshold.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.45367",
    "title": "Domain Walls and Dynamical Chern-Simons Levels in Adjusted Higher Gauge Theory",
@@ -13,12 +55,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "We study domain walls in three-dimensional adjusted higher gauge theories.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study domain walls in three-dimensional adjusted higher gauge theories.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study domain walls in three-dimensional adjusted higher gauge theories. In three dimensions, the electric flux of a two-form potential is a quantised constant, which labels superselection sectors. We show that the adjustment turns this flux into a dynamical Chern-Simons level: a single theory contains Yang-Mills-Chern-Simons theories at an infinite series of levels as its sectors; the theta angle of the two-form potential selects the one of lowest energy. A charged wall is therefore both a Brown-Teitelboim membrane and a level-changing interface: the flux jumps by the charge and the level by the 't Hooft anomaly of the worldsheet theory, so that the level can relax by bubble nucleation. We construct such worldsheet theories from the 2-group data. For the string 2-group of SU(2) at level one, the walls with chiral fermions between consecutive levels are expected to carry consecutive unitary minimal models (plus a free boson). If the one-form gauge group is disconnected, the flux also determines the unbroken gauge group and the discrete part of the level; a level-changing wall can then end on a vortex. For instance, if SU(2) is broken to its centre, the sectors alternate between the toric code and the double semion model although the two-form potential and the gauge field no longer interact locally. Further examples are the T-duality 2-group and a doubled string 2-group, whose walls separate discrete gauge theories of different order and Turaev-Viro theories, respectively. As a by-product, we show that a gauge 2-group with compact one-form gauge group admits an adjustment if and only if its connected part does and that the extension is essentially unique.",
    "source": "arxiv"
@@ -34,12 +76,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-29",
    "summary": {
-    "one_liner": "These lectures provide a pedagogical introduction to the mathematical foundations of orthogonal polynomial theory, with particular emphasis on aspects relevant to quantum complexity and operator growth.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "These lectures provide a pedagogical introduction to the mathematical foundations of orthogonal polynomial theory, with particular emphasis on aspects relevant to quantum complexity and operator growth.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "These lectures provide a pedagogical introduction to the mathematical foundations of orthogonal polynomial theory, with particular emphasis on aspects relevant to quantum complexity and operator growth. The first lecture develops the algebraic and analytic theory of orthogonal polynomials, including their construction from positive measures, three-tern recurrence relations, and interlacing of zeros, culminating in the Christoffel-Darboux identity. The second lecture then builds on this to explore the connections with functional analysis and spectral theory. Particular attention is paid to the existence and uniqueness of orthogonality measures and the role of self-adjointness in spectral reconstruction. Finally, in an extensive third lecture, we develop the machinery of the Riemann-Hilbert problem and associated nonlinear steepest descent method to extract the asymptotic of orthogonal polynomials. Together these topics establish a mathematical framework for understanding the spectral structures underlying Krylov complexity and provide a foundation for more advanced analytical approaches to quantum dynamics. The lectures are intended for advanced undergraduates, graduate students and researchers in theoretical and mathematical physics, assuming familiarity with undergraduate linear algebra, quantum mechanics and elementary complex analysis, but no prior knowledge of orthogonal polynomial theory. Even though they are organised as three lectures, this should be understood in a Arkani-Hamed sense in that they would probably form the basis for a fifteen-lecture short course.",
    "source": "arxiv"
