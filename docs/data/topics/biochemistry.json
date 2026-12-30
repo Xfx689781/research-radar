@@ -27,35 +27,26 @@
    "source": "biorxiv"
   },
   {
-   "uid": "biorxiv:10.64898/2026.12.23.776443",
-   "title": "Cryo-EM structures of spider and insect vitellogenins repurposed for green camouflage",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776443v1",
+   "uid": "biorxiv:10.64898/2026.12.22.776181",
+   "title": "Generation of RuBisCO enzymes with nature-level activity using fine-tuned ProtGPT2",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776181v1",
    "authors": [
-    "Egorkin, N. A.",
-    "Burtseva, A. D.",
-    "Latypova, A. A.",
-    "Aleksin, A. M.",
-    "Botsmanov, E. I.",
-    "Mingalev, G. A.",
-    "Klimuk, E. I.",
-    "Zhang, H.",
-    "Popov, V. O.",
-    "Boyko, K. M.",
-    "Severinov, K. V.",
-    "Sluchanko, N. N."
+    "Braun, A. E.",
+    "Prywes, N.",
+    "Höcker, B."
    ],
-   "label": "bioRxiv doi:10.64898/2026.12.23.776443 v1",
+   "label": "bioRxiv doi:10.64898/2026.12.22.776181 v1",
    "primary_category": "biochemistry",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Vitellogenins are essential yet structurally underexplored yolk precursors with diverse functions, including a recently emerged link to green animal coloration.",
+    "one_liner": "Protein language models can generate active enzymes for small, single-domain folds.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Vitellogenins are essential yet structurally underexplored yolk precursors with diverse functions, including a recently emerged link to green animal coloration. Here, we isolated ~360 kilodalton pigmenting vitellogenins from two distantly related arthropods, the green spider Micrommata virescens and the Melanchra persicariae caterpillar, and determined their cryoelectron microscopy structures at 2.2 and 2.8 [A] resolution, respectively. Despite only 16% sequence identity, both are homodimeric, gauntlet-shaped lipo-glyco-metallo-proteins, structurally divergent from the recently reported vitellogenin-like ~80 kilodalton pigment of the bush-cricket Tettigonia cantans. All three proteins are dibilinoxanthinins simultaneously binding bilin and xanthophyll with the hallmark dichromophoric absorption sufficient for seamless foliage mimicry, however their chromophore-anchoring sites are entirely different. These findings indicate that vitellogenin scaffolds likely underwent independent repurposing in the evolution of green camouflage across diverse arthropods.",
+   "abstract": "Protein language models can generate active enzymes for small, single-domain folds. Whether they can produce large, oligomeric enzymes with complex catalytic cycles is unclear. We addressed this by targeting RuBisCO, a central enzyme in the Calvin cycle. ProtGPT2 was fine-tuned on bacterial form II RuBisCO sequences and used to generate more than 1.7 million candidates, which were reduced to five by successive filtering on criteria relating to sequence, structure, and complex formation. Three of these expressed solubly and were catalytically active. Two reached apparent turnover numbers comparable to R. rubrum RuBisCO, and all three complemented the RuBisCO-dependent E.coli strain {Delta}rpi. The crystal structure of the most active design shows the expected fold as an antiparallel dimer and superimposes on the predicted design model with 0.4[A] RMSD. Thus, a compact protein language model can recapitulate a complex carboxylase, yielding functional starting points for directed evolution of RuBisCO and a basis for dissecting sequence determinants of its function.",
    "source": "biorxiv"
   },
   {

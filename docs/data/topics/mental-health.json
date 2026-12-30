@@ -29,28 +29,36 @@
    "source": "medrxiv"
   },
   {
-   "uid": "medrxiv:10.64898/2026.12.29.26371592",
-   "title": "Purposeful Self-Monitoring eDiary for Parkinson's Disease: Mapping Design Components to Self-Awareness Construct",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371592v1",
+   "uid": "medrxiv:10.64898/2026.12.29.26371715",
+   "title": "Interplay Between Late-Midlife Cardiovascular Risk and amyloid-β positivity on Cognitive Decline in Cognitively Unimpaired Individuals at Increased Risk for Alzheimer's Disease",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371715v1",
    "authors": [
-    "Giraitis, M.",
-    "Conde, P. M.",
-    "Schwaninger, I.",
-    "Eskofier, B.",
-    "Klucken, J."
+    "Mulet-Pons, L.",
+    "Sanchez-Benavides, G.",
+    "Lopez-Martos, D.",
+    "Fernandez-Arcos, A.",
+    "Huguet, J.",
+    "Harris Martinez, A.",
+    "Blennow, K.",
+    "Zetterberg, H.",
+    "Suarez-Calvet, M.",
+    "Vallez-Garcia, D.",
+    "Domingo Gispert, J.",
+    "Grau-Rivera, O.",
+    "Salvado, G."
    ],
-   "label": "medRxiv doi:10.64898/2026.12.29.26371592 v1",
+   "label": "medRxiv doi:10.64898/2026.12.29.26371715 v1",
    "primary_category": "neurology",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Background: Self-monitoring technologies, including electronic diaries (eDiaries), are increasingly promoted in Parkinson's disease (PD) to capture symptoms and functional impairments beyond episodic clinical assessments.",
+    "one_liner": "Introduction We investigated associations between late-midlife cardiovascular risk factors (CVRFs), early Alzheimer's disease (AD) pathology, and longitudinal cognitive decline, as well as the potential roles of white matter hyperintensities (WMH) and perivascular spaces (PVS) in cognitively unimpai…",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Background: Self-monitoring technologies, including electronic diaries (eDiaries), are increasingly promoted in Parkinson's disease (PD) to capture symptoms and functional impairments beyond episodic clinical assessments. Yet, their design tends to prioritize comprehensive clinical data capture, offering patients limited direct value despite requiring substantial self-reporting effort. Self-awareness (SA) may serve as a patient-centered purpose of eDiaries, supporting patients in understanding how disease-related impairments manifest and evolve over time, thereby contributing to their empowerment. From this perspective, self-monitoring can become purposeful when recorded observations support reflection, interpretation, learning, and self-management. This study applied SA as a guiding construct to characterize the lived experiences of people with PD (PwPD) and informal caregivers (CGs), translating their needs into eDiary design components. Methods: An iterative, reflective co-creation study was conducted, including 18 semi-structured interviews and four hands-on workshops, generating 40 hours of qualitative recordings. Data were analyzed using a deductive-inductive thematic approach guided by the SA construct. Design components were mapped using existing technology development and SA frameworks. Web Content Accessibility Guidelines (WCAG 2.2) and ISO 9241-110 standards were applied to contextualize the design components according to accessibility and usability principles. Results: Three provisional user perspectives were identified: PwPD in early adaptation phase, PwPD in self-management mastery phase, and PwPD in limited autonomy and late adaptation phase (advocated by CGs). Accordingly, the purpose of eDiaries varied across these perspectives: discreet, low-burden self-observation; deeper pattern-based reflective self-monitoring; and shared or delegated monitoring. 45 design components were formulated across SA domains: Self-monitoring (42.2%), Reflection and Decision-making (20%), Gaining Understanding (13.3%), Self-management (13.3%) alongside cross-cutting requirements (11.1%). From a technical perspective, most components were classified under the Functions and Events pillar (44.4%), whereas Style and Aesthetics accounted for only 8.9%. Conclusions: eDiaries may offer opportunities to extend their role from clinical data-capture tools towards supporting patients in understanding and managing their condition. By applying SA as a design lens, we identified three user perspectives and corresponding design components for adapting eDiary monitoring intensity, content, and feedback, to patients' evolving health needs, functional capacity, and emotional readiness. These findings provide a foundation for developing purposeful, patient-centered self-monitoring technologies in PD.",
+   "abstract": "Introduction We investigated associations between late-midlife cardiovascular risk factors (CVRFs), early Alzheimer's disease (AD) pathology, and longitudinal cognitive decline, as well as the potential roles of white matter hyperintensities (WMH) and perivascular spaces (PVS) in cognitively unimpaired individuals at increased risk of AD dementia. Methods We included 288 cognitively unimpaired individuals (mean age: 60.8 {+/-} 4.6 years) from ALFA+ study, assessed at baseline and mean follow-up intervals of 3.3 and 6.6 years. Baseline vascular predictors included the Framingham Risk Score (FRS) and six CVRFs. A{beta} positivity was determined using CSF A{beta}42/40 or A{beta}-PET. Global and regional WMH and PVS volumes were automatically quantified from MRI. Linear mixed-effects models examined associations of CVRFs with cognitive decline according to A{beta} positivity. Exploratory causal mediation and moderated mediation analyses assessed the mediating roles of WMH and PVS. Results Hypertension was associated with steeper cognitive decline beyond FRS. This association was moderated by A{beta} status and was significantly stronger in A{beta}+ individuals ({beta}_int = 0.064 per year, p = 0.008). In exploratory analyses, WMH volume was associated with hypertension ({beta} = 0.419, p < 0.001) and cognitive decline ({beta} = 0.041 per year, p = 0.025) but did not mediate this association, even when accounting for A{beta} positivity moderation. PVS volume was unrelated to hypertension or cognitive decline. Discussion Late-midlife hypertension and A{beta} positivity interact to accelerate cognitive decline in preclinical AD. This interplay was not mediated by WMH or PVS burden, suggesting that other pathways of cerebrovascular injury or dysfunction may be involved.",
    "source": "medrxiv"
   },
   {

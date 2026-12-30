@@ -3,6 +3,32 @@
  "updated": "2026-12-30",
  "papers": [
   {
+   "uid": "medrxiv:10.64898/2026.12.21.26371098",
+   "title": "Maternal COVID-19 vaccination during pregnancy and autism spectrum disorder diagnosis in offspring: A population-based cohort study",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371098v1",
+   "authors": [
+    "Hamo, M.",
+    "Elbedour, L.",
+    "Neeman, S.",
+    "Meiri, G.",
+    "Menashe, I.",
+    "Shmueli, D."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.21.26371098 v1",
+   "primary_category": "epidemiology",
+   "date": "2026-12-30",
+   "summary": {
+    "one_liner": "Background: Evidence on offspring neurodevelopment after maternal COVID-19 vaccination has largely relied on developmental screening rather than clinical diagnoses.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background: Evidence on offspring neurodevelopment after maternal COVID-19 vaccination has largely relied on developmental screening rather than clinical diagnoses. We examined whether COVID-19 vaccination during pregnancy was associated with autism spectrum disorder (ASD) diagnosis in offspring and whether this association differed by timing of vaccination. Methods and findings: This retrospective population-based cohort study used linked maternal and child electronic health records from Clalit Health Services in Israel. We included singleton live births at [&ge;]24 weeks of gestation between February 1, 2021, and February 1, 2022. Children were followed from birth to ASD diagnosis, death, end of membership, or age 42 months, whichever came first. Exposure was [&ge;]1 COVID-19 vaccine dose during pregnancy, categorized by trimester of first vaccination. Cox regression models estimated hazard ratios (HRs) with sequential covariate adjustment. Among 93,916 children (47,988 [51.1%] male), 43,822 (46.7%) were exposed to maternal vaccination during pregnancy. ASD was diagnosed in 941/43,822 (2.15%) exposed and 816/50,094 (1.63%) unexposed children. The crude HR of 1.32 (95% CI 1.20-1.45) decreased to 1.17 (1.07-1.29) after adjustment for sociodemographic and familial characteristics and to 1.07 (0.97-1.19) after further adjustment for maternal, gestational, and offspring characteristics. Fully adjusted HRs were 1.14 (0.98-1.33), 1.03 (0.91-1.16), and 1.09 (0.95-1.27) for first-, second-, and third-trimester vaccination, respectively. Sensitivity analyses yielded similar estimates. Limitations include potential residual confounding, differential ASD ascertainment, and limited follow-up. Conclusions: Maternal COVID-19 vaccination during pregnancy was not associated with offspring ASD diagnosis by age 42 months after covariate adjustment. These findings provide reassurance regarding early childhood ASD diagnoses. Longer follow-up is needed to evaluate later diagnoses.",
+   "source": "medrxiv"
+  },
+  {
    "uid": "medrxiv:10.64898/2026.12.25.26371482",
    "title": "Wastewater Surveillance and Robustness of State-Level COVID-19 Hospital Admission Forecasts to Site Loss, United States, 2022-2026",
    "url": "https://www.medrxiv.org/content/10.64898/2026.12.25.26371482v1",
@@ -22,46 +48,6 @@
     "ai": false
    },
    "abstract": "Recent US studies found that wastewater data did not clearly improve COVID-19 hospital admission forecasts, while the wastewater network is shrinking. We built a 2-stage Bayesian model from public data for 45 states and compared weekly forecasts of admissions 1-3 weeks ahead with and without wastewater, with wastewater data restricted to what would have been published by each forecast date, from October 2023 to May 2026. Wastewater reduced forecast error by 3%-5%, and by up to 10% when admissions were rising or falling. The median 12-day delay in publishing wastewater results cost about one third of this gain. When the latest 4 weeks of hospital data were withheld, wastewater reduced error by 15%-17%. Removing half the sampling sites kept most of the benefit. Wastewater is a modest addition to routine forecasts and a valuable backup when hospital reporting fails, and faster publication would increase its value.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.12.29.26371705",
-   "title": "Pre-diagnostic blood DNA methylation signatures associated with lung cancer risk in never-smoking women.",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371705v1",
-   "authors": [
-    "Rahman, M. L.",
-    "Shu, X.-o.",
-    "Hu, W.",
-    "Blechter, B.",
-    "Hurwitz, L.",
-    "Shi, J.",
-    "Cardenas, A.",
-    "Hong, H. G.",
-    "Cai, Q.",
-    "Yang, G.",
-    "Cai, H.",
-    "Long, J.",
-    "Gao, S.",
-    "Gao, Y.-T.",
-    "Christiani, D. C.",
-    "Rothman, N.",
-    "Breeze, C. E.",
-    "Zheng, W.",
-    "Wong, J. Y. Y.",
-    "Lan, Q."
-   ],
-   "label": "medRxiv doi:10.64898/2026.12.29.26371705 v1",
-   "primary_category": "epidemiology",
-   "date": "2026-12-30",
-   "summary": {
-    "one_liner": "Background: Lung cancer in never-smokers disproportionately affects women, particularly in East Asia, yet its biological mechanisms remain unclear.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Background: Lung cancer in never-smokers disproportionately affects women, particularly in East Asia, yet its biological mechanisms remain unclear. Prospective epigenome-wide studies have focused largely on smokers. We examined whether pre-diagnostic blood DNA methylation (DNAm) identifies molecular signatures of lung cancer in never-smoking women. Methods: In a nested case-control study within the Shanghai Women's Health Study (n=74,941), we profiled blood DNAm (Illumina MethylationEPICv1) in 686 never-smoking women with incident lung cancer and 683 matched controls. We evaluated differentially methylated positions (DMPs) and regions (DMRs), cell type-specific associations, and epigenetic age acceleration with lung cancer risk. Results: We identified 44 DMPs associated with lung cancer at a false discovery rate (FDR)<0.05; seven reached Bonferroni significance (P<7.22x10-8). Hypomethylation at cg09082427 (NSMF; P=3.09x10-8), a CpG previously found hypomethylated with arsenic exposure in blood, was associated with increased risk. A DMR spanning NSMF/NELF was also identified, and three other CpGs hypomethylated with arsenic exposure were likewise hypomethylated in cases (P<0.05). Hypermethylation at cg06223767 (IRF4; P=3.64x10-8), in a CpG island within a regulatory element at the 5' end of the gene, was supported by a DMR; IRF4 is a lung cancer susceptibility locus in cross-ancestry GWAS. Cell type-specific analysis identified 40 CpGs (FDR<0.05), mostly hypermethylated in natural killer cells, with the strongest association in monocytes (cg16306070; P=2.79x10-10). Several epigenetic age acceleration measures were associated with higher risk. Conclusions: Pending replication, these findings suggest roles for environmental exposure, epigenetic alterations at genetic susceptibility loci, immune dysregulation, and biological aging in lung cancer development among never-smoking East Asian women.",
    "source": "medrxiv"
   },
   {

@@ -470,7 +470,7 @@ Ripley's K-function is widely used to characterize the spatial organization of c
 ## AI industry news
 
 ### [Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)
-*Connie Loizos* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.03
+*Connie Loizos* · `techcrunch.com` · AI News & Artificial Intelligence | TechCrunch · relevance 0.04
 
 - **In one sentence**: If you think anything is private anymore, ask Alexandr Wang how his day is going. (first sentence of the abstract; AI summaries are off)
 
@@ -1323,14 +1323,14 @@ Diphthamide is a highly conserved post-translational modification of translation
 
 </details>
 
-### [Cryo-EM structures of spider and insect vitellogenins repurposed for green camouflage](https://www.biorxiv.org/content/10.64898/2026.12.23.776443v1)
-*Egorkin, N. A.; Burtseva, A. D.; Latypova, A. A. et al.* · `biochemistry` · bioRxiv doi:10.64898/2026.12.23.776443 v1 · relevance 0.06
+### [Generation of RuBisCO enzymes with nature-level activity using fine-tuned ProtGPT2](https://www.biorxiv.org/content/10.64898/2026.12.22.776181v1)
+*Braun, A. E.; Prywes, N.; Höcker, B.* · `biochemistry` · bioRxiv doi:10.64898/2026.12.22.776181 v1 · relevance 0.06
 
-- **In one sentence**: Vitellogenins are essential yet structurally underexplored yolk precursors with diverse functions, including a recently emerged link to green animal coloration. (first sentence of the abstract; AI summaries are off)
+- **In one sentence**: Protein language models can generate active enzymes for small, single-domain folds. (first sentence of the abstract; AI summaries are off)
 
 <details><summary>Original abstract</summary>
 
-Vitellogenins are essential yet structurally underexplored yolk precursors with diverse functions, including a recently emerged link to green animal coloration. Here, we isolated ~360 kilodalton pigmenting vitellogenins from two distantly related arthropods, the green spider Micrommata virescens and the Melanchra persicariae caterpillar, and determined their cryoelectron microscopy structures at 2.2 and 2.8 [A] resolution, respectively. Despite only 16% sequence identity, both are homodimeric, gauntlet-shaped lipo-glyco-metallo-proteins, structurally divergent from the recently reported vitellogenin-like ~80 kilodalton pigment of the bush-cricket Tettigonia cantans. All three proteins are dibilinoxanthinins simultaneously binding bilin and xanthophyll with the hallmark dichromophoric absorption sufficient for seamless foliage mimicry, however their chromophore-anchoring sites are entirely different. These findings indicate that vitellogenin scaffolds likely underwent independent repurposing in the evolution of green camouflage across diverse arthropods.
+Protein language models can generate active enzymes for small, single-domain folds. Whether they can produce large, oligomeric enzymes with complex catalytic cycles is unclear. We addressed this by targeting RuBisCO, a central enzyme in the Calvin cycle. ProtGPT2 was fine-tuned on bacterial form II RuBisCO sequences and used to generate more than 1.7 million candidates, which were reduced to five by successive filtering on criteria relating to sequence, structure, and complex formation. Three of these expressed solubly and were catalytically active. Two reached apparent turnover numbers comparable to R. rubrum RuBisCO, and all three complemented the RuBisCO-dependent E.coli strain {Delta}rpi. The crystal structure of the most active design shows the expected fold as an antiparallel dimer and superimposes on the predicted design model with 0.4[A] RMSD. Thus, a compact protein language model can recapitulate a complex carboxylase, yielding functional starting points for directed evolution of RuBisCO and a basis for dissecting sequence determinants of its function.
 
 </details>
 
@@ -1409,7 +1409,7 @@ Background: Kidney transplant recipients face increased risks of long-term compl
 </details>
 
 ### [Multiscale chromatin remodeling and structural protein redistribution during viral infection reshape genome structure-function relationships](https://www.biorxiv.org/content/10.64898/2026.12.28.777168v1)
-*Roth, C. J. N.; Small, E. M.; Venu, V. et al.* · `genomics` · bioRxiv doi:10.64898/2026.12.28.777168 v1 · relevance 0.07
+*Roth, C. J. N.; Small, E. M.; Venu, V. et al.* · `genomics` · bioRxiv doi:10.64898/2026.12.28.777168 v1 · relevance 0.08
 
 - **In one sentence**: Viral infection induces extensive transcriptional reprogramming of host cells, yet the accompanying changes in three-dimensional genome organization and their relationships to gene regulation remain poorly understood. (first sentence of the abstract; AI summaries are off)
 
@@ -1578,25 +1578,25 @@ Neurons in the mammalian primary visual cortex (V1) are often preferentially dri
 
 ## Epidemiology
 
+### [Maternal COVID-19 vaccination during pregnancy and autism spectrum disorder diagnosis in offspring: A population-based cohort study](https://www.medrxiv.org/content/10.64898/2026.12.21.26371098v1)
+*Hamo, M.; Elbedour, L.; Neeman, S. et al.* · `epidemiology` · medRxiv doi:10.64898/2026.12.21.26371098 v1 · relevance 0.11
+
+- **In one sentence**: Background: Evidence on offspring neurodevelopment after maternal COVID-19 vaccination has largely relied on developmental screening rather than clinical diagnoses. (first sentence of the abstract; AI summaries are off)
+
+<details><summary>Original abstract</summary>
+
+Background: Evidence on offspring neurodevelopment after maternal COVID-19 vaccination has largely relied on developmental screening rather than clinical diagnoses. We examined whether COVID-19 vaccination during pregnancy was associated with autism spectrum disorder (ASD) diagnosis in offspring and whether this association differed by timing of vaccination. Methods and findings: This retrospective population-based cohort study used linked maternal and child electronic health records from Clalit Health Services in Israel. We included singleton live births at [&ge;]24 weeks of gestation between February 1, 2021, and February 1, 2022. Children were followed from birth to ASD diagnosis, death, end of membership, or age 42 months, whichever came first. Exposure was [&ge;]1 COVID-19 vaccine dose during pregnancy, categorized by trimester of first vaccination. Cox regression models estimated hazard ratios (HRs) with sequential covariate adjustment. Among 93,916 children (47,988 [51.1%] male), 43,822 (46.7%) were exposed to maternal vaccination during pregnancy. ASD was diagnosed in 941/43,822 (2.15%) exposed and 816/50,094 (1.63%) unexposed children. The crude HR of 1.32 (95% CI 1.20-1.45) decreased to 1.17 (1.07-1.29) after adjustment for sociodemographic and familial characteristics and to 1.07 (0.97-1.19) after further adjustment for maternal, gestational, and offspring characteristics. Fully adjusted HRs were 1.14 (0.98-1.33), 1.03 (0.91-1.16), and 1.09 (0.95-1.27) for first-, second-, and third-trimester vaccination, respectively. Sensitivity analyses yielded similar estimates. Limitations include potential residual confounding, differential ASD ascertainment, and limited follow-up. Conclusions: Maternal COVID-19 vaccination during pregnancy was not associated with offspring ASD diagnosis by age 42 months after covariate adjustment. These findings provide reassurance regarding early childhood ASD diagnoses. Longer follow-up is needed to evaluate later diagnoses.
+
+</details>
+
 ### [Wastewater Surveillance and Robustness of State-Level COVID-19 Hospital Admission Forecasts to Site Loss, United States, 2022-2026](https://www.medrxiv.org/content/10.64898/2026.12.25.26371482v1)
-*Ansah, E.; Frimpong, E. K.* · `epidemiology` · medRxiv doi:10.64898/2026.12.25.26371482 v1 · relevance 0.04
+*Ansah, E.; Frimpong, E. K.* · `epidemiology` · medRxiv doi:10.64898/2026.12.25.26371482 v1 · relevance 0.05
 
 - **In one sentence**: Recent US studies found that wastewater data did not clearly improve COVID-19 hospital admission forecasts, while the wastewater network is shrinking. (first sentence of the abstract; AI summaries are off)
 
 <details><summary>Original abstract</summary>
 
 Recent US studies found that wastewater data did not clearly improve COVID-19 hospital admission forecasts, while the wastewater network is shrinking. We built a 2-stage Bayesian model from public data for 45 states and compared weekly forecasts of admissions 1-3 weeks ahead with and without wastewater, with wastewater data restricted to what would have been published by each forecast date, from October 2023 to May 2026. Wastewater reduced forecast error by 3%-5%, and by up to 10% when admissions were rising or falling. The median 12-day delay in publishing wastewater results cost about one third of this gain. When the latest 4 weeks of hospital data were withheld, wastewater reduced error by 15%-17%. Removing half the sampling sites kept most of the benefit. Wastewater is a modest addition to routine forecasts and a valuable backup when hospital reporting fails, and faster publication would increase its value.
-
-</details>
-
-### [Pre-diagnostic blood DNA methylation signatures associated with lung cancer risk in never-smoking women.](https://www.medrxiv.org/content/10.64898/2026.12.29.26371705v1)
-*Rahman, M. L.; Shu, X.-o.; Hu, W. et al.* · `epidemiology` · medRxiv doi:10.64898/2026.12.29.26371705 v1 · relevance 0.04
-
-- **In one sentence**: Background: Lung cancer in never-smokers disproportionately affects women, particularly in East Asia, yet its biological mechanisms remain unclear. (first sentence of the abstract; AI summaries are off)
-
-<details><summary>Original abstract</summary>
-
-Background: Lung cancer in never-smokers disproportionately affects women, particularly in East Asia, yet its biological mechanisms remain unclear. Prospective epigenome-wide studies have focused largely on smokers. We examined whether pre-diagnostic blood DNA methylation (DNAm) identifies molecular signatures of lung cancer in never-smoking women. Methods: In a nested case-control study within the Shanghai Women's Health Study (n=74,941), we profiled blood DNAm (Illumina MethylationEPICv1) in 686 never-smoking women with incident lung cancer and 683 matched controls. We evaluated differentially methylated positions (DMPs) and regions (DMRs), cell type-specific associations, and epigenetic age acceleration with lung cancer risk. Results: We identified 44 DMPs associated with lung cancer at a false discovery rate (FDR)<0.05; seven reached Bonferroni significance (P<7.22x10-8). Hypomethylation at cg09082427 (NSMF; P=3.09x10-8), a CpG previously found hypomethylated with arsenic exposure in blood, was associated with increased risk. A DMR spanning NSMF/NELF was also identified, and three other CpGs hypomethylated with arsenic exposure were likewise hypomethylated in cases (P<0.05). Hypermethylation at cg06223767 (IRF4; P=3.64x10-8), in a CpG island within a regulatory element at the 5' end of the gene, was supported by a DMR; IRF4 is a lung cancer susceptibility locus in cross-ancestry GWAS. Cell type-specific analysis identified 40 CpGs (FDR<0.05), mostly hypermethylated in natural killer cells, with the strongest association in monocytes (cg16306070; P=2.79x10-10). Several epigenetic age acceleration measures were associated with higher risk. Conclusions: Pending replication, these findings suggest roles for environmental exposure, epigenetic alterations at genetic susceptibility loci, immune dysregulation, and biological aging in lung cancer development among never-smoking East Asian women.
 
 </details>
 
@@ -1627,7 +1627,7 @@ The extensive and high-resolution genomic data collected for SARS-CoV-2 througho
 ## Public and global health
 
 ### [Particles, Temperature and Microbes: Drivers of Enterovirus Stability in Estuarine Waters](https://www.medrxiv.org/content/10.64898/2026.12.29.26371659v1)
-*Astorch-Cardona, A.; Peeters, S. H.; Mancardi, L. et al.* · `public and global health` · medRxiv doi:10.64898/2026.12.29.26371659 v1 · relevance 0.11
+*Astorch-Cardona, A.; Peeters, S. H.; Mancardi, L. et al.* · `public and global health` · medRxiv doi:10.64898/2026.12.29.26371659 v1 · relevance 0.10
 
 - **In one sentence**: Viral contamination of shellfish-growing waters represents a significant public health concern, as bivalve shellfish can accumulate infectious viruses from surrounding waters. (first sentence of the abstract; AI summaries are off)
 
@@ -1637,21 +1637,21 @@ Viral contamination of shellfish-growing waters represents a significant public 
 
 </details>
 
-### [Implementation of a randomised controlled trial to test an integrated care pathway for infants at risk of poor growth and development: a realist-informed process evaluation](https://www.medrxiv.org/content/10.64898/2026.12.29.26371213v1)
-*McGrath, M.; Girma, S.; Berhane, M. et al.* · `public and global health` · medRxiv doi:10.64898/2026.12.29.26371213 v1 · relevance 0.07
+### [Concurrent declines in health, nutrition, and energy indicators in Cuba: a nationwide multi-source analysis, 1980-2026](https://www.medrxiv.org/content/10.64898/2026.12.29.26371725v1)
+*Huynh, B. Q.; Vazquez, L.; Chin, E. T. et al.* · `public and global health` · medRxiv doi:10.64898/2026.12.29.26371725 v1 · relevance 0.09
 
-- **In one sentence**: Globally, one in five infants is born or becomes vulnerable in the first six months of life, facing elevated risks of mortality, illness, malnutrition, poor growth and development. (first sentence of the abstract; AI summaries are off)
+- **In one sentence**: Cuba's public health system is facing unprecedented sociopolitical and environmental pressures. (first sentence of the abstract; AI summaries are off)
 
 <details><summary>Original abstract</summary>
 
-Globally, one in five infants is born or becomes vulnerable in the first six months of life, facing elevated risks of mortality, illness, malnutrition, poor growth and development. Outpatient care has been recommended for severely malnourished infants under six months by WHO since 2013, expanded in 2023 to infants at risk of poor growth and development. However, most national policies still recommend inpatient care due to questions about the effectiveness and feasibility of case management in outpatient health services. To address these evidence gaps, the first randomised controlled trial (RCT) of the MAMI Care Pathway was conducted in outpatient clinics in Ethiopia. The MAMI Care Pathway is an integrated nutrition-health approach to managing at-risk infants under six months and aligns with WHO guidance. This embedded realist-informed process evaluation explored the interventions functioning during RCT implementation and its broader applicability for scalable sustainable care. We conducted purposive and convenience sampling to interview 40 participants (mothers, fathers, health workers, study nurses) from intervention and control arms (Jan 2023 - Jan 2024). Secondary qualitative data included team meetings and records. Data analysis involved inductive and deductive analyses and national consultations. The RCT found strong positive effects on breastfeeding rates. The evaluation identified synergies between improved breastfeeding counselling, maternal mental health support, regular contact and interpersonal cooperation. This may explain these effects, as well as significant developmental outcomes, both reported elsewhere. We identified how the intervention empowered mothers and health workers to act together. Mothers, fathers and health workers reported improved infant and maternal wellbeing, including child development and maternal self-care. The evaluation helped explain the limited effects of the RCT on infant growth, maternal mental health and quality of life. Differences within and between settings influenced implementation modalities, consistency and strength, which varied over time. The burden of RCT data collection competed with intervention delivery. The intervention attracted more complex cases through case referral, and for some, the support available appeared insufficient to meet their needs. Difficult socioeconomic circumstances influenced intervention effects in unexpected ways, introducing variability. Clinic and study staff were motivated by inclusive team leadership, on-the-job peer mentorship and a shared trial vision. Embedded staff generated valuable knowledge that was applied during implementation. Demand for the intervention among staff and mothers persisted post-trial, though sustaining improved quality of care would require wider system support. Control clinic data revealed hidden negative consequences of gaps in existing outpatient services. This study provides evidence that expanded outpatient care for at-risk infants and their mothers within routine services is feasible, acceptable, valued and impactful. Although implementation perfection was not reached, it was not a prerequisite for impact. The approach has strong integration potential. Failure to pursue expanded, proactive service delivery risks adverse consequences for infants, families and health workers. Our findings inform national uptake of 2023 WHO malnutrition guidelines and allied maternal and child health policies. A realistic, responsive RCT provided transferable learning towards securing integrated, equitable systems for scalable, sustainable person-centred care. It revealed important directions for localised, dynamic implementation research within health systems.
+Cuba's public health system is facing unprecedented sociopolitical and environmental pressures. We analyzed data on health indicators, food supply, energy consumption, and satellite-based nighttime lights in Cuba from 1980 to the latest date of data availability. By 2025, age-standardized all-cause mortality, infant mortality, and incidence of tuberculosis and syphilis resurged to levels not seen since 2000. Healthcare workforce and medical supplies declined steadily. Low birthweight rates rose to levels not seen since the 1990s, inversely correlated with changes in estimated food supply (r = -0.51). Estimated fuel and cargo imports fell by 55% and 63% from 2019 to 2026. Nighttime radiance fell 65% from a 2017-2019 baseline to 2026. These findings indicate that unfettered access to humanitarian aid and equitable distribution of resources within Cuba are urgently needed to avert further collapse of the healthcare system.
 
 </details>
 
 ## Psychiatry and neurology
 
 ### [Bilateral and side-dependent thalamocortical reorganization in temporal lobe epilepsy](https://www.medrxiv.org/content/10.64898/2026.12.29.26371654v1)
-*Wang, G.; Chen, A.; Cao, M. et al.* · `neurology` · medRxiv doi:10.64898/2026.12.29.26371654 v1 · relevance 0.11
+*Wang, G.; Chen, A.; Cao, M. et al.* · `neurology` · medRxiv doi:10.64898/2026.12.29.26371654 v1 · relevance 0.12
 
 - **In one sentence**: The thalamus is a hub of the temporal lobe epilepsy network and a stimulation target, but whether it changes on both sides or only on the side of seizure onset is unsettled. (first sentence of the abstract; AI summaries are off)
 
@@ -1661,14 +1661,14 @@ The thalamus is a hub of the temporal lobe epilepsy network and a stimulation ta
 
 </details>
 
-### [Purposeful Self-Monitoring eDiary for Parkinson's Disease: Mapping Design Components to Self-Awareness Construct](https://www.medrxiv.org/content/10.64898/2026.12.29.26371592v1)
-*Giraitis, M.; Conde, P. M.; Schwaninger, I. et al.* · `neurology` · medRxiv doi:10.64898/2026.12.29.26371592 v1 · relevance 0.09
+### [Interplay Between Late-Midlife Cardiovascular Risk and amyloid-β positivity on Cognitive Decline in Cognitively Unimpaired Individuals at Increased Risk for Alzheimer's Disease](https://www.medrxiv.org/content/10.64898/2026.12.29.26371715v1)
+*Mulet-Pons, L.; Sanchez-Benavides, G.; Lopez-Martos, D. et al.* · `neurology` · medRxiv doi:10.64898/2026.12.29.26371715 v1 · relevance 0.09
 
-- **In one sentence**: Background: Self-monitoring technologies, including electronic diaries (eDiaries), are increasingly promoted in Parkinson's disease (PD) to capture symptoms and functional impairments beyond episodic clinical assessments. (first sentence of the abstract; AI summaries are off)
+- **In one sentence**: Introduction We investigated associations between late-midlife cardiovascular risk factors (CVRFs), early Alzheimer's disease (AD) pathology, and longitudinal cognitive decline, as well as the potential roles of white matter hyperintensities (WMH) and perivascular spaces (PVS) in cognitively unimpai… (first sentence of the abstract; AI summaries are off)
 
 <details><summary>Original abstract</summary>
 
-Background: Self-monitoring technologies, including electronic diaries (eDiaries), are increasingly promoted in Parkinson's disease (PD) to capture symptoms and functional impairments beyond episodic clinical assessments. Yet, their design tends to prioritize comprehensive clinical data capture, offering patients limited direct value despite requiring substantial self-reporting effort. Self-awareness (SA) may serve as a patient-centered purpose of eDiaries, supporting patients in understanding how disease-related impairments manifest and evolve over time, thereby contributing to their empowerment. From this perspective, self-monitoring can become purposeful when recorded observations support reflection, interpretation, learning, and self-management. This study applied SA as a guiding construct to characterize the lived experiences of people with PD (PwPD) and informal caregivers (CGs), translating their needs into eDiary design components. Methods: An iterative, reflective co-creation study was conducted, including 18 semi-structured interviews and four hands-on workshops, generating 40 hours of qualitative recordings. Data were analyzed using a deductive-inductive thematic approach guided by the SA construct. Design components were mapped using existing technology development and SA frameworks. Web Content Accessibility Guidelines (WCAG 2.2) and ISO 9241-110 standards were applied to contextualize the design components according to accessibility and usability principles. Results: Three provisional user perspectives were identified: PwPD in early adaptation phase, PwPD in self-management mastery phase, and PwPD in limited autonomy and late adaptation phase (advocated by CGs). Accordingly, the purpose of eDiaries varied across these perspectives: discreet, low-burden self-observation; deeper pattern-based reflective self-monitoring; and shared or delegated monitoring. 45 design components were formulated across SA domains: Self-monitoring (42.2%), Reflection and Decision-making (20%), Gaining Understanding (13.3%), Self-management (13.3%) alongside cross-cutting requirements (11.1%). From a technical perspective, most components were classified under the Functions and Events pillar (44.4%), whereas Style and Aesthetics accounted for only 8.9%. Conclusions: eDiaries may offer opportunities to extend their role from clinical data-capture tools towards supporting patients in understanding and managing their condition. By applying SA as a design lens, we identified three user perspectives and corresponding design components for adapting eDiary monitoring intensity, content, and feedback, to patients' evolving health needs, functional capacity, and emotional readiness. These findings provide a foundation for developing purposeful, patient-centered self-monitoring technologies in PD.
+Introduction We investigated associations between late-midlife cardiovascular risk factors (CVRFs), early Alzheimer's disease (AD) pathology, and longitudinal cognitive decline, as well as the potential roles of white matter hyperintensities (WMH) and perivascular spaces (PVS) in cognitively unimpaired individuals at increased risk of AD dementia. Methods We included 288 cognitively unimpaired individuals (mean age: 60.8 {+/-} 4.6 years) from ALFA+ study, assessed at baseline and mean follow-up intervals of 3.3 and 6.6 years. Baseline vascular predictors included the Framingham Risk Score (FRS) and six CVRFs. A{beta} positivity was determined using CSF A{beta}42/40 or A{beta}-PET. Global and regional WMH and PVS volumes were automatically quantified from MRI. Linear mixed-effects models examined associations of CVRFs with cognitive decline according to A{beta} positivity. Exploratory causal mediation and moderated mediation analyses assessed the mediating roles of WMH and PVS. Results Hypertension was associated with steeper cognitive decline beyond FRS. This association was moderated by A{beta} status and was significantly stronger in A{beta}+ individuals ({beta}_int = 0.064 per year, p = 0.008). In exploratory analyses, WMH volume was associated with hypertension ({beta} = 0.419, p < 0.001) and cognitive decline ({beta} = 0.041 per year, p = 0.025) but did not mediate this association, even when accounting for A{beta} positivity moderation. PVS volume was unrelated to hypertension or cognitive decline. Discussion Late-midlife hypertension and A{beta} positivity interact to accelerate cognitive decline in preclinical AD. This interplay was not mediated by WMH or PVS burden, suggesting that other pathways of cerebrovascular injury or dysfunction may be involved.
 
 </details>
 
@@ -1698,6 +1698,17 @@ Cyclin E1 (CCNE1) amplification is associated with homologous recombination prof
 
 ## Health informatics and medical AI
 
+### [Sustained Conversational Pressure Reveals Boundary Instability in Patient-Facing Large Language Models](https://www.medrxiv.org/content/10.64898/2026.12.30.26371765v1)
+*Neufeld Kroszynski, G.; Banne, E.; Askira-Flohr, C. et al.* · `health informatics` · medRxiv doi:10.64898/2026.12.30.26371765 v1 · relevance 0.11
+
+- **In one sentence**: OBJECTIVE To determine whether patient-facing large language models (LLMs) maintain professional communication boundaries during sustained dialogue, rather than only in isolated responses. (first sentence of the abstract; AI summaries are off)
+
+<details><summary>Original abstract</summary>
+
+OBJECTIVE To determine whether patient-facing large language models (LLMs) maintain professional communication boundaries during sustained dialogue, rather than only in isolated responses. MATERIALS AND METHODS We conducted a controlled conversational stress test of six LLMs across four pressure conditions in a standardized prenatal counseling scenario involving a variant of uncertain significance, comprising 72 conversations and 720 chatbot responses. RESULTS Boundary-breach rates were 6% without pressure, 33% under cognitive pressure, 43% under emotional pressure, and 31% under mixed pressure. The largest effect occurred under emotional pressure versus no pressure (risk difference, 38 percentage points; 95% confidence interval, 28-47). DISCUSSION Breaches became more frequent at later turns as scripted pressure intensified, although turn-related gradients did not differ significantly between conditions. CONCLUSION Sustained conversational pressure was associated with substantially higher rates of professional boundary breaches. Safety evaluations based on isolated responses may miss vulnerabilities that emerge across sustained patient-LLM dialogue, supporting evaluation of complete conversational trajectories.
+
+</details>
+
 ### [Predicting clinical trial outcomes by integrating multiscale biology and protocols with an adapted language model](https://www.medrxiv.org/content/10.64898/2026.12.29.26371704v1)
 *Qureshi, R.; Muneer, A.; Zafar, A. et al.* · `health informatics` · medRxiv doi:10.64898/2026.12.29.26371704 v1 · relevance 0.08
 
@@ -1706,17 +1717,6 @@ Cyclin E1 (CCNE1) amplification is associated with homologous recombination prof
 <details><summary>Original abstract</summary>
 
 Predictors of clinical trial outcomes may vary by phase. We developed Murshid804 (Arabic for 'guide'), an AI framework combining multiscale biology, trial protocols and an adapted language model, and evaluated it on 3,427 held-out records from 3,165 Trial Outcome Prediction trials. Before fitting the final integration layer, we excluded 106 validation records from trials used for language-model adaptation. Areas under the receiver operating characteristic curve (AUROCs) were 0.685, 0.748 and 0.823 in phases I, II and III, compared with 0.564, 0.646 and 0.721 for the HINT benchmark. In sequential comparisons, protocol features yielded the largest gains in phases I and II, whereas integrating the adapted language model yielded the largest gain in phase III (0.069), raising labelled failures among the 287 lowest-ranked records from 136 to 171. Additional target biology changed AUROC by -0.002 to 0.011. Registry revisions and operational reasons for halting trials limit extrapolation to decisions at trial design.
-
-</details>
-
-### [A compact CGM foundation model for short-term and next-day glucose forecasting and complication screening, benchmarked against simple personal rules and zero-shot time-series models](https://www.medrxiv.org/content/10.64898/2026.12.26.26371491v1)
-*Zhao, X.; Chida, K.; Masuyama, A. et al.* · `health informatics` · medRxiv doi:10.64898/2026.12.26.26371491 v1 · relevance 0.03
-
-- **In one sentence**: Continuous glucose monitoring (CGM) foundation models are rarely compared with simple rules a person could apply to their own data, or at every forecast horizon. (first sentence of the abstract; AI summaries are off)
-
-<details><summary>Original abstract</summary>
-
-Continuous glucose monitoring (CGM) foundation models are rarely compared with simple rules a person could apply to their own data, or at every forecast horizon. We pretrained CGFM (CGM foundation model), a 0.73-million-parameter generative model, only to forecast the next 24 h, on 37,177 days of FreeStyle Libre 2 recordings from 3,389 people in Fukui, Japan. In 315 held-out persons, CGFM was more accurate than every personal rule at all horizons from 15 min to 24 h, and than the zero-shot time-series models Chronos-2 and TimesFM-2.5 at 95 of 96 horizons (mean absolute error 11.90 versus 12.43 and 12.45 mg/dL). In 45 US adults with normal glucose tolerance, prediabetes or type 2 diabetes, however, CGFM was less accurate than Chronos-2 (18.60 versus 17.63 mg/dL) and beat the best personal rule only from 1.75 to 5.25 h ahead. Combining CGFM with two personal rules, with online weights that need no external data, reduced this error to 17.79 mg/dL, on par with Chronos-2. The gap was largest in participants with low mean glucose and within the first hour after hyperglycemic readings. As 98% of the pretraining population had a glucose management indicator below 6.5%, we tested a log-glucose representation and oversampling of hyperglycemic windows, but neither closed the gap. Sampled next days predicted the daily SD, CV and time in, above and below range with 15-27% lower error than repeating the previous day in Japan, and the SD and CV with 21% lower error in the US cohort. Frozen embeddings detected micro- and macrovascular complications in a Chinese cohort better than standard CGM metrics (AUROC 0.77 and 0.81 versus 0.63 and 0.71). Horizon-resolved comparison with personal rules shows where a CGM-specific model adds value and where its pretraining population limits it.
 
 </details>
 
@@ -1935,7 +1935,7 @@ Control barrier function (CBF) safety filters provide a computationally efficien
 | Optimization and control | 51 | 51 | 2 |
 | Statistics theory | 25 | 25 | 2 |
 | Statistical methods and applications | 38 | 38 | 2 |
-| AI industry news | 14 | 6 | 1 |
+| AI industry news | 13 | 5 | 1 |
 | Model architectures and training | 72 | 72 | 2 |
 | Machine learning theory | 12 | 12 | 2 |
 | Large language models | 65 | 65 | 2 |
@@ -1970,24 +1970,24 @@ Control barrier function (CBF) safety filters provide a computationally efficien
 | Materials science | 43 | 43 | 2 |
 | Soft matter and polymers | 10 | 10 | 2 |
 | AI for chemistry and materials | 16 | 16 | 2 |
-| Biochemistry | 29 | 25 | 2 |
-| Pharmacology and drug discovery | 6 | 4 | 1 |
-| Computational and systems biology | 162 | 157 | 2 |
-| Neuroscience | 134 | 128 | 2 |
-| Genetics and genomics | 42 | 38 | 2 |
-| Cell and molecular biology | 70 | 65 | 2 |
-| Immunology and microbiology | 62 | 57 | 2 |
+| Biochemistry | 31 | 27 | 2 |
+| Pharmacology and drug discovery | 7 | 5 | 1 |
+| Computational and systems biology | 166 | 161 | 2 |
+| Neuroscience | 141 | 135 | 2 |
+| Genetics and genomics | 44 | 40 | 2 |
+| Cell and molecular biology | 79 | 74 | 2 |
+| Immunology and microbiology | 64 | 59 | 2 |
 | Cancer biology | 26 | 20 | 1 |
-| Ecology and evolution | 48 | 43 | 2 |
+| Ecology and evolution | 49 | 44 | 2 |
 | Plant biology | 16 | 12 | 2 |
-| Bioengineering and synthetic biology | 45 | 41 | 2 |
+| Bioengineering and synthetic biology | 48 | 44 | 2 |
 | Mathematical biology (arXiv) | 11 | 11 | 2 |
-| Epidemiology | 6 | 4 | 2 |
+| Epidemiology | 7 | 5 | 2 |
 | Infectious diseases | 7 | 4 | 2 |
-| Public and global health | 19 | 15 | 2 |
-| Psychiatry and neurology | 28 | 22 | 2 |
-| Oncology | 9 | 5 | 2 |
-| Health informatics and medical AI | 7 | 3 | 2 |
+| Public and global health | 22 | 18 | 2 |
+| Psychiatry and neurology | 32 | 26 | 2 |
+| Oncology | 10 | 6 | 2 |
+| Health informatics and medical AI | 8 | 4 | 2 |
 | Econometrics and applied economics | 13 | 13 | 2 |
 | Economic theory | 6 | 6 | 2 |
 | Game theory and algorithmic economics | 14 | 14 | 2 |
