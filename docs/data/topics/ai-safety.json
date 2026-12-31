@@ -3,57 +3,56 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.45622",
-   "title": "Pathways to Harm from AI in Satellite Systems: An Interdisciplinary Analysis for AI Safety and Space Governance",
-   "url": "https://arxiv.org/abs/2612.45622",
+   "uid": "arxiv:2612.48528",
+   "title": "What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions",
+   "url": "https://arxiv.org/abs/2612.48528",
    "authors": [
-    "Alixandra Acker",
-    "Chlo\\\"e Allen-Ede",
-    "Luke Chambers",
-    "Dona Chathuni Piumika Kuruppuaratchi",
-    "William E. Lippert",
-    "Yvan I. Russell",
-    "Olga Shkabura",
-    "Omar Sinno",
-    "Arden S. H. Tsang",
-    "Fabio Spagliardi",
-    "Sean P. Fillingham",
-    "Stefano Vergani"
+    "Yoav Gur-Arieh",
+    "Ana Marasovi\\'c",
+    "Aaron Mueller",
+    "Mor Geva"
    ],
-   "label": "arXiv:2612.45622v1",
-   "primary_category": "cs.CY",
+   "label": "arXiv:2612.48528v1",
+   "primary_category": "cs.CL",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Artificial intelligence is entering satellite systems, from ground operations to on-board processing and orbital data centres, yet AI safety research and space governance have developed largely apart.",
+    "one_liner": "Chains of thought (CoTs) are widely used to monitor language models for undesirable behavior, yet they can omit critical behaviors the model executes latently.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Artificial intelligence is entering satellite systems, from ground operations to on-board processing and orbital data centres, yet AI safety research and space governance have developed largely apart. We present an analysis, aimed at both communities, of how AI changes the pathways to harm in satellite systems. We model a Starlink-informed megaconstellation built from publicly sourced documents. Our findings apply to this model, since SpaceX's internal procedures are not public. We analyse it with System-Theoretic Process Analysis (STPA) for loss of control and its security extension, STPA-Sec, for deliberate attack, map the results onto US space regulation, and examine power concentration and military use. AI in ground operations does not create new kinds of unsafe commands to the satellites, but adds new pathways by which the existing ones can occur. Additionally, control can be lost even when a human approves every command, if operators see the constellation only through the AI. A compromised planning AI can issue plans that are valid but still break the operator's service obligations. Licensing can be satisfied without showing that these risks are controlled: the strictest software assurance applies to launch and re-entry, not to orbital operations. Control of AI-enabled space infrastructure is concentrating in the United States and China, and to an unusual degree in one company, SpaceX, which operates most of the world's active satellites, and dependent states gain leverage but no control over the systems that serve them. On military satellites, an AI malfunction could be read as an attack by a nuclear-armed state. A risk assessment adapted from the UK National Risk Register identifies politically motivated restriction of service as the most likely significant risk, and nuclear escalation as the most severe.",
+   "abstract": "Chains of thought (CoTs) are widely used to monitor language models for undesirable behavior, yet they can omit critical behaviors the model executes latently. So far, such omissions have only been shown in settings detached from realistic deployment, with contrived rewards, simplistic tasks, or explicit instructions to hide misbehavior. We show that in settings free from these limitations, models learn to perform complex misbehaviors that they rarely verbalize (9%) and monitors rarely catch (at most 21.7% on average). Next, we study why models omit misbehaviors, even without any pressure to do so. Across 684 RL training runs, we find that whether models verbalize learned behaviors is governed by their verbalization prior, namely their likelihood of verbalizing those behaviors before training. Behaviors that are a priori undesirable or unfamiliar, such as discrimination or reward hacking, are therefore the least likely to be verbalized once learned. We further show, theoretically and empirically, that KL regularization enforces this effect. Finally, we demonstrate that safety alignment can lower the verbalization prior of the very behaviors it targets, making them 83% less likely to be verbalized if they later emerge, incurring a monitorability tax.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.47121",
-   "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
-   "url": "https://arxiv.org/abs/2612.47121",
+   "uid": "arxiv:2612.48235",
+   "title": "The Broken-Window Effect: Post-Failure Safety Degradation in Language Models",
+   "url": "https://arxiv.org/abs/2612.48235",
    "authors": [
-    "Akshit Srivastava",
-    "Pin-Yu Chen"
+    "Xiaolin Li",
+    "Jianzhe Lin",
+    "Fei Wang",
+    "Anup Shakya",
+    "Linh Dinh",
+    "Kai Yu",
+    "Yu Liu",
+    "Fei Wang",
+    "Rajesh Golani"
    ],
-   "label": "arXiv:2612.47121v1",
-   "primary_category": "cs.LG",
+   "label": "arXiv:2612.48235v1",
+   "primary_category": "cs.AI",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system.",
+    "one_liner": "AI safety research on large language models (LLMs) has largely focused on eliciting, characterizing, and preventing initial safety failures.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. Ideally, each of these instances needs safety guardrails trained centrally on labelled data. However, these data are often inaccessible across deployments due to privacy and data-sharing constraints and dedicated guard models are often too large to run alongside small, locally deployed models. Hence, this paper presents Federated Inference Guardrail (FIG), a framework in which LLM deployments contribute their activation statistics across harmful and benign data classes captured during inference to build a shared guardrail in a closed form and in a single round, without prompt sharing and with no iterative optimizations. Across two model families and three safety tasks, FIG matches a centrally trained probe on all data, improving AUPRC by up to 2.6x over a guardrail built by a single deployment alone, and outperforms dedicated guard models while adding over 40x less latency. Within FIG, adding noise once to the shared statistics comes within 0.015 AUPRC of differentially privacy training (DP-SGD) at a strong privacy, in one round instead of about 1,200 training rounds.",
+   "abstract": "AI safety research on large language models (LLMs) has largely focused on eliciting, characterizing, and preventing initial safety failures. Safety after a completed unsafe response remains less studied. We profile post-failure safety degradation (PFSD), the increase in follow-up attack success after an unsafe response relative to matched safe histories. Across 166 goals on which all six models failed, PFSD is largest for follow-ups on the original goal, smaller for the nearest distinct goal in the same harm category, and smallest for randomly sampled goals in other categories (30.7, 11.9, and 2.3 percentage points on average, respectively). Much of this vulnerability survives a return to benign conversation, with 62% of the original-goal gap remaining after eight scheduled benign turns. We also profile cross-model failure history attacks, which replay a source model's failure history as context for a target model. Across tested pairs, higher within-model PFSD in the source relative to the target was associated with lower transfer PFSD. Lastly, token-level probabilities reveal that failure histories shift the model's relative preference toward harmful answers early in the visible response. Overall, we advocate making PFSD a standard part of multi-turn safety evaluation and recovery an explicit goal of model alignment.",
    "source": "arxiv"
   },
   {

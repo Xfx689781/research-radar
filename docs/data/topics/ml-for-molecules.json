@@ -3,54 +3,50 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.46233",
-   "title": "EMBRACE: Reformulating tensor coupling in equivariant interatomic potentials for efficient atomistic simulations",
-   "url": "https://arxiv.org/abs/2612.46233",
+   "uid": "arxiv:2612.47541",
+   "title": "MagLM: A Domain-Adapted Large Language Model Framework for Magnetic-Property Prediction and Inverse Design",
+   "url": "https://arxiv.org/abs/2612.47541",
    "authors": [
-    "Minwoo Kim",
-    "Yousung Jung"
+    "Aditya Chopra",
+    "Nikolai Silkin",
+    "Ajay Kumar",
+    "Yaroslav Mudryk",
+    "Anis Biswas",
+    "Prashant Singh"
    ],
-   "label": "arXiv:2612.46233v1",
+   "label": "arXiv:2612.47541v1",
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Machine learning interatomic potentials (MLIPs) have expanded system sizes and timescales accessible to accurate atomistic simulations, enabling microscopic descriptions of macroscopic molecular and material properties.",
+    "one_liner": "Predictive design of magnetic materials requires models that connect composition and crystal structure to magnetic performance while accounting for the variability of experimental data.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Machine learning interatomic potentials (MLIPs) have expanded system sizes and timescales accessible to accurate atomistic simulations, enabling microscopic descriptions of macroscopic molecular and material properties. Although equivariant representations systematically describe atomic geometry, spherical tensor product costs hinder accurate, fast and stable simulations of large, complex systems. We introduce EMBRACE, which separates angular resolution from the degree of directional tensor coupling. An exact factorization of irreducible Cartesian tensor products reuses shared contractions without changing the retained equivariant maps, while higher degree invariant projections encode finer angular correlations in scalar messages. On 3BPA, hybrid coupling approaches full tensor product force accuracy at substantially lower evaluation cost. Hybrid coupling also achieves high accuracy for both forces and liquid water polarizability in NequIP, demonstrating its transferability beyond EMBRACE. Across molecular and material benchmarks, EMBRACE supports accurate, fast and stable dynamics beyond training conditions and extends to a universal potential for demanding materials simulations.",
+   "abstract": "Predictive design of magnetic materials requires models that connect composition and crystal structure to magnetic performance while accounting for the variability of experimental data. We present MagLM, a domain-adapted framework built on an open-weight large language model, for magnetic-property prediction and inverse design. Four open-weight LLM configurations were evaluated on 22,597 observation-property records, with test partitions grouped by composition and measurement source. On test records yielding valid predictions from both models, multitask fine-tuning reduced mean absolute error (MAE) by 63.6-95.4% relative to the pretrained model. MAEs were 83.15 K for Curie temperature ($R^2 = 0.729$), 22.13 A m$^2$/kg for mass-specific saturation magnetization ($R^2 = 0.584$), and 47.75 kJ/m$^3$ for maximum energy product ($R^2 = 0.570$). Structural conditioning produced no statistically resolved improvement over composition-only specialists, whereas multitask learning lowered the maximum-energy-product MAE by 20 kJ/m$^3$ relative to the structure-enriched specialist (95% CI: 4.45-35.78 kJ/m$^3$). For synthesized Er$_{2-x}$Yb$_x$In ($x = 0, 0.5, 1.0$), predicted Curie temperatures were 54, 18, and 1.7 K, compared with measured values of 47, 16, and 4 K, reproducing the suppression of magnetic ordering with Yb substitution. In inverse design targeting a Curie temperature of 600 K, all evaluated formulas were valid, and 139 of 140 draws satisfied the requested crystal system. MagLM thus provides a framework for quantitative property inference and constrained candidate generation, although phase stability and target-property attainment of generated candidates require independent validation.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.45744",
-   "title": "Hierarchical Assembly of Chiral Porous Molecular Superlattices through Coordination-Modulated Steric Interactions",
-   "url": "https://arxiv.org/abs/2612.45744",
+   "uid": "arxiv:2612.48079",
+   "title": "How important are the numerical settings? Comparison of modern meta-GGAs for band gap, lattice constant and molecule energies under the same protocol",
+   "url": "https://arxiv.org/abs/2612.48079",
    "authors": [
-    "Liya Bi",
-    "Zhiyuan Yin",
-    "Hao Zhou",
-    "Yueqing Shi",
-    "Zihao Wang",
-    "Eric S. Yang",
-    "Wan-Lu Li",
-    "Joshua S. Figueroa",
-    "Shaowei Li"
+    "Veysel \\c{C}elik"
    ],
-   "label": "arXiv:2612.45744v1",
+   "label": "arXiv:2612.48079v1",
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Constructing porous molecular superlattices with large pores and long periodicities typically requires synthetically elongated backbones or metal adatoms that directly bridge molecules.",
+    "one_liner": "Modern meta-GGAs such as bn-r2SCAN, r2SCAN+, and LAK approach hybrid functionals in band gaps, yet published benchmarks often mix results from different codes and pseudopotentials.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Constructing porous molecular superlattices with large pores and long periodicities typically requires synthetically elongated backbones or metal adatoms that directly bridge molecules. Here, we demonstrate a distinct mechanism in which local coordination indirectly regulates intermolecular steric interactions, enabling a compact m-terphenyl isocyanide (CNArMes2) on Ag(111) to assemble hierarchically into chiral porous superlattices with ~5 nm hexagonal pores and a ~9 nm lattice period, nearly an order of magnitude larger than the precursor itself. Combining structural and vibrational characterization with theoretical modeling, we identify a chiral trimer as the primary building block. Rather than directly linking adjacent molecules, a single Ag adatom coordinates exclusively to the central ligand, elevating it above its two terrace-bound neighbors. This vertical offset relieves steric crowding between the bulky mesityl substituents and enables stabilizing bilateral CH-pi and dispersion interactions, while collective molecular tilting breaks mirror symmetry. Chirality propagates across multiple length scales: trimers first assemble into discrete rings and ribbons, and at higher coverage, 14-molecule ribbon segments serve as extended supramolecular linkers connecting at chiral threefold junctions to generate two enantiomeric superlattices with 54 molecules per primitive unit cell. Scanning tunneling spectroscopy further reveals size-dependent quantum confinement of Ag(111) surface-state electrons within the rings and hexagonal pores. These findings establish coordination-modulated steric control as a versatile route to construct mesoscale chiral porous architectures from compact molecular precursors.",
+   "abstract": "Modern meta-GGAs such as bn-r2SCAN, r2SCAN+, and LAK approach hybrid functionals in band gaps, yet published benchmarks often mix results from different codes and pseudopotentials. We implement and validate five modern meta-GGAs in libxc (adding bn-r2SCAN and r2SCAN+ for the first time) and evaluate them within a single controlled protocol for solids (VASP/PAW) and molecules (PySCF). (i) Using identical functionals, geometries, and k-meshes, norm-conserving plane-wave calculations underestimate band gaps by 0.15--0.30 eV on average, and up to 0.8 eV for semicore d states, compared to PAW. This discrepancy grows with iso-orbital dependence (absent in PBE), while nonlinear core corrections (NLCC) degrade energies and stresses. Consistently incorporating the core kinetic energy density reduces this gap deviation to 0.02 eV (r2SCAN) and 0.06 eV (LAK) in sp-bonded solids, showing that numerical spread can rival the functional differences being ranked. (ii) Under this unified protocol, no functional simultaneously optimizes band gaps, lattice constants, and molecular energies: LAK and r2SCAN+ excel at gaps and molecules but more than double the lattice-constant error of r2SCAN, whereas r2SCAN excels at lattice constants and molecules at the expense of band gaps. (iii) We introduce a new r2SCAN-type functional family (D3S) to map this trade-off and derive a stability criterion, $\\min(1+v_\\tau) \\ge 0$, explaining SCF collapse in single-orbital two-electron densities for strongly ultra-nonlocal meta-GGAs. In a three-objective optimization including molecules, the Pareto front lies close to bn-r2SCAN: top candidates maintain bn-r2SCAN-level gaps while reducing atomization errors by 0.7 kcal/mol and trailing by only 0.1% in lattice constants, indicating a fundamental limit within this functional form.",
    "source": "arxiv"
   },
   {

@@ -3,24 +3,64 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "news:d790ec403df2c2ce",
-   "title": "How to get the AI pop-ups in your Google Docs to go away",
-   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "uid": "news:a1e8725328a24e73",
+   "title": "AI is coming up with math that even experts find strange",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
    "authors": [
-    "Amanda Silberling"
+    "Connie Loizos"
    ],
    "label": "AI News & Artificial Intelligence | TechCrunch",
    "primary_category": "techcrunch.com",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+    "one_liner": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+   "abstract": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+   "source": "rss"
+  },
+  {
+   "uid": "news:5ad9c8e16bd3f669",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "authors": [],
+   "label": "Hugging Face - Blog",
+   "primary_category": "huggingface.co",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "",
+   "source": "rss"
+  },
+  {
+   "uid": "news:787488f77b6ecc35",
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "authors": [
+    "Lauren Forristal"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
    "source": "rss"
   },
   {

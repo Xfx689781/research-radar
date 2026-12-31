@@ -3,46 +3,46 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.46763",
-   "title": "Mean-Field Forward-Backward Stochastic Differential Equations Driven by Sub-Diffusions",
-   "url": "https://arxiv.org/abs/2612.46763",
+   "uid": "arxiv:2612.48303",
+   "title": "Stochastic differential equations with coupled boundary conditions: solution paths, conditioned laws and their simulation",
+   "url": "https://arxiv.org/abs/2612.48303",
    "authors": [
-    "Shuaiqi Zhang",
-    "Zhen-Qing Chen"
+    "Hamza Ruzayqat",
+    "Elsiddig Awadelkarim"
    ],
-   "label": "arXiv:2612.46763v1",
+   "label": "arXiv:2612.48303v1",
    "primary_category": "math.PR",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We establish the existence and uniqueness of solutions to fully coupled mean-field forward-backward stochastic differential equations (MF-FBSDEs) driven by the anomalous sub-diffusion $B_{L_{(t-a)^+}}$, where $a\\ge0$ is the initial wake-up time of the sub-diffusion.",
+    "one_liner": "We study how many solutions a stochastic differential equation has under a boundary condition that couples its initial and terminal values, such as periodicity.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "We establish the existence and uniqueness of solutions to fully coupled mean-field forward-backward stochastic differential equations (MF-FBSDEs) driven by the anomalous sub-diffusion $B_{L_{(t-a)^+}}$, where $a\\ge0$ is the initial wake-up time of the sub-diffusion. Here $B$ is a $d$-dimensional Brownian motion and $L_t:=\\inf\\{r>0: S_r>t\\}$, $t\\ge 0$, is the inverse of a subordinator $S$ with positive drift $\\kappa>0$ that is independent of $B$. The coefficients are random, and all of them, including $b$ and $g$, may depend on $Z$ and on the joint law of $(X,Y,Z)$. The forward and the backward components may have different dimensions, which are related through a matrix $G$ of full rank. The equation involves the two clocks $dt$ and $dL_{(t-a)^+}$. The existence and uniqueness of the solution are obtained under a single monotonicity condition, in which the coefficients of the second clock are weighted by its density with respect to $dt$. The condition may be degenerate in $X$ or in $(Y,Z)$. The martingale representation theorem for sub-diffusions plays an important role in the proof. We also prove that the solution depends continuously on the initial datum and on the terminal function. In the particular case $S_t=t$ and $a=0$, our results cover and extend a result of Bensoussan, Yam and Zhang (Stochastic Process.\\ Appl., 2015) for MF-FBSDEs driven by Brownian motion. Fully coupled MF-FBSDEs with these two clocks arise, for example, in pricing, hedging and control problems for financial markets with periods of low trading activity. In such a market, $dt$ is the physical clock and $dL_{(t-a)^+}$ is the market clock.",
+   "abstract": "We study how many solutions a stochastic differential equation has under a boundary condition that couples its initial and terminal values, such as periodicity. We construct the stochastic flow conditioned on the endpoints of one path and deduce a Rice formula for expected sums over all solutions, for multiplicative and degenerate noise. Under conditions of H\\\"ormander type, suitably weighted solutions recover on average the diffusion conditioned on the boundary condition. For elliptic equations on a torus, the expected number of periodic solutions is then comparable to a mean expansion factor of the flow. For volume-preserving flows in dimension at least two, under a condition on pairs of points, the number itself grows for typical noise at the exponential rate of the expansion factor. For elliptic equations we estimate these expectations by guided proposals with bounded likelihood ratios. We also count equilibria of an elastic line in a random potential.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.46869",
-   "title": "A Markov reward proof of the phase-type characterization theorem",
-   "url": "https://arxiv.org/abs/2612.46869",
+   "uid": "arxiv:2612.47448",
+   "title": "Stationary Multihomogeneous Poisson Particle Systems",
+   "url": "https://arxiv.org/abs/2612.47448",
    "authors": [
-    "Oscar Peralta"
+    "Enkelejd Hashorva"
    ],
-   "label": "arXiv:2612.46869v1",
+   "label": "arXiv:2612.47448v1",
    "primary_category": "math.PR",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We give an elementary probabilistic proof of sufficiency in O'Cinneide's characterization of phase-type distributions.",
+    "one_liner": "We study particle systems with multihomogeneous trajectory intensities.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "We give an elementary probabilistic proof of sufficiency in O'Cinneide's characterization of phase-type distributions. Representing the density as the mean reward of a finite Markov chain, we observe the chain with a delay to replace signed rewards by nonnegative forecasts, and use a first-step equation to extract transition and absorption probabilities.",
+   "abstract": "We study particle systems with multihomogeneous trajectory intensities. If a shift-invariant intensity admits one jointly measurable representer, every representer is stochastically continuous. Two-time void probabilities determine a log-Gaussian Poisson system in dimensions one and two. In higher dimensions three times suffice and can be necessary. We show when stationarity passes to the components of a finite mixture of mark laws. Beyond the Poisson case we characterise stationarity for independent positive marks normalised at the identity and give an integrability criterion for independent cluster representations of continuous log-Gaussian systems on the line. We express the maximal index on amenable unimodular groups in terms of reciprocal sojourn times.",
    "source": "arxiv"
   },
   {

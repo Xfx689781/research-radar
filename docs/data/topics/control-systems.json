@@ -3,51 +3,53 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.46998",
-   "title": "Stability of the Formation of Vehicular Platoons Under Communication Disruptions",
-   "url": "https://arxiv.org/abs/2612.46998",
+   "uid": "arxiv:2612.48419",
+   "title": "An Eco-Driving Approach for Connected and Automated Vehicles at Signalized Intersections Under Queue Uncertainty",
+   "url": "https://arxiv.org/abs/2612.48419",
    "authors": [
-    "Emerson Alves da Silva",
-    "Leonardo Amaral Mozelli",
-    "Armando Alves Neto",
-    "Fernando de Oliveira Souza"
+    "Jie Han",
+    "Hanghang Cui",
+    "Arash Khalatbarisoltani",
+    "Hai L. Vu",
+    "Jun Yang"
    ],
-   "label": "arXiv:2612.46998v1",
+   "label": "arXiv:2612.48419v1",
    "primary_category": "eess.SY",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "The stability of autonomous vehicular platooning is addressed.",
+    "one_liner": "Residual vehicle queues at signalized intersections introduce uncertain discharge delays, limiting the effectiveness of eco-driving strategies relying solely on signal phase and timing (SPaT) information.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "The stability of autonomous vehicular platooning is addressed. The effectiveness of platooning critically depends on reliable inter-vehicle communication, which becomes challenging due to various factors, including vehicle motion, packet loss, time delays, interferences, etc. In critical situations, data exchange can be disrupted, leading to changes in the communication topology. Therefore, we address stability of platooning under dynamic communication topologies, ensuring formation integrity despite intermittent connectivity. Leveraging from robust and switching control theories, we propose a control design algorithm that ensures platoon stability and null distance error in the formation, under finite changes among known topologies. The algorithm is simple, relying on the verification of inequalities and eigenvalues signals, and scales linearly with the size of the set of possible topologies. Our findings, validated in the CARLA vehicular simulator, illustrate that the proposed controller sustains formation stability under simultaneous disturbances and abrupt communication topology changes. This resilience can ensure safe and efficient platoon operation in real-world scenarios where communication reliability is uncertain.",
+   "abstract": "Residual vehicle queues at signalized intersections introduce uncertain discharge delays, limiting the effectiveness of eco-driving strategies relying solely on signal phase and timing (SPaT) information. To address this challenge, this paper proposes an eco-driving approach, termed Eco-SQD, which incorporates stochastic queue discharge predictions into a risk-aware model predictive control (MPC) framework for connected and automated vehicles (CAVs) operating in mixed traffic with human-driven vehicles (HVs). Specifically, a data-driven stochastic queue discharge (SQD) model is developed to capture heterogeneous vehicle startup delays and stochastic acceleration behavior. A rolling probabilistic prediction method is then introduced to update the distribution of remaining queue discharge time using real-time vehicle observations. The predicted distribution defines a passage constraint at a prescribed risk level, which is incorporated into variable-horizon MPC to balance energy consumption, driving comfort, and travel progress. The SQD model is evaluated using naturalistic queue trajectories, and Eco-SQD is assessed in single- and multiple-intersection scenarios. At green onset, SQD reduces discharge-time mean absolute error (MAE) by 28.4% and 8.2% relative to two calibrated deterministic baselines. SQD with startup-distribution updating (SQD-w-SU) further reduces discharge-time MAE by 15.6%. Across 100 paired trials with random ego vehicle's departure times, Eco-SQD reduces energy consumption by an average of 17.96% relative to the intelligent driver model (IDM), with a small increase of 3.4 sec in average travel time. Furthermore, the average number of stops decreases from 5.04 to 0.66.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.45444",
-   "title": "Data-Efficient Forecasting for Compressed Air Systems: Retraining Instead of More Data",
-   "url": "https://arxiv.org/abs/2612.45444",
+   "uid": "arxiv:2612.48258",
+   "title": "Dual Extreme Point Method for Accelerating Max-Min Problems in Two-Stage Robust SCUC",
+   "url": "https://arxiv.org/abs/2612.48258",
    "authors": [
-    "Vincent Bezold",
-    "Nathanael Weckerlein",
-    "Felix Schnell",
-    "Alexander Sauer"
+    "Yan Meng",
+    "Lei Yan",
+    "Jiayu Han",
+    "Hongxing Ye",
+    "Zuyi Li"
    ],
-   "label": "arXiv:2612.45444v1",
-   "primary_category": "cs.LG",
+   "label": "arXiv:2612.48258v1",
+   "primary_category": "math.OC",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Compressed air is a widely used but energy-intensive utility in industry, making demand forecasting an important lever for energy efficiency and intelligent system control.",
+    "one_liner": "In two-stage robust security-constrained unit commitment, the max-min subproblem (SP) identifies a worst-case scenario and determines whether redispatch can accommodate it.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Compressed air is a widely used but energy-intensive utility in industry, making demand forecasting an important lever for energy efficiency and intelligent system control. In addition to enabling smarter compressor scheduling, short-term forecasts support the integration of compressed air energy storage as a buffer in flexible manufacturing environments. This study investigates how retraining strategies improve forecast robustness and reduce reliance on large historical datasets. Using two real-world industrial datasets, we benchmark three representative forecasting models: Ridge regression, ExtraTreesRegressor, and LSTM, across different forecast horizons, training data volumes, and retraining frequencies. Our findings show that retraining is essential for maintaining accuracy even when training data is significantly reduced. Weekly retraining allows complex models to preserve performance despite reductions of up to 90 percent in dataset size, thereby reducing both data and computational demands. This also enables earlier model deployment without long data collection phases. The results provide practical guidance for implementing forecasting systems under industrial constraints and support efficient integration of predictive control in compressed air systems.",
+   "abstract": "In two-stage robust security-constrained unit commitment, the max-min subproblem (SP) identifies a worst-case scenario and determines whether redispatch can accommodate it. Unlike conventional duality-based SP reformulations which yield time-consuming mixed-integer programs, we propose a fast method for scanning the extreme points of the dual of the SP's inner problem, denoted as DEPs, by exploiting their structure shaped by the physical constraints of redispatch. Lagrange multipliers of flow limits are proved for the first time to be binary at every DEP of each SP considering flow limits of a single line, and an explicit finite set of candidate DEPs is further derived. Scanning these candidates solves each single-line SP exactly, and the largest-violation scenario across all lines enables a master problem update without solving the full SP. Extensive tests confirm speedups of 1.47$\\times$ to 3.73$\\times$ in total solution time and 7.49$\\times$ to 24.48$\\times$ in infeasibility detection.",
    "source": "arxiv"
   },
   {

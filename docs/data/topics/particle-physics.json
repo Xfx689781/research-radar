@@ -3,53 +3,52 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.46285",
-   "title": "Flavor hierarchies, dark matter, and gravitational waves from a family-dependent $U(1)_R$ gauge symmetry",
-   "url": "https://arxiv.org/abs/2612.46285",
+   "uid": "arxiv:2612.47344",
+   "title": "Standard Model and Beyond with Strings Attached",
+   "url": "https://arxiv.org/abs/2612.47344",
    "authors": [
-    "D. T. Binh",
-    "N. T. Duy",
-    "Cao H. Nam",
-    "Do Thi Ha",
-    "Duong Van Loi"
+    "Alon E. Faraggi"
    ],
-   "label": "arXiv:2612.46285v1",
+   "label": "arXiv:2612.47344v1",
    "primary_category": "hep-ph",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We propose a family-dependent $U(1)_R$ gauge extension of the Standard Model connecting fermion mass hierarchies, neutrino masses, dark matter, and gravitational waves.",
+    "one_liner": "The Standard Model agrees with all sub-atomic observational data to date, but leaves several unresolved problems.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "We propose a family-dependent $U(1)_R$ gauge extension of the Standard Model connecting fermion mass hierarchies, neutrino masses, dark matter, and gravitational waves. Radiatively induced Higgs vacuum expectation values account for the observed charged-fermion mass hierarchies without strongly hierarchical Yukawa couplings. Light neutrino masses arise through a scotoseesaw mechanism, while a residual gauge symmetry emerging from spontaneous $U(1)_R$ symmetry breaking stabilizes a Majorana dark matter candidate. Near the pseudo-Dirac limit, efficient gauge-mediated coannihilation reproduces the observed relic abundance while strongly suppressing direct detection signals. The breaking of $U(1)_R$ can proceed through a strong first-order cosmological phase transition that completes before dark matter freeze-out. The resulting gravitational-wave spectra reach peak amplitudes of order $10^{-8}$ at millihertz frequencies, offering a complementary probe of the underlying flavor-dependent gauge symmetry at future space-based observatories.",
+   "abstract": "The Standard Model agrees with all sub-atomic observational data to date, but leaves several unresolved problems. Among them the flavour problem, the strong CP problem, the hierarchy problem, dark matter and dark energy. To address them, one may construct models Beyond the Standard Model that utilise the framework of point particle quantum theories. String theory is an extension of point particle quantum theories that provides a self-consistent framework for the synthesis of the Standard Model with gravity. The consistency constraints imply the existence of the gauge and matter structures observed in the Standard Model and the existence of Beyond the Standard Model sectors that may address some of its shortcomings. The construction of string models that reproduce the core structure of the Standard Model and their Beyond the Standard Model signatures are discussed. It is argued that the highest priority of forthcoming particle physics experiments is the measurement of the triple Higgs coupling. A comparative analysis of the measurement of the triple Higgs coupling at a leptonic FCC@350GeV versus an hadronic FCC@50TeV is illustrated",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.46026",
-   "title": "Charmonia Scattering from Lattice QCD",
-   "url": "https://arxiv.org/abs/2612.46026",
+   "uid": "arxiv:2612.48279",
+   "title": "Second moments of the nucleon helicity PDF from lattice QCD in the continuum limit",
+   "url": "https://arxiv.org/abs/2612.48279",
    "authors": [
-    "Yan Lyu",
-    "Sinya Aoki",
-    "Takumi Doi",
-    "Tetsuo Hatsuda",
-    "Wren Yamada"
+    "C. Alexandrou (University of Cyprus",
+    "The Cyprus Institute)",
+    "S. Bacchio (The Cyprus Institute)",
+    "P. Jana (University of Cyprus",
+    "The Cyprus Institute)",
+    "G. Koutsou (The Cyprus Institute)",
+    "Y. Li (The Cyprus Institute)",
+    "G. Spanoudes (University of Cyprus)"
    ],
-   "label": "arXiv:2612.46026v1",
+   "label": "arXiv:2612.48279v1",
    "primary_category": "hep-lat",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "The interactions between two charmonia are studied using $(2+1)$-flavor lattice QCD simulations at the physical pion mass.",
+    "one_liner": "We determine the second moments of the nucleon helicity parton distribution functions using the lattice QCD framework.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "The interactions between two charmonia are studied using $(2+1)$-flavor lattice QCD simulations at the physical pion mass. The coupled $\\eta_c\\eta_c$--$J/\\psi J/\\psi$ potentials in the $S$ wave with total spin $J=0$ are extracted using the HAL QCD method and analyzed to explore their connections to heavy-quark spin symmetry and the two-pion-exchange mechanism. The coupled-channel scattering analysis reveals a pair of complex-conjugate resonance poles of the quasivirtual type near the $J/\\psi J/\\psi$ threshold, which significantly contributes to scattering observables in this region. Near-threshold $J/\\psi J/\\psi$ scattering with total spin $J=2$ and its connection to heavy-quark spin symmetry are also discussed.",
+   "abstract": "We determine the second moments of the nucleon helicity parton distribution functions using the lattice QCD framework. We use four twisted-mass fermion ensembles with the mass of the light isospin doublet, the strange and charm quarks tuned to approximately their physical values. The four ensembles have similar physical volume and lattice spacings of approximately $a=0.05 \\,\\text{fm}, 0.06 \\,\\text{fm}, 0.07 \\,\\text{fm}, 0.08 \\,\\text{fm}$, allowing for a continuum extrapolation directly at physical pion mass. We find for the isovector moment $\\langle x \\rangle_{\\Delta u-\\Delta d}=0.1874(80)(60)$, and isoscalar moment $\\langle x\\rangle_{\\Delta u+\\Delta d} = 0.1187(73)(50)$, in the $\\overline{\\rm MS}$ at 2~GeV, where the first error is statistical and the second systematic. The strange and charm moments are consistent with zero. We compare our results with recent phenomenological extractions.",
    "source": "arxiv"
   },
   {

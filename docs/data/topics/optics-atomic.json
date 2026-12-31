@@ -3,60 +3,48 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.45924",
-   "title": "Scalable photonic neural processing on networking chiplets",
-   "url": "https://arxiv.org/abs/2612.45924",
+   "uid": "arxiv:2612.47829",
+   "title": "Spatial modes and the effect of angular filtering on noise in nondegenerate parametric down-conversion",
+   "url": "https://arxiv.org/abs/2612.47829",
    "authors": [
-    "Mitsumasa Nakajima",
-    "Hidetaka Nishi",
-    "Yasuhiro Fujiwara",
-    "Taishi Sumiya",
-    "Shiori Konisho",
-    "Takuro Fujii",
-    "Nikolaos-Panteleimon Diamantopoulos",
-    "Satoshi Kawakami",
-    "Hideyuki Kawashima",
-    "Takasumi Tanabe",
-    "Shinji Matsuo",
-    "Toshikazu Hashimoto"
+    "Yifan Yang"
    ],
-   "label": "arXiv:2612.45924v1",
-   "primary_category": "physics.optics",
+   "label": "arXiv:2612.47829v1",
+   "primary_category": "quant-ph",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Modern large-scale artificial intelligence (AI) systems rely on thousands of electronic processors interconnected by optical networks, collectively operating as a single computer.",
+    "one_liner": "Bright twin beams can exhibit strong photon bunching in each beam and sub-shot-noise fluctuations in their photon-number difference.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Modern large-scale artificial intelligence (AI) systems rely on thousands of electronic processors interconnected by optical networks, collectively operating as a single computer. Yet these networks primarily transport rather than process information. Here we demonstrate a scalable photonic computing architecture based on optical networking chiplets, in which light enables both communication and computation. We construct a programmable system integrating semiconductor membrane laser arrays, a reconfigurable Mach-Zehnder interferometer mesh, silicon photonic receivers, field-programmable electronics and error-tolerant software. Streaming both operands of matrix multiplication across wavelength, space and time enables products between dynamically changing matrices. Using this system, we execute pretrained transformer language models with over 100 million parameters, including GPT-2 and OPT-125M, performing both dynamic matrix products within attention as well as conventional linear projections on photonic hardware. The same system supports deep learning, generative AI, spiking neural networks, reservoir computing, combinatorial optimization and probabilistic computing, and switches between data transmission and computation along a common optical path. Expanding wavelength and spatial dimensions together increases parallel multiplications quadratically while input modulators grow linearly, allowing throughput and energy efficiency to improve by adding chiplets without increasing the number of modulators per chiplet. System-level modelling predicts energy efficiencies of several tens of trillion operations per second per watt with several tens of chiplets under projected device parameters. Our approach lays the foundation for optical in-network computing, in which electronic and photonic processors cooperate and optical networks evolve into computational fabrics.",
+   "abstract": "Bright twin beams can exhibit strong photon bunching in each beam and sub-shot-noise fluctuations in their photon-number difference. The correlations between beams enable precision measurements and quantum imaging, while the fluctuations within a beam can enhance nonlinear light--matter interactions. How does collecting only part of the emission affect these two properties of a quantum light source? We calculate the spatial coherence and photon statistics of two nondegenerate frequency bands produced by pulsed type-I parametric down-conversion. In a high-gain model with one transverse dimension, angular filtering reduces the effective number of signal spatial modes from 5.51 to 1.47. The signal autocorrelation $g_s^{(2)}$ increases from 1.18 to 1.67, even as the noise reduction factor of the photon-number difference falls from 0.883 to 0.796. A first-order Magnus approximation matched to the same signal brightness before filtering also predicts stronger bunching, yet predicts an increase in the noise reduction factor from 0.675 to 0.771. Comparing the noise with and without the filters thus tests whether a source model captures the spatial correlations available to a measurement.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.46423",
-   "title": "Numerical Optimization of Buried-Stressor-Induced Photonic Defect Microcavities with Site-Controlled Quantum Dots",
-   "url": "https://arxiv.org/abs/2612.46423",
+   "uid": "arxiv:2612.48780",
+   "title": "QWSim: An Open-Source Framework for Quantum Transport and Operating-Domain Inverse Design of Quantum Cascade Lasers",
+   "url": "https://arxiv.org/abs/2612.48780",
    "authors": [
-    "Martin Podhorsky",
-    "Phillip Manley",
-    "Sven Rodt",
-    "Martin Hammerschmidt",
-    "Stephan Reitzenstein"
+    "Shengguo Yang",
+    "Xiaoxuan He",
+    "Jinzhe Zeng",
+    "Qiangqiang Gu"
    ],
-   "label": "arXiv:2612.46423v1",
-   "primary_category": "physics.optics",
+   "label": "arXiv:2612.48780v1",
+   "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Site-controlled quantum dots offer a promising route towards scalable and deterministic quantum light sources.",
+    "one_liner": "Inverse design of quantum cascade lasers (QCLs) often seeks to maximize optical gain at a prescribed electric field.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Site-controlled quantum dots offer a promising route towards scalable and deterministic quantum light sources. The buried stressor epitaxial growth method provides a particularly attractive approach, as it enables the spatial control of quantum dot nucleation while simultaneously inducing an intrinsic height modulation that can be exploited for a photonic-defect-based 3D light confinement in planar microcavities. In this work, we optimize such self-induced photonic defect microcavities with site-controlled quantum dots through combined experimental morphological characterization and rigorous numerical simulations. The intrinsic buried-stressor-induced photonic defect geometry is characterized using confocal laser-scanning microscopy and atomic force microscopy, providing experimentally derived structural parameters for the optical model. Based on these geometries, we perform a comprehensive optimization of the cavity design, investigating the influence of the buried stressor and cavity configurations on the quality factor, Purcell factor, and photon extraction efficiency. Two different top material systems, SiO$_{2}$/Si$_{3}$N$_{4}$ and Al$_{0.9}$Ga$_{0.1}$As/GaAs, of the distributed Bragg reflector based microcavity are compared to identify suitable configurations for efficient photon extraction. Furthermore, the optimized structures exhibit strongly confined resonant modes localized within the active region and show considerable tolerance to lateral emitter displacement. These results establish the potential of buried-stressor-induced photonic defect cavities as an intrinsically aligned platform for combining site-controlled quantum dots with optimized optical resonators, enabling a pathway towards scalable and monolithically integrated cavity-coupled quantum light sources and microlasers.",
+   "abstract": "Inverse design of quantum cascade lasers (QCLs) often seeks to maximize optical gain at a prescribed electric field. Yet changes in epitaxial layer thickness can shift the resonant conditions for carrier injection, altering the range of biases, temperatures, and frequencies over which a device provides useful gain. Here we introduce QWSim, an open-source computational framework coupling band-structure calculations, periodic nonequilibrium Green's function (NEGF) quantum transport, optical waveguide analysis, and continuous-wave electrothermal modeling with operating-domain Bayesian optimization (PI-ODBO) that adaptively samples both epitaxial structures and electric fields. In a 22-layer mid-infrared laser, two designs with nearly identical radiative figures of merit exhibit opposite changes in population inversion with increasing bias, reversing their gain ranking. Optimizing the integrated above-threshold gain across the operating range via active structure-field sampling increases its mean value by 21.5% relative to fixed-bias optimization across eight paired trials, despite a 23.4% reduction in gain at the nominal bias and only a 2.9% increase in peak gain. Further calculations reveal competing requirements for thermal tolerance and operating-range coverage in strain-balanced mid-infrared lasers, and for high-temperature gain and spectral compliance in terahertz lasers. These results identify bias-dependent redistribution of gain as a design degree of freedom overlooked by single-point optimization.",
    "source": "arxiv"
   },
   {

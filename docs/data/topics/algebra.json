@@ -3,48 +3,46 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.45808",
-   "title": "Curved deformation theory associated to the modified Yang-Baxter equation",
-   "url": "https://arxiv.org/abs/2612.45808",
+   "uid": "arxiv:2612.48864",
+   "title": "On simple Lie algebras of GK-dimension one",
+   "url": "https://arxiv.org/abs/2612.48864",
    "authors": [
-    "Haihang Gu",
-    "Kai Wang",
-    "Guodong Zhou"
+    "Olivier Mathieu"
    ],
-   "label": "arXiv:2612.45808v1",
+   "label": "arXiv:2612.48864v1",
    "primary_category": "math.RA",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We develop the deformation theory and the homotopy theory of modified Rota-Baxter Lie algebras from the viewpoint of the curved phenomenon associated to the modified Yang-Baxter equation.",
+    "one_liner": "Let K be a field of characteristic zero.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "We develop the deformation theory and the homotopy theory of modified Rota-Baxter Lie algebras from the viewpoint of the curved phenomenon associated to the modified Yang-Baxter equation. Freezing the underlying Lie bracket, the defining relation of a modified Rota-Baxter operator of weight $\\kappa$ becomes an inhomogeneous quadratic equation with constant term $\\kappa[-,-]$, of degree zero in the operator; accordingly, the operad $\\MRBL$ of modified Rota-Baxter Lie algebras is Koszul dual to a curved homotopy cooperad $\\MRBL^{\\ac}$. Via the cobar construction we obtain the dg operad $\\MRBLinfty$ of homotopy modified Rota-Baxter Lie algebras and show that it is a cofibrant resolution of $\\MRBL$. We prove that $\\MRBL$ admits a minimal model if and only if $\\sqrt{-\\kappa}\\in \\bfk$, in which case uncurving, that is, completing the square for the inhomogeneous relation, identifies $\\MRBLinfty$ with the minimal model $\\RBLinfty$ of the Rota-Baxter Lie operad; in general the curvature persists as the obstruction. We construct the controlling $L_\\infty$-algebra $\\frakC_{\\MRL}(V)$, whose Maurer-Cartan elements are precisely homotopy modified Rota-Baxter Lie structures, and show that its degree-zero part is a curved dg Lie algebra whose curvature is a desuspension of the constant term $\\kappa[-,-]$ and whose Maurer-Cartan equation is the operator form of the modified classical Yang-Baxter equation. Maurer-Cartan twisting then yields cohomology theories for modified Rota-Baxter operators and for modified Rota-Baxter Lie algebras, the latter being computed by the mapping cone of an explicit chain map built out of curvature-power insertions. We also treat the associative analogue and construct a morphism from the dg operad of homotopy modified Rota-Baxter associative algebras to that of homotopy modified Rota-Baxter Lie algebras.",
+   "abstract": "Let K be a field of characteristic zero. We investigate the following question: is every simple Lie algebra of GK-dimension one isomorphic to the Lie algebra of vector fields on a smooth affine curve? We give an affirmative answer under additional hypotheses on a filtration of the Lie algebra.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.46171",
-   "title": "Four flavors of nilpotent orbits in quasi-reductive Lie superalgebras",
-   "url": "https://arxiv.org/abs/2612.46171",
+   "uid": "arxiv:2612.48930",
+   "title": "Solvable Lie algebras satisfying the standard identity of degree five",
+   "url": "https://arxiv.org/abs/2612.48930",
    "authors": [
-    "Inna Entova-Aizenbud",
-    "Vera Serganova"
+    "Nurlan Ismailov",
+    "Farukh Mashurov"
    ],
-   "label": "arXiv:2612.46171v1",
-   "primary_category": "math.RT",
+   "label": "arXiv:2612.48930v1",
+   "primary_category": "math.RA",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We study four different notions of nilpotency of odd elements in quasi-reductive Lie superalgebras; these are Lie superalgebras associated with algebraic supergroups $G$ whose underlying algebraic group $G_0$ is reductive.",
+    "one_liner": "We show that if a solvable Lie algebra $L$ over a field of characteristic zero satisfies the standard Lie identity of degree five, then $L''$ is nilpotent.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "We study four different notions of nilpotency of odd elements in quasi-reductive Lie superalgebras; these are Lie superalgebras associated with algebraic supergroups $G$ whose underlying algebraic group $G_0$ is reductive. The four nilpotency notions for an odd element $x$ are: (1) $x$ is $ad$-nilpotent, (2) the closure of the $G_0$-orbit of $x$ contains zero, (3) the $G_0$-orbit of $x$ is conical, (4) $x$ satisfies a super Jacobson-Morozov lemma. We explain the relations between the four notions. Unlike the situation in a semisimple Lie algebra, these notions do not necessarily coincide in a quasi-reductive Lie superalgebra, but we show that notions (1)-(3) coincide in all simple quasi-reductive Lie superalgebras except $\\mathfrak{psl}(n|n)$, $\\mathfrak{spe}(n)$, $\\mathfrak{psq}(2n)$. We then investigate the finiteness of the number of $G_0$-orbits of $ad$-nilpotent odd elements in the Lie superalgebra $\\mathfrak{g}=Lie(G)$. We connect this to the finiteness of the fibers of the map $\\mathfrak{g}_{\\bar 1}/G_0\\to \\mathfrak{g}_{\\bar 0}/G_0$ given by $x\\mapsto [x,x]$. Finally, we establish this finiteness for any simple quasi-reductive supergroup except $PSL(n|n)$, $SPe(n)$ and $PSQ(2n)$.",
+   "abstract": "We show that if a solvable Lie algebra $L$ over a field of characteristic zero satisfies the standard Lie identity of degree five, then $L''$ is nilpotent. If $L^{(d)}=0$ for some $d\\ge 3$, the class of $L''$ is at most $3\\cdot 2^{d-3}-2$. In particular, we prove the conjecture of Tulenbaev, Umirbaev and Zhelyabin on solvable Lie algebras in the variety generated by the Witt algebra $W_1$.",
    "source": "arxiv"
   },
   {

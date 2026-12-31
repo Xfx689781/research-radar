@@ -3,53 +3,45 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.45879",
-   "title": "Nonmonotone Conjugate Gradient Methods for Multiobjective Optimization Problems on Riemannian Manifolds",
-   "url": "https://arxiv.org/abs/2612.45879",
+   "uid": "arxiv:2612.48054",
+   "title": "Adaptive Variance Reduction under Heavy-Tailed Gradient Noise",
+   "url": "https://arxiv.org/abs/2612.48054",
    "authors": [
-    "Jiawei Chen",
-    "Kaiping Liu",
-    "Yibing Lv",
-    "Jianwen Peng",
-    "Jen-Chih Yao"
+    "Wei Jiang"
    ],
-   "label": "arXiv:2612.45879v1",
+   "label": "arXiv:2612.48054v1",
    "primary_category": "math.OC",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "In this paper, the nonmonotone line search techniques, such as max-type and average-type (Zhang-Hager) nonmonotone line search techniques, are introduced on Riemannian manifolds.",
+    "one_liner": "In this paper, we investigate adaptive variance reduction for stochastic non-convex optimization under heavy-tailed gradient noise.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "In this paper, the nonmonotone line search techniques, such as max-type and average-type (Zhang-Hager) nonmonotone line search techniques, are introduced on Riemannian manifolds. By these nonmonotone line searches, we develop a nonmonotone conjugate gradient method framework for solving multiobjective optimization problems on Riemannian manifolds. The convergence results of the proposed nonmonotone method are established under the general conjugate parameter condition that guarantees the sufficient descent property of the search directions. The linear convergence rate of the objective values is also established under the general conjugate parameter condition and the vector Polyak-{\\L}ojasiewicz inequality. Moreover, a novel conjugate parameter is introduced for multiobjective optimization problems on Riemannian manifolds by combining Conjugate-Descent (CD) and Dai-Yuan (DY) conjugate parameters. The new conjugate parameter, CD and DY conjugate parameters are proved to satisfy the general conjugate parameter condition. Then the convergence and linear convergence rate of the proposed nonmonotone methods are derived for the three conjugate parameters. Finally, numerical examples of multiobjective problems with different numbers of objective functions and dimensions on manifolds verify the effectiveness and practicability of the proposed methods.",
+   "abstract": "In this paper, we investigate adaptive variance reduction for stochastic non-convex optimization under heavy-tailed gradient noise. In stochastic optimization, even if a stochastic gradient has infinite variance, the difference between two stochastic gradients computed with the same sample may have bounded variance. To address this, we maintain several momentum estimators with and without variance reduction and use the same pair of stochastic gradients to compare and update them. As a result, our method attains the optimal gradient complexity without knowing the smoothness parameter, the moment orders of the gradient noise and its difference, or the corresponding moment bounds. We also establish a matching lower bound for randomized algorithms, indicating that the proposed method is optimal.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.47108",
-   "title": "Time-optimal control of a rubber curing model",
-   "url": "https://arxiv.org/abs/2612.47108",
+   "uid": "arxiv:2612.48499",
+   "title": "Coalitional Robustness in Mean-Field Games. Part II: Finite-Player Games and the Mean-Field Limit",
+   "url": "https://arxiv.org/abs/2612.48499",
    "authors": [
-    "Alemayehu Adugna Arara",
-    "Jamey Breuer",
-    "Dietmar H\\\"omberg",
-    "Anne Kv{\\ae}rn{\\o}",
-    "Luisa Plato"
+    "Asaf Cohen"
    ],
-   "label": "arXiv:2612.47108v1",
-   "primary_category": "math.AP",
+   "label": "arXiv:2612.48499v1",
+   "primary_category": "math.OC",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We investigate a time-optimal control problem for rubber vulcanization, modeled by a strongly coupled system consisting of a parabolic heat equation and a nonlinear kinetic equation for the degree of cure.",
+    "one_liner": "We consider a linear--quadratic stochastic differential game in which each of $N$ players tracks a positive multiple of the empirical mean of the states.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "We investigate a time-optimal control problem for rubber vulcanization, modeled by a strongly coupled system consisting of a parabolic heat equation and a nonlinear kinetic equation for the degree of cure. The cure-dependent thermal conductivity and the exothermic reaction couple the two state variables, while the heat-transfer coefficient in a Robin condition on the bladder boundary serves as a time-dependent control, representing changes in effective thermal exchange associated with bladder pressure. The final curing time is optimized simultaneously with this boundary control. After transforming the free-time problem to a fixed time interval, we analyze existence, uniqueness, regularity, and stability of the coupled state system. We then study existence of optimal controls, differentiability of the control-to-state map, and adjoint-based first-order necessary optimality conditions. The numerical framework combines finite element discretization with automatically generated adjoint gradients and Python-based optimization.",
+   "abstract": "We consider a linear--quadratic stochastic differential game in which each of $N$ players tracks a positive multiple of the empirical mean of the states. We are interested in the largest fraction of the population such that no coalition of this size or smaller can profitably deviate from a Nash equilibrium. We refer to this fraction as the robustness radius. Using the spectral characterization in Part~I~\\cite{CohenI}, we establish rates of convergence of the equilibrium states and controls to their mean-field counterparts whenever the mean-field Nash equilibrium is unique. The robustness radii, however, need not converge. Under uniformly nondegenerate private noise, any two players can lower both of their expected costs without observing one another. Thus, for all sufficiently large $N$, the radius is $1/N$, even when no coalition can profit in the continuum. We quantify the maximal gain per coalition member and compare the radii when a deviation must yield a gain exceeding a given tolerance. When the zero-tolerance continuum radius $R_*$ is positive, the finite-player radius equals $\\lfloor NR_*\\rfloor/N$ for all sufficiently large $N$ whenever the tolerance $\\delta_N$ satisfies $\\delta_N\\to0$ and $N^2\\delta_N\\to\\infty$. Under the same noise assumption, we show that $N^{-2}$ is the critical tolerance scale and characterize the limiting radius at this scale. When the zero-tolerance continuum radius vanishes, convergence holds for any vanishing tolerance, and we obtain an $O(N^{-1})$ bound on the difference between the radii, uniformly over small common tolerances. We also quantify how far a profitable coalition can move the empirical mean.",
    "source": "arxiv"
   },
   {

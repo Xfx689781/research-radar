@@ -3,48 +3,46 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.46446",
-   "title": "Superfluid current conversion at a transparent singlet--triplet pairing interface in neutron matter",
-   "url": "https://arxiv.org/abs/2612.46446",
+   "uid": "arxiv:2612.48305",
+   "title": "Impact of electromagnetic interaction on spectra of charged pions generated in thermal model of few-GeV heavy-ion collisions",
+   "url": "https://arxiv.org/abs/2612.48305",
    "authors": [
-    "Armen Sedrakian"
+    "Szymon Harabasz"
    ],
-   "label": "arXiv:2612.46446v1",
+   "label": "arXiv:2612.48305v1",
    "primary_category": "nucl-th",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We address the problem of how a neutron supercurrent is transmitted through the interface between the $^1S_0$ and $^3P_2$ superfluid phases in neutron stars, where the pairing symmetry changes and the current carried by singlet pairs must be converted into a current of triplet pairs.",
+    "one_liner": "In heavy-ion collisions at energies of a few GeV, hadronic matter with high baryochemical potential $\\mu_\\mathrm{B}$ is formed after stopping of incoming nucleons in the collision region.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "We address the problem of how a neutron supercurrent is transmitted through the interface between the $^1S_0$ and $^3P_2$ superfluid phases in neutron stars, where the pairing symmetry changes and the current carried by singlet pairs must be converted into a current of triplet pairs. Starting from the Nambu--Gor'kov formalism with a separable pairing interaction, we show that for spin-independent quasiparticle propagation and a fixed real triplet tensor the equilibrium current--phase relation contains only even Josephson harmonics. We then derive the coupled two-channel Ginzburg--Landau equations from the microscopic grand potential and solve them numerically for a transparent, continuous interface with model profiles of the local critical temperatures. The two condensates are coupled only at quartic order; this coupling locks their relative phase at $\\pm\\pi/2$ in the absence of flow, and deviations from this value transfer current between the two channels while the total neutron current is conserved. If both pairing channels become locally critical at the center of the transition layer, the maximum stationary current decreases inversely with the layer width for broad layers. If pairing persists throughout the layer, the maximum current increases with the width. We conclude that the strength of the pairing in the transition layer, rather than the change of pairing symmetry or the absence of the first harmonic, determines whether the interface acts as a weak link.",
+   "abstract": "In heavy-ion collisions at energies of a few GeV, hadronic matter with high baryochemical potential $\\mu_\\mathrm{B}$ is formed after stopping of incoming nucleons in the collision region. This baryon-rich matter has positive net electric charge, interaction with which has a noticeable effect on spectra of charged particles. A proper description of this effect in models is necessary to describe experimental data. Based on the output from the THERMal heavy IoN generATOR 2 (THERMINATOR 2), which encompasses positions and momenta at the freeze-out of all particles in a single event, it is possible to implement a fully dynamical solver for the equations of motion of particles interacting through the Lienard-Wiechert potential. In this way, modifications of the spectra with respect to the case without the electromagnetic interaction can be reproduced reasonably well. Pion spectra modified by electromagnetic interaction are sensitive to the charge density and thus the size of the system at the freeze-out.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.46336",
-   "title": "Correlation between anisotropic flow and mean transverse momentum as a probe of nuclear deformation in light-ion collisions",
-   "url": "https://arxiv.org/abs/2612.46336",
+   "uid": "arxiv:2612.48982",
+   "title": "Probing intrinsic nuclear many-body correlations through jet quenching",
+   "url": "https://arxiv.org/abs/2612.48982",
    "authors": [
-    "Suraj Prasad",
-    "Aswathy Menon Kavumpadikkal Radhakrishnan",
-    "Raghunath Sahoo",
-    "Gergely G\\'abor Barnaf\\\"oldi"
+    "Hadi Mehrabpour",
+    "Fatemeh Elahi"
    ],
-   "label": "arXiv:2612.46336v1",
-   "primary_category": "hep-ph",
+   "label": "arXiv:2612.48982v1",
+   "primary_category": "nucl-th",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "The correlation between the anisotropic flow and the event-by-event mean transverse momentum is sensitive to the correlation between the shape and the size of the initial overlap region.",
+    "one_liner": "Jet quenching probes the matter created in nuclear collisions.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "The correlation between the anisotropic flow and the event-by-event mean transverse momentum is sensitive to the correlation between the shape and the size of the initial overlap region. In this work, we study this correlation for the elliptic flow in oxygen--oxygen (OO) and neon--neon (Ne--Ne) collisions at the Large Hadron Collider, where $^{16}$O has no sizeable quadrupole deformation but a tetrahedral $\\alpha$-cluster structure, and $^{20}$Ne has a large quadrupole deformation with an elongated, bowling-pin-like shape. Such a deformation is expected to reduce the correlation in central collisions. The collisions are simulated with a multiphase transport model (AMPT) and a hybrid hydrodynamic model (TRENTo + MUSIC + SMASH), using {\\it ab initio} nuclear configurations from the Projected Generator Coordinate Method. In central collisions, the correlation is strongly positive in AMPT and close to zero in the hybrid model. Nevertheless, both models give a lower correlation in central Ne--Ne collisions than in OO collisions. This reduction follows that of an initial-state estimator built from the eccentricity and the transverse size of the participant nucleons and is attributed to the quadrupole deformation of $^{20}$Ne. In AMPT, the configurations from Nuclear Lattice Effective Field Theory give a similar reduction, although the structure of $^{16}$O can also affect it.",
+   "abstract": "Jet quenching probes the matter created in nuclear collisions. We show that it also encodes nuclear structure beyond nucleon pairs. For binary hard production and additive opacity, we derive an exact hierarchy linking opacity moments to nuclear many-body densities. Ensembles with identical pair densities, rms sizes, and quadrupole shapes can exhibit different opacity fluctuations. Across four energy-loss models constrained by LHC jet measurements, loss-ellipticity correlations distinguish pair-matched heavy-nucleus ensembles even after matching size, ellipticity, and activity.",
    "source": "arxiv"
   },
   {

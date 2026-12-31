@@ -3,58 +3,45 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.46245",
-   "title": "Stable perverse coherent sheaves on the blow-up, quantum toroidal gl_{1|1} algebra and O(-mC)-twist",
-   "url": "https://arxiv.org/abs/2612.46245",
+   "uid": "arxiv:2612.47294",
+   "title": "Finiteness of good moduli spaces of graded points",
+   "url": "https://arxiv.org/abs/2612.47294",
    "authors": [
-    "Hiroaki Kanno (Graduate School of Mathematics",
-    "Nagoya University",
-    "Nagoya",
-    "Japan)",
-    "Ryo Ohkawa (Center for Mathematical",
-    "Data Sciences",
-    "Kobe University",
-    "Kobe",
-    "Japan)",
-    "Jun'ichi Shiraishi (Graduate School of Mathematical Sciences",
-    "University of Tokyo",
-    "Komaba",
-    "Tokyo",
-    "Japan)"
+    "Andr\\'es Ib\\'a\\~nez N\\'u\\~nez"
    ],
-   "label": "arXiv:2612.46245v1",
+   "label": "arXiv:2612.47294v1",
    "primary_category": "math.AG",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We employ the quiver description of the moduli space of the perverse coherent sheaves E on the blow-up \\widehat{P}^2 to construct a representation of the shifted quantum toroidal algebra U_{q,t}(\\widehat{\\widehat{gl}}_{1|1}) by the correspondence.",
+    "one_liner": "We give a brief, conceptual proof that, given a quasi-compact algebraic stack $\\mathcal X$ with good moduli space $X$, the good moduli space of every quasi-compact connected component of $\\mathrm{Grad}(\\mathcal X)$ is finite over $X$.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "We employ the quiver description of the moduli space of the perverse coherent sheaves E on the blow-up \\widehat{P}^2 to construct a representation of the shifted quantum toroidal algebra U_{q,t}(\\widehat{\\widehat{gl}}_{1|1}) by the correspondence. In the quiver description the space of stability parameters is decomposed into the chambers C_m. The algebra U_{q,t}(\\widehat{\\widehat{gl}}_{1|1}) acts on the equivariant K-theory group of the moduli space in the zero-chamber C_0, where the fixed points of the torus action are labeled by the super partitions. In the general chamber C_m, the fixed points are mapped to the super partitions by the twist operation E -> E \\otimes O(-mC), where C is the exceptional divisor. The twist operation gives isomorphisms among the moduli spaces in the different chambers. We derive the transformation law of the equivariant characters of the quiver data under the twist and describe the fixed points in terms of the weighted bipartite tree graphs which allow the core-chain decomposition.",
+   "abstract": "We give a brief, conceptual proof that, given a quasi-compact algebraic stack $\\mathcal X$ with good moduli space $X$, the good moduli space of every quasi-compact connected component of $\\mathrm{Grad}(\\mathcal X)$ is finite over $X$. Our main intermediate result states that if a stack $\\mathcal Y$ is a $\\Theta$-action retract onto a stack $\\mathcal Z$ with good moduli space $Z$, then $Z$ is a categorical moduli space for $\\mathcal Y$.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.45757",
-   "title": "Cohomological Hall algebra of affine four-space",
-   "url": "https://arxiv.org/abs/2612.45757",
+   "uid": "arxiv:2612.47682",
+   "title": "Moduli spaces of $G$-constellations and birational geometry of quotient surfaces",
+   "url": "https://arxiv.org/abs/2612.47682",
    "authors": [
-    "Yalong Cao"
+    "Shu Nimura"
    ],
-   "label": "arXiv:2612.45757v1",
+   "label": "arXiv:2612.47682v1",
    "primary_category": "math.AG",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We consider the cohomology of a two-periodic complex of coherent sheaves on the moduli stack of zero dimensional sheaves on $\\mathbb{C}^4$.",
+    "one_liner": "We prove Ishii's conjecture, a non-crepant analogue of the Craw-Ishii conjecture, for every finite subgroup $G \\subset GL_2(\\mathbb{C})$: a resolution of $\\mathbb{C}^2/G$ is a moduli space of stable $G$-constellations if and only if it is dominated by the maximal resolution of the quotient pair $(\\m…",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "We consider the cohomology of a two-periodic complex of coherent sheaves on the moduli stack of zero dimensional sheaves on $\\mathbb{C}^4$. We construct an associative Hall product on this cohomology by pull-push along the attracting correspondence. We define coherent BPS sheaves and prove a PBW type theorem. We show that this cohomological Hall algebra acts on the coherent cohomology of Hilbert schemes of points on $\\mathbb{C}^4$ with tautological insertions. As an application, we give a new proof of Nekrasov's magnificent four conjecture. Finally, we outline how the same cohomological Hall algebra acts on the coherent cohomology of moduli spaces of spiked instantons.",
+   "abstract": "We prove Ishii's conjecture, a non-crepant analogue of the Craw-Ishii conjecture, for every finite subgroup $G \\subset GL_2(\\mathbb{C})$: a resolution of $\\mathbb{C}^2/G$ is a moduli space of stable $G$-constellations if and only if it is dominated by the maximal resolution of the quotient pair $(\\mathbb{C}^2/G,B)$, where $B$ is the boundary divisor determined by the quotient map. More generally, we prove that a normal surface projective and birational over $\\mathbb{C}^2/G$ is the normalized coherent component of a moduli space of semistable $G$-constellations if and only if it is dominated by the maximal resolution. We also realize birational contractions of these resolutions by variation of geometric invariant theory.",
    "source": "arxiv"
   },
   {

@@ -3,53 +3,48 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.45851",
-   "title": "Data-driven equation discovery with parameterized sparse regression and large language models",
-   "url": "https://arxiv.org/abs/2612.45851",
+   "uid": "arxiv:2612.48378",
+   "title": "(Non) integrability of circular billiards on general surfaces",
+   "url": "https://arxiv.org/abs/2612.48378",
    "authors": [
-    "William Anderson",
-    "Tiras Lin",
-    "Victoria Ehlinger",
-    "Nirmit Deshpande",
-    "Sarah Baker",
-    "Eric Duoss",
-    "Youngsoo Choi"
+    "S. Oliffson Kamphorst",
+    "S. Pinto-de-Carvalho",
+    "C. H. Vieira Morais"
    ],
-   "label": "arXiv:2612.45851v1",
-   "primary_category": "math.NA",
-   "date": "2026-12-31",
-   "summary": {
-    "one_liner": "Sparse identification of nonlinear dynamics (SINDy) offers a practical way to discover governing equations for dynamical systems from data.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Sparse identification of nonlinear dynamics (SINDy) offers a practical way to discover governing equations for dynamical systems from data. However, SINDy requires a suitable library of candidate functions to accurately identify the dynamics. Choosing this library is particularly difficult for nonpolynomial systems, where both the form of a term and its parameters may be unknown. We introduce weak SINDy with parameterized libraries (wSINDy-PL), which combines weak-form sparse regression with variable projection to select active terms and estimate their nonlinear shape parameters. Given oracle libraries containing the correct functional forms, wSINDy-PL recovers 42 of the 43 equations in the nonpolynomial systems of the ODEBench benchmark with noise-free data. Our local sensitivity analysis shows how errors in the estimated shape parameters can amplify errors in the linear coefficients, helping explain why symbolic recovery degrades under measurement noise. To construct libraries from data, we introduce LLM-wSINDy-PL, in which large language models (LLMs) propose and refine candidate functions. On clean ODEBench data, LLM-wSINDy-PL recovers 74.0% of the 63 systems on average, compared to 28.3% for the next-best LLM-guided baseline. Using a more capable LLM with a single agent, our approach recovers an average of 77.7% of the 26 nonpolynomial systems.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.45469",
-   "title": "Existence and localization of maximizing measures for almost additive potentials on transitive countable Markov shifts",
-   "url": "https://arxiv.org/abs/2612.45469",
-   "authors": [
-    "Jorge Littin",
-    "Gerardo Corredor",
-    "Elmer R. Beltr\\'an"
-   ],
-   "label": "arXiv:2612.45469v1",
+   "label": "arXiv:2612.48378v1",
    "primary_category": "math.DS",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "In this article, we establish the existence of maximizing measures for almost additive sequences of potentials satisfying the Bowen condition on a topologically transitive countable Markov shift.",
+    "one_liner": "It is well known that elliptic billiards are integrable, and a convex billiard is totally integrable if and only if it is a geodesic circle.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "In this article, we establish the existence of maximizing measures for almost additive sequences of potentials satisfying the Bowen condition on a topologically transitive countable Markov shift. Assuming that the first potential of the sequence is bounded from above and coercive, we show that there is a finite alphabet such that every maximizing measure is supported on the corresponding subshift, which is compact. When the sequence is additive, our results extend those of Bissacot and Freire [R. Bissacot and R. D. S. Freire, Ergodic Theory Dynam. Systems 34 (2014), no. 4, 1103-1115], with the Bowen condition in place of the summability of the variations. Whereas the recent paper of Freire and Gonschorowski [R. Freire and J. S. Gonschorowski, arXiv:2610.33218 (2026)] provides existence under weaker regularity conditions, this work localizes the support of maximizing measures, following a dynamical approach.",
+   "abstract": "It is well known that elliptic billiards are integrable, and a convex billiard is totally integrable if and only if it is a geodesic circle. These facts hold on surfaces of constant curvature. In this work, we address the question of integrability of circular billiards on more general surfaces and show that, in this setting, geodesic circles are typically not totally integrable. To reach this conclusion, we investigate the effect on the billiard dynamics of perturbing the ambient metric to obtain nearby geodesic circles. To state our results, we specify the geodesic circles under consideration and define what it means for one circle to be close to another.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.48840",
+   "title": "Devaney Chaos in One-Dimensional Linear Transport Equations with Variable Coefficients and Spatial Domains",
+   "url": "https://arxiv.org/abs/2612.48840",
+   "authors": [
+    "Hongbo Zeng",
+    "Qigui Yang"
+   ],
+   "label": "arXiv:2612.48840v1",
+   "primary_category": "math.DS",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "This paper investigates Devaney chaos for the Cauchy problem of a one-dimensional first-order linear hyperbolic partial differential equation.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "This paper investigates Devaney chaos for the Cauchy problem of a one-dimensional first-order linear hyperbolic partial differential equation. By representing the solution operators as a $C_0$-semigroup, we establish rigorous criteria for chaos under various choices of coefficients and state spaces $L^p(I,\\mathbb{C})$. First, for $a<0$ and $b>-a$, we provide the necessary and sufficient condition for the existence of chaos on $L^p([0,-b/a],\\mathbb{C})$, whereas the $C_0$-semigroup is never chaotic on $L^p([0,+\\infty),\\mathbb{C})$. For $a>0$ and $b\\ge0$, we show that chaos on $L^p([0,+\\infty),\\mathbb{C})$ occurs if and only if $b>0$ and $c>a/p$. These two parameter regimes were not fully resolved analytically in [Zhu and Yang, Chaos for one-dimensional linear hyperbolic partial differential equations with variable coefficients, J. Math. Phys.(2025)]. Furthermore, we establish criteria for Devaney chaos for arbitrary real coefficients on the whole real line, finite intervals, and half-lines. These results provide a unified characterization of Devaney chaos for a class of linear transport equations and reveal the essential dependence of chaotic behavior on both the coefficients and the state space.",
    "source": "arxiv"
   },
   {

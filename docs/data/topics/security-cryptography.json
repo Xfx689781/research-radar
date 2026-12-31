@@ -3,51 +3,49 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.46025",
-   "title": "Exact Minimax Risk for Locally Private Unbiased Mean Estimation in the High-Privacy Regime",
-   "url": "https://arxiv.org/abs/2612.46025",
+   "uid": "arxiv:2612.47658",
+   "title": "ZK-PAC Auditing: Learning-Theoretic Guarantees for Zero-Knowledge Model Evaluation",
+   "url": "https://arxiv.org/abs/2612.47658",
    "authors": [
-    "Hyun-Young Park",
-    "Sun-Moon Yoon",
-    "Si-Hyeon Lee"
+    "Tyler Cody"
    ],
-   "label": "arXiv:2612.46025v1",
-   "primary_category": "cs.IT",
+   "label": "arXiv:2612.47658v1",
+   "primary_category": "cs.CR",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We consider unbiased estimation of the empirical mean of bounded scalar data under a local differential privacy (LDP) constraint.We characterize the exact minimax mean squared error (MSE) in closed form in the high-privacy regime $0<\\epsilon\\leq 0.712$.",
+    "one_liner": "Zero-knowledge proofs can certify an empirical machine-learning test while hiding both the model and the test data.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "We consider unbiased estimation of the empirical mean of bounded scalar data under a local differential privacy (LDP) constraint.We characterize the exact minimax mean squared error (MSE) in closed form in the high-privacy regime $0<\\epsilon\\leq 0.712$. For achievability, we propose a class of dithered sign mechanisms motivated by subtractive dithering. Each mechanism applies the sign mechanism of Kalinin and Steinberger (2025) with a random threshold and uses both the privatized sign and the chosen threshold to estimate the input. We show that every unbiased mechanism in this class has constant pointwise MSE, and minimizing this constant over the threshold distribution yields the optimized dithered sign mechanism. For the converse, the constant pointwise MSE reduces the proof of minimax optimality to finding a prior under which the optimized mechanism is Bayes-optimal. We identify a candidate among mean-zero priors by requiring that the optimized mechanism and a simple modification preserving privacy and unbiasedness have the same Bayesian MSE. Under this prior, we derive a dual lower bound on the Bayesian MSE and show that the optimized mechanism attains it throughout the high-privacy regime.",
+   "abstract": "Zero-knowledge proofs can certify an empirical machine-learning test while hiding both the model and the test data. Cryptographic validity, however, is not population validity. A private model may have been selected after inspecting the hidden test set, and a correctly evaluated dataset may not be an authentic sample from the claimed deployment distribution. We give a source- and selection-aware characterization of zero-knowledge probably approximately correct (ZK-PAC) auditing. Its central quantity is the selection-transfer risk: the worst probability that an allowed sample-dependent private witness satisfies the proved empirical predicate but violates its population analogue. We show that this term is both necessary and sufficient, up to cryptographic soundness, completeness, and provenance errors, for any proof that establishes only the empirical relation. For empirical-score loss certificates, unrestricted private selection reduces exactly to one-sided uniform convergence; two-sided evaluation reduces to the Glivenko-Cantelli property. We derive precommitment, finite-description, approximate max-information, and family-wise holdout-reuse bounds, and prove impossibility under unrestricted hidden selection or unauthenticated sampling. Finally, we specify a ledger protocol that enforces commitment order, random test selection, and cumulative disclosure budgets.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.46937",
-   "title": "Classical Verification of Quantum Sampling with Negligible Error",
-   "url": "https://arxiv.org/abs/2612.46937",
+   "uid": "arxiv:2612.47714",
+   "title": "P$^{4}$Bench: Proof-Carrying, Publicly Verifiable, and Privacy-Preserving LLM Evaluation via Zero-Knowledge Proofs",
+   "url": "https://arxiv.org/abs/2612.47714",
    "authors": [
-    "Kai-Min Chung",
-    "Alexandru Cojocaru",
-    "Yi Lee",
-    "Han-Hsuan Lin",
-    "Giulio Malavolta"
+    "Enhan Zhao",
+    "Yuanrui Zhang",
+    "Zhang Zhang",
+    "Wei Wu",
+    "Di He"
    ],
-   "label": "arXiv:2612.46937v1",
-   "primary_category": "quant-ph",
+   "label": "arXiv:2612.47714v1",
+   "primary_category": "cs.CR",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We propose an interactive protocol for verifying any quantum computation with a fully classical verifier and a single quantum prover.",
+    "one_liner": "Public mathematical benchmarks often release reusable solutions that risk data contamination, whereas private benchmarks require trusting a central judge with both answers and scores, creating a dilemma between public auditability and answer protection.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "We propose an interactive protocol for verifying any quantum computation with a fully classical verifier and a single quantum prover. Most existing protocols only verify decision problems, where the correct output is a single deterministic bit. In contrast, our protocol verifies quantum sampling problems, where the task is to sample from the output distribution of a quantum computation, and achieves negligible soundness error, improving on the inverse-polynomial error of earlier work. The security guarantee, which assumes only the existence of quantum-secure trapdoor claw-free functions, is that the verifier's output is computationally indistinguishable from an ideal experiment that either rejects or runs the quantum computation honestly. At a technical level, we first present an information-theoretically secure construction in a model where the verifier only prepares and sends single qubits from a fixed finite set. The challenge here is to design a coherent error reduction procedure, which we achieve by combining measurement-based quantum computation with authenticated magic state distillation. We then show how to make the verifier fully classical by combining the above protocol with remote state preparation and computational self-testing. The main difficulty is that self-testing only guarantees each prepared qubit up to an inverse-polynomial error, so all preparations may fail at once with inverse-polynomial probability. To handle such correlated failures, we write each preparation as an ideal preparation plus a deviation, use the self-test to bound the terms with many deviations, and show that our distillation procedure removes the errors in the terms with few deviations.",
+   "abstract": "Public mathematical benchmarks often release reusable solutions that risk data contamination, whereas private benchmarks require trusting a central judge with both answers and scores, creating a dilemma between public auditability and answer protection. To handle this, we introduce P$^{4}$Bench, a proof-carrying, publicly verifiable, and privacy-preserving framework that separates checking a construction from publishing it. Each task releases a statement, arithmetic verifier circuit, and scoring rule; solvers publish signed Groth16 proofs (optionally certifying graded bounds) for public auditing, while the harness enforces decoding policies. Across 86 Circom verifier circuits (51 solvable, 35 open-frontier) and seven models, 128k solvable accuracy spans 2.0% to 84.3% (0/35 open), while post-hoc rescoring up to 256k on fixed outputs reverses the top two (46/51 vs. 43/51, under Neon's wider native window). Verification is lightweight: each signed submission is 1,086 B (723 B bare proof) and verifies in 0.25 s, with all 141 model proofs audited in 10.1 s. We release these signed proofs and 86 witness-free encoders for independent reproduction.",
    "source": "arxiv"
   },
   {

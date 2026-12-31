@@ -33,26 +33,33 @@
    "source": "biorxiv"
   },
   {
-   "uid": "biorxiv:10.64898/2026.12.17.775039",
-   "title": "Beyond Visual Diagnosis: A Knowledge-Grounded Multimodal Framework for Multi-Crop Disease Diagnosis and Advisory",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.775039v1",
+   "uid": "biorxiv:10.64898/2026.12.21.775829",
+   "title": "Maize and sorghum transcriptomes reveal viral diversity and candidate vectors for genome editing",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775829v1",
    "authors": [
-    "Draz, H. U.",
-    "Pervaiz, T.",
-    "Aljohani, A."
+    "Botkin, J. R.",
+    "Keener, R.",
+    "Myers, E. A.",
+    "Kim, J. H.",
+    "Anderson, C. E.",
+    "Klejeski, N.",
+    "Steinberger, A. R.",
+    "Endejan, S.",
+    "Alvarez-Quinto, R.",
+    "Voytas, D. F."
    ],
-   "label": "bioRxiv doi:10.64898/2026.12.17.775039 v1",
+   "label": "bioRxiv doi:10.64898/2026.12.21.775829 v1",
    "primary_category": "plant biology",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Crop diseases cause major yield losses, and smallholder farmers in South Asia rarely get a timely diagnosis.",
+    "one_liner": "Plant RNA viruses can deliver genome-editing reagents without DNA integration or the need for tissue culture, but no vector that reaches the germline has been established for maize or sorghum.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Crop diseases cause major yield losses, and smallholder farmers in South Asia rarely get a timely diagnosis. Most existing AI tools only recognize a disease from an image. They cover a few crops and give limited guidance on what the farmer should do next. This paper presents a knowledge-grounded multimodal framework for multi-crop plant disease diagnosis. A single-class YOLO26s detector finds the diseased region, an imbalance-aware ViT-Base model classifies it, and a knowledge base supplies matching agronomic guidance. A language model then turns this evidence into an answer in English or Urdu. The classifier was trained on 123,588 images covering 91 disease classes across 14 crops, using capped inverse-frequency class weights and focal loss. It reached 95.10% test accuracy and 92.64% macro-F1. The detector was trained on 14 merged crop datasets and obtained a mAP@50 score of 69.12% on the held-out images. The knowledge base contains a collection of 291 entries on crop diseases. The hybrid retrieval method using dense E5 embeddings with BM25 and cross-encoder reranking obtained a Hit@10 of 0.985 and a Hit@1 of 0.824. The results indicate that the detection, classification, retrieval, and English and Urdu response generation processes can be unified into a single system. The framework provides a practical ground for disease advisory in South Asian agriculture.",
+   "abstract": "Plant RNA viruses can deliver genome-editing reagents without DNA integration or the need for tissue culture, but no vector that reaches the germline has been established for maize or sorghum. Here, we analyze 19,758 publicly available maize and sorghum transcriptomes from 29 countries to characterize their viromes and prioritize viral vector candidates. We detect 153 known plant-associated virus species in maize and 44 in sorghum, with 23 species shared between the two crops. We also identify 333 uncharacterized viral sequences assigned to orders containing plant-associated viruses, including 33 near-complete viral genomes. Because tissue tropism can constrain germline access, we analyze viral occurrence by tissue and sequence 31 RNA samples from seedlings grown from surface-sterilized seeds, identifying viruses whose presence is consistent with vertical transmission. Together these analyses nominate 11 candidate vectors. From a public maize embryo transcriptome, we reconstruct a sugarcane mosaic virus genome and build an infectious clone that establishes systemic infection and expresses a fluorescent reporter in maize. Public sequence data thus yield not only viral diversity but also candidate reagents for genetic improvement of cereals.",
    "source": "biorxiv"
   },
   {

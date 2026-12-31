@@ -3,46 +3,46 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.45809",
-   "title": "Capacity Limits of Embodied Communication via Coherent Sensing",
-   "url": "https://arxiv.org/abs/2612.45809",
+   "uid": "arxiv:2612.49012",
+   "title": "A panoramic model of quantum information in spacetime",
+   "url": "https://arxiv.org/abs/2612.49012",
    "authors": [
-    "Runxin Zhang",
-    "Yulin Shao"
+    "Renato Renner",
+    "Ramona Wolf"
    ],
-   "label": "arXiv:2612.45809v1",
-   "primary_category": "cs.IT",
+   "label": "arXiv:2612.49012v1",
+   "primary_category": "quant-ph",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "The convergence of embodied intelligence and pervasive sensing infrastructure opens up a new paradigm for information exchange: embodied communication, in which an agent encodes messages in its physical states and a receiver recovers them through sensing.",
+    "one_liner": "Standard quantum information theory represents information by quantum states of physical systems.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "The convergence of embodied intelligence and pervasive sensing infrastructure opens up a new paradigm for information exchange: embodied communication, in which an agent encodes messages in its physical states and a receiver recovers them through sensing. This paper develops a geometric theory of the capacity limits of embodied communication via coherent sensing. Under far-field monostatic sensing, the intrinsic coupling between echo amplitude and phase gives rise to a family of inverse-square spiral (InSS) Gaussian channels. Although this coupling confines the scalar signal set to a one-dimensional curve, its effective geometry at the noise scale can become two-dimensional. We establish a joint capacity scaling law that characterizes this dimensional transition. Yet identical capacity pre-logs can conceal fundamentally different capacity losses due to physical coupling. We prove that the capacity gap to the corresponding free-phase annulus vanishes if and only if the phase winding rate grows faster than the noise-normalized echo amplitude. At the critical scale, we develop an entropy-based notion of effective area that determines the exact capacity gap and the unique weak limit of asymptotically capacity-achieving input distributions. These capacity laws extend to a broader class of spiral channels, while the geometric framework further reveals how array sensing unlocks additional information carried by physical states. The resulting theory provides an information-theoretic foundation for jointly harnessing physical action and sensing as resources for communication.",
+   "abstract": "Standard quantum information theory represents information by quantum states of physical systems. However, for general spacetime regions (such as a system at different times) a joint quantum-state description need not exist, so standard information-theoretic notions cannot be applied directly. We introduce a formalism that assigns quantum information to arbitrary spacetime regions: global quantum information is represented by a single state on a panorama Hilbert space, and each region is associated with a subsystem of this space through extraction maps. This reduces information-theoretic questions about such regions to standard quantum-information questions on this global state, while preserving the causal structure of spacetime. In particular, it allows correlations and independence to be defined between regions that admit no joint quantum-state description. As an application, we formulate randomness generation through independence from all information outside the future causal cone of the event that starts the generation process, yielding a mathematically precise notion of randomness that explicitly incorporates spacetime constraints. More broadly, the framework establishes a conceptual and mathematical foundation for analysing cryptographic and information-processing tasks whose security fundamentally depends on spacetime structure.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.45513",
-   "title": "A Modulo-$\\Delta$ Entropy Power Inequality with Shannon's EPI as Its Large-Period Limit",
-   "url": "https://arxiv.org/abs/2612.45513",
+   "uid": "arxiv:2612.47615",
+   "title": "Measuring and modelling the production and propagation of information in the public information environment",
+   "url": "https://arxiv.org/abs/2612.47615",
    "authors": [
-    "Mustafa Kesal"
+    "Lewis Mitchell"
    ],
-   "label": "arXiv:2612.45513v1",
-   "primary_category": "cs.IT",
+   "label": "arXiv:2612.47615v1",
+   "primary_category": "physics.soc-ph",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Let $X$ and $Y$ be independent random variables with densities on an interval of length $\\Delta$ and finite differential entropies $h_1,h_2$.",
+    "one_liner": "The dissemination of information on online social media platforms has become a critical aspect of modern communication.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Let $X$ and $Y$ be independent random variables with densities on an interval of length $\\Delta$ and finite differential entropies $h_1,h_2$. We bound the entropy of their sum modulo $\\Delta$ using only $\\Delta,h_1,h_2$. We stop the heat flow on the circle at a finite time and bound the spatial moments of the rearranged inputs in terms of the unknown output entropy. Solving for that entropy gives a lower bound independent of the real-line entropy power inequality (EPI). Both the bound and the infimum of the attainable output entropies converge from below to Shannon's expression as $m=\\log\\Delta-\\max(h_1,h_2)$ tends to infinity, uniformly in the entropy difference. Letting the period grow and then removing a support restriction gives a proof of Shannon's scalar EPI without moment assumptions. We next use this corollary to bound the entropy lost in a wrap. Solving one scalar equation gives a bound at least as strong as the heat bound and within $((1+\\log m)/m)^2$ nats of Shannon's expression for $m\\ge 1$. For equal entropies a separate argument bounds the gap to the infimum by $\\log(1+4e^{-m})$ nats. The main results are formalized in Lean.",
+   "abstract": "The dissemination of information on online social media platforms has become a critical aspect of modern communication. However, 'information' is a loaded term, having different meanings for different audiences. While the general public and policy-makers might reasonably conceptualise information as the opposite of mis/disinformation, the term holds a much more precise meaning for computer scientists and mathematicians, in terms of the scientific field of information theory. Here we propose different 'scales' for information, from the human-scale 'macro-information' of mis/disinformation and its opposite, to the smaller-scale 'micro-information' of the bits and bytes of information theory. We argue for the study of an intermediate 'meso-information', which exists at the level of words and phrases, and which allows for the deployment of quantitative tools for micro-information, while preserving some of the explainability and interpretability of macro-information. Moreover, we show how the propagation and production of meso-information can be modelled using an explainable mathematical modelling framework called the 'quoter model', and discuss some of its implications.",
    "source": "arxiv"
   },
   {

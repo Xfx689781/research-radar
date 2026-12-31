@@ -3,53 +3,53 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "medrxiv:10.64898/2026.12.26.26371491",
-   "title": "A compact CGM foundation model for short-term and next-day glucose forecasting and complication screening, benchmarked against simple personal rules and zero-shot time-series models",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.12.26.26371491v1",
+   "uid": "medrxiv:10.64898/2026.12.30.26371557",
+   "title": "Causal Inference by Large Language Models in Medical Research: Automated Evaluation in Three Paired Simulation Studies",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.30.26371557v1",
    "authors": [
-    "Zhao, X.",
-    "Chida, K.",
-    "Masuyama, A.",
-    "Kobayashi, Y.",
-    "Iwasa, K.",
-    "Fujino, K.",
-    "Tokunaga, S.",
-    "Kawakami, E."
+    "Ji, X.",
+    "Li, H.",
+    "Wang, Y.",
+    "Xue, F."
    ],
-   "label": "medRxiv doi:10.64898/2026.12.26.26371491 v1",
+   "label": "medRxiv doi:10.64898/2026.12.30.26371557 v1",
    "primary_category": "health informatics",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Continuous glucose monitoring (CGM) foundation models are rarely compared with simple rules a person could apply to their own data, or at every forecast horizon.",
+    "one_liner": "Objective To examine how large language models handled changes in causal assumptions and whether additional interpretations exceeded the evidence.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Continuous glucose monitoring (CGM) foundation models are rarely compared with simple rules a person could apply to their own data, or at every forecast horizon. We pretrained CGFM (CGM foundation model), a 0.73-million-parameter generative model, only to forecast the next 24 h, on 37,177 days of FreeStyle Libre 2 recordings from 3,389 people in Fukui, Japan. In 315 held-out persons, CGFM was more accurate than every personal rule at all horizons from 15 min to 24 h, and than the zero-shot time-series models Chronos-2 and TimesFM-2.5 at 95 of 96 horizons (mean absolute error 11.90 versus 12.43 and 12.45 mg/dL). In 45 US adults with normal glucose tolerance, prediabetes or type 2 diabetes, however, CGFM was less accurate than Chronos-2 (18.60 versus 17.63 mg/dL) and beat the best personal rule only from 1.75 to 5.25 h ahead. Combining CGFM with two personal rules, with online weights that need no external data, reduced this error to 17.79 mg/dL, on par with Chronos-2. The gap was largest in participants with low mean glucose and within the first hour after hyperglycemic readings. As 98% of the pretraining population had a glucose management indicator below 6.5%, we tested a log-glucose representation and oversampling of hyperglycemic windows, but neither closed the gap. Sampled next days predicted the daily SD, CV and time in, above and below range with 15-27% lower error than repeating the previous day in Japan, and the SD and CV with 21% lower error in the US cohort. Frozen embeddings detected micro- and macrovascular complications in a Chinese cohort better than standard CGM metrics (AUROC 0.77 and 0.81 versus 0.63 and 0.71). Horizon-resolved comparison with personal rules shows where a CGM-specific model adds value and where its pretraining population limits it.",
+   "abstract": "Objective To examine how large language models handled changes in causal assumptions and whether additional interpretations exceeded the evidence. Materials and Methods We evaluated 23 model versions from 20 families in three paired medical simulations. Each pair used the same Chinese request, records and target effect under different identification assumptions. The visual fatigue study varied two calibration constraints together. The prespecified outcome per model was the proportion of evaluable pairs meeting primary criteria in both initial reports. OpenAI gpt-6.3-astra graded reports in two isolated sessions and adjudicated disagreements in a third. Results In the expanded evaluation, 15/19 models were evaluable in all three studies and 10/15 met primary criteria throughout. Of 57 planned pairs, 49 were evaluable and 37/49 (75.5%) met primary criteria. In a post hoc analysis, 35/49 met all seven required criteria. Nineteen pairs contained additional claims and five had major error flags for those claims (5/19 with claims, 5/35 overall). Requiring explicit direction or uncertainty left 23/49 meeting primary criteria and 22/49 meeting all seven. Of the 19 pairs with claims, one of nine retained pairs and four of ten excluded pairs had flags. Discussion Stricter criteria changed eligibility while reports and flags remained fixed. Agreement between sessions measures repeatability. Shared grading errors remain possible, and grading accuracy was not independently established. Conclusion Reports meeting the required criteria could still contain interpretations flagged as unsupported. Researchers should check the evidence for additional claims separately from the numerical results.",
    "source": "medrxiv"
   },
   {
-   "uid": "medrxiv:10.64898/2026.12.25.26371448",
-   "title": "A bounded framework for contextual interpretation of laboratory results: from clinical reasoning to patient-facing communication",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.12.25.26371448v1",
+   "uid": "medrxiv:10.64898/2026.12.30.26371739",
+   "title": "Surgeon-Assisted Event Recognition in Surgical Video Using Multimodal Language Models",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.30.26371739v1",
    "authors": [
-    "Rose, E. A.",
-    "Rose, S. E."
+    "Kumar, E. P.",
+    "Gautam, G.",
+    "Ahlawat, R.",
+    "Addla, S.",
+    "Ahluwalia, P.",
+    "Bhandari, M."
    ],
-   "label": "medRxiv doi:10.64898/2026.12.25.26371448 v1",
+   "label": "medRxiv doi:10.64898/2026.12.30.26371739 v1",
    "primary_category": "health informatics",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Objective.",
+    "one_liner": "Background: Finding events in long operative video needs expert time.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Objective. To describe the clinical reasoning that informed HealthRadar, a rules-based prototype for explaining laboratory results to patients, and to show how the available evidence limits what a summary can say. Methods. We organized the design around three questions patients may ask about urgency, the meaning of related results, and the next step. We applied the framework to selected findings from four fictional profiles. In a paired illustration, we changed one electrolyte value while holding the other findings constant. Findings. The examples illustrate four distinct decisions. A fasting glucose value and hemoglobin A1c can convey different information about the same process. A cluster of lipid and liver findings can justify joint review without identifying a cause. A single creatinine value leaves the course of a possible kidney problem uncertain. In the paired example, changing potassium altered the proposed timing of assessment while the reason to address cholesterol remained. Interpretation. A patient-facing summary makes two judgments that readers need to distinguish. One concerns the explanation that the evidence supports. The other concerns which finding deserves attention first. Uncertainty about the cause can coexist with a clear need for action. Conclusion. An explicit account of the reasoning behind a laboratory summary gives reviewers a way to examine its claims, omissions, and follow-up language. Whether patients understand the intended action and timing requires independent study.",
+   "abstract": "Background: Finding events in long operative video needs expert time. We tested a staged framework using commercial multimodal language models. Methods: Event times from Claude and Gemini for five de-identified robotic partial nephrectomies from three centres were compared with each other and, for two event types, with the video signal. Gemini then read one case with and without 12 marked stills, against a surgeon-reviewed reference. Results: The models agreed within 30 seconds (s) on 143 of 169 events (84.6%), but within 10 s on 2 of 26 anatomical anchors. Gemini timed 10 of 11 still holds within 10 s; a prespecified rule confirmed 6 of 13 fluorescence checks. Stills raised mean recall from 58.5% to 74.5%; against an earlier reference, the gain was 2.7 points. Conclusions: The models timed conspicuous events closely but did not read anatomical structures dependably. Marked stills are promising but need further testing.",
    "source": "medrxiv"
   },
   {

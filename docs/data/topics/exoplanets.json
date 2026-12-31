@@ -3,52 +3,60 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.46671",
-   "title": "Prospects for Planet Mass Function from the 2016-2019 KMTNet Sample",
-   "url": "https://arxiv.org/abs/2612.46671",
+   "uid": "arxiv:2612.48938",
+   "title": "Water in Protoplanetary Disks with JWST-MIRI: Supersonic Velocities at $< 1$ au, Consistent with High Turbulence",
+   "url": "https://arxiv.org/abs/2612.48938",
    "authors": [
-    "Andrew Gould (Ohio State)"
+    "John McCaskill",
+    "Andrea Banzatti",
+    "Sebastiaan Krijt",
+    "Giovanni Rosotti",
+    "Colette Salyk",
+    "Beno\\^it Tabone",
+    "Ke Zhang",
+    "Klaus M. Pontoppidan",
+    "Till Kaeufer",
+    "Paola Pinilla",
+    "Jenny K. Calahan",
+    "Edwin A. Bergin",
+    "Mar\\'ia Jos\\'e Colmenares",
+    "Geoffrey A. Blake",
+    "the JDISCS Collaboration"
    ],
-   "label": "arXiv:2612.46671v1",
+   "label": "arXiv:2612.48938v1",
    "primary_category": "astro-ph.EP",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "I systematically evaluate the prospects for measuring the microlensing planet mass function by obtaining host masses for the great majority of the 88 planets in the 2016--2019 KMTNet AnomalyFinder sample with dwarf and sub-giant source stars, using the Batista et al.",
+    "one_liner": "Gas dynamics play a fundamental role in disk evolution and planet formation, and obtaining measurements in inner disks is today a priority.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "I systematically evaluate the prospects for measuring the microlensing planet mass function by obtaining host masses for the great majority of the 88 planets in the 2016--2019 KMTNet AnomalyFinder sample with dwarf and sub-giant source stars, using the Batista et al. (2015) method of separately imaging the host and source in late-time adaptive optics (AO) observations. Because the planet/host mass ratios are generally well-determined for this sample, the host-mass measurements directly yield the planet masses. I show that only $\\sim 7$ of these 88 planets will be very difficult or impossible to measure on reasonable timescales. Of the remaining 81, 70 can be measured with Keck, leaving only 11 that will require observations with the European Extremely Large Telescope (EELT), with expected first light circa 2030.",
+   "abstract": "Gas dynamics play a fundamental role in disk evolution and planet formation, and obtaining measurements in inner disks is today a priority. In this work, we show that water spectra observed with JWST-MIRI now provide the opportunity to measure line broadening from the local velocity dispersion, down to 1-$10\\%$ of MIRI's resolving power, from the mutual saturation of partly overlapping transitions. We use a water spectrum from the JDISC Survey observed from the disk of CI Tau and perform a multicomponent slab retrieval that simultaneously fits for: 1) the decoupled excitation of multiple water bands, 2) the disk-rotation Keplerian broadening, and 3) the local-motion line broadening. A significant supra-thermal velocity is clearly favored in the hotter inner disk reservoir (1000-1400 K), indicating a velocity dispersion with $\\sigma \\sim 4$-5 km/s. This is up to a factor of 7 larger than thermal broadening ($\\sim 0.75$ km/s), demonstrating that the disk surface is highly dynamic. We introduce an empirical diagnostic for local line broadening and find that CI Tau is consistent with several T Tauri disks, suggesting that Mach velocities of $\\sim 2$-2.5 are common at $< 1$ au. If attributed to turbulence, this implies $\\alpha \\gtrsim 1$ in the disk surface at $< 0.5$ au, consistent with an MRI-active region. Measuring the local velocity dispersion from MIRI spectra has far-reaching implications for our understanding of disk dynamics, chemistry, and planet formation, including the processes that govern accretion, dust and pebbles, and water abundance in the terrestrial-planet region.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.46212",
-   "title": "A pair of inflated super-Earths librating near the 5:4 mean motion resonance in the TOI-4647 system",
-   "url": "https://arxiv.org/abs/2612.46212",
+   "uid": "arxiv:2612.48202",
+   "title": "JWST/MIRI constraints on the nucleus of interstellar comet 3I/ATLAS and the interstellar object size distribution",
+   "url": "https://arxiv.org/abs/2612.48202",
    "authors": [
-    "Jiaei Tian",
-    "Jiajun Zhu",
-    "Su Wang",
-    "Mu-Tian Wang",
-    "Yao Dong",
-    "Gang Bao",
-    "Douglas N. C. Lin",
-    "Jianghui Ji"
+    "Bryce T. Bolin",
+    "Marco Delbo"
    ],
-   "label": "arXiv:2612.46212v1",
+   "label": "arXiv:2612.48202v1",
    "primary_category": "astro-ph.EP",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We report the discovery of two super-Earths orbiting the Sun-like star TOI-4647 (TIC 303204165), which form the first planet pair near the 5:4 mean motion resonance (MMR) identified by the Transiting Exoplanet Survey Satellite (TESS).",
+    "one_liner": "We analyse James Webb Space Telescope Mid-Infrared Instrument (MIRI) F1800W imaging of comet 3I/ATLAS obtained on 2025 December 22 at heliocentric and JWST-centric distances of 2.38 and 1.80 au.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "We report the discovery of two super-Earths orbiting the Sun-like star TOI-4647 (TIC 303204165), which form the first planet pair near the 5:4 mean motion resonance (MMR) identified by the Transiting Exoplanet Survey Satellite (TESS). The orbital periods of two super-Earths are 8.83 and 11.07 days, respectively. Multi-sector photometry from TESS reveals significant and robustly anti-correlated transit timing variations (TTVs), providing strong evidence of mutual gravitational perturbations and enabling dynamical mass measurements of $M_b = 2.53^{+0.56}_{-0.52}\\,M_{\\oplus}$ and $M_c = 3.97^{+0.92}_{-0.85}\\,M_{\\oplus}$. Dynamical modeling further indicates small but significant non-zero free eccentricities of two super-Earths. Although the conventional resonant angles derived from the first fundamental model exhibit circulation, a composite resonant angle associated with the second fundamental model of MMR librates robustly about an off-origin center. Given the relative youth of the system ($\\sim400$ Myr), the remarkably low bulk densities of both planets suggest primordial hydrogen-dominated envelopes. These properties favor a formation scenario in which two planets formed beyond the snow line and subsequently migrated inward to their current positions. TOI-4647 therefore provides a rare opportunity to probe the dynamical evolution of compact planetary systems near MMR configuration and to shed light on their migration and atmospheric evolution history.",
+   "abstract": "We analyse James Webb Space Telescope Mid-Infrared Instrument (MIRI) F1800W imaging of comet 3I/ATLAS obtained on 2025 December 22 at heliocentric and JWST-centric distances of 2.38 and 1.80 au. We model the coma and fit an empirical point-spread function (PSF) to a candidate unresolved component using four extraction prescriptions. Assuming beaming parameter $\\eta=1$, the Near-Earth Asteroid Thermal Model gives $D\\simeq2.2$ km; fitting radii of 0.8-1.2 arcsec give 2.14-2.24 km. Varying $\\eta=0.6$-2.2 gives 1.78-3.20 km. Combining the thermal diameter with the optical nucleus magnitude gives geometric albedo $p_V=0.053\\pm0.020$ at $\\eta=1$. Using approximate discovery rates and diameters of 0.2, 0.8 and 2.2 km for interstellar objects (ISOs) 1I, 2I and 3I, we estimate mean populations of 13, 0.04 and 0.019 above these respective thresholds within 3 au. An approximate joint Poisson fit gives cumulative size-frequency exponent $q=2.87^{+0.93}_{-1.02}$ (68 per cent credible interval). An illustrative uniform prior over $\\eta=0.6$-2.2 gives $q=2.77^{+0.97}_{-1.05}$. These slopes are compatible with collisional-cascade and Jupiter-family comet distributions, but will need to be confirmed in future observations of ISOs.",
    "source": "arxiv"
   },
   {

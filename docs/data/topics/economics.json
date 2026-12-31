@@ -3,45 +3,48 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.46447",
-   "title": "Dynamic Spatial Panel Structural Equation Models: Estimation, Forecasting, and Shock Propagation",
-   "url": "https://arxiv.org/abs/2612.46447",
+   "uid": "arxiv:2612.48529",
+   "title": "AI: Optimist or Skeptic? The Role of Trust in EU Institutions in Shaping Attitudes Toward AI",
+   "url": "https://arxiv.org/abs/2612.48529",
    "authors": [
-    "Giovanni Cerulli"
+    "Fulvio Castellacci",
+    "Enrico D'Ecclesiis"
    ],
-   "label": "arXiv:2612.46447v1",
-   "primary_category": "econ.EM",
+   "label": "arXiv:2612.48529v1",
+   "primary_category": "econ.GN",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "This paper examines how shocks propagate in dynamic spatial panel structural equation models.",
+    "one_liner": "This paper investigates the determinants of public attitudes toward artificial intelligence (AI) among European citizens, focusing on the role of trust in EU institutions.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "This paper examines how shocks propagate in dynamic spatial panel structural equation models. We combine equation-by-equation estimation and conditional forecasting with a decomposition of responses by transmission mechanism and destination. At each horizon, we distinguish paths that use only domestic lags, only network links or both. This allows us to separate domestic persistence from effects that leave an economy and return. In a Monte Carlo experiment with 1,000 panels, the estimated impact response is nearly unbiased on average, yet the cumulative response is underestimated in short panels. We apply the model to 50 economies linked by trade in intermediate products. Over a five-year holdout, country-specific historical means yield smaller GDP forecast errors overall than static or dynamic forecasts. In a simulation of a one-year increase in German government consumption, feedback through foreign suppliers accounts for about two percent of the ten-year domestic output gain. The estimated foreign response changes sign when we include year effects. The Python package DynamicPanelSEM and accompanying scripts reproduce the analysis.",
+   "abstract": "This paper investigates the determinants of public attitudes toward artificial intelligence (AI) among European citizens, focusing on the role of trust in EU institutions. Drawing on theories of system trust, expert systems, and institution-based trust, we argue that the EU's regulatory architecture for digital technologies provides a form of structural assurance that shapes AI attitudes. We use a recent Eurobarometer survey conducted in 2024 and published in 2025, providing data on nearly 13,000 respondents across 27 EU countries. Our analysis employs machine learning statistical methods (elastic net, random forest) to estimate and compare the relative importance of different factors. The results show that trust in the EU is the single most important predictor of AI attitudes, outperforming trust in national institutions and a broad set of other individual-level covariates. We also find a pattern of conditional optimism: citizens who are more favorable toward AI simultaneously express stronger support for its regulation. These findings suggest that regulatory credibility may function as a precondition for public acceptance of AI, rather than merely a response to its diffusion.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.47131",
-   "title": "Nonlinear and State-Dependent Impulse Responses in Structural VARs: A Neural Network Approach",
-   "url": "https://arxiv.org/abs/2612.47131",
+   "uid": "arxiv:2612.48573",
+   "title": "Adaptive Hypothesis Testing for Nonparametric Quantile IV Models with Many Endogenous Regressors",
+   "url": "https://arxiv.org/abs/2612.48573",
    "authors": [
-    "Carlos Montes-Galdon"
+    "Chunrong Ai",
+    "Xiaohong Chen",
+    "Zeqi Wu"
    ],
-   "label": "arXiv:2612.47131v1",
+   "label": "arXiv:2612.48573v1",
    "primary_category": "econ.EM",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Linear structural VARs assume that the effects of a shock are proportional to its size and the same in every state of the economy, and most nonlinear alternatives specify the form of the nonlinearity in advance.",
+    "one_liner": "This paper develops a novel adaptive hypothesis test of equality and inequality restrictions in nonparametric quantile instrumental variables models with partial identification and (possibly) many endogenous regressors.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Linear structural VARs assume that the effects of a shock are proportional to its size and the same in every state of the economy, and most nonlinear alternatives specify the form of the nonlinearity in advance. We propose a Structural Monotonic Flow, a structural VAR in which neural networks learn this form and sign restrictions are the source of economic identification. Each variable is an increasing, state-dependent function of one linear combination of the shocks, so the sign restrictions hold for any shock size and in every state. In simulated economies, the method recovers the impulse responses well. In a panel of nine advanced economies, the responses show nonlinearities in the size and sign of the shocks and depend on the state. For example, after a year of high inflation, as in mid-2022, inflation responds on impact more than three times as strongly as in average conditions.",
+   "abstract": "This paper develops a novel adaptive hypothesis test of equality and inequality restrictions in nonparametric quantile instrumental variables models with partial identification and (possibly) many endogenous regressors. We first establish a new minimax lower bound on the separation rate, which shows how the complexity of the null class and the discontinuity of the quantile score can increase the conditional-moment distance required for detection above the classical $L^2$ separation rate. We then show that our adaptive test attains the minimax separation rate up to logarithmic factors, controls asymptotic size uniformly, and adapts to unknown smoothness and the degree of ill-posedness. It uses analytical chi-squared critical values and requires neither bootstrapping nor estimation of the identified set. Simulations show favorable finite-sample performance even with up to 50 endogenous regressors entering the structural function nonparametrically. Empirical applications examine symmetry in cereal demand, the Slutsky inequality in gasoline demand, and revealed preference restrictions on Engel curves.",
    "source": "arxiv"
   },
   {

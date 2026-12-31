@@ -3,45 +3,48 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.45683",
-   "title": "Webs and tilting modules",
-   "url": "https://arxiv.org/abs/2612.45683",
+   "uid": "arxiv:2612.48448",
+   "title": "Tensor categories of Frobenius-Perron dimension $pq$",
+   "url": "https://arxiv.org/abs/2612.48448",
    "authors": [
-    "Daniel Tubbenhauer"
+    "Pavel Etingof",
+    "Dmitri Nikshych"
    ],
-   "label": "arXiv:2612.45683v1",
-   "primary_category": "math.RT",
-   "date": "2026-12-31",
-   "summary": {
-    "one_liner": "These lecture notes cover 17 sessions and are presented as an e-print, intended to evolve over time.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "These lecture notes cover 17 sessions and are presented as an e-print, intended to evolve over time. One of the basic questions in representation theory is how to decompose tensor products of representations into indecomposable summands. For algebraic groups and quantum groups, the answer can depend quite dramatically on the characteristic of the field and the choice of quantum parameter. Interestingly, much of the diagrammatic machinery used to study this question works uniformly across all characteristics and parameters. These lecture notes aim to illustrate how to study tilting modules over arbitrary fields from a mostly diagrammatic perspective. In particular, we explain how to use diagrams, called webs, to construct indecomposable tilting modules and compute their characters and tensor product multiplicities.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.45561",
-   "title": "A note on Feigin-Stoyanovsky's type subspaces of level one standard modules for $D_{l+1}^{(2)}$",
-   "url": "https://arxiv.org/abs/2612.45561",
-   "authors": [
-    "Marijana Butorac"
-   ],
-   "label": "arXiv:2612.45561v1",
+   "label": "arXiv:2612.48448v1",
    "primary_category": "math.QA",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We consider Feigin-Stoyanovsky's type subspaces associated with integrable highest weight modules of level one for twisted affine Lie algebras of type $D_{l+1}^{(2)}$.",
+    "one_liner": "Let $p$ and $q$ be distinct primes.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "We consider Feigin-Stoyanovsky's type subspaces associated with integrable highest weight modules of level one for twisted affine Lie algebras of type $D_{l+1}^{(2)}$. By using the theory of vertex operator algebras we construct combinatorial bases of Feigin-Stoyanovsky's type subspaces given in terms of difference and initial conditions.",
+   "abstract": "Let $p$ and $q$ be distinct primes. We prove that every finite tensor category of Frobenius--Perron dimension $pq$ over an algebraically closed field of characteristic zero is semisimple. In particular, every quasi-Hopf algebra of dimension $pq$ over such a field is semisimple. The proof extends the method of Etingof, Gelaki, Nikshych and Ostrik (arXiv:2612.45644) to the product of two distinct primes.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.47986",
+   "title": "Hall algebra approach to the quantum group $\\mathcal{U}_{\\mathbf{v}}(\\mathfrak{sl}_{\\infty})$",
+   "url": "https://arxiv.org/abs/2612.47986",
+   "authors": [
+    "Hui Chen",
+    "Zhongwei Fang",
+    "Shiquan Ruan"
+   ],
+   "label": "arXiv:2612.47986v1",
+   "primary_category": "math.QA",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "In this paper, we investigate the semi-derived Ringel--Hall algebras of several hereditary abelian categories, and show that each of them is isomorphic to the quantum group $\\mathcal{U}_\\sqq(\\mathfrak{sl}_\\infty)$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In this paper, we investigate the semi-derived Ringel--Hall algebras of several hereditary abelian categories, and show that each of them is isomorphic to the quantum group $\\mathcal{U}_\\sqq(\\mathfrak{sl}_\\infty)$. Moreover, we provide a categorical realization of the isomorphism between $\\mathcal{U}_\\sqq(\\mathfrak{sl}_\\infty)$ and $\\mathcal{U}_\\sqq(\\mathfrak{sl}_{+\\infty})$.",
    "source": "arxiv"
   },
   {

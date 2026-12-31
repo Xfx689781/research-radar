@@ -3,46 +3,45 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.46359",
-   "title": "Unconditional Daubechies wavelet bases and Boyd indices",
-   "url": "https://arxiv.org/abs/2612.46359",
+   "uid": "arxiv:2612.49015",
+   "title": "On representation of isometries of real Banach lattices with applications to Mazur Rotation Problem",
+   "url": "https://arxiv.org/abs/2612.49015",
    "authors": [
-    "Elona Agora",
-    "Jorge Antezana"
+    "Beata Randrianantoanina"
    ],
-   "label": "arXiv:2612.46359v1",
+   "label": "arXiv:2612.49015v1",
    "primary_category": "math.FA",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We characterize unconditionality of compactly supported Daubechies wavelet bases in reflexive rearrangement-invariant Banach function spaces on $\\mathbb R$.",
+    "one_liner": "We prove a representation theorem for isometries on any uniformly convex and uniformly smooth real Banach lattice $X$ whose isometry group is uniformly discrete in the operator norm.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "We characterize unconditionality of compactly supported Daubechies wavelet bases in reflexive rearrangement-invariant Banach function spaces on $\\mathbb R$. More precisely, if $X$ is such a space and $\\psi$ is a compactly supported Daubechies wavelet of class $C^1$, then the associated wavelet system is an unconditional basis of $X$ if and only if $$ 0<\\beta_X \\quad{ \\text{and} } \\quad \\alpha_X<1. $$ Thus, unconditionality is not only a consequence of favorable analytic and geometric properties of the space, but it also detects them. Moreover, this establishes, for compactly supported Daubechies wavelets on $\\mathbb R$, the converse to a result of Soardi, who proved that non-trivial Boyd indices imply unconditionality of sufficiently regular wavelet bases in rearrangement-invariant spaces. The proof passes through Boyd's theorem, with the Hilbert transform providing the link between wavelet unconditionality and the dilation geometry of the space. The way we make the Hilbert transform appear is through an average of operators constructed with the wavelet. These operators and the averaging procedure are inspired by the dyadic averaging methods of Petermichl and Hyt\\\"onen. We also prove norm convergence of the corresponding averaged truncated operators in both weighted and rearrangement-invariant settings.",
+   "abstract": "We prove a representation theorem for isometries on any uniformly convex and uniformly smooth real Banach lattice $X$ whose isometry group is uniformly discrete in the operator norm. Namely, we prove that every surjective linear isometry on such a lattice $X$ can be represented as a finite sum of contractive disjointness-preserving operators, where the number of the summands depends only on \\(X\\). No separability assumption is needed. As an application we prove that every separable reflexive transitive real Banach lattice is linearly isometric to a Hilbert space and every almost transitive real Banach lattice (not necessarily separable) that is linearly isomorphic to a Hilbert space has to be linearly isometric to a Hilbert space. These two results solve the Mazur Rotation Problem for the class of real Banach lattices.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.46930",
-   "title": "Mixed-norm estimates for directional operators and rough singular integrals with variable kernels",
-   "url": "https://arxiv.org/abs/2612.46930",
+   "uid": "arxiv:2612.49028",
+   "title": "Mazur rotation problem for complex Banach lattices",
+   "url": "https://arxiv.org/abs/2612.49028",
    "authors": [
-    "Pengfei Lu"
+    "Beata Randrianantoanina"
    ],
-   "label": "arXiv:2612.46930v1",
-   "primary_category": "math.CA",
+   "label": "arXiv:2612.49028v1",
+   "primary_category": "math.FA",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "This paper proves the conjecture of Christ, Duoandikoetxea, and Rubio de Francia concerning singular integrals with rough variable kernels.",
+    "one_liner": "We answer Mazur's rotation problem affirmatively for separable complex Banach lattices with order-continuous norm.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "This paper proves the conjecture of Christ, Duoandikoetxea, and Rubio de Francia concerning singular integrals with rough variable kernels. Let $n \\ge 2$, and let $\\Omega$ be a jointly measurable complex-valued function on $\\mathbb{R}^n \\times \\mathbb{S}^{n-1}$ whose angular mean is zero. For $1 < p < \\infty$ and $\\max \\{ \\frac{(n-1)p'}{n}, 1 \\} < r \\le \\infty,$ we prove \\begin{align*} \\|T_\\Omega f\\|_p + \\|T_\\Omega^* f\\|_p \\le C_{n,p,r} \\operatorname*{ess\\,sup}_{x \\in \\mathbb{R}^n} \\|\\Omega(x, \\cdot)\\|_{L^r(\\mathbb{S}^{n-1})} \\|f\\|_p, \\end{align*} where $p'$ is the conjugate exponent of $p$. The above range of $r$ is optimal for both estimates to hold simultaneously. For any $f \\in L^p(\\mathbb{R}^n)$, the principal value exists almost everywhere, and the truncated integrals converge in $L^p$ to this principal value. We prove a critical Nikodym estimate, and prove that the directional maximal function, the directional Hilbert transform, and its maximal truncation are bounded operators from $L^p(\\mathbb{R}^n)$ to $L^p(\\mathbb{R}^n, L^q(\\mathbb{S}^{n-1}))$ if and only if $1 \\le q < \\infty, \\qquad 1 + \\frac{n-1}{q} > \\frac{n}{p}.$ Subsequently, the rotation method yields the variable-kernel estimates. For even kernels, we use a Riesz transform identity at the original truncation radius.",
+   "abstract": "We answer Mazur's rotation problem affirmatively for separable complex Banach lattices with order-continuous norm. More generally, we prove that every transitive complex Banach lattice, separable or not, with order-continuous norm and a weak unit is linearly isometric to a Hilbert space. Moreover, we prove that the norm of every almost transitive complex Banach lattice linearly isomorphic to a Hilbert space is induced by an inner product. We show that both these results also hold for real Banach lattices with nonzero Lie algebra of rotations. Further, we prove that every complex Banach lattice $X$ linearly isomorphic to a Hilbert space admits an equivalent Hilbert norm invariant under all its rotations, that is, the group $Iso(X)$ is conjugate to a subgroup of the unitary group. In particular, if its given norm is maximal, it is induced by an inner product. Neither separability nor the existence of a weak unit is required for this part.",
    "source": "arxiv"
   },
   {

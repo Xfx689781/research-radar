@@ -3,46 +3,50 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.45796",
-   "title": "Symplectic quantization of the Reduced Podolsky Model on the null-plane",
-   "url": "https://arxiv.org/abs/2612.45796",
+   "uid": "arxiv:2612.47412",
+   "title": "Cohomological Hall algebras and categories of line operators of $4d$ $\\mathcal{N}=2$ gauge theories",
+   "url": "https://arxiv.org/abs/2612.47412",
    "authors": [
-    "M. C. Bertin",
-    "R. Thibes"
+    "Ryo Fujita",
+    "Yan Soibelman",
+    "Yaping Yang",
+    "Gufang Zhao"
    ],
-   "label": "arXiv:2612.45796v1",
-   "primary_category": "hep-th",
+   "label": "arXiv:2612.47412v1",
+   "primary_category": "math.RT",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We study the Reduced Podolsky Model, a first-derivative formulation of Podolsky's generalized electrodynamics with an auxiliary vector field, on the null-plane.",
+    "one_liner": "We study standard modules of the cohomological Hall algebra (COHA) associated with a quiver with potential.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "We study the Reduced Podolsky Model, a first-derivative formulation of Podolsky's generalized electrodynamics with an auxiliary vector field, on the null-plane. We use the symplectic method of Faddeev and Jackiw, in the extended version of Barcelos-Neto and Wotzasek, with a few modifications. The fundamental 1-form is obtained directly from the boundary term of the action. Two restricting functions complete the constraint analysis, and the remaining degeneracy of the presymplectic 2-form accounts for the U(1) gauge symmetry. A single condition with suitable boundary conditions removes the gauge degeneracy unfolding the five degrees of freedom of the model. The inverse of the symplectic matrix gives the fundamental brackets, which decouple into a massless and a massive sector. We then construct the path integral with the measure given by the determinant of the symplectic matrix. This determinant is field independent and contains both the Faddeev-Popov factor of the null-plane gauge and a factor of the Senjanovic type. Integration over the momenta yields the Lagrangian path integral of the model, while integration over the auxiliary field recovers that of Podolsky's theory in the null-plane gauge.",
+   "abstract": "We study standard modules of the cohomological Hall algebra (COHA) associated with a quiver with potential. We establish a sufficient condition for these modules to be equivariantly formal, and obtain criteria under which the standard module is a highest weight module. We apply these results to construct a triangulated category, which we call the category of lines, and, under additional hypotheses, a tensor product on it. In the case of an ADE Dynkin quiver, we establish a monoidal equivalence, in the classical limit $\\hbar=0$, between the category of lines and the category of (half) BPS line operators in $4\\mathrm{d}\\,\\, \\mathcal N=2$ pure gauge theory, as constructed by Braverman, Finkelberg, and Nakajima and further developed by Cautis and Williams.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.46872",
-   "title": "On the Quenched Free Entropy of Gaussian Random Matrices",
-   "url": "https://arxiv.org/abs/2612.46872",
+   "uid": "arxiv:2612.48622",
+   "title": "Metastability of Phase Transitions and Universality of Critical Exponents for Lattice Quantum Systems",
+   "url": "https://arxiv.org/abs/2612.48622",
    "authors": [
-    "Sohail Bahmani"
+    "J. -B. Bru",
+    "W. de Siqueira Pedra",
+    "K. Rodrigues Alves"
    ],
-   "label": "arXiv:2612.46872v1",
-   "primary_category": "math.PR",
+   "label": "arXiv:2612.48622v1",
+   "primary_category": "math-ph",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We derive differential inequalities for the quenched free entropy of any real symmetric random matrix $X$ that follows the Gaussian series model or, equivalently, has centered jointly Gaussian entries.",
+    "one_liner": "Although long conjectured, first-order phase transitions are expected to be characterized by divergent fluctuations with universal critical exponents - that is, exponents determined not by microscopic details, but by general properties of the system.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "We derive differential inequalities for the quenched free entropy of any real symmetric random matrix $X$ that follows the Gaussian series model or, equivalently, has centered jointly Gaussian entries. These differential inequalities yield an upper bound for the quenched free entropy, which also imply upper bounds for the means of the largest eigenvalue and spectral norm of $X$. The main component in our results are certain deterministic functions that depend on the (unfolded) covariance matrix of $X$. These functions implicitly quantify the commutativity of the matrix coefficients in the Gaussian series representation of $X$ and have a closed-form uniform upper bound in terms of the specified matrix coefficients. In particular, our results imply the classic non-commutative Khintchine inequality for the spectral norm of $X$.",
+   "abstract": "Although long conjectured, first-order phase transitions are expected to be characterized by divergent fluctuations with universal critical exponents - that is, exponents determined not by microscopic details, but by general properties of the system. Here, we prove this assertion by introducing a unified framework that combines catastrophe theory, cluster expansions, and a general theory of lattice quantum systems with mean-field interactions. We demonstrate our approach using explicit, analytically perturbed mean-field models. As a concrete application, we analyze the strong-coupling Hubbard model with two mean-field components. The model exhibits the coexistence of a supermagnetic and superconducting fluids, with notable physical implications that extend beyond the method itself.",
    "source": "arxiv"
   },
   {

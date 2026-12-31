@@ -3,48 +3,45 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.47048",
-   "title": "Uncountable Many Shades Between Sofic and Hyperlinear Groups",
-   "url": "https://arxiv.org/abs/2612.47048",
+   "uid": "arxiv:2612.48901",
+   "title": "Spectral non-self-adjoint block convolution operators",
+   "url": "https://arxiv.org/abs/2612.48901",
    "authors": [
-    "Liviu P{\\ua}unescu",
-    "Florin R{\\ua}dulescu"
+    "Ewelina Zalot"
    ],
-   "label": "arXiv:2612.47048v1",
-   "primary_category": "math.GR",
+   "label": "arXiv:2612.48901v1",
+   "primary_category": "math.FA",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Let $\\res(G)$ be the intersection of the kernels of the homomorphisms of a countable group $G$ into sofic groups.",
+    "one_liner": "The paper deals with the spectral theory of a class of block non-self-adjoint convolution operators in Banach spaces.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Let $\\res(G)$ be the intersection of the kernels of the homomorphisms of a countable group $G$ into sofic groups. We construct two uncountable families of classes between the sofic and the hyperlinear groups. In the first, the elements of $[\\res(G),\\res(G)]$ have finite order with prime divisors in a prescribed set. In the second, we iterate the residual through the countable ordinals. Every nonempty difference of two classes from these families contains continuum many ICC groups with isomorphic sofic residuals and isomorphic quotients by these residuals. Their group von Neumann algebras are pairwise nonisomorphic McDuff $\\II$ factors. We compute the residual of a restricted wreath product and prove that $H\\wr W$ is hyperlinear for every hyperlinear $H$, where $W$ is the dyadic de Cornulier--Thom group. Finally, if $G$ admits an approximation by unitaries permuting blocks of fixed dimension, then $\\res(G)$ is abelian. The group $G*\\Z$ admits such an approximation precisely when $G$ is sofic.",
+   "abstract": "The paper deals with the spectral theory of a class of block non-self-adjoint convolution operators in Banach spaces. The conditions under which an operator belonging to the considered class is spectral in the sense of Dunford are established. Furthermore, we provide a spectral decomposition of such an operator with respect to a spectral chain and construct a spectral measure with respect to which the operator admits a canonical decomposition.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.46758",
-   "title": "Asymptotics and convergence of weighted chiral Dirac eigenvalues under excision",
-   "url": "https://arxiv.org/abs/2612.46758",
+   "uid": "arxiv:2612.47384",
+   "title": "W$^*$-superrigidity for Bernoulli actions of inner amenable groups",
+   "url": "https://arxiv.org/abs/2612.47384",
    "authors": [
-    "Zixuan Qiu",
-    "Pengshuai Shi",
-    "Ruijun Wu"
+    "Daniel Drimbe"
    ],
-   "label": "arXiv:2612.46758v1",
-   "primary_category": "math.SP",
+   "label": "arXiv:2612.47384v1",
+   "primary_category": "math.OA",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We study the weighted Dirac spectrum under excision of shrinking tubular neighborhoods of a closed submanifold of codimension at least two in a closed connected Riemannian spin manifold.",
+    "one_liner": "Let $\\Gamma$ be a countable non-amenable inner amenable icc group.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "We study the weighted Dirac spectrum under excision of shrinking tubular neighborhoods of a closed submanifold of codimension at least two in a closed connected Riemannian spin manifold. We impose a local chiral boundary condition and allow bounded weights that are positive definite almost everywhere. For each weighted closed eigenvalue, we establish an asymptotic expansion of the corresponding spectral cluster, whose leading coefficients are determined by a symmetric bilinear form on the corresponding closed eigenspace, defined by integration over the submanifold. The positive and negative eigenvalues converge term by term with index shifts governed by the chiral decomposition of harmonic spinors. Along convergent eigenvalue sequences, zero-extended normalized eigenspinors converge strongly along a subsequence, and the corresponding cluster projections converge in operator norm, in both ordinary and weighted $L^2$ spaces.",
+   "abstract": "Let $\\Gamma$ be a countable non-amenable inner amenable icc group. We prove that every non-trivial Bernoulli action of $\\Gamma$ is $W^*$-superrigid. We use spectral gap to control first the number of Bernoulli coordinates in almost invariant vectors and then their location at each fixed group Fourier index. We also give a deformation/rigidity proof that if $A$ is non-trivial and amenable and $B$ is non-amenable, then $L(A\\wr B)$ is not isomorphic to the group von Neumann algebra of an inner amenable group.",
    "source": "arxiv"
   },
   {

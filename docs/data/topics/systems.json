@@ -3,48 +3,72 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.47113",
-   "title": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems",
-   "url": "https://arxiv.org/abs/2612.47113",
+   "uid": "arxiv:2612.48458",
+   "title": "Toward Panel-Scale AI Systems",
+   "url": "https://arxiv.org/abs/2612.48458",
    "authors": [
-    "Hamid Saeedi",
-    "Ali Nouruzi"
+    "Jason Miller",
+    "Haoxiang Huang",
+    "Alex Lozano",
+    "Boan Fang",
+    "William Taylor",
+    "Hakam Atassi",
+    "Zhukun Wang",
+    "Ziji Chen",
+    "Mohan Wang",
+    "Smita Vijayakumar",
+    "Giovanni Tretola",
+    "Peng Qian",
+    "Aleksandar Ristic-Smith",
+    "Kawsar Ali",
+    "Patrick Salter",
+    "Martin Booth",
+    "Dominic O'Brien",
+    "Konstantina Vogiatzaki",
+    "Dan Rogers",
+    "Amro Awad",
+    "Noa Zilberman"
    ],
-   "label": "arXiv:2612.47113v1",
-   "primary_category": "cs.DC",
-   "date": "2026-12-31",
-   "summary": {
-    "one_liner": "This paper proposes a cooperative framework for resource allocation in multi-access edge computing (MEC) under a partial task offloading setting, addressing the joint challenges of learning performance and system efficiency in heterogeneous edge environments.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "This paper proposes a cooperative framework for resource allocation in multi-access edge computing (MEC) under a partial task offloading setting, addressing the joint challenges of learning performance and system efficiency in heterogeneous edge environments. In the proposed architecture, selected users act as edge servers (SEs) that collaboratively assist others alongside a central server (CS). A joint optimization problem is formulated to integrate model training with resource allocation while accounting for data freshness and spatial correlation among user tasks. The correlation-aware formulation penalizes outdated and redundant data, leading to improved robustness against non-i.i.d. distributions. To solve the NP-hard problem efficiently, a projected gradient descent (PGD) method is developed. The simulation results demonstrate that the proposed cooperative approach achieves a balanced delay of 0.042 s, close to edge-only computing (0.033 s) and 30% lower than the CS-only mode, while improving clustering accuracy to 99.2% (up to 15% higher than the baseline). Moreover, it reduces the central server load by nearly half, ensuring scalability and latency compliance within 3GPP limits. These findings confirm that cooperation between SEs and the CS substantially enhances reliability and performance in distributed Edge-AI systems.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.45817",
-   "title": "Arch2Sim: An Architecture-to-Simulator Agent for Generating and Evolving Microarchitectural Models from Design Descriptions",
-   "url": "https://arxiv.org/abs/2612.45817",
-   "authors": [
-    "Siqing Fu",
-    "Xin Liu",
-    "Feng Guo"
-   ],
-   "label": "arXiv:2612.45817v1",
+   "label": "arXiv:2612.48458v1",
    "primary_category": "cs.AR",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Microarchitectural models of cycle-level simulators are usually written by hand, a bottleneck of pre-silicon performance evaluation.",
+    "one_liner": "Rapid growth in artificial intelligence (AI) models has made training and serving systems critical computing infrastructure.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Microarchitectural models of cycle-level simulators are usually written by hand, a bottleneck of pre-silicon performance evaluation. Large language models (LLMs) have been used to build accelerator simulators, mostly standalone programs with regular structure. Processor microarchitectural models must be embedded in an established simulator, whose interfaces are difficult for LLMs. We present Arch2Sim (A2S), an agent that generates and evolves microarchitectural models in gem5 from design descriptions. By interface-semantics decoupling, the mechanical layer generates the interface and the LLM writes only the semantics. Of the 30 gem5 modules modeled, 21 match the native implementations within 0.3% and 16 are bit-exact. Evolution raises the geometric mean instructions per cycle of a basic replacement policy by 43.9%, above the strongest native policy. With the same LLM, a general-purpose agent given only the task statement generates 1 of 6 modules; A2S generates all 6. LLM agents can build microarchitectural models in established simulators.",
+   "abstract": "Rapid growth in artificial intelligence (AI) models has made training and serving systems critical computing infrastructure. Conventional datacenters meet growing resource demands by scaling outward, incurring an infrastructure tax through bandwidth mismatches and networking hardware. Panel-scale computing offers a different path to building larger computers by scaling inward, integrating heterogeneous components within a large panel. Advances in packaging let independently manufactured chiplets be assembled across larger substrates, while emerging interconnects sustain high-bandwidth communication over longer distances. To illustrate what scaling inward enables, we model a system folding a 256-accelerator multi-rack cluster into a single panel that can accommodate a large language model of 3.2 trillion parameters. Compared with the reference multi-rack system, the panel delivers 1.56x memory capacity and 16.0x bisection bandwidth at 44.2% lower power while providing the same peak computational throughput. We suggest that panel-scale computing is a new architectural paradigm, combining the scale and performance of distributed systems with the integration of a single computer.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.48300",
+   "title": "ACE-SL: Analog Computing Empowered Split Learning For Wireless Edge Intelligence",
+   "url": "https://arxiv.org/abs/2612.48300",
+   "authors": [
+    "Lifeng Wang",
+    "Yujin Yuan",
+    "Yicheng Yang",
+    "Yifei Zhu",
+    "Jingjing Zhang",
+    "Tao Yang",
+    "Chenyun Dai",
+    "Bo Tan"
+   ],
+   "label": "arXiv:2612.48300v1",
+   "primary_category": "cs.DC",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Fully digital split learning (SL) can impose a heavy computational burden and considerable energy consumption on users, because users have to perform matrix-vector multiplication (MVM) operations in the digital domain and repeatedly exchange activations and gradients with the edge server in every tr…",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Fully digital split learning (SL) can impose a heavy computational burden and considerable energy consumption on users, because users have to perform matrix-vector multiplication (MVM) operations in the digital domain and repeatedly exchange activations and gradients with the edge server in every training batch. To address this issue, we propose analog-computing-empowered SL (ACE-SL), an SL training framework that offloads the cut layer's MVM operations to the analog RF domain. Specifically, during forward propagation (FP), the edge server computes the pre-activation values from the received smashed data via analog-domain MVM; during backward propagation (BP), the cut layer's error signal is computed in the analog domain and fed back to the user device, thereby reducing the computational burden on the user side. The results confirm that the proposed ACE-SL significantly reduces the training latency and energy consumption of users compared with conventional fully digital SL.",
    "source": "arxiv"
   },
   {

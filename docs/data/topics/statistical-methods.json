@@ -3,46 +3,48 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.46934",
-   "title": "Group sequential methods for comparing average hazard in randomized clinical trials",
-   "url": "https://arxiv.org/abs/2612.46934",
+   "uid": "arxiv:2612.48649",
+   "title": "Causal Inference for Functional Data Using Wavelet Transforms: Real-Time Estimation and Simultaneous Confidence Bands",
+   "url": "https://arxiv.org/abs/2612.48649",
    "authors": [
-    "Hajime Uno",
-    "Lu Tian"
+    "Mois\\'es Augusto Farias da Silva",
+    "Alex Rodrigo dos Santos Sousa",
+    "Marcelo Magalh\\~aes Taddeo"
    ],
-   "label": "arXiv:2612.46934v1",
+   "label": "arXiv:2612.48649v1",
    "primary_category": "stat.ME",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "This paper develops group sequential testing procedures for comparing two treatment groups using the average hazard (AH), a recently proposed model-free summary of the event-time distribution.",
+    "one_liner": "This work proposes a methodology for causal inference with functional data, focusing on average treatment effects over time.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "This paper develops group sequential testing procedures for comparing two treatment groups using the average hazard (AH), a recently proposed model-free summary of the event-time distribution. Unlike the hazard function, the AH represents the expected number of events per unit person-time over a prespecified time window and supports both absolute and relative treatment contrasts without restrictive modeling assumptions. We derive the joint distribution of AH-based test statistics across interim and final analyses, and rejection boundaries can be obtained using a Monte Carlo procedure based on the estimated covariance structure. When a common truncation time is used, the test statistics satisfy the independent-increments property, allowing standard group sequential design software to be used. Simulation studies demonstrate good finite-sample performance of the proposed methods. A working example based on a simulated trial mimicking the CheckMate~057 study in advanced non-small-cell lung cancer illustrates the practical implementation of the testing procedure.",
+   "abstract": "This work proposes a methodology for causal inference with functional data, focusing on average treatment effects over time. Traditional smoothing methods, such as B-splines, may have limited flexibility in capturing local irregularities, including abrupt changes and narrow peaks. To address this limitation, we propose a wavelet-based smoothing framework implemented through the lifting scheme, in which the Functional Average Treatment Effect (FATE) is estimated pointwise and subsequently smoothed. The framework accommodates retrospective and real-time estimation, with the latter preserving temporal causality by relying exclusively on information available up to each time point. We also introduce the Cumulative Functional Average Treatment Effect (CFATE) to quantify the accumulated causal effect since treatment initiation and construct simultaneous confidence bands for both effects that can be updated as new observations arrive. These developments are supported by rLifting, an R package available on CRAN, with a unified C++ backend for efficient sequential processing through moving windows. Monte Carlo simulations indicate that wavelet smoothing generally improves accuracy relative to unsmoothed estimators and outperforms spline-based approaches in most scenarios involving local irregularities. Although temporal causality entails some loss of accuracy, the resulting estimators remain competitive, while temporal dependence in the errors may limit smoothing benefits. An application to the Low Carbon London experiment suggests that dynamic electricity tariffs reduced household electricity consumption, subject to the underlying causal identification assumptions. Overall, the proposed framework provides a flexible and computationally efficient approach to functional causal inference, accommodating local irregularities and supporting real-time estimation and uncertainty quantification.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.46207",
-   "title": "The MPX NYC Person-Place Network Dataset",
-   "url": "https://arxiv.org/abs/2612.46207",
+   "uid": "arxiv:2612.48845",
+   "title": "Extrapolation and Partial Identification in Causal Inference with Multivariate Continuous Treatments under Positivity Violations",
+   "url": "https://arxiv.org/abs/2612.48845",
    "authors": [
-    "Keletso Makofane"
+    "Zhuochao Huang",
+    "Joseph Antonelli"
    ],
-   "label": "arXiv:2612.46207v1",
-   "primary_category": "stat.AP",
+   "label": "arXiv:2612.48845v1",
+   "primary_category": "stat.ME",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "This article presents attribute and person-place affiliation data from MPX NYC, an anonymous online survey of LGBTQ+ New Yorkers fielded from 30 August to 22 November 2022, during the mpox outbreak.",
+    "one_liner": "Positivity violations pose a fundamental challenge to causal inference with multivariate continuous treatments, as interventions can generate treatment combinations that are poorly represented in the observed data or lie outside their support.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "This article presents attribute and person-place affiliation data from MPX NYC, an anonymous online survey of LGBTQ+ New Yorkers fielded from 30 August to 22 November 2022, during the mpox outbreak. Participants were adults who identified as transgender, gay, bisexual, queer, or as men who have sex with men, and who lived in or had recently been in New York City. The person file holds 1,494 participants with demographics, recruitment channel, contact counts, and mpox vaccination. The affiliation file holds 768 ties between 590 participants and the places where they reported physical or sexual contact in group settings in the preceding four weeks: private residences, dance parties, sex parties, darkrooms, concerts, theater and sporting events. Each tie records the venue type and whether sex occurred there. Places and homes were located on an interactive map and converted on the device to U.S. Census tract identifiers, so no coordinates or other identifying information were collected. The data form a bipartite person-place network of the kind that public health surveillance rarely observes. They support descriptive network analysis, models of venue mixing and movement across the city, and methods for causal inference with network interference. Data and code are openly available under a CC BY-NC 4.0 license.",
+   "abstract": "Positivity violations pose a fundamental challenge to causal inference with multivariate continuous treatments, as interventions can generate treatment combinations that are poorly represented in the observed data or lie outside their support. Existing approaches often address this problem by modifying the target estimand or imposing strong assumptions on the exposure-response relationship. We propose a framework for extrapolation and partial identification that preserves the original causal estimand while leveraging response trends learned from the observed data. Our approach uses Bayesian nonparametric regression to flexibly estimate the mean response within the observed support and lower-dimensional posterior summaries to guide extrapolation beyond regions of adequate positivity. We derive bounds on causal effects by imposing Lipschitz conditions on deviations from the response summary rather than on the mean response itself. We develop a data-driven procedure for selecting response summaries that balances estimation and extrapolation uncertainty. Focusing on modified treatment policies, we establish consistency of the estimated bounds and asymptotic coverage of the true policy effect under appropriate conditions. Simulation studies demonstrate that incorporating response trends can yield more informative intervals while maintaining coverage. We apply the proposed methodology to study the effects of fine particulate matter mixtures on stroke hospitalizations in the United States.",
    "source": "arxiv"
   },
   {

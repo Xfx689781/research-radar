@@ -3,55 +3,56 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "biorxiv:10.64898/2026.12.24.776716",
-   "title": "SPINE: A scalable distribution-aware eQTL mapping statistical framework for heterogeneous cellular differentiation systems",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776716v1",
+   "uid": "biorxiv:10.64898/2026.12.30.777464",
+   "title": "An information-theoretic framework for epigenetic aging",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777464v1",
    "authors": [
-    "Chatterjee, S.",
-    "Meshram, S.",
-    "Arunkumar, G.",
-    "Fadikar, A.",
-    "Li, M."
+    "Karmakar, R.",
+    "Maybury-Lewis, S.",
+    "Sinclair, D. A."
    ],
-   "label": "bioRxiv doi:10.64898/2026.12.24.776716 v1",
+   "label": "bioRxiv doi:10.64898/2026.12.30.777464 v1",
    "primary_category": "genomics",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Understanding genetic regulation across continuously evolving cellular states is fundamental to elucidating the molecular mechanisms underlying cellular differentiation.",
+    "one_liner": "The Information Theory of Aging (ITOA) proposes that epigenetic information loss is a contributing cause of aging, yet commonly used measures of epigenetic change cannot by themselves establish such loss.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Understanding genetic regulation across continuously evolving cellular states is fundamental to elucidating the molecular mechanisms underlying cellular differentiation. However, asynchronous cellular progression results in substantial heterogeneity in cellular-state composition across individuals, even in extensively sampled single-cell populations. Existing approaches for dynamic expression quantitative trait locus (eQTL) mapping often rely on pseudotime discretization, gene-specific expression trajectory reconstruction, or computationally intensive cell-level modeling, potentially compromising donor retention, temporal representation, or computational scalability. Here, we introduce SPINE (Similarity-based Pseudotime-Informed Nonparametric eQTL mapping), a distribution-aware statistical framework that integrates conventional and pseudotime-informed genetic association testing. Building upon a weighted U-statistic formulation, SPINE incorporates Wasserstein-based similarities between donor-specific empirical pseudotime distributions into rank-based genetic association testing, accommodating heterogeneous cellular-state coverage while preserving donors as independent units of inference. This formulation facilitates association discovery under diverse regulatory architectures without explicitly specifying the temporal functional form of genetic effects, while enabling computational scalability through reusable cellular-state similarities. Extensive simulations demonstrate favorable statistical calibration, competitive performance under static genetic regulation, and improved association recovery under complex dynamic regulatory architectures, particularly in the presence of uneven cellular sampling. Application to human heterogeneous differentiating cultures identified complementary genetic associations across cardiomyocyte and hepatocyte differentiation. Notably, SPINE-specific associations involving GSTO1 and SMDT1 identified distinct genotype-associated expression patterns across cardiomyocyte differentiation, while exploratory functional analyses highlighted mitochondrial calcium handling, a biologically relevant process in cardiac maturation. Together, these findings showcase SPINE as a scalable and flexible framework for investigating genetic regulation in heterogeneous and asynchronously evolving cellular populations. SPINE is implemented as an R package available at https://github.com/QuireMatics/SPINE.",
+   "abstract": "The Information Theory of Aging (ITOA) proposes that epigenetic information loss is a contributing cause of aging, yet commonly used measures of epigenetic change cannot by themselves establish such loss. Here, we develop a unified mathematical framework for distinguishing and quantifying epigenetic change, molecular uncertainty and information retention over time. We express relative changes in departure from a younger methylome in decibels (dB), placing aging and restoration on a common scale. We also use mutual information to divide divergence from the younger methylome into systematic shifts and dispersion between individuals, and to separate the latter from within-individual uncertainty. In human monocytes, systematic changes predominated at Hannum clock sites, whereas dispersion predominated at Polycomb-repressed sites. After covariate adjustment, between-donor dispersion accounted for 94% of the age-associated increase in reference departure. Donor heterogeneity also predominated in rising pooled entropy, with no detectable genome-wide change in adjusted mean within-donor marginal entropy. Across 26 additional human cell populations, the balance of systematic change and dispersion varied, but Hannum clock sites showed greater systematic change than matched sites in 24 of them. In a preliminary study of aged mouse fibroblasts, partial reprogramming was associated with reduced reference departure, predominantly through systematic change. In these cells, mutual information about the youthful methylation pattern decreased with age and showed an estimated partial recovery following reprogramming. This framework provides a quantitative basis for investigating which epigenetic changes contribute to aging and how they are reversed.",
    "source": "biorxiv"
   },
   {
-   "uid": "biorxiv:10.64898/2026.12.23.776411",
-   "title": "Systematic collateral repression challenges gene-level interpretation of CRISPRi screens",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776411v1",
+   "uid": "biorxiv:10.64898/2026.12.25.776749",
+   "title": "No consistent signature of selection at the ivermectin target GluCl in malaria vectors across sub-Saharan Africa",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776749v1",
    "authors": [
-    "Schoeber, M. A.",
-    "Villanueva, A.",
-    "Anagho-Mattanovich, M.",
-    "Thatikonda, V.",
-    "Leippe, P.",
-    "Rendeiro, A. F.",
-    "Superti-Furga, G."
+    "Hamid-Adiamoh, M.",
+    "Sadio, A.",
+    "Asiimwe, E.",
+    "Kobylinski, K. C.",
+    "Jobe, F. S.",
+    "Hamid-Adiamoh, A.",
+    "DAlessandro, U.",
+    "Afrane, Y. A.",
+    "Amambua-Ngwa, A.",
+    "Ndiath, M."
    ],
-   "label": "bioRxiv doi:10.64898/2026.12.23.776411 v1",
+   "label": "bioRxiv doi:10.64898/2026.12.25.776749 v1",
    "primary_category": "genomics",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "CRISPR interference (CRISPRi) is widely used to assign biological functions to individual genes.",
+    "one_liner": "Background Ivermectin (IVM) is increasingly considered for malaria vector control.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "CRISPR interference (CRISPRi) is widely used to assign biological functions to individual genes. The reliability of such assignments depends on the transcriptional specificity of the perturbation. Across eight single-cell CRISPRi datasets from four publicly available studies, we show that dCas9-KRAB represses neighbours well beyond 1 kb. Collateral repression covaries with on-target knockdown. Across the eight datasets, mean neighbour repression relative to expression-matched distant genes ranged from 33% to 68% within 1 kb and from 6% to 12% at 10 to 20 kb. Repression remained detectable at 20 to 50 kb among protein-coding neighbours classified as independent in the pooled analysis of five cell lines. Nearly a quarter of library targets have another annotated gene within 1 kb of the guide, and such targets are called hits more often and yield more differentially expressed genes, overlapping those of the neighbour's own perturbation. We provide a framework that estimates collateral repression from distance and knockdown and flags the perturbations most exposed to it. Across 16 hit lists from eight datasets, a mean of 46.2% of entries per list met at least one criterion for potential confounding by a neighbouring gene, warranting closer scrutiny of gene-level attribution without establishing misattribution. Our findings reveal a systematic discrepancy between the precision of genomic targeting and the specificity of transcriptional repression, with implications for the design and interpretation of CRISPRi screens and the training of predictive models of cellular responses.",
+   "abstract": "Background Ivermectin (IVM) is increasingly considered for malaria vector control. However, prolonged use for neglected tropical disease (NTD) programmes could potentially select for genetic changes in its primary molecular target, the glutamate-gated chloride (GluCl) ion channel. Methods We analysed GluCl sequence data from 23,265 Anopheles gambiae s.s., An. coluzzii, An. arabiensis and An. funestus sampled across seventeen countries with contrasting histories of IVM deployment in NTD programmes. Mosquito populations were classified as IVM-exposed, within-country control or between-country control. Genetic variation and signatures of selection at the GluCl locus were characterised using population genetic approaches. Results GluCl exhibited low nucleotide diversity (mean {pi} = 0.002-0.003, mean {theta}W = 0.008-0.013) and consistently negative Tajima's D values (-1.72 to -2.20) across species. Haplotype diversity was high (mean Hd = 0.986-0.999) and dominated by singleton haplotypes (67-80%). Population structure was driven primarily by species and geography rather than IVM exposure history, and genetic differentiation increased with geographic distance. Twenty-five non-synonymous variants occurred at frequencies [&ge;] 5%, with none exceeding 16%. Copy number variation was rare, all occurring in control rather than IVM-exposed populations. Overall, we found no evidence of a selective sweep or widespread target-site adaptation at the GluCl locus. Conclusions These findings indicate that GluCl remains highly conserved across malaria vectors in sub-Saharan Africa, with no evidence of a selective sweep despite extensive IVM human mass drug administration use. Our study provides an important baseline for monitoring the emergence of IVM resistance in malaria endemic regions to sustain its inclusion into malaria vector control.",
    "source": "biorxiv"
   },
   {

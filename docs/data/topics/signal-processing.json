@@ -3,52 +3,55 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.46004",
-   "title": "Jamming Prediction-Aided MAP Detection for Anti-Jamming OFDM Systems",
-   "url": "https://arxiv.org/abs/2612.46004",
+   "uid": "arxiv:2612.47588",
+   "title": "Large Multimodal Model-Empowered Low-Altitude UAV Communications: Architecture, Enabling Technologies, Applications, and Challenges",
+   "url": "https://arxiv.org/abs/2612.47588",
    "authors": [
-    "Jaewon Yun",
-    "Jaehong Jo",
-    "Yujin Kang",
-    "Yo-Seb Jeon"
+    "Jiayang Wan",
+    "Yafei Wang",
+    "Zheng Lin",
+    "Wenjin Wang",
+    "Shi Jin",
+    "Tony Q. S. Quek",
+    "Bjorn Ottersten"
    ],
-   "label": "arXiv:2612.46004v1",
+   "label": "arXiv:2612.47588v1",
    "primary_category": "eess.SP",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "This letter presents a jamming prediction-aided maximum a posteriori (MAP) detection framework for an anti-jamming OFDM system.",
+    "one_liner": "In sixth-generation (6G) networks, integrating foundation models (FMs) with wireless edge computing opens new avenues for distributed air-ground collaborative inference in low-altitude uncrewed aerial vehicle (UAV) communications.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "This letter presents a jamming prediction-aided maximum a posteriori (MAP) detection framework for an anti-jamming OFDM system. The proposed framework adopts a vision transformer to predict the jamming probabilities of the upcoming window from the past jamming position estimates of the baseline maximum likelihood detection (MLD). The predicted probabilities are then incorporated as prior information into the MAP detector, which combines them with the likelihood of the received signal to improve the jamming position estimation and, consequently, the data symbol recovery. To mitigate performance degradation caused by an erroneous prior, the framework also introduces a reliability gate that evaluates the prediction quality at each OFDM symbol and activates the MAP detection only when the prediction is deemed sufficiently reliable. Simulation results demonstrate that the framework outperforms the baseline MLD in terms of bit error rate under trained jamming patterns and remains robust to dynamic pattern changes.",
+   "abstract": "In sixth-generation (6G) networks, integrating foundation models (FMs) with wireless edge computing opens new avenues for distributed air-ground collaborative inference in low-altitude uncrewed aerial vehicle (UAV) communications. However, few studies have systematically explored how to exploit multimodal observations from the fixed viewpoints of base stations (BSs) and the moving viewpoints of UAVs, independently or jointly, to support diverse communication tasks. To address this gap, we propose a unified large multimodal model (LMM)- empowered architecture for low-altitude UAV communications that supports BS-side sensing, UAV-side sensing, and joint airground sensing. The proposed architecture incorporates wireless propagation knowledge, scenario descriptions, and task requirements into task-specific prompts that guide the LMM in fusing environmental observations, UAV motion information, and wireless measurements to establish associations between multimodal observations and wireless propagation. We systematically examine five key enabling technologies for the practical deployment of the proposed architecture, focusing on the challenges they address, their implementation mechanisms, and their potential benefits. Building on this architecture, we develop tailored schemes for six representative communication tasks and illustrate how LMM predictions can benefit estimation, optimization, and decision-making in communication systems. We further conduct a simulation study on low-altitude channel estimation. Simulation results demonstrate that vision-aided LMM schemes outperform the considered baselines and that joint air-ground sensing further improves channel estimation accuracy over single-sided sensing. Finally, we discuss key challenges concerning consistency, reliability, generalizability, and deployment feasibility and outline future research directions.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.46200",
-   "title": "Preserving Clinical Features: A Critical Review of Biomedical Signal Denoising",
-   "url": "https://arxiv.org/abs/2612.46200",
+   "uid": "arxiv:2612.48425",
+   "title": "FRVSNet: An FMCW Radar-to-Vital-Signal Network for Non-Contact Monitoring of Cardiorespiratory Parameters",
+   "url": "https://arxiv.org/abs/2612.48425",
    "authors": [
-    "Khalid Ibrahim",
-    "Aysha Almeree",
-    "Abdalla Elganbihy",
-    "Mohammed Alkrunz",
-    "Rizwan Qureshi"
+    "Soumitra Kundu",
+    "Gargi Panda",
+    "Saumik Bhattacharya",
+    "Aurobinda Routray",
+    "Rajlakshmi Guha"
    ],
-   "label": "arXiv:2612.46200v1",
+   "label": "arXiv:2612.48425v1",
    "primary_category": "eess.SP",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Denoising is a routine preprocessing step for electrocardiogram (ECG) and electroencephalogram (EEG) signals, but higher SNR does not guarantee a diagnostic signal: diagnostic features and noise overlap in time and frequency, and denoising can distort ST segments, QRS morphology, and epileptiform sp…",
+    "one_liner": "Contactless estimation of heart rate (HR), breathing rate (BR), and their variabilities (HRV and BRV) using frequency-modulated continuous-wave (FMCW) radar offers potential for continuous and long-term physiological monitoring.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Denoising is a routine preprocessing step for electrocardiogram (ECG) and electroencephalogram (EEG) signals, but higher SNR does not guarantee a diagnostic signal: diagnostic features and noise overlap in time and frequency, and denoising can distort ST segments, QRS morphology, and epileptiform spikes. This critical review examines classical filtering, source separation, wavelet, deep learning, and hybrid denoising methods through their clinical consequences. We organize the evidence around eight trade-offs (T1-T8) and four clinical scenarios (S1-S4): ambulatory ECG, ICU EEG monitoring, sleep studies, and offline diagnostic analysis. A method is credited with feature preservation only where studies report feature-level evidence, and an evidence-graded decision matrix links methods to scenarios. No single method wins across scenarios. Hybrid wavelet-deep learning frameworks are the most actively explored direction, but their advantage has rarely been tested under matched conditions, and real-time deployment, standardized benchmarking, and task-level evaluation remain unresolved. We distill seven critical insights (I1-I7) and pose seven open research questions (D1-D7) to guide researchers, clinicians, and engineers working on biomedical signal processing and wearable monitoring.",
+   "abstract": "Contactless estimation of heart rate (HR), breathing rate (BR), and their variabilities (HRV and BRV) using frequency-modulated continuous-wave (FMCW) radar offers potential for continuous and long-term physiological monitoring. However, learning-based methods that rely on reference waveform regression may not adequately capture the distinct spectral and temporal characteristics of cardiac and respiratory activity, limiting their generalization across subjects. To address this, we analyze radar displacement, photoplethysmography (PPG), and respiration signals under resting and apnea conditions, and identify four observations. Based on these observations, we propose FRVSNet, a two-branch FMCW radar-to-vital-signal network based on one-dimensional U-Nets. Its cardiac branch (FRVS-C) combines contrastive power spectral density and heart-rate supervision with an adaptive differentiable band-pass filter that tracks the estimated heart-rate spectral ridge. Its respiratory branch (FRVS-R) integrates waveform and spectral supervision with apnea-aware cropping. We evaluate FRVSNet using leave-one-subject-out cross-validation on VitalSense and cross-dataset testing on RadVitals-10, a newly acquired dataset recorded using a different radar platform, without retraining or fine-tuning. FRVSNet achieves leading performance among the state-of-the-art methods.",
    "source": "arxiv"
   },
   {

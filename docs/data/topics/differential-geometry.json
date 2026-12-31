@@ -3,47 +3,46 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.46450",
-   "title": "Nonpositive curvature and hyperbolicity on compact K\\\"ahler manifolds",
-   "url": "https://arxiv.org/abs/2612.46450",
+   "uid": "arxiv:2612.49130",
+   "title": "Nilpotent Lie groups without an Einstein metric",
+   "url": "https://arxiv.org/abs/2612.49130",
    "authors": [
-    "Yuxin Dong",
-    "Weike Yu"
+    "Diego Conti"
    ],
-   "label": "arXiv:2612.46450v1",
+   "label": "arXiv:2612.49130v1",
    "primary_category": "math.DG",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Let $(M^n,\\omega)$ be a compact K\\\"ahler manifold of complex dimension $n$ with nonpositive sectional curvature.",
+    "one_liner": "On a nilpotent Lie group, the existence of a left-invariant pseudo-Riemannian Einstein metric with nonzero scalar curvature implies that every derivation has trace zero.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Let $(M^n,\\omega)$ be a compact K\\\"ahler manifold of complex dimension $n$ with nonpositive sectional curvature. We prove that if $M$ is of general type, then $\\omega$ can be smoothly deformed within its K\\\"ahler class to metrics of strictly negative holomorphic sectional curvature. We also construct a Hermitian metric conformal to $\\omega$ with strictly negative Chern holomorphic sectional curvature. As a consequence, $M$ is Kobayashi hyperbolic. Furthermore, we show that $M$ is Kobayashi hyperbolic if and only if it is of general type.",
+   "abstract": "On a nilpotent Lie group, the existence of a left-invariant pseudo-Riemannian Einstein metric with nonzero scalar curvature implies that every derivation has trace zero. We show that the converse does not hold: in every dimension $\\geq 8$, we construct a characteristically nilpotent Lie algebra that does not admit Einstein metrics with nonzero scalar curvature of any signature.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.46783",
-   "title": "Width comparison under circle collapse and the fourth width of Berger spheres",
-   "url": "https://arxiv.org/abs/2612.46783",
+   "uid": "arxiv:2612.47274",
+   "title": "Genus two embedded minimal surfaces in $\\mathbb{S}^3$ with bidihedral symmetry",
+   "url": "https://arxiv.org/abs/2612.47274",
    "authors": [
-    "M\\'arcio Batista",
-    "Anderson Lima"
+    "Jos\\'e M. Espinar",
+    "Joaqu\\'in P\\'erez"
    ],
-   "label": "arXiv:2612.46783v1",
+   "label": "arXiv:2612.47274v1",
    "primary_category": "math.DG",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Let a principal circle bundle over a closed connected Riemannian surface carry a connection metric with fiber length $L$.",
+    "one_liner": "The isometry group of the Lawson minimal surface $\\xi_{2,1}\\subset\\mathbb{S}^3$ of genus two is isomorphic to $S_3\\times D_4$, where $S_3$ is the symmetric group on three elements and $D_4$ is the dihedral group of order $8$.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Let a principal circle bundle over a closed connected Riemannian surface carry a connection metric with fiber length $L$. For each fixed $p$, we show that the $p$-width of the total space, divided by $L$, converges to the $p$-width of the base as $L$ tends to zero, with the base metric and the connection fixed. The lower bound follows from fiberwise averaging of sets of finite perimeter and uniform interpolation preserving the double cover of the parameter space. For the Berger sphere $S^3_\\tau$, with Hopf fibers of length $2\\pi\\tau$, the fourth width is strictly smaller than $4\\pi^2\\tau$ at every positive $\\tau$, although the ratio tends to one as the Hopf fibers collapse. We also compute the first four widths in the range $1/\\sqrt{3}\\leq\\tau\\leq 1$.",
+   "abstract": "The isometry group of the Lawson minimal surface $\\xi_{2,1}\\subset\\mathbb{S}^3$ of genus two is isomorphic to $S_3\\times D_4$, where $S_3$ is the symmetric group on three elements and $D_4$ is the dihedral group of order $8$. It contains the bidihedral group $D_{4h}=\\mathbb{Z}_2\\times D_4$ as a subgroup of index $3$. We prove that, up to ambient isometry, $\\xi_{2,1}$ is the unique closed embedded minimal surface of genus two in $\\mathbb{S}^3$ invariant under this action of $D_{4h}$. In genus two, our symmetry group has smaller order than those in the characterizations by Kapouleas--Wiygul and Kusner--L\\\"u--Wang, and our proof is of a different nature. Under $D_{4h}$-symmetry alone, one cannot a priori decompose the surface into geodesic quadrilaterals with prescribed vertices and thus appeal to uniqueness for a fixed Plateau contour. All we know initially is that a fundamental piece is bounded by three geodesics of reflective symmetry and one great circle arc. Doubling its conjugate by a suitable reflection of $\\mathbb{S}^3$ yields a disk bounded by a right-angled geodesic pentagon. These pentagons form a genuinely two-parameter family $\\mathcal{P}_{l,\\omega}$. We solve the Plateau problem for every $\\mathcal{P}_{l,\\omega}$ and show that the conjugate of the solution $\\Sigma_{l,\\omega}$ is the doubled fundamental piece of an embedded minimal surface of genus two if and only if two period conditions hold. The first, $L(l,\\omega)=\\pi/2$, defines an analytic arc in parameter space. The second is $\\Theta=0$, where $\\Theta$ is a signed angle defined along this arc. We prove that $\\Theta$ has positive derivative at each of its zeros. Hence the zero provided by the Lawson surface is unique.",
    "source": "arxiv"
   },
   {

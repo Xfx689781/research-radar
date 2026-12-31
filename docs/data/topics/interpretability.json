@@ -3,6 +3,55 @@
  "updated": "2026-12-31",
  "papers": [
   {
+   "uid": "arxiv:2612.48861",
+   "title": "Information-based feature unlearning: A quantum-inspired perspective on trustworthy AI",
+   "url": "https://arxiv.org/abs/2612.48861",
+   "authors": [
+    "Maximilian R. Scharf",
+    "Marco Trenti",
+    "Timo Felser"
+   ],
+   "label": "arXiv:2612.48861v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Machine learning systems increasingly influence high-impact decisions where accuracy alone is insufficient.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Machine learning systems increasingly influence high-impact decisions where accuracy alone is insufficient. To be trustworthy, AI requires transparency, bias control, and auditable evidence about learned decision mechanisms. We introduce Tensor Networks (TNs) as an information-based approach to explainable AI that provides model-intrinsic access to feature relevance and learned correlations, complementing conventional post-hoc explanation methods. Building on previous TN applications to feature analysis, model reduction, and robustness, we develop a framework for feature unlearning and removal. Using credit scoring as a representative high-risk application under the EU AI-Act, we study whether information associated with sensitive attributes and their proxies can be identified in the trained model and selectively suppressed while preserving task-relevant predictive information. This positions explainability not merely as retrospective justification, but as a mechanism for controlling learned information and generating technical evidence for fairness assessment, human oversight, and model governance.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.48746",
+   "title": "CoTs as Probabilistic Programs: A Programmatic View of Thinking Step-by-Step in Language Models",
+   "url": "https://arxiv.org/abs/2612.48746",
+   "authors": [
+    "Kyle Richardson",
+    "Yu Feng",
+    "Poorva Garg",
+    "Junyan Cheng",
+    "Guy Van den Broeck",
+    "Dan Roth"
+   ],
+   "label": "arXiv:2612.48746v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Chain-of-thought (CoT) prompting has fundamentally changed how language models are used, evaluated, and developed.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Chain-of-thought (CoT) prompting has fundamentally changed how language models are used, evaluated, and developed. CoT now touches many areas of contemporary research beyond prompting, from advanced test-time inference and model tuning to interpretability, yet much of this work treats CoT traces in task-specific ways, without a shared formal account of what they are or how they compose and support inference. We argue that probabilistic programs -- ordinary programs extended with stochastic choices and probabilistic conditioning -- provide a natural framework for modeling CoT reasoning. To demonstrate this, we derive Copper, a small discrete probabilistic programming language for CoT in which reasoning steps are stochastic choices, branches encode dependencies, trace likelihoods score executions, and answers are return values. Even with a minimal reachability-based semantics, Copper enables a first-principles analysis of trace likelihood, exposing why likelihood alone can be a misleading model of reasoning. Motivated by this limitation, we add differentiable operators for composing scores and feedback over CoT traces. The resulting framework links several uses of CoT -- scoring, evidence aggregation, feedback propagation, model tuning, and step-level sensitivity analysis -- within a single probabilistic program. Through case studies, we show how this approach yields novel test-time inference strategies and new analysis techniques, offering a promising direction for programming-language-based approaches to language-model reasoning.",
+   "source": "arxiv"
+  },
+  {
    "uid": "arxiv:2612.47083",
    "title": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
    "url": "https://arxiv.org/abs/2612.47083",

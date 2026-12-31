@@ -3,50 +3,47 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.46751",
-   "title": "Supersingular hyperelliptic curves of genus 4: A construction via generalized Howe curves in every odd characteristic",
-   "url": "https://arxiv.org/abs/2612.46751",
+   "uid": "arxiv:2612.49086",
+   "title": "An elliptic curve over $\\mathbb{C}(t)$ of Mordell-Weil rank 76",
+   "url": "https://arxiv.org/abs/2612.49086",
    "authors": [
-    "Shushi Harashita",
-    "Momonari Kudo",
-    "Tomoki Moriya"
+    "Kyu-Hwan Lee",
+    "Yilong Zhang"
    ],
-   "label": "arXiv:2612.46751v1",
+   "label": "arXiv:2612.49086v1",
    "primary_category": "math.AG",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Supersingular elliptic curves and supersingular curves of genus $2$ exist in every positive characteristic.",
+    "one_liner": "We construct a monic polynomial $f\\in \\mathbb Z[t]$ of degree 216 such that the Mordell-Weil group of the elliptic curve $y^2=x^3+f(t)$ over $\\mathbb C(t)$ has rank 76.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Supersingular elliptic curves and supersingular curves of genus $2$ exist in every positive characteristic. In every odd characteristic, both hyperelliptic and nonhyperelliptic supersingular curves of genus $3$ are known to exist, as are nonhyperelliptic supersingular curves of genus $4$. We prove that for every odd prime $p$ there exists a supersingular hyperelliptic curve of genus $4$ over $\\overline{\\mathbb F}_p$ whose automorphism group contains a dihedral group of order $8$. The curves we construct are generalized Howe curves with two isomorphic supersingular quotients of genus $2$.",
+   "abstract": "We construct a monic polynomial $f\\in \\mathbb Z[t]$ of degree 216 such that the Mordell-Weil group of the elliptic curve $y^2=x^3+f(t)$ over $\\mathbb C(t)$ has rank 76. The largest previously known Mordell-Weil rank of an elliptic curve over $\\mathbb C(t)$ was 68, attained by the curve $y^2=x^3+t^{360}+1$ that Shioda constructed in 1992.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.46270",
-   "title": "Covering Radii and Deep Holes of Elliptic Curve Codes",
-   "url": "https://arxiv.org/abs/2612.46270",
+   "uid": "arxiv:2612.48779",
+   "title": "On a problem related to Terai's conjecture",
+   "url": "https://arxiv.org/abs/2612.48779",
    "authors": [
-    "Xuefei Wu",
-    "Weijun Fang",
-    "Qi Liu",
-    "Haiyan Zhou"
+    "Azizul Hoque",
+    "Jyotishman Kalita"
    ],
-   "label": "arXiv:2612.46270v1",
-   "primary_category": "cs.IT",
+   "label": "arXiv:2612.48779v1",
+   "primary_category": "math.NT",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Let $E$ be an elliptic curve over $\\mathbb{F}_q$ with $N$ rational points, and let $C=C_L(D,G)$ be the elliptic curve code associated with an evaluation set $D\\subsetneq E(\\mathbb{F}_q)$ of size $n$ and an $\\mathbb{F}_q$-rational divisor $G$ of degree $k$ disjoint from $D$, where $0<k<n$.",
+    "one_liner": "Along the lines of Terai's conjecture [Proc.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Let $E$ be an elliptic curve over $\\mathbb{F}_q$ with $N$ rational points, and let $C=C_L(D,G)$ be the elliptic curve code associated with an evaluation set $D\\subsetneq E(\\mathbb{F}_q)$ of size $n$ and an $\\mathbb{F}_q$-rational divisor $G$ of degree $k$ disjoint from $D$, where $0<k<n$. It is known that the covering radius $\\rho(C)$ is either $n-k-1$ or $n-k$. When $\\rho(C)=n-k-1$, each point $Q\\in E(\\mathbb{F}_q)\\setminus D$ yields a family $\\mathcal{S}_Q=C_L(D,G+(Q))\\setminus C$ of deep holes. In this paper, we prove that $\\rho(C)=n-k-1$ over every finite field whenever $n\\ge q+3$ and $2\\le k\\le n-3$. For $3\\le k\\le n-4$, we also prove this equality at full length $n=N-1$ when $q\\ge 1500$, and for $n\\ge 7q/8$ when $q\\ge 14000$. Furthermore, fix $0<\\varepsilon\\le 1/2$ and $c>2/\\ln((1+\\sqrt{5})/2)$. For $q$ sufficiently large in terms of $\\varepsilon$ and $c$, if $n\\ge(\\frac{1}{2}+\\varepsilon)q$ and $\\lceil c\\ln q\\rceil\\le k\\le n-11$, then $\\rho(C)=n-k-1$ and these families exhaust all deep holes of $C$. In particular, we prove the classification predicted by Zhang and Wan in this dimension range for full-length one-point codes over sufficiently large finite fields of arbitrary characteristic.",
+   "abstract": "Along the lines of Terai's conjecture [Proc. Japan Acad. Ser. A, Math. Sci. {\\bf 70} (1994), 22--26], we study the problem of determining the positive integer solutions of the purely exponential Diophantine equation $a^x+b^y=c^z$ for fixed relatively prime positive integers $a, b$ and $c$ satisfying $\\min\\{a, b,c\\}>1$ and $a+b=c^2$. Indeed, we prove that $( x, y,z) = (1, 1, 2)$ is the only positive integer solution of purely exponential Diophantine equation $(n^2 - 3n + 1)^x+n^y=(n -1)^z$ for any positive integer $n\\geq 4$.",
    "source": "arxiv"
   },
   {

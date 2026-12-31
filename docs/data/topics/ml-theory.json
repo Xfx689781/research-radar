@@ -3,50 +3,47 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.45490",
-   "title": "Learning Coordinate Systems in Finite-Field Neural Networks: Sample Complexity, Representation and Arithmetic Limitations",
-   "url": "https://arxiv.org/abs/2612.45490",
+   "uid": "arxiv:2612.47897",
+   "title": "Universal law of double descent from a single eigenvalue",
+   "url": "https://arxiv.org/abs/2612.47897",
    "authors": [
-    "Athanasios Angelakis"
+    "Gilhan Kim"
    ],
-   "label": "arXiv:2612.45490v1",
-   "primary_category": "cs.LG",
+   "label": "arXiv:2612.47897v1",
+   "primary_category": "cond-mat.dis-nn",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "A classifier can recover the right projections and still misclassify inputs.",
+    "one_liner": "As a machine-learning model grows, its error on new data can decrease, rise to a peak where the model just fits its training data, and decrease again.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "A classifier can recover the right projections and still misclassify inputs. We isolate the effects of projection choice, threshold fitting and modular aggregation on six synthetic tasks over prime fields. Our procedure ranks projection magnitudes by absolute correlation with the labels, fits a threshold on the same examples and embeds the classifier in a network with hidden widths $(5,5,3)$. For modular XOR and a magnitude comparison, we require the procedure to recover both directions up to sign and order and to classify every input correctly. Under uniform sampling without replacement and noiseless labels, we prove matching bounds for this procedure with its specified tie rule. The worst-case label budget at confidence $1-\\delta$ is of order $\\min\\{q^d,d\\log q+q\\log(1/\\delta)\\}$ for primes $q\\ge5$, $d\\ge2$ and $0<\\delta\\le1/2$. For $d=2$ and $q\\in\\{127,251,257,509\\}$, the certified lower bound on joint success at 1,024 labels exceeds 97.1% for each fixed invertible map and task. At 128 labels, mean XOR test accuracy was 99.41%, yet only 79 of 128 classifiers were exact on the full domain. At 1,024 labels, all 128 were exact. In separate XOR experiments with a common random dense update basis, aligning the initial weights improved mean full-domain accuracy under local search by 20.71 percentage points. At $q=5,d=8$, a wider classifier recovered all axes on 16 maps per task with 2,000 labels and attained the full-domain limits of its modular readout, 77.07% for the $\\ell_1$ ball and 72.66% for the $\\ell_2$ ball. Exhaustive screening examines $(q^d-1)/2$ candidates, so its cost grows exponentially with $d$ at fixed $q$.",
+   "abstract": "As a machine-learning model grows, its error on new data can decrease, rise to a peak where the model just fits its training data, and decrease again. Explanations of this double descent differ between models. Here we show that in convex learning it follows from a single eigenvalue, the replicon, which measures the stability of replica symmetry in spin-glass theory. Its inverse amplifies a model's error and its response to replaced data. For vanishing regularization and independent features of equal variance the replicon equals the relative difference between the numbers of parameters and active constraints. It vanishes where they coincide, producing the peak, and grows again, producing the second descent. The peak is a jamming transition, where the model touches the boundary of replica symmetry breaking. The law holds for supervised learning, with training samples as constraints, and maximum-likelihood learning, with the system's states. It extends beyond convexity to wide fully connected networks trained with small steps. It specifies when the second descent is absent and predicts further peaks for correlated features, where the model again approaches this boundary. From one trained model it predicts the stability of classifiers that read language models and their error at other sample sizes.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.46144",
-   "title": "One-Step Latent-free EEG Generation with Mean-Field Flow",
-   "url": "https://arxiv.org/abs/2612.46144",
+   "uid": "arxiv:2612.47820",
+   "title": "DecoDLM: Decoupled Representations and Minimax Scheduling for Continuous Diffusion Language Models",
+   "url": "https://arxiv.org/abs/2612.47820",
    "authors": [
-    "Yifan Wang",
-    "Yijia Ma",
-    "Yiwei Xu",
-    "Zhice Tang",
-    "Wen Li",
-    "Chenyu You"
+    "Jiawei Jiang",
+    "Zhaoxiang Zang",
+    "Zhengtao Yu"
    ],
-   "label": "arXiv:2612.46144v1",
-   "primary_category": "cs.LG",
+   "label": "arXiv:2612.47820v1",
+   "primary_category": "cs.CL",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "EEG datasets remain limited in size and diversity, leaving substantial waveform variation across subjects, sessions, and recording conditions underrepresented in training.",
+    "one_liner": "Continuous diffusion language models must simultaneously evolve a continuous latent state and predict discrete tokens from bidirectional context.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "EEG datasets remain limited in size and diversity, leaving substantial waveform variation across subjects, sessions, and recording conditions underrepresented in training. Generative modeling offers a way to address this limitation, but the standard approaches for image or language generation may not transfer directly to EEG. Latent compression may discard amplitude structure, phase relationships, and transient events. Standard self-attention provides no explicit prior for shared cortical sources underlying cross-electrode correlations. Multi-step samplers require repeated inference, increasing the generation cost. In this work, we propose Mean-Field Flow (MFF), a one-step, latent-free method for raw EEG generation. MFF operates directly on raw EEG and uses mean-field token coupling to model channel and temporal interactions through separate shared low-dimensional fields. We train MFF with an average-velocity objective via $\\ell_1$ regression, reducing sampling to a single forward pass. Across 14 public EEG benchmark datasets, MFF achieves the lowest average TS-FID, reducing it by 27.8% relative to the strongest baseline. It also improves downstream brain-computer interface (BCI) classification accuracy by 2.80 percentage points on average, and its generated samples more closely match real EEG in Hjorth parameters, skewness, and scalp topographies. We hope that this study will motivate broader exploration of generative modeling for electrophysiological signals. Code is available at https://github.com/Y-Research-SBU/Mean-Field-Flow .",
+   "abstract": "Continuous diffusion language models must simultaneously evolve a continuous latent state and predict discrete tokens from bidirectional context. We introduce DecoDLM, a continuous diffusion language model that decouples the representations for these two roles and coordinates joint supervision across noise levels. DecoDLM maintains a low-dimensional channel embedding table defining the Gaussian diffusion space and a high-dimensional output embedding table parameterizing the contextual token classifier. Under the same predicted token distribution, DecoDLM computes the expected channel and output embeddings and concatenates them as a dual-table self-conditioning input. A variational objective trains both the channel table and the predictor, whereas auxiliary cross-entropy updates only the predictor, preserving channel geometry while enriching output embeddings. Because both objectives share noisy observations, DecoDLM learns the noise endpoints via the variational bound and adapts the interior sampling density via a minimax objective that minimizes the larger of the relative second moments of the diffusion loss and the joint token-classifier gradient, using uniform time quantiles of this learned density to form the generation grid. On LM1B under the aligned LangFlow protocol, our 113.3M-parameter DecoDLM achieves a continuous-time variational perplexity bound of 37.34 compared with 44.2 for LangFlow, and lowers GPT-2 Large generative perplexity to 78.26 with deterministic ODE sampling and 55.28 with DDPM ancestral sampling, compared with 92.3 and 59.4 for LangFlow. Diagnostic analyses further indicate that the learned schedule simultaneously lowers and balances both relative second moments relative to uniform sampling, and that the output table acquires markedly stronger lexical structure than the channel table.",
    "source": "arxiv"
   },
   {

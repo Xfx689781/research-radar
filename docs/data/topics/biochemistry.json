@@ -31,35 +31,28 @@
    "source": "biorxiv"
   },
   {
-   "uid": "biorxiv:10.64898/2026.12.23.776443",
-   "title": "Cryo-EM structures of spider and insect vitellogenins repurposed for green camouflage",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776443v1",
+   "uid": "biorxiv:10.64898/2026.12.30.776806",
+   "title": "Cryo-EM Reveals Assembly of Human OAS2 into S-Patterned Oligomers",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.776806v1",
    "authors": [
-    "Egorkin, N. A.",
-    "Burtseva, A. D.",
-    "Latypova, A. A.",
-    "Aleksin, A. M.",
-    "Botsmanov, E. I.",
-    "Mingalev, G. A.",
-    "Klimuk, E. I.",
-    "Zhang, H.",
-    "Popov, V. O.",
-    "Boyko, K. M.",
-    "Severinov, K. V.",
-    "Sluchanko, N. N."
+    "Koul, A.",
+    "Golovenko, D.",
+    "Loveland, A. B.",
+    "Korostelev, A. A.",
+    "Korennykh, A. V."
    ],
-   "label": "bioRxiv doi:10.64898/2026.12.23.776443 v1",
+   "label": "bioRxiv doi:10.64898/2026.12.30.776806 v1",
    "primary_category": "biochemistry",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Vitellogenins are essential yet structurally underexplored yolk precursors with diverse functions, including a recently emerged link to green animal coloration.",
+    "one_liner": "Three related oligoadenylate synthetases OAS1, OAS2 and OAS3 (OASs) recognize harmful double-stranded RNA (dsRNA) inside human cells.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Vitellogenins are essential yet structurally underexplored yolk precursors with diverse functions, including a recently emerged link to green animal coloration. Here, we isolated ~360 kilodalton pigmenting vitellogenins from two distantly related arthropods, the green spider Micrommata virescens and the Melanchra persicariae caterpillar, and determined their cryoelectron microscopy structures at 2.2 and 2.8 [A] resolution, respectively. Despite only 16% sequence identity, both are homodimeric, gauntlet-shaped lipo-glyco-metallo-proteins, structurally divergent from the recently reported vitellogenin-like ~80 kilodalton pigment of the bush-cricket Tettigonia cantans. All three proteins are dibilinoxanthinins simultaneously binding bilin and xanthophyll with the hallmark dichromophoric absorption sufficient for seamless foliage mimicry, however their chromophore-anchoring sites are entirely different. These findings indicate that vitellogenin scaffolds likely underwent independent repurposing in the evolution of green camouflage across diverse arthropods.",
+   "abstract": "Three related oligoadenylate synthetases OAS1, OAS2 and OAS3 (OASs) recognize harmful double-stranded RNA (dsRNA) inside human cells. The binding of dsRNA alters the conformation of the OASs and initiates synthesis of signaling 2'-5'-linked oligoadenylates (2-5A) that activate the downstream 2-5A receptor RNase L and switch the cells from homeostasis to antiviral and antiproliferative states. OAS1 and OAS3 are monomeric cytosolic receptors. In contrast, OAS2 forms a stable homodimer and is obligatorily associated with the Golgi membrane via myristoylated N-termini. To understand the mechanism and the function of OAS2, we determined cryo-EM structures and investigated the enzymatic cooperativity of its main isoform, p69. We report that OAS2 p69 forms homodimers, which further assemble via the membrane-interacting N-terminal domains into a flat, S-patterned oligomer. The assembly of OAS2 arranges the membrane-interacting N-termini into pairs that alternate along the oligomer axis between two different oligomeric faces. This architecture renders OAS2 structurally compatible with binding to either one or two membranes, such as two proximal Golgi membranes or Golgi-ER contact sites, which are often hijacked by viruses. Thus, oligomerization organizes the N-termini that are critically important for Golgi interactions of OAS2 and for dsRNA sensing by this receptor. We propose that the S-patterned oligomers of OAS2 represent the physiological inactive state, which executes the first step of dsRNA recognition.",
    "source": "biorxiv"
   },
   {

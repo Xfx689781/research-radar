@@ -3,6 +3,66 @@
  "updated": "2026-12-31",
  "papers": [
   {
+   "uid": "biorxiv:10.64898/2026.12.30.777496",
+   "title": "Reactive aldehyde detoxification enables efficient colonization of the lung and liver by melanoma cells",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777496v1",
+   "authors": [
+    "Balsa Martinez, E.",
+    "Roca-Portoles, A.",
+    "Cruz-Vilchez, V. M.",
+    "del Pozo, N.",
+    "Herranz, G.",
+    "Laine-Menendez, S.",
+    "Michelle Legrave, N.",
+    "Oudin, A.",
+    "Meiser, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.30.777496 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Metastasis is the leading cause of cancer-related mortality, and in melanoma it is the primary determinant of patient outcome.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Metastasis is the leading cause of cancer-related mortality, and in melanoma it is the primary determinant of patient outcome. Successful metastatic outgrowth is constrained by the ability of disseminated cancer cells to withstand the metabolic stresses of target tissues. Defining the metabolic programs that enable cells to overcome these barriers could uncover promising therapeutic opportunities. Here, we employed an in vivo proteomic strategy to monitor mitochondrial remodeling during melanoma metastasis, revealing metabolic drivers of colonization. We identified ALDH2 as a mitochondrial enzyme adaptively upregulated in metastasizing melanoma cells, with alterations in mitochondrial ALDH family genes associated with poorer progression-free survival in melanoma patients. ALDH2 is dynamically induced by niche-specific cues in the lung and liver, and its genetic ablation selectively impairs metastasis to these organs without affecting primary tumor growth. In vivo isotope tracing revealed that ALDH2 metabolizes acetaldehyde, but not formaldehyde, during lung metastasis. By mitigating reactive aldehyde stress, we show that ALDH2-expressing cells survive early seeding and efficiently colonize distant organs such as the lung and liver, where aldehyde detoxification becomes an important metabolic requirement. These findings demonstrate reactive aldehyde detoxification represents a context-dependent metabolic adaptation that promotes compatibility between melanoma cells and target tissues, with acetaldehyde emerging as an important physiological contributor to this selective pressure.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.30.777446",
+   "title": "IL-7 contributes to osteolytic bone destruction in a syngeneic mouse model of squamous cell carcinoma",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777446v1",
+   "authors": [
+    "Yamashta, S.",
+    "Minohara, M.",
+    "Nishizawa, C.",
+    "Takahata, S.",
+    "Tanaka, A.",
+    "Tanaka, S.",
+    "Kogo, M.",
+    "Michigami, T.",
+    "Jimi, E.",
+    "Aikawa, T.",
+    "Miyagawa, K."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.30.777446 v1",
+   "primary_category": "cancer biology",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Gingival squamous cell carcinoma (GSCC) is associated with diverse patterns of osteolytic lesions in the maxilla and mandible.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Gingival squamous cell carcinoma (GSCC) is associated with diverse patterns of osteolytic lesions in the maxilla and mandible. We previously established mandibular and calvarial models of tumor-induced bone resorption using subclones of the murine squamous cell carcinoma cell line SCCVII with high or low bone-resorptive capacity (HBR and LBR, respectively). However, the molecular mechanisms underlying these distinct bone resorption patterns remain unclear. Interleukin-7 (IL-7) has been implicated in bone resorption associated with carcinoma metastasis to bone. Here, we investigated whether tumor-derived IL-7 contributes to bone resorption. SCCVII cell populations were implanted beneath the calvarial periosteum of C3H mice. IL-7 gene expression was significantly higher in HBR-derived tumors and HBR cells than in their respective LBR counterparts, and HBR cells secreted more IL-7 into culture supernatants. Immunohistochemical analysis showed greater accumulation of CD3-positive T cells at the tumor-bone interface in HBR-derived tumors. In mice bearing HBR-derived tumors, the ratio of calvarial perforated area to tumor; bone contact area was approximately 80% lower in T-cell-deficient nude mice than in C3H mice. Systemic administration of an IL-7-neutralizing antibody significantly reduced this ratio by approximately 60% relative to control antibody treatment and decreased expression of the osteoclast-related genes Acp5 and Ctsk. These findings suggest that differences in tumor-cell IL-7 production may contribute to the phenotypic diversity of GSCC-associated bone resorption, potentially through immune cell-associated mechanisms.",
+   "source": "biorxiv"
+  },
+  {
    "uid": "biorxiv:10.64898/2026.12.23.776425",
    "title": "Coexisting genomic phenotypes resolve divergent cancer treatment outcomes",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776425v1",

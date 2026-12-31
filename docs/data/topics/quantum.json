@@ -3,49 +3,50 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.45798",
-   "title": "Irreversible Entanglement Loss from Bell Twirling in Bosonic Channels",
-   "url": "https://arxiv.org/abs/2612.45798",
+   "uid": "arxiv:2612.48678",
+   "title": "Trading magic for measurements in quantum error correction",
+   "url": "https://arxiv.org/abs/2612.48678",
    "authors": [
-    "Tingyong Zhao",
-    "Tao Wang",
-    "Yankai Xu",
-    "Yanyan Zeng",
-    "Peng Huang"
+    "Zhenhuan Liu",
+    "Boren Gu",
+    "Zi-Wen Liu"
    ],
-   "label": "arXiv:2612.45798v1",
+   "label": "arXiv:2612.48678v1",
    "primary_category": "quant-ph",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Bell diagonalization preserves all four Bell probabilities, yet it can cause irreversible entanglement loss.",
+    "one_liner": "Quantum error correction relies on measurements to extract error syndromes, yet they can incur substantial noise and latency on realistic physical platforms.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Bell diagonalization preserves all four Bell probabilities, yet it can cause irreversible entanglement loss. We construct one fixed coherent four-level Fock device for which immediate twirling strictly reduces distillable entanglement on every thermal-loss, thermal-amplifier, and additive Gaussian channel that is not entanglement breaking. We bound this loss directly by a Bell coherence. A separate shared probe establishes a fivefold finite-blocklength separation, and a peak photon cutoff strictly lowers two-way capacity near the quantum limit at fixed mean energy.",
+   "abstract": "Quantum error correction relies on measurements to extract error syndromes, yet they can incur substantial noise and latency on realistic physical platforms. We show that magic gates can reduce the number of measurements by enabling coherent evaluation of nonlinear correction rules, but a fundamental tradeoff limits how many measurements a given amount of magic can replace. For any $[\\![n,k,d]\\!]$ stabilizer code, exact recovery at the full correction radius requires $M+T=\\Omega(d)$, where $M$ and $T$ denote the worst-case counts of binary Pauli measurements and elementary magic gates, respectively. This bound holds even when the two types of operations are interleaved adaptively. A stronger $\\Omega(d+k)$ lower bound applies to $T$ alone when few measurements are used and to $M+T$ at any measurement budget when both resources have constant effective weight. Motivated by this tradeoff, we define the recovery complexity of a stabilizer code as the minimum of $M+T$ over all exact decoders. For constant-rate codes with $d\\geq5$, the parameters $n$, $k$, and $d$ fully determine how the recovery complexity scales. At vanishing rate, however, we construct different families of codes sharing the parameters $[\\![d^2,1,d]\\!]$ in which varying the code structure alone yields every scaling from $\\Theta(d)$ to $\\Theta(d\\log d)$. These results connect the resource theory of magic to quantum error correction by quantifying the cost of replacing classical feedback with coherent control.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.46505",
-   "title": "No free lunch: what Willow's error-correction data teach about scaling",
-   "url": "https://arxiv.org/abs/2612.46505",
+   "uid": "arxiv:2612.49078",
+   "title": "Optimal quantum dissipative linear ordinary differential equation solver",
+   "url": "https://arxiv.org/abs/2612.49078",
    "authors": [
-    "Amit Hagar"
+    "Yohji Chin",
+    "Guo Naixu",
+    "Shiro Tamiya",
+    "Kaoru Mizuta"
    ],
-   "label": "arXiv:2612.46505v1",
+   "label": "arXiv:2612.49078v1",
    "primary_category": "quant-ph",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "I reanalyze three public records of error-correction runs on Google Quantum AI's Willow processors for guidance on how to build larger machines.",
+    "one_liner": "Simulating dissipative linear ordinary differential equations is an important application of quantum computing across classical and quantum dynamical systems.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "I reanalyze three public records of error-correction runs on Google Quantum AI's Willow processors for guidance on how to build larger machines. All three runs protect idle qubits with a stream of microwave pulses (dynamical decoupling). The records show two problems that to my knowledge are still absent from resource estimates for transmon-based active quantum error correction: first, decoupling draws cooling power, its heat alone limits one refrigerator to far fewer logical qubits than those estimated to be required by factoring; second, the same check (running the same circuit on the same qubits) fails more often if the code around it is larger. Google expects this rise in physical error rate to saturate, but the rise, which appears in all three records, survives calibration by reinforcement learning on one side of the chip and shows no saturation up to 97 qubits. If it continues, enlarging the code stops lowering the logical error within the code distances used by estimates for factoring. I propose a simple rule for that limit from two measured numbers. Both problems can be studied on present and near-future hardware, and the paper lists measurements that would locate their causes.",
+   "abstract": "Simulating dissipative linear ordinary differential equations is an important application of quantum computing across classical and quantum dynamical systems. Given block-encodings of a Hamiltonian and a factor of a positive-semidefinite dissipation operator, Hamiltonian evolution alone requires queries linear in time, while dissipation alone admits square-root-time fast-forwarding. A central question is whether a quantum algorithm can achieve both scalings together without assuming the Hamiltonian and the dissipation operator commute. We resolve this problem by constructing a transducer-based quantum algorithm that independently controls queries to the two block-encodings. Our algorithm uses a number of queries to each block-encoding that is optimal in evolution time and target precision, while completely decoupling the query count for each block-encoding. Furthermore, by combining our transducer-based algorithm with iterative amplitude amplification, we also achieve optimal query complexities for preparing the time-evolved state. These results accelerate quantum simulations of dissipative dynamics and offer a strategy for optimizing quantum algorithms across noncommuting inputs with distinct structures.",
    "source": "arxiv"
   },
   {

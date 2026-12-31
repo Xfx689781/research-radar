@@ -3,49 +3,45 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.46617",
-   "title": "Probing Finite-Temperature Hadron--Quark Phase Transitions with Kilohertz QPOs in Short Gamma-Ray Bursts",
-   "url": "https://arxiv.org/abs/2612.46617",
+   "uid": "arxiv:2612.47442",
+   "title": "The nearest black hole in interstellar gas of measured density",
+   "url": "https://arxiv.org/abs/2612.47442",
    "authors": [
-    "Yong-Jia Huang",
-    "Bo Gao",
-    "Shao-Peng Tang",
-    "Yi-Zhong Fan"
+    "Yu Wang"
    ],
-   "label": "arXiv:2612.46617v1",
+   "label": "arXiv:2612.47442v1",
    "primary_category": "astro-ph.HE",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "The nature of hot, dense nuclear matter remains an open question.",
+    "one_liner": "The Milky Way contains about a hundred million stellar-mass black holes, and most of them have no companion that feeds them.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "The nature of hot, dense nuclear matter remains an open question. Binary neutron star mergers directly access this regime, but their kilohertz post-merger gravitational waves lie beyond current detector sensitivity. Pairing dual kilohertz quasi-periodic oscillations (QPOs) in the short gamma-ray bursts GRB~910711 and GRB~931101B with 100 multi-messenger-calibrated numerical-relativity simulations yields a self-consistent hypermassive neutron star (HMNS) interpretation. Under this mode assignment, non-parametric equation-of-state posteriors and HMNS stability limits give cosmological redshifts ($z\\approx0.21,\\,0.32$) and isotropic gamma-ray energies ($E_{\\gamma,\\mathrm{iso}}\\sim4.9\\times10^{49}\\,\\mathrm{erg}$) characteristic of merger-driven short bursts. Joint two-QPO inference limits sustained upward shifts of the dominant post-merger frequency $f_2$ above the baseline to $\\Delta f_2\\le+283\\,\\mathrm{Hz}$ ($95\\%$ credibility), while the narrow observed $f_2$ widths (quality factors $Q_{\\log}\\ge20$) constrain continuous $f_2$ drift below $\\sim200\\,\\mathrm{Hz}$ and disfavor a prominent two-peak $f_2$ structure. Together, these bounds provide the first tentative observational constraint disfavoring strong finite-temperature first-order hadron--quark phase transitions.",
+   "abstract": "The Milky Way contains about a hundred million stellar-mass black holes, and most of them have no companion that feeds them. Such a black hole can emit light only by accreting interstellar gas, and this emission has never been detected. Predictions of its luminosity differ by many orders of magnitude, because neither the density of the gas around a black hole nor the fraction of it that reaches the horizon is known. At Gaia BH27, the nearest known black hole, the density can be measured. Three-dimensional dust maps give $n_{\\rm H}=0.13$~cm$^{-3}$ (95\\% range 0.03--0.23) at its distance of 129~pc. We follow this gas from the interstellar medium to the event horizon with magnetohydrodynamic simulations at the measured speed and magnetic field, continued in general relativity close to the black hole. The black hole captures a quarter of the Bondi--Hoyle--Lyttleton rate, but most of the captured gas flows out again, and only 0.6\\% (95\\% range 0.1--2.9\\%) of that rate reaches the horizon. The radio flux of the resulting hot accretion flow is about one order of magnitude below the limit that the next-generation Very Large Array (ngVLA) reaches in 100~h. Black holes that are nearer than Gaia BH27 or lie in denser gas are easier to detect. We estimate that the ngVLA can detect tens of them within 100~pc if their positions are known.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.46420",
-   "title": "Causal Onset of Kerr Black Hole Ringdown",
-   "url": "https://arxiv.org/abs/2612.46420",
+   "uid": "arxiv:2612.48426",
+   "title": "Accretion modified quenched superradiance of black holes",
+   "url": "https://arxiv.org/abs/2612.48426",
    "authors": [
-    "Jingxu Wu",
-    "Zhen Pan"
+    "Indra Kumar Banerjee"
    ],
-   "label": "arXiv:2612.46420v1",
+   "label": "arXiv:2612.48426v1",
    "primary_category": "gr-qc",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Black hole (BH) spectroscopy models gravitational-wave ringdown with constant-amplitude quasinormal modes (QNMs), yet a unified causal convergence criterion for Schwarzschild and Kerr BHs has been lacking.",
+    "one_liner": "We investigate the effects of accretion on quenched superradiance around rotating black holes, considering both scalar- and vector-mediated scenarios.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Black hole (BH) spectroscopy models gravitational-wave ringdown with constant-amplitude quasinormal modes (QNMs), yet a unified causal convergence criterion for Schwarzschild and Kerr BHs has been lacking. For a point particle plunging into a Kerr BH of mass $M$, we show that a dominant interior fold $u'(r_f)=0$ of the retarded time along the trajectory fixes a common onset $U_f=\\Real[u(r_f)]$. Provided the remaining prefactors are subexponential, the QNM series of every gravitational multipole converges absolutely for $u>U_f$ and diverges for $u<U_f$. As the BH spin $a\\to0^+$, the equatorial fold $r_f\\simeq(2M)^{1/3}a^{2/3}\\to0^+$ continuously recovers the Schwarzschild onset $U_f=u_S=v_S$ at singularity impact, where $u_S$ and $v_S$ are the retarded and advanced times at which the particle reach the singularity, respectively. For plunges from inner most stable circular orbits (ISCO), the fold crosses the Cauchy horizon at $a/M\\simeq0.8903$ and for $a/M > 0.9108$ the onset precedes the light-ring crossing. In the extremal spin limit $a\\to M^-$, the scaled onset $\\kappa_{\\rm H} U_f^{\\rm ISCO}\\to1.0657$, where $\\kappa_{\\rm H}$ is the surface gravity.",
+   "abstract": "We investigate the effects of accretion on quenched superradiance around rotating black holes, considering both scalar- and vector-mediated scenarios. In particular, we study the interplay between bosonic superradiance, fermion production and black-hole accretion. We find that, while accretion has little effect on the initial growth and balanced phases, it can significantly modify the subsequent depletion phase by reactivating superradiance. This can give rise to an additional quasi-steady phase, during which fermion production and the associated emission can be sustained over much longer timescales. We further develop a semi-analytical approach to extend the numerical evolution to astrophysical timescales and discuss the implications of our findings for probing interactions between ultra-light bosons and fermions around supermassive black holes.",
    "source": "arxiv"
   },
   {

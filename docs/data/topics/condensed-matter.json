@@ -3,52 +3,54 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.47106",
-   "title": "Optical control of surface Dirac states and bulk topology in Bi2Se3",
-   "url": "https://arxiv.org/abs/2612.47106",
+   "uid": "arxiv:2612.49061",
+   "title": "Stability from symmetry breaking in critical spin liquids",
+   "url": "https://arxiv.org/abs/2612.49061",
    "authors": [
-    "Victor Bernal",
-    "Oliver Lira",
-    "Camilo Granados",
-    "Michael Chini",
-    "Alexis Chac\\'on"
+    "Yunchao Zhang"
    ],
-   "label": "arXiv:2612.47106v1",
-   "primary_category": "cond-mat.mes-hall",
-   "date": "2026-12-31",
-   "summary": {
-    "one_liner": "Light-induced control of quantum materials provides a route to engineer electronic topology on ultrafast timescales.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Light-induced control of quantum materials provides a route to engineer electronic topology on ultrafast timescales. Here we show that a two-color field composed of counter-rotating circularly polarized components at frequencies omega and 2omega enables controlled manipulation of the topology of the prototypical three-dimensional topological insulator Bi2Se3, which the drive carries from its equilibrium Z2 phase into a spin-Weyl topological insulator (SWTI) and finally into a trivial insulator. Using a perturbative light-matter framework combined with effective bulk and surface Hamiltonians, we derive the field-induced renormalization of the electronic couplings and show that the driven surface states acquire a tunable mass gap accompanied by a half-quantized surface Hall conductivity, sigma_xy^surf. The magnitude and sign of this response are controlled by the orientation of the bichromatic waveform, i.e. the phase difference between the two colors, the driving frequency, and the field strength. In the bulk, that transition is driven by the simultaneous breaking of inversion (P) and time-reversal (T) symmetries. Spin-Chern-number calculations characterize the evolution of the insulating bulk topology, while band inversions signal the emergence of the trivial phase. Our results establish two-color driving as a route to control both surface Hall responses and bulk topological phase transitions in three-dimensional (3D) quantum materials. The construction is perturbative in the drive, with both colors below the bulk gap: at hbar omega = 0.14 eV the surface gap reaches 28 meV at 1.35 MV/cm and the bulk transition occurs at 1.45 MV/cm.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.46059",
-   "title": "Crystalline symmetry fractionalization",
-   "url": "https://arxiv.org/abs/2612.46059",
-   "authors": [
-    "Susmit Walve",
-    "Naren Manjunath",
-    "Avijit Maity",
-    "Vikram Tripathi"
-   ],
-   "label": "arXiv:2612.46059v1",
+   "label": "arXiv:2612.49061v1",
    "primary_category": "cond-mat.str-el",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We study the effect of gauging fractional quantum Hall (FQH) states enriched by crystalline symmetries.",
+    "one_liner": "We exhibit how breaking a microscopic lattice symmetry can stabilize a critical quantum spin liquid in the infrared.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "We study the effect of gauging fractional quantum Hall (FQH) states enriched by crystalline symmetries. We construct a continuum framework for gauging crystalline symmetries and show that such a procedure maps the original FQH phase to one with fracton topological order. We show that the restricted mobility of the excitations regulates the very feasibility of braiding processes. This has a very important consequence -- not all symmetry fluxes become deconfined excitations upon gauging. The reason behind this unexpected result becomes transparent when we examine the procedure of gauging crystalline symmetries on the lattice. We construct crystalline defects in this lattice gauge theory and show that they are indeed fractonic.",
+   "abstract": "We exhibit how breaking a microscopic lattice symmetry can stabilize a critical quantum spin liquid in the infrared. The mechanism arises because symmetry breaking can shift how the residual microscopic symmetries act on the infrared degrees of freedom. In a honeycomb lattice Dirac spin liquid, we demonstrate that breaking lattice rotation can lead to a spatial background coupling to the spatial component of the topological current and continuously unpins monopole crystal momenta without moving the Dirac nodes, allowing translations to forbid a previously permitted relevant perturbation. This leads to a family of symmetry embeddings consistent with 't Hooft anomaly matching. At generic incommensurate momenta, translations forbid all flux-changing perturbations, enforcing an exact emergent $U(1)_{\\mathrm{top}}$ monopole charge symmetry in the infrared. We illustrate an obstruction to this mechanism in the conventional square lattice staggered-flux Dirac spin liquid. Our results establish a route to protecting critical quantum matter through continuously tuning microscopic symmetry.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.48349",
+   "title": "Robust Lifshitz-Reconstructed Quantum Hall States in Bernal-Stacked Tetralayer Graphene",
+   "url": "https://arxiv.org/abs/2612.48349",
+   "authors": [
+    "Zhengyu Su",
+    "Lipeng Hou",
+    "Wanyu Qian",
+    "Linshang Chen",
+    "Kenji Watanabe",
+    "Takashi Taniguchi",
+    "Wen-Kai Lou",
+    "Zhongming Wei",
+    "Ping-Heng Tan",
+    "Yanmeng Shi"
+   ],
+   "label": "arXiv:2612.48349v1",
+   "primary_category": "cond-mat.mes-hall",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Quantum Hall states are traditionally governed by internal degrees of freedom such as spin and valley, while the role of momentum-space Fermi-surface topology in determining Landau-level hierarchy remains largely unexplored.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Quantum Hall states are traditionally governed by internal degrees of freedom such as spin and valley, while the role of momentum-space Fermi-surface topology in determining Landau-level hierarchy remains largely unexplored. Here, we investigate Bernal-stacked tetralayer graphene, where trigonal warping reconstructs the low-energy electronic structure into multiple symmetry-related Fermi pockets, providing a unique platform to explore the role of Fermi surface topology in the quantum Hall regime. We observe exceptionally robust sixfold quantum Hall states that emerge under finite displacement fields and remain fully quantized down to magnetic fields as low as 35 mT, substantially below the field scale at which neighboring quantum Hall states disappear. Combined experimental and theoretical analysis indicates that these states originate from Landau quantization of a trigonal-warping-induced three-pocket Fermi surface, resulting in a sixfold Landau level degeneracy arising from spin and pocket degrees of freedom. At higher magnetic fields, interaction-driven quantum Hall ferromagnetic states further reveal the multicomponent nature of the Landau-level spectrum. Our results establish a distinct class of Lifshitz-reconstructed quantum Hall states, where emergent momentum-space degrees of freedom arising from Fermi-surface topology directly shape Landau-level hierarchy and quantum Hall robustness.",
    "source": "arxiv"
   },
   {

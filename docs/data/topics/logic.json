@@ -3,47 +3,45 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.46543",
-   "title": "Dichotomies for Compatibility in Borel Posets",
-   "url": "https://arxiv.org/abs/2612.46543",
+   "uid": "arxiv:2612.47425",
+   "title": "Weak Sealing for the Chang-plus Model over uB",
+   "url": "https://arxiv.org/abs/2612.47425",
    "authors": [
-    "Jialiang He",
-    "Guangyin Ma",
-    "Yinhe Peng"
+    "Lukas Koschat"
    ],
-   "label": "arXiv:2612.46543v1",
+   "label": "arXiv:2612.47425v1",
    "primary_category": "math.LO",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Harrington, Marker, and Shelah proved that a Borel poset has a countable cover by Borel chains if and only if it has no perfect set of pairwise incomparable elements.",
+    "one_liner": "Assuming two supercompact cardinals and a proper class of Woodin cardinals, we show that the Chang-plus model over uB is a model of the Axiom of Determinacy, the sets of reals of the model are exactly the universally Baire sets of reals of $V$, $\\omega_1$ is supercompact in the model, and the model…",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Harrington, Marker, and Shelah proved that a Borel poset has a countable cover by Borel chains if and only if it has no perfect set of pairwise incomparable elements. Motivated by $\\sigma$-linkedness and $\\sigma$-centeredness in forcing, we study analogous questions for compatibility in Borel posets. We prove three dichotomies. For each $2\\leq n<\\omega$, a Borel poset $P$ with Borel $n$-ary compatibility has no countable Borel cover by $n$-linked sets if and only if there is a continuous injection from a fixed Borel poset $\\mathbb P_n$ into $P$ that preserves finite incompatibility, i.e., sends finite sets with no common lower bound to sets with no common lower bound. A Borel poset $P$ with Borel compatibility in every finite arity has no countable Borel cover by centered sets if and only if there is a continuous injection from a fixed Borel poset $\\mathbb P_\\ast$ into $P$ preserving finite incompatibility. A Borel poset has no perfect set of pairwise incompatible elements if and only if every perfect subset contains a perfect centered subset.",
+   "abstract": "Assuming two supercompact cardinals and a proper class of Woodin cardinals, we show that the Chang-plus model over uB is a model of the Axiom of Determinacy, the sets of reals of the model are exactly the universally Baire sets of reals of $V$, $\\omega_1$ is supercompact in the model, and the model has the same theory as the Chang-plus model over uB of any set forcing extension.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.46299",
-   "title": "Linearity and structural properties in the analytical hierarchy",
-   "url": "https://arxiv.org/abs/2612.46299",
+   "uid": "arxiv:2612.48073",
+   "title": "On several questions concerning the Borel conjecture and its dual",
+   "url": "https://arxiv.org/abs/2612.48073",
    "authors": [
-    "Koshiro Ichikawa"
+    "Tatsuya Goto"
    ],
-   "label": "arXiv:2612.46299v1",
+   "label": "arXiv:2612.48073v1",
    "primary_category": "math.LO",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Aguilera and Pakhomov call a class $\\Gamma$ of sentences of second-order arithmetic linear if, for some sufficiently sound computably enumerable theory $T$, any two $\\Gamma$-sentences are comparable under implication over $T$ together with all true sentences of the dual class.",
+    "one_liner": "A forcing with effective Axiom A and the Laver property for its fusion orders destroys the strong measure zero property of every uncountable ground-model set when it adds a dominating real.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Aguilera and Pakhomov call a class $\\Gamma$ of sentences of second-order arithmetic linear if, for some sufficiently sound computably enumerable theory $T$, any two $\\Gamma$-sentences are comparable under implication over $T$ together with all true sentences of the dual class. We show that linearity is just a structural property of pointclasses: for $\\Gamma=\\Sigma^1_m$ and $\\Gamma=\\Pi^1_m$, it is equivalent to the reduction property for lightface $\\Gamma$-subsets of $\\omega$, to the existence of $\\Gamma$-norms on these sets, and to the second separation property on $\\omega$ for the dual class. Hence the linearity and non-linearity theorems of Aguilera and Pakhomov in ZFC, under $V=L$ and under projective determinacy follow from the classical structure theory of the projective pointclasses, and the non-linearity theorems are provable in subsystems of second-order arithmetic. Some choice is needed for the equivalence of linearity with second separation: for $\\Gamma=\\Sigma^1_3$ it is not provable in ZF, if ZF is consistent. We also address questions of Aguilera and Pakhomov. The classes $\\Sigma^1_m$ and $\\Pi^1_m$ are never both linear, and for each $m\\ge3$ it is consistent with ZFC that neither is. The linearity of $\\Pi^1_3$ together with the non-linearity of $\\Sigma^1_3$ does not imply the consistency of ZFC. The theory ACA$_0$ witnesses the linearity of $\\Sigma^1_2$ and, under projective determinacy, that of all other linear classes $\\Sigma^1_m$ and $\\Pi^1_m$, but it does not prove that any two $\\Sigma^1_2$-sentences are comparable over ACA$_0$ together with all true $\\Pi^1_2$-sentences. For sets of reals, we show that $\\Pi^1_n$ has the reduction property if and only if it is normed. In this case $\\Sigma^1_{n+1}$ is normed as well, and $\\Pi^1_{n+1}$ does not have the reduction property; this answers questions of Hoffelner.",
+   "abstract": "A forcing with effective Axiom A and the Laver property for its fusion orders destroys the strong measure zero property of every uncountable ground-model set when it adds a dominating real. Over $\\mathsf{CH}$ we construct a proper forcing with the ordinary Laver property that adds a dominating real and forces a ground-model uncountable strong measure zero set to remain strong measure zero. These results answer Wohofsky's Question 2.18. We prove the Borel conjecture in the iterations of increasing Sacks amoeba forcing, the Miller square, and Zapletal's club-shooting forcing. We also construct an uncountable strongly meager set in the Laver model and prove the consistency of $(\\mathcal E,\\mathcal M)^*=[2^\\omega]^{\\leq\\aleph_0}$.",
    "source": "arxiv"
   },
   {

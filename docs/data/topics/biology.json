@@ -3,62 +3,51 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "biorxiv:10.64898/2026.12.24.776697",
-   "title": "Learning conformation-sensitive MSA representations for protein ensemble prediction",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776697v1",
+   "uid": "biorxiv:10.64898/2026.12.30.777461",
+   "title": "Cleo: Reconstruction of enhancer-based gene regulatory networks from multi-sample single-cell multiomics data augmented by prior knowledge",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777461v1",
    "authors": [
-    "Zhang, J.",
-    "Xing, E.",
-    "Cheng, X."
+    "Acharya, S.",
+    "Masaki, N.",
+    "Koturan, S.",
+    "Skene, N.",
+    "Malysheva, V.",
+    "Spivakov, M."
    ],
-   "label": "bioRxiv doi:10.64898/2026.12.24.776697 v1",
-   "primary_category": "biophysics",
-   "date": "2026-12-31",
-   "summary": {
-    "one_liner": "Protein structure predictors typically favor one or a few conformations, limiting their ability to capture functionally relevant alternative states.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Protein structure predictors typically favor one or a few conformations, limiting their ability to capture functionally relevant alternative states. Subsampling multiple sequence alignments (MSAs) can diversify AlphaFold2 predictions, but the number of possible subMSAs makes exhaustive evaluation infeasible. Here we introduce MSACLR, a contrastive learning framework that learns representations of MSA variation associated with protein conformational differences. MSACLR combines structure-aware pretraining on the AlphaFold Protein Structure Database with conformation-specific fine-tuning on subMSAs labelled by clusters of their AlphaFold-predicted structures. The learned embedding distinguishes subMSAs associated with distinct predicted conformations and guides MSA sampling. Across 29 proteins with experimentally resolved alternative conformations, MAP-Elites search guided by this embedding generated ensembles with broader structural coverage and higher structural quality scores than AF-Cluster, random MSA subsampling and BioEmu. These findings support using learned MSA representations to explore conformational space, although the physical populations and thermodynamic relevance of the predicted states remain unresolved.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.12.20.775594",
-   "title": "GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775594v1",
-   "authors": [
-    "Uehara, M.",
-    "Zhou, E.",
-    "Park, J.",
-    "Griffiths, M.",
-    "Clyde, A.",
-    "Shringarpure, S.",
-    "Yuan, Y.",
-    "Rao, K.",
-    "Bushuiev, A.",
-    "Yu, M.",
-    "Collins, K. M.",
-    "Hendricks, J.",
-    "Sangkhapreecha, P.",
-    "Chu, L.-S.",
-    "Bachas, S.",
-    "Jiao, J."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.20.775594 v1",
+   "label": "bioRxiv doi:10.64898/2026.12.30.777461 v1",
    "primary_category": "bioinformatics",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Specialized models have transformed protein structure prediction and design, yet incorporating new molecular constraints often requires modifying the software or retraining the model.",
+    "one_liner": "Enhancer-based gene regulatory networks (eGRNs) enable formally representing and interrogating regulatory relationships among enhancers, transcription factors (TFs) recruited to them and their target genes.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Specialized models have transformed protein structure prediction and design, yet incorporating new molecular constraints often requires modifying the software or retraining the model. Here we show that general-purpose language models in the GPT-6 family can perform diverse protein modeling and design tasks using only reasoning and code, with natural language as a common means of specifying molecular constraints. We experimentally evaluated a pre-release version of GPT-6.2 on de novo backbone generation and inverse folding. GPT-designed backbones paired with SolubleMPNN sequences yielded minibinders against all five protein targets tested. Inverse folding of nonpublic target--binder backbones yielded binders whose sequences differed extensively from the withheld parental sequences. Antibody inverse folding and therapeutic antibody redesign likewise yielded variants that retained binding despite substantial substitutions in their complementarity-determining regions. Across computational benchmarks, GPT-6 models often matched or exceeded specialized baselines in structure and sequence design, ligand docking and variant effect prediction, while remaining substantially less accurate in global fold prediction. By changing the prompt alone, we could specify binding interfaces, prescribe a protein's secondary structure, control sequence divergence or constrain ligand poses. This steerability allows researchers to incorporate new structural information and revise design objectives within the same model, without further training. Together, these results demonstrate broad intrinsic protein capabilities in general-purpose language models and support a path toward programmable molecular design guided by natural-language instructions and biological reasoning.",
+   "abstract": "Enhancer-based gene regulatory networks (eGRNs) enable formally representing and interrogating regulatory relationships among enhancers, transcription factors (TFs) recruited to them and their target genes. We present Cleo, a framework for eGRN reconstruction from single-cell multi-omics data based on modified graphical ridge. Cleo incorporates mechanistic prior knowledge of TF binding and enhancer-promoter contacts and integrates information across multiple samples, including replicates and time points. Cleo is implemented as an automated Snakemake pipeline, enabling a streamlined, user-friendly and reproducible integrated analysis. We apply Cleo to multi-omics data from human monocytes and beta-cells isolated from healthy donors and type 2 diabetes patients, demonstrating its potential to provide insights into stimulus response, highlight differences in regulatory wiring between disease states and support GWAS interpretation.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.28.777149",
+   "title": "RIPPLE predicts single-cell perturbation responses and infers molecular targets through regulatory networks",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777149v1",
+   "authors": [
+    "Wu, Y.",
+    "Li, L."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.28.777149 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Single-cell perturbation screens have advanced our understanding of how cells respond to genetic perturbations, drugs and extracellular signals.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Single-cell perturbation screens have advanced our understanding of how cells respond to genetic perturbations, drugs and extracellular signals. However, predicting transcriptional responses to untested perturbations across cellular contexts remains challenging. A key question is how to use the regulatory relationships encoded by gene regulatory networks (GRNs) to improve these predictions. Here we introduce RIPPLE, a generative framework that uses predicted regulatory changes to guide transcriptional response prediction. Given annotated targets and control-cell profiles, RIPPLE learns context-dependent changes to GRN edge weights and incorporates the predicted network as a differentiable soft constraint on expression generation. This design balances data-driven response prediction with regulatory consistency. The trained model can also be used in reverse: its parameters are frozen while candidate target inputs are optimized to explain observed responses. Evaluations on Sci-Plex3 and Tahoe-100M demonstrated improved drug-response prediction and recovery of response differences across cellular backgrounds, alongside exploratory retrieval of annotated drug targets. RIPPLE also improved response prediction for held-out combinations of genetic perturbations relative to an additive baseline. Using receptor genes as targets, RIPPLE also predicted responses to held-out cytokines. RIPPLE supports prediction of unmeasured responses to target-annotated perturbations and prioritization of candidate molecular targets for experimental investigation.",
    "source": "biorxiv"
   },
   {

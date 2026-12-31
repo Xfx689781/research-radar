@@ -3,48 +3,52 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.46100",
-   "title": "REVEAL: Vision-Language Models Encode More Graph Information Than Their Answers Suggest",
-   "url": "https://arxiv.org/abs/2612.46100",
+   "uid": "arxiv:2612.48144",
+   "title": "Unified video compression for human and machine vision",
+   "url": "https://arxiv.org/abs/2612.48144",
    "authors": [
-    "Yosef Yehoshua",
-    "Moshe Eliasof"
+    "Ruoke Yan",
+    "Yixin Gao",
+    "Fangqiu Yi",
+    "Yuanrong Wang",
+    "Jin Shang",
+    "Jiawei Shao",
+    "Chi Zhang",
+    "Xuelong Li"
    ],
-   "label": "arXiv:2612.46100v1",
+   "label": "arXiv:2612.48144v1",
    "primary_category": "cs.CV",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "A wrong answer from a vision-language model about a graph image does not tell whether the information was missing from the image, not extracted by the model, or extracted but left out of the answer.",
+    "one_liner": "The same video is often viewed by humans and analyzed by machines.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "A wrong answer from a vision-language model about a graph image does not tell whether the information was missing from the image, not extracted by the model, or extracted but left out of the answer. To separate these cases, we render graphs as covariance maps, whose content we characterize mathematically, and measure on the same images what can be read from the pixels, from the features of the model, and from its answers. On synthetic graphs, simple image statistics recover this information, and a linear probe recovers it from the features of every model to which we apply it. However, models of different families and sizes largely leave it out of their answers, and several of them give the same answer to almost every image, which no renaming of the answers can correct. To study this discrepancy between the features and the answers, we patch the image features of one model and find that they drive its answers, but toward labels that are often wrong. We therefore propose REVEAL, a linear readout on the features that recovers the information from a few labels, in most of our settings more accurately than the same labeled images given to the model in context. Fine-tuned with the model, REVEAL matches graph neural networks tuned on the same graphs on two long-range benchmarks. These results indicate that vision-language models encode more graph information than their answers suggest, and that a linear readout makes it usable for graph learning.",
+   "abstract": "The same video is often viewed by humans and analyzed by machines. However, existing systems typically reconstruct images from compressed video before extracting visual features for machine understanding, introducing additional computation and latency. Here we show that compressed representations learned for video reconstruction retain rich semantic information even at ultra-low bitrates. Building on this finding, we present a unified video compression framework in which video understanding and reconstruction share the same spatial anchors. An adapted vision-language model answers questions directly from the compressed features of these anchors without first reconstructing images. The video is reconstructed by a single-step diffusion model that combines the same anchors with a compact representation of the changes between them. Across four video question-answering benchmarks, our method achieved accuracy within one percentage point of that of the original model operating on uncompressed frames. Across three video reconstruction datasets, it reduced bitrate by 97.2-98.6% relative to High Efficiency Video Coding (HEVC) at matched perceptual quality as measured by LPIPS-Alex. A single encoding can thus support both accurate video understanding and high-quality reconstruction at low bitrates.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.46193",
-   "title": "Starve the MLP, Feed the Attention: Resolving Vision-Knowledge Conflicts in VideoLLMs",
-   "url": "https://arxiv.org/abs/2612.46193",
+   "uid": "arxiv:2612.47743",
+   "title": "ChrestoMed: Designing the Dataset to train a 2B Vision-Language Model for the MMBU Challenge",
+   "url": "https://arxiv.org/abs/2612.47743",
    "authors": [
-    "Chanyong Yoon",
-    "Youngmin Kim",
-    "Seong Jae Hwang"
+    "Aliaksei Kaliutau"
    ],
-   "label": "arXiv:2612.46193v1",
+   "label": "arXiv:2612.47743v1",
    "primary_category": "cs.CV",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Modern video models have significantly advanced the field of video understanding.",
+    "one_liner": "General vision-language models poorly perceive biomedical images, and the MMBU challenge measures this with open-ended questions over 35 imaging submodalities.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Modern video models have significantly advanced the field of video understanding. However, as these models generate responses, they overly depend on intrinsic textual priors rather than actual visual evidence, fundamentally restricting their performance. This over-reliance, called \\emph{vision-knowledge conflicts}, is especially evident in videos depicting counterfactual physics, where models hallucinate standard physics rules rather than processing the actual counterfactual visual input. Our mechanistic analyses reveal that as Transformer layers deepen, these language priors progressively dominate the residual stream, effectively overshadowing the visual tokens. To resolve this issue, we propose \\textbf{\\textsc{Vertex}} (\\textbf{V}isual \\textbf{E}vidence \\textbf{R}estoration and \\textbf{T}extual \\textbf{EX}clusion), a zero-shot, inference-time intervention framework. \\textsc{Vertex} first isolates physical motion to generate binary kinematic masks, which are directly utilized to construct distinct latent geometric subspaces. During inference, the framework actively rebalances the model by strengthening its focus on actual visual evidence while filtering out parametric textual biases. Evaluations on counterfactual physics benchmarks show that \\textsc{Vertex} reduces vision-knowledge conflicts, outperforming standard baselines and providing a more robust framework for grounded video understanding.",
+   "abstract": "General vision-language models poorly perceive biomedical images, and the MMBU challenge measures this with open-ended questions over 35 imaging submodalities. We introduce ChrestoMed, a training methodology to improve domain adaptation. We more than doubled a 2B vision-language model's task accuracy on the MMBU development set without changing a single weight in its vision encoder. ChrestoMed turns labels, boxes and masks from 43 public biomedical datasets into 109,224 training requests. On 3,107 public questions, judged task accuracy rose from 16.90% for the base model to 34.41% and 35.60% for the two selected checkpoints. The released code includes a pipeline that rebuilds the training set from the original datasets.",
    "source": "arxiv"
   },
   {

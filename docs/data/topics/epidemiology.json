@@ -3,6 +3,36 @@
  "updated": "2026-12-31",
  "papers": [
   {
+   "uid": "medrxiv:10.64898/2026.12.30.26371767",
+   "title": "Old fungal foes: Paracoccidioides brasiliensis complex in armadillos and human paracoccidioidomycosis in Ecuador",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.30.26371767v1",
+   "authors": [
+    "Romero-Alvarez, D.",
+    "Naranjo, G.",
+    "Maldonado, C.",
+    "Ramirez-Iglesias, J. R.",
+    "Acosta-Espana, J. D.",
+    "Bastidas-Caldes, C.",
+    "Calvopina, M.",
+    "Avanzi, C.",
+    "Goncales, R.",
+    "Navarro, J.-C."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.30.26371767 v1",
+   "primary_category": "epidemiology",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Paracoccidioidomycosis (PCM) is a chronic disease endemic to Latin America.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Paracoccidioidomycosis (PCM) is a chronic disease endemic to Latin America. It is caused by the dimorphic fungi Paracoccidioides spp. which lives saprophytically in the soil and has armadillos as its main wildlife reservoir. In Ecuador the disease is endemic and understudied. We analyzed a collection of armadillo tissues to identify Paracoccidioides spp. and used open databases to characterize human PCM. We found an overall prevalence of 11.11% (n=5/45) in two armadillo species across the three ecoregions of Ecuador. A total of 20 patients were hospitalized with PCM in the last 14 years for a cumulative incidence of 0.12 cases per 100,000 inhabitants. Our findings confirm the role of armadillos as wildlife reservoirs of P. brasiliensis complex in Ecuador and its broader distribution across it. The evidence presented may increase awareness of the disease in Ecuador and should aid on the active detection of clinical cases.",
+   "source": "medrxiv"
+  },
+  {
    "uid": "medrxiv:10.64898/2026.12.29.26371705",
    "title": "Pre-diagnostic blood DNA methylation signatures associated with lung cancer risk in never-smoking women.",
    "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371705v1",
@@ -40,31 +70,6 @@
     "ai": false
    },
    "abstract": "Background: Lung cancer in never-smokers disproportionately affects women, particularly in East Asia, yet its biological mechanisms remain unclear. Prospective epigenome-wide studies have focused largely on smokers. We examined whether pre-diagnostic blood DNA methylation (DNAm) identifies molecular signatures of lung cancer in never-smoking women. Methods: In a nested case-control study within the Shanghai Women's Health Study (n=74,941), we profiled blood DNAm (Illumina MethylationEPICv1) in 686 never-smoking women with incident lung cancer and 683 matched controls. We evaluated differentially methylated positions (DMPs) and regions (DMRs), cell type-specific associations, and epigenetic age acceleration with lung cancer risk. Results: We identified 44 DMPs associated with lung cancer at a false discovery rate (FDR)<0.05; seven reached Bonferroni significance (P<7.22x10-8). Hypomethylation at cg09082427 (NSMF; P=3.09x10-8), a CpG previously found hypomethylated with arsenic exposure in blood, was associated with increased risk. A DMR spanning NSMF/NELF was also identified, and three other CpGs hypomethylated with arsenic exposure were likewise hypomethylated in cases (P<0.05). Hypermethylation at cg06223767 (IRF4; P=3.64x10-8), in a CpG island within a regulatory element at the 5' end of the gene, was supported by a DMR; IRF4 is a lung cancer susceptibility locus in cross-ancestry GWAS. Cell type-specific analysis identified 40 CpGs (FDR<0.05), mostly hypermethylated in natural killer cells, with the strongest association in monocytes (cg16306070; P=2.79x10-10). Several epigenetic age acceleration measures were associated with higher risk. Conclusions: Pending replication, these findings suggest roles for environmental exposure, epigenetic alterations at genetic susceptibility loci, immune dysregulation, and biological aging in lung cancer development among never-smoking East Asian women.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.12.27.26371546",
-   "title": "Mortality levels, inequalities and probable causes of death in conflict-affected Tigray, Ethiopia: a retrospective household survey with linked verbal autopsy",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.12.27.26371546v1",
-   "authors": [
-    "Gebremeskel, H. G.",
-    "Mokennen, D. G.",
-    "Palmer, J.",
-    "Niguss, M. M.",
-    "Bezabih, A. M."
-   ],
-   "label": "medRxiv doi:10.64898/2026.12.27.26371546 v1",
-   "primary_category": "epidemiology",
-   "date": "2026-12-31",
-   "summary": {
-    "one_liner": "Background: Following the November 2022 Pretoria Agreement, healthcare and livelihoods in Tigray remain disrupted.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Background: Following the November 2022 Pretoria Agreement, healthcare and livelihoods in Tigray remain disrupted. We examined mortality levels, inequalities and probable causes and circumstances of death from February 2025 to January 2026. Methods: A retrospective cross-sectional household survey covered 18 purposively selected districts and three displacement sites. Rates used reconstructed person-time; cluster-robust Poisson regression assessed inequalities. InterVA-5 outputs provided probability-weighted cause fractions and circumstance classifications. Results: Across 6,390 households and 27,955 roster members, 171 live-born deaths (18 under five) were eligible; three stillbirths were recorded. Crude and humanitarian U5MR were 0.167 (95% CI 0.137-0.203) and 0.128 (95% CI 0.069-0.237) per 10,000 corresponding person-days. Southern and North Western zones accounted for 66.7% of U5 deaths but 28.1% of under-five person-time. Bora had the highest observed district rates (0.370 and 0.662, respectively), although events were sparse. Male crude mortality was higher (incidence rate ratio (IRR) 1.68, 95% CI 1.23-2.28), retaining support after illustrative multiple-comparison adjustment. Rural versus urban under-five mortality (IRR 3.45, 95% CI 1.01-11.72) and age- and sex-adjusted adult displacement associations (IRR 1.33, 95% CI 0.84-2.10) remained uncertain. Among 167 linked eligible verbal autopsy outputs, prominent probability-weighted adult causes included other and unspecified cardiac diseases (10.8%), pulmonary tuberculosis (7.7%), HIV/AIDS-related conditions (7.6%), renal failure (6.2%) and severe malnutrition (4.7%). Meningitis and encephalitis (31.4%), HIV/AIDS-related conditions (12.3%) and diarrhoeal diseases (9.9%) were prominent among non-neonatal children and adolescents. Birth asphyxia accounted for 46.7% of cause probability among six neonatal outputs. Illness recognition, accessing care and perceived quality accounted for 53.3% of circumstance assignments. Conclusion: CMR was descriptively higher than the 2019 pre-conflict estimate, although methodological differences limit direct comparison. Geographical and demographic mortality inequalities, alongside overlapping communicable, non-communicable and nutritional causes, highlight the need for differentiated humanitarian assistance, equitable restoration of essential healthcare services and strengthened mortality surveillance.",
    "source": "medrxiv"
   },
   {

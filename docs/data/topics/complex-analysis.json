@@ -3,47 +3,46 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.45719",
-   "title": "Real analyticity of logarithmic capacity under holomorphic motions",
-   "url": "https://arxiv.org/abs/2612.45719",
+   "uid": "arxiv:2612.48718",
+   "title": "The Schwarzian norm of convex harmonic mappings",
+   "url": "https://arxiv.org/abs/2612.48718",
    "authors": [
-    "Stamatis Pouliasis"
+    "Rodrigo Hern\\'andez",
+    "Mar\\'ia J. Mart\\'in"
    ],
-   "label": "arXiv:2612.45719v1",
+   "label": "arXiv:2612.48718v1",
    "primary_category": "math.CV",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We prove that the logarithmic capacity of a compact set in the complex plane varies real analytically under a holomorphic motion of the Riemann sphere fixing the point at infinity.",
+    "one_liner": "We show that the Schwarzian norm of every convex harmonic mapping in the unit disk is bounded by the sharp constant 4.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "We prove that the logarithmic capacity of a compact set in the complex plane varies real analytically under a holomorphic motion of the Riemann sphere fixing the point at infinity.",
+   "abstract": "We show that the Schwarzian norm of every convex harmonic mapping in the unit disk is bounded by the sharp constant 4. This is the harmonic analogue of Nehari's classical bound 2 for convex analytic functions. We also characterize the mappings for which the bound 4 is attained in the disk.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.46538",
-   "title": "Polynomial Uniqueness of Degree Six and the Non-Uniqueness of Six-Point Sets for Meromorphic Functions",
-   "url": "https://arxiv.org/abs/2612.46538",
+   "uid": "arxiv:2612.47252",
+   "title": "Defining the Real Line by the Zeros of a Differentially Algebraic Entire Function",
+   "url": "https://arxiv.org/abs/2612.47252",
    "authors": [
-    "J. Zhang",
-    "D. H. Zhao",
-    "L. W. Liao"
+    "Matthew Frank"
    ],
-   "label": "arXiv:2612.46538v1",
-   "primary_category": "math.CV",
+   "label": "arXiv:2612.47252v1",
+   "primary_category": "math.LO",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We prove two results concerning the uniqueness of meromorphic functions.",
+    "one_liner": "We study the entire function $F$ of two variables determined by the linear equation $F_{zz}=(1+x^2)(4F_x-z^2F)+xF$ with $F(x,0)=0$ and $F_z(x,0)=1$, from the point of view of definability over the complex field.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "We prove two results concerning the uniqueness of meromorphic functions. First, we show that six is the minimum degree of a polynomial that is both non-critically injective and a uniqueness polynomial for meromorphic functions, and we provide an explicit degree-six example all of whose zeros are simple. Second, we prove that no six-element set of complex numbers can be a unique range set for meromorphic functions.",
+   "abstract": "We study the entire function $F$ of two variables determined by the linear equation $F_{zz}=(1+x^2)(4F_x-z^2F)+xF$ with $F(x,0)=0$ and $F_z(x,0)=1$, from the point of view of definability over the complex field. $F$ is differentially algebraic and closely related to Weierstrass's sigma function; we call it the lattice sine. For each $x$ the zeros of $F(x,\\cdot)$ form a discrete subgroup of the complex numbers, and every rank-two lattice occurs up to scaling. We deduce two parameter-free definitions of the real line from the zero set of $F$. One uses $F$ only once, along with a predicate for the integers, and becomes universal in infinitary logic; the other is universal in first-order logic. The function, its zero set, and the pair of predicates for the reals and the integers are interdefinable, so $F$ is definable in the complex exponential field if and only if the real line is. Values of $F$ define complex exponentiation existentially, but no term built from exp or other Liouvillian functions of one variable gives $F$.",
    "source": "arxiv"
   },
   {

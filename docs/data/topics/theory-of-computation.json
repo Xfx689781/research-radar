@@ -3,48 +3,47 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2512.03124",
-   "title": "The Complexity of the Ordered Covering Problem",
-   "url": "https://arxiv.org/abs/2512.03124",
+   "uid": "arxiv:2612.47933",
+   "title": "Computational complexity of Temperley--Lieb immanants",
+   "url": "https://arxiv.org/abs/2612.47933",
    "authors": [
-    "Michael Souza",
-    "J\\'ulio Ara\\'ujo",
-    "John Kesley Costa",
-    "Carlile Lavor"
+    "Igor Pak",
+    "Daniel Soskin"
    ],
-   "label": "arXiv:2512.03124v2",
-   "primary_category": "cs.DS",
+   "label": "arXiv:2612.47933v1",
+   "primary_category": "math.CO",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "The Ordered Covering Problem asks for a sequence of hyperedges that covers a set of weighted labels at minimum total cost.",
+    "one_liner": "We prove that evaluating Temperley--Lieb (TL) immanants indexed by zigzag permutations is #P-hard even on 0/1 matrices.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "The Ordered Covering Problem asks for a sequence of hyperedges that covers a set of weighted labels at minimum total cost. Each hyperedge pays an exponential cost in the weight of the labels it covers for the first time, so the order of the hyperedges determines the total cost. The problem was motivated by protein structure determination from interatomic distances, and its computational complexity on general hypergraphs had remained open. We prove that the decision version is strongly NP-complete, even when the weights and the hyperedge sizes are bounded by small constants. Under the same restrictions, the minimization version admits no polynomial-time approximation scheme unless P = NP.",
+   "abstract": "We prove that evaluating Temperley--Lieb (TL) immanants indexed by zigzag permutations is #P-hard even on 0/1 matrices. For matchings with a bounded number of short arcs, we give a polynomial-time algorithm for evaluating TL immanants.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.46695",
-   "title": "Sharp Bounds for High-Dimensional Online Calibration",
-   "url": "https://arxiv.org/abs/2612.46695",
+   "uid": "arxiv:2612.48551",
+   "title": "A Linear-Time 2-Approximation for Shortest Common Superstring",
+   "url": "https://arxiv.org/abs/2612.48551",
    "authors": [
-    "Jingwu Tang"
+    "Ryosuke Yamano",
+    "Tetsuo Shibuya"
    ],
-   "label": "arXiv:2612.46695v1",
-   "primary_category": "cs.LG",
+   "label": "arXiv:2612.48551v1",
+   "primary_category": "cs.DS",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "A forecaster is calibrated if, among the rounds in which it makes the same prediction, the average outcome agrees with this prediction.",
+    "one_liner": "In the Shortest Common Superstring (SCS) problem, given a set of strings, the objective is to find a shortest string containing every input string as a substring.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "A forecaster is calibrated if, among the rounds in which it makes the same prediction, the average outcome agrees with this prediction. We study how many rounds are necessary to achieve calibration when the outcomes are high-dimensional vectors chosen by an adversary. Recent work (Peng, 2025; Fishelson et al., 2025; Fishelson and Mohri, 2026) overcame the curse of dimensionality for this problem: for any fixed accuracy $\\varepsilon$, the number of rounds is polynomial in the number of events when many events are predicted simultaneously, and independent of the dimension when the outcomes are in the Euclidean unit ball. However, these upper bounds grow exponentially with $1/\\varepsilon$ in both cases, while the best known lower bound for the Euclidean ball is only $e^{\\Omega(\\varepsilon^{-1/7})}$. We prove the first matching lower bounds. In sufficiently high dimensions, the optimal number of rounds is $d^{(1+o(1))/\\varepsilon}$ for predicting $d$ events and $\\Theta(e^{\\pi/\\varepsilon})$ for the Euclidean ball. We also determine the order of the exponent for all $\\ell_p$ balls. Our upper bounds use a variant of the algorithm of Fishelson and Mohri (2026). For the Euclidean ball in high dimensions, we show that no algorithm can achieve the same accuracy in fewer rounds than our variant with optimal parameters. These lower bounds hold even if the adversary has to choose all outcomes before the first round. If the forecaster has to commit to a single random prediction in every round, instead of announcing a distribution, the optimal number of rounds for the Euclidean ball increases by a factor of $\\Theta(\\varepsilon^{-3})$. A key idea in the lower bound for events is to hide from the forecaster how long each event will last.",
+   "abstract": "In the Shortest Common Superstring (SCS) problem, given a set of strings, the objective is to find a shortest string containing every input string as a substring. The classical greedy algorithm admits a linear-time implementation and was long conjectured to be a 2-approximation. However, this conjecture was recently refuted, and the approximation ratio of the greedy algorithm is now known to lie between 2.4 and 3. Meanwhile, OpenAI recently presented a polynomial-time 2-approximation for SCS, whose direct implementation requires at least cubic time in the worst case. In this paper, we present the first linear-time 2-approximation algorithm for SCS. Thus, although the Greedy Superstring Conjecture is false, we achieve the combination of linear running time and a factor-2 approximation that the conjecture would have implied.",
    "source": "arxiv"
   },
   {

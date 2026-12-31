@@ -3,59 +3,56 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.47057",
-   "title": "Revealing sample-geometry dependent modes of direct electromagnetic interaction using electron-photon coincidences: Toward resonant excitation of two-level systems by free electrons",
-   "url": "https://arxiv.org/abs/2612.47057",
+   "uid": "arxiv:2612.48157",
+   "title": "Photoluminescence of zero-dimensional emitters in anisotropic two-dimensional heterostructures",
+   "url": "https://arxiv.org/abs/2612.48157",
    "authors": [
-    "Alissa Mayoud Freilinger",
-    "Yves Auad",
-    "Florian Castioni",
-    "Jean-Denis Blazit",
-    "Xiaoyan Li",
-    "Gabriel Mayoud",
-    "Felix Hitzelhamer",
-    "Ulrich Hohenester",
-    "Takashi Taniguchi",
-    "Kenji Watanabe",
-    "Mathieu Kociak",
-    "Luiz H. G. Tizei"
+    "Cora Crunteanu-Stanescu",
+    "Mikhail M. Glazov",
+    "Jean-Michel G\\'erard",
+    "Jules Frauni\\'e",
+    "Thomas Blon",
+    "Thomas Poirier",
+    "James H. Edgar",
+    "Vincent Jacques",
+    "Cedric Robert"
    ],
-   "label": "arXiv:2612.47057v1",
-   "primary_category": "cond-mat.mtrl-sci",
+   "label": "arXiv:2612.48157v1",
+   "primary_category": "physics.optics",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Resonant excitation of solid-state two-level systems by free electrons can expand the possibilities of optical experiments with nanometer spatial resolution, but its detection remains an open challenge.",
+    "one_liner": "Calculating the photoluminescence intensity of zero-dimensional emitters embedded in two-dimensional materials is of prime importance for determining their brightness.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Resonant excitation of solid-state two-level systems by free electrons can expand the possibilities of optical experiments with nanometer spatial resolution, but its detection remains an open challenge. We performed cathodoluminescence excitation (CLE) spectroscopy on carbon-doped hexagonal boron nitride (hBN) containing a high density of 4.1 eV defects to investigate these excitations. Our experiments revealed thickness- and acceleration voltage-dependent spectral features within the hBN band gap. Retarded electrodynamic simulations of a fast electron crossing an anisotropic dielectric slab successfully reproduced these features, demonstrating that the dominant effect leading to them was the direct electromagnetic interaction rather than resonant defect excitation. This coherent electromagnetic background can be mistaken for defect signatures and is difficult to suppress via spectral or angular filtering. We determined that time gating is the most promising filtering approach owing to differing temporal dynamics between the quasi-instantaneous electromagnetic interaction and the delayed spontaneous emission of the defects. For the 4.1 eV defect in hBN, an improved coincidence time resolution of roughly 100 ps would retain approximately 90 \\% of the resonant defect signal, opening the way for the detection of two-level systems excited by free electrons.",
+   "abstract": "Calculating the photoluminescence intensity of zero-dimensional emitters embedded in two-dimensional materials is of prime importance for determining their brightness. In this work, we develop an analytical classical electromagnetic model for zero-dimensional emitters embedded in heterostructures containing both isotropic and anisotropic (birefringent) media. We validate the model against Finite-Difference Time-Domain (FDTD) simulations and demonstrate that birefringence significantly affects the results when emitters are in close proximity to absorbing layers, while our model reproduces FDTD results with minimal computational resources. Finally, we compare our simulations with experimental data and elucidate the origins of photoluminescence enhancement and quenching in practical device structures.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.46841",
-   "title": "Effective $k \\cdot p$ Theory for Hexagonal SiGe from First Principles",
-   "url": "https://arxiv.org/abs/2612.46841",
+   "uid": "arxiv:2612.49107",
+   "title": "First-Principles Spin Hamiltonians from Maximally Localized Magnon Wannier Functions",
+   "url": "https://arxiv.org/abs/2612.49107",
    "authors": [
-    "Yetkin Pulcu",
-    "J\\'anos Koltai",
-    "Andor Korm\\'anyos",
-    "Guido Burkard"
+    "Yaroslav Zhumagulov",
+    "Emiliano Cruz-Aranda",
+    "Denis Kochan",
+    "Oleg V. Yazyev"
    ],
-   "label": "arXiv:2612.46841v1",
+   "label": "arXiv:2612.49107v1",
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We develop a symmetry-adapted $\\mathbf{k}\\cdot\\mathbf{p}$ theory for Ge-rich hexagonal SiGe alloys, parametrized by configuration-averaged band gaps, effective masses, and optical oscillator strengths obtained from first-principles calculations.",
+    "one_liner": "First-principles calculations commonly extract magnetic exchange interactions by mapping energy differences between magnetic configurations onto a spin Hamiltonian fixed beforehand, or from infinitesimal rotations of rigid atomic moments.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "We develop a symmetry-adapted $\\mathbf{k}\\cdot\\mathbf{p}$ theory for Ge-rich hexagonal SiGe alloys, parametrized by configuration-averaged band gaps, effective masses, and optical oscillator strengths obtained from first-principles calculations. Explicitly incorporating optical matrix elements resolves the parameter ambiguity between first-order interband coupling and remote-band curvature contributions. The model captures the nearly three orders of magnitude reduction in the calculated room-temperature radiative lifetime upon Si alloying, as well as confinement-induced shifts of optical transitions in SiGe quantum wells. We further examine the band-edge spin response and show that circularly polarized excitation of the fundamental $\\Gamma$-point transition produces an initial electron spin polarization exceeding 95% across all compositions studied, confirming that the enhanced optical activity preserves nearly complete spin selectivity. Microscopic calculations also reveal a strongly anisotropic Zeeman effect, with the longitudinal hole $g$-factor magnitude decreasing from approximately 21.0 in pristine 2H-Ge to 3.8 at $x_{\\mathrm{Si}} = 0.375$. These results provide a compact framework connecting alloy composition, carrier confinement, optical spin initialization, and carrier $g$-factors in hexagonal group-IV heterostructures.",
+   "abstract": "First-principles calculations commonly extract magnetic exchange interactions by mapping energy differences between magnetic configurations onto a spin Hamiltonian fixed beforehand, or from infinitesimal rotations of rigid atomic moments. In our work, we instead derive the spin Hamiltonian from the linear response of a spin--orbit-coupled ground state in density-functional theory. Since the magnon energies alone do not determine it, we transform the transverse spin fluctuations into maximally localized magnon Wannier functions, which represent the bosons of linear spin-wave theory. The hopping and pairing amplitudes between the functions reproduce the magnon energies and determine the exchange tensor transverse to the moments. We demonstrate the method on two systems. In monolayer CrI$_3$, we identify the Dzyaloshinskii--Moriya coupling as the origin of the topological magnon gap. In altermagnetic MnTe, we identify the direction-dependent long-range couplings that split the magnons of opposite chirality. The range and the symmetry of the exchange interactions thus become an outcome of first-principles calculations, without rigid atomic moments.",
    "source": "arxiv"
   },
   {

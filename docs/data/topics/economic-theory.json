@@ -3,26 +3,47 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.46699",
-   "title": "The Design of Experience and the Discovery of Preferences",
-   "url": "https://arxiv.org/abs/2612.46699",
+   "uid": "arxiv:2612.47219",
+   "title": "The Power of Small Coalitions in Efficient and Strategyproof Social Choice",
+   "url": "https://arxiv.org/abs/2612.47219",
    "authors": [
-    "Sebastiano Della Lena",
-    "Alessio Muscillo",
-    "Paolo Pin"
+    "Felix Brandt"
    ],
-   "label": "arXiv:2612.46699v1",
+   "label": "arXiv:2612.47219v1",
    "primary_category": "econ.TH",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Consumers discover their preferences through experience, but firms often design the experiences from which consumers learn.",
+    "one_liner": "We prove that, for at least five alternatives, every responsively efficient and Kelly-strategyproof social choice function (SCF) admits a coalition of at most two voters that, by reporting the same preferences, can guarantee the selection of one of its most preferred alternatives.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Consumers discover their preferences through experience, but firms often design the experiences from which consumers learn. We develop a data-design framework in which consumers infer the value of individual goods or attributes from the utility of bundles. By choosing which goods consumers experience together, a designer can accelerate preference discovery, sustain misperceptions, or even amplify them. Even without knowing consumers' true or perceived preferences, a designer can use their consumption history to control learning: popularity-biased designs reinforce familiar consumption patterns and slow discovery, while correlation-breaking designs accelerate it. We then study a monopolist who designs the product through which consumers learn. The monopolist favors familiarity in mass markets and discovery in niche markets, sacrificing expected margins to influence learning. As the product category becomes more attractive, the monopolist serves a larger share of consumers, who discover less about their underlying preferences. Restricting learning can increase total surplus at consumers' expense.",
+   "abstract": "We prove that, for at least five alternatives, every responsively efficient and Kelly-strategyproof social choice function (SCF) admits a coalition of at most two voters that, by reporting the same preferences, can guarantee the selection of one of its most preferred alternatives. This bound is tight, requires no symmetry assumptions, and holds even for preferences with at most three indifference classes. Consequently, no anonymous SCF satisfies both axioms for at least six voters, no equitable SCF does so for at least eight voters, and some coalition of at most six voters can guarantee that only its most preferred alternatives are selected. For probabilistic social choice, these results entail sweeping impossibilities that hold when voters know neither their exact utility functions nor the probabilities with which the selected alternatives are chosen. By contrast, Hylland (1980) assumes that both are known, and Brandl et al. (2018) assume known probabilities as well as anonymity and neutrality.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.48439",
+   "title": "Dynamic Market Design in Large Economies: Foundations and Applications to the Design of Dynamic Incentives",
+   "url": "https://arxiv.org/abs/2612.48439",
+   "authors": [
+    "C\\'esar Barilla",
+    "Charlotte Martres",
+    "Olivier Tercieux"
+   ],
+   "label": "arXiv:2612.48439v1",
+   "primary_category": "econ.TH",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "We develop a framework for dynamic matching markets without transfers, motivated by centralized career-assignment systems for public servants (teachers, officers, judges), where current assignments shape both future preferences and priorities.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We develop a framework for dynamic matching markets without transfers, motivated by centralized career-assignment systems for public servants (teachers, officers, judges), where current assignments shape both future preferences and priorities. We first characterize the equilibrium outcomes of repeated agent-proposing Deferred Acceptance (DA) via dynamic market-clearing cutoff paths, and show this characterization extends approximately to large finite markets. Stationary cutoffs always exist, but standard static structure can fail: stationary demand may violate monotonicity and gross substitutes, cutoffs may be robustly multiple, and under scarcity their set forms an anti-lattice. We then turn to design. Treating the initial score distribution and score-transition rules as instruments, we prove an implementation principle: any stationary equilibrium allocation from a broad mechanism class can be replicated by a truthful stationary equilibrium under repeated DA via suitable score design. Building on this, we give a constructive two-step method - a dynamic pseudo-market identifies a constrained-efficient allocation, which is then translated into an implementable dynamic priority system - and show computational tractability at the scale of real-world assignment systems.",
    "source": "arxiv"
   },
   {

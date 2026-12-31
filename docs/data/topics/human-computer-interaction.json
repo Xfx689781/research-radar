@@ -3,49 +3,52 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.46877",
-   "title": "Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI",
-   "url": "https://arxiv.org/abs/2612.46877",
+   "uid": "arxiv:2612.48580",
+   "title": "Exploring Road Crossing Challenges and Accessible eHMI Concepts for Deaf and Hard-of-Hearing Pedestrians: A Multidisciplinary Focus Group Study",
+   "url": "https://arxiv.org/abs/2612.48580",
    "authors": [
-    "Hiroki Ishizuka",
-    "Chiaki Ishiguro"
+    "Wenge Xu",
+    "Foroogh Hajiseyedjavadi",
+    "Mark Colley"
    ],
-   "label": "arXiv:2612.46877v1",
+   "label": "arXiv:2612.48580v1",
    "primary_category": "cs.HC",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Embodied AI agents must decide when and how to touch people.",
+    "one_liner": "External human-machine interfaces (eHMIs) have been proposed to facilitate communication between automated vehicles (AVs) and pedestrians.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Embodied AI agents must decide when and how to touch people. An explicit request for touch expresses a person's preference but does not make every form of touch appropriate. We investigated whether large language models (LLMs) adjust their social touch judgments in response to such requests in the same way humans do. We compared judgments from 400 Japanese-speaking adults and eight LLMs across 40 scenarios varying in interpersonal relationship, emotional state, and interaction setting. Eight candidate agent behaviors, including a non-contact response, were evaluated with and without an explicit touch request. Without requests, LLM appropriateness ratings correlated strongly with human ratings (r = .84-.92). However, requests increased appropriateness ratings more for all eight LLMs than for humans, with a mean discrepancy of 0.78 points on a seven-point scale (1.06 for the seven contact behaviors). Discrepancies were largest for affectionate, supportive, and static touch and varied across emotional and relational contexts. Thus, strong correlations with human judgments do not guarantee human-like responses to expressed preferences. Evaluations of LLM-driven embodied agents should examine how they integrate explicit requests with social and emotional context.",
+   "abstract": "External human-machine interfaces (eHMIs) have been proposed to facilitate communication between automated vehicles (AVs) and pedestrians. However, limited research has explored their accessibility for d/Deaf and hard-of-hearing (DHH) pedestrians. We conducted a multidisciplinary focus group study with 12 participants, comprising six DHH people and six relevant stakeholders, to investigate existing road crossing challenges and the perceived accessibility of six visual eHMI concepts. Our findings highlight challenges associated with limited access to auditory information, visual attention demands, environmental conditions, and interactions with other road users. Participants identified user requirements for accessible eHMIs, including clear communication of vehicle states, public education, redundant communication cues, standardisation, and reliable operation across environmental conditions. We further identified perceived benefits, disadvantages, and concerns associated with each eHMI concept. These findings provide qualitative insights and design considerations for developing more accessible and inclusive AV-pedestrian communication.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.46433",
-   "title": "From Suppression to Navigation: Understanding and Designing for Situated LLM Sycophancy",
-   "url": "https://arxiv.org/abs/2612.46433",
+   "uid": "arxiv:2612.47690",
+   "title": "Spatial Life of Tropes: Embodying Narrative Meaning with Everyday Objects in Mixed Reality",
+   "url": "https://arxiv.org/abs/2612.47690",
    "authors": [
-    "Yuchen Wu",
-    "Yumeng Wang",
-    "Yi Evie Zhang",
-    "Ge Wang"
+    "ChungHa Lee",
+    "JuChan Seo",
+    "DaeHo Lee",
+    "Ada Yi Zhao",
+    "Ryo Suzuki",
+    "Jin-Hyuk Hong"
    ],
-   "label": "arXiv:2612.46433v1",
+   "label": "arXiv:2612.47690v1",
    "primary_category": "cs.HC",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Large language models (LLMs) exhibit sycophancy, prioritizing agreement with users over accurate or critical engagement.",
+    "one_liner": "Understanding stories is an active, embodied process, yet how bodily actions can convey narrative meaning in Mixed Reality remains underexplored.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Large language models (LLMs) exhibit sycophancy, prioritizing agreement with users over accurate or critical engagement. While prior work has identified diverse sycophancy subtypes and shown that user reception varies, how users differentially evaluate distinct subtypes and what factors shape their divergent judgments remain understudied. We address these gaps by synthesizing ML, NLP, and HCI research into a taxonomy of seven sycophancy subtypes. Grounded in this taxonomy, we conducted a two-stage study with 14 active LLM users, combining storyboard interviews with hands-on interaction and co-design. We find that users experience sycophancy not as a static defect, but as an interactive boundary renegotiated across contexts by situated expectations. Beyond suppression, we identify design opportunities for navigating sycophancy by making model dispositions transparent, enabling actionable plurality, and supporting continuous behavioral calibration. Finally, we argue that these mechanisms should look beyond momentary user preferences, fostering critical reflection and preserving human agency in ongoing decisions.",
+   "abstract": "Understanding stories is an active, embodied process, yet how bodily actions can convey narrative meaning in Mixed Reality remains underexplored. To bridge this gap, we turn to tropes, narrative schemas whose meanings can be expressed through metaphorical actions. We introduce Spatial Metaphor Interaction, which embodies tropes in metaphorical actions on everyday objects. In a design workshop with storytelling experts (N=6), we derived six interaction types from representative tropes identified in prior work. We then implemented a system that grounds surrounding objects in 3D space and recognizes objects and gestures in real time. In a user study, 18 participants experienced stories as audiobooks. Compared with a baseline, Spatial Metaphor Interaction significantly enhanced narrative immersion and identification as the main character. A study with domain experts (N=10) suggested the scalability and potential across narrative media. Our findings show how trope-based metaphorical actions can help audiences actively engage with and inhabit the storyworld.",
    "source": "arxiv"
   },
   {

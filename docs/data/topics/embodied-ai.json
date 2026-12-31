@@ -3,66 +3,61 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.47051",
-   "title": "Unlocking reliable dexterous manipulation from real-world online learning through a soft hand",
-   "url": "https://arxiv.org/abs/2612.47051",
+   "uid": "arxiv:2612.47804",
+   "title": "StreetWorld: A Photorealistic Closed-Loop Simulator for Benchmarking Autonomous Driving",
+   "url": "https://arxiv.org/abs/2612.47804",
    "authors": [
-    "Longyan Wu",
-    "Jieji Ren",
-    "Jun Jiang",
-    "Chenghang Jiang",
-    "Xinyu Yang",
-    "Junxi Zhou",
-    "Ziye Wang",
-    "Bangjun Wang",
-    "Ran Huang",
-    "Ningbin Zhang",
-    "Zhenjie Yang",
-    "Hongyang Li",
-    "Guoying Gu"
+    "Lvchang Fu",
+    "Hejiakang Cao",
+    "Futang Zhu",
+    "Yongchen Zai",
+    "Zhen Yang",
+    "Tian Xie",
+    "Hujun Bao",
+    "Xiaowei Zhou",
+    "Sida Peng"
    ],
-   "label": "arXiv:2612.47051v1",
-   "primary_category": "cs.RO",
-   "date": "2026-12-31",
-   "summary": {
-    "one_liner": "Reliable dexterous manipulation remains challenging given mechanical complexity and the difficulty of learning to coordinate many degrees of freedom with limited demonstration coverage and costly real-world reinforcement learning.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Reliable dexterous manipulation remains challenging given mechanical complexity and the difficulty of learning to coordinate many degrees of freedom with limited demonstration coverage and costly real-world reinforcement learning. Inspired by the joint synergies and soft-tissue compliance of the human hand, we develop SoftSkill. A soft hand adaptively accommodates diverse geometries and contact conditions, enabling primitive-based multifinger control. A policy learned from demonstrations guides task execution, while stage-specific reinforcement learning refines critical contact motions. Primitive-based control required 72% fewer grasping demonstrations than joint-by-joint control. Following online adaptation, SoftSkill achieved 100% grasping success in the original environment (30/30) and six new environments (180/180), remaining robust to physical perturbations. Beyond grasping, SoftSkill reliably completed bookmark-aware page turning (30/30) and safely handled dynamic interactions with water during ingredient rinsing. Project resources are available at https://opendrivelab.com/SoftSkill.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.46121",
-   "title": "SimpleAD: Exploring Temporal Modeling in Scene-Centric End-to-End Autonomous Driving",
-   "url": "https://arxiv.org/abs/2612.46121",
-   "authors": [
-    "Xiaoyu Li",
-    "Jiajia Fu",
-    "Xian Wu",
-    "Jianyun Xu",
-    "Chunyong Hu",
-    "Ruihang Li",
-    "Zhiqiang Jiang",
-    "Sheng Yang",
-    "Lijun Zhao",
-    "Lining Sun"
-   ],
-   "label": "arXiv:2612.46121v1",
+   "label": "arXiv:2612.47804v1",
    "primary_category": "cs.CV",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Temporal modeling is fundamental to end-to-end autonomous driving (E2EAD), enabling the reuse of historical context for consistent planning.",
+    "one_liner": "This paper aims to develop a comprehensive and photorealistic street simulator for evaluating end-to-end autonomous driving policies in a closed-loop manner.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Temporal modeling is fundamental to end-to-end autonomous driving (E2EAD), enabling the reuse of historical context for consistent planning. Existing methods typically incorporate temporal context through bird's-eye-view (BEV) features or task-specific instance queries. In this paper, we present SimpleAD, a scene-centric and perception-free E2EAD framework that integrates latent scene prediction into a temporal driving policy. SimpleAD encodes the environment into sparse scene tokens with global context, from which a lightweight planning decoder directly predicts future waypoints. This compact design dispenses with explicit perception supervision, reducing annotation costs and inference latency while mitigating cascaded perception errors. For temporal modeling, SimpleAD formulates scene propagation as a predict-update estimation process. An action-conditioned transformer-based scene predictor serves as a latent world model, producing task-relevant priors that directly inform planning at subsequent time steps. A cross-attention temporal encoder then updates these priors with current observations, yielding posterior scene representations for planning and further propagation. Trained solely with camera inputs and expert trajectory supervision, SimpleAD achieves 86.7 PDMS at 86.2 FPS on the large-scale NAVSIM benchmark with a ResNet-34 backbone, demonstrating a favorable balance between planning accuracy and computational efficiency. With a stronger self-supervised backbone, SimpleAD achieves state-of-the-art performance among perception-free methods, outperforming many perception-supervised approaches. On the photorealistic closed-loop benchmark, SimpleAD also matches or surpasses current leading baselines.",
+   "abstract": "This paper aims to develop a comprehensive and photorealistic street simulator for evaluating end-to-end autonomous driving policies in a closed-loop manner. Existing open-loop and pseudo-simulation benchmarks are insufficient for evaluating the long-term planning and deviation recovery capabilities of autonomous vehicles. While closed-loop benchmarks rely on crafted 3D assets, they typically lack photorealism and real-world complexity. In this paper, we propose StreetWorld, a novel closed-loop street simulator for autonomous driving evaluation designed to achieve photorealism, interactivity, scalability, and modularity. StreetWorld is built on three core components: a Scene Manager for handling diverse assets and configuring scenarios, a closed-loop simulation framework for agent-environment interaction, and a compatible Env Interface. Traffic agents are driven by pluggable policies and traffic models. Another key feature of our simulator is a renderer interface that decouples the scene representation from the simulator core, allowing us to integrate advanced scene representations with an interface file. We open-source the StreetWorld benchmark, which consists of over 1,000 Gaussian-based street assets. The open-loop experiments demonstrate that our simulated environment closely aligns with the real world. We then evaluate 10 end-to-end autonomous driving policies on the StreetWorld benchmark and obtain novel findings valuable to the development of autonomous driving.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.48454",
+   "title": "When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models",
+   "url": "https://arxiv.org/abs/2612.48454",
+   "authors": [
+    "Xiyue Xu",
+    "Xuanhan Wang",
+    "Taotao Lu",
+    "Duo Peng",
+    "Pengpeng Zeng",
+    "Ying Cheng",
+    "Peng-Fei Zhang",
+    "Yinjie Lei",
+    "Jingkuan Song"
+   ],
+   "label": "arXiv:2612.48454v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Robot foundation models (RFMs) have made remarkable progress in general-purpose robotic manipulation, yet our empirical analysis shows that such models acquire object-anchored visual shortcuts, driven by the frequent co-occurrence of affordance-rich objects with contact-rich actions in training data…",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Robot foundation models (RFMs) have made remarkable progress in general-purpose robotic manipulation, yet our empirical analysis shows that such models acquire object-anchored visual shortcuts, driven by the frequent co-occurrence of affordance-rich objects with contact-rich actions in training data. In open-world settings, these objects often appear only as task-irrelevant distractors, capturing attention and degrading manipulation sharply.To address this issue, we introduce COPC (Contact-Object Preference Calibrator), a training-free plug-in for any RFM that redirects robot from contact-object preference to the instructed target, counteracting adverse effect of learned shortcuts, with no retraining required. Specifically, COPC first probes a RFM with semantically inconsistent language prompts and treats the regions that remain highly activated in RFM across all prompts as shortcut candidates, since no instruction alone can account for that activation. Then, semantic grounding of the instruction-referred region supplies the counter-evidence of what the task actually needs. Guided jointly by this candidate saliency and task-grounded evidence, COPC suppresses the biased response and redirects robot from visual shortcuts to task-relevant objects. Experiments on mainstream RFMs, including vision-language-action models (VLAs) and world-action models (WAMs), show that COPC reduces shortcut-driven attention and significantly improves robustness of existing RFMs in simulation and real-world scenes for reliable robot control.",
    "source": "arxiv"
   },
   {

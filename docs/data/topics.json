@@ -240,7 +240,7 @@
    "description": "New AI models and releases, AI companies and labs, model launches, large language models, open-weight models, AI products and agents, research announcements, funding and partnerships, AI chips and compute, AI policy and regulation.",
    "source": "rss",
    "categories": [],
-   "new_today": 1
+   "new_today": 3
   },
   {
    "slug": "model-architectures",
@@ -327,7 +327,7 @@
     "cs.CL",
     "cs.AI"
    ],
-   "new_today": 0
+   "new_today": 2
   },
   {
    "slug": "ai4math",
@@ -535,7 +535,7 @@
    "categories": [
     "physics.bio-ph"
    ],
-   "new_today": 2
+   "new_today": 0
   },
   {
    "slug": "climate-earth",
@@ -743,7 +743,7 @@
    "categories": [
     "cancer biology"
    ],
-   "new_today": 0
+   "new_today": 2
   },
   {
    "slug": "ecology-evolution",
@@ -799,7 +799,7 @@
     "q-bio.SC",
     "q-bio.TO"
    ],
-   "new_today": 1
+   "new_today": 2
   },
   {
    "slug": "epidemiology",
@@ -821,7 +821,7 @@
    "categories": [
     "infectious diseases"
    ],
-   "new_today": 1
+   "new_today": 2
   },
   {
    "slug": "public-health",
@@ -857,7 +857,7 @@
    "categories": [
     "oncology"
    ],
-   "new_today": 1
+   "new_today": 2
   },
   {
    "slug": "health-informatics",
@@ -891,7 +891,7 @@
    "categories": [
     "econ.TH"
    ],
-   "new_today": 1
+   "new_today": 2
   },
   {
    "slug": "game-theory",

@@ -3,47 +3,47 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.46037",
-   "title": "From Dusk till Dawn: Gas Supply to a Single Supermassive Protostar during Fragmentation in a Fuzzy Dark Matter Core",
-   "url": "https://arxiv.org/abs/2612.46037",
+   "uid": "arxiv:2612.47635",
+   "title": "Constraints and forecasts on the lifetime and fraction of decaying dark matter from Planck, DESI, Pantheon+ and future redshift-space distortions",
+   "url": "https://arxiv.org/abs/2612.47635",
    "authors": [
-    "Tak-Pong Woo"
+    "Javier Ju\\'arez-Jim\\'enez",
+    "Ana Avilez-L\\'opez"
    ],
-   "label": "arXiv:2612.46037v1",
-   "primary_category": "astro-ph.GA",
-   "date": "2026-12-31",
-   "summary": {
-    "one_liner": "We calculate the gas reserve needed to sustain accretion onto a single protostar at $0.10 M_{\\odot}$ yr$^{-1}$ for 1.65 Myr as its parent cloud fragments.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "We calculate the gas reserve needed to sustain accretion onto a single protostar at $0.10 M_{\\odot}$ yr$^{-1}$ for 1.65 Myr as its parent cloud fragments. For a prescribed supply and lossless storage, the cumulative mass captured must cover the mass accreted at every stage. If excess gas can be diverted, the largest deficit over any interval of accretion sets the minimum storage capacity. We apply these conditions to $9 \\times 10^5 M_{\\odot}$ of gas entering a trial fuzzy dark matter core at 64 pc over 3 Myr. The adopted particle mass lies below recent Lyman-$\\alpha$ limits for pure fuzzy dark matter. We prescribe a transit time of 1 Myr from 8.21 to 0.1 pc. During slow contraction, about 29% of the gas bypasses fragments. For full capture, no return from fragments and accretion starting 1.35 Myr after the first direct arrival, the required reserve falls from about $2.1 \\times 10^4 M_{\\odot}$ for constant inflow to $9.2 \\times 10^3 M_{\\odot}$ for a shell with a rising mass flux. If other stars consume 0.1% of the gas per free-fall time in a uniform $10^4 M_{\\odot}$ reservoir of radius 0.1 pc, the reservoir must capture nearly all the shell gas that bypasses fragments. In one case close to this capture threshold, the allowed starting times span only a few thousand years. The actual capture fraction and transport to the stellar surface remain uncertain.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.46085",
-   "title": "Extrahilltop Inflation",
-   "url": "https://arxiv.org/abs/2612.46085",
-   "authors": [
-    "Kentaro Kojima",
-    "Yuri Okubo",
-    "Yuki Yamamoto"
-   ],
-   "label": "arXiv:2612.46085v1",
+   "label": "arXiv:2612.47635v1",
    "primary_category": "astro-ph.CO",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We propose extrahilltop inflation, a class of hilltop-like inflation models based on the effective potential for the Wilson-line phase of a five-dimensional $U(1)$ gauge theory.",
+    "one_liner": "We present updated cosmological constraints on a decaying cold dark matter (DCDM) model, in which a fraction of the cold dark matter decays into dark radiation, and forecast the sensitivity of future redshift-space distortion (RSD) surveys.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "We propose extrahilltop inflation, a class of hilltop-like inflation models based on the effective potential for the Wilson-line phase of a five-dimensional $U(1)$ gauge theory. By imposing algebraic relations among the charges and degrees of freedom of bulk matter fields with degenerate masses, we systematically cancel lower-order terms in the one-loop effective potential to realize flat maxima of arbitrary even order. We compare the minimal quartic, sextic, and octic models with current cosmic microwave background (CMB) and baryon acoustic oscillation constraints. For a vanishing field-independent contribution to the potential and our benchmark e-folding numbers, higher-order models are consistent with the CMB constraints over a broader range of the tensor-to-scalar ratio than the quartic model. The scalar perturbation amplitude constrains the bulk masses to be a few times larger than the compactification scale, which is typically of order $10^{-2} M_P$ for the parameters considered. Our estimates suggest that two-loop corrections are sufficiently suppressed in the relevant parameter regions and that higher-winding corrections are small for the minimal quartic model with sufficiently large bulk masses, whereas bulk mass splittings can restore the canceled lower-order terms. We also discuss the conditions under which the compactification radius can be treated as constant. When the field-independent contribution is fixed to reproduce the observed cosmological constant at the potential minimum, our potential slow-roll treatment with matter-like reheating gives $N_{\\max} \\simeq 57.4$ within the scanned parameter range. Within this approximation, the predictions of all three minimal models remain outside the current 95% observational contours even in the limit of instantaneous reheating.",
+   "abstract": "We present updated cosmological constraints on a decaying cold dark matter (DCDM) model, in which a fraction of the cold dark matter decays into dark radiation, and forecast the sensitivity of future redshift-space distortion (RSD) surveys. We combine cosmic microwave background data from Planck PR3, baryon acoustic oscillations from DESI DR2 and Type Ia supernovae from Pantheon+, leaving the sum of the active neutrino masses as a free parameter. We find that the decay rate $\\Gamma_{\\mathrm{dcdm}}$ and the unstable fraction $f_{\\mathrm{dcdm}}$ are not individually constrained by these data: a large decay rate remains viable when the unstable fraction is small, and what the data bound is their product, the effective decay rate of the total cold dark matter $\\Gamma_{\\mathrm{eff}}\\equiv f_{\\mathrm{dcdm}}\\,\\Gamma_{\\mathrm{dcdm}}$. We obtain $\\Gamma_{\\mathrm{eff}} < 3.05~\\mathrm{km~s^{-1}~Mpc^{-1}}$ (95% C.L.), equivalently $\\tau_{\\mathrm{eff}} > 321$~Gyr, tightening the previous best limit on this combination by 19%. The total initial cold dark matter density is constrained at the sub-percent level, $\\omega_{\\mathrm{cdm}}+\\omega^{\\mathrm{ini}}_{\\mathrm{dcdm}} = 0.1183\\pm0.0007$, and we obtain $\\sum m_\\nu < 0.075$~eV (95% C.L.) within the extended model. We then employ a Fisher-matrix formalism with mock $f\\sigma_8$ measurements from Euclid and BOSS, and find that the forecast uncertainty on $\\Gamma_{\\mathrm{eff}}$ is independent of the unstable fraction, $\\sigma(\\Gamma_{\\mathrm{eff}})=4.24~\\mathrm{km~s^{-1}~Mpc^{-1}}$. This is complementary to existing weak-lensing forecasts, which constrain the unstable fraction rather than the decay rate, and highlights the role of RSD probes in testing dark matter stability.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.48078",
+   "title": "Galactic microlensing constraints on extended dark objects",
+   "url": "https://arxiv.org/abs/2612.48078",
+   "authors": [
+    "Djuna Croon",
+    "Digvijay Roy Varier"
+   ],
+   "label": "arXiv:2612.48078v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Gravitational microlensing constrains dark matter in the form of extended dark objects (EDOs), with a sensitivity that depends on both their physical size and internal density profile.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Gravitational microlensing constrains dark matter in the form of extended dark objects (EDOs), with a sensitivity that depends on both their physical size and internal density profile. We develop a general framework for recasting Galactic microlensing constraints on point-like lenses, such as primordial black holes (PBHs), into constraints on EDOs with a range of density profiles. Our approach incorporates the effects of lens structure, Galactic halo models, velocity distributions, observational detection efficiencies, and foreground populations. We validate the framework by reproducing published microlensing constraints and apply it to the OGLE-III+IV survey to derive the most stringent current bounds on EDOs. We find that objects with radii enclosing 90% of their mass of up to 300 $R_\\odot$ can constitute at most approximately 0.6% of dark matter near the peak sensitivity. To facilitate the reinterpretation of existing and future microlensing searches, we release a publicly available, user-friendly software package, EMC$^2$, which accommodates a broad range of lens profiles and user-defined astrophysical assumptions.",
    "source": "arxiv"
   },
   {

@@ -3,49 +3,49 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.46712",
-   "title": "Spectrum Analysis of Real-Time TDDFT Time-Series Data Using Dynamic Mode Decomposition",
-   "url": "https://arxiv.org/abs/2612.46712",
+   "uid": "arxiv:2612.47446",
+   "title": "Neural potential functional theory for self-consistent electron densities, energies, and forces without orbitals",
+   "url": "https://arxiv.org/abs/2612.47446",
    "authors": [
-    "Naoki Tani",
-    "Satoru S. Kano",
-    "Yasunari Zempo"
+    "Danish Khan",
+    "Miguel Nouman",
+    "Sandeep Sharma"
    ],
-   "label": "arXiv:2612.46712v1",
-   "primary_category": "physics.comp-ph",
-   "date": "2026-12-31",
-   "summary": {
-    "one_liner": "Real-time time-dependent density functional theory (RT-TDDFT) is widely used to predict optical spectra, but the frequency resolution of the Fourier transform (FT) of the dipole response is limited by the propagation time $T$, so that long propagations are needed to resolve narrow or closely spaced…",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Real-time time-dependent density functional theory (RT-TDDFT) is widely used to predict optical spectra, but the frequency resolution of the Fourier transform (FT) of the dipole response is limited by the propagation time $T$, so that long propagations are needed to resolve narrow or closely spaced peaks. Extending our previous short report, we analyze the dipole response by dynamic mode decomposition (DMD) applied to a delay-embedded trajectory matrix with truncated singular value decomposition, which yields the excitation energies as continuous parameters that are not restricted to the FT frequency grid $2\\pi/T$. For ethylene and four acenes, DMD applied to 5000-step trajectories reproduces the band-edge peak positions of FT spectra obtained from 20000-step trajectories, as well as the ordering of their intensities; for ethylene, the band-edge peak is obtained even from 1000 steps. For isolated peaks, the FT of the same short data also locates the peak approximately; the gain of DMD lies in the sharp, side-lobe-free assignment of individual modes. For fluorene oligomers up to the octamer, DMD with a small rank resolves the increasing number of closely spaced band-edge peaks at the positions of the FT peaks obtained from the same time series. An operation-count estimate indicates that, for the systems in which the shorter data suffice, the number of propagation steps, which dominates the cost, is reduced by a factor of four.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.46387",
-   "title": "Methanol to dihydrogen conversion catalyzed by [Ru(2,2'-bipyridine)]: DFT insights into the stereoelectronic flexibility of the substrate-bound complex",
-   "url": "https://arxiv.org/abs/2612.46387",
-   "authors": [
-    "Jyotsna Rapolu",
-    "Roopshree Banchode",
-    "Shampa Raghunathan"
-   ],
-   "label": "arXiv:2612.46387v1",
+   "label": "arXiv:2612.47446v1",
    "primary_category": "physics.chem-ph",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "The catalytic conversion of methanol for clean hydrogen release is a promising route toward sustainable energy generation, although availability of catalysts based on tunable bidentate molecular frameworks is limited.",
+    "one_liner": "We introduce neural potential functional theory (NeuralPFT), an orbital-free framework for spin-polarized electronic structure at sub-quadratic scaling.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "The catalytic conversion of methanol for clean hydrogen release is a promising route toward sustainable energy generation, although availability of catalysts based on tunable bidentate molecular frameworks is limited. Herein, we presented a pyridine-ligated ruthenium-based catalyst that was minimalist and facilitated the complete conversion of methanol to carbon dioxide and three equivalents of molecular hydrogen. Density functional theory was employed to identify and analyze intermediates and corresponding transition states, pointing to a metal-ligand cooperative mechanism. Furthermore, natural bond orbital analysis demonstrated that the planar-to-nonplanar distortion of the cis-bipyridyl-Ru framework upon substrate binding was originated from underlying stereoelectronic donor-acceptor interactions that activated the catalyst-substrate complex relative to the bare catalyst. This activation was further corroborated by intrinsic bond orbital analysis, which captured the continuous orbital reorganization and localized electron flow along the reaction coordinate. The activated Ru(0)-bipyridine catalyst was shown to generate molecular hydrogen directly as well as through water-mediation. H2 release from the intermediate Ru-dihydride complex was energetically demanding as it was located at the lowest-energy minimum on the reaction profile. This theoretical work showed that low-valent ruthenium center with a modular bipyridyl framework can deliver catalytic activity on par with structurally complex pincer systems, highlighting their potential as effective catalysts for hydrogen production.",
+   "abstract": "We introduce neural potential functional theory (NeuralPFT), an orbital-free framework for spin-polarized electronic structure at sub-quadratic scaling. An equivariant transformer learns the sum of occupied Kohn-Sham (KS) eigenvalues as a scalar functional of the KS spin potentials, and its functional derivative gives the spin density at each self-consistent field (SCF) step. Adding Hartree and exchange-correlation corrections to this sum gives a variational total-energy functional that is stationary at self-consistency, allowing evaluation of forces and dipole moments without computing the density response. On closed-shell organic molecules, NeuralPFT consistently converges within approximately ten SCF iterations, achieving substantially lower energy and density errors than a learned orbital-free density functional which remains variationally unstable at the same training set size. Across closed and open-shell organic molecules, NeuralPFT reduces errors in obtained spin-gaps, ionization potentials, electron affinities and fundamental gaps by 41-58% over the most competitive direct energy prediction models. Depending on initialization and spin constraints, it recovers restricted, triplet and broken-symmetry solutions similar to unrestricted DFT calculations in carbenes. In addition, NeuralPFT captures long-range charge redistribution upon protonation of carbon chains and generalizes to external electric fields unseen during training. Compared to a state-of-the-art polarizable machine learning potential trained on the same zero-field geometries, NeuralPFT achieves 73-90% lower errors in field-induced energy and force changes, dipole moments and polarizabilities. Learning from SCF trajectories also allows us to fine-tune the second-order response without Hessians at zero-fields, reducing NeuralPFT's finite-field dipole and polarizability errors by a further 48% each.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.47232",
+   "title": "A Brief Full of BLUs: Quantum Computing-Enhanced Parameterization of Ensemble Kohn-Sham Density Functional Approximations for Molecular Excited States",
+   "url": "https://arxiv.org/abs/2612.47232",
+   "authors": [
+    "Martin J. Uttendorfer",
+    "Marc Landmann",
+    "Daniel Barragan-Yani"
+   ],
+   "label": "arXiv:2612.47232v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "We present a hybrid quantum-classical workflow for computing molecular ground- and excited-state energies within ensemble Kohn-Sham density functional theory (DFT).",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We present a hybrid quantum-classical workflow for computing molecular ground- and excited-state energies within ensemble Kohn-Sham density functional theory (DFT). We use data obtained from simulations of variational quantum deflation (VQD) to parameterize local density and generalized gradient approximations to the ensemble exchange-correlation functional. This workflow extends the applicability of these functionals to larger molecular systems and higher excited states than those represented in the training data. When parameterized using noiseless data, both approximations yield lower median absolute errors in excited-state total energies than time-dependent DFT, while achieving comparable or better overall accuracy for energy differences. Simulations with a hardware-informed noise model demonstrate that, following additional corrections, competitive accuracy can be retained for excitation energies despite substantial systematic errors in the total energies. These findings highlight the potential of the proposed hybrid approach to mitigate the impact of hardware noise in quantum-assisted excited-state calculations. By employing quantum algorithms specifically to generate training data for parameterizing ensemble exchange-correlation functionals, the proposed workflow enables a systematic, quantum-enhanced characterization of molecular excited states at system sizes for whichthe direct application of VQD remains challenging on current noisy intermediate-scale quantum (NISQ) devices.",
    "source": "arxiv"
   },
   {

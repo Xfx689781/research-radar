@@ -3,46 +3,47 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.45477",
-   "title": "A stable twisted Alexander polynomial obstruction to sliceness",
-   "url": "https://arxiv.org/abs/2612.45477",
+   "uid": "arxiv:2612.49106",
+   "title": "Volume conjecture for the Reshetikhin-Turaev invariants of hyperbolic Dehn fillings of the figure-eight sister manifold",
+   "url": "https://arxiv.org/abs/2612.49106",
    "authors": [
-    "Vitalijs Brejevs"
+    "Qingtao Chen",
+    "Shengmao Zhu"
    ],
-   "label": "arXiv:2612.45477v1",
+   "label": "arXiv:2612.49106v1",
    "primary_category": "math.GT",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We generalise the twisted Alexander polynomial obstruction of Kirk and Livingston to cyclic branched covers of arbitrary degree.",
+    "one_liner": "In the Whitehead link presentation we fix the first surgery coefficient at $-5$.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "We generalise the twisted Alexander polynomial obstruction of Kirk and Livingston to cyclic branched covers of arbitrary degree. As an application, we show that a prime knot with at most 14 crossings is topologically slice if and only if it is ribbon or has trivial Alexander polynomial. This result extends to knots with at most 19 crossings whose Alexander polynomial has a non-zero complex root of multiplicity at least three. Smoothly, we deduce the slice-ribbon conjecture for prime knots with at most 15 crossings and non-trivial Alexander polynomial.",
+   "abstract": "In the Whitehead link presentation we fix the first surgery coefficient at $-5$. Then We prove the volume conjecture for every closed hyperbolic $3$-manifold obtained by Dehn filling the figure-eight sister manifold especially for the Weeks manifold.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.45948",
-   "title": "Obstructions to homotopy coherent actions on 4-manifolds",
-   "url": "https://arxiv.org/abs/2612.45948",
+   "uid": "arxiv:2612.48951",
+   "title": "A note on nilpotence theorems in tensor triangular geometry",
+   "url": "https://arxiv.org/abs/2612.48951",
    "authors": [
-    "Yujie Lin",
-    "Yi Sha"
+    "Tobias Barthel",
+    "Anish Chedalavada"
    ],
-   "label": "arXiv:2612.45948v1",
-   "primary_category": "math.GT",
+   "label": "arXiv:2612.48951v1",
+   "primary_category": "math.CT",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "A smooth homotopy coherent action of a topological group $G$ on a smooth manifold $X$ is a continuous map $BG\\to B\\mathrm{Diff}(X)$, which is a more flexible notion when a genuine action is too rigid.",
+    "one_liner": "In this note, we prove an abstract version of the nilpotence theorem in tensor triangular geometry.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "A smooth homotopy coherent action of a topological group $G$ on a smooth manifold $X$ is a continuous map $BG\\to B\\mathrm{Diff}(X)$, which is a more flexible notion when a genuine action is too rigid. We study two types of problems about the existence of smooth homotopy coherent actions on $4$-manifolds: the extension problem and the realization problem. For the extension problem, we prove that no closed smooth spin $4$-manifold with nonzero signature admits a homotopy coherent $S^1$-action that is linear near a fixed point with an odd sum of weights. For the realization problem, we prove that Dehn twists in spin $4$-manifolds with nonzero signature and reflections in their blow-ups are not homotopy coherently realizable. These results are proved by using twisted equivariant cohomology to study the family Seiberg--Witten maps. For the spin case, we use the twisted family spin structure introduced by Lin--Majewski--Rzemieniecki to deduce a twisted $\\mathrm{Pin}(2)$-equivariant cohomological constraint. For the non-spin case, we introduce the notion of a twisted family real spin$^c$ structure and deduce a twisted $S^1$-equivariant cohomological constraint.",
+   "abstract": "In this note, we prove an abstract version of the nilpotence theorem in tensor triangular geometry.",
    "source": "arxiv"
   },
   {

@@ -3,48 +3,50 @@
  "updated": "2026-12-31",
  "papers": [
   {
-   "uid": "arxiv:2612.47096",
-   "title": "A roadmap for laser-plasma acceleration of spin-polarized protons and electrons",
-   "url": "https://arxiv.org/abs/2612.47096",
+   "uid": "arxiv:2612.48146",
+   "title": "Making Fluids Odd",
+   "url": "https://arxiv.org/abs/2612.48146",
    "authors": [
-    "Lars Reichwein",
-    "Liangliang Ji",
-    "Alexander Pukhov",
-    "Markus B\\\"uscher"
+    "Ziqi Wang",
+    "Xander de Wit",
+    "Michel Fruchart",
+    "Vincenzo Vitelli",
+    "Federico Toschi"
    ],
-   "label": "arXiv:2612.47096v1",
-   "primary_category": "physics.plasm-ph",
+   "label": "arXiv:2612.48146v1",
+   "primary_category": "cond-mat.soft",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "High-energy, spin-polarized particle beams are relevant for many physics applications, ranging from nuclear physics to polarized fusion.",
+    "one_liner": "In ordinary fluids, viscosity resists shear and dissipates energy.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "High-energy, spin-polarized particle beams are relevant for many physics applications, ranging from nuclear physics to polarized fusion. Laser-plasma based accelerators provide significantly higher gradients than rf-based accelerators, but so far, preservation of polarization in such schemes has only been demonstrated for helium-3. In this paper, we describe a roadmap for the acceleration of spin-polarized protons and electrons from photodissociated hydrogen halide targets at the Shanghai Institute of Optics and Fine Mechanics together with the Forschungszentrum J\\\"ulich.",
+   "abstract": "In ordinary fluids, viscosity resists shear and dissipates energy. When mirror and time-reversal symmetries are broken, however, shear can also generate a transverse stress that redirects momentum without dissipation, a response known as odd viscosity. Although odd viscosity has been identified in complex fluids composed of spinning colloids and magnetized particles, its realization and control in ordinary fluids, including incompressible ones, remain challenging. Here we uncover a hydrodynamic mechanism that generates odd viscosity in any fluid surrounding a collection of spinning objects, rather than in the fluid composed of the spinning objects themselves. The key ingredient is fluid inertia that couples the swirl around individual spinning particles to the surrounding shear flow. This generates odd viscosity without requiring interparticle interactions or particle inertia. From this mechanism, we derive a generalization of Einstein's formula for the spin-dependent odd viscosity of dilute suspensions and validate it against particle-resolved simulations. For magnetically driven particles, shear-induced particle rotation modifies the inertial contribution, while the delayed response of their magnetic moments introduces a competing contribution to odd viscosity that survives even without fluid inertia. Remarkably, the competition between these mechanisms makes it possible to tune both the magnitude and sign of odd viscosity while keeping the particle spin nearly unchanged. Magnetic fields enable fine spatiotemporal control of odd viscosity, opening up new avenues to program fluid dynamics from within, with potential applications ranging from interfacial dynamics to turbulence control.",
    "source": "arxiv"
   },
   {
-   "uid": "arxiv:2612.46705",
-   "title": "Generalized spatial symmetry invariance of Navier--Stokes turbulence and a quantitative lower bound on numerical errors",
-   "url": "https://arxiv.org/abs/2612.46705",
+   "uid": "arxiv:2612.47958",
+   "title": "A Linear Eigenmode Framework for Parallel and Perpendicular Wave Dispersion in Multispecies Plasmas with Subtracted-Kappa and Subtracted-Maxwellian Distributions",
+   "url": "https://arxiv.org/abs/2612.47958",
    "authors": [
-    "Shijun Liao"
+    "Wei Bai",
+    "Huasheng Xie"
    ],
-   "label": "arXiv:2612.46705v1",
-   "primary_category": "physics.flu-dyn",
+   "label": "arXiv:2612.47958v1",
+   "primary_category": "physics.plasm-ph",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "In 2026 Liao proved the so-called spatial symmetry invariance theorem (SSIT) of three-dimensional deterministic incompressible Navier-Stokes (NS) equations (J.",
+    "one_liner": "Kinetic waves and instabilities in collisionless space plasmas are often associated with non-Maxwellian velocity distributions.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "In 2026 Liao proved the so-called spatial symmetry invariance theorem (SSIT) of three-dimensional deterministic incompressible Navier-Stokes (NS) equations (J. Fluid Mech. 1045:A32, 2026): under certain circumstances such as periodic boundary condition, spatially symmetric initial flow, steady-state external force that has the same spatial symmetry as the initial flow, if solution exists and is analytic with a positive radius of convergence of Taylor series at every time, then the exact solution of NS equations permanently maintains the same spatial symmetry as the initial flow, forever. In this paper we extend this SSIT in more general cases and use it to quantify errors in direct numerical simulation (DNS). First, the generalized SSIT covers rigid motions compatible with the domain, periodic identifications and wall velocities, and its proof does not require solution analyticity and steady-state of external force. Second, the root-mean-square distance of a computed velocity field from its average over a finite symmetry group gives a rigorous lower bound on the instantaneous velocity error. Only numerical simulation itself is needed to compute the bound. The generalized SSIT provides us a rigorous lower bound to check the error magnitude of DNS of NS turbulence under certain circumstances.",
+   "abstract": "Kinetic waves and instabilities in collisionless space plasmas are often associated with non-Maxwellian velocity distributions. We present BO-SK, a non-iterative matrix eigenvalue solver for parallel ($\\mathbf{k}\\parallel\\mathbf{B}_0$) and perpendicular ($\\mathbf{k} \\perp \\mathbf{B}_0$) wave propagation in multispecies plasmas with subtracted-Kappa (SK), subtracted-Maxwellian (SM), and mixed SK-SM distributions. Such distributions provide a means of modeling non-Maxwellian features in space and laboratory plasmas, including drifting populations and loss cones. For the SK and SM components, respectively, BO-SK uses exact rational forms of the Kappa-modified plasma dispersion functions and Pad\\'{e} approximations of the standard plasma dispersion function to transforms the Vlasov-Maxwell system into a linear matrix eigenvalue problem. This formulation yields multiple damped and unstable modes simultaneously, without requiring initial guesses for individual modes or iterative root searches. The accuracy and robustness of BO-SK are demonstrated through several benchmarks, including parallel Landau damping, firehose and electromagnetic ion cyclotron (EMIC) instabilities, multispecies beam instabilities, and perpendicular Bernstein waves. The BO-SK framework provides a basis for future extensions to oblique wave propagation.",
    "source": "arxiv"
   },
   {
