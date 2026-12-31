@@ -1,7 +1,67 @@
 {
  "slug": "biochemistry",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.28.777163",
+   "title": "Iron overload disrupts hepatic ketone metabolism and limits systemic ketone availability",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777163v1",
+   "authors": [
+    "Karmakar, E.",
+    "Piri, N.",
+    "Garg, R.",
+    "Naquin, E.",
+    "Chen, W. J.",
+    "Manoj, M. S.",
+    "Kisselev, O.",
+    "Gnana-Prakasam, J. P."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.28.777163 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Iron overload has been implicated in the dysregulation of glucose and lipid metabolism, yet its impact on hepatic ketone metabolism and systemic ketone availability remains poorly understood.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Iron overload has been implicated in the dysregulation of glucose and lipid metabolism, yet its impact on hepatic ketone metabolism and systemic ketone availability remains poorly understood. Here, using complementary dietary, pharmacological, and genetic mouse models, we identify a previously unrecognized link between iron overload and systemic ketone homeostasis. Dietary iron loading and iron dextran administration significantly reduced circulating {beta}-hydroxybutyrate (BHB) and total ketone body concentrations during fasting. Dietary iron loading also reduced circulating ketone levels in experimental models of type 1 and type 2 diabetes. Both dietary iron loading and iron dextran administration suppressed hepatic expression of peroxisome proliferator-activated receptor (PPAR), mitochondrial 3-hydroxy-3-methylglutaryl-CoA synthase 2 (HMGCS2), and {beta}-hydroxybutyrate dehydrogenase 1 (BDH1) under fed and fasted conditions. Hepatic BDH1 expression declined progressively with increasing duration of iron exposure and was significantly reduced in Hfe-deficient mice, a genetic model of hereditary hemochromatosis. Treatment with the PPAR agonist fenofibrate attenuated iron induced suppression of hepatic HMGCS2 and BDH1 expression in mice and BDH1 expression in HepG2 cells. Furthermore, hepatic HMGCS2 and BDH1 protein levels were significantly reduced in PPAR-deficient mice. In silico analysis identified two putative PPAR/RXR recognition motifs within the human BDH1 regulatory region, suggesting a potential role for PPAR in the transcriptional regulation of BDH1. Collectively, these findings identify reduced systemic ketone availability as a novel metabolic consequence of iron overload and implicate PPAR dysregulation in the coordinated suppression of hepatic HMGCS2 and BDH1 expression, with potential consequences for metabolic adaptation and energy homeostasis in extrahepatic tissues.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776443",
+   "title": "Cryo-EM structures of spider and insect vitellogenins repurposed for green camouflage",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776443v1",
+   "authors": [
+    "Egorkin, N. A.",
+    "Burtseva, A. D.",
+    "Latypova, A. A.",
+    "Aleksin, A. M.",
+    "Botsmanov, E. I.",
+    "Mingalev, G. A.",
+    "Klimuk, E. I.",
+    "Zhang, H.",
+    "Popov, V. O.",
+    "Boyko, K. M.",
+    "Severinov, K. V.",
+    "Sluchanko, N. N."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776443 v1",
+   "primary_category": "biochemistry",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Vitellogenins are essential yet structurally underexplored yolk precursors with diverse functions, including a recently emerged link to green animal coloration.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Vitellogenins are essential yet structurally underexplored yolk precursors with diverse functions, including a recently emerged link to green animal coloration. Here, we isolated ~360 kilodalton pigmenting vitellogenins from two distantly related arthropods, the green spider Micrommata virescens and the Melanchra persicariae caterpillar, and determined their cryoelectron microscopy structures at 2.2 and 2.8 [A] resolution, respectively. Despite only 16% sequence identity, both are homodimeric, gauntlet-shaped lipo-glyco-metallo-proteins, structurally divergent from the recently reported vitellogenin-like ~80 kilodalton pigment of the bush-cricket Tettigonia cantans. All three proteins are dibilinoxanthinins simultaneously binding bilin and xanthophyll with the hallmark dichromophoric absorption sufficient for seamless foliage mimicry, however their chromophore-anchoring sites are entirely different. These findings indicate that vitellogenin scaffolds likely underwent independent repurposing in the evolution of green camouflage across diverse arthropods.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.18.775285",
    "title": "Proteomic and phenotypic profiling link diphthamide biosynthesis proteins to ergosterol and membrane biology",
@@ -16,12 +76,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Diphthamide is a highly conserved post-translational modification of translation elongation factor 2 whose biosynthesis in eukaryotes requires at least seven conserved proteins that catalyze four chemical transformations.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Diphthamide is a highly conserved post-translational modification of translation elongation factor 2 whose biosynthesis in eukaryotes requires at least seven conserved proteins that catalyze four chemical transformations.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Diphthamide is a highly conserved post-translational modification of translation elongation factor 2 whose biosynthesis in eukaryotes requires at least seven conserved proteins that catalyze four chemical transformations. Disruption of the diphthamide biosynthesis pathway causes severe developmental and physiological defects in higher organisms, but how the established biochemical functions of the Dph proteins relate to these consequences remains unresolved. Here, we applied multiple complementary proteomics approaches focused on Dph2, an enzyme involved in the first step of diphthamide biosynthesis, to uncover new roles for Dph2 in ergosterol biology and membrane-associated processes in Saccharomyces cerevisiae. Interaction proteomics experiments showed that Dph2 physically associates with enzymes in the ergosterol biosynthetic pathway, and phenotypic profiling revealed that loss of Dph2 alters sensitivity to drugs targeting ergosterol biosynthesis. Deletion of DPH2 also disrupts the normal intracellular distribution of ergosterol, alters the localization of the plasma membrane arginine permease Can1, confers resistance to the toxic arginine analog canavanine, and alters sensitivity to cell wall stress. Consistent with these phenotypic observations, thermal proteome profiling revealed that loss of Dph2 alters the thermal stability of several proteins involved in membrane-associated biological processes. Together, our results reveal a previously unappreciated connection between diphthamide biosynthesis proteins and ergosterol and membrane biology, and demonstrate the utility of an enzyme-centric proteomics approach for interrogating the cellular roles of specialized post-translational modification enzymes.",
    "source": "biorxiv"
@@ -39,12 +99,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Protein language models can generate active enzymes for small, single-domain folds.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Protein language models can generate active enzymes for small, single-domain folds.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Protein language models can generate active enzymes for small, single-domain folds. Whether they can produce large, oligomeric enzymes with complex catalytic cycles is unclear. We addressed this by targeting RuBisCO, a central enzyme in the Calvin cycle. ProtGPT2 was fine-tuned on bacterial form II RuBisCO sequences and used to generate more than 1.7 million candidates, which were reduced to five by successive filtering on criteria relating to sequence, structure, and complex formation. Three of these expressed solubly and were catalytically active. Two reached apparent turnover numbers comparable to R. rubrum RuBisCO, and all three complemented the RuBisCO-dependent E.coli strain {Delta}rpi. The crystal structure of the most active design shows the expected fold as an antiparallel dimer and superimposes on the predicted design model with 0.4[A] RMSD. Thus, a compact protein language model can recapitulate a complex carboxylase, yielding functional starting points for directed evolution of RuBisCO and a basis for dissecting sequence determinants of its function.",
    "source": "biorxiv"
@@ -1621,67 +1681,6 @@
     "why": "Lipoprotein lipase is central to clearing triglycerides from the blood, so understanding how its natural brake works could matter for fat-metabolism conditions. The text suggests peptide-based strategies as a possible direction, but this is an early study and the text does not show any therapeutic result."
    },
    "abstract": "The N-terminal fragment of Angiopoietin-like 4 (nAngptl4) potently inhibits lipoprotein lipase (LPL), the rate-limiting enzyme in triglyceride-rich lipoprotein (TRL) metabolism. However, the structural basis of nAngptl4-mediated inhibition remains poorly understood. Here, we present the first molecular dynamics (MD) simulations of nAngptl4, both in isolation and in complex with LPL. Our simulations reveal that nAngptl4 initiates LPL inhibition by restricting lid flexibility, rather than directly occluding the lipid pore, suggesting a reversible mechanism of inhibition that precedes longer-timescale destabilization. Simulations of the clinically relevant nAngptl4E40K loss-of-function variant reveal that E40K does not grossly destabilize the coiled-coil architecture but instead redistributes local electrostatic interactions to alter predicted self-association interfaces, which may prevent oligomerization. Surprisingly, experimental studies demonstrate that nAngptl4E40K-derived peptides capturing the LPL-binding sequence increase LPL activity and attenuate nAngptl4-mediated inhibition by disrupting the interaction between full-length nAngptl4 and LPL. Together, these findings support a biphasic model in which early reversible inhibition is driven by lid restriction, followed by further LPL engagement and nAngptl4 polymerization, which is prevented by E40K. This work provides the first atomistic insight into nAngptl4-mediated LPL regulation and highlights opportunities for peptide-based therapeutic strategies that block nAngptl4-mediated LPL inhibition to improve TRL metabolism.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.24.768426",
-   "title": "Sugar Matters: How Protein Glycosylation Shapes Ligand Binding",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768426v1",
-   "authors": [
-    "Huang, J.",
-    "D'Andrea, S.",
-    "Arnold, S.",
-    "Han, L.",
-    "Bui, D. T.",
-    "Kitova, E. N.",
-    "Singh, O.",
-    "Mahal, L. K.",
-    "Fadda, E.",
-    "Klassen, J. S."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.24.768426 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-11-30",
-   "summary": {
-    "ai": true,
-    "background": "- Glycoprotein: a protein with sugar chains (glycans) attached.\n- Glycan features: details such as fucose (a sugar branch), antennae (outer arms of the sugar chain), and bisecting GlcNAc (an extra sugar sitting across the chain).\n- Binding affinity: how strongly a drug sticks to a protein; the paper reports it spans more than tenfold across samples.\n- Thermodynamics: enthalpy is the heat-related part of binding energy and entropy is the disorder-related part; together they set binding strength.\n- Native mass spectrometry: a method that weighs intact proteins and their complexes while keeping them in near-natural form.\n- Molecular modelling: computer simulations of how molecules move and interact.\n- Warfarin: an anticoagulant drug that binds to plasma proteins such as AGP.",
-    "difficulty": "research-level",
-    "one_liner": "Using composition-resolved variable-temperature native mass spectrometry and molecular modelling, this study measures how specific sugar (glycan) features on the two variants of human alpha-1-acid glycoprotein (AGP) alter warfarin binding affinity and its enthalpic and entropic driving forces.",
-    "plain": "Many proteins in the body carry sugar chains, and these sugars can change how well a drug sticks to the protein. This paper looks at warfarin, a blood-thinning drug, binding to two versions of a sugar-coated blood protein, and uses enzymes to trim or alter the sugars to see which parts matter. The authors report that adding certain sugar parts (such as core fucose) tended to help binding, while others (such as bisecting GlcNAc) appeared to prevent detectable binding, with effects differing between the two protein versions.",
-    "why": "Changes in protein sugar coatings are linked to many diseases and may affect how drugs are carried and bound, so the findings could matter for drug-binding studies. The text does not show clinical consequences, and the link to patient outcomes is unclear from this abstract alone."
-   },
-   "abstract": "Altered protein glycosylation accompanies many diseases and can influence drug binding, yet the contributions of specific glycan features remain difficult to resolve within heterogeneous glycoprotein populations. Here, we combined sequential enzymatic glycan remodeling, composition-resolved variable-temperature native mass spectrometry (vT-nMS), complementary glycosylation analyses, and molecular modelling to investigate warfarin binding to the F1 and S variants of human 1-acid glycoprotein (AGP). Measured affinities spanned more than an order of magnitude across the glycan compositions and remodeled samples examined. Core 1-6 fucosylation favored binding by both variants and shifted the thermodynamics toward less favorable enthalpy and more favorable entropy. Antennary fucosylation generally weakened binding in F1 and had more variable effects in S. Weaker binding was associated with a less favorable entropic contribution despite more favorable enthalpy. Outer-arm trimming produced variant-dependent effects, including changes in enthalpic and entropic contributions that were partly obscured by comparatively small changes in affinity. Endo F3-mediated truncation also produced distinct responses in the two variants. Within the F1 truncation series, the three-core population exhibited the strongest binding and greatest enthalpic stabilization, whereas the corresponding S population exhibited a more favorable entropic contribution than F1 without a comparable affinity enhancement. No warfarin complexes were detected for compositions assigned as containing bisecting GlcNAc. Molecular simulations and reconstructed glycan ensembles suggested that changes in glycan orientation and glycan-protein interactions near the binding-funnel entrance may contribute to the observed binding effects. Together, these findings reveal how glycan structure and protein sequence jointly determine the affinity and thermodynamic balance of ligand recognition and demonstrate the value of composition-resolved vT-nMS for dissecting functional heterogeneity in glycoprotein populations.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.23.768786",
-   "title": "First in, first folded: evolution of vectorial substrate folding by metazoan Hsp60/10",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768786v1",
-   "authors": [
-    "Kochar, M.",
-    "Rao, S.",
-    "Bhattacharjee, S.",
-    "Goel, P.",
-    "Timsina, H.",
-    "Azhar, M. K.",
-    "Bharti, V.",
-    "Ray, A.",
-    "Kumar, D.",
-    "Mapa, K.",
-    "Chakraborty, K."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.23.768786 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-11-30",
-   "summary": {
-    "ai": true,
-    "background": "- Proteins are chains of amino acids that must fold into specific 3D shapes to work.\n- Chaperonins are barrel-shaped molecular machines that help proteins fold, often by enclosing them in a chamber.\n- GroEL/GroES is the bacterial chaperonin; human Hsp60/10 is its mitochondrial relative (mitochondria are the cell's energy-producing compartments).\n- Multidomain proteins are made of several folding units (domains) joined together.\n- Vectorial folding means folding that proceeds in a set direction, here from the N-terminus (the start of the chain) as the protein is being made.\n- Metazoans are multicellular animals.",
-    "difficulty": "research-level",
-    "one_liner": "Human mitochondrial Hsp60/10 folds large multidomain proteins without the size limit seen for bacterial GroEL/ES, by preferentially folding a substrate's N-terminal domain during synthesis, a vectorial mode the authors trace to metazoans.",
-    "plain": "Cells use molecular machines called chaperonins to help newly made proteins fold into their correct shapes. The bacterial version works like a closed chamber that can only hold proteins of limited size, so this paper asks whether the human mitochondrial version, which serves a larger set of proteins, has the same limit. The authors report that the human version handles large proteins without the drop in folding success seen with the bacterial one, and that it tends to fold the front (N-terminal) part of a protein first.",
-    "why": "It suggests that a basic cellular machine was modified during animal evolution to cope with bigger, multi-part proteins, which matters for understanding how mitochondria maintain their proteins. The text does not show how broadly this applies beyond the systems studied, so its wider significance remains to be tested."
-   },
-   "abstract": "Group-I chaperonins such as GroEL/GroES fold proteins by encapsulating a complete non-native chain within a central chamber. This limits its substrates to proteins that can be accommodated within the cavity. Whether human mitochondrial Hsp60/10, a descendant of bacterial GroEL/ES, serving a larger proteome, retains the size constraint or bypasses it has remained unknown. Here, we show that human Hsp60/10 assists the folding of large multidomain proteins without the size-dependent decline in folding efficiency as observed with bacterial GroEL/ES. The human Hsp60/10 chaperonin assists the folding of large substrates not by expanding its cavity, but by preferentially folding the N-terminal domain of a substrate. This positional preference is absent during the refolding of fully synthesised proteins but observed only when folding is coupled to synthesis. This preference is maintained in vivo within the mitochondrial matrix, where the N-termini of precursor proteins are imported first. Comparative analysis of a wide array of chaperonin homologues further reveals that this mode of size-independent, N-terminally directed folding is confined to the metazoan lineage. Our findings identify vectorial folding as an evolutionary adaptation of the ancestral chaperonin system, enabling metazoan Hsp60/10s to assist the folding of larger, multidomain proteins.",
    "source": "biorxiv"
   }
  ]

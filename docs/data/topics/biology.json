@@ -1,7 +1,66 @@
 {
  "slug": "biology",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.24.776697",
+   "title": "Learning conformation-sensitive MSA representations for protein ensemble prediction",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776697v1",
+   "authors": [
+    "Zhang, J.",
+    "Xing, E.",
+    "Cheng, X."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.24.776697 v1",
+   "primary_category": "biophysics",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Protein structure predictors typically favor one or a few conformations, limiting their ability to capture functionally relevant alternative states.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Protein structure predictors typically favor one or a few conformations, limiting their ability to capture functionally relevant alternative states. Subsampling multiple sequence alignments (MSAs) can diversify AlphaFold2 predictions, but the number of possible subMSAs makes exhaustive evaluation infeasible. Here we introduce MSACLR, a contrastive learning framework that learns representations of MSA variation associated with protein conformational differences. MSACLR combines structure-aware pretraining on the AlphaFold Protein Structure Database with conformation-specific fine-tuning on subMSAs labelled by clusters of their AlphaFold-predicted structures. The learned embedding distinguishes subMSAs associated with distinct predicted conformations and guides MSA sampling. Across 29 proteins with experimentally resolved alternative conformations, MAP-Elites search guided by this embedding generated ensembles with broader structural coverage and higher structural quality scores than AF-Cluster, random MSA subsampling and BioEmu. These findings support using learned MSA representations to explore conformational space, although the physical populations and thermodynamic relevance of the predicted states remain unresolved.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.20.775594",
+   "title": "GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775594v1",
+   "authors": [
+    "Uehara, M.",
+    "Zhou, E.",
+    "Park, J.",
+    "Griffiths, M.",
+    "Clyde, A.",
+    "Shringarpure, S.",
+    "Yuan, Y.",
+    "Rao, K.",
+    "Bushuiev, A.",
+    "Yu, M.",
+    "Collins, K. M.",
+    "Hendricks, J.",
+    "Sangkhapreecha, P.",
+    "Chu, L.-S.",
+    "Bachas, S.",
+    "Jiao, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.20.775594 v1",
+   "primary_category": "bioinformatics",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Specialized models have transformed protein structure prediction and design, yet incorporating new molecular constraints often requires modifying the software or retraining the model.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Specialized models have transformed protein structure prediction and design, yet incorporating new molecular constraints often requires modifying the software or retraining the model. Here we show that general-purpose language models in the GPT-6 family can perform diverse protein modeling and design tasks using only reasoning and code, with natural language as a common means of specifying molecular constraints. We experimentally evaluated a pre-release version of GPT-6.2 on de novo backbone generation and inverse folding. GPT-designed backbones paired with SolubleMPNN sequences yielded minibinders against all five protein targets tested. Inverse folding of nonpublic target--binder backbones yielded binders whose sequences differed extensively from the withheld parental sequences. Antibody inverse folding and therapeutic antibody redesign likewise yielded variants that retained binding despite substantial substitutions in their complementarity-determining regions. Across computational benchmarks, GPT-6 models often matched or exceeded specialized baselines in structure and sequence design, ligand docking and variant effect prediction, while remaining substantially less accurate in global fold prediction. By changing the prompt alone, we could specify binding interfaces, prescribe a protein's secondary structure, control sequence divergence or constrain ligand poses. This steerability allows researchers to incorporate new structural information and revise design objectives within the same model, without further training. Together, these results demonstrate broad intrinsic protein capabilities in general-purpose language models and support a path toward programmable molecular design guided by natural-language instructions and biological reasoning.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.26.776833",
    "title": "Surrogate Modelling for the Arabidopsis Flowering Time Gene Regulatory Network",
@@ -14,12 +73,12 @@
    "primary_category": "bioinformatics",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "One decade ago, we witnessed a revolution in plant biology pivoted by scientific advancements in \"omics\" technologies.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "One decade ago, we witnessed a revolution in plant biology pivoted by scientific advancements in \"omics\" technologies.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "One decade ago, we witnessed a revolution in plant biology pivoted by scientific advancements in \"omics\" technologies. Back then, dynamic models using complex mathematical equations were proposed for the gene regulation network of flowering time genes. After the pandemics, machine learning (ML) has expanded from a niche academic discipline into a foundational technology. In this work, we piloted a surrogate modelling framework with ML to snapshot the state of the gene regulatory network of flowering time genes. For this, models for the gene expression of SHORT VEGETATIVE PHASE (SVP), FLOWERING LOCUS C (FLC), AGAMOUS-LIKE 24 (AGL24), SUPPRESSOR OF OVEREXPRESSION OF CONSTANS 1 (SOC1), FLOWERING LOCUS T (FT), LEAFY (LFY), FD were implemented in the function of APETALA 1 (AP1); while setting AP1 as output of a target model. We used ARIMA modelling to forecast for 5 time points after the last observation and to assess and to evaluate stationarity of the data. Results show that except for AP1 (Dickey-Fuller=-6.084 , p.pvalue=0.01) there is no evidence that the series is stationary around a trend. Moreover, R squared (R2) calculated from the predictions of the surrogate models for each gene (AGL24 R2=0.83, SOC1 R2=0.78, LFY R2=0.87, SVP R2=0.93, FLC R2=0.88, FT R2=0,28, FD R2=0,89) suggests that noise reduction can be applied to FT expression. Curves representing declines of AP1 expression were simulated to represent its down-regulation, from which we obtained snapshots of the state of the genes in the network. Altogether, we proved a concept for surrogate modelling of the flowering time genes.",
    "source": "biorxiv"
@@ -38,12 +97,12 @@
    "primary_category": "biophysics",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Recent advances in artificial intelligence have enabled protein structure prediction to move beyond single static conformations towards the generation of conformational ensembles.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Recent advances in artificial intelligence have enabled protein structure prediction to move beyond single static conformations towards the generation of conformational ensembles.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Recent advances in artificial intelligence have enabled protein structure prediction to move beyond single static conformations towards the generation of conformational ensembles. However, the rapidly increasing number of available methods highlights the need for standardized approaches to analyse, compare and interpret their outputs. Here, we present the Conformational Atlas, a modular computational workflow that integrates experimentally determined protein structures with AI-generated conformational ensembles within a common analytical framework. Starting from a protein sequence, the workflow automatically retrieves and annotates structures available in the Protein Data Bank, identifies representative experimental conformational states, and characterises structural variability and similarity across ensembles. Interactive low-dimensional representations enable the exploration of the conformational landscape and its relationship with individual three-dimensional structures. The workflow is illustrated using adenylate kinase from Escherichia coli as a case study, comparing ensembles generated using AlphaFlow, ESMFlow, BioEmu, BioEmu2 and Boltz-2. The analysis reveals substantial differences in the conformational space explored by these methods and illustrates how the inclusion of ligands and protein--ligand contact constraints influences the generated conformational ensembles. By providing a standardized and extensible framework, the Conformational Atlas facilitates both the comparative assessment of emerging ensemble generation methods and the investigation of protein conformational diversity, with potential applications in the study of ligand-induced conformational changes and structure-based drug discovery.",
    "source": "biorxiv"
@@ -1503,77 +1562,6 @@
     "why": "Receptor signaling depends on switching between shapes, so whether predictors can reproduce the full range of shapes matters for drug-design uses. The text does not show how far these results generalize beyond the five receptors and the chosen comparison metrics."
    },
    "abstract": "Protein structure prediction has advanced rapidly, but a single predicted model captures one arrangement of a protein that may adopt many. For G protein-coupled receptors (GPCRs), whose signaling depends on transitions between conformational states, the question is whether prediction methods can generate ensembles that reflect the range of structures a receptor explores. AlphaFold2 (AF2) can be steered toward structural diversity by subsampling its multiple sequence alignment (MSA) input, yet it remains unclear how the resulting ensemble compares with the conformational landscape sampled by molecular dynamics (MD) simulation: not only in which structures are produced, but in how they are distributed across conformational space. We address this by comparing AF2 ensembles at eight MSA depths against deposited apo MD simulations of five human class A GPCRs, with three replicate trajectories per receptor, using three complementary feature spaces and calibrated reference distributions. Most receptor-setting combinations assigned all predictions to one MD-derived cluster. At the 32:320 alignment cap, every prediction for four receptors exceeded the nearest-MD-frame reference threshold in 20 distance principal components. All 40 ensembles exceeded the random-frame reference for backbone torsional divergence from pooled MD, and 17 were within the reference range of contiguous 20-ns windows. Paired resampling supported improved Cartesian motion agreement at 32:320 relative to the deepest cap. A harmonic model of the MD mean exceeded the best AF2 subspace overlap in four receptors. AF2 captured selected motion features while sampling a restricted range of MD conformations.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.25.768918",
-   "title": "A spatiotemporal perturbational atlas of the post-pneumonectomy lung",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.768918v1",
-   "authors": [
-    "Obata, T.",
-    "Aracena, D. P.",
-    "Tomas Gracia, M.",
-    "Edelstein, S. E.",
-    "Mizoguchi, S.",
-    "Wang, N.",
-    "Mensah Sowah, N.-E.",
-    "Danelski, C.",
-    "Haynes, C.",
-    "Porcaro, O.",
-    "Kitamura, N.",
-    "Lile, K.",
-    "Dorst, W.",
-    "Greaney, A. M.",
-    "Adams, T. S.",
-    "Rivero, R.",
-    "Kim, H.",
-    "Lee, V.",
-    "Yang, J.",
-    "Yuan, Y.",
-    "Schupp, J. C.",
-    "Levchenko, A.",
-    "Osgood-Zimmerman, A.",
-    "Stitelman, D.",
-    "Tsuchiya, T.",
-    "Kyriakides, T.",
-    "Kaminski, N.",
-    "Niklason, L. E.",
-    "Raredon, M. S. B."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.25.768918 v1",
-   "primary_category": "systems biology",
-   "date": "2026-11-30",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "",
-    "one_liner": "A multi-method atlas (single-cell RNA sequencing, Xenium spatial transcriptomics, and NICHES-based spatial connectomics) mapping cell composition and cell-to-cell signaling across days 3, 7 and 14 after pneumonectomy in rat lung.",
-    "plain": "When one lung is surgically removed, the remaining lung has to grow and reorganize. This paper follows that regrowth in rats at several time points, measuring which cell types are present, where they sit in the tissue, and how they appear to signal to each other. The authors report three different tissue patterns at successive times: an inflammatory and mechanical-signaling layer of macrophages under the lung's outer lining at day 3, a temporary fibrosis-like signaling community at day 7 that is mostly gone later, and a pattern at day 14 in the deep lung tissue that looks consistent with new air sacs forming.</plain>\n<parameter name=\"why\">Mapping regeneration in place, over time and in space, is a harder task than studying cells in a dish, and the text presents a method for inferring spatial cell-to-cell signaling that could apply to other tissues. The text does not show that these patterns cause regeneration or carry over to humans, and the signaling inferences are computational predictions that would need experimental confirmation.</plain>\n<parameter name=\"background\">- Pneumonectomy: surgical removal of one whole lung; the remaining lung grows and remodels, used as a model of regeneration.\n- Single-cell RNA sequencing: measures which genes are active in each individual cell, used to identify cell types.\n- Spatial transcriptomics (Xenium): measures gene activity in tissue slices while keeping each cell's location.\n- Cell-cell signaling: cells release molecules that other nearby cells detect; inferred here from gene activity patterns.\n- NICHES: a computational method that estimates signaling between neighboring cells in tissue, as used here to build a \"connectome\" of tissue neighborhoods.\n- Mechanotransduction: how cells sense and respond to physical forces such as stretch.\n- Fibrosis-like signaling: signals resembling those that drive scar tissue formation; the text describes this as \"mimetic,\" meaning similar in pattern, not confirmed fibrosis.\n- Mesothelium: the thin protective membrane covering the lung surface.\n- Alveologenic: relating to formation of alveoli, the tiny air sacs where gas exchange happens.</background>\n<parameter name=\"difficulty\">research-level",
-    "why": ""
-   },
-   "abstract": "Perturbational spatial atlases have begun to map regenerative dynamics in a variety of tissues, yet lung remodeling has not been characterized at comparable spatial and temporal resolution. Post-pneumonectomy lung regeneration (PPLR) provides a tractable mammalian model for tissue regeneration that can be studied in situ. Here, we present a spatiotemporal perturbational atlas of PPLR in Rattus norvegicus, combining single-cell RNA sequencing (scRNAseq), high-resolution spatial transcriptomics (10x Genomics Xenium), and NICHES-based spatial tissue connectomics. We observe three distinct tissue architectures at successive timepoints after pneumonectomy, each characterized by coordinated shifts in local cellular composition and intercellular signaling. At Day 3 (D3), a line of interstitial macrophages colocalizes directly beneath an intact mesothelium among active mechanotransductive and inflammatory signaling. We also observe the unexpected appearance of a transitional remodeling cellular community at D7 which appears largely absent at later timepoints, marked by fibrosis- mimetic signaling. At D14, an alveologenic architecture at distal lung tissue displays a connectivity signature consistent with active de novo growth, distinct from baseline homeostasis. Our findings establish a spatiotemporal map of multicellular architecture during regenerative lung remodeling and introduce a generalizable framework for spatial connectomic analysis to be used in perturbational tissue systems biology.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.26.769488",
-   "title": "A Reproducible, Leakage-Aware Machine Learning Pipeline for Antimicrobial Peptide Activity Prediction",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769488v1",
-   "authors": [
-    "Oluwafemi, I. A.",
-    "Yentumi, J. A."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.26.769488 v1",
-   "primary_category": "bioinformatics",
-   "date": "2026-11-30",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "intermediate",
-    "one_liner": "A reproducible machine learning pipeline for predicting antimicrobial peptide activity that uses 40% sequence-identity clustering to enforce cluster-disjoint splits, reports modestly lower performance than random splitting, and tests whether ESMFold-predicted structural features help.",
-    "plain": "Antimicrobial peptides are short protein fragments that may someday serve as alternatives to antibiotics. The authors argue that earlier computer models for spotting them may have looked better than they really are, because very similar sequences ended up in both the training and test data. They built a more careful pipeline, grouping similar sequences together before splitting the data, and found that a Random Forest model still performed well, though slightly less so.",
-    "why": "Overly optimistic test scores can mislead researchers choosing which models to trust, so a leakage-aware, open-source workflow may help make such comparisons fairer. Its practical value for finding new drugs is not established by the text, which reports computational results only.</why>\n<parameter name=\"background\">- Antimicrobial peptides (AMPs): short chains of amino acids that can kill or disable microbes, studied as possible antibiotic alternatives.\n- Machine learning classifier: a program that learns from labelled examples to predict a category, here active or inactive.\n- Random Forest: a method that combines many decision trees to make predictions.\n- Data leakage: when information from test examples sneaks into training, inflating measured performance.\n- Sequence identity clustering (CD-HIT at 40%): grouping peptides that share many amino acids, so similar sequences are kept on the same side of a train/test split.\n- AUC-ROC and MCC: standard scores for how well a classifier separates classes; higher is better, with 1 the maximum for AUC and 1 the maximum for MCC.\n- ESMFold: a tool that predicts a 3D protein shape from its sequence.\n- SHAP: a method for showing which input features most drive a model's predictions.\n- Net cationic charge: the overall positive electrical charge of a peptide, which relates to how it interacts with bacterial membranes."
-   },
-   "abstract": "Antimicrobial peptides (AMPs) are key alternatives to conventional antibiotics, but published machine learning models may overestimate predictive performance because of positive-class sequence redundancy and data leakage. We developed a leakage-aware pipeline using 13,469 peptides from DRAMP v5.0 and UniProt, clustered at 40% sequence identity with CD-HIT to enforce cluster-level splitting. A Random Forest trained on sequence and physicochemical features achieved an AUC-ROC of 0.939 and a Matthews correlation coefficient (MCC) of 0.671 on a cluster-disjoint test set (mean AUC-ROC 0.923 {+/-} 0.012 across 20 repeated cluster-disjoint splits, versus 0.945 {+/-} 0.004 under random splitting). Adding ESMFold-derived structural features did not improve aggregate metrics; a diagnostic analysis that separated directly folded from propagated sequences, and examined a length confound, showed a small positive difference (+0.010 AUC, not tested for significance) on directly folded sequences and a small negative difference (-0.007) on sequences with propagated features. SHAP analysis identified net cationic charge as the primary driver of predictions, consistent with known membrane-disruption mechanisms. Secondary classifiers of activity spectrum achieved AUC-ROCs of 0.871 (Gram-positive) and 0.851 (Gram-negative). Among 22 clinical-stage peptides with no exact-sequence match in the training or test sets, the mean predicted probability was 0.73; a high score for the non-antibacterial amphipathic peptide enfuvirtide suggests that the features capture broad membrane-interaction traits rather than antibacterial specificity. The pipeline is implemented as an open-source, 29-rule Snakemake workflow.",
    "source": "biorxiv"
   }
  ]

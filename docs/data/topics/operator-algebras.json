@@ -1,7 +1,52 @@
 {
  "slug": "operator-algebras",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.47048",
+   "title": "Uncountable Many Shades Between Sofic and Hyperlinear Groups",
+   "url": "https://arxiv.org/abs/2612.47048",
+   "authors": [
+    "Liviu P{\\ua}unescu",
+    "Florin R{\\ua}dulescu"
+   ],
+   "label": "arXiv:2612.47048v1",
+   "primary_category": "math.GR",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Let $\\res(G)$ be the intersection of the kernels of the homomorphisms of a countable group $G$ into sofic groups.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Let $\\res(G)$ be the intersection of the kernels of the homomorphisms of a countable group $G$ into sofic groups. We construct two uncountable families of classes between the sofic and the hyperlinear groups. In the first, the elements of $[\\res(G),\\res(G)]$ have finite order with prime divisors in a prescribed set. In the second, we iterate the residual through the countable ordinals. Every nonempty difference of two classes from these families contains continuum many ICC groups with isomorphic sofic residuals and isomorphic quotients by these residuals. Their group von Neumann algebras are pairwise nonisomorphic McDuff $\\II$ factors. We compute the residual of a restricted wreath product and prove that $H\\wr W$ is hyperlinear for every hyperlinear $H$, where $W$ is the dyadic de Cornulier--Thom group. Finally, if $G$ admits an approximation by unitaries permuting blocks of fixed dimension, then $\\res(G)$ is abelian. The group $G*\\Z$ admits such an approximation precisely when $G$ is sofic.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46758",
+   "title": "Asymptotics and convergence of weighted chiral Dirac eigenvalues under excision",
+   "url": "https://arxiv.org/abs/2612.46758",
+   "authors": [
+    "Zixuan Qiu",
+    "Pengshuai Shi",
+    "Ruijun Wu"
+   ],
+   "label": "arXiv:2612.46758v1",
+   "primary_category": "math.SP",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "We study the weighted Dirac spectrum under excision of shrinking tubular neighborhoods of a closed submanifold of codimension at least two in a closed connected Riemannian spin manifold.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study the weighted Dirac spectrum under excision of shrinking tubular neighborhoods of a closed submanifold of codimension at least two in a closed connected Riemannian spin manifold. We impose a local chiral boundary condition and allow bounded weights that are positive definite almost everywhere. For each weighted closed eigenvalue, we establish an asymptotic expansion of the corresponding spectral cluster, whose leading coefficients are determined by a symmetric bilinear form on the corresponding closed eigenspace, defined by integration over the submanifold. The positive and negative eigenvalues converge term by term with index shifts governed by the chiral decomposition of harmonic spinors. Along convergent eigenvalue sequences, zero-extended normalized eigenspinors converge strongly along a subsequence, and the corresponding cluster projections converge in operator norm, in both ordinary and weighted $L^2$ spaces.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.47166",
    "title": "Von Neumann--Day type theorems for $C^*$-algebras with the local lifting property",
@@ -13,12 +58,12 @@
    "primary_category": "math.OA",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "We prove a dichotomy for separable unital $C^*$-algebras with the local lifting property (LLP).",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We prove a dichotomy for separable unital $C^*$-algebras with the local lifting property (LLP).",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We prove a dichotomy for separable unital $C^*$-algebras with the local lifting property (LLP). Each is either nuclear or locally equivalent to $C^*(\\F_\\infty)$ as an operator space. Under the lifting property (LP), the local equivalence in the nonnuclear case holds in the maximally bounded sense. Along the way, we show that every exact $C^*$-algebra with the LLP is nuclear, answering a question of Kirchberg. We also show that the Calkin algebra detects nuclearity, answering a question of Brown and Ozawa. Any separable unital nonnuclear $C^*$-algebra with the LP can replace $C^*(\\F_\\infty)$ in Kirchberg's criterion for the weak expectation property (WEP). For separable unital $C^*$-algebras $A,B$ and any $C^*$-norm $\\alpha$ on $A\\odot B$, we prove that $A\\otimes_\\alpha B$ has the LLP if and only if one factor is nuclear and the other has the LLP. The analogous criterion holds for the LP. As an application, we show that the full $C^*$-algebra of Thompson's group $F$ fails the LLP. We also prove that the maximal tensor product of two nonnuclear von Neumann algebras detects nuclearity and fails the WEP. In particular, $\\B(\\ell_2)\\mx\\B(\\ell_2)$ fails the WEP, answering a question of Pisier. None of these results relies on a solution to Connes'~embedding~problem.",
    "source": "arxiv"
@@ -35,12 +80,12 @@
    "primary_category": "math.OA",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "This paper is the second part of a series devoted to spectral geometry on noncommutative tori.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "This paper is the second part of a series devoted to spectral geometry on noncommutative tori.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "This paper is the second part of a series devoted to spectral geometry on noncommutative tori. By means of the Wiener-Ikehara Tauberian theorem and the properties of the zeta functions established in the first part, we obtain Weyl laws for selfadjoint elliptic pseudodifferential operators with positive principal symbol. For curved noncommutative tori these results give a Weyl law for the Laplace-Beltrami operator associated with an arbitrary Riemannian metric, in which the Riemannian volume is replaced by the spectral volume of the metric. We go further and establish local and microlocal Weyl laws for this operator. The microlocal Weyl laws lead us to a notion of quantum ergodicity for curved noncommutative tori, and we show that the flat Laplacian is not quantum ergodic. We further derive from our Weyl laws spectral asymptotics for the singular values and the positive and negative eigenvalues of negative order pseudodifferential operators, which need not be elliptic. These are the analogues for noncommutative tori of the well-known spectral asymptotics of Birman-Solomyak. In particular, we obtain a new proof of a conjecture of McDonald and the second-named author. As an application we obtain a version of Connes' trace theorem for noncommutative tori in terms of spectral measurability, which is a stronger property than the strong measurability established in earlier papers. For curved noncommutative tori this yields a version of Connes' integration formula. Finally, we relate these results to quantum ergodicity.",
    "source": "arxiv"

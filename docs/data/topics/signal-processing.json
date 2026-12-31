@@ -1,7 +1,56 @@
 {
  "slug": "signal-processing",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.46004",
+   "title": "Jamming Prediction-Aided MAP Detection for Anti-Jamming OFDM Systems",
+   "url": "https://arxiv.org/abs/2612.46004",
+   "authors": [
+    "Jaewon Yun",
+    "Jaehong Jo",
+    "Yujin Kang",
+    "Yo-Seb Jeon"
+   ],
+   "label": "arXiv:2612.46004v1",
+   "primary_category": "eess.SP",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "This letter presents a jamming prediction-aided maximum a posteriori (MAP) detection framework for an anti-jamming OFDM system.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "This letter presents a jamming prediction-aided maximum a posteriori (MAP) detection framework for an anti-jamming OFDM system. The proposed framework adopts a vision transformer to predict the jamming probabilities of the upcoming window from the past jamming position estimates of the baseline maximum likelihood detection (MLD). The predicted probabilities are then incorporated as prior information into the MAP detector, which combines them with the likelihood of the received signal to improve the jamming position estimation and, consequently, the data symbol recovery. To mitigate performance degradation caused by an erroneous prior, the framework also introduces a reliability gate that evaluates the prediction quality at each OFDM symbol and activates the MAP detection only when the prediction is deemed sufficiently reliable. Simulation results demonstrate that the framework outperforms the baseline MLD in terms of bit error rate under trained jamming patterns and remains robust to dynamic pattern changes.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46200",
+   "title": "Preserving Clinical Features: A Critical Review of Biomedical Signal Denoising",
+   "url": "https://arxiv.org/abs/2612.46200",
+   "authors": [
+    "Khalid Ibrahim",
+    "Aysha Almeree",
+    "Abdalla Elganbihy",
+    "Mohammed Alkrunz",
+    "Rizwan Qureshi"
+   ],
+   "label": "arXiv:2612.46200v1",
+   "primary_category": "eess.SP",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Denoising is a routine preprocessing step for electrocardiogram (ECG) and electroencephalogram (EEG) signals, but higher SNR does not guarantee a diagnostic signal: diagnostic features and noise overlap in time and frequency, and denoising can distort ST segments, QRS morphology, and epileptiform sp…",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Denoising is a routine preprocessing step for electrocardiogram (ECG) and electroencephalogram (EEG) signals, but higher SNR does not guarantee a diagnostic signal: diagnostic features and noise overlap in time and frequency, and denoising can distort ST segments, QRS morphology, and epileptiform spikes. This critical review examines classical filtering, source separation, wavelet, deep learning, and hybrid denoising methods through their clinical consequences. We organize the evidence around eight trade-offs (T1-T8) and four clinical scenarios (S1-S4): ambulatory ECG, ICU EEG monitoring, sleep studies, and offline diagnostic analysis. A method is credited with feature preservation only where studies report feature-level evidence, and an evidence-graded decision matrix links methods to scenarios. No single method wins across scenarios. Hybrid wavelet-deep learning frameworks are the most actively explored direction, but their advantage has rarely been tested under matched conditions, and real-time deployment, standardized benchmarking, and task-level evaluation remain unresolved. We distill seven critical insights (I1-I7) and pose seven open research questions (D1-D7) to guide researchers, clinicians, and engineers working on biomedical signal processing and wearable monitoring.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.46448",
    "title": "RadarLRP - Part I: Indoor Positioning with Active Radar Sensing and Passive Reflectors",
@@ -14,12 +63,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "The growing number of indoor applications for autonomous mobile robots has increased the de- mand for robust, low-cost indoor positioning systems with decimeter to centimeter accuracy.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The growing number of indoor applications for autonomous mobile robots has increased the de- mand for robust, low-cost indoor positioning systems with decimeter to centimeter accuracy.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The growing number of indoor applications for autonomous mobile robots has increased the de- mand for robust, low-cost indoor positioning systems with decimeter to centimeter accuracy. Ultra-wideband technol- ogy is widely used for this purpose, but has high costs for hardware, infrastructure, and deployment. In this two-part article, we present RadarLRP, an indoor positioning sys- tem in which an active, single-channel, low-cost millimeter- wave chirp-sequence radar on the robot senses passive radar retro-reflectors at known positions on the ceiling, which we refer to as local reference points. Since these low-cost passive reflectors have no unique IDs, positioning with RadarLRP is ambiguous. Part II optimizes the reflec- tor placement to reduce the ambiguity and enhance the localization accuracy while keeping the infrastructure cost, i.e., the number of reflectors, low. In Part I, we propose a radar processing chain that detects the reflectors in range- Doppler maps, and a particle filter that resolves the ambi- guity over time and estimates the robot position from the detected reflectors and odometry. We calibrate a raytracing- based baseband simulator with real indoor radar data and use it for controlled localization experiments. Finally, we realize a RadarLRP prototype and measure its real local- ization accuracy in a small laboratory for different radar bandwidths of 1, 2, and 4 GHz, i.e., range resolutions of 15, 7.5, and 3.75 cm. Once the particle filter has resolved the global ambiguity at the beginning of a robot tour, RadarLRP achieves median 2D positioning errors between 1.00 cm at 4 GHz and 3.30 cm at 1 GHz.",
    "source": "arxiv"
@@ -36,12 +85,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "RadarLRP is an indoor self-localization sys- tem for autonomous mobile robots.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "RadarLRP is an indoor self-localization sys- tem for autonomous mobile robots.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "RadarLRP is an indoor self-localization sys- tem for autonomous mobile robots. A single-channel chirp- sequence radar acts as the sensor, while passive radar re- flectors on the ceiling serve as known position references, denoted local reference points. In Part I of this two-part article, we presented the overall system, discussed the radar processing and localization, and performed experi- ments with both raytracing-simulated and real radar sig- nals. Part II addresses the placement of the local reference points, which affects the robot localization. The unidenti- fiable, passive reflectors cause ambiguity due to similar measurements at different locations. An optimal local ref- erence point placement minimizes the global positioning ambiguity and maximizes the local tracking accuracy for a given number of reflectors. Unfortunately, the ambiguity and local tracking objectives conflict. Further, installation and coverage constrain the reflector placement. Its opti- mization is formulated as a constrained multi-objective op- timization problem with a variable number of reflectors. To solve this problem, we propose a particle swarm optimiza- tion algorithm. It extends an established multi-objective particle swarm optimizer by mutations that add or remove local reference points, a permutation-invariant velocity up- date, and a physics-inspired routine that projects infeasible placements to feasible ones. We test our reflector place- ment in three rooms with simple shapes of varying size and find better placement solutions than brute-force random placement. Using raytracing-simulated radar signals and the localization framework of Part I, we show that optimal reflector placements tend to lead to better localization.",
    "source": "arxiv"

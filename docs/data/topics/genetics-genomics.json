@@ -1,7 +1,59 @@
 {
  "slug": "genetics-genomics",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.24.776716",
+   "title": "SPINE: A scalable distribution-aware eQTL mapping statistical framework for heterogeneous cellular differentiation systems",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776716v1",
+   "authors": [
+    "Chatterjee, S.",
+    "Meshram, S.",
+    "Arunkumar, G.",
+    "Fadikar, A.",
+    "Li, M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.24.776716 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Understanding genetic regulation across continuously evolving cellular states is fundamental to elucidating the molecular mechanisms underlying cellular differentiation.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Understanding genetic regulation across continuously evolving cellular states is fundamental to elucidating the molecular mechanisms underlying cellular differentiation. However, asynchronous cellular progression results in substantial heterogeneity in cellular-state composition across individuals, even in extensively sampled single-cell populations. Existing approaches for dynamic expression quantitative trait locus (eQTL) mapping often rely on pseudotime discretization, gene-specific expression trajectory reconstruction, or computationally intensive cell-level modeling, potentially compromising donor retention, temporal representation, or computational scalability. Here, we introduce SPINE (Similarity-based Pseudotime-Informed Nonparametric eQTL mapping), a distribution-aware statistical framework that integrates conventional and pseudotime-informed genetic association testing. Building upon a weighted U-statistic formulation, SPINE incorporates Wasserstein-based similarities between donor-specific empirical pseudotime distributions into rank-based genetic association testing, accommodating heterogeneous cellular-state coverage while preserving donors as independent units of inference. This formulation facilitates association discovery under diverse regulatory architectures without explicitly specifying the temporal functional form of genetic effects, while enabling computational scalability through reusable cellular-state similarities. Extensive simulations demonstrate favorable statistical calibration, competitive performance under static genetic regulation, and improved association recovery under complex dynamic regulatory architectures, particularly in the presence of uneven cellular sampling. Application to human heterogeneous differentiating cultures identified complementary genetic associations across cardiomyocyte and hepatocyte differentiation. Notably, SPINE-specific associations involving GSTO1 and SMDT1 identified distinct genotype-associated expression patterns across cardiomyocyte differentiation, while exploratory functional analyses highlighted mitochondrial calcium handling, a biologically relevant process in cardiac maturation. Together, these findings showcase SPINE as a scalable and flexible framework for investigating genetic regulation in heterogeneous and asynchronously evolving cellular populations. SPINE is implemented as an R package available at https://github.com/QuireMatics/SPINE.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776411",
+   "title": "Systematic collateral repression challenges gene-level interpretation of CRISPRi screens",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776411v1",
+   "authors": [
+    "Schoeber, M. A.",
+    "Villanueva, A.",
+    "Anagho-Mattanovich, M.",
+    "Thatikonda, V.",
+    "Leippe, P.",
+    "Rendeiro, A. F.",
+    "Superti-Furga, G."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776411 v1",
+   "primary_category": "genomics",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "CRISPR interference (CRISPRi) is widely used to assign biological functions to individual genes.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "CRISPR interference (CRISPRi) is widely used to assign biological functions to individual genes. The reliability of such assignments depends on the transcriptional specificity of the perturbation. Across eight single-cell CRISPRi datasets from four publicly available studies, we show that dCas9-KRAB represses neighbours well beyond 1 kb. Collateral repression covaries with on-target knockdown. Across the eight datasets, mean neighbour repression relative to expression-matched distant genes ranged from 33% to 68% within 1 kb and from 6% to 12% at 10 to 20 kb. Repression remained detectable at 20 to 50 kb among protein-coding neighbours classified as independent in the pooled analysis of five cell lines. Nearly a quarter of library targets have another annotated gene within 1 kb of the guide, and such targets are called hits more often and yield more differentially expressed genes, overlapping those of the neighbour's own perturbation. We provide a framework that estimates collateral repression from distance and knockdown and flags the perturbations most exposed to it. Across 16 hit lists from eight datasets, a mean of 46.2% of entries per list met at least one criterion for potential confounding by a neighbouring gene, warranting closer scrutiny of gene-level attribution without establishing misattribution. Our findings reveal a systematic discrepancy between the precision of genomic targeting and the specificity of transcriptional repression, with implications for the design and interpretation of CRISPRi screens and the training of predictive models of cellular responses.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.24.776585",
    "title": "DNA methylation changes in peripheral blood after kidney transplantation: associations with induction regimen and recipient age",
@@ -16,12 +68,12 @@
    "primary_category": "genomics",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Background: Kidney transplant recipients face increased risks of long-term complications; this study explored post-transplant DNA methylation changes from an epigenetic perspective.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background: Kidney transplant recipients face increased risks of long-term complications; this study explored post-transplant DNA methylation changes from an epigenetic perspective.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background: Kidney transplant recipients face increased risks of long-term complications; this study explored post-transplant DNA methylation changes from an epigenetic perspective. Methods: Inspired by three generations of epigenetic clocks, three heuristic indices were constructed: GMVI (genome-wide methylation variability), TMCI (transplantation-associated methylation change), and PEDI (paired epigenetic dynamical instability). Kidney transplant, lung transplant, transcriptomic, and complement stimulation cohorts were analyzed. Cell composition-adjusted analyses included differential methylation, DMR, WGCNA, chromatin state, TFBS enrichment, DMR-RNA-seq cross-validation, and SIMULECT response modeling. Results: Post-transplant TMCI increased significantly (delta = 13.75, p = 3.95*10^-8), and the association remained robust after adjustment (r = 0.89). GMVI was stable; the mean PEDI was 0.0139 (73% positive). All 141 DMPs became non-significant after adjustment. SIMULECT was associated with a smaller increase in TMCI (beta = -16.66, p < 0.001), whereas older age was associated with a larger increase (beta = 0.25, p = 0.04). Multi-omics analysis revealed TNF/NF-kappa B enrichment, which was consistent in the lung transplant cohort (n = 7). WGCNA showed that SIMULECT-associated turquoise and blue modules were enriched for telomere maintenance and signal transduction, while the ATG-associated brown module was enriched for metabolism and immune regulation. SLC4A1 formed a high-confidence methylation-expression pair (rho = -0.82, p = 0.04). A SIMULECT response model based on delta TMCI, age, and donor CMV achieved an AUC of 0.96. Conclusions: SIMULECT and ATG may associate with distinct epigenetic remodeling patterns. TMCI could be an exploratory index for post-transplant epigenetic alterations, though its clinical value requires validation.",
    "source": "biorxiv"
@@ -45,12 +97,12 @@
    "primary_category": "genomics",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Viral infection induces extensive transcriptional reprogramming of host cells, yet the accompanying changes in three-dimensional genome organization and their relationships to gene regulation remain poorly understood.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Viral infection induces extensive transcriptional reprogramming of host cells, yet the accompanying changes in three-dimensional genome organization and their relationships to gene regulation remain poorly understood.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Viral infection induces extensive transcriptional reprogramming of host cells, yet the accompanying changes in three-dimensional genome organization and their relationships to gene regulation remain poorly understood. Here, we integrate Hi-C, CUT&Tag profiling of CTCF, RAD21, and LMNB1, RNA-seq, and 3D genome modeling to delineate host genome structure-function relationships during human coronavirus 229E infection. We observe progressive, multiscale chromatin reorganization particularly during late-stage infection. Chromatin contacts shift from shorter (10 kb-1 Mb) toward longer genomic distances (>25 Mb), accompanied by increased inter-chromosomal interactions (8.2% to 27.6%) and extensive A/B compartment switching. Although ~1% of chromatin loops are significantly remodeled, these loops preferentially associate with persistent differential gene expression. Structural proteins undergo widespread redistribution, with occupancy gains enriched at transcription start sites and protein-specific associations with loop strength and compartment identity. Transcriptional reprogramming affects nearly half of expressed genes, exhibiting nuanced, temporally dependent associations across genomic scales, protein identities, and stages of infection. Our findings demonstrate that coronavirus infection preferentially remodels higher-order chromatin architecture while selectively perturbing established genome structure-function relationships, highlighting genome organization as an important regulatory interface between viral infection and host transcriptional responses.",
    "source": "biorxiv"
@@ -1670,62 +1722,6 @@
     "why": "Genetic tools for reptiles, and especially Indian lizards, are scarce, so a tested marker set for a well-studied species may be useful to later population genetics work. The text does not report any broader finding about the lizard's biology, so its wider significance is limited to providing these resources."
    },
    "abstract": "Genotyping individuals of a species is essential for investigating genetic and evolutionary processes that shape natural populations. However, genetic resources at present are unevenly available across taxonomic groups, with gaps in genetic information in reptiles and lizards. Here we describe methods for development and characterisation of microsatellites in Psammophilus dorsalis, a polygynous and territorial lizard species, endemic to peninsular India. This species lives for a year in the wild, and adults experience a single breeding season. Due to a short lifespan and diverse behavioural and chromatic traits, P. dorsalis has been a study system for more than 20 research articles since 2000, addressing behavioural and eco-evolutionary questions. We characterised microsatellites and used them to assess genetic variation among 325 individuals sampled over 4 years from a natural population of these lizards in Rishi Valley, Andhra Pradesh, India. We find that only six microsatellite marker loci with very high heterozygosity are sufficient to characterise genotypic variation among P. dorsalis individuals. This study is one of very few studies that characterise microsatellite markers for lizard species in India, demonstrating their application in individual level genotyping to uncover genetic processes acting in a population. These microsatellite markers provide valuable genetic resources for future population genetic and evolutionary studies in P. dorsalis and other Indian agamids.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.26.769595",
-   "title": "High connectivity of an iconic seabird species may buffer genetic consequences of population declines",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769595v1",
-   "authors": [
-    "Ockert, L. E.",
-    "Day, J.",
-    "Arnould, J. P. Y.",
-    "Burridge, C. P.",
-    "Clitheroe, E. K.",
-    "Colombelli-Negrel, D.",
-    "Ledwidge, M. J.",
-    "Pitcher, B. J.",
-    "Sutherland, D. R.",
-    "Wells, M. R.",
-    "Sherwin, W. B.",
-    "Rollins, L. A."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.26.769595 v1",
-   "primary_category": "genetics",
-   "date": "2026-11-30",
-   "summary": {
-    "ai": true,
-    "background": "- SNPs (single nucleotide polymorphisms): single-letter differences in DNA used as genetic markers.\n- FST: a 0 to 1 measure of how genetically different populations are; here the maximum was 0.025, which is very low.\n- Gene flow: movement of individuals and their genes between populations, here through breeding or dispersal.\n- Heterozygosity and allelic richness: common measures of genetic diversity within a population.\n- Private alleles: gene variants found in only one population; their decline can signal lost diversity.\n- Assignment test: statistical method that estimates which population an individual most likely came from.\n- Cross-validation: a check that tests the method on birds of known origin to estimate accuracy.\n- Little penguin (Eudyptula minor): small seabird breeding in colonies around southern Australia and New Zealand.",
-    "difficulty": "research-level",
-    "one_liner": "Range-wide SNP genotyping of 772 Australian little penguins from 42 colonies finds low but distance-linked genetic differentiation, high gene flow except across South Australia, stable within-group diversity over two decades, and reliable assignment of beach-washed birds to genetic group but not to colony.",
-    "plain": "Little penguins in Australia have been declining, and conservationists want to know whether this has already eroded their genetic diversity and where dead or lost birds found on beaches came from. The researchers sampled penguin DNA from 42 colonies across the range and compared genetic markers over 2003 to 2025. They found the populations are genetically very similar and mix freely, so genetic changes have not yet shown up clearly, and the origin of stray birds could be traced to a broad genetic group but not to a specific colony.",
-    "why": "The study shows that genetic tests may be of limited use as an early warning of population decline in highly connected species, which matters for how conservation effort is judged. It also gives a practical tool for tracing where stranded birds came from, though the authors state that declines should be addressed directly rather than relying on genetic indicators."
-   },
-   "abstract": "In an era of biodiversity decline, molecular techniques are increasingly used to inform conservation strategies, including delineating management units, evaluating erosion of genetic diversity, and tracing the origin of individuals. These approaches, however, rely on the ability to distinguish between populations, yet many seabird species show weak genetic structure across large ranges. Here, we generated range-wide SNP data from 772 Australian little penguins (Eudyptula minor novaehollandiae) at 42 colonies, sampled between 2003 and 2025, to refine estimates of connectivity, determine whether population declines have impacted genetic diversity, and to trace the origin of beach-washed individuals recovered in proximity to critically small populations. Consistent with previous microsatellite studies, overall differentiation was low (maximum FST = 0.025) and increased with geographic distance. Spatial models indicated high gene flow across the range, except for in South Australia, where eastern and western groups delineate. Over two decades, heterozygosity and allelic richness showed no change within genetic groups, while private alleles were highly variable but appeared to be declining. All 22 beach-washed and vagrant penguins could be assigned provenance to a genetic group with 95% accuracy as determined by cross-validation testing, while assignment accuracy to colony level was 47% due to low differentiation between colonies. However, assignments indicated provenance to be distinct from stranding locations, suggesting potential dispersal rather than mortalities from nearby colonies. This work can inform conservation interventions by identifying population delineations and tracking the provenance of mortality events but also illustrates that population declines can take many generations to impact genetic diversity, particularly in highly connected species. Since genetic diversity metrics are not reliable indicators of population status, continued conservation interventions and further research into the cause of declines should be prioritised to support the long-term persistence of little penguins in Australia.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.26.769538",
-   "title": "A stratified benchmark reveals distinct short- and long-read performance gradients within difficult genomic regions",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769538v1",
-   "authors": [
-    "Zhang, X.",
-    "Liu, Y. H.",
-    "Wang, Y.",
-    "Zhou, X. M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.26.769538 v1",
-   "primary_category": "genomics",
-   "date": "2026-11-30",
-   "summary": {
-    "ai": true,
-    "background": "- Genome in a Bottle (GIAB) HG002: a reference human sample with well-characterised variants, used as a benchmark.\n- SNP: a single-letter change in DNA; INDEL: a small insertion or deletion of bases.\n- Short-read vs long-read sequencing: short reads are a few hundred bases; long reads (here PacBio HiFi) are many thousands of bases, giving more context.\n- Segmental duplications and low-mappability regions: stretches of DNA that are copied or repetitive, so reads from them can align to several places.\n- Paralog: a similar copy of a gene or sequence elsewhere in the genome.\n- Recall: the fraction of true variants that a method finds.\n- Sequencing depth: how many times each DNA position is read on average.",
-    "difficulty": "research-level",
-    "one_liner": "A region-stratified benchmark of Illumina short-read versus PacBio HiFi long-read SNP and INDEL calling in GIAB sample HG002 attributes the short-read deficit in repetitive and duplicated regions mainly to ambiguous read placement, which scales with tract length and paralog similarity.",
-    "plain": "Genetic sequencing machines read DNA in short or long fragments, and short fragments often cannot tell which of several near-identical stretches of the genome they came from. This paper compares the two approaches on a well-studied reference person's DNA, sorting the genome into regions of different difficulty. It finds that short reads miss more variants in repeated and duplicated stretches, that the problem persists even at higher sequencing depth, and that much of it comes from reads that cannot be placed confidently.",
-    "why": "Knowing where short reads fail and why helps decide when the more expensive long-read method is worth using, which matters for clinical and population genetics. The text supports the mechanism and the ability to predict the size of the error from sequence length and paralog similarity, but it does not show clinical outcomes or cost trade-offs."
-   },
-   "abstract": "Accurate detection of small variants underpins population, functional and clinical genomics, yet short-read sequencing remains unreliable in repetitive and duplicated regions of the human genome, where long reads provide substantially greater sequence context. Although this disparity is well documented, aggregate accuracy metrics delineate where short- and long-read callsets diverge but not the mechanisms that give rise to these differences. Here, we present a region-stratified benchmark of single-nucleotide polymorphism (SNP) and insertion--deletion (INDEL) detection from Illumina short-read and PacBio HiFi long-read sequencing of the Genome in a Bottle reference sample HG002, evaluating multiple variant callers across genomic contexts, sequencing depths and INDEL lengths. Both platforms achieved near-complete accuracy in high-confidence regions, whereas short-read performance deteriorated in low-mappability regions and segmental duplications, a deficit that persisted with increasing sequencing depth. Within these regions, short-read recall declined toward the interiors of long tracts, with increasing sequence identity to the closest paralog and with greater distance from paralogous sequence variants, and these declines coincided with a pronounced excess of ambiguously placed reads. Together, these findings implicate ambiguous read placement as the predominant source of the short-read deficit, demonstrate that its magnitude can be anticipated from the length and paralog similarity of the surrounding sequence, and thereby delineate the genomic contexts in which long-read sequencing is most warranted.",
    "source": "biorxiv"
   }
  ]

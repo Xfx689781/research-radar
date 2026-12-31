@@ -1,7 +1,51 @@
 {
  "slug": "financial-markets",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.46032",
+   "title": "PropAMMs: Liquidity Innovation and the Reincarnation of the Sandwich Attack",
+   "url": "https://arxiv.org/abs/2612.46032",
+   "authors": [
+    "Ariah Klages-Mundt",
+    "Zhimeng Yang"
+   ],
+   "label": "arXiv:2612.46032v1",
+   "primary_category": "q-fin.TR",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "PropAMMs (proprietary automated market makers) can quote tighter spreads by screening trades against stale prices, which can lead to more efficient onchain liquidity.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "PropAMMs (proprietary automated market makers) can quote tighter spreads by screening trades against stale prices, which can lead to more efficient onchain liquidity. However, that same pricing mechanism can be abused to spoof attractive simulated quotes while delivering less during execution. We model which orders reach the posted price and how much a venue can withhold once a trader or swap aggregator commits to a route. Going beyond quote-to-fill degradation in prior work, we characterize split-route slippage extraction, where a venue spoofs quotes to win a minority share of a larger swap and changes that small leg mid-execution to extract the entire order's slippage tolerance. This works because swap routers typically check slippage only on total output, recreating a sandwich attack from inside the swap. We show why positive markouts alone cannot distinguish better liquidity from extraction, and why venues quoting below cost can prefer small shares over the full trade. Tests across six aggregator families on Ethereum and Solana confirm this router exposure, while Ethereum and Base quote replays and live swaps document simulation-dependent pricing and severe small-leg shortfalls. Routers can close this gap by enforcing per-leg minimum outputs tied to committed quotes, limiting what any venue can withhold even when other legs vary.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46849",
+   "title": "Apparent predictability and hidden dynamics of imperfectly observed valuation gaps",
+   "url": "https://arxiv.org/abs/2612.46849",
+   "authors": [
+    "Alejandro Rodriguez Dominguez",
+    "Miquel Noguer i Alonso"
+   ],
+   "label": "arXiv:2612.46849v1",
+   "primary_category": "q-fin.PM",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "The predictability of a valuation gap is read as evidence about how quickly the gap is corrected.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The predictability of a valuation gap is read as evidence about how quickly the gap is corrected. The reading fails when the gap is observed imperfectly, because the components that make the observed gap more predictable conceal the dynamics of the persistent gap. A vector of gaps is described as a stationary Langevin system whose predictable energy separates into a part required by stationarity, parts due to the dispersion of correction speeds and to irreversible circulation between gaps, carried for diffusions by the probability current, and a residual. Additive transient components leave the antisymmetric lagged covariance unchanged, raise the apparent correction speed and the predictable fraction, and contract the normalized circulation with the square of the signal share when the noise is proportional to the latent covariance. Circulation sampled at a finite interval vanishes at multiples of half the rotation period, and the profile of autocorrelations across horizons separates persistent from transient components where one lag cannot. Simulations of controlled systems delimit what realistic samples can recover. In daily premiums of exchange traded funds to net asset value, transient components account for nearly all of the daily variation, the persistent gap corrects far more slowly than the observed gap suggests, the horizon profile out of sample follows the state space description, creations and redemptions respond to the persistent component only, and the transient component of international funds follows the asynchrony of net asset values. Observed circulation is small among funds and currency parity deviations, while latent circulation is not determined.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.46322",
    "title": "Multibranch Multifractal Spectra in Heterogeneous Time Series: A Cumulant-Based Analysis",
@@ -14,12 +58,12 @@
    "primary_category": "q-fin.ST",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "The multifractal spectrum obtained from the Legendre transform in the measure-based formalism is concave and single-branched.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The multifractal spectrum obtained from the Legendre transform in the measure-based formalism is concave and single-branched.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The multifractal spectrum obtained from the Legendre transform in the measure-based formalism is concave and single-branched. In multifractal detrended fluctuation analysis (MFDFA), however, the spectrum can fold back on itself and become multibranched, since the generalized Hurst exponent is estimated over a finite range of scales. We examine how this behavior arises from changes in the distribution of local fluctuations with scale, using the cumulants of their logarithm. The scale dependence of the first few cumulants can account for turning points near the maximum of the spectrum. For a binomial cascade and a homogeneous self-affine time series, the cumulants vary linearly with the logarithm of scale, and the spectra are single-branched. In contrast, for a heterogeneous time series containing regions with different Hurst exponents, the cumulants vary nonlinearly with the logarithm of the scale. In addition, the spectrum becomes multibranched. Multibranch spectra are also observed in one-minute returns of the Nifty Bank index for windows containing periods of enhanced volatility. The corresponding low-order cumulant approximation reasonably reproduces the folded portions of these spectra.",
    "source": "arxiv"
@@ -36,12 +80,12 @@
    "primary_category": "cs.AI",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "We identify experience mirage in financial large language model (LLM) agents: even real trading experiences can provide unreliable or harmful guidance.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We identify experience mirage in financial large language model (LLM) agents: even real trading experiences can provide unreliable or harmful guidance.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We identify experience mirage in financial large language model (LLM) agents: even real trading experiences can provide unreliable or harmful guidance. Combining statistical analyses with controlled interventions, our multi-year evaluations across six memory methods, three LLMs, and three market datasets show that this problem arises during both memory formation and memory reuse. During memory formation, trading returns reflect both market movements and trading actions. Agents may remember a profitable rebalance as a success even when it earned less than leaving holdings unchanged. During memory reuse, a lesson from a trade that outperformed its reference can lower the next decision's net return, even when the agent sees current market conditions and past reuse outcomes. Controlled experiments show that models can accurately select useful experiences when the rules for applying them are clear or can be learned from sufficient examples. In real markets, however, models still struggle to identify which experiences benefit current decisions, even when they state the conditions for reuse and check whether the current context matches. Stronger reasoning also does not consistently improve returns: it sometimes avoids harmful choices but can reduce returns by missing more profitable opportunities. Reliable financial memory requires correctly evaluating past actions and judging whether their lessons apply to current decisions. Our source code is available at https://github.com/AgenticFinLab/Experience-Mirage .",
    "source": "arxiv"

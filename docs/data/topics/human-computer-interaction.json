@@ -1,7 +1,53 @@
 {
  "slug": "human-computer-interaction",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.46877",
+   "title": "Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI",
+   "url": "https://arxiv.org/abs/2612.46877",
+   "authors": [
+    "Hiroki Ishizuka",
+    "Chiaki Ishiguro"
+   ],
+   "label": "arXiv:2612.46877v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Embodied AI agents must decide when and how to touch people.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Embodied AI agents must decide when and how to touch people. An explicit request for touch expresses a person's preference but does not make every form of touch appropriate. We investigated whether large language models (LLMs) adjust their social touch judgments in response to such requests in the same way humans do. We compared judgments from 400 Japanese-speaking adults and eight LLMs across 40 scenarios varying in interpersonal relationship, emotional state, and interaction setting. Eight candidate agent behaviors, including a non-contact response, were evaluated with and without an explicit touch request. Without requests, LLM appropriateness ratings correlated strongly with human ratings (r = .84-.92). However, requests increased appropriateness ratings more for all eight LLMs than for humans, with a mean discrepancy of 0.78 points on a seven-point scale (1.06 for the seven contact behaviors). Discrepancies were largest for affectionate, supportive, and static touch and varied across emotional and relational contexts. Thus, strong correlations with human judgments do not guarantee human-like responses to expressed preferences. Evaluations of LLM-driven embodied agents should examine how they integrate explicit requests with social and emotional context.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46433",
+   "title": "From Suppression to Navigation: Understanding and Designing for Situated LLM Sycophancy",
+   "url": "https://arxiv.org/abs/2612.46433",
+   "authors": [
+    "Yuchen Wu",
+    "Yumeng Wang",
+    "Yi Evie Zhang",
+    "Ge Wang"
+   ],
+   "label": "arXiv:2612.46433v1",
+   "primary_category": "cs.HC",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Large language models (LLMs) exhibit sycophancy, prioritizing agreement with users over accurate or critical engagement.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Large language models (LLMs) exhibit sycophancy, prioritizing agreement with users over accurate or critical engagement. While prior work has identified diverse sycophancy subtypes and shown that user reception varies, how users differentially evaluate distinct subtypes and what factors shape their divergent judgments remain understudied. We address these gaps by synthesizing ML, NLP, and HCI research into a taxonomy of seven sycophancy subtypes. Grounded in this taxonomy, we conducted a two-stage study with 14 active LLM users, combining storyboard interviews with hands-on interaction and co-design. We find that users experience sycophancy not as a static defect, but as an interactive boundary renegotiated across contexts by situated expectations. Beyond suppression, we identify design opportunities for navigating sycophancy by making model dispositions transparent, enabling actionable plurality, and supporting continuous behavioral calibration. Finally, we argue that these mechanisms should look beyond momentary user preferences, fostering critical reflection and preserving human agency in ongoing decisions.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.45946",
    "title": "EmbleMR: Gaze-Gesture Multimodal Interaction with Real-World Objects in Mixed Reality",
@@ -17,12 +63,12 @@
    "primary_category": "cs.HC",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Head-mounted displays (HMDs) continuously sense users' gaze, head, hands, and surroundings, yet object-centric interaction in Mixed Reality (MR) still largely relies on object-anchored GUIs and voice commands.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Head-mounted displays (HMDs) continuously sense users' gaze, head, hands, and surroundings, yet object-centric interaction in Mixed Reality (MR) still largely relies on object-anchored GUIs and voice commands.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Head-mounted displays (HMDs) continuously sense users' gaze, head, hands, and surroundings, yet object-centric interaction in Mixed Reality (MR) still largely relies on object-anchored GUIs and voice commands. We propose EmbleMR, a gaze-gesture multimodal interaction technique that uses gaze to select a target object and hand gestures to specify an action. Through a gesture elicitation study, we derived a user-defined gesture vocabulary for 11 referents and then implemented an open-source pipeline on Android XR that supports a selected, representative set of seven of them. In a user study comparing EmbleMR with UI and voice-based baselines, EmbleMR was the fastest overall and was never significantly slower than UI. Subjective user experience diverged by action: gestures were favored for tasks including follow-up manipulation or multiple targets; UI for simple single-step tasks; Voice+Gaze for open-ended queries. We use these quantitative and qualitative results to derive design guidelines for object-centric interaction in MR.",
    "source": "arxiv"
@@ -38,12 +84,12 @@
    "primary_category": "cs.HC",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Problem: The ideas of a scientific article form a network of logical dependencies and looser relations, whereas the finished text is strictly linear.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Problem: The ideas of a scientific article form a network of logical dependencies and looser relations, whereas the finished text is strictly linear.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Problem: The ideas of a scientific article form a network of logical dependencies and looser relations, whereas the finished text is strictly linear. As the text is drafted and rearranged, conventional editors do nothing to ensure that its linear order respects those dependencies. Program: LogicalCompose is a LaTeX editor in which the author represents this network as a directed graph and writes the prose of each idea. Solid arrows encode binding precedence constraints, whereas dotted arrows indicate non-binding conceptual relations. The graph and the linear text remain synchronized, and any edit that would place an idea before a prerequisite is rejected. Results: Across 40,000 randomized operations on synthetic articles, the precedence invariant was never violated and no valid operation was erroneously rejected. No user study has yet been conducted, so we make no claim regarding writing effectiveness. This article was authored in LogicalCompose, which generated its LaTeX source; both the software and the full conceptual graph and dependency structure of this manuscript (its native .lcp project file) are publicly available at https://github.com/mfalda/LogicalCompose.",
    "source": "arxiv"

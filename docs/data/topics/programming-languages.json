@@ -1,7 +1,53 @@
 {
  "slug": "programming-languages",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.45887",
+   "title": "Code Change Intent Prediction: A Comparative and Instance Space Analysis of Large Language Models",
+   "url": "https://arxiv.org/abs/2612.45887",
+   "authors": [
+    "Issam Oukhay",
+    "Moataz Chouchen",
+    "Ali Ouni",
+    "Mahi Begoug",
+    "Fatemeh H. Fard"
+   ],
+   "label": "arXiv:2612.45887v1",
+   "primary_category": "cs.SE",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Source code evolves through changes that fix defects, add features, refactor code, or improve performance.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Source code evolves through changes that fix defects, add features, refactor code, or improve performance. Understanding change intent is essential for supporting Modern Code Review (MCR), helping reviewers interpret modifications and improve review quality. Prior studies infer change intent using simple heuristics, such as keyword matching in commit messages. However, these heuristics are often ambiguous, inconsistent, and fail to capture nuanced intentions. We introduce LLM4CCI, an approach that uses Large Language Models (LLMs) to predict the intent of a Gerrit code change from its textual description and source code modifications. We evaluate LLM4CCI on 1,134 code changes from three large open-source projects, Android, OpenStack, and Qt, labeled with seven intents. We compare eight LLMs, proprietary and open-weight, general-purpose and code-specialized, under zero-shot and few-shot prompting, and compare the best ones with a keyword heuristic, traditional Machine Learning (ML) classifiers, and fine-tuned transformer encoders. We use Instance Space Analysis (ISA) to study how change characteristics relate to LLM performance. DeepSeek, GPT-4o, and Gemini achieve the highest macro-F1 scores (0.76-0.80), outperforming all baselines, including GraphCodeBERT (0.56) and the keyword heuristic (0.47). Few-shot prompting does not meaningfully improve the top LLMs, and deprecate is the hardest intent. ISA shows that changes submitted by automated accounts, such as bot merges, are the hardest for almost all LLMs. Longer titles are associated with lower performance, and LLMs mostly miss intents rather than add incorrect ones. Our results help practitioners choose LLMs for intent-aware code review and identify changes for which predictions require greater scrutiny.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.47100",
+   "title": "A Mechanized Theory of Modularity",
+   "url": "https://arxiv.org/abs/2612.47100",
+   "authors": [
+    "Jason Z. S. Hu"
+   ],
+   "label": "arXiv:2612.47100v1",
+   "primary_category": "cs.PL",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Modularity is key to organizing code, providing abstraction, and enabling reuse.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Modularity is key to organizing code, providing abstraction, and enabling reuse. All proof assistants provide modularity features in some form, but often only in the front end, and foundational studies of type theories typically exclude these features from their cores. We present McTTMod, an end-to-end verified proof assistant implemented in Rocq, with three modularity features in its core: Agda-style parameterized modules with aliases, universe polymorphism with first-class cumulative levels, and records with companion modules. Using normalization by evaluation over an untyped domain model, we prove that McTTMod enjoys normalization, decidability of type checking, and consistency. We thereby show that the interactions among these modularity features do not jeopardize these properties.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.46677",
    "title": "Understanding Optimization Bugs Across GCC and LLVM: An Empirical Study of Failures and Reproducibility",
@@ -18,12 +64,12 @@
    "primary_category": "cs.PL",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Modern compilers rely on increasingly complex optimization pipelines to improve program performance while preserving program semantics.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Modern compilers rely on increasingly complex optimization pipelines to improve program performance while preserving program semantics.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Modern compilers rely on increasingly complex optimization pipelines to improve program performance while preserving program semantics. When these optimizations fail, they can cause subtle miscompilations, crashes, and other incorrect behaviors. Although prior compiler testing research has detected many optimization bugs, the available evidence remains fragmented between individual studies and compiler repositories. This fragmentation limits our understanding of how such bugs manifest across compiler infrastructures, what artifacts are preserved for subsequent analysis, and whether historical failures can be reliably reproduced. In this paper, we present an empirical cross-compiler study of optimization bugs in GCC and LLVM. Our goal is to establish a systematic empirical foundation for understanding these failures and improving future optimization-oriented compiler testing. We systematically collect bugs reported by previous compiler testing studies, map them to the corresponding compiler repository records, and analyze 196 GCC and 296 LLVM optimization bugs. Our results show both shared patterns and substantial differences between compilers. Wrong code is the most frequent failure type in both compilers, while bug concentration differs across compiler components and optimization passes. Artifact support differs even more strongly. Only 32.7% of GCC bugs preserve an original Proof-of-Concept (PoC), whereas every valid LLVM case does, with LLVM artifacts spanning source code and intermediate representation. For all 132 GCC bugs without an original PoC, our AI-assisted procedure generated standalone PoCs that were subsequently validated against the reported failures. These findings provide empirical evidence for designing optimization-oriented testing and preserving reusable compiler bug artifacts.",
    "source": "arxiv"
@@ -43,12 +89,12 @@
    "primary_category": "cs.SE",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Coding agents run tool calls with side effects: deploying services, calling paid APIs, or sending email.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Coding agents run tool calls with side effects: deploying services, calling paid APIs, or sending email.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Coding agents run tool calls with side effects: deploying services, calling paid APIs, or sending email. When a stop, crash, or timeout interrupts a call, the resumed model initially sees only what the execution harness recorded. Because an interrupted call may finish or keep running unseen, what happened, what the harness knows, and what it reports can diverge. If the harness drops the call or asserts failure without evidence, the model may repeat the action or mislead the user. Judging reports against harness knowledge rather than unobserved outcomes yields one principle: a harness should retain every started call in history and report what it knows, no more and no less. Using HarnessCheck, our automated interruption testbed, we find that 15 coding harnesses (16 versions) violate this principle in 144 of 226 tested scenarios, most often overstating what they know. Code and trace analysis shows that interrupted commands often keep running, yet harnesses discard started calls during recovery or emit generic failure or cancellation errors without checking state. These misleading reports steer real models to repeat actions with side effects or prematurely report missing output. Guided by this principle, a minimal fix preserves call records through recovery and replaces unsupported errors with stop and crash messages that report unknown outcomes and advise checking state. Across five harnesses and five model families, this fix cuts repeats from 203/315 to 11/314.",
    "source": "arxiv"

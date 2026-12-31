@@ -1,7 +1,52 @@
 {
  "slug": "combinatorics",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.46977",
+   "title": "Quasi-semiregular automorphisms of tetravalent vertex-transitive graphs and an application to self-reverse distance magic labelings",
+   "url": "https://arxiv.org/abs/2612.46977",
+   "authors": [
+    "Ksenija Rozman",
+    "Primo\\v{z} \\v{S}parl"
+   ],
+   "label": "arXiv:2612.46977v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "The results of this paper bring together two topics from graph theory which, at first sight, seem rather unrelated.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The results of this paper bring together two topics from graph theory which, at first sight, seem rather unrelated. On the one hand, we continue the investigation of tetravalent arc-transitive graphs admitting quasi-semiregular automorphisms, initiated by Feng et al. and completed by Yin and Feng, who proved that every connected tetravalent arc-transitive graph admitting a quasi-semiregular automorphism is a Cayley graph of an abelian group of odd order. We show that the same conclusion is valid under the weaker assumption of vertex-transitivity. On the other hand, we investigate distance magic labelings of tetravalent vertex-transitive graphs. A distance magic labeling of a regular graph of order $n$ is a bijection from its vertex set to $\\{1-n,3-n,\\ldots,n-1\\}$ such that the sum of the labels of the neighbors of each vertex is zero. Such a labeling is called self-reverse if the permutation swapping vertices with opposite labels is an automorphism of the graph. For a regular graph of odd order this automorphism is a quasi-semiregular involution. We prove that all connected tetravalent Cayley graphs of abelian groups of odd order are nonsingular and hence cannot be distance magic. Together with the above characterization result concerning quasi-semiregular automorphisms, this yields a nonexistence theorem for self-reverse distance magic labelings of connected tetravalent vertex-transitive graphs of odd order.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45604",
+   "title": "Multicolor cyclic Ramsey numbers of nested matchings",
+   "url": "https://arxiv.org/abs/2612.45604",
+   "authors": [
+    "Ivan Damnjanovi\\'c",
+    "Abhijay Gupta",
+    "Jon A. Maccarello"
+   ],
+   "label": "arXiv:2612.45604v1",
+   "primary_category": "math.CO",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "We consider all graphs to have vertex sets of the form $\\{0, 1, 2, \\ldots, n-1\\}$ for some $n \\in \\mathbb{N}$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We consider all graphs to have vertex sets of the form $\\{0, 1, 2, \\ldots, n-1\\}$ for some $n \\in \\mathbb{N}$. For $k \\in \\mathbb{N}$ and graphs $H_1, H_2, \\ldots, H_k$, the cyclic Ramsey number $R_{\\mathrm{cyc}}(H_1, H_2, \\ldots, H_k)$ is the smallest $n \\in \\mathbb{N}$ such that every $k$-edge-coloring of $K_n$ contains a monochromatic copy of $H_j$ in color $j$ for some $j \\in \\{1, 2, \\ldots, k\\}$, with the vertices appearing in the same cyclic order as in $H_j$. For even $n \\geqslant 2$, the nested matching $M_{n}^{\\mathrm{nest}}$ of order $n$ is the $1$-regular graph in which each vertex $v$ is adjacent to $n - 1 - v$. We prove that \\[ R_{\\mathrm{cyc}}(M_{a_1}^{\\mathrm{nest}}, M_{a_2}^{\\mathrm{nest}}, \\ldots, M_{a_k}^{\\mathrm{nest}}) = 1 + \\left\\lfloor \\frac{\\sigma + 1 + \\sqrt{(\\sigma + 1)^2 - 4t(t-1)}}{2} \\right\\rfloor \\] for any $k \\in \\mathbb{N}$ and any even $a_1, a_2, \\ldots, a_k \\geqslant 2$, where $\\sigma := \\sum_{j=1}^k (a_j - 2)$ and $t$ is the number of integers among $a_1, a_2, \\ldots, a_k$ that are divisible by four.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.46769",
    "title": "Spherical point configurations in sets of positive density",
@@ -14,12 +59,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "We establish a density analogue of Graham's conjecture in geometric Ramsey theory for spherical configurations.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We establish a density analogue of Graham's conjecture in geometric Ramsey theory for spherical configurations.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We establish a density analogue of Graham's conjecture in geometric Ramsey theory for spherical configurations. For each spherical configuration, we show that every measurable set of positive upper density in a sufficiently high-dimensional Euclidean space contains congruent copies of all sufficiently large dilates of the configuration.",
    "source": "arxiv"
@@ -37,12 +82,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "The Cameron--Praeger conjecture asserts that no nontrivial block-transitive $6$-design exists.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The Cameron--Praeger conjecture asserts that no nontrivial block-transitive $6$-design exists.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The Cameron--Praeger conjecture asserts that no nontrivial block-transitive $6$-design exists. In this paper, we investigate the conjecture under the assumption that \\(\\lambda\\) is odd. Let \\(\\mathcal{D}=(\\mathcal{P},\\mathcal{B})\\) be a nontrivial block-transitive \\(6\\)-\\((v,k,\\lambda)\\) design admitting a block-transitive automorphism group \\(G\\). We prove that $G$ is neither of affine type, nor isomorphic to \\(\\operatorname{PSL}(2,q)\\) or \\(\\operatorname{PGL}(2,q)\\) for any prime power $q$. Moreover, we establish that \\(\\lambda > 3\\cdot 10^{12}\\), and \\(\\lambda\\) cannot be of the form \\(mr^{a}\\) with \\(m\\le 2\\cdot 10^{7}\\) or \\(mr^{a}s^{b}\\) with \\(m\\le 665\\), where \\(m,a,b\\) are positive integers and \\(r,s\\) are distinct odd primes. Finally, if \\(\\lambda=rsu\\) for three distinct primes \\(r<s<u\\), then \\(r>10^{12}\\).",
    "source": "arxiv"

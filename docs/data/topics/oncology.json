@@ -1,7 +1,35 @@
 {
  "slug": "oncology",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.29.26371672",
+   "title": "Development and external validation of a 16-gene expression score for biochemical recurrence after radical prostatectomy: a retrospective multicohort study",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371672v1",
+   "authors": [
+    "Opoku Asante, S.",
+    "Ogunranti, R. O.",
+    "Adegboye, O. A.",
+    "Enisan, D. O.",
+    "Amos, S. O.",
+    "Adedeji, J. T.",
+    "Oladele, J. T.",
+    "Kareem, D. O."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.29.26371672 v1",
+   "primary_category": "oncology",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "AbstractClinical and pathological variables predict biochemical recurrence after radical prostatectomy only in part, and few expression signatures were frozen before testing or compared with established tools.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "AbstractClinical and pathological variables predict biochemical recurrence after radical prostatectomy only in part, and few expression signatures were frozen before testing or compared with established tools. We developed a transcriptomic risk score under a pre-specified analysis plan in the prostate adenocarcinoma cohort of The Cancer Genome Atlas (422 patients, 51 recurrences), using elastic-net Cox regression on 1,743 tumour-versus-normal differentially expressed genes measurable on every validation platform. The model was frozen and scored without change in three independent prostatectomy cohorts from the Gene Expression Omnibus (294 patients, 104 recurrences) and in biopsies from 248 radiotherapy-treated men (exploratory). The primary test asked whether the score added to a clinical model of grade group, pathological stage, surgical margin and prostate-specific antigen. Secondary analyses compared it with the Cancer of the Prostate Risk Assessment post-surgical (CAPRA-S) score and a cell-cycle progression (CCP) proliferation score, and assessed discrimination, calibration and net benefit. The score comprised 16 genes, nine of them cell-cycle or mitotic; its optimism-corrected concordance index was 0.667 in development (0.608 by nested cross-validation). In the pooled validation cohorts (267 patients and 90 recurrences with complete data), the score added to the clinical model (hazard ratio 1.61 per standard deviation, 95% confidence interval 1.27-2.03; p < 0.0001) and to CAPRA-S (1.65, 1.33-2.06; Harrells C 0.74 to 0.77). Compared alone, the score added to the CCP score but not the reverse; with the clinical variables included, the CCP score kept independent information (1.51, 1.15-1.99) and the signature did not (1.22, 0.90-1.65). Adding the score changed net benefit little. In the radiotherapy cohort the score was associated with metastasis-free survival (1.89, 1.29-2.77). The frozen score validated against clinical variables and CAPRA-S, but its information largely overlaps that of a generic proliferation score; comparison with established genomic classifiers in prospective cohorts should precede any clinical use.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.28.26371638",
    "title": "Factors associated with advanced-stage presentation of breast cancer and community awareness in Chattogram, Bangladesh: a cross-sectional study",
@@ -16,12 +44,12 @@
    "primary_category": "oncology",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Many women with breast cancer in Bangladesh present at an advanced stage, but stage alone does not show where time is lost between the first symptom and diagnosis.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Many women with breast cancer in Bangladesh present at an advanced stage, but stage alone does not show where time is lost between the first symptom and diagnosis.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Many women with breast cancer in Bangladesh present at an advanced stage, but stage alone does not show where time is lost between the first symptom and diagnosis. We studied factors associated with advanced-stage presentation among women attending a tertiary hospital in Chattogram, and we described breast cancer awareness and screening practices in a separate sample of community women. This cross-sectional study ran from November 2023 to January 2024. We recruited 100 women with histopathologically confirmed breast cancer consecutively and took their stage from clinical records, and we recruited 150 community women by convenience sampling from educational institutions, informal settlements and public places. Advanced stage was stage III or IV on the American Joint Committee on Cancer system. Because the patient sample was small, we used Firth penalised logistic regression with age group, education and fear of treatment, and we report adjusted odds ratios with profile-likelihood 95% confidence intervals. Community women were described but not used as controls. Seventy-three of the 100 patients (73.0%) presented at stage III or IV. The proportion rose with age, from 20 of 35 women aged 25 to 40 years (57.1%) to 30 of 33 women aged 50 years or above (90.9%). After adjustment, women with no formal or primary education had higher odds of advanced-stage presentation than women with secondary education or above (adjusted odds ratio 3.45; 95% confidence interval 1.10 to 12.00; P = 0.034). Estimates for age 50 years or above (2.81; 0.73 to 13.06) and fear of treatment (2.08; 0.77 to 5.94) were imprecise. Among community women, 80 of 150 (53.3%) did not know of a screening programme, 27 (18.0%) reported breast self-examination and 2 (1.3%) reported professional screening. Advanced-stage presentation was common and was associated with lower education in this hospital-based sample, and awareness of screening among community women was low. The study do not support causal or national conclusions. Larger multicentre studies should record diagnostic intervals and tumour subtype.",
    "source": "medrxiv"
@@ -50,12 +78,12 @@
    "primary_category": "oncology",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Cyclin E1 (CCNE1) amplification is associated with homologous recombination proficiency, primary platinum resistance, and poor prognosis in high-grade serous ovarian cancer (HGSC).",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Cyclin E1 (CCNE1) amplification is associated with homologous recombination proficiency, primary platinum resistance, and poor prognosis in high-grade serous ovarian cancer (HGSC).",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Cyclin E1 (CCNE1) amplification is associated with homologous recombination proficiency, primary platinum resistance, and poor prognosis in high-grade serous ovarian cancer (HGSC). Identification of patients suitable for CCNE1-targeted trials currently requires tumor tissue, which often is limited to a single timepoint, and may not capture tumor heterogeneity. To address this gap, we developed CAMPfier, a logistic regression model, to detect CCNE1 amplification from shallow whole-genome sequenced cell-free DNA (cfDNA). A cohort of 56 plasma samples from 44 HGSC patients with tissue-confirmed CCNE1 status was used for the training and cross-validation of CAMPfier, which achieved a sensitivity of 84% and specificity of 88%. We demonstrate that CAMPfier offers a clinically scalable and non-invasive alternative to tumor tissue testing for patient stratification in CCNE1-targeted trials.",
    "source": "medrxiv"

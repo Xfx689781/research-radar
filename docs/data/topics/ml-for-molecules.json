@@ -1,7 +1,58 @@
 {
  "slug": "ml-for-molecules",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.46233",
+   "title": "EMBRACE: Reformulating tensor coupling in equivariant interatomic potentials for efficient atomistic simulations",
+   "url": "https://arxiv.org/abs/2612.46233",
+   "authors": [
+    "Minwoo Kim",
+    "Yousung Jung"
+   ],
+   "label": "arXiv:2612.46233v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Machine learning interatomic potentials (MLIPs) have expanded system sizes and timescales accessible to accurate atomistic simulations, enabling microscopic descriptions of macroscopic molecular and material properties.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Machine learning interatomic potentials (MLIPs) have expanded system sizes and timescales accessible to accurate atomistic simulations, enabling microscopic descriptions of macroscopic molecular and material properties. Although equivariant representations systematically describe atomic geometry, spherical tensor product costs hinder accurate, fast and stable simulations of large, complex systems. We introduce EMBRACE, which separates angular resolution from the degree of directional tensor coupling. An exact factorization of irreducible Cartesian tensor products reuses shared contractions without changing the retained equivariant maps, while higher degree invariant projections encode finer angular correlations in scalar messages. On 3BPA, hybrid coupling approaches full tensor product force accuracy at substantially lower evaluation cost. Hybrid coupling also achieves high accuracy for both forces and liquid water polarizability in NequIP, demonstrating its transferability beyond EMBRACE. Across molecular and material benchmarks, EMBRACE supports accurate, fast and stable dynamics beyond training conditions and extends to a universal potential for demanding materials simulations.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45744",
+   "title": "Hierarchical Assembly of Chiral Porous Molecular Superlattices through Coordination-Modulated Steric Interactions",
+   "url": "https://arxiv.org/abs/2612.45744",
+   "authors": [
+    "Liya Bi",
+    "Zhiyuan Yin",
+    "Hao Zhou",
+    "Yueqing Shi",
+    "Zihao Wang",
+    "Eric S. Yang",
+    "Wan-Lu Li",
+    "Joshua S. Figueroa",
+    "Shaowei Li"
+   ],
+   "label": "arXiv:2612.45744v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Constructing porous molecular superlattices with large pores and long periodicities typically requires synthetically elongated backbones or metal adatoms that directly bridge molecules.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Constructing porous molecular superlattices with large pores and long periodicities typically requires synthetically elongated backbones or metal adatoms that directly bridge molecules. Here, we demonstrate a distinct mechanism in which local coordination indirectly regulates intermolecular steric interactions, enabling a compact m-terphenyl isocyanide (CNArMes2) on Ag(111) to assemble hierarchically into chiral porous superlattices with ~5 nm hexagonal pores and a ~9 nm lattice period, nearly an order of magnitude larger than the precursor itself. Combining structural and vibrational characterization with theoretical modeling, we identify a chiral trimer as the primary building block. Rather than directly linking adjacent molecules, a single Ag adatom coordinates exclusively to the central ligand, elevating it above its two terrace-bound neighbors. This vertical offset relieves steric crowding between the bulky mesityl substituents and enables stabilizing bilateral CH-pi and dispersion interactions, while collective molecular tilting breaks mirror symmetry. Chirality propagates across multiple length scales: trimers first assemble into discrete rings and ribbons, and at higher coverage, 14-molecule ribbon segments serve as extended supramolecular linkers connecting at chiral threefold junctions to generate two enantiomeric superlattices with 54 molecules per primitive unit cell. Scanning tunneling spectroscopy further reveals size-dependent quantum confinement of Ag(111) surface-state electrons within the rings and hexagonal pores. These findings establish coordination-modulated steric control as a versatile route to construct mesoscale chiral porous architectures from compact molecular precursors.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.45481",
    "title": "Parsimonious Bounded-Spectrum Diffusion for Graph Generation",
@@ -15,12 +66,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Synthesizing realistic graphs powers critical applications across de novo drug discovery, protein design, crystalline material synthesis, physical mesh construction, and relational network modeling, demanding global topological validity and rapid throughput.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Synthesizing realistic graphs powers critical applications across de novo drug discovery, protein design, crystalline material synthesis, physical mesh construction, and relational network modeling, demanding global topological validity and rapid throughput.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Synthesizing realistic graphs powers critical applications across de novo drug discovery, protein design, crystalline material synthesis, physical mesh construction, and relational network modeling, demanding global topological validity and rapid throughput. Existing graph diffusion models confront a trilemma across dense $O(n^2)$ matrix noising on an $n$-vertex graph, relational transformers consuming heavy floating-point operations (FLOPs), and spectral models on unbounded adjacency spectra or the curved orthogonal group $O(n)$. We introduce Efficient Spectral Graph Diffusion (ESGD), decoupling offline orthonormal eigenvector frames $U \\in O(n)$ of the shifted symmetric normalized Laplacian (SNL), a traceless operator $S$ centered by subtracting the identity from the standard SNL, from $O(n)$ diffusion over vertex features and bounded eigenvalues. Coupling score networks solely via $S_t = U \\mathrm{diag}(\\Lambda_t) U^\\top$ at diffusion time $t$ cancels eigenvector sign and multiplicity ambiguity, while degree normalization confines clean spectra $\\Lambda_0$ to a compact $O(1)$ interval aligned with a unit Gaussian prior. We prove vertex permutation invariance, establish degree-independent spectral signal-to-noise ratio (SNR) and score Jacobian bounds, and solve the coupled degree inverse problem in closed form, predicting an exact covalent bond boundary ($\\Delta_{\\max}^{-1} = 0.25$) verified by a molecular phase transition. Across eleven generic and molecular benchmarks, ESGD achieves high topological and chemical fidelity at millisecond latency and end-to-end FLOPs near direct generators, while Grassmannian subspace audits, $O(n)$ Lie algebra perturbations, and iterative retraining reveal unseen eigenspace generalization, zero-shot novelty, and intrinsic planar stabilization.",
    "source": "arxiv"
@@ -42,12 +93,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Finite-temperature molecular dynamics requires accurate interatomic potentials and extensive sampling.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Finite-temperature molecular dynamics requires accurate interatomic potentials and extensive sampling.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Finite-temperature molecular dynamics requires accurate interatomic potentials and extensive sampling. Here we introduce DPA4-OpenMD, a universal machine-learning interatomic potential for such simulations. Its open training dataset, OpenMD, spans 83 elements and combines chemically diverse crystals from databases and structure searches with configurations selected from molecular dynamics trajectories of these crystals at 50--4000~K and 0--10~GPa. Although OpenMD contains only 3.1 million configurations labeled using density functional theory, 97\\% fewer than in the OMat24 training set, DPA4-OpenMD generally matches or outperforms its OMat24-trained counterpart and other universal potentials in tests of defect energetics, solid--solid phase transitions, melting points and lattice thermal conductivity. In a single-GPU benchmark, it achieves 4.3--19.5 times the estimated saturated throughput of MACE-OMat, PET-MAD and MatterSim and accommodates at least twice as many atoms. We use DPA4-OpenMD to screen scandium nitride alloys for low lattice thermal conductivity, identifying tantalum as the most effective of five proposed dopants. The fine-tuned model predicts lithium self-diffusion coefficients directly from room-temperature simulations of solid electrolytes, revealing microscopic migration pathways. The accuracy and computational efficiency of DPA4-OpenMD make it practical to predict how material properties vary with composition, temperature and pressure across diverse materials, and to identify the atomic processes that drive those changes.",
    "source": "arxiv"

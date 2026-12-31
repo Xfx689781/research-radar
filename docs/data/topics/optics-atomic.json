@@ -1,7 +1,64 @@
 {
  "slug": "optics-atomic",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.45924",
+   "title": "Scalable photonic neural processing on networking chiplets",
+   "url": "https://arxiv.org/abs/2612.45924",
+   "authors": [
+    "Mitsumasa Nakajima",
+    "Hidetaka Nishi",
+    "Yasuhiro Fujiwara",
+    "Taishi Sumiya",
+    "Shiori Konisho",
+    "Takuro Fujii",
+    "Nikolaos-Panteleimon Diamantopoulos",
+    "Satoshi Kawakami",
+    "Hideyuki Kawashima",
+    "Takasumi Tanabe",
+    "Shinji Matsuo",
+    "Toshikazu Hashimoto"
+   ],
+   "label": "arXiv:2612.45924v1",
+   "primary_category": "physics.optics",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Modern large-scale artificial intelligence (AI) systems rely on thousands of electronic processors interconnected by optical networks, collectively operating as a single computer.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Modern large-scale artificial intelligence (AI) systems rely on thousands of electronic processors interconnected by optical networks, collectively operating as a single computer. Yet these networks primarily transport rather than process information. Here we demonstrate a scalable photonic computing architecture based on optical networking chiplets, in which light enables both communication and computation. We construct a programmable system integrating semiconductor membrane laser arrays, a reconfigurable Mach-Zehnder interferometer mesh, silicon photonic receivers, field-programmable electronics and error-tolerant software. Streaming both operands of matrix multiplication across wavelength, space and time enables products between dynamically changing matrices. Using this system, we execute pretrained transformer language models with over 100 million parameters, including GPT-2 and OPT-125M, performing both dynamic matrix products within attention as well as conventional linear projections on photonic hardware. The same system supports deep learning, generative AI, spiking neural networks, reservoir computing, combinatorial optimization and probabilistic computing, and switches between data transmission and computation along a common optical path. Expanding wavelength and spatial dimensions together increases parallel multiplications quadratically while input modulators grow linearly, allowing throughput and energy efficiency to improve by adding chiplets without increasing the number of modulators per chiplet. System-level modelling predicts energy efficiencies of several tens of trillion operations per second per watt with several tens of chiplets under projected device parameters. Our approach lays the foundation for optical in-network computing, in which electronic and photonic processors cooperate and optical networks evolve into computational fabrics.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46423",
+   "title": "Numerical Optimization of Buried-Stressor-Induced Photonic Defect Microcavities with Site-Controlled Quantum Dots",
+   "url": "https://arxiv.org/abs/2612.46423",
+   "authors": [
+    "Martin Podhorsky",
+    "Phillip Manley",
+    "Sven Rodt",
+    "Martin Hammerschmidt",
+    "Stephan Reitzenstein"
+   ],
+   "label": "arXiv:2612.46423v1",
+   "primary_category": "physics.optics",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Site-controlled quantum dots offer a promising route towards scalable and deterministic quantum light sources.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Site-controlled quantum dots offer a promising route towards scalable and deterministic quantum light sources. The buried stressor epitaxial growth method provides a particularly attractive approach, as it enables the spatial control of quantum dot nucleation while simultaneously inducing an intrinsic height modulation that can be exploited for a photonic-defect-based 3D light confinement in planar microcavities. In this work, we optimize such self-induced photonic defect microcavities with site-controlled quantum dots through combined experimental morphological characterization and rigorous numerical simulations. The intrinsic buried-stressor-induced photonic defect geometry is characterized using confocal laser-scanning microscopy and atomic force microscopy, providing experimentally derived structural parameters for the optical model. Based on these geometries, we perform a comprehensive optimization of the cavity design, investigating the influence of the buried stressor and cavity configurations on the quality factor, Purcell factor, and photon extraction efficiency. Two different top material systems, SiO$_{2}$/Si$_{3}$N$_{4}$ and Al$_{0.9}$Ga$_{0.1}$As/GaAs, of the distributed Bragg reflector based microcavity are compared to identify suitable configurations for efficient photon extraction. Furthermore, the optimized structures exhibit strongly confined resonant modes localized within the active region and show considerable tolerance to lateral emitter displacement. These results establish the potential of buried-stressor-induced photonic defect cavities as an intrinsically aligned platform for combining site-controlled quantum dots with optimized optical resonators, enabling a pathway towards scalable and monolithically integrated cavity-coupled quantum light sources and microlasers.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.45523",
    "title": "Quantum polaritonics with a single perovskite quantum dot in a microcavity",
@@ -16,12 +73,12 @@
    "primary_category": "cond-mat.mes-hall",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Interactions between single photons are highly sought in quantum optics.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Interactions between single photons are highly sought in quantum optics.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Interactions between single photons are highly sought in quantum optics. One way to make them interact is to couple them to excitons, which do interact, and thus to turn them into dressed photons, or polaritons. This route requires both a coupling strong enough to form the polaritons, and an interaction between them strong enough to be felt at the level of single quanta. We consider a single CsPbBr$_3$ perovskite quantum dot in a dielectric micropillar cavity, where the confinement of the photon by the cavity provides the coupling, and the confinement of the exciton by the dot provides the interaction. From the full three-dimensional modes of the structure we obtain, without any fitting parameter, a model of two interacting polariton modes. We show that, with state-of-the-art quantum dot parameters, the polariton blockade regime is reached, with strongly suppressed two- and multi-polariton detection events. Close to the two-polariton resonance, the same interaction also produces a two-polariton blockade, where two polaritons are bunched while a third one is blocked, whereas for a driving rate comparable to the polariton linewidth, it entangles the two polariton modes. This provides a realistic route to quantum polaritonics with single perovskite quantum dots, and thus to optical nonlinearities at the level of single quanta with fewer resources than with linear optics.",
    "source": "arxiv"
@@ -41,12 +98,12 @@
    "primary_category": "physics.optics",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Cavity modes with strictly uniform or ``flat-top'' envelopes are desirable for photonic crystal lasers and related devices, but scalar envelope theory inherently obstructs their formation in homogeneous closed cavities.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Cavity modes with strictly uniform or ``flat-top'' envelopes are desirable for photonic crystal lasers and related devices, but scalar envelope theory inherently obstructs their formation in homogeneous closed cavities.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Cavity modes with strictly uniform or ``flat-top'' envelopes are desirable for photonic crystal lasers and related devices, but scalar envelope theory inherently obstructs their formation in homogeneous closed cavities. There have been several recent schemes aiming to overcome this limitation, but the resulting flat-top modes have been closely tied to specific geometries. Here, we show how to construct flat-top modes in arbitrarily shaped two-dimensional photonic crystal cavities surrounded by band-gap media. Using a four-band Dirac envelope equation with independent mass terms, we formulate a local boundary condition for a constant interior spinor envelope, which can be met by a tailored three-component mass texture in the cladding. Continuum calculations and full-wave simulations confirm near-uniform modes in freeform and/or multiply-bounded cavities. The decay envelope in the cladding can also be customized, such as switching between exponential and power law decay while keeping the gap fixed. This scheme may have applications in the design of novel large-area surface-emitting lasers and integrated photonic devices.",
    "source": "arxiv"

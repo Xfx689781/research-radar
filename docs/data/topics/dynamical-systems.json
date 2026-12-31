@@ -1,7 +1,57 @@
 {
  "slug": "dynamical-systems",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.45851",
+   "title": "Data-driven equation discovery with parameterized sparse regression and large language models",
+   "url": "https://arxiv.org/abs/2612.45851",
+   "authors": [
+    "William Anderson",
+    "Tiras Lin",
+    "Victoria Ehlinger",
+    "Nirmit Deshpande",
+    "Sarah Baker",
+    "Eric Duoss",
+    "Youngsoo Choi"
+   ],
+   "label": "arXiv:2612.45851v1",
+   "primary_category": "math.NA",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Sparse identification of nonlinear dynamics (SINDy) offers a practical way to discover governing equations for dynamical systems from data.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Sparse identification of nonlinear dynamics (SINDy) offers a practical way to discover governing equations for dynamical systems from data. However, SINDy requires a suitable library of candidate functions to accurately identify the dynamics. Choosing this library is particularly difficult for nonpolynomial systems, where both the form of a term and its parameters may be unknown. We introduce weak SINDy with parameterized libraries (wSINDy-PL), which combines weak-form sparse regression with variable projection to select active terms and estimate their nonlinear shape parameters. Given oracle libraries containing the correct functional forms, wSINDy-PL recovers 42 of the 43 equations in the nonpolynomial systems of the ODEBench benchmark with noise-free data. Our local sensitivity analysis shows how errors in the estimated shape parameters can amplify errors in the linear coefficients, helping explain why symbolic recovery degrades under measurement noise. To construct libraries from data, we introduce LLM-wSINDy-PL, in which large language models (LLMs) propose and refine candidate functions. On clean ODEBench data, LLM-wSINDy-PL recovers 74.0% of the 63 systems on average, compared to 28.3% for the next-best LLM-guided baseline. Using a more capable LLM with a single agent, our approach recovers an average of 77.7% of the 26 nonpolynomial systems.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45469",
+   "title": "Existence and localization of maximizing measures for almost additive potentials on transitive countable Markov shifts",
+   "url": "https://arxiv.org/abs/2612.45469",
+   "authors": [
+    "Jorge Littin",
+    "Gerardo Corredor",
+    "Elmer R. Beltr\\'an"
+   ],
+   "label": "arXiv:2612.45469v1",
+   "primary_category": "math.DS",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "In this article, we establish the existence of maximizing measures for almost additive sequences of potentials satisfying the Bowen condition on a topologically transitive countable Markov shift.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In this article, we establish the existence of maximizing measures for almost additive sequences of potentials satisfying the Bowen condition on a topologically transitive countable Markov shift. Assuming that the first potential of the sequence is bounded from above and coercive, we show that there is a finite alphabet such that every maximizing measure is supported on the corresponding subshift, which is compact. When the sequence is additive, our results extend those of Bissacot and Freire [R. Bissacot and R. D. S. Freire, Ergodic Theory Dynam. Systems 34 (2014), no. 4, 1103-1115], with the Bowen condition in place of the summability of the variations. Whereas the recent paper of Freire and Gonschorowski [R. Freire and J. S. Gonschorowski, arXiv:2610.33218 (2026)] provides existence under weaker regularity conditions, this work localizes the support of maximizing measures, following a dynamical approach.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.45986",
    "title": "Density of positive metric entropy in convex billiards",
@@ -15,12 +65,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "We prove that every smooth convex planar billiard admits arbitrarily small $C^\\infty$ perturbations with positive metric entropy for Liouville measure.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We prove that every smooth convex planar billiard admits arbitrarily small $C^\\infty$ perturbations with positive metric entropy for Liouville measure.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We prove that every smooth convex planar billiard admits arbitrarily small $C^\\infty$ perturbations with positive metric entropy for Liouville measure. A single perturbation produces disjoint invariant open sets of positive entropy accumulating at grazing and, for tables of positive curvature, may be confined to any prescribed open arc. Real analytic tables with positive metric entropy are also $C^\\infty$ dense. We use equality of action at consecutive phases of a periodic orbit to join their invariant manifolds. Along this connection we construct a long return, reserving one reflection to restore eight heteroclinic arcs.",
    "source": "arxiv"
@@ -38,12 +88,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "We study the class of robustly transitive endomorphisms with critical points on the torus introduced by Lizana and Ranter.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study the class of robustly transitive endomorphisms with critical points on the torus introduced by Lizana and Ranter.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study the class of robustly transitive endomorphisms with critical points on the torus introduced by Lizana and Ranter. Each such map $f$ is obtained as a $C^0$ perturbation of an expanding linear map $L(x,y)=(\\lambda_1 x,\\lambda_2 y)$ with $1<\\lambda_1<\\lambda_2$; it is partially hyperbolic with a one-dimensional center bundle and contains a blender. Here, we give a geometric description of the critical set of $f$ and prove that it is topologically exact. We then use this information to prove that $f$ admits at most one measure of maximal entropy; when it exists, this measure is expanding, adapted, and Bernoulli.",
    "source": "arxiv"

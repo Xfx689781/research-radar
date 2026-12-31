@@ -1,7 +1,56 @@
 {
  "slug": "ecology-evolution",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776522",
+   "title": "Reduced gene repertoire in the mitochondrial genome of the CRuMs member Glissandra sp. TS056",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776522v1",
+   "authors": [
+    "Isogai, R.",
+    "Shiratori, T.",
+    "Nakayama, T.",
+    "Inagaki, Y."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776522 v1",
+   "primary_category": "evolutionary biology",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Comparative studies of mitochondrial (mt) genomes are valuable for reconstructing the repertoire of proteins encoded in the ancestral mt genome and, thus, for understanding early eukaryotic evolution.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Comparative studies of mitochondrial (mt) genomes are valuable for reconstructing the repertoire of proteins encoded in the ancestral mt genome and, thus, for understanding early eukaryotic evolution. Among all mt genomes studied so far, that of Mantamonas sphyraenae, a member of the CRuMs clade, is unique in retaining genes encoding all four subunits of the Sec translocon. This unique trait in the M. sphyraenae mt genome is significant for inferring the early evolution of mt genomes and eukaryotes. However, besides M. sphyraenae, a single mt genome of Diphylleia rotans has been reported for CRuMs members, leaving the overall evolution of gene repertoire in CRuMs mt genomes unclear. In this study, we sequenced the mt genome of a novel Glissandra strain belonging to CRuMs. The newly sequenced mt genome has a gene repertoire similar to but smaller than that of D. rotans and bears unique structural features, including inverted repeats not found in the two CRuMs mt genomes reported prior to this study. This study provides new insights into mt genome diversity within the CRuMs clade.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.24.776664",
+   "title": "Environmental gradients and phylogenetic history shape variation in blue spot flank coloration in lacertid lizards",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776664v1",
+   "authors": [
+    "Bekaert, J. F.",
+    "Ma, W.-J.",
+    "Star, B.",
+    "Shawkey, M.",
+    "Goldenberg, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.24.776664 v1",
+   "primary_category": "evolutionary biology",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Understanding how environmental gradients shape phenotypic traits across large spatial scales is central to evolutionary biology, yet the relative contributions of ecology and shared ancestry remain unclear.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Understanding how environmental gradients shape phenotypic traits across large spatial scales is central to evolutionary biology, yet the relative contributions of ecology and shared ancestry remain unclear. Here, we tested how broad environmental and organismal predictors are associated with variation in blue coloration in lacertid lizards. Using 5223 georeferenced observations of 109 species from iNaturalist, we quantified blue spot expression across species and body regions and tested how elevation, habitat openness, latitude and body mass associate with it. We found that blue expression was restricted to 42% of species and concentrated on the flanks. Its occurrence increased with elevation and body mass, decreased with latitude, and the positive association with body mass became weaker in more open habitats. Despite strong phylogenetic signal in coloration, inclusion of environmental and organismal predictors reduced phylogenetic variance by 32-38% across coloration metrics, although this reduction may partly reflect phylogenetic structure in the predictors themselves. The strength and consistency of trait-environment relationships varied markedly among major lineages, with Eremiadini exhibiting multiple significant environmental associations, whereas Lacertini showed only a positive association between elevation and the number of blue spots, revealing that the degree of environmental sensitivity itself differs across radiations. Our study shows the joint roles of environmental gradients, organismal traits, and evolutionary history in shaping macroecological patterns of blue spot coloration across Lacertidae, suggesting that phylogenetic signal in coloration does not necessarily reflect inherited constraints alone.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.21.775677",
    "title": "The Crisis in Detecting Correlated Evolution in Discrete Characters",
@@ -13,12 +62,12 @@
    "primary_category": "evolutionary biology",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "It has been argued that a method commonly used to detect correlated evolution in discrete characters is biased when applied to scenarios that constitute phylogenetic pseudoreplication.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "It has been argued that a method commonly used to detect correlated evolution in discrete characters is biased when applied to scenarios that constitute phylogenetic pseudoreplication.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "It has been argued that a method commonly used to detect correlated evolution in discrete characters is biased when applied to scenarios that constitute phylogenetic pseudoreplication. These are Darwin's scenario, in which states of two characters are inferred to change on the same branch of a tree, and the unreplicated burst scenario, in which the state of the dependent character is inferred to change on multiple branches of a clade defined by an ancestral state change in the independent character. It is argued here that these scenarios do constitute pseudoreplication for methods that count events, such as regression, but not for Pagel's method, which uses a continuous-time Markov chain model to estimate character state transition rates. The validity of Pagel's method is demonstrated empirically for Darwin's scenario using amniote traits. For the unreplicated burst scenario, Pagel's method is shown to not be biased the burst of eusociality in the Hymenoptera when testing for its dependence on haplodiploidy. Regression methods may fail to detect correlated evolution under these circumstances because they do not incorporate informative state transition rates. Therefore, there is no crisis in the detection of correlated evolution in discrete characters.",
    "source": "biorxiv"
@@ -40,12 +89,12 @@
    "primary_category": "evolutionary biology",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Conservation planning has traditionally prioritized taxonomic and census patterns for protected-area design and extinction-risk assessments, yet these capture only part of the biodiversity facets supporting species' long-term persistence, overlooking evolutionary history and genetic vulnerability.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Conservation planning has traditionally prioritized taxonomic and census patterns for protected-area design and extinction-risk assessments, yet these capture only part of the biodiversity facets supporting species' long-term persistence, overlooking evolutionary history and genetic vulnerability.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Conservation planning has traditionally prioritized taxonomic and census patterns for protected-area design and extinction-risk assessments, yet these capture only part of the biodiversity facets supporting species' long-term persistence, overlooking evolutionary history and genetic vulnerability. Here, we combine ecological, phylogenetic and genetic approaches to assess whether their conservation priorities align, using seahorses (Hippocampus spp.) as a case study. We integrate (i) global species distribution models, (ii) phylogenetic diversity and endemism derived from ultra-conserved elements, and (iii) whole-genome estimates of genetic diversity, effective population size, inbreeding and genetic load to map priority areas and species and assess their representation in protected-areas and IUCN assessments. The three facets (i-iii) showed discrepancies: a species richness-only solution captured limited evolutionary distinctiveness and adaptive potential. Integrating all three facets partially shifted spatial and species priorities and revealed protected-area gaps more holistically. Concerningly, genetic indicators and integrated species conservation ranking aligned poorly with the IUCN status. Despite uneven data coverage, this integrated assessment therefore provides a crucial, multifaceted perspective on biodiversity conservation, highlighting species and regions of conservation concern. As datasets expand, our approach can integrate multifaceted perspectives and provide more comprehensive conservation indications across taxa and biodiversity levels.",
    "source": "biorxiv"
@@ -1592,56 +1641,6 @@
     "why": "It offers a mechanistic route from how species share resources to how biodiversity changes ecosystem output, which matters for predicting the effects of biodiversity loss. The text reports that facilitation (plants helping one another) can increase coexistence without raising complementarity, a result that may affect how these links are interpreted, though the wider applicability beyond this experiment is not shown here."
    },
    "abstract": "Linking coexistence mechanisms and biodiversity effects on ecosystem functioning could provide mechanistic understanding of biodiversity change. However, this framework remains poorly integrated with functional traits and rarely applied to multispecies communities under varying environmental conditions. Here, we coupled field-parameterized models of interactions between 18 perennial plant species, with data from a biodiversity-functioning experiment manipulating species richness, nitrogen, and functional composition based on fast-slow traits. We connected coexistence mechanisms (niche differences, competitive ability differences and the contribution of indirect interactions to coexistence) to biodiversity effects on productivity (complementarity, intra- and interspecific selection effects) within each community. When facilitation was excluded, complementarity was higher in slow-growing, niche differentiated communities and interspecific selection (dominance) effects were higher in communities with large competitive ability differences. Coexistence mechanisms explained part of the relationships between traits and biodiversity effects but direct trait effects were stronger and varied with nitrogen and season. Importantly, including facilitation disrupted these links by promoting the coexistence of low-biomass, fast-growing species that contributed least to complementarity. Our results show when independently estimated coexistence mechanisms explain biodiversity effects on productivity, and why greater opportunities for coexistence created by facilitation need not translate into higher complementarity.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.26.769415",
-   "title": "How Reliable Are Reconstructions of Complex Polyploid Histories? A Benchmark of Phylogenetic Inference Methods",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769415v1",
-   "authors": [
-    "Ulanovski, T.",
-    "Shtein, R.",
-    "Tubiana, J.",
-    "Pupko, T.",
-    "Mayrose, I."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.26.769415 v1",
-   "primary_category": "evolutionary biology",
-   "date": "2026-11-30",
-   "summary": {
-    "ai": true,
-    "background": "- Polyploidy: an organism carrying more than two complete sets of chromosomes, common in plants, arising by doubling within one species (autopolyploidy) or by hybridization between species (allopolyploidy).\n- Phylogenetic network: a branching family tree that also includes junctions where lineages merged through hybridization.\n- Reticulation: a point in such a network where two lineages combined.\n- Incomplete lineage sorting: when gene versions from ancestors are not yet sorted into species, so gene trees differ from species trees.\n- Gene duplication and loss, and fractionation: genes copied or lost over time, with fractionation being the gradual loss of duplicated genes after polyploidy.\n- Benchmark: a standardized test comparing methods on data where the true answer is known (here, simulations).",
-    "difficulty": "research-level",
-    "one_liner": "A benchmark comparing five polyploid phylogenetic network inference methods (plus an automated GRAMPA extension, GRAMPAIter) on empirical and simulated datasets, introducing two measures of network disagreement.",
-    "plain": "Many plant lineages have gained whole extra sets of chromosomes through hybridization or doubling, and scientists use computer tools to reconstruct when and where these events happened. This paper tests five such tools and a new automated version of one of them on real datasets and on simulated evolution of dozens of species. The authors found that the tools often disagree on the same data, and that the best-performing tool depended heavily on how much genes were shuffled or lost during evolution.",
-    "why": "Polyploidy is a major route of evolution in plants, so the reliability of the methods used to reconstruct it matters for many evolutionary conclusions. The finding that results are uncertain and depend on evolutionary processes is a useful caution, though its broader impact beyond this field is not established by the text."
-   },
-   "abstract": "Polyploid phylogenetic inference methods are regularly applied to reconstruct allo- and autopolyploidization events in clades with complex evolutionary histories. To date, however, they have been evaluated mainly on small, simulated networks containing a handful of species and very few polyploidization events. Moreover, the extent to which different methods recover the same evolutionary history from the same data is largely unexplored. Here, we benchmark five existing methods, PADRE, AlloppNET, GRAMPA, MPAllopp and Polyphest, together with GRAMPAIter, an automated extension of GRAMPA developed here that enables its application to histories involving more than a single polyploidization event. We evaluated their agreement on 12 empirical datasets and their accuracy on simulations based on 21 published phylogenetic networks encompassing dozens of species. Simulations varied incomplete lineage sorting, rates of gene duplication and loss, and extent of fractionation. To compare inferred networks, we introduce two measures that separately quantify disagreement in the descendant taxa and parental lineages associated with reticulation events. Only Polyphest, GRAMPA and GRAMPAIter consistently completed analyses within practical runtimes. On empirical data, the methods differed substantially in which species they inferred to be polyploid and in the number and placement of reticulations. Polyphest was the most accurate method in all 12 simulated configurations without fractionation. Under strong fractionation, however, its accuracy declined sharply, whereas GRAMPAIter, which does not require ploidy, was considerably more robust. Our results reveal substantial uncertainty in reconstructing complex polyploid histories, with performance depending strongly on the evolutionary processes shaping the data.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.25.769218",
-   "title": "PhyloRender: an interactive and agent-ready package for reproducible phylogenetic visualization",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769218v1",
-   "authors": [
-    "He, J.",
-    "Chen, J.",
-    "He, Z.",
-    "Xiao, J.",
-    "Xie, L."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.25.769218 v1",
-   "primary_category": "evolutionary biology",
-   "date": "2026-11-30",
-   "summary": {
-    "ai": true,
-    "background": "- A phylogenetic tree is a diagram showing how species or genes branched from common ancestors; branch lengths can represent genetic change or time.\n- \"Phylogram\" and \"chronogram\" are tree styles: branch lengths shown as change versus as time.\n- A \"tanglegram\" compares two trees side by side (for example, nuclear vs. chloroplast genomes); a \"cloudogram\" shows many gene trees together.\n- Support values are statistics showing how confident the analysis is in each branch; they often crowd the figure.\n- ICS timescale: the International Commission on Stratigraphy's standard geologic time chart, used to label periods on a tree.\n- Model Context Protocol (MCP): a standard way for AI assistants to call software tools; an Agent Skill is a packaged set of instructions teaching an AI agent a specific task.",
-    "difficulty": "intermediate",
-    "one_liner": "PhyloRender is an open-source package that draws four types of phylogenetic (evolutionary tree) figures in one rendering engine, with a browser workbench, a built-in Model Context Protocol (MCP) server for AI agents, and a domain Agent Skill, and automates label placement and other figure cleanup.",
-    "plain": "Scientists who study how species are related often draw family-tree diagrams of organisms, and making these diagrams publication-ready usually takes hours of hand-editing across several programs. This paper describes PhyloRender, a free software package that draws the main kinds of these diagrams in one place, automatically spaces out crowded labels, and can be driven by AI assistants. The authors report it was tested on published plant datasets (Sapindaceae, up to 176 species and 86 gene trees) and produced figures with no overlapping labels.",
-    "why": "It addresses a practical bottleneck in evolutionary biology publishing and is one of the few tools described as designed for AI agents to edit figures in a checkable way. Its real-world value depends on how widely researchers adopt it and how the label-placement results hold up beyond the authors' own demonstration, which the text alone does not establish."
-   },
-   "abstract": "Publication-quality phylogenetic figures are central to evolutionary biology and phylogenomics. Scientific workflows are now entering the AI agent era, where AI agents already automate many routine analytical and plotting tasks. Preparing phylogenetic figures, however, still requires heavy manual work due to three bottlenecks. First, existing tree viewers and plotting packages were not built for AI agents and lack both a Model Context Protocol (MCP) server and a domain agent skill for structured, verifiable editing. Second, the standard figures of a phylogenomic paper (multi-support phylograms, fossil-calibrated chronograms, cytonuclear tanglegrams, and gene-tree cloudograms with discordance pies) cannot be made in one program, forcing files across a dozen separate tools. Third, raw plots suffer from a \"last-mile\" problem: support values overlap short branches, while clade grouping, nested labels, branch coloring, and geologic backgrounds take hours of manual cleanup in vector editors. We present PhyloRender, an open-source package that addresses all three bottlenecks by combining a browser workbench, a built-in MCP server, and a domain Agent Skill on one rendering engine across all four figure types. It places crowded node labels with leader lines, thickens full-support branches, aligns multi-tier clade brackets, draws International Commission on Stratigraphy (ICS) timescales, and splits tall trees into two panels without altering input topologies, branch lengths, supports, ages, or taxon names. Demonstrated on published Sapindaceae phylogenomic datasets (up to 176 taxa and 86 gene trees), PhyloRender generated publication-ready figures across all four modes with zero label overlaps (https://github.com/Jhe1004/PhyloRender).",
    "source": "biorxiv"
   }
  ]

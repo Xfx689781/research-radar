@@ -1,7 +1,50 @@
 {
  "slug": "pde",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.46999",
+   "title": "Higher Regularity of Bounded Solutions to Nonautonomous Semilinear Wave Equations",
+   "url": "https://arxiv.org/abs/2612.46999",
+   "authors": [
+    "Irina Kmit",
+    "Lutz Recke"
+   ],
+   "label": "arXiv:2612.46999v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "We consider one-dimensional nonautonomous semilinear wave equations with Dirichlet boundary conditions, where $a(t,x)$ is the wave-speed coefficient and $f(t,x,u,\\partial_tu,\\partial_xu)$ is the nonlinearity.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We consider one-dimensional nonautonomous semilinear wave equations with Dirichlet boundary conditions, where $a(t,x)$ is the wave-speed coefficient and $f(t,x,u,\\partial_tu,\\partial_xu)$ is the nonlinearity. If $\\inf_{t,x}a(t,x)>0$ and the data are sufficiently smooth and bounded, then a bounded classical solution $u_*$ is $C^{n+2}$-smooth, provided it satisfies, for each $m=1,\\ldots,n$, a nonresonance condition that generally depends on both $m$ and $u_*$. If $f(t,x,u,v,w)=f_0(t,x,u)+f_1(t,x)v+f_2(t,x)w$, these conditions are independent of $u_*$. If $a$ is time-independent, they are independent of $m$. If $a(t,x)=a_0(x)$ and $f(t,x,u,v,w)=f_0(t,x,u)+f_1(x)v+f_2(x)w$, then all nonresonance conditions are independent of both $u_*$ and $m$ and are equivalent to the single condition $\\displaystyle\\int_0^1\\frac{f_1(x)}{a_0(x)} dx \\ne0. $ If the nonresonance condition corresponding to $m=1$ is not satisfied, a bounded classical solution need not be of class $C^3$, even if all data are arbitrarily smooth and bounded. The proof uses integration along characteristics to transform the problem into a system of functional partial integral equations for the time derivatives of $\\partial_tu_*-a\\partial_xu_*$ and $\\partial_tu_*+a\\partial_xu_*$. An abstract smoothing lemma shows that this system becomes increasingly smoothing as further nonresonance conditions are satisfied.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45934",
+   "title": "Classical rigidity and interior regularity for the infinity Laplacian",
+   "url": "https://arxiv.org/abs/2612.45934",
+   "authors": [
+    "Yi Ru-Ya Zhang"
+   ],
+   "label": "arXiv:2612.45934v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "We give a detailed exposition of the proof of interior $C^{1,\\alpha}$-regularity for infinity harmonic functions in higher dimensions from the AI-generated manuscript of OpenAI.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We give a detailed exposition of the proof of interior $C^{1,\\alpha}$-regularity for infinity harmonic functions in higher dimensions from the AI-generated manuscript of OpenAI. It includes enough detail for readers with standard elliptic PDE background; experts may read Section 1.2 for the main idea. For classical solutions, speed is constant along each gradient trajectory. For nonconstant $C^2$-solutions, adapting Evans, we bound $D log|Du|$ by distance to boundary. Hence every entire $C^2$-solution is affine, with no growth assumption. For viscosity solutions, the key is a Liouville theorem for $$ D^2v[(D_xv,1),(D_xv,1)]=0,$$ arising from Evans--Savin. It states that every entire viscosity solution admitting suitable affine approximations at all points and scales is affine. Such solutions arise by blowing up the error in an affine approximation of infinity harmonic functions. In the Liouville proof, we blow up again at contact points: The difficulty is preserving non-affinity in the limit. If a nonaffine solution exists, an extremal admissible pair yields an extremal v whose barycentric envelope gives $$ W(x,t)=\\mathcal C_t v(x,t)-\\Lambda t, \\Lambda>0,$$ touching $v$ from below at $(0,1)$. At every contact, $(\\mathcal C_t v-v)/t={\\Lambda}$. Propagating contact to $t=0$ via the coercive contact principle gives blow-ups with an affine limit. The normalized difference persists, but vanishes for affine functions, leading to a contradiction. Finally, anisotropic rescaling reduces interior regularity to this Liouville theorem and gives estimates uniform in the regularization parameter.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.47107",
    "title": "Anisotropic planetary fluids",
@@ -13,12 +56,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "We develop mathematical models of planetary fluids based on rational continuum mechanics.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We develop mathematical models of planetary fluids based on rational continuum mechanics.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We develop mathematical models of planetary fluids based on rational continuum mechanics. To incorporate the direction-dependent viscosity effects observed in shallow geophysical flows without relying on ad hoc modifications to the Navier-Stokes system, we model the fluid as a material continuum with an effective local symmetry group given by $O_n(3) = \\{R \\in O(3) \\mid Rn = n \\}$, the stabilizer of the planetary surface normal $n$. We derive thermodynamically consistent anisotropic viscous stress tensors and heat fluxes for both incompressible and compressible fluids, and we identify novel viscosity mechanisms not present in the ad hoc modifications. We then use the resulting anisotropic fluid models to formulate free boundary problems with shallow layers of fluid lying above a rigid rotating planetary body, with shallowness measured by a dimensionless parameter $\\varepsilon >0$. To evaluate formal asymptotic limits as $\\varepsilon\\to 0$, we pull the free boundary problems back to a fixed vector bundle over an $\\varepsilon$-independent domain. The limits split into three distinct regimes. Regimes (I) and (II) yield geometric PDE systems governed by covariant differential operators over the curved planetary surface: (I) an $O(1)$ gravity limit produces a system in which the free surface does not contribute a hydrostatic bulk force, while (II) an $O(\\varepsilon^{-1})$ gravity limit over a gravitational equipotential restores this bulk contribution. Regime (III) executes a localized expanding-geometry limit over an effective geopotential surface, collapsing the geometric operators to recover a generalized Euclidean primitive system with an $f$-plane Coriolis approximation. Across all three limits, the free boundary formulation avoids the depth-integrated horizontal constraints and nonlocal Lagrange multipliers inherent to rigid lid models.",
    "source": "arxiv"
@@ -35,12 +78,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "We study sharp spreading asymptotics and eventual strict convexity for nonlinear Stefan problems in dimensions $N\\geq 2$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study sharp spreading asymptotics and eventual strict convexity for nonlinear Stefan problems in dimensions $N\\geq 2$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study sharp spreading asymptotics and eventual strict convexity for nonlinear Stefan problems in dimensions $N\\geq 2$. We show that spreading induces eventual strict convexity of the free boundary, even when the initial domain is nonconvex or disconnected. Remarkably, this geometric phenomenon is independent of the specific form of the nonlinearity within the monostable, bistable and combustion classes considered here. More precisely, we establish sharp spreading asymptotics for the free boundary, which is eventually a radial graph with radius $R(t,\\omega)=c_*t-(N-1)\\gamma_*\\log t+s_\\infty(\\omega)+o(1)$ uniformly in direction, where $c_*$ is the spreading speed and $s_\\infty$ is a Lipschitz continuous phase on $\\mathbb{S}^{N-1}$. We also obtain a uniform semi-wave approximation throughout the expanding region. Moreover, we prove that for every $\\lambda_+\\in(0,1)$, there exists $T>0$ such that, for all $t\\geq T$, the free boundary and all level sets $\\{u(t,\\cdot)=\\lambda\\}$ with $0<\\lambda\\leq\\lambda_+$ are strictly convex. Their principal curvatures are uniformly asymptotic to $(c_*t)^{-1}$ as $t\\to\\infty$. Under an additional regularity assumption on the reaction term near the stable state, we establish eventual quasiconcavity and simultaneous strict convexity of all nonmaximal positive level sets. We further relate eventual log-concavity to the shape of the Stefan semi-wave.",
    "source": "arxiv"

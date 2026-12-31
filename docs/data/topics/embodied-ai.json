@@ -1,7 +1,70 @@
 {
  "slug": "embodied-ai",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.47051",
+   "title": "Unlocking reliable dexterous manipulation from real-world online learning through a soft hand",
+   "url": "https://arxiv.org/abs/2612.47051",
+   "authors": [
+    "Longyan Wu",
+    "Jieji Ren",
+    "Jun Jiang",
+    "Chenghang Jiang",
+    "Xinyu Yang",
+    "Junxi Zhou",
+    "Ziye Wang",
+    "Bangjun Wang",
+    "Ran Huang",
+    "Ningbin Zhang",
+    "Zhenjie Yang",
+    "Hongyang Li",
+    "Guoying Gu"
+   ],
+   "label": "arXiv:2612.47051v1",
+   "primary_category": "cs.RO",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Reliable dexterous manipulation remains challenging given mechanical complexity and the difficulty of learning to coordinate many degrees of freedom with limited demonstration coverage and costly real-world reinforcement learning.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Reliable dexterous manipulation remains challenging given mechanical complexity and the difficulty of learning to coordinate many degrees of freedom with limited demonstration coverage and costly real-world reinforcement learning. Inspired by the joint synergies and soft-tissue compliance of the human hand, we develop SoftSkill. A soft hand adaptively accommodates diverse geometries and contact conditions, enabling primitive-based multifinger control. A policy learned from demonstrations guides task execution, while stage-specific reinforcement learning refines critical contact motions. Primitive-based control required 72% fewer grasping demonstrations than joint-by-joint control. Following online adaptation, SoftSkill achieved 100% grasping success in the original environment (30/30) and six new environments (180/180), remaining robust to physical perturbations. Beyond grasping, SoftSkill reliably completed bookmark-aware page turning (30/30) and safely handled dynamic interactions with water during ingredient rinsing. Project resources are available at https://opendrivelab.com/SoftSkill.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46121",
+   "title": "SimpleAD: Exploring Temporal Modeling in Scene-Centric End-to-End Autonomous Driving",
+   "url": "https://arxiv.org/abs/2612.46121",
+   "authors": [
+    "Xiaoyu Li",
+    "Jiajia Fu",
+    "Xian Wu",
+    "Jianyun Xu",
+    "Chunyong Hu",
+    "Ruihang Li",
+    "Zhiqiang Jiang",
+    "Sheng Yang",
+    "Lijun Zhao",
+    "Lining Sun"
+   ],
+   "label": "arXiv:2612.46121v1",
+   "primary_category": "cs.CV",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Temporal modeling is fundamental to end-to-end autonomous driving (E2EAD), enabling the reuse of historical context for consistent planning.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Temporal modeling is fundamental to end-to-end autonomous driving (E2EAD), enabling the reuse of historical context for consistent planning. Existing methods typically incorporate temporal context through bird's-eye-view (BEV) features or task-specific instance queries. In this paper, we present SimpleAD, a scene-centric and perception-free E2EAD framework that integrates latent scene prediction into a temporal driving policy. SimpleAD encodes the environment into sparse scene tokens with global context, from which a lightweight planning decoder directly predicts future waypoints. This compact design dispenses with explicit perception supervision, reducing annotation costs and inference latency while mitigating cascaded perception errors. For temporal modeling, SimpleAD formulates scene propagation as a predict-update estimation process. An action-conditioned transformer-based scene predictor serves as a latent world model, producing task-relevant priors that directly inform planning at subsequent time steps. A cross-attention temporal encoder then updates these priors with current observations, yielding posterior scene representations for planning and further propagation. Trained solely with camera inputs and expert trajectory supervision, SimpleAD achieves 86.7 PDMS at 86.2 FPS on the large-scale NAVSIM benchmark with a ResNet-34 backbone, demonstrating a favorable balance between planning accuracy and computational efficiency. With a stronger self-supervised backbone, SimpleAD achieves state-of-the-art performance among perception-free methods, outperforming many perception-supervised approaches. On the photorealistic closed-loop benchmark, SimpleAD also matches or surpasses current leading baselines.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.47093",
    "title": "MixWorld: Sim-and-Real Co-Training for Robotic World Models",
@@ -20,12 +83,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Action-conditioned world models require training data spanning diverse interactions and camera viewpoints to generalize reliably, yet collecting such data at scale in the real world is challenging.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Action-conditioned world models require training data spanning diverse interactions and camera viewpoints to generalize reliably, yet collecting such data at scale in the real world is challenging.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Action-conditioned world models require training data spanning diverse interactions and camera viewpoints to generalize reliably, yet collecting such data at scale in the real world is challenging. Physics simulators offer a scalable alternative that can generate off-nominal interactions, such as retries and inter-object contacts, across diverse camera viewpoints. In this paper, we investigate whether large-scale simulation data can complement limited real-world data for training robotic world models. We present MixWorld, a family of world models jointly trained on real-world and simulated robot trajectories, where real-world data ground predictions in the deployment domain while simulation data expand coverage of off-nominal interactions and camera viewpoints. Across three real-world datasets, MixWorld improves video prediction quality, achieves higher overall WorldArena scores, and receives higher human preference scores than Ctrl-World. The most pronounced gains in human preference occur on the evaluation set featuring missed grasps, inter-object contacts, and randomized camera viewpoints. Compared with the base world model, MixWorld increases Spearman correlation in policy evaluation from 0.196 to 0.475 and increases average success rates under Best-of-N test-time search by 16.7 percentage points across four tasks.",
    "source": "arxiv"
@@ -45,12 +108,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Recent advances in multimodal reasoning and tool use have spurred efforts to apply general-purpose agents directly to decision-making in the physical world.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Recent advances in multimodal reasoning and tool use have spurred efforts to apply general-purpose agents directly to decision-making in the physical world.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Recent advances in multimodal reasoning and tool use have spurred efforts to apply general-purpose agents directly to decision-making in the physical world. In autonomous driving, an agent may need to change a vehicle's path while retaining a trained driving model's ability to respond to traffic along it. We introduce DriveSys$^2$, a framework in which a System 2 agent decides which aspects of motion to control and which to leave to a frozen System 1 driving model. The model continues to react to new observations between agent decisions. Across three benchmarks, we evaluate DriveSys$^2$ with four System 2 agents and four frozen System 1 driving models. On Bench2Drive v0.0.3 (220 routes), GPT-6.3 Astra with SimLingo achieves a Driving Score of 96.96, preserving 147 of SimLingo's 150 successful routes and adding 55. On 193 routes, the agent uses full delegation, shared control, and takeover within the same drive. With DrivoR, the same agent raises HUGSIM HD-Score from 32.53 to 67.49. We also examine why the one-shot planning setting of NAVSIM v2 cannot capture how frontier agents use feedback to revise their plans during execution.",
    "source": "arxiv"

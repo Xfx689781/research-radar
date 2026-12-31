@@ -1,7 +1,54 @@
 {
  "slug": "number-theory",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.46751",
+   "title": "Supersingular hyperelliptic curves of genus 4: A construction via generalized Howe curves in every odd characteristic",
+   "url": "https://arxiv.org/abs/2612.46751",
+   "authors": [
+    "Shushi Harashita",
+    "Momonari Kudo",
+    "Tomoki Moriya"
+   ],
+   "label": "arXiv:2612.46751v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Supersingular elliptic curves and supersingular curves of genus $2$ exist in every positive characteristic.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Supersingular elliptic curves and supersingular curves of genus $2$ exist in every positive characteristic. In every odd characteristic, both hyperelliptic and nonhyperelliptic supersingular curves of genus $3$ are known to exist, as are nonhyperelliptic supersingular curves of genus $4$. We prove that for every odd prime $p$ there exists a supersingular hyperelliptic curve of genus $4$ over $\\overline{\\mathbb F}_p$ whose automorphism group contains a dihedral group of order $8$. The curves we construct are generalized Howe curves with two isomorphic supersingular quotients of genus $2$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46270",
+   "title": "Covering Radii and Deep Holes of Elliptic Curve Codes",
+   "url": "https://arxiv.org/abs/2612.46270",
+   "authors": [
+    "Xuefei Wu",
+    "Weijun Fang",
+    "Qi Liu",
+    "Haiyan Zhou"
+   ],
+   "label": "arXiv:2612.46270v1",
+   "primary_category": "cs.IT",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Let $E$ be an elliptic curve over $\\mathbb{F}_q$ with $N$ rational points, and let $C=C_L(D,G)$ be the elliptic curve code associated with an evaluation set $D\\subsetneq E(\\mathbb{F}_q)$ of size $n$ and an $\\mathbb{F}_q$-rational divisor $G$ of degree $k$ disjoint from $D$, where $0<k<n$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Let $E$ be an elliptic curve over $\\mathbb{F}_q$ with $N$ rational points, and let $C=C_L(D,G)$ be the elliptic curve code associated with an evaluation set $D\\subsetneq E(\\mathbb{F}_q)$ of size $n$ and an $\\mathbb{F}_q$-rational divisor $G$ of degree $k$ disjoint from $D$, where $0<k<n$. It is known that the covering radius $\\rho(C)$ is either $n-k-1$ or $n-k$. When $\\rho(C)=n-k-1$, each point $Q\\in E(\\mathbb{F}_q)\\setminus D$ yields a family $\\mathcal{S}_Q=C_L(D,G+(Q))\\setminus C$ of deep holes. In this paper, we prove that $\\rho(C)=n-k-1$ over every finite field whenever $n\\ge q+3$ and $2\\le k\\le n-3$. For $3\\le k\\le n-4$, we also prove this equality at full length $n=N-1$ when $q\\ge 1500$, and for $n\\ge 7q/8$ when $q\\ge 14000$. Furthermore, fix $0<\\varepsilon\\le 1/2$ and $c>2/\\ln((1+\\sqrt{5})/2)$. For $q$ sufficiently large in terms of $\\varepsilon$ and $c$, if $n\\ge(\\frac{1}{2}+\\varepsilon)q$ and $\\lceil c\\ln q\\rceil\\le k\\le n-11$, then $\\rho(C)=n-k-1$ and these families exhaust all deep holes of $C$. In particular, we prove the classification predicted by Zhang and Wan in this dimension range for full-length one-point codes over sufficiently large finite fields of arbitrary characteristic.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.46162",
    "title": "Divisibility of Fourier coefficients and the $U_p$-operator on weakly holomorphic modular forms",
@@ -13,12 +60,12 @@
    "primary_category": "math.NT",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "We give a unified approach to partition congruences modulo prime powers by studying the $p$-adic divisibility of the iterates $U_p^bF$ of a weakly holomorphic modular form $F$ with an eta-quotient multiplier.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We give a unified approach to partition congruences modulo prime powers by studying the $p$-adic divisibility of the iterates $U_p^bF$ of a weakly holomorphic modular form $F$ with an eta-quotient multiplier.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We give a unified approach to partition congruences modulo prime powers by studying the $p$-adic divisibility of the iterates $U_p^bF$ of a weakly holomorphic modular form $F$ with an eta-quotient multiplier. Let $p\\ge5$ be a prime, possibly dividing the level of $F$. Under suitable $p$-adic hypotheses on the Fourier expansions of $F$ at the cusps, we prove that $v_p(U_p^bF)$ is a linear function of $b$ up to an eventually periodic error unless some iterate vanishes. We give an explicit bound, linear in $s$, for the least $b$ such that $v_p(U_p^bF)\\ge s$, whenever such a $b$ exists. We also obtain a common linear recurrence for the iterates modulo each $p^s$ beyond an explicit depth. Our proofs are based on a geometric interpretation of Watson's method in terms of two alternating trace operators on spaces of overconvergent modular forms.",
    "source": "arxiv"
@@ -35,12 +82,12 @@
    "primary_category": "math.NT",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "In this paper, we completely determine all integer solutions to the Diophantine equation \\[ x^2+3^a 11^b 17^c =\\lambda y^n, \\] where $\\lambda=2^\\delta$, $x,y\\geq 1$, $a,b,c, \\delta \\geq 0$, $n\\geq 3$, and $\\gcd(x,y)=1$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In this paper, we completely determine all integer solutions to the Diophantine equation \\[ x^2+3^a 11^b 17^c =\\lambda y^n, \\] where $\\lambda=2^\\delta$, $x,y\\geq 1$, $a,b,c, \\delta \\geq 0$, $n\\geq 3$, and $\\gcd(x,y)=1$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In this paper, we completely determine all integer solutions to the Diophantine equation \\[ x^2+3^a 11^b 17^c =\\lambda y^n, \\] where $\\lambda=2^\\delta$, $x,y\\geq 1$, $a,b,c, \\delta \\geq 0$, $n\\geq 3$, and $\\gcd(x,y)=1$. Our approach combines the Primitive Divisor Theorem for Lehmer sequences due to Bilu, Hanrot, and Voutier with factorizations in rings of algebraic integers, elementary congruence arguments, and computational methods involving elliptic curves.",
    "source": "arxiv"

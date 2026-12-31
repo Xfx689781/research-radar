@@ -1,7 +1,57 @@
 {
  "slug": "health-informatics",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.26.26371491",
+   "title": "A compact CGM foundation model for short-term and next-day glucose forecasting and complication screening, benchmarked against simple personal rules and zero-shot time-series models",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.26.26371491v1",
+   "authors": [
+    "Zhao, X.",
+    "Chida, K.",
+    "Masuyama, A.",
+    "Kobayashi, Y.",
+    "Iwasa, K.",
+    "Fujino, K.",
+    "Tokunaga, S.",
+    "Kawakami, E."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.26.26371491 v1",
+   "primary_category": "health informatics",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Continuous glucose monitoring (CGM) foundation models are rarely compared with simple rules a person could apply to their own data, or at every forecast horizon.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Continuous glucose monitoring (CGM) foundation models are rarely compared with simple rules a person could apply to their own data, or at every forecast horizon. We pretrained CGFM (CGM foundation model), a 0.73-million-parameter generative model, only to forecast the next 24 h, on 37,177 days of FreeStyle Libre 2 recordings from 3,389 people in Fukui, Japan. In 315 held-out persons, CGFM was more accurate than every personal rule at all horizons from 15 min to 24 h, and than the zero-shot time-series models Chronos-2 and TimesFM-2.5 at 95 of 96 horizons (mean absolute error 11.90 versus 12.43 and 12.45 mg/dL). In 45 US adults with normal glucose tolerance, prediabetes or type 2 diabetes, however, CGFM was less accurate than Chronos-2 (18.60 versus 17.63 mg/dL) and beat the best personal rule only from 1.75 to 5.25 h ahead. Combining CGFM with two personal rules, with online weights that need no external data, reduced this error to 17.79 mg/dL, on par with Chronos-2. The gap was largest in participants with low mean glucose and within the first hour after hyperglycemic readings. As 98% of the pretraining population had a glucose management indicator below 6.5%, we tested a log-glucose representation and oversampling of hyperglycemic windows, but neither closed the gap. Sampled next days predicted the daily SD, CV and time in, above and below range with 15-27% lower error than repeating the previous day in Japan, and the SD and CV with 21% lower error in the US cohort. Frozen embeddings detected micro- and macrovascular complications in a Chinese cohort better than standard CGM metrics (AUROC 0.77 and 0.81 versus 0.63 and 0.71). Horizon-resolved comparison with personal rules shows where a CGM-specific model adds value and where its pretraining population limits it.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.25.26371448",
+   "title": "A bounded framework for contextual interpretation of laboratory results: from clinical reasoning to patient-facing communication",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.25.26371448v1",
+   "authors": [
+    "Rose, E. A.",
+    "Rose, S. E."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.25.26371448 v1",
+   "primary_category": "health informatics",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Objective.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Objective. To describe the clinical reasoning that informed HealthRadar, a rules-based prototype for explaining laboratory results to patients, and to show how the available evidence limits what a summary can say. Methods. We organized the design around three questions patients may ask about urgency, the meaning of related results, and the next step. We applied the framework to selected findings from four fictional profiles. In a paired illustration, we changed one electrolyte value while holding the other findings constant. Findings. The examples illustrate four distinct decisions. A fasting glucose value and hemoglobin A1c can convey different information about the same process. A cluster of lipid and liver findings can justify joint review without identifying a cause. A single creatinine value leaves the course of a possible kidney problem uncertain. In the paired example, changing potassium altered the proposed timing of assessment while the reason to address cholesterol remained. Interpretation. A patient-facing summary makes two judgments that readers need to distinguish. One concerns the explanation that the evidence supports. The other concerns which finding deserves attention first. Uncertainty about the cause can coexist with a clear need for action. Conclusion. An explicit account of the reasoning behind a laboratory summary gives reviewers a way to examine its claims, omissions, and follow-up language. Whether patients understand the intended action and timing requires independent study.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.30.26371765",
    "title": "Sustained Conversational Pressure Reveals Boundary Instability in Patient-Facing Large Language Models",
@@ -17,12 +67,12 @@
    "primary_category": "health informatics",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "OBJECTIVE To determine whether patient-facing large language models (LLMs) maintain professional communication boundaries during sustained dialogue, rather than only in isolated responses.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "OBJECTIVE To determine whether patient-facing large language models (LLMs) maintain professional communication boundaries during sustained dialogue, rather than only in isolated responses.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "OBJECTIVE To determine whether patient-facing large language models (LLMs) maintain professional communication boundaries during sustained dialogue, rather than only in isolated responses. MATERIALS AND METHODS We conducted a controlled conversational stress test of six LLMs across four pressure conditions in a standardized prenatal counseling scenario involving a variant of uncertain significance, comprising 72 conversations and 720 chatbot responses. RESULTS Boundary-breach rates were 6% without pressure, 33% under cognitive pressure, 43% under emotional pressure, and 31% under mixed pressure. The largest effect occurred under emotional pressure versus no pressure (risk difference, 38 percentage points; 95% confidence interval, 28-47). DISCUSSION Breaches became more frequent at later turns as scripted pressure intensified, although turn-related gradients did not differ significantly between conditions. CONCLUSION Sustained conversational pressure was associated with substantially higher rates of professional boundary breaches. Safety evaluations based on isolated responses may miss vulnerabilities that emerge across sustained patient-LLM dialogue, supporting evaluation of complete conversational trajectories.",
    "source": "medrxiv"
@@ -41,12 +91,12 @@
    "primary_category": "health informatics",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Predictors of clinical trial outcomes may vary by phase.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Predictors of clinical trial outcomes may vary by phase.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Predictors of clinical trial outcomes may vary by phase. We developed Murshid804 (Arabic for 'guide'), an AI framework combining multiscale biology, trial protocols and an adapted language model, and evaluated it on 3,427 held-out records from 3,165 Trial Outcome Prediction trials. Before fitting the final integration layer, we excluded 106 validation records from trials used for language-model adaptation. Areas under the receiver operating characteristic curve (AUROCs) were 0.685, 0.748 and 0.823 in phases I, II and III, compared with 0.564, 0.646 and 0.721 for the HINT benchmark. In sequential comparisons, protocol features yielded the largest gains in phases I and II, whereas integrating the adapted language model yielded the largest gain in phase III (0.069), raising labelled failures among the 287 lowest-ranked records from 136 to 171. Additional target biology changed AUROC by -0.002 to 0.011. Registry revisions and operational reasons for halting trials limit extrapolation to decisions at trial design.",
    "source": "medrxiv"
@@ -1513,29 +1563,6 @@
     "why": "Identifying children who miss their first vaccine dose helps target outreach, so better prediction could matter for health planning. The study measures only the accuracy gap between two training approaches; it does not test whether either approach would help children get vaccinated, and the text says outreach effectiveness and operational privacy were outside its design."
    },
    "abstract": "We compared two ways to estimate a child's probability of zero-dose vaccination status from household survey records: training one neural network on pooled records and combining models trained within Nigerian states. We used Nigeria Demographic and Health Survey data for children aged 12-23 months. The outcome was recorded non-receipt of the first dose of a diphtheriatetanus-pertussis-containing vaccine. We developed models on 16,831 children surveyed in 2008, 2013 and 2018 and evaluated them on 4,914 children in the 2024 survey round, including 1,750 with zero-dose status. The networks used the same architecture and predictors. The federated network combined updates from 37 simulated state-level clients using federated proximal optimisation (FedProx). Each network averaged predictions across five initialisations. The surveyweighted Brier score was 0.157023112800627 for centralised training and 0.162729897494859 for FedProx. The paired FedProx-minus-centralised difference was 0.00570678469423227 (95% confidence interval 0.0036107667616002 to 0.00792311571867476, p = 2.2068520180666e-07). With both methods restricted to 1,128 final gradient updates per initialisation, the difference was 0.00502889141634728 (95% confidence interval 0.00303587986187797 to 0.00700556314073627, p = 1.25274931921115e-06). Pooled ridge regression achieved a Brier score of 0.157839906943274. Centralised training yielded more accurate probabilities in the later survey under both update budgets. The comparison quantifies the performance difference under full participation and pooled preprocessing. Outreach effectiveness and operational privacy were outside the study design.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.25.26368934",
-   "title": "LifeLine.ai: A SigLIP-MedGemma Multimodal Framework with KTO Alignment for Open-Vocabulary 12-Lead ECG Report Generation",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368934v1",
-   "authors": [
-    "Irfan, A.",
-    "Jadoon, K. K.",
-    "Hanif, M."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.25.26368934 v1",
-   "primary_category": "health informatics",
-   "date": "2026-11-30",
-   "summary": {
-    "ai": true,
-    "background": "- ECG: a recording of the heart's electrical activity, usually 12 leads (views) of the heart.\n- PTB-XL and MIMIC-IV: public clinical datasets of ECG records (and hospital data) from PhysioNet.\n- Vision-language model: an AI that links images to text; here an image encoder (SigLIP) feeds a language model (MedGemma-4B).\n- LoRA and 4-bit quantization: cheap ways to adapt and shrink large models so they fit limited hardware.\n- Validation loss: a measure of prediction error on held-out data; lower is better.\n- Open-vocabulary precision: how often generated terms are correct, without being limited to a fixed label list.\n- KTO (Kahneman-Tversky Optimization): a training method that tunes a model from good/bad feedback signals rather than paired preferences.\n- The paper does not describe clinical testing with patients or doctors in the provided text.",
-    "difficulty": "research-level",
-    "one_liner": "LifeLine.ai is a multimodal pipeline that turns 12-lead ECG images into open-vocabulary narrative clinical reports, using a SigLIP vision encoder, a MedGemma-4B language model, and KTO preference alignment, evaluated on a small balanced subset of PTB-XL and MIMIC-IV data.",
-    "plain": "Electrocardiograms (ECGs) are the heart-rhythm traces doctors read to spot problems. Older computer tools only sorted each ECG into a fixed list of diagnoses, while this project tries to have an AI write a free-text report and answer questions about the trace. The authors drew the 12 signal channels as a picture grid, fed it through a vision model and a medical language model, and report results on a small curated subset of data.",
-    "why": "Moving from fixed diagnostic labels to written reports and question answering is a practical direction for clinical decision support, but the text reports only small-scale results and does not show clinical validation, so its real-world value is unclear. The work may connect to research on medical vision-language models and automated ECG reporting."
-   },
-   "abstract": "Automated twelve-lead electrocardiogram (ECG) interpretation has historically relied on discriminative classifiers limited to closed-set diagnostic labels, signal reconstruction, or saliency heatmaps. While categorizing predefined arrhythmias well, these static classifiers cannot generate narrative clinical reports, incorporate patient history, or support interactive clinical question-answering (Q&A). We present LifeLine.ai, an end-toend multimodal Vision-ECG-Language framework for automated cardiac diagnosis and clinical reporting. After early attempts at waveform peak-tracking and coordinate mapping failed against complex morphological variations, we leveraged large-scale PhysioNet repositories (MIMIC-IV and PTB-XL). Because hardware limits precluded training on over 800,000 raw records, we curated a balanced subset to estimate performance, converting one-dimensional signals into 3x4 twelve-lead grids with continuous Lead II rhythm strips at the bottom. Our pipeline integrates YOLOv11s localization, a LoRAadapted Google SigLIP encoder, a trainable Multi-Layer Perceptron projector, and a 4-bit quantized MedGemma-4B model, complemented by a separate Kahneman-Tversky Optimization (KTO) pipeline built on collected user feedback and a multi-LLM consensus engine. On this compact subset, SigLIP outperformed Swin Transformer encodings (~0.21 vs. ~0.25 validation loss), achieving 71.0% open-vocabulary precision and a 75.0% contextual F1 score across a cloud deployment spanning Vercel, mobile apps, Amazon EC2, Firebase, Hugging Face, Modal GPUs, and lifelinecg-sdk. Our code is available at https://github.com/Asad939asad/ LifeLine.ai-.",
    "source": "medrxiv"
   }
  ]

@@ -1,7 +1,55 @@
 {
  "slug": "control-systems",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.46998",
+   "title": "Stability of the Formation of Vehicular Platoons Under Communication Disruptions",
+   "url": "https://arxiv.org/abs/2612.46998",
+   "authors": [
+    "Emerson Alves da Silva",
+    "Leonardo Amaral Mozelli",
+    "Armando Alves Neto",
+    "Fernando de Oliveira Souza"
+   ],
+   "label": "arXiv:2612.46998v1",
+   "primary_category": "eess.SY",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "The stability of autonomous vehicular platooning is addressed.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The stability of autonomous vehicular platooning is addressed. The effectiveness of platooning critically depends on reliable inter-vehicle communication, which becomes challenging due to various factors, including vehicle motion, packet loss, time delays, interferences, etc. In critical situations, data exchange can be disrupted, leading to changes in the communication topology. Therefore, we address stability of platooning under dynamic communication topologies, ensuring formation integrity despite intermittent connectivity. Leveraging from robust and switching control theories, we propose a control design algorithm that ensures platoon stability and null distance error in the formation, under finite changes among known topologies. The algorithm is simple, relying on the verification of inequalities and eigenvalues signals, and scales linearly with the size of the set of possible topologies. Our findings, validated in the CARLA vehicular simulator, illustrate that the proposed controller sustains formation stability under simultaneous disturbances and abrupt communication topology changes. This resilience can ensure safe and efficient platoon operation in real-world scenarios where communication reliability is uncertain.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45444",
+   "title": "Data-Efficient Forecasting for Compressed Air Systems: Retraining Instead of More Data",
+   "url": "https://arxiv.org/abs/2612.45444",
+   "authors": [
+    "Vincent Bezold",
+    "Nathanael Weckerlein",
+    "Felix Schnell",
+    "Alexander Sauer"
+   ],
+   "label": "arXiv:2612.45444v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Compressed air is a widely used but energy-intensive utility in industry, making demand forecasting an important lever for energy efficiency and intelligent system control.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Compressed air is a widely used but energy-intensive utility in industry, making demand forecasting an important lever for energy efficiency and intelligent system control. In addition to enabling smarter compressor scheduling, short-term forecasts support the integration of compressed air energy storage as a buffer in flexible manufacturing environments. This study investigates how retraining strategies improve forecast robustness and reduce reliance on large historical datasets. Using two real-world industrial datasets, we benchmark three representative forecasting models: Ridge regression, ExtraTreesRegressor, and LSTM, across different forecast horizons, training data volumes, and retraining frequencies. Our findings show that retraining is essential for maintaining accuracy even when training data is significantly reduced. Weekly retraining allows complex models to preserve performance despite reductions of up to 90 percent in dataset size, thereby reducing both data and computational demands. This also enables earlier model deployment without long data collection phases. The results provide practical guidance for implementing forecasting systems under industrial constraints and support efficient integration of predictive control in compressed air systems.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.45637",
    "title": "TransLoopMPC: Model Predictive Control of Internal Computational Dynamics in Looped Transformers",
@@ -13,12 +61,12 @@
    "primary_category": "eess.SY",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Language models based on Transformers form predictions from internal representations that are refined through successive computational operations.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Language models based on Transformers form predictions from internal representations that are refined through successive computational operations.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Language models based on Transformers form predictions from internal representations that are refined through successive computational operations. Looped Transformers make this refinement explicit by reusing the same layers before selecting an output token. We investigate whether model predictive control (MPC) can guide this process during inference without retraining the language model. TransLoopMPC measures intermediate output distributions and changes in hidden representations, and uses an identified dynamical model to predict the effects of adjusting the attention and feed-forward residual gains. At each recurrent boundary, a constrained optimizer selects a sequence of gain adjustments, applies the first adjustment and repeats the calculation using new measurements. Experiments on the pretrained Ouro language model show that bounded variations in the gains influence subsequent computation and that the predictor captures part of this response. The controller adapts its decisions as computation progresses. Answer accuracy improves slightly over nominal inference in the evaluated samples, but a clear advantage over simpler control strategies is not established. Improvements in correct-answer probability on internal questions do not carry over to the external evaluation. The study establishes a framework for constrained predictive feedback within a pretrained looped Transformer and highlights the importance of predicting how control actions affect answer correctness.",
    "source": "arxiv"
@@ -39,12 +87,12 @@
    "primary_category": "eess.SY",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Control barrier function (CBF) safety filters provide a computationally efficient approach to enforcing safety in unmanned aerial vehicles (UAVs).",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Control barrier function (CBF) safety filters provide a computationally efficient approach to enforcing safety in unmanned aerial vehicles (UAVs).",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Control barrier function (CBF) safety filters provide a computationally efficient approach to enforcing safety in unmanned aerial vehicles (UAVs). However, model mismatch arising from actuation delays and external disturbances can cause estimation errors to accumulate during continuous measurement loss (i.e., blackouts), reducing the effectiveness of CBF-based safety filters. In practice, the next measurement may arrive too late to prevent a collision. We propose PiRaMO, a physics-informed observer that compensates for unknown model mismatch even in the absence of new measurements. Our approach effectively combines a physics prior derived from the nominal dynamics with a recurrent network that estimates the state residual from earlier measurements and control inputs. We train PiRaMO with random blackout masking to maintain accurate state estimates throughout blackouts of varying onset and duration. Simulations show that PiRaMO achieves the highest overall safe completion rate and generalizes to delays and crosswinds beyond the training range. Trained solely in simulation, PiRaMO safely completes 14 of 15 real-world flights under wind disturbances.",
    "source": "arxiv"

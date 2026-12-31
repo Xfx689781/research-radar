@@ -1,7 +1,51 @@
 {
  "slug": "statistical-physics",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.46227",
+   "title": "Critical behaviour of branching and annihilating random walks under turbulent advection: a functional renormalization group study",
+   "url": "https://arxiv.org/abs/2612.46227",
+   "authors": [
+    "Georgii Kalagov",
+    "Matej Kecer"
+   ],
+   "label": "arXiv:2612.46227v1",
+   "primary_category": "cond-mat.stat-mech",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "We study the effect of turbulent advection on the absorbing-state phase transition in branching and annihilating random walks with an odd number of offspring.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study the effect of turbulent advection on the absorbing-state phase transition in branching and annihilating random walks with an odd number of offspring. The advecting velocity field is modelled by the incompressible, self-similar Kraichnan ensemble with roughness exponent $\\xi$. Using the functional renormalization group, we identify three infrared scaling regimes in both $d=2$ and $d=3$, governed by the directed percolation, combined reaction-advection, and pure-advection fixed points. We determine their stability domains in the $(d, \\xi)$ plane, calculate the corresponding critical exponents, and obtain quantitative predictions for the phase boundaries in the space of microscopic reaction rates. At fixed branching rate, increasing the turbulent coupling shifts the phase boundary towards higher annihilation rates, thereby enlarging the active region of the phase diagram. This effect persists even when advection is irrelevant in the infrared and the transition remains in the directed percolation universality class.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45867",
+   "title": "Minimal Quantum Geometry for Disordered Systems",
+   "url": "https://arxiv.org/abs/2612.45867",
+   "authors": [
+    "Zachary Ducorsky",
+    "Jacob Shapiro"
+   ],
+   "label": "arXiv:2612.45867v1",
+   "primary_category": "math-ph",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "We study the motion of two electrons with an on-site attraction projected onto a pair of flat bands related by time reversal.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study the motion of two electrons with an on-site attraction projected onto a pair of flat bands related by time reversal. Without assuming translation invariance we compute the Drude weight of the pair, i.e., the time-averaged response of its current to an electric impulse. As initial state we take the normalized projection of the sum of the on-site pairs in a box. Assuming locality, uniform pairing and the existence of certain thermodynamic limits, we prove that the Drude weight in any given direction is proportional to the infimum of the one-electron quantum metric in that direction over bounded changes of the position coordinate. In the periodic case it suffices to vary the positions of the orbitals in one unit cell and we recover, for a simple lowest pair eigenvalue at zero momentum, the formula of Huhtinen et al.\\ for the inverse effective mass. In general the infimum need not be attained. Even then, in two dimensions a nonzero Chern number of the spin-up band implies a strictly positive Drude weight in every direction. We exhibit a disordered flat Chern band for which the uncorrected quantum geometric tensor is unchanged whereas the trace of the Drude tensor strictly decreases.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.47081",
    "title": "Replica symmetry breaking in long-range spin glasses: the Dyson hierarchical model and the one-dimensional ring, with and without a random field",
@@ -15,12 +59,12 @@
    "primary_category": "cond-mat.dis-nn",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "We study two Ising spin glasses in which the couplings are Gaussian and decay with the distance: the Dyson hierarchical model and the one-dimensional ring of Kotliar, Anderson and Stein.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study two Ising spin glasses in which the couplings are Gaussian and decay with the distance: the Dyson hierarchical model and the one-dimensional ring of Kotliar, Anderson and Stein.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study two Ising spin glasses in which the couplings are Gaussian and decay with the distance: the Dyson hierarchical model and the one-dimensional ring of Kotliar, Anderson and Stein. The coupling variance at distance $r$ is $r^{-\\rho}$. There is also a Gaussian random field of strength $H$, which may be zero. We consider the full range $1<\\rho<2$, both where the critical behavior at $H=0$ is believed to be of the mean-field type ($\\rho<4/3$) and where it is not ($\\rho>4/3$). We prove that at low temperature the overlap of two replicas $q$ fluctuates in the infinite-volume limit, in zero field and in a field: for any $H_\\text{max}$, if $0\\le H\\le H_\\text{max}$ and $T$ is small enough, the variance of the squared overlap and the average thermal variance of $|q|$ stay between two positive multiples of $T$, uniformly in the volume. The region with fluctuations extends to fields that grow at least as a positive power of $1/T$ when the temperature goes to zero; fields larger than a constant times $1/T$ destroy the fluctuations, and so does a high temperature.",
    "source": "arxiv"
@@ -36,12 +80,12 @@
    "primary_category": "cond-mat.dis-nn",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Reentrant transitions and temperature chaos are two unusual properties of spin glasses, and a general logical relation between them has recently been proposed [Phys.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Reentrant transitions and temperature chaos are two unusual properties of spin glasses, and a general logical relation between them has recently been proposed [Phys.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Reentrant transitions and temperature chaos are two unusual properties of spin glasses, and a general logical relation between them has recently been proposed [Phys. Rev. E 112, 044140 (2025)]. We provide an explicit example of this relation in the infinite-range $q$-state Potts gauge glass with Gaussian disorder under a ferromagnetic bias. Using one-step replica symmetry breaking, we show that for $q>4$ the triple point, where the paramagnetic, ferromagnetic, and spin glass phases meet, lies on the Nishimori line, unlike in the replica-symmetric approximation. The ferromagnetic-spin glass boundary has a tangent parallel to the temperature axis at the triple point, and its curvature is proportional to the difference between the specific heats of the spin glass and ferromagnetic phases. For integer $q>4$, we prove that this difference is positive under a nondegeneracy condition, so that the boundary is reentrant. Numerical evaluation confirms this result and gives the same sign for noninteger $q$. If the replica solutions represent the equilibrium phases, as is usually assumed, the logical relation implies that the overlap of spin configurations vanishes for at least one pair of distinct temperatures in the spin glass phase. Since it would be unusual for this to occur only for isolated pairs, the results strongly suggest the existence of temperature chaos, which is also supported by an independent two-temperature replica calculation. These properties parallel those of the $p$-spin Ising spin glass [Phys. Rev. E 114, 044127 (2026)]. Temperature chaos concerns the relation between equilibrium states at different temperatures and is notoriously difficult to detect. The present results illustrate that, in gauge-invariant spin glasses, it can instead be inferred from the phase diagram, which is determined at each temperature separately, through the presence of a reentrant transition.",
    "source": "arxiv"

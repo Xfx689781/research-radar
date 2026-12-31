@@ -1,7 +1,59 @@
 {
  "slug": "audio-speech",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.46179",
+   "title": "UniDiar: Joint Diarization of Speakers and Anonymous Sound Events",
+   "url": "https://arxiv.org/abs/2612.46179",
+   "authors": [
+    "Zihao Quan",
+    "Hang Chen",
+    "Jun Du",
+    "Qing Wang",
+    "Sabato Marco Siniscalchi",
+    "Ya Jiang",
+    "Boyuan Dong",
+    "Shuaipeng Zhang"
+   ],
+   "label": "arXiv:2612.46179v1",
+   "primary_category": "eess.AS",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "We study how to track individual speakers and recurring non-speech sounds in a conversation without speaker enrollment or a predefined event vocabulary.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study how to track individual speakers and recurring non-speech sounds in a conversation without speaker enrollment or a predefined event vocabulary. Within each window, we group speech intervals by speaker and non-speech intervals by sound category. We introduce UniDiar, which predicts both sets of anonymous tracks from single-channel audio. Speaker and event queries interact in a shared decoder. Each group has its own output heads and uses permutation-invariant matching. Across three meeting corpora, UniDiar achieves a macro-average speaker diarization error rate (DER) of 13.30%, compared with 13.06% for our clean speaker-only baseline. The same model achieves 38.31% audio DER on DESED. In a separate study on synthetic mixtures, UniDiar achieves 16.34% speaker DER and 28.68% non-speech event DER. Compared with a system that learns query roles, UniDiar reduces event DER by 1.94 percentage points at a cost of 0.10 points in speaker DER.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45974",
+   "title": "Flow-Based Target Speaker Extraction with Positive and Negative Enrollments",
+   "url": "https://arxiv.org/abs/2612.45974",
+   "authors": [
+    "GaRam Lee",
+    "Jiseong Woo",
+    "Jaehyun Ahn",
+    "Heeseung Kim"
+   ],
+   "label": "arXiv:2612.45974v1",
+   "primary_category": "cs.SD",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Target speaker extraction (TSE) typically assumes a clean target-only enrollment, which is difficult to obtain in noisy multi-speaker environments.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Target speaker extraction (TSE) typically assumes a clean target-only enrollment, which is difficult to obtain in noisy multi-speaker environments. Recent work uses Positive and Negative (PN) Enrollments that differ in whether the target speaker is present, but has focused on discriminative approaches. Generative approaches have recently shown strong performance in conventional TSE, yet remain unexplored in this setting. We propose the first flow-based TSE framework for PN Enrollments that performs one-step inference using an estimated mixing ratio (MR). We introduce MR-Jitter for robustness to MR estimation errors, Dual Data-Space Optimization (DualDSO) for endpoint and trajectory supervision, and Distribution-Skewed Speaker Sampling (DSSS) to increase repeated speaker exposure while preserving speaker diversity. Across four mixture/enrollment conditions, our framework improves SI-SNRi by 2.32 to 2.41 dB over the P/N baseline, with consistent gains in STOI and DNSMOS.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.46818",
    "title": "Long-Context Adaptation and Test-Time Self-Training for ASR on Dysarthric Speech",
@@ -16,12 +68,12 @@
    "primary_category": "eess.AS",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Recognition of dysarthric speech remains challenging, partly because substantial variation in articulation, phonation, speaking rate, and rhythm makes it difficult for ASR systems to generalise from speakers seen during training to unseen speakers at test time.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Recognition of dysarthric speech remains challenging, partly because substantial variation in articulation, phonation, speaking rate, and rhythm makes it difficult for ASR systems to generalise from speakers seen during training to unseen speakers at test time.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Recognition of dysarthric speech remains challenging, partly because substantial variation in articulation, phonation, speaking rate, and rhythm makes it difficult for ASR systems to generalise from speakers seen during training to unseen speakers at test time. Unlike short utterances, long-form recordings naturally provide repeated examples from the same speaker, creating an opportunity for speaker-specific adaptation from the current recording at test time. However, dysarthric speech data is scarce, and naturally long-form data is not available for this domain. The Speech Accessibility Project dataset provides many short utterances from each speaker, so concatenating utterances from the same speaker provides a practical way to create long-form dysarthric speech recordings. This allows the benefit of long-form data to be studied by applying and comparing two recently proposed long-form ASR adaptation methods, on dysarthric speech: in-context adaptation (ICA) and test-time self-training (TTST). ICA uses very long input sequences, allowing the ASR model to adapt implicitly based on the context, whereas TTST updates the model on its own predictions on the test recording. These methods are unsupervised at test time and rely only on audio from the current recording. While both approaches improve recognition in all evaluated settings, the results show that TTST works best zero-shot, before dysarthric-speech fine-tuning, reducing WER by up to 18.8% relative, while ICA works best after fine-tuning, with average relative WER reductions of up to 18%. Analysis shows that gains vary across disorders, with relative WER reductions from adaptation exceeding 25% for ALS speakers after fine-tuning. These findings demonstrate the utility of long-form data for adaptation to dysarthric ASR.",
    "source": "arxiv"
@@ -41,12 +93,12 @@
    "primary_category": "eess.AS",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Speaker diarization and recognition (SDR) aims to jointly determine 'who spoke when and what was said,' figuring prominently in conversational speech.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Speaker diarization and recognition (SDR) aims to jointly determine 'who spoke when and what was said,' figuring prominently in conversational speech.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Speaker diarization and recognition (SDR) aims to jointly determine 'who spoke when and what was said,' figuring prominently in conversational speech. Recent advances in large language models (LLMs) have catalyzed the development of unified speech-language models (SLMs), recasting SDR into next-word prediction. Despite impressive progress, the performance of SLM-based SDR models remains capped in overlapping regions, resulting in degraded transcription quality and diarization accuracy. To this end, we propose RAPTORS (Robust Acoustic Prompting for Temporal Overlap-aware Recognition with SLMs), a novel SLM-based SDR system augmenting the backbone LLM with overlap acoustic cues. To seamlessly integrate with any off-the-shelf overlapping speech detector, we introduce an overlap event vector for adapting speech representations in overlapped regions. Furthermore, a perturbation training strategy is devised to bolster model robustness against potential detection errors. Experiments on AMI-SDM and AliMeeting across performance levels of overlapping speech detectors demonstrate the superiority of RAPTORS over several cutting-edge baselines.",
    "source": "arxiv"

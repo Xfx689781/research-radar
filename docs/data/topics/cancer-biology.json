@@ -1,6 +1,6 @@
 {
  "slug": "cancer-biology",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
   {
    "uid": "biorxiv:10.64898/2026.12.23.776425",
@@ -25,12 +25,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Cancer genomes have multi-layered complexity created by accumulated, overlapping historic footprints of mutagenesis, repair and replication choices, and by chromosomal instability.1,2 Tumour-agnostic biomarkers, including BRCA1/2 alterations and homologous recombination deficiency (HRD), now inform…",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Cancer genomes have multi-layered complexity created by accumulated, overlapping historic footprints of mutagenesis, repair and replication choices, and by chromosomal instability.1,2 Tumour-agnostic biomarkers, including BRCA1/2 alterations and homologous recombination deficiency (HRD), now inform…",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Cancer genomes have multi-layered complexity created by accumulated, overlapping historic footprints of mutagenesis, repair and replication choices, and by chromosomal instability.1,2 Tumour-agnostic biomarkers, including BRCA1/2 alterations and homologous recombination deficiency (HRD), now inform DNA-targeted treatment3-7 but capture only part of this genomic history. Treatment outcomes diverge even within the same biomarker group. Here we link clinically validated tumour-normal genome analyses to longitudinal outcomes in a national cohort of 466 participants with high-grade ovarian carcinoma. Biologically informed DNA footprints were integrated through unsupervised multiview learning to resolve 15 integrative genomic factors (IGFs) that represent continuous, coexisting dimensions of each tumour's cumulative genomic phenotype. Three of the 15 IGFs captured variation in DNA repair products, four were associated with chromosomal instability, and others reflected mismatch repair, clock-like deamination, oxidative damage, APOBEC activity and platinum exposure. BRCA1- and BRCA2-deficient tumours shared the Pol {theta}-mediated end joining (TMEJ) factor IGF4, most strongly in BRCA2 deficiency.8 BRCA1 deficiency was also associated with the short-tandem-duplication (TD) factor IGF7 linked to repair at stalled replication forks.9 These repair choices explain BRCA1-BRCA2 outcome divergence. IGF4 robustly identifies an additional group of patients, comprising nearly 20 per cent of the cohort, who have favourable first-line platinum outcomes beyond clinical parameters and homologous recombination deficiency measures. A target trial emulation using real-world data suggests that IGF4 status may modify the benefit of PARP inhibitor maintenance after platinum treatment for first relapse. We recovered these biological patterns in two independent ovarian cancer cohorts and projected new tumours onto a fixed reference learned from tumour genomes collected in a real-world study. IGF4 and IGF7 phenotypes are preserved across pan-cancer, as breast, prostate, pancreatic and other solid tumours with biallelic BRCA1 or BRCA2 deficiency share IGF4 regardless of cell of origin, with >2.5-fold stronger enrichment in BRCA2 than BRCA1 loss, while TD footprints depend on coexisting TP53 loss. Together, these results establish a quantitative framework linking phenotypic variation within and across biomarker groups to clinical trajectories and support future tumour-agnostic precision oncology.",
    "source": "biorxiv"
@@ -1868,70 +1868,6 @@
     "why": "It gives analytic, checkable results for a model of cancer spread, which can help interpret how long-run metastatic burden relates to growth and seeding rates. The text itself does not show clinical application, and it notes the long-time formulas only become accurate after several years, so their use over shorter horizons is limited."
    },
    "abstract": "The mathematical model of Iwata, Kawasaki and Shigesada (IKS; Iwata et al. 2000) describes the dynamic evolution of the distribution of tumors produced through continuous metastasis and growth of tumors emitted from a primary tumor. We recast the IKS model in terms of the age of the tumor, the time since the metastasis first appeared as a single cell. In this transformed space, transport advances with unit speed and the McKendrick-von Foerster equation reduces to a simple advection partial differential equation, which permits full mathematical analysis. For general growth and seeding laws, we derive the long-time growth rate from an Euler-Lotka equation, together with the stable age distribution and the reproduction number of a metastasis. A closed hierarchy of moments gives the number, mean age and total size of the metastases from one scalar equation. For Gompertz growth, the Euler Lotka equation is explicit and yields the seeding coefficient from the growth rate. For a fixed detection size, we obtain an exact delay identity: the metastases detectable at any time are those that existed earlier by the time needed to reach that size. Numerical solutions show that the long-time formulas become accurate only after several years.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.25.769288",
-   "title": "DERM-Array: An Open-Source Platform for Spatially Resolved Tumor Immunology",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769288v1",
-   "authors": [
-    "Meyer, M.",
-    "Hall, S.",
-    "Furiya, K.",
-    "Dixit, R.",
-    "Mattam, A.",
-    "McBane, J.",
-    "Ruff, R.",
-    "Sarcot, S.",
-    "Price, J. P.",
-    "Carbone, C. B."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.25.769288 v1",
-   "primary_category": "cancer biology",
-   "date": "2026-11-30",
-   "summary": {
-    "ai": true,
-    "background": "- Tumor: a mass of abnormal cells that grows in the body; immunotherapy: treatments that help the immune system attack cancer.\n- Mouse models: mice used in lab studies to stand in for human disease.\n- In vivo imaging: taking pictures of living animals over time rather than only at the end of an experiment.\n- Tumor microenvironment: the surrounding cells and tissue that influence how a tumor grows.\n- Open-source: the methods and designs are publicly shared so other labs can use and adapt them.\n- The abstract is brief; specific results, numbers, and comparisons are not given in the provided text.",
-    "difficulty": "research-level",
-    "one_liner": "DERM-Array is an open-source method that uses laser implantation to place many small tumors in the skin of a mouse ear, enabling repeated in vivo imaging of tumor growth, immune cell organization, and immunotherapy response.",
-    "plain": "Researchers often want to see how the surroundings of a tumor shape its growth and how the immune system responds to it. This paper describes a way to grow dozens of separate small tumors in the skin of a single mouse's ear, using a laser to place them. Because the ear is easy to image over time, the team could track each tumor as it grew and watch how immune cells arranged themselves around it, including during treatment with immunotherapy.",
-    "why": "Putting many tumors in one animal lets scientists compare tumors under the same conditions and follow them over time, which can reduce the number of mice needed. The text does not say how well the findings transfer to human cancers, so its broader value remains to be tested."
-   },
-   "abstract": "Tumor arrays allow researchers to study dozens of tumors within a single mouse to investigate how local microenvironments influence tumor growth. Here we describe dermal engraftment of regional microtumors-array (DERM-Array), an open-source method that uses laser implantation to generate tumor arrays in the skin of a mouse ear. With DERM-Array, we demonstrate longitudinal in vivo imaging across multiple tumor models to characterize tumor growth, spatial immune organization, and immunotherapy response.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.24.768807",
-   "title": "A cholesterol addiction creates an Achilles' heel in APC-truncated colorectal cancer",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768807v1",
-   "authors": [
-    "Boukich, I.",
-    "Bartolome, R. A.",
-    "Cuerda-Lopez, M.",
-    "Pintado-Perninches, L.",
-    "Calvo, T.",
-    "Estaras, M.",
-    "Garay, I.",
-    "Kousteridou, P.",
-    "Bertrand, P.",
-    "Perne, P.",
-    "Debayle, D.",
-    "Guillaumond, F.",
-    "Imbaud, J. I.",
-    "Casal, J. I."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.24.768807 v1",
-   "primary_category": "cancer biology",
-   "date": "2026-11-30",
-   "summary": {
-    "ai": true,
-    "background": "- APC and CTNNB1 are genes in the Wnt signaling pathway; APC mutations are common in colorectal cancer, and CTNNB1 mutations define a different subgroup.\n- Cholesterol is a fat-like molecule that builds cell membranes; cells can make it themselves or take it in from outside.\n- Lysosomes are the cell's internal recycling compartments; NPC1 and NPC2 are proteins that move cholesterol out of them. Mutations in these cause Niemann-Pick type C disease.\n- Lipid rafts are cholesterol-rich islands in the membrane that organize signaling.\n- Xenografts are human tumor cells grown in mice; knockdown means temporarily reducing a gene's activity.\n- Lipidomics is the large-scale measurement of fats and lipids in cells.",
-    "difficulty": "research-level",
-    "one_liner": "In APC-truncated colorectal cancer cell lines that depend on outside cholesterol, knocking down the lysosomal cholesterol carrier NPC2 disrupts membrane lipid rafts, stemness, xenograft growth and metastasis, whereas CTNNB1-mutant lines compensate and keep growing.",
-    "plain": "Some colorectal cancers carry a mutation in a gene called APC, and these tumor cells appear to need cholesterol from outside the cell to survive. The authors found that blocking NPC2, a protein that moves cholesterol out of the cell's recycling compartments (lysosomes) to the cell membrane, cut cholesterol in the outer membrane and reduced tumor growth and spread in their experiments. Cancer cells with a different mutation (CTNNB1) were able to adapt and kept growing.",
-    "why": "The paper suggests a possible way to target a specific molecular subgroup of colorectal cancer by exploiting its cholesterol dependence, which is a \"synthetic lethal\" idea (blocking one pathway kills only cells already relying on another). The text reports cell-line and xenograft work only, so whether this applies to patients is not established here."
-   },
-   "abstract": "Cholesterol auxotrophy, dependence on exogenous cholesterol, is an emerging metabolic vulnerability of cancer that remains poorly understood. Here, we show that APC-truncated CRC cell lines displayed cholesterol auxotrophy, whereas CTNNB1-mutant cells were cholesterol-independent. The endolysosomal Niemann Pick type C2 (NPC2) protein is a key transporter of cholesterol from lysosomes to cellular membranes. NPC2 knockdown (KD) in auxotrophic APC-mutant cells depleted plasma-membrane cholesterol, disorganized lipid-raft scaffolding and signaling, and inhibited stemness, xenograft growth and metastasis. In contrast, NPC2 KD CTNNB1-mutant cells retained tumorigenic and metastatic capacity. Genome-wide transcriptional responses to NPC2 loss were nearly uncorrelated between APC and CTNNB1 mutant cell lines revealing genotype-dependent adaptation and opposite cell signaling pathways alterations. NPC2 KD auxotrophs showed abortive compensatory cholesterol synthesis with no alternative egress route, whereas CTNNB1-mutant cells restored lysosomal cholesterol egress by inducing NPC1 and sustaining Wnt/stemness identity, AP-1/YAP/TAZ signaling and a pro-invasive secretome. Lipidomics confirmed the signaling divergences: sphingomyelin collapse, membrane-fluidity remodeling exclusive to the auxotrophs, and opposite-direction diacylglycerol signaling in CTNNB1 mutants. Notably, APC-truncated cells phenocopied selected Niemann Pick type C hallmarks, linking lysosomal cholesterol export to tumor fitness. Thus, NPC2 constitutes a synthetic-lethal vulnerability specific to cholesterol-auxotrophic APC-mutant CRCs, providing a mechanistic rationale for targeting the secreted and recaptured NPC2 pool in this molecular subset of patients.",
    "source": "biorxiv"
   }
  ]

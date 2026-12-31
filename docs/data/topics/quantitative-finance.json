@@ -1,7 +1,51 @@
 {
  "slug": "quantitative-finance",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.45624",
+   "title": "The Value of One More Count in Portfolio Risk Assessment: Sharp Bounds on Expected Shortfall for Two Binary Risks and a Third Exposure with Finitely Many Outcomes",
+   "url": "https://arxiv.org/abs/2612.45624",
+   "authors": [
+    "Zhengpu Zhao"
+   ],
+   "label": "arXiv:2612.45624v1",
+   "primary_category": "math.OC",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "We study which count to request when estimating portfolio expected shortfall (ES) from the three bivariate marginals of two payment indicators and a baseline exposure with $n$ states.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study which count to request when estimating portfolio expected shortfall (ES) from the three bivariate marginals of two payment indicators and a baseline exposure with $n$ states. The count gives the number of records with both payments in one specified state. For additive losses and real probability tables, we compute sharp ES bounds for all tail probabilities in linear time after sorting. At a fixed tail probability, a separate search compares all $n$ states in $O(n^4)$ operations to minimize the largest remaining ES interval width over feasible replies. For arbitrary cell losses and compatible reports we construct laws attaining both bounds. Given only pair counts from equally weighted records, requiring integer cell counts preserves the minimum ES. We give a sharp bound on the possible decrease in the maximum. We test whether a fixed list of linear disclosures determines compliance with a risk limit for every feasible reply. In a simulated audit using historical returns, the reply to the minimax request leaves the limit unresolved. Another count certifies compliance despite leaving an equally wide interval.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46208",
+   "title": "Optimal ratcheting of dividends in a regime-switching Brownian risk model",
+   "url": "https://arxiv.org/abs/2612.46208",
+   "authors": [
+    "Hansjoerg Albrecher",
+    "Bernardo D'Auria",
+    "Nora Muler"
+   ],
+   "label": "arXiv:2612.46208v1",
+   "primary_category": "q-fin.MF",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "We study the problem of optimal dividend payout strategies from a surplus process in a Markov-modulated Brownian risk model under the constraint that the dividend rate can never decrease.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study the problem of optimal dividend payout strategies from a surplus process in a Markov-modulated Brownian risk model under the constraint that the dividend rate can never decrease. We identify the value function as the unique viscosity solution of a coupled system of Hamilton--Jacobi--Bellman equations. For finitely many admissible dividend rates, we prove that there are finitely many continuation and action bands at each rate and in each regime, and that the value functions are piecewise exponential polynomials. Furthermore, we show that the finite-grid solution converges uniformly to the value function for a continuous interval of admissible dividend rates, and we prove that the value function is continuously differentiable in the surplus variable, with a surplus derivative that depends continuously on both the surplus and the current dividend rate. The present paper extends earlier work in [H. Albrecher, P. Azcue, and N. Muler, SIAM J. Fin. Math. 13 (2022) pp. 657--701], and reveals that under Markov-modulation of the underlying surplus process the geometry of the continuation and action regions of optimal dividend strategy as well as the regularity of the value function across their boundaries can fundamentally change. In particular, in numerical examples we illustrate that continuation regions can exhibit isolated components, and that second surplus derivatives can fail to match across switching boundaries.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.47177",
    "title": "Stochastic control without dynamic programming: direct optimization over combinations of path features",
@@ -16,12 +60,12 @@
    "primary_category": "math.OC",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Many control and reinforcement learning problems aim to steer a state $X$ along an optimal trajectory, and requiring $X$ to follow a Markovian stochastic differential equation is only one way to do so.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Many control and reinforcement learning problems aim to steer a state $X$ along an optimal trajectory, and requiring $X$ to follow a Markovian stochastic differential equation is only one way to do so.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Many control and reinforcement learning problems aim to steer a state $X$ along an optimal trajectory, and requiring $X$ to follow a Markovian stochastic differential equation is only one way to do so. Instead, we parameterize the state $X$ via a bounded linear operator acting on controls that weight exogenous, possibly non-Markovian features chosen offline. This formulation covers Volterra integral and signature features. When the nested operator ranges are dense in a prescribed closed subspace of $\\overline{\\mathcal{H}}_T^2(\\mathbb{R}^{d})$ - the space of $\\mathbb{R}^{d}$-valued square-integrable progressively measurable processes on $[0,T]$ (including the full space) - our formulation asymptotically achieves the minimal expected running and terminal cost for convex, coercive losses on that subspace. By contrast, for quadratic tracking starting away from an attainable constant target, a controlled diffusion in a family sharing a common drift-diffusion domination condition suffer a strict gap even when optimizing the drift and diffusion coefficients over the family. For smooth convex running and terminal costs, our formulation makes the state linear in the control and the objective convex; at fixed resolution, exact forward-backward splitting achieves $\\varepsilon>0$ objective accuracy in $\\mathcal{O}(\\varepsilon^{-1})$ iterations (and geometric convergence under a strongly convex penalty) without dynamic programming. We numerically evaluate our framework on a flat linear-quadratic problem which admits a closed-form solution, and on a signal-adaptive liquidation problem in mathematical finance, comparing against an approximate dynamic programming benchmark.",
    "source": "arxiv"
@@ -37,12 +81,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "We develop a generative adversarial framework for approximating semimartingales in the \\'Emery topology using parametrized families of generators and discriminators defined in terms of neural networks.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We develop a generative adversarial framework for approximating semimartingales in the \\'Emery topology using parametrized families of generators and discriminators defined in terms of neural networks.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We develop a generative adversarial framework for approximating semimartingales in the \\'Emery topology using parametrized families of generators and discriminators defined in terms of neural networks. To characterize the resulting optimization problem, we construct two families of metrics inducing the \\'Emery topology, one of which is based solely on terminal values of stochastic integrals. We show that the supremum defining each metric may be taken over the same countable family of elementary predictable discriminators with coefficients represented by feedforward neural networks. For any driving semimartingale, we use such networks to construct a dense sequence of generators in the corresponding space of stochastic integrals. Under additional assumptions on the driving semimartingale, we identify a linear projection onto this space that is simultaneously optimal for all the metrics considered and characterize the irreducible approximation error via the total variation of the difference between a semimartingale and its projection. Furthermore, we derive disintegration formulas expressing distances and optimal approximation errors under initial enlargement of the filtration as averages of their conditional counterparts. Numerical experiments with a stochastic volatility model illustrate how the approximation error depends on the information available to the generators and on the underlying filtration.",
    "source": "arxiv"

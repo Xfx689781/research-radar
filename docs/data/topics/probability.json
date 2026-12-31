@@ -1,7 +1,50 @@
 {
  "slug": "probability",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.46763",
+   "title": "Mean-Field Forward-Backward Stochastic Differential Equations Driven by Sub-Diffusions",
+   "url": "https://arxiv.org/abs/2612.46763",
+   "authors": [
+    "Shuaiqi Zhang",
+    "Zhen-Qing Chen"
+   ],
+   "label": "arXiv:2612.46763v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "We establish the existence and uniqueness of solutions to fully coupled mean-field forward-backward stochastic differential equations (MF-FBSDEs) driven by the anomalous sub-diffusion $B_{L_{(t-a)^+}}$, where $a\\ge0$ is the initial wake-up time of the sub-diffusion.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We establish the existence and uniqueness of solutions to fully coupled mean-field forward-backward stochastic differential equations (MF-FBSDEs) driven by the anomalous sub-diffusion $B_{L_{(t-a)^+}}$, where $a\\ge0$ is the initial wake-up time of the sub-diffusion. Here $B$ is a $d$-dimensional Brownian motion and $L_t:=\\inf\\{r>0: S_r>t\\}$, $t\\ge 0$, is the inverse of a subordinator $S$ with positive drift $\\kappa>0$ that is independent of $B$. The coefficients are random, and all of them, including $b$ and $g$, may depend on $Z$ and on the joint law of $(X,Y,Z)$. The forward and the backward components may have different dimensions, which are related through a matrix $G$ of full rank. The equation involves the two clocks $dt$ and $dL_{(t-a)^+}$. The existence and uniqueness of the solution are obtained under a single monotonicity condition, in which the coefficients of the second clock are weighted by its density with respect to $dt$. The condition may be degenerate in $X$ or in $(Y,Z)$. The martingale representation theorem for sub-diffusions plays an important role in the proof. We also prove that the solution depends continuously on the initial datum and on the terminal function. In the particular case $S_t=t$ and $a=0$, our results cover and extend a result of Bensoussan, Yam and Zhang (Stochastic Process.\\ Appl., 2015) for MF-FBSDEs driven by Brownian motion. Fully coupled MF-FBSDEs with these two clocks arise, for example, in pricing, hedging and control problems for financial markets with periods of low trading activity. In such a market, $dt$ is the physical clock and $dL_{(t-a)^+}$ is the market clock.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46869",
+   "title": "A Markov reward proof of the phase-type characterization theorem",
+   "url": "https://arxiv.org/abs/2612.46869",
+   "authors": [
+    "Oscar Peralta"
+   ],
+   "label": "arXiv:2612.46869v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "We give an elementary probabilistic proof of sufficiency in O'Cinneide's characterization of phase-type distributions.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We give an elementary probabilistic proof of sufficiency in O'Cinneide's characterization of phase-type distributions. Representing the density as the mean reward of a finite Markov chain, we observe the chain with a delay to replace signed rewards by nonnegative forecasts, and use a first-step equation to extract transition and absorption probabilities.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.45893",
    "title": "Distribution Dependent Backward Stochastic Differential Equations Driven by $G$-Brownian Motion",
@@ -14,12 +57,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "In this paper, we consider the distribution dependent backward stochastic differential equations driven by $G$-Brownian motion which have the following form $$Y_{t}=\\xi +\\int_{t}^{T} g(s,Y_{s} ,Z_{s} ,\\mathbb{F}_{s} ^{Y} )ds+ \\sum_{i,j=1}^d\\int_{t}^{T} h_{ij} (s,Y_{s} ,Z_{s} ,\\mathbb{F}_{s} ^{Y} )d…",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In this paper, we consider the distribution dependent backward stochastic differential equations driven by $G$-Brownian motion which have the following form $$Y_{t}=\\xi +\\int_{t}^{T} g(s,Y_{s} ,Z_{s} ,\\mathbb{F}_{s} ^{Y} )ds+ \\sum_{i,j=1}^d\\int_{t}^{T} h_{ij} (s,Y_{s} ,Z_{s} ,\\mathbb{F}_{s} ^{Y} )d…",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In this paper, we consider the distribution dependent backward stochastic differential equations driven by $G$-Brownian motion which have the following form $$Y_{t}=\\xi +\\int_{t}^{T} g(s,Y_{s} ,Z_{s} ,\\mathbb{F}_{s} ^{Y} )ds+ \\sum_{i,j=1}^d\\int_{t}^{T} h_{ij} (s,Y_{s} ,Z_{s} ,\\mathbb{F}_{s} ^{Y} )d \\langle B^i,B^j \\rangle _{s}-\\sum_{i=1}^d\\int_{t}^{T}Z_{s} ^i dB_{s}^i -\\left ( K_{T}-K_{t} \\right ).$$ We first establish the well-posedness and a comparison theorem for this type of $G$-BSDEs with Lipschitz coefficients. Subsequently, we derive a priori estimates and prove the existence and uniqueness of solutions under the integral-Lipschitz condition.",
    "source": "arxiv"
@@ -38,12 +81,12 @@
    "primary_category": "math.NA",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Whether numerical discretization preserves the most probable transition paths of stochastic dynamical systems is an important problem in stochastic dynamics.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Whether numerical discretization preserves the most probable transition paths of stochastic dynamical systems is an important problem in stochastic dynamics.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Whether numerical discretization preserves the most probable transition paths of stochastic dynamical systems is an important problem in stochastic dynamics. In this paper, we derive the Onsager--Machlup action functional for the Euler approximation of stochastic differential equations driven by additive Brownian noise. Our derivation is based on the Girsanov transformation and conditional exponential estimates under a class of norms on the path space. For fixed endpoints, we prove that the numerical action functionals $\\Gamma$-converge to a functional with no divergence term. We also show that every sequence of numerical minimizers has a subsequence converging to a minimizer of the limiting functional. Finally, we derive the corresponding Euler--Lagrange equations. Numerical experiments illustrate that the most probable transition paths of the Euler approximation may converge to a path different from that of the original stochastic differential equation.",
    "source": "arxiv"

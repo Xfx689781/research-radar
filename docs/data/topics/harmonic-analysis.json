@@ -1,7 +1,50 @@
 {
  "slug": "harmonic-analysis",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.46359",
+   "title": "Unconditional Daubechies wavelet bases and Boyd indices",
+   "url": "https://arxiv.org/abs/2612.46359",
+   "authors": [
+    "Elona Agora",
+    "Jorge Antezana"
+   ],
+   "label": "arXiv:2612.46359v1",
+   "primary_category": "math.FA",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "We characterize unconditionality of compactly supported Daubechies wavelet bases in reflexive rearrangement-invariant Banach function spaces on $\\mathbb R$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We characterize unconditionality of compactly supported Daubechies wavelet bases in reflexive rearrangement-invariant Banach function spaces on $\\mathbb R$. More precisely, if $X$ is such a space and $\\psi$ is a compactly supported Daubechies wavelet of class $C^1$, then the associated wavelet system is an unconditional basis of $X$ if and only if $$ 0<\\beta_X \\quad{ \\text{and} } \\quad \\alpha_X<1. $$ Thus, unconditionality is not only a consequence of favorable analytic and geometric properties of the space, but it also detects them. Moreover, this establishes, for compactly supported Daubechies wavelets on $\\mathbb R$, the converse to a result of Soardi, who proved that non-trivial Boyd indices imply unconditionality of sufficiently regular wavelet bases in rearrangement-invariant spaces. The proof passes through Boyd's theorem, with the Hilbert transform providing the link between wavelet unconditionality and the dilation geometry of the space. The way we make the Hilbert transform appear is through an average of operators constructed with the wavelet. These operators and the averaging procedure are inspired by the dyadic averaging methods of Petermichl and Hyt\\\"onen. We also prove norm convergence of the corresponding averaged truncated operators in both weighted and rearrangement-invariant settings.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46930",
+   "title": "Mixed-norm estimates for directional operators and rough singular integrals with variable kernels",
+   "url": "https://arxiv.org/abs/2612.46930",
+   "authors": [
+    "Pengfei Lu"
+   ],
+   "label": "arXiv:2612.46930v1",
+   "primary_category": "math.CA",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "This paper proves the conjecture of Christ, Duoandikoetxea, and Rubio de Francia concerning singular integrals with rough variable kernels.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "This paper proves the conjecture of Christ, Duoandikoetxea, and Rubio de Francia concerning singular integrals with rough variable kernels. Let $n \\ge 2$, and let $\\Omega$ be a jointly measurable complex-valued function on $\\mathbb{R}^n \\times \\mathbb{S}^{n-1}$ whose angular mean is zero. For $1 < p < \\infty$ and $\\max \\{ \\frac{(n-1)p'}{n}, 1 \\} < r \\le \\infty,$ we prove \\begin{align*} \\|T_\\Omega f\\|_p + \\|T_\\Omega^* f\\|_p \\le C_{n,p,r} \\operatorname*{ess\\,sup}_{x \\in \\mathbb{R}^n} \\|\\Omega(x, \\cdot)\\|_{L^r(\\mathbb{S}^{n-1})} \\|f\\|_p, \\end{align*} where $p'$ is the conjugate exponent of $p$. The above range of $r$ is optimal for both estimates to hold simultaneously. For any $f \\in L^p(\\mathbb{R}^n)$, the principal value exists almost everywhere, and the truncated integrals converge in $L^p$ to this principal value. We prove a critical Nikodym estimate, and prove that the directional maximal function, the directional Hilbert transform, and its maximal truncation are bounded operators from $L^p(\\mathbb{R}^n)$ to $L^p(\\mathbb{R}^n, L^q(\\mathbb{S}^{n-1}))$ if and only if $1 \\le q < \\infty, \\qquad 1 + \\frac{n-1}{q} > \\frac{n}{p}.$ Subsequently, the rotation method yields the variable-kernel estimates. For even kernels, we use a Riesz transform identity at the original truncation radius.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.45592",
    "title": "Dilation operators on the Fock space: a quantum harmonic analysis approach",
@@ -13,12 +56,12 @@
    "primary_category": "math.FA",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "We study the unitary dilation operators on the Fock space $F^2(\\mathbb{C})$ obtained via the Bargmann transform.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study the unitary dilation operators on the Fock space $F^2(\\mathbb{C})$ obtained via the Bargmann transform.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study the unitary dilation operators on the Fock space $F^2(\\mathbb{C})$ obtained via the Bargmann transform. Using quantum harmonic analysis, we show that the Toeplitz algebra is invariant under dilations. For a fixed $r>0$, $r\\neq 1$, we show that $\\delta_r(T_a)=T_{\\delta_r(a)}$ if and only if the polynomially bounded symbol $a$ satisfies the wave equation $\\partial_x^2a-r^{-2}\\partial_y^2a=0$ in the distributional sense. For bounded symbols $a$, we also give a necessary and sufficient condition for $\\delta_r(T_a)$ to admit a bounded Toeplitz symbol. Finally, we show that the intersection of the Toeplitz algebra with the algebra of dilation-continuous operators is the largest translation-invariant subspace of the latter and study the relation between the two algebras.",
    "source": "arxiv"
@@ -35,12 +78,12 @@
    "primary_category": "math.FA",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Let $H$ be a real or complex Hilbert space and let $E\\subseteq H$ be a Borel set with $\\mathcal{H}^1(E)<\\infty$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Let $H$ be a real or complex Hilbert space and let $E\\subseteq H$ be a Borel set with $\\mathcal{H}^1(E)<\\infty$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Let $H$ be a real or complex Hilbert space and let $E\\subseteq H$ be a Borel set with $\\mathcal{H}^1(E)<\\infty$. We prove that $E$ is countably $1$-rectifiable if \\[ \\liminf_{r\\downarrow 0} \\frac{\\mathcal{H}^1(E\\cap B_r(\\mathbf{x}))}{2r} >\\frac{1}{2} \\quad\\text{for }\\mathcal{H}^1\\text{-almost every }\\mathbf{x}\\in E. \\] In particular, this settles Besicovitch's $1/2$ conjecture in the plane. We also construct a counterexample in $c_0$, showing that the conclusion fails in general Banach spaces.",
    "source": "arxiv"

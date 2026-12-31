@@ -1,7 +1,52 @@
 {
  "slug": "systems",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.47113",
+   "title": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems",
+   "url": "https://arxiv.org/abs/2612.47113",
+   "authors": [
+    "Hamid Saeedi",
+    "Ali Nouruzi"
+   ],
+   "label": "arXiv:2612.47113v1",
+   "primary_category": "cs.DC",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "This paper proposes a cooperative framework for resource allocation in multi-access edge computing (MEC) under a partial task offloading setting, addressing the joint challenges of learning performance and system efficiency in heterogeneous edge environments.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "This paper proposes a cooperative framework for resource allocation in multi-access edge computing (MEC) under a partial task offloading setting, addressing the joint challenges of learning performance and system efficiency in heterogeneous edge environments. In the proposed architecture, selected users act as edge servers (SEs) that collaboratively assist others alongside a central server (CS). A joint optimization problem is formulated to integrate model training with resource allocation while accounting for data freshness and spatial correlation among user tasks. The correlation-aware formulation penalizes outdated and redundant data, leading to improved robustness against non-i.i.d. distributions. To solve the NP-hard problem efficiently, a projected gradient descent (PGD) method is developed. The simulation results demonstrate that the proposed cooperative approach achieves a balanced delay of 0.042 s, close to edge-only computing (0.033 s) and 30% lower than the CS-only mode, while improving clustering accuracy to 99.2% (up to 15% higher than the baseline). Moreover, it reduces the central server load by nearly half, ensuring scalability and latency compliance within 3GPP limits. These findings confirm that cooperation between SEs and the CS substantially enhances reliability and performance in distributed Edge-AI systems.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45817",
+   "title": "Arch2Sim: An Architecture-to-Simulator Agent for Generating and Evolving Microarchitectural Models from Design Descriptions",
+   "url": "https://arxiv.org/abs/2612.45817",
+   "authors": [
+    "Siqing Fu",
+    "Xin Liu",
+    "Feng Guo"
+   ],
+   "label": "arXiv:2612.45817v1",
+   "primary_category": "cs.AR",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Microarchitectural models of cycle-level simulators are usually written by hand, a bottleneck of pre-silicon performance evaluation.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Microarchitectural models of cycle-level simulators are usually written by hand, a bottleneck of pre-silicon performance evaluation. Large language models (LLMs) have been used to build accelerator simulators, mostly standalone programs with regular structure. Processor microarchitectural models must be embedded in an established simulator, whose interfaces are difficult for LLMs. We present Arch2Sim (A2S), an agent that generates and evolves microarchitectural models in gem5 from design descriptions. By interface-semantics decoupling, the mechanical layer generates the interface and the LLM writes only the semantics. Of the 30 gem5 modules modeled, 21 match the native implementations within 0.3% and 16 are bit-exact. Evolution raises the geometric mean instructions per cycle of a basic replacement policy by 43.9%, above the strongest native policy. With the same LLM, a general-purpose agent given only the task statement generates 1 of 6 modules; A2S generates all 6. LLM agents can build microarchitectural models in established simulators.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.45959",
    "title": "XFaaS: Cost- and Latency-Aware Placement and Fusion of FaaS Workflows across Public Clouds",
@@ -16,12 +61,12 @@
    "primary_category": "cs.DC",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Functions as a Service (FaaS) simplifies the deployment and elastic execution of cloud applications, but provider-specific function and workflow interfaces limit application portability across public clouds.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Functions as a Service (FaaS) simplifies the deployment and elastic execution of cloud applications, but provider-specific function and workflow interfaces limit application portability across public clouds.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Functions as a Service (FaaS) simplifies the deployment and elastic execution of cloud applications, but provider-specific function and workflow interfaces limit application portability across public clouds. Further, differences in function execution, workflow orchestration, payload limits, and pricing make it non-trivial to determine where the functions of a workflow should execute. We present XFaaS, a system that compiles a provider-independent FaaS workflow into provider-native sub-workflows and automatically generates the wrappers, queues, and connector functions required to execute it across public clouds. XFaaS models a workflow as an ordered sequence of admissible Directed Acyclic Graph (DAG) segments and uses a Dynamic Programming (DP) algorithm to find the minimum-latency placement of N segments across K provider-region deployment targets in $O(NK^2)$ time. An additional, budget-aware DP jointly selects admissible function fusions and placements in $O(N^2K^2T)$ time. We implement XFaaS for AWS Lambda with Step Functions and Azure Functions with Durable Functions, and evaluate it using four XFBench workflows across two cloud providers and five regions. The 283 evaluated configurations cover different payload sizes, static request rates, dynamic request traces, placement alternatives, fusion choices and planner-scaling experiments. Compared with the placement-only DP baseline, joint fusion and placement reduce end-to-end latency by up to approx. 82.5% and modeled per-invocation cost by up to approx. 99.9%, with mean reductions of approx. 55% and 48%, respectively, across the measured fusion configurations. The XFaaS abstractions also provide an extensible foundation for emerging quantum-classical and agentic FaaS workflows.",
    "source": "arxiv"
@@ -45,12 +90,12 @@
    "primary_category": "cs.DC",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "A preempted LLM post-training job can wait minutes for GPUs while another pool has capacity.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "A preempted LLM post-training job can wait minutes for GPUs while another pool has capacity.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "A preempted LLM post-training job can wait minutes for GPUs while another pool has capacity. A checkpoint may load on available hardware even if the learner cannot tell which saved responses and teacher scores belong in its next update. We present NextUpdate, a system that validates which trainer state and in-flight work a learner can reuse in supervised fine-tuning (SFT), reinforcement learning with GRPO, and on-policy distillation. Its two-queue scheduler compares the work candidate victims could preserve, then revisits placement as pools offer capacity. An optional allocation rule checks whether the offered devices can sustain the job's original warm training rate. We evaluate NextUpdate on NVIDIA A100, H100 and GB200 GPUs, AMD MI350X, Google TPU v7 and MTIA Iris, with models up to 35B parameters. SFT met its quality targets on all four accelerator families. In five matched SFT restarts, one MI350X sustained 1.40 to 1.71 times the warm rate of one H100. In four paired H100 restarts, reusing completed rollouts shortened the mean time to train on all 64 outstanding groups by 28% relative to regeneration on the same engine. In three five-minute SFT trials with inputs prestaged and the home GPU unavailable for the first half, moving completed 48 updates versus 16 by waiting in each trial.",
    "source": "arxiv"

@@ -1,7 +1,53 @@
 {
  "slug": "quantum",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.45798",
+   "title": "Irreversible Entanglement Loss from Bell Twirling in Bosonic Channels",
+   "url": "https://arxiv.org/abs/2612.45798",
+   "authors": [
+    "Tingyong Zhao",
+    "Tao Wang",
+    "Yankai Xu",
+    "Yanyan Zeng",
+    "Peng Huang"
+   ],
+   "label": "arXiv:2612.45798v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Bell diagonalization preserves all four Bell probabilities, yet it can cause irreversible entanglement loss.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Bell diagonalization preserves all four Bell probabilities, yet it can cause irreversible entanglement loss. We construct one fixed coherent four-level Fock device for which immediate twirling strictly reduces distillable entanglement on every thermal-loss, thermal-amplifier, and additive Gaussian channel that is not entanglement breaking. We bound this loss directly by a Bell coherence. A separate shared probe establishes a fivefold finite-blocklength separation, and a peak photon cutoff strictly lowers two-way capacity near the quantum limit at fixed mean energy.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46505",
+   "title": "No free lunch: what Willow's error-correction data teach about scaling",
+   "url": "https://arxiv.org/abs/2612.46505",
+   "authors": [
+    "Amit Hagar"
+   ],
+   "label": "arXiv:2612.46505v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "I reanalyze three public records of error-correction runs on Google Quantum AI's Willow processors for guidance on how to build larger machines.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "I reanalyze three public records of error-correction runs on Google Quantum AI's Willow processors for guidance on how to build larger machines. All three runs protect idle qubits with a stream of microwave pulses (dynamical decoupling). The records show two problems that to my knowledge are still absent from resource estimates for transmon-based active quantum error correction: first, decoupling draws cooling power, its heat alone limits one refrigerator to far fewer logical qubits than those estimated to be required by factoring; second, the same check (running the same circuit on the same qubits) fails more often if the code around it is larger. Google expects this rise in physical error rate to saturate, but the rise, which appears in all three records, survives calibration by reinforcement learning on one side of the chip and shows no saturation up to 97 qubits. If it continues, enlarging the code stops lowering the logical error within the code distances used by estimates for factoring. I propose a simple rule for that limit from two measured numbers. Both problems can be studied on present and near-future hardware, and the paper lists measurements that would locate their causes.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.45463",
    "title": "Adapting Quantum Codes to New Errors",
@@ -15,12 +61,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Quantum error correcting codes are typically designed to correct arbitrary errors acting on up to a specified number of qubits, a requirement which limits their rate via the quantum Singleton bound.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Quantum error correcting codes are typically designed to correct arbitrary errors acting on up to a specified number of qubits, a requirement which limits their rate via the quantum Singleton bound.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Quantum error correcting codes are typically designed to correct arbitrary errors acting on up to a specified number of qubits, a requirement which limits their rate via the quantum Singleton bound. In practice, however, only a few specific multi-qubit errors may occur frequently enough to warrant correction, and new ones may become important as a device is characterized and improved. We present an algorithm that adapts an existing quantum error correcting code to correct additional, possibly non-Pauli, errors while seeking to minimize the number of added physical qubits. We use machine learning to rank several specialized code construction procedures, with direct minimization of the Knill-Laflamme loss as a fallback. On a benchmark of 110 problems involving up to 32 physical qubits, our algorithm solves an average of 96.7 problems within five minutes per problem, compared with 80.0 for the strongest of three competing approaches.",
    "source": "arxiv"
@@ -37,12 +83,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "We give new quantum algorithms for projected linear systems and linear ordinary differential equations (ODEs).",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We give new quantum algorithms for projected linear systems and linear ordinary differential equations (ODEs).",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We give new quantum algorithms for projected linear systems and linear ordinary differential equations (ODEs). Our main idea is to amplify the target component of the solution and use residual correction to achieve additive query complexity. For $x=B^{-1}b$ and an orthogonal projection $\\Pi$, we prepare a state proportional to $\\Pi x$ to error $\\epsilon$. The matrix and initial-state query complexities are $Q_B=O\\left(\\|\\Pi B^{-1}\\|\\frac{\\|x\\|}{\\|\\Pi x\\|}+\\|B^{-1}\\|\\log\\frac{1}{\\epsilon}\\right)$ and $Q_b=O\\left(\\frac{\\|\\Pi B^{-1}\\|}{\\|\\Pi x\\|}\\right)$, respectively. For the time-independent linear ODE $u'(t)=-Au(t)$, the corresponding query complexities for preparing the normalized final state $u(T)/\\|u(T)\\|$ are $Q_A=O\\left(\\alpha T\\max_{0\\le t\\le T}\\|e^{-tA}\\|\\left(\\frac{\\max_{0\\le t\\le T}\\|u(t)\\|}{\\|u(T)\\|}+\\log\\frac{1}{\\epsilon}\\right)\\right)$ and $Q_0=O\\left(\\frac{\\max_{0\\le t\\le T}\\|e^{-tA}\\|}{\\|u(T)\\|}\\right)$, respectively, where $\\alpha$ is the normalization factor of the block-encoding of $A$. We obtain similar query bounds for time-dependent linear ODEs. Neither ODE algorithm requires contractivity or diagonalizability. In all three algorithms, the dependence on the norm ratio and $\\log(1/\\epsilon)$ is additive in the matrix query bound, while the initial-state query bound is independent of $\\epsilon$.",
    "source": "arxiv"

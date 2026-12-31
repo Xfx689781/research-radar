@@ -1,7 +1,60 @@
 {
  "slug": "plant-biology",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776335",
+   "title": "Red snow metagenome and metatranscriptomes reveal evolutionary history and cyst functional repertoire of Sanguina nivaloides",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776335v1",
+   "authors": [
+    "Guenzi-Tiberi, P.",
+    "Ezzedine, J. A.",
+    "Villain, G.",
+    "Kodner, R.",
+    "Roussel, L.",
+    "Raymond, B. B.",
+    "Amato, A.",
+    "Quarmby, L.",
+    "Marechal, E.",
+    "Coissac, E."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776335 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "The green alga Sanguina nivaloides dominates red snow in polar and alpine regions as cysts.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The green alga Sanguina nivaloides dominates red snow in polar and alpine regions as cysts. These cysts are photosynthetically active and sensitive to freezing, but the genes supporting their physiology have not been described. From alpine blooms, we reconstructed a draft metagenome-assembled genome and a consensus cyst metatranscriptome shared by four blooms. A 181-gene phylogeny places Sanguina in one of four distinct lineages containing snow algae, which diverged in close succession. Under the retained clock model, their earliest divergences fall within the Cryogenian, suggesting an association with global glaciations; ages remain model-dependent. Protein composition and gene structure show no apparent signature shared by cold-adapted species. The 5,003 consensus proteins show that walled, immotile cysts express genes covering photosynthesis, central carbon metabolism, lipid synthesis, triacylglycerol storage and astaxanthin synthesis. They include genes of photosystem II repair, four routes of energy dissipation, the synthesis of two phosphorus-free membrane lipids, and a single carotenoid ketolase predicted in the endoplasmic reticulum. Regarding low temperature, cysts express fatty acid desaturases and pathways to compatible solutes, whereas no known ice-binding protein is detected. These data support a model in which persistence in melting snow relies on photoprotection, carbon management, phosphorus economy and tolerance to low temperature.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.17.775039",
+   "title": "Beyond Visual Diagnosis: A Knowledge-Grounded Multimodal Framework for Multi-Crop Disease Diagnosis and Advisory",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.775039v1",
+   "authors": [
+    "Draz, H. U.",
+    "Pervaiz, T.",
+    "Aljohani, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.17.775039 v1",
+   "primary_category": "plant biology",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Crop diseases cause major yield losses, and smallholder farmers in South Asia rarely get a timely diagnosis.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Crop diseases cause major yield losses, and smallholder farmers in South Asia rarely get a timely diagnosis. Most existing AI tools only recognize a disease from an image. They cover a few crops and give limited guidance on what the farmer should do next. This paper presents a knowledge-grounded multimodal framework for multi-crop plant disease diagnosis. A single-class YOLO26s detector finds the diseased region, an imbalance-aware ViT-Base model classifies it, and a knowledge base supplies matching agronomic guidance. A language model then turns this evidence into an answer in English or Urdu. The classifier was trained on 123,588 images covering 91 disease classes across 14 crops, using capped inverse-frequency class weights and focal loss. It reached 95.10% test accuracy and 92.64% macro-F1. The detector was trained on 14 merged crop datasets and obtained a mAP@50 score of 69.12% on the held-out images. The knowledge base contains a collection of 291 entries on crop diseases. The hybrid retrieval method using dense E5 embeddings with BM25 and cross-encoder reranking obtained a Hit@10 of 0.985 and a Hit@1 of 0.824. The results indicate that the detection, classification, retrieval, and English and Urdu response generation processes can be unified into a single system. The framework provides a practical ground for disease advisory in South Asian agriculture.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.28.777072",
    "title": "ATX1 and SDG8 coordinate contrasting transcriptome-metabolome responses to RNA virus infection in Arabidopsis thaliana",
@@ -17,12 +70,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Plant viruses cause substantial agricultural losses, yet how chromatin regulation shapes antiviral transcriptional and metabolic responses remains poorly understood.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Plant viruses cause substantial agricultural losses, yet how chromatin regulation shapes antiviral transcriptional and metabolic responses remains poorly understood.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Plant viruses cause substantial agricultural losses, yet how chromatin regulation shapes antiviral transcriptional and metabolic responses remains poorly understood. Histone modifications such as H3K4 monomethylation (H3K4m1) and H3K36 trimethylation (H3K36m3) have emerged as important regulators of stress responses, but their roles during virus infection are largely unknown. Using Arabidopsis thaliana and turnip mosaic virus as a model system, we integrated chromatin, transcriptomic, small RNA, and metabolomic analyses to investigate the functions of the ARABIDOPSIS HOMOLOG OF TRITHORAX 1 (ATX1)-associated H3K4m1 and SET DOMAIN GROUP 8 (SDG8)-associated H3K36m3 pathways. Despite their mechanistic connection, these chromatin marks coordinated distinct and complementary antiviral programs. H3K4m1 was primarily associated with stress and immune signaling, hormone responses, glucosinolate metabolism, and detoxification pathways. In contrast, H3K36m3 was more strongly linked to canonical immune activation and included key components of antiviral RNA silencing. Loss of ATX1 redirected infection responses toward flavonoid and detoxification-related metabolism, whereas loss of SDG8 resulted in broad repression of immune and secondary-metabolic transcriptional programs. Remarkably, many defense-associated metabolites remained elevated in H3K36m3-deficient plants despite coordinated chromatin and transcriptional repression of their corresponding pathways, revealing transcriptome-metabolome divergence. This molecular phenotype was associated with a tolerance-like response characterized by reduced symptoms without reduced viral accumulation. Finally, pharmacological inhibition of phenylalanine ammonia-lyase demonstrated that PAL-dependent metabolism contributes to symptom buffering during infection. These findings together reveal distinct epigenetic mechanisms that coordinate antiviral defense, metabolic reprogramming, and disease tolerance.",
    "source": "biorxiv"
@@ -41,12 +94,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Sedentary plant parasitic nematodes induce specialised feeding sites in host roots through extensive reprogramming of host gene expression.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Sedentary plant parasitic nematodes induce specialised feeding sites in host roots through extensive reprogramming of host gene expression.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Sedentary plant parasitic nematodes induce specialised feeding sites in host roots through extensive reprogramming of host gene expression. Although a variety of reporter systems have been used to study these molecular changes, most are either destructive or require specialised microscopy, limiting their utility for real-time monitoring in whole root-systems. Here, we evaluated the betalain-based RUBY reporter in potato plants infected with root-knot and cyst nematodes as a non-destructive visual reporter of transcriptional activity. Transgenic potato lines expressing CaMV35S:RUBY exhibited strong and stable betalain accumulation throughout plant development with no evidence of transgene silencing. RUBY expression was maintained in nematode-induced giant cells and syncytia during infection, suggesting that the apparent reduction in CaMV35S-driven GUS and GFP expression previously reported in syncytia likely reflects reporter-specific limitations rather than genuine promoter down-regulation. Interestingly, betalain accumulated within feeding root-knot nematode females but was never observed in cyst nematodes. Further investigation using a vacuole-targeted RFP marker suggested that this difference is not explained by differential access to vacuolar contents and instead may reflect differences in the uptake or processing of host-derived metabolites. To assess the utility of RUBY for monitoring infection-responsive transcription, the promoter of a nematode-induced potato auxin efflux carrier gene (pAEC) was used to drive RUBY expression. The resulting construct enabled visualisation of nematode-induced transcription in potato roots and showed clear root-specific, infection-responsive expression. Together, these findings establish RUBY as a robust, non-destructive visual reporter for studying plant-nematode interactions and reveal previously unrecognised differences between root-knot and cyst nematode feeding biology.",
    "source": "biorxiv"
@@ -1634,56 +1687,6 @@
     "why": "It suggests that one briefly expressed enzyme can have an outsized, lasting effect on the embryo's gene-control map, which is a sharper picture of how PRC2 subunits specialise than was previously available. The text does not show how far these findings extend beyond Arabidopsis or to other organisms, so that link remains open."
    },
    "abstract": "Plant embryogenesis requires extensive transcriptional reprogramming to establish the embryonic body plan and coordinate maturation. Polycomb Repressive Complex 2 (PRC2) regulates plant development through histone H3 lysine 27 trimethylation (H3K27me3), yet its dynamics during embryogenesis and the contributions of individual PRC2 catalytic subunits remain poorly understood. Here, we profiled H3K27me3 across successive stages of Arabidopsis thaliana embryogenesis and investigated the roles of the PRC2 subunits MEDEA (MEA) and CURLY LEAF (CLF). H3K27me3 was extensively established by the globular stage and dynamically remodelled during maturation, with maturation-associated genes losing the mark and earlier embryonic regulators gaining it. Loss of MEA caused widespread, stage-specific H3K27me3 depletion at developmental and hormone-signalling regulators, persisting to maturation in the rare mea embryos that escape abortion. Strikingly, despite its lower accumulation and shorter expression window compared with CLF and SWINGER (SWN), MEA was required for H3K27me3 at key regulators of the embryonic body plan, whereas loss of CLF affected far fewer loci, predominantly associated with defence responses. Our findings show that the functional specialization of PRC2 catalytic subunits extends to the embryonic chromatin landscape, in which the transiently expressed MEA has a disproportionate and lasting influence on the chromatin landscape of the developing embryo.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.25.769201",
-   "title": "Multi-scale three-dimensional visualization and analysis of barley anatomy using X-ray computed tomography",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769201v1",
-   "authors": [
-    "Snyder, J. R.",
-    "Gladala-Kostarz, A.",
-    "Richardson, R. L.",
-    "Statham, K. E.",
-    "Etchells, J. P.",
-    "Shillito, L. M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.25.769201 v1",
-   "primary_category": "plant biology",
-   "date": "2026-11-30",
-   "summary": {
-    "ai": true,
-    "background": "- Plant anatomy: the internal tissue structure of plant organs such as stems, including cell layers and vascular (water- and sugar-carrying) bundles.\n- X-ray computed tomography (XCT): takes many X-ray images from different angles and computes a 3D model, similar in principle to a medical CT scan.\n- Phenotyping: measuring observable traits of organisms, often used to link plant structure to performance or genetics.\n- Sample drying: freeze-drying and critical point drying remove water while limiting damage to tissue structure.\n- Segmentation: computationally separating a 3D image into distinct parts, such as one tissue type from another.\n- Accession and mutant: a specific genetic line of a plant, or a line carrying a targeted genetic change.",
-    "difficulty": "intermediate",
-    "one_liner": "The paper tests X-ray computed tomography (XCT) on barley stems, comparing sample preparation (freeze-drying vs. critical point drying) and scan settings, and shows how the resulting 3D scans can be used to measure and segment anatomical features across scales.",
-    "plain": "Studying the inside of plant organs usually means slicing and preparing small samples, which is slow and only shows a few flat slices. This paper asks whether a medical-style X-ray 3D scanner can capture the internal structure of a larger crop, using barley stems as the example. The authors report that samples can be prepared without long processing or toxic stains, and that freeze-drying suited mature, sturdy tissue while critical point drying better preserved soft, growing tissue.",
-    "why": "Faster, non-destructive 3D views of crop anatomy could help plant scientists compare varieties, growing conditions, and mutants without the bottleneck of manual sectioning. The text presents this as a promising route to quantitative phenotyping; its practical reach beyond barley stems is not tested in the excerpt."
-   },
-   "abstract": "Methods of determining plant anatomy often rely on time-consuming preparation techniques and targeted sampling of tissues of assumed importance. This typically involves single plane 2D examination over small profiles of sub-sampled plant tissue with limited ability for 3D extrapolation of internal anatomies of plant organs. This limitation can create phenotyping bottlenecks. These bottlenecks are particularly acute in plant species that are larger than commonly used model systems, which have typically been selected for their small size and suitability for high-density growth. Many major crop species, by contrast, are larger and have more complex internal structures. In this paper, we investigated whether X-ray computed tomography (XCT) provides an effective means of overcoming this phenotyping bottleneck, using the barley stem as a model system. Sample preparation approaches and scan parameters were compared. The resulting datasets were evaluated for qualitative observation and quantitative analyses of targeted volumetric structures. We demonstrate that plant samples suitable for XCT can be prepared without extended preparation times or toxic contrast agents. Freeze-drying provided cellular-resolution imaging of mature, structurally robust tissues, whereas critical point drying provided more reliable preservation of soft tissues undergoing active development. We then show how high-resolution scan data can be used to measure anatomical features in three dimensions, generate radial attenuation profiles, and extract computationally segmented models of isolated anatomical features. The scanning and analysis methods described here provide a means of recovering plant anatomy across multiple spatial scales in 3D digital reconstructions, providing routes to quantitative phenotyping in comparisons between different accessions, growth regimes, and mutants.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.23.768773",
-   "title": "An ancestral role of SIAMESE-RELATED proteins in cell-division arrest predates the emergence of endoreduplication in land plants",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768773v1",
-   "authors": [
-    "Romani, F.",
-    "Rebmann, M.",
-    "Bonter, I.",
-    "Haseloff, J."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.23.768773 v1",
-   "primary_category": "plant biology",
-   "date": "2026-11-30",
-   "summary": {
-    "ai": true,
-    "background": "- Cell cycle: the sequence of steps by which a cell grows, copies its DNA, and divides.\n- Endoreduplication: repeated DNA copying without division, producing cells with extra genome copies and often larger size.\n- CDK inhibitor: a protein that slows or blocks the enzymes (cyclin-dependent kinases) that drive cell division.\n- Land plants: the lineage including mosses, liverworts, ferns and seed plants; liverworts such as Marchantia are used as simple model organisms.\n- Ancestral-state reconstruction: inferring a trait's likely presence in an extinct common ancestor from its distribution in living species on an evolutionary tree.\n- Chara braunii: a green alga related to land plants, used here as an outgroup for comparison.",
-    "difficulty": "research-level",
-    "one_liner": "Ancestral-state reconstruction and phylogenetics across land plants, plus functional tests of SIAMESE-RELATED (SMR) CDK inhibitors in Marchantia polymorpha and a Chara braunii SMR gene, to trace the evolutionary origin of endoreduplication.",
-    "plain": "Plant cells sometimes copy their DNA again without dividing, which makes them grow larger; this is called endoreduplication. This paper asks whether that trick was already present in the earliest land plants, and what a family of cell-cycle brake proteins called SMRs does in a simple liverwort. The authors report that the trait appears to be absent in the common ancestor of land plants and arose separately in mosses and in seed plants, while SMR genes predate land plants.",
-    "why": "It suggests that the link between SMR proteins and endoreduplication is a later, derived addition rather than the original job of these proteins, which is useful for understanding how plant cell size control evolved. The text does not show how broadly these findings will hold beyond the species studied."
-   },
-   "abstract": "Endoreduplication is central to cell enlargement and differentiation in flowering plants, yet its evolutionary origin and relationship to core cell-cycle regulators remain poorly understood. SIAMESE-RELATED (SMR) proteins promote endoreduplication in angiosperms, but their ancestral function outside seed plants is unknown. We investigated the evolution of endoreduplication across land plants and the physiological role of SMRs in the liverwort Marchantia polymorpha. Ancestral-state reconstruction of endoreduplication levels in the vegetative body of the dominant generation supports the absence of this trait in the common ancestor of land plants, with at least two independent evolutionary origins in mosses and seed plants. Phylogenetic analysis of SMR proteins supports their origin before the diversification of land plants and their presence in species that lack endoreduplication. In Marchantia, SMR acts as a CDK inhibitor by suppressing cell division and promoting cell expansion, while loss of SMR results in increased growth but does not impair cell differentiation. In addition, an SMR gene from the alga Chara braunii is functional in Marchantia, revealing deep conservation of SMR activity. These findings are consistent with SMRs having originated before the emergence of land plants as regulators of cell size and suggest that their role in promoting endoreduplication is a derived function.",
    "source": "biorxiv"
   }
  ]

@@ -1,7 +1,51 @@
 {
  "slug": "differential-geometry",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.46450",
+   "title": "Nonpositive curvature and hyperbolicity on compact K\\\"ahler manifolds",
+   "url": "https://arxiv.org/abs/2612.46450",
+   "authors": [
+    "Yuxin Dong",
+    "Weike Yu"
+   ],
+   "label": "arXiv:2612.46450v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Let $(M^n,\\omega)$ be a compact K\\\"ahler manifold of complex dimension $n$ with nonpositive sectional curvature.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Let $(M^n,\\omega)$ be a compact K\\\"ahler manifold of complex dimension $n$ with nonpositive sectional curvature. We prove that if $M$ is of general type, then $\\omega$ can be smoothly deformed within its K\\\"ahler class to metrics of strictly negative holomorphic sectional curvature. We also construct a Hermitian metric conformal to $\\omega$ with strictly negative Chern holomorphic sectional curvature. As a consequence, $M$ is Kobayashi hyperbolic. Furthermore, we show that $M$ is Kobayashi hyperbolic if and only if it is of general type.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46783",
+   "title": "Width comparison under circle collapse and the fourth width of Berger spheres",
+   "url": "https://arxiv.org/abs/2612.46783",
+   "authors": [
+    "M\\'arcio Batista",
+    "Anderson Lima"
+   ],
+   "label": "arXiv:2612.46783v1",
+   "primary_category": "math.DG",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Let a principal circle bundle over a closed connected Riemannian surface carry a connection metric with fiber length $L$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Let a principal circle bundle over a closed connected Riemannian surface carry a connection metric with fiber length $L$. For each fixed $p$, we show that the $p$-width of the total space, divided by $L$, converges to the $p$-width of the base as $L$ tends to zero, with the base metric and the connection fixed. The lower bound follows from fiberwise averaging of sets of finite perimeter and uniform interpolation preserving the double cover of the parameter space. For the Berger sphere $S^3_\\tau$, with Hopf fibers of length $2\\pi\\tau$, the fourth width is strictly smaller than $4\\pi^2\\tau$ at every positive $\\tau$, although the ratio tends to one as the Hopf fibers collapse. We also compute the first four widths in the range $1/\\sqrt{3}\\leq\\tau\\leq 1$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.46722",
    "title": "Density of tangent planes of closed minimal surfaces in three-manifolds",
@@ -14,12 +58,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Let $M$ be a closed smooth three-manifold.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Let $M$ be a closed smooth three-manifold.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Let $M$ be a closed smooth three-manifold. We prove that, for a $C^\\infty$-generic Riemannian metric on $M$, the set of tangent planes to all closed embedded minimal surfaces is dense in the Grassmann bundle of unoriented $2$-planes over $M$. This strengthens the density theorem of Irie, Marques and Neves \\cite[Main Theorem]{IMN} in dimension three, which asserts that the union of these surfaces is dense in $M$.",
    "source": "arxiv"
@@ -38,12 +82,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "For every integer $g\\geq 1$, we construct a complete conformal minimal immersion into $\\mathbb{R}^3$ of a surface of genus $g$ with one catenoidal end and one Enneper-type end of order three.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "For every integer $g\\geq 1$, we construct a complete conformal minimal immersion into $\\mathbb{R}^3$ of a surface of genus $g$ with one catenoidal end and one Enneper-type end of order three.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "For every integer $g\\geq 1$, we construct a complete conformal minimal immersion into $\\mathbb{R}^3$ of a surface of genus $g$ with one catenoidal end and one Enneper-type end of order three. Its total absolute curvature is $4\\pi(g+2)$, the least possible value for a two-ended surface of genus $g$. This answers a question of Fujimori and Shoda, existence was previously open for every odd genus $g\\geq 3$. We deform a one-ended family of Weierstrass data to open a catenoidal end at a previously regular point. The deformed period problem is solved by proving compactness of the zero set of the one-ended period map and computing its degree modulo two.",
    "source": "arxiv"

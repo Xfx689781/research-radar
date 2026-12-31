@@ -1,7 +1,49 @@
 {
  "slug": "representation-theory",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.45683",
+   "title": "Webs and tilting modules",
+   "url": "https://arxiv.org/abs/2612.45683",
+   "authors": [
+    "Daniel Tubbenhauer"
+   ],
+   "label": "arXiv:2612.45683v1",
+   "primary_category": "math.RT",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "These lecture notes cover 17 sessions and are presented as an e-print, intended to evolve over time.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "These lecture notes cover 17 sessions and are presented as an e-print, intended to evolve over time. One of the basic questions in representation theory is how to decompose tensor products of representations into indecomposable summands. For algebraic groups and quantum groups, the answer can depend quite dramatically on the characteristic of the field and the choice of quantum parameter. Interestingly, much of the diagrammatic machinery used to study this question works uniformly across all characteristics and parameters. These lecture notes aim to illustrate how to study tilting modules over arbitrary fields from a mostly diagrammatic perspective. In particular, we explain how to use diagrams, called webs, to construct indecomposable tilting modules and compute their characters and tensor product multiplicities.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45561",
+   "title": "A note on Feigin-Stoyanovsky's type subspaces of level one standard modules for $D_{l+1}^{(2)}$",
+   "url": "https://arxiv.org/abs/2612.45561",
+   "authors": [
+    "Marijana Butorac"
+   ],
+   "label": "arXiv:2612.45561v1",
+   "primary_category": "math.QA",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "We consider Feigin-Stoyanovsky's type subspaces associated with integrable highest weight modules of level one for twisted affine Lie algebras of type $D_{l+1}^{(2)}$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We consider Feigin-Stoyanovsky's type subspaces associated with integrable highest weight modules of level one for twisted affine Lie algebras of type $D_{l+1}^{(2)}$. By using the theory of vertex operator algebras we construct combinatorial bases of Feigin-Stoyanovsky's type subspaces given in terms of difference and initial conditions.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.45644",
    "title": "Tensor categories of prime Frobenius-Perron dimension",
@@ -16,12 +58,12 @@
    "primary_category": "math.QA",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "We prove that every finite tensor category of prime Frobenius-Perron dimension $p$ over an algebraically closed field of characteristic zero is semisimple and hence equivalent to the category of ${\\mathbb Z/p}-$graded vector spaces (possibly with nontrivial associator).",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We prove that every finite tensor category of prime Frobenius-Perron dimension $p$ over an algebraically closed field of characteristic zero is semisimple and hence equivalent to the category of ${\\mathbb Z/p}-$graded vector spaces (possibly with nontrivial associator).",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We prove that every finite tensor category of prime Frobenius-Perron dimension $p$ over an algebraically closed field of characteristic zero is semisimple and hence equivalent to the category of ${\\mathbb Z/p}-$graded vector spaces (possibly with nontrivial associator). For factorizable pivotal finite tensor categories, we extend the notions of the Frobenius-Perron object and formal codegree from the fusion case and prove an arithmetic identity relating them. We also show that every braided finite tensor category whose Frobenius-Perron dimension has odd norm contains a simple projective object. Finally, a unimodular finite tensor category of odd integer Frobenius-Perron dimension $n$ admits a pivotal structure if its Drinfeld center contains a simple projective object $W$ with Frobenius-Perron dimension relatively prime to $n$.",
    "source": "arxiv"
@@ -37,12 +79,12 @@
    "primary_category": "math.NT",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "We prove a murmuration result in the depth aspect for a family of automorphic representations of $\\mathrm{GL}_n$ with $n$ an odd prime.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We prove a murmuration result in the depth aspect for a family of automorphic representations of $\\mathrm{GL}_n$ with $n$ an odd prime.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We prove a murmuration result in the depth aspect for a family of automorphic representations of $\\mathrm{GL}_n$ with $n$ an odd prime. More precisely, we consider the family of cuspidal automorphic representations on $\\mathrm{GL}_n$ with trivial central character that have supercuspidal components at primes in a fixed set $S$, are unramified at all other finite primes and spherical at infinity. We also introduce the notion of an adelic murmuration density which captures the dependence of murmurations on both the archimedean and nonarchimedean properties of the ratio of the Hecke prime to the conductor. In particular, it is the murmuration limit without prime averaging. After prime averaging we recover the usual notion of murmuration density in the sense of Sarnak.",
    "source": "arxiv"

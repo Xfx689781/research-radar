@@ -1,7 +1,62 @@
 {
  "slug": "algebraic-geometry",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.46245",
+   "title": "Stable perverse coherent sheaves on the blow-up, quantum toroidal gl_{1|1} algebra and O(-mC)-twist",
+   "url": "https://arxiv.org/abs/2612.46245",
+   "authors": [
+    "Hiroaki Kanno (Graduate School of Mathematics",
+    "Nagoya University",
+    "Nagoya",
+    "Japan)",
+    "Ryo Ohkawa (Center for Mathematical",
+    "Data Sciences",
+    "Kobe University",
+    "Kobe",
+    "Japan)",
+    "Jun'ichi Shiraishi (Graduate School of Mathematical Sciences",
+    "University of Tokyo",
+    "Komaba",
+    "Tokyo",
+    "Japan)"
+   ],
+   "label": "arXiv:2612.46245v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "We employ the quiver description of the moduli space of the perverse coherent sheaves E on the blow-up \\widehat{P}^2 to construct a representation of the shifted quantum toroidal algebra U_{q,t}(\\widehat{\\widehat{gl}}_{1|1}) by the correspondence.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We employ the quiver description of the moduli space of the perverse coherent sheaves E on the blow-up \\widehat{P}^2 to construct a representation of the shifted quantum toroidal algebra U_{q,t}(\\widehat{\\widehat{gl}}_{1|1}) by the correspondence. In the quiver description the space of stability parameters is decomposed into the chambers C_m. The algebra U_{q,t}(\\widehat{\\widehat{gl}}_{1|1}) acts on the equivariant K-theory group of the moduli space in the zero-chamber C_0, where the fixed points of the torus action are labeled by the super partitions. In the general chamber C_m, the fixed points are mapped to the super partitions by the twist operation E -> E \\otimes O(-mC), where C is the exceptional divisor. The twist operation gives isomorphisms among the moduli spaces in the different chambers. We derive the transformation law of the equivariant characters of the quiver data under the twist and describe the fixed points in terms of the weighted bipartite tree graphs which allow the core-chain decomposition.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45757",
+   "title": "Cohomological Hall algebra of affine four-space",
+   "url": "https://arxiv.org/abs/2612.45757",
+   "authors": [
+    "Yalong Cao"
+   ],
+   "label": "arXiv:2612.45757v1",
+   "primary_category": "math.AG",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "We consider the cohomology of a two-periodic complex of coherent sheaves on the moduli stack of zero dimensional sheaves on $\\mathbb{C}^4$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We consider the cohomology of a two-periodic complex of coherent sheaves on the moduli stack of zero dimensional sheaves on $\\mathbb{C}^4$. We construct an associative Hall product on this cohomology by pull-push along the attracting correspondence. We define coherent BPS sheaves and prove a PBW type theorem. We show that this cohomological Hall algebra acts on the coherent cohomology of Hilbert schemes of points on $\\mathbb{C}^4$ with tautological insertions. As an application, we give a new proof of Nekrasov's magnificent four conjecture. Finally, we outline how the same cohomological Hall algebra acts on the coherent cohomology of moduli spaces of spiked instantons.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.46312",
    "title": "Bridgeland stability conditions and derived base change",
@@ -13,12 +68,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "We show that $t$-structures, semiorthogonal decompositions and Bridgeland stability conditions on suitable derived categories of a dg category over a commutative ring $R$ are in natural bijection with those after derived base change along a quotient map $R\\to R/I$, although the categories themselves…",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We show that $t$-structures, semiorthogonal decompositions and Bridgeland stability conditions on suitable derived categories of a dg category over a commutative ring $R$ are in natural bijection with those after derived base change along a quotient map $R\\to R/I$, although the categories themselves…",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We show that $t$-structures, semiorthogonal decompositions and Bridgeland stability conditions on suitable derived categories of a dg category over a commutative ring $R$ are in natural bijection with those after derived base change along a quotient map $R\\to R/I$, although the categories themselves may change drastically. The bijections are induced by restriction of scalars. This has applications to both algebra and geometry. On the algebraic side, let $A$ be a module-finite algebra over a commutative noetherian local ring $R$, and let $I$ be a proper ideal of $R$. Then the $t$-structures, bounded or not, on the finite-length derived categories of $A$ and of $A\\otimes^{\\mathbf{L}}_RR/I$ are in natural bijection, and the spaces of stability conditions on these categories are isometric. On the geometric side, the same holds for the derived categories of coherent sheaves on a separated noetherian scheme over $R$ and on its derived base change to $R/I$, with cohomology supported on the closed fiber.",
    "source": "arxiv"
@@ -34,12 +89,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "We prove linear bounds for global generation of generalized theta line bundles on moduli spaces of semistable bundles of rank $r$ on a smooth projective curve.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We prove linear bounds for global generation of generalized theta line bundles on moduli spaces of semistable bundles of rank $r$ on a smooth projective curve.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We prove linear bounds for global generation of generalized theta line bundles on moduli spaces of semistable bundles of rank $r$ on a smooth projective curve. For every integer $m \\geq 2$, the $m$-th tensor power is globally generated when $r \\leq 2m+1$ on fixed-determinant moduli and when $r<2m$ on the full moduli space, in every degree. This proves the base point freeness assertions in two conjectures of Popa.",
    "source": "arxiv"

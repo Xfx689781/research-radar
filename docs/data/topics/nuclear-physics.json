@@ -1,7 +1,52 @@
 {
  "slug": "nuclear-physics",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.46446",
+   "title": "Superfluid current conversion at a transparent singlet--triplet pairing interface in neutron matter",
+   "url": "https://arxiv.org/abs/2612.46446",
+   "authors": [
+    "Armen Sedrakian"
+   ],
+   "label": "arXiv:2612.46446v1",
+   "primary_category": "nucl-th",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "We address the problem of how a neutron supercurrent is transmitted through the interface between the $^1S_0$ and $^3P_2$ superfluid phases in neutron stars, where the pairing symmetry changes and the current carried by singlet pairs must be converted into a current of triplet pairs.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We address the problem of how a neutron supercurrent is transmitted through the interface between the $^1S_0$ and $^3P_2$ superfluid phases in neutron stars, where the pairing symmetry changes and the current carried by singlet pairs must be converted into a current of triplet pairs. Starting from the Nambu--Gor'kov formalism with a separable pairing interaction, we show that for spin-independent quasiparticle propagation and a fixed real triplet tensor the equilibrium current--phase relation contains only even Josephson harmonics. We then derive the coupled two-channel Ginzburg--Landau equations from the microscopic grand potential and solve them numerically for a transparent, continuous interface with model profiles of the local critical temperatures. The two condensates are coupled only at quartic order; this coupling locks their relative phase at $\\pm\\pi/2$ in the absence of flow, and deviations from this value transfer current between the two channels while the total neutron current is conserved. If both pairing channels become locally critical at the center of the transition layer, the maximum stationary current decreases inversely with the layer width for broad layers. If pairing persists throughout the layer, the maximum current increases with the width. We conclude that the strength of the pairing in the transition layer, rather than the change of pairing symmetry or the absence of the first harmonic, determines whether the interface acts as a weak link.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46336",
+   "title": "Correlation between anisotropic flow and mean transverse momentum as a probe of nuclear deformation in light-ion collisions",
+   "url": "https://arxiv.org/abs/2612.46336",
+   "authors": [
+    "Suraj Prasad",
+    "Aswathy Menon Kavumpadikkal Radhakrishnan",
+    "Raghunath Sahoo",
+    "Gergely G\\'abor Barnaf\\\"oldi"
+   ],
+   "label": "arXiv:2612.46336v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "The correlation between the anisotropic flow and the event-by-event mean transverse momentum is sensitive to the correlation between the shape and the size of the initial overlap region.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The correlation between the anisotropic flow and the event-by-event mean transverse momentum is sensitive to the correlation between the shape and the size of the initial overlap region. In this work, we study this correlation for the elliptic flow in oxygen--oxygen (OO) and neon--neon (Ne--Ne) collisions at the Large Hadron Collider, where $^{16}$O has no sizeable quadrupole deformation but a tetrahedral $\\alpha$-cluster structure, and $^{20}$Ne has a large quadrupole deformation with an elongated, bowling-pin-like shape. Such a deformation is expected to reduce the correlation in central collisions. The collisions are simulated with a multiphase transport model (AMPT) and a hybrid hydrodynamic model (TRENTo + MUSIC + SMASH), using {\\it ab initio} nuclear configurations from the Projected Generator Coordinate Method. In central collisions, the correlation is strongly positive in AMPT and close to zero in the hybrid model. Nevertheless, both models give a lower correlation in central Ne--Ne collisions than in OO collisions. This reduction follows that of an initial-state estimator built from the eccentricity and the transverse size of the participant nucleons and is attributed to the quadrupole deformation of $^{20}$Ne. In AMPT, the configurations from Nuclear Lattice Effective Field Theory give a similar reduction, although the structure of $^{16}$O can also affect it.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.46682",
    "title": "Einstein-like relations for spin transport of heavy quarks in the quark-gluon plasma",
@@ -17,12 +62,12 @@
    "primary_category": "nucl-th",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Heavy-quark momentum and spin diffusion in the quark-gluon plasma probe the same color-field correlators but are dominated by chromoelectric and chromomagnetic fluctuations, respectively.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Heavy-quark momentum and spin diffusion in the quark-gluon plasma probe the same color-field correlators but are dominated by chromoelectric and chromomagnetic fluctuations, respectively.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Heavy-quark momentum and spin diffusion in the quark-gluon plasma probe the same color-field correlators but are dominated by chromoelectric and chromomagnetic fluctuations, respectively. We derive the coupled Fokker-Planck equation and generalized Einstein relations. For electric kicks, Larmor precession reverses the Thomas-Wigner rotation and the sign of momentum-spin covariance without changing the leading electric spin-relaxation rate. With lattice QCD input, we find that bottom quarks retain most of their polarization in an expanding plasma, but charm quarks lose most of it above 400 MeV.",
    "source": "arxiv"
@@ -41,12 +86,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "In ideal hydrodynamics, expanding and nonexpanding fluids share the same local equilibrium description.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In ideal hydrodynamics, expanding and nonexpanding fluids share the same local equilibrium description.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In ideal hydrodynamics, expanding and nonexpanding fluids share the same local equilibrium description. We establish a far-from-equilibrium analog of this equivalence for the anisotropic nonthermal fixed point governing the early stages of bottom-up thermalization in heavy-ion collisions. Within small-angle kinetic theory for highly occupied gluons, we identify a family of nonexpanding anisotropic attractors. In the strongly anisotropic limit, an exact rescaling of momenta and time maps any nonexpanding solution to an expanding one for arbitrary homogeneous longitudinal expansion. Apart from dilution and redshift, expansion changes only the rate of evolution. We trace this equivalence to the scaling properties of the collision kernel and propose Rydberg-dressed Bose gases as a tabletop realization.",
    "source": "arxiv"

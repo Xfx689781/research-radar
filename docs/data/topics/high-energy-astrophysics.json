@@ -1,7 +1,53 @@
 {
  "slug": "high-energy-astrophysics",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.46617",
+   "title": "Probing Finite-Temperature Hadron--Quark Phase Transitions with Kilohertz QPOs in Short Gamma-Ray Bursts",
+   "url": "https://arxiv.org/abs/2612.46617",
+   "authors": [
+    "Yong-Jia Huang",
+    "Bo Gao",
+    "Shao-Peng Tang",
+    "Yi-Zhong Fan"
+   ],
+   "label": "arXiv:2612.46617v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "The nature of hot, dense nuclear matter remains an open question.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The nature of hot, dense nuclear matter remains an open question. Binary neutron star mergers directly access this regime, but their kilohertz post-merger gravitational waves lie beyond current detector sensitivity. Pairing dual kilohertz quasi-periodic oscillations (QPOs) in the short gamma-ray bursts GRB~910711 and GRB~931101B with 100 multi-messenger-calibrated numerical-relativity simulations yields a self-consistent hypermassive neutron star (HMNS) interpretation. Under this mode assignment, non-parametric equation-of-state posteriors and HMNS stability limits give cosmological redshifts ($z\\approx0.21,\\,0.32$) and isotropic gamma-ray energies ($E_{\\gamma,\\mathrm{iso}}\\sim4.9\\times10^{49}\\,\\mathrm{erg}$) characteristic of merger-driven short bursts. Joint two-QPO inference limits sustained upward shifts of the dominant post-merger frequency $f_2$ above the baseline to $\\Delta f_2\\le+283\\,\\mathrm{Hz}$ ($95\\%$ credibility), while the narrow observed $f_2$ widths (quality factors $Q_{\\log}\\ge20$) constrain continuous $f_2$ drift below $\\sim200\\,\\mathrm{Hz}$ and disfavor a prominent two-peak $f_2$ structure. Together, these bounds provide the first tentative observational constraint disfavoring strong finite-temperature first-order hadron--quark phase transitions.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46420",
+   "title": "Causal Onset of Kerr Black Hole Ringdown",
+   "url": "https://arxiv.org/abs/2612.46420",
+   "authors": [
+    "Jingxu Wu",
+    "Zhen Pan"
+   ],
+   "label": "arXiv:2612.46420v1",
+   "primary_category": "gr-qc",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Black hole (BH) spectroscopy models gravitational-wave ringdown with constant-amplitude quasinormal modes (QNMs), yet a unified causal convergence criterion for Schwarzschild and Kerr BHs has been lacking.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Black hole (BH) spectroscopy models gravitational-wave ringdown with constant-amplitude quasinormal modes (QNMs), yet a unified causal convergence criterion for Schwarzschild and Kerr BHs has been lacking. For a point particle plunging into a Kerr BH of mass $M$, we show that a dominant interior fold $u'(r_f)=0$ of the retarded time along the trajectory fixes a common onset $U_f=\\Real[u(r_f)]$. Provided the remaining prefactors are subexponential, the QNM series of every gravitational multipole converges absolutely for $u>U_f$ and diverges for $u<U_f$. As the BH spin $a\\to0^+$, the equatorial fold $r_f\\simeq(2M)^{1/3}a^{2/3}\\to0^+$ continuously recovers the Schwarzschild onset $U_f=u_S=v_S$ at singularity impact, where $u_S$ and $v_S$ are the retarded and advanced times at which the particle reach the singularity, respectively. For plunges from inner most stable circular orbits (ISCO), the fold crosses the Cauchy horizon at $a/M\\simeq0.8903$ and for $a/M > 0.9108$ the onset precedes the light-ring crossing. In the extremal spin limit $a\\to M^-$, the scaled onset $\\kappa_{\\rm H} U_f^{\\rm ISCO}\\to1.0657$, where $\\kappa_{\\rm H}$ is the surface gravity.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.45992",
    "title": "Macroscopic handedness of neutron stars: From magnetic helicity to signed spin-kick correlations via neutrino transport",
@@ -13,12 +59,12 @@
    "primary_category": "astro-ph.HE",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Can the spin and kick of a newborn neutron star reflect the handedness of its internal magnetic field?",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Can the spin and kick of a newborn neutron star reflect the handedness of its internal magnetic field?",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Can the spin and kick of a newborn neutron star reflect the handedness of its internal magnetic field? We show that parity-violating neutrino transport provides a mechanism for converting magnetic handedness into a signed spin-kick correlation. We uncover a geometric connection between magnetic helicity and neutrino-induced spin-kick helicity, defined as the scalar product of the resulting momentum and angular momentum. In an analytically tractable, optically thin limit, the two helicities are directly proportional to each other, independently of the detailed toroidal field profile. This relation reflects the linkage of poloidal and toroidal magnetic fluxes and is invariant under simultaneous reversal of both field components. A statistical preference for one sign of magnetic helicity can give rise to a nonzero ensemble-averaged spin-kick helicity even for random magnetic polarities. At finite optical depth, the correlation instead probes transport-weighted magnetic helicity. Our estimates suggest that this mechanism can make a sizable contribution to the momentum and angular momentum of strongly magnetized neutron stars. We discuss its interplay with other mechanisms and propose diagnostics for supernova simulations. In the longer term, signed spin-kick statistics may offer a new probe of macroscopic handedness in neutron stars.",
    "source": "arxiv"
@@ -35,12 +81,12 @@
    "primary_category": "gr-qc",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "We investigate how an isolated, non-rotating Schwarzschild black hole of initial mass \\(M_0\\) can be turned into a rotating Kerr black hole purely through the absorption of an incident vacuum gravitational wave.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We investigate how an isolated, non-rotating Schwarzschild black hole of initial mass \\(M_0\\) can be turned into a rotating Kerr black hole purely through the absorption of an incident vacuum gravitational wave.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We investigate how an isolated, non-rotating Schwarzschild black hole of initial mass \\(M_0\\) can be turned into a rotating Kerr black hole purely through the absorption of an incident vacuum gravitational wave. Beginning from first principles, we prove that strictly axisymmetric vacuum gravitational waves cannot impart angular momentum because the Komar angular momentum is conserved across vacuum regions, establishing that non-axisymmetric azimuthal mode content with \\(m \\neq 0\\) is indispensable for spin-up. Within second-order black hole perturbation theory, we formulate an odd-parity dipole master function invariant under second-order gauge transformations with the first-order gauge fixed for the \\(\\ell' = 1, m' = 0\\) sector, show that quadratic self-coupling of first-order \\((\\ell, m)\\) and \\((\\ell, -m)\\) modes generates a secular horizon torque, and explicitly reconstruct the late-time slowly rotating Kerr metric induced by a finite-duration quadrupolar wavepacket. We then extend the analysis to an adiabatic quasi-static evolution along the nonlinear Kerr family under a sustained monochromatic gravitational wave. Eliminating the greybody transmission factor yields a spin-up trajectory exact within the adiabatic single-mode approximation, a sharp bifurcation at the critical frequency \\(M_0\\omega = m/4\\) separating peak-limited evolution from superradiant saturation, and a unified upper bound on the achievable Kerr spin within that approximation.",
    "source": "arxiv"

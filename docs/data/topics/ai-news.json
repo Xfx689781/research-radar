@@ -1,7 +1,28 @@
 {
  "slug": "ai-news",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "news:d790ec403df2c2ce",
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "authors": [
+    "Amanda Silberling"
+   ],
+   "label": "AI News & Artificial Intelligence | TechCrunch",
+   "primary_category": "techcrunch.com",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+   "source": "rss"
+  },
   {
    "uid": "news:fe00794231f42202",
    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -13,12 +34,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
    "source": "rss"

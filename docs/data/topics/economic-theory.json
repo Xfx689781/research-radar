@@ -1,7 +1,30 @@
 {
  "slug": "economic-theory",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.46699",
+   "title": "The Design of Experience and the Discovery of Preferences",
+   "url": "https://arxiv.org/abs/2612.46699",
+   "authors": [
+    "Sebastiano Della Lena",
+    "Alessio Muscillo",
+    "Paolo Pin"
+   ],
+   "label": "arXiv:2612.46699v1",
+   "primary_category": "econ.TH",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Consumers discover their preferences through experience, but firms often design the experiences from which consumers learn.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Consumers discover their preferences through experience, but firms often design the experiences from which consumers learn. We develop a data-design framework in which consumers infer the value of individual goods or attributes from the utility of bundles. By choosing which goods consumers experience together, a designer can accelerate preference discovery, sustain misperceptions, or even amplify them. Even without knowing consumers' true or perceived preferences, a designer can use their consumption history to control learning: popularity-biased designs reinforce familiar consumption patterns and slow discovery, while correlation-breaking designs accelerate it. We then study a monopolist who designs the product through which consumers learn. The monopolist favors familiarity in mass markets and discovery in niche markets, sacrificing expected margins to influence learning. As the product category becomes more attractive, the monopolist serves a larger share of consumers, who discover less about their underlying preferences. Restricting learning can increase total surplus at consumers' expense.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.46013",
    "title": "Nice Bargaining Games",
@@ -13,12 +36,12 @@
    "primary_category": "econ.TH",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "I study a general class of stochastic games of bargaining and coalition formation.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "I study a general class of stochastic games of bargaining and coalition formation.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "I study a general class of stochastic games of bargaining and coalition formation. I allow random preference shocks over agreements and intersperse interim strategic form interactions between bargaining stages that can affect state transitions. I show that for almost all payoff parameters there exists a finite, odd number of stationary Markov equilibrium outcome distributions and derive a sufficient condition for uniqueness. Under a mild extra condition, each equilibrium is locally expressible as a continuously differentiable function of model parameters.",
    "source": "arxiv"
@@ -35,12 +58,12 @@
    "primary_category": "econ.TH",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "This paper critically re-examines Amoroso's (1928) attempt to prove the existence of consumer equilibrium.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "This paper critically re-examines Amoroso's (1928) attempt to prove the existence of consumer equilibrium.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "This paper critically re-examines Amoroso's (1928) attempt to prove the existence of consumer equilibrium. We identify lacunae and analytical flaws in his proof and establish limits to the validity of his asserted theorem. Nevertheless, we show that his proof strategy, based on the intermediate value theorem and on induction on the number of commodities, can be completed under the additional assumption that the utility function is additively separable. We also show that Amoroso's equilibrium equations arise as a special case of the system that Wald (1936) studied in his analysis of competitive equilibrium in a production economy. The historical literature has credited Amoroso with anticipating Wald in adopting an explicitly axiomatic formulation. We argue that the anticipation extends to the proof strategy: Amoroso's argument already contains two principal components of Wald's later proof, namely the intermediate value argument and induction on the number of commodities. Yet this anticipation of method must be distinguished from a successful proof of the general result announced in 1928. The mathematical analysis thus refines the historical attribution by distinguishing a valid restricted result, an unsuccessful general claim, and a proof strategy that becomes viable under additional assumptions.",
    "source": "arxiv"

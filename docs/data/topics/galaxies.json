@@ -1,7 +1,68 @@
 {
  "slug": "galaxies",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.47127",
+   "title": "Tracing Quiescent Galaxy Stellar Halo Assembly in Field and Cluster Environments Through Extended Rest-frame Color Profiles",
+   "url": "https://arxiv.org/abs/2612.47127",
+   "authors": [
+    "Devin J. Williams",
+    "Ivana Damjanov",
+    "Marcin Sawicki",
+    "Harrison Souchereau",
+    "Lingjian Chen",
+    "Guillaume Desprez",
+    "Angelo George",
+    "Stephen Gwyn",
+    "St\\'ephane Arnouts",
+    "Marianna Annunziatella",
+    "Danilo Marchesini",
+    "Anna Sajina"
+   ],
+   "label": "arXiv:2612.47127v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Galaxy stellar haloes preserve signatures of the external processes driving galaxy stellar mass growth and morphological evolution.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Galaxy stellar haloes preserve signatures of the external processes driving galaxy stellar mass growth and morphological evolution. Radial rest-frame color measurements trace variations in stellar population properties that arise from different merger histories and environmental processes. We investigate extended $(U-g)_{rest}$ color profile evolution over 0.1$\\leq$z$\\leq$1 using a mass-complete CLAUDS+HSC-SSP sample of 90572 quiescent galaxies (QGs) with logM*$\\geq$9.66. We measure integrated colors and radial gradients within inner galaxy (R<2Re) and stellar halo (2-10Re) regions. We isolate environmental effects by comparing cluster QGs with M*+z-matched field samples. Cluster QGs are redder than field QGs at all radii, and cluster-field color offsets increase over time, particularly at lower M* Unlike inner region gradients, stellar halo color gradients exhibit strong stellar mass, redshift, and environmental dependencies. High-mass QGs (logM*$\\geq$10.5) show reduced reddening (i.e., increases in $(U-g)_{rest}$ over time) toward larger radii and increasingly negative stellar halo color gradients with time, consistent with minor-merger-driven assembly through accretion of younger and/or lower-metallicity stars and potentially merger-induced star formation. Conversely, low-mass cluster QGs redden more in their outskirts than in their inner regions and develop more positive stellar halo color gradients over time, consistent with environmentally driven outside-in stellar stripping and/or star formation suppression. These interpretations agree with simulation predictions for different merger histories and stellar age and metallicity gradient constraints from simple stellar population modeling. Using an unprecedentedly large sample of QGs with extended stellar halo color measurements, we demonstrate that environmental influences on stellar halo assembly depend strongly on host galaxy M*.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.47134",
+   "title": "Stellar mass assembly in the first 700 Myr: rest-frame optical constraints at $z_\\mathrm{spec} \\sim 7.5-14.5$ from full-depth JWST/MIRI imaging",
+   "url": "https://arxiv.org/abs/2612.47134",
+   "authors": [
+    "M. Sharma",
+    "M. Stefanon",
+    "I. Labb\\'e",
+    "N. S. Martis",
+    "R. J. Bouwens",
+    "D. Marchesini",
+    "A. Muzzin",
+    "P. A. Oesch",
+    "K. A. Suess"
+   ],
+   "label": "arXiv:2612.47134v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "We characterise the stellar mass assembly of galaxies during the first $\\sim 700$ Myr using full-depth JWST/MIRI imaging at 5.6-10 $\\mu$m, combining all publicly available observations and 1.1-4.4 $\\mu$m NIRCam imaging across six legacy fields.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We characterise the stellar mass assembly of galaxies during the first $\\sim 700$ Myr using full-depth JWST/MIRI imaging at 5.6-10 $\\mu$m, combining all publicly available observations and 1.1-4.4 $\\mu$m NIRCam imaging across six legacy fields. Our sample includes 185 spectroscopically confirmed galaxies at $z \\sim 7.5-14.5$. At these redshifts MIRI probes the rest-frame optical, which constrains the stellar mass. We median stack the sample in bins of redshift and absolute UV magnitude ($M_\\mathrm{UV}$). The spectroscopic redshifts prevent a single photometric band from mixing line dominated and continuum only measurements, ensuring the correct interpretation of the observed colours. We find that the normalisation of the $M_*-M_\\mathrm{UV}$ relation shows no significant evolution across $z \\sim 7.5-14.5$ and lies up to $\\sim 1.0$ dex below the published JWST relations that reach $M_\\mathrm{UV} = -20$. Adding archival NIRSpec H$\\beta$ and [OIII]$\\lambda\\lambda$4959,5007 fluxes to our stacked spectral energy distribution fits at $z \\lesssim 9$ reduces the spread in stellar mass at $M_\\mathrm{UV} = -20$ across star-formation histories (SFHs) by $\\sim 25-45$%. At these redshifts, the $M_*-L_\\mathrm{UV}$ slopes of the stacks remain within $1\\sigma$ of unity under four SFHs, with or without line constraints. The dust-corrected UV-based specific star-formation rate shows no significant evolution with cosmic time at $\\sim 33\\,\\mathrm{Gyr}^{-1}$ and is higher than the specific halo mass accretion rate at $z \\lesssim 10$. These results suggest that the stellar mass per unit UV luminosity of early galaxies is established by $z \\sim 14$ within the uncertainties, and more securely by $z \\sim 10$, with young, bursty star formation dominating the observed light, although outshining allows an older underlying component.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.47072",
    "title": "Line reverberation mapping of active galactic nuclei with Gaia DR4",
@@ -14,12 +75,12 @@
    "primary_category": "astro-ph.GA",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Reverberation mapping provides a direct measurement of the size of the broad-line region in active galactic nuclei and forms the basis of virial black hole mass estimates.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Reverberation mapping provides a direct measurement of the size of the broad-line region in active galactic nuclei and forms the basis of virial black hole mass estimates.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Reverberation mapping provides a direct measurement of the size of the broad-line region in active galactic nuclei and forms the basis of virial black hole mass estimates. However, the observational demands of dedicated monitoring campaigns have limited the number of AGN with measured BLR sizes. Gaia Data Release 4 provides multi-epoch low-resolution BP/RP spectroscopy over a baseline of 66 months, opening new opportunities for BLR RM. We investigate the feasibility of measuring BLR sizes using Gaia epoch spectroscopy and establish the observational conditions under which reliable emission-line delays can be recovered. Starting from a compilation of 1187 AGN targeted by previous RM campaigns, we selected 412 sources for analysis of their Gaia epoch spectroscopy and photometry. We extracted continuum and emission-line light curves using a forward-modelling approach that accounts for the instrumental response of Gaia. Time delays were measured using the interpolated cross-correlation function. The reliability of the measurements was assessed using simulations, control stars, and individual robustness tests. We report seven H_alpha and four H_beta time-delay measurements in nine AGN at z<0.4 and G<17.5 mag. Reliable lag recovery is favoured by emission-line light curves with S/N > 10. No reliable delays were recovered for the ultraviolet emission lines, primarily owing to their low S/N and the difficulty of separating line and continuum variability. Our results demonstrate that Gaia epoch spectroscopy enables BLR RM in bright, low-redshift AGN despite its limited spectral resolution and sparse temporal sampling. The recovery of Balmer-line delays establishes Gaia as a complementary resource for BLR RM studies. The observational constrains identified in this work provide a basis for selecting suitable candidates for future investigations of BLR sizes using Gaia epoch spectroscopy.",
    "source": "arxiv"
@@ -41,12 +102,12 @@
    "primary_category": "astro-ph.GA",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Observations of high-redshift quasars hosting $10^9M_{\\odot}$ supermassive black holes (SMBHs) within the first Gyr of cosmic history challenge our understanding of early SMBH and galaxy growth.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Observations of high-redshift quasars hosting $10^9M_{\\odot}$ supermassive black holes (SMBHs) within the first Gyr of cosmic history challenge our understanding of early SMBH and galaxy growth.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Observations of high-redshift quasars hosting $10^9M_{\\odot}$ supermassive black holes (SMBHs) within the first Gyr of cosmic history challenge our understanding of early SMBH and galaxy growth. Using JWST/NIRSpec IFU, we have obtained spatially resolved spectroscopy of five quasars at z~6 that were selected based on their small proximity zone sizes observed in their rest0UV spectra, indicating short quasar lifetimes and thus recent triggering of their quasar activity. In 19 hour observations, we find that the nebular emission - i.e. H$\\alpha$, [O III], H$\\beta$, [N II], [S II], and [O I] - and gas dynamics vary widely among the targets. Both kinematic and line ratio ionization analyses indicate that the diffuse nebulae mostly trace star-forming gas. The stellar masses inferred from gas-phase metallicities appear to be broadly consistent with the local $M_{BH}$-$M_*$ scaling relation. We do not find any signs of quasar-driven outflows. One quasar, J158-14, shows signs of ordered rotation; this system was found to be much older than the rest of the sample, which are dispersion-dominated. These z~6 quasars appear to reside in star-forming host environments, possibly enabled by the short quasar lifetime and lack of early feedback. These results suggest that the earliest SMBHs can coexist with star-forming host galaxies.",
    "source": "arxiv"

@@ -1,7 +1,58 @@
 {
  "slug": "model-architectures",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.45743",
+   "title": "KerONet: Rethinking Cross-Attention for Physics-Informed Operator Learning",
+   "url": "https://arxiv.org/abs/2612.45743",
+   "authors": [
+    "Seth Dale",
+    "Carolyn Koh",
+    "Dinesh Mehta"
+   ],
+   "label": "arXiv:2612.45743v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Operator learning has experienced a shift toward attention-based architectures.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Operator learning has experienced a shift toward attention-based architectures. This trend has more recently extended to physics-informed operator learning, where stacked multi-head cross-attention blocks add considerable computational cost relative to the foundational PI-DeepONet. We ask whether this complexity is necessary. Starting from the DeepONet branch-trunk decomposition, we replace the bilinear readout with a single softmax-weighted readout in which the trunk emits a query vector and the branch emits a set of key-value pairs - a structure we show admits universal approximation via reduction to a simplex-bilinear form. The resulting architecture, KerONet, uses no iterated attention, layer normalization, or explicit learnable projection matrices. Under a unified hyperparameter optimization protocol, we evaluate KerONet alongside transformer architectures (PIT, PINTO) and PI-DeepONet on five canonical PDEs in one and two spatial dimensions, whose solutions range from globally smooth to sharply localized. Across all five problems and every evaluated parameter budget, KerONet matches or exceeds the accuracy of PIT and PINTO while training $1.8$-$7.4\\times$ faster and showing $2$-$91\\times$ lower seed-to-seed standard deviation. Against PI-DeepONet, KerONet shows substantial gains where input-dependent localized features dominate ($2.0$-$12.3\\times$ lower mean error), while exhibiting comparable accuracy on smoother operators - a balance the transformer architectures do not achieve. Our findings indicate that a single softmax readout realizes the benefits of query-dependent feature mixing in physics-informed operator learning without iterated cross-attention, at a fraction of its cost.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46174",
+   "title": "Diffusion Language Models Can Align as Well with Less Faithful Replay: Evidence from Preference Gradients and Policy Returns",
+   "url": "https://arxiv.org/abs/2612.46174",
+   "authors": [
+    "Tianzhuo Yang",
+    "Zirui Mi",
+    "Haoming Wang",
+    "Chuning Li",
+    "Jiawei Chen",
+    "Guoxi Zhang",
+    "Jingwei Yi",
+    "Yaodong Yang"
+   ],
+   "label": "arXiv:2612.46174v1",
+   "primary_category": "cs.AI",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Policy gradient methods score each action in the state in which it was taken.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Policy gradient methods score each action in the state in which it was taken. Does reconstructing these states more faithfully improve alignment? A diffusion language model can write the end of a refusal before its opening. Showing the ending helps predict the opening, but can give away the very decision the reward should teach. We study this tension with SafeDLM, a reinforcement learning framework that rewards useful assistance and penalizes harm. In one-stage replay, the model scores every generated word on the initial canvas. This preserves the full preference contrast at each position. For a binary decision, we show how several words can reinforce the same choice and raise expected return more quickly. On LLaDA and Dream, eight stages best reproduce the rollout gradient. One stage yields the strongest agreement across positions and the highest early return. Over updates 401-500, one and eight stages yield similar mean returns on LLaDA (0.717 vs. 0.721) and Dream (0.815 for both).",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.45595",
    "title": "ATOM: A Shared Interface for 3D Atomic Geometry in Large Language Models",
@@ -16,12 +67,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "We introduce ATOM (Atomic Tokenization of Matter), a simple and versatile extension that enables a pretrained large language model to process three-dimensional atomic coordinates directly alongside text.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We introduce ATOM (Atomic Tokenization of Matter), a simple and versatile extension that enables a pretrained large language model to process three-dimensional atomic coordinates directly alongside text.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We introduce ATOM (Atomic Tokenization of Matter), a simple and versatile extension that enables a pretrained large language model to process three-dimensional atomic coordinates directly alongside text. ATOM represents each atom with a single element token and uses the model's existing rotary position embeddings to encode its location in space. Differences in rotary positions encode interatomic displacements, while a structure-aware mask allows bidirectional attention within each structure and preserves autoregressive text generation. This design requires no separate geometric encoder and preserves the backbone's Transformer layer architecture. We demonstrate the efficiency and versatility of ATOM by fine-tuning Qwen3.8-27B across molecules, proteins, and crystals. Compared with fine-tuning on coordinates written as text, ATOM may reduce training cost. Compared with specialized scientific models, ATOM may approach comparable accuracy.",
    "source": "arxiv"
@@ -40,12 +91,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports ongoing computation.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports ongoing computation.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports ongoing computation. We introduce Synthetic Corpus Callosum, a generative affine relay that connects the early layers of one frozen language model to the upper layers of another through a single static affine map $z_t = Wx_t + b$. Using strictly causal cross-tokenizer alignment and full-vocabulary output KL distillation through the frozen reader, we bridge frozen models across distinct families, tokenizers, attention architectures, and scales up to 31B parameters without updating either backbone. Unlike prior stitches limited to perplexity or multiple-choice scoring, our relays generate autonomously at near-native quality on demanding reasoning benchmarks -- reaching 82.2% on GSM8K at 30B scale and 75.8% on MATH-500 across scales via pure distillation, while matching the 31B donor's single-order likelihood accuracy on GPQA Diamond (42.9%) -- and generalize zero-shot across languages and visual inputs. This framework contains Plato's Key as a single-position special case, redirecting factual recall zero-shot without swap supervision. Treating $W$ as a direct causal instrument reveals that end-to-end re-embedding through a rank-64 bottleneck (2.5% of 2,560 hidden width) already reaches 66.4% SQuAD and 58.6% GSM8K on matched within-family splits. Together with directional and task-stratified rank analyses, this motivates the Rank of the World conjecture: even if the shared Platonic representation of world structure is intrinsically nonlinear, it can be linearly embedded into a compact, task-stratified linear ambient subspace transferable across models.",
    "source": "arxiv"

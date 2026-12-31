@@ -1,7 +1,53 @@
 {
  "slug": "chemistry",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.46712",
+   "title": "Spectrum Analysis of Real-Time TDDFT Time-Series Data Using Dynamic Mode Decomposition",
+   "url": "https://arxiv.org/abs/2612.46712",
+   "authors": [
+    "Naoki Tani",
+    "Satoru S. Kano",
+    "Yasunari Zempo"
+   ],
+   "label": "arXiv:2612.46712v1",
+   "primary_category": "physics.comp-ph",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Real-time time-dependent density functional theory (RT-TDDFT) is widely used to predict optical spectra, but the frequency resolution of the Fourier transform (FT) of the dipole response is limited by the propagation time $T$, so that long propagations are needed to resolve narrow or closely spaced…",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Real-time time-dependent density functional theory (RT-TDDFT) is widely used to predict optical spectra, but the frequency resolution of the Fourier transform (FT) of the dipole response is limited by the propagation time $T$, so that long propagations are needed to resolve narrow or closely spaced peaks. Extending our previous short report, we analyze the dipole response by dynamic mode decomposition (DMD) applied to a delay-embedded trajectory matrix with truncated singular value decomposition, which yields the excitation energies as continuous parameters that are not restricted to the FT frequency grid $2\\pi/T$. For ethylene and four acenes, DMD applied to 5000-step trajectories reproduces the band-edge peak positions of FT spectra obtained from 20000-step trajectories, as well as the ordering of their intensities; for ethylene, the band-edge peak is obtained even from 1000 steps. For isolated peaks, the FT of the same short data also locates the peak approximately; the gain of DMD lies in the sharp, side-lobe-free assignment of individual modes. For fluorene oligomers up to the octamer, DMD with a small rank resolves the increasing number of closely spaced band-edge peaks at the positions of the FT peaks obtained from the same time series. An operation-count estimate indicates that, for the systems in which the shorter data suffice, the number of propagation steps, which dominates the cost, is reduced by a factor of four.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46387",
+   "title": "Methanol to dihydrogen conversion catalyzed by [Ru(2,2'-bipyridine)]: DFT insights into the stereoelectronic flexibility of the substrate-bound complex",
+   "url": "https://arxiv.org/abs/2612.46387",
+   "authors": [
+    "Jyotsna Rapolu",
+    "Roopshree Banchode",
+    "Shampa Raghunathan"
+   ],
+   "label": "arXiv:2612.46387v1",
+   "primary_category": "physics.chem-ph",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "The catalytic conversion of methanol for clean hydrogen release is a promising route toward sustainable energy generation, although availability of catalysts based on tunable bidentate molecular frameworks is limited.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The catalytic conversion of methanol for clean hydrogen release is a promising route toward sustainable energy generation, although availability of catalysts based on tunable bidentate molecular frameworks is limited. Herein, we presented a pyridine-ligated ruthenium-based catalyst that was minimalist and facilitated the complete conversion of methanol to carbon dioxide and three equivalents of molecular hydrogen. Density functional theory was employed to identify and analyze intermediates and corresponding transition states, pointing to a metal-ligand cooperative mechanism. Furthermore, natural bond orbital analysis demonstrated that the planar-to-nonplanar distortion of the cis-bipyridyl-Ru framework upon substrate binding was originated from underlying stereoelectronic donor-acceptor interactions that activated the catalyst-substrate complex relative to the bare catalyst. This activation was further corroborated by intrinsic bond orbital analysis, which captured the continuous orbital reorganization and localized electron flow along the reaction coordinate. The activated Ru(0)-bipyridine catalyst was shown to generate molecular hydrogen directly as well as through water-mediation. H2 release from the intermediate Ru-dihydride complex was energetically demanding as it was located at the lowest-energy minimum on the reaction profile. This theoretical work showed that low-valent ruthenium center with a modular bipyridyl framework can deliver catalytic activity on par with structurally complex pincer systems, highlighting their potential as effective catalysts for hydrogen production.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.46955",
    "title": "Efficient Generalized Kohn-Sham Density Functional Theory within an Orthogonalized Projector Augmented Wave Framework",
@@ -18,12 +64,12 @@
    "primary_category": "physics.chem-ph",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "We combine the orthogonalized projector augmented-wave (OPAW) method with an efficient approach to generalized Kohn-Sham density functional theory (GKS-DFT) that enables hybrid-functional calculations on coarse real-space grids.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We combine the orthogonalized projector augmented-wave (OPAW) method with an efficient approach to generalized Kohn-Sham density functional theory (GKS-DFT) that enables hybrid-functional calculations on coarse real-space grids.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We combine the orthogonalized projector augmented-wave (OPAW) method with an efficient approach to generalized Kohn-Sham density functional theory (GKS-DFT) that enables hybrid-functional calculations on coarse real-space grids. High-momentum components of the exchange kernel are sampled using a sparse-stochastic basis, while the low-momentum components are treated deterministically. In addition, the GKS-DFT states are projected onto a subspace of local or semilocal DFT states near the Fermi level. Molecular benchmarks on hydrocarbon and flavylium polymethine dye systems demonstrate close agreement with norm-conserving pseudopotential (NCPP) and all-electron atom-centered localized-orbital (AO) basis-set implementations. By enabling coarser grids and reducing the cost of exact exchange through a hybrid deterministic-stochastic representation of the Coulomb operator, OPAW GKS-DFT leads to a reduction of the computational cost by a factor of five relative to NCPP-based calculations on finer grids.",
    "source": "arxiv"
@@ -39,12 +85,12 @@
    "primary_category": "physics.chem-ph",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "The slow structural dynamics of macromolecules is often beyond the reach of molecular dynamics (MD) simulations.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The slow structural dynamics of macromolecules is often beyond the reach of molecular dynamics (MD) simulations.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The slow structural dynamics of macromolecules is often beyond the reach of molecular dynamics (MD) simulations. Enhanced-sampling methods based on biasing forces greatly accelerate the exploration, but require prior knowledge of the slow collective variables (CVs). Here, we develop an active-learning scheme that requires neither biasing forces nor CVs. First, configuration space is explored by Intrinsic Map Dynamics (IMapD), in iterations of many short unbiased MD trajectories: at each iteration, the diffusion map, a principled low-dimensional representation of the configurations sampled so far, is learned from the data and used to decide where to start the next trajectories. Next, a Bayesian analysis of these trajectories infers the free energy and the position-dependent diffusion tensor on the diffusion map. From these, we obtain the equilibrium distribution, by reweighting the configurations generated by IMapD, and a multi-dimensional coarse-grained Langevin dynamics. We show that the statistical error of this scheme does not grow with the height of the free-energy barriers, so that its advantage over plain MD grows exponentially with the barrier height. With about 45 GPU hours, we recover the free-energy landscape and the folding mechanism of a miniproteins obtained on the Anton supercomputer. In the human prion protein, the method identifies a near-native metastable state that hosts a known druggable pocket.",
    "source": "arxiv"

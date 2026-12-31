@@ -1,7 +1,72 @@
 {
  "slug": "epidemiology",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.29.26371705",
+   "title": "Pre-diagnostic blood DNA methylation signatures associated with lung cancer risk in never-smoking women.",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371705v1",
+   "authors": [
+    "Rahman, M. L.",
+    "Shu, X.-o.",
+    "Hu, W.",
+    "Blechter, B.",
+    "Hurwitz, L.",
+    "Shi, J.",
+    "Cardenas, A.",
+    "Hong, H. G.",
+    "Cai, Q.",
+    "Yang, G.",
+    "Cai, H.",
+    "Long, J.",
+    "Gao, S.",
+    "Gao, Y.-T.",
+    "Christiani, D. C.",
+    "Rothman, N.",
+    "Breeze, C. E.",
+    "Zheng, W.",
+    "Wong, J. Y. Y.",
+    "Lan, Q."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.29.26371705 v1",
+   "primary_category": "epidemiology",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Background: Lung cancer in never-smokers disproportionately affects women, particularly in East Asia, yet its biological mechanisms remain unclear.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background: Lung cancer in never-smokers disproportionately affects women, particularly in East Asia, yet its biological mechanisms remain unclear. Prospective epigenome-wide studies have focused largely on smokers. We examined whether pre-diagnostic blood DNA methylation (DNAm) identifies molecular signatures of lung cancer in never-smoking women. Methods: In a nested case-control study within the Shanghai Women's Health Study (n=74,941), we profiled blood DNAm (Illumina MethylationEPICv1) in 686 never-smoking women with incident lung cancer and 683 matched controls. We evaluated differentially methylated positions (DMPs) and regions (DMRs), cell type-specific associations, and epigenetic age acceleration with lung cancer risk. Results: We identified 44 DMPs associated with lung cancer at a false discovery rate (FDR)<0.05; seven reached Bonferroni significance (P<7.22x10-8). Hypomethylation at cg09082427 (NSMF; P=3.09x10-8), a CpG previously found hypomethylated with arsenic exposure in blood, was associated with increased risk. A DMR spanning NSMF/NELF was also identified, and three other CpGs hypomethylated with arsenic exposure were likewise hypomethylated in cases (P<0.05). Hypermethylation at cg06223767 (IRF4; P=3.64x10-8), in a CpG island within a regulatory element at the 5' end of the gene, was supported by a DMR; IRF4 is a lung cancer susceptibility locus in cross-ancestry GWAS. Cell type-specific analysis identified 40 CpGs (FDR<0.05), mostly hypermethylated in natural killer cells, with the strongest association in monocytes (cg16306070; P=2.79x10-10). Several epigenetic age acceleration measures were associated with higher risk. Conclusions: Pending replication, these findings suggest roles for environmental exposure, epigenetic alterations at genetic susceptibility loci, immune dysregulation, and biological aging in lung cancer development among never-smoking East Asian women.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.27.26371546",
+   "title": "Mortality levels, inequalities and probable causes of death in conflict-affected Tigray, Ethiopia: a retrospective household survey with linked verbal autopsy",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.27.26371546v1",
+   "authors": [
+    "Gebremeskel, H. G.",
+    "Mokennen, D. G.",
+    "Palmer, J.",
+    "Niguss, M. M.",
+    "Bezabih, A. M."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.27.26371546 v1",
+   "primary_category": "epidemiology",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Background: Following the November 2022 Pretoria Agreement, healthcare and livelihoods in Tigray remain disrupted.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background: Following the November 2022 Pretoria Agreement, healthcare and livelihoods in Tigray remain disrupted. We examined mortality levels, inequalities and probable causes and circumstances of death from February 2025 to January 2026. Methods: A retrospective cross-sectional household survey covered 18 purposively selected districts and three displacement sites. Rates used reconstructed person-time; cluster-robust Poisson regression assessed inequalities. InterVA-5 outputs provided probability-weighted cause fractions and circumstance classifications. Results: Across 6,390 households and 27,955 roster members, 171 live-born deaths (18 under five) were eligible; three stillbirths were recorded. Crude and humanitarian U5MR were 0.167 (95% CI 0.137-0.203) and 0.128 (95% CI 0.069-0.237) per 10,000 corresponding person-days. Southern and North Western zones accounted for 66.7% of U5 deaths but 28.1% of under-five person-time. Bora had the highest observed district rates (0.370 and 0.662, respectively), although events were sparse. Male crude mortality was higher (incidence rate ratio (IRR) 1.68, 95% CI 1.23-2.28), retaining support after illustrative multiple-comparison adjustment. Rural versus urban under-five mortality (IRR 3.45, 95% CI 1.01-11.72) and age- and sex-adjusted adult displacement associations (IRR 1.33, 95% CI 0.84-2.10) remained uncertain. Among 167 linked eligible verbal autopsy outputs, prominent probability-weighted adult causes included other and unspecified cardiac diseases (10.8%), pulmonary tuberculosis (7.7%), HIV/AIDS-related conditions (7.6%), renal failure (6.2%) and severe malnutrition (4.7%). Meningitis and encephalitis (31.4%), HIV/AIDS-related conditions (12.3%) and diarrhoeal diseases (9.9%) were prominent among non-neonatal children and adolescents. Birth asphyxia accounted for 46.7% of cause probability among six neonatal outputs. Illness recognition, accessing care and perceived quality accounted for 53.3% of circumstance assignments. Conclusion: CMR was descriptively higher than the 2019 pre-conflict estimate, although methodological differences limit direct comparison. Geographical and demographic mortality inequalities, alongside overlapping communicable, non-communicable and nutritional causes, highlight the need for differentiated humanitarian assistance, equitable restoration of essential healthcare services and strengthened mortality surveillance.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.21.26371098",
    "title": "Maternal COVID-19 vaccination during pregnancy and autism spectrum disorder diagnosis in offspring: A population-based cohort study",
@@ -18,12 +83,12 @@
    "primary_category": "epidemiology",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Background: Evidence on offspring neurodevelopment after maternal COVID-19 vaccination has largely relied on developmental screening rather than clinical diagnoses.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background: Evidence on offspring neurodevelopment after maternal COVID-19 vaccination has largely relied on developmental screening rather than clinical diagnoses.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background: Evidence on offspring neurodevelopment after maternal COVID-19 vaccination has largely relied on developmental screening rather than clinical diagnoses. We examined whether COVID-19 vaccination during pregnancy was associated with autism spectrum disorder (ASD) diagnosis in offspring and whether this association differed by timing of vaccination. Methods and findings: This retrospective population-based cohort study used linked maternal and child electronic health records from Clalit Health Services in Israel. We included singleton live births at [&ge;]24 weeks of gestation between February 1, 2021, and February 1, 2022. Children were followed from birth to ASD diagnosis, death, end of membership, or age 42 months, whichever came first. Exposure was [&ge;]1 COVID-19 vaccine dose during pregnancy, categorized by trimester of first vaccination. Cox regression models estimated hazard ratios (HRs) with sequential covariate adjustment. Among 93,916 children (47,988 [51.1%] male), 43,822 (46.7%) were exposed to maternal vaccination during pregnancy. ASD was diagnosed in 941/43,822 (2.15%) exposed and 816/50,094 (1.63%) unexposed children. The crude HR of 1.32 (95% CI 1.20-1.45) decreased to 1.17 (1.07-1.29) after adjustment for sociodemographic and familial characteristics and to 1.07 (0.97-1.19) after further adjustment for maternal, gestational, and offspring characteristics. Fully adjusted HRs were 1.14 (0.98-1.33), 1.03 (0.91-1.16), and 1.09 (0.95-1.27) for first-, second-, and third-trimester vaccination, respectively. Sensitivity analyses yielded similar estimates. Limitations include potential residual confounding, differential ASD ascertainment, and limited follow-up. Conclusions: Maternal COVID-19 vaccination during pregnancy was not associated with offspring ASD diagnosis by age 42 months after covariate adjustment. These findings provide reassurance regarding early childhood ASD diagnoses. Longer follow-up is needed to evaluate later diagnoses.",
    "source": "medrxiv"
@@ -40,12 +105,12 @@
    "primary_category": "epidemiology",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Recent US studies found that wastewater data did not clearly improve COVID-19 hospital admission forecasts, while the wastewater network is shrinking.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Recent US studies found that wastewater data did not clearly improve COVID-19 hospital admission forecasts, while the wastewater network is shrinking.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Recent US studies found that wastewater data did not clearly improve COVID-19 hospital admission forecasts, while the wastewater network is shrinking. We built a 2-stage Bayesian model from public data for 45 states and compared weekly forecasts of admissions 1-3 weeks ahead with and without wastewater, with wastewater data restricted to what would have been published by each forecast date, from October 2023 to May 2026. Wastewater reduced forecast error by 3%-5%, and by up to 10% when admissions were rising or falling. The median 12-day delay in publishing wastewater results cost about one third of this gain. When the latest 4 weeks of hospital data were withheld, wastewater reduced error by 15%-17%. Removing half the sampling sites kept most of the benefit. Wastewater is a modest addition to routine forecasts and a valuable backup when hospital reporting fails, and faster publication would increase its value.",
    "source": "medrxiv"
@@ -1646,59 +1711,6 @@
     "why": "Local estimates can point prevention efforts at the places where risk is highest, which matters because England's stillbirth rate is above its national ambition. The text does not show how these estimates have been used in practice, so their value for policy is a claim the authors make rather than something demonstrated here."
    },
    "abstract": "Background: Stillbirth rates in England remain above the national ambition and vary substantially between local areas. However, stillbirth is a relatively rare outcome, making local rates difficult to estimate precisely, and published data on maternal risk factors are released at different geographies and are often incomplete. Objectives: To estimate stillbirth risk for every local authority district (LAD) in England, to assess the predictive power of LAD-level characteristics for this risk, and to identify LADs with a high probability of elevated risk. Methods: Ecological small-area study of 294 LADs in England in 2024, using national birth registration, Census, deprivation and maternity data. Stillbirth counts were analysed with a Poisson generalised linear mixed model including six pre-specified covariates: deprivation, the Black and South Asian population shares, deliveries to mothers aged 35 or over, smoking at delivery and obesity in early pregnancy. Obesity in pregnancy, published only for upper-tier authorities and often missing, was estimated jointly as an unobserved LAD-level variable. The predictive contribution of the covariates was assessed by ten-fold cross-validation. High-risk districts were identified by the probability that their rate exceeded the England rate and thresholds 10% and 20% above it. Results: There were 2,182 stillbirths among 569,890 total births (3.829 per 1,000). The covariates explained 82.1% of the residual variation between districts. The South Asian population share was most clearly associated with risk (rate ratio 1.047 per 5 percentage points, 95% credible interval 1.012, 1.084). Thirty-three districts had a probability above 0.8 of exceeding the England rate, and seven of exceeding it by 20%: Leicester, Sandwell, Birmingham, Barking and Dagenham, Luton, Newham and Wolverhampton. Conclusions: Model-based approaches that integrate routinely published national data, including incomplete covariates, can identify districts with elevated stillbirth risk using exceedance probabilities of policy-relevant thresholds and help guide local prevention.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.25.26368960",
-   "title": "ViDAS: Timely and Granular Estimation of Respiratory Virus Distributions in SARI Surveillance in Brazil",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368960v1",
-   "authors": [
-    "Silva, J. F. A.",
-    "Soares, G. P.",
-    "Bastos, L. S.",
-    "Gomes, M. F. C.",
-    "Izbicki, R."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.25.26368960 v1",
-   "primary_category": "epidemiology",
-   "date": "2026-11-30",
-   "summary": {
-    "ai": true,
-    "background": "- SARI (Severe Acute Respiratory Infection): a serious respiratory illness severe enough to require hospital admission, tracked as a public-health signal.\n- SIVEP-Gripe: Brazil's national hospital surveillance database for SARI cases.\n- Reporting delay: time between a patient's hospitalization and when their test result enters the database; recent weeks are often incomplete.\n- Gradient Boosting Decision Trees (GBDT): a machine-learning method that combines many simple decision rules to predict an outcome.\n- Semi-parametric estimator: a model that combines a flexible learned part with some assumed mathematical form (here, lognormal age distributions).\n- Brier Score: a measure of how far predicted probabilities are from what actually happened; lower is better.\n- Embedding space / interpretability: the model's internal representation, used to find past training cases that resemble and explain a given prediction.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes SViDAS, a semi-parametric, GBDT-based estimator that models the age, place and time distribution of respiratory viruses among hospitalized SARI patients in Brazil (2022–2024 SIVEP-Gripe data), reporting Brier Score error reductions of about 40% for SARS-CoV-2 and 36% for RSV versus an empirical aggregation benchmark.",
-    "plain": "Hospital surveillance data in Brazil often arrives late, lacks results for negative tests, and is thin for some regions and age groups. This paper builds a statistical model that estimates which respiratory viruses are circulating among hospitalized patients with severe respiratory illness, for any age range, place and time, even where data are sparse. The authors report that their models give more accurate estimates than simply tallying the raw data, and that estimates become reasonably stable after about 3 to 5 weeks of reporting delay.",
-    "why": "Timely, fine-grained estimates of which viruses are spreading could help health authorities respond earlier, especially in municipalities with little immediate data. The text does not show how the method performs in real public-health decisions, and the benchmark comparison is the only evidence of accuracy given in the summary."
-   },
-   "abstract": "Effective monitoring of Severe Acute Respiratory Infections (SARI) is critical for public health but faces challenges such as reporting delays, incomplete information on negative test results, and data sparsity in specific regions and age groups. This study proposes a novel statistical framework to estimate the granular distribution of respiratory viruses among hospitalized SARI patients in Brazil. We employ Gradient Boosting Decision Trees (GBDT) to model viral proportions as conditional probabilities based on patient age, location, and time. A key methodological contribution is the development of SViDAS, a semi-parametric estimator that integrates viral probabilities over continuous lognormal age distributions, enabling estimation for arbitrary age intervals. Additionally, to address the black box limitations of machine learning, we introduce an interpretability strategy based on the estimator's internal embedding space, which identifies relevant training instances to explain individual predictions. Using data from the Brazilian SIVEP-Gripe system (2022-2024), results demonstrate that our models reduce the Brier Score estimation error by approximately 40% for SARS-CoV-2 and 36% for RSV compared with the empirical aggregation benchmark. Furthermore, the reporting-delay analysis indicates that estimation error decreases sharply during the first few weeks and tends to stabilize after approximately 3 to 5 weeks for the main viruses, although the stabilization point varies by virus and geographical region. This approach provides a computationally efficient, high-resolution framework for timely surveillance of respiratory-virus distributions, including in municipalities with limited immediate data availability.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.24.26368867",
-   "title": "Estimating the prevalence of undiagnosed Long COVID using health insurance claims data",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.24.26368867v1",
-   "authors": [
-    "Grover, E. N.",
-    "Hill, A.",
-    "Gunn, E. J.",
-    "DeVoss, R.",
-    "Liang, R.",
-    "Jolley, S. E.",
-    "Perraillon, M. C.",
-    "Carlton, E."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.24.26368867 v1",
-   "primary_category": "epidemiology",
-   "date": "2026-11-30",
-   "summary": {
-    "ai": true,
-    "background": "- Long COVID (LC): ongoing symptoms or health problems that persist after COVID-19 infection.\n- ICD-10 code U09.9: the diagnostic billing code for Long COVID; people without it are not counted as diagnosed.\n- Insurance claims data: records that insurers and providers generate for billed care (visits, prescriptions, diagnoses).\n- All-Payer Claims Database (APCD): a state-level collection of claims from many insurers; the Colorado one covers about 70% of insured residents.\n- Machine learning / XGBoost: a method that learns patterns from labeled examples to predict an outcome; here, predicting undiagnosed LC.\n- Matched comparators: people without the code chosen to resemble coded patients by age, sex and insurer.\n- Predicted undiagnosed-to-diagnosed ratio: the paper's main comparison of hidden versus recorded cases across groups.",
-    "difficulty": "research-level",
-    "one_liner": "A machine-learning study using Colorado insurance claims (XGBoost trained on 38,064 adults with and without the Long COVID code U09.9) estimates undiagnosed Long COVID prevalence at 8% of adults and compares diagnosis patterns across sociodemographic and geographic groups.",
-    "plain": "Long COVID is a condition with lingering symptoms after a COVID-19 infection, and many people who have it are never given a formal diagnosis, so its true size is unclear. The researchers used de-identified health insurance records from Colorado to train a computer model that flags people whose records look like Long COVID even without the diagnosis code. They then used the model to estimate how many adults likely have it but were not diagnosed.",
-    "why": "Knowing how many people are missed by diagnosis helps show how large the problem is and which groups may be left without care. The approach is a way to estimate hidden cases quickly from existing records, though the estimates depend on how well a model trained on coded cases matches people who were never coded, which the summary does not fully establish."
-   },
-   "abstract": "Background: Long COVID (LC) is a complex, multisystemic condition whose prevalence is poorly understood due, in part, to underdiagnosis. Methods: We used the Colorado All Payer Claims Database (CO APCD), which covers approximately 70% of insured Coloradans, to train a machine learning eXtreme Gradient Boosting model to predict undiagnosed LC. The 243 candidate predictors included clinical symptoms, comorbid conditions, healthcare utilization, pharmaceutical prescriptions, and individual- and neighborhood-level socioeconomic conditions. Models were trained on a dataset of 38,064 adults (18+), including individuals with the LC diagnostic code (U09.9), and a set of comparators without the code, matched by age, sex and payer. The trained model was used to estimate the prevalence of undiagnosed LC within a larger CO APCD extract comprising 2.1 million adults. We compared diagnostic patterns across sociodemographic and geographic characteristics by calculating the ratio of predicted undiagnosed to diagnosed prevalence. Results: The prevalence of undiagnosed adult LC in Colorado was estimated to be 8%, corresponding with an estimated 7 undiagnosed cases for every 1 diagnosed case. High levels of healthcare utilization and respiratory-related symptoms were top predictors of LC. Conditions that helped to rule out LC (e.g., musculoskeletal pain) were also important to model performance. Groups with higher proportions of probable, undiagnosed LC relative to diagnosed LC include younger adults, males, and urban populations. Conclusions: Leveraging medical claims, neighborhood socioeconomic and geographic data in advanced machine learning algorithms can facilitate rapid estimation of the hidden burden of undiagnosed LC and identify populations less likely to receive a diagnosis.",
    "source": "medrxiv"
   }
  ]

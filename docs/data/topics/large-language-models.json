@@ -1,7 +1,49 @@
 {
  "slug": "large-language-models",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.46497",
+   "title": "Large Language Measurement: Stability and Validity in LLM-Assisted Text Coding",
+   "url": "https://arxiv.org/abs/2612.46497",
+   "authors": [
+    "Margaret J. Foster"
+   ],
+   "label": "arXiv:2612.46497v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Researchers increasingly use large language models (LLMs) to code text.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Researchers increasingly use large language models (LLMs) to code text. However, validating the resulting data remains expensive and reintroduces the bottleneck of human attention. One solution to this scaling problem is to look for validation signals that do not require human annotation, such as consistency across coding runs and models. We test how informative these signals are in corpora that span medicine, law, and social sciences. We find that differences across documents and corpora account for considerably more variation in coding accuracy than differences across the five models we test. The corpora differ in features such as document length, technical vocabulary, and the judgment required to apply the coding scheme. How consistently a model extracts a label helps researchers identify labels that merit review. However, consistency is much less informative about the accuracy of a new dataset. We demonstrate the implications of LLM coding variability on a corpus of records of public investment in critical materials. By varying models and rules for evaluating consistency and stability, we produce 114 versions of a potential critical materials investment dataset. The resulting datasets differ in the estimated distribution of activities across the critical materials value chain and in the uncertainty around those estimates.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46770",
+   "title": "Large language models reflect clinical relatedness and social stigma, not patient-perceived illness control",
+   "url": "https://arxiv.org/abs/2612.46770",
+   "authors": [
+    "Sangzin Ahn"
+   ],
+   "label": "arXiv:2612.46770v1",
+   "primary_category": "cs.CL",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Medical sociology distinguishes clinical pathology (disease), social judgment (sickness), and first-person experience (illness).",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Medical sociology distinguishes clinical pathology (disease), social judgment (sickness), and first-person experience (illness). Large language models (LLMs) can be prompted for these perspectives, yet whether role prompting captures social stigma or patient experience remains unclear. Ten LLMs chose which of two conditions was closer to a reference condition, with five text encoders as unprompted embedding baselines. Choices were compared with clinical relatedness, stigma (44 conditions), and patient Brief Illness Perception Questionnaire scores (47 conditions). For stigma and patient perceptions, LLM choices under clinician, public, and patient prompts were mapped into similarity spaces. Follow-up analyses added single-dimension prompts and direct ratings. Against 50% chance, LLM agreement was 73.4% to 76.8% for clinical relatedness, 60.9% to 73.0% for stigma (public prompt), and 52.6% to 57.0% for patient perceptions (patient prompt). Encoders showed a similar gradient (down to 52.5% to 55.8%), and every patient-perception 95% confidence interval included 50%. Public prompts raised stigma alignment over clinician prompts in half the LLMs ($R^2$ 0.608 to 0.683) and separated remitted from active states in most ($p < 0.05$). No patient prompt predicted personal or treatment control (single-dimension agreement 49.7% to 50.8%). Direct ratings tracked expected duration ($\\rho$ 0.723 to 0.756) and symptom identity (0.605 to 0.671), whereas personal and treatment control correlations adjusted for consequences, symptoms, and duration were non-significant (0.098 to 0.219). Public prompts can steer LLMs toward societal stigma, whereas patient prompts do not capture how much control patients report. Patient role prompts should not replace patient-reported data.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.46697",
    "title": "RhaetoChat: Post-edited Chat Data for Rhaeto-Romance Languages",
@@ -17,12 +59,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "We present a dataset of machine-translated prompts and high-quality post-edited responses for nine Rhaeto-Romansh (six Romansh and three Ladin) varieties.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We present a dataset of machine-translated prompts and high-quality post-edited responses for nine Rhaeto-Romansh (six Romansh and three Ladin) varieties.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We present a dataset of machine-translated prompts and high-quality post-edited responses for nine Rhaeto-Romansh (six Romansh and three Ladin) varieties. The dataset contains 352 human-written German prompts, selected from the publicly available OASST2 corpus, which were answered by Mistral-Large-3, and the resulting prompt-response pairs were automatically translated using available neural machine translation systems. A subset of the machine-translated responses (1,388 in total) was subsequently post-edited by native speakers, yielding high-quality, human-annotated text for languages in which such resources are nearly unavailable. To our knowledge, this is the first dataset with post-edited chat data covering the Rhaeto-Romance language area in such variety-level granularity. The dataset is released to support any future developments in Natural Language Processing tools for Romansh and Ladin.",
    "source": "arxiv"
@@ -43,12 +85,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Large language models (LLMs) are known to memorize portions of their training data, raising confidentiality and copyright concerns.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Large language models (LLMs) are known to memorize portions of their training data, raising confidentiality and copyright concerns.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Large language models (LLMs) are known to memorize portions of their training data, raising confidentiality and copyright concerns. While memorization in federated learning (FL) has recently gained attention, it remains unexplored in personalized federated learning (pFL), where each client learns a model tailored to its local data. Existing FL definitions and measurement techniques do not directly apply to pFL due to the presence of multiple personalized models. To fill in this gap, we propose a framework to quantify memorization in pFL, covering important components in pFL: training data and personalized models. Using this framework, we conduct extensive experiments across multiple NLP tasks, datasets, model architectures and pFL algorithms. Our results show that pFL memorization strongly depends on the origin of the inducing prompt and evaluated text: when both originate from the same client, memorization is consistently higher than when they come from different clients, regardless of the origin of the personalized model used in the evaluation. This indicates that memorization risks persist even in pFL. We further identify key factors influencing memorization, including training dynamics, inference settings, and data similarity. Together, our findings offer a comprehensive understanding of memorization risks across pFL clients.",
    "source": "arxiv"

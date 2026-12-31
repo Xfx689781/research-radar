@@ -1,7 +1,63 @@
 {
  "slug": "materials-science",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.47057",
+   "title": "Revealing sample-geometry dependent modes of direct electromagnetic interaction using electron-photon coincidences: Toward resonant excitation of two-level systems by free electrons",
+   "url": "https://arxiv.org/abs/2612.47057",
+   "authors": [
+    "Alissa Mayoud Freilinger",
+    "Yves Auad",
+    "Florian Castioni",
+    "Jean-Denis Blazit",
+    "Xiaoyan Li",
+    "Gabriel Mayoud",
+    "Felix Hitzelhamer",
+    "Ulrich Hohenester",
+    "Takashi Taniguchi",
+    "Kenji Watanabe",
+    "Mathieu Kociak",
+    "Luiz H. G. Tizei"
+   ],
+   "label": "arXiv:2612.47057v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Resonant excitation of solid-state two-level systems by free electrons can expand the possibilities of optical experiments with nanometer spatial resolution, but its detection remains an open challenge.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Resonant excitation of solid-state two-level systems by free electrons can expand the possibilities of optical experiments with nanometer spatial resolution, but its detection remains an open challenge. We performed cathodoluminescence excitation (CLE) spectroscopy on carbon-doped hexagonal boron nitride (hBN) containing a high density of 4.1 eV defects to investigate these excitations. Our experiments revealed thickness- and acceleration voltage-dependent spectral features within the hBN band gap. Retarded electrodynamic simulations of a fast electron crossing an anisotropic dielectric slab successfully reproduced these features, demonstrating that the dominant effect leading to them was the direct electromagnetic interaction rather than resonant defect excitation. This coherent electromagnetic background can be mistaken for defect signatures and is difficult to suppress via spectral or angular filtering. We determined that time gating is the most promising filtering approach owing to differing temporal dynamics between the quasi-instantaneous electromagnetic interaction and the delayed spontaneous emission of the defects. For the 4.1 eV defect in hBN, an improved coincidence time resolution of roughly 100 ps would retain approximately 90 \\% of the resonant defect signal, opening the way for the detection of two-level systems excited by free electrons.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46841",
+   "title": "Effective $k \\cdot p$ Theory for Hexagonal SiGe from First Principles",
+   "url": "https://arxiv.org/abs/2612.46841",
+   "authors": [
+    "Yetkin Pulcu",
+    "J\\'anos Koltai",
+    "Andor Korm\\'anyos",
+    "Guido Burkard"
+   ],
+   "label": "arXiv:2612.46841v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "We develop a symmetry-adapted $\\mathbf{k}\\cdot\\mathbf{p}$ theory for Ge-rich hexagonal SiGe alloys, parametrized by configuration-averaged band gaps, effective masses, and optical oscillator strengths obtained from first-principles calculations.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We develop a symmetry-adapted $\\mathbf{k}\\cdot\\mathbf{p}$ theory for Ge-rich hexagonal SiGe alloys, parametrized by configuration-averaged band gaps, effective masses, and optical oscillator strengths obtained from first-principles calculations. Explicitly incorporating optical matrix elements resolves the parameter ambiguity between first-order interband coupling and remote-band curvature contributions. The model captures the nearly three orders of magnitude reduction in the calculated room-temperature radiative lifetime upon Si alloying, as well as confinement-induced shifts of optical transitions in SiGe quantum wells. We further examine the band-edge spin response and show that circularly polarized excitation of the fundamental $\\Gamma$-point transition produces an initial electron spin polarization exceeding 95% across all compositions studied, confirming that the enhanced optical activity preserves nearly complete spin selectivity. Microscopic calculations also reveal a strongly anisotropic Zeeman effect, with the longitudinal hole $g$-factor magnitude decreasing from approximately 21.0 in pristine 2H-Ge to 3.8 at $x_{\\mathrm{Si}} = 0.375$. These results provide a compact framework connecting alloy composition, carrier confinement, optical spin initialization, and carrier $g$-factors in hexagonal group-IV heterostructures.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.46440",
    "title": "Magnetic structure and multiscale structural characterization of EuPd2Sn4",
@@ -21,12 +77,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "EuPd2Sn4 is an intermetallic compound in which localized Eu magnetism is associated with a cage-like Pd Sn framework.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "EuPd2Sn4 is an intermetallic compound in which localized Eu magnetism is associated with a cage-like Pd Sn framework.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "EuPd2Sn4 is an intermetallic compound in which localized Eu magnetism is associated with a cage-like Pd Sn framework. Here, its structural and magnetic properties are investigated over multiple length scales by combining synchrotron X-ray diffraction, pair distribution function analysis, neutron powder diffraction, and first-principles calculations. The average orthorhombic Pnma structure is retained down to low temperature, with no evidence of a structural phase transition. However, the diffraction data reveal pronounced anomalous Eu displacements, consistent with short-range anisotropic dynamics and suggesting a distinct displacement behaviour of the Eu substructure from the Pd Sn framework. Neutron diffraction reveals a commensurate non-collinear antiferromagnetic structure described by a commensurate propagation vector k = [0,0,0.5]. First-principles calculations support a predominantly divalent and localized Eu2+ state with highly localized 4f states within a metallic Pd Sn framework. The coexistence of localized Eu magnetism, anomalous low-frequency Eu dynamics, and a relatively rigid metallic Pd Sn framework identifies EuPd2Sn4 as an interesting intermetallic system for investigating the interplay between magnetic order and structural dynamics.",
    "source": "arxiv"
@@ -45,12 +101,12 @@
    "primary_category": "cond-mat.mes-hall",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Crystalline defects are ubiquitous in real materials.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Crystalline defects are ubiquitous in real materials.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Crystalline defects are ubiquitous in real materials. Yet their role in non-Hermitian (NH) systems remains largely unexplored. Here, combining theoretical analysis with acoustic lattice-based experiments, we showcase that ordinary lattice defects can host both topological bound states and NH skin effects. We investigate five common defect configurations, namely vacancies, Schottky pairs, substitutions, interstitials, and Frenkel pairs, and uncover a remarkable localization phenomenon: the entire spectrum can accumulate around a defect, even under periodic boundary conditions. Beyond the conventional directional (asymmetric) NH skin effect, we reveal an unconventional symmetric variant in which spectral weight accumulates around defects without a preferred spatial direction. Fascinatingly, such phenomena persist even when topological bound states are absent, highlighting the distinct origins of defect-bound states and NH skin accumulation. We experimentally validate these predictions using programmable NH acoustic lattices, demonstrating the characteristic spectral rearrangements and spatial localization patterns across all five defect configurations. Our findings establish ordinary lattice defects as versatile localization centers in NH systems and open avenues for exploring NH phenomena in experimentally accessible platforms.",
    "source": "arxiv"

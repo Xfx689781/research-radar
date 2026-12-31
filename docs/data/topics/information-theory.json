@@ -1,7 +1,50 @@
 {
  "slug": "information-theory",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.45809",
+   "title": "Capacity Limits of Embodied Communication via Coherent Sensing",
+   "url": "https://arxiv.org/abs/2612.45809",
+   "authors": [
+    "Runxin Zhang",
+    "Yulin Shao"
+   ],
+   "label": "arXiv:2612.45809v1",
+   "primary_category": "cs.IT",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "The convergence of embodied intelligence and pervasive sensing infrastructure opens up a new paradigm for information exchange: embodied communication, in which an agent encodes messages in its physical states and a receiver recovers them through sensing.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The convergence of embodied intelligence and pervasive sensing infrastructure opens up a new paradigm for information exchange: embodied communication, in which an agent encodes messages in its physical states and a receiver recovers them through sensing. This paper develops a geometric theory of the capacity limits of embodied communication via coherent sensing. Under far-field monostatic sensing, the intrinsic coupling between echo amplitude and phase gives rise to a family of inverse-square spiral (InSS) Gaussian channels. Although this coupling confines the scalar signal set to a one-dimensional curve, its effective geometry at the noise scale can become two-dimensional. We establish a joint capacity scaling law that characterizes this dimensional transition. Yet identical capacity pre-logs can conceal fundamentally different capacity losses due to physical coupling. We prove that the capacity gap to the corresponding free-phase annulus vanishes if and only if the phase winding rate grows faster than the noise-normalized echo amplitude. At the critical scale, we develop an entropy-based notion of effective area that determines the exact capacity gap and the unique weak limit of asymptotically capacity-achieving input distributions. These capacity laws extend to a broader class of spiral channels, while the geometric framework further reveals how array sensing unlocks additional information carried by physical states. The resulting theory provides an information-theoretic foundation for jointly harnessing physical action and sensing as resources for communication.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45513",
+   "title": "A Modulo-$\\Delta$ Entropy Power Inequality with Shannon's EPI as Its Large-Period Limit",
+   "url": "https://arxiv.org/abs/2612.45513",
+   "authors": [
+    "Mustafa Kesal"
+   ],
+   "label": "arXiv:2612.45513v1",
+   "primary_category": "cs.IT",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Let $X$ and $Y$ be independent random variables with densities on an interval of length $\\Delta$ and finite differential entropies $h_1,h_2$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Let $X$ and $Y$ be independent random variables with densities on an interval of length $\\Delta$ and finite differential entropies $h_1,h_2$. We bound the entropy of their sum modulo $\\Delta$ using only $\\Delta,h_1,h_2$. We stop the heat flow on the circle at a finite time and bound the spatial moments of the rearranged inputs in terms of the unknown output entropy. Solving for that entropy gives a lower bound independent of the real-line entropy power inequality (EPI). Both the bound and the infimum of the attainable output entropies converge from below to Shannon's expression as $m=\\log\\Delta-\\max(h_1,h_2)$ tends to infinity, uniformly in the entropy difference. Letting the period grow and then removing a support restriction gives a proof of Shannon's scalar EPI without moment assumptions. We next use this corollary to bound the entropy lost in a wrap. Solving one scalar equation gives a bound at least as strong as the heat bound and within $((1+\\log m)/m)^2$ nats of Shannon's expression for $m\\ge 1$. For equal entropies a separate argument bounds the gap to the infimum by $\\log(1+4e^{-m})$ nats. The main results are formalized in Lean.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.45820",
    "title": "Distcert: certified bounds on the distance of quantum CSS codes",
@@ -14,12 +57,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "The distance of a quantum error-correcting code determines how many errors it is guaranteed to correct, but computing it is NP-hard.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The distance of a quantum error-correcting code determines how many errors it is guaranteed to correct, but computing it is NP-hard.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The distance of a quantum error-correcting code determines how many errors it is guaranteed to correct, but computing it is NP-hard. For many large quantum low-density parity-check codes, the reported distance is therefore either an upper bound found by a heuristic search or the result of an exhaustive search that can be confirmed only by trusting or rerunning the program. We present Distcert, a fast tool that computes certified upper and lower bounds on the distance of Calderbank-Shor-Steane codes and determines the distance exactly when the two bounds meet. Each upper bound comes with an explicit logical operator. Each lower bound comes with a certificate, a record of the branch-and-bound proof carried out by the lower-bound search, which a separate checker verifies step by step from the check matrices alone. On 169 codes with up to 5278 qubits, most of them from published benchmarks, Distcert finds logical operators of the lightest known weight faster than existing searches, by a factor that grows with the distance from about 1.5 to more than 60. Its certified lower bounds are higher on average than those of existing exact solvers at every time we examine, and it proves more distances than any of these solvers. Distcert thus backs every bound it reports with independently checkable evidence while running considerably faster than existing tools.",
    "source": "arxiv"
@@ -35,12 +78,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "We derive both random-coding and sphere-packing bounds for memoryless classical-quantum channels under average and maximal input cost constraints.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We derive both random-coding and sphere-packing bounds for memoryless classical-quantum channels under average and maximal input cost constraints.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We derive both random-coding and sphere-packing bounds for memoryless classical-quantum channels under average and maximal input cost constraints. The optimality conditions for the cost-constrained Petz-Augustin capacity identify the exponential tilt used in random coding and bound the divergence of each codeword from an auxiliary state in the converse. For a range of rates below capacity, the two bounds coincide, establishing the exact reliability function under both cost constraints and show that relaxing a maximal to an average cost constraint yields no improvement in the error exponent.",
    "source": "arxiv"

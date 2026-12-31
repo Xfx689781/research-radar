@@ -1,7 +1,52 @@
 {
  "slug": "fluids-plasma",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.47096",
+   "title": "A roadmap for laser-plasma acceleration of spin-polarized protons and electrons",
+   "url": "https://arxiv.org/abs/2612.47096",
+   "authors": [
+    "Lars Reichwein",
+    "Liangliang Ji",
+    "Alexander Pukhov",
+    "Markus B\\\"uscher"
+   ],
+   "label": "arXiv:2612.47096v1",
+   "primary_category": "physics.plasm-ph",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "High-energy, spin-polarized particle beams are relevant for many physics applications, ranging from nuclear physics to polarized fusion.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "High-energy, spin-polarized particle beams are relevant for many physics applications, ranging from nuclear physics to polarized fusion. Laser-plasma based accelerators provide significantly higher gradients than rf-based accelerators, but so far, preservation of polarization in such schemes has only been demonstrated for helium-3. In this paper, we describe a roadmap for the acceleration of spin-polarized protons and electrons from photodissociated hydrogen halide targets at the Shanghai Institute of Optics and Fine Mechanics together with the Forschungszentrum J\\\"ulich.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46705",
+   "title": "Generalized spatial symmetry invariance of Navier--Stokes turbulence and a quantitative lower bound on numerical errors",
+   "url": "https://arxiv.org/abs/2612.46705",
+   "authors": [
+    "Shijun Liao"
+   ],
+   "label": "arXiv:2612.46705v1",
+   "primary_category": "physics.flu-dyn",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "In 2026 Liao proved the so-called spatial symmetry invariance theorem (SSIT) of three-dimensional deterministic incompressible Navier-Stokes (NS) equations (J.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In 2026 Liao proved the so-called spatial symmetry invariance theorem (SSIT) of three-dimensional deterministic incompressible Navier-Stokes (NS) equations (J. Fluid Mech. 1045:A32, 2026): under certain circumstances such as periodic boundary condition, spatially symmetric initial flow, steady-state external force that has the same spatial symmetry as the initial flow, if solution exists and is analytic with a positive radius of convergence of Taylor series at every time, then the exact solution of NS equations permanently maintains the same spatial symmetry as the initial flow, forever. In this paper we extend this SSIT in more general cases and use it to quantify errors in direct numerical simulation (DNS). First, the generalized SSIT covers rigid motions compatible with the domain, periodic identifications and wall velocities, and its proof does not require solution analyticity and steady-state of external force. Second, the root-mean-square distance of a computed velocity field from its average over a finite symmetry group gives a rigorous lower bound on the instantaneous velocity error. Only numerical simulation itself is needed to compute the bound. The generalized SSIT provides us a rigorous lower bound to check the error magnitude of DNS of NS turbulence under certain circumstances.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.45662",
    "title": "Geometry-based model for thresholds, growth rates, and heat flux of localized ITG modes in tokamaks",
@@ -13,12 +58,12 @@
    "primary_category": "physics.plasm-ph",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Inspired by recent work studying transport in tokamaks and stellarators, we construct a phenomenological model for ion temperature gradient (ITG) heat fluxes from nonlinear gyrokinetic simulations, which supposes a linear scaling with the temperature gradient ratio $a/L_{T}$, with $a$ the minor radi…",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Inspired by recent work studying transport in tokamaks and stellarators, we construct a phenomenological model for ion temperature gradient (ITG) heat fluxes from nonlinear gyrokinetic simulations, which supposes a linear scaling with the temperature gradient ratio $a/L_{T}$, with $a$ the minor radi…",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Inspired by recent work studying transport in tokamaks and stellarators, we construct a phenomenological model for ion temperature gradient (ITG) heat fluxes from nonlinear gyrokinetic simulations, which supposes a linear scaling with the temperature gradient ratio $a/L_{T}$, with $a$ the minor radius and $L_{T}$ the temperature gradient scale length. It is argued that the often-invoked scaling from critical balance theories - that the turbulence outer scale wavenumber decreases in tandem with the temperature gradient length scale - could also be linked to enforcing nonlinear marginal stability relative to the nonlinear threshold in a time-averaged sense. The model nonlinear threshold is composed of terms inferred from linear and nonlinear simulations, for which the terms are products of field-line averages of well-known metrics that appear in the gyrokinetic equation. Using Miller tokamak equilibria, we scan in safety factor $q$, major radius $R_{maj}$, and shear $\\hat{s}$ to produce a small data set to fit the model. Field-line averages use a guess for the electrostatic potential variation along the field line, centered on locations of ``bad'' magnetic curvature and modulated by magnetic shear. Given that the linear and nonlinear thresholds, growth rates, and nonlinear stiffness are evaluated independently, the estimates from the model can be improved over time via comparison with larger data sets. Ideally, the model could be used as a framework for transport studies, comparison with experiments, turbulence optimization, or inspiration for quasilinear modeling.",
    "source": "arxiv"
@@ -36,12 +81,12 @@
    "primary_category": "physics.flu-dyn",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Wall turbulence is difficult to predict on meshes that resolve the viscous sublayer but are coarse in the spanwise direction: implicit large-eddy simulation (iLES) and eddy-viscosity models under-predict the crossstream momentum transport, while grid-scale streaks retain excessive tangential energy.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Wall turbulence is difficult to predict on meshes that resolve the viscous sublayer but are coarse in the spanwise direction: implicit large-eddy simulation (iLES) and eddy-viscosity models under-predict the crossstream momentum transport, while grid-scale streaks retain excessive tangential energy.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Wall turbulence is difficult to predict on meshes that resolve the viscous sublayer but are coarse in the spanwise direction: implicit large-eddy simulation (iLES) and eddy-viscosity models under-predict the crossstream momentum transport, while grid-scale streaks retain excessive tangential energy. To address this, we extend wave--particle turbulence simulation (WPTS) to such flows without a wall model, with discrete fluid particles representing unresolved transport and a continuous wave component describing grid-resolved motion through a gas-kinetic scheme (GKS). Near a wall, particle velocities are sampled from an anisotropic distribution set by the spanwise resolution deficit, wall distance and mean shear. In the under-resolved near-wall layer, the grid-scale spanwise motion of the wave component is damped at a rate proportional to the mean shear, and the covariance of the sampled velocities is adjusted to account for the reduction in resolved stress and kinetic energy. The method conserves mass, momentum and energy and reduces to GKS when the spanwise mesh resolves the near-wall structures. Channel flow at $Re_\\tau \\approx 180$ and plane Couette flow at $Re_w = 1500$ are computed with one set of model constants, calibrated for these flows, on meshes whose spanwise spacing is about half the near-wall streak spacing. WPTS gives wall tractions within 2% of direct numerical simulation and Reynolds-stress errors of 6--11%, against 10--39% for iLES on the same solver and wall tractions about 20% low for a WALE model. In the buffer layer the particles represent about two-thirds of the wall-normal variance and half of the Reynolds shear stress.",
    "source": "arxiv"

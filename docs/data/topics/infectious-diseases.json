@@ -1,7 +1,35 @@
 {
  "slug": "infectious-diseases",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.30.26371748",
+   "title": "Evaluation of the performance of multiplex lateral flow assays in ambulatory patients presenting with acute respiratory symptoms in Hong Kong",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.30.26371748v1",
+   "authors": [
+    "Murphy, C.",
+    "Mak, L.",
+    "Cheng, S. M. S.",
+    "Chun, A. M. C.",
+    "Yu, N. W. S.",
+    "Ip, D. K. M.",
+    "Peiris, M.",
+    "Cowling, B. J."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.30.26371748 v1",
+   "primary_category": "infectious diseases",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Background: Multiplex lateral flow tests (LFTs) that simultaneously detect influenza A/B, SARS-CoV-2 and respiratory syncytial virus (RSV) are widely available, including over the counter.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background: Multiplex lateral flow tests (LFTs) that simultaneously detect influenza A/B, SARS-CoV-2 and respiratory syncytial virus (RSV) are widely available, including over the counter. Independent evaluations of their diagnostic performance in real-world outpatient settings remain limited. Methods: Between January 2024 and October 2026, 5,942 outpatients aged >=6 months presenting with febrile acute respiratory illness were enrolled at a private clinic in Hong Kong. Participants were tested with one or more commercially available multiplex LFTs (Indicaid, Reagen, Alltest or Goldsite) performed by research staff, followed by RT-PCR. Sensitivity and specificity were calculated overall and stratified by cycle-threshold (Ct) value and prior home self-testing. Positive and negative predictive values were estimated across a range of prevalence levels. Results: Of 5,287 participants who received at least one LFT, influenza A, influenza B and SARS-CoV-2 were detected by RT-PCR in 22.9%, 7.5% and 9.4% of participants, respectively. Sensitivity for influenza A was highest with Indicaid (89.5%, 95% CI 87.3-91.4%) and lower with Alltest (76.9%), Goldsite (84.4%) and Reagen (73.3%). Sensitivity for SARS-CoV-2 was comparable between Indicaid (88.4%) and Alltest (88.5%). Specificity exceeded 98% for most virus-assay combinations. Sensitivity declined markedly at higher Ct values. After weighting for the sampling design, the estimated prevalence of RSV was 4.3%, at which the positive predictive value of the Indicaid assay was 26.7%. Conclusions: Diagnostic performance of multiplex LFTs varied by brand and target pathogen and was strongly dependent on viral load. Negative results should be interpreted with caution and confirmed by RT-PCR when clinically indicated.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.29.26370978",
    "title": "Effectiveness of the adjuvanted RSVPreF3 vaccine in preventing RSV-associated hospitalizations among adults age 60 years or older during two consecutive seasons, United States 2023-2025",
@@ -15,12 +43,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Background A single dose of a respiratory syncytial virus (RSV) vaccine is recommended for adults age 60 years or older in the United States.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background A single dose of a respiratory syncytial virus (RSV) vaccine is recommended for adults age 60 years or older in the United States.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background A single dose of a respiratory syncytial virus (RSV) vaccine is recommended for adults age 60 years or older in the United States. Clarifying the duration of protection derived from initial RSV vaccination is necessary to inform potential revaccination programs. We assessed the adjuvanted RSVPreF3 vaccine effectiveness (VE) against RSV-associated hospitalization among adults aged 60 years or older during two consecutive seasons, considering relevant high-risk subgroups and effectiveness over time. Methods Retrospective test-negative study using data collected through prospective multicenter hospital-based surveillance of adult hospitalizations in the United States (2023-2025). History of adjuvanted RSVPreF3 vaccination was compared between patients hospitalized with acute respiratory illness who tested positive for RSV (cases) and those who tested negative (controls). VE (%) was calculated as (1- adjusted odds ratio)*100 using multivariable logistic regression models accounting for relevant covariates. VE assessed protection over one season, over two consecutive seasons and during a second season after vaccination. Results There were 777 RSV cases and 5561 controls in the assessment of VE over one season. Adjuvanted RSVPreF3 VE against RSV-associated hospitalization during a single season was 79.5% (95% CI 55.6, 90.5). VE over two seasons was 63.3% (43.0, 76.4) and VE during a second season after vaccination was 50.4% (23.2, 68.0). VE estimates for subgroups, including by age group and comorbidities, were generally consistent with their VE estimates, but some subgroup estimates had limited precision. Conclusion The adjuvanted RSVPreF3 vaccine prevented RSV-associated hospitalizations among adults age 60 years or older over one season, two consecutive seasons and during a second season after vaccination.",
    "source": "medrxiv"
@@ -43,12 +71,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "The extensive and high-resolution genomic data collected for SARS-CoV-2 throughout the pandemic present an unprecedented opportunity to study viral evolution, enabling researchers to investigate key questions related to viral mutations such as variant distribution, within-host diversity, substitutio…",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The extensive and high-resolution genomic data collected for SARS-CoV-2 throughout the pandemic present an unprecedented opportunity to study viral evolution, enabling researchers to investigate key questions related to viral mutations such as variant distribution, within-host diversity, substitutio…",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The extensive and high-resolution genomic data collected for SARS-CoV-2 throughout the pandemic present an unprecedented opportunity to study viral evolution, enabling researchers to investigate key questions related to viral mutations such as variant distribution, within-host diversity, substitution rate, and natural selection. In this study, by leveraging two high quality datasets, we conducted a comprehensive investigation on various patterns and properties of intrahost single nucleotide variants (iSNVs). We observed uneven distributions of iSNVs and variant sites across different genes and different codon positions. Mutational spectrum analysis indicated that both positive selection and purifying selection might occur simultaneously, but act on different types of mutations. Patients with prolonged infection had enriched iSNVs with low variant allele frequencies, which led to increased genetic diversity. Our data also showed that the virus underwent elevated intrahost substitutions, followed by strong purifying selection. The insights gained from our study can be instrumental in comprehending mutational dynamics in studying future emerging pathogens.",
    "source": "medrxiv"

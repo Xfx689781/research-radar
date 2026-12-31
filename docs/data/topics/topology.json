@@ -1,7 +1,50 @@
 {
  "slug": "topology",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.45477",
+   "title": "A stable twisted Alexander polynomial obstruction to sliceness",
+   "url": "https://arxiv.org/abs/2612.45477",
+   "authors": [
+    "Vitalijs Brejevs"
+   ],
+   "label": "arXiv:2612.45477v1",
+   "primary_category": "math.GT",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "We generalise the twisted Alexander polynomial obstruction of Kirk and Livingston to cyclic branched covers of arbitrary degree.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We generalise the twisted Alexander polynomial obstruction of Kirk and Livingston to cyclic branched covers of arbitrary degree. As an application, we show that a prime knot with at most 14 crossings is topologically slice if and only if it is ribbon or has trivial Alexander polynomial. This result extends to knots with at most 19 crossings whose Alexander polynomial has a non-zero complex root of multiplicity at least three. Smoothly, we deduce the slice-ribbon conjecture for prime knots with at most 15 crossings and non-trivial Alexander polynomial.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45948",
+   "title": "Obstructions to homotopy coherent actions on 4-manifolds",
+   "url": "https://arxiv.org/abs/2612.45948",
+   "authors": [
+    "Yujie Lin",
+    "Yi Sha"
+   ],
+   "label": "arXiv:2612.45948v1",
+   "primary_category": "math.GT",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "A smooth homotopy coherent action of a topological group $G$ on a smooth manifold $X$ is a continuous map $BG\\to B\\mathrm{Diff}(X)$, which is a more flexible notion when a genuine action is too rigid.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A smooth homotopy coherent action of a topological group $G$ on a smooth manifold $X$ is a continuous map $BG\\to B\\mathrm{Diff}(X)$, which is a more flexible notion when a genuine action is too rigid. We study two types of problems about the existence of smooth homotopy coherent actions on $4$-manifolds: the extension problem and the realization problem. For the extension problem, we prove that no closed smooth spin $4$-manifold with nonzero signature admits a homotopy coherent $S^1$-action that is linear near a fixed point with an odd sum of weights. For the realization problem, we prove that Dehn twists in spin $4$-manifolds with nonzero signature and reflections in their blow-ups are not homotopy coherently realizable. These results are proved by using twisted equivariant cohomology to study the family Seiberg--Witten maps. For the spin case, we use the twisted family spin structure introduced by Lin--Majewski--Rzemieniecki to deduce a twisted $\\mathrm{Pin}(2)$-equivariant cohomological constraint. For the non-spin case, we introduce the notion of a twisted family real spin$^c$ structure and deduce a twisted $S^1$-equivariant cohomological constraint.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.46504",
    "title": "Tangent Bundles of Spaces of Submanifolds",
@@ -14,12 +57,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "The space of closed embedded submanifolds of fixed dimension of a smooth manifold arises in the study of cobordism categories and moduli spaces of manifolds.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The space of closed embedded submanifolds of fixed dimension of a smooth manifold arises in the study of cobordism categories and moduli spaces of manifolds.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The space of closed embedded submanifolds of fixed dimension of a smooth manifold arises in the study of cobordism categories and moduli spaces of manifolds. It carries a natural diffeology that, by a result of Schommer-Pries, induces the Galatius-Randal-Williams topology when the ambient manifold is Euclidean. We conjecture that this diffeological space is elastic, so that it admits a Cartan calculus of vector fields and differential forms. In a first step, we show that its tangent space at every submanifold, compact or not, is canonically diffeomorphic to the space of smooth sections of the normal bundle. We further describe the diffeology of the tangent bundle and the linear structure of its fibers in terms of smooth families of normal sections along plots.",
    "source": "arxiv"
@@ -35,12 +78,12 @@
    "primary_category": "math.GT",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "We prove a conjecture of Shumakovitch that the integral Khovanov homology of every nontrivial knot contains a $\\mathbb{Z}/2\\mathbb{Z}$-summand.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We prove a conjecture of Shumakovitch that the integral Khovanov homology of every nontrivial knot contains a $\\mathbb{Z}/2\\mathbb{Z}$-summand.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We prove a conjecture of Shumakovitch that the integral Khovanov homology of every nontrivial knot contains a $\\mathbb{Z}/2\\mathbb{Z}$-summand. We also show that the reduced Bar-Natan homology over $\\mathbb{F}_2[h]$ contains a $\\mathbb{F}_2[h]/(h)$-summand. As a consequence, a knot is the unknot if and only if its reduced Khovanov homology is supported in a single quantum grading modulo four.",
    "source": "arxiv"

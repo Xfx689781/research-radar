@@ -1,7 +1,52 @@
 {
  "slug": "theory-of-computation",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2512.03124",
+   "title": "The Complexity of the Ordered Covering Problem",
+   "url": "https://arxiv.org/abs/2512.03124",
+   "authors": [
+    "Michael Souza",
+    "J\\'ulio Ara\\'ujo",
+    "John Kesley Costa",
+    "Carlile Lavor"
+   ],
+   "label": "arXiv:2512.03124v2",
+   "primary_category": "cs.DS",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "The Ordered Covering Problem asks for a sequence of hyperedges that covers a set of weighted labels at minimum total cost.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The Ordered Covering Problem asks for a sequence of hyperedges that covers a set of weighted labels at minimum total cost. Each hyperedge pays an exponential cost in the weight of the labels it covers for the first time, so the order of the hyperedges determines the total cost. The problem was motivated by protein structure determination from interatomic distances, and its computational complexity on general hypergraphs had remained open. We prove that the decision version is strongly NP-complete, even when the weights and the hyperedge sizes are bounded by small constants. Under the same restrictions, the minimization version admits no polynomial-time approximation scheme unless P = NP.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46695",
+   "title": "Sharp Bounds for High-Dimensional Online Calibration",
+   "url": "https://arxiv.org/abs/2612.46695",
+   "authors": [
+    "Jingwu Tang"
+   ],
+   "label": "arXiv:2612.46695v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "A forecaster is calibrated if, among the rounds in which it makes the same prediction, the average outcome agrees with this prediction.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A forecaster is calibrated if, among the rounds in which it makes the same prediction, the average outcome agrees with this prediction. We study how many rounds are necessary to achieve calibration when the outcomes are high-dimensional vectors chosen by an adversary. Recent work (Peng, 2025; Fishelson et al., 2025; Fishelson and Mohri, 2026) overcame the curse of dimensionality for this problem: for any fixed accuracy $\\varepsilon$, the number of rounds is polynomial in the number of events when many events are predicted simultaneously, and independent of the dimension when the outcomes are in the Euclidean unit ball. However, these upper bounds grow exponentially with $1/\\varepsilon$ in both cases, while the best known lower bound for the Euclidean ball is only $e^{\\Omega(\\varepsilon^{-1/7})}$. We prove the first matching lower bounds. In sufficiently high dimensions, the optimal number of rounds is $d^{(1+o(1))/\\varepsilon}$ for predicting $d$ events and $\\Theta(e^{\\pi/\\varepsilon})$ for the Euclidean ball. We also determine the order of the exponent for all $\\ell_p$ balls. Our upper bounds use a variant of the algorithm of Fishelson and Mohri (2026). For the Euclidean ball in high dimensions, we show that no algorithm can achieve the same accuracy in fewer rounds than our variant with optimal parameters. These lower bounds hold even if the adversary has to choose all outcomes before the first round. If the forecaster has to commit to a single random prediction in every round, instead of announcing a distribution, the optimal number of rounds for the Euclidean ball increases by a factor of $\\Theta(\\varepsilon^{-3})$. A key idea in the lower bound for events is to hide from the forecaster how long each event will last.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.47160",
    "title": "Coloring 3-Colorable Graphs Online",
@@ -15,12 +60,12 @@
    "primary_category": "cs.DS",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "We study online graph coloring for 3-colorable graphs.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study online graph coloring for 3-colorable graphs.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study online graph coloring for 3-colorable graphs. For this problem, Kierstead (1998) presented a deterministic algorithm that uses $\\widetilde{O}(n^{2/3})$ colors, and Vishwanathan (1992) presented a randomized algorithm that uses $\\widetilde{O}(n^{1/2})$ colors in expectation. In this paper, we improve both algorithms. We achieve $O(n^{1/2+\\varepsilon})$ colors for the deterministic case, and $O(n^{11/23+\\varepsilon})$ colors in expectation for the randomized case, for any fixed $\\varepsilon > 0$. Our algorithms do not necessarily run in polynomial time.",
    "source": "arxiv"
@@ -38,12 +83,12 @@
    "primary_category": "cs.DS",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "In the matrix multiplication data structure problem, we preprocess an $N\\times D$ matrix $X$ and a $D\\times N$ matrix $Y$, then answer each query $(i,j)$ with $(XY)[i,j]$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In the matrix multiplication data structure problem, we preprocess an $N\\times D$ matrix $X$ and a $D\\times N$ matrix $Y$, then answer each query $(i,j)$ with $(XY)[i,j]$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In the matrix multiplication data structure problem, we preprocess an $N\\times D$ matrix $X$ and a $D\\times N$ matrix $Y$, then answer each query $(i,j)$ with $(XY)[i,j]$. A solution is nontrivial if it has preprocessing time $O(N^{2-\\varepsilon})$ and query time $O(D^{1-\\varepsilon})$ for a constant $\\varepsilon>0$. Alman and Vassilevska Williams gave the first nontrivial solution, for $D<N^{0.1204}$, by extending a static algorithm discovered by Anthropic and used to refute the 3SUM and APSP hypotheses; Majdoddin extended this to $D<N^{0.172}$. We give a nontrivial data structure whenever $D<N^{0.5012}$. Perhaps surprisingly, $0.5012$ exceeds the best known bound $\\alpha\\ge 0.5$ on the dual exponent of matrix multiplication: our preprocessing is subquadratic in a regime where even quadratic-time offline matrix multiplication remains open. Our two new ideas are a generic reduction that improves the inner dimension of any algebraic data structure of a certain \"bilinear\" type using any bound on $\\alpha$ (under a mild condition), and enlargement, a new operation on approximate bilinear identities inspired by Coppersmith and Winograd, which iteratively improves the underlying identities. Via known and novel reductions, we polynomially improve longstanding running times for many problems, including (for a constant $\\delta>0$): multiplying a dense $\\sqrt n\\times n$ matrix by an $n\\times n$ matrix with $n^{3/2}$ nonzeros, randomized $5/3$-approximate girth, and $\\sqrt n$-source distances and diameter approximation in unweighted graphs with $n^{3/2}$ edges, all in $O(n^{2-\\delta})$ time; fully sparse Boolean matrix multiplication in $O(m^{4/3-\\delta})$ time for $m$ input and output nonzeros; dynamic matrix inverse with $O(n^{3/2-\\delta})$ update and $O(n^{1/2-\\delta})$ query time; and minimum witness products and vertex-weighted all-pairs bottleneck paths in $O(n^{5/2-\\delta})$ time.",
    "source": "arxiv"

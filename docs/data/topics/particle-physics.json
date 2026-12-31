@@ -1,7 +1,57 @@
 {
  "slug": "particle-physics",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.46285",
+   "title": "Flavor hierarchies, dark matter, and gravitational waves from a family-dependent $U(1)_R$ gauge symmetry",
+   "url": "https://arxiv.org/abs/2612.46285",
+   "authors": [
+    "D. T. Binh",
+    "N. T. Duy",
+    "Cao H. Nam",
+    "Do Thi Ha",
+    "Duong Van Loi"
+   ],
+   "label": "arXiv:2612.46285v1",
+   "primary_category": "hep-ph",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "We propose a family-dependent $U(1)_R$ gauge extension of the Standard Model connecting fermion mass hierarchies, neutrino masses, dark matter, and gravitational waves.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We propose a family-dependent $U(1)_R$ gauge extension of the Standard Model connecting fermion mass hierarchies, neutrino masses, dark matter, and gravitational waves. Radiatively induced Higgs vacuum expectation values account for the observed charged-fermion mass hierarchies without strongly hierarchical Yukawa couplings. Light neutrino masses arise through a scotoseesaw mechanism, while a residual gauge symmetry emerging from spontaneous $U(1)_R$ symmetry breaking stabilizes a Majorana dark matter candidate. Near the pseudo-Dirac limit, efficient gauge-mediated coannihilation reproduces the observed relic abundance while strongly suppressing direct detection signals. The breaking of $U(1)_R$ can proceed through a strong first-order cosmological phase transition that completes before dark matter freeze-out. The resulting gravitational-wave spectra reach peak amplitudes of order $10^{-8}$ at millihertz frequencies, offering a complementary probe of the underlying flavor-dependent gauge symmetry at future space-based observatories.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46026",
+   "title": "Charmonia Scattering from Lattice QCD",
+   "url": "https://arxiv.org/abs/2612.46026",
+   "authors": [
+    "Yan Lyu",
+    "Sinya Aoki",
+    "Takumi Doi",
+    "Tetsuo Hatsuda",
+    "Wren Yamada"
+   ],
+   "label": "arXiv:2612.46026v1",
+   "primary_category": "hep-lat",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "The interactions between two charmonia are studied using $(2+1)$-flavor lattice QCD simulations at the physical pion mass.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The interactions between two charmonia are studied using $(2+1)$-flavor lattice QCD simulations at the physical pion mass. The coupled $\\eta_c\\eta_c$--$J/\\psi J/\\psi$ potentials in the $S$ wave with total spin $J=0$ are extracted using the HAL QCD method and analyzed to explore their connections to heavy-quark spin symmetry and the two-pion-exchange mechanism. The coupled-channel scattering analysis reveals a pair of complex-conjugate resonance poles of the quasivirtual type near the $J/\\psi J/\\psi$ threshold, which significantly contributes to scattering observables in this region. Near-threshold $J/\\psi J/\\psi$ scattering with total spin $J=2$ and its connection to heavy-quark spin symmetry are also discussed.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.45411",
    "title": "Hunting Axions with Altermagnets",
@@ -14,12 +64,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Axions, originally proposed to solve the strong CP problem, are a leading dark matter candidate whose weak interactions make their detection especially challenging.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Axions, originally proposed to solve the strong CP problem, are a leading dark matter candidate whose weak interactions make their detection especially challenging.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Axions, originally proposed to solve the strong CP problem, are a leading dark matter candidate whose weak interactions make their detection especially challenging. We propose to discover axion dark matter through its coupling to magnetic eigenexcitations in altermagnets. We discuss a proposal that leverages the large number of spins and the high characteristic resonant frequencies in altermagnets to potentially reach the QCD axion line for masses around one meV. Our setup can also probe new axion dark matter parameter space above the QCD line for masses below one meV.",
    "source": "arxiv"
@@ -41,12 +91,12 @@
    "primary_category": "astro-ph.CO",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "A hard supermassive black hole binary stalls after emptying its stellar loss cone, but can shrink further by ejecting particles from a self-interacting dark matter spike.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "A hard supermassive black hole binary stalls after emptying its stellar loss cone, but can shrink further by ejecting particles from a self-interacting dark matter spike.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "A hard supermassive black hole binary stalls after emptying its stellar loss cone, but can shrink further by ejecting particles from a self-interacting dark matter spike. Each e-fold of hardening by three-body slingshots demands ejecting dark matter comparable to the binary mass. The spike must supply this mass per hardening time, but self-interactions replace only one spike mass per relaxation time. For example, in the hardening time predicted by Alonso-\\'Alvarez et al. [Phys. Rev. Lett. 133, 021401 (2024)], they supply under 1% of the binary mass, too little to solve the final parsec problem.",
    "source": "arxiv"

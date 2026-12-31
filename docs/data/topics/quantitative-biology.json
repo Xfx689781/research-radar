@@ -1,7 +1,30 @@
 {
  "slug": "quantitative-biology",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.45825",
+   "title": "TalkFold: Steering Pretrained Co-folding Models with Frontier Language Models",
+   "url": "https://arxiv.org/abs/2612.45825",
+   "authors": [
+    "Taewon Kim",
+    "Hyosoon Jang",
+    "Sungsoo Ahn"
+   ],
+   "label": "arXiv:2612.45825v1",
+   "primary_category": "q-bio.BM",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Co-folding models accurately predict biomolecular complexes, yet steering them requires residue-indexed restraints or task-specific training.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Co-folding models accurately predict biomolecular complexes, yet steering them requires residue-indexed restraints or task-specific training. We introduce TalkFold, allowing frontier large language models (LLMs) to control pretrained predictors from natural language without training. An LLM inspects an initial predicted structure and its pairwise distance distribution (distogram) to ground prompts into distance clauses. We update the predictor's pair representations through its frozen distogram head to satisfy these clauses and regenerate structures. Across pairwise-trunk architectures, TalkFold outperforms supervised adapters on monomers and enables bidirectional multi-chain switching and continuous geometric control, while matching trained binding-site conditioning. Overall, TalkFold provides a general control interface that scales with LLM capability and test-time reasoning.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.46501",
    "title": "An analytically tractable spiking neuron model with tunable bandwidth and efficiency of population coding",
@@ -15,12 +38,12 @@
    "primary_category": "q-bio.NC",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Cortical neurons can transmit fast changing signals efficiently and faithfully at the level of cortical populations.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Cortical neurons can transmit fast changing signals efficiently and faithfully at the level of cortical populations.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Cortical neurons can transmit fast changing signals efficiently and faithfully at the level of cortical populations. Experiments have firmly established that in many neuron populations the cutoff fre- quencies of such population codes are much higher than the reverse membrane time constants or the average firing rates of individual neurons. Previous numerical and biophysical studies demonstrate that the dynamics of action potential (AP) initiation plays a pivotal role in shaping bandwidth and efficiency of dynamical population coding. Here we introduce an analytically solvable spiking neuron model constructed to support understanding the influence of AP onset dynamics on the operation of cortical populations and recurrent circuits. The stationary and linear responses are obtained analytically in the limit of short synaptic current time constants. We introduce a novel spike time renormalization procedure, by which the response functions become independent of the absorbing boundary at the formal spike threshold. We show that by this renormalization all known artifacts induced by the absorbing boundary are eliminated. The model exhibits a novel exponential decay of the transmission functions that enables rigid control over the presence or absence of high frequency components in the populations output firing rate. We further characterize correlation gain by cal- culating the correlation of the spike trains of pairs of model neurons receiving weakly correlated common input. Fast AP initiation can enhance the high frequency part of the cross-spectrum and sharpen and increase the peak of the correlation function. Peak correlations also increase with mean firing rate. Our results corroborate the role of AP onset dynamics as a key determinant of the signal encoding capacity of cortical population codes.",
    "source": "arxiv"
@@ -38,12 +61,12 @@
    "primary_category": "q-bio.NC",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Neurons in the mammalian primary visual cortex (V1) are often preferentially driven by only one of the two eyes and respond best to oriented bar stimuli at a particular position in the visual field.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Neurons in the mammalian primary visual cortex (V1) are often preferentially driven by only one of the two eyes and respond best to oriented bar stimuli at a particular position in the visual field.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Neurons in the mammalian primary visual cortex (V1) are often preferentially driven by only one of the two eyes and respond best to oriented bar stimuli at a particular position in the visual field. Most carnivorans and primates exhibit ordered columns of eye preference referred to as ocular dominance maps (ODMs). Similarly, orientation preferences in the V1 of these species are arranged into smooth and roughly periodic orientation preference maps (OPMs). Glires (rodents and lagomorphs), although in part clearly visual animals, apparently lack any orderly arrangement of preferred orientations. It is still controversial whether and how these dichotomic V1 functional architectures can be explained by the self-organized activity-dependent development of neuronal circuits and to what degree their development is influenced or dominated by biological constraints. We investigate how simple optimization dynamics and biological constraints can be used to understand quantitative features of the V1 circuits in carnivorans and primates on the one side and Glires on the other. We consider optimization models for the coordinated development of OPMs and the system of long-range tangential connections in V1. We show that, independent of the precise structure of the long-range coupling, the spatial organization of predicted OPMs is in good agreement with experiments, provided that the coupling exceeds a critical strength and range. Consequently, according to these theories, only experimental or genetic perturbations that substantially weaken tangential interactions or restrict their range may alter the spatially complex layout of OPMs.",
    "source": "arxiv"

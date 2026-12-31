@@ -1,7 +1,50 @@
 {
  "slug": "math-physics",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.45796",
+   "title": "Symplectic quantization of the Reduced Podolsky Model on the null-plane",
+   "url": "https://arxiv.org/abs/2612.45796",
+   "authors": [
+    "M. C. Bertin",
+    "R. Thibes"
+   ],
+   "label": "arXiv:2612.45796v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "We study the Reduced Podolsky Model, a first-derivative formulation of Podolsky's generalized electrodynamics with an auxiliary vector field, on the null-plane.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study the Reduced Podolsky Model, a first-derivative formulation of Podolsky's generalized electrodynamics with an auxiliary vector field, on the null-plane. We use the symplectic method of Faddeev and Jackiw, in the extended version of Barcelos-Neto and Wotzasek, with a few modifications. The fundamental 1-form is obtained directly from the boundary term of the action. Two restricting functions complete the constraint analysis, and the remaining degeneracy of the presymplectic 2-form accounts for the U(1) gauge symmetry. A single condition with suitable boundary conditions removes the gauge degeneracy unfolding the five degrees of freedom of the model. The inverse of the symplectic matrix gives the fundamental brackets, which decouple into a massless and a massive sector. We then construct the path integral with the measure given by the determinant of the symplectic matrix. This determinant is field independent and contains both the Faddeev-Popov factor of the null-plane gauge and a factor of the Senjanovic type. Integration over the momenta yields the Lagrangian path integral of the model, while integration over the auxiliary field recovers that of Podolsky's theory in the null-plane gauge.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46872",
+   "title": "On the Quenched Free Entropy of Gaussian Random Matrices",
+   "url": "https://arxiv.org/abs/2612.46872",
+   "authors": [
+    "Sohail Bahmani"
+   ],
+   "label": "arXiv:2612.46872v1",
+   "primary_category": "math.PR",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "We derive differential inequalities for the quenched free entropy of any real symmetric random matrix $X$ that follows the Gaussian series model or, equivalently, has centered jointly Gaussian entries.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We derive differential inequalities for the quenched free entropy of any real symmetric random matrix $X$ that follows the Gaussian series model or, equivalently, has centered jointly Gaussian entries. These differential inequalities yield an upper bound for the quenched free entropy, which also imply upper bounds for the means of the largest eigenvalue and spectral norm of $X$. The main component in our results are certain deterministic functions that depend on the (unfolded) covariance matrix of $X$. These functions implicitly quantify the commutativity of the matrix coefficients in the Gaussian series representation of $X$ and have a closed-form uniform upper bound in terms of the specified matrix coefficients. In particular, our results imply the classic non-commutative Khintchine inequality for the spectral norm of $X$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.46696",
    "title": "The Standard Model from the exceptional Jordan algebra",
@@ -13,12 +56,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "The present paper shows the way to get the Standard Model from the exceptional Jordan algebra (Albert algebra) as the minimal renormalizable quantization of a classical CFT related to the Albert algebra.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The present paper shows the way to get the Standard Model from the exceptional Jordan algebra (Albert algebra) as the minimal renormalizable quantization of a classical CFT related to the Albert algebra.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The present paper shows the way to get the Standard Model from the exceptional Jordan algebra (Albert algebra) as the minimal renormalizable quantization of a classical CFT related to the Albert algebra. We start with a description of the embeddings of $\\SU(3)\\times\\U(2)$ (of the gauge group of the Standard Model) into the structure group of the Albert algebra. We show that for every embedding of this kind one can construct a classical four-dimensional CFT as a gauge theory with the group $\\SU(3)\\times\\U(2)$. At the end of the paper, we show how one can use embeddings of $\\SU(3)\\times \\U(2)$ into the structure group of the Albert algebra to obtain ten-dimensional conformal theories. Four-dimensional CFTs can be obtained from ten-dimensional ones by means of dimensional reduction.",
    "source": "arxiv"
@@ -34,12 +77,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Supersymmetric collections of D-particles often have flat directions along which particles can separate with no cost in energy.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Supersymmetric collections of D-particles often have flat directions along which particles can separate with no cost in energy.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Supersymmetric collections of D-particles often have flat directions along which particles can separate with no cost in energy. Examples of this type include the quantum mechanics of one or two D0-branes interacting with any number of coincident D4-branes, and the relative quantum mechanics of two D0-branes. In each of these systems, we find infinitely many positive-energy non-BPS bound states. Somewhat surprisingly, in the systems with a single D0-brane we find infinitely many bound states embedded in the continuum, even within a single symmetry sector. Supersymmetry is central to the existence of both the continuum and these embedded bound states. We determine the large angular momentum behavior of the lowest energies in several families of bound states. For a single D0-brane interacting with multiple D4-branes, even the power governing this growth can depend on whether we fix the flavor representation. For two D0-branes interacting with D4-branes, we find infinitely many symmetry sectors in which the lowest energy lies strictly below the breakup threshold.",
    "source": "arxiv"

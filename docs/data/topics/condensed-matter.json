@@ -1,7 +1,56 @@
 {
  "slug": "condensed-matter",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.47106",
+   "title": "Optical control of surface Dirac states and bulk topology in Bi2Se3",
+   "url": "https://arxiv.org/abs/2612.47106",
+   "authors": [
+    "Victor Bernal",
+    "Oliver Lira",
+    "Camilo Granados",
+    "Michael Chini",
+    "Alexis Chac\\'on"
+   ],
+   "label": "arXiv:2612.47106v1",
+   "primary_category": "cond-mat.mes-hall",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Light-induced control of quantum materials provides a route to engineer electronic topology on ultrafast timescales.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Light-induced control of quantum materials provides a route to engineer electronic topology on ultrafast timescales. Here we show that a two-color field composed of counter-rotating circularly polarized components at frequencies omega and 2omega enables controlled manipulation of the topology of the prototypical three-dimensional topological insulator Bi2Se3, which the drive carries from its equilibrium Z2 phase into a spin-Weyl topological insulator (SWTI) and finally into a trivial insulator. Using a perturbative light-matter framework combined with effective bulk and surface Hamiltonians, we derive the field-induced renormalization of the electronic couplings and show that the driven surface states acquire a tunable mass gap accompanied by a half-quantized surface Hall conductivity, sigma_xy^surf. The magnitude and sign of this response are controlled by the orientation of the bichromatic waveform, i.e. the phase difference between the two colors, the driving frequency, and the field strength. In the bulk, that transition is driven by the simultaneous breaking of inversion (P) and time-reversal (T) symmetries. Spin-Chern-number calculations characterize the evolution of the insulating bulk topology, while band inversions signal the emergence of the trivial phase. Our results establish two-color driving as a route to control both surface Hall responses and bulk topological phase transitions in three-dimensional (3D) quantum materials. The construction is perturbative in the drive, with both colors below the bulk gap: at hbar omega = 0.14 eV the surface gap reaches 28 meV at 1.35 MV/cm and the bulk transition occurs at 1.45 MV/cm.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46059",
+   "title": "Crystalline symmetry fractionalization",
+   "url": "https://arxiv.org/abs/2612.46059",
+   "authors": [
+    "Susmit Walve",
+    "Naren Manjunath",
+    "Avijit Maity",
+    "Vikram Tripathi"
+   ],
+   "label": "arXiv:2612.46059v1",
+   "primary_category": "cond-mat.str-el",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "We study the effect of gauging fractional quantum Hall (FQH) states enriched by crystalline symmetries.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study the effect of gauging fractional quantum Hall (FQH) states enriched by crystalline symmetries. We construct a continuum framework for gauging crystalline symmetries and show that such a procedure maps the original FQH phase to one with fracton topological order. We show that the restricted mobility of the excitations regulates the very feasibility of braiding processes. This has a very important consequence -- not all symmetry fluxes become deconfined excitations upon gauging. The reason behind this unexpected result becomes transparent when we examine the procedure of gauging crystalline symmetries on the lattice. We construct crystalline defects in this lattice gauge theory and show that they are indeed fractonic.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.46623",
    "title": "Chiral Lieb-Liniger gas: Laughlin states, fermionization and Cherednik operators",
@@ -15,12 +64,12 @@
    "primary_category": "cond-mat.quant-gas",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "We consider chiral bosons on a circle with contact interactions.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We consider chiral bosons on a circle with contact interactions.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We consider chiral bosons on a circle with contact interactions. The corresponding classical system was introduced by G\\'erard and Grellier to study turbulent energy transfer in a Lax-integrable setting. The quantized version displays a remarkable assortment of quantum integrability features, including a hierarchy of many-body conservation laws with purely integer spectra. We show how this model connects to a number of foundational aspects of superintegrability, quantum Hall effect and bosonization/fermionization. These structures emerge as an extension of the algebraic approach to the Calogero-Sutherland model based on the Dunkl and Cherednik operators: the chiral particles, made distinguishable, are acted upon by commuting Cherednik operators whose eigenvalues are distinct nonnegative integers and whose properties provide a key to the quantum integrability structure. A laboratory realization of this model will reveal a panoramic view over the interface of integrable dynamics, quantum algebras, spectral graph theory, cutting-edge topics in nonlinear evolution and strongly correlated states of matter.",
    "source": "arxiv"
@@ -51,12 +100,12 @@
    "primary_category": "cond-mat.str-el",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Hall anomalies in magnetic oxides can signal chiral spin textures or merely topologically trivial magnetic inhomogeneity, complicating the identification of genuinely topological phases.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Hall anomalies in magnetic oxides can signal chiral spin textures or merely topologically trivial magnetic inhomogeneity, complicating the identification of genuinely topological phases.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Hall anomalies in magnetic oxides can signal chiral spin textures or merely topologically trivial magnetic inhomogeneity, complicating the identification of genuinely topological phases. Using manganite-ruthenate heterostructures and a minor-loop scheme, we identify a topological Hall effect (THE)-like response that resides at the interface and arises from a noncoplanar spin component with finite local scalar chirality, a spin structure stabilized by the interfacial magnetic coupling and absent in either constituent alone. The response is sensitive to stacking order and interface structure and appears only within a narrow temperature window; by engineering the interfacial asymmetry, it can be switched from a conventional anomalous Hall regime to a THE-like response, establishing interfacial magnetic coupling as a design principle for topological magnetism in oxide heterostructures.",
    "source": "arxiv"

@@ -1,7 +1,57 @@
 {
  "slug": "optimization-control",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.45879",
+   "title": "Nonmonotone Conjugate Gradient Methods for Multiobjective Optimization Problems on Riemannian Manifolds",
+   "url": "https://arxiv.org/abs/2612.45879",
+   "authors": [
+    "Jiawei Chen",
+    "Kaiping Liu",
+    "Yibing Lv",
+    "Jianwen Peng",
+    "Jen-Chih Yao"
+   ],
+   "label": "arXiv:2612.45879v1",
+   "primary_category": "math.OC",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "In this paper, the nonmonotone line search techniques, such as max-type and average-type (Zhang-Hager) nonmonotone line search techniques, are introduced on Riemannian manifolds.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In this paper, the nonmonotone line search techniques, such as max-type and average-type (Zhang-Hager) nonmonotone line search techniques, are introduced on Riemannian manifolds. By these nonmonotone line searches, we develop a nonmonotone conjugate gradient method framework for solving multiobjective optimization problems on Riemannian manifolds. The convergence results of the proposed nonmonotone method are established under the general conjugate parameter condition that guarantees the sufficient descent property of the search directions. The linear convergence rate of the objective values is also established under the general conjugate parameter condition and the vector Polyak-{\\L}ojasiewicz inequality. Moreover, a novel conjugate parameter is introduced for multiobjective optimization problems on Riemannian manifolds by combining Conjugate-Descent (CD) and Dai-Yuan (DY) conjugate parameters. The new conjugate parameter, CD and DY conjugate parameters are proved to satisfy the general conjugate parameter condition. Then the convergence and linear convergence rate of the proposed nonmonotone methods are derived for the three conjugate parameters. Finally, numerical examples of multiobjective problems with different numbers of objective functions and dimensions on manifolds verify the effectiveness and practicability of the proposed methods.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.47108",
+   "title": "Time-optimal control of a rubber curing model",
+   "url": "https://arxiv.org/abs/2612.47108",
+   "authors": [
+    "Alemayehu Adugna Arara",
+    "Jamey Breuer",
+    "Dietmar H\\\"omberg",
+    "Anne Kv{\\ae}rn{\\o}",
+    "Luisa Plato"
+   ],
+   "label": "arXiv:2612.47108v1",
+   "primary_category": "math.AP",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "We investigate a time-optimal control problem for rubber vulcanization, modeled by a strongly coupled system consisting of a parabolic heat equation and a nonlinear kinetic equation for the degree of cure.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We investigate a time-optimal control problem for rubber vulcanization, modeled by a strongly coupled system consisting of a parabolic heat equation and a nonlinear kinetic equation for the degree of cure. The cure-dependent thermal conductivity and the exothermic reaction couple the two state variables, while the heat-transfer coefficient in a Robin condition on the bladder boundary serves as a time-dependent control, representing changes in effective thermal exchange associated with bladder pressure. The final curing time is optimized simultaneously with this boundary control. After transforming the free-time problem to a fixed time interval, we analyze existence, uniqueness, regularity, and stability of the coupled state system. We then study existence of optimal controls, differentiability of the control-to-state map, and adjoint-based first-order necessary optimality conditions. The numerical framework combines finite element discretization with automatically generated adjoint gradients and Python-based optimization.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.46567",
    "title": "Method for Solving Singular Optimal Control Problems via Costate Augmentation and Direct Collocation",
@@ -14,12 +64,12 @@
    "primary_category": "math.OC",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "A direct collocation method is presented for solving singular optimal control problems in which the singular control and/or singular arc entrance conditions depend upon the costate.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "A direct collocation method is presented for solving singular optimal control problems in which the singular control and/or singular arc entrance conditions depend upon the costate.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "A direct collocation method is presented for solving singular optimal control problems in which the singular control and/or singular arc entrance conditions depend upon the costate. The method employs a multiple-phase formulation in which the singular arc entrance conditions are enforced explicitly and the appropriate higher-order derivative of the switching function is enforced as a path constraint. The singular control is retained as an optimization variable, and the costate dynamics are augmented to the state dynamics only in singular phases where the singular control and/or singular arc entrance conditions depend upon the costate. The method does not require either algebraic simplification of the singular arc conditions or solution of the Hamiltonian dynamics over the entire problem horizon. Conditions are established under which the costate-augmented formulation preserves global optimality of the original optimal control problem. The resulting multiple-phase optimal control problem is discretized using integral Legendre-Gauss-Lobatto (LGL-I) collocation. The method is demonstrated on three benchmark problems and is compared against three alternative numerical methods for solving singular optimal control problems. In addition, the costate obtained via costate augmentation is compared with the costate approximation obtained via transformation of the Lagrange multipliers associated with the state collocation constraints. The numerical results demonstrate that the method accurately approximates the singular control and the locations of control discontinuities without requiring regularization.",
    "source": "arxiv"
@@ -40,12 +90,12 @@
    "primary_category": "math.OC",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "We infer evolutionary dynamics for cell populations in homeostasis from single time-snapshot data modeled as transport plans of Markov processes.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We infer evolutionary dynamics for cell populations in homeostasis from single time-snapshot data modeled as transport plans of Markov processes.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We infer evolutionary dynamics for cell populations in homeostasis from single time-snapshot data modeled as transport plans of Markov processes. Additional biological input is provided by a gene regulatory network. Consistency with its regulatory relations constrains the dynamics of the inferred transport plan. Combined with the principle of least effort this is encoded in a discrete optimal transport problem with equal marginals. No assumption on a pre-specified SDE model is being made: the underlying process is Markovian with transitions determined by the transport plan. On a simulated Waddington landscape, we use a Hodge decomposition to distinguish cyclic motion from branching towards two terminal cell fates. In human dermal fibroblasts, GHOST recovers the known direction of cell-cycle progression in the first two principal components, using only the signs of RNA splicing and decay as regulatory input.",
    "source": "arxiv"

@@ -1,7 +1,69 @@
 {
  "slug": "public-health",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.29.26371213",
+   "title": "Implementation of a randomised controlled trial to test an integrated care pathway for infants at risk of poor growth and development: a realist-informed process evaluation",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371213v1",
+   "authors": [
+    "McGrath, M.",
+    "Girma, S.",
+    "Berhane, M.",
+    "Abera, M.",
+    "Hailu, E.",
+    "Bathorp, H.",
+    "Grijalva-Eternod, C.",
+    "Beaumont, E.",
+    "Woldie, M.",
+    "Abdissa, A.",
+    "Girma, T.",
+    "Kerac, M.",
+    "Smythe, T."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.29.26371213 v1",
+   "primary_category": "public and global health",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Globally, one in five infants is born or becomes vulnerable in the first six months of life, facing elevated risks of mortality, illness, malnutrition, poor growth and development.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Globally, one in five infants is born or becomes vulnerable in the first six months of life, facing elevated risks of mortality, illness, malnutrition, poor growth and development. Outpatient care has been recommended for severely malnourished infants under six months by WHO since 2013, expanded in 2023 to infants at risk of poor growth and development. However, most national policies still recommend inpatient care due to questions about the effectiveness and feasibility of case management in outpatient health services. To address these evidence gaps, the first randomised controlled trial (RCT) of the MAMI Care Pathway was conducted in outpatient clinics in Ethiopia. The MAMI Care Pathway is an integrated nutrition-health approach to managing at-risk infants under six months and aligns with WHO guidance. This embedded realist-informed process evaluation explored the interventions functioning during RCT implementation and its broader applicability for scalable sustainable care. We conducted purposive and convenience sampling to interview 40 participants (mothers, fathers, health workers, study nurses) from intervention and control arms (Jan 2023 - Jan 2024). Secondary qualitative data included team meetings and records. Data analysis involved inductive and deductive analyses and national consultations. The RCT found strong positive effects on breastfeeding rates. The evaluation identified synergies between improved breastfeeding counselling, maternal mental health support, regular contact and interpersonal cooperation. This may explain these effects, as well as significant developmental outcomes, both reported elsewhere. We identified how the intervention empowered mothers and health workers to act together. Mothers, fathers and health workers reported improved infant and maternal wellbeing, including child development and maternal self-care. The evaluation helped explain the limited effects of the RCT on infant growth, maternal mental health and quality of life. Differences within and between settings influenced implementation modalities, consistency and strength, which varied over time. The burden of RCT data collection competed with intervention delivery. The intervention attracted more complex cases through case referral, and for some, the support available appeared insufficient to meet their needs. Difficult socioeconomic circumstances influenced intervention effects in unexpected ways, introducing variability. Clinic and study staff were motivated by inclusive team leadership, on-the-job peer mentorship and a shared trial vision. Embedded staff generated valuable knowledge that was applied during implementation. Demand for the intervention among staff and mothers persisted post-trial, though sustaining improved quality of care would require wider system support. Control clinic data revealed hidden negative consequences of gaps in existing outpatient services. This study provides evidence that expanded outpatient care for at-risk infants and their mothers within routine services is feasible, acceptable, valued and impactful. Although implementation perfection was not reached, it was not a prerequisite for impact. The approach has strong integration potential. Failure to pursue expanded, proactive service delivery risks adverse consequences for infants, families and health workers. Our findings inform national uptake of 2023 WHO malnutrition guidelines and allied maternal and child health policies. A realistic, responsive RCT provided transferable learning towards securing integrated, equitable systems for scalable, sustainable person-centred care. It revealed important directions for localised, dynamic implementation research within health systems.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.30.26369925",
+   "title": "Cost-Utility and Budget Impact of Kidney Replacement Therapies for End-Stage Kidney Disease in Nigeria: An analysis from the perspective of the National Health Insurance Authority",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.30.26369925v1",
+   "authors": [
+    "Ardo, B. U.",
+    "Nyokabi, P.",
+    "Yusuf, A. H.",
+    "Gwarzo, U.",
+    "Nebe, C.",
+    "Jibril, M. B.",
+    "Chola, L.",
+    "Ohiri, K.",
+    "Agada-Amade, Y. A."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.30.26369925 v1",
+   "primary_category": "health economics",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Background: Chronic kidney disease affects 20 - 30 million Nigerians, with end-stage kidney disease (ESKD) leading to >80 - 90% mortality when untreated.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background: Chronic kidney disease affects 20 - 30 million Nigerians, with end-stage kidney disease (ESKD) leading to >80 - 90% mortality when untreated. Kidney replacement therapy (KRT) access remains severely limited, dominated by haemodialysis (HD) in urban centres, while peritoneal dialysis (PD) and kidney transplantation (KT) are marginal. The National Health Insurance Authority (NHIA) reimburses only limited HD sessions, resulting in high treatment abandonment and catastrophic expenditure. Objectives: This study evaluates the cost-utility and 5-year budget impact of HD, PD, and KT expansions to inform sustainable NHIA reimbursement policies in Nigeria. Methods: A Markov state-transition model (5 states: untreated ESKD, HD, PD, KT, death; 10-year horizon; 6-month cycles; 3% discounting; NHIA payer perspective) compared five scenarios: status quo and annual 2% coverage increases in HD, PD, KT, or all modalities combined. Outcomes included costs (2024 USD), quality-adjusted life years (QALYs), incremental cost-effectiveness ratios (ICERs; threshold $4,140/QALY), and probabilistic/budget impact analyses (2026-2030; 8% base ESKD growth). Results: All expansions improved QALYs versus status quo (2.34 QALYs). KT-focused expansion yielded 3.98 QALYs (ICER $13,274/QALY) and mixed expansion 4.69 QALYs (ICER $33,710/QALY from KT). HD- and PD-only strategies were extendedly dominated. None met the conservative WHO threshold, but KT showed highest cost-effectiveness probability at intermediate willingness-to-pay levels. Five-year NHIA budget impact: status quo $46.5 million; KT +$19.5 million; mixed +$34.7 million. KT remained most fiscally resilient across growth sensitivities. Conclusions: KT prioritisation offers the best value-for-money and fiscal stability for NHIA reimbursement, with complementary PD for rural access. Phased implementation, procurement reforms, deceased donation legislation, and monitoring are essential to reduce ESKD mortality, promote equity, and advance universal health coverage in Nigeria.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.29.26371659",
    "title": "Particles, Temperature and Microbes: Drivers of Enterovirus Stability in Estuarine Waters",
@@ -18,12 +80,12 @@
    "primary_category": "public and global health",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Viral contamination of shellfish-growing waters represents a significant public health concern, as bivalve shellfish can accumulate infectious viruses from surrounding waters.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Viral contamination of shellfish-growing waters represents a significant public health concern, as bivalve shellfish can accumulate infectious viruses from surrounding waters.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Viral contamination of shellfish-growing waters represents a significant public health concern, as bivalve shellfish can accumulate infectious viruses from surrounding waters. In this study, we investigated how contrasting environmental conditions influence the partitioning and persistence of two enterovirus (EV) types - Echovirus 11 (E11) and Coxsackievirus B5 (CVB5) - in water from the Loire estuary. Partitioning and decay experiments were performed using water samples collected across three seasons, in the presence and absence of the indigenous microbial community. E11 and CVB5 differed substantially in their partitioning between the solid and liquid fractions of estuarine water, with 0.8 of E11 but only 0.2 of CVB5 recovered in the particle-associated fraction. Particle association also had virus-specific effects on persistence: CVB5 was consistently more stable in the solid than in the liquid fraction, whereas the effect on E11 decay varied across water samples and incubation temperatures. Temperature was an important modulator of viral decay, while the relative contributions of abiotic and microbial processes varied with EV type and water fraction. A quantitative model identified temperature, EV type and their interaction with water fraction as drivers of decay. These findings highlight the importance of virus-specific partitioning and persistence for understanding the fate of enteric viruses in estuarine waters, which is relevant to environmental surveillance and the assessment of potential public health risks associated with waterborne viral contamination, particularly in shellfish-growing areas.",
    "source": "medrxiv"
@@ -42,12 +104,12 @@
    "primary_category": "public and global health",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Cuba's public health system is facing unprecedented sociopolitical and environmental pressures.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Cuba's public health system is facing unprecedented sociopolitical and environmental pressures.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Cuba's public health system is facing unprecedented sociopolitical and environmental pressures. We analyzed data on health indicators, food supply, energy consumption, and satellite-based nighttime lights in Cuba from 1980 to the latest date of data availability. By 2025, age-standardized all-cause mortality, infant mortality, and incidence of tuberculosis and syphilis resurged to levels not seen since 2000. Healthcare workforce and medical supplies declined steadily. Low birthweight rates rose to levels not seen since the 1990s, inversely correlated with changes in estimated food supply (r = -0.51). Estimated fuel and cargo imports fell by 55% and 63% from 2019 to 2026. Nighttime radiance fell 65% from a 2017-2019 baseline to 2026. These findings indicate that unfettered access to humanitarian aid and equitable distribution of resources within Cuba are urgently needed to avert further collapse of the healthcare system.",
    "source": "medrxiv"

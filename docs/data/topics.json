@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "language": "en",
  "fields": [
   "Mathematics",
@@ -327,7 +327,7 @@
     "cs.CL",
     "cs.AI"
    ],
-   "new_today": 2
+   "new_today": 0
   },
   {
    "slug": "ai4math",
@@ -671,7 +671,7 @@
    "categories": [
     "pharmacology and toxicology"
    ],
-   "new_today": 1
+   "new_today": 0
   },
   {
    "slug": "biology",
@@ -743,7 +743,7 @@
    "categories": [
     "cancer biology"
    ],
-   "new_today": 1
+   "new_today": 0
   },
   {
    "slug": "ecology-evolution",
@@ -799,7 +799,7 @@
     "q-bio.SC",
     "q-bio.TO"
    ],
-   "new_today": 2
+   "new_today": 1
   },
   {
    "slug": "epidemiology",
@@ -821,7 +821,7 @@
    "categories": [
     "infectious diseases"
    ],
-   "new_today": 2
+   "new_today": 1
   },
   {
    "slug": "public-health",
@@ -857,7 +857,7 @@
    "categories": [
     "oncology"
    ],
-   "new_today": 2
+   "new_today": 1
   },
   {
    "slug": "health-informatics",
@@ -891,7 +891,7 @@
    "categories": [
     "econ.TH"
    ],
-   "new_today": 2
+   "new_today": 1
   },
   {
    "slug": "game-theory",

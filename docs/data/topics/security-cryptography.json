@@ -1,7 +1,55 @@
 {
  "slug": "security-cryptography",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.46025",
+   "title": "Exact Minimax Risk for Locally Private Unbiased Mean Estimation in the High-Privacy Regime",
+   "url": "https://arxiv.org/abs/2612.46025",
+   "authors": [
+    "Hyun-Young Park",
+    "Sun-Moon Yoon",
+    "Si-Hyeon Lee"
+   ],
+   "label": "arXiv:2612.46025v1",
+   "primary_category": "cs.IT",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "We consider unbiased estimation of the empirical mean of bounded scalar data under a local differential privacy (LDP) constraint.We characterize the exact minimax mean squared error (MSE) in closed form in the high-privacy regime $0<\\epsilon\\leq 0.712$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We consider unbiased estimation of the empirical mean of bounded scalar data under a local differential privacy (LDP) constraint.We characterize the exact minimax mean squared error (MSE) in closed form in the high-privacy regime $0<\\epsilon\\leq 0.712$. For achievability, we propose a class of dithered sign mechanisms motivated by subtractive dithering. Each mechanism applies the sign mechanism of Kalinin and Steinberger (2025) with a random threshold and uses both the privatized sign and the chosen threshold to estimate the input. We show that every unbiased mechanism in this class has constant pointwise MSE, and minimizing this constant over the threshold distribution yields the optimized dithered sign mechanism. For the converse, the constant pointwise MSE reduces the proof of minimax optimality to finding a prior under which the optimized mechanism is Bayes-optimal. We identify a candidate among mean-zero priors by requiring that the optimized mechanism and a simple modification preserving privacy and unbiasedness have the same Bayesian MSE. Under this prior, we derive a dual lower bound on the Bayesian MSE and show that the optimized mechanism attains it throughout the high-privacy regime.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.46937",
+   "title": "Classical Verification of Quantum Sampling with Negligible Error",
+   "url": "https://arxiv.org/abs/2612.46937",
+   "authors": [
+    "Kai-Min Chung",
+    "Alexandru Cojocaru",
+    "Yi Lee",
+    "Han-Hsuan Lin",
+    "Giulio Malavolta"
+   ],
+   "label": "arXiv:2612.46937v1",
+   "primary_category": "quant-ph",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "We propose an interactive protocol for verifying any quantum computation with a fully classical verifier and a single quantum prover.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We propose an interactive protocol for verifying any quantum computation with a fully classical verifier and a single quantum prover. Most existing protocols only verify decision problems, where the correct output is a single deterministic bit. In contrast, our protocol verifies quantum sampling problems, where the task is to sample from the output distribution of a quantum computation, and achieves negligible soundness error, improving on the inverse-polynomial error of earlier work. The security guarantee, which assumes only the existence of quantum-secure trapdoor claw-free functions, is that the verifier's output is computationally indistinguishable from an ideal experiment that either rejects or runs the quantum computation honestly. At a technical level, we first present an information-theoretically secure construction in a model where the verifier only prepares and sends single qubits from a fixed finite set. The challenge here is to design a coherent error reduction procedure, which we achieve by combining measurement-based quantum computation with authenticated magic state distillation. We then show how to make the verifier fully classical by combining the above protocol with remote state preparation and computational self-testing. The main difficulty is that self-testing only guarantees each prepared qubit up to an inverse-polynomial error, so all preparations may fail at once with inverse-polynomial probability. To handle such correlated failures, we write each preparation as an ideal preparation plus a deviation, use the self-test to bound the terms with many deviations, and show that our distillation procedure removes the errors in the terms with few deviations.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.46375",
    "title": "HotBC: A Data Hotness-Aware Blockchain Storage Mechanism through Off-Chain Offloading",
@@ -20,12 +68,12 @@
    "primary_category": "cs.DB",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Blockchain provides data security, transparency, and immutability through the synergy of decentralized ledgers, consensus protocols, and cryptographic primitives.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Blockchain provides data security, transparency, and immutability through the synergy of decentralized ledgers, consensus protocols, and cryptographic primitives.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Blockchain provides data security, transparency, and immutability through the synergy of decentralized ledgers, consensus protocols, and cryptographic primitives. However, the full-replication strategy incurs high storage overhead. Erasure coding-based sharding mitigates this issue by distributing encoded data across nodes; however, such approaches still face two key challenges: (i) heavy decoding computation at nodes and (ii) inefficient access to sequential data due to lack of hotness-aware scheduling. To address these, we propose HotBC, a data hotness-aware blockchain storage mechanism that leverages off-chain offloading for high throughput and low latency. HotBC partitions data on-chain while offloading decoding and verification off-chain, reducing storage pressure and retrieval latency while ensuring data integrity. Moreover, it introduces a hotness-aware shard mechanism to manage shard replication and placement. Experimental results demonstrate that HotBC outperforms state-of-the-art methods in read/write latency, throughput, and storage efficiency.",
    "source": "arxiv"
@@ -41,12 +89,12 @@
    "primary_category": "cs.CR",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Hair and Sahai recently constructed a (CPA-secure) public-key encryption scheme from the assumed subexponential worst-case hardness of an NP-complete promise problem.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Hair and Sahai recently constructed a (CPA-secure) public-key encryption scheme from the assumed subexponential worst-case hardness of an NP-complete promise problem.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Hair and Sahai recently constructed a (CPA-secure) public-key encryption scheme from the assumed subexponential worst-case hardness of an NP-complete promise problem. We show that the same assumption implies substantially more: oblivious transfer, CCA-secure public-key encryption, compact leveled fully homomorphic encryption, identity-based encryption, and non-interactive zero-knowledge proofs for NP. A key technical tool for the last three results is an extension of the work of Hair and Sahai showing that their assumption implies the hardness of unbounded-sample, polynomial-modulus decision LWE with any fixed polynomial modulus-to-noise ratio.",
    "source": "arxiv"

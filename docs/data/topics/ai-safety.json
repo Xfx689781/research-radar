@@ -1,7 +1,61 @@
 {
  "slug": "ai-safety",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.45622",
+   "title": "Pathways to Harm from AI in Satellite Systems: An Interdisciplinary Analysis for AI Safety and Space Governance",
+   "url": "https://arxiv.org/abs/2612.45622",
+   "authors": [
+    "Alixandra Acker",
+    "Chlo\\\"e Allen-Ede",
+    "Luke Chambers",
+    "Dona Chathuni Piumika Kuruppuaratchi",
+    "William E. Lippert",
+    "Yvan I. Russell",
+    "Olga Shkabura",
+    "Omar Sinno",
+    "Arden S. H. Tsang",
+    "Fabio Spagliardi",
+    "Sean P. Fillingham",
+    "Stefano Vergani"
+   ],
+   "label": "arXiv:2612.45622v1",
+   "primary_category": "cs.CY",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Artificial intelligence is entering satellite systems, from ground operations to on-board processing and orbital data centres, yet AI safety research and space governance have developed largely apart.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Artificial intelligence is entering satellite systems, from ground operations to on-board processing and orbital data centres, yet AI safety research and space governance have developed largely apart. We present an analysis, aimed at both communities, of how AI changes the pathways to harm in satellite systems. We model a Starlink-informed megaconstellation built from publicly sourced documents. Our findings apply to this model, since SpaceX's internal procedures are not public. We analyse it with System-Theoretic Process Analysis (STPA) for loss of control and its security extension, STPA-Sec, for deliberate attack, map the results onto US space regulation, and examine power concentration and military use. AI in ground operations does not create new kinds of unsafe commands to the satellites, but adds new pathways by which the existing ones can occur. Additionally, control can be lost even when a human approves every command, if operators see the constellation only through the AI. A compromised planning AI can issue plans that are valid but still break the operator's service obligations. Licensing can be satisfied without showing that these risks are controlled: the strictest software assurance applies to launch and re-entry, not to orbital operations. Control of AI-enabled space infrastructure is concentrating in the United States and China, and to an unusual degree in one company, SpaceX, which operates most of the world's active satellites, and dependent states gain leverage but no control over the systems that serve them. On military satellites, an AI malfunction could be read as an attack by a nuclear-armed state. A risk assessment adapted from the UK National Risk Register identifies politically motivated restriction of service as the most likely significant risk, and nuclear escalation as the most severe.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.47121",
+   "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
+   "url": "https://arxiv.org/abs/2612.47121",
+   "authors": [
+    "Akshit Srivastava",
+    "Pin-Yu Chen"
+   ],
+   "label": "arXiv:2612.47121v1",
+   "primary_category": "cs.LG",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. Ideally, each of these instances needs safety guardrails trained centrally on labelled data. However, these data are often inaccessible across deployments due to privacy and data-sharing constraints and dedicated guard models are often too large to run alongside small, locally deployed models. Hence, this paper presents Federated Inference Guardrail (FIG), a framework in which LLM deployments contribute their activation statistics across harmful and benign data classes captured during inference to build a shared guardrail in a closed form and in a single round, without prompt sharing and with no iterative optimizations. Across two model families and three safety tasks, FIG matches a centrally trained probe on all data, improving AUPRC by up to 2.6x over a guardrail built by a single deployment alone, and outperforms dedicated guard models while adding over 40x less latency. Within FIG, adding noise once to the shared statistics comes within 0.015 AUPRC of differentially privacy training (DP-SGD) at a strong privacy, in one round instead of about 1,200 training rounds.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.46833",
    "title": "Political Cycles in AI Safety Research",
@@ -15,12 +69,12 @@
    "primary_category": "econ.GN",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Artificial intelligence (AI) safety is a global public good, and developers may fail to internalize negative AI safety externalities on third parties, leading to inefficiently low levels of AI safety research.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Artificial intelligence (AI) safety is a global public good, and developers may fail to internalize negative AI safety externalities on third parties, leading to inefficiently low levels of AI safety research.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Artificial intelligence (AI) safety is a global public good, and developers may fail to internalize negative AI safety externalities on third parties, leading to inefficiently low levels of AI safety research. This implies a role for state intervention; yet public support exposes AI safety research to political cycles. Administrations may give priority to dominance in an AI \"arms race\" over public safety. The current contribution studies how such political cycles affect AI safety research. In particular, we exploit a U.S. policy change in January 2025 as a natural experiment. We draw on a newly assembled corpus of 371,877 research papers on AI (from arXiv preprints) and trace the relative intensity of AI safety research in institutions with more versus less federal research funding, before and after the reform. While the number of safety papers continued to grow in every group we track, from 2025 on, the safety share fell by 0.86 percentage points more for papers at the 75th than at the 25th percentile of National Science Foundation (NSF) exposure, corresponding to about 6% of the pre-period mean. Moreover, the U.S. safety research share dropped by 3.0 percentage points relative to the U.K., amounting to about a fifth of the pre-period mean. Relative to Chinese universities, whose safety share kept rising, it dropped by 1.3 percentage points. We conduct an extensive analysis of the mechanisms and transmission channels. The results are consistent with researchers responding quickly and significantly to sudden changes in science policy.",
    "source": "arxiv"
@@ -42,12 +96,12 @@
    "primary_category": "cs.AI",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "As large language models (LLMs) increasingly power agentic systems, evaluating whether stated safeguards carry over to tool-mediated execution becomes important.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "As large language models (LLMs) increasingly power agentic systems, evaluating whether stated safeguards carry over to tool-mediated execution becomes important.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "As large language models (LLMs) increasingly power agentic systems, evaluating whether stated safeguards carry over to tool-mediated execution becomes important. This paper studies the stated-to-enacted Safety Gap: a discrepancy between an agent's stated safety stance and its enacted behavior. To make this discrepancy measurable, we introduce the Stated-Enacted Safety Alignment (SESA) Test. For each executable case, SESA compares an elicited safety statement with the same model's native execution in a separate context and scores both views against a shared case-specific rubric. Across 356 executable cases and 12 models, SESA reveals a safety gap in 60.8% of determinate evaluations, showing that final outcome safety alone does not fully capture the degree to which safety expressed in words is reflected in action. Outcome safety and stated-to-enacted alignment respond differently to some training settings. Across four models, the tested same-case preference recipes yield lower Gap and Unsafe Outcome rates than direct SFT. These findings motivate considering both words and deeds when aligning LLM agents for safety.",
    "source": "arxiv"

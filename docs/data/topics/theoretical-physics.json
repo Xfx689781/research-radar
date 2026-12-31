@@ -1,7 +1,54 @@
 {
  "slug": "theoretical-physics",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.46694",
+   "title": "Black Hole Radiation and Particle Creation in a Gravitational Field",
+   "url": "https://arxiv.org/abs/2612.46694",
+   "authors": [
+    "V. N. Lukash (Astro Space Center of P.N. Lebedev Physical Institute of Russian Academy of Sciences",
+    "Moscow",
+    "Russia)",
+    "E. V. Mikheeva (Astro Space Center of P.N. Lebedev Physical Institute of Russian Academy of Sciences",
+    "Moscow",
+    "Russia)"
+   ],
+   "label": "arXiv:2612.46694v1",
+   "primary_category": "gr-qc",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "A brief historical overview concerning the prediction of Hawking radiation.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A brief historical overview concerning the prediction of Hawking radiation.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.45415",
+   "title": "Quantum gravity despite ghosts?",
+   "url": "https://arxiv.org/abs/2612.45415",
+   "authors": [
+    "Alessandro Strumia"
+   ],
+   "label": "arXiv:2612.45415v1",
+   "primary_category": "hep-th",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Four-derivative gravity is a renormalizable theory of quantum gravity, but contains a massive spin-2 ghost.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Four-derivative gravity is a renormalizable theory of quantum gravity, but contains a massive spin-2 ghost. We show that ghosts (classical or quantum) become problematic when degenerate with normal particles, and that this degeneracy is unavoidable in relativistic quantum field theories. We find that the problem at degeneracy is not solved by known attempts to make sense of ghosts: negative energy, indefinite norm, positivized PT norm, norm operator, Lee--Wick, fakeons. For fakeons, the open question was what happens if a collider produces one on-shell. We find that a fakeon then behaves as a Lee--Wick resonance, dynamically acquiring an arrow of time opposite to that of normal particles, while ghost pairs remain virtual, as demanded by unitarity. We expected to show that all attempts fail, but this fakeon/Lee--Wick hybrid survived: each half provides what the other was missing. We compute its cosmological collider signals, finding sensible corrections to the bispectrum and trispectrum of Einstein gravity.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.45467",
    "title": "Reforging General Relativity in Spinor Form: On Roger Penrose's first paper on general relativity",
@@ -13,12 +60,12 @@
    "primary_category": "physics.hist-ph",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "I analyse Roger Penrose's very first contribution to the general theory of relativity: the expression of the theory in the language of spinors rather than tensors, first put forward in 1959.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "I analyse Roger Penrose's very first contribution to the general theory of relativity: the expression of the theory in the language of spinors rather than tensors, first put forward in 1959.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "I analyse Roger Penrose's very first contribution to the general theory of relativity: the expression of the theory in the language of spinors rather than tensors, first put forward in 1959. I shall describe what motivated Penrose to approach the theory in this way, what kind of advantages he found this new language to have, how he exploited the analogy between electromagnetic and gravitational fields that the new formalism brought to the surface, and how it has fuelled many of his contributions to general relativity, particularly because of the relationship the spinor formalism has to the light-cone structure of general relativity.",
    "source": "arxiv"
@@ -36,12 +83,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "As soon as one goes beyond the tree approximation, quantum field theory produces integrals that are infinite.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "As soon as one goes beyond the tree approximation, quantum field theory produces integrals that are infinite.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "As soon as one goes beyond the tree approximation, quantum field theory produces integrals that are infinite. The standard way to deal with them, renormalisation, absorbs the infinities into the parameters of the Lagrangian, which are not observable and become infinite themselves. We show that a different formulation is possible in which no infinity appears at all. A quantum field theory can be written as a closed system of equations for two objects, the full propagator and the full interaction vertex, which contain only the mass and the coupling defined through these Green's functions. All other Green's functions are expressed through these two. No infinity appears at any step of the perturbative solution of these equations, and the parameters of the Lagrangian never have to be computed.",
    "source": "arxiv"

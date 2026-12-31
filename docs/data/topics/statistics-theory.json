@@ -1,7 +1,50 @@
 {
  "slug": "statistics-theory",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "arxiv:2612.45956",
+   "title": "On the Risk of Convex Least Squares at a Fixed Strongly Convex Function",
+   "url": "https://arxiv.org/abs/2612.45956",
+   "authors": [
+    "Zijie Cheng",
+    "Zhihua Zhang"
+   ],
+   "label": "arXiv:2612.45956v1",
+   "primary_category": "math.ST",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "We study the risk of the least squares estimator over all convex functions on the unit cube taking values in $[-1,1]$, under uniform random design and Gaussian noise.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study the risk of the least squares estimator over all convex functions on the unit cube taking values in $[-1,1]$, under uniform random design and Gaussian noise. In dimension $d\\ge5$, the worst-case risk of this estimator is of order $n^{-2/d}$. At every fixed strongly convex function with a Lipschitz gradient, the expected integrated squared error is $o(n^{-2/d})$ and is bounded below by a constant multiple of $n^{-5/(2d)}$. The lower bound follows from the error near a single face. If the Hessian is Lipschitz continuous, we obtain a matching upper bound for $d\\ge6$ and a bound of $n^{-1/2+o(1)}$ for $d=5$. In particular, at a fixed strongly convex quadratic the risk exceeds the minimax rate exactly when $d\\ge7$. For each $\\zeta>0$ we also construct a fixed twice continuously differentiable strongly convex function at which the risk on an interior cube is at least $c_{d,\\zeta}n^{-2/d}/(\\log n)^{1+\\zeta}$ for all sufficiently large $n$. The same bounds hold for the expected empirical squared error.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.47154",
+   "title": "Optimal widths of simultaneous confidence intervals for high-dimensional means",
+   "url": "https://arxiv.org/abs/2612.47154",
+   "authors": [
+    "Zi-Yao Su"
+   ],
+   "label": "arXiv:2612.47154v1",
+   "primary_category": "math.ST",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Strong correlations can substantially reduce the width of simultaneous confidence intervals for $d$ means.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Strong correlations can substantially reduce the width of simultaneous confidence intervals for $d$ means. We ask how much of this reduction can be achieved from $n$ independent observations when the covariance matrix is unknown and the observations need not be Gaussian. Each population has its own Gaussian benchmark. In a Gaussian model with the same correlation matrix $R$, intervals extending $c_R$ standard errors on either side of each sample mean cover all $d$ means with probability $p$. For example, suppose each coordinate has standardized fourth moment at most $K$, with $K>1$ fixed and known. We seek a single procedure that guarantees simultaneous coverage of at least $p$ for every sample size. Since the widths depend on the data, we also require that, for large $n$, all half-widths be at most $c_R+r$ standard errors with probability at least $1-1/n$. For $d\\ge n$ and $\\log d=o(n)$, we show that the smallest $r$ attainable uniformly over this class is of order $\\frac{(\\log d)^{3/4}}{n^{1/4}}$. Thus the excess width can vanish if and only if $\\log d=o(n^{1/3})$. The threshold is unchanged if we require only that the percentage increase over $c_R$ vanish. More generally, for fixed $q>2$ and a known bound $K>1$ on each standardized absolute $q$th moment, we determine the minimax rates for additive and relative excess widths. For $\\log d=o(n)$, a single procedure attains both rates, even when $R$ is singular. The key step is to compare actual and Gaussian coverage at a single critical value. We show that widening the intervals raises Gaussian coverage by enough to offset the possible loss in passing to the actual distribution.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.46390",
    "title": "Recovery of Thoma parameters from cycle values and Schur functors",
@@ -13,12 +56,12 @@
    "primary_category": "math.ST",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "The moments of a Thoma measure are cycle values of an extreme character of the infinite symmetric group.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The moments of a Thoma measure are cycle values of an extreme character of the infinite symmetric group.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The moments of a Thoma measure are cycle values of an extreme character of the infinite symmetric group. From the first $N$ exact moments we obtain the sharp $W_1$ recovery rate $N^{-2}$, compared with $N^{-1}$ for general laws on $[-1,1]$. With errors bounded by $\\delta$, the deterministic minimax error has order \\[ (N+1)^{-2}+\\left(\\frac{\\log\\log(1/\\delta)}{\\log(1/\\delta)}\\right)^2 \\] uniformly in $N$ as $\\delta\\downarrow0$, even for adaptively chosen cycle lengths. Sampling an entropy curve on any fixed nondegenerate subinterval of $[0,1/2]$ gives the same rate. With at most $r$ distinct nonzero positions, exact recovery from the curve requires $2r$ fixed or $r+1$ adaptive samples. Continuous dependence on past answers restores the threshold $2r$. We derive the curve from Smith counts in Schur weight blocks over a discrete valuation ring. For fixed matrix size and partitions of $n$, an entropy maximum constrained by the valuations of minors approximates the normalized logarithm of each positive count within $O(\\sqrt{\\log(n+1)/n})$. For mixtures of at most $k$ unit-variance Gaussians with means in $[-1,1]$, our moment bounds give the minimax $W_1$ rate $k^{-1/2}s^{-1/(4k-2)}$ for the mixing law from $s\\ge(Ak)^{2k-1}$ observations, where $A$ is an absolute constant.",
    "source": "arxiv"
@@ -37,12 +80,12 @@
    "primary_category": "math.ST",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "We study how component separation affects parameter estimation in finite multivariate Gaussian mixtures with unknown means and covariances.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study how component separation affects parameter estimation in finite multivariate Gaussian mixtures with unknown means and covariances.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study how component separation affects parameter estimation in finite multivariate Gaussian mixtures with unknown means and covariances. We measure separation by the Euclidean distance between means plus the square root of the Frobenius distance between covariances. Using the Gaussian heat equation, we derive inverse inequalities that bound the $1$-Wasserstein errors of the joint mixing measure and its marginals in terms of the $L^2$ error of the density. When the number of components is known, we first consider well-separated clusters with prescribed sizes and comparable within-cluster gaps. The separation exponent for a shared covariance depends only on the smallest cluster size, whereas that for the mean distribution also depends on the largest. For arbitrary component configurations, allowing covariances to differ raises the separation threshold above which the minimax risks improve on their worst-case rates. Beyond this threshold, the covariance marginal risk involves one fewer inverse power of separation than the joint or mean marginal risk. On compact parameter classes with weights bounded away from zero, a minimum-distance moment estimator attains these rates without knowing the separation. When the number of components is unknown and the mixture is overfitted, the separation exponents in the upper bounds depend on the number of fitted components allowed within each cluster for a shared covariance and near each true component for unshared covariances. With unrestricted allocation, the exponent of inverse separation is twice as large for the covariance marginal as for the mean marginal.",
    "source": "arxiv"

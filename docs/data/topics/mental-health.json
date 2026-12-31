@@ -1,7 +1,62 @@
 {
  "slug": "mental-health",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.29.26371592",
+   "title": "Purposeful Self-Monitoring eDiary for Parkinson's Disease: Mapping Design Components to Self-Awareness Construct",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371592v1",
+   "authors": [
+    "Giraitis, M.",
+    "Conde, P. M.",
+    "Schwaninger, I.",
+    "Eskofier, B.",
+    "Klucken, J."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.29.26371592 v1",
+   "primary_category": "neurology",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Background: Self-monitoring technologies, including electronic diaries (eDiaries), are increasingly promoted in Parkinson's disease (PD) to capture symptoms and functional impairments beyond episodic clinical assessments.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background: Self-monitoring technologies, including electronic diaries (eDiaries), are increasingly promoted in Parkinson's disease (PD) to capture symptoms and functional impairments beyond episodic clinical assessments. Yet, their design tends to prioritize comprehensive clinical data capture, offering patients limited direct value despite requiring substantial self-reporting effort. Self-awareness (SA) may serve as a patient-centered purpose of eDiaries, supporting patients in understanding how disease-related impairments manifest and evolve over time, thereby contributing to their empowerment. From this perspective, self-monitoring can become purposeful when recorded observations support reflection, interpretation, learning, and self-management. This study applied SA as a guiding construct to characterize the lived experiences of people with PD (PwPD) and informal caregivers (CGs), translating their needs into eDiary design components. Methods: An iterative, reflective co-creation study was conducted, including 18 semi-structured interviews and four hands-on workshops, generating 40 hours of qualitative recordings. Data were analyzed using a deductive-inductive thematic approach guided by the SA construct. Design components were mapped using existing technology development and SA frameworks. Web Content Accessibility Guidelines (WCAG 2.2) and ISO 9241-110 standards were applied to contextualize the design components according to accessibility and usability principles. Results: Three provisional user perspectives were identified: PwPD in early adaptation phase, PwPD in self-management mastery phase, and PwPD in limited autonomy and late adaptation phase (advocated by CGs). Accordingly, the purpose of eDiaries varied across these perspectives: discreet, low-burden self-observation; deeper pattern-based reflective self-monitoring; and shared or delegated monitoring. 45 design components were formulated across SA domains: Self-monitoring (42.2%), Reflection and Decision-making (20%), Gaining Understanding (13.3%), Self-management (13.3%) alongside cross-cutting requirements (11.1%). From a technical perspective, most components were classified under the Functions and Events pillar (44.4%), whereas Style and Aesthetics accounted for only 8.9%. Conclusions: eDiaries may offer opportunities to extend their role from clinical data-capture tools towards supporting patients in understanding and managing their condition. By applying SA as a design lens, we identified three user perspectives and corresponding design components for adapting eDiary monitoring intensity, content, and feedback, to patients' evolving health needs, functional capacity, and emotional readiness. These findings provide a foundation for developing purposeful, patient-centered self-monitoring technologies in PD.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.26.26371384",
+   "title": "Targeting Social Reward Sensitivity to Improve Social Disconnection in Anxiety and Depression: A Randomized Controlled Trial of Amplification of Positivity versus Stress Management Training",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.26.26371384v1",
+   "authors": [
+    "Spaulding, I. G.",
+    "Rassaby, M.",
+    "Adams, S. N.",
+    "Bomyea, J. A.",
+    "He, F.",
+    "Sieber, W. J.",
+    "Shakya, H. B.",
+    "Jain, S.",
+    "Stein, M. B.",
+    "Taylor, C. T."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.26.26371384 v1",
+   "primary_category": "psychiatry and clinical psychology",
+   "date": "2026-12-31",
+   "summary": {
+    "one_liner": "Objective: The positive valence system supports social connection yet is hyporesponsive in internalizing psychopathology and insufficiently targeted by prevailing therapies.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Objective: The positive valence system supports social connection yet is hyporesponsive in internalizing psychopathology and insufficiently targeted by prevailing therapies. Amplification of Positivity (AMP) is a transdiagnostic cognitive-behavioral intervention shown to enhance social reward sensitivity, a candidate mechanism underpinning social connection. This randomized controlled trial tested replication of AMP-related social reward target engagement relative to Stress Management Training (SMT) and examined whether increases in social reward sensitivity correlated with social connection improvements. Method: N=109 adults with clinically elevated anxiety or depression and social impairment were randomized to 6 sessions of AMP (n=55) or SMT (n=54). Changes in social reward sensitivity were assessed via 1) functional magnetic resonance imaging of striatal activation to social reward and 2) approach behaviors and positive affect during a standardized social affiliation task. Changes in social connection were measured using global self-report surveys, ecological momentary assessment, and following the affiliation task. Results: Striatal activation during social reward anticipation did not change following AMP but decreased following SMT. AMP produced greater increases in approach behavior (d=0.62 [95% CI=0.18-1.06]) and positive affect (d=0.38 [95% CI=-0.05-0.82]) during social affiliation compared to SMT. Across both treatments, increases in positive affect and approach behavior correlated with social connection improvements, though associations varied in magnitude across outcomes. Medium-to-large social connection improvements were observed across treatments; AMP showed the largest gains relative to SMT in social satisfaction (d=0.32-0.43). Conclusions: Targeting positive valence processes may help individuals with anxiety or depression respond to social reward opportunities that support social connection and quality.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.29.26371654",
    "title": "Bilateral and side-dependent thalamocortical reorganization in temporal lobe epilepsy",
@@ -18,12 +73,12 @@
    "primary_category": "neurology",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "The thalamus is a hub of the temporal lobe epilepsy network and a stimulation target, but whether it changes on both sides or only on the side of seizure onset is unsettled.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The thalamus is a hub of the temporal lobe epilepsy network and a stimulation target, but whether it changes on both sides or only on the side of seizure onset is unsettled.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The thalamus is a hub of the temporal lobe epilepsy network and a stimulation target, but whether it changes on both sides or only on the side of seizure onset is unsettled. Both may be true. A single measure of connectivity cannot separate the two, and if the thalami are unequal in healthy people, a loss on the stronger side can make them look alike. In this single-centre cross-sectional study, we separated the two kinds of change in resting-state functional magnetic resonance imaging of 109 healthy controls (mean age 24.7 years, 46 female), 168 patients with temporal lobe epilepsy enrolled for hippocampal sclerosis (89 left, 79 right; mean age 29.3 years, 80 female) and 148 patients with generalized or extratemporal epilepsy. Coupling was the correlation of each thalamus with the global signal. Thalamocortical connectivity was decomposed, without diagnostic labels, into nine patterns common to both thalami; the mean of left and right scores shows change shared by both sides, their difference change tied to one side. Both thalami were less coupled to the global signal in patients than in controls (difference in r -0.068, 95% confidence interval -0.096 to -0.040), slightly more so on the side of onset; most other subcortical structures shared this loss. Both also expressed more of a pattern in which the anterior thalamus is anticorrelated with visual cortex (share 4.47 percentage points higher, 2.25 to 6.70; family-wise P = 0.001). On the side of onset, the pulvinar was less connected with the default network, and a posterior-default pattern was weaker than in controls (share 4.69 percentage points lower, 1.44 to 7.94), also in patients without hippocampal atrophy; its asymmetry differed between left and right temporal lobe epilepsy (P < 0.001). This pattern is normally stronger on the left, so the thalami were nearly equal in left temporal lobe epilepsy. Both pattern changes held without global signal regression. The changes shared by both sides were not detected in other epilepsies. The nine patterns separated left from right epilepsy modestly (leave-one-out area under the curve 0.69, 0.61 to 0.77); adding the posterior-default pattern and coupling did not significantly improve conventional indices (0.81, 0.75 to 0.87, against 0.77). In this cohort, the thalamus was altered at two levels in temporal lobe epilepsy, one shared by both sides and one tied to the side of onset. The second is easily missed: symmetry does not show that the thalamus is spared.",
    "source": "medrxiv"
@@ -51,12 +106,12 @@
    "primary_category": "neurology",
    "date": "2026-12-30",
    "summary": {
-    "one_liner": "Introduction We investigated associations between late-midlife cardiovascular risk factors (CVRFs), early Alzheimer's disease (AD) pathology, and longitudinal cognitive decline, as well as the potential roles of white matter hyperintensities (WMH) and perivascular spaces (PVS) in cognitively unimpai…",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Introduction We investigated associations between late-midlife cardiovascular risk factors (CVRFs), early Alzheimer's disease (AD) pathology, and longitudinal cognitive decline, as well as the potential roles of white matter hyperintensities (WMH) and perivascular spaces (PVS) in cognitively unimpai…",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Introduction We investigated associations between late-midlife cardiovascular risk factors (CVRFs), early Alzheimer's disease (AD) pathology, and longitudinal cognitive decline, as well as the potential roles of white matter hyperintensities (WMH) and perivascular spaces (PVS) in cognitively unimpaired individuals at increased risk of AD dementia. Methods We included 288 cognitively unimpaired individuals (mean age: 60.8 {+/-} 4.6 years) from ALFA+ study, assessed at baseline and mean follow-up intervals of 3.3 and 6.6 years. Baseline vascular predictors included the Framingham Risk Score (FRS) and six CVRFs. A{beta} positivity was determined using CSF A{beta}42/40 or A{beta}-PET. Global and regional WMH and PVS volumes were automatically quantified from MRI. Linear mixed-effects models examined associations of CVRFs with cognitive decline according to A{beta} positivity. Exploratory causal mediation and moderated mediation analyses assessed the mediating roles of WMH and PVS. Results Hypertension was associated with steeper cognitive decline beyond FRS. This association was moderated by A{beta} status and was significantly stronger in A{beta}+ individuals ({beta}_int = 0.064 per year, p = 0.008). In exploratory analyses, WMH volume was associated with hypertension ({beta} = 0.419, p < 0.001) and cognitive decline ({beta} = 0.041 per year, p = 0.025) but did not mediate this association, even when accounting for A{beta} positivity moderation. PVS volume was unrelated to hypertension or cognitive decline. Discussion Late-midlife hypertension and A{beta} positivity interact to accelerate cognitive decline in preclinical AD. This interplay was not mediated by WMH or PVS burden, suggesting that other pathways of cerebrovascular injury or dysfunction may be involved.",
    "source": "medrxiv"
@@ -1920,57 +1975,6 @@
     "why": "Cognitive decline is a major cause of disability in Parkinson's, so better ways to forecast it matter for patient counselling and trial design. The paper is a useful caution that an early-looking association can shrink in a larger sample, and it suggests this specific test may be more useful for other purposes than for predicting thinking problems."
    },
    "abstract": "Background: Cognitive decline (CD) is a major source of disability in Parkinson disease (PD). Whether time to threshold (TTT) in the cerebrospinal fluid (CSF) -synuclein seed amplification assay (Syn-SAA) predicts CD remains uncertain. This study assessed its association with CD and incremental predictive value beyond CSF biomarkers. Methods: This longitudinal cohort study used data from the Parkinson's Progression Markers Initiative (PPMI), including demographics and baseline CSF biomarkers: Syn-SAA TTT, amyloid-{beta}1-42, total tau, phosphorylated tau 181, and -synuclein. First, Cox proportional hazards models assessed whether fast baseline TTT was associated with incident CD (MoCA[&le;] 21). Second, support vector machine (SVM) classifiers predicted CD, defined as a MoCA slope [&le;] -1 point/year, from TTT alone, CSF biomarkers alone, and CSF biomarkers plus TTT. Results: In the Cox proportional hazards analysis, the association between fast TTT and CD was attenuated in the expanded PPMI cohort (n=1026 vs 824 previously), with the hazard ratio (HR) decreasing from 2.36 (p<0.0001) to 1.44 (p=0.04). In a subset of 336 PD patients, TTT alone showed limited predictive power for CD (ROC-AUC: 0.568), whereas the CSF biomarker panel achieved robust discrimination (ROC-AUC: 0.82). Adding TTT yielded negligible improvement (ROC-AUC:0.83; mean ROC-AUC gain:0.010), with minimal contribution in permutation-based feature importance (mean ROC-AUC drop:0.0117 upon permutation). Conclusions: Baseline Syn-SAA TTT demonstrated limited standalone and additive predictive value for CD in PD, suggesting that TTT may be more informative in other clinical contexts than in cognitive prognostication alone, and that a purely biofluid-based prognostic model in PD is feasible.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.25.26368969",
-   "title": "Ordinal Probit Modeling of Loneliness, Relationship Difficulty, Worthlessness, and Depression in Midlife: An Ordinal Association Analysis of Psychosocial and Demographic Predictors",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368969v1",
-   "authors": [
-    "Katuri, G. B.",
-    "Pairdha, A. K."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.25.26368969 v1",
-   "primary_category": "psychiatry and clinical psychology",
-   "date": "2026-11-30",
-   "summary": {
-    "ai": true,
-    "background": "- Midlife: roughly middle adulthood; the sample here spans ages 23 to 76 (mean about 52).\n- MIDUS: the Midlife in the United States national survey, a long-running study of health and well-being.\n- Ordinal variable: a measure with ordered categories (such as \"never, sometimes, often\") where the gaps between categories are not necessarily equal.\n- Ordinal probit model: a statistical model that predicts which ordered category a person falls into, based on a normal-distribution assumption.\n- Kendall's tau and similar coefficients: measures of how closely two ordered variables move together, ranging from -1 to 1.\n- Cross-validation: testing a model on data it was not fitted to, by repeatedly splitting the sample; the reported accuracy figures come from this procedure.\n- Listwise deletion: dropping every respondent with any missing answer, which left 2,423 of 3,577 people.\n- Association is not causation: the study is cross-sectional in its main analysis, so it cannot establish what causes what.",
-    "difficulty": "research-level",
-    "one_liner": "An ordinal probit and ordinal-association analysis of MIDUS midlife survey data (n = 2,423) testing how age, sex, financial strain, purpose, self-efficacy, sleep, social media, relaxation, and leisure activity relate to loneliness, relationship difficulty, worthlessness, and depression, with stratified five-fold cross-validated predictive accuracy.",
-    "plain": "This paper looks at mental strain in midlife, using a large American survey of adults (the MIDUS study). The authors combine four measures of distress, such as how often people feel lonely and how often they feel worthless, into ordered levels, then check how well everyday factors like age, money worries, sleep problems, and sense of purpose predict those levels. Depression and worthlessness were predicted fairly well by the chosen factors, while loneliness was predicted only moderately and difficulty sustaining close relationships was predicted poorly.",
-    "why": "The work is a statistical methods and descriptive study rather than a clinical trial, so its value lies mainly in showing which midlife factors go with ill-being and how well a combined score can be predicted. The authors themselves note limitations, including the lack of sample weights and causal analysis, so the findings should be read as associations, not proof that any factor causes distress."
-   },
-   "abstract": "Midlife is a time of significant social, economic, and health change, and the covariation between demographic and psychosocial characteristics and ill-being has both preventional and organisational implications. This is an attempt to produce a single ordinal variable summarising information about mental health- ill-being, and its dependence on demographic predictors. We measure mental ill-being through four midlife-related outcomes: loneliness frequency (RA1SA20G), ability to sustain close relationships (RA1SF1J), worthlessness frequency (RA1SA20F), and degree of depressive symptomatology (RA1PDEPRE), and explore a fifth, anxiety (RA1PANXIE) at the descriptive, but not inferential, level. The predictors are age and sex, pain of financial difficulty in meeting the monthly bills, purposefulness/agentic engagement, self-efficacy, sleep difficulty, contact with social media, meditation/relaxation use, and leisure vigorous activity. After removing missing or refused values (listwise deletion), 2,423 respondents (52.9% female; age range 23 to 76, mean 51.84, SD 14.20) from the initial 3,577 sample extract remain; we give univariate, one-variable summaries, merge sparse categories of the predictor variables through a limited number of theoretically motivated recodes, and establish the strength of association of predictor pairs with ordinal correlation coefficients (Kendall's tau-b, Stuart's tau-c, and rank-biserial correlation for sex). We fit maximum-likelihood ordinal probit models both as models with a sole predictor variable (each in turn) and as a conditional (multi-predictor) model with four predictors (bins of age, bill difficulty, purposefulness/agency, and sleep difficulty) as a function of cross-validated predictive accuracy estimates from stratified five-fold cross-validation. We find high cross-validated predictive accuracy for depression (0.864), and worthlessness (0.808), and lower but still modest predictive accuracy for loneliness (0.653 to 0.655) and the ability to sustain close relationships (0.291 to 0.304); single-predictor accuracy estimates were not improved substantially in the combined models. We discuss how our decisions about recode levels, the interpretation of the ordinal association coefficients, potential limitations of the models and how future predictions could benefit from the inclusion of sample weights, ordinal-loss functions for model assessment, ordinal proportional-odds diagnostics, and model-based causal pathways from longitudinal waves of the MIDUS study.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.25.26368939",
-   "title": "Distinct Associations of Gait Variability and Physical Fitness with Resting-State Dynamic Functional Connectivity in Cognitively Normal Older Adults from the AGUEDA Trial",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368939v1",
-   "authors": [
-    "Coca-Pulido, A.",
-    "Solis-Urra, P.",
-    "Martin-Fuentes, I.",
-    "Contreras-Rodriguez, O.",
-    "Ruiz-Malagon, E. J.",
-    "de la Calle, E.",
-    "Voss, M. W.",
-    "Mora-Gonzalez, J.",
-    "Esteban-Cornejo, I."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.25.26368939 v1",
-   "primary_category": "neurology",
-   "date": "2026-11-30",
-   "summary": {
-    "ai": true,
-    "background": "- Resting-state functional MRI: brain scans taken while a person lies still, showing which regions activity tends to move together.\n- Dynamic functional connectivity: how these connections change over the course of a scan, rather than being fixed.\n- Temporal consistency: how stable a connection pattern stays over time; here measured locally (nearby regions) and distantly.\n- Gait variability: the trial-to-trial fluctuation in walking measures such as stride length and speed, expressed as a coefficient of variation.\n- Physical fitness here means muscle strength and cardiorespiratory (heart and lung) fitness.\n- Cognitively normal: no measurable memory or thinking impairment at the time of study.\n- Multiple-comparison corrections (false discovery rate, family-wise error) reduce false positives when many brain locations are tested.\n- Cross-sectional design: a single time point, so it shows association, not cause.",
-    "difficulty": "research-level",
-    "one_liner": "In 86 cognitively normal older adults from the AGUEDA trial, greater gait variability was associated with altered local (not distant) temporal consistency of resting-state dynamic functional connectivity, while physical fitness showed no significant associations.",
-    "plain": "This study looks at whether how steady someone walks, and how fit they are, relate to how stable brain activity patterns are when a person is resting in an MRI scanner. The researchers measured walking variability and fitness in 86 older adults who had no signs of cognitive decline, then compared these with brain scans. They found that less steady walking was linked to changes in how consistently certain nearby brain regions behaved over time, but fitness measures showed no clear links.",
-    "why": "Walking measures are cheap and easy to collect, so if they track brain organization in healthy aging, they could serve as accessible markers. The text does not show whether these brain patterns predict later decline or disease, so that link remains open."
-   },
-   "abstract": "Gait variability and physical fitness may provide accessible indicators of brain health in aging, yet their associations with resting-state dynamic functional connectivity remain unclear. We examined associations of gait variability and physical fitness with local and distant temporal consistency of resting-state dynamic functional connectivity in 86 cognitively normal older adults from the AGUEDA trial. Gait variability was assessed using coefficients of variation for stride length, gait velocity, step time, and step length, while physical fitness included muscular strength and cardiorespiratory fitness. Dynamic functional connectivity was estimated using voxel-wise stepwise connectivity analyses. Analyses targeting regions related to Alzheimers disease risk and exploratory whole-brain analyses were adjusted for age, sex, and education. Greater gait variability was associated with local, but not distant, temporal consistency of dynamic functional connectivity. Greater stride length, gait velocity, and step length variability were associated with higher local temporal consistency in the left inferior frontal gyrus ({beta} = 0.28 to 0.33; false discovery rate-corrected P = 0.024 to 0.047) and lower temporal consistency in the right insula ({beta} = -0.47 to -0.31; false discovery rate-corrected P = 0.001 to 0.028). Whole-brain analyses revealed lower local temporal consistency in the left parahippocampal gyrus with greater stride length variability ({beta} = -0.43; family-wise error-corrected P = 0.002) and in the left calcarine cortex with greater gait velocity variability ({beta} = -0.45; family-wise error-corrected P = 0.001). No statistically significant associations were observed for physical fitness. These findings suggest that gait variability may reflect aspects of local dynamic functional brain organization in cognitively normal older adults.",
    "source": "medrxiv"
   }
  ]
