@@ -1,7 +1,70 @@
 {
  "slug": "security-cryptography",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.49781",
+   "title": "Cryptographic Engineering Last Exam (CELE): Benchmarking Cryptographic Reasoning and Agentic Execution in Foundation Models",
+   "url": "https://arxiv.org/abs/2612.49781",
+   "authors": [
+    "Jiale Cui",
+    "Tianhao Liu",
+    "Yueyao Yuan",
+    "Weishuo Yuan",
+    "Weixiang Zhou",
+    "Jiaqi Tang",
+    "Yunhai Ye",
+    "Zhanbo Hua",
+    "Qi Chen",
+    "Lu Zhou",
+    "Jiafei Wu",
+    "Zhe Liu",
+    "Xiaogang Xu"
+   ],
+   "label": "arXiv:2612.49781v1",
+   "primary_category": "cs.CR",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "AI-assisted threats to deployed cryptography are adding urgency to post-quantum cryptography (PQC) migration, already required by the prospect of quantum attacks.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "AI-assisted threats to deployed cryptography are adding urgency to post-quantum cryptography (PQC) migration, already required by the prospect of quantum attacks. Alongside cryptographic experts, AI agents could help meet this demand, while their practical engineering capability must be measured. We introduce Cryptographic Engineering Last Exam (CELE), a comprehensive, practice-oriented benchmark organized mainly around three task families: System-Level Weakness Auditing & Hardening; Secure System Integration & Lifecycle Operations; and PQC Migration. Together, these families span the principal capabilities currently needed in cryptographic engineering. CELE evaluates reasoning and agentic execution on realistic system-level tasks, with verifiers for final outcomes and intermediate evidence. We evaluate most of the leading publicly accessible foundation models and find that none reliably completes these tasks without human operational assistance. The results expose a gap between progress in cryptographic mathematics and models' ability to implement secure changes, underscoring the need to develop agents that can help experts audit, harden, and migrate cryptographic systems.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50228",
+   "title": "Safety $\\times$ Security: AgentS$^2$Range for Evaluating Long-Horizon Cyber Attacks on Agent-based Systems",
+   "url": "https://arxiv.org/abs/2612.50228",
+   "authors": [
+    "Wenjie Xiao",
+    "Xinhong Duan",
+    "Sicheng He",
+    "Qingren Zhang",
+    "Biyu Zhou",
+    "Dongqin Liu",
+    "Wei Mi",
+    "Hongbin Shi",
+    "Xuehai Tang",
+    "Songlin Hu"
+   ],
+   "label": "arXiv:2612.50228v1",
+   "primary_category": "cs.CR",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "The integration of AI agents into information systems introduces attack surfaces where agent safety failures and software vulnerabilities can interact across system components.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The integration of AI agents into information systems introduces attack surfaces where agent safety failures and software vulnerabilities can interact across system components. Existing benchmarks largely evaluate these risks in isolation, leaving their interactions in end-to-end business workflows underexplored. We introduce AgentS$^2$Range, a benchmark for evaluating long-horizon autonomous cyberattacks on agent-based systems. We model Safety $\\times$ Security interactions through information, control, privilege, and state dependencies between agents and software components. Guided by this model, we construct cyber ranges with validated reference attack paths that link agent safety failures and software vulnerabilities within business workflows. The benchmark comprises 33 tasks across 15 multi-host cyber ranges spanning seven business domains, with fine-grained verification of attack progress and outcomes. We evaluate five large language models across 330 trials. Our results indicate that success on isolated safety and security objectives does not necessarily translate into successful cross-domain attacks, highlighting the importance of jointly evaluating agent safety and system security in end-to-end business workflows. We publicly release AgentS$^2$Range to support further research.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.47658",
    "title": "ZK-PAC Auditing: Learning-Theoretic Guarantees for Zero-Knowledge Model Evaluation",
@@ -13,12 +76,12 @@
    "primary_category": "cs.CR",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Zero-knowledge proofs can certify an empirical machine-learning test while hiding both the model and the test data.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Zero-knowledge proofs can certify an empirical machine-learning test while hiding both the model and the test data.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Zero-knowledge proofs can certify an empirical machine-learning test while hiding both the model and the test data. Cryptographic validity, however, is not population validity. A private model may have been selected after inspecting the hidden test set, and a correctly evaluated dataset may not be an authentic sample from the claimed deployment distribution. We give a source- and selection-aware characterization of zero-knowledge probably approximately correct (ZK-PAC) auditing. Its central quantity is the selection-transfer risk: the worst probability that an allowed sample-dependent private witness satisfies the proved empirical predicate but violates its population analogue. We show that this term is both necessary and sufficient, up to cryptographic soundness, completeness, and provenance errors, for any proof that establishes only the empirical relation. For empirical-score loss certificates, unrestricted private selection reduces exactly to one-sided uniform convergence; two-sided evaluation reduces to the Glivenko-Cantelli property. We derive precommitment, finite-description, approximate max-information, and family-wise holdout-reuse bounds, and prove impossibility under unrestricted hidden selection or unauthenticated sampling. Finally, we specify a ledger protocol that enforces commitment order, random test selection, and cumulative disclosure budgets.",
    "source": "arxiv"
@@ -38,12 +101,12 @@
    "primary_category": "cs.CR",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Public mathematical benchmarks often release reusable solutions that risk data contamination, whereas private benchmarks require trusting a central judge with both answers and scores, creating a dilemma between public auditability and answer protection.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Public mathematical benchmarks often release reusable solutions that risk data contamination, whereas private benchmarks require trusting a central judge with both answers and scores, creating a dilemma between public auditability and answer protection.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Public mathematical benchmarks often release reusable solutions that risk data contamination, whereas private benchmarks require trusting a central judge with both answers and scores, creating a dilemma between public auditability and answer protection. To handle this, we introduce P$^{4}$Bench, a proof-carrying, publicly verifiable, and privacy-preserving framework that separates checking a construction from publishing it. Each task releases a statement, arithmetic verifier circuit, and scoring rule; solvers publish signed Groth16 proofs (optionally certifying graded bounds) for public auditing, while the harness enforces decoding policies. Across 86 Circom verifier circuits (51 solvable, 35 open-frontier) and seven models, 128k solvable accuracy spans 2.0% to 84.3% (0/35 open), while post-hoc rescoring up to 256k on fixed outputs reverses the top two (46/51 vs. 43/51, under Neon's wider native window). Verification is lightweight: each signed submission is 1,086 B (723 B bare proof) and verifies in 0.25 s, with all 141 model proofs audited in 10.1 s. We release these signed proofs and 86 witness-free encoders for independent reproduction.",
    "source": "arxiv"

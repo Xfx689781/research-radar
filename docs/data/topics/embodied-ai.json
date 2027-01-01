@@ -1,7 +1,54 @@
 {
  "slug": "embodied-ai",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.50307",
+   "title": "Robometrics: Benchmarking Human Capabilities for Generalist Humanoid Robots",
+   "url": "https://arxiv.org/abs/2612.50307",
+   "authors": [
+    "Yuzhe Gu",
+    "Reva Agarwal",
+    "Andrew Tao",
+    "Benjamin Irving",
+    "Xiaoliang \"David'' Wei",
+    "Yi Zhang"
+   ],
+   "label": "arXiv:2612.50307v1",
+   "primary_category": "cs.RO",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Recent agentic systems operate a humanoid robot through a vision-language model and a whole-body controller, and they are emerging as a promising path toward generalist humanoid robots that handle open-ended tasks beyond a fixed set of skills.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Recent agentic systems operate a humanoid robot through a vision-language model and a whole-body controller, and they are emerging as a promising path toward generalist humanoid robots that handle open-ended tasks beyond a fixed set of skills. However, existing humanoid benchmarks focus mostly on motor skills, and their tasks are hand-crafted without a principled account of the abilities that a generalist should have. We introduce \\textbf{Robometrics}, a benchmark that is grounded in a well-established assessment of early human development. Our benchmark comprises 150 tasks for a simulated humanoid robot, which cover 50 capabilities in five domains: cognition, receptive and expressive communication, and fine and gross motor skill. Each task is scored with a partial-credit rubric, which yields a diagnostic profile over capabilities alongside an overall score. Beyond instruction following, the tasks include situated tests in which an embodied administrator demonstrates an action in the robot's own scene or a partner interacts with the robot. We evaluate different agentic systems on our benchmark in real time. Experimental results show that even a frontier model achieves a score of only 54.0\\%, indicating that a substantial gap remains for existing robots to acquire the diverse physical and cognitive capabilities of humans.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50937",
+   "title": "Reversed Action Effects in Driving World Models",
+   "url": "https://arxiv.org/abs/2612.50937",
+   "authors": [
+    "Jewel Benny"
+   ],
+   "label": "arXiv:2612.50937v1",
+   "primary_category": "cs.LG",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "World models for driving are typically trained on logs of expert drivers, and are then used to estimate the outcome of other actions.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "World models for driving are typically trained on logs of expert drivers, and are then used to estimate the outcome of other actions. We show that such a model can learn the effect of an action with the wrong sign, which we refer to as a reversed action effect. A driver brakes when closing in on the car ahead, but a single frame only partly shows this closing speed. The model therefore attributes the effect of the speed to the action, and predicts that braking harder reduces the gap to the car ahead. In a highway simulator, the learned effect after one step is -14 times the true effect. It is also reversed in recorded driving, for a regression on nine datasets and for world models trained on five of them. In the simulator, noise on the actions alone does not correct the sign with a single frame, since the expert also reacts to the changes in speed that it causes. Visible motion alone is not reliable either, since the inputs that show it can reveal most of the next action. With sufficiently strong noise, both together correct the sign for models that predict latents (0.58 times the true effect) or generate images (1.05). This combination also corrects the sign when the noise is added to two of the recorded datasets in replay. Since the prediction error on expert driving does not reveal a reversed effect, world models should also be validated with varied actions. Code, models and data are available at https://github.com/jewelben/reversed-action-effects, and a project page at https://jewelben.vercel.app/reversed-action-effects.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.47804",
    "title": "StreetWorld: A Photorealistic Closed-Loop Simulator for Benchmarking Autonomous Driving",
@@ -21,12 +68,12 @@
    "primary_category": "cs.CV",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "This paper aims to develop a comprehensive and photorealistic street simulator for evaluating end-to-end autonomous driving policies in a closed-loop manner.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "This paper aims to develop a comprehensive and photorealistic street simulator for evaluating end-to-end autonomous driving policies in a closed-loop manner.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "This paper aims to develop a comprehensive and photorealistic street simulator for evaluating end-to-end autonomous driving policies in a closed-loop manner. Existing open-loop and pseudo-simulation benchmarks are insufficient for evaluating the long-term planning and deviation recovery capabilities of autonomous vehicles. While closed-loop benchmarks rely on crafted 3D assets, they typically lack photorealism and real-world complexity. In this paper, we propose StreetWorld, a novel closed-loop street simulator for autonomous driving evaluation designed to achieve photorealism, interactivity, scalability, and modularity. StreetWorld is built on three core components: a Scene Manager for handling diverse assets and configuring scenarios, a closed-loop simulation framework for agent-environment interaction, and a compatible Env Interface. Traffic agents are driven by pluggable policies and traffic models. Another key feature of our simulator is a renderer interface that decouples the scene representation from the simulator core, allowing us to integrate advanced scene representations with an interface file. We open-source the StreetWorld benchmark, which consists of over 1,000 Gaussian-based street assets. The open-loop experiments demonstrate that our simulated environment closely aligns with the real world. We then evaluate 10 end-to-end autonomous driving policies on the StreetWorld benchmark and obtain novel findings valuable to the development of autonomous driving.",
    "source": "arxiv"
@@ -50,12 +97,12 @@
    "primary_category": "cs.RO",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Robot foundation models (RFMs) have made remarkable progress in general-purpose robotic manipulation, yet our empirical analysis shows that such models acquire object-anchored visual shortcuts, driven by the frequent co-occurrence of affordance-rich objects with contact-rich actions in training data…",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Robot foundation models (RFMs) have made remarkable progress in general-purpose robotic manipulation, yet our empirical analysis shows that such models acquire object-anchored visual shortcuts, driven by the frequent co-occurrence of affordance-rich objects with contact-rich actions in training data…",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Robot foundation models (RFMs) have made remarkable progress in general-purpose robotic manipulation, yet our empirical analysis shows that such models acquire object-anchored visual shortcuts, driven by the frequent co-occurrence of affordance-rich objects with contact-rich actions in training data. In open-world settings, these objects often appear only as task-irrelevant distractors, capturing attention and degrading manipulation sharply.To address this issue, we introduce COPC (Contact-Object Preference Calibrator), a training-free plug-in for any RFM that redirects robot from contact-object preference to the instructed target, counteracting adverse effect of learned shortcuts, with no retraining required. Specifically, COPC first probes a RFM with semantically inconsistent language prompts and treats the regions that remain highly activated in RFM across all prompts as shortcut candidates, since no instruction alone can account for that activation. Then, semantic grounding of the instruction-referred region supplies the counter-evidence of what the task actually needs. Guided jointly by this candidate saliency and task-grounded evidence, COPC suppresses the biased response and redirects robot from visual shortcuts to task-relevant objects. Experiments on mainstream RFMs, including vision-language-action models (VLAs) and world-action models (WAMs), show that COPC reduces shortcut-driven attention and significantly improves robustness of existing RFMs in simulation and real-world scenes for reliable robot control.",
    "source": "arxiv"

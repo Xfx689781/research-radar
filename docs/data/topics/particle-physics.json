@@ -1,7 +1,53 @@
 {
  "slug": "particle-physics",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.50169",
+   "title": "High-energy xenon recoils from thermal Majorana dark matter in the muon portal",
+   "url": "https://arxiv.org/abs/2612.50169",
+   "authors": [
+    "Da Huang",
+    "Jia-Jun Wu",
+    "Chao-Qiang Geng"
+   ],
+   "label": "arXiv:2612.50169v1",
+   "primary_category": "hep-ph",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "The LUX-ZEPLIN experiment has reported a nuclear recoil candidate at 248 keV.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The LUX-ZEPLIN experiment has reported a nuclear recoil candidate at 248 keV. We show that thermal Majorana dark matter coupled to muons can account for it while producing very few recoils at low energies. Two Majorana fermions interact with the photon through loops of a muon and a charged scalar. They couple to muons with equal strength and form a pseudo-Dirac state, so that an approximate dark charge protects their small mass splitting of about 300 keV. Elastic scattering through one photon is weak, because a Majorana fermion has only an anapole moment. The transition to the heavier fermion has a charge radius that couples to the whole nucleus, and the energy it requires shifts the recoils to high energies. A scalar close in mass to the dark matter enhances the transition, which compensates for the small number of sufficiently fast halo particles. We find that two-photon exchange dominates elastic scattering if the charged scalar is heavier than the dark matter by less than about 2 GeV, and that its interplay with the transition determines the viable mass gaps. With the coupling fixed by the relic abundance and the nuclear charge distribution measured in electron scattering, the model accounts for the candidate at all dark matter masses considered, from 0.5 to 5 TeV. The recoils from the transition are expected mainly between 100 and 300 keV, a pattern that larger xenon exposures can test.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50936",
+   "title": "Topological Freeze-in of Dark Matter",
+   "url": "https://arxiv.org/abs/2612.50936",
+   "authors": [
+    "Bhaskar Das",
+    "Sagnik Mukherjee",
+    "James Unwin"
+   ],
+   "label": "arXiv:2612.50936v1",
+   "primary_category": "hep-ph",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "A confining dark sector can carry an exactly conserved topological `Skyrme' current which measures dark baryon number.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A confining dark sector can carry an exactly conserved topological `Skyrme' current which measures dark baryon number. Gauging the Skyrme current gives rise to the topological portal, and the dark sector can be connected to the Standard Model via kinetic mixing of the $Z'$ with the hypercharge gauge boson, leading to a mass dimension seven portal operator of the form $Z'\\partial \\chi\\partial \\chi\\partial \\chi$. We highlight that such an operator construction is ideal for realizing a high-dimensional UV freeze-in scenario, which we call topological freeze-in. If the mass of the $Z'$ mediator is sufficiently large compared to the highest temperature of the Standard Model thermal bath ($m_{Z'}\\gg T_{\\rm Max}$) that the mediator can be integrated out, this presents a compelling example of a dimension nine freeze-in operator. Notably, if reheating is not instantaneous, then the dark matter abundance produced via such high-dimensional operators can be significantly enhanced compared to the instantaneous approximation. Another desirable feature of this topological portal is that the dark matter is automatically stabilised by the unbroken dark flavour symmetry without the need for ad hoc stabilizing symmetries. Topological freeze-in therefore provides a unified framework in which the portal, dark matter stability, and the interactions responsible for freeze-in all originate from the same underlying confining gauge theory.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.47344",
    "title": "Standard Model and Beyond with Strings Attached",
@@ -13,12 +59,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "The Standard Model agrees with all sub-atomic observational data to date, but leaves several unresolved problems.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The Standard Model agrees with all sub-atomic observational data to date, but leaves several unresolved problems.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The Standard Model agrees with all sub-atomic observational data to date, but leaves several unresolved problems. Among them the flavour problem, the strong CP problem, the hierarchy problem, dark matter and dark energy. To address them, one may construct models Beyond the Standard Model that utilise the framework of point particle quantum theories. String theory is an extension of point particle quantum theories that provides a self-consistent framework for the synthesis of the Standard Model with gravity. The consistency constraints imply the existence of the gauge and matter structures observed in the Standard Model and the existence of Beyond the Standard Model sectors that may address some of its shortcomings. The construction of string models that reproduce the core structure of the Standard Model and their Beyond the Standard Model signatures are discussed. It is argued that the highest priority of forthcoming particle physics experiments is the measurement of the triple Higgs coupling. A comparative analysis of the measurement of the triple Higgs coupling at a leptonic FCC@350GeV versus an hadronic FCC@50TeV is illustrated",
    "source": "arxiv"
@@ -41,12 +87,12 @@
    "primary_category": "hep-lat",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We determine the second moments of the nucleon helicity parton distribution functions using the lattice QCD framework.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We determine the second moments of the nucleon helicity parton distribution functions using the lattice QCD framework.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We determine the second moments of the nucleon helicity parton distribution functions using the lattice QCD framework. We use four twisted-mass fermion ensembles with the mass of the light isospin doublet, the strange and charm quarks tuned to approximately their physical values. The four ensembles have similar physical volume and lattice spacings of approximately $a=0.05 \\,\\text{fm}, 0.06 \\,\\text{fm}, 0.07 \\,\\text{fm}, 0.08 \\,\\text{fm}$, allowing for a continuum extrapolation directly at physical pion mass. We find for the isovector moment $\\langle x \\rangle_{\\Delta u-\\Delta d}=0.1874(80)(60)$, and isoscalar moment $\\langle x\\rangle_{\\Delta u+\\Delta d} = 0.1187(73)(50)$, in the $\\overline{\\rm MS}$ at 2~GeV, where the first error is statistical and the second systematic. The strange and charm moments are consistent with zero. We compare our results with recent phenomenological extractions.",
    "source": "arxiv"

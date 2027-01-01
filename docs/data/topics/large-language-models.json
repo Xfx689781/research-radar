@@ -1,7 +1,59 @@
 {
  "slug": "large-language-models",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.50431",
+   "title": "TARJMAN: An Algerian Dialect to Modern Standard Arabic Translation Corpus and Models",
+   "url": "https://arxiv.org/abs/2612.50431",
+   "authors": [
+    "Soumia Bouyahiaoui",
+    "Nesrine Abdelhak",
+    "Isra Benchoufi",
+    "Bouchra Manar Benkehil",
+    "Nihal Hocine"
+   ],
+   "label": "arXiv:2612.50431v1",
+   "primary_category": "cs.CL",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Algerian Arabic (Darija) is widely spoken but has few parallel resources linking it to Modern Standard Arabic (MSA), which limits machine translation and access to formal content for its speakers.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Algerian Arabic (Darija) is widely spoken but has few parallel resources linking it to Modern Standard Arabic (MSA), which limits machine translation and access to formal content for its speakers. We present TARJMAN, a parallel corpus of 35,287 Darija-MSA sentence pairs (206,670 Darija and 214,617 MSA whitespace tokens, with short sentences of about six tokens on average). The pairs come from a crowdsourcing platform, public online text, existing academic resources, and translations produced by the authors; about 90% of them are human-translated. Because Darija is often written in Arabizi, we transliterate it into Arabic script and normalize the text, and we examine the effect of two normalization steps on a 5,000-pair subset. We fine-tune four models for Darija-to-MSA translation on an 80/10/10 split: AraT5, Adab, Qwen2-7B-Instruct, and Llama-3.2-3B-Instruct. AraT5 obtains the highest scores on the test set (BLEU 18.07, ChrF 40.31, ChrF++ 37.95), and Adab is very close (BLEU 17.81, ChrF 40.18, ChrF++ 37.94), while the two general-purpose LLMs score much lower (BLEU 3.35 and 4.37). The corpus is publicly released under the CC BY-NC 4.0 license at https://huggingface.co/datasets/TarjmanTeam/Tarjman_corpus.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49349",
+   "title": "How Questions Shape the Formation and Use of Inferences in Large Language Models",
+   "url": "https://arxiv.org/abs/2612.49349",
+   "authors": [
+    "Yifei Wang",
+    "Benedictus Kent Rachmat",
+    "Sky Chenwei Wan",
+    "Nils Holzenberger",
+    "Fabian M. Suchanek",
+    "Tianjun Hou",
+    "Zheng Zhang"
+   ],
+   "label": "arXiv:2612.49349v1",
+   "primary_category": "cs.CL",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Which parts of reasoning in large language models (LLMs) depend on the question they are asked?",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Which parts of reasoning in large language models (LLMs) depend on the question they are asked? This process involves both drawing inferences from a text and turning them into an answer. Using rule-application tasks, we apply causal interventions to the hidden states of four open-weight LLMs to trace where the question takes effect. Editing a single rule or case flips one inference while holding any other inference and the question fixed, whereas varying the question controls when it appears, which inference matters, and whether it asks for \\emph{yes} or \\emph{no}. We find that LLMs draw inferences from the premises before seeing the question, and keep them distinct from the answer in most settings even when the question comes first. When an upfront question makes another inference irrelevant, LLMs still encode whether that unrequested rule holds. Instead, the question governs downstream use. Inverting the question reverses the effect of the same premise intervention, and switching the target shifts causal control to the requested inference even when two inferences support the same answer. Downstream interventions further point to selecting an inference before turning it into an answer. In these tasks, the question determines which inference is used and how it becomes an answer without being required to draw it.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.47719",
    "title": "LLM Agents Recover from Silent Tool Failures When Told or When They Know Better",
@@ -16,12 +68,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "LLM agents act on what their tools return, and a tool can fail silently: it returns a wrong value in its normal format.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "LLM agents act on what their tools return, and a tool can fail silently: it returns a wrong value in its normal format.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "LLM agents act on what their tools return, and a tool can fail silently: it returns a wrong value in its normal format. An agent that recovers may have found another route to the value, or the model may already have memorized the answer. We show that this parametric knowledge can make agents look better at recovery than they are. We use fault injection to plant silent failures in ToolHop's multi-step tool-use tasks and in a fictional copy in which every name is invented. We make later tools accept wrong values, such as supplying a birth year for the wrong film star. With a named backup tool and no message, three models together succeed in 45% of the real runs versus 6% of the fictional runs. Without failures, success is 88% on real tasks and 82% on fictional tasks. The difference in success without a message shrinks when later tools expose the failure. Agents can recover on the fictional copy: when a short message, a flag, tells them which result is wrong, they win back most of the lost success. A flag does the same in ALFWorld household tasks and HotpotQA search, but wins back little in ToolMaze when a retry does not work. Error recovery in tool use should therefore be tested on tasks the model cannot answer from memory, as with tools that serve private or recent data. We release the fictional tasks, the code that builds them and all ToolHop runs.",
    "source": "arxiv"
@@ -38,12 +90,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Sleep is essential to human health.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Sleep is essential to human health.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Sleep is essential to human health. Recent sleep foundation models use overnight polysomnography (PSG) to predict a range of diseases and have shown strong predictive performance. Even with strong performance across a cohort, individual risk scores can be difficult to interpret and trust without clinical context and supporting evidence. To provide this context, we propose xSleep-RAG, a retrieval-augmented generation framework that connects disease scores from a pretrained sleep foundation model with relevant clinical literature. The model uses a PSG recording and the subject's age and sex to produce a separate score for each disease. When a user asks about the six-year risk of a particular disease, xSleep-RAG extracts the disease name and uses embedding-based retrieval and reranking to identify the corresponding model output. It then selects the corresponding score, searches PubMed for studies on sleep and the requested disease, and ranks the retrieved articles by relevance. A language model uses the selected score and retrieved abstracts to produce a qualitative risk statement and a separate clinical explanation with citations. On the Sleep Heart Health Study dataset, disease extraction achieved 98.92% accuracy and medical entity linking achieved 100% accuracy among correctly extracted queries. Using the five highest-ranked articles, xSleep-RAG achieved 79.40% citation recall, 60.92% citation precision, and 68.94% citation F1. xSleep-RAG thus adds clinical context to sleep-based disease predictions through explanations that cite the supporting literature.",
    "source": "arxiv"

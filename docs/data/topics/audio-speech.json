@@ -1,7 +1,60 @@
 {
  "slug": "audio-speech",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.49410",
+   "title": "Robust Streaming ASR with Decoupled Separation and Recognition",
+   "url": "https://arxiv.org/abs/2612.49410",
+   "authors": [
+    "Yufeng Yang",
+    "Cheng Yu",
+    "Vahid Ahmadi Kalkhorani",
+    "DeLiang Wang"
+   ],
+   "label": "arXiv:2612.49410v1",
+   "primary_category": "cs.SD",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Real-time speech transcription that is robust to background noise, room reverberation, and interfering speakers is critical for many real-world automatic speech recognition (ASR) applications.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Real-time speech transcription that is robust to background noise, room reverberation, and interfering speakers is critical for many real-world automatic speech recognition (ASR) applications. To address these interferences, multi-condition training (MCT) is commonly employed for training an ASR model, but it requires large-scale training data and degrades recognition performance on clean speech. In this work, we propose a decoupled framework that leverages an online speech separation frontend, and a streaming ASR backend trained only on clean speech, for robust streaming ASR. We benchmark the proposed approach on LibriSpeech, CHiME-4, and LibriCSS datasets, and demonstrate that the decoupled framework consistently outperforms the MCT-based baselines for streaming ASR. Our approach is also shown to generalize to large pre-trained speech models, offering a modular approach for robust streaming ASR that avoids task-specific re-training and MCT.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50604",
+   "title": "From Signals to Evidence: Interpretable Underwater Acoustic Target Sensing with Large Language Model - Part III: Cooperative Sensing via Semantic Fusion",
+   "url": "https://arxiv.org/abs/2612.50604",
+   "authors": [
+    "Xiling Yao",
+    "Zhiyuan Li",
+    "Yuge Zhang",
+    "Jie Chen",
+    "Zhengqiao Zhao",
+    "Xiruo Su",
+    "Lingji Xu",
+    "Jingdong Chen",
+    "Yixin Yang"
+   ],
+   "label": "arXiv:2612.50604v1",
+   "primary_category": "cs.SD",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "In underwater acoustic sensing, existing methods typically map recorded signals directly to decisions or confidence scores, offering limited insight into the physical evidence behind their outputs.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In underwater acoustic sensing, existing methods typically map recorded signals directly to decisions or confidence scores, offering limited insight into the physical evidence behind their outputs. The companion Parts I and II establish a sensing framework from signals to evidence with large language models (LLMs) at a single node. Distributed sensor networks further provide complementary views, yet limited communication bandwidth precludes transmitting raw waveforms or dense feature maps. Drawing on task-oriented semantic communication, we propose a cooperative sensing framework in which each node sends a compact semantic message containing physical anchors and learned spectral tokens. The anchors retain local estimates of bearing, received level, and characteristic frequencies in explicit physical units, while the tokens encode peak shapes and spectral structures that help the receiver assess the reliability of these estimates. At the fusion center, a physical knowledge base of node locations and sound propagation aligns the messages into cross-node evidence and forms candidate target positions and source parameters. An LLM then performs semantic fusion over the cross-node evidence and the evidence from individual nodes, weighing consistency across viewpoints against local ambiguities to infer target presence and physical attributes. Experiments in simulated ocean environments under varying noise conditions demonstrate that cooperative sensing with semantic fusion consistently improves target detection, localization, and attribute estimation over single-node sensing and, at the same message length, improves localization and machinery frequency estimation over physical descriptors alone.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.48515",
    "title": "GroovaMusic: An End-to-End Music Generation Agent Built Around a Stable Autoregressive Text-to-Music Model with Continuous Representations",
@@ -29,12 +82,12 @@
    "primary_category": "eess.AS",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "In this report, we introduce GroovaMusic, an end-to-end music generation agent comprising two components: Composer and Producer.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In this report, we introduce GroovaMusic, an end-to-end music generation agent comprising two components: Composer and Producer.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In this report, we introduce GroovaMusic, an end-to-end music generation agent comprising two components: Composer and Producer. Composer, an automated inference harness, converts multimodal user requests into model-specific style prompts and structured lyrics, and optionally generates, verifies, and corrects ABC scores for melodic refinement. Producer is an autoregressive text-to-music model that uses continuous music representations to avoid quantization-induced loss of fine-grained acoustic details. Autoregression can promote long-term musical coherence and naturally support streaming inference, potentially reducing time to first audio. However, predicting continuous representations autoregressively can lead to error accumulation, progressively degrading generation quality and even causing collapse in the latter half of a piece. This issue is particularly acute in music generation, as models must capture complex acoustic structures and long-range dependencies across multiple timescales. To address this challenge, we combine a semantically rich music representation, supervision and perturbation techniques during pre-training, ABC-based chain-of-thought reasoning, and multiple rounds of reinforcement learning. Experiments demonstrate that these strategies improve optimization stability and mitigate generation collapse. GroovaMusic also achieves strong performance on several objective metrics and receives favorable subjective ratings from our in-house experts.",
    "source": "arxiv"
@@ -53,12 +106,12 @@
    "primary_category": "eess.AS",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Wearable and immersive audio systems increasingly rely on multiple microphones to capture and reproduce realistic acoustic scenes, for natural listening experiences in communication, augmented reality, and virtual reality.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Wearable and immersive audio systems increasingly rely on multiple microphones to capture and reproduce realistic acoustic scenes, for natural listening experiences in communication, augmented reality, and virtual reality.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Wearable and immersive audio systems increasingly rely on multiple microphones to capture and reproduce realistic acoustic scenes, for natural listening experiences in communication, augmented reality, and virtual reality. In such applications, speech enhancement must suppress interfering speakers while retaining the spatial information required for accurate spatial reproduction. This becomes particularly challenging in low-SNR, multi-speaker conditions, where audio-only enhancement methods struggle. Audio-visual speech enhancement (AVSE) provides complementary information, as visual speech cues remain robust to acoustic interference. However, existing approaches are not designed to preserve spatial cues at the output. We propose the Spatial Audio-Visual Speech Enhancement Network (SAVSEN), a multi-channel framework for wearable microphone arrays that combines spectral features, inter-channel phase differences, and target-speaker visual features to reconstruct target speech across all microphone channels. The method is evaluated on the seven-microphone MAVe database under reverberant multi-speaker conditions from -10 dB to 5 dB SNR, at microphone and binaural outputs. SAVSEN consistently improves speech enhancement performance across SNR levels. At -10 dB SNR, SAVSEN improves SI-SDR by approximately 10.0 dB over the noisy input and by 2.3 dB over the audio-only baseline. Spatial cues are also improved relative to the noisy input, with interaural level difference (ILD) and interaural coherence errors reduced across all SNR levels. An ablation study examines SAVSEN's architectural choices and their effects on enhancement performance and spatial-cue preservation while a separate target-direction analysis demonstrates robustness to directional mismatch. These findings demonstrate the effectiveness of audio-visual processing for spatial speech enhancement with wearable arrays.",
    "source": "arxiv"

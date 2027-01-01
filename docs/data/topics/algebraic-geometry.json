@@ -1,7 +1,50 @@
 {
  "slug": "algebraic-geometry",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.49442",
+   "title": "K-stability of moduli spaces of rank-two bundles over curves",
+   "url": "https://arxiv.org/abs/2612.49442",
+   "authors": [
+    "Ivan Cheltsov",
+    "Julius Ross"
+   ],
+   "label": "arXiv:2612.49442v1",
+   "primary_category": "math.AG",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Let $C$ be a smooth complex projective curve of genus at least three and $L$ be a line bundle on $C$ of odd degree.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Let $C$ be a smooth complex projective curve of genus at least three and $L$ be a line bundle on $C$ of odd degree. We prove that the moduli space $X=SU_C(2,L)$ of stable rank-two vector bundles on $C$ with determinant $L$ is K-stable.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50676",
+   "title": "Rationality of Quiver Moduli spaces, their Galois descents and Hurwitz spaces",
+   "url": "https://arxiv.org/abs/2612.50676",
+   "authors": [
+    "Jaya NN Iyer"
+   ],
+   "label": "arXiv:2612.50676v1",
+   "primary_category": "math.AG",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Let $k$ be an arbitrary field with separable closure $\\ks$ and $\\Gal=\\Gal(\\ks/k)$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Let $k$ be an arbitrary field with separable closure $\\ks$ and $\\Gal=\\Gal(\\ks/k)$. For a finite quiver $Q$, a dimension vector $d$ and a stability parameter $\\theta$, King's moduli space $\\cM^{\\theta\\text{-}ss}_{Q,d}$ of semistable representations acquires $k$-forms from two independent sources: a Galois action permuting the vertices and arrows of $Q$, and a Galois twist of the coefficients by a Brauer class, as studied by Hoskins and Schaffhauser. We assemble both into a single twisting group $\\sA=\\Gbar_{Q,d}\\rtimes\\Aut(Q,d,\\theta)$ and prove that for \\emph{every} twist $c\\in Z^1(\\Gal,\\sA(\\ks))$ with nonempty semistable locus the $k$-form $M_c$ is $k$-unirational. We then bound the Brauer class of the generic $\\Gbar_c$-torsor, and show that $M_c$ is stably $k$-rational when that torsor is split. Over the rational function field $k=t(x)$ the quiver twists become branched covers of $\\bbP^1_t$, parametrised by a Hurwitz space, and specialisation at a rational point of $\\bbP^1_t$ recovers the forms of pure quiver type over $t$. For the $n$-subspace quiver with $d=(m,\\dots,m;r)$ the moduli space is the GIT quotient $M(m,r,n)=\\Gr(m,r)^n/\\!\\!/\\PGL_r$ of configurations of points in $\\bbP^{r-1}$, and for $(m,r)=(1,2)$ the space $\\overline{M}_{0,n}$ of Florence--Reichstein.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.47294",
    "title": "Finiteness of good moduli spaces of graded points",
@@ -13,12 +56,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We give a brief, conceptual proof that, given a quasi-compact algebraic stack $\\mathcal X$ with good moduli space $X$, the good moduli space of every quasi-compact connected component of $\\mathrm{Grad}(\\mathcal X)$ is finite over $X$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We give a brief, conceptual proof that, given a quasi-compact algebraic stack $\\mathcal X$ with good moduli space $X$, the good moduli space of every quasi-compact connected component of $\\mathrm{Grad}(\\mathcal X)$ is finite over $X$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We give a brief, conceptual proof that, given a quasi-compact algebraic stack $\\mathcal X$ with good moduli space $X$, the good moduli space of every quasi-compact connected component of $\\mathrm{Grad}(\\mathcal X)$ is finite over $X$. Our main intermediate result states that if a stack $\\mathcal Y$ is a $\\Theta$-action retract onto a stack $\\mathcal Z$ with good moduli space $Z$, then $Z$ is a categorical moduli space for $\\mathcal Y$.",
    "source": "arxiv"
@@ -34,12 +77,12 @@
    "primary_category": "math.AG",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We prove Ishii's conjecture, a non-crepant analogue of the Craw-Ishii conjecture, for every finite subgroup $G \\subset GL_2(\\mathbb{C})$: a resolution of $\\mathbb{C}^2/G$ is a moduli space of stable $G$-constellations if and only if it is dominated by the maximal resolution of the quotient pair $(\\m…",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We prove Ishii's conjecture, a non-crepant analogue of the Craw-Ishii conjecture, for every finite subgroup $G \\subset GL_2(\\mathbb{C})$: a resolution of $\\mathbb{C}^2/G$ is a moduli space of stable $G$-constellations if and only if it is dominated by the maximal resolution of the quotient pair $(\\m…",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We prove Ishii's conjecture, a non-crepant analogue of the Craw-Ishii conjecture, for every finite subgroup $G \\subset GL_2(\\mathbb{C})$: a resolution of $\\mathbb{C}^2/G$ is a moduli space of stable $G$-constellations if and only if it is dominated by the maximal resolution of the quotient pair $(\\mathbb{C}^2/G,B)$, where $B$ is the boundary divisor determined by the quotient map. More generally, we prove that a normal surface projective and birational over $\\mathbb{C}^2/G$ is the normalized coherent component of a moduli space of semistable $G$-constellations if and only if it is dominated by the maximal resolution. We also realize birational contractions of these resolutions by variation of geometric invariant theory.",
    "source": "arxiv"

@@ -1,7 +1,51 @@
 {
  "slug": "pde",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.50167",
+   "title": "Free boundary structure in a fully nonlinear long-range segregation model",
+   "url": "https://arxiv.org/abs/2612.50167",
+   "authors": [
+    "Howen Chuan",
+    "Stefania Patrizi",
+    "Monica Torres"
+   ],
+   "label": "arXiv:2612.50167v1",
+   "primary_category": "math.AP",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "We study the free boundaries arising in the strong competition limit of a fully nonlinear long-range segregation model, in which diffusion is governed by the negative Pucci operator and competing populations interact over a fixed distance $R>0$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study the free boundaries arising in the strong competition limit of a fully nonlinear long-range segregation model, in which diffusion is governed by the negative Pucci operator and competing populations interact over a fixed distance $R>0$. Building on our previous work, where convergence to a segregated configuration with supports separated by at least $R$ was established, we first show that this separation is sharp: every free boundary point lies at distance exactly $R$ from the support of a competing population. In dimension two, we study both the regular and singular sets of the free boundary. We prove that, at distance greater than $R$ from $\\partial\\Omega$, the singular set is finite, while the regular set is relatively open in the free boundary and is locally a $C^1$ curve. Under additional local regularity assumptions on the regular free boundary, we also show that two free boundary points realizing the distance $R$ have the same asymptotic opening angle. Finally, in arbitrary dimension, we establish local Lipschitz estimates for the limiting functions that are uniform in $R$. As a consequence, as $R\\to0^+$, the long-range limiting problem converges, up to subsequences, to the corresponding adjacent segregation free boundary problem.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49891",
+   "title": "Long-time behaviour of a nonlocal free boundary problem in a spatially periodic environment",
+   "url": "https://arxiv.org/abs/2612.49891",
+   "authors": [
+    "Wenjie Ni"
+   ],
+   "label": "arXiv:2612.49891v1",
+   "primary_category": "math.AP",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "We consider the Fisher--KPP nonlocal diffusion model with two free boundaries in a spatially periodic environment, which is allowed to be unfavourable to the species in some regions, where such a model was introduced by Cao, Du, Li and Li \\cite{cao} for homogeneous environments.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We consider the Fisher--KPP nonlocal diffusion model with two free boundaries in a spatially periodic environment, which is allowed to be unfavourable to the species in some regions, where such a model was introduced by Cao, Du, Li and Li \\cite{cao} for homogeneous environments. For the initial function $\\tau u_0$ with $\\tau>0$, a complete classification of the long-time behaviour is obtained in terms of a critical value $\\tau_L\\in[0,\\infty]$ of $\\tau$, which depends continuously on the spatial period $L$. We also find that the period has a decisive influence on the dynamics: by varying $L$ alone, the long-time behaviour may change infinitely many times between spreading and vanishing. Moreover, we show that the spreading speeds depend continuously on $L$, and obtain their limits as $L\\to0$ and as $L\\to\\infty$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.48298",
    "title": "On the vanishing viscosity for mechanical Hamilton-Jacobi equation",
@@ -14,12 +58,12 @@
    "primary_category": "math.AP",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We present a result on the convergence of solutions of the viscous Hamilton-Jacobi equation for mechanical Hamiltonians on the torus.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We present a result on the convergence of solutions of the viscous Hamilton-Jacobi equation for mechanical Hamiltonians on the torus.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We present a result on the convergence of solutions of the viscous Hamilton-Jacobi equation for mechanical Hamiltonians on the torus. The proof is based on results in semiclassical analysis from the 80s.",
    "source": "arxiv"
@@ -35,12 +79,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Starting from the $k$-contact description of finite-order jet bundles, this work extends the study of partial differential equations to general polarised $k$-contact manifolds.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Starting from the $k$-contact description of finite-order jet bundles, this work extends the study of partial differential equations to general polarised $k$-contact manifolds.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Starting from the $k$-contact description of finite-order jet bundles, this work extends the study of partial differential equations to general polarised $k$-contact manifolds. Equations are treated as submanifolds and their solutions are locally given by polarised Legendrian submanifolds. This enables us to study prolongations, reductions, and reconstructions beyond jet geometry. This is particularly useful when jets are not natural, e.g. in techniques for differential equations not fixing a single jet framework, and simplifies the analysis of partial differential equations while generalising previous approaches. Examples based on lambda and telescopic symmetries, the heat equation, and other physical systems illustrate our procedures.",
    "source": "arxiv"

@@ -1,7 +1,66 @@
 {
  "slug": "optics-atomic",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.50473",
+   "title": "Time-resolved core-resonant self-diffraction spectroscopy: a perspective",
+   "url": "https://arxiv.org/abs/2612.50473",
+   "authors": [
+    "Laura Foglia",
+    "Naman Agarwal",
+    "Dieter Engel",
+    "Danny Fainozzi",
+    "Marija. Krstulovic",
+    "Gabor Kurdi",
+    "Giovanni De Ninno",
+    "Claudio Masciovecchio",
+    "Alessandra Milloch",
+    "Clemens von Korff Schmising",
+    "Filippo Bencivenga"
+   ],
+   "label": "arXiv:2612.50473v1",
+   "primary_category": "physics.optics",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Core-resonant self-diffraction (SD) spectroscopy at extreme ultraviolet wavelengths was recently reported as a novel and promising spectroscopic tool.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Core-resonant self-diffraction (SD) spectroscopy at extreme ultraviolet wavelengths was recently reported as a novel and promising spectroscopic tool. Here we propose its time-resolved extension, in which the delay between the two pulses probes the coherence of core excitations. As a first test, we report time-resolved SD traces at the Fe M2,3 edge. The traces are dominated by the pulse autocorrelation but show an asymmetry that arises from both the experimental geometry and the material response. Building on this analysis, we identify the requirements to isolate the material response and the constraints that phase matching, absorption and pulse-front tilt impose when moving to shorter pulses and to soft and hard X-rays. This defines a route towards resonant X-ray photon echo, which would distinguish homogeneous from inhomogeneous broadening at core resonances, a distinction inaccessible to linear spectroscopy.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49608",
+   "title": "ultrafastQ: an open-source library for strong-field and attosecond quantum optics",
+   "url": "https://arxiv.org/abs/2612.49608",
+   "authors": [
+    "Payman Kazemikhah",
+    "Ruolun Zhang",
+    "Byunghoon Kim",
+    "Xiangyu Luo",
+    "Zachary Ducorsky",
+    "Yu-Peng Zhu",
+    "Md. Shafayat Hossain",
+    "M. Zahid Hasan"
+   ],
+   "label": "arXiv:2612.49608v1",
+   "primary_category": "physics.optics",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Strong-field and attosecond physics are entering a regime in which the quantum statistics of light can influence the nonlinear response of matter as profoundly as its mean intensity.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Strong-field and attosecond physics are entering a regime in which the quantum statistics of light can influence the nonlinear response of matter as profoundly as its mean intensity. Here we introduce \\uq{}, an open-source Python library that bridges quantum optics, strong-field matter dynamics, emission, and detection within a unified computational framework, with explicit assessments of numerical convergence and model validity. Using bright squeezed vacuum, we show how the interplay between photon fluctuations and nonlinear matter dynamics yields enhanced harmonic bunching, conditional photon statistics, and model-dependent suppression of the harmonic plateau. Remarkably, in two-band calculations for ZnO at one-fifth of the critical-density intensity, the \\fSolShotsBeyond\\% of shots exceeding the critical-density field account for a fraction \\fSolShareNc{} of the above-gap interband yield, revealing how rare fluctuations can dominate observables beyond conventional models' validity. With \\nChecks{} validation checks, including \\fEvIcPass{} independent-code comparisons and \\nEvRD{} checks based on experimental data, \\uq{} establishes a reproducible platform for exploring quantum-driven nonlinear phenomena and guiding a new generation of strong-field and attosecond experiments.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.47829",
    "title": "Spatial modes and the effect of angular filtering on noise in nondegenerate parametric down-conversion",
@@ -13,12 +72,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Bright twin beams can exhibit strong photon bunching in each beam and sub-shot-noise fluctuations in their photon-number difference.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Bright twin beams can exhibit strong photon bunching in each beam and sub-shot-noise fluctuations in their photon-number difference.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Bright twin beams can exhibit strong photon bunching in each beam and sub-shot-noise fluctuations in their photon-number difference. The correlations between beams enable precision measurements and quantum imaging, while the fluctuations within a beam can enhance nonlinear light--matter interactions. How does collecting only part of the emission affect these two properties of a quantum light source? We calculate the spatial coherence and photon statistics of two nondegenerate frequency bands produced by pulsed type-I parametric down-conversion. In a high-gain model with one transverse dimension, angular filtering reduces the effective number of signal spatial modes from 5.51 to 1.47. The signal autocorrelation $g_s^{(2)}$ increases from 1.18 to 1.67, even as the noise reduction factor of the photon-number difference falls from 0.883 to 0.796. A first-order Magnus approximation matched to the same signal brightness before filtering also predicts stronger bunching, yet predicts an increase in the noise reduction factor from 0.675 to 0.771. Comparing the noise with and without the filters thus tests whether a source model captures the spatial correlations available to a measurement.",
    "source": "arxiv"
@@ -37,12 +96,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Inverse design of quantum cascade lasers (QCLs) often seeks to maximize optical gain at a prescribed electric field.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Inverse design of quantum cascade lasers (QCLs) often seeks to maximize optical gain at a prescribed electric field.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Inverse design of quantum cascade lasers (QCLs) often seeks to maximize optical gain at a prescribed electric field. Yet changes in epitaxial layer thickness can shift the resonant conditions for carrier injection, altering the range of biases, temperatures, and frequencies over which a device provides useful gain. Here we introduce QWSim, an open-source computational framework coupling band-structure calculations, periodic nonequilibrium Green's function (NEGF) quantum transport, optical waveguide analysis, and continuous-wave electrothermal modeling with operating-domain Bayesian optimization (PI-ODBO) that adaptively samples both epitaxial structures and electric fields. In a 22-layer mid-infrared laser, two designs with nearly identical radiative figures of merit exhibit opposite changes in population inversion with increasing bias, reversing their gain ranking. Optimizing the integrated above-threshold gain across the operating range via active structure-field sampling increases its mean value by 21.5% relative to fixed-bias optimization across eight paired trials, despite a 23.4% reduction in gain at the nominal bias and only a 2.9% increase in peak gain. Further calculations reveal competing requirements for thermal tolerance and operating-range coverage in strain-balanced mid-infrared lasers, and for high-temperature gain and spectral compliance in terahertz lasers. These results identify bias-dependent redistribution of gain as a design degree of freedom overlooked by single-point optimization.",
    "source": "arxiv"

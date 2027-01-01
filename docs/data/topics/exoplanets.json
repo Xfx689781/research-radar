@@ -1,7 +1,75 @@
 {
  "slug": "exoplanets",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.49222",
+   "title": "Gaia DR4 Reveals the Retrograde Orbit and Kozai Libration of the Eccentric Giant Planet HD 4113 Ab",
+   "url": "https://arxiv.org/abs/2612.49222",
+   "authors": [
+    "Marvin Morgan",
+    "Jerry W. Xuan",
+    "Darryl Z. Seligman"
+   ],
+   "label": "arXiv:2612.49222v1",
+   "primary_category": "astro-ph.EP",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "High-eccentricity giant planets are natural progenitors of hot Jupiters through migration driven by von Zeipel--Lidov--Kozai (ZLK) cycles.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "High-eccentricity giant planets are natural progenitors of hot Jupiters through migration driven by von Zeipel--Lidov--Kozai (ZLK) cycles. However, testing this formation channel requires measurements of not only eccentricity but also the mutual inclination ($\\Delta I$) between the planet and perturber orbits, which cannot be constrained by radial velocities (RVs) alone. HD 4113 A hosts a highly eccentric giant planet discovered via RVs, HD 4113 Ab ($a\\simeq1.3$ au, $e\\simeq0.90$), and a directly imaged brown dwarf companion, HD 4113 C ($a\\simeq32$ au, $e\\simeq0.54$). We jointly fit the Gaia DR4 epoch astrometry, Hipparcos astrometry, and 22 years of RVs for HD 4113 A, along with the relative astrometry of C. This yields a true mass of $2.5^{+0.5}_{-0.6}\\,M_{\\rm Jup}$ for Ab and the three-dimensional orientations of both orbits. Although the sky-plane inclinations of Ab and C differ by only $\\simeq50^\\circ$, we find that Ab orbits retrograde relative to the brown dwarf, with a mutual inclination of $\\Delta I=113^{+10}_{-7}{}^\\circ$. In most posterior draws, the argument of periastron of Ab relative to the invariable plane librates about $90^\\circ$. HD 4113 Ab is therefore the first exoplanet known to librate in the Kozai resonance. The eccentricity of Ab oscillates between $\\simeq0.76$ and $\\simeq0.92$ and is near its maximum today. Even at peak eccentricity, however, the planet typically comes no closer than $\\simeq0.11$~au to its host star, too far for efficient tidal migration. These results illustrate that even sustained ZLK cycles driving a giant planet to $e\\simeq0.9$ need not lead to the formation of a hot Jupiter.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50787",
+   "title": "Simultaneous H$\\alpha$ Polarimetric and Spectral Differential Imaging of AB Aur: A Localized H$\\alpha$ Excess at $f_1$ and the Optical Variation of AB Aur b",
+   "url": "https://arxiv.org/abs/2612.50787",
+   "authors": [
+    "Taichi Uyama",
+    "Miles Lucas",
+    "Jun Hashimoto",
+    "Ya-Wen Tang",
+    "Yuuhiko Aoyama",
+    "Thayne Currie",
+    "Ruobing Dong",
+    "Olivier Guyon",
+    "Kellen Lawson",
+    "Julien Lozi",
+    "Maxwell Millar-Blanchaer",
+    "Barnaby Norris",
+    "Motohide Tamura",
+    "Peter Tuthill",
+    "Manxuan Zhang",
+    "Kyohoon Ahn",
+    "Jeffrey Chilcote",
+    "Vincent Deo",
+    "Tyler Groff",
+    "Nemanja Jovanovic",
+    "Sandrine Juillard",
+    "Yoshito Ono",
+    "Garima Singh",
+    "Nour Skaf",
+    "S\\'ebastien Vievard"
+   ],
+   "label": "arXiv:2612.50787v1",
+   "primary_category": "astro-ph.EP",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "AB Aur hosts a complex protoplanetary disk and an enigmatic signal widely identified as a protoplanet (AB Aur b).",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "AB Aur hosts a complex protoplanetary disk and an enigmatic signal widely identified as a protoplanet (AB Aur b). We present 2024 Subaru/SCExAO+VAMPIRES imaging with simultaneous narrowband H$\\alpha$ and adjacent-continuum (H$\\alpha$_cont) filters, which allows polarimetric and spectral differential imaging (PDI and SDI) on the same data set, with simultaneous SCExAO/CHARIS near-infrared imaging, and re-reduced 2021 VLT/SPHERE/ZIMPOL H$\\alpha$/continuum data. VAMPIRES detected AB Aur b in total intensity in both filters, with no large change in shape and a polarization below $24\\%$. CHARIS also detected it, whereas ZIMPOL did not. Since 2020 its optical flux has varied more than the star's, while its near-infrared brightness remained similar, suggesting they trace different components. Like the HST H$\\alpha$ variability, this is a potential signature of variable accretion. These results and earlier near-infrared and H$\\alpha$ observations are consistent with an accreting object embedded in circumplanetary material. In H$\\alpha$ polarized intensity the $S_2$ spiral, the bridge and the $f_1$ arm are detected. The $f_1$ arm follows a logarithmic spiral of sky pitch angle $67^\\circ \\pm 6^\\circ$ out to an inflection node at $29 \\pm 2$ au, beyond which it flattens to $39^\\circ \\pm 4^\\circ$. After SDI, only $f_1$ retains a likely H$\\alpha$ excess, which coincides with the brightest polarized emission at its radius in both filters and can arise from a local density or illumination enhancement scattering the stellar H$\\alpha$ line or from in-situ H$\\alpha$. The suppression of $S_2$ and the bridge and the stable stellar line-to-continuum ratio suggest that the excess is local to $f_1$ and may include an in-situ component.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.48938",
    "title": "Water in Protoplanetary Disks with JWST-MIRI: Supersonic Velocities at $< 1$ au, Consistent with High Turbulence",
@@ -27,12 +95,12 @@
    "primary_category": "astro-ph.EP",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Gas dynamics play a fundamental role in disk evolution and planet formation, and obtaining measurements in inner disks is today a priority.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Gas dynamics play a fundamental role in disk evolution and planet formation, and obtaining measurements in inner disks is today a priority.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Gas dynamics play a fundamental role in disk evolution and planet formation, and obtaining measurements in inner disks is today a priority. In this work, we show that water spectra observed with JWST-MIRI now provide the opportunity to measure line broadening from the local velocity dispersion, down to 1-$10\\%$ of MIRI's resolving power, from the mutual saturation of partly overlapping transitions. We use a water spectrum from the JDISC Survey observed from the disk of CI Tau and perform a multicomponent slab retrieval that simultaneously fits for: 1) the decoupled excitation of multiple water bands, 2) the disk-rotation Keplerian broadening, and 3) the local-motion line broadening. A significant supra-thermal velocity is clearly favored in the hotter inner disk reservoir (1000-1400 K), indicating a velocity dispersion with $\\sigma \\sim 4$-5 km/s. This is up to a factor of 7 larger than thermal broadening ($\\sim 0.75$ km/s), demonstrating that the disk surface is highly dynamic. We introduce an empirical diagnostic for local line broadening and find that CI Tau is consistent with several T Tauri disks, suggesting that Mach velocities of $\\sim 2$-2.5 are common at $< 1$ au. If attributed to turbulence, this implies $\\alpha \\gtrsim 1$ in the disk surface at $< 0.5$ au, consistent with an MRI-active region. Measuring the local velocity dispersion from MIRI spectra has far-reaching implications for our understanding of disk dynamics, chemistry, and planet formation, including the processes that govern accretion, dust and pebbles, and water abundance in the terrestrial-planet region.",
    "source": "arxiv"
@@ -49,12 +117,12 @@
    "primary_category": "astro-ph.EP",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We analyse James Webb Space Telescope Mid-Infrared Instrument (MIRI) F1800W imaging of comet 3I/ATLAS obtained on 2025 December 22 at heliocentric and JWST-centric distances of 2.38 and 1.80 au.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We analyse James Webb Space Telescope Mid-Infrared Instrument (MIRI) F1800W imaging of comet 3I/ATLAS obtained on 2025 December 22 at heliocentric and JWST-centric distances of 2.38 and 1.80 au.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We analyse James Webb Space Telescope Mid-Infrared Instrument (MIRI) F1800W imaging of comet 3I/ATLAS obtained on 2025 December 22 at heliocentric and JWST-centric distances of 2.38 and 1.80 au. We model the coma and fit an empirical point-spread function (PSF) to a candidate unresolved component using four extraction prescriptions. Assuming beaming parameter $\\eta=1$, the Near-Earth Asteroid Thermal Model gives $D\\simeq2.2$ km; fitting radii of 0.8-1.2 arcsec give 2.14-2.24 km. Varying $\\eta=0.6$-2.2 gives 1.78-3.20 km. Combining the thermal diameter with the optical nucleus magnitude gives geometric albedo $p_V=0.053\\pm0.020$ at $\\eta=1$. Using approximate discovery rates and diameters of 0.2, 0.8 and 2.2 km for interstellar objects (ISOs) 1I, 2I and 3I, we estimate mean populations of 13, 0.04 and 0.019 above these respective thresholds within 3 au. An approximate joint Poisson fit gives cumulative size-frequency exponent $q=2.87^{+0.93}_{-1.02}$ (68 per cent credible interval). An illustrative uniform prior over $\\eta=0.6$-2.2 gives $q=2.77^{+0.97}_{-1.05}$. These slopes are compatible with collisional-cascade and Jupiter-family comet distributions, but will need to be confirmed in future observations of ISOs.",
    "source": "arxiv"

@@ -1,7 +1,73 @@
 {
  "slug": "plant-biology",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.22.774673",
+   "title": "Molecular farming of bioactive lactoferrin in soybean seeds.",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.774673v1",
+   "authors": [
+    "Lanquar, V.",
+    "Izumi-Willcoxon, M.",
+    "Gruver, S.",
+    "Pace, R.",
+    "Caddell, D. F.",
+    "Chan, M.",
+    "Hathwaik, L.",
+    "Herold, C.",
+    "Luo, Y.",
+    "Minh, T.",
+    "Nguyen, M.",
+    "Wang, Y.",
+    "Wang, Y.",
+    "Xie, E.",
+    "Bruining, C.",
+    "van Leusden, P.",
+    "Eisner, M. D.",
+    "El-Richani, M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.22.774673 v1",
+   "primary_category": "plant biology",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Lactoferrin is an iron-binding protein with multiple functions, including roles in immune response and antioxidant activity.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Lactoferrin is an iron-binding protein with multiple functions, including roles in immune response and antioxidant activity. It has attracted growing interest because of its benefits for human health. Here we report the expression and characterization of bovine lactoferrin in soybean seeds. In-depth analysis of the transgenic plants and the purified protein demonstrates that soybean is an attractive platform for producing bioactive bovine lactoferrin, either as a purified ingredient or within a finished food product. These results support plant molecular farming as a scalable and potentially more sustainable alternative to conventional lactoferrin production.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.21.775841",
+   "title": "Subspecies structure guides genomic prediction and cross choice in an African groundnut breeding collection",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775841v1",
+   "authors": [
+    "Danso, B. A.",
+    "Narh-Madey, B.",
+    "Abu, P.",
+    "Osei-Wusu, M.",
+    "Ankamah-Yeboah, T.",
+    "Kyere, W.",
+    "Nelimor, C.",
+    "Oteng-Frimpong, R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.21.775841 v1",
+   "primary_category": "plant biology",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "The Groundnut Improvement Network for Africa (GINA) pools germplasm across two subspecies of Arachis hypogaea.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The Groundnut Improvement Network for Africa (GINA) pools germplasm across two subspecies of Arachis hypogaea. We asked how much accuracy genomic prediction loses between subspecies, whether it is stable between seasons, and what the difference means for cross choice. We genotyped 1,049 accessions at 8,429 markers and phenotyped 284 core lines over two Ghanaian seasons. Within a subspecies, predictive ability spanned 0.12 to 0.49 across 13 traits and 0.320.45 for seed and pod weight. Between subspecies, 42% predictive ability was retained against 6971% under identical effects. Subspecies and trial were confounded, leaving part of that loss to trial interaction. Pod length, pod width and seed length maintained their ranking between seasons (genetic correlation 0.620.83) while plant height did not (0.000.05). Modelling genotype by season interaction changed predictive ability by at most 0.011, while a line's earlier record raised it to 0.43 from 0.30. Seed weight was highly heritable within a trial (broad-sense heritability 0.98). Multi-locus scans identified 23 significant markers among which the most significant was AX-176812054 on chromosome A04 for rust (p = 1.2 10??). For equal seed-weight gain per year, one field cycle must span 2.73.1 genomic cycles. Between-cluster crosses have 2.52.7 times the progeny variance of within-cluster crosses. Overall, genomic prediction supports selection on pod and seed traits within a subspecies and between seasons.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.23.776335",
    "title": "Red snow metagenome and metatranscriptomes reveal evolutionary history and cyst functional repertoire of Sanguina nivaloides",
@@ -22,12 +88,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "The green alga Sanguina nivaloides dominates red snow in polar and alpine regions as cysts.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The green alga Sanguina nivaloides dominates red snow in polar and alpine regions as cysts.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The green alga Sanguina nivaloides dominates red snow in polar and alpine regions as cysts. These cysts are photosynthetically active and sensitive to freezing, but the genes supporting their physiology have not been described. From alpine blooms, we reconstructed a draft metagenome-assembled genome and a consensus cyst metatranscriptome shared by four blooms. A 181-gene phylogeny places Sanguina in one of four distinct lineages containing snow algae, which diverged in close succession. Under the retained clock model, their earliest divergences fall within the Cryogenian, suggesting an association with global glaciations; ages remain model-dependent. Protein composition and gene structure show no apparent signature shared by cold-adapted species. The 5,003 consensus proteins show that walled, immotile cysts express genes covering photosynthesis, central carbon metabolism, lipid synthesis, triacylglycerol storage and astaxanthin synthesis. They include genes of photosystem II repair, four routes of energy dissipation, the synthesis of two phosphorus-free membrane lipids, and a single carotenoid ketolase predicted in the endoplasmic reticulum. Regarding low temperature, cysts express fatty acid desaturases and pathways to compatible solutes, whereas no known ice-binding protein is detected. These data support a model in which persistence in melting snow relies on photoprotection, carbon management, phosphorus economy and tolerance to low temperature.",
    "source": "biorxiv"
@@ -52,12 +118,12 @@
    "primary_category": "plant biology",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Plant RNA viruses can deliver genome-editing reagents without DNA integration or the need for tissue culture, but no vector that reaches the germline has been established for maize or sorghum.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Plant RNA viruses can deliver genome-editing reagents without DNA integration or the need for tissue culture, but no vector that reaches the germline has been established for maize or sorghum.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Plant RNA viruses can deliver genome-editing reagents without DNA integration or the need for tissue culture, but no vector that reaches the germline has been established for maize or sorghum. Here, we analyze 19,758 publicly available maize and sorghum transcriptomes from 29 countries to characterize their viromes and prioritize viral vector candidates. We detect 153 known plant-associated virus species in maize and 44 in sorghum, with 23 species shared between the two crops. We also identify 333 uncharacterized viral sequences assigned to orders containing plant-associated viruses, including 33 near-complete viral genomes. Because tissue tropism can constrain germline access, we analyze viral occurrence by tissue and sequence 31 RNA samples from seedlings grown from surface-sterilized seeds, identifying viruses whose presence is consistent with vertical transmission. Together these analyses nominate 11 candidate vectors. From a public maize embryo transcriptome, we reconstruct a sugarcane mosaic virus genome and build an infectious clone that establishes systemic infection and expresses a fluorescent reporter in maize. Public sequence data thus yield not only viral diversity but also candidate reagents for genetic improvement of cereals.",
    "source": "biorxiv"
@@ -1642,58 +1708,6 @@
     "why": "It suggests that a metal stress may trigger part of the plant's immune-like alarm system, which could matter for how plants cope with mixed stresses in acidic soils. The text is based only on reanalysis of existing transcriptome data, so the link to real immune protection or to crop field conditions is not established here."
    },
    "abstract": "Previous transcriptomic studies of aluminum (Al) stress have largely focused on toxicity and tolerance, leaving its relationship with plant immune-response signatures poorly understood. We examined genome-wide transcriptional responses in two public Arabidopsis thaliana root RNA-sequencing datasets (25 {micro}M AlCl3 for 3 h and 10 {micro}M AlCl3 for 6 h). Gene Ontology analysis highlighted hypoxia- and defense-related responses at 3 h. Core defense/immune genes were preferentially upregulated in both datasets (odds ratios of 2.76 and 1.95), with enrichment persisting after expression stratification and exclusion of selected hypoxia- and oxidative-stress-associated genes. Immune-associated genes, including BIK1, PBL2, WRKY33, and CERK1, were significantly upregulated in both experiments. Among common elicitor-upregulated genes excluding core immunity response (CIR) members, 84.7% and 43.7% were upregulated, compared with 21.4% and 21.3% of genes outside these reference sets. Nine CIR genes were upregulated in both datasets, with no preferential upregulation relative to other common elicitor-responsive genes. Cross-stress comparisons revealed varying degrees of transcriptional similarity with elicitor and abiotic stress responses. The rapid stress response element (RSRE) was enriched among genes jointly upregulated by Al and flg22. Together, these findings reveal an immune-response-like transcriptional program in aluminum-exposed Arabidopsis roots.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.27.769666",
-   "title": "Presence of Root Microbiota Dampens Metabolic Responses to Elicitors",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769666v1",
-   "authors": [
-    "Joller, C.",
-    "Waelchli, J.",
-    "Zamboni, N.",
-    "Defossez, E.",
-    "Glauser, G.",
-    "Schlaeppi, K.",
-    "Schlaepfer, J."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.27.769666 v1",
-   "primary_category": "plant biology",
-   "date": "2026-12-01",
-   "summary": {
-    "ai": true,
-    "background": "- Commensal microbes: harmless or beneficial bacteria living on plant roots without causing disease.\n- Plant immunity: the plant's defence system, which can be triggered by microbes or by chemical signals called elicitors.\n- Root exudates: sugars, acids and defence-related compounds that roots release into the soil, shaping which microbes grow nearby.\n- Glucosinolates, camalexin, phenylpropanoids and indole metabolites: classes of plant defence chemicals.\n- Growth-defence trade-off: defending against threats often costs the plant growth.\n- Microcosm: a small, controlled experimental system.",
-    "difficulty": "intermediate",
-    "one_liner": "In Arabidopsis, root commensal bacteria dampen the metabolic, root-exudate and growth responses triggered by immune elicitors, and shift which defence compounds appear in exudates, with the microbes themselves changing only mildly.",
-    "plain": "Plant roots host friendly bacteria that can switch on the plant's immune system, but that immune response has costs, such as slower growth and changed chemistry. This study grew Arabidopsis plants in a controlled setup that lets researchers measure both the chemicals the roots release and the microbes living on them. The team triggered immunity with chemical elicitors, with and without root bacteria, and found that the bacteria strongly reduced the immune-linked metabolic changes and eased the growth penalty.",
-    "why": "The text suggests that commensal microbes can buffer the trade-off between growth and defence in plants, which matters for understanding plant health and microbiome engineering. The text does not show how general this effect is beyond this plant and setup, so its wider significance is uncertain."
-   },
-   "abstract": "Root colonisation by commensal microbes activates plant immunity, which entails shifts in plant metabolism and root exudation; the latter being key for structuring root microbiomes. In this context, it remains unclear how commensals are impacted by immune responses they trigger and to what extent they shape metabolic and exudation responses linked to immune activation. We used a microcosm system enabling simultaneous exudate and microbiome analyses in which we stimulated the immune system of Arabidopsis plants with elicitors in presence vs. absence of commensal root bacteria. We compared elicitor vs. commensal induced immune stimulation dissecting growth, exudate and microbiome responses. Elicitor treatment induced strong metabolic responses in root and shoot tissues and in exudates; all strongly dampened by the presence of commensal root bacteria. Interestingly, exudates contained different defence compounds in presence of commensals (aliphatic and indole glucosinolates) compared to immune stimulation by elicitors (phenylpropanoid, camalexin and other indole metabolites). The commensals, experiencing mild shifts in composition upon elicitor treatment, also mitigated the growth penalty associated with immune stimulation. Root bacteria suppressed plant immunity at metabolite levels and thereby reduced the physiological costs of immune activation, a finding consistent with a buffering of the growth-defence trade-offs by commensal microbes.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.27.769667",
-   "title": "Sequential PRC2 activities establish and maintain the H3K27me3 landscape during Arabidopsis embryogenesis",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769667v1",
-   "authors": [
-    "Schwarze, M. A.",
-    "Diez-Santos, I.",
-    "Schmid, M. W.",
-    "Zorner, D.",
-    "Simonini, S."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.27.769667 v1",
-   "primary_category": "plant biology",
-   "date": "2026-12-01",
-   "summary": {
-    "ai": true,
-    "background": "- Embryogenesis: the early development of an embryo from a single cell into a organised body plan.\n- Transcriptional reprogramming: changing which genes are active at a given time.\n- Histone and chromatin: DNA is wrapped around histone proteins; chemical marks on histones affect whether nearby genes can be read.\n- H3K27me3: a methyl tag on lysine 27 of histone H3 that is generally associated with keeping genes silent.\n- PRC2 (Polycomb Repressive Complex 2): a protein complex that adds H3K27me3; MEA, CLF and SWN are its catalytic (enzyme) subunits.\n- Arabidopsis thaliana: a small flowering plant widely used as a laboratory model.\n- Globular stage and maturation: named phases of early and late embryo development.",
-    "difficulty": "research-level",
-    "one_liner": "Profiles H3K27me3, a repressive histone mark deposited by PRC2, across Arabidopsis embryo stages and tests how the catalytic subunits MEA and CLF shape that landscape during embryogenesis.",
-    "plain": "This paper looks at how a plant embryo switches genes on and off as it develops, using a chemical tag on the proteins that package DNA as a switch-like marker. The researchers tracked that tag across successive embryo stages and checked what happens when two related enzymes that place it, MEDEA (MEA) and CURLY LEAF (CLF), are missing. They report that the tag is widely placed by the globular stage and reshuffled during maturation, and that losing MEA removes it from key developmental and hormone-signalling genes, even in the few embryos that survive.",
-    "why": "It suggests that one briefly expressed enzyme can have an outsized, lasting effect on the embryo's gene-control map, which is a sharper picture of how PRC2 subunits specialise than was previously available. The text does not show how far these findings extend beyond Arabidopsis or to other organisms, so that link remains open."
-   },
-   "abstract": "Plant embryogenesis requires extensive transcriptional reprogramming to establish the embryonic body plan and coordinate maturation. Polycomb Repressive Complex 2 (PRC2) regulates plant development through histone H3 lysine 27 trimethylation (H3K27me3), yet its dynamics during embryogenesis and the contributions of individual PRC2 catalytic subunits remain poorly understood. Here, we profiled H3K27me3 across successive stages of Arabidopsis thaliana embryogenesis and investigated the roles of the PRC2 subunits MEDEA (MEA) and CURLY LEAF (CLF). H3K27me3 was extensively established by the globular stage and dynamically remodelled during maturation, with maturation-associated genes losing the mark and earlier embryonic regulators gaining it. Loss of MEA caused widespread, stage-specific H3K27me3 depletion at developmental and hormone-signalling regulators, persisting to maturation in the rare mea embryos that escape abortion. Strikingly, despite its lower accumulation and shorter expression window compared with CLF and SWINGER (SWN), MEA was required for H3K27me3 at key regulators of the embryonic body plan, whereas loss of CLF affected far fewer loci, predominantly associated with defence responses. Our findings show that the functional specialization of PRC2 catalytic subunits extends to the embryonic chromatin landscape, in which the transiently expressed MEA has a disproportionate and lasting influence on the chromatin landscape of the developing embryo.",
    "source": "biorxiv"
   }
  ]

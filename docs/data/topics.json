@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "language": "en",
  "fields": [
   "Mathematics",
@@ -240,7 +240,7 @@
    "description": "New AI models and releases, AI companies and labs, model launches, large language models, open-weight models, AI products and agents, research announcements, funding and partnerships, AI chips and compute, AI policy and regulation.",
    "source": "rss",
    "categories": [],
-   "new_today": 3
+   "new_today": 0
   },
   {
    "slug": "model-architectures",
@@ -535,7 +535,7 @@
    "categories": [
     "physics.bio-ph"
    ],
-   "new_today": 0
+   "new_today": 2
   },
   {
    "slug": "climate-earth",
@@ -810,7 +810,7 @@
    "categories": [
     "epidemiology"
    ],
-   "new_today": 2
+   "new_today": 0
   },
   {
    "slug": "infectious-diseases",
@@ -821,7 +821,7 @@
    "categories": [
     "infectious diseases"
    ],
-   "new_today": 2
+   "new_today": 1
   },
   {
    "slug": "public-health",
@@ -857,7 +857,7 @@
    "categories": [
     "oncology"
    ],
-   "new_today": 2
+   "new_today": 1
   },
   {
    "slug": "health-informatics",
@@ -868,7 +868,7 @@
    "categories": [
     "health informatics"
    ],
-   "new_today": 2
+   "new_today": 1
   },
   {
    "slug": "economics",

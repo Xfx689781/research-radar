@@ -1,7 +1,52 @@
 {
  "slug": "probability",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.50948",
+   "title": "Nonparametric estimation of interaction potentials in fractional particle systems and the impact of the initial distribution",
+   "url": "https://arxiv.org/abs/2612.50948",
+   "authors": [
+    "Chiara Amorino",
+    "Yasan Odeh",
+    "Radomyra Shevchenko"
+   ],
+   "label": "arXiv:2612.50948v1",
+   "primary_category": "math.ST",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "We study nonparametric estimation of the drift function in interacting particle systems driven by independent fractional Brownian motions with Hurst parameter $H\\in[1/2,1)$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study nonparametric estimation of the drift function in interacting particle systems driven by independent fractional Brownian motions with Hurst parameter $H\\in[1/2,1)$. We observe continuously the trajectories of $N$ interacting particles over a finite time interval and construct a projection estimator for a general measure-dependent drift. Our first result provides an oracle-type risk bound and relies on a new concentration inequality for the empirical Gram matrix, established through Malliavin calculus. We then specialize to convolution-type interactions, $b(x,\\mu)=(\\varphi\\star\\mu)(x)$, and investigate the estimation of the interaction potential $\\varphi$ in $L^2(\\mathbb T)$. The main difficulty is that convolution can make the inverse problem severely ill-conditioned: the relevant Gram matrix is governed by the Fourier coefficients of the evolving mean-field distribution. We show how to control this degeneracy by exploiting the Fourier decay of the initial distribution and choosing an observation horizon that shrinks with the projection dimension. This yields polynomial convergence rates for suitable initial distributions, whereas Gaussian initial distributions lead to logarithmic rates. Finally, since the theoretical estimator involves an unobservable Skorohod integral, we construct a computable approximation by exploiting the short-time behaviour of the Malliavin derivative. We prove that this second estimator inherits the $L^2$-consistency of the theoretical one.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49809",
+   "title": "Smoluchowski-Kramers Approximation Meets Khasminskii Averaging Principles in Nonequilibrium Random Environments II",
+   "url": "https://arxiv.org/abs/2612.49809",
+   "authors": [
+    "Hongjiang Qian",
+    "George Yin"
+   ],
+   "label": "arXiv:2612.49809v1",
+   "primary_category": "math.PR",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "This work studies the simultaneous Smoluchowski-Kramers approximation in conjunction with Khasminskii's averaging principle for Langevin dynamics in nonequilibrium random environments characterized by fast-varying first-order stochastic differential equations, which yields a fully coupled fast-slow…",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "This work studies the simultaneous Smoluchowski-Kramers approximation in conjunction with Khasminskii's averaging principle for Langevin dynamics in nonequilibrium random environments characterized by fast-varying first-order stochastic differential equations, which yields a fully coupled fast-slow stochastic system. Utilizing the Poisson equation associated with an Ornstein-Uhlenbeck process, it is proven that the slow component converges weakly by analyzing the associated martingale problem.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.48303",
    "title": "Stochastic differential equations with coupled boundary conditions: solution paths, conditioned laws and their simulation",
@@ -14,12 +59,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We study how many solutions a stochastic differential equation has under a boundary condition that couples its initial and terminal values, such as periodicity.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study how many solutions a stochastic differential equation has under a boundary condition that couples its initial and terminal values, such as periodicity.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study how many solutions a stochastic differential equation has under a boundary condition that couples its initial and terminal values, such as periodicity. We construct the stochastic flow conditioned on the endpoints of one path and deduce a Rice formula for expected sums over all solutions, for multiplicative and degenerate noise. Under conditions of H\\\"ormander type, suitably weighted solutions recover on average the diffusion conditioned on the boundary condition. For elliptic equations on a torus, the expected number of periodic solutions is then comparable to a mean expansion factor of the flow. For volume-preserving flows in dimension at least two, under a condition on pairs of points, the number itself grows for typical noise at the exponential rate of the expansion factor. For elliptic equations we estimate these expectations by guided proposals with bounded likelihood ratios. We also count equilibria of an elastic line in a random potential.",
    "source": "arxiv"
@@ -35,12 +80,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We study particle systems with multihomogeneous trajectory intensities.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study particle systems with multihomogeneous trajectory intensities.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study particle systems with multihomogeneous trajectory intensities. If a shift-invariant intensity admits one jointly measurable representer, every representer is stochastically continuous. Two-time void probabilities determine a log-Gaussian Poisson system in dimensions one and two. In higher dimensions three times suffice and can be necessary. We show when stationarity passes to the components of a finite mixture of mark laws. Beyond the Poisson case we characterise stationarity for independent positive marks normalised at the identity and give an integrability criterion for independent cluster representations of continuous log-Gaussian systems on the line. We express the maximal index on amenable unimodular groups in terms of reciprocal sojourn times.",
    "source": "arxiv"

@@ -1,7 +1,59 @@
 {
  "slug": "climate-earth",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.49687",
+   "title": "Effective climate simulations underpin AI-based ENSO prediction",
+   "url": "https://arxiv.org/abs/2612.49687",
+   "authors": [
+    "Jianan Wei",
+    "Yipeng Chen",
+    "Chenxi Yu",
+    "Wen Xu",
+    "Yi Yang",
+    "Xianyao Chen",
+    "Wenguan Wang"
+   ],
+   "label": "arXiv:2612.49687v1",
+   "primary_category": "physics.ao-ph",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Artificial intelligence models for climate prediction increasingly rely on large archives of climate simulations, implicitly assuming that more training data yield better forecasts.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Artificial intelligence models for climate prediction increasingly rely on large archives of climate simulations, implicitly assuming that more training data yield better forecasts. Yet archive size alone does not determine how much forecast-relevant information can be transferred to the observed climate system. Here, we address this problem for El Ni\\~no-Southern Oscillation (ENSO) prediction by developing an observation-constrained framework that attributes forecast-relevant knowledge to individual climate simulations. Applied to a 21-simulation multi-model archive, the framework reveals a highly uneven distribution of predictive knowledge. Neural networks trained using only the three highest-contribution simulations can recover the forecast skill of the full archive, including at long lead times across the boreal spring predictability barrier. In contrast, equally sized low-contribution subsets perform substantially worse, and removing these three simulations causes a loss of long-lead skill that cannot be recovered by training on the remaining 18. Independent physical diagnostics show that the emerged simulations more coherently preserve the progression from upper-ocean heat precursors to subsequent surface ENSO development. These results show that archive expansion improves climate prediction not simply by adding samples, but by increasing the coverage of effective and transferable predictive knowledge. They provide a basis for designing climate-AI training datasets around information content and dynamical fidelity rather than data volume alone.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50713",
+   "title": "TimesFM-Picker: Seismic Phase Picking With a General-Purpose Time-Series Foundation Model",
+   "url": "https://arxiv.org/abs/2612.50713",
+   "authors": [
+    "Yusuf Sezer Car",
+    "\\c{C}a\\u{g}r{\\i} Diner",
+    "Barathan Aslan",
+    "Batuhan Kalem",
+    "Erdem Ata"
+   ],
+   "label": "arXiv:2612.50713v1",
+   "primary_category": "physics.geo-ph",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Deep-learning phase pickers are typically trained from scratch on large labeled seismogram archives and often lose accuracy in new regions.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Deep-learning phase pickers are typically trained from scratch on large labeled seismogram archives and often lose accuracy in new regions. We test whether a general-purpose time-series foundation model, pretrained without seismic data, can serve as the basis of a phase picker instead. TimesFM-Picker keeps TimesFM 3.0 frozen and trains only a compact head, with fewer parameters than PhaseNet, to map its internal representations to P- and S-phase probabilities. Evaluated within and across two large benchmark datasets (STEAD and INSTANCE), it achieves higher F1 scores and fewer false alarms than PhaseNet trained on the same traces. The gains are largest for arrivals with a low signal-to-noise ratio and when a picker is applied to the dataset it was not trained on. With a tenth of the training data, TimesFM-Picker approaches or exceeds PhaseNet trained on all of it. Across datasets it also outperforms the pretrained PhaseNet and EQTransformer, which were trained on 16 to 22 times more traces, and it matches or outperforms a fine-tuned seismic foundation model (SeisLM). Inference, however, is more than three orders of magnitude slower than with PhaseNet. General time-series foundation models therefore merit further study in seismology, as backbones in their own right and as a starting point for seismic foundation models.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.47291",
    "title": "Rare Event Sampling in Weather and Climate",
@@ -15,12 +67,12 @@
    "primary_category": "physics.ao-ph",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Over the past decade, Rare Event Sampling (RES) techniques have been applied in increasingly complex weather and climate models to generate samples and probabilities of rare, extreme events.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Over the past decade, Rare Event Sampling (RES) techniques have been applied in increasingly complex weather and climate models to generate samples and probabilities of rare, extreme events.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Over the past decade, Rare Event Sampling (RES) techniques have been applied in increasingly complex weather and climate models to generate samples and probabilities of rare, extreme events. Applications now include heatwaves, precipitation, tropical cyclones, cloud droplet formation, Arctic sea-ice loss, Atlantic meridional overturning circulation collapse, and El Ni\\~no events. RES works by splitting or cloning promising trajectories to steer the system towards extremes, but tracking weights through this process in order to ultimately estimate statistics of the original (unsteered) system. RES can provide statistics and samples that direct simulation (DS) cannot due to computational cost. Extreme Value Theory (EVT) can be applied to existing data, but it does not produce samples, tends to have higher variance, and is difficult to adapt to non-stationary scenarios. The purpose of this review is to provide an accessible resource to increase understanding of how RES can be used to quantify the rarest, most impactful events in weather and climate. We will outline example RES algorithms, review previous applications of RES in weather and climate as well as explain the adaptions that were necessary for these applications, release a flexible code base that can be used to test and adapt RES algorithms to applications of interest, and suggest promising directions for future applications of RES in weather and climate. We hope this work will help to facilitate widespread adoption and further development of RES as a standard toolset in weather and climate.",
    "source": "arxiv"
@@ -42,12 +94,12 @@
    "primary_category": "physics.ao-ph",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Atmospheric and environmental research critically depends on datasets integrating atmospheric and environmental variables to reflect coupled processes, yet existing resources are fragmented across isolated monitoring networks.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Atmospheric and environmental research critically depends on datasets integrating atmospheric and environmental variables to reflect coupled processes, yet existing resources are fragmented across isolated monitoring networks.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Atmospheric and environmental research critically depends on datasets integrating atmospheric and environmental variables to reflect coupled processes, yet existing resources are fragmented across isolated monitoring networks. To address this challenge, we introduce CN-AEBench, a nationwide spatiotemporal dataset for China that fuses observations from 2,267 meteorological stations and 2,579 dual-level environmental stations with data from the ECMWF Integrated Forecasting System (IFS). The dataset employs a robust, element-specific strategy that combines multiple estimation techniques. CN-AEBench provides hourly data for 8 static and 41 dynamic atmospheric-environmental variables, with continuous updates since September 2023. Its flexible three-tier architecture supports diverse research by progressing from quality-controlled observations (L1) to gap-free feature-engineered products (L2) and multi-source fused products (L3). The dataset's physical consistency is validated through rigorous evaluations of spatiotemporal patterns and extreme event characterization. CN-AEBench offers powerful and accessible research support for atmospheric and environmental sciences.",
    "source": "arxiv"

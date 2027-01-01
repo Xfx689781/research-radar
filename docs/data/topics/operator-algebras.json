@@ -1,7 +1,49 @@
 {
  "slug": "operator-algebras",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.51090",
+   "title": "GP-Crystallization of ${U}_{q,\\mathbbm{1}}(n)$, ${U}_{q,\\Theta}(3)$",
+   "url": "https://arxiv.org/abs/2612.51090",
+   "authors": [
+    "Manabendra Giri"
+   ],
+   "label": "arXiv:2612.51090v1",
+   "primary_category": "math.QA",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "The crystallization of quantum groups provides a framework for studying the limiting structures of quantized function algebras as the deformation parameter tends to zero.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The crystallization of quantum groups provides a framework for studying the limiting structures of quantized function algebras as the deformation parameter tends to zero. In this paper, we investigate the crystallization of quantum unitary groups, focusing on both the standard quantum unitary group $U_q(n)$ and its multiparameter deformation $U_{q,\\Theta}(3)$. For the standard quantum unitary group, we study the limiting behaviour of its irreducible representations as $q\\to 0^+$. By establishing the existence of suitable operator-norm limits of the matrix generators, we obtain the defining relations of the crystallized $C^*$-algebra $C(U_0(n))$. We further describe its irreducible representations in terms of the corresponding representations of $C(SU_0(n+1))$ and establish that $C(U_0(n))$ is a type-I $C^*$-algebra. We also construct a comultiplication and counit on this algebra, making it a $C^*$-bialgebra, and show that the resulting structure does not satisfy the axioms of a compact quantum group. We then consider the multiparameter quantum unitary group $U_{q,\\Theta}(3)$. We investigate the limiting relations arising from the deformation and derive commutation relations involving the phase parameters. These relations provide the algebraic framework for studying the crystallized structure of the multiparameter quantum unitary group. Our results extend the study of crystallization of quantized function algebras of type $A$ to quantum unitary groups and provide a starting point for understanding how multiparameter deformations influence the algebraic structure at the crystallization limit.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50685",
+   "title": "Induced representations of operator spaces: The discrete case II",
+   "url": "https://arxiv.org/abs/2612.50685",
+   "authors": [
+    "David P. Blecher"
+   ],
+   "label": "arXiv:2612.50685v1",
+   "primary_category": "math.OA",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Let $G$ be a discrete group with central subgroup $H$, and $X$ a real or complex central $H$-modular operator space.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Let $G$ be a discrete group with central subgroup $H$, and $X$ a real or complex central $H$-modular operator space. We continue the study of the induced operator space $X_G$ begun in two joint works, one with Kalantar and the other with Alam. If $(G,H)$ is admissible, Aut$_H(G)$ is amenable and $X$ is $H$-ergodically representable, then every reasonable $G$-ification of $X$ is standard. Hence if in addition $G$ is amenable, $X$ has a unique reasonable $G$-ification. We also extend to discrete groups most of the remaining results on $G$-ifications from the earlier paper with Kalantar. For example, we consider the analogue of the classical imprimitivity theorem, namely the problem of recognizing the $G$-ifications among $G$-modular operator spaces. We develop a theory of weak* $G$-ifications of dual operator spaces. Even for amenable groups certain features of the norm theory can fail, such as uniqueness of the weak* standard $G$-ification. However, we are usually able to obtain quite interesting variants. For example, for von Neumann algebras we obtain, without any amenability hypothesis, a largest $W^*$-algebra $G$-ification, given by a balanced weak* tensor product, and a smallest weak* standard one. The latter is characterized among weak* standard $W^*$-algebra $G$-ifications by faithfulness of the canonical conditional expectation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.48901",
    "title": "Spectral non-self-adjoint block convolution operators",
@@ -13,12 +55,12 @@
    "primary_category": "math.FA",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "The paper deals with the spectral theory of a class of block non-self-adjoint convolution operators in Banach spaces.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The paper deals with the spectral theory of a class of block non-self-adjoint convolution operators in Banach spaces.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The paper deals with the spectral theory of a class of block non-self-adjoint convolution operators in Banach spaces. The conditions under which an operator belonging to the considered class is spectral in the sense of Dunford are established. Furthermore, we provide a spectral decomposition of such an operator with respect to a spectral chain and construct a spectral measure with respect to which the operator admits a canonical decomposition.",
    "source": "arxiv"
@@ -34,12 +76,12 @@
    "primary_category": "math.OA",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Let $\\Gamma$ be a countable non-amenable inner amenable icc group.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Let $\\Gamma$ be a countable non-amenable inner amenable icc group.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Let $\\Gamma$ be a countable non-amenable inner amenable icc group. We prove that every non-trivial Bernoulli action of $\\Gamma$ is $W^*$-superrigid. We use spectral gap to control first the number of Bernoulli coordinates in almost invariant vectors and then their location at each fixed group Fourier index. We also give a deformation/rigidity proof that if $A$ is non-trivial and amenable and $B$ is non-amenable, then $L(A\\wr B)$ is not isomorphic to the group von Neumann algebra of an inner amenable group.",
    "source": "arxiv"

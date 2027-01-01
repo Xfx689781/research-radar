@@ -1,7 +1,55 @@
 {
  "slug": "reinforcement-learning",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.50227",
+   "title": "JEPA-Loc: Learning to Track with Fewer Wireless Resources via World Models",
+   "url": "https://arxiv.org/abs/2612.50227",
+   "authors": [
+    "Guangjin Pan",
+    "Zhiqiang Yuan",
+    "Minjie Tang",
+    "Lu Bai",
+    "Jeongwan Kang",
+    "Henk Wymeersch"
+   ],
+   "label": "arXiv:2612.50227v1",
+   "primary_category": "eess.SP",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Continuous user equipment (UE) tracking is required by many location-based services in 5G and 6G networks, but transmitting the positioning reference signal (PRS) in every slot occupies a large amount of time-frequency resources.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Continuous user equipment (UE) tracking is required by many location-based services in 5G and 6G networks, but transmitting the positioning reference signal (PRS) in every slot occupies a large amount of time-frequency resources. This raises the question of how to allocate the PRS across base stations (BSs) and slots to track the UE with fewer resources. We study this problem where a central controller decides in each slot how many subcarriers each BS uses for the PRS, with the goal of minimizing a weighted sum of the PRS cost and the tracking error. We formulate it as a partially observable Markov decision process and decompose it into an estimation subproblem and a policy optimization subproblem. Since the UE mobility and the site-specific channel are unknown, we propose JEPA-Loc, which learns a world model based on the joint embedding predictive architecture (JEPA). The world model keeps a latent belief state of the UE, from which the position and the tracking error are predicted. The allocation policy is then trained by proximal policy optimization on trajectories imagined by the world model. Ray-tracing simulations show that JEPA-Loc achieves lower tracking errors than the baseline trackers across all considered PRS sizes and requires fewer PRS resources to achieve the same tracking accuracy.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49920",
+   "title": "Across Prompts or Within Groups? Selective Continuation for Group-Relative Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2612.49920",
+   "authors": [
+    "Xiang Chen",
+    "Kong Wang"
+   ],
+   "label": "arXiv:2612.49920v1",
+   "primary_category": "cs.LG",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "A math model can give the right answer long before it stops writing.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A math model can give the right answer long before it stops writing. With a fixed token budget, should we finish all responses to some prompts or select responses within each group? We decompose the group-centered policy gradient by how many completions each term requires. This yields an unbiased estimator and a criterion for when finer selection helps. In a frozen audit of 768 groups of eight math responses, reallocating tokens across prompts reduces gradient mean squared error by 29.50% relative to PAIR at similar cost. A learned prior and one draw per prompt reduce it by 39.04%. Finer selection reduces the remaining error by 2.54% (97.5% CI $[-1.24,6.30]$). At a 384-token cap, a stratified prior for unboxed responses reduces group-centered residual variance by 13.22% in replay. Online, we combine one draw per prompt with a binary first-box prior at a 719-token cap. At half budget, our mean accuracy across three seeds exceeds that of full generation by 4.952 percentage points. At full budget we lead both baselines on one seed and trail both on another. A gradient safeguard stops the third run at 73.568% of budget.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.47771",
    "title": "Entity-Centric Exploration through Latent Dynamics for Visual Reinforcement Learning",
@@ -16,12 +64,12 @@
    "primary_category": "cs.AI",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Exploration is central to reinforcement learning, but it remains challenging in long-horizon tasks with high-dimensional visual inputs.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Exploration is central to reinforcement learning, but it remains challenging in long-horizon tasks with high-dimensional visual inputs.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Exploration is central to reinforcement learning, but it remains challenging in long-horizon tasks with high-dimensional visual inputs. In many such tasks, important structure is not captured at the level of raw pixels or full states, but at the level of entities and their interactions. In this work, we explore how entity structure can be leveraged to make exploration more efficient under visual observations. Through a theoretical connection between dynamics-prediction error and count-based exploration via information gain, we show that exploiting entity structure can reduce exploration complexity, which motivates our entity-centric approach to exploration. Inspired by this, we introduce ECLAIR, an entity-centric exploration method that learns unsupervised, entity-centric representations online and uses a latent dynamics model to estimate entity-level novelty. By training online, ECLAIR allows the entity abstraction to improve as the agent encounters new states. We evaluate ECLAIR on challenging sparse-reward visual RL tasks and demonstrate that its exploration efficiency outperforms prior exploration baselines across skill-based navigation, dynamic control, and robotic manipulation. Additional visualizations and video rollouts are available on our website: https://sites.google.com/view/eclair-rl.",
    "source": "arxiv"
@@ -38,12 +86,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "An offline agent may have seen every step needed to reach a goal without ever seeing those steps in sequence.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "An offline agent may have seen every step needed to reach a goal without ever seeing those steps in sequence.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "An offline agent may have seen every step needed to reach a goal without ever seeing those steps in sequence. A goal-conditioned policy can stitch these steps together by reaching one subgoal after another. A subgoal is often a complete observation, even when only part of it matters for the next step. For a robot moving a cube, a subgoal that also fixes the gripper's position may force the robot to reproduce an incidental detail of the demonstration. We introduce Neural Transition Stitching (NTS), a method for learning which observation coordinates to specify together in a subgoal. We call each such group a slot. We train a policy to predict actions from the current observation and a subgoal, then read the slots from its weights. The policy sees the full observation, including coordinates we omit from the subgoal. We then freeze the policy, discretize the slots and join transitions from different trajectories in a finite graph. We solve a Bellman equation on this graph to select subgoals. No network is trained on Bellman targets. Across 47 state-based OGBench datasets, NTS averages 73.0% success and exceeds every published mean we compare with on 24 datasets. On the four datasets with three or four cubes, NTS averages 69.9% success, and no published baseline exceeds 17% on any of them. NTS trails recent graph planners in many mazes, especially those with random teleporters. On 50 tasks specified by scalar rewards, we reuse the same slots and policies. Planning for return succeeds in 80.5% of episodes and inferring a single goal from rewards succeeds in 82.0%, compared with 60.3% for Flow Actor-Critic, the best published mean we compare with. This paper is a proof of concept that carefully learned features with strong inductive biases can outperform deep RL methods on many offline tasks, and it motivates rethinking how such features are learned.",
    "source": "arxiv"

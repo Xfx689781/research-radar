@@ -1,7 +1,54 @@
 {
  "slug": "fluids-plasma",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.50381",
+   "title": "A closed-form solution for the maximum spreading of an impacting drop",
+   "url": "https://arxiv.org/abs/2612.50381",
+   "authors": [
+    "Dmitry Zharikov",
+    "Maxim Piskunov",
+    "Dmitry Kolomenskiy"
+   ],
+   "label": "arXiv:2612.50381v1",
+   "primary_category": "physics.flu-dyn",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "A new concise expression for the maximum spreading factor of an impacting drop is derived from a reduced-order model that accounts for inertia, viscous friction and Taylor-Culick retraction.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A new concise expression for the maximum spreading factor of an impacting drop is derived from a reduced-order model that accounts for inertia, viscous friction and Taylor-Culick retraction. The formula recovers the expected asymptotic limits, and its two empirical coefficients are calibrated against Navier-Stokes simulations.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50353",
+   "title": "Spatio-temporal energy spectra of drops in turbulence",
+   "url": "https://arxiv.org/abs/2612.50353",
+   "authors": [
+    "Ianto Cannon",
+    "Daniel Mor\\'on",
+    "Marc Avila",
+    "Alberto Vela-Mart\\'in"
+   ],
+   "label": "arXiv:2612.50353v1",
+   "primary_category": "physics.flu-dyn",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "We present spatio-temporal energy spectra of drops in homogeneous isotropic turbulence, computed from an ensemble of hundreds of direct numerical simulations of the Cahn--Hilliard--Navier--Stokes equations across Weber numbers $\\mathrm{We}\\in\\{0.73,\\,1.82,\\,2.91,\\,3.64\\}$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We present spatio-temporal energy spectra of drops in homogeneous isotropic turbulence, computed from an ensemble of hundreds of direct numerical simulations of the Cahn--Hilliard--Navier--Stokes equations across Weber numbers $\\mathrm{We}\\in\\{0.73,\\,1.82,\\,2.91,\\,3.64\\}$. Simulations are analysed during the stage of dynamic equilibrium between the drop and the surrounding turbulence, before breakup occurs. We compute spatio-temporal spectra of the turbulent kinetic energy, the interfacial force exerted on the fluid, and the interfacial area of the drops. The force spectrum confirms that drops act as a spectral shortcut: absorbing kinetic energy from large, slow eddies and returning it to small, fast eddies, with a crossover near the drop diameter and inertial timescale. The interfacial area spectrum reveals that deformation energy is concentrated at the drop-diameter length scale and at slow oscillation frequencies.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.48146",
    "title": "Making Fluids Odd",
@@ -17,12 +64,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "In ordinary fluids, viscosity resists shear and dissipates energy.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In ordinary fluids, viscosity resists shear and dissipates energy.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In ordinary fluids, viscosity resists shear and dissipates energy. When mirror and time-reversal symmetries are broken, however, shear can also generate a transverse stress that redirects momentum without dissipation, a response known as odd viscosity. Although odd viscosity has been identified in complex fluids composed of spinning colloids and magnetized particles, its realization and control in ordinary fluids, including incompressible ones, remain challenging. Here we uncover a hydrodynamic mechanism that generates odd viscosity in any fluid surrounding a collection of spinning objects, rather than in the fluid composed of the spinning objects themselves. The key ingredient is fluid inertia that couples the swirl around individual spinning particles to the surrounding shear flow. This generates odd viscosity without requiring interparticle interactions or particle inertia. From this mechanism, we derive a generalization of Einstein's formula for the spin-dependent odd viscosity of dilute suspensions and validate it against particle-resolved simulations. For magnetically driven particles, shear-induced particle rotation modifies the inertial contribution, while the delayed response of their magnetic moments introduces a competing contribution to odd viscosity that survives even without fluid inertia. Remarkably, the competition between these mechanisms makes it possible to tune both the magnitude and sign of odd viscosity while keeping the particle spin nearly unchanged. Magnetic fields enable fine spatiotemporal control of odd viscosity, opening up new avenues to program fluid dynamics from within, with potential applications ranging from interfacial dynamics to turbulence control.",
    "source": "arxiv"
@@ -39,12 +86,12 @@
    "primary_category": "physics.plasm-ph",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Kinetic waves and instabilities in collisionless space plasmas are often associated with non-Maxwellian velocity distributions.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Kinetic waves and instabilities in collisionless space plasmas are often associated with non-Maxwellian velocity distributions.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Kinetic waves and instabilities in collisionless space plasmas are often associated with non-Maxwellian velocity distributions. We present BO-SK, a non-iterative matrix eigenvalue solver for parallel ($\\mathbf{k}\\parallel\\mathbf{B}_0$) and perpendicular ($\\mathbf{k} \\perp \\mathbf{B}_0$) wave propagation in multispecies plasmas with subtracted-Kappa (SK), subtracted-Maxwellian (SM), and mixed SK-SM distributions. Such distributions provide a means of modeling non-Maxwellian features in space and laboratory plasmas, including drifting populations and loss cones. For the SK and SM components, respectively, BO-SK uses exact rational forms of the Kappa-modified plasma dispersion functions and Pad\\'{e} approximations of the standard plasma dispersion function to transforms the Vlasov-Maxwell system into a linear matrix eigenvalue problem. This formulation yields multiple damped and unstable modes simultaneously, without requiring initial guesses for individual modes or iterative root searches. The accuracy and robustness of BO-SK are demonstrated through several benchmarks, including parallel Landau damping, firehose and electromagnetic ion cyclotron (EMIC) instabilities, multispecies beam instabilities, and perpendicular Bernstein waves. The BO-SK framework provides a basis for future extensions to oblique wave propagation.",
    "source": "arxiv"

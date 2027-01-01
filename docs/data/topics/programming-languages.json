@@ -1,7 +1,62 @@
 {
  "slug": "programming-languages",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.49242",
+   "title": "My Code vs. Our Code: The Many Facets of Code Quality Across Individual and Team Contexts",
+   "url": "https://arxiv.org/abs/2612.49242",
+   "authors": [
+    "Shwetha Srinath",
+    "Alex Kyllo",
+    "Brian Houck"
+   ],
+   "label": "arXiv:2612.49242v1",
+   "primary_category": "cs.SE",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Code quality is fundamental to software engineering, yet its multidimensional nature makes it difficult to define and measure.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Code quality is fundamental to software engineering, yet its multidimensional nature makes it difficult to define and measure. As artificial intelligence (AI) expands our capacity to produce software, understanding which quality attributes are associated with desirable engineering outcomes becomes increasingly important. Drawing on an August 2024 survey of 497 software developers, we examine perceptions of code quality across eight dimensions at the individual and team levels, their relationships with perceived productivity and organizational outcomes, and their associations with AI usage. The quality attributes most strongly associated with perceived individual productivity differed from those most strongly associated with collective outcomes. For example, self-rated testability exhibited the weakest correlation with perceived individual productivity, whereas team-rated testability exhibited the strongest observed correlations with perceived organizational performance and organizational happiness. These findings suggest that quality attributes associated with individual productivity may differ from those associated with collective outcomes. Perceptions of team code quality were associated with a broader range of engineering outcomes than perceptions of individual code quality. We also identify a systematic self-team perception gap, with developers rating their own code more favorably on average across all eight dimensions. Our analysis reveals no statistically significant associations between AI usage and perceived code quality, providing a historical baseline for future research. These findings inform the development of multidimensional measurement and verification practices as software development becomes increasingly agentic.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50907",
+   "title": "SWE-Steer: Evaluating Agent Correction from Error-State Software Engineering Sessions",
+   "url": "https://arxiv.org/abs/2612.50907",
+   "authors": [
+    "Fang Niu",
+    "Leqi Zheng",
+    "Siyu Lin",
+    "Yichen Gong",
+    "Gan Luo",
+    "Xiaomeng Hu",
+    "Max Zhang",
+    "Yue Chen",
+    "Tong Zhang",
+    "Jiwei Tang",
+    "Songyuanyi Lu",
+    "Zeyu Zheng"
+   ],
+   "label": "arXiv:2612.50907v1",
+   "primary_category": "cs.SE",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Coding agents rarely operate from a clean slate in practice: when a long-horizon attempt fails, it leaves behind partial edits, broken builds, and a lengthy trace built on flawed assumptions.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Coding agents rarely operate from a clean slate in practice: when a long-horizon attempt fails, it leaves behind partial edits, broken builds, and a lengthy trace built on flawed assumptions. Yet existing software engineering benchmarks evaluate agents almost exclusively from clean initial environments, leaving recovery from real deviated states unmeasured. We propose SWE-Steer, a benchmark of 164 tasks derived from 82 authentic solving failures of GPT-6.1 Sol across four long-horizon benchmarks (E2E-SWE, SWEeper-Bench, SWE-Refactor-Bench, and DeepSWE). Each failure pairs unguided correction (autonomous fault diagnosis from the deviated workspace and prior session) against feedback-guided correction (adding concise observed behavioral discrepancies) on the exact same post-failure state. Across 13 frontier models and six agent harnesses totaling 13,940 rollouts (with 1.49M tool calls profiled under Claude Code), unguided correction proves sharply difficult (4.9%--38.8% under Claude Code), with same-family GPT-6.1 Sol recovering only 9.5% of its own failures. Gemini 4 Neon leads overall Pass@1 (52.3%) and Pass@4 (55.5%), while DeepSeek V4.1-Flash surges from 38.0% Pass@1 to 51.8% Pass@4. Observed feedback lifts every model by +27.4 to +43.8 percentage points (to 44.5%--66.2%) with regression as low as 1.8%, while cutting median token consumption by up to 57%. Cross-harness sweeps preserve top-tier model rankings while exposing order-of-magnitude differences in compute and inference cost across scaffolds.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.47890",
    "title": "Mutation-Guided Hallucination Repair in Large Language Models",
@@ -18,12 +73,12 @@
    "primary_category": "cs.SE",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Large language models (LLMs) can produce plausible but incorrect answers and code.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Large language models (LLMs) can produce plausible but incorrect answers and code.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Large language models (LLMs) can produce plausible but incorrect answers and code. Many existing methods focus on detection, require external evidence or model adaptation, or assess consistency across perturbed inputs. We propose MutRepair, a self-contained framework that repairs hallucinations by applying metamorphic mutations to model outputs. Starting from an initial response, MutRepair generates variants guided by metamorphic relations, independently examines and repairs each candidate under an explicit fault assumption, and uses LLM-as-Judge Aggregation to select the final output. Task-specific mutation operators adapt this workflow to factual question answering and code generation. MutRepair works with both open- and closed-source LLMs without external knowledge, tools, or retraining. We evaluate four LLMs on three factual question-answering benchmarks and one executable code-generation benchmark. On factual question answering, MutRepair achieves the lowest overall recheck hallucination rate (RHR) for every model, reducing RHR by 9.2%-47.1% relative to the strongest baseline while keeping the overall over-correction rate below 3% for each model. On code generation, MutRepair achieves the lowest RHR and the highest hallucination repair rate (HRR) for all four models. It reduces RHR by 1.61%-40.40% relative to the strongest baseline and repairs 22.3%-44.9% of initially incorrect programs. Repeated runs and sensitivity analyses show that these gains remain stable across stochastic generations and variations in temperature and mutation count.",
    "source": "arxiv"
@@ -40,12 +95,12 @@
    "primary_category": "cs.SE",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Self-adaptive software architectures are designed to satisfy quality of service (QoS) requirements continuously at runtime whilst maintaining the quality of the adaptation process itself.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Self-adaptive software architectures are designed to satisfy quality of service (QoS) requirements continuously at runtime whilst maintaining the quality of the adaptation process itself.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Self-adaptive software architectures are designed to satisfy quality of service (QoS) requirements continuously at runtime whilst maintaining the quality of the adaptation process itself. Achieving both concerns jointly---what we term \\textit{architectural stability}---requires reasoning about QoS provision and quality of adaptation as interdependent dimensions, yet no formal mechanism exists for synthesising adaptation strategies that address them in a unified, formally grounded manner. We propose a stability-aware self-adaptation approach based on probabilistic model checking of stochastic multi-player games (SMGs), in which the self-adaptive system and its environment are modelled as a two-player game and rPATL multi-objective queries over long-run rewards are used to synthesise adaptation strategies for QoS requirements. Quality of adaptation is assessed empirically using established stability metrics: adaptation frequency, adaptation overhead, resource overshoot, and response time satisfaction rate as an indicator of settling behaviour. Implemented in PRISM-games~2.0 and evaluated using the RUBiS benchmark under the World Cup~1998 workload trend, the synthesised strategies satisfy all three quality requirements under adversarial workload conditions, outperform baseline self-adaptation in quality requirement satisfaction, and improve quality of adaptation across established stability metrics.",
    "source": "arxiv"

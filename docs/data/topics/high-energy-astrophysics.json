@@ -1,7 +1,57 @@
 {
  "slug": "high-energy-astrophysics",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.49189",
+   "title": "Millisecond-scale structures in stellar winds of massive stars probed by fast radio bursts",
+   "url": "https://arxiv.org/abs/2612.49189",
+   "authors": [
+    "H. T. Lan",
+    "F. Y. Wang",
+    "Y. Ni",
+    "Z. Y. Zhao",
+    "G. Gr{\\\"a}fener",
+    "H. Xu",
+    "Q. Wu",
+    "Z. G. Dai"
+   ],
+   "label": "arXiv:2612.49189v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Mass loss through powerful stellar winds is a key process regulating the structure and evolution of massive stars and their interaction with the ambient environment.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Mass loss through powerful stellar winds is a key process regulating the structure and evolution of massive stars and their interaction with the ambient environment. Diagnostics of stellar mass-loss rates are strongly affected by wind clumping. Previous spectroscopic and X-ray observations have constrained the characteristic crossing timescales of stellar-wind clumps to the $10$--$10^3$ s range. However, whether clumps exist on even shorter timescales remains unknown. Recent observations support that some repeating fast radio bursts (FRBs) reside in massive binary systems. Here, we report millisecond-timescale clumps revealed through rotation measures (RMs) of repeating FRBs. This finding extends the scale of clumps by five orders of magnitude. Hydrodynamic line-deshadowing instability simulations successfully reproduce the stochastic RM fluctuations of FRBs observed over hourly to daily timescales, but fail to generate structures small enough to account for the fastest variations. These findings motivate a more comprehensive physical model for wind clumping, with implications for estimation of stellar mass-loss rates and, consequently, the evolution of massive stars.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49830",
+   "title": "Pressure anisotropy and magnetic fields in neutron stars through gravitational waves",
+   "url": "https://arxiv.org/abs/2612.49830",
+   "authors": [
+    "Zhao-Wei Du",
+    "Xi-Long Fan"
+   ],
+   "label": "arXiv:2612.49830v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "The internal physics of neutron stars remains poorly understood, particularly the effects of strong magnetic fields and pressure anisotropy.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The internal physics of neutron stars remains poorly understood, particularly the effects of strong magnetic fields and pressure anisotropy. We derive orientation-dependent tidal equations for spherical stellar models, compare different equations of state (EoS), and analyze gravitational wave (GW) from binary neutron stars using Fisher information matrix and second-order Derivative Approximation for Likelihoods (doublet-DALI) methods. For SLy4 models with a magnetic field scale of $B_0=1.44\\times10^{-2}\\,\\mathrm{km^{-1}}$ ($5\\times10^{17}~\\rm G$), root-mean-square (RMS) fractional tidal deformability departures are 31%--35% over 1.2--1.6 solar masses. Across six EoSs, modified stars have lower compactness at fixed tidal deformability; for the representative parameter set $(\\kappa,\\eta,\\gamma,b_0)=(0.35,0.15,1.6,0.5)$, the paired root-mean-square departures are about 10%--12.5% over $100\\le\\Lambda\\le800$. For a fixed EoS, resolving pressure anisotropy and magnetic field effects inside neutron stars may require signal-to-noise ratios (SNRs) of 11--53 for modes dominated by the radial orientation (or 14--88 for those dominated by the transverse orientation). Combining GW observations across different binary masses with independent measure of compactness or radius may help disentangle the effects of internal physics from EoS uncertainties and provide further information about neutron star physics.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.47442",
    "title": "The nearest black hole in interstellar gas of measured density",
@@ -13,12 +63,12 @@
    "primary_category": "astro-ph.HE",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "The Milky Way contains about a hundred million stellar-mass black holes, and most of them have no companion that feeds them.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The Milky Way contains about a hundred million stellar-mass black holes, and most of them have no companion that feeds them.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The Milky Way contains about a hundred million stellar-mass black holes, and most of them have no companion that feeds them. Such a black hole can emit light only by accreting interstellar gas, and this emission has never been detected. Predictions of its luminosity differ by many orders of magnitude, because neither the density of the gas around a black hole nor the fraction of it that reaches the horizon is known. At Gaia BH27, the nearest known black hole, the density can be measured. Three-dimensional dust maps give $n_{\\rm H}=0.13$~cm$^{-3}$ (95\\% range 0.03--0.23) at its distance of 129~pc. We follow this gas from the interstellar medium to the event horizon with magnetohydrodynamic simulations at the measured speed and magnetic field, continued in general relativity close to the black hole. The black hole captures a quarter of the Bondi--Hoyle--Lyttleton rate, but most of the captured gas flows out again, and only 0.6\\% (95\\% range 0.1--2.9\\%) of that rate reaches the horizon. The radio flux of the resulting hot accretion flow is about one order of magnitude below the limit that the next-generation Very Large Array (ngVLA) reaches in 100~h. Black holes that are nearer than Gaia BH27 or lie in denser gas are easier to detect. We estimate that the ngVLA can detect tens of them within 100~pc if their positions are known.",
    "source": "arxiv"
@@ -34,12 +84,12 @@
    "primary_category": "gr-qc",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We investigate the effects of accretion on quenched superradiance around rotating black holes, considering both scalar- and vector-mediated scenarios.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We investigate the effects of accretion on quenched superradiance around rotating black holes, considering both scalar- and vector-mediated scenarios.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We investigate the effects of accretion on quenched superradiance around rotating black holes, considering both scalar- and vector-mediated scenarios. In particular, we study the interplay between bosonic superradiance, fermion production and black-hole accretion. We find that, while accretion has little effect on the initial growth and balanced phases, it can significantly modify the subsequent depletion phase by reactivating superradiance. This can give rise to an additional quasi-steady phase, during which fermion production and the associated emission can be sustained over much longer timescales. We further develop a semi-analytical approach to extend the numerical evolution to astrophysical timescales and discuss the implications of our findings for probing interactions between ultra-light bosons and fermions around supermassive black holes.",
    "source": "arxiv"

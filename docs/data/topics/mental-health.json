@@ -1,7 +1,57 @@
 {
  "slug": "mental-health",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.29.26371682",
+   "title": "Mapping Local Field Potentials of Bipolar Subthalamic Recordings",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371682v1",
+   "authors": [
+    "Butenko, K.",
+    "Behnke, J. K.",
+    "Roediger, J.",
+    "Al-Fatly, B.",
+    "Kaplan, J.",
+    "Tuncer, M. S.",
+    "Schikora, J.",
+    "Kühn, A."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.29.26371682 v1",
+   "primary_category": "neurology",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Bipolar recordings of subcortical local field potentials (LFP) provide a unique spatial insight into electrophysiological states of deep brain nuclei.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Bipolar recordings of subcortical local field potentials (LFP) provide a unique spatial insight into electrophysiological states of deep brain nuclei. We developed a spatial mapping approach that explicitly accounts for the bipolar configuration of recordings and validated it using synthetic data. Next, we applied it to LFP recordings conducted in 57 Parkinson's disease patients treated with deep brain stimulation of the subthalamic nucleus (STN). Specifically, chronic state power was acquired in theta, alpha, beta and high-gamma frequency bands and spatially mapped, with the accuracy evaluated at both group and lead levels. The bipolar mapping approach outperformed the monopolar approximation across the frequency bands. Beta power localized to the dorsolateral STN, while other bands peaked elsewhere. Spatial correlation profiles across leads also enabled detection of virtual misplacements. The presented approach allows a clear spatial interpretation of bipolar LFPs, with potential applications in lead localization, adaptive programming and subcortical surgical targeting.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.26.26371522",
+   "title": "Premorbid Verbal Ability and Test Composition Influence Cognitive Impairment Classification and Prognosis: ADNI and NACC",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.26.26371522v1",
+   "authors": [
+    "Woods, D. L.",
+    "Blank, M."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.26.26371522 v1",
+   "primary_category": "neurology",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Background.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background. Classification of cognitive impairment and prediction of decline depend on how test scores are normed, which tests are combined, and how impairment is defined. We examined these factors in the Alzheimer's Disease Neuroimaging Initiative (ADNI) and National Alzheimer's Coordinating Center (NACC) cohorts, emphasizing the Montreal Cognitive Assessment (MoCA) and premorbid verbal ability estimated with the American National Adult Reading Test (ANART). Methods. In 1,970 ADNI participants who were cognitively normal (CN) or had mild cognitive impairment (MCI) or dementia, we fit MoCA norms using age, education, and gender (AEG), then added race/ethnicity and ANART (C-norms); impairment was defined as a z-score below -1.5. We compared the MoCA with neuropsychological composites as predictors of progression from MCI to dementia and conversion from CN in ADNI and NACC (4,542 MCI and 9,046 CN participants), compared clinical diagnoses with actuarial neuropsychological classification (based on multiple low test scores), and tested how well the MoCA and Mini-Mental State Examination (MMSE) detected low composite performance among CN participants. Results. A MoCA score below 26 classified 39.5% of CN ADNI participants as impaired. AEG norms reduced this to 8.3% but flagged the lowest ANART quartile 9.2 times as often as the highest and Black participants 3.7 times as often as White participants. C-norms reduced these ratios to 1.5 and 1.2 with similar CN-MCI discrimination (area under the curve [AUC] 0.74 vs. 0.75). At a matched 7% CN flag rate, C-norms raised detection of MCI in the highest ANART quartile from 15% to 26% for the MoCA. At a given MoCA or composite score, higher ANART scores predicted faster progression from MCI to dementia (hazard ratio [HR] = 1.30 and 1.38 per SD). Composites predicted progression from MCI to dementia better than the MoCA in ADNI (Harrell's C = 0.78 vs. 0.72) and NACC (C = 0.69 vs. 0.66), and conversion from CN better in NACC (C = 0.71 vs. 0.67). Among CN participants, unadjusted MoCA scores predicted conversion better than AEG-corrected scores (difference in C 0.025 in NACC and 0.036 in ADNI). Including age as a separate predictor largely removed the difference (0.004 and 0.012). Among CN participants in NACC, the MoCA detected the lowest 7% of composite performance (AEG-corrected AUC 0.84) better than low memory performance (0.76). In ADNI, the MoCA detected low composite performance less accurately (0.74), and the MMSE less accurately still (0.60). Among participants with clinical MCI, 48% in ADNI and 37% in NACC performed normally on actuarial criteria; they progressed less often and reverted to CN more often. In NACC, actuarial criteria classified 14% to 26% of robust controls as impaired, depending on the number and redundancy of component measures. Conclusions. Adding premorbid verbal ability and race/ethnicity to normative models substantially reduced classification disparities while preserving most diagnostic and prognostic discrimination. The prognostic advantage of neuropsychological assessment depended on the selection and weighting of measures, and the stringency and prognostic value of actuarial criteria depended on the number and statistical dependence of their components.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.30.26371793",
    "title": "Plasma proteomic associations in Parkinson's disease across globally diverse groups",
@@ -48,12 +98,12 @@
    "primary_category": "neurology",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "IMPORTANCE: Circulating protein biomarkers of Parkinson disease (PD) have mainly been studied in people of European ancestry, and their reproducibility across diverse populations remains unclear.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "IMPORTANCE: Circulating protein biomarkers of Parkinson disease (PD) have mainly been studied in people of European ancestry, and their reproducibility across diverse populations remains unclear.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "IMPORTANCE: Circulating protein biomarkers of Parkinson disease (PD) have mainly been studied in people of European ancestry, and their reproducibility across diverse populations remains unclear. OBJECTIVE: To identify plasma proteins associated with PD across globally diverse cohorts, assess their replication in an independent cohort, and examine associations with age, sex, and treatment. DESIGN, SETTING, AND PARTICIPANTS: This case-control study included 5 cohorts of the Global Parkinson Genetics Program (GP2) representing South Asian, East Asian, African, and European populations. Replication and treatment analyses used plasma data from the Parkinson Precision Medicine Initiative (PPMI) and a PD-only Latin American GP2 cohort. EXPOSURES: Parkinson disease status and treatment status at blood collection. MAIN OUTCOMES AND MEASURES: Differences in relative plasma protein abundance measured using the NULISAseq Neuro220 panel. Cohort-specific associations were estimated with linear regression and combined using random-effects meta-analysis. Significant associations were evaluated in an independent cohort. RESULTS: The study included 1338 participants: 753 with PD (mean [SD] age, 67.2 [10.4] years; 328 [43.6%] women) and 585 controls (mean [SD] age, 60.0 [10.9] years; 340 [58.1%] women). Eleven proteins were associated with PD after false discovery rate correction. The largest differences were in DOPA decarboxylase (DDC; log2 fold change, 0.44; 95% CI, 0.26 to 0.61), integrin alpha-V (ITGAV; -0.43; 95% CI, -0.61 to -0.24), and neurofilament light chain (NEFL; 0.31; 95% CI, 0.21 to 0.41), each with the same direction in all 5 cohorts. In PPMI (56 participants with PD and 202 controls), DDC and NEFL met replication criteria at follow-up, whereas NEFL and ITGAV were significantly associated with PD at baseline after Bonferroni correction. In post hoc analyses, ITGAV was lower in untreated PD participants than in controls whereas DDC was higher in treated than in untreated PD participants and did not differ between untreated participants and controls. CONCLUSIONS AND RELEVANCE: In this multiancestry study, higher NEFL and lower ITGAV were associated with PD, whereas the DDC association appeared to be treatment-associated. These findings support the reproducibility of select PD-associated plasma protein differences across diverse populations and highlight the importance of including underrepresented populations in biomarker research.",
    "source": "medrxiv"
@@ -73,12 +123,12 @@
    "primary_category": "neurology",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Background: Self-monitoring technologies, including electronic diaries (eDiaries), are increasingly promoted in Parkinson's disease (PD) to capture symptoms and functional impairments beyond episodic clinical assessments.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background: Self-monitoring technologies, including electronic diaries (eDiaries), are increasingly promoted in Parkinson's disease (PD) to capture symptoms and functional impairments beyond episodic clinical assessments.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background: Self-monitoring technologies, including electronic diaries (eDiaries), are increasingly promoted in Parkinson's disease (PD) to capture symptoms and functional impairments beyond episodic clinical assessments. Yet, their design tends to prioritize comprehensive clinical data capture, offering patients limited direct value despite requiring substantial self-reporting effort. Self-awareness (SA) may serve as a patient-centered purpose of eDiaries, supporting patients in understanding how disease-related impairments manifest and evolve over time, thereby contributing to their empowerment. From this perspective, self-monitoring can become purposeful when recorded observations support reflection, interpretation, learning, and self-management. This study applied SA as a guiding construct to characterize the lived experiences of people with PD (PwPD) and informal caregivers (CGs), translating their needs into eDiary design components. Methods: An iterative, reflective co-creation study was conducted, including 18 semi-structured interviews and four hands-on workshops, generating 40 hours of qualitative recordings. Data were analyzed using a deductive-inductive thematic approach guided by the SA construct. Design components were mapped using existing technology development and SA frameworks. Web Content Accessibility Guidelines (WCAG 2.2) and ISO 9241-110 standards were applied to contextualize the design components according to accessibility and usability principles. Results: Three provisional user perspectives were identified: PwPD in early adaptation phase, PwPD in self-management mastery phase, and PwPD in limited autonomy and late adaptation phase (advocated by CGs). Accordingly, the purpose of eDiaries varied across these perspectives: discreet, low-burden self-observation; deeper pattern-based reflective self-monitoring; and shared or delegated monitoring. 45 design components were formulated across SA domains: Self-monitoring (42.2%), Reflection and Decision-making (20%), Gaining Understanding (13.3%), Self-management (13.3%) alongside cross-cutting requirements (11.1%). From a technical perspective, most components were classified under the Functions and Events pillar (44.4%), whereas Style and Aesthetics accounted for only 8.9%. Conclusions: eDiaries may offer opportunities to extend their role from clinical data-capture tools towards supporting patients in understanding and managing their condition. By applying SA as a design lens, we identified three user perspectives and corresponding design components for adapting eDiary monitoring intensity, content, and feedback, to patients' evolving health needs, functional capacity, and emotional readiness. These findings provide a foundation for developing purposeful, patient-centered self-monitoring technologies in PD.",
    "source": "medrxiv"
@@ -1948,59 +1998,6 @@
     "why": "It suggests that functional brain-scan measures may capture cognitive change in Parkinson's that structural scans miss, which could matter for tracking or characterising impairment. The study is cross-sectional, so it shows association rather than cause, and the dementia group was small (10 people)."
    },
    "abstract": "Background: The nucleus basalis of Meynert (Ch4) supplies most cortical cholinergic innervation, including regions supporting attention and executive functions. Previous studies linked lower Ch4 gray-matter density (GMD) and higher free water (FW) to cognitive impairment in Parkinson's disease (PD), but the added value of Ch4 functional connectivity (FC) remains unclear. Objectives: To map Ch4 FC across PD cognitive groups and test whether FC adds to Ch4 GMD and FW in explaining differences in global cognition. Methods: This cross-sectional study included 81 PD participants (37 with normal cognition, 34 with mild cognitive impairment, 10 with dementia); 16 healthy controls served as a descriptive reference. We averaged Ch4 seed-to-voxel FC within 12 brain networks. We tested FC trends across cognitive groups using linear regression with robust standard errors, adjusted for age, sex, and head motion. Models of FC and global cognition (one per network) were further adjusted for education, Ch4 GMD, and Ch4 FW. Results: Ch4 FC with the salience, action-mode, and language networks was lower across the PD cognitive spectrum (q <= 0.034). Higher Ch4-salience FC was associated with better global cognition after adjustment for Ch4 GMD and FW (0.30 per SD; 95% CI 0.13 to 0.47; p < 0.001) and explained 9.2 percentage points more variance (R-squared 0.385 to 0.477; 9.5 points in cross-validation). Conclusions: Ch4-salience FC complemented Ch4 GMD and FW in explaining global cognition. Combining Ch4 functional and structural MRI may better characterize cognitive impairment in PD than structure alone.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.29.26369228",
-   "title": "Associations of tau, amyloid-β, α-synuclein and TDP-43 pathologies with cholinergic basal forebrain atrophy in Alzheimer's and Lewy body disease",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.29.26369228v1",
-   "authors": [
-    "Negida, A.",
-    "Elnagdy, M.",
-    "for the Alzheimer's Disease Neuroimaging Initiative,"
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.29.26369228 v1",
-   "primary_category": "neurology",
-   "date": "2026-12-01",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "",
-    "one_liner": "In Alzheimer's and Lewy body disease cohorts, tau pathology was the marker most consistently linked to faster shrinkage of the cholinergic basal forebrain, with α-synuclein seeding and TDP-43 mainly linked to smaller volume at enrollment.",
-    "plain": "The basal forebrain is a small brain area that supplies acetylcholine, a chemical messenger needed for memory, and it shrinks in Alzheimer's and Lewy body diseases. These diseases often occur with several abnormal protein deposits at once, so this study asked which one goes with the shrinkage when all are considered together. Researchers tracked brain scans over time in thousands of people and checked autopsy results in a smaller group.</plain>\n<parameter name=\"why\">The authors report that tau was the most consistent correlate of faster atrophy, and they suggest that basal forebrain studies and anti-tau trials should account for this link. The text is observational, so it shows association rather than cause, and it does not show whether this changes treatment outcomes.</plain>\n<parameter name=\"background\">- Basal forebrain: a small region deep in the brain that produces acetylcholine, a messenger involved in memory and attention.\n- Tau: a protein that forms abnormal tangles inside nerve cells in Alzheimer's disease.\n- Amyloid-β: a protein that builds up as plaques outside nerve cells in Alzheimer's disease.\n- α-synuclein: a protein that clumps inside nerve cells in Lewy body disease and Parkinson's disease; \"seeding\" is a lab test that detects its misfolded form in spinal fluid.\n- TDP-43: a protein that can clump abnormally in the brain and is linked to several neurodegenerative diseases.\n- Braak stage and Lewy body stage: standard autopsy scales that rate how far tau or Lewy pathology has spread.\n- Atrophy: loss of brain tissue volume, measured here on repeated MRI scans.\n- Cohorts: large research groups followed over time (ADNI, NACC, Parkinson's Precision Medicine Initiative) that this study drew data from.</plain>\n<parameter name=\"difficulty\">research-level",
-    "why": ""
-   },
-   "abstract": "Objective: The cholinergic basal forebrain degenerates in Alzheimer's and Lewy body disease, in which amyloid-{beta}, tau, -synuclein and TDP-43 pathology often coexist. We asked which pathology is associated with basal forebrain atrophy when all are considered together. Methods: We measured basal forebrain volume on repeated magnetic resonance imaging in 2,968 participants. In 1,276 Alzheimer's Disease Neuroimaging Initiative participants, models entered cerebrospinal fluid -synuclein seeding status with amyloid-{beta} and tau measured in cerebrospinal fluid, plasma or positron emission tomography. In 734 autopsied National Alzheimer's Coordinating Center participants, neuropathology stages, including TDP-43, were entered together. Parkinson's Precision Medicine Initiative participants served for replication, and models were repeated in clinical Alzheimer's disease. Results: In life, each standard deviation higher cerebrospinal fluid phosphorylated tau 181 was associated with faster atrophy (-1.47 mm3 per year; 95% confidence interval -1.86 to -1.09). Plasma phosphorylated tau 217, tau positron emission tomography and lower cerebrospinal fluid amyloid-{beta}42 showed the same association. -Synuclein seeding was associated with smaller baseline volume and, less consistently, with faster atrophy. At autopsy, Braak stage, Lewy body stage and amygdala TDP-43 were each associated with smaller volume. Tau associations were larger in clinical Alzheimer's disease. In Parkinson's disease, -synuclein seeding was associated with smaller volume, but cerebrospinal fluid amyloid-{beta}42 and phosphorylated tau 181 were not. Interpretation: Tau was the pathology most consistently associated with faster basal forebrain atrophy. -Synuclein seeding and TDP-43 were associated mainly with smaller volume at enrollment. Basal forebrain studies and anti-tau trials should account for the relationship between tau and cholinergic basal forebrain degeneration.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.29.26369232",
-   "title": "Limited Predictive Value of α-Synuclein Seed Amplification Assay Time-to-Threshold for Cognitive Decline in Parkinson's Disease",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.29.26369232v1",
-   "authors": [
-    "Zeynali, M.",
-    "Xiao, B.",
-    "Ng, A.",
-    "Han, N. J.",
-    "Zhang, S.",
-    "Ng Wai Mun, G.",
-    "CS Tan, L.",
-    "Tan, E.-K.",
-    "Saffari, S. E.",
-    "Deng, X."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.29.26369232 v1",
-   "primary_category": "neurology",
-   "date": "2026-12-01",
-   "summary": {
-    "ai": true,
-    "background": "- Parkinson's disease (PD) is a neurological condition involving movement, and cognitive decline (CD) is a common and disabling later problem.\n- Alpha-synuclein is a protein that clumps abnormally in PD; a seed amplification assay (Syn-SAA) detects these clumps in cerebrospinal fluid (CSF, the fluid around the brain and spinal cord) by letting them multiply in a lab test.\n- Time to threshold (TTT) is how long the test takes to reach a detection signal; faster means more abnormal protein.\n- Other CSF markers include amyloid-beta, tau and total alpha-synuclein, which are linked to Alzheimer's-type changes.\n- MoCA is a short cognitive screening test (scores of 21 or lower were used to define CD); a Cox model estimates hazard ratios, the relative rate of an event over time.\n- Support vector machines are classification algorithms; ROC-AUC measures discrimination, where 0.5 is chance and 1.0 is perfect.\n- PPMI (Parkinson's Progression Markers Initiative) is a large observational study providing the data.",
-    "difficulty": "research-level",
-    "one_liner": "In a PPMI cohort of Parkinson's patients, baseline CSF alpha-synuclein seed amplification assay time-to-threshold showed weak standalone and little added value for predicting cognitive decline beyond conventional CSF biomarkers.",
-    "plain": "This study asks whether a spinal-fluid test that measures how quickly misfolded alpha-synuclein protein \"seeds\" grow in a lab reaction can predict which people with Parkinson's disease will develop memory and thinking problems. Using data from a large research cohort, the authors found that the link between a fast result and later cognitive decline weakened as the sample grew, and that the test added almost nothing to a panel of standard fluid markers.",
-    "why": "Cognitive decline is a major cause of disability in Parkinson's, so better ways to forecast it matter for patient counselling and trial design. The paper is a useful caution that an early-looking association can shrink in a larger sample, and it suggests this specific test may be more useful for other purposes than for predicting thinking problems."
-   },
-   "abstract": "Background: Cognitive decline (CD) is a major source of disability in Parkinson disease (PD). Whether time to threshold (TTT) in the cerebrospinal fluid (CSF) -synuclein seed amplification assay (Syn-SAA) predicts CD remains uncertain. This study assessed its association with CD and incremental predictive value beyond CSF biomarkers. Methods: This longitudinal cohort study used data from the Parkinson's Progression Markers Initiative (PPMI), including demographics and baseline CSF biomarkers: Syn-SAA TTT, amyloid-{beta}1-42, total tau, phosphorylated tau 181, and -synuclein. First, Cox proportional hazards models assessed whether fast baseline TTT was associated with incident CD (MoCA[&le;] 21). Second, support vector machine (SVM) classifiers predicted CD, defined as a MoCA slope [&le;] -1 point/year, from TTT alone, CSF biomarkers alone, and CSF biomarkers plus TTT. Results: In the Cox proportional hazards analysis, the association between fast TTT and CD was attenuated in the expanded PPMI cohort (n=1026 vs 824 previously), with the hazard ratio (HR) decreasing from 2.36 (p<0.0001) to 1.44 (p=0.04). In a subset of 336 PD patients, TTT alone showed limited predictive power for CD (ROC-AUC: 0.568), whereas the CSF biomarker panel achieved robust discrimination (ROC-AUC: 0.82). Adding TTT yielded negligible improvement (ROC-AUC:0.83; mean ROC-AUC gain:0.010), with minimal contribution in permutation-based feature importance (mean ROC-AUC drop:0.0117 upon permutation). Conclusions: Baseline Syn-SAA TTT demonstrated limited standalone and additive predictive value for CD in PD, suggesting that TTT may be more informative in other clinical contexts than in cognitive prognostication alone, and that a purely biofluid-based prognostic model in PD is feasible.",
    "source": "medrxiv"
   }
  ]

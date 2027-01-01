@@ -1,7 +1,35 @@
 {
  "slug": "infectious-diseases",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.30.26371748",
+   "title": "Evaluation of the performance of multiplex lateral flow assays in ambulatory patients presenting with acute respiratory symptoms in Hong Kong",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.30.26371748v1",
+   "authors": [
+    "Murphy, C.",
+    "Mak, L.",
+    "Cheng, S. M. S.",
+    "Chun, A. M. C.",
+    "Yu, N. W. S.",
+    "Ip, D. K. M.",
+    "Peiris, M.",
+    "Cowling, B. J."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.30.26371748 v1",
+   "primary_category": "infectious diseases",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Background: Multiplex lateral flow tests (LFTs) that simultaneously detect influenza A/B, SARS-CoV-2 and respiratory syncytial virus (RSV) are widely available, including over the counter.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background: Multiplex lateral flow tests (LFTs) that simultaneously detect influenza A/B, SARS-CoV-2 and respiratory syncytial virus (RSV) are widely available, including over the counter. Independent evaluations of their diagnostic performance in real-world outpatient settings remain limited. Methods: Between January 2024 and October 2026, 5,942 outpatients aged >=6 months presenting with febrile acute respiratory illness were enrolled at a private clinic in Hong Kong. Participants were tested with one or more commercially available multiplex LFTs (Indicaid, Reagen, Alltest or Goldsite) performed by research staff, followed by RT-PCR. Sensitivity and specificity were calculated overall and stratified by cycle-threshold (Ct) value and prior home self-testing. Positive and negative predictive values were estimated across a range of prevalence levels. Results: Of 5,287 participants who received at least one LFT, influenza A, influenza B and SARS-CoV-2 were detected by RT-PCR in 22.9%, 7.5% and 9.4% of participants, respectively. Sensitivity for influenza A was highest with Indicaid (89.5%, 95% CI 87.3-91.4%) and lower with Alltest (76.9%), Goldsite (84.4%) and Reagen (73.3%). Sensitivity for SARS-CoV-2 was comparable between Indicaid (88.4%) and Alltest (88.5%). Specificity exceeded 98% for most virus-assay combinations. Sensitivity declined markedly at higher Ct values. After weighting for the sampling design, the estimated prevalence of RSV was 4.3%, at which the positive predictive value of the Indicaid assay was 26.7%. Conclusions: Diagnostic performance of multiplex LFTs varied by brand and target pathogen and was strongly dependent on viral load. Negative results should be interpreted with caution and confirmed by RT-PCR when clinically indicated.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.31.26370976",
    "title": "Bacteriological spectrum of umbilical cords and omphalitis in neonates from Nigerian healthcare facilities and their antimicrobial susceptibility profiles",
@@ -18,12 +46,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Background: This study reports the clinical risk factors and bacteriological spectrum of the umbilical cords and omphalitis of neonates in selected healthcare facilities in Osun State of Nigeria and their antibiotic susceptibility profile.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background: This study reports the clinical risk factors and bacteriological spectrum of the umbilical cords and omphalitis of neonates in selected healthcare facilities in Osun State of Nigeria and their antibiotic susceptibility profile.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background: This study reports the clinical risk factors and bacteriological spectrum of the umbilical cords and omphalitis of neonates in selected healthcare facilities in Osun State of Nigeria and their antibiotic susceptibility profile. Methods: The prospective multi-centre studies were conducted at four healthcare facilities over a period of one year (August 2025 to September 2026). Data of neonates and cord swab samples were collected at birth and during immunization clinics. Culture, storage and identification of isolates were done following standard microbiological methods. Antibiotic susceptibility study was done by the disk diffusion technique. Results: Most of the neonates were males (55.7%), with age ranged 1 to 42 days (median = 2-3 days). Home births to hospital births were 15.3% to 84.7%, and caesarean section to vaginal delivery was 25.4% to 74.6%. Fifty-four (14.8%) of the total 366 samples did not grow in cultures. Cord infections were unimicrobic, 215 (58.7%), bimicrobic, 93 (25.4%), trimicrobic, 2 (0.5%) and quadimicrobic, 2 (0.5%), yielding a total 405 bacterial isolates. Staphylococcus aureus, 93 (23.0%), Coagulase negative staphylococci, 86 (21.2%), Bacillus spp., 114 (28.1%), non-haemolytic streptococci, 32 (7.9%), and Pseudomonas aeruginosa, 28 (6.9%) were major isolates. Others were Escherichia coli, Klebsiella pneumoniae, Serratia marcescens, Gram-negative cocci, Enterobacter spp., and a strain of Vibrio spp. isolated from a neonate of age within the range of 36 to 42 days. Symptoms of omphalitis were detected in only 12 (3.3%). Resistance to meropenem, Augmentin and vancomycin were 66.3%, 48.9% and 40.2%, respectively. Ciprofloxacin, gentamicin, levofloxacin, azithromycin, amikacin and aztreonam has over 90% susceptibility indicating their usefulness in case of neonatal infections. Conclusion: There appears to be a general improvement in maternal and child health care delivery in the facilities. Interventions to improve prevention, early diagnosis, and management of bacterial infections in neonates should be prioritized.",
    "source": "medrxiv"
@@ -65,12 +93,12 @@
    "primary_category": "infectious diseases",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Background Despite the significant global health burden of P.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background Despite the significant global health burden of P.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background Despite the significant global health burden of P. vivax, development of new interventions has been limited. Controlled human malaria infection (CHMI) studies may address challenges hampering P. vivax research by enabling evaluation of new interventions in an accessible, safe and controlled setting and providing access to reproducible parasite stages to support pre-clinical studies. Methods We generated two blood-stage P. vivax parasite banks (PvHMB-CCE001 and PvHMB-CCE002) at NIH under FDA good manufacturing practices. PvHMB-CCE001 is currently being used to conduct ongoing CHMI-Transmission studies in healthy malaria naive US volunteers at the NIH Clinical Center. Here, we report results from the first 8 participants in the study, showing that the model safely and consistently induces blood-stage infection that reliably transmits to mosquitoes. Results Adverse events related to CHMI included expected signs and symptoms of malaria predominantly of mild to moderate severity. Laboratory abnormalities included asymptomatic, self-resolving cytopenias and liver enzyme elevation. Parasitemia reached an average maximum of 152,928 parasites/mL (95%CI: 84,339-277,295), as determined by 18S rRNA RT-qPCR, prior to curative antimalarial treatment 11 days post-inoculation. In serial transmission assays, 8/8 participants transmitted to mosquitoes in at least one direct membrane feeding assay; 7/7 transmitted in direct skin feeds (DSFs) with the highest proportion of infected mosquitoes observed in DSFs on Day 11 afternoon [53.5%, (176/329)]. Conclusion Overall, the P. vivax CHMI-Transmission model is safe, reliable, and well-suited for evaluation of blood-stage and transmission-blocking interventions. Efficacy testing of transmission blocking vaccines is planned. Trial Registration Clinicaltrials.gov NCT05095272 and NCT06607003 Funding This work was supported by the Division of Intramural Research of the National Institute of Allergy and Infectious Diseases, National Institutes of Health",
    "source": "medrxiv"
@@ -1898,82 +1926,6 @@
     "why": "The work speaks to whether going to hard-to-reach communities can catch TB earlier, which matters for limiting spread. The text does not show that earlier detection actually reduces transmission; the authors suggest this as a possibility, and the study design cannot confirm it."
    },
    "abstract": "Introduction Early identification and treatment of tuberculosis (TB) disease are critical to reducing community transmission and improving outcomes. Methods We compared characteristics of people who smoke drugs (PWSD) with microbiologically confirmed TB (N=188) in Worcester South Africa: diagnosed through passive case finding (PCF; self-referral, N=134) or active case finding (ACF; respondent-driven peer recruitment, N=54). Descriptive statistics and adjusted regression models compared participant characteristics, smear grade, culture time-to-positivity (TTP), and radiographic disease burden by approach. Results Participants were predominantly male (N=151, 80.3%), unemployed (N=156, 83.0%), and previously imprisoned (N=115, 61.2%). Compared with PCF, ACF participants were more likely to have a history of imprisonment (adjusted odds ratio [aOR] 7.94, 95%CI 2.97, 21.33), have less education (aOR 0.35, 95%CI 0.16, 0.75), and were less underweight (aOR 0.34, 95%CI 0.16, 0.73). ACF participants were 88% less likely smear positive (aOR 0.12, 95%CI 0.05, 0.28, p<0.01), had 1.43 days longer culture TTP (exp[beta] 1.43, 95%CI 1.21,1.7, p<0.01), and 39% lower percent lung involvement (beta -0.39, 95%CI -0.73,-0.04, p=0.03). Conclusion ACF can identify early, subclinical TB among vulnerable populations such as PWSD, who might otherwise delay care. By reaching different subpopulations and earlier than PCF, ACF could reduce transmission among hard-to-reach groups.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.27.26369129",
-   "title": "Central Nervous System Complications of Invasive Group A Streptococcal Infection in Children: A UK National Cohort Study, 2022-2025",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.27.26369129v1",
-   "authors": [
-    "Cinar, E. N.",
-    "Teoh, P. J.",
-    "Holdstock, V.",
-    "O'Donovan, C. J.",
-    "Goenka, A.",
-    "Stephenson, A.",
-    "Chow, B.",
-    "Tsilifis, C.",
-    "Emonts, M.",
-    "Charlesworth, J. E. G.",
-    "Burns, J. E.",
-    "Shackley, F.",
-    "Williams, T. C.",
-    "Pollock, L.",
-    "Hamid, E.",
-    "Lawson, G.",
-    "Sanchez Clemente, N.",
-    "Laundy, M.",
-    "Stewart, J.",
-    "Carter, M. J.",
-    "Weitz, J.",
-    "Cockburn, A.",
-    "Michael, B.",
-    "Avula, S.",
-    "Roberts, R. M.",
-    "Kent, A.",
-    "Riordan, A.",
-    "Ray, S. T. J."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.27.26369129 v1",
-   "primary_category": "infectious diseases",
-   "date": "2026-12-01",
-   "summary": {
-    "ai": true,
-    "background": "- Group A streptococcus (GAS) is a common bacterium that can cause sore throats and skin infections; \"invasive\" (iGAS) means it spreads into normally sterile parts of the body.\n- CNS (central nervous system) means the brain, spinal cord and their coverings.\n- Subdural empyema is a collection of pus between the skull and the brain's outer covering; meningitis is inflammation of the membranes around the brain.\n- Cerebral venous thrombosis is a blood clot in the veins draining the brain.\n- Mastoiditis is infection of the bone behind the ear, and otitis media is middle-ear infection.\n- Culture (growing bacteria in a lab) and PCR (detecting bacterial DNA) are the diagnostic tests reported.\n- Sequelae means lasting after-effects of an illness.\n- Case series without a comparison group: results describe this group only.",
-    "difficulty": "intermediate",
-    "one_liner": "A UK national multicentre cohort of 48 children (2022–2025) with central nervous system complications of invasive group A streptococcal infection, describing clinical phenotypes, diagnosis, imaging, surgery, and late outcomes during the post-COVID resurgence.",
-    "plain": "This study looks at rare but serious brain and spinal-area infections caused by group A strep bacteria in children, a problem that rose again after the COVID-19 pandemic. Clinicians across the UK reported data on 48 children admitted between 2022 and 2025, and specialists reviewed the cases. Most children had an earlier ear, mastoid or sinus infection, and about a third had pus collecting under the skull lining; at late follow-up, 6 of 47 had died and 15 of 47 had lasting neurological problems.",
-    "why": "The outcomes are substantial: 45% of children with known outcomes died or had neurological sequelae, which supports the authors' call for long-term neurodevelopmental follow-up. The study is descriptive and uncontrolled, so it cannot show causes or compare treatments, and it does not establish why the resurgence occurred."
-   },
-   "abstract": "Background: Central Nervous System (CNS) invasive Group A Streptococcal infection (iGAS) in children is uncommon but severe; the clinical spectrum during the iGAS resurgence post-COVID pandemic is poorly described. Methods: We conducted a UK multicenter national cohort study of children aged <18 years admitted from January 2022 to March 2025 with CNS complications of iGAS disease. Clinician-reported data were reviewed by a panel of pediatric infectious diseases specialists and neuroradiologists. Results: Forty-eight children were included; median age was 57 months, 29/48 (60%) were male. Antecedent neurological risk factors were recorded in 28/48 (58%), most commonly otitis media in 10/48 (21%), mastoiditis in 10/48 (21%) and sinus infection in 6/48 (13%). The predominant CNS phenotypes were subdural empyema in 16/48 (33%), meningitis in 13/48 (27%), and intracranial thrombosis in 9/48 (19%). Diagnostic confirmation was by culture alone in 34/48 (71%) and PCR alone in 5/48 (10%). Neuroimaging showed suppurative intracranial disease in 33/48 (69%) and venous sinus or cerebral venous thrombosis in 18/48 (38%). 22/48 (46%) children required intensive care and 37/48 (77%) underwent surgery including Ear, Nose, and Throat (ENT) procedures in 17/48 (35%) and neurosurgical procedures in 25/48 (52%). At late outcome assessment, 6/47 (13%) had died and 15/47 (32%) had neurological sequelae. Conclusions: This largest European national cohort of CNS complications from iGAS shows a substantial burden across childhood, with death or neurological sequelae at late outcome assessment in 21/47 (45%) children with known outcomes. Long-term neurodevelopmental follow-up is essential.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.26.26368998",
-   "title": "One in Five Reported Catheter-Associated Urinary Tract Infections Is Not Treated: An Opportunity to Align Surveillance With Antimicrobial Stewardship",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26368998v1",
-   "authors": [
-    "Fabre, V.",
-    "Gadala, A.",
-    "Baker, L.",
-    "Ivanica, A.",
-    "Barker, E.",
-    "Keller, S. C.",
-    "Maragakis, L. L.",
-    "Cosgrove, S. E."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.26.26368998 v1",
-   "primary_category": "infectious diseases",
-   "date": "2026-12-01",
-   "summary": {
-    "ai": true,
-    "background": "- Catheter-associated urinary tract infection (CAUTI): a urinary infection in a person who has had a urinary catheter, a thin tube draining the bladder.\n- NHSN (National Healthcare Safety Network): the US national system where hospitals report infections; its definitions decide what counts as a reportable case.\n- Surveillance definition: a fixed checklist of criteria for counting a case, which can differ from a clinician's diagnosis.\n- Pyuria: white blood cells in the urine, a sign of inflammation; the study used a threshold of 10 per high-power field or more than 50 per microliter.\n- Antimicrobial stewardship: efforts to use antibiotics only when needed.\n- Retrospective chart review: studying records already in the medical file rather than enrolling new patients.\n- Adjusted odds ratio: a measure of how strongly a factor is linked to an outcome after accounting for other factors.",
-    "difficulty": "intermediate",
-    "one_liner": "A retrospective chart review of 301 hospital-reported catheter-associated urinary tract infections (CAUTIs) across five Maryland and Washington, DC hospitals found 20.9% were never treated with antibiotics, mostly because another diagnosis explained the symptoms, and that absence of pyuria predicted non-treatment.",
-    "plain": "Hospitals report infections to national tracking systems using a fixed set of rules, and a urinary catheter infection can be counted under those rules even when a doctor decides it is not really a urinary infection. This study reviewed the medical charts of 301 such reported cases from 2023 to 2026 at five hospitals. About one in five was not treated with antibiotics, and in most of those cases the chart showed a different diagnosis, most often a lung or breathing infection.",
-    "why": "The reporting rule is used to judge hospital infection rates, so counting cases that clinicians consider not to be urinary infections may distort those numbers and push staff toward unnecessary antibiotics. The authors suggest the surveillance definition could be revised, for example by requiring pyuria (white blood cells in urine), but the text only proposes this for further evaluation and does not test a new definition."
-   },
-   "abstract": "Background: The National Healthcare Safety Network (NHSN) catheter associated urinary tract infection (CAUTI) surveillance definition may not correlate well with clinical infection. Objective: To describe the frequency of antibiotic treatment of NHSN reported CAUTIs and identify factors associated with non-treatment. Methods: Retrospective study of adults with NHSN reported CAUTI at five hospitals (two teaching, three community) in Maryland and Washington, DC, January 2023 to May 2026. Antibiotic indication and alternative diagnoses for symptoms were extracted from the electronic health record by chart review. Results: Of 301 CAUTI events, 63 (20.9%) were not treated with antibiotics. Fever was the qualifying criterion for CAUTI in 244 (81.1%), localizing urinary findings were present in only 62 (20.60%); and the urinalysis lacked pyuria (WBC <10/HPF or <=50/uL) for 37 patients (12.3%). There was a greater proportion of untreated CAUTIs in teaching hospitals compared to community sites (23.7% vs 10.8%; P=0.023) and in intensive care units (ICUs) than non-ICUs (27.1% vs 15.3%; P=0.012). An alternative diagnosis was documented in 59 of 63 untreated CAUTIs (93.7%), most often respiratory infection. In multivariable analysis, absence of pyuria was the strongest predictor of non-treatment status (adjusted odds ratio, 4.19; 95% CI, 1.92 - 9.14). Conclusions: Most CAUTI events met the NHSN definition based on fever alone, and one in five was not treated, usually due to an alternative diagnosis. Alternative surveillance definition criteria, including lack of pyuria and antimicrobial treatment of UTI, warrant further evaluation.",
    "source": "medrxiv"
   }
  ]

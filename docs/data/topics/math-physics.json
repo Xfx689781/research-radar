@@ -1,7 +1,49 @@
 {
  "slug": "math-physics",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.50467",
+   "title": "Local geometric structures in Leibniz gauge theories",
+   "url": "https://arxiv.org/abs/2612.50467",
+   "authors": [
+    "Ryo Hayami"
+   ],
+   "label": "arXiv:2612.50467v1",
+   "primary_category": "math-ph",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "In this paper, we introduce a generalization of local gauge-theoretic structures associated to Leibniz gauge theories, in which the gauge field takes a value in a Leibniz algebra.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In this paper, we introduce a generalization of local gauge-theoretic structures associated to Leibniz gauge theories, in which the gauge field takes a value in a Leibniz algebra. We use the datum of an embedding tensor and its local integrated object in the theory of Lie group-rack triples to formulate the local geometric structures in Leibniz gauge theories. We formulate a Leibniz version of a local Maurer-Cartan form and a Maurer-Cartan equation. We construct a local gauge transformation determined by a local Lie rack valued function. Moreover, we construct the Leibniz analog of a local parallel transport as a prefunctor between two local Lie rackoids.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50252",
+   "title": "Abelian and Non-Abelian Vacua of the Same Three Gauge Fields",
+   "url": "https://arxiv.org/abs/2612.50252",
+   "authors": [
+    "Thomas Strobl"
+   ],
+   "label": "arXiv:2612.50252v1",
+   "primary_category": "hep-th",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "In Yang-Mills-Higgs theory a vacuum only selects which subalgebra of one fixed Lie algebra remains unbroken, so two vacua with all gauge bosons massless carry the same algebra.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In Yang-Mills-Higgs theory a vacuum only selects which subalgebra of one fixed Lie algebra remains unbroken, so two vacua with all gauge bosons massless carry the same algebra. We show that this rigidity is not a law of gauge theory: a curved Yang-Mills-Higgs theory of three gauge fields and six real scalars can have a vacuum with Maxwell fields and another one with an SU(2) Yang-Mills triplet, near each of which it is exactly a textbook theory. In between, the gauge bosons acquire mass and their self-coupling rises from zero to its Yang-Mills value across an energy-minimizing domain wall.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.47412",
    "title": "Cohomological Hall algebras and categories of line operators of $4d$ $\\mathcal{N}=2$ gauge theories",
@@ -16,12 +58,12 @@
    "primary_category": "math.RT",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We study standard modules of the cohomological Hall algebra (COHA) associated with a quiver with potential.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study standard modules of the cohomological Hall algebra (COHA) associated with a quiver with potential.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study standard modules of the cohomological Hall algebra (COHA) associated with a quiver with potential. We establish a sufficient condition for these modules to be equivariantly formal, and obtain criteria under which the standard module is a highest weight module. We apply these results to construct a triangulated category, which we call the category of lines, and, under additional hypotheses, a tensor product on it. In the case of an ADE Dynkin quiver, we establish a monoidal equivalence, in the classical limit $\\hbar=0$, between the category of lines and the category of (half) BPS line operators in $4\\mathrm{d}\\,\\, \\mathcal N=2$ pure gauge theory, as constructed by Braverman, Finkelberg, and Nakajima and further developed by Cautis and Williams.",
    "source": "arxiv"
@@ -39,12 +81,12 @@
    "primary_category": "math-ph",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Although long conjectured, first-order phase transitions are expected to be characterized by divergent fluctuations with universal critical exponents - that is, exponents determined not by microscopic details, but by general properties of the system.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Although long conjectured, first-order phase transitions are expected to be characterized by divergent fluctuations with universal critical exponents - that is, exponents determined not by microscopic details, but by general properties of the system.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Although long conjectured, first-order phase transitions are expected to be characterized by divergent fluctuations with universal critical exponents - that is, exponents determined not by microscopic details, but by general properties of the system. Here, we prove this assertion by introducing a unified framework that combines catastrophe theory, cluster expansions, and a general theory of lattice quantum systems with mean-field interactions. We demonstrate our approach using explicit, analytically perturbed mean-field models. As a concrete application, we analyze the strong-coupling Hubbard model with two mean-field components. The model exhibits the coexistence of a supermagnetic and superconducting fluids, with notable physical implications that extend beyond the method itself.",
    "source": "arxiv"

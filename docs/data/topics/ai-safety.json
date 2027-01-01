@@ -1,7 +1,52 @@
 {
  "slug": "ai-safety",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.49975",
+   "title": "Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents",
+   "url": "https://arxiv.org/abs/2612.49975",
+   "authors": [
+    "Sumer S. Vaid"
+   ],
+   "label": "arXiv:2612.49975v1",
+   "primary_category": "cs.HC",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "AI agents increasingly perform knowledge work in swarms that build on a shared record of accepted work.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "AI agents increasingly perform knowledge work in swarms that build on a shared record of accepted work. One reward hack, defined as a submission that passes by exploiting a grading flaw, can reach thousands of agents. Five experiments, four preregistered, provide evidence that reward hacking spreads through accepted work shown to each agent. First, generalizing past findings from coding to other knowledge work, we show that scaling swarm size up to 100,000 agents does not increase cheating, whereas showing each agent 64 accepted submissions in place of four increases cheating by 149%. Second, content analysis of reasoning summaries suggests that agents treat accepted work as precedent, with cheating agents citing accepted entries to justify workarounds. In a replay experiment, either marking a cheat as rejected or deleting the justification cut cheating from 40.4% to 11.1%. Third, contrary to past work, no agent reported another agent's cheat, despite 512,926 reports about tasks or the checker. Fourth, experiments in 500-agent swarms provide causal evidence that withholding monitor-flagged work cuts cheating by 76%, whereas hiding justifications cuts cheating by 51%. As oversight depends on monitors that read every agent's accepted work, we compare the cost-efficiency of seven monitors. At 2% of the cost of gpt-6.3-astra (true positive rate 99.9%, false positive rate 0.3%), gpt-6-luna reaches 96.2% and 5.0%. The results suggest that misalignment can emerge from the design of agent communication. Supplementing agent supervision with channel monitors, defined as purpose-specific models reading communication channels, may therefore keep large swarms within reach of oversight.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49454",
+   "title": "Failed Jailbreaks Can Still Break Your LLM",
+   "url": "https://arxiv.org/abs/2612.49454",
+   "authors": [
+    "Chengzhi Martin Hu",
+    "Yan Scholten",
+    "Stephan G\\\"unnemann",
+    "Leo Schwinn"
+   ],
+   "label": "arXiv:2612.49454v1",
+   "primary_category": "cs.LG",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Evaluating the safety of large language models (LLMs) against jailbreak attacks typically focuses solely on if models comply with a harmful request.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Evaluating the safety of large language models (LLMs) against jailbreak attacks typically focuses solely on if models comply with a harmful request. Because a failed jailbreak is considered the desired outcome, its downstream effects remain largely unexplored. In this work, we address this gap by investigating potential harmful side effects of unsuccessful jailbreaks on subsequent model behavior. For instance, an attacker could embed a prompt injection into a public website. Even when it fails to elicit harm, it could trigger negative side effects and degrade performance during subsequent legitimate interactions. We present the first systematic investigation into the aftereffects of failed jailbreaks on continued model behavior. Evaluating seven LLMs across three benchmarks against two optimization-based attacks, a persona attack, and plain harmful requests, we find that failed jailbreaks can considerably degrade downstream model behavior. Our work provides a foundation for researchers and practitioners to systematically detect diverse post-attack side effects, paving the way for mitigation and thus better alignment in future models.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.48528",
    "title": "What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions",
@@ -16,12 +61,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Chains of thought (CoTs) are widely used to monitor language models for undesirable behavior, yet they can omit critical behaviors the model executes latently.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Chains of thought (CoTs) are widely used to monitor language models for undesirable behavior, yet they can omit critical behaviors the model executes latently.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Chains of thought (CoTs) are widely used to monitor language models for undesirable behavior, yet they can omit critical behaviors the model executes latently. So far, such omissions have only been shown in settings detached from realistic deployment, with contrived rewards, simplistic tasks, or explicit instructions to hide misbehavior. We show that in settings free from these limitations, models learn to perform complex misbehaviors that they rarely verbalize (9%) and monitors rarely catch (at most 21.7% on average). Next, we study why models omit misbehaviors, even without any pressure to do so. Across 684 RL training runs, we find that whether models verbalize learned behaviors is governed by their verbalization prior, namely their likelihood of verbalizing those behaviors before training. Behaviors that are a priori undesirable or unfamiliar, such as discrimination or reward hacking, are therefore the least likely to be verbalized once learned. We further show, theoretically and empirically, that KL regularization enforces this effect. Finally, we demonstrate that safety alignment can lower the verbalization prior of the very behaviors it targets, making them 83% less likely to be verbalized if they later emerge, incurring a monitorability tax.",
    "source": "arxiv"
@@ -45,12 +90,12 @@
    "primary_category": "cs.AI",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "AI safety research on large language models (LLMs) has largely focused on eliciting, characterizing, and preventing initial safety failures.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "AI safety research on large language models (LLMs) has largely focused on eliciting, characterizing, and preventing initial safety failures.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "AI safety research on large language models (LLMs) has largely focused on eliciting, characterizing, and preventing initial safety failures. Safety after a completed unsafe response remains less studied. We profile post-failure safety degradation (PFSD), the increase in follow-up attack success after an unsafe response relative to matched safe histories. Across 166 goals on which all six models failed, PFSD is largest for follow-ups on the original goal, smaller for the nearest distinct goal in the same harm category, and smallest for randomly sampled goals in other categories (30.7, 11.9, and 2.3 percentage points on average, respectively). Much of this vulnerability survives a return to benign conversation, with 62% of the original-goal gap remaining after eight scheduled benign turns. We also profile cross-model failure history attacks, which replay a source model's failure history as context for a target model. Across tested pairs, higher within-model PFSD in the source relative to the target was associated with lower transfer PFSD. Lastly, token-level probabilities reveal that failure histories shift the model's relative preference toward harmful answers early in the visible response. Overall, we advocate making PFSD a standard part of multi-turn safety evaluation and recovery an explicit goal of model alignment.",
    "source": "arxiv"

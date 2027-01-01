@@ -1,7 +1,51 @@
 {
  "slug": "differential-geometry",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.50944",
+   "title": "Complete embedded minimal surfaces in solid tori",
+   "url": "https://arxiv.org/abs/2612.50944",
+   "authors": [
+    "Huixin Tan",
+    "Lixin Xiao",
+    "Wenjiao Yan"
+   ],
+   "label": "arXiv:2612.50944v1",
+   "primary_category": "math.DG",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "We construct a complete orientable minimal surface without boundary properly embedded in the interior of a solid torus in $\\mathbb R^3$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We construct a complete orientable minimal surface without boundary properly embedded in the interior of a solid torus in $\\mathbb R^3$. The surface has infinite genus and a single end whose limit set is the entire boundary torus. This settles the classical Calabi-Yau existence problem for embedded minimal surfaces, confirming the conjecture of Mart\\'in, Meeks, Nadirashvili, P\\'erez and Ros.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50349",
+   "title": "Existence and generic density of minimal surfaces in high codimension",
+   "url": "https://arxiv.org/abs/2612.50349",
+   "authors": [
+    "Huy The Nguyen"
+   ],
+   "label": "arXiv:2612.50349v1",
+   "primary_category": "math.DG",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "We show that every closed Riemannian manifold of dimension $n\\ge4$ admits at least two closed branched minimal immersions with distinct images.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We show that every closed Riemannian manifold of dimension $n\\ge4$ admits at least two closed branched minimal immersions with distinct images. Furthermore, in every prescribed conformal class, a comeagre set of smooth metrics admits infinitely many geometrically distinct closed minimal surfaces with dense union. These surfaces are embedded in dimensions five and above. In dimension four each is embedded except at finitely many transverse double points.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.49130",
    "title": "Nilpotent Lie groups without an Einstein metric",
@@ -13,12 +57,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "On a nilpotent Lie group, the existence of a left-invariant pseudo-Riemannian Einstein metric with nonzero scalar curvature implies that every derivation has trace zero.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "On a nilpotent Lie group, the existence of a left-invariant pseudo-Riemannian Einstein metric with nonzero scalar curvature implies that every derivation has trace zero.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "On a nilpotent Lie group, the existence of a left-invariant pseudo-Riemannian Einstein metric with nonzero scalar curvature implies that every derivation has trace zero. We show that the converse does not hold: in every dimension $\\geq 8$, we construct a characteristically nilpotent Lie algebra that does not admit Einstein metrics with nonzero scalar curvature of any signature.",
    "source": "arxiv"
@@ -35,12 +79,12 @@
    "primary_category": "math.DG",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "The isometry group of the Lawson minimal surface $\\xi_{2,1}\\subset\\mathbb{S}^3$ of genus two is isomorphic to $S_3\\times D_4$, where $S_3$ is the symmetric group on three elements and $D_4$ is the dihedral group of order $8$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The isometry group of the Lawson minimal surface $\\xi_{2,1}\\subset\\mathbb{S}^3$ of genus two is isomorphic to $S_3\\times D_4$, where $S_3$ is the symmetric group on three elements and $D_4$ is the dihedral group of order $8$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The isometry group of the Lawson minimal surface $\\xi_{2,1}\\subset\\mathbb{S}^3$ of genus two is isomorphic to $S_3\\times D_4$, where $S_3$ is the symmetric group on three elements and $D_4$ is the dihedral group of order $8$. It contains the bidihedral group $D_{4h}=\\mathbb{Z}_2\\times D_4$ as a subgroup of index $3$. We prove that, up to ambient isometry, $\\xi_{2,1}$ is the unique closed embedded minimal surface of genus two in $\\mathbb{S}^3$ invariant under this action of $D_{4h}$. In genus two, our symmetry group has smaller order than those in the characterizations by Kapouleas--Wiygul and Kusner--L\\\"u--Wang, and our proof is of a different nature. Under $D_{4h}$-symmetry alone, one cannot a priori decompose the surface into geodesic quadrilaterals with prescribed vertices and thus appeal to uniqueness for a fixed Plateau contour. All we know initially is that a fundamental piece is bounded by three geodesics of reflective symmetry and one great circle arc. Doubling its conjugate by a suitable reflection of $\\mathbb{S}^3$ yields a disk bounded by a right-angled geodesic pentagon. These pentagons form a genuinely two-parameter family $\\mathcal{P}_{l,\\omega}$. We solve the Plateau problem for every $\\mathcal{P}_{l,\\omega}$ and show that the conjugate of the solution $\\Sigma_{l,\\omega}$ is the doubled fundamental piece of an embedded minimal surface of genus two if and only if two period conditions hold. The first, $L(l,\\omega)=\\pi/2$, defines an analytic arc in parameter space. The second is $\\Theta=0$, where $\\Theta$ is a signed angle defined along this arc. We prove that $\\Theta$ has positive derivative at each of its zeros. Hence the zero provided by the Lawson surface is unique.",
    "source": "arxiv"

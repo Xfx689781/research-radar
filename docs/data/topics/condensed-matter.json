@@ -1,7 +1,51 @@
 {
  "slug": "condensed-matter",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.49755",
+   "title": "Fractional quantum Hall liquid-superfluid transition for bosons in the lowest Landau level",
+   "url": "https://arxiv.org/abs/2612.49755",
+   "authors": [
+    "Subhradeep Mahata",
+    "Koji Kudo",
+    "J. K. Jain"
+   ],
+   "label": "arXiv:2612.49755v1",
+   "primary_category": "cond-mat.mes-hall",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Bosons in the lowest Landau level (LLL) have long been known, theoretically, to exhibit the fractional quantum Hall effect (FQHE).",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Bosons in the lowest Landau level (LLL) have long been known, theoretically, to exhibit the fractional quantum Hall effect (FQHE). In an exact-diagonalization study of bosons on a lattice with on-site interaction for a range of filling factors including $\\nu=1/2$, $2/3$, $3/4$, and $1$, we find a transition from the FQHE to a superfluid phase with increasing hopping strength at a fixed interaction strength. We argue that the superfluid phase arises when, because of lattice effects, some states of the LLL become inaccessible. Unlike previous studies in which superfluidity emerges from a dispersive LLL, we observe that superfluid correlations can emerge even when the lowest single-particle multiplet remains exactly degenerate.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.48465",
+   "title": "Hydrodynamic attractor of constant Knudsen number in ultracold atoms near unitarity",
+   "url": "https://arxiv.org/abs/2612.48465",
+   "authors": [
+    "Li Yan"
+   ],
+   "label": "arXiv:2612.48465v1",
+   "primary_category": "cond-mat.quant-gas",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "We propose a protocol that allows a hydrodynamic attractor to be identified in a homogeneous Fermi gas near unitarity, without reconstructing the full dynamical trajectory.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We propose a protocol that allows a hydrodynamic attractor to be identified in a homogeneous Fermi gas near unitarity, without reconstructing the full dynamical trajectory. Within a relaxation-time description, a bidirectional exponential ramp of the scattering length keeps the Knudsen number fixed during time evolution, yielding an exact fixed-point solution for the normalized bulk pressure. A family of stable fixed points defines the constant-Kn attractor, whose inverse is linear in Kn. Measurable through Tan's contact, the attractor predicts two complementary linear relations: between the inverse asymptotic plateau and Kn, and between the inverse effective relaxation time of the transient evolution and Kn. The simultaneous observation of both linearities would provide direct and stringent evidence for hydrodynamic attractor behavior in near-unitary cold atoms.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.49061",
    "title": "Stability from symmetry breaking in critical spin liquids",
@@ -13,12 +57,12 @@
    "primary_category": "cond-mat.str-el",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We exhibit how breaking a microscopic lattice symmetry can stabilize a critical quantum spin liquid in the infrared.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We exhibit how breaking a microscopic lattice symmetry can stabilize a critical quantum spin liquid in the infrared.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We exhibit how breaking a microscopic lattice symmetry can stabilize a critical quantum spin liquid in the infrared. The mechanism arises because symmetry breaking can shift how the residual microscopic symmetries act on the infrared degrees of freedom. In a honeycomb lattice Dirac spin liquid, we demonstrate that breaking lattice rotation can lead to a spatial background coupling to the spatial component of the topological current and continuously unpins monopole crystal momenta without moving the Dirac nodes, allowing translations to forbid a previously permitted relevant perturbation. This leads to a family of symmetry embeddings consistent with 't Hooft anomaly matching. At generic incommensurate momenta, translations forbid all flux-changing perturbations, enforcing an exact emergent $U(1)_{\\mathrm{top}}$ monopole charge symmetry in the infrared. We illustrate an obstruction to this mechanism in the conventional square lattice staggered-flux Dirac spin liquid. Our results establish a route to protecting critical quantum matter through continuously tuning microscopic symmetry.",
    "source": "arxiv"
@@ -43,12 +87,12 @@
    "primary_category": "cond-mat.mes-hall",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Quantum Hall states are traditionally governed by internal degrees of freedom such as spin and valley, while the role of momentum-space Fermi-surface topology in determining Landau-level hierarchy remains largely unexplored.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Quantum Hall states are traditionally governed by internal degrees of freedom such as spin and valley, while the role of momentum-space Fermi-surface topology in determining Landau-level hierarchy remains largely unexplored.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Quantum Hall states are traditionally governed by internal degrees of freedom such as spin and valley, while the role of momentum-space Fermi-surface topology in determining Landau-level hierarchy remains largely unexplored. Here, we investigate Bernal-stacked tetralayer graphene, where trigonal warping reconstructs the low-energy electronic structure into multiple symmetry-related Fermi pockets, providing a unique platform to explore the role of Fermi surface topology in the quantum Hall regime. We observe exceptionally robust sixfold quantum Hall states that emerge under finite displacement fields and remain fully quantized down to magnetic fields as low as 35 mT, substantially below the field scale at which neighboring quantum Hall states disappear. Combined experimental and theoretical analysis indicates that these states originate from Landau quantization of a trigonal-warping-induced three-pocket Fermi surface, resulting in a sixfold Landau level degeneracy arising from spin and pocket degrees of freedom. At higher magnetic fields, interaction-driven quantum Hall ferromagnetic states further reveal the multicomponent nature of the Landau-level spectrum. Our results establish a distinct class of Lifshitz-reconstructed quantum Hall states, where emergent momentum-space degrees of freedom arising from Fermi-surface topology directly shape Landau-level hierarchy and quantum Hall robustness.",
    "source": "arxiv"

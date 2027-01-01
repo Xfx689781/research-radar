@@ -1,7 +1,54 @@
 {
  "slug": "systems",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.50512",
+   "title": "Paper In, Proof Out: Near-Automatic Verification of Distributed Systems Proofs",
+   "url": "https://arxiv.org/abs/2612.50512",
+   "authors": [
+    "Afonso Tinoco",
+    "Pedro Ad\\~ao",
+    "Bryan Parno",
+    "Elaine Shi",
+    "Rodrigo Rodrigues"
+   ],
+   "label": "arXiv:2612.50512v1",
+   "primary_category": "cs.DC",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Distributed protocols such as consensus underpin critical systems, yet subtle protocol flaws can go undiscovered for years as paper proofs are hard to review.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Distributed protocols such as consensus underpin critical systems, yet subtle protocol flaws can go undiscovered for years as paper proofs are hard to review. Machine-checked proofs offer stronger assurance but are rarely built in practice, given the expertise and substantial effort they require. To challenge this state of affairs, we present Tagides, an end-to-end system that takes a distributed-protocol paper and uses AI agents to produce a machine-checked safety proof or a verified counterexample while confining human effort to specification review. Tagides pairs PyDaf, a Python DSL supplying distributed-system abstractions and proof-generating tactics compiled to Dafny, with an orchestrator that checks specifications against the paper and freezes them before proof and counterexample search, shrinking the search space and barring agents from altering protocol rules to make proofs pass. When proving the Streamlet protocol by hand, PyDaf cuts code by $3.5\\times$ relative to native Dafny. On ten core protocols, Tagides proves all eight safe ones while producing verified counterexamples on the two flawed ones (Zyzzyva and Original IBFT). Across 110 consensus papers, single unattended runs model 93 (84.5%) and prove safety for 37 (33.6%).",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50550",
+   "title": "A 60.6 mW 0.386 mm^2 Automatic Speech Recognition Accelerator with K/V Local Token Merging and Phase-Aware Scheduling",
+   "url": "https://arxiv.org/abs/2612.50550",
+   "authors": [
+    "Tseng-Jen Li",
+    "Tian-Sheuan Chang"
+   ],
+   "label": "arXiv:2612.50550v1",
+   "primary_category": "cs.AR",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Transformer-based models have revolutionized Automatic Speech Recognition (ASR) with high accuracy, but their deployment on edge devices is severely constrained by both the matrix-multiplication workload and data movement.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Transformer-based models have revolutionized Automatic Speech Recognition (ASR) with high accuracy, but their deployment on edge devices is severely constrained by both the matrix-multiplication workload and data movement. This paper presents a low-power ASR accelerator through algorithm and hardware optimizations. The algorithm optimization exploits the sensitivity of Q/K/V inputs to merge tokens within a 16-token local window only on the inputs of the key and value projections (KV-LTM) for workload reduction, while retaining the sensitive inputs of the query projection for better performance. The hardware design minimizes external data access with phase-aware scheduling to schedule two matrix-multiplication engines in parallel during the KV-LTM phase and in a pipelined manner during the remaining phases, enabling intermediate data forwarding between engines without external memory access. The massive data movement of model weights is reduced by sharing weights among multiple computing blocks in each engine to enable spatial data reuse. The implementation in a 16-nm process consumes 60.6 mW and occupies a core area of 0.386 mm^2 at a 1 GHz clock frequency, with negligible performance loss compared to the software Whisper-Base model. The proposed accelerator achieves higher energy efficiency and area efficiency than previous works at the core level. At the system level, including external DRAM access, the accelerator achieves 44.7 us/token and 5.87 uJ/token for a 30-s audio window, paving the way for efficient ASR on resource-constrained edge devices.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.48458",
    "title": "Toward Panel-Scale AI Systems",
@@ -33,12 +80,12 @@
    "primary_category": "cs.AR",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Rapid growth in artificial intelligence (AI) models has made training and serving systems critical computing infrastructure.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Rapid growth in artificial intelligence (AI) models has made training and serving systems critical computing infrastructure.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Rapid growth in artificial intelligence (AI) models has made training and serving systems critical computing infrastructure. Conventional datacenters meet growing resource demands by scaling outward, incurring an infrastructure tax through bandwidth mismatches and networking hardware. Panel-scale computing offers a different path to building larger computers by scaling inward, integrating heterogeneous components within a large panel. Advances in packaging let independently manufactured chiplets be assembled across larger substrates, while emerging interconnects sustain high-bandwidth communication over longer distances. To illustrate what scaling inward enables, we model a system folding a 256-accelerator multi-rack cluster into a single panel that can accommodate a large language model of 3.2 trillion parameters. Compared with the reference multi-rack system, the panel delivers 1.56x memory capacity and 16.0x bisection bandwidth at 44.2% lower power while providing the same peak computational throughput. We suggest that panel-scale computing is a new architectural paradigm, combining the scale and performance of distributed systems with the integration of a single computer.",
    "source": "arxiv"
@@ -61,12 +108,12 @@
    "primary_category": "cs.DC",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Fully digital split learning (SL) can impose a heavy computational burden and considerable energy consumption on users, because users have to perform matrix-vector multiplication (MVM) operations in the digital domain and repeatedly exchange activations and gradients with the edge server in every tr…",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Fully digital split learning (SL) can impose a heavy computational burden and considerable energy consumption on users, because users have to perform matrix-vector multiplication (MVM) operations in the digital domain and repeatedly exchange activations and gradients with the edge server in every tr…",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Fully digital split learning (SL) can impose a heavy computational burden and considerable energy consumption on users, because users have to perform matrix-vector multiplication (MVM) operations in the digital domain and repeatedly exchange activations and gradients with the edge server in every training batch. To address this issue, we propose analog-computing-empowered SL (ACE-SL), an SL training framework that offloads the cut layer's MVM operations to the analog RF domain. Specifically, during forward propagation (FP), the edge server computes the pre-activation values from the received smashed data via analog-domain MVM; during backward propagation (BP), the cut layer's error signal is computed in the analog domain and fed back to the user device, thereby reducing the computational burden on the user side. The results confirm that the proposed ACE-SL significantly reduces the training latency and energy consumption of users compared with conventional fully digital SL.",
    "source": "arxiv"

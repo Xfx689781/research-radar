@@ -1,7 +1,63 @@
 {
  "slug": "cancer-biology",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.30.777463",
+   "title": "A branching-process analysis of cancer relapse risk across treatment schedules",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777463v1",
+   "authors": [
+    "Peru, R. D.",
+    "Medagbe, J. F. P."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.30.777463 v1",
+   "primary_category": "cancer biology",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Background: Cancer relapses from rare cells that resist drugs or evade immune recognition, yet treatment schedules are usually judged by tumour burden and are rarely compared at equal drug exposure.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background: Cancer relapses from rare cells that resist drugs or evade immune recognition, yet treatment schedules are usually judged by tumour burden and are rarely compared at equal drug exposure. Methods: We built a stochastic branching-process model with eight cancer-cell genotypes defined by resistance to a cytotoxic drug, compensation of the growth cost of resistance and immune evasion, under cytotoxic, cytostatic and immune pressures. We compared constant, split, front-loaded and pulsed schedules on four objectives: escape of lineages arising during treatment, survival of cells present at the start, expected tumour burden at the end of treatment, and escape under a bone-marrow toxicity limit. We also extended the model to make predictions given a dynamic immune compartment and limited drug penetration in a large tumour. Mathematical Results. Cancer relapse risk, measured in our model as the escape risk, is exactly additive across genotypes. We show that it is the sum of the number of cells of each genotype multiplied by the genotype weight. Tumours of equal burden but different clonal composition can therefore rank treatment schedules. For resistant lineages arising during treatment, constant drug administration is optimal at the equal drug exposure when the kill curve is concave. We proved this prediction for a single genotype and confirmed it in all simulations. For a single genotype already present at the start of treatment, front-loading is optimal when constraints depend only on total amounts. When multiple therapeutic agents share drug-free intervals rather than being alternated, the escape risk is higher at the same average killing pressure. If intermediate genotypes die out rather than expand, the expected number of newly established resistant lineages scales as N{nu}k, where N is the cancer cell number, {nu} is the mutation probability per division and k is the number of mutations needed. A poorly perfused region of a tumour wider than ({pi}/2) D/{gamma}, where D is cell diffusivity and {gamma} the local net growth rate, is guaranteed to sustain a resistant population regardless of the treatment schedule. Drug penetration can therefore override the scheduling rules. Whether pulsed dosing is better under a bone-marrow toxicity limit depends on the relationship between the dosing period and the host recovery rate. Biological Implications: Two tumours with the same burden can have different relapse risks and the risk varies with clonal composition. Splitting a fixed dose into smaller more frequent doses reduces the escape risk when the kill curve is concave. When pre-existing resistant cells are suspected, front-loading the drug concentration lowers the escape risk. An alternating schedule ensures that one drug is active while the other is paused and thus prevents escape in multiple therapies, especially when both drug concentration are low. A clinical trial that matches total drug exposure between schedules and estimates clonal composition can validate these predictions.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.30.777380",
+   "title": "Single-Cell Functional Precision Profiling Identifies Small Molecule SYK Inhibitors as Dual Modulators of Leukemic and Immune Responses in Acute Myeloid Leukemia",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777380v1",
+   "authors": [
+    "Robinson, B. A.",
+    "Tognon, C. E.",
+    "Sergeev, P.",
+    "Jacob, T.",
+    "Kosaka, Y.",
+    "Kaempf, A.",
+    "Jeng, S.",
+    "Zangene, E.",
+    "Johnson, K.",
+    "McWeeney, S.",
+    "Tyner, J.",
+    "Lind, E.",
+    "Heckman, C.",
+    "Vu, T."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.30.777380 v1",
+   "primary_category": "cancer biology",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Immunotherapy has transformed cancer care, yet durable responses remain limited by tumor-intrinsic resistance and immunosuppressive microenvironments.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Immunotherapy has transformed cancer care, yet durable responses remain limited by tumor-intrinsic resistance and immunosuppressive microenvironments. This challenge is particularly pronounced in acute myeloid leukemia (AML), where relapse is common and strategies to enhance T-cell-mediated antileukemic activity remain limited. Small-molecule inhibitors (SMIs) offer an underexplored opportunity to modulate intracellular signaling pathways that regulate both leukemic cell survival and immune function, but their effects across tumor and immune compartments remain poorly understood. Here, we applied an integrated single-cell functional precision medicine framework to characterize responses to SMIs in primary AML blood and bone marrow samples. Using complementary flow cytometry and imaging-based assays, we simultaneously quantified signaling activity, leukemic cell death, and T-cell proliferation in distinct cellular compartments following drug perturbation. Functional profiling identified spleen tyrosine kinase (SYK) inhibition as a dual-function modulator that suppressed SYK phosphorylation, induced leukemic cell death, and enhanced T-cell proliferation, particularly in samples with low baseline proliferative capacity. The SYK inhibitors entospletinib and lanraplenib elicited immunomodulatory effects comparable to those of PD-1 blockade, but in partially distinct patient subsets. Integration with genomic profiling further revealed greater sensitivity to SYK inhibition in NPM1-mutant AML. These findings demonstrate the utility of single-cell functional profiling for resolving coordinated tumor-immune cell-specific responses that may be obscured by conventional bulk drug-screening approaches. They identify SYK inhibition as a candidate strategy to combine antileukemic and immunomodulatory effects and support the use of functional and molecular biomarkers to guide therapeutic selection for AML patients.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.30.777496",
    "title": "Reactive aldehyde detoxification enables efficient colonization of the lung and liver by melanoma cells",
@@ -21,12 +77,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Metastasis is the leading cause of cancer-related mortality, and in melanoma it is the primary determinant of patient outcome.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Metastasis is the leading cause of cancer-related mortality, and in melanoma it is the primary determinant of patient outcome.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Metastasis is the leading cause of cancer-related mortality, and in melanoma it is the primary determinant of patient outcome. Successful metastatic outgrowth is constrained by the ability of disseminated cancer cells to withstand the metabolic stresses of target tissues. Defining the metabolic programs that enable cells to overcome these barriers could uncover promising therapeutic opportunities. Here, we employed an in vivo proteomic strategy to monitor mitochondrial remodeling during melanoma metastasis, revealing metabolic drivers of colonization. We identified ALDH2 as a mitochondrial enzyme adaptively upregulated in metastasizing melanoma cells, with alterations in mitochondrial ALDH family genes associated with poorer progression-free survival in melanoma patients. ALDH2 is dynamically induced by niche-specific cues in the lung and liver, and its genetic ablation selectively impairs metastasis to these organs without affecting primary tumor growth. In vivo isotope tracing revealed that ALDH2 metabolizes acetaldehyde, but not formaldehyde, during lung metastasis. By mitigating reactive aldehyde stress, we show that ALDH2-expressing cells survive early seeding and efficiently colonize distant organs such as the lung and liver, where aldehyde detoxification becomes an important metabolic requirement. These findings demonstrate reactive aldehyde detoxification represents a context-dependent metabolic adaptation that promotes compatibility between melanoma cells and target tissues, with acetaldehyde emerging as an important physiological contributor to this selective pressure.",
    "source": "biorxiv"
@@ -52,12 +108,12 @@
    "primary_category": "cancer biology",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Gingival squamous cell carcinoma (GSCC) is associated with diverse patterns of osteolytic lesions in the maxilla and mandible.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Gingival squamous cell carcinoma (GSCC) is associated with diverse patterns of osteolytic lesions in the maxilla and mandible.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Gingival squamous cell carcinoma (GSCC) is associated with diverse patterns of osteolytic lesions in the maxilla and mandible. We previously established mandibular and calvarial models of tumor-induced bone resorption using subclones of the murine squamous cell carcinoma cell line SCCVII with high or low bone-resorptive capacity (HBR and LBR, respectively). However, the molecular mechanisms underlying these distinct bone resorption patterns remain unclear. Interleukin-7 (IL-7) has been implicated in bone resorption associated with carcinoma metastasis to bone. Here, we investigated whether tumor-derived IL-7 contributes to bone resorption. SCCVII cell populations were implanted beneath the calvarial periosteum of C3H mice. IL-7 gene expression was significantly higher in HBR-derived tumors and HBR cells than in their respective LBR counterparts, and HBR cells secreted more IL-7 into culture supernatants. Immunohistochemical analysis showed greater accumulation of CD3-positive T cells at the tumor-bone interface in HBR-derived tumors. In mice bearing HBR-derived tumors, the ratio of calvarial perforated area to tumor; bone contact area was approximately 80% lower in T-cell-deficient nude mice than in C3H mice. Systemic administration of an IL-7-neutralizing antibody significantly reduced this ratio by approximately 60% relative to control antibody treatment and decreased expression of the osteoclast-related genes Acp5 and Ctsk. These findings suggest that differences in tumor-cell IL-7 production may contribute to the phenotypic diversity of GSCC-associated bone resorption, potentially through immune cell-associated mechanisms.",
    "source": "biorxiv"
@@ -1876,58 +1932,6 @@
     "why": "Tumor samples from patients are scarce, so an in vivo framework for watching resistance develop over time could be useful for future studies. The reported link between genetic diversity and changes in cell state may help explain why resistance arises, though the text does not show that it leads to new treatments."
    },
    "abstract": "Platinum-based chemotherapy is the standard first-line treatment for patients with small cell lung cancer (SCLC), yet the scarcity of tumor specimens limits our understanding of how genetic and transcriptional heterogeneity interact to shape therapeutic resistance. To reconstruct tumor evolution in vivo, we leveraged a clinically annotated cohort of 85 SCLC patient-derived xenotransplant (PDX) models, and longitudinally profiled 33 models spanning distinct chemotherapy responses using mutation-based phylogenies and single-cell transcriptomics. Chemotherapy-sensitive tumors underwent extensive genomic evolution following treatment, driven by the selection of pre-existing subclones and the emergence of de novo clones harboring platinum-associated DNA damage. Prolonged chemotherapy exposure repeatedly selected alterations in SCLC-relevant genes, including TP73 implicating these events in therapeutic resistance. Across models, genomic heterogeneity was linked to transcriptional diversification and adaptive changes in tumor cell states. Integrating single-cell analyses of evolutionary dynamics with optimal-transport modeling and experimental interrogation of cell-state dynamics during chemotherapy revealed convergent enrichment of epithelial-mesenchymal transition (EMT)-associated states across distinct models, linking the persistence of resistant clones with transcriptional adaptation. Together, these findings establish an experimental in vivo framework for modelling clinically relevant tumor evolution in SCLC and elucidate how therapy-driven clonal selection links genomic heterogeneity to transcriptional cell-state adaptation to shape SCLC chemotherapy resistance.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.27.769801",
-   "title": "Circulating exosomal PD-L1-targeting chimera for enhanced adoptive T cell transfer",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769801v1",
-   "authors": [
-    "Kim, S. H.",
-    "Kim, C. H.",
-    "Kang, H.",
-    "Lee, C.",
-    "Lee, C. H.",
-    "Ha, M.",
-    "Chang, J.",
-    "Kong, S. J.",
-    "PARK, J. H."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.27.769801 v1",
-   "primary_category": "cancer biology",
-   "date": "2026-12-01",
-   "summary": {
-    "ai": true,
-    "background": "- Extracellular vesicles: small membrane-wrapped particles that cells release; tumour-derived ones can carry signals that suppress immunity.\n- PD-L1: a protein on cell surfaces that signals immune T cells to stand down.\n- Adoptive T cell transfer (ACT): collecting a patient's immune T cells, expanding them, and infusing them back to fight disease.\n- Pre-metastatic niche: a prepared tissue environment, often in distant organs such as the lung, where cancer cells can later settle and grow.\n- Amphipathic helix: a protein segment with one water-loving and one water-repelling face, which can wedge into membranes.\n- Curvature-sensitive: binds preferentially to strongly curved surfaces, such as small vesicles.\n- Orthotopic model: a tumour implanted in its natural organ (here, the mammary gland) in mice.",
-    "difficulty": "research-level",
-    "one_liner": "A bifunctional chimera (CELTAC) that binds exosomal PD-L1 and destabilizes tumour-derived extracellular vesicle membranes via a curvature-sensitive amphipathic helix, reported to clear circulating TDEs and boost adoptive T cell transfer in a mouse breast cancer model.",
-    "plain": "Tumours release tiny bubble-like particles, called extracellular vesicles, into the blood. These particles can carry a \"off switch\" protein (PD-L1) that calms immune cells and helps build niches where cancer spreads. This paper describes a engineered molecule, CELTAC, that grabs these particles and breaks their outer membranes apart. In a mouse model of breast cancer, the authors report that this cleared the particles, reduced lung spread, and helped transferred immune T cells reach the tumour.",
-    "why": "Immune-cell therapies often struggle to reach solid tumours, and this work proposes targeting the circulating vesicles rather than the tumour itself. It is an early preclinical study in mice, so whether the approach works in people is unknown; the abstract gives no safety or human data."
-   },
-   "abstract": "Tumour-derived extracellular vesicles (TDEs) drive cancer progression by establishing immunosuppressive tumour microenvironments and pre-metastatic niches (PMNs), creating formidable barriers to adoptive T cell transfer (ACT) therapies. To address this, we developed CELTAC, a bifunctional \"capture-and-disrupt\" chimera designed to structurally ablate circulating PD-L1 TDEs in the bloodstream. CELTAC selectively binds exosomal PD-L1 and destabilizes the vesicle membrane via a curvature-sensitive amphipathic helix. Its systemic administration effectively cleared circulating TDEs, dismantled physical barriers mediated by cancer-associated fibroblasts, and completely abrogated PMN-driven lung metastasis in orthotopic mouse model of breast cancer. By eradicating these systemic obstacles, CELTAC dramatically amplified the tumour infiltration and therapeutic efficacy of ACT. This direct structural ablation approach successfully overcomes immune exclusion, establishing CELTAC as a highly translatable modular platform for extracellular vesicle-mediated diseases.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.27.769696",
-   "title": "Age, Renewal and Visibility in metastatic spread",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769696v1",
-   "authors": [
-    "Gavriliadis, P.",
-    "LOLAS, G.",
-    "Matsoukas, T."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.27.769696 v1",
-   "primary_category": "cancer biology",
-   "date": "2026-12-01",
-   "summary": {
-    "ai": true,
-    "background": "- Metastasis: cancer cells leaving a primary tumor and forming new tumors elsewhere in the body.\n- Mathematical model: a set of equations describing how tumor numbers and sizes change over time; this paper analyzes one such model (IKS, from 2000).\n- Age-structured model: a way of tracking a population by how old each member is, here the time since a tumor began.\n- Advection equation: an equation describing something moving steadily along a line at a fixed speed, here tumor age increasing at unit rate.\n- Euler–Lotka equation: a classic equation from population biology linking birth rates, survival, and age to long-run growth.\n- Gompertz growth: a tumor growth law in which growth slows as the tumor gets larger.\n- Stable age distribution: the fixed proportion of individuals of each age that a growing population settles into over time.",
-    "difficulty": "research-level",
-    "one_liner": "A reformulation of the Iwata–Kawasaki–Shigesada metastasis model in terms of tumor age, which reduces the dynamics to an advection equation and yields long-time growth rates, stable age distributions, and exact detection-delay results for Gompertz and general growth laws.",
-    "plain": "This paper studies how a population of secondary tumors (metastases) builds up over time as they keep spreading from one primary tumor. The authors rewrite the standard mathematical model using each tumor's age, meaning the time since it started as a single cell, which makes the equations much simpler to analyze. From this they derive formulas for the long-run growth rate, the age mix of the tumors, and how many tumors can be detected at a given time.",
-    "why": "It gives analytic, checkable results for a model of cancer spread, which can help interpret how long-run metastatic burden relates to growth and seeding rates. The text itself does not show clinical application, and it notes the long-time formulas only become accurate after several years, so their use over shorter horizons is limited."
-   },
-   "abstract": "The mathematical model of Iwata, Kawasaki and Shigesada (IKS; Iwata et al. 2000) describes the dynamic evolution of the distribution of tumors produced through continuous metastasis and growth of tumors emitted from a primary tumor. We recast the IKS model in terms of the age of the tumor, the time since the metastasis first appeared as a single cell. In this transformed space, transport advances with unit speed and the McKendrick-von Foerster equation reduces to a simple advection partial differential equation, which permits full mathematical analysis. For general growth and seeding laws, we derive the long-time growth rate from an Euler-Lotka equation, together with the stable age distribution and the reproduction number of a metastasis. A closed hierarchy of moments gives the number, mean age and total size of the metastases from one scalar equation. For Gompertz growth, the Euler Lotka equation is explicit and yields the seeding coefficient from the growth rate. For a fixed detection size, we obtain an exact delay identity: the metastases detectable at any time are those that existed earlier by the time needed to reach that size. Numerical solutions show that the long-time formulas become accurate only after several years.",
    "source": "biorxiv"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "slug": "ai-news",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
   {
    "uid": "news:a1e8725328a24e73",
@@ -13,12 +13,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
    "source": "rss"
@@ -32,12 +32,12 @@
    "primary_category": "huggingface.co",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "",
+    "plain": "",
+    "why": ""
    },
    "abstract": "",
    "source": "rss"
@@ -53,12 +53,12 @@
    "primary_category": "techcrunch.com",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
    "source": "rss"
@@ -2673,111 +2673,6 @@
     "why": "Plans to run computing hardware in orbit would be a notable shift in where AI processing happens, if they go ahead. The text is too thin to judge how realistic the plan is, so treat the headline dollar figure and the timeline as unconfirmed."
    },
    "abstract": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:ed7669a97ff74302",
-   "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-   "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-   "authors": [
-    "Jagmeet Singh"
-   ],
-   "label": "AI News & Artificial Intelligence | TechCrunch",
-   "primary_category": "techcrunch.com",
-   "date": "2026-12-01",
-   "summary": {
-    "ai": true,
-    "background": "- A startup is a young company, often funded by venture capital (investment firms that buy shares in risky new companies).\n- A funding round is a stage where a company raises money from investors; a \"lead\" investor puts in the most money and sets terms.\n- An AI model is a software system trained on large amounts of data to perform tasks such as understanding or generating text.\n- Parameters are the adjustable numbers inside an AI model; a trillion-parameter model is one with about a thousand billion such numbers, which generally requires very large computing budgets.\n- The article is brief, so details such as investor names, valuations, and the exact reasons for the reluctance are not available from this text.",
-    "difficulty": "introductory",
-    "one_liner": "A news report says Indian AI startup Soket AI closed a roughly $27 million funding round led by India-based investors after other venture capital firms reportedly declined, and that it is now in talks to raise more than $200 million to build a trillion-parameter model by 2027.",
-    "plain": "This is a news story about Soket AI, an Indian startup that is trying to build a very large artificial intelligence model. According to the article's headline and summary, it raised about $27 million with India as the lead source of money, after some venture capital investors reportedly held back. It is now reportedly seeking more than $200 million more to pursue its goal of a trillion-parameter model in 2027.",
-    "why": "It shows how funding for large AI model development is being pursued outside the usual U.S. and Chinese centers, and how investors weigh the cost of such projects. The text is very short, so it does not explain the reasons investors held back or how realistic the 2027 timeline is."
-   },
-   "abstract": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:5f7e63feb7925c04",
-   "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-   "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-   "authors": [
-    "Sarah Perez"
-   ],
-   "label": "AI News & Artificial Intelligence | TechCrunch",
-   "primary_category": "techcrunch.com",
-   "date": "2026-12-01",
-   "summary": {
-    "ai": true,
-    "background": "- Siri is Apple's built-in voice assistant on iPhones and other devices.\n- Many AI companies train or draw on large amounts of online text, including news articles, which can be copyrighted.\n- Some news publishers have sued AI companies, arguing that using their articles without permission or payment infringes their rights.\n- A licensing deal is a contract in which a publisher allows content to be used in exchange for payment or other terms.\n- Local outlets are smaller regional newspapers, sites, or broadcasters serving a specific area.",
-    "difficulty": "introductory",
-    "one_liner": "Apple is reportedly signing content partnerships with major and local news publishers to supply news material for its Siri AI assistant, as rival AI companies face lawsuits over their use of news content.",
-    "plain": "Apple is making deals with news organizations, from large national media brands to local outlets, so that its Siri voice assistant can use their news content. The article frames this as a contrast with other AI companies that are being sued over using news articles without such arrangements. The text is short and does not give the financial terms or the specific publishers involved.",
-    "why": "Licensing deals like this are one way AI companies may try to avoid legal disputes over the copyrighted news they rely on, which matters for publishers and for how AI assistants answer news questions. The article does not say how the deals work in detail, so its wider significance is uncertain."
-   },
-   "abstract": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:f835f19ea21a5b88",
-   "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-   "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-   "authors": [
-    "Rebecca Bellan"
-   ],
-   "label": "AI News & Artificial Intelligence | TechCrunch",
-   "primary_category": "techcrunch.com",
-   "date": "2026-12-01",
-   "summary": {
-    "ai": true,
-    "background": "- Pretraining: the first and most expensive stage of building an AI model, where it learns from huge amounts of text or data. Delaying it delays the whole project.\n- Frontier AI: the most capable and newest AI systems, which are the focus of safety concerns and regulation.\n- Lobbying: paid efforts to influence lawmakers and government policy.\n- Draft bill: a proposed law that has not been passed; a leaked one is a version that became public without official release.\n- Critics' argument: the claim is that public statements about safety and slowing down may not match the company's political actions. This is a claim by critics, not an established finding.",
-    "difficulty": "introductory",
-    "one_liner": "Anthropic reportedly delayed the pretraining of its next model by six weeks, and critics question whether its lobbying and a leaked draft bill match its public calls for slower frontier AI development.",
-    "plain": "The article reports that Anthropic, an AI company, has pushed back the start of training its next large AI model by six weeks. It also says critics think the company's lobbying efforts and a leaked draft of a proposed law send a different message than its public call, from CEO Dario Amodei, for rules that slow the most advanced AI. The text is only a short summary, so the reasons for the delay and the details of the draft bill are not given.",
-    "why": "It touches on a live debate about whether AI companies should slow down and how they lobby for rules, which matters for policy and for how the industry is governed. The text is too brief to show the full evidence, so how much weight to give the critics' claims is unclear."
-   },
-   "abstract": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:92f5c5934749bd98",
-   "title": "Google backtracks on controversial AI training policy",
-   "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-   "authors": [
-    "Sarah Perez"
-   ],
-   "label": "AI News & Artificial Intelligence | TechCrunch",
-   "primary_category": "techcrunch.com",
-   "date": "2026-12-01",
-   "summary": {
-    "ai": true,
-    "background": "- AI training: building AI models requires large amounts of data, and companies decide what data they may use.\n- Consumer advocates: groups that press for consumer rights and privacy protections.\n- Law firm investigation: a legal team looking into possible wrongdoing, often on behalf of affected people or clients; it can lead to lawsuits or regulatory complaints.\n- Policy reversal: a company undoing a decision it had announced.\n- Note: the source text is only a two-sentence summary, so specifics of the policy are not available here.",
-    "difficulty": "introductory",
-    "one_liner": "A news item reporting that Google has reversed a controversial AI training policy after criticism from consumer advocates and a law firm's investigation into its AI training practices.",
-    "plain": "Google has changed course on a policy about how it trains its AI systems. The change came after consumer advocacy groups criticized the policy and a law firm began looking into Google's AI training practices. The text is a short summary and does not say exactly what the original policy was or what the new one is.",
-    "why": "It shows that public pressure and legal scrutiny can lead large AI companies to revise how they use data for training. Because the article gives few details, its wider significance is unclear from this text alone."
-   },
-   "abstract": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:d65e012765b475f4",
-   "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-   "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-   "authors": [
-    "Lauren Forristal"
-   ],
-   "label": "AI News & Artificial Intelligence | TechCrunch",
-   "primary_category": "techcrunch.com",
-   "date": "2026-12-01",
-   "summary": {
-    "ai": true,
-    "background": "- AWS (Amazon Web Services) is Amazon's cloud computing business, which sells computing services to companies.\n- Docs, Sheets, and Slides are the word processing, spreadsheet, and presentation apps that Microsoft (Word, Excel, PowerPoint) and Google (Google Docs, Sheets, Slides) offer.\n- \"AI-native\" means the tools were designed around AI from the start, rather than having AI added later.\n- An \"AI agent\" is a program that can carry out multi-step tasks on its own for a user, not just answer a single question.\n- \"Quick\" is the name the article gives to these built-in agents.",
-    "difficulty": "introductory",
-    "one_liner": "Amazon's AWS has launched AI-native Docs, Sheets, and Slides apps, with built-in AI agents called Quick, positioned as a challenge to Microsoft and Google's office software.",
-    "plain": "Amazon's cloud division, AWS, has launched a set of office tools for writing documents, building spreadsheets, and making presentations. The main selling point is that AI helper programs, called agents, are built into these tools and can take an active role in the work. The text is very short, so it does not say how the tools work in detail or how well they perform.",
-    "why": "This is a new entrant in the competition over office software, where Microsoft and Google already dominate, so it may signal how large software companies plan to put AI at the center of everyday tools. The article is thin, though, so it is unclear how much this will change how people actually work."
-   },
-   "abstract": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
    "source": "rss"
   }
  ]

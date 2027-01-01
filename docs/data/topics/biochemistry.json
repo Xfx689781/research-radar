@@ -1,7 +1,63 @@
 {
  "slug": "biochemistry",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.29.777430",
+   "title": "In silico investigation of CACNA1C missense variant effects on dihydropyridine binding in L-type CaV1.2 channels",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777430v1",
+   "authors": [
+    "Siritanapivat, A.",
+    "Rouen, K. C.",
+    "Yarov-Yarovoy, V.",
+    "Vorobyov, I."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.29.777430 v1",
+   "primary_category": "biochemistry",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Precision medicine aims to match each patient with a safe, effective therapy, yet experimentally characterizing how genetic variants alter drug response remains a major bottleneck.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Precision medicine aims to match each patient with a safe, effective therapy, yet experimentally characterizing how genetic variants alter drug response remains a major bottleneck. Here, we establish a computational structural biology workflow to evaluate how missense variants in CACNA1C, encoding the cardiac and vascular L-type calcium channel CaV1.2, modulate dihydropyridine (DHP) calcium channel blocker binding. We modeled wild-type (WT) CaV1.2, the benidipine-resistant control Q1060M, and three pathogenic channelopathy variants--G402S, E1135K (clinically E1115K), and I1186T (I1166T)--using AlphaFold2 with and without Amber relaxation, followed by pore profiling, benidipine docking, quadruplicate all-atom membrane molecular dynamics simulations, and MM-GBSA free-energy decomposition. While global channel folds remained conserved, local structural, dynamic, and energetic analyses uncovered distinct variant-specific mechanisms. The Q1060M mutant weakened benidipine docking, collapsed the curated polar hydrogen-bond triad (T1056/Q1060/S1132) in drug-bound MD simulations while retaining core hydrophobic anchoring, and destabilized effective MM-GBSA binding energy (+7.5 kcal/mol; non-significant). Conversely, the I1186T mutant exhibited an S6III {pi}-to- helical register shift, intracellular gate widening, and reproducible apo DIII-DIV fenestration expansion (up to about 7 [A]) across relaxation protocols that translated into significant V1053/F1129 holo hydrophobic loosening, loss of F1129/F1181 {pi}-stacking, and higher (non-significant) benidipine mobility. The E1135K mutant reorganized the native EEEE selectivity filter (forming an EEKE locus) via a cross-pore Lys1135-Glu363 contact while largely preserving DHP-pocket engagement, and the G402S mutant preserved DHP-pocket geometry and WT-like benidipine contacts. This structure-to-dynamics pipeline differentiates direct hydrogen-bond loss, S6-coupled binding pocket remodeling, selectivity-filter distortion, and distal gating perturbations, providing a scalable framework for pharmacogenomic stratification of CACNA1C variants.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776443",
+   "title": "Cryo-EM structures of spider and insect vitellogenins repurposed for green camouflage",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776443v1",
+   "authors": [
+    "Egorkin, N. A.",
+    "Burtseva, A. D.",
+    "Latypova, A. A.",
+    "Aleksin, A. M.",
+    "Botsmanov, E. I.",
+    "Mingalev, G. A.",
+    "Klimuk, E. I.",
+    "Zhang, H.",
+    "Popov, V. O.",
+    "Boyko, K. M.",
+    "Severinov, K. V.",
+    "Sluchanko, N. N."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776443 v1",
+   "primary_category": "biochemistry",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Vitellogenins are essential yet structurally underexplored yolk precursors with diverse functions, including a recently emerged link to green animal coloration.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Vitellogenins are essential yet structurally underexplored yolk precursors with diverse functions, including a recently emerged link to green animal coloration. Here, we isolated ~360 kilodalton pigmenting vitellogenins from two distantly related arthropods, the green spider Micrommata virescens and the Melanchra persicariae caterpillar, and determined their cryoelectron microscopy structures at 2.2 and 2.8 [A] resolution, respectively. Despite only 16% sequence identity, both are homodimeric, gauntlet-shaped lipo-glyco-metallo-proteins, structurally divergent from the recently reported vitellogenin-like ~80 kilodalton pigment of the bush-cricket Tettigonia cantans. All three proteins are dibilinoxanthinins simultaneously binding bilin and xanthophyll with the hallmark dichromophoric absorption sufficient for seamless foliage mimicry, however their chromophore-anchoring sites are entirely different. These findings indicate that vitellogenin scaffolds likely underwent independent repurposing in the evolution of green camouflage across diverse arthropods.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.28.777163",
    "title": "Iron overload disrupts hepatic ketone metabolism and limits systemic ketone availability",
@@ -20,12 +76,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Iron overload has been implicated in the dysregulation of glucose and lipid metabolism, yet its impact on hepatic ketone metabolism and systemic ketone availability remains poorly understood.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Iron overload has been implicated in the dysregulation of glucose and lipid metabolism, yet its impact on hepatic ketone metabolism and systemic ketone availability remains poorly understood.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Iron overload has been implicated in the dysregulation of glucose and lipid metabolism, yet its impact on hepatic ketone metabolism and systemic ketone availability remains poorly understood. Here, using complementary dietary, pharmacological, and genetic mouse models, we identify a previously unrecognized link between iron overload and systemic ketone homeostasis. Dietary iron loading and iron dextran administration significantly reduced circulating {beta}-hydroxybutyrate (BHB) and total ketone body concentrations during fasting. Dietary iron loading also reduced circulating ketone levels in experimental models of type 1 and type 2 diabetes. Both dietary iron loading and iron dextran administration suppressed hepatic expression of peroxisome proliferator-activated receptor (PPAR), mitochondrial 3-hydroxy-3-methylglutaryl-CoA synthase 2 (HMGCS2), and {beta}-hydroxybutyrate dehydrogenase 1 (BDH1) under fed and fasted conditions. Hepatic BDH1 expression declined progressively with increasing duration of iron exposure and was significantly reduced in Hfe-deficient mice, a genetic model of hereditary hemochromatosis. Treatment with the PPAR agonist fenofibrate attenuated iron induced suppression of hepatic HMGCS2 and BDH1 expression in mice and BDH1 expression in HepG2 cells. Furthermore, hepatic HMGCS2 and BDH1 protein levels were significantly reduced in PPAR-deficient mice. In silico analysis identified two putative PPAR/RXR recognition motifs within the human BDH1 regulatory region, suggesting a potential role for PPAR in the transcriptional regulation of BDH1. Collectively, these findings identify reduced systemic ketone availability as a novel metabolic consequence of iron overload and implicate PPAR dysregulation in the coordinated suppression of hepatic HMGCS2 and BDH1 expression, with potential consequences for metabolic adaptation and energy homeostasis in extrahepatic tissues.",
    "source": "biorxiv"
@@ -45,12 +101,12 @@
    "primary_category": "biochemistry",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Three related oligoadenylate synthetases OAS1, OAS2 and OAS3 (OASs) recognize harmful double-stranded RNA (dsRNA) inside human cells.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Three related oligoadenylate synthetases OAS1, OAS2 and OAS3 (OASs) recognize harmful double-stranded RNA (dsRNA) inside human cells.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Three related oligoadenylate synthetases OAS1, OAS2 and OAS3 (OASs) recognize harmful double-stranded RNA (dsRNA) inside human cells. The binding of dsRNA alters the conformation of the OASs and initiates synthesis of signaling 2'-5'-linked oligoadenylates (2-5A) that activate the downstream 2-5A receptor RNase L and switch the cells from homeostasis to antiviral and antiproliferative states. OAS1 and OAS3 are monomeric cytosolic receptors. In contrast, OAS2 forms a stable homodimer and is obligatorily associated with the Golgi membrane via myristoylated N-termini. To understand the mechanism and the function of OAS2, we determined cryo-EM structures and investigated the enzymatic cooperativity of its main isoform, p69. We report that OAS2 p69 forms homodimers, which further assemble via the membrane-interacting N-terminal domains into a flat, S-patterned oligomer. The assembly of OAS2 arranges the membrane-interacting N-termini into pairs that alternate along the oligomer axis between two different oligomeric faces. This architecture renders OAS2 structurally compatible with binding to either one or two membranes, such as two proximal Golgi membranes or Golgi-ER contact sites, which are often hijacked by viruses. Thus, oligomerization organizes the N-termini that are critically important for Golgi interactions of OAS2 and for dsRNA sensing by this receptor. We propose that the S-patterned oligomers of OAS2 represent the physiological inactive state, which executes the first step of dsRNA recognition.",
    "source": "biorxiv"
@@ -1614,66 +1670,6 @@
     "why": ""
    },
    "abstract": "Gestational estrogen availability contributes to placental function and fetal brain development, yet its association with D-amino acid metabolism remains poorly understood. Serine racemase (SR) produces D-serine, an endogenous N-methyl-D-aspartate receptor co-agonist involved in neuronal signaling and neurodevelopment. Using a nonhuman primate model, we investigated whether suppression of endogenous estrogen synthesis alters SR expression in the placenta and developing fetal brain. Pregnant baboons received letrozole, letrozole with estradiol (E2) replacement, or no treatment during the second half of gestation. SR expression and localization were assessed in placenta and fetal prefrontal cortex by Western blotting and immunofluorescence. Letrozole increased SR protein abundance in the placenta (3.1-fold) and fetal prefrontal cortex (3.5-fold). E2 replacement attenuated placental SR expression by both methods. In the fetal brain, E2 replacement reduced SR-positive area by immunofluorescence, whereas SR protein abundance did not differ significantly between the letrozole and letrozole + E2 groups by Western blotting. SR was detected in CK7-positive trophoblasts and in neuronal, astrocytic, and vascular compartments of the fetal cortex. These findings show that gestational estrogen suppression is associated with increased SR expression in the primate placenta and developing fetal brain. Whether these changes alter D-amino acid metabolism or fetal neurodevelopment remains to be determined.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.27.769623",
-   "title": "Decoding emerging microbial lipids and proteins in diet-gut-liver crosstalk",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769623v1",
-   "authors": [
-    "Tamanna, I.",
-    "Mannochio-Russo, H.",
-    "Paul, A.",
-    "Qadeer, A.",
-    "Paakkonen, M.",
-    "Aatsinki, A.",
-    "Zhao, X.",
-    "Hansen, A. K.",
-    "Nielsen, D. S.",
-    "Dorrestein, P. C.",
-    "Kauko, O.",
-    "Bertram, H. C.",
-    "Lamichhane, S."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.27.769623 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-12-01",
-   "summary": {
-    "ai": true,
-    "background": "- The gut microbiome: trillions of bacteria in the intestine that transform food compounds.\n- Bile acids: molecules made by the liver, released into the gut to digest fat, and altered by gut bacteria into primary and secondary forms.\n- Conjugated bile acids: bile acids chemically linked to another molecule, such as an amino acid or peptide.\n- Inulin: a soluble plant fibre that feeds some gut bacteria.\n- Multi-omics: measuring many molecule types (metabolites, proteins) together and combining them statistically (here, MOFA).\n- Untargeted metabolomics and FBMN: broad scans of small molecules, grouped by chemical similarity to help identify unknown compounds.\n- Mass spectrometry: an instrument that identifies molecules by their mass.",
-    "difficulty": "research-level",
-    "one_liner": "A 6-week rat study using milk or yogurt, with or without inulin, that uses multi-omics (bile acid quantification, untargeted metabolomics and proteomics) to map microbially modified lipids, novel dipeptide-bile acid conjugates, and gut-liver protein changes.",
-    "plain": "Gut bacteria chemically change fats and bile acids, and this study asks how different dairy foods (milk or yogurt, with or without a fibre called inulin) shift those changes. Healthy young male rats ate one of four diets for six weeks, and researchers measured molecules in the colon and liver. They report that the diets changed bile acids and that inulin raised some primary bile acids while lowering some secondary ones.",
-    "why": "The paper reports conjugated lipid species that the authors say have not been reported before, which may matter for understanding how diet and gut microbes influence liver fat and bile handling. The text is an abstract only, so the strength of these links and their relevance to people cannot be judged from it."
-   },
-   "abstract": "The gut microbiome produces and modifies a wide range of metabolites, yet microbial lipids remain comparatively overlooked. Here, we investigated how milk and yogurt matrices, with or without inulin, influence microbial metabolism and gut-liver communication in a 6-week controlled dietary intervention in healthy, growing male rats (n = 36). The animals were fed one of four diets containing (1) milk, (2) milk + 5% inulin, (3) yogurt or (4) yogurt + 5% inulin. Integrated multi-omics profiling was performed on colon content and liver samples to characterise microbially modified metabolites and their downstream physiological effects. This comprised targeted mass spectrometry-based bile acid quantification, untargeted metabolomics and proteomics. The diets modulated primary bile acids and novel microbiome-derived bile acid conjugates, including dipeptide-bile acid conjugates. Inulin supplementation increased primary bile acids such as chenodeoxycholic acid (CDCA) and glycocholic acid (GCA) and decreased secondary bile acids ursodeoxycholic acid (UDCA) and 12-oxolithocholic acid (12-oxo-LCA). Using feature-based molecular networking (FBMN), we annotated conjugated lipid species that have not been reported previously. Integration with multi-omics factor analysis (MOFA) revealed coordinated changes in metabolic features and protein signatures associated with host lipid metabolism and bile acid-related pathways. Overall, this study provides a comprehensive map of microbially modified lipids and novel bile acid conjugates shaped by dairy matrices. It links gut pH, colon content and liver metabolite profiles with protein signatures.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.23.768672",
-   "title": "Lid Restriction Underlies Early nAngptl4-Mediated Lipoprotein Lipase Inhibition and Is Prevented by nAngptl4E40K and Peptide Mimetics",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768672v1",
-   "authors": [
-    "Lietzke, E. E.",
-    "Rouse, M. S.",
-    "Costa, A. F.",
-    "Welty, R.",
-    "Melchior, J. T.",
-    "Sprenger, K. G.",
-    "Bruce, K. D."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.23.768672 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-12-01",
-   "summary": {
-    "ai": true,
-    "background": "- Triglycerides: fats carried in the blood in particles called triglyceride-rich lipoproteins.\n- Lipoprotein lipase (LPL): an enzyme that breaks down these fats; it is the rate-limiting step, meaning it sets the overall pace.\n- Angiopoietin-like 4 (ANGPTL4): a human protein that inhibits LPL; the N-terminal fragment (nAngptl4) is the active part studied here.\n- Lid: a flexible flap on LPL that controls access to its active site.\n- Molecular dynamics (MD) simulation: computer modelling of how atoms move over time, typically over nanoseconds to microseconds.\n- Coiled-coil: a paired helical structure of protein chains; E40K is a single amino acid change (glutamate to lysine) that reduces protein function.\n- Peptide: a short chain of amino acids, used here as a test molecule.",
-    "difficulty": "research-level",
-    "one_liner": "Molecular dynamics simulations of the N-terminal fragment of Angptl4 alone and bound to lipoprotein lipase (LPL) suggest early inhibition works by restricting the enzyme's lid, and that the E40K variant and LPL-binding peptides affect this interaction, with experimental support for the peptide effects.",
-    "plain": "This paper looks at how a human protein called Angiopoietin-like 4 slows down an enzyme that breaks down fats carried in the blood. The authors used computer simulations of the protein's movements, alone and bound to the enzyme, and compared a common disease-linked version (E40K) with the normal one. They also tested short peptide pieces in the lab, which increased the enzyme's activity and reduced the protein's blocking effect.",
-    "why": "Lipoprotein lipase is central to clearing triglycerides from the blood, so understanding how its natural brake works could matter for fat-metabolism conditions. The text suggests peptide-based strategies as a possible direction, but this is an early study and the text does not show any therapeutic result."
-   },
-   "abstract": "The N-terminal fragment of Angiopoietin-like 4 (nAngptl4) potently inhibits lipoprotein lipase (LPL), the rate-limiting enzyme in triglyceride-rich lipoprotein (TRL) metabolism. However, the structural basis of nAngptl4-mediated inhibition remains poorly understood. Here, we present the first molecular dynamics (MD) simulations of nAngptl4, both in isolation and in complex with LPL. Our simulations reveal that nAngptl4 initiates LPL inhibition by restricting lid flexibility, rather than directly occluding the lipid pore, suggesting a reversible mechanism of inhibition that precedes longer-timescale destabilization. Simulations of the clinically relevant nAngptl4E40K loss-of-function variant reveal that E40K does not grossly destabilize the coiled-coil architecture but instead redistributes local electrostatic interactions to alter predicted self-association interfaces, which may prevent oligomerization. Surprisingly, experimental studies demonstrate that nAngptl4E40K-derived peptides capturing the LPL-binding sequence increase LPL activity and attenuate nAngptl4-mediated inhibition by disrupting the interaction between full-length nAngptl4 and LPL. Together, these findings support a biphasic model in which early reversible inhibition is driven by lid restriction, followed by further LPL engagement and nAngptl4 polymerization, which is prevented by E40K. This work provides the first atomistic insight into nAngptl4-mediated LPL regulation and highlights opportunities for peptide-based therapeutic strategies that block nAngptl4-mediated LPL inhibition to improve TRL metabolism.",
    "source": "biorxiv"
   }
  ]

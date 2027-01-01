@@ -1,7 +1,54 @@
 {
  "slug": "theoretical-physics",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.50791",
+   "title": "Gravitational Wave Echoes from Dyonic Black Holes in Non-Linear Electrodynamics",
+   "url": "https://arxiv.org/abs/2612.50791",
+   "authors": [
+    "Chengye Yu",
+    "Sobhan Kazempour",
+    "Sichun Sun",
+    "Zhiqing He",
+    "Han Wang",
+    "Lijing Shao"
+   ],
+   "label": "arXiv:2612.50791v1",
+   "primary_category": "gr-qc",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "We investigate gravitational wave echoes from a static, spherically symmetric dyonic black hole in Einstein gravity coupled to non-linear electrodynamics (NLED).",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We investigate gravitational wave echoes from a static, spherically symmetric dyonic black hole in Einstein gravity coupled to non-linear electrodynamics (NLED). Using linear perturbations of a scalar field, we find that there exists a parameter range for the magnetic charge, the NLED couplings, and the black hole mass for which the effective potential develops a double-peak structure (or a photon-sphere barrier bounded by an outer AdS potential wall in asymptotically AdS spacetimes) in the tortoise coordinate, forming a trapping region that generates gravitational-wave echoes. We then map the scalar perturbation to the gravitational wave strain and evaluate the optimal signal-to-noise ratio (SNR) for the LIGO-Hanford, LIGO-Livingston, and Virgo detector network. Our results indicate that, for detector-frame masses in the range $(10-400)M_{\\odot}$ and peak strains around $10^{-23}$--$10^{-21}$, the echo signal can yield appreciable network SNRs, suggesting that NLED-induced echoes provide a promising probe of strong-field corrections beyond Maxwell electrodynamics.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50798",
+   "title": "Entropy of Black Hole Singularities",
+   "url": "https://arxiv.org/abs/2612.50798",
+   "authors": [
+    "Igor Volovich"
+   ],
+   "label": "arXiv:2612.50798v1",
+   "primary_category": "gr-qc",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "An extension of Schwarzschild--Kruskal black hole spacetime is constructed in the category of piecewise-smooth geometric structures.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "An extension of Schwarzschild--Kruskal black hole spacetime is constructed in the category of piecewise-smooth geometric structures. The analogy with billiard books plays an essential role. The extension is not unique. The various extensions are described by tree graphs. Thus, a multiverse is associated with each extension. Within this approach, a complete piecewise-smooth Hamiltonian flow of geodesics is constructed. We propose to describe the uncertainty in the choice of extension beyond the singularity by means of information entropy. A probability distribution is introduced on an ensemble of tree graphs, and the entropy corresponds to this distribution. A spherically symmetric black hole is characterized not only by its mass parameter but also by a probability distribution on random tree graphs, i.e., multiverses. In addition to the well-known Bekenstein--Hawking thermodynamic entropy associated with the horizon, a black hole also possesses a second entropy, of an informational nature, associated with the curvature singularity. The singularity entropy is also considered for the metrics of the charged Reissner--Nordstr\\\"om black hole and the rotating Kerr black hole.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.48679",
    "title": "Conformal Embeddings from the Magic Triangle at Negative Levels",
@@ -14,12 +61,12 @@
    "primary_category": "hep-th",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "The Cvitanovi\\'c--Deligne exceptional series links two-dimensional rational conformal field theories to the vertex operator algebras of four-dimensional $\\mathcal N=2$ superconformal theories.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The Cvitanovi\\'c--Deligne exceptional series links two-dimensional rational conformal field theories to the vertex operator algebras of four-dimensional $\\mathcal N=2$ superconformal theories.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The Cvitanovi\\'c--Deligne exceptional series links two-dimensional rational conformal field theories to the vertex operator algebras of four-dimensional $\\mathcal N=2$ superconformal theories. At levels $1$ and $-1-h^\\vee/6$ the vacuum characters of the series obey second-order modular linear differential equations. The magic triangle unifies this series with the Freudenthal--Tits magic square of supergravity symmetries. We use the magic triangle to give a uniform construction of conformal embeddings at negative levels and determine the branching rules.",
    "source": "arxiv"
@@ -36,12 +83,12 @@
    "primary_category": "gr-qc",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "This paper continues the exploration of a tachyonic, bosonic string theory in which fermions are not strings, but rather occupy a curved D-brane boundary of open strings, and the open-string tachyon supplies the Higgs sector.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "This paper continues the exploration of a tachyonic, bosonic string theory in which fermions are not strings, but rather occupy a curved D-brane boundary of open strings, and the open-string tachyon supplies the Higgs sector.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "This paper continues the exploration of a tachyonic, bosonic string theory in which fermions are not strings, but rather occupy a curved D-brane boundary of open strings, and the open-string tachyon supplies the Higgs sector. The fermionic D-brane occupies the 11+1 dimensions of the Clifford algebra Cl(11,1), while open strings fill out the additional 14 dimensions of a maximal torus of the rank 14 subgroup SU(8)$_R$ $\\times$ SU(8)$_L$ of the group G$^2$(10) = U(16) generated by multivectors of grade 2 (mod 4) in Cl(10), for a total of 12+14 = 26 dimensions. An important result is that there exist open-string solutions whose D-brane boundary is curved, but those solutions are purely holomorphic (right-moving) or purely antiholomorphic (left-moving) without an associated closed string solution. The only closed-string modes are completely neutral under all internal gauge transformations; for massless modes, these comprise just 4 modes, the spin $\\pm$2 graviton, and two spin 0 modes, the scalar dilaton and the pseudoscalar 2-form.",
    "source": "arxiv"

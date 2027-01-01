@@ -1,7 +1,50 @@
 {
  "slug": "dynamical-systems",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.50816",
+   "title": "Monotonicity of entropy in a quintic Newton family",
+   "url": "https://arxiv.org/abs/2612.50816",
+   "authors": [
+    "Francisco Balibrea",
+    "Henrique M. Oliveira"
+   ],
+   "label": "arXiv:2612.50816v1",
+   "primary_category": "math.DS",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "We prove that the topological entropy of the real Newton maps associated with $x^5-cx+1$ is nondecreasing throughout the interval of positive real parameters for which the quintic polynomial has a unique real root.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We prove that the topological entropy of the real Newton maps associated with $x^5-cx+1$ is nondecreasing throughout the interval of positive real parameters for which the quintic polynomial has a unique real root. We provide a complete parameter argument for this previously announced result by orienting critical encounters and proving that the number of turning points of every iterate is nondecreasing. A reduced kneading determinant also yields two exact entropy values. We determine the logarithmic decay of entropy near zero and show that its continuous extension is not H\\\"older continuous.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50208",
+   "title": "Singularities of integrable dynamical systems: A survey from a personal perspective",
+   "url": "https://arxiv.org/abs/2612.50208",
+   "authors": [
+    "Nguyen Tien Zung"
+   ],
+   "label": "arXiv:2612.50208v1",
+   "primary_category": "math.DS",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "This survey paper covers many topics about the singularities of integrable Hamiltonian and non-Hamiltonian systems.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "This survey paper covers many topics about the singularities of integrable Hamiltonian and non-Hamiltonian systems. It is written from my very personal perspective, with a bias in favor of what I know best. Dedicated to the memory of Professor L\\^e D\\~ung Tr\\'ang, Professor Mich\\`ele Audin and Professor L\\^e H{\\^o}ng V\\^an",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.48378",
    "title": "(Non) integrability of circular billiards on general surfaces",
@@ -15,12 +58,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "It is well known that elliptic billiards are integrable, and a convex billiard is totally integrable if and only if it is a geodesic circle.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "It is well known that elliptic billiards are integrable, and a convex billiard is totally integrable if and only if it is a geodesic circle.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "It is well known that elliptic billiards are integrable, and a convex billiard is totally integrable if and only if it is a geodesic circle. These facts hold on surfaces of constant curvature. In this work, we address the question of integrability of circular billiards on more general surfaces and show that, in this setting, geodesic circles are typically not totally integrable. To reach this conclusion, we investigate the effect on the billiard dynamics of perturbing the ambient metric to obtain nearby geodesic circles. To state our results, we specify the geodesic circles under consideration and define what it means for one circle to be close to another.",
    "source": "arxiv"
@@ -37,12 +80,12 @@
    "primary_category": "math.DS",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "This paper investigates Devaney chaos for the Cauchy problem of a one-dimensional first-order linear hyperbolic partial differential equation.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "This paper investigates Devaney chaos for the Cauchy problem of a one-dimensional first-order linear hyperbolic partial differential equation.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "This paper investigates Devaney chaos for the Cauchy problem of a one-dimensional first-order linear hyperbolic partial differential equation. By representing the solution operators as a $C_0$-semigroup, we establish rigorous criteria for chaos under various choices of coefficients and state spaces $L^p(I,\\mathbb{C})$. First, for $a<0$ and $b>-a$, we provide the necessary and sufficient condition for the existence of chaos on $L^p([0,-b/a],\\mathbb{C})$, whereas the $C_0$-semigroup is never chaotic on $L^p([0,+\\infty),\\mathbb{C})$. For $a>0$ and $b\\ge0$, we show that chaos on $L^p([0,+\\infty),\\mathbb{C})$ occurs if and only if $b>0$ and $c>a/p$. These two parameter regimes were not fully resolved analytically in [Zhu and Yang, Chaos for one-dimensional linear hyperbolic partial differential equations with variable coefficients, J. Math. Phys.(2025)]. Furthermore, we establish criteria for Devaney chaos for arbitrary real coefficients on the whole real line, finite intervals, and half-lines. These results provide a unified characterization of Devaney chaos for a class of linear transport equations and reveal the essential dependence of chaotic behavior on both the coefficients and the state space.",
    "source": "arxiv"

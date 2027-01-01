@@ -1,7 +1,60 @@
 {
  "slug": "immunology-microbiology",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.30.776127",
+   "title": "Overlooked Phytobacter populations (Enterobacteriaceae)in hospital water systems constitute dynamic reservoirs of antibiotic and metal resistance plasmids",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.776127v1",
+   "authors": [
+    "Guerra-Pinto, N.",
+    "Cobo-Simon, M.",
+    "Lopez-Lopez, C.",
+    "Serrano-Calleja, S.",
+    "Fernandez-de-Bobadilla, M. D.",
+    "Aracil-Gisbert, S.",
+    "Baquero, F.",
+    "Lanza, V. F.",
+    "Coque, T. M."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.30.776127 v1",
+   "primary_category": "microbiology",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Hospital water systems are recognised reservoirs of opportunistic pathogens and antimicrobial resistance (AMR), yet the contribution of less-characterised Enterobacteriaceae remains poorly understood.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Hospital water systems are recognised reservoirs of opportunistic pathogens and antimicrobial resistance (AMR), yet the contribution of less-characterised Enterobacteriaceae remains poorly understood. We investigated Phytobacter population structure and plasmidome dynamics through five years of sampling (2019-2024) in a 14-room intensive care unit and additional sampling in emergency waiting rooms and the clinical microbiology laboratory, targeting sink surfaces, drains and P-traps. 687 Phytobacter isolates were recovered from 184 of 2,586 samples (7.1%). Diverse populations of P. diazotrophicus and P. ursingii coexisted and persisted despite changes in ward occupancy and clinical use. Three P. diazotrophicus pulsotypes persisted for 3-5 years across 3-7 sink systems, whereas P. ursingii showed greater temporal variation. Genomic characterisation of 66 representative isolates (33 with hybrid assemblies) revealed contrasting intralineage diversity and identified 132 plasmids, encompassing classical incompatibility groups, multireplicon configurations, and unclassified elements. Both species harboured extensive metal resistomes, including conserved copper-silver loci and diverse mercury and arsenic operons. Metal resistance modules were widespread in plasmids with and without antibiotic resistance genes. Plasmid-borne blaDHA-7 in P. diazotrophicus and blaVIM in P. ursingii occurred in platforms widely described in other Enterobacteriaceae. Longitudinal analysis revealed persistence of a multidrug- and metal-resistance plasmid scaffold within a dominant lineage despite variation in accessory regions, structurally diverse rep_2283-carrying plasmids across lineages and species, and heterogeneous plasmid repertoires among closely related isolates. These partially decoupled dynamics of bacterial lineages, plasmid platforms and accessory resistance modules highlight how overlooked Phytobacter populations may contribute to the long-term maintenance of AMR in hospital water systems.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776508",
+   "title": "Poor reproducibility of rodent gut microbiota response to dietary interventions across experiments in the same lab: a challenge for the field",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776508v1",
+   "authors": [
+    "Shallangwa, S.",
+    "Walker, A. W.",
+    "Ross, A.",
+    "Morgan, P."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776508 v1",
+   "primary_category": "microbiology",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Lack of reproducibility has often been identified as a major drawback in gut microbiome research, including in rodent models.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Lack of reproducibility has often been identified as a major drawback in gut microbiome research, including in rodent models. These inconsistencies can undermine confidence in the utility of these models in microbiome research. Therefore, a better understanding of the nature and causes of the variability in the gut microbiota across different rodent-based experiments is crucial to interpret results and mitigate inconsistencies. Here, we conducted a retrospective combinatorial analysis of nutritional interventions in Sprague-Dawley rats supplied by Charles River for four separate studies, which were designed to be as similar and comparable as possible, to determine similarities or differences in their gut microbiota composition. In these studies, rats were fed either 10% w/w pectin or control diets of cellulose (5% w/w or 10% w/w). Our studies revealed significant differences in the response of the gut microbiota of rats across the separate experiments, with some bacteria (e.g., Allobaculum fili, Bacteroides ovatus, Bacteroides caecimuris, and Bacteroides intestinalis) being abundant responders in some studies but undetected in others. The observed divergence in microbial responses highlights the need for caution when generalising findings from individual microbiome experiments. We also examine potentially confounding factors that can cause rodents to be inconsistent and potentially misleading models to study microbiome-based responses to diet and other challenges.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.28.777193",
    "title": "Scalable Replication-Based Activity Mapping of T Cell Receptor-Peptide-MHC Libraries",
@@ -23,12 +76,12 @@
    "primary_category": "immunology",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "T cell receptors (TCRs) provide specific recognition of peptide:major histocompatibility complex (pMHC) antigens presented by cognate antigen-presenting cells.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "T cell receptors (TCRs) provide specific recognition of peptide:major histocompatibility complex (pMHC) antigens presented by cognate antigen-presenting cells.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "T cell receptors (TCRs) provide specific recognition of peptide:major histocompatibility complex (pMHC) antigens presented by cognate antigen-presenting cells. However, available technologies cannot screen activating TCRs from immune repertoires against panels of disease-relevant pMHC antigens presented in an activating cell:cell mammalian context. To accelerate detection of functional TCR:pMHC interactions, here we introduce the Replication-based Protein Ligand Cellular Activation (RePLiCA) assay to accelerate the analysis of functional cell:cell TCR:pMHC interactions.",
    "source": "biorxiv"
@@ -56,12 +109,12 @@
    "primary_category": "immunology",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Cholera toxin (CT) is the principal mediator of the profuse secretory diarrhea characteristic of cholera and also promotes Vibrio cholerae growth during infection.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Cholera toxin (CT) is the principal mediator of the profuse secretory diarrhea characteristic of cholera and also promotes Vibrio cholerae growth during infection.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Cholera toxin (CT) is the principal mediator of the profuse secretory diarrhea characteristic of cholera and also promotes Vibrio cholerae growth during infection. However, how CT contributes to the activation of protective mucosal immune responses during disease remains poorly understood. Here, using a neonatal mouse model of experimental cholera, we show that toxigenic V. cholerae infection is accompanied by innate immune activation, including increases in both the abundance of intestinal group 3 innate lymphoid cells (ILC3s) and the proportion of these cells expressing Il22. Infection with an isogenic CT-deficient mutant ({Delta}ctx) elicited an attenuated immune response. Purified CT alone did not reproduce the innate immune response or the increased Il22 expression observed during toxigenic infection, whereas concurrent administration of purified CT during {Delta}ctx infection restored pathogen colonization and increased intestinal Il22 expression. We further demonstrate that endogenous IL-22 limits intestinal colonization by V. cholerae and, independently of pathogen colonization, protects against intestinal fluid accumulation following oral challenge with purified CT. In intestinal epithelial cells, IL-22-mediated protection was associated with increased expression of genes involved in epithelial barrier integrity and electrolyte transport. Moreover, CT enhanced IL-22-dependent expression of the antimicrobial lectin Reg3{beta} during infection, and Reg3{beta}-deficient mice exhibited increased intestinal colonization by V. cholerae and more severe diarrheal-like disease. Collectively, our findings identify IL-22-mediated epithelial defense as a protective response to toxigenic infection and suggest that the intestinal innate immune system may exploit the physiological consequences of enterotoxin activity to restrict the expansion of toxigenic diarrheal bacterial pathogens.",
    "source": "biorxiv"
@@ -1890,107 +1943,6 @@
     "why": "It offers a comparison across many vaccine platforms against one reference antigen, which may help developers choose a baseline for next-generation melioidosis vaccines. The text reports only mouse data, so how well these findings carry over to humans is not established here."
    },
    "abstract": "Burkholderia pseudomallei, a gram-negative bacterium that causes melioidosis, remains a major public health and biodefense concern, and no licensed vaccine is currently available. Previous studies have identified a capsular polysaccharide CPS-CRM197 glycoconjugate and hemolysin co-regulated protein 1 (Hcp1) as among the most advanced protective antigens for melioidosis vaccine development, yet the relative contribution of Hcp1 to protection across vaccine platforms remains incompletely defined. Here, we compared Hcp1 delivered as a recombinant protein, or by DNA, mRNA, self-amplifying RNA (saRNA), as an outer membrane vesicle-associated antigen, or using rhesus adenovirus (RhAd)52 vector, either alone or in combination with CPS-CRM197, in a mouse aerosol challenge model using B. pseudomallei K96243. CPS-CRM197-containing regimens induced robust CPS-specific serum IgG responses and were associated with improved survival and reduced acute bacterial burden compared with Hcp1-only regimens. Hcp1 immunogenicity was platform-dependent, with measurable Hcp1-specific humoral and cellular responses in selected protein-, saRNA-, and RhAd52-based regimens. However, Hcp1-only vaccination did not provide protection against mortality, and addition of Hcp1 did not improve CPS-CRM197-mediated protection in the regimens tested. Correlates of protection analyses showed that CPS-specific IgG consistently correlated with reduced bacterial burden whereas Hcp1-specific IgG or T cell responses did not. These data support CPS-CRM197 as the dominant protective antigen in this platform-comparison study and suggest that next-generation melioidosis vaccines should be benchmarked against CPS-CRM197 alone to identify adjunct antigens and formulations that provide reproducible added protection.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.28.769879",
-   "title": "ChAdOx1- and VSV-Bundibugyo virus (BDBV) vaccines, but not VSV-EBOV, uniformly protect ferrets from lethal mucosal BDBV challenge",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769879v1",
-   "authors": [
-    "Wrobel, E. R.",
-    "Sampson, A. T.",
-    "Rhoderick, J. F.",
-    "Makinson, R. A.",
-    "Gibbons, F. B.",
-    "van Tol, S.",
-    "Tee, P.",
-    "Haase, J. A.",
-    "Cordova, K.",
-    "Gannon, M.",
-    "Cane, J. L.",
-    "Ma, F. N.",
-    "Parikh, P.",
-    "Barman, N.",
-    "Mujati, A.",
-    "Li, C.",
-    "Hussein, K.",
-    "Bibi, S.",
-    "Paesen, G. C. L.",
-    "Blackwell, L.",
-    "Magri, A.",
-    "Barbaglia, M.",
-    "Bolam, E.",
-    "Bowden, T. A.",
-    "Powers, C.",
-    "Green, C. M.",
-    "Lambe, T.",
-    "Marzi, A."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.28.769879 v1",
-   "primary_category": "microbiology",
-   "date": "2026-12-01",
-   "summary": {
-    "ai": true,
-    "background": "- Filoviruses (such as Ebola and Bundibugyo) cause severe, often fatal haemorrhagic fever.\n- Bundibugyo virus (BDBV) is a separate species from Ebola virus (EBOV), and no BDBV vaccine is approved.\n- The glycoprotein (GP) is the virus's surface protein; vaccines that present it train the immune system to recognise the virus.\n- ChAdOx1 and VSV are viral vectors: harmless carrier viruses engineered to deliver the GP gene.\n- ERVEBO (VSV-EBOV) is the FDA-approved Ebola vaccine; the study asked whether it cross-protects against BDBV.\n- Ferrets are used as a model because they can be infected in a way that resembles severe disease.\n- Efficacy here is measured by survival, clinical signs, and viral RNA in blood.",
-    "difficulty": "intermediate",
-    "one_liner": "In a lethal mucosal challenge model in ferrets, single-dose ChAdOx1-BDBV and VSV-BDBV vaccines fully protected against Bundibugyo ebolavirus, whereas VSV-EBOV protected only 25% of animals, with the BDBV-specific vaccines inducing higher BDBV GP-specific antibody responses.",
-    "plain": "Bundibugyo virus is a dangerous Ebola-family virus with no approved vaccine, and it is behind a large outbreak in the Democratic Republic of Congo. The researchers tested two vaccines designed against this virus's surface protein in ferrets exposed to a lethal dose through the mucous membranes. Animals given either of the Bundibugyo-specific vaccines all survived without signs of illness, while animals given the approved Ebola vaccine mostly died.",
-    "why": "The result suggests a vaccine matched to the Bundibugyo virus may be needed, since the licensed Ebola vaccine did not protect well in this model. It is an animal study, so its relevance to people is still unproven; the authors say it supports future clinical development, and the text does not report human outcomes."
-   },
-   "abstract": "Bundibugyo virus (BDBV) is a highly pathogenic filovirus without approved medical countermeasures and is currently causing the second largest filovirus outbreak in the Democratic Republic of Congo (DRC) with over 11,000 confirmed cases and a case fatality rate of ~48%. Here, we demonstrated the immunogenicity of ChAdOx1-BDBV, a novel ChAdOx1-vectored vaccine expressing the BDBV glycoprotein (GP) that has entered Phase I clinical trials in the UK and Uganda, in mice. Protective efficacy after a single dose of ChAdOx1-BDBV and VSV-BDBV, a vesicular stomatitis virus (VSV)-based vaccine with preclinical efficacy in NHPs, was investigated in a uniformly lethal mucosal BDBV ferret challenge model. We also assessed if VSV-EBOV (trademarked as ERVEBO), which is FDA-approved for use against Ebola virus, could cross-protect against BDBV infection. All ferrets vaccinated with the ChAdOx1-BDBV and VSV-BDBV vaccines survived the challenge, showed no clinical signs of disease, and had minimal detection of BDBV RNA in the blood. In contrast, all VSV-EBOV vaccinated ferrets had detectable blood viremia and developed disease with only 25% of these ferrets surviving. Both BDBV-specific vaccines induced greater BDBV GP-specific humoral responses than VSV-EBOV. The results of this study directly support the future clinical development of BDBV-specific vaccines for use against the current outbreak in the DRC and future BDBV outbreaks.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.23.768654",
-   "title": "Antibiotic potentiators from microbiota that permeate the Pseudomonas aeruginosa cell envelope",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768654v1",
-   "authors": [
-    "Poopalarajah, R.",
-    "Flewelling, A. J.",
-    "Afroj, S.",
-    "Toppings, N. B.",
-    "Rowley, B.",
-    "Sule, K. C.",
-    "McCartney, N. K.",
-    "Geppert, A. J.",
-    "Adams, V.",
-    "Li, Y.",
-    "Thomas, C.",
-    "Pyke, S.",
-    "Griffiths, E. J.",
-    "John, N. S.",
-    "Barclay, C.",
-    "Cameron, R.",
-    "Dooley, D.",
-    "Waddell, B.",
-    "Brideau, C.",
-    "Tabashsum, Z.",
-    "Liu, J. D.",
-    "Angeles-Solano, M.",
-    "Parkins, M. D.",
-    "Conly, J. M.",
-    "Kumar, A.",
-    "Colarusso, P.",
-    "Prenner, E. J.",
-    "Hsiao, W.",
-    "McCoy, K. D.",
-    "Mahoney, D. J.",
-    "Rowe, S. E.",
-    "Derksen, D. J.",
-    "Harrison, J. J."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.23.768654 v1",
-   "primary_category": "microbiology",
-   "date": "2026-12-01",
-   "summary": {
-    "ai": true,
-    "background": "- Antibiotics: drugs that kill or stop bacteria.\n- Carbapenems (such as imipenem): a class of last-resort antibiotics.\n- Pseudomonas aeruginosa: a hospital-associated bacterium that is often hard to treat.\n- Antibiotic potentiator: a substance that does not necessarily kill bacteria itself but makes an antibiotic work better.\n- Cell envelope / membrane: the outer layers that control what enters a bacterium; reduced uptake is one way bacteria resist drugs.\n- Spent media: the liquid a microbe was grown in, containing whatever it released.\n- Fatty amides: fat-like molecules; \"cis-unsaturated\" refers to a kink in their chemical chain that affects how they pack into membranes.\n- Murine model: an experiment in mice.",
-    "difficulty": "research-level",
-    "one_liner": "A medium-throughput screen of microbial spent media identifies cis-unsaturated fatty amides that potentiate imipenem against carbapenem-resistant Pseudomonas aeruginosa by increasing membrane permeability and drug uptake.",
-    "plain": "Some drug-resistant bacteria stop antibiotics from getting inside them. This study looked for natural substances, made by other microbes, that help antibiotics get past that barrier. The researchers grew many bacterial species in parallel, tested their spent growth liquids, and found that several boosted the effect of last-resort antibiotics against a resistant Pseudomonas strain.",
-    "why": "Antibiotic resistance is a serious problem, and the paper suggests a way to find helper compounds rather than new killing drugs. The text reports that one group of these compounds reduced bacterial load in a mouse wound infection model, but it is an early-stage study and the text does not show whether it would work in people."
-   },
-   "abstract": "Antibiotic potentiators are bioactive substances that enhance antibiotic activity. Many antibiotics have originated from natural product screens; however, systematic microbial testing that has powered antibiotic discovery has seldom been applied to potentiators. Here we describe a natural product platform based on medium-throughput parallel microbial culture to identify antibiotic potentiators. Using carbapenem-resistant Pseudomonas aeruginosa exhibiting resistance due to reduced drug uptake, we identified many bacterial species producing spent media that potentiate last-resort antibiotics. Chemical analyses identified that one group of bioactive molecules was cis-unsaturated fatty amides. Biochemical, genetic, and structure-activity relationship studies showed that these substances increase small molecule uptake by altering fluidity and compromising the permeability barrier of bacterial membranes. Cis-unsaturated fatty amides with imipenem reduced the load of carbapenem-resistant P. aeruginosa in a murine wound infection model. We propose that our methods can drive the discovery of natural antibiotic potentiators and advance an understanding of biotic factors influencing antimicrobial resistance.",
    "source": "biorxiv"
   }
  ]

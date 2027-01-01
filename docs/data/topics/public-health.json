@@ -1,7 +1,83 @@
 {
  "slug": "public-health",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.29.26371696",
+   "title": "Risks and mitigation strategies in Ethiopia's community-based health insurance program: A national mixed methods assessment",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371696v1",
+   "authors": [
+    "Worku, T.",
+    "Andualem, Y.",
+    "Wendimtekahu, A.",
+    "Ketema, M.",
+    "Dagnew, A.",
+    "Haileselassie, A.",
+    "Tamire, A.",
+    "Taddesse, L.",
+    "Tadesse, D.",
+    "Tesgera, G.",
+    "Gietaneh, W.",
+    "Faye, H.",
+    "Habte, B.",
+    "Tesgera, M.",
+    "Berihun, E.",
+    "Moges, S.",
+    "Bekele, L.",
+    "Teshome, F.",
+    "Bedhassa, A.",
+    "Abebe, Y.",
+    "Yoseph, T.",
+    "Tesfaye, W.",
+    "Mengistu, D.",
+    "Alemu, T.",
+    "Tadele, W.",
+    "Mitiku, W.",
+    "Abdella, E."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.29.26371696 v1",
+   "primary_category": "public and global health",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Objectives: Community-based health insurance (CBHI) is central to Ethiopia's universal health coverage strategy for, yet no national assessment of risks to its sustainability exists.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Objectives: Community-based health insurance (CBHI) is central to Ethiopia's universal health coverage strategy for, yet no national assessment of risks to its sustainability exists. This study identified the strategic, financial, operational, and purchasing-related risks facing Ethiopia's CBHI program and assessed their likelihood, impact, and mitigation priority. Methods: A national cross-sectional mixed-methods study was conducted between October and December 2024 across 10 regions and one city administration. Woreda-level CBHI schemes and paired health facilities were sampled, stratified by region, alongside key informant interviews and focus group discussions with members and non-members. Quantitative data were scored using a 5 by 5 likelihood-impact risk matrix; qualitative data were analyzed thematically. Results: No scheme was rated overall low risk. About 42% of schemes had extreme strategic risk, reflecting the absence of standardized legally grounded risk-management frameworks. Financial risk was most acute: collection efficiency averaged 77% (48% in Somali region), about half of districts had high or extreme risk, and fragmented woreda-level pooling left over one-fifth of districts vulnerable to insolvency despite an aggregate surplus. Operational risk stemmed from understaffing, limited specialization, high turnover, and manual data systems. Conclusion: Strengthening CBHI program in Ethiopia requires institutionalizing legally grounded risk management and audit frameworks, investing in workforce capacity and interoperable digital systems, and reforming provider payment, with priority given to structurally disadvantaged regions. These coordinated programs are essential for CBHI to serve as a durable pathway to universal health coverage in Ethiopia.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.30.26369925",
+   "title": "Cost-Utility and Budget Impact of Kidney Replacement Therapies for End-Stage Kidney Disease in Nigeria: An analysis from the perspective of the National Health Insurance Authority",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.30.26369925v1",
+   "authors": [
+    "Ardo, B. U.",
+    "Nyokabi, P.",
+    "Yusuf, A. H.",
+    "Gwarzo, U.",
+    "Nebe, C.",
+    "Jibril, M. B.",
+    "Chola, L.",
+    "Ohiri, K.",
+    "Agada-Amade, Y. A."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.30.26369925 v1",
+   "primary_category": "health economics",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Background: Chronic kidney disease affects 20 - 30 million Nigerians, with end-stage kidney disease (ESKD) leading to >80 - 90% mortality when untreated.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background: Chronic kidney disease affects 20 - 30 million Nigerians, with end-stage kidney disease (ESKD) leading to >80 - 90% mortality when untreated. Kidney replacement therapy (KRT) access remains severely limited, dominated by haemodialysis (HD) in urban centres, while peritoneal dialysis (PD) and kidney transplantation (KT) are marginal. The National Health Insurance Authority (NHIA) reimburses only limited HD sessions, resulting in high treatment abandonment and catastrophic expenditure. Objectives: This study evaluates the cost-utility and 5-year budget impact of HD, PD, and KT expansions to inform sustainable NHIA reimbursement policies in Nigeria. Methods: A Markov state-transition model (5 states: untreated ESKD, HD, PD, KT, death; 10-year horizon; 6-month cycles; 3% discounting; NHIA payer perspective) compared five scenarios: status quo and annual 2% coverage increases in HD, PD, KT, or all modalities combined. Outcomes included costs (2024 USD), quality-adjusted life years (QALYs), incremental cost-effectiveness ratios (ICERs; threshold $4,140/QALY), and probabilistic/budget impact analyses (2026-2030; 8% base ESKD growth). Results: All expansions improved QALYs versus status quo (2.34 QALYs). KT-focused expansion yielded 3.98 QALYs (ICER $13,274/QALY) and mixed expansion 4.69 QALYs (ICER $33,710/QALY from KT). HD- and PD-only strategies were extendedly dominated. None met the conservative WHO threshold, but KT showed highest cost-effectiveness probability at intermediate willingness-to-pay levels. Five-year NHIA budget impact: status quo $46.5 million; KT +$19.5 million; mixed +$34.7 million. KT remained most fiscally resilient across growth sensitivities. Conclusions: KT prioritisation offers the best value-for-money and fiscal stability for NHIA reimbursement, with complementary PD for rural access. Phased implementation, procurement reforms, deceased donation legislation, and monitoring are essential to reduce ESKD mortality, promote equity, and advance universal health coverage in Nigeria.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.30.26371802",
    "title": "Routine campaign data for establishing population denominators on Bioko Island, Equatorial Guinea",
@@ -24,12 +100,12 @@
    "primary_category": "public and global health",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Household and population data provide the denominators needed to adequately budget, plan, allocate resources, and estimate coverage of public health interventions.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Household and population data provide the denominators needed to adequately budget, plan, allocate resources, and estimate coverage of public health interventions.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Household and population data provide the denominators needed to adequately budget, plan, allocate resources, and estimate coverage of public health interventions. In many settings, census data are inaccurate, and programs may apply standard growth rate estimates to existing population counts or use open-source population data. Here, we describe a campaign-derived population estimation method based on household-level data collected during malaria interventions on Bioko Island, Equatorial Guinea, and compare its performance with growth rate and WorldPop estimates. The three methods were assessed against health census estimates using signed percent differences island-wide and signed symmetric percent differences within 1 km x 1 km grid cells. Spatial autocorrelation was explored to identify clusters of over- or underestimation. Factors associated with estimation bias were investigated through regression. Island-wide, compared with the health census (279,020 inhabitants), the campaign method overestimated by 5.1% (293,167 inhabitants), the growth rate method by 9.3% (305,086 inhabitants), and WorldPop by 84.2% (513,957 inhabitants). Growth rate overestimated population in urban cells (16.8%) and underestimated it in peri-urban and rural cells (18.3% and 11.2%, respectively) while WorldPop severely overestimated population in peri-urban and rural cells (158.6% and 934.1%, respectively), including about 61,900 people in 360 rural grid cells with no households recorded in the health census, about a quarter of its island-wide excess. The campaign method, in contrast, more accurately represented total population and distribution, overestimating urban cells by 7.6% and underestimating peri-urban and rural cells by 0.3% and 14.3%. Mean absolute error per grid cell was 91 people for the campaign method, 347 for growth rate and 834 for WorldPop (17, 42 and 416 in rural cells, where growth rate had the closer total). While campaign estimates require established data systems to continuously update population denominators, this initial investment yields returns by allowing more efficient resource allocation in the long run.",
    "source": "medrxiv"
@@ -57,12 +133,12 @@
    "primary_category": "public and global health",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Globally, one in five infants is born or becomes vulnerable in the first six months of life, facing elevated risks of mortality, illness, malnutrition, poor growth and development.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Globally, one in five infants is born or becomes vulnerable in the first six months of life, facing elevated risks of mortality, illness, malnutrition, poor growth and development.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Globally, one in five infants is born or becomes vulnerable in the first six months of life, facing elevated risks of mortality, illness, malnutrition, poor growth and development. Outpatient care has been recommended for severely malnourished infants under six months by WHO since 2013, expanded in 2023 to infants at risk of poor growth and development. However, most national policies still recommend inpatient care due to questions about the effectiveness and feasibility of case management in outpatient health services. To address these evidence gaps, the first randomised controlled trial (RCT) of the MAMI Care Pathway was conducted in outpatient clinics in Ethiopia. The MAMI Care Pathway is an integrated nutrition-health approach to managing at-risk infants under six months and aligns with WHO guidance. This embedded realist-informed process evaluation explored the interventions functioning during RCT implementation and its broader applicability for scalable sustainable care. We conducted purposive and convenience sampling to interview 40 participants (mothers, fathers, health workers, study nurses) from intervention and control arms (Jan 2023 - Jan 2024). Secondary qualitative data included team meetings and records. Data analysis involved inductive and deductive analyses and national consultations. The RCT found strong positive effects on breastfeeding rates. The evaluation identified synergies between improved breastfeeding counselling, maternal mental health support, regular contact and interpersonal cooperation. This may explain these effects, as well as significant developmental outcomes, both reported elsewhere. We identified how the intervention empowered mothers and health workers to act together. Mothers, fathers and health workers reported improved infant and maternal wellbeing, including child development and maternal self-care. The evaluation helped explain the limited effects of the RCT on infant growth, maternal mental health and quality of life. Differences within and between settings influenced implementation modalities, consistency and strength, which varied over time. The burden of RCT data collection competed with intervention delivery. The intervention attracted more complex cases through case referral, and for some, the support available appeared insufficient to meet their needs. Difficult socioeconomic circumstances influenced intervention effects in unexpected ways, introducing variability. Clinic and study staff were motivated by inclusive team leadership, on-the-job peer mentorship and a shared trial vision. Embedded staff generated valuable knowledge that was applied during implementation. Demand for the intervention among staff and mothers persisted post-trial, though sustaining improved quality of care would require wider system support. Control clinic data revealed hidden negative consequences of gaps in existing outpatient services. This study provides evidence that expanded outpatient care for at-risk infants and their mothers within routine services is feasible, acceptable, valued and impactful. Although implementation perfection was not reached, it was not a prerequisite for impact. The approach has strong integration potential. Failure to pursue expanded, proactive service delivery risks adverse consequences for infants, families and health workers. Our findings inform national uptake of 2023 WHO malnutrition guidelines and allied maternal and child health policies. A realistic, responsive RCT provided transferable learning towards securing integrated, equitable systems for scalable, sustainable person-centred care. It revealed important directions for localised, dynamic implementation research within health systems.",
    "source": "medrxiv"
@@ -1650,56 +1726,6 @@
     "why": "Crowded emergency rooms and gaps in patient records both affect care quality and the health data that local officials use to plan services. The paper is a single hospital's experience, so it shows an association and a local pattern rather than a proven cause, though the authors argue that the overload directly drives the record gaps."
    },
    "abstract": "High demand for low-complexity care in emergency services reflects structural and operational failures in Primary Health Care, incomplete medical records. This article measures the impact of care overload on the rate of medical record incompleteness in a tertiary reference hospital complex. This is a single-center, observational, descriptive, and analytical study of emergency visits conducted between 2023 and 2025 at Santa Casa de Misericordia in Barra Mansa, RJ, utilizing the Manchester protocol, geoprocessing, and descriptive/analytical statistics. Out of 175,004 total admissions, low-complexity cases accounted for 67.85% of the demand, and georeferencing demonstrated a strong concentration of Basic Health Units in the immediate surroundings of the hospital, exacerbated by a lack of extended-hours care coverage, alongside an alarming medical record incompleteness rate of 24.33%, which was concentrated in lower-severity visits. The study demonstrates that saturation by low- complexity demands and the high rate of incomplete records reflect a direct consequence of the inversion of care flow. This overload degrades the quality of health information, creating critical gaps for epidemiological surveillance and public management.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.28.26369174",
-   "title": "Trends, determinants, and socioeconomic inequality in cardiometabolic triple burden among ever-married non-pregnant women aged 18-49 years in Bangladesh: a repeated cross-sectional analysis of BDHS 2017-18 and 2022",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.28.26369174v1",
-   "authors": [
-    "Ahmed, J.",
-    "Nandi, R."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.28.26369174 v1",
-   "primary_category": "public and global health",
-   "date": "2026-12-01",
-   "summary": {
-    "ai": true,
-    "background": "- Cardiometabolic conditions: obesity, high blood pressure (hypertension) and diabetes, which together raise the risk of heart disease and stroke.\n- Demographic and Health Surveys (DHS): nationally representative household surveys that collect health measurements, including blood pressure and blood sugar.\n- Survey-weighted logistic regression: a statistical method for estimating how factors relate to the chance of an outcome, adjusted so results reflect the whole population.\n- Odds ratio (OR): a measure of how much more or less likely an outcome is for one group compared with another; an OR near 1 means little difference.\n- Concentration index: a score showing whether a health problem is concentrated among rich or poor people. The Wagstaff and Erreygers versions differ in how they scale this, so they can give different pictures.\n- Decomposition: a way of splitting a change over time into parts due to shifts in who is in the sample (composition) and other changes.\n- Rare events: with only 54 and 80 cases, the estimates are imprecise, as the wide confidence intervals show.",
-    "difficulty": "research-level",
-    "one_liner": "A repeated cross-sectional analysis of two Bangladesh Demographic and Health Survey waves (2017-18 and 2022) that examines trends, determinants and wealth-related inequality in the combined presence of obesity, hypertension and diabetes among ever-married, non-pregnant women aged 18-49.",
-    "plain": "This study looks at women in Bangladesh who have all three of obesity, high blood pressure and diabetes at the same time. Using two national health surveys taken about four years apart, the researchers checked how common this combination was, what linked to it, and whether it was more common among richer or poorer women. The combination was rare: about 1.1% of women in 2017-18 and 1.7% in 2022, a rise that the adjusted analysis did not show to be statistically significant.",
-    "why": "Several conditions occurring together in the same person can be harder to manage than each alone, and this paper points to a specific group, women aged 35-49 and wealthier women, where the combination is concentrated. The authors suggest that screening could be added to family planning, postnatal and antenatal services, which is a policy idea rather than a tested result."
-   },
-   "abstract": "The co-occurrence of obesity, hypertension, and diabetes represents an important form of cardiometabolic multimorbidity, yet evidence on this triple burden among reproductive-aged women in Bangladesh remains limited. We analysed two nationally representative Bangladesh Demographic and Health Survey (BDHS) waves (2017-18 and 2022; pooled n = 9,164) among ever-married, non-pregnant women aged 18-49 years with valid biomarker data. As triple burden was rare (54 events in 2017-18; 80 in 2022), the primary model was a survey-weighted pooled logistic regression, with multiple burden (double or triple) as a sensitivity outcome. Concentration indices (Wagstaff, Erreygers) quantified inequality, and a composition-residual decomposition assessed temporal change. Triple burden prevalence increased from 1.12% (95% confidence interval [CI]: 0.75, 1.48) in 2017-18 to 1.73% (95% CI: 1.29, 2.17) in 2022, a 54.5% relative increase, but the adjusted survey-year effect was not statistically significant (odds ratio [OR] = 1.36, 95% CI: 0.89 to 2.09). Odds were higher among women aged 35-49 than 18-24 years (OR = 42.02, 95% CI: 8.64 to 204.28) and in the richest than the poorest quintile (OR = 9.37, 95% CI: 2.51 to 34.92), and lower with current breastfeeding (OR = 0.22, 95% CI: 0.06 to 0.78). Decomposition attributed 32.6% of the model-predicted change to composition (95% CI excluded zero) and 67.4% to year/residual effects (95% CI included zero). The Wagstaff concentration index indicated strong pro-rich concentration (0.519 in 2017-18; 0.344 in 2022), whereas the Erreygers index was unchanged (0.023 in both waves). Triple burden was higher in 2022 by point estimate and is strongly concentrated among wealthier women. Integrated screening for all three conditions within family planning and postnatal care services, with antenatal care as a further contact point, warrants consideration, particularly for women aged 35-49 years.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.26.26369080",
-   "title": "Trends and Recovery Patterns of Routine Childhood Immunization Coverage in East African Community Member States, 2019-2024",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369080v1",
-   "authors": [
-    "Dushimimana, L.",
-    "BANANEZA, R.",
-    "Rukundo, J.",
-    "Niyibizi, J.",
-    "Songa, B.",
-    "HARATWIMANA, M. M.",
-    "Magoolo, T.",
-    "Umurungi, C. S."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.26.26369080 v1",
-   "primary_category": "health policy",
-   "date": "2026-12-01",
-   "summary": {
-    "ai": true,
-    "background": "- Routine childhood immunization: scheduled vaccines given in infancy and early childhood.\n- DTP1 and DTP3: first and third doses of the diphtheria, tetanus and pertussis vaccine; the gap between them is used as a dropout measure.\n- MCV1: first dose of the measles-containing vaccine.\n- WUENIC: WHO and UNICEF's annual official estimates of national vaccine coverage.\n- Zero-dose children: children who have received no routine vaccines.\n- Percentage point: the absolute difference between two percentages (e.g., 60% to 62% is 2 points).\n- East African Community (EAC): a regional bloc of seven countries in East Africa.\n- IA2030: the Immunization Agenda 2030 global strategy and targets.\n- Big Catch-Up: a global initiative to help countries vaccinate children who missed doses during the pandemic.",
-    "difficulty": "intermediate",
-    "one_liner": "A descriptive trend analysis of WUENIC DTP1, DTP3 and MCV1 childhood immunization coverage in the seven East African Community states from 2019 to 2024, applying a pragmatic four-tier recovery classification with 2025 sensitivity checks.",
-    "plain": "After COVID-19 disrupted routine childhood vaccinations in 2020 and 2021, this paper asks how well vaccination rates have recovered in the seven East African Community countries. The authors tracked published national coverage estimates for three childhood vaccines from 2019 to 2024 and sorted each country into a rough recovery category. They found recovery was uneven: South Sudan met the study's recovery test, Uganda and Rwanda were borderline, and four countries had not recovered.",
-    "why": "Vaccination gaps in low- and middle-income countries can lead to outbreaks of preventable diseases, so tracking recovery matters for regional health planning. The paper's recovery categories are a self-described pragmatic tool, not a validated standard, so its labels should be read as provisional."
-   },
-   "abstract": "**Background** The COVID-19 pandemic caused unprecedented disruptions to routine childhood immunization globally, with severe consequences in low- and middle-income countries. EAC member states experienced substantial vaccination coverage setbacks during 2020-2021. This study examines immunization coverage trends and recovery across the seven EAC member states from 2019 to 2024. **Methods** A descriptive trend analysis was conducted using WUENIC coverage estimates for DTP1, DTP3, and MCV1 from 2019 to 2024 for the seven EAC member states, via the WHO Global Health Observatory API. An operational four-tier recovery decision aid (baseline-relative, marginal, not recovered, and inconclusive) was applied using 2019 baselines, with sensitivity analysis using 2025 estimates. The framework is pragmatic and not a validated classification. DTP1-to-DTP3 dropout rates were calculated as a quality indicator. **Results** Recovery was highly heterogeneous. South Sudan met baseline-relative recovery criteria (all indicators were at least 2 percentage points above baseline), although absolute coverage remained insufficient and identical 2022-2024 values may reflect non-updated estimates. Rwanda's status was inconclusive (marginal margins reversed under 2025 data); Uganda showed marginal recovery (1 percentage point margins on two indicators), strengthened under 2025 data but sensitive to threshold choice. Kenya, Tanzania, Burundi, and the Democratic Republic of the Congo had not recovered by 2024. The Democratic Republic of the Congo had the steepest declines at the 2023 trough (DTP3: 73% to 60%), with widening dropout rates. Kenya declined from 2023 onward (DTP1: 99% to 93%). **Conclusions** Post-pandemic immunization recovery in the EAC has been uneven and incomplete. South Sudan met baseline-relative recovery criteria, although absolute coverage remained insufficient; Rwanda's status was inconclusive and Uganda's was marginal. Persistent declines in Kenya, Tanzania, Burundi, and the Democratic Republic of the Congo underscore the need for catch-up interventions and targeted support for zero-dose children. Regional cooperation through EAC frameworks and the Big Catch-Up initiative remains critical for progress toward IA2030 targets.",
    "source": "medrxiv"
   }
  ]

@@ -1,7 +1,55 @@
 {
  "slug": "statistical-physics",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.50891",
+   "title": "Hamiltonian-Informed Neural Network Reconstruction of Spectral Functions in the Impurity Hubbard Model",
+   "url": "https://arxiv.org/abs/2612.50891",
+   "authors": [
+    "Sayan Mitra",
+    "Shouvik Sur",
+    "Chandan Setty"
+   ],
+   "label": "arXiv:2612.50891v1",
+   "primary_category": "cond-mat.str-el",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Calculating single-particle spectral functions in strongly correlated systems is costly because the Hilbert space grows exponentially.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Calculating single-particle spectral functions in strongly correlated systems is costly because the Hilbert space grows exponentially. We train a convolutional neural network (CNN) on exact-diagonalization (ED) data to predict the momentum-resolved spectrum of a one-dimensional Hubbard model with a local potential impurity. Given the particle-addition and particle-removal Hamiltonians and the half-filled ground-state energy and wave function, the CNN reproduces the broad Hubbard bands and the evolution of a sharp in-gap zeron tied to a Green's-function zero. Once trained, it scans impurity strength rapidly and accurately without repeated diagonalization of the addition/removal sectors. Grad-CAM attribution, however, assigns mixed sector contributions to each Hubbard band, which we trace to rotations that mix the input channels typical of neural networks. These results establish a proof-of-concept for Hamiltonian-informed surrogates while exposing a key vulnerability of neural networks: that speed and accuracy do not imply physics learning.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49611",
+   "title": "Coupled Tensor Networks for Dynamical Phase Transitions",
+   "url": "https://arxiv.org/abs/2612.49611",
+   "authors": [
+    "Yixin Zhao",
+    "Zixuan Lu",
+    "Fei Yan",
+    "Ying Tang",
+    "Pan Zhang"
+   ],
+   "label": "arXiv:2612.49611v1",
+   "primary_category": "quant-ph",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "In stochastic many-body dynamics, ensembles of rare trajectories undergo dynamical phase transitions, from active-inactive coexistence in glass formers to criticality in particle transport.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In stochastic many-body dynamics, ensembles of rare trajectories undergo dynamical phase transitions, from active-inactive coexistence in glass formers to criticality in particle transport. Their long-time statistics are encoded in the leading eigenstates of tilted generators, yet interphase barriers and closing gaps trap single-state solvers. These eigenstates lie in a low-dimensional subspace of competing phases. We construct this subspace with coupled tensor networks and obtain the eigenstates by projecting the generator onto it. Realized with matrix product states, this approach reaches 3D volumes tenfold beyond prior work, resolves narrow coexistence in kinetically constrained models, tracks 2D spectral gap closure in exclusion processes, and extends to non-Hermitian currents. More broadly, it offers a principled route to metastability and phase competition across many-body physics.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.48459",
    "title": "Mechanisms of Nonequilibrium Dynamical Phase Transitions in a Continuous-State Game of Life",
@@ -13,12 +61,12 @@
    "primary_category": "cond-mat.stat-mech",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We propose a new approach that makes the Game of Life continuous by replacing the sign function in its Ising-type local-field update with a hyperbolic tangent.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We propose a new approach that makes the Game of Life continuous by replacing the sign function in its Ising-type local-field update with a hyperbolic tangent.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We propose a new approach that makes the Game of Life continuous by replacing the sign function in its Ising-type local-field update with a hyperbolic tangent. This approach introduces a temperature-like control parameter, which allows the nonequilibrium phase transitions of the model to be studied. At fixed parameter values, the system exhibits uniform stationary, uniform oscillatory, active, and sparse localized regimes. At the high-temperature end, we analyze the first two period-doubling instabilities of the uniform trajectory; at the low-temperature end, we identify a weak-field feedback mechanism that destabilizes localized structures upon heating. The thresholds of these localized instabilities lie within the parameter range over which macroscopic activity changes. Under periodic thermal pulses, sparse random initial configurations can evolve toward extinction, ordered growth, or irregular activity. The competition between ordered-growth seeds and interfering clusters yields a Poisson approximation for the ordering probability, predicting a nonmonotonic dependence on the initial live-cell probability.",
    "source": "arxiv"
@@ -36,12 +84,12 @@
    "primary_category": "cond-mat.dis-nn",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Neural-network representations have demonstrated remarkable expressive power for many-body quantum states whose Hilbert-space dimension grows exponentially with the system size.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Neural-network representations have demonstrated remarkable expressive power for many-body quantum states whose Hilbert-space dimension grows exponentially with the system size.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Neural-network representations have demonstrated remarkable expressive power for many-body quantum states whose Hilbert-space dimension grows exponentially with the system size. Efficient optimization of the network parameters therefore remains an important issue for applications of this method. In this work, we show that a neural-network representation of the ground state of a one-dimensional transverse-field Ising model in the weak-field regime can be optimized from random initialization by applying a parameterized quantum annealing strategy, in which the strength of the quantum-fluctuation term is decreased between successive rounds of optimization. For the model with \\(N=100\\) spins, this strategy reduces the relative energy error at \\(h=0.1\\) by approximately three orders of magnitude compared with direct optimization using the same network architecture. These results suggest that parameterized quantum annealing can serve as a useful strategy for improving the optimization of neural network quantum states.",
    "source": "arxiv"

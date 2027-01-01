@@ -1,7 +1,51 @@
 {
  "slug": "nuclear-physics",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.50323",
+   "title": "Probing nuclear structure with directed flow in $^{20}$Ne+$^{20}$Ne collisions at $\\sqrt{s_{\\rm NN}}=3$ GeV",
+   "url": "https://arxiv.org/abs/2612.50323",
+   "authors": [
+    "Jing Gu",
+    "Jinhui Chen",
+    "Jie Zhao"
+   ],
+   "label": "arXiv:2612.50323v1",
+   "primary_category": "nucl-th",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Elliptic and higher-order flow in high-energy light-ion collisions probe the initial nuclear geometry.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Elliptic and higher-order flow in high-energy light-ion collisions probe the initial nuclear geometry. At collision energies of a few GeV, baryon stopping and the longer spectator passage time may make directed flow ($v_1$) sensitive to the spatial distribution of nucleons. We investigate the sensitivity of directed flow to the nuclear structure of $^{20}$Ne and its dependence on collision energy. We use the ultrarelativistic quantum molecular dynamics (UrQMD) model to calculate charged-particle $v_1$ as a function of pseudorapidity and transverse momentum in $^{20}$Ne+$^{20}$Ne collisions at $\\sqrt{s_{\\rm NN}}=3$ and 200 GeV. A spherical Woods-Saxon density serves as the reference for comparison with a deformed Woods-Saxon density and a five-$\\alpha$ clustered configuration. Supplementary calculations are performed at 3 GeV using JAM with a momentum-dependent mean field. At 3~GeV, both the deformed and clustered configurations yield smaller $v_1$ at low transverse momentum and a smaller magnitude of $v_1$ at intermediate pseudorapidity than the spherical reference. The JAM calculations reproduce this qualitative trend. In UrQMD, the directed flow signal at low transverse momentum is of order $10^{-2}$ at 3~GeV and $10^{-4}$-$10^{-3}$ at 200~GeV. With the available statistics, the differences among the three configurations are more clearly resolved at 3 GeV. The larger directed flow signal at low energies facilitates the experimental resolution of comparable relative changes in $v_1$ due to nuclear structure. Our results suggest that low-energy directed flow can provide a complementary probe of light-nuclear structure alongside measurements of elliptic and higher-order flow at high energies.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49668",
+   "title": "Walecka meets Bethe--Weizs\\\"acker: From infinity to nuclei and beyond",
+   "url": "https://arxiv.org/abs/2612.49668",
+   "authors": [
+    "Luiz L. Lopes"
+   ],
+   "label": "arXiv:2612.49668v1",
+   "primary_category": "nucl-th",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Starting from Walecka-type models of quantum hadrodynamics (QHD) within the mean-field approximation for infinite homogeneous nuclear matter, I estimate all five coefficients of the Bethe--Weizs\\\"acker mass formula without introducing additional free parameters.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Starting from Walecka-type models of quantum hadrodynamics (QHD) within the mean-field approximation for infinite homogeneous nuclear matter, I estimate all five coefficients of the Bethe--Weizs\\\"acker mass formula without introducing additional free parameters. Remarkably, not a single differential equation needs to be solved numerically throughout the entire nuclear matter calculation, which reduces to algebraic equations and numerical quadratures. The only additional ansatz regarding the spatial structure of nuclear matter is the density profile $n(z)$. Both the Heaviside and Woods--Saxon distributions are considered, with the diffuseness of the latter determined variationally. The introduction of a diffuse surface reduces the surface coefficient from 46--54 MeV to 19--21 MeV. For four QHD parametrizations, the predicted binding energies per nucleon of eleven benchmark nuclei exhibit mean absolute percentage deviations below 2\\% relative to the AME2020 data, after readjusting the scalar meson mass without altering any homogeneous matter properties. For the L3$\\omega\\rho$ parametrization, the analysis is extended to 250 nuclei, yielding mean deviations of only 0.62\\% and 0.59\\% for the constant and mass-dependent asymmetry coefficients, respectively. I further construct a unified neutron star equation of state (EOS) in which the same QHD parametrization describes nuclear clusters, the free neutron gas, and homogeneous matter in $\\beta$ equilibrium. Comparison with CUTER v2 reveals remarkable agreement throughout the outer crust and relative differences of $\\lesssim 0.5\\%$ in all analyzed macroscopic neutron star properties, despite the considerable simplicity of the proposed formalism.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.48305",
    "title": "Impact of electromagnetic interaction on spectra of charged pions generated in thermal model of few-GeV heavy-ion collisions",
@@ -13,12 +57,12 @@
    "primary_category": "nucl-th",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "In heavy-ion collisions at energies of a few GeV, hadronic matter with high baryochemical potential $\\mu_\\mathrm{B}$ is formed after stopping of incoming nucleons in the collision region.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In heavy-ion collisions at energies of a few GeV, hadronic matter with high baryochemical potential $\\mu_\\mathrm{B}$ is formed after stopping of incoming nucleons in the collision region.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In heavy-ion collisions at energies of a few GeV, hadronic matter with high baryochemical potential $\\mu_\\mathrm{B}$ is formed after stopping of incoming nucleons in the collision region. This baryon-rich matter has positive net electric charge, interaction with which has a noticeable effect on spectra of charged particles. A proper description of this effect in models is necessary to describe experimental data. Based on the output from the THERMal heavy IoN generATOR 2 (THERMINATOR 2), which encompasses positions and momenta at the freeze-out of all particles in a single event, it is possible to implement a fully dynamical solver for the equations of motion of particles interacting through the Lienard-Wiechert potential. In this way, modifications of the spectra with respect to the case without the electromagnetic interaction can be reproduced reasonably well. Pion spectra modified by electromagnetic interaction are sensitive to the charge density and thus the size of the system at the freeze-out.",
    "source": "arxiv"
@@ -35,12 +79,12 @@
    "primary_category": "nucl-th",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Jet quenching probes the matter created in nuclear collisions.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Jet quenching probes the matter created in nuclear collisions.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Jet quenching probes the matter created in nuclear collisions. We show that it also encodes nuclear structure beyond nucleon pairs. For binary hard production and additive opacity, we derive an exact hierarchy linking opacity moments to nuclear many-body densities. Ensembles with identical pair densities, rms sizes, and quadrupole shapes can exhibit different opacity fluctuations. Across four energy-loss models constrained by LHC jet measurements, loss-ellipticity correlations distinguish pair-matched heavy-nucleus ensembles even after matching size, ellipticity, and activity.",
    "source": "arxiv"

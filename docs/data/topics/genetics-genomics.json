@@ -1,7 +1,55 @@
 {
  "slug": "genetics-genomics",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.29.777443",
+   "title": "Unifying Kinship and Population Differentiation through Genetic Distances",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777443v1",
+   "authors": [
+    "Misawa, K."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.29.777443 v1",
+   "primary_category": "genetics",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Accurate inference of genetic relatedness is essential in genetic studies and clinical applications.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Accurate inference of genetic relatedness is essential in genetic studies and clinical applications. Although the KING kinship coefficient is widely used for relationship inference, its estimates can be negative for unrelated individuals from genetically differentiated populations. In this study, we investigated the relationship between KING kinship coefficients and population differentiation using a distance-based approach termed genetic geometry. We demonstrated that the KING kinship estimator can be expressed as {\\hat{\\phi }}_{ij}=1-\\frac{b_{ij}}{w_{ij}}, where b_{ij} and w_{ij} represent the mean between-individual and within-individual genetic distances, respectively. This formulation provides a direct mathematical connection between genetic relatedness and population differentiation, allowing the mean KING kinship coefficient for unrelated individuals from different populations to be approximated by -F_{ST}/\\left(1-F_{ST}\\right), where F_{ST} is Hudson's fixation index. We evaluated this relationship using genome-wide genotype data from 2,583 individuals representing 26 populations in the 1000 Genomes Project. Across 325 population pairs, the predicted and observed mean KING kinship coefficients were strongly correlated (Pearson's r=0.975, P\\lt {10}^{-200}). However, the regression slope was 1.76 rather than the theoretically expected value of 1, indicating a quantitative discrepancy between the approximation and empirical observations. These findings establish genetic geometry as a distance-based framework for understanding the relationship between genetic relatedness and population differentiation, while highlighting the need to account for differences between individual-level and population-level averages.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776411",
+   "title": "Systematic collateral repression challenges gene-level interpretation of CRISPRi screens",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776411v1",
+   "authors": [
+    "Schoeber, M. A.",
+    "Villanueva, A.",
+    "Anagho-Mattanovich, M.",
+    "Thatikonda, V.",
+    "Leippe, P.",
+    "Rendeiro, A. F.",
+    "Superti-Furga, G."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776411 v1",
+   "primary_category": "genomics",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "CRISPR interference (CRISPRi) is widely used to assign biological functions to individual genes.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "CRISPR interference (CRISPRi) is widely used to assign biological functions to individual genes. The reliability of such assignments depends on the transcriptional specificity of the perturbation. Across eight single-cell CRISPRi datasets from four publicly available studies, we show that dCas9-KRAB represses neighbours well beyond 1 kb. Collateral repression covaries with on-target knockdown. Across the eight datasets, mean neighbour repression relative to expression-matched distant genes ranged from 33% to 68% within 1 kb and from 6% to 12% at 10 to 20 kb. Repression remained detectable at 20 to 50 kb among protein-coding neighbours classified as independent in the pooled analysis of five cell lines. Nearly a quarter of library targets have another annotated gene within 1 kb of the guide, and such targets are called hits more often and yield more differentially expressed genes, overlapping those of the neighbour's own perturbation. We provide a framework that estimates collateral repression from distance and knockdown and flags the perturbations most exposed to it. Across 16 hit lists from eight datasets, a mean of 46.2% of entries per list met at least one criterion for potential confounding by a neighbouring gene, warranting closer scrutiny of gene-level attribution without establishing misattribution. Our findings reveal a systematic discrepancy between the precision of genomic targeting and the specificity of transcriptional repression, with implications for the design and interpretation of CRISPRi screens and the training of predictive models of cellular responses.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.30.777464",
    "title": "An information-theoretic framework for epigenetic aging",
@@ -15,12 +63,12 @@
    "primary_category": "genomics",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "The Information Theory of Aging (ITOA) proposes that epigenetic information loss is a contributing cause of aging, yet commonly used measures of epigenetic change cannot by themselves establish such loss.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The Information Theory of Aging (ITOA) proposes that epigenetic information loss is a contributing cause of aging, yet commonly used measures of epigenetic change cannot by themselves establish such loss.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The Information Theory of Aging (ITOA) proposes that epigenetic information loss is a contributing cause of aging, yet commonly used measures of epigenetic change cannot by themselves establish such loss. Here, we develop a unified mathematical framework for distinguishing and quantifying epigenetic change, molecular uncertainty and information retention over time. We express relative changes in departure from a younger methylome in decibels (dB), placing aging and restoration on a common scale. We also use mutual information to divide divergence from the younger methylome into systematic shifts and dispersion between individuals, and to separate the latter from within-individual uncertainty. In human monocytes, systematic changes predominated at Hannum clock sites, whereas dispersion predominated at Polycomb-repressed sites. After covariate adjustment, between-donor dispersion accounted for 94% of the age-associated increase in reference departure. Donor heterogeneity also predominated in rising pooled entropy, with no detectable genome-wide change in adjusted mean within-donor marginal entropy. Across 26 additional human cell populations, the balance of systematic change and dispersion varied, but Hannum clock sites showed greater systematic change than matched sites in 24 of them. In a preliminary study of aged mouse fibroblasts, partial reprogramming was associated with reduced reference departure, predominantly through systematic change. In these cells, mutual information about the youthful methylation pattern decreased with age and showed an estimated partial recovery following reprogramming. This framework provides a quantitative basis for investigating which epigenetic changes contribute to aging and how they are reversed.",
    "source": "biorxiv"
@@ -45,12 +93,12 @@
    "primary_category": "genomics",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Background Ivermectin (IVM) is increasingly considered for malaria vector control.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background Ivermectin (IVM) is increasingly considered for malaria vector control.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background Ivermectin (IVM) is increasingly considered for malaria vector control. However, prolonged use for neglected tropical disease (NTD) programmes could potentially select for genetic changes in its primary molecular target, the glutamate-gated chloride (GluCl) ion channel. Methods We analysed GluCl sequence data from 23,265 Anopheles gambiae s.s., An. coluzzii, An. arabiensis and An. funestus sampled across seventeen countries with contrasting histories of IVM deployment in NTD programmes. Mosquito populations were classified as IVM-exposed, within-country control or between-country control. Genetic variation and signatures of selection at the GluCl locus were characterised using population genetic approaches. Results GluCl exhibited low nucleotide diversity (mean {pi} = 0.002-0.003, mean {theta}W = 0.008-0.013) and consistently negative Tajima's D values (-1.72 to -2.20) across species. Haplotype diversity was high (mean Hd = 0.986-0.999) and dominated by singleton haplotypes (67-80%). Population structure was driven primarily by species and geography rather than IVM exposure history, and genetic differentiation increased with geographic distance. Twenty-five non-synonymous variants occurred at frequencies [&ge;] 5%, with none exceeding 16%. Copy number variation was rare, all occurring in control rather than IVM-exposed populations. Overall, we found no evidence of a selective sweep or widespread target-site adaptation at the GluCl locus. Conclusions These findings indicate that GluCl remains highly conserved across malaria vectors in sub-Saharan Africa, with no evidence of a selective sweep despite extensive IVM human mass drug administration use. Our study provides an important baseline for monitoring the emergence of IVM resistance in malaria endemic regions to sustain its inclusion into malaria vector control.",
    "source": "biorxiv"
@@ -1673,56 +1721,6 @@
     "why": "It suggests that a gene's tendency to keep its activity state across generations may help predict how strongly it responds to genetic disruption, a potentially useful guide for interpreting perturbation screens. The text does not show how far this generalises beyond the datasets studied, so its wider significance remains to be tested."
    },
    "abstract": "Genetically identical cells in the same environment differ in gene expression. For some genes, differences persist across cell divisions. Available methods identify such memory genes using different statistics and have never been compared on the same cells. What distinguishes memory genes, and how they act within a regulatory network, is unknown. Here we show that four methods converge on a common set of memory genes, which are characterized by slow turnover, with longer mRNA half-lives and CpG-depleted promoters, but not by more frequent or longer bursts. Across 21 CRISPR screens covering 78,210 perturbations and 22 million cells, these genes responded more strongly to perturbation than expression-matched controls, while perturbing them produced no larger response than perturbing any other gene. A theoretical model, validated empirically across datasets, traces their stability and responsiveness to a single relaxation rate. Expression memory therefore has a hitherto unappreciated function: predicting how strongly a gene responds to perturbation.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.29.770010",
-   "title": "Associating estimated gene expression with neuroimaging phenotypes across people and brain regions with AGENT-P.",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770010v1",
-   "authors": [
-    "Tang, K.",
-    "Hoang, N.",
-    "Sardaripour, N.",
-    "Capra, J. A.",
-    "Rubinov, M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.29.770010 v1",
-   "primary_category": "genomics",
-   "date": "2026-12-01",
-   "summary": {
-    "ai": true,
-    "background": "- GWAS (genome-wide association study): scans common DNA variants across many people to find ones linked to a trait.\n- Gene expression: how strongly a gene is switched on, which affects how much of its product the cell makes.\n- TWAS (transcriptome-wide association study): predicts each gene's expression from a person's DNA, then tests whether that predicted expression tracks with a trait. It sits between a DNA scan and direct expression measurement.\n- Neuroimaging phenotypes: measurable brain features from MRI scans, such as regional volume, surface area and cortical thickness.\n- Meta-analysis: statistically combining results from several analyses to gain power.\n- UK Biobank: a large public health database with genetic and imaging data from many adults.",
-    "difficulty": "research-level",
-    "one_liner": "AGENT-P is an open pipeline that runs four transcriptome-wide association study (TWAS) methods across eight brain regions to link genetically predicted gene expression with neuroimaging traits, using either individual genotypes or existing GWAS summary results.",
-    "plain": "This paper describes a software toolkit that helps brain-imaging researchers find which genes are linked to brain structure, such as the size of brain regions. The authors ran it on gray-matter volumes from about 39,565 UK Biobank participants and on three large genetic studies covering 84 brain measures. They report that different methods partly agree, that combining results across methods increased the number of detected associations, and that the approach found some biologically relevant genes that standard genetic scans missed.",
-    "why": "Genetic studies of the brain often miss genes, and this pipeline is meant to make a middle-ground method easier for neuroimaging labs to use. Its value depends on how well predicted gene expression reflects real biology, which the summary text does not establish in detail."
-   },
-   "abstract": "Investigations of the genetic basis of neuroimaging phenotypes largely center around genome-wide association studies (GWAS) or transcriptomic analyses. Transcriptome-wide association studies (TWAS) offer a middle ground by linking neuroimaging phenotypes with genetically regulated gene expression. Despite the potential of TWAS, however, these methods remain underused in neuroimaging research, in considerable part due to a fragmented set of methodologies. Here, we increase the accessibility of this approach by developing AGENT-P (Association of Gene Expression to Neural Traits Pipeline), an integrated, comprehensive, and accessible pipeline for TWAS of neuroimaging phenotypes. AGENT-P integrates four popular TWAS methods for eight brain regions and can be readily extended to include additional models and brain regions. It associates estimated gene expression with neural phenotypes by using either individual genotype data or pre-computed GWAS results. It can also combine associations across methods and regions through meta-analysis. To illustrate the use of AGENT-P, we used it to perform a TWAS on regional gray-matter volumes from 39,565 UK Biobank participants, and to enhance three prominent genome-wide association studies spanning 84 brain phenotypes of brain volume, surface area, and thickness. We found that 1) competing TWAS methods showed considerable but incomplete agreement, 2) meta-analyses increased the sensitivity of TWAS over individual associations, and 3) TWAS could find biologically relevant genes that were otherwise undetected by GWAS. Together, AGENT-P helps advance neuroimaging genomics by increasing the accessibility of TWAS to neuroimaging researchers.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.25.769073",
-   "title": "A roadmap to characterising microsatellites in the territorial and charismatic agamid lizard endemic to India (Indian Peninsular Rock Agama - Psammophilus dorsalis, Family: Agamidae)",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769073v1",
-   "authors": [
-    "Valiya Parambil, G.",
-    "Palden, T.",
-    "Kullayiswamy, R.",
-    "Karanth, P.",
-    "Isvaran, K."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.25.769073 v1",
-   "primary_category": "genetics",
-   "date": "2026-12-01",
-   "summary": {
-    "ai": true,
-    "background": "- Microsatellites: short, repeated stretches of DNA that vary in length between individuals; used as genetic fingerprints.\n- Genotyping: determining an individual's genetic profile at chosen DNA sites.\n- Heterozygosity: how often an individual carries two different versions of a gene at a site; high values make markers more informative.\n- Polygynous: males mate with several females.\n- Agamids: a family of Old World lizards; Psammophilus dorsalis is a territorial species in peninsular India with a roughly one-year lifespan.\n- Population genetics: the study of how genetic variation is distributed and changes within and between groups of organisms.",
-    "difficulty": "intermediate",
-    "one_liner": "The paper develops and characterises a set of microsatellite genetic markers in the Indian Peninsular Rock Agama (Psammophilus dorsalis), testing them on 325 lizards sampled over four years from one population in Rishi Valley, Andhra Pradesh.",
-    "plain": "Researchers who want to track who is related to whom, or how genes move through a wild animal population, need a set of reliable genetic \"fingerprints.\" This paper builds such a set for a small territorial lizard from peninsular India, a species already widely studied for its behaviour and colour. The authors report that six marker sites, which vary a lot between individuals, were enough to tell individual lizards apart.",
-    "why": "Genetic tools for reptiles, and especially Indian lizards, are scarce, so a tested marker set for a well-studied species may be useful to later population genetics work. The text does not report any broader finding about the lizard's biology, so its wider significance is limited to providing these resources."
-   },
-   "abstract": "Genotyping individuals of a species is essential for investigating genetic and evolutionary processes that shape natural populations. However, genetic resources at present are unevenly available across taxonomic groups, with gaps in genetic information in reptiles and lizards. Here we describe methods for development and characterisation of microsatellites in Psammophilus dorsalis, a polygynous and territorial lizard species, endemic to peninsular India. This species lives for a year in the wild, and adults experience a single breeding season. Due to a short lifespan and diverse behavioural and chromatic traits, P. dorsalis has been a study system for more than 20 research articles since 2000, addressing behavioural and eco-evolutionary questions. We characterised microsatellites and used them to assess genetic variation among 325 individuals sampled over 4 years from a natural population of these lizards in Rishi Valley, Andhra Pradesh, India. We find that only six microsatellite marker loci with very high heterozygosity are sufficient to characterise genotypic variation among P. dorsalis individuals. This study is one of very few studies that characterise microsatellite markers for lizard species in India, demonstrating their application in individual level genotyping to uncover genetic processes acting in a population. These microsatellite markers provide valuable genetic resources for future population genetic and evolutionary studies in P. dorsalis and other Indian agamids.",
    "source": "biorxiv"
   }
  ]

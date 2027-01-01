@@ -1,7 +1,53 @@
 {
  "slug": "economics",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.50964",
+   "title": "Robust inference for dynamic causal analysis: A Bayesian approach to weak instruments in macroeconomics",
+   "url": "https://arxiv.org/abs/2612.50964",
+   "authors": [
+    "Domenico Giannone",
+    "Michele Lenza",
+    "Giorgio E. Primiceri"
+   ],
+   "label": "arXiv:2612.50964v1",
+   "primary_category": "econ.EM",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "We develop Bayesian methods for inference on the dynamic effects of structural shocks identified with external instruments.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We develop Bayesian methods for inference on the dynamic effects of structural shocks identified with external instruments. Our approach relies on a prior that is agnostic about instrument strength, so that posterior uncertainty appropriately reflects weak identification, a common problem in macroeconomics. We show how to implement this approach in local projections and structural vector autoregressions.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50900",
+   "title": "A Model of Research Competition and AI",
+   "url": "https://arxiv.org/abs/2612.50900",
+   "authors": [
+    "Jingmin Huang",
+    "Chengqing Li",
+    "Jidong Zhou"
+   ],
+   "label": "arXiv:2612.50900v1",
+   "primary_category": "econ.GN",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Artificial intelligence makes research cheaper to execute but does less for the generation of innovative ideas.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Artificial intelligence makes research cheaper to execute but does less for the generation of innovative ideas. We develop a model of research competition where researchers differ in their idea and execution abilities and compete for scientific recognition by choosing portfolios of routine and innovative projects. AI expands research output, but the resulting fiercer competition distorts project choices. As AI advances, it may initially stimulate innovative research but eventually tends to discourage it. AI weakly reduces each researcher's share of innovative projects, yet the aggregate innovative share can rise if AI disproportionately expands the output of more innovation-oriented researchers. Intensified competition can leave researchers worse off despite their productivity gains, with those of intermediate idea ability being particularly vulnerable. We further show that AI and a quota policy that limits individual research output tend to be complements in promoting innovation. Our framework applies to other settings, such as competition in content creation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.48529",
    "title": "AI: Optimist or Skeptic? The Role of Trust in EU Institutions in Shaping Attitudes Toward AI",
@@ -14,12 +60,12 @@
    "primary_category": "econ.GN",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "This paper investigates the determinants of public attitudes toward artificial intelligence (AI) among European citizens, focusing on the role of trust in EU institutions.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "This paper investigates the determinants of public attitudes toward artificial intelligence (AI) among European citizens, focusing on the role of trust in EU institutions.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "This paper investigates the determinants of public attitudes toward artificial intelligence (AI) among European citizens, focusing on the role of trust in EU institutions. Drawing on theories of system trust, expert systems, and institution-based trust, we argue that the EU's regulatory architecture for digital technologies provides a form of structural assurance that shapes AI attitudes. We use a recent Eurobarometer survey conducted in 2024 and published in 2025, providing data on nearly 13,000 respondents across 27 EU countries. Our analysis employs machine learning statistical methods (elastic net, random forest) to estimate and compare the relative importance of different factors. The results show that trust in the EU is the single most important predictor of AI attitudes, outperforming trust in national institutions and a broad set of other individual-level covariates. We also find a pattern of conditional optimism: citizens who are more favorable toward AI simultaneously express stronger support for its regulation. These findings suggest that regulatory credibility may function as a precondition for public acceptance of AI, rather than merely a response to its diffusion.",
    "source": "arxiv"
@@ -37,12 +83,12 @@
    "primary_category": "econ.EM",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "This paper develops a novel adaptive hypothesis test of equality and inequality restrictions in nonparametric quantile instrumental variables models with partial identification and (possibly) many endogenous regressors.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "This paper develops a novel adaptive hypothesis test of equality and inequality restrictions in nonparametric quantile instrumental variables models with partial identification and (possibly) many endogenous regressors.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "This paper develops a novel adaptive hypothesis test of equality and inequality restrictions in nonparametric quantile instrumental variables models with partial identification and (possibly) many endogenous regressors. We first establish a new minimax lower bound on the separation rate, which shows how the complexity of the null class and the discontinuity of the quantile score can increase the conditional-moment distance required for detection above the classical $L^2$ separation rate. We then show that our adaptive test attains the minimax separation rate up to logarithmic factors, controls asymptotic size uniformly, and adapts to unknown smoothness and the degree of ill-posedness. It uses analytical chi-squared critical values and requires neither bootstrapping nor estimation of the identified set. Simulations show favorable finite-sample performance even with up to 50 endogenous regressors entering the structural function nonparametrically. Empirical applications examine symmetry in cereal demand, the Slutsky inequality in gasoline demand, and revealed preference restrictions on Engel curves.",
    "source": "arxiv"

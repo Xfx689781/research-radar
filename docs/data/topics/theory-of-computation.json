@@ -1,7 +1,52 @@
 {
  "slug": "theory-of-computation",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.50490",
+   "title": "Improved Lower Bounds for Three Non-Adaptive Bit Probes",
+   "url": "https://arxiv.org/abs/2612.50490",
+   "authors": [
+    "Mirza Galib Anwarul Husain Baig",
+    "Aman Kumar",
+    "Pawan Kumar Saw",
+    "Vikash Tripathi"
+   ],
+   "label": "arXiv:2612.50490v1",
+   "primary_category": "cs.DS",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "We study the lossless compression of a binary string $X\\in\\{0,1\\}^m$ of Hamming weight at most $n$ into a binary string $Y\\in\\{0,1\\}^s$, such that for every $i\\in[m]$, the original bit $X_i$ can be recovered by probing at most three predetermined positions of $Y$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study the lossless compression of a binary string $X\\in\\{0,1\\}^m$ of Hamming weight at most $n$ into a binary string $Y\\in\\{0,1\\}^s$, such that for every $i\\in[m]$, the original bit $X_i$ can be recovered by probing at most three predetermined positions of $Y$. Alon and Feige (SODA 2009), Radhakrishnan, Shah, and Shannigrahi (ESA 2010), and Garg and Radhakrishnan (STACS 2017) established successive three-probe lower bounds. We treat the exceptional AND--XOR and EXACTLY-ONE decoder classes and, together with published bounds for the other twenty classes, improve the unrestricted lower bound from $\\Omega(\\sqrt m)$ to $\\Omega(m^{6/11})$ for every fixed $n\\ge11$ and to $\\Omega(m^{3/5})$ for every fixed $n\\ge23$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50605",
+   "title": "Online two-tape simulation of multitape Turing machines in $\\Theta(T\\log T/\\log\\log T)$ time",
+   "url": "https://arxiv.org/abs/2612.50605",
+   "authors": [
+    "Obinna Okechukwu"
+   ],
+   "label": "arXiv:2612.50605v1",
+   "primary_category": "cs.CC",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "We show that the optimal online time for simulating $k$ tapes on $p$ tapes is $\\Theta(T\\log T/\\log\\log T)$ for every fixed $k>p\\ge2$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We show that the optimal online time for simulating $k$ tapes on $p$ tapes is $\\Theta(T\\log T/\\log\\log T)$ for every fixed $k>p\\ge2$. This improves the $O(T\\log T)$ upper bound of Hennie and Stearns (1966) and the $\\Omega(T(\\log T)^{1/(p+1)})$ lower bound of Paul for $p+1$ tapes on $p$. Aanderaa had earlier ruled out real-time reduction by one tape. The upper bound is attained with two tapes, using linear space and with no knowledge of the horizon. The simulator predicts head displacements across blocks and charges failed predictions to orthogonal components of the motion. For the lower bound, balanced changes in pop rates make the positions in $p+1$ binary pushdown stores uncertain at every scale. The lower bound holds even if on every fixed input each reply tuple need only be correct with probability $1/2+\\gamma$ for a fixed $\\gamma>0$. For the union of deterministic time classes over all finite tape counts, the upper bound gives $\\mathsf{DTIME}(f)\\subsetneq\\mathsf{DTIME}(g)$ for arbitrary $f(n)\\ge n$ and time-constructible $g$ with $f\\log f/\\log\\log f=o(g)$. The upper and lower bounds and the deterministic time hierarchy are formally verified in Lean.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.47933",
    "title": "Computational complexity of Temperley--Lieb immanants",
@@ -14,12 +59,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We prove that evaluating Temperley--Lieb (TL) immanants indexed by zigzag permutations is #P-hard even on 0/1 matrices.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We prove that evaluating Temperley--Lieb (TL) immanants indexed by zigzag permutations is #P-hard even on 0/1 matrices.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We prove that evaluating Temperley--Lieb (TL) immanants indexed by zigzag permutations is #P-hard even on 0/1 matrices. For matchings with a bounded number of short arcs, we give a polynomial-time algorithm for evaluating TL immanants.",
    "source": "arxiv"
@@ -36,12 +81,12 @@
    "primary_category": "cs.DS",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "In the Shortest Common Superstring (SCS) problem, given a set of strings, the objective is to find a shortest string containing every input string as a substring.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In the Shortest Common Superstring (SCS) problem, given a set of strings, the objective is to find a shortest string containing every input string as a substring.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In the Shortest Common Superstring (SCS) problem, given a set of strings, the objective is to find a shortest string containing every input string as a substring. The classical greedy algorithm admits a linear-time implementation and was long conjectured to be a 2-approximation. However, this conjecture was recently refuted, and the approximation ratio of the greedy algorithm is now known to lie between 2.4 and 3. Meanwhile, OpenAI recently presented a polynomial-time 2-approximation for SCS, whose direct implementation requires at least cubic time in the worst case. In this paper, we present the first linear-time 2-approximation algorithm for SCS. Thus, although the Greedy Superstring Conjecture is false, we achieve the combination of linear running time and a factor-2 approximation that the conjecture would have implied.",
    "source": "arxiv"

@@ -1,7 +1,54 @@
 {
  "slug": "model-architectures",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.50841",
+   "title": "From Calendar Dates to Holiday Phases: A Transformer With Hierarchical Event Memory for Multi-Store Sales Forecasting",
+   "url": "https://arxiv.org/abs/2612.50841",
+   "authors": [
+    "Zhenkun Zhou",
+    "Zhanhong Wu",
+    "Baiying Li",
+    "Jun Zhang"
+   ],
+   "label": "arXiv:2612.50841v1",
+   "primary_category": "cs.LG",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Multi-store retail demand forecasting degrades sharply during moving lunar holidays and statutory adjusted workdays, when demand surges shift across the solar calendar from year to year and vary widely in amplitude across stores.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Multi-store retail demand forecasting degrades sharply during moving lunar holidays and statutory adjusted workdays, when demand surges shift across the solar calendar from year to year and vary widely in amplitude across stores. Global deep forecasting models typically rely on fixed lookback windows and contemporaneous calendar indicators, leaving them unable to align cross-year event phases or selectively combine historical trajectories across store hierarchies. We propose the Transformer With Hierarchical Event Memory (THEM), an interpretable probabilistic multi-horizon forecasting architecture that embeds a causal four-level event-phase memory directly into temporal self-attention. THEM uses multi-scale depthwise convolutions to absorb small calendar-shift offsets, coverage-masked cross-attention to weight retrieved store and peer trajectories, and decomposed residual calibration to generate non-crossing predictive quantiles. Evaluated on a multi-year panel of 3,971 Chinese retail stores against statistical regressions, gradient-boosted trees, and modern deep forecasting architectures, THEM substantially improves point, probabilistic, and inventory-aligned accuracy during moving holidays while maintaining equivalent accuracy on ordinary days.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50393",
+   "title": "Share the Cache, Rewrite the State: Early-Exit Prefill for Hybrid Linear-Attention LLMs",
+   "url": "https://arxiv.org/abs/2612.50393",
+   "authors": [
+    "Yunjia Xi",
+    "Di Yin",
+    "Qiang Lin"
+   ],
+   "label": "arXiv:2612.50393v1",
+   "primary_category": "cs.CL",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Hybrid linear-attention models replace most full-attention layers with linear attention to cut decoding KV-cache memory, yet long-context prefill still propagates every prompt token through all layers.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Hybrid linear-attention models replace most full-attention layers with linear attention to cut decoding KV-cache memory, yet long-context prefill still propagates every prompt token through all layers. Cross-layer cache sharing enables early-exit prefill at an intermediate layer, but existing designs target only full-attention or sparse-attention models. On hybrid linear-attention backbones, directly sharing their recurrent states degrades quality. Full attention has a bilinear readout whose query and output projections can absorb cross-layer KV differences, whereas a linear-attention state is a lossy compression whose discarded information cannot be recovered at readout. We therefore introduce HyBridge, where full-attention layers share the KV cache and linear-attention layers independently rewrite their states. This allows prefill to exit early at the split point while cutting the KV cache in half. We implement this early-exit prefill engine in SGLang, achieving a 1.95x prefill speedup at 1M context and a 1.83x gain in online serving throughput. Across four model scales from 1B to 9B, HyBridge consistently achieves lower language modeling loss than iso-compute baselines, while matching or outperforming them on general and long-context benchmarks, and further scales to a 32B model with consistent loss and downstream gains.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.47896",
    "title": "Augmented Graph Neural Networks for chemical classification",
@@ -16,12 +63,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Common approaches to molecule classification are encoder-based transformer models operating on textual representations of chemical structures (e.g., SMILES).",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Common approaches to molecule classification are encoder-based transformer models operating on textual representations of chemical structures (e.g., SMILES).",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Common approaches to molecule classification are encoder-based transformer models operating on textual representations of chemical structures (e.g., SMILES). These representations inherently lack crucial spatial and topological information required for effective molecule classification. Graph Neural Networks address this shortcoming by directly operating on a graph representation of molecules, but they do not explicitly utilize substructures, such as rings and functional groups, which significantly determine a molecule's properties and cause the molecule's characteristic chemical reactions. To overcome this limitation, this work proposes an augmented molecular representation, enriching the atom-based graph with functional-group-aware nodes that explicitly represent these chemical substructures, alongside a global node. Besides the graph representation itself, the proposed methodology includes an initialization of the graph with chemically relevant features, and a specialized pooling strategy that keeps the contributions of each layer separate. In the evaluation, this augmented molecule representation is applied to chemical classification tasks from the MoleculeNet benchmark and the ChEBI ontology. For a range of Graph Neural Network architectures, we show that augmenting the molecule representation significantly improves classification performance. On ChEBI, our approach improves macro-F1 by more than 10 percentage points over the state of the art. Our approach also demonstrates competitive performance on MoleculeNet classification benchmarks, especially in the absence of any pretraining. An ablation study shows how each part of the architecture contributes to the model's performance. Finally, a detailed analysis is conducted for the ChEBI ontology, identifying which ChEBI classes benefit most from the augmentation, and where improvements can still be made.",
    "source": "arxiv"
@@ -37,12 +84,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Self-attention is the core mechanism of the Transformer architecture, upon which most modern Large Language Models (LLMs) are built.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Self-attention is the core mechanism of the Transformer architecture, upon which most modern Large Language Models (LLMs) are built.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Self-attention is the core mechanism of the Transformer architecture, upon which most modern Large Language Models (LLMs) are built. However, standard self-attention exhibits high time and memory complexity, particularly for long input sequences. Pairwise dot-product computations between Query and Key vectors primarily determine the time complexity of standard self-attention. These computations capture the relationships between tokens in an input sequence. My research is based on the hypothesis that every token may not need to interact with every other token in the input sequence. By reducing token-to-token interactions, my primary research objective is to reduce the time complexity of self-attention while maintaining and potentially enhancing overall model performance. I propose a simple and flexible attention mechanism, termed Binary Attention, inspired by binary search. Unlike conventional self-attention, in which every token computes attention scores against all other tokens in the input sequence, my proposed approach progressively narrows the search space through selective contextual evaluation. By progressively reducing the search space at each iteration, I aim to eliminate exhaustive Query-Key comparisons and reduce the computational requirements of conventional self-attention. The proposed Binary Attention mechanism is designed to reduce both time and space complexity from O(n^2) to \\(O(n \\log n)\\), while preserving contextual representations and minimizing potential performance degradation.",
    "source": "arxiv"

@@ -1,7 +1,52 @@
 {
  "slug": "statistics-theory",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.49406",
+   "title": "Asymptotic (in)consistency of the method of mixtures and Bayesian plug-in betting",
+   "url": "https://arxiv.org/abs/2612.49406",
+   "authors": [
+    "Hamish Flynn",
+    "Martin Larsson",
+    "Aaditya Ramdas"
+   ],
+   "label": "arXiv:2612.49406v1",
+   "primary_category": "math.ST",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "The method of mixtures and the plug-in method are two standard ways to construct test supermartingales.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The method of mixtures and the plug-in method are two standard ways to construct test supermartingales. We examine the asymptotic (expected) growth rates of the mixture supermartingale and various Bayesian plug-in supermartingales. Under some fairly standard regularity conditions, we find that the asymptotic (expected) growth rate of the mixture supermartingale is equal to the essential supremum of the e-power. Under the same conditions, neither the posterior mode plug-in nor the posterior mean plug-in matches this growth rate in general. The posterior mode plug-in supermartingale matches this growth rate whenever the density of the prior is bounded and the posterior mean plug-in supermartingale matches this growth rate whenever certain superlevel sets of the e-power function are convex.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50520",
+   "title": "Bayesian inference for partially observed PDMPs",
+   "url": "https://arxiv.org/abs/2612.50520",
+   "authors": [
+    "Quentin Cormier",
+    "Romain Hu"
+   ],
+   "label": "arXiv:2612.50520v1",
+   "primary_category": "math.ST",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "We propose and analyze a particle system algorithm for estimating the parameters driving a piecewise-deterministic Markov process (PDMP).",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We propose and analyze a particle system algorithm for estimating the parameters driving a piecewise-deterministic Markov process (PDMP). Our motivation comes from the problem of estimating the synaptic weights of a neuronal network using only the observed spike train of each neuron. For each candidate synaptic weight matrix, the PDMP dynamics and the observed spikes determine the membrane potential trajectory of each neuron. Working in a Bayesian setting, we show that the posterior distribution admits a probabilistic representation using a McKean-Vlasov equation. This leads us to study a natural particle system associated with this equation. We prove that the empirical measure of the particle system converges to the true posterior as the number of particles grows. Under a natural identifiability condition, we also prove almost sure posterior consistency as the observation time grows to infinity. Together, these results support the use of the particle algorithm to estimate the unknown parameters.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.48985",
    "title": "Poisson empirical Bayes via Stein's unbiased risk estimation",
@@ -16,12 +61,12 @@
    "primary_category": "math.ST",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We study empirical Bayes estimation of Poisson means under squared error loss, where the goal is to approximate the Bayes rule under an unknown prior from the observed counts.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study empirical Bayes estimation of Poisson means under squared error loss, where the goal is to approximate the Bayes rule under an unknown prior from the observed counts.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study empirical Bayes estimation of Poisson means under squared error loss, where the goal is to approximate the Bayes rule under an unknown prior from the observed counts. We develop a unified approach based on empirical risk minimization, in which the estimator minimizes a Poisson analogue of Stein's unbiased risk estimate (SURE) over a class of decision rules that encodes structural properties of the Bayes rule. We establish general regret bounds for such SURE-based estimators and use them to study how the complexity of this class affects the regret. As a proof of concept, we consider three classes, imposing boundedness, monotonicity, and Bayes-form, respectively. For compactly supported and subexponential priors, all three estimators attain the minimax regret rate. For priors with a bounded pth moment with p>1, a regularized Bayes-form estimator attains the minimax rate up to logarithmic factors, without knowledge of p or the moment bound, and its regret is polynomially smaller than that of the monotone estimator for uniform priors on intervals growing with the sample size. Corresponding bounds hold in the compound decision setting, where we also prove that Robbins' classical estimator attains the minimax regret rate for bounded means without clipping.",
    "source": "arxiv"
@@ -40,12 +85,12 @@
    "primary_category": "math.ST",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Many metrics report the share of questions on which a model's success probability $p$ exceeds a threshold; for two possible answers, the limiting accuracy of majority voting is the case $p>1/2$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Many metrics report the share of questions on which a model's success probability $p$ exceeds a threshold; for two possible answers, the limiting accuracy of majority voting is the case $p>1/2$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Many metrics report the share of questions on which a model's success probability $p$ exceeds a threshold; for two possible answers, the limiting accuracy of majority voting is the case $p>1/2$. We determine how accurately such metrics can be estimated from $Q$ questions with $n$ answers each. In the worst case, deciding question by question resolves $p$ to order $n^{-1/2}$. Pooling questions improves this worst-case resolution to order $(n\\log(eQ))^{-1/2}$, but never beyond order $1/n$. If, for every $t$, at most a fraction of order $t^\\beta$ of questions lies within $t$ of the threshold, the minimax error has order $\\max\\{Q^{-1/2},\\varepsilon^\\beta\\}$, where $\\varepsilon$ is the pooled resolution. This holds for all $n$, $Q$ and $\\beta>0$ and closes the gaps left by Zhang and Amini (arXiv:2610.21363) for majority voting. Under such conditions at its breakpoints, the same resolution, with another power, governs the mean of a fixed piecewise polynomial in $p$. One estimator attains the rate without knowing $\\beta$. For majority voting, we give confidence intervals valid for every distribution of $p$. On public question pools with four answers per question, an estimator designed for the worst case beats counting majorities in $12$ of $17$ groups of pools, both for a smoothed distribution of $p$ and with recorded majorities as the truth.",
    "source": "arxiv"

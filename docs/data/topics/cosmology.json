@@ -1,7 +1,52 @@
 {
  "slug": "cosmology",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.50622",
+   "title": "Reconstructing the Unseen Cosmic Web for Precision Gravitational-Wave Cosmology",
+   "url": "https://arxiv.org/abs/2612.50622",
+   "authors": [
+    "Ji-Yu Song",
+    "Xin Zhang"
+   ],
+   "label": "arXiv:2612.50622v1",
+   "primary_category": "astro-ph.CO",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "We introduce \"cosmic-web sirens,\" a new class of standard sirens that take redshifts from the three-dimensional cosmic web.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We introduce \"cosmic-web sirens,\" a new class of standard sirens that take redshifts from the three-dimensional cosmic web. Standard dark-siren analyses model uncataloged galaxies as a uniform background, losing this structure. We recover it by Wiener filtering the observed galaxies. With 302 GWTC-6.0 dark sirens and GLADE+, DES-Y6, and DESI DR1, we measure $H_0$ to 14%, 11% tighter than the LVK dark-siren baseline and 6% tighter than uniform completion of these catalogs. Paired with Stage-IV galaxy surveys, post-O5 GW detectors can reach below 2% on $H_0$, enough to arbitrate the Hubble tension.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50629",
+   "title": "A Non-Parametric Test of the Cosmic Distance Duality Relation at High-Redshift Using Artificial Neural Network",
+   "url": "https://arxiv.org/abs/2612.50629",
+   "authors": [
+    "Wen Yao",
+    "Yukang Xie",
+    "Nan Liang"
+   ],
+   "label": "arXiv:2612.50629v1",
+   "primary_category": "astro-ph.CO",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "We present a non-parametric test of the cosmic distance duality relation (DDR) by using artificial neural network (ANN) reconstructions of luminosity distance from type Ia supernovae (SNe Ia) with the Dark Energy Survey (DES) Dovekie, gamma-ray bursts (GRBs) with 15 years of the Fermi-GBM compilatio…",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We present a non-parametric test of the cosmic distance duality relation (DDR) by using artificial neural network (ANN) reconstructions of luminosity distance from type Ia supernovae (SNe Ia) with the Dark Energy Survey (DES) Dovekie, gamma-ray bursts (GRBs) with 15 years of the Fermi-GBM compilation at high-redshift up to $z \\sim 8$ and angular diameter distances from baryon acoustic oscillation (BAO) samples with the Sloan Digital Sky Survey (SDSS) and the Dark Energy Spectroscopy Instrument (DESI) DR2 measurements. We use the loss combines a chi-square term based on the observational covariance Kullback--Leibler (KL) divergence to obtain mean reconstructions and pointwise predicted uncertainty bands in both distance sectors. We find significant DDR deviation within $3\\sigma$ over the redshift range at $1.3\\lesssim z\\lesssim 2.5$ with DES+Fermi+DESI; whereas no significant DDR deviation within $3\\sigma$ over the redshift range with DES+Fermi+SDSS. These features motivate a careful treatment of reconstruction uncertainty and sparse angular diameter distance data when applying neural networks to model-independent DDR tests.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.47635",
    "title": "Constraints and forecasts on the lifetime and fraction of decaying dark matter from Planck, DESI, Pantheon+ and future redshift-space distortions",
@@ -14,12 +59,12 @@
    "primary_category": "astro-ph.CO",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We present updated cosmological constraints on a decaying cold dark matter (DCDM) model, in which a fraction of the cold dark matter decays into dark radiation, and forecast the sensitivity of future redshift-space distortion (RSD) surveys.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We present updated cosmological constraints on a decaying cold dark matter (DCDM) model, in which a fraction of the cold dark matter decays into dark radiation, and forecast the sensitivity of future redshift-space distortion (RSD) surveys.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We present updated cosmological constraints on a decaying cold dark matter (DCDM) model, in which a fraction of the cold dark matter decays into dark radiation, and forecast the sensitivity of future redshift-space distortion (RSD) surveys. We combine cosmic microwave background data from Planck PR3, baryon acoustic oscillations from DESI DR2 and Type Ia supernovae from Pantheon+, leaving the sum of the active neutrino masses as a free parameter. We find that the decay rate $\\Gamma_{\\mathrm{dcdm}}$ and the unstable fraction $f_{\\mathrm{dcdm}}$ are not individually constrained by these data: a large decay rate remains viable when the unstable fraction is small, and what the data bound is their product, the effective decay rate of the total cold dark matter $\\Gamma_{\\mathrm{eff}}\\equiv f_{\\mathrm{dcdm}}\\,\\Gamma_{\\mathrm{dcdm}}$. We obtain $\\Gamma_{\\mathrm{eff}} < 3.05~\\mathrm{km~s^{-1}~Mpc^{-1}}$ (95% C.L.), equivalently $\\tau_{\\mathrm{eff}} > 321$~Gyr, tightening the previous best limit on this combination by 19%. The total initial cold dark matter density is constrained at the sub-percent level, $\\omega_{\\mathrm{cdm}}+\\omega^{\\mathrm{ini}}_{\\mathrm{dcdm}} = 0.1183\\pm0.0007$, and we obtain $\\sum m_\\nu < 0.075$~eV (95% C.L.) within the extended model. We then employ a Fisher-matrix formalism with mock $f\\sigma_8$ measurements from Euclid and BOSS, and find that the forecast uncertainty on $\\Gamma_{\\mathrm{eff}}$ is independent of the unstable fraction, $\\sigma(\\Gamma_{\\mathrm{eff}})=4.24~\\mathrm{km~s^{-1}~Mpc^{-1}}$. This is complementary to existing weak-lensing forecasts, which constrain the unstable fraction rather than the decay rate, and highlights the role of RSD probes in testing dark matter stability.",
    "source": "arxiv"
@@ -36,12 +81,12 @@
    "primary_category": "hep-ph",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Gravitational microlensing constrains dark matter in the form of extended dark objects (EDOs), with a sensitivity that depends on both their physical size and internal density profile.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Gravitational microlensing constrains dark matter in the form of extended dark objects (EDOs), with a sensitivity that depends on both their physical size and internal density profile.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Gravitational microlensing constrains dark matter in the form of extended dark objects (EDOs), with a sensitivity that depends on both their physical size and internal density profile. We develop a general framework for recasting Galactic microlensing constraints on point-like lenses, such as primordial black holes (PBHs), into constraints on EDOs with a range of density profiles. Our approach incorporates the effects of lens structure, Galactic halo models, velocity distributions, observational detection efficiencies, and foreground populations. We validate the framework by reproducing published microlensing constraints and apply it to the OGLE-III+IV survey to derive the most stringent current bounds on EDOs. We find that objects with radii enclosing 90% of their mass of up to 300 $R_\\odot$ can constitute at most approximately 0.6% of dark matter near the peak sensitivity. To facilitate the reinterpretation of existing and future microlensing searches, we release a publicly available, user-friendly software package, EMC$^2$, which accommodates a broad range of lens profiles and user-defined astrophysical assumptions.",
    "source": "arxiv"

@@ -1,7 +1,50 @@
 {
  "slug": "chemistry",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.49679",
+   "title": "Information and Sensitivity Bounds in Nanoscale Electron Transport",
+   "url": "https://arxiv.org/abs/2612.49679",
+   "authors": [
+    "Makayla Dudley",
+    "Justin P. Bergfield"
+   ],
+   "label": "arXiv:2612.49679v1",
+   "primary_category": "cond-mat.mes-hall",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "The energy distribution of electrons transmitted through a nanoscale conductor contains information about its electronic structure.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The energy distribution of electrons transmitted through a nanoscale conductor contains information about its electronic structure. We investigate how much of this information is accessible through measurements of the electrical and thermal transport coefficients. To this end, we introduce a normalized transport-energy distribution and establish general bounds on the sensitivities of its moments to variations in junction parameters in terms of the Fisher information of the distribution. Using a model of electron transport through molecular junctions derived from many-body theory, we find that the thermopower can remain nearly insensitive to electrode coupling even in the vicinity of a transmission node, where the Wiedemann-Franz law is substantially violated. The relative insensitivity of a transport coefficient to one junction parameter can, in turn, facilitate the determination of another. We exploit this property to establish a criterion for excluding microscopic models of quantum transport from measurements of conductance and thermopower without precise knowledge of the molecule-electrode coupling or an assumed distribution of junction configurations. As an application, we consider experimental measurements on monolayers of para- and meta-linked oligo(phenylene ethynylene).",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49584",
+   "title": "Local-Environment Rouse Model for Copolymer Relaxation",
+   "url": "https://arxiv.org/abs/2612.49584",
+   "authors": [
+    "Zhenghao Wu"
+   ],
+   "label": "arXiv:2612.49584v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "The Rouse model describes copolymers by giving each type of monomer its own friction.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The Rouse model describes copolymers by giving each type of monomer its own friction. We simulate bead-spring melts in which the sequence changes the dynamics but not the structure, and show by an exact relation that no choice of these frictions fits all sequences. Slow neighbors along the chain raise the friction of fast monomers severalfold. We develop a local-environment Rouse (LER) model in which segmental friction depends on the local molecular environment, not on monomer identity alone. Calibrated on four short chains, it predicts the relaxation times of new sequences and threefold longer chains with errors of 5--8\\%.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.47446",
    "title": "Neural potential functional theory for self-consistent electron densities, energies, and forces without orbitals",
@@ -15,12 +58,12 @@
    "primary_category": "physics.chem-ph",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We introduce neural potential functional theory (NeuralPFT), an orbital-free framework for spin-polarized electronic structure at sub-quadratic scaling.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We introduce neural potential functional theory (NeuralPFT), an orbital-free framework for spin-polarized electronic structure at sub-quadratic scaling.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We introduce neural potential functional theory (NeuralPFT), an orbital-free framework for spin-polarized electronic structure at sub-quadratic scaling. An equivariant transformer learns the sum of occupied Kohn-Sham (KS) eigenvalues as a scalar functional of the KS spin potentials, and its functional derivative gives the spin density at each self-consistent field (SCF) step. Adding Hartree and exchange-correlation corrections to this sum gives a variational total-energy functional that is stationary at self-consistency, allowing evaluation of forces and dipole moments without computing the density response. On closed-shell organic molecules, NeuralPFT consistently converges within approximately ten SCF iterations, achieving substantially lower energy and density errors than a learned orbital-free density functional which remains variationally unstable at the same training set size. Across closed and open-shell organic molecules, NeuralPFT reduces errors in obtained spin-gaps, ionization potentials, electron affinities and fundamental gaps by 41-58% over the most competitive direct energy prediction models. Depending on initialization and spin constraints, it recovers restricted, triplet and broken-symmetry solutions similar to unrestricted DFT calculations in carbenes. In addition, NeuralPFT captures long-range charge redistribution upon protonation of carbon chains and generalizes to external electric fields unseen during training. Compared to a state-of-the-art polarizable machine learning potential trained on the same zero-field geometries, NeuralPFT achieves 73-90% lower errors in field-induced energy and force changes, dipole moments and polarizabilities. Learning from SCF trajectories also allows us to fine-tune the second-order response without Hessians at zero-fields, reducing NeuralPFT's finite-field dipole and polarizability errors by a further 48% each.",
    "source": "arxiv"
@@ -38,12 +81,12 @@
    "primary_category": "quant-ph",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We present a hybrid quantum-classical workflow for computing molecular ground- and excited-state energies within ensemble Kohn-Sham density functional theory (DFT).",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We present a hybrid quantum-classical workflow for computing molecular ground- and excited-state energies within ensemble Kohn-Sham density functional theory (DFT).",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We present a hybrid quantum-classical workflow for computing molecular ground- and excited-state energies within ensemble Kohn-Sham density functional theory (DFT). We use data obtained from simulations of variational quantum deflation (VQD) to parameterize local density and generalized gradient approximations to the ensemble exchange-correlation functional. This workflow extends the applicability of these functionals to larger molecular systems and higher excited states than those represented in the training data. When parameterized using noiseless data, both approximations yield lower median absolute errors in excited-state total energies than time-dependent DFT, while achieving comparable or better overall accuracy for energy differences. Simulations with a hardware-informed noise model demonstrate that, following additional corrections, competitive accuracy can be retained for excitation energies despite substantial systematic errors in the total energies. These findings highlight the potential of the proposed hybrid approach to mitigate the impact of hardware noise in quantum-assisted excited-state calculations. By employing quantum algorithms specifically to generate training data for parameterizing ensemble exchange-correlation functionals, the proposed workflow enables a systematic, quantum-enhanced characterization of molecular excited states at system sizes for whichthe direct application of VQD remains challenging on current noisy intermediate-scale quantum (NISQ) devices.",
    "source": "arxiv"

@@ -1,7 +1,67 @@
 {
  "slug": "topology",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.50916",
+   "title": "Report on the first Jane Street Math+AI Workshop",
+   "url": "https://arxiv.org/abs/2612.50916",
+   "authors": [
+    "Jonathan Buchanan",
+    "Sanath K. Devalapurkar",
+    "Philip Engel",
+    "Jeremy Hahn",
+    "James Hotchkiss",
+    "Kimoi Kemboi",
+    "David Jongwon Lee",
+    "Catherine Li",
+    "Lisa Marquand",
+    "Samuel Mu\\~noz-Ech\\'aniz",
+    "Alexander Perry",
+    "Stefan Schreieder",
+    "Abigail Thomas",
+    "Allen Yuan",
+    "Yuanning Zhang"
+   ],
+   "label": "arXiv:2612.50916v1",
+   "primary_category": "math.AT",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "From November 30 to December 11, 2026, a group of 18 mathematicians in algebraic geometry and algebraic topology gathered at Jane Street in New York to explore interactions between mathematics research and advanced AI capabilities.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "From November 30 to December 11, 2026, a group of 18 mathematicians in algebraic geometry and algebraic topology gathered at Jane Street in New York to explore interactions between mathematics research and advanced AI capabilities. This report, inspired by Oberwolfach Reports, compiles thirteen mathematical articles, ranging from traditional papers to non-traditional contributions, which showcase some of the work done during the two weeks. Also included are prefaces that explain the motivations and goals for the program as well as the technology used.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49446",
+   "title": "Geometry of correlations",
+   "url": "https://arxiv.org/abs/2612.49446",
+   "authors": [
+    "Wojciech Chach\\'olski",
+    "G\\\"osta Kamp",
+    "Barbara I. Mahler",
+    "Filip Northman",
+    "Bj\\\"orn H. Wehlin"
+   ],
+   "label": "arXiv:2612.49446v1",
+   "primary_category": "math.AT",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "A pair of vectors $x, y$ in $\\mathbb{R}^n$ can be identified with the $n$-element point cloud $\\{(x_i, y_i)\\}_{i=1}^n$ of the plane.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A pair of vectors $x, y$ in $\\mathbb{R}^n$ can be identified with the $n$-element point cloud $\\{(x_i, y_i)\\}_{i=1}^n$ of the plane. We study the kernel of the map induced in persistent homology by projecting this set onto the diagonal, for various choices of scalar product on the plane. Taking the stable rank of this kernel, a stabilization of its minimal number of generators, yields a generalized premetric on $\\mathbb{R}^n$. We give an efficient algorithm for computing it, demonstrate its use, show experimentally that it often satisfies the triangle inequality, and relate it to the Pearson correlation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.49106",
    "title": "Volume conjecture for the Reshetikhin-Turaev invariants of hyperbolic Dehn fillings of the figure-eight sister manifold",
@@ -14,12 +74,12 @@
    "primary_category": "math.GT",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "In the Whitehead link presentation we fix the first surgery coefficient at $-5$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In the Whitehead link presentation we fix the first surgery coefficient at $-5$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In the Whitehead link presentation we fix the first surgery coefficient at $-5$. Then We prove the volume conjecture for every closed hyperbolic $3$-manifold obtained by Dehn filling the figure-eight sister manifold especially for the Weeks manifold.",
    "source": "arxiv"
@@ -36,12 +96,12 @@
    "primary_category": "math.CT",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "In this note, we prove an abstract version of the nilpotence theorem in tensor triangular geometry.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In this note, we prove an abstract version of the nilpotence theorem in tensor triangular geometry.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In this note, we prove an abstract version of the nilpotence theorem in tensor triangular geometry.",
    "source": "arxiv"

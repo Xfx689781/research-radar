@@ -1,7 +1,53 @@
 {
  "slug": "quantitative-biology",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.50318",
+   "title": "Transposons-endowed chromosome-naive initiation networks delineate transcriptomic identity signatures of development, aging, and aging-associated disorders across 21 human brain regions",
+   "url": "https://arxiv.org/abs/2612.50318",
+   "authors": [
+    "Gennadi Glinsky"
+   ],
+   "label": "arXiv:2612.50318v1",
+   "primary_category": "q-bio.BM",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Gene expression markers of adult brain regions were examined for region to region identity among 1122 HAP constituents.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Gene expression markers of adult brain regions were examined for region to region identity among 1122 HAP constituents. During the human embryo developmental sequence from 1 cell embryo through multilineage-marker-expressing cells, embryonic stem cells and neural stem cells, 72%, 90% and 95% of HAP constituents, respectively, were retained in the next embryonic development state. Transcriptomic identity profiles of hNSC and hESC shared 99% of HAP constituents. In an atlas of hNSC non-coding regulatory elements linked to down-stream target-genes, 85.2% expressed HAP constituents were identified, compared with 58.1% linked genes overall. Cerebral cortex-expressed HAP constituents showed high identity overlaps with individual six cortical lobes (95% identity in the cortex-referenced comparison), while overall identity patterns appear arranged in descending neuroanatomy-aligned order toward the caudal brain regions. Telencephalic nuclei occupied intermediate positions in this alignment with claustrum aligned more closely to cortical regions. These observations revealed a structured continuous anterior-posterior neuroaxis of HAP constituents molecular identity consisting of 2 brain hubs (cortical and brainstem) linked via the bridge of telencephalic nuclei. Cortical and claustral HAP constituents manifest age-stratified pattern of down-regulated gene signatures with the peak identity at ages 60-69 years. Gene expression signatures defined by experimental LTR.HERV perturbations recapitulate expression downregulation during the aging of human brain and blood vessels, reaching 55% resemblance in the oldest age groups. These findings identify regional alteration patterns of PPI networks, constituents of which were implicated in a multitude of aging-associated human diseases. A combination of candidate therapeutic modalities is nominated for human health span extension interventions.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50478",
+   "title": "Complexity and Stability of a Bump Function Based Temperature dependent Plankton system",
+   "url": "https://arxiv.org/abs/2612.50478",
+   "authors": [
+    "Dheeraj Kumar",
+    "Poulomi Basak",
+    "Abhishek Kumawat",
+    "Jai Prakash Tripathi",
+    "Satish Kumar Tiwari"
+   ],
+   "label": "arXiv:2612.50478v1",
+   "primary_category": "q-bio.PE",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Phytoplankton and zooplankton are essential to marine ecosystems, regulating primary productivity and carbon cycling.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Phytoplankton and zooplankton are essential to marine ecosystems, regulating primary productivity and carbon cycling. Climate-driven temperature changes affect their growth, mortality, and interactions, highlighting the need for temperature-dependent mathematical models to understand plankton dynamics and ecosystem sustainability. In this study, we developed a three-compartment model coupling surface water temperature with phytoplankton and zooplankton populations. The model incorporates a smooth bump function for phytoplankton growth, an exponential function for temperature-induced zooplankton mortality, and a biological carbon pump cooling feedback linking plankton abundance to surface temperature. Mathematical analysis addresses positivity, boundedness, and permanence of solutions, along with the existence and stability of feasible equilibria. The system exhibits Hopf bifurcation with respect to the zooplankton ingestion half-saturation constant and transcritical bifurcation with respect to zooplankton assimilation efficiency. Numerical simulations illustrate temperature-dependent variations in phytoplankton growth and zooplankton mortality. Time series and phase portraits show that higher half-saturation constants induce stable coexistence. Two-parameter bifurcation diagrams reveal that strong grazing, anthropogenic warming, and higher thermal sensitivity of zooplankton mortality destabilize coexistence, whereas enhanced biothermal cooling promotes stability. Furthermore, thermal thresholds for the coexistence equilibrium and fold bifurcation conditions are investigated, offering insights into potential hysteresis under climate change. Overall, this study highlights the role of reciprocal thermal-plankton interactions in ecosystem stability, resilience, and regime shifts under global warming.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.47356",
    "title": "Continuous and discontinuous transitions to collective oscillations in the autocatalytic ant colony model",
@@ -13,12 +59,12 @@
    "primary_category": "q-bio.PE",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "In some ant species, bursts of activity are highly synchronized across the colony, although isolated workers exhibit no comparable rhythmic behavior.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In some ant species, bursts of activity are highly synchronized across the colony, although isolated workers exhibit no comparable rhythmic behavior.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In some ant species, bursts of activity are highly synchronized across the colony, although isolated workers exhibit no comparable rhythmic behavior. We revisit an autocatalytic model of this phenomenon in which active ants stimulate inactive ants to become active, while individuals that have ceased being active undergo a fixed rest period during which they cannot be reactivated. Combining an exact linear stability analysis with a nonlinear analysis of the periodic solutions, we uncover a rich phase diagram exhibiting both continuous and discontinuous transitions between stationary and rhythmic activity. The continuous and discontinuous transition lines meet tangentially at a generalized Hopf (Bautin) point, which marks the emergence of a region of coexistence and hysteresis. Within this region, colonies subject to identical individual behavioral rules can exhibit markedly different collective activity patterns depending on their previous history. In the absence of spontaneous activation, the model reduces to the susceptible-infectious-recovered-susceptible (SIRS) epidemic model with a fixed immunity period. We show that even arbitrarily weak spontaneous activation can qualitatively change the phase diagram, providing a mechanism for discontinuous transitions and coexistence between stationary endemic prevalence and recurrent epidemic outbreaks.",
    "source": "arxiv"
@@ -41,12 +87,12 @@
    "primary_category": "q-bio.QM",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Predicting how a cell's transcriptome responds to a perturbation, such as a gene knockdown, a drug, or a cytokine, is a central task for virtual cell models.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Predicting how a cell's transcriptome responds to a perturbation, such as a gene knockdown, a drug, or a cytokine, is a central task for virtual cell models.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Predicting how a cell's transcriptome responds to a perturbation, such as a gene knockdown, a drug, or a cytokine, is a central task for virtual cell models. Most recent methods treat it as distribution matching: they move a population of control cells toward the perturbed population and train with a population-level loss such as maximum mean discrepancy (MMD). Such losses constrain the population as a whole but say little about the response of each gene, so a model can satisfy them while predicting nearly the same response for every perturbation. Single-cell data are also zero-inflated: about half of all expression values are exactly zero, and a continuous generative model cannot produce them. We present SHIFT (Set-level High-dimensional In-silico Flow Transport), a flow-matching model that transports observed control cells to perturbed cells directly in gene expression space. SHIFT conditions the flow on perturbation priors from biological networks and protein language models, fused either by summation or by a learned attention query. Fold-change losses keep the predicted responses from collapsing toward an average, and a separately trained hurdle decoder restores exact zeros and per-gene variance. We evaluate SHIFT on genetic, small-molecule, and cytokine screens. In few-shot cell-line transfer on the Replogle screen, SHIFT scores best on most of the selected metrics, including the VCC 2026 score. On the Tahoe and IREA screens, which test unseen cell lines and unseen cytokines, it recovers the true differentially expressed (DE) genes better than the baselines. Our analysis also brings out two failure modes that aggregate metrics hide: response collapse, in which distinct perturbations receive nearly identical predictions, and poor modeling of the exact zeros that account for much of the variance in single-cell data.",
    "source": "arxiv"

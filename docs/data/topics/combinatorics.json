@@ -1,7 +1,54 @@
 {
  "slug": "combinatorics",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.50482",
+   "title": "Decomposing planar graphs of girth at least 5 into a forest and a subcubic forest",
+   "url": "https://arxiv.org/abs/2612.50482",
+   "authors": [
+    "Ilkyoo Choi",
+    "Hojin Chu",
+    "Jeong Han Kim",
+    "Kamil Sieniawski"
+   ],
+   "label": "arXiv:2612.50482v1",
+   "primary_category": "math.CO",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "We prove that the edges of every planar graph of girth at least 5 can be partitioned into two forests, one of which is subcubic.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We prove that the edges of every planar graph of girth at least 5 can be partitioned into two forests, one of which is subcubic. This settles the last open case of a problem posed by He et al. [J. Graph Theory 41 (2002), 307-317]. Moreover, if the graph is connected with a fixed embedding in the plane, then we can choose the forest with no degree restriction to be a spanning tree that contains every edge incident with either of two prescribed vertices on a common face. We also answer two related questions in the negative, one posed by Mies and the other by Merker and Postle.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50012",
+   "title": "Folding Theory and Two Ramsey Problems",
+   "url": "https://arxiv.org/abs/2612.50012",
+   "authors": [
+    "Shi Chen",
+    "Yun Chen",
+    "Xuanlong Ma"
+   ],
+   "label": "arXiv:2612.50012v1",
+   "primary_category": "math.CO",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "We introduce folding theory, a new method for studying monochromatic embeddings.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We introduce folding theory, a new method for studying monochromatic embeddings. We fold the target graph step by step and then restore it in reverse order, using the number of extensions at each step to study the existence and number of monochromatic embeddings. As a first application, we prove that for any fixed number of colours $r\\geq 2$ and any sequence of positive integers $t=t(n)$, the ordered Ramsey number of the $t$-th power $P_n^t$ of a monotone path satisfies $R_{<}^{r}(P_n^t)=n^{r+o(1)} \\Longleftrightarrow t=o(\\log n)$. Here $R_{<}^{r}$ denotes the $r$-colour ordered Ramsey number. In particular, for fixed $t$, this result proves the multicolour conjecture of Gir\\~ao, B. Janzer and O. Janzer on the ordered Ramsey numbers of powers of paths. As a second application, we group vertices into layers by degree and use simultaneous recovery to prove that the two-colour Ramsey multiplicity constant of any graph $G$ with $E\\geq 2$ edges and degeneracy $d$ satisfies $C(G)\\geq 2^{-O(E(\\log E+\\log^2(2+d)))}$. Since $d\\leq E$, we can combine this estimate with the random colouring bound $C(G)\\leq 2^{1-E}$ to obtain, uniformly over all graphs $G$ with $E$ edges as $E\\to\\infty$, $C(G)=2^{-E^{1+o(1)}}$, thereby proving Fox's conjecture on two-colour Ramsey multiplicity.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.48642",
    "title": "The paint number of random graphs",
@@ -14,12 +61,12 @@
    "primary_category": "math.CO",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "In 2026, Wang and Zeng asked whether the paint number of the random graph $G(n,p)$ is asymptotic to its chromatic number with high probability whenever $np\\to\\infty$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In 2026, Wang and Zeng asked whether the paint number of the random graph $G(n,p)$ is asymptotic to its chromatic number with high probability whenever $np\\to\\infty$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In 2026, Wang and Zeng asked whether the paint number of the random graph $G(n,p)$ is asymptotic to its chromatic number with high probability whenever $np\\to\\infty$. We answer this question in the affirmative. We write $G=G(n,p)$ and $d=np$. We prove that, with high probability, $\\frac{\\chi_{\\mathrm{P}}(G)}{\\chi(G)}\\le 1+O\\left(\\frac{\\ln\\ln d}{\\ln d}\\right)$ and, if $p\\le 1-\\varepsilon$ for some fixed $\\varepsilon>0$, $\\chi_{\\mathrm{P}}(G)-\\chi(G)=O_{\\varepsilon}\\left(\\frac{d}{(\\ln d)^2}\\right)$. To obtain the additive bound, we prove an exponential lower tail estimate for the independence number and apply it to induced subgraphs of different orders. For $p$ close to one, we give an online strategy that splits the classes of a given colouring in response to partial offers.",
    "source": "arxiv"
@@ -37,12 +84,12 @@
    "primary_category": "math.PR",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We give uniform bounds on the diameter of a uniform random bipartite plane map with~$n$ edges and prescribed face-degree statistics.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We give uniform bounds on the diameter of a uniform random bipartite plane map with~$n$ edges and prescribed face-degree statistics.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We give uniform bounds on the diameter of a uniform random bipartite plane map with~$n$ edges and prescribed face-degree statistics. Provided that a positive proportion of the faces have degree at least~$4$, the diameter is of order between~$n^{1/4}$ and~$\\sqrt n$ with high probability, with constants independent of the prescribed face-degree statistics. Both bounds are tight: the lower bound is the diameter of random quadrangulations and of many other models converging to the Brownian sphere, and the upper bound is that of a random tree (unicellular plane map). Furthermore, when the face degrees are bounded by a value~$D_n$, we refine the upper bound to the order $(D_n\\,n)^{1/4}\\log^2(n/D_n)$. We conclude with open problems, including a conjectured~$n^{1/4}$ upper bound for the diameter of dual maps.",
    "source": "arxiv"

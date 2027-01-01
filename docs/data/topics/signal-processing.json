@@ -1,7 +1,57 @@
 {
  "slug": "signal-processing",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.49714",
+   "title": "A Review of Interpretable AI for Anti-Jamming and Clutter Suppression in Digital Array Radar",
+   "url": "https://arxiv.org/abs/2612.49714",
+   "authors": [
+    "Yizhen Jia",
+    "Rong Fan",
+    "Wenqin Wang",
+    "Shunsheng Zhang",
+    "Limin Gui",
+    "Wenkai Jia"
+   ],
+   "label": "arXiv:2612.49714v1",
+   "primary_category": "eess.SP",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Anti-jamming and clutter suppression in digital array radar are increasingly challenged by complex electromagnetic environments and cognitive electronic warfare.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Anti-jamming and clutter suppression in digital array radar are increasingly challenged by complex electromagnetic environments and cognitive electronic warfare. The performance of conventional analytical methods is limited by model mismatch, whereas purely data-driven deep learning methods often suffer from limited interpretability, poor generalization, and substantial training data requirements. These limitations can be mitigated by incorporating prior knowledge of radar physics into explainable artificial intelligence (AI) models. This article presents a comprehensive review of interpretable methods for anti-jamming and clutter suppression in digital array radar. The echo separation mechanisms of waveform-diverse radar, frequency diverse array radar, and multiple-input multiple-output radar are systematically compared. The statistical characteristics of ground, weather, and sea clutter are examined, together with the waveform correlation and spatial coherence of various types of interference. According to how physical knowledge is incorporated into neural networks, existing methods are classified into three categories, namely, physics-guided representation and constraint networks, model-driven learning and algorithm unrolling networks, and domain knowledge-embedded networks. For each category, the mechanisms through which physical knowledge enhances interpretability are analyzed, and representative methods are compared across different radar applications. Finally, key technical challenges and promising research directions are identified for the development of next-generation intelligent radar systems.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50161",
+   "title": "X-CEED: eXplainable CAM-based Entropy framework for joint Estimation and Detection",
+   "url": "https://arxiv.org/abs/2612.50161",
+   "authors": [
+    "Yibeltal Abebaw Molla",
+    "Abdul Karim Gizzini",
+    "Yahia Medjahdi",
+    "Ahmed Meddahi"
+   ],
+   "label": "arXiv:2612.50161v1",
+   "primary_category": "eess.SP",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Deep Learning (DL) has emerged as a promising paradigm for wireless receivers, enabling Joint Channel Estimation and Signal Detection (JCESD) with superior performance over conventional methods.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Deep Learning (DL) has emerged as a promising paradigm for wireless receivers, enabling Joint Channel Estimation and Signal Detection (JCESD) with superior performance over conventional methods. However, their black-box nature and high computational complexity hinder transparency, reliability, and practical deployment. To bridge this gap, we introduce X-CEED, an Entropy-CAM-based explainable artificial intelligence (XAI) framework. By integrating Shannon entropy measure, X-CEED effectively suppresses noisy and low-informative inputs, kernels, and layers while isolating critical decision-making features. The results reveal that DL-based JCESD reliably leverages pilot symbols to extract high-level representations from data symbols for Log-Likelihood Ratio (LLR) estimation. Furthermore, these explanations guide an XAI-assisted structural optimization process to efficiently compress the employed architecture. Experimental results demonstrate that X-CEED reduces the computational complexity of DenseNet and DeepRx JCESD models by 70.13% and 86.34%, respectively, while fully preserving bit error rate (BER) performance. These findings establish X-CEED as an interpretable and complexity-efficient solution for reliable DL-based physical-layer design.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.47588",
    "title": "Large Multimodal Model-Empowered Low-Altitude UAV Communications: Architecture, Enabling Technologies, Applications, and Challenges",
@@ -19,12 +69,12 @@
    "primary_category": "eess.SP",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "In sixth-generation (6G) networks, integrating foundation models (FMs) with wireless edge computing opens new avenues for distributed air-ground collaborative inference in low-altitude uncrewed aerial vehicle (UAV) communications.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In sixth-generation (6G) networks, integrating foundation models (FMs) with wireless edge computing opens new avenues for distributed air-ground collaborative inference in low-altitude uncrewed aerial vehicle (UAV) communications.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In sixth-generation (6G) networks, integrating foundation models (FMs) with wireless edge computing opens new avenues for distributed air-ground collaborative inference in low-altitude uncrewed aerial vehicle (UAV) communications. However, few studies have systematically explored how to exploit multimodal observations from the fixed viewpoints of base stations (BSs) and the moving viewpoints of UAVs, independently or jointly, to support diverse communication tasks. To address this gap, we propose a unified large multimodal model (LMM)- empowered architecture for low-altitude UAV communications that supports BS-side sensing, UAV-side sensing, and joint airground sensing. The proposed architecture incorporates wireless propagation knowledge, scenario descriptions, and task requirements into task-specific prompts that guide the LMM in fusing environmental observations, UAV motion information, and wireless measurements to establish associations between multimodal observations and wireless propagation. We systematically examine five key enabling technologies for the practical deployment of the proposed architecture, focusing on the challenges they address, their implementation mechanisms, and their potential benefits. Building on this architecture, we develop tailored schemes for six representative communication tasks and illustrate how LMM predictions can benefit estimation, optimization, and decision-making in communication systems. We further conduct a simulation study on low-altitude channel estimation. Simulation results demonstrate that vision-aided LMM schemes outperform the considered baselines and that joint air-ground sensing further improves channel estimation accuracy over single-sided sensing. Finally, we discuss key challenges concerning consistency, reliability, generalizability, and deployment feasibility and outline future research directions.",
    "source": "arxiv"
@@ -44,12 +94,12 @@
    "primary_category": "eess.SP",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Contactless estimation of heart rate (HR), breathing rate (BR), and their variabilities (HRV and BRV) using frequency-modulated continuous-wave (FMCW) radar offers potential for continuous and long-term physiological monitoring.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Contactless estimation of heart rate (HR), breathing rate (BR), and their variabilities (HRV and BRV) using frequency-modulated continuous-wave (FMCW) radar offers potential for continuous and long-term physiological monitoring.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Contactless estimation of heart rate (HR), breathing rate (BR), and their variabilities (HRV and BRV) using frequency-modulated continuous-wave (FMCW) radar offers potential for continuous and long-term physiological monitoring. However, learning-based methods that rely on reference waveform regression may not adequately capture the distinct spectral and temporal characteristics of cardiac and respiratory activity, limiting their generalization across subjects. To address this, we analyze radar displacement, photoplethysmography (PPG), and respiration signals under resting and apnea conditions, and identify four observations. Based on these observations, we propose FRVSNet, a two-branch FMCW radar-to-vital-signal network based on one-dimensional U-Nets. Its cardiac branch (FRVS-C) combines contrastive power spectral density and heart-rate supervision with an adaptive differentiable band-pass filter that tracks the estimated heart-rate spectral ridge. Its respiratory branch (FRVS-R) integrates waveform and spectral supervision with apnea-aware cropping. We evaluate FRVSNet using leave-one-subject-out cross-validation on VitalSense and cross-dataset testing on RadVitals-10, a newly acquired dataset recorded using a different radar platform, without retraining or fine-tuning. FRVSNet achieves leading performance among the state-of-the-art methods.",
    "source": "arxiv"

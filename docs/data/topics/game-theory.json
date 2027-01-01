@@ -1,7 +1,52 @@
 {
  "slug": "game-theory",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.50391",
+   "title": "Unifying Fisher Market Equilibria and Lindahl Equilibria through Joint Production",
+   "url": "https://arxiv.org/abs/2612.50391",
+   "authors": [
+    "Yixin Tao",
+    "Yidan Xing",
+    "Weiqiang Zheng"
+   ],
+   "label": "arXiv:2612.50391v1",
+   "primary_category": "cs.GT",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "We study market equilibrium in mixed-good markets that contain both private goods and public goods.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study market equilibrium in mixed-good markets that contain both private goods and public goods. While Tao and Zheng (STOC 2026) established a duality between Fisher market equilibrium for private goods and Lindahl equilibrium for public goods, they left open the mixed-good setting. In this work, we propose Fisher-Lindahl equilibrium for mixed-good markets that unifies both Fisher market equilibrium and Lindahl equilibrium. By introducing general convex production costs, we can reduce a mixed-good market to either a pure private-good market or a pure public-good market. We then study the characterization, computation, and market dynamics for equilibrium in markets with general production, which are largely open even in pure-good settings. We extend the Eisenberg-Gale convex program to pure-good markets with convex production costs, and then to mixed-good markets using our reductions. For concave homogeneous utilities, our convex formulation characterizes all equilibrium allocations. We also show that every equilibrium allocation lies in a generalization of the core that accounts for producer profit. We extend proportional response dynamics (PRD) to markets with convex production costs that converge to Fisher-Lindahl equilibrium under both CES utilities and gross substitutes utilities. We analyze the convergence rate of PRD through a generalized Shmyrev program. Finally, we characterize equilibrium allocations in markets with both goods and chores. We show that even with two buyers and linear utilities, joint production can rule out the existence of the equilibrium.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.47607",
+   "title": "Artificial Scarcity",
+   "url": "https://arxiv.org/abs/2612.47607",
+   "authors": [
+    "Yingkai Li",
+    "Kai Hao Yang"
+   ],
+   "label": "arXiv:2612.47607v1",
+   "primary_category": "econ.TH",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "A monopolist sells access to a production technology to firms with different productivity levels.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A monopolist sells access to a production technology to firms with different productivity levels. Firms purchase other inputs in competitive markets, and thus access to the technology affects input prices. We characterize an optimal selling mechanism: with $n$ inputs, a mixture of at most $n+1$ posted prices maximizes revenue. This mechanism creates artificial scarcity. In addition to monopolistic exclusion, the seller rations firms that are willing to pay its price. When the input is labor, artificial scarcity attenuates the effects of the technology on the labor market: relative to a competitive market for the technology, the wage is marked up if the technology substitutes for labor and marked down if it complements labor. Moreover, the seller's market power can reverse the effects of a minimum wage, of an improvement of the technology, and of the entry of firms.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.48210",
    "title": "Online Fair Division of Mixed Manna with Predictions",
@@ -13,12 +58,12 @@
    "primary_category": "cs.GT",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "In many applications, from content moderation to data labeling, items must be allocated as they arrive and may be goods for some agents but chores for others.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In many applications, from content moderation to data labeling, items must be allocated as they arrive and may be goods for some agents but chores for others.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In many applications, from content moderation to data labeling, items must be allocated as they arrive and may be goods for some agents but chores for others. We study which predictions allow online algorithms to allocate such mixed manna fairly, and what can be guaranteed if the predictions are wrong. We show that each agent's net value, i.e., her total value of goods minus her total cost of chores, suffices for proportionality up to one item (PROP1) and, for two agents, envy-freeness up to one item (EF1). However, if the arrivals can react to earlier decisions, any algorithm that is fair when the predicted net values are correct may leave some agent with almost none of her proportional share when they are wrong, even if all items are tiny. In contrast, given predictions of both totals, there is an algorithm that guarantees PROP1 on goods and on chores separately, up to an arbitrarily small amount, if the predictions are correct, and leaves each agent at most $\\tilde O(\\sqrt T)$ short of her proportional share on $T$ items with values in $[-1,1]$, however wrong they are. Finally, even if both totals are known, combining this separate fairness with fairness on all items together comes at a price: exactly half an item for two agents with identical valuations, and almost an entire item for many agents.",
    "source": "arxiv"
@@ -34,12 +79,12 @@
    "primary_category": "cs.GT",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We study the problem of computing tighter revenue upper bounds for dominant-strategy incentive compatible (DSIC) auctions.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study the problem of computing tighter revenue upper bounds for dominant-strategy incentive compatible (DSIC) auctions.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study the problem of computing tighter revenue upper bounds for dominant-strategy incentive compatible (DSIC) auctions. We construct scores on each fixed-rival type space and bound their expected feasible maximum by finite sums. A local correction accounts for imperfect balance of the score adjustments. For additive bidders, conditioning on coarse rival information reduces evaluation to merging score distributions. For uniform unit-demand bidders, retaining rival favorites and a single outside maximum reduces the dimension and permits explicit deductions for conflicts. We also derive exact revenues for matching auctions with entry fees. Our experiments cover up to 3 buyers and 10 goods. For additive buyers, the revenue bound allows general independent valuation distributions with positive densities almost everywhere on bounded intervals. Across nineteen continuous settings, the mean logarithmic gap between the verified upper bound and a feasible revenue lower endpoint is 1.54%. This closes 95.14% of the logarithmic gap to expected efficient welfare on average. Eight lower endpoints use simultaneous confidence guarantees. Using only deterministic endpoints gives a mean gap of 4.89%.",
    "source": "arxiv"

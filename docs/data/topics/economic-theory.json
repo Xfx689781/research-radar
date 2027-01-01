@@ -1,7 +1,50 @@
 {
  "slug": "economic-theory",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.50216",
+   "title": "Voting via Copulas",
+   "url": "https://arxiv.org/abs/2612.50216",
+   "authors": [
+    "Shurojit Chatterji",
+    "Huaxia Zeng"
+   ],
+   "label": "arXiv:2612.50216v1",
+   "primary_category": "econ.TH",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "This paper introduces a new family of voting rules, voting via copulas, where the social planner adapts the device of copula in statistics that models dependence relations in a multivariate distribution, to aggregate marginal distributions selected by given marginal voting schemes into a joint distr…",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "This paper introduces a new family of voting rules, voting via copulas, where the social planner adapts the device of copula in statistics that models dependence relations in a multivariate distribution, to aggregate marginal distributions selected by given marginal voting schemes into a joint distribution for each preference profile. The main result shows that under multidimensional single-peaked preferences, a random social choice function (RSCF) is unanimous, invariant and strategy-proof if and only if it is a voting via a copula. Analogous results are also established for the case of separable preferences, where the equal generalized random dictatorship turns out to be the unique strategy-proof RSCF that satisfies the desirable properties of unanimity, anonymity and invariance.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50867",
+   "title": "Robustness and Simple Contracts in Sequential Screening",
+   "url": "https://arxiv.org/abs/2612.50867",
+   "authors": [
+    "Sivakorn Sanguanmoo"
+   ],
+   "label": "arXiv:2612.50867v1",
+   "primary_category": "econ.TH",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Sellers often contract with buyers before buyers learn their valuations, but observed contracts are usually simpler than the theory of Bayesian sequential screening predicts.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Sellers often contract with buyers before buyers learn their valuations, but observed contracts are usually simpler than the theory of Bayesian sequential screening predicts. To explain this gap, we study a sequential-screening environment in which the seller knows the buyer's initial willingness to pay and the distribution of his final valuation (demand), but not how the buyer learns. The seller maximizes her worst-case profit over all information structures consistent with what she knows. Under natural conditions on cost and the shape of demand, a single refund contract that the buyer always accepts is essentially the unique robustly optimal mechanism. When these conditions fail, a menu of non-refundable and refundable contracts can dominate all single refund contracts. We quantify how much the seller gains from knowing how the buyer learns and show that this knowledge can also raise total welfare.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.47219",
    "title": "The Power of Small Coalitions in Efficient and Strategyproof Social Choice",
@@ -13,12 +56,12 @@
    "primary_category": "econ.TH",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We prove that, for at least five alternatives, every responsively efficient and Kelly-strategyproof social choice function (SCF) admits a coalition of at most two voters that, by reporting the same preferences, can guarantee the selection of one of its most preferred alternatives.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We prove that, for at least five alternatives, every responsively efficient and Kelly-strategyproof social choice function (SCF) admits a coalition of at most two voters that, by reporting the same preferences, can guarantee the selection of one of its most preferred alternatives.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We prove that, for at least five alternatives, every responsively efficient and Kelly-strategyproof social choice function (SCF) admits a coalition of at most two voters that, by reporting the same preferences, can guarantee the selection of one of its most preferred alternatives. This bound is tight, requires no symmetry assumptions, and holds even for preferences with at most three indifference classes. Consequently, no anonymous SCF satisfies both axioms for at least six voters, no equitable SCF does so for at least eight voters, and some coalition of at most six voters can guarantee that only its most preferred alternatives are selected. For probabilistic social choice, these results entail sweeping impossibilities that hold when voters know neither their exact utility functions nor the probabilities with which the selected alternatives are chosen. By contrast, Hylland (1980) assumes that both are known, and Brandl et al. (2018) assume known probabilities as well as anonymity and neutrality.",
    "source": "arxiv"
@@ -36,12 +79,12 @@
    "primary_category": "econ.TH",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We develop a framework for dynamic matching markets without transfers, motivated by centralized career-assignment systems for public servants (teachers, officers, judges), where current assignments shape both future preferences and priorities.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We develop a framework for dynamic matching markets without transfers, motivated by centralized career-assignment systems for public servants (teachers, officers, judges), where current assignments shape both future preferences and priorities.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We develop a framework for dynamic matching markets without transfers, motivated by centralized career-assignment systems for public servants (teachers, officers, judges), where current assignments shape both future preferences and priorities. We first characterize the equilibrium outcomes of repeated agent-proposing Deferred Acceptance (DA) via dynamic market-clearing cutoff paths, and show this characterization extends approximately to large finite markets. Stationary cutoffs always exist, but standard static structure can fail: stationary demand may violate monotonicity and gross substitutes, cutoffs may be robustly multiple, and under scarcity their set forms an anti-lattice. We then turn to design. Treating the initial score distribution and score-transition rules as instruments, we prove an implementation principle: any stationary equilibrium allocation from a broad mechanism class can be replicated by a truthful stationary equilibrium under repeated DA via suitable score design. Building on this, we give a constructive two-step method - a dynamic pseudo-market identifies a constrained-efficient allocation, which is then translated into an implementable dynamic priority system - and show computational tractability at the scale of real-world assignment systems.",
    "source": "arxiv"

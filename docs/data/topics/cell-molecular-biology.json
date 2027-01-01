@@ -1,7 +1,71 @@
 {
  "slug": "cell-molecular-biology",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.21.775928",
+   "title": "Serotonergic Cells in Stem Cell-Derived Islets Are Transcriptionally Distinct from Intestinal Enterochromaffin Cells",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775928v1",
+   "authors": [
+    "Bradley, K.",
+    "Ishahak, M.",
+    "Sanchez-Castro, E. E.",
+    "Millman, J. R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.21.775928 v1",
+   "primary_category": "developmental biology",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Stem cell-derived islets (SC-islets) offer a promising source of insulin-producing {beta} cells for treating type 1 diabetes.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Stem cell-derived islets (SC-islets) offer a promising source of insulin-producing {beta} cells for treating type 1 diabetes. However, this in vitro differentiation also generates an unintended population of stem cell-derived serotonergic islet cells (SC-SICs). Although these cells share canonical markers with intestinal enterochromaffin (EC) cells, their transcriptional identity and relationship to intestinal EC cells remain unclear. Here, we integrated single-cell and single-nucleus sequencing data from 15 human studies to characterize the transcriptional identity of SC-SICs. Across six SC-islet studies, 68-98% of SC-SICs met an expression threshold based on four canonical EC cell markers (TPH1, SLC18A1, FEV, and LMX1A) and calibrated using primary intestinal enteroendocrine cells. Despite this similarity, relative to primary intestinal EC cells, SC-SICs exhibited reduced expression of a 28-gene intestinal EC cell-enriched program and increased expression of a distinct 84-gene program enriched for synaptic pathways. These transcriptional differences were conserved across multiple stem cell lines and differentiation protocols and extended to comparisons with EC cells derived from human pluripotent stem cells through intestinal organoid differentiation. These distinctions persisted following transplantation or extended culture, even as canonical EC cell marker expression declined in most comparisons. Regulatory network analysis identified 23 candidate transcription factors with shared regulatory features across SC-SICs and intestinal EC cells. Together, these findings establish SC-SICs as a reproducible serotonergic endocrine state transcriptionally distinct from intestinal EC cells and challenge the interpretation of serotonergic cell formation as evidence of intestinal differentiation. Our findings provide a molecular framework for distinguishing changes in cell composition from changes in transcriptional identity during SC-islet differentiation and manufacturing.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.773777",
+   "title": "Excitable calcium-mechanical dynamics drive embryonic epithelial morphogenesis",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.773777v1",
+   "authors": [
+    "Mattolini, L.",
+    "Barrasa-Fano, J.",
+    "Verma, M.",
+    "Grebenyuk, S.",
+    "Lukashevich, S.",
+    "Jia, X.",
+    "Ramis-Bravo, E.",
+    "Poovathingal, S.",
+    "Davie, K.",
+    "Sgualdino, F.",
+    "Wojno, M.",
+    "Van Lente, J.",
+    "Lammertyn, J.",
+    "Elvassore, N.",
+    "Abdel Fattah, A. R.",
+    "Guillot, C.",
+    "Gorissen, B.",
+    "Aerts, S.",
+    "Maniou, E.",
+    "Ranga, A."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.773777 v1",
+   "primary_category": "developmental biology",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Embryonic tissues are sculpted by collective cell deformations yet how these deformations are initiated and coordinated remains poorly understood.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Embryonic tissues are sculpted by collective cell deformations yet how these deformations are initiated and coordinated remains poorly understood. Epithelia are generally considered non-excitable, and their shape changes are thought to unfold slowly and continuously rather than through fast, propagating signals. Here, we show that epithelial folding can instead be driven by excitable dynamics, in which spontaneous multicellular calcium waves trigger bursts of tissue deformation. We reveal using high-speed imaging of human neural tube organoids that calcium waves arise specifically during folding morphogenesis and precede midline-directed tissue displacements. We find that IPR-dependent calcium release and gap junction-mediated wave propagation trigger zones of actomyosin-driven deformation, while mechanosensitive channels tune wave frequency. Optochemical calcium release is sufficient to induce deformation in healthy organoids but fails in spina bifida patient-derived organoids. Analogous calcium waves precede local tissue movements in chick embryos. Excitable calcium-mechanical coupling thus emerges as an organizing principle of embryonic morphogenesis.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.23.776073",
    "title": "Small size enables embryonic stem cells to sustain high growth rates, mitochondrial function and pluripotency",
@@ -14,12 +78,12 @@
    "primary_category": "cell biology",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Cell size is tightly controlled within healthy tissues, and its dysregulation often accompanies pathological conditions.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Cell size is tightly controlled within healthy tissues, and its dysregulation often accompanies pathological conditions.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Cell size is tightly controlled within healthy tissues, and its dysregulation often accompanies pathological conditions. Over the last decades, it has become apparent that proliferating somatic cells regulate their size mainly through size-dependent cell cycle progression, where smaller cells spend more time in G1 phase and gain more mass before committing to cell division. Yet how embryonic stem cells (ESCs) regulate their size, and whether size itself influences their behavior, remain unknown. Here, we address these questions by combining live-cell microscopy with high-speed image-enabled cell sorting, transcriptomics and differentiation assays. We show that mouse and human ESCs achieve size homeostasis primarily through size-dependent adjustment of growth rate, where larger cells grow more slowly than their smaller counterparts. This slower growth is accompanied by a reduced protein synthesis rate, lower expression of genes encoding ribosomal and mitochondrial proteins, and reduced ribosome biogenesis and mitochondrial content per unit volume. Changes in cell size are also associated with changes in pluripotency: larger mouse ESCs express lower concentrations of the key pluripotency factors OCT4 and NANOG and more readily exit pluripotency in response to differentiation cues. Taken together, our findings uncover size-dependent control of ESC growth and reveal cell size as a physiological variable that influences stem cell fate transitions.",
    "source": "biorxiv"
@@ -49,12 +113,12 @@
    "primary_category": "cell biology",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Inherited retinal dystrophies (IRDs) are a genetically diverse group of disorders affecting retinal structure and function.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Inherited retinal dystrophies (IRDs) are a genetically diverse group of disorders affecting retinal structure and function.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Inherited retinal dystrophies (IRDs) are a genetically diverse group of disorders affecting retinal structure and function. A novel missense variant in ITM2B (BRI2), associated with an atypical IRD, was identified in a family presenting with early onset retinal ganglion cell loss and secondary photoreceptor degeneration. To investigate the variant's effects, retinal organoids were derived from induced pluripotent stem cells obtained from a patient, an unaffected individual from the same family, and a CRISPR/Cas9-corrected line. Structural analyses of retinal organoids revealed disorganization of the retinal layers in the presence of the ITM2B variant, particularly in the outer plexiform layer, and a downregulation of key synaptic and photoreceptor genes on transcriptomic studies. Patient derived retinal organoids also exhibited mitochondrial dysfunction correlated with a lower mitochondrial activity, reactive gliosis, with an upregulation of GFAP and metabolic stress markers. CRISPR/Cas9-edited organoids showed rescue of retinal structure, gene expression and metabolic cell activity. This study highlights the role of ITM2B in retinal development and suggests that variant correction can alleviate key defects.",
    "source": "biorxiv"
@@ -1817,66 +1881,6 @@
     "why": "It suggests a specific molecular brake on how much material an organelle receives, which may matter for understanding ciliopathies, human developmental disorders linked to cilia. The text does not show how directly these findings apply to human disease, so that connection remains a hypothesis."
    },
    "abstract": "Organelle growth and size are precisely controlled by coordinated delivery and assembly of cellular cargo, yet how cells restrict cargo supply to prevent excessive organelle growth remains poorly understood. Here, we use primary cilia, dynamic signaling organelles, whose assembly and growth depend on the delivery of pre-ciliary vesicles, as a model for addressing this question. We identify ubiquitin-dependent regulation of non-muscle myosins, MYH9/10, as a conserved mechanism that actively controls pre-ciliary vesicle delivery to determine cilium size. UBE4B mediated ubiquitination and turnover of MYH9/10 limits pre-ciliary vesicle transport to the ciliary base, thereby preventing excessive ciliary growth. Loss or acute degron mediated depletion of UBE4B nearly doubles the pre-ciliary vesicle accumulation at the ciliary base and produces cilia that are two- to threefold longer than normal. Depletion of MYH9/10 rescues the excessive ciliary growth caused by UBE4B loss, establishing UBE4B-MYH9/10 pathway as a critical regulator of cilium size. Overexpression of wild type, but not catalytically-inactive, UBE4B abolishes ciliogenesis. In zebrafish, ube4b-deficiency causes elongation of primary and motile cilia across multiple tissues, including nodal cilia, accompanied by ciliopathy-associated developmental abnormalities such as left-right patterning defects. Together, our findings identify ubiquitin dependent regulation of trafficking motors as a conserved mechanism to actively regulate organelle size and development.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.23.768578",
-   "title": "Experiment-promoted modeling of division mode structures during spinal motoneurogenesis",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768578v1",
-   "authors": [
-    "Delphine, B.",
-    "Florian, C.",
-    "Bernard, D.",
-    "Valerie, L.",
-    "Anaïs, V.",
-    "Sylvain, C.-B.",
-    "Fabienne, P.",
-    "Jacques, G.",
-    "Eric, A."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.23.768578 v1",
-   "primary_category": "developmental biology",
-   "date": "2026-12-01",
-   "summary": {
-    "ai": true,
-    "background": "- Neural progenitors are stem-like cells that divide to produce more progenitors or neurons.\n- Symmetric division produces two identical daughter cells; asymmetric division produces two different ones.\n- Here PP = two progenitors, PN = one progenitor plus one neuron, NN = two neurons.\n- Olig2 is a marker protein used to identify a specific motoneuron-lineage population.\n- Single-cell lineage tracking follows a cell and its descendants over time.\n- Model fitting means adjusting model parameters until simulated results match measured data.",
-    "difficulty": "research-level",
-    "one_liner": "Mathematical models of how neural progenitor cells in the developing mouse-like spinal cord choose between proliferative and neurogenic division modes, fitted to population and single-cell lineage data, to test three candidate division-mode structures.",
-    "plain": "The paper looks at how the cells that build the spinal cord in an embryo decide whether to make more copies of themselves or to turn into nerve cells. The authors built computer models of three possible rulebooks for these decisions and checked them against experimental counts of cells and against tracked family trees of individual cells. They found that one rulebook, where a cell can directly make two nerve cells right after making two progenitor cells, does not fit the data, while two others still fit.",
-    "why": "Getting the balance between cell self-copying and neuron production right sets how large an organ grows and how many neurons it ends up with, so the model-based approach may be useful for developmental biology. The text does not show direct applications beyond this system, and it leaves open whether a progenitor born from a neurogenic division can still divide to make two progenitors."
-   },
-   "abstract": "In the developing spinal cord, neural progenitors initially divide mainly to produce two progenitors (PP), then progressively switch to neurogenic asymmetric divisions (one progenitor + one neuron, PN) and terminal symmetric divisions (two neurons, NN). The transition between these division modes is critical in determining organ size and the number of differentiated neurons. We previously identified two scenarios of division mode structure matching the population-level kinetics of progenitors and neurons: in the standard one (1), progenitors are homogeneous and can perform all division types; in the second (2), progenitors split into two restricted pools, where P generates only PP and PN, and P derived from PN generates only PN or NN. Here, we add a third scenario (3) with a single restriction: P from PN produces only PN or NN. We first tuned all parameters within each model to account for biological and experimental variability, fitting data at the population scale. We found that cell cycle duration and individual variability in developmental timing must be finely adjusted to link embryonic stages with incubation times. We also show that the experimental protocol slows development and that the kinetics of marker appearance must be considered. Numerical fitting showed that proliferation alone could not account for the increase in the Olig2 population, requiring an external influx of new progenitor cells. Finally, comparing predicted and experimental single-cell lineages shows that a progenitor can undergo a NN division directly after a PP division, ruling out scenario 2. Scenarios 1 and 3 remain compatible with the data, leaving unresolved whether a progenitor issued from a PN division can still perform a PP division.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.23.768531",
-   "title": "Human intestinal organoids from spondyloarthritis, Crohns disease and healthy controls: an integrated workflow for expansion, biobanking, differentiation, and characterization",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768531v1",
-   "authors": [
-    "Natalello, G.",
-    "Soudy, R.",
-    "Le Poupon, C.",
-    "Devisme, P.",
-    "Dubois, L.",
-    "Brest, A.",
-    "Said-Nahal, R.",
-    "DAgostino, M. A.",
-    "Breban, M.",
-    "Bazin, T.",
-    "Cherbuy, C."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.23.768531 v1",
-   "primary_category": "cell biology",
-   "date": "2026-12-01",
-   "summary": {
-    "ai": true,
-    "background": "- Organoids: small lab-grown clusters of cells that self-organise into miniature tissue with some of the structure of the real organ.\n- Stem cells: cells that can renew themselves and become several cell types; here, they come from intestinal biopsies.\n- Culture media: nutrient liquids that keep cells alive and steer them to grow or mature; these were made in-house from conditioned media (liquid previously used to grow cells), which may be cheaper but less uniform than commercial mixes.\n- Epithelial differentiation: the process by which the cells mature into the specialised cells forming the gut lining.\n- Crohn's disease and spondyloarthritis: chronic inflammatory conditions; spondyloarthritis mainly affects the spine and joints, and gut inflammation is suspected to contribute.\n- Gene expression and imaging: methods for checking which genes are active and what the cells look like; the text describes them only qualitatively.",
-    "difficulty": "intermediate",
-    "one_liner": "A protocol paper describing how adult stem cell-derived intestinal organoids were grown from endoscopic caecal biopsies of healthy donors, Crohn's disease patients and spondyloarthritis patients, expanded in in-house conditioned media, and pushed toward epithelial differentiation.",
-    "plain": "Doctors took small tissue samples from the large intestine of people with different conditions, including healthy people, Crohn's disease patients and patients with spondyloarthritis, a long-term inflammatory disease. The researchers grew these cells into tiny three-dimensional clusters, called organoids, that resemble the lining of the gut. They report that the method worked across all three groups and that gene activity and imaging suggested the cells had matured into gut-lining cell types.",
-    "why": "Organoids keep the donor's genetic background, so a workflow like this could later help study gut inflammation and personalised treatment. The text claims this is the first formal description of intestinal organoids from spondyloarthritis patients, but it does not show whether the organoids reveal disease differences, so their practical value remains unclear."
-   },
-   "abstract": "Human adult stem cell-derived intestinal organoids (HIOs) are self-organized three-dimensional multicellular structures that recapitulate key architectural and cellular features of the human intestinal epithelium. HIOs retain the donors genetic background and provide a model for basic and translational research with possible applications in precision medicine. Here, we present an integrated workflow to generate adult human donor-derived organoids from endoscopic caecal biopsies, expand them, and drive their epithelial differentiation. Following primary culture, the workflow uses two in-house-formulated culture media -- an expansion medium to maintain the stem cell lineage, and a differentiation medium to promote epithelial maturation. Both formulations are based on conditioned media and represent tunable media with the potential advantage of lower costs. Using this protocol, we generated HIOs from a donor cohort including conditions potentially linked to a spectrum of intestinal inflammation, namely healthy donors, patients with Crohns disease, and patients with spondyloarthritis (SpA) -- another incurable disease in which intestinal inflammation is suspected to play a key pathogenic role. We illustrated feasibility across clinically diverse donor groups while targeted gene expression and qualitative imaging supported the acquisition of differentiated epithelial features in HIOs. To our knowledge, this is the first study formally describing the generation of intestinal organoids from SpA patients. Graphical abstract O_FIG O_LINKSMALLFIG WIDTH=200 HEIGHT=109 SRC=\"FIGDIR/small/768531v1_ufig1.gif\" ALT=\"Figure 1\"> View larger version (37K): org.highwire.dtl.DTLVardef@7cb97forg.highwire.dtl.DTLVardef@764118org.highwire.dtl.DTLVardef@1abce7eorg.highwire.dtl.DTLVardef@81cebf_HPS_FORMAT_FIGEXP M_FIG C_FIG HighlightsO_LIWe implemented an integrated workflow to generate and characterize organoids from human caecal biopsies C_LIO_LIThe donor cohort spans healthy subjects, spondyloarthritis, and Crohns disease patients C_LIO_LIGene expression and imaging supported differentiated epithelial features in organoids C_LI",
    "source": "biorxiv"
   }
  ]

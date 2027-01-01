@@ -1,7 +1,54 @@
 {
  "slug": "statistical-methods",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.49754",
+   "title": "Causal Inference of Conditional Average Main and Interaction Effects for Full Factorial Designs with Three Levels",
+   "url": "https://arxiv.org/abs/2612.49754",
+   "authors": [
+    "Qiuying Chen",
+    "Zhiming Li",
+    "Zhi Li"
+   ],
+   "label": "arXiv:2612.49754v1",
+   "primary_category": "stat.ME",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "This paper develops causal inference for conditional average effects in three-level full factorial designs, using potential outcomes to identify and estimate heterogeneous treatment effects.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "This paper develops causal inference for conditional average effects in three-level full factorial designs, using potential outcomes to identify and estimate heterogeneous treatment effects. We first propose the definitions of conditional average main effects (CAMEs) and conditional average interaction effects (CAIEs) between two factors for three-level designs using Kronecker products and permutation matrices. The causal estimation of CAMEs and CAIEs is then obtained under equal-replication complete randomization. In addition, we establish finite-sample unbiasedness, exact variance decompositions, conservative Neymanian variance estimators, and asymptotic normality, providing standardized statistics with limiting variances bounded above by unity. Numerical simulations verify these theoretical properties, while two real experimental datasets illustrate how the framework uncovers conditional sign reversals, intermediate-level extrema, and interaction heterogeneity missed by traditional analysis of variance and two-level designs.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50979",
+   "title": "High-Frequency Integrated Covariance Estimation with Weak Factors and Characteristics Tensor Time Series",
+   "url": "https://arxiv.org/abs/2612.50979",
+   "authors": [
+    "Liyuan Cui",
+    "Guanhao Feng",
+    "Yuefeng Han",
+    "Jiayan Li"
+   ],
+   "label": "arXiv:2612.50979v1",
+   "primary_category": "stat.ME",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "We develop a high-dimensional integrated covariance estimator for noisy, asynchronously observed high-frequency asset returns with weak factors and unknown asset groups.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We develop a high-dimensional integrated covariance estimator for noisy, asynchronously observed high-frequency asset returns with weak factors and unknown asset groups. Global factors and microstructure noise can mask group-specific signals. We learn the groups by modeling lower-frequency asset characteristics as a group-structured tensor time series. Group principal component analysis (GPCA) pools intraday returns within groups to reduce idiosyncratic noise and recover weak group factors of heterogeneous strength. Under group separation and regularity conditions, GPCA with the estimated groups attains the convergence rates of the oracle that knows the groups. When the average group size grows faster than the idiosyncratic sparsity, grouping reduces the error bound for weak group factors relative to direct PCA, even when the true global component is removed for the latter. An extension, GPCA-TSR, relaxes loading orthogonality and allows the loadings to vary within groups. In the baseline simulations, GPCA approaches oracle accuracy and has lower covariance estimation errors than return-based benchmarks. For S\\&P~100 stocks over 2015--2024, GPCA-TSR delivers the lowest out-of-sample minimum-variance portfolio volatility at all nine gross-exposure bounds and the highest Sharpe ratio at six.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.48649",
    "title": "Causal Inference for Functional Data Using Wavelet Transforms: Real-Time Estimation and Simultaneous Confidence Bands",
@@ -15,12 +62,12 @@
    "primary_category": "stat.ME",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "This work proposes a methodology for causal inference with functional data, focusing on average treatment effects over time.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "This work proposes a methodology for causal inference with functional data, focusing on average treatment effects over time.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "This work proposes a methodology for causal inference with functional data, focusing on average treatment effects over time. Traditional smoothing methods, such as B-splines, may have limited flexibility in capturing local irregularities, including abrupt changes and narrow peaks. To address this limitation, we propose a wavelet-based smoothing framework implemented through the lifting scheme, in which the Functional Average Treatment Effect (FATE) is estimated pointwise and subsequently smoothed. The framework accommodates retrospective and real-time estimation, with the latter preserving temporal causality by relying exclusively on information available up to each time point. We also introduce the Cumulative Functional Average Treatment Effect (CFATE) to quantify the accumulated causal effect since treatment initiation and construct simultaneous confidence bands for both effects that can be updated as new observations arrive. These developments are supported by rLifting, an R package available on CRAN, with a unified C++ backend for efficient sequential processing through moving windows. Monte Carlo simulations indicate that wavelet smoothing generally improves accuracy relative to unsmoothed estimators and outperforms spline-based approaches in most scenarios involving local irregularities. Although temporal causality entails some loss of accuracy, the resulting estimators remain competitive, while temporal dependence in the errors may limit smoothing benefits. An application to the Low Carbon London experiment suggests that dynamic electricity tariffs reduced household electricity consumption, subject to the underlying causal identification assumptions. Overall, the proposed framework provides a flexible and computationally efficient approach to functional causal inference, accommodating local irregularities and supporting real-time estimation and uncertainty quantification.",
    "source": "arxiv"
@@ -37,12 +84,12 @@
    "primary_category": "stat.ME",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Positivity violations pose a fundamental challenge to causal inference with multivariate continuous treatments, as interventions can generate treatment combinations that are poorly represented in the observed data or lie outside their support.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Positivity violations pose a fundamental challenge to causal inference with multivariate continuous treatments, as interventions can generate treatment combinations that are poorly represented in the observed data or lie outside their support.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Positivity violations pose a fundamental challenge to causal inference with multivariate continuous treatments, as interventions can generate treatment combinations that are poorly represented in the observed data or lie outside their support. Existing approaches often address this problem by modifying the target estimand or imposing strong assumptions on the exposure-response relationship. We propose a framework for extrapolation and partial identification that preserves the original causal estimand while leveraging response trends learned from the observed data. Our approach uses Bayesian nonparametric regression to flexibly estimate the mean response within the observed support and lower-dimensional posterior summaries to guide extrapolation beyond regions of adequate positivity. We derive bounds on causal effects by imposing Lipschitz conditions on deviations from the response summary rather than on the mean response itself. We develop a data-driven procedure for selecting response summaries that balances estimation and extrapolation uncertainty. Focusing on modified treatment policies, we establish consistency of the estimated bounds and asymptotic coverage of the true policy effect under appropriate conditions. Simulation studies demonstrate that incorporating response trends can yield more informative intervals while maintaining coverage. We apply the proposed methodology to study the effects of fine particulate matter mixtures on stroke hospitalizations in the United States.",
    "source": "arxiv"

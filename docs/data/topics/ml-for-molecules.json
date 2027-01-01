@@ -1,7 +1,55 @@
 {
  "slug": "ml-for-molecules",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.50715",
+   "title": "No Training Required: Multiple Time Stepping with Field-blind Universal MLIPs for ab initio Molecular Dynamics of Electrified Interfaces",
+   "url": "https://arxiv.org/abs/2612.50715",
+   "authors": [
+    "Davide Tisi",
+    "Renata Sechi",
+    "Adem R. N. Aouichaoui",
+    "Klaus B. M{\\o}ller",
+    "Heine A. Hansen",
+    "Arghya Bhowmik",
+    "Ivano E. Castelli"
+   ],
+   "label": "arXiv:2612.50715v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Ab initio molecular dynamics (AIMD) simulations at constant electrode potential describe electrified solid-liquid interfaces from first principles; however, their computational demand limits trajectory lengths to tens of picoseconds.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Ab initio molecular dynamics (AIMD) simulations at constant electrode potential describe electrified solid-liquid interfaces from first principles; however, their computational demand limits trajectory lengths to tens of picoseconds. In this work, we accelerate AIMD simulations of charged interfaces with reversible multiple time stepping. The electrode charge in the AIMD simulations fluctuates around an average value following the fluctuation-dissipation theorem (FDT), and it is screened by the solvated jellium (SJ) method (FDT-SJM). A universal machine-learned interatomic potential (PET-MAD), used without any fine-tuning and unaware of the electrode charge and potential, provides the fast force evaluation at a 0.5 fs inner step. The FDT-SJM first-principles calculation is performed only every outer step $\\Delta$, it performs the slow force correction and the electrode potential, and the excess charge is propagated with the FDT equation. The Au(111)/water interface was studied at -0.84 and 0.76 V versus the standard hydrogen electrode (SHE) with AIMD; the MTS simulations with PET-MAD with the same setup, spacing the same range of potentials, with outer steps of 3 fs speed up the calculations up to 5x over AIMD. The PET-MAD mean charge and the water density, orientation and O--O pair correlation agree within the spread of independent runs, and the double-layer capacitance agrees with published AIMD literature for Au(111). We also derive an energy-balance diagnostic appropriate for constant-charge SJM forces with stochastic charge updates and use it, together with fixed-charge microcanonical tests, to define an acceptance criterion for $\\Delta$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50460",
+   "title": "Machine Learning for Materials Property Prediction: A Critical Survey",
+   "url": "https://arxiv.org/abs/2612.50460",
+   "authors": [
+    "Jianjun Hu"
+   ],
+   "label": "arXiv:2612.50460v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Machine learning has become a cornerstone of inorganic materials property prediction, enabling high-throughput screening, generative design, and autonomous discovery.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Machine learning has become a cornerstone of inorganic materials property prediction, enabling high-throughput screening, generative design, and autonomous discovery. This survey traces the evolution of the field from hand-crafted descriptors and classical machine learning to equivariant neural networks and universal foundation models. Building on nearly forty previous reviews, we provide a unified perspective on materials representations, learning paradigms, property-specific applications, small-data learning, out-of-distribution generalization, and benchmarking. By synthesizing evidence across diverse property domains, we identify several recurring patterns that have important implications for materials discovery. Random-split evaluations on redundant databases often overestimate predictive performance on unexplored materials, while benchmark design can substantially alter model rankings. For complex properties, learning physically meaningful intermediate quantities, such as spectral functions, migration barriers, and force constants, can improve generalization over direct property regression. We further highlight the importance of integrating physical knowledge, exploiting heterogeneous data, and quantifying uncertainty under distribution shift. We argue that advancing machine learning for materials discovery requires a broader focus on reliable extrapolation, uncertainty calibration, and experimental synthesizability. To facilitate future research, we release https://github.com/usccolumbia/awesome-materials-property-prediction, a curated collection of 600 verified resources accompanied by a comprehensive compilation of materials property datasets.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.47541",
    "title": "MagLM: A Domain-Adapted Large Language Model Framework for Magnetic-Property Prediction and Inverse Design",
@@ -18,12 +66,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Predictive design of magnetic materials requires models that connect composition and crystal structure to magnetic performance while accounting for the variability of experimental data.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Predictive design of magnetic materials requires models that connect composition and crystal structure to magnetic performance while accounting for the variability of experimental data.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Predictive design of magnetic materials requires models that connect composition and crystal structure to magnetic performance while accounting for the variability of experimental data. We present MagLM, a domain-adapted framework built on an open-weight large language model, for magnetic-property prediction and inverse design. Four open-weight LLM configurations were evaluated on 22,597 observation-property records, with test partitions grouped by composition and measurement source. On test records yielding valid predictions from both models, multitask fine-tuning reduced mean absolute error (MAE) by 63.6-95.4% relative to the pretrained model. MAEs were 83.15 K for Curie temperature ($R^2 = 0.729$), 22.13 A m$^2$/kg for mass-specific saturation magnetization ($R^2 = 0.584$), and 47.75 kJ/m$^3$ for maximum energy product ($R^2 = 0.570$). Structural conditioning produced no statistically resolved improvement over composition-only specialists, whereas multitask learning lowered the maximum-energy-product MAE by 20 kJ/m$^3$ relative to the structure-enriched specialist (95% CI: 4.45-35.78 kJ/m$^3$). For synthesized Er$_{2-x}$Yb$_x$In ($x = 0, 0.5, 1.0$), predicted Curie temperatures were 54, 18, and 1.7 K, compared with measured values of 47, 16, and 4 K, reproducing the suppression of magnetic ordering with Yb substitution. In inverse design targeting a Curie temperature of 600 K, all evaluated formulas were valid, and 139 of 140 draws satisfied the requested crystal system. MagLM thus provides a framework for quantitative property inference and constrained candidate generation, although phase stability and target-property attainment of generated candidates require independent validation.",
    "source": "arxiv"
@@ -39,12 +87,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Modern meta-GGAs such as bn-r2SCAN, r2SCAN+, and LAK approach hybrid functionals in band gaps, yet published benchmarks often mix results from different codes and pseudopotentials.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Modern meta-GGAs such as bn-r2SCAN, r2SCAN+, and LAK approach hybrid functionals in band gaps, yet published benchmarks often mix results from different codes and pseudopotentials.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Modern meta-GGAs such as bn-r2SCAN, r2SCAN+, and LAK approach hybrid functionals in band gaps, yet published benchmarks often mix results from different codes and pseudopotentials. We implement and validate five modern meta-GGAs in libxc (adding bn-r2SCAN and r2SCAN+ for the first time) and evaluate them within a single controlled protocol for solids (VASP/PAW) and molecules (PySCF). (i) Using identical functionals, geometries, and k-meshes, norm-conserving plane-wave calculations underestimate band gaps by 0.15--0.30 eV on average, and up to 0.8 eV for semicore d states, compared to PAW. This discrepancy grows with iso-orbital dependence (absent in PBE), while nonlinear core corrections (NLCC) degrade energies and stresses. Consistently incorporating the core kinetic energy density reduces this gap deviation to 0.02 eV (r2SCAN) and 0.06 eV (LAK) in sp-bonded solids, showing that numerical spread can rival the functional differences being ranked. (ii) Under this unified protocol, no functional simultaneously optimizes band gaps, lattice constants, and molecular energies: LAK and r2SCAN+ excel at gaps and molecules but more than double the lattice-constant error of r2SCAN, whereas r2SCAN excels at lattice constants and molecules at the expense of band gaps. (iii) We introduce a new r2SCAN-type functional family (D3S) to map this trade-off and derive a stability criterion, $\\min(1+v_\\tau) \\ge 0$, explaining SCF collapse in single-orbital two-electron densities for strongly ultra-nonlocal meta-GGAs. In a three-objective optimization including molecules, the Pareto front lies close to bn-r2SCAN: top candidates maintain bn-r2SCAN-level gaps while reducing atomization errors by 0.7 kcal/mol and trailing by only 0.1% in lattice constants, indicating a fundamental limit within this functional form.",
    "source": "arxiv"

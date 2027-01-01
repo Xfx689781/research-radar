@@ -1,7 +1,51 @@
 {
  "slug": "quantitative-finance",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.49610",
+   "title": "Volatility Drag in Short-Maturity Options on Leveraged Exchange-Traded Funds",
+   "url": "https://arxiv.org/abs/2612.49610",
+   "authors": [
+    "Juhyep Lee",
+    "Hyungbin Park"
+   ],
+   "label": "arXiv:2612.49610v1",
+   "primary_category": "q-fin.PR",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "This paper studies short-maturity options on leveraged exchange-traded funds (LETFs).",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "This paper studies short-maturity options on leveraged exchange-traded funds (LETFs). Although the effect of volatility drag on LETF returns is well understood, less is known about its impact on option prices. We first establish a new scaling rule that characterizes how leverage shapes the near-the-money implied volatility smile of LETF options as maturity tends to zero. This rule is universal in that it holds regardless of the specific model within a broad class of stochastic volatility models. We then isolate the effect of volatility drag on option prices by introducing a hypothetical benchmark that preserves the LETF's leveraged exposure and financing terms but incurs no drag. Using this benchmark, we quantify how much volatility drag reduces the prices of European, down-and-out barrier, and fixed-strike lookback calls. Our results show that volatility drag can have a substantial impact on option prices even at short maturities.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50212",
+   "title": "IID diversification and convexity of risk measures",
+   "url": "https://arxiv.org/abs/2612.50212",
+   "authors": [
+    "Qinghua Ren",
+    "Ruodu Wang"
+   ],
+   "label": "arXiv:2612.50212v1",
+   "primary_category": "q-fin.RM",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Convexity and quasi-convexity of risk measures are commonly interpreted as a preference for diversification.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Convexity and quasi-convexity of risk measures are commonly interpreted as a preference for diversification. The simplest and most natural scenario for diversification is that over a pool of independent and identically distributed (iid) risks, which widely appears in insurance and economics. A natural question is whether a preference for iid losses already imply convexity or quasi-convexity. We investigate this question through several notions of diversification for iid risks. In particular, we focus on iid diversification monotonicity (IDM), which requires that more balanced allocations of portfolio weights, in the sense of majorization, receive lower risk assessment. Our main result establishes that IDM is equivalent to functional convexity for shortfall risk measures, optimized certainty equivalents under a mild condition, and continuous distortion risk measures. Several weaker iid diversification requirements than IDM lead to different implications on functional convexity. These equivalence relations do not extend to general law-invariant monetary risk measures outside the considered classes.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.48194",
    "title": "Swing options under waiting constraints",
@@ -15,12 +59,12 @@
    "primary_category": "q-fin.MF",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "This paper concerns the theoretical and numerical investigation of swing options with waiting time constraints that depend on exercise decisions.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "This paper concerns the theoretical and numerical investigation of swing options with waiting time constraints that depend on exercise decisions.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "This paper concerns the theoretical and numerical investigation of swing options with waiting time constraints that depend on exercise decisions. We first establish the existence of an optimal exercise strategy under a Markovian jump-diffusion state process. We then characterise the option value through a coupled partial integro-differential equation and quasi-variational inequality (PIDE--QVI), and prove the existence and the comparison principle of the viscosity solution. Finally, a numerical valuation approach based on the dynamic Chebyshev method is developed, and numerical experiments illustrate how waiting time constraints can shape optimal exercise decisions.",
    "source": "arxiv"
@@ -37,12 +81,12 @@
    "primary_category": "q-fin.ST",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Lepto-regression, a regression tree of a variable on itself, splits sample variance into a macro-variance that no tree of a given depth can exceed and a residual lepto-variance.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Lepto-regression, a regression tree of a variable on itself, splits sample variance into a macro-variance that no tree of a given depth can exceed and a residual lepto-variance.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Lepto-regression, a regression tree of a variable on itself, splits sample variance into a macro-variance that no tree of a given depth can exceed and a residual lepto-variance. We study the 1-bit lepto ratio, lepto-variance as a share of total variance, in each of 100 fiscal years of daily U.S. market excess returns, 1926-2026. First, the Gaussian lepto ratio is $1-2/\\pi \\approx 36.34\\%$, the optimal-grouping constant of Cox (1957), and for any distribution, and exactly in any sample, the lepto ratio is bounded above by $1-G^2$, where $G$ is Geary's ratio. Second, the annual lepto ratio is a scale-free measure of tail weight, explained by log-kurtosis ($R^2=0.81$) and better by $1-G^2$ ($R^2=0.93$), but not by volatility, skewness or time. Third, standardizing returns by ex-ante GARCH and GJR-GARCH-$t$ volatility removes only 25-31% of the within-year excess over the Gaussian benchmark, against about 61% of the excess of the pooled 58% ratio: across years the ratio mainly reflects volatility differences, within years fat-tailed, jump-like shocks. The standardized ratios match the fitted Student-$t$ ($\\nu \\approx 6$) on average but reject it in 22 of 100 years, in both directions: tail shape varies over time.",
    "source": "arxiv"

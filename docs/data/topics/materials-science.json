@@ -1,7 +1,55 @@
 {
  "slug": "materials-science",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.49634",
+   "title": "Strong anharmonic effects of four-phonon scattering on thermal conductivity of 3R-MoS2",
+   "url": "https://arxiv.org/abs/2612.49634",
+   "authors": [
+    "Guoxiang Deng",
+    "Guangzhao Qin",
+    "Han Xie"
+   ],
+   "label": "arXiv:2612.49634v1",
+   "primary_category": "cond-mat.mes-hall",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "3R-MoS2 has attracted considerable attention as a promising layered semiconductor for electronic and optoelectronic applications.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "3R-MoS2 has attracted considerable attention as a promising layered semiconductor for electronic and optoelectronic applications. However, the influence of four-phonon scattering on its thermal conductivity remains unclear. In this letter, we use first-principles calculations to investigate lattice thermal transport in bulk 3R-MoS2. With both three- and four-phonon scattering included, the in-plane and cross-plane thermal conductivities at 300 K are 52.18 and 1.79 W m-1 K-1, respectively. In the three-phonon calculation, phonons below about 2 THz account for 86.7% of the cross-plane thermal conductivity but only 37.5% of the in-plane thermal conductivity. Four-phonon scattering reduces their contribution by more than 95% in both directions. The ratio of in-plane to cross-plane thermal conductivity thus increases from 11.95 for three-phonon scattering alone to 29.21. Our work may help to elucidate the thermal transport mechanism in 3R-MoS2.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49797",
+   "title": "Language models infer atomic structures from multimodal characterization data",
+   "url": "https://arxiv.org/abs/2612.49797",
+   "authors": [
+    "Charles Rhys Campbell",
+    "Akshaya Ajith",
+    "Anuj Waje",
+    "Jaehyung Lee",
+    "Kamal Choudhary"
+   ],
+   "label": "arXiv:2612.49797v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Autonomous laboratories must determine the crystal structure of new materials from characterization data.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Autonomous laboratories must determine the crystal structure of new materials from characterization data. We introduce CharacterizationBench, which pairs crystal structures with eight types of simulated measurements spanning diffraction, microscopy and spectroscopy, and we fine-tune 14 language and vision-language models, from 270 million to 14 billion parameters, to generate complete structures. Across 528 fine-tuning runs, we establish that knowing the space group raises the fraction of correctly predicted structures by a median of 17 percentage points, more than five times the gain from any measurement, among which X-ray diffraction and electron microscopy help most. Larger models reconstruct structures more accurately, and measurements given as images or as text perform alike. These results identify which measurements most constrain structure generation and set baselines for autonomous structure determination.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.48157",
    "title": "Photoluminescence of zero-dimensional emitters in anisotropic two-dimensional heterostructures",
@@ -21,12 +69,12 @@
    "primary_category": "physics.optics",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Calculating the photoluminescence intensity of zero-dimensional emitters embedded in two-dimensional materials is of prime importance for determining their brightness.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Calculating the photoluminescence intensity of zero-dimensional emitters embedded in two-dimensional materials is of prime importance for determining their brightness.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Calculating the photoluminescence intensity of zero-dimensional emitters embedded in two-dimensional materials is of prime importance for determining their brightness. In this work, we develop an analytical classical electromagnetic model for zero-dimensional emitters embedded in heterostructures containing both isotropic and anisotropic (birefringent) media. We validate the model against Finite-Difference Time-Domain (FDTD) simulations and demonstrate that birefringence significantly affects the results when emitters are in close proximity to absorbing layers, while our model reproduces FDTD results with minimal computational resources. Finally, we compare our simulations with experimental data and elucidate the origins of photoluminescence enhancement and quenching in practical device structures.",
    "source": "arxiv"
@@ -45,12 +93,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "First-principles calculations commonly extract magnetic exchange interactions by mapping energy differences between magnetic configurations onto a spin Hamiltonian fixed beforehand, or from infinitesimal rotations of rigid atomic moments.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "First-principles calculations commonly extract magnetic exchange interactions by mapping energy differences between magnetic configurations onto a spin Hamiltonian fixed beforehand, or from infinitesimal rotations of rigid atomic moments.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "First-principles calculations commonly extract magnetic exchange interactions by mapping energy differences between magnetic configurations onto a spin Hamiltonian fixed beforehand, or from infinitesimal rotations of rigid atomic moments. In our work, we instead derive the spin Hamiltonian from the linear response of a spin--orbit-coupled ground state in density-functional theory. Since the magnon energies alone do not determine it, we transform the transverse spin fluctuations into maximally localized magnon Wannier functions, which represent the bosons of linear spin-wave theory. The hopping and pairing amplitudes between the functions reproduce the magnon energies and determine the exchange tensor transverse to the moments. We demonstrate the method on two systems. In monolayer CrI$_3$, we identify the Dzyaloshinskii--Moriya coupling as the origin of the topological magnon gap. In altermagnetic MnTe, we identify the direction-dependent long-range couplings that split the magnons of opposite chirality. The range and the symmetry of the exchange interactions thus become an outcome of first-principles calculations, without rigid atomic moments.",
    "source": "arxiv"

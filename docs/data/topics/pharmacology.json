@@ -1,6 +1,6 @@
 {
  "slug": "pharmacology",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
   {
    "uid": "biorxiv:10.64898/2026.12.18.775225",
@@ -643,55 +643,6 @@
     "why": "It offers a transparent, reproducible way to narrow down design choices before lab work, which could save time and resources if it holds up. However, the method is only as good as its small literature dataset, and the reported gains come from a surrogate selectivity index and 11 validation cases, so its practical value remains to be shown experimentally."
    },
    "abstract": "Conventional design of paclitaxel (PTX) nanocarriers relies on iterative empirical screening of an expansive combinatorial space encompassing carrier materials, surface coatings, targeting ligands, and stimuli-responsive mechanisms. This trial-and-error paradigm is resource-intensive and rarely converges on globally optimal multi-material configurations. Here, a data-driven inverse design framework is introduced that reverses the conventional design logic: rather than iteratively testing candidate formulations, the method begins with a desired performance vector and identifies, within a curated dataset, the multi-material architecture closest to it. The formulation is posed as a multi-criteria decision problem and solved by a normalized distance criterion, in the same family as distance-to-ideal-point methods such as TOPSIS, applied here to a discrete, categorically encoded design space. A dataset of 116 unique PTX-loaded nanocarrier formulations, extracted from peer-reviewed literature (2021-2025), was compiled and encoded using a five-phase topology scheme T = (Core, Shell, Targeting, Stimulus, Payload). Each formulation was described by a performance vector P comprising encapsulation efficiency (EE), normal cell viability (NCV), zeta potential, pH-triggered release ratio, and active targeting status. A normalized Euclidean distance between the performance vector of each formulation and a target vector P* was computed, and the architecture minimizing this distance was taken as the inverse solution. A sensitivity analysis quantified how the selected architecture responds to changes in the target vector and in criterion weights. The optimal topology identified was: HSA core, hyaluronic acid (HA) shell, CD44-mediated active targeting, pH-sensitive release, and free PTX payload (HSA-ICG-PTX@HA), achieving EE of 98%, NCV greater than 93%, and zeta potential of -10.3 mV. Validation on 11 unseen formulations demonstrated a surrogate selectivity index (SI = IC50_normal / IC50_cancer) of 11.8, representing a 3.8-fold improvement over the median validation SI of 3.1. The framework reformulates nanocarrier selection as a transparent, reproducible multi-criteria decision problem over a discrete architectural space, and is applicable to any design domain in which candidate configurations are categorically encoded and characterized by a common set of performance criteria.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.28.769914",
-   "title": "Automated Extraction of Pharmacokinetic Data from Published Concentration-Time Curve Graphs",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769914v1",
-   "authors": [
-    "Xu, X.",
-    "Engel, N.",
-    "Kapeljushnik, O.",
-    "Li, O.",
-    "Dumond, J.",
-    "Tropsha, A.",
-    "Cottrell, M.",
-    "DeLuca, M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.28.769914 v1",
-   "primary_category": "pharmacology and toxicology",
-   "date": "2026-12-01",
-   "summary": {
-    "ai": true,
-    "background": "- Pharmacokinetics (PK): the study of how a drug is absorbed, distributed, broken down and cleared by the body, usually tracked as drug concentration in blood over time.\n- Concentration-time curve: a graph of drug level versus time after a dose.\n- Digitization: converting points on a plotted graph back into numbers.\n- Half-life, AUC (area under the curve, a measure of total drug exposure), and Cmax (peak concentration): standard summary values taken from these curves.\n- Linear vs. log scale: whether the vertical axis is evenly spaced or spaced by powers of ten; log-scale plots are harder to read automatically.\n- Large language model (LLM): an AI text model used here to sort figures by their captions and surrounding text.\n- Tenofovir: an antiviral drug used for HIV and hepatitis B.\n- FAIR and CC0: data-sharing terms meaning data are findable, accessible, interoperable and reusable, and released with no copyright restrictions.",
-    "difficulty": "intermediate",
-    "one_liner": "PEAK is an open-source pipeline that uses large language models to find figures in pharmacokinetic papers, digitizes concentration-time curves, and stores the values in a structured database with links back to the source study, tested on 153 open-access tenofovir papers.",
-    "plain": "Drug studies often report how a medicine moves through the body only as graphs in published papers, which are hard for computers to use. This paper describes PEAK, a software tool that finds those graphs, reads the numbers off the curves, and saves them in a table that records which study each number came from. The authors tested it on 153 open-access papers about tenofovir, an antiviral drug, and got 217 curve records.",
-    "why": "Machine learning models that predict how drugs behave need large amounts of clean data, and much of it is locked in figures, so a tool that recovers it could speed up early drug development. The reported accuracy (about 95% for linear-scale curves and 87% for log-scale curves) and the agreement with reported half-life, AUC and Cmax values (Pearson r above 0.93) are the main evidence, but the test covered only one drug and a pilot set, so how well it generalizes is not yet shown."
-   },
-   "abstract": "Pharmacokinetic (PK) and pharmacodynamic (PD) data are highly valuable in the development of new pharmacotherapies but expensive to measure. Accurate prediction of these properties using machine learning models can significantly expedite the earlier phases of drug development. Building such models requires high-quality pharmacokinetic data but much of this data is historically archived in graphical form, with no trivial path to collection, harmonization and machine learning readiness of this data. Here we present PEAK (Pharmacokinetic Extraction from Articles to Knowledgebase), a data science and feature engineering software tool that extracts, contextualizes, categorizes, and harmonizes PK data from graphs and stores it in tabular format in a database. PEAK collects respective figures from PK/PD papers and automatically categorizes them with large language models according to their contents using both captions and main texts of these publications. PEAK establishes species, drug, route of administration, dosage, then extracts tabulated data from relevant curves, and registers both units and values. The resulting structured data is stored in a database with provenance back to the original study, which greatly facilitates the downstream machine learning modeling. We have demonstrated the effectiveness of the PEAK platform on a pilot corpus of 153 open access published studies on tenofovir-containing regimens. Processing these sources with PEAK yielded 217 curve-level PK records, with a mean digitization accuracy of 95.1% for linear-scale and 87.3% for log-scale concentration-time curves (85.7% across all figure types). Our automated extraction results show strong agreement with literature-reported values for half-life, AUC, and Cmax (Pearson r > 0.93). PEAK software is open source, FAIR compliant, and CC0-licensed, enabling scientists to immediately use the acquired data for downstream ML applications with no licensing or access concerns.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.25.769345",
-   "title": "TenQSP: verified, differentiable, structured-population PDE models for pharmacometrics and quantitative systems pharmacology",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769345v1",
-   "authors": [
-    "Chae, D."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.25.769345 v1",
-   "primary_category": "pharmacology and toxicology",
-   "date": "2026-12-01",
-   "summary": {
-    "ai": true,
-    "background": "- Pharmacometrics: using mathematical models of drug levels and effects in patient populations to guide dosing.\n- Quantitative systems pharmacology (QSP): larger mechanistic models of biology and drug action.\n- ODE vs PDE: ordinary differential equations track changes over time only; partial differential equations also track changes across other axes such as age, depth or position.\n- Transit compartments: a chain of boxes used to mimic a delay; more boxes give a sharper, less spread-out delay.\n- Finite volume method: a numerical technique that divides space into cells and tracks the amount in each, conserving total mass.\n- Automatic differentiation: a way for software to compute exact sensitivities of results to parameters.\n- NONMEM: a widely used software format and tool for population pharmacokinetic data.\n- PBPK: physiologically based pharmacokinetic modeling, which represents body organs and tissues explicitly.",
-    "difficulty": "research-level",
-    "one_liner": "TenQSP is an open-source Python library for writing pharmacometric and quantitative systems pharmacology models directly as structured-population PDEs, discretized by conservative finite volumes with automatic differentiation, plus a companion fitting tool (TenQSP-fit) for NONMEM-formatted data.",
-    "plain": "Drug models often track quantities that depend on more than time, such as how long ago a dose was given, where in a tissue something sits, or what type of cell it is. Standard modeling software cannot solve these as partial differential equations, so people approximate them with chains of simple boxes or hand-built discretizations. This paper presents a library that lets modelers write these models directly as equations, checks them against known answers, and reports several example uses, including a case where the number of boxes in a delay chain changes the estimated delay.",
-    "why": "The approach aims to make structured population models as easy to write as ordinary compartment models, which could matter for drug-dosing and disease-progression modeling. The text reports 78 checks passed across 12 reference models, but its practical impact for working pharmacologists is not established by the text alone."
-   },
-   "abstract": "Many pharmacometric and quantitative systems pharmacology (QSP) models contain quantities distributed over one or more attributes, such as time since an event, tissue position or phenotype, rather than held in a well-mixed compartment. Because established population-modeling software does not solve partial differential equations (PDEs) directly, such structure is approximated by transit-compartment chains or discretized by hand. We present TenQSP, an open-source Python library in which these models are written directly as PDEs. Each population is a tensor with one continuous or categorical dimension per axis, coupled to compartments and dosing events. TenQSP discretizes it by conservative finite volumes, states the numerical assumption behind each term, tracks mass balance, and computes derivatives with respect to parameters, dose amounts and times by automatic differentiation. Its companion, TenQSP-fit, fits individual and population models to NONMEM-formatted data. In 12 reference models, TenQSP passed all 78 checks against closed forms, published ODE models and mass balance. A chain of N transit compartments is exactly a first-order upwind discretization of transport, so N fixes the delay's dispersion; in simulated absorption data, fixed chains overestimated the total delay by up to 39%, whereas estimating the dispersion recovered it. At fixed parameters, the eclipse-duration distribution changed an influenza model's early viral growth rate up to 1.39-fold. Case studies represent whole-body PBPK as one organ x tissue-space tensor and a tumor spheroid over depth x resistance. By making PDEs as easy to write as ODEs, TenQSP removes a constraint that software has placed on how pharmacometric models are formulated.",
    "source": "biorxiv"
   }
  ]

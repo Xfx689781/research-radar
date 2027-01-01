@@ -1,7 +1,54 @@
 {
  "slug": "control-systems",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.49444",
+   "title": "Stochastic Model Predictive Control with Bilinear Gaussian Process-Koopman Models",
+   "url": "https://arxiv.org/abs/2612.49444",
+   "authors": [
+    "Abhigyan Majumdar",
+    "Navid Mojahed",
+    "Shima Nazari"
+   ],
+   "label": "arXiv:2612.49444v1",
+   "primary_category": "eess.SY",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Gaussian Process (GP) models provide principled uncertainty quantification for learning-based control, but multi-step prediction is computationally expensive and generally results in non-Gaussian distributions.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Gaussian Process (GP) models provide principled uncertainty quantification for learning-based control, but multi-step prediction is computationally expensive and generally results in non-Gaussian distributions. GP-Koopman models avoid this by placing GPs on the Koopman observables, so that the lifted distributions evolve linearly with exact Gaussian recursions. In this work, we extend GP-Koopman models to bilinear realizations of control-affine systems, characterize when they yield exact Gaussian propagation, and learn them from data by extending inverted GP optimization. Using a linearized surrogate, we formulate a GP-Koopman stochastic model predictive control (GPK-SMPC) problem whose chance constraints reduce to analytical tightenings, resulting in a convex problem. We establish recursive feasibility of the problem under exact state feedback, bounded prediction errors and a common contractive feedback gain, and validate the same on a scalar bistable system and the controlled predator-prey dynamics. In the case of a differential drive robot, where the learnt model does not meet the conditions for recursive feasibility, we show via Monte-Carlo simulation, that GPK-SMPC results in uncertainty-aware safe trajectories without the need for heuristic safety margins even in the presence of non-Gaussian measurement noise.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49248",
+   "title": "Longitudinal Flight-Control Testing of a Fixed-Wing Vehicle Using Predictive Cost Adaptive Control",
+   "url": "https://arxiv.org/abs/2612.49248",
+   "authors": [
+    "Riley J. Richards",
+    "Karl Simon",
+    "Michael Suh",
+    "Dennis S. Bernstein"
+   ],
+   "label": "arXiv:2612.49248v1",
+   "primary_category": "math.OC",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Autopilots for fixed-wing aircraft are typically designed based on linearized aerodynamic models consisting of stability and control derivatives obtained from wind-tunnel testing.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Autopilots for fixed-wing aircraft are typically designed based on linearized aerodynamic models consisting of stability and control derivatives obtained from wind-tunnel testing. The resulting local controllers are then pieced together using gain scheduling. For applications where the aerodynamics are unmodeled, the present paper proposes an autopilot based on predictive cost adaptive control (PCAC). As an indirect adaptive control extension of model predictive control, PCAC uses recursive least squares (RLS) with variable-rate forgetting for online, closed-loop system identification. At each time step, RLS-based system identification updates the coefficients of an input-output model whose order is specified by the user. For MPC, the receding-horizon optimization is performed by solving a quadratic program at each iteration. The present paper experimentally investigates the performance of PCAC for fixed-wing aircraft without using any prior aerodynamic model or offline data collection.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.48419",
    "title": "An Eco-Driving Approach for Connected and Automated Vehicles at Signalized Intersections Under Queue Uncertainty",
@@ -17,12 +64,12 @@
    "primary_category": "eess.SY",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Residual vehicle queues at signalized intersections introduce uncertain discharge delays, limiting the effectiveness of eco-driving strategies relying solely on signal phase and timing (SPaT) information.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Residual vehicle queues at signalized intersections introduce uncertain discharge delays, limiting the effectiveness of eco-driving strategies relying solely on signal phase and timing (SPaT) information.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Residual vehicle queues at signalized intersections introduce uncertain discharge delays, limiting the effectiveness of eco-driving strategies relying solely on signal phase and timing (SPaT) information. To address this challenge, this paper proposes an eco-driving approach, termed Eco-SQD, which incorporates stochastic queue discharge predictions into a risk-aware model predictive control (MPC) framework for connected and automated vehicles (CAVs) operating in mixed traffic with human-driven vehicles (HVs). Specifically, a data-driven stochastic queue discharge (SQD) model is developed to capture heterogeneous vehicle startup delays and stochastic acceleration behavior. A rolling probabilistic prediction method is then introduced to update the distribution of remaining queue discharge time using real-time vehicle observations. The predicted distribution defines a passage constraint at a prescribed risk level, which is incorporated into variable-horizon MPC to balance energy consumption, driving comfort, and travel progress. The SQD model is evaluated using naturalistic queue trajectories, and Eco-SQD is assessed in single- and multiple-intersection scenarios. At green onset, SQD reduces discharge-time mean absolute error (MAE) by 28.4% and 8.2% relative to two calibrated deterministic baselines. SQD with startup-distribution updating (SQD-w-SU) further reduces discharge-time MAE by 15.6%. Across 100 paired trials with random ego vehicle's departure times, Eco-SQD reduces energy consumption by an average of 17.96% relative to the intelligent driver model (IDM), with a small increase of 3.4 sec in average travel time. Furthermore, the average number of stops decreases from 5.04 to 0.66.",
    "source": "arxiv"
@@ -42,12 +89,12 @@
    "primary_category": "math.OC",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "In two-stage robust security-constrained unit commitment, the max-min subproblem (SP) identifies a worst-case scenario and determines whether redispatch can accommodate it.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In two-stage robust security-constrained unit commitment, the max-min subproblem (SP) identifies a worst-case scenario and determines whether redispatch can accommodate it.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In two-stage robust security-constrained unit commitment, the max-min subproblem (SP) identifies a worst-case scenario and determines whether redispatch can accommodate it. Unlike conventional duality-based SP reformulations which yield time-consuming mixed-integer programs, we propose a fast method for scanning the extreme points of the dual of the SP's inner problem, denoted as DEPs, by exploiting their structure shaped by the physical constraints of redispatch. Lagrange multipliers of flow limits are proved for the first time to be binary at every DEP of each SP considering flow limits of a single line, and an explicit finite set of candidate DEPs is further derived. Scanning these candidates solves each single-line SP exactly, and the largest-violation scenario across all lines enables a master problem update without solving the full SP. Extensive tests confirm speedups of 1.47$\\times$ to 3.73$\\times$ in total solution time and 7.49$\\times$ to 24.48$\\times$ in infeasibility detection.",
    "source": "arxiv"

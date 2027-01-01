@@ -1,7 +1,56 @@
 {
  "slug": "soft-matter",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.49384",
+   "title": "Equilibrium and Kinetics of DNA Origami Self-Association Measured by Gel Electrophoresis",
+   "url": "https://arxiv.org/abs/2612.49384",
+   "authors": [
+    "Rupam Saha",
+    "Wei-Shao Wei",
+    "Hope Zhou",
+    "Michael M. Norton",
+    "Seth Fraden"
+   ],
+   "label": "arXiv:2612.49384v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "We investigate the equilibrium and kinetic parameters governing the self-association of DNA origami building blocks inside agarose gel using temperature-controlled, load-and-run electrophoresis.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We investigate the equilibrium and kinetic parameters governing the self-association of DNA origami building blocks inside agarose gel using temperature-controlled, load-and-run electrophoresis. By analyzing the time evolution of monomer and dimer band intensity profiles, we extract the binding free energy, forward, and reverse rate constants inside the gel using a reaction-diffusion-advection framework that incorporates reversible monomer-dimer interconversion, diffusion and electrophoretic migration. The parameters obtained from gel electrophoresis are directly compared with independent measurements taken in the same buffer, but outside the gel, using static light scattering over a temperature range of 26-32 degree C. We find that the binding free energy extracted from the gel closely agrees with solution-phase measurements, while both the association and dissociation rate constants are reduced by more than an order of magnitude in the gel. In both environments, the dissociation rate increases with temperature, whereas the association rate exhibits a comparatively weak temperature dependence. These results demonstrate that for the DNA origami system studied here, gel electrophoresis provides a quantitative and accessible platform for determining equilibrium thermodynamics in solution while simultaneously enabling the measurement of kinetic parameters in confined, porous environments.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50081",
+   "title": "Scale-to-scale alignment of vorticity and strain rate in turbulence of dilute polymer solutions at high Deborah number",
+   "url": "https://arxiv.org/abs/2612.50081",
+   "authors": [
+    "Hayato Masuda",
+    "Yusuke Koide",
+    "Yutaro Motoori",
+    "Susumu Goto"
+   ],
+   "label": "arXiv:2612.50081v1",
+   "primary_category": "physics.flu-dyn",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "A widely accepted picture of the energy cascade in Newtonian turbulence involves vortices successively stretching smaller, next-generation vortices.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A widely accepted picture of the energy cascade in Newtonian turbulence involves vortices successively stretching smaller, next-generation vortices. To elucidate how a small amount of polymer modulates this process, we conduct direct numerical simulations of turbulence in polymer solutions with a relaxation time much longer than the largest-eddy turnover time. We visualize scale-decomposed vortices and examine the alignment between vorticity and strain rate across scales. Although the forcing-scale strain rate still stretches next-generation vortices, stretching between generations is significantly suppressed at smaller scales, where the flow becomes quasi-two-dimensional. This suggests that polymers modify the vortex-stretching picture of the energy cascade.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.48207",
    "title": "Structural and thermodynamic origins of the residual multiparticle entropy minimum in fractional-dimensional hard-sphere fluids",
@@ -13,12 +62,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "At what dimension does a description based on pairs most severely underestimate the entropy loss of a hard-sphere fluid?",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "At what dimension does a description based on pairs most severely underestimate the entropy loss of a hard-sphere fluid?",
+    "plain": "",
+    "why": ""
    },
    "abstract": "At what dimension does a description based on pairs most severely underestimate the entropy loss of a hard-sphere fluid? We find that even the existence of an interior minimum depends on how pressure is calculated from pair structure. We minimize the residual multiparticle entropy, the excess entropy minus its pair contribution, over packing fraction at each dimension. With a common equation of state, the resulting curves have minima near dimensions 2.35 for an interpolation between hard rods and hard spheres, 2.24 for the Percus-Yevick closure, and 2.18 for the hypernetted-chain closure. When each closure supplies its own contact pressure, both integral-equation curves decrease at every sampled step between two and three dimensions. The interpolation retains its minimum. We prove that the leading dilute contribution in the direct interpolation becomes strictly more negative with dimension. At the finite-density minimum, the excess and pair entropies change at equal rates with dimension. Neighbors beyond two diameters contribute only 5% of the structural integral outside the core but 9% of its dimension derivative. Using the pressure derivative in place of density fluctuations to estimate compressibility shifts the minimum from 2.3538 to 2.3831, reproducing the earlier estimate. Interpreting either dimension geometrically requires independent measurements of the space accessible to neighboring particles. For three-dimensional colloids, free-energy uncertainties limit even the determination of the residual entropy sign.",
    "source": "arxiv"
@@ -34,12 +83,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "How do nonreciprocal interactions acting over a finite distance along a polymer contour affect the conformation and dynamics of the entire chain?",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "How do nonreciprocal interactions acting over a finite distance along a polymer contour affect the conformation and dynamics of the entire chain?",
+    "plain": "",
+    "why": ""
    },
    "abstract": "How do nonreciprocal interactions acting over a finite distance along a polymer contour affect the conformation and dynamics of the entire chain? We address this question using a generalized Rouse model for an open semiflexible Gaussian chain. We show that finite-range nonreciprocal interactions can enhance tangent correlations between segments separated by contour distances well beyond the interaction range. The competition between this enhancement and the suppression of short-range tangent correlations determines whether the chain contracts or swells. At fixed driving strength and interaction range, increasing the bending rigidity can induce two successive conformational reversals, from contraction to swelling and back to contraction relative to a passive chain of the same rigidity. Varying the interaction range alone can induce multiple reversals. At intermediate rigidity, increasing the driving strength induces a crossover from contraction to swelling, accompanied by a continuous decrease in the correlation times of both the end-to-end vector and the fluctuations in the radius of gyration. Nonreciprocal coupling to faster internal modes shortens the memory of the dominant conformational fluctuation. The same interactions generate a net propulsive force determined by the relative displacement of the two end regions of the chain. Increasing the interaction range can enhance center-of-mass diffusion even as the mean-square propulsive force decreases, because the force remains correlated for longer.",
    "source": "arxiv"

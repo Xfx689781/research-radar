@@ -1,7 +1,52 @@
 {
  "slug": "numerical-analysis",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.49983",
+   "title": "An operator iteration method based on neural networks for solving nonsymmetric partial differential equations to machine precision",
+   "url": "https://arxiv.org/abs/2612.49983",
+   "authors": [
+    "Yi Sun",
+    "Zhaodong Xu",
+    "Zhiqiang Sheng"
+   ],
+   "label": "arXiv:2612.49983v1",
+   "primary_category": "math.NA",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "We propose an operator iteration method (OI-GMRES) that combines neural networks with the generalized minimal residual method (GMRES) for solving partial differential equations (PDEs) with nonsymmetric operators.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We propose an operator iteration method (OI-GMRES) that combines neural networks with the generalized minimal residual method (GMRES) for solving partial differential equations (PDEs) with nonsymmetric operators. Starting from an initial function satisfying the boundary conditions, we progressively expand the approximation subspace by solving auxiliary equations to obtain new basis functions. Solving an auxiliary equation is analogous to introducing a preconditioning technique. Modified Gram-Schmidt orthogonalization reduces the residual minimization problem for the PDE to a residual minimization problem for a small-scale algebraic system. We derive error estimates for the boundary correction, establish the equivalence between the PDE residual and the residual of the small-scale algebraic system, and prove that the PDE residual is nonincreasing with the iteration count. We extend our method to a class of nonlinear PDEs by employing linearization strategies such as Picard and Newton linearization. Numerical experiments cover four linear and six nonlinear examples, including the incompressible and compressible Navier-Stokes equations and the Euler equations. The numerical results show that OI-GMRES can attain solution accuracy at the level of machine precision.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49462",
+   "title": "Linear-Span Toeplitz-Solving Algorithms",
+   "url": "https://arxiv.org/abs/2612.49462",
+   "authors": [
+    "William Scarbro",
+    "Sanjay Rajopadhye"
+   ],
+   "label": "arXiv:2612.49462v1",
+   "primary_category": "math.NA",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Toeplitz systems, characterized by matrices with uniform diagonals, arise in signal processing, time series analysis, and other numerical linear algebra settings.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Toeplitz systems, characterized by matrices with uniform diagonals, arise in signal processing, time series analysis, and other numerical linear algebra settings. The Durbin and Levinson algorithms solve important Toeplitz systems using $\\Theta(N^2)$ arithmetic operations, but their usual formulations have span $\\Theta(N \\log N)$ because each recursion step contains inner products. Linear-span Toeplitz solvers are already known through Schur, Bareiss, and hybrid Schur-Levinson formulations. This paper gives lower-work specializations of that recurrence-based strategy for the Durbin and Levinson recurrences, and extends the same shifted-reduction construction to the split and two-step (double-split) Durbin and Levinson recurrences. Relative to the Schur-Levinson hybrid, the proposed linear-span Durbin algorithm reduces multiplications by about $57\\%$, while the split and two-step split Durbin variants reduce them by about $79\\%$ and $71\\%$. For the general Levinson problem, the proposed linear-span Levinson algorithm reduces multiplications by about $29\\%$, while the split Levinson and two-step even--odd split Levinson variants reduce them by about $57\\%$ and $36\\%$. Stability experiments indicate that these transformations preserve the numerical stability of the recurrences they specialize.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.48621",
    "title": "Enhancing Eigenvalue Approximation by Continuous Interior Penalty Finite Element Method",
@@ -14,12 +59,12 @@
    "primary_category": "math.NA",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "We analyze a continuous interior penalty finite element method (CIP-FEM) for the Laplace eigenvalue problem and establish optimal order error estimates for general penalty parameters.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We analyze a continuous interior penalty finite element method (CIP-FEM) for the Laplace eigenvalue problem and establish optimal order error estimates for general penalty parameters.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We analyze a continuous interior penalty finite element method (CIP-FEM) for the Laplace eigenvalue problem and establish optimal order error estimates for general penalty parameters. For Cartesian meshes, an explicit formula of the penalty parameter for the CIP-FEM of any order is given to enhance the eigenvalue approximation, yielding a two-order improvement in the convergence rate compared with the standard FEM of the same order. Numerical tests illustrate the error estimates for eigenvalues and demonstrate the improved convergence order of the CIP-FEM.",
    "source": "arxiv"
@@ -36,12 +81,12 @@
    "primary_category": "math.NA",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Unfitted finite element methods simplify mesh generation by allowing computational meshes to be independent of physical boundaries.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Unfitted finite element methods simplify mesh generation by allowing computational meshes to be independent of physical boundaries.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Unfitted finite element methods simplify mesh generation by allowing computational meshes to be independent of physical boundaries. Although ghost-penalty stabilization yields condition-number bounds independent of the cut position, the resulting condition numbers can still grow exponentially with the polynomial degree $p$, limiting high-order accuracy and solver efficiency. We propose and analyze a degree-scaled patch-projection stabilization that eliminates this exponential growth while retaining the full continuous active finite element space, without cell aggregation or degree-of-freedom elimination. For symmetric Nitsche discretizations of the Dirichlet Poisson problem on simplicial meshes, we establish cut-independent stability, $hp$-error estimates, and $O(p^4h_{\\min}^{-2})$ $L^2$ operator conditioning. To control the unpreconditioned stiffness matrix, we construct a conforming Lagrange basis for every degree $p$ by maximizing determinants in edge, face, and interior bubble spaces. In this basis, the Euclidean stiffness-matrix condition number grows only polynomially with $p$, uniformly in the cut configuration. Two- and three-dimensional numerical experiments confirm substantially slower condition-number growth at high degrees while maintaining high accuracy.",
    "source": "arxiv"

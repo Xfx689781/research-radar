@@ -1,7 +1,53 @@
 {
  "slug": "biological-physics",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.50205",
+   "title": "Biophysics-informed neural network (BioPINN) for spatial mapping of tissue fluidity",
+   "url": "https://arxiv.org/abs/2612.50205",
+   "authors": [
+    "Sahil Islam",
+    "Madhurima Majumdar",
+    "Thamarailingam Athilingam",
+    "Anupam Gupta",
+    "Mohd. Suhail Rizvi"
+   ],
+   "label": "arXiv:2612.50205v1",
+   "primary_category": "physics.bio-ph",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Inferring the mechanical state of a tissue from its cellular configurations remains a challenge in biological physics.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Inferring the mechanical state of a tissue from its cellular configurations remains a challenge in biological physics. Here, we introduce BioPINN, a compact biophysics-informed neural network that distinguishes solid-like and fluid-like regions of a tissue from cell shapes. Physical knowledge enters through the choice of input and training data: BioPINN is trained exclusively on simulated tissues far from the rigidity transition, yet it recovers the unseen phase boundary across a broad range of mechanical parameters. Its predictions are robust to measurement noise and biological variability. Despite being trained on passive tissues, BioPINN detects motility-driven fluidization in a simulated presomitic mesoderm explant and applied without retraining to microscopy images of the \\textit{Drosophila} thorax, maps the evolving spatial pattern of fluid-like and solid-like regions during closure. We provide a freely accessible web application at https://thesahilgit.github.io/biopinn/ which enables users to generate spatial maps of tissue fluidity directly from microscopy images. These results establish a route to inferring collective tissue mechanics from routinely observable cellular structure, without requiring direct mechanical measurements.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50374",
+   "title": "A genetically encoded quantum voltage sensor based on a fluorescent-protein spin qubit",
+   "url": "https://arxiv.org/abs/2612.50374",
+   "authors": [
+    "Vishvendra S. Poonia"
+   ],
+   "label": "arXiv:2612.50374v1",
+   "primary_category": "cond-mat.mes-hall",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "The transmembrane potential is a primary state variable of living cells, yet no established technique measures it on an absolute scale at a defined molecular position without perturbing the cell.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The transmembrane potential is a primary state variable of living cells, yet no established technique measures it on an absolute scale at a defined molecular position without perturbing the cell. Optical indicators report voltage as a brightness, which also depends on expression, illumination, and bleaching. We propose a genetically encoded quantum voltage sensor that reports the membrane potential as a spin resonance frequency instead. The sensing element is the photoexcited triplet of a fluorescent protein, recently shown to work as an optically addressable spin qubit (Feder et al., Nature 645, 73, 2025). The transmembrane field shifts the zero-field splitting of this triplet through the Stark effect, and optically detected magnetic resonance reads the shift out. Exact diagonalization shows that the first-order response is odd under inversion of the molecular frame, so it vanishes for any ensemble without polar order, however well aligned. A sum-over-states estimate places the Stark coefficient between 0.03 and 0.5 MHz per V/um, consistent with a bound from the measured linewidth. A Poisson-Boltzmann calculation shows that a docked barrel admits several times more field than one-dimensional screening predicts, yet the chromophore still sees only 1e-3 to 1e-1 of the core field. The optical cycling manifold can supply up to about 333 photons per cycle (more than an NV center), so photostability poses the limit. At the central coefficient, for an oriented and embedded construct, one action potential is resolved in one snapshot from a 0.55 um pixel, and a 1 mV reading of the resting potential needs a pixel about 18 um across. The proposed sensor establishes a route to calibrated voltage imaging from a genetically targeted position.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.46907",
    "title": "Exact composition-space control of multicomponent membrane domains",

@@ -1,7 +1,57 @@
 {
  "slug": "interpretability",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.51117",
+   "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+   "url": "https://arxiv.org/abs/2612.51117",
+   "authors": [
+    "Zixiang Xu",
+    "Yuyang Peng",
+    "Chenxiao Yu",
+    "Jiate Li",
+    "Yue Zhao"
+   ],
+   "label": "arXiv:2612.51117v1",
+   "primary_category": "cs.CL",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "State tracking asks a model to answer questions about the state that a sequence of updates produces.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy does not reveal. We introduce final-state sufficiency as a requirement on state tracking: once the final state is reached, the answer distribution depends on that state alone. We also introduce a controlled test using matched histories that add the same two edges to a graph in opposite orders while keeping the final graph, question, candidate answers, and input modality fixed. We measure the correct-answer margin, the advantage in log-likelihood of the correct answer over the strongest other candidate answer. From its change when updates are reversed, we subtract that for a matched control, a question of the same type about a property the updates leave unchanged. When the update histories result in the complete graph on four nodes, all seven models we tested violate final-state sufficiency because their margins depend on the update order. For Qwen3-VL-8B and Gemma-4-12B, the two models analyzed in detail, accuracy is perfect under both orders in four of the eight combinations of model, question type, and input modality. In three of the four, the correct-answer margin still depends on the order. For Gemma-4-12B, this dependence extends to larger graphs across four non-complete graph families. In an interpretability analysis of both models, activation patching replaces the hidden state at the final prompt token with that from the other history. It transfers 80 to 96 percent of the order effect from one history to the other. Evaluations of state tracking should therefore compare the correct-answer margin across orders that reach the same state, even when accuracy is perfect.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49254",
+   "title": "Explainable Machine Learning for Non-Technical Loss Detection in Power Systems",
+   "url": "https://arxiv.org/abs/2612.49254",
+   "authors": [
+    "Nikolaos Pavlidis",
+    "Christos L. Athanasiadis",
+    "Vasileios Perifanis",
+    "Pavlos S. Efraimidis",
+    "Theofilos A. Papadopoulos"
+   ],
+   "label": "arXiv:2612.49254v1",
+   "primary_category": "cs.LG",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Non-Technical Losses (NTLs), such as electricity theft or metering irregularities, remain a persistent challenge for power distribution systems, leading to substantial financial losses and operational inefficiencies.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Non-Technical Losses (NTLs), such as electricity theft or metering irregularities, remain a persistent challenge for power distribution systems, leading to substantial financial losses and operational inefficiencies. In this study, we extend previous work on NTL detection by incorporating explainable machine learning (ML) techniques and evaluating emerging model architectures. Using a real-world dataset from the Hellenic Electricity Distribution Network Operator (HEDNO), we perform an in-depth analysis of consumption data collected from traditional meters. Beyond conventional models, we evaluate the potential of modern transformer-based architectures in capturing complex sequential trends in consumption. A key novelty of this work lies in its focus on explainability: we integrate Shapley values and Permutation Importance to interpret model predictions, offering actionable insights to utility providers and domain experts. Our experimental results demonstrate that ensemble models, particularly CatBoost, achieve strong performance in detecting NTLs, with confirmed NTL cases accounting for over 60% of the highest-risk customers when the number of customers inspected equals 10% of the number of confirmed NTL cases. Furthermore, we show that comparable predictive performance can be maintained using a reduced set of carefully selected features, enhancing both efficiency and explainability.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.48861",
    "title": "Information-based feature unlearning: A quantum-inspired perspective on trustworthy AI",
@@ -15,12 +65,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Machine learning systems increasingly influence high-impact decisions where accuracy alone is insufficient.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Machine learning systems increasingly influence high-impact decisions where accuracy alone is insufficient.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Machine learning systems increasingly influence high-impact decisions where accuracy alone is insufficient. To be trustworthy, AI requires transparency, bias control, and auditable evidence about learned decision mechanisms. We introduce Tensor Networks (TNs) as an information-based approach to explainable AI that provides model-intrinsic access to feature relevance and learned correlations, complementing conventional post-hoc explanation methods. Building on previous TN applications to feature analysis, model reduction, and robustness, we develop a framework for feature unlearning and removal. Using credit scoring as a representative high-risk application under the EU AI-Act, we study whether information associated with sensitive attributes and their proxies can be identified in the trained model and selectively suppressed while preserving task-relevant predictive information. This positions explainability not merely as retrospective justification, but as a mechanism for controlling learned information and generating technical evidence for fairness assessment, human oversight, and model governance.",
    "source": "arxiv"
@@ -41,12 +91,12 @@
    "primary_category": "cs.CL",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Chain-of-thought (CoT) prompting has fundamentally changed how language models are used, evaluated, and developed.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Chain-of-thought (CoT) prompting has fundamentally changed how language models are used, evaluated, and developed.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Chain-of-thought (CoT) prompting has fundamentally changed how language models are used, evaluated, and developed. CoT now touches many areas of contemporary research beyond prompting, from advanced test-time inference and model tuning to interpretability, yet much of this work treats CoT traces in task-specific ways, without a shared formal account of what they are or how they compose and support inference. We argue that probabilistic programs -- ordinary programs extended with stochastic choices and probabilistic conditioning -- provide a natural framework for modeling CoT reasoning. To demonstrate this, we derive Copper, a small discrete probabilistic programming language for CoT in which reasoning steps are stochastic choices, branches encode dependencies, trace likelihoods score executions, and answers are return values. Even with a minimal reachability-based semantics, Copper enables a first-principles analysis of trace likelihood, exposing why likelihood alone can be a misleading model of reasoning. Motivated by this limitation, we add differentiable operators for composing scores and feedback over CoT traces. The resulting framework links several uses of CoT -- scoring, evidence aggregation, feedback propagation, model tuning, and step-level sensitivity analysis -- within a single probabilistic program. Through case studies, we show how this approach yields novel test-time inference strategies and new analysis techniques, offering a promising direction for programming-language-based approaches to language-model reasoning.",
    "source": "arxiv"

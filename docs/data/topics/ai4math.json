@@ -1,7 +1,60 @@
 {
  "slug": "ai4math",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.50513",
+   "title": "Symbolic Informalization of Lean's Mathlib with Applications to Navier-Stokes and Riemann",
+   "url": "https://arxiv.org/abs/2612.50513",
+   "authors": [
+    "Aarne Ranta"
+   ],
+   "label": "arXiv:2612.50513v1",
+   "primary_category": "cs.LO",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Symbolic informalization is rule-based translation from formal code to natural language and ordinary mathematical symbolism.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Symbolic informalization is rule-based translation from formal code to natural language and ordinary mathematical symbolism. It enables human users of proof systems such as Lean and Rocq to understand formal proofs without having to read the code. It can, in particular, help assess whether anything has got \"lost in translation\" in AI-generated formal proofs. This paper builds on the system Informath, which provides symbolic informalization for Agda, Lean, Rocq, and an increasing number of other systems, via the intermediate formalism Dedukti. Informath has a grammar, written in GF (Grammatical Framework), that translates the logical structure of definitions, statements, and proofs. To improve readability, the grammar can be extended with a translation lexicon that maps formal constants to natural language and/or LaTeX expressions. The work reported in this paper includes a lexicon that covers 29,193 (71%) of Mathlib constants and 90% of their occurrences in the informalized code. The lexicon is built with the help of Claude Code (Opus 5.5). Each entry is checked with Informath software to guarantee grammaticality and basic semantic well-typedness. Precise semantic correctness must be left for humans to assess, but checking a finite set of rules at compile time is a more manageable task than checking each output at runtime. As case studies, the Navier-Stokes proof from OpenAI and the Riemann hypothesis proof from Anthropic are informalized. In the resulting texts, every word and symbol can be traced exactly to the formal code. The Informath system, the lexicon, and the generated texts are available via a web page linked to Mathlib and also as a stand-alone program applicable to arbitrary Lean code. The system works for several languages, at the time of writing for Czech, English, French, German, and Swedish.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50684",
+   "title": "Which Response Should We Label? Evaluating Best-of-$N$ Across Generation Budgets",
+   "url": "https://arxiv.org/abs/2612.50684",
+   "authors": [
+    "Kang Liu",
+    "Jianchen Hu",
+    "Yang Liu",
+    "Biao Yuan",
+    "Suyan Li",
+    "Siqi Xiong",
+    "Wei Peng",
+    "Changwen Huang",
+    "Yonglan Yang",
+    "Bohao Qu",
+    "Haiyan Yin",
+    "Zhan Sun"
+   ],
+   "label": "arXiv:2612.50684v1",
+   "primary_category": "cs.LG",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Best-of-$N$ inference selects the highest-scoring response from $N$ candidates, but evaluating how accuracy scales with $N$ is costly when verification requires human judgment.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Best-of-$N$ inference selects the highest-scoring response from $N$ candidates, but evaluating how accuracy scales with $N$ is costly when verification requires human judgment. Given a ranked candidate pool for each question, we study which single response to verify so that the same labels accurately estimate the entire curve. Using each rank's winning probability across budgets, we set fixed verification probabilities before labeling and reweight observed labels or prediction residuals for unbiased estimation. Among unbiased estimators in a rank-only population model with binary labels, active verification reduces the labels required for a given worst-case per-budget variance from linear to logarithmic in the pool size, with a matching lower bound even for adaptive strategies. We also design a precomputed mixture of Best-of-\\(k\\) selection rules over logarithmically many subset sizes that attains the optimal logarithmic rate. Experiments on mathematical reasoning and news summarization show substantial precision gains over uniform verification at the same labeling cost.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.47360",
    "title": "SeamForge: Closing the Formal-to-Physical Seam via Automated Dimensional-Nullspace Obstruction Synthesis, Symmetry-Breaking Retraction, and Anti-Gaming Verification",
@@ -13,12 +66,12 @@
    "primary_category": "cs.LG",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Formal verification frameworks for mechanics, physical design, and quantum computation certify analytical laws inside theorem provers while evaluating artifacts in numerical simulators.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Formal verification frameworks for mechanics, physical design, and quantum computation certify analytical laws inside theorem provers while evaluating artifacts in numerical simulators.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Formal verification frameworks for mechanics, physical design, and quantum computation certify analytical laws inside theorem provers while evaluating artifacts in numerical simulators. Across late-2026 systems such as MIT FormalGen, fracture_lean, and Google DeepMind's formal-quantum-computation, reduced formal models pass kernel checks (Lean PASS) yet fail in unmodified simulators (Simulator FAIL), leaving counterexamples uncompiled. We introduce SeamForge (v0.5.0), a counterexample-guided scientific compiler implementing Dual-Oracle Epistemic Inversion: it qualifies physical failures through an instrument gate (h -> h/2 mesh convergence, residual, conservation, or R -> R+2 round invariance), discovers invariants via domain-agnostic SI nullspace projection or time-ordered hook-kernel analysis, compiles universally quantified theorems into Lean 4.12.0 + Mathlib, and audits every theorem through a 5-layer anti-gaming firewall (frozen comparator, Two-Phase Z3 SAT -> UNSAT plus live Lean opaque VacQ replacement, semantics linter, boundary probing, and cross-family veto) with hash-committed prospective validation, symmetry-breaking retraction, and Ed25519/RFC 6962 Merkle sealing. Across four physical sciences (96 unseen OOD specs), SeamForge cuts held-out false-pass rates from 44.8% (43/96) to 0.0% (0/53) at 100.0% recall and 100.0% sequential redesign success in 336 solver calls (vs. 378/442/386 baselines), closes both MIT FormalGen Pass-4 seams (F1, F3), validates 1.35M-shot uniform/SI1000 and 600k-shot Z-biased/coherent qLDPC gains (0.00% optimal-schedule false rejects on 8,496 tropidist schedules), proves 73 static + 25 dynamic Lean theorems (7/7 where Z3 times out, 24/24 attacks caught, 20/20 faults quarantined), and ships 6 CLI auditors (3-grid MAC FVM/OpenFOAM GCI, Abaqus/Stim), 41/41 tests, and 43/43 offline receipts.",
    "source": "arxiv"
@@ -37,12 +90,12 @@
    "primary_category": "cs.AI",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Large language models have surpassed human experts in coding and mathematical theorem proving.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Large language models have surpassed human experts in coding and mathematical theorem proving.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Large language models have surpassed human experts in coding and mathematical theorem proving. However, they still struggle to tackle natural science problems in the real world, thereby limiting their potential for autonomous scientific discovery. We find that organic chemistry is a rich and challenging testbed grounded in real-world chemistry for evaluating AI chemists. To this end, we introduce OrganicBench, a multimodal benchmark comprising over 1,200 challenging organic chemistry problems grounded in published research literature. Given problem descriptions in images, SMILES strings, or molecular graphs, models are tasked with predicting reaction products, inferring key intermediates, and reasoning about reaction mechanisms. These tasks require models to understand realistic reaction conditions, apply correct knowledge, and perform complex reasoning in multistep synthetic routes, going beyond factual question answering based on memorization. Our evaluation demonstrates that frontier proprietary and open-source models fail to achieve competitive performance on these problems, and they exhibit consistent failure modes. Process-level analyses further reveal failures across multiple stages of problem-solving, exposing the gap between broad chemical knowledge and reliable complex reasoning. Overall, OrganicBench serves as an expert-level benchmark for measuring progress toward capable AI chemists.",
    "source": "arxiv"

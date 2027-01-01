@@ -1,7 +1,59 @@
 {
  "slug": "bioengineering",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776386",
+   "title": "Engineering a self-regulating butyrate-producing consortium for diagnostics and therapy",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776386v1",
+   "authors": [
+    "Kravchik, V.",
+    "Sarvin, N.",
+    "Habib, M.",
+    "Younis, Y.",
+    "Reznik, E.",
+    "Gefen, T.",
+    "Geva-Zatorsky, N.",
+    "Daniel, R."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776386 v1",
+   "primary_category": "synthetic biology",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Synthetic biology can distribute sensing, computation, and actuation across microbial consortia, reducing the metabolic burden imposed on single-cell living therapeutics.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Synthetic biology can distribute sensing, computation, and actuation across microbial consortia, reducing the metabolic burden imposed on single-cell living therapeutics. In open-loop consortia, however, therapeutic output remains strongly coupled to community dynamics: the delivered dose depends on strain abundance, declines when burdened producer cells are outcompeted, and may accumulate through basal expression even without induction. Here, we present a self-regulating, two-strain Escherichia coli consortium that closes a cross-strain negative-feedback loop around the secreted therapeutic, enabling the delivered molecule to regulate its own synthesis. A controller strain detects heme, an indicator of intestinal bleeding, and releases a quorum-sensing signal that activates production of butyrate, an anti-inflammatory metabolite depleted in inflammatory bowel disease, in a receiver strain. Engineering the receiver in probiotic E. coli Nissle 1917 required placing a seven-gene butyrate-biosynthesis pathway, supported by four genomic metabolic knockouts, under a single quorum-sensing promoter library and balancing the expression of individual enzymes to optimize production. Guided by kinetic modeling and validated in vitro by LC-MS against an open-loop control, the closed-loop consortium demonstrated three key advantages. First, at matched consortium compositions, it maintained uninduced butyrate concentrations at or below the 0.25 mM limit of quantification, compared with 1.1-2.5 mM leakage from the open-loop system. Second, whereas open-loop butyrate titers declined by up to 80% after 48 h, the closed-loop consortium remained functional for at least 72 h. Third, feedback drove earlier saturation and constrained induced production, reducing butyrate output by 6.3-7.3-fold at 48 h while maintaining the ON/OFF ratio, thereby limiting overproduction without sacrificing inducibility. These findings establish distributed negative feedback as a generalizable design principle for the autonomous regulation of diffusible outputs in biomedical and biotechnological microbial systems.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.28.777056",
+   "title": "Cell-free production and purification of eukaryotic proteins using Xenopus egg extracts",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777056v1",
+   "authors": [
+    "Pei, X.",
+    "Jin, L.",
+    "Liu, M.",
+    "Cheng, X."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.28.777056 v1",
+   "primary_category": "synthetic biology",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "Cell-free protein production offers rapid access to purified recombinant proteins for understanding eukaryotic biology.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Cell-free protein production offers rapid access to purified recombinant proteins for understanding eukaryotic biology. However, each cell-free platform works well for a limited range of protein targets. Developing complementary platforms can therefore expand the range of protein products available for diverse applications. Xenopus egg extracts are essentially undiluted cytoplasm from frog eggs and have been used primarily to reconstitute cellular processes such as mitosis. Egg extracts support protein biogenesis, a less widely appreciated capacity that had yet to be harnessed for preparative protein production. Here, we repurpose egg extracts for preparative-scale protein production, developing a workflow that yields purified recombinant proteins from DNA templates in five days. In small droplet reactions, egg extracts produced more green fluorescent protein than the tested commercial wheat germ and rabbit reticulocyte systems. Running a large number of small-droplet reactions in parallel increased the total protein output to preparative scale. Representative proteins obtained through this workflow showed motility or localization consistent with their known biological roles. This workflow makes Xenopus egg extracts a practical source of preparative quantities of purified recombinant eukaryotic proteins.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.29.777144",
    "title": "Generative protein design from diffusing Ramachandran basins with RamaSign",
@@ -15,12 +67,12 @@
    "primary_category": "synthetic biology",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Understanding how nature produces proteins with specific functions, often shaped by sparse yet evolutionarily coupled residues, is pivotal for advancing generative and predictive machine intelligence in biology.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Understanding how nature produces proteins with specific functions, often shaped by sparse yet evolutionarily coupled residues, is pivotal for advancing generative and predictive machine intelligence in biology.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Understanding how nature produces proteins with specific functions, often shaped by sparse yet evolutionarily coupled residues, is pivotal for advancing generative and predictive machine intelligence in biology. Despite this, designing proteins with desired functions remains a significant challenge. Here, we present RamaSign, a statistical-potential-aware generative model that learns from diffusion across Ramachandran basins to address this challenge. RamaSign was designed to tailor protein design by integrating physics-based statistical potentials and by prioritizing functionally relevant residues, thereby enabling the creation of natural-like proteins. Leveraging RamaSign, we generated human telomerase reverse-transcriptase analogs that retain the native fold with high structural fidelity despite possessing low sequence identity to the wild-type enzyme. Our approach provides insights into how physics-informed priors can guide the creation of novel proteins, opening new avenues for protein engineering across biology, chemistry, biomedicine, and beyond.",
    "source": "biorxiv"
@@ -50,12 +102,12 @@
    "primary_category": "synthetic biology",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "While proteins fold through the hydrophobic effect, their function involves hydrophilic surface residues that are typically believed to be solvophobic with respect to organic solvents.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "While proteins fold through the hydrophobic effect, their function involves hydrophilic surface residues that are typically believed to be solvophobic with respect to organic solvents.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "While proteins fold through the hydrophobic effect, their function involves hydrophilic surface residues that are typically believed to be solvophobic with respect to organic solvents. Protein solvophilicity toward organic cosolvents is largely unknown across the proteome. Here we report the discovery of thermostable enzyme solvophilicity - the dramatic upregulation of thermostable enzyme activity by polar organic cosolvents - for nucleic acid enzymes, including polymerases and CRISPR-Cas nucleases. Our findings reveal that (1) polar organic cosolvents broadly enhance catalytic activity of thermostable polymerases (RNA and XNA substrates) and Cas enzymes (DNA substrates); (2) this upregulation is further improved by artificial evolution; and (3) these cosolvents accelerate artificial evolution within in vitro selection systems. Based on these discoveries, we developed a synthetic evolution platform combining droplet microfluidics, computational modeling, and deep sequencing in aqueous-organic media. Using this platform, we engineered: a) reverse transcriptases with >1000% activity upregulation in one selection round, improving RNA diagnostic sensitivity tenfold; b) RNA-dependent XNA polymerases up to 50-fold more active in aqueous-organic media; c) DNA-dependent DNA polymerases reducing next-generation sequencing bias and errors by orders of magnitude; and d) nearly 600% activity enhancement of a thermostable Cas enzyme and 1200% enhancement of coupled reverse transcriptase/Cas activity by cosolvents. Our platform has disruptive applications to synthetic biology, gene editing, nucleic acid diagnostics and molecular information processing.",
    "source": "biorxiv"
@@ -1661,65 +1713,6 @@
     "why": "Difficult-to-express proteins limit yeast-based production of food, medical and industrial proteins, so host-side targets could help. The text reports candidate associations, not proven causes, so the engineering suggestions still need testing in follow-up experiments."
    },
    "abstract": "Kluyveromyces marxianus (KM) is a promising host for recombinant protein production, yet host transcriptional responses associated with different protein expression efficiencies remain poorly understood. Here, we constructed an engineered KM chassis, FDHY232, by combining multiple expression-enhancing genetic traits and evaluated the production of five heterologous proteins. Human ferritin heavy chain achieved efficient intracellular soluble expression, reaching an estimated titer of 14.73 g/L in 5 L fed-batch cultivation. Feruloyl esterase and {beta}-lactoglobulin variant B were efficiently secreted, whereas bovine lysozyme and human lactoferrin were poorly expressed and predominantly accumulated in intracellular insoluble fractions. Comparative transcriptomic analysis identified 18 candidate genes associated with protein expression efficiency and 29 candidate features distinguishing efficient intracellular expression from secretion. ILV2 and LYS21 were consistently expressed at higher levels in the efficiently expressed protein group, whereas LAA1 and MNN1 were associated with efficient secretion. Functional enrichment analysis revealed negative enrichment of translation and amino acid biosynthesis pathways in the poorly expressed protein group and positive enrichment of protein folding in the efficient secretion subgroup. These findings suggest that enhancing amino acid biosynthesis through ILV2 and LYS21, maintaining translational capacity, and enhancing oxidative folding may improve the production of difficult-to-express proteins. This study provides insights into protein-dependent host transcriptional responses and potential engineering targets for rational chassis optimization in KM.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.22.768418",
-   "title": "Mucin methacryloyl (MuMA) based hydrogels: tunable features for tissue engineering and drug release control",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.22.768418v1",
-   "authors": [
-    "Khalil, E.",
-    "Alkhafaji, E.",
-    "Umemura, C.",
-    "Haghniaz, R.",
-    "Modi, U.",
-    "Kawakita, S.",
-    "Sallam, A.",
-    "Zethabi, F.",
-    "Farhadi, N.",
-    "Jaber, M.",
-    "Mir, B.",
-    "Sarkar, A.",
-    "Zweiri, M. A.",
-    "Mondal, S.",
-    "Vasita, R.",
-    "Mandal, K."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.22.768418 v1",
-   "primary_category": "bioengineering",
-   "date": "2026-12-01",
-   "summary": {
-    "ai": true,
-    "background": "- Hydrogel: a soft, water-swollen network of polymer chains, used like a scaffold for growing cells or as a drug reservoir.\n- Mucin: a large, sugar-coated protein from mucus; here chemically modified (methacrylated) so it can be cross-linked into a gel, usually by light.\n- GelMA: gelatin with the same kind of light-curable chemical handle, widely used for cell-laden gels.\n- Glycerin: a simple plasticizer that makes films more flexible.\n- Phase shift (G/G'): a rheology measure of how much a soft material behaves like an elastic solid versus a viscous liquid; a lower value indicates more elastic behavior.\n- Drug release kinetics: how quickly a drug leaves the gel over time.",
-    "difficulty": "intermediate",
-    "one_liner": "Hybrid hydrogels combining methacrylated mucin (MuMA) with gelatin methacryloyl (GelMA) and glycerin are characterized for mechanics, pore structure, cell response, water retention, and drug release for tissue engineering and drug delivery.",
-    "plain": "Researchers built soft, water-filled gel materials from mucin, the slippery protein found in mucus, mixed with a gelatin-based gel and glycerin. The aim was a scaffold that can be tuned for stiffness and pore size, supports cells, and releases drugs slowly. The text reports that the mixed gels had larger pores, were more elastic, held more water, and released drugs more slowly than mucin-only gels, with good biocompatibility.",
-    "why": "Scaffolds that balance stiffness, pore size, and slow drug release are a recurring design problem in tissue engineering and drug delivery, so the combination is of interest. The text is an abstract only, so the size of the effects, the test conditions, and how well the results would carry over to clinical or in vivo use cannot be judged from it."
-   },
-   "abstract": "Biopolymer-based hydrogels are widely used in tissue engineering and controlled drug delivery; however, simultaneously achieving tunable mechanical properties, favorable pore architecture, and controlled release characteristics remains challenging. In this study, we developed hybrid hydrogels based on mucin methacryloyl (MuMA), a methacrylated derivative of the naturally abundant glycoprotein mucin, combined with gelatin methacryloyl (GelMA) and glycerin to create materials with tailored physicochemical and biological properties. Compared with MuMA-only hydrogels, MuMA-GelMA hybrid hydrogels exhibited tunable mechanical behavior, larger pore sizes, and lower phase shift values (G/G'), indicating enhanced elastic characteristics. These structural and rheological properties supported improved cell adhesion and proliferation while facilitating nutrient transport within softer matrices. The hybrid hydrogels also demonstrated slower drug release kinetics, excellent biocompatibility, and enhanced water retention, highlighting their potential for cell-laden tissue constructs and sustained drug delivery applications. Furthermore, incorporation of glycerin as a plasticizing agent produced flexible and resilient hydrogel films with improved handling characteristics. This added functionality expands the utility of MuMA-based materials for the development of advanced biomedical devices. Owing to the unique chemical structure of mucin, MuMA readily participates in both physical and chemical interactions with polymers and therapeutic agents, providing a versatile platform for engineering hydrogels with tunable properties for tissue regeneration and controlled drug delivery.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.26.769166",
-   "title": "Integration with a toehold switch expands the dynamic range of a transcription factor-based whole-cell pyruvate biosensor",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769166v1",
-   "authors": [
-    "Gao, Z.",
-    "Suarez-Diez, M.",
-    "Candry, P."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.26.769166 v1",
-   "primary_category": "synthetic biology",
-   "date": "2026-12-01",
-   "summary": {
-    "ai": true,
-    "background": "- Whole-cell biosensor: engineered bacteria that produce a measurable signal (here, a reporter) when a target molecule is present.\n- Transcription factor (TF): a protein that switches genes on or off by binding DNA in response to a small molecule.\n- PdhR: a bacterial regulator that responds to pyruvate, used here as the sensing part.\n- Toehold switch: an engineered RNA structure that controls whether a cell can read a gene's message into protein; it opens up only when a specific RNA trigger is present.\n- Dynamic range / ON/OFF ratio: how much brighter the sensor gets when activated compared with its background; a larger number means a clearer signal.\n- Basal expression: the leftover signal when the target is absent.\n- Design-Build-Test-Learn (DBTL): an iterative engineering cycle of designing, building, measuring and refining constructs; Design of Experiments is a statistical method for planning which settings to test.\n- Plasmid copy number and ribosome binding site (RBS) strength: tuning knobs for how many copies of a DNA circle the cell carries and how efficiently it makes protein from an RNA message.",
-    "difficulty": "research-level",
-    "one_liner": "The authors pair a transcription-factor-based pyruvate sensor with a toehold-switch RNA control layer in engineered bacteria, reporting a larger ON/OFF dynamic range and lower basal expression than the conventional PdhR-based sensor.",
-    "plain": "This paper describes a way to build a cell-based sensor that lights up when it detects pyruvate, a small molecule central to cell metabolism. The team added a second, RNA-level switch on top of the usual protein-based switch, so the sensor stays quieter when pyruvate is absent and turns on more strongly when it is present. In their tests, the new sensor had a 44.7-fold higher dynamic range and 210-fold lower background signal than the conventional version.",
-    "why": "Biosensors with a wide gap between \"off\" and \"on\" are useful for monitoring metabolites in engineered cells and for screening production strains. The text reports only lab results in one sensor and one molecule, so its broader usefulness beyond this system is not yet shown."
-   },
-   "abstract": "Whole-cell biosensors based on transcription factors (TFs) provide a powerful approach for metabolite sensing, but their dynamic range can be constrained by the coupling of ligand recognition and reporter expression within a single transcriptional regulatory layer. Here, we developed a modular transcription factor-toehold switch (TF-TS) biosensor architecture. This architecture couples TF-mediated metabolite recognition to downstream translational activation with a toehold switch as an additional RNA regulatory layer. Using two rounds of Design-Build-Test-Learn cycles guided by Design of Experiments, we systematically optimized the toehold switch module by tuning plasmid copy number, ribosome binding site (RBS) strength, and inducer-controlled RNA expression. A medium-copy-number construct with a strong RBS achieved the highest ON/OFF ratio of 33.70 {+/-} 2.36. This optimized module was coupled to the pyruvate-responsive transcription factor PdhR. The resulting Pyr-toehold biosensor showed a 44.7-fold higher dynamic range and a 210-fold lower basal expression compared with the conventional PdhR-based biosensor. Temporal induction experiments further demonstrated that the two regulatory layers could be activated independently, enabling modulation of the timing and magnitude of reporter activation. Together, these results demonstrate that coupling TF-mediated metabolite recognition with programmable RNA-level translational control can improve both the dynamic range and temporal controllability of whole-cell biosensors. This modular architecture provides a potential framework for engineering biosensors with independently tunable signal output and regulatory dynamics.",
    "source": "biorxiv"
   }
  ]

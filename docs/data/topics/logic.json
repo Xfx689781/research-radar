@@ -1,7 +1,49 @@
 {
  "slug": "logic",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "papers": [
+  {
+   "uid": "arxiv:2612.49287",
+   "title": "True Second-order Arithmetic in the Real-Algebraic Structure of Models of Intuitionistic Elementary Analysis (version 2)",
+   "url": "https://arxiv.org/abs/2612.49287",
+   "authors": [
+    "Mikl\\'os Erd\\'elyi-Szab\\'o"
+   ],
+   "label": "arXiv:2612.49287v1",
+   "primary_category": "math.LO",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "We show that true second-order arithmetic is interpretable over the real-algebraic structure of models of intuitionistic analysis built upon a certain class of complete Heyting algebras.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We show that true second-order arithmetic is interpretable over the real-algebraic structure of models of intuitionistic analysis built upon a certain class of complete Heyting algebras.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49278",
+   "title": "Strings First, then Arithmetic Can Make Incompleteness Much Easier",
+   "url": "https://arxiv.org/abs/2612.49278",
+   "authors": [
+    "Antti Valmari"
+   ],
+   "label": "arXiv:2612.49278v1",
+   "primary_category": "math.LO",
+   "date": "2027-01-01",
+   "summary": {
+    "one_liner": "We prove three versions of G\\\"odel's first incompleteness theorem, including Rosser's variant, in a technically much simpler way than in standard proofs.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We prove three versions of G\\\"odel's first incompleteness theorem, including Rosser's variant, in a technically much simpler way than in standard proofs. We establish them first for character strings and then as corollaries for natural numbers. The diagonal lemma becomes almost trivial. The most complicated result needed from number theory is that every divisor of a prime power is a prime power. The only major ingredient left to be proved elsewhere is that Turing machines can compute any partial function whose computation can be described precisely in words. Along the way, we present a remarkably simple proof of a version of Tarski's undefinability theorem for character strings.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.47425",
    "title": "Weak Sealing for the Chang-plus Model over uB",
@@ -13,12 +55,12 @@
    "primary_category": "math.LO",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "Assuming two supercompact cardinals and a proper class of Woodin cardinals, we show that the Chang-plus model over uB is a model of the Axiom of Determinacy, the sets of reals of the model are exactly the universally Baire sets of reals of $V$, $\\omega_1$ is supercompact in the model, and the model…",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Assuming two supercompact cardinals and a proper class of Woodin cardinals, we show that the Chang-plus model over uB is a model of the Axiom of Determinacy, the sets of reals of the model are exactly the universally Baire sets of reals of $V$, $\\omega_1$ is supercompact in the model, and the model…",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Assuming two supercompact cardinals and a proper class of Woodin cardinals, we show that the Chang-plus model over uB is a model of the Axiom of Determinacy, the sets of reals of the model are exactly the universally Baire sets of reals of $V$, $\\omega_1$ is supercompact in the model, and the model has the same theory as the Chang-plus model over uB of any set forcing extension.",
    "source": "arxiv"
@@ -34,12 +76,12 @@
    "primary_category": "math.LO",
    "date": "2026-12-31",
    "summary": {
-    "one_liner": "A forcing with effective Axiom A and the Laver property for its fusion orders destroys the strong measure zero property of every uncountable ground-model set when it adds a dominating real.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "A forcing with effective Axiom A and the Laver property for its fusion orders destroys the strong measure zero property of every uncountable ground-model set when it adds a dominating real.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "A forcing with effective Axiom A and the Laver property for its fusion orders destroys the strong measure zero property of every uncountable ground-model set when it adds a dominating real. Over $\\mathsf{CH}$ we construct a proper forcing with the ordinary Laver property that adds a dominating real and forces a ground-model uncountable strong measure zero set to remain strong measure zero. These results answer Wohofsky's Question 2.18. We prove the Borel conjecture in the iterations of increasing Sacks amoeba forcing, the Miller square, and Zapletal's club-shooting forcing. We also construct an uncountable strongly meager set in the Laver model and prove the consistency of $(\\mathcal E,\\mathcal M)^*=[2^\\omega]^{\\leq\\aleph_0}$.",
    "source": "arxiv"
