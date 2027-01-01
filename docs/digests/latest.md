@@ -1939,7 +1939,7 @@ In two-stage robust security-constrained unit commitment, the max-min subproblem
 | Optimization and control | 51 | 51 | 2 |
 | Statistics theory | 23 | 23 | 2 |
 | Statistical methods and applications | 43 | 43 | 2 |
-| AI industry news | 13 | 5 | 3 |
+| AI industry news | 12 | 5 | 3 |
 | Model architectures and training | 72 | 72 | 2 |
 | Machine learning theory | 12 | 12 | 2 |
 | Large language models | 82 | 81 | 2 |
