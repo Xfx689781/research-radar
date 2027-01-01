@@ -1875,7 +1875,7 @@ Autopilots for fixed-wing aircraft are typically designed based on linearized ae
 | Optimization and control | 55 | 55 | 2 |
 | Statistics theory | 36 | 36 | 2 |
 | Statistical methods and applications | 47 | 47 | 2 |
-| AI industry news | 12 | 3 | 0 |
+| AI industry news | 11 | 3 | 0 |
 | Model architectures and training | 49 | 49 | 2 |
 | Machine learning theory | 18 | 18 | 2 |
 | Large language models | 74 | 74 | 2 |
